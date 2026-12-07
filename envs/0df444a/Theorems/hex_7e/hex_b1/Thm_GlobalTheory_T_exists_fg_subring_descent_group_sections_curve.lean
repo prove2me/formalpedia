@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_b1.Thm_GlobalTheory_T_exists_fg_subring_descent_group_sections_curve
 -- name    : GlobalTheory.T.exists_fg_subring_descent_group_sections_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:34.425477+00:00
 -- url     : https://prove2.me/theorems/7eb14da6-186c-59d8-a811-7825a683c4cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_c8.Thm_GlobalTheory_WeilAdm_eInf_smul_infE
 -- name    : GlobalTheory.WeilAdm.eInf_smul_infE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:12.24179+00:00
 -- url     : https://prove2.me/theorems/91c8c0b5-3301-51ec-bf9e-f7b103eb4a98

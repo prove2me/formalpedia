@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_11.Def_FASTournament_IsMinimalFAS
 -- name    : FASTournament_IsMinimalFAS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:24.961+00:00
 -- url     : https://prove2.me/theorems/44111f34-2e1b-41f1-ba6a-8f3367db5dcd
 -- title:

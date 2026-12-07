@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_7c.Thm_GlobalTheory_ChainEquiv_coef_left
 -- name    : GlobalTheory.ChainEquiv.coef_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:59.111599+00:00
 -- url     : https://prove2.me/theorems/7d7c520e-9fc4-5d4a-be3e-a3850ed70b77

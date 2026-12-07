@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_3e.Def_CentralityGame_IsAction
 -- name    : CentralityGame_IsAction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:48.87741+00:00
 -- url     : https://prove2.me/theorems/043efc97-eec4-4d1e-bfa3-2542d1d6e42c
 -- title:

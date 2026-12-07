@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_e2.Def_LearnVsOpt_Game
 -- name    : LearnVsOpt_Game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:01:20.601788+00:00
 -- url     : https://prove2.me/theorems/60e22df2-8cbe-4aa2-ae87-81027511e0db
 -- title:

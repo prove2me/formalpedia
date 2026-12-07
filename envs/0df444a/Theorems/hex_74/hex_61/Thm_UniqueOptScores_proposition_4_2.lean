@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_61.Thm_UniqueOptScores_proposition_4_2
 -- name    : UniqueOptScores.proposition_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:29:23.084211+00:00
 -- url     : https://prove2.me/theorems/7461694a-1219-4dae-a581-1693980f9aa4
 -- title:

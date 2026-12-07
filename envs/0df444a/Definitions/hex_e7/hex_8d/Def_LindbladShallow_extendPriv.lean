@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_8d.Def_LindbladShallow_extendPriv
 -- name    : LindbladShallow_extendPriv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:10:27.88624+00:00
 -- url     : https://prove2.me/theorems/e78d108a-f33c-4f87-905a-4c13aee292e2
 -- title:

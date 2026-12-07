@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_c2.Thm_ScatCaps_Caps_proposition_4_3
 -- name    : ScatCaps.Caps.proposition_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T22:05:47.64593+00:00
 -- url     : https://prove2.me/theorems/bbc22f44-f011-4c25-8582-7105a4ad1885

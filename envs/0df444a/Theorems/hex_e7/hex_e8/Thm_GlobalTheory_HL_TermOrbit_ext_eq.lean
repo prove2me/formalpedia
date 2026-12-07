@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_e8.Thm_GlobalTheory_HL_TermOrbit_ext_eq
 -- name    : GlobalTheory.HL.TermOrbit.ext_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:20.982252+00:00
 -- url     : https://prove2.me/theorems/e7e81cde-5c36-55fb-8172-2ca4bfca6473

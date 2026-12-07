@@ -1,0 +1,26 @@
+-- Prove2me | solution 2 for BookProof.CarlemanGeneralHop.hshift_apply
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-07T05:44:59.928839+00:00
+-- url     : https://prove2.me/submissions/7051b6ba-2d3b-431f-8482-45216ad14055
+
+-- Generated from ChapterCarlemanGeneralHop.lean — theorem BookProof.CarlemanGeneralHop.hshift_apply
+import Definitions.hex_81.hex_6a.Def_ChapterHermiteCarlemanEsaPromoted
+import Definitions.hex_d9.hex_61.Def_ChapterCarlemanTwoStepPromoted
+import Mathlib
+import Definitions.hex_43.hex_eb.Def_ChapterCarlemanGeneralHopPromoted
+import Definitions.hex_43.hex_eb.Def_ChapterCarlemanGeneralHopPromoted
+open BookProof.CarlemanGeneralHop
+
+
+
+open Finset
+open BookProof.HermiteCarleman
+open BookProof.CarlemanTwoStep
+
+noncomputable section
+
+variable {d : ℕ}
+theorem solution (p m a : Fin d →₀ ℕ) (k : Fin d) :
+    hshift p m a k = a k + p k - m k := by 
+  rfl

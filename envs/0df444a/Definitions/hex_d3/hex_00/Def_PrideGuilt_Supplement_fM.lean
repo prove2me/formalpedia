@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_00.Def_PrideGuilt_Supplement_fM
 -- name    : PrideGuilt_Supplement_fM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:22:23.304628+00:00
 -- url     : https://prove2.me/theorems/d300691d-763c-4674-ab29-cb8680f902a7
 -- title:

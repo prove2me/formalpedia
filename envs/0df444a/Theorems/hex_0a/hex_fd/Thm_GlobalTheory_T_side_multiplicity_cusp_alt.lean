@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_fd.Thm_GlobalTheory_T_side_multiplicity_cusp_alt
 -- name    : GlobalTheory.T.side_multiplicity_cusp_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:58:54.653137+00:00
 -- url     : https://prove2.me/theorems/0afd4ac7-a6cd-506e-9878-09467ba4fea2

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_9d.Def_SubexpPrimes_bitsToNat
 -- name    : SubexpPrimes_bitsToNat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:56:32.82211+00:00
 -- url     : https://prove2.me/theorems/b09d7820-30c8-4a62-a2c2-265201b5ab7f
 -- title:

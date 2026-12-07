@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_84.Thm_GlobalTheory_FlatCore_htValOn_subset
 -- name    : GlobalTheory.FlatCore.htValOn_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:17.165845+00:00
 -- url     : https://prove2.me/theorems/ed844157-894f-58cb-9983-07cc41dd99bc

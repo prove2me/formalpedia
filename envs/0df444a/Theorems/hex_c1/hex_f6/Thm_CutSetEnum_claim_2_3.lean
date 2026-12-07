@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_f6.Thm_CutSetEnum_claim_2_3
 -- name    : CutSetEnum.claim_2_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:16:45.458971+00:00
 -- url     : https://prove2.me/theorems/c1f6fb35-43a6-4ea4-a3d7-146c503f1198
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_7b.Thm_P2M_GlobalTheory_FunObj_squareModelW__good_91e1099b71ce
 -- name    : P2M_GlobalTheory_FunObj_squareModelW__good_91e1099b71ce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:30:23.720832+00:00
 -- url     : https://prove2.me/theorems/f47b937b-d45b-57bc-97ab-8061e59766e9

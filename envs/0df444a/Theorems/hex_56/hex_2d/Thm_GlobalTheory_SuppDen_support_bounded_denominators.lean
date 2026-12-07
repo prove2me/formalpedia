@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_2d.Thm_GlobalTheory_SuppDen_support_bounded_denominators
 -- name    : GlobalTheory.SuppDen.support_bounded_denominators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:14:13.606973+00:00
 -- url     : https://prove2.me/theorems/562df5d0-b0da-596f-bb3a-38154704bbb1

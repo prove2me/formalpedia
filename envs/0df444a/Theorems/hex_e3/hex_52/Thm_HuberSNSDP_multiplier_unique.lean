@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_52.Thm_HuberSNSDP_multiplier_unique
 -- name    : HuberSNSDP.multiplier_unique
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:22.416985+00:00
 -- url     : https://prove2.me/theorems/e352e01c-4b54-40da-b05e-069e1db34bbb
 -- title:

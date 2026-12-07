@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_52.Thm_OLPDual_lemma_1
 -- name    : OLPDual.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:13.327976+00:00
 -- url     : https://prove2.me/theorems/94525f2f-a249-4e7e-bd63-5f818f505151
 -- title:

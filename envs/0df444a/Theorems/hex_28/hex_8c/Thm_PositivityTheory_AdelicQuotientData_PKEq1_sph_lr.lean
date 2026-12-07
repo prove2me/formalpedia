@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_8c.Thm_PositivityTheory_AdelicQuotientData_PKEq1_sph_lr
 -- name    : PositivityTheory.AdelicQuotientData.PKEq1.sph_lr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:47.263743+00:00
 -- url     : https://prove2.me/theorems/288c7774-daee-55c5-8636-a4a86cf4729c

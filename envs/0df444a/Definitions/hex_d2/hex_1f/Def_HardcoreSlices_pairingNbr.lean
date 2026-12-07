@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_1f.Def_HardcoreSlices_pairingNbr
 -- name    : HardcoreSlices_pairingNbr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:00.68738+00:00
 -- url     : https://prove2.me/theorems/d21f2e30-1eac-4e12-bbd7-41005eb4c914
 -- title:

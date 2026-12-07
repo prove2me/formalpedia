@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_cc.Thm_GlobalTheory_CutAtGood_hasParamX_of_Z
 -- name    : GlobalTheory.CutAtGood.hasParamX_of_Z
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:00:08.966972+00:00
 -- url     : https://prove2.me/theorems/6ecc28c9-e4cc-5a49-880e-6fc9d00a18c4

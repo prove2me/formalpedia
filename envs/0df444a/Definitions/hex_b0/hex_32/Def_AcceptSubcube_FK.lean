@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_32.Def_AcceptSubcube_FK
 -- name    : AcceptSubcube_FK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:39.759325+00:00
 -- url     : https://prove2.me/theorems/b032e60e-78cb-4adb-8d8d-d1840db42213
 -- title:

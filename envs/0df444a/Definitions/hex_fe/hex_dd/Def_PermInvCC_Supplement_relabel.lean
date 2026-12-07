@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_dd.Def_PermInvCC_Supplement_relabel
 -- name    : PermInvCC_Supplement_relabel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:53:46.351561+00:00
 -- url     : https://prove2.me/theorems/feddcd06-7688-4d8c-ae74-76d948fb2abd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_bb.Def_MultiServerAppt_waitMat
 -- name    : MultiServerAppt_waitMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:00:10.22519+00:00
 -- url     : https://prove2.me/theorems/0abb3861-14c0-492a-925b-e0332ea53aae
 -- title:

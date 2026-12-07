@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_ce.Thm_CompetingAgents_lemma_29
 -- name    : CompetingAgents.lemma_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:59.911986+00:00
 -- url     : https://prove2.me/theorems/75cef181-56fe-4994-9b1d-4e565ae9dfb3
 -- title:

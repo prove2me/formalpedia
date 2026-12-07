@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_c7.Thm_PositivityTheory_SiegelWeilFormula_kunf_incM_GL_inv_mul
 -- name    : PositivityTheory.SiegelWeilFormula.kunf.incM_GL_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:12.915627+00:00
 -- url     : https://prove2.me/theorems/a1c77367-dce8-5a70-ba41-99d018df67b8

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_05.Thm_ShirokovPM_barycenter_existsUnique_mem_closedHull
 -- name    : ShirokovPM.barycenter_existsUnique_mem_closedHull
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:50.869973+00:00
 -- url     : https://prove2.me/theorems/f805aa71-684c-4284-b92c-8a1b717079c4
 -- title:

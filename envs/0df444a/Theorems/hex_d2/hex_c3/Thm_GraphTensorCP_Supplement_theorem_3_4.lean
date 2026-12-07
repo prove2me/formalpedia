@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_c3.Thm_GraphTensorCP_Supplement_theorem_3_4
 -- name    : GraphTensorCP.Supplement.theorem_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:24:23.901211+00:00
 -- url     : https://prove2.me/theorems/d2c3334f-9840-4c94-9b50-5479c5697879
 -- title:

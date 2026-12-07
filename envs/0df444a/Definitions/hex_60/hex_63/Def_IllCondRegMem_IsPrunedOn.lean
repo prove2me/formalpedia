@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_63.Def_IllCondRegMem_IsPrunedOn
 -- name    : IllCondRegMem_IsPrunedOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:43.008221+00:00
 -- url     : https://prove2.me/theorems/606391c6-4e8a-4724-8754-34d357708d77
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_80.Def_FourierRankQLB_Supplement_gradPhaseOracle
 -- name    : FourierRankQLB_Supplement_gradPhaseOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:14:56.371205+00:00
 -- url     : https://prove2.me/theorems/5580b396-9372-4836-b3ca-0578332122ce
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_07.Thm_GlobalTheory_LatCmpQ_nsmul_mulVec_eq
 -- name    : GlobalTheory.LatCmpQ.nsmul_mulVec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:28.857485+00:00
 -- url     : https://prove2.me/theorems/af0718f9-043d-580c-b989-57daacede81c

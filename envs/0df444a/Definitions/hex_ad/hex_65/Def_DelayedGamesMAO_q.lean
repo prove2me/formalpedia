@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_65.Def_DelayedGamesMAO_q
 -- name    : DelayedGamesMAO_q
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:25:31.419729+00:00
 -- url     : https://prove2.me/theorems/ad65e4e7-65d7-4cee-879b-5ee05c489051
 -- title:

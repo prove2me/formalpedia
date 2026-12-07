@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_73.Thm_GlobalTheory_ProjIdem_coi_E
 -- name    : GlobalTheory.ProjIdem.coi_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:49.833214+00:00
 -- url     : https://prove2.me/theorems/ec73039b-61ab-5339-9004-a7749dee7884

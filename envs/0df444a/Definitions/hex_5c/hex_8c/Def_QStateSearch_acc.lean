@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_8c.Def_QStateSearch_acc
 -- name    : QStateSearch_acc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:19:17.188373+00:00
 -- url     : https://prove2.me/theorems/5c8cef71-a6a7-48d1-97a1-bc341352ee34
 -- title:

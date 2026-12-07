@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_bd.Thm_QaryCVP_corollary_4_8
 -- name    : QaryCVP.corollary_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:59:49.305611+00:00
 -- url     : https://prove2.me/theorems/13bd5b06-4601-4aff-b5e4-f9de3cce45a0
 -- title:

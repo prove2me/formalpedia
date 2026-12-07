@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b4.Thm_GlobalTheory_MtReadRat_ratMatch_fwd
 -- name    : GlobalTheory.MtReadRat.ratMatch_fwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:08.040955+00:00
 -- url     : https://prove2.me/theorems/23b48592-1831-565b-b892-e1b1badbc374

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_68.Def_DerandSq_prunedX
 -- name    : DerandSq_prunedX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:05:16.009302+00:00
 -- url     : https://prove2.me/theorems/c068f6d0-57d5-480c-bdb6-fd0ff936bf62
 -- title:

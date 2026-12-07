@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_68.Def_QCollLB_Buckets
 -- name    : QCollLB_Buckets
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:12:11.743751+00:00
 -- url     : https://prove2.me/theorems/ff686d4d-3455-4a97-8eba-7f895c294a70
 -- title:

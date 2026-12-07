@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_04.Thm_JointNonManip_theorem_3_3
 -- name    : JointNonManip.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:25.854192+00:00
 -- url     : https://prove2.me/theorems/dc041b99-0461-4da5-818a-6254dc666350
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_d5.Def_DistQuantumQuery_rAdv
 -- name    : DistQuantumQuery_rAdv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:57.049224+00:00
 -- url     : https://prove2.me/theorems/ecd53960-4dba-4357-891d-135f06ba13d5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_96.Thm_TechBreakthrough_lemma_3
 -- name    : TechBreakthrough.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:59.465553+00:00
 -- url     : https://prove2.me/theorems/e296b560-9dc6-4108-a7d6-d9a5a2e4d006
 -- title:

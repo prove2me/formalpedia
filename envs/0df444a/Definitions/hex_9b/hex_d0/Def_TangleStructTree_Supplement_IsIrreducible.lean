@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_d0.Def_TangleStructTree_Supplement_IsIrreducible
 -- name    : TangleStructTree_Supplement_IsIrreducible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:06:51.447145+00:00
 -- url     : https://prove2.me/theorems/9bd0cbcf-822b-44e0-b4d0-5993bd28d199
 -- title:

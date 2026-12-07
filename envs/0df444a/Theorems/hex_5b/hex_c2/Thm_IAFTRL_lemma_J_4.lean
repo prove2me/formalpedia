@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_c2.Thm_IAFTRL_lemma_J_4
 -- name    : IAFTRL.lemma_J_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:50.889474+00:00
 -- url     : https://prove2.me/theorems/5bc267b3-2894-4fb8-8937-6cb2aa920dc1
 -- title:

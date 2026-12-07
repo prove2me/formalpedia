@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_06.Thm_DuanCV_Gauss_theorem_1_local_canonical_pairs
 -- name    : DuanCV.Gauss.theorem_1_local_canonical_pairs
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:57:52.211932+00:00
 -- url     : https://prove2.me/theorems/2a061d20-a089-4374-bdd9-c0f23f041906
 -- title:

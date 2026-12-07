@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_c3.Thm_ProphetMatchingEFGT_theorem_2_3_reduction
 -- name    : ProphetMatchingEFGT.theorem_2_3_reduction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:48.557985+00:00
 -- url     : https://prove2.me/theorems/49c3d1b0-a44e-4f30-80db-f15ec7ff5a74
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_1c.Thm_GevreyGibbsSep_theorem_A_1
 -- name    : GevreyGibbsSep.theorem_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:41:19.317013+00:00
 -- url     : https://prove2.me/theorems/e51c7c27-e874-4aea-b574-f933a013f059
 -- title:

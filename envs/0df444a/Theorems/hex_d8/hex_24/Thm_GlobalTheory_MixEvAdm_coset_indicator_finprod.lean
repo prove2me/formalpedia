@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_24.Thm_GlobalTheory_MixEvAdm_coset_indicator_finprod
 -- name    : GlobalTheory.MixEvAdm.coset_indicator_finprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:45.26269+00:00
 -- url     : https://prove2.me/theorems/d824f054-a7c9-5b55-9b0d-266a318185d3

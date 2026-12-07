@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_c6.Def_FreeOrderEPTAS_santaClaus
 -- name    : FreeOrderEPTAS_santaClaus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:18.093547+00:00
 -- url     : https://prove2.me/theorems/b1c6513d-90b3-46d0-a1d5-7154b3f8c0c4
 -- title:

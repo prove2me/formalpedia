@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_21.Thm_LinfContractionFP_eq_4
 -- name    : LinfContractionFP.eq_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:17:52.333274+00:00
 -- url     : https://prove2.me/theorems/b0217bc4-4acb-4a69-bfda-1c82d8905927
 -- title:

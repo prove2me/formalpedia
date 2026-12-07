@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_01.Def_ErrAmpOV_LowDim
 -- name    : ErrAmpOV_LowDim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:40.409198+00:00
 -- url     : https://prove2.me/theorems/cb01f596-f075-4bae-9d30-d0cf77cb5b59
 -- title:

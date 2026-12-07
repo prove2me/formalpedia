@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_ea.Def_AndOrSched_outSched
 -- name    : AndOrSched_outSched
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:16.514258+00:00
 -- url     : https://prove2.me/theorems/57eaa8bb-c3e5-4695-98ba-4a5f2cb3a36d
 -- title:

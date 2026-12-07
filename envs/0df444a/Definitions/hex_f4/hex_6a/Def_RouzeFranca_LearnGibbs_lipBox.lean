@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_6a.Def_RouzeFranca_LearnGibbs_lipBox
 -- name    : RouzeFranca_LearnGibbs_lipBox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:36.996322+00:00
 -- url     : https://prove2.me/theorems/f46a62bb-07ac-40f9-b081-5eb9d56ebc02
 -- title:

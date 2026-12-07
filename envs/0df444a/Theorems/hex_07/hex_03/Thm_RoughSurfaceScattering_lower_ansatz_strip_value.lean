@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_03.Thm_RoughSurfaceScattering_lower_ansatz_strip_value
 -- name    : RoughSurfaceScattering.lower_ansatz_strip_value
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T00:25:58.548039+00:00
 -- url     : https://prove2.me/theorems/07031ffc-0306-5739-ae5c-781f3b002c7e

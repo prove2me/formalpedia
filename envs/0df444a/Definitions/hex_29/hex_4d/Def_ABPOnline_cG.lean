@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_4d.Def_ABPOnline_cG
 -- name    : ABPOnline_cG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:37.667684+00:00
 -- url     : https://prove2.me/theorems/294d8c54-870d-401d-b4a9-1080b7f7f81c
 -- title:

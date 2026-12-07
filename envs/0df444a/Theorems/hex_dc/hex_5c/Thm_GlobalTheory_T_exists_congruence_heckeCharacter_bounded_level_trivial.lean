@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_5c.Thm_GlobalTheory_T_exists_congruence_heckeCharacter_bounded_level_trivial
 -- name    : GlobalTheory.T.exists_congruence_heckeCharacter_bounded_level_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:20.514184+00:00
 -- url     : https://prove2.me/theorems/dc5c1543-4d30-5ef9-91aa-e0da7ac6e701

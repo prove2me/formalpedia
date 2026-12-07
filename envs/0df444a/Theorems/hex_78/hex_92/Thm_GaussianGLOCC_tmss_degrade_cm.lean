@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_92.Thm_GaussianGLOCC_tmss_degrade_cm
 -- name    : GaussianGLOCC.tmss_degrade_cm
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:25:34.873421+00:00
 -- url     : https://prove2.me/theorems/7892d8fd-5871-4e63-b2ff-58f0a71ad856
 -- title:

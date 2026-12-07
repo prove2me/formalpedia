@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_21.Def_FirstOrderFG_Dent
 -- name    : FirstOrderFG_Dent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:44.575556+00:00
 -- url     : https://prove2.me/theorems/c4217b69-294b-479f-acee-0827a6885171
 -- title:

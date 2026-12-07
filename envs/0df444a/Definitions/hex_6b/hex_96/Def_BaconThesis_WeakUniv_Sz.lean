@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_96.Def_BaconThesis_WeakUniv_Sz
 -- name    : BaconThesis_WeakUniv_Sz
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:36:41.745114+00:00
 -- url     : https://prove2.me/theorems/6b9636d9-a6f4-4074-a8fe-ff230e012822
 -- title:

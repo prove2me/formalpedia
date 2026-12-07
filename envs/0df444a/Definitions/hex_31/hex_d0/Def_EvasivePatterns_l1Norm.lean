@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_d0.Def_EvasivePatterns_l1Norm
 -- name    : EvasivePatterns_l1Norm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:13.34423+00:00
 -- url     : https://prove2.me/theorems/31d07e8d-f856-43e2-9c94-f2034fed9a40
 -- title:

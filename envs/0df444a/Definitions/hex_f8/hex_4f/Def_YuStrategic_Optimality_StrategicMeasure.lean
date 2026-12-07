@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_4f.Def_YuStrategic_Optimality_StrategicMeasure
 -- name    : YuStrategic_Optimality_StrategicMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:23:59.757135+00:00
 -- url     : https://prove2.me/theorems/f84f2125-937c-471b-86b0-caa6769a4288
 -- title:

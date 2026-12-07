@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_d2.Thm_MultimodularDocks_algorithm_1_bike_optimal
 -- name    : MultimodularDocks.algorithm_1_bike_optimal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:25.401153+00:00
 -- url     : https://prove2.me/theorems/aed2b5a2-7371-4f0f-9768-4be4e3df8223
 -- title:

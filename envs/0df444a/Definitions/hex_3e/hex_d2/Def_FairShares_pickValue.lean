@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_d2.Def_FairShares_pickValue
 -- name    : FairShares_pickValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:16.162301+00:00
 -- url     : https://prove2.me/theorems/3ed28743-0dec-4746-b199-437843ac1d19
 -- title:

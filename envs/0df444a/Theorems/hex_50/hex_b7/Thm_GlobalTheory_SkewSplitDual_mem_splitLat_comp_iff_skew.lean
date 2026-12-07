@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_b7.Thm_GlobalTheory_SkewSplitDual_mem_splitLat_comp_iff_skew
 -- name    : GlobalTheory.SkewSplitDual.mem_splitLat_comp_iff_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:13.51495+00:00
 -- url     : https://prove2.me/theorems/50b7dcce-719a-5083-be25-c3734a55f04f

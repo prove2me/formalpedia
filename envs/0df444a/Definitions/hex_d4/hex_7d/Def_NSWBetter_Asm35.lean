@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_7d.Def_NSWBetter_Asm35
 -- name    : NSWBetter_Asm35
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:05.432863+00:00
 -- url     : https://prove2.me/theorems/d47dcdaa-d045-4155-b120-04bdeac05ae9
 -- title:

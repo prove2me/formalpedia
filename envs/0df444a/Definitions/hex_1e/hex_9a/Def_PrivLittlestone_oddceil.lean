@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_9a.Def_PrivLittlestone_oddceil
 -- name    : PrivLittlestone_oddceil
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:29:48.925195+00:00
 -- url     : https://prove2.me/theorems/1e9a522b-d20d-4281-a0a1-3f565b948e20
 -- title:

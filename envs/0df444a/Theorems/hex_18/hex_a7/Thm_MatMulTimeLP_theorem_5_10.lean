@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_a7.Thm_MatMulTimeLP_theorem_5_10
 -- name    : MatMulTimeLP.theorem_5_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:51:45.637618+00:00
 -- url     : https://prove2.me/theorems/18a76cae-44e7-4fe0-83ed-39685aabf508
 -- title:

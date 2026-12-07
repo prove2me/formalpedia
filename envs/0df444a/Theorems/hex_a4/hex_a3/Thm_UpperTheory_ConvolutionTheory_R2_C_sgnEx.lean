@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_a3.Thm_UpperTheory_ConvolutionTheory_R2_C_sgnEx
 -- name    : UpperTheory.ConvolutionTheory.R2.C.sgnEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:50.945557+00:00
 -- url     : https://prove2.me/theorems/a4a393b6-85ef-5c47-abb5-1cc5f70cef36

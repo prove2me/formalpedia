@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_4e.Def_ArbLindbladLearn_suppQ
 -- name    : ArbLindbladLearn_suppQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:34.411903+00:00
 -- url     : https://prove2.me/theorems/7a4e362f-0019-4de0-bcf6-c56031d5b5a8
 -- title:

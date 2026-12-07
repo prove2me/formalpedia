@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_51.Thm_LinearChoresCLS_proposition_4_1
 -- name    : LinearChoresCLS.proposition_4_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:35.437058+00:00
 -- url     : https://prove2.me/theorems/aa51f759-5813-46f6-9c8c-57650d186537
 -- title:

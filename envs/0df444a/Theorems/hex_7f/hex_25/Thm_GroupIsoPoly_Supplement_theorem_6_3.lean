@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_25.Thm_GroupIsoPoly_Supplement_theorem_6_3
 -- name    : GroupIsoPoly.Supplement.theorem_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:30:19.830393+00:00
 -- url     : https://prove2.me/theorems/7f251eb1-27ff-43e9-988b-e201101f18b1
 -- title:

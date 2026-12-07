@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_6d.Thm_ExactModKL_proposition_3_9_h_antitone
 -- name    : ExactModKL.proposition_3_9_h_antitone
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:57:29.344454+00:00
 -- url     : https://prove2.me/theorems/a66dfa5f-70e9-49a2-8190-9e9d4d9c3461
 -- title:

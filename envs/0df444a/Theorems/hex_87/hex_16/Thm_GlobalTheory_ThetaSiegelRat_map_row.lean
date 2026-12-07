@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_16.Thm_GlobalTheory_ThetaSiegelRat_map_row
 -- name    : GlobalTheory.ThetaSiegelRat.map_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:22.222513+00:00
 -- url     : https://prove2.me/theorems/87164305-a58b-5480-9e1c-d1d158d7e8fe

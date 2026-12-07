@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_7a.Thm_GlobalTheory_SquareAgree_SympForm_symp_model_eq_symplO
 -- name    : GlobalTheory.SquareAgree.SympForm.symp_model_eq_symplO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:34.138355+00:00
 -- url     : https://prove2.me/theorems/027a08bf-0305-5b4c-87d1-cf5facb7ecd6

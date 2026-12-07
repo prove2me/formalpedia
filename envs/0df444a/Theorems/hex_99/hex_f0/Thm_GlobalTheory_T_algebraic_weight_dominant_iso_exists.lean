@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_f0.Thm_GlobalTheory_T_algebraic_weight_dominant_iso_exists
 -- name    : GlobalTheory.T.algebraic_weight_dominant_iso_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:56:08.67042+00:00
 -- url     : https://prove2.me/theorems/99f05e54-b1cc-5d4b-8cfa-2f34d12f25ce

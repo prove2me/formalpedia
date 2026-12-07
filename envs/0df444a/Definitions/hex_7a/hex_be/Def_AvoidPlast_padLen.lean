@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_be.Def_AvoidPlast_padLen
 -- name    : AvoidPlast_padLen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:10.363095+00:00
 -- url     : https://prove2.me/theorems/7abe5c98-c79e-4957-bad8-7f1dda7aacb5
 -- title:

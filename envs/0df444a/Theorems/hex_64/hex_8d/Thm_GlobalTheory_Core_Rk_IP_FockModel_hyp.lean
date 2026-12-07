@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_8d.Thm_GlobalTheory_Core_Rk_IP_FockModel_hyp
 -- name    : GlobalTheory.Core.Rk.IP.FockModel.hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:38:40.522513+00:00
 -- url     : https://prove2.me/theorems/648d8d2d-e2d4-55a0-b93d-a6f4dd04b8a5

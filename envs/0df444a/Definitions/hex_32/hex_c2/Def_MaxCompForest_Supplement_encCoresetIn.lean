@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_c2.Def_MaxCompForest_Supplement_encCoresetIn
 -- name    : MaxCompForest_Supplement_encCoresetIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:15:19.324337+00:00
 -- url     : https://prove2.me/theorems/32c2504e-3cdc-4e87-933c-b6dc6c327620
 -- title:

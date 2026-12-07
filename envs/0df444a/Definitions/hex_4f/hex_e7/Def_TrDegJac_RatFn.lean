@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_e7.Def_TrDegJac_RatFn
 -- name    : TrDegJac_RatFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:28.054086+00:00
 -- url     : https://prove2.me/theorems/4fe7eaaf-c8da-43fc-aeb5-0a52d45d2504
 -- title:

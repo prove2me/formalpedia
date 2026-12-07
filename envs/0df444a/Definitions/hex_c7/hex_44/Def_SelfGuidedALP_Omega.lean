@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_44.Def_SelfGuidedALP_Omega
 -- name    : SelfGuidedALP_Omega
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:55.03017+00:00
 -- url     : https://prove2.me/theorems/c7449024-932b-441a-8579-194aabb974ad
 -- title:

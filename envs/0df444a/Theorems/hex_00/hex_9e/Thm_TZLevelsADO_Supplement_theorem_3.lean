@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_9e.Thm_TZLevelsADO_Supplement_theorem_3
 -- name    : TZLevelsADO.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:20:02.516538+00:00
 -- url     : https://prove2.me/theorems/009edeee-0336-4869-821f-c07cd3f96b72
 -- title:

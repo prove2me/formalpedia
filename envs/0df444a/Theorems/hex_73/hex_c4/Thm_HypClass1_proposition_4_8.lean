@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_c4.Thm_HypClass1_proposition_4_8
 -- name    : HypClass1.proposition_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:34:50.480431+00:00
 -- url     : https://prove2.me/theorems/73c41e7f-087b-4c40-be09-02ba703b8cb3
 -- title:

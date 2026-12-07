@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_aa.Thm_GlobalTheory_NormExact_norm_period_sq
 -- name    : GlobalTheory.NormExact.norm_period_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:40.237123+00:00
 -- url     : https://prove2.me/theorems/79aaa6b4-4d9b-5251-aa0f-20fda0bd965c

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_8e.Def_NonlocalFK_IsBrownianFamily
 -- name    : NonlocalFK_IsBrownianFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:41:23.658343+00:00
 -- url     : https://prove2.me/theorems/ee8ea40b-70d2-4e0c-af0e-d9e68dde2c02
 -- title:

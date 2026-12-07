@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_5b.Thm_RoughSurfaceScattering_upper_single_layer_normal_jump
 -- name    : RoughSurfaceScattering.upper_single_layer_normal_jump
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T08:09:19.725588+00:00
 -- url     : https://prove2.me/theorems/175b3cd6-0c86-5ddb-ac7d-fbd0bf0a4860

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_9f.Def_SharpConsist_Supplement_IsLegalFuture
 -- name    : SharpConsist_Supplement_IsLegalFuture
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:21:04.897642+00:00
 -- url     : https://prove2.me/theorems/3c9febde-5e98-41c9-99a5-0136f403e7ee
 -- title:

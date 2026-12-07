@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_e7.Thm_FreeReplExchange_Supplement_theorem_8
 -- name    : FreeReplExchange.Supplement.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:38:54.064387+00:00
 -- url     : https://prove2.me/theorems/a8e71b09-3405-4003-ada8-10df87a801c9
 -- title:

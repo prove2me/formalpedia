@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_46.Def_MatchedUCLB_objG
 -- name    : MatchedUCLB_objG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:06.744965+00:00
 -- url     : https://prove2.me/theorems/7f4646d4-8960-4d30-9245-ee83a157d24f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_89.Thm_JakulinBratko_totalCorrelation_decomposition
 -- name    : JakulinBratko.totalCorrelation_decomposition
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:04:10.497326+00:00
 -- url     : https://prove2.me/theorems/5b899947-2302-4099-ad31-485384abbea1
 -- title:

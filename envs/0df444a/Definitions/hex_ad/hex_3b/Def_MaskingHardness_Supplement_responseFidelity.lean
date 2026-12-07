@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_3b.Def_MaskingHardness_Supplement_responseFidelity
 -- name    : MaskingHardness_Supplement_responseFidelity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:30:10.54553+00:00
 -- url     : https://prove2.me/theorems/ad3b1622-477a-4908-9e1e-59a6156315f2
 -- title:

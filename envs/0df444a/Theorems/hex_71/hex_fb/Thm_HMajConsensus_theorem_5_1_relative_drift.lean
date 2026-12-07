@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_fb.Thm_HMajConsensus_theorem_5_1_relative_drift
 -- name    : HMajConsensus.theorem_5_1_relative_drift
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:09.340787+00:00
 -- url     : https://prove2.me/theorems/71fb3ce3-c3df-49c9-af45-9b8f5a8e5f7b
 -- title:

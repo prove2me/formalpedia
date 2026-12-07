@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_08.Thm_QBFBackdoor_selector_observation
 -- name    : QBFBackdoor.selector_observation
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:29.852766+00:00
 -- url     : https://prove2.me/theorems/6408d826-843b-4661-a0ed-4fe444c642b8
 -- title:

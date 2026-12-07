@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_a7.Thm_DPVerify_corollary_4_5
 -- name    : DPVerify.corollary_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:23.457172+00:00
 -- url     : https://prove2.me/theorems/7da70ed8-0dfd-480d-a4cb-308a547ec93e
 -- title:

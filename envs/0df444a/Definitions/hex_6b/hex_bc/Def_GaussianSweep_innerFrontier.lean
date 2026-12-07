@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_bc.Def_GaussianSweep_innerFrontier
 -- name    : GaussianSweep_innerFrontier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:09.742613+00:00
 -- url     : https://prove2.me/theorems/6bbc3c8b-4035-45f3-a147-406ea1fd8830
 -- title:

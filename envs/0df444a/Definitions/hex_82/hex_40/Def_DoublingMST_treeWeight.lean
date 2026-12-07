@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_40.Def_DoublingMST_treeWeight
 -- name    : DoublingMST_treeWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:28:12.010557+00:00
 -- url     : https://prove2.me/theorems/82407995-b0d8-4186-a616-214cd94a5544
 -- title:

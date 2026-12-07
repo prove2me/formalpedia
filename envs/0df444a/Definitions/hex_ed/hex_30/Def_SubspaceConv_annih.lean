@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_30.Def_SubspaceConv_annih
 -- name    : SubspaceConv_annih
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:16.127916+00:00
 -- url     : https://prove2.me/theorems/ed30121d-4cfb-4cb4-aaea-476759aa9fa4
 -- title:

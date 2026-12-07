@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_7a.Def_SetMultCost_Circuit
 -- name    : SetMultCost_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:54.214376+00:00
 -- url     : https://prove2.me/theorems/167a70ef-241d-4995-8752-4730b8119889
 -- title:

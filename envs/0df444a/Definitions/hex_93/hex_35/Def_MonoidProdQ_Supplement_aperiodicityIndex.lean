@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_35.Def_MonoidProdQ_Supplement_aperiodicityIndex
 -- name    : MonoidProdQ_Supplement_aperiodicityIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:06:36.122879+00:00
 -- url     : https://prove2.me/theorems/93359b4b-75f8-4e6e-9611-cb26f7e02c1d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_17.Thm_UpperTheory_Gal_CertificateRingHomMap_pCentralEig2_of
 -- name    : UpperTheory.Gal.CertificateRingHomMap.pCentralEig2_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:48:25.222472+00:00
 -- url     : https://prove2.me/theorems/5c1741df-05d9-5653-90a2-b6e1a4ff5f1d

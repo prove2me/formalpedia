@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_5a.Def_ValiantModel_Guarantee
 -- name    : ValiantModel_Guarantee
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:04.607058+00:00
 -- url     : https://prove2.me/theorems/2b5aae53-cd81-4e95-ae7d-29062974505a
 -- title:

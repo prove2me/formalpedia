@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_92.Thm_UCalibDirichlet_lemma_D_6
 -- name    : UCalibDirichlet.lemma_D_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:25:11.332198+00:00
 -- url     : https://prove2.me/theorems/3d92207a-6e18-44c0-9517-8a4710379795
 -- title:

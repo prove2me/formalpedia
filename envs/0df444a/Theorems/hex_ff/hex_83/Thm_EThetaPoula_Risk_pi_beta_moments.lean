@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_83.Thm_EThetaPoula_Risk_pi_beta_moments
 -- name    : EThetaPoula.Risk.pi_beta_moments
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:35.855971+00:00
 -- url     : https://prove2.me/theorems/ff83a7de-4c9a-45ba-8d30-085144f8ab47
 -- title:

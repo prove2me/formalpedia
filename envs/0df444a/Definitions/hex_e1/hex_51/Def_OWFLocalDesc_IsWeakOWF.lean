@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_51.Def_OWFLocalDesc_IsWeakOWF
 -- name    : OWFLocalDesc_IsWeakOWF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:44:34.831746+00:00
 -- url     : https://prove2.me/theorems/e1513791-cafa-4d41-9c2f-255441082c5d
 -- title:

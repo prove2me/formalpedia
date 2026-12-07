@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_77.Def_GibbsCongestion_mlsiConst
 -- name    : GibbsCongestion_mlsiConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:01:20.871378+00:00
 -- url     : https://prove2.me/theorems/7f77aa2a-4a21-46cc-a275-c57b2340727d
 -- title:

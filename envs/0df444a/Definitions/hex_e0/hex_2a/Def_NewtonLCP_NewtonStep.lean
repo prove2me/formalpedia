@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_2a.Def_NewtonLCP_NewtonStep
 -- name    : NewtonLCP_NewtonStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:28.804047+00:00
 -- url     : https://prove2.me/theorems/e02aced2-cc76-4b2e-8cd9-c92f5573cbcd
 -- title:

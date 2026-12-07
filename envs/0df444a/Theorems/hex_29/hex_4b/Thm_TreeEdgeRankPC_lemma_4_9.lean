@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_4b.Thm_TreeEdgeRankPC_lemma_4_9
 -- name    : TreeEdgeRankPC.lemma_4_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:46.657247+00:00
 -- url     : https://prove2.me/theorems/294bd7fb-3fb4-4b2f-8d0b-cf0db36f29cf
 -- title:

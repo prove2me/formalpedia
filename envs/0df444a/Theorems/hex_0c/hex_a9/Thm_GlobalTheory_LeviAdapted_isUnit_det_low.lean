@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_a9.Thm_GlobalTheory_LeviAdapted_isUnit_det_low
 -- name    : GlobalTheory.LeviAdapted.isUnit_det_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:48:34.339688+00:00
 -- url     : https://prove2.me/theorems/0ca98334-363b-515f-bd80-a41208b3967f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_b8.Thm_GlobalTheory_ThK_PlaneVac_hTens_frame
 -- name    : GlobalTheory.ThK.PlaneVac.hTens_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:38.096894+00:00
 -- url     : https://prove2.me/theorems/fbb89231-8a6d-5078-8dc8-d196d490a01e

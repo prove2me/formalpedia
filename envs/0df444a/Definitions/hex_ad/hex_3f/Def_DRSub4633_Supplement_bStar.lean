@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_3f.Def_DRSub4633_Supplement_bStar
 -- name    : DRSub4633_Supplement_bStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:31:30.206514+00:00
 -- url     : https://prove2.me/theorems/ad3fd492-73f1-409c-9011-5658f6721c32
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_59.Thm_DRSub4633_Supplement_theorem_6_3
 -- name    : DRSub4633.Supplement.theorem_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:36:13.242463+00:00
 -- url     : https://prove2.me/theorems/c2598a94-5710-4ebd-8bfd-1e6d0e559f42
 -- title:

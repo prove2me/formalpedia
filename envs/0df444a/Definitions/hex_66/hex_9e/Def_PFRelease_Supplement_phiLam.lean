@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_9e.Def_PFRelease_Supplement_phiLam
 -- name    : PFRelease_Supplement_phiLam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:42:56.58547+00:00
 -- url     : https://prove2.me/theorems/669e44f9-ebb6-4a60-b93a-e81d3b993c21
 -- title:

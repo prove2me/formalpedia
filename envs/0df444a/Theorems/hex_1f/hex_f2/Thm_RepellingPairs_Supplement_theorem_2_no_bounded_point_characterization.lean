@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_f2.Thm_RepellingPairs_Supplement_theorem_2_no_bounded_point_characterization
 -- name    : RepellingPairs.Supplement.theorem_2_no_bounded_point_characterization
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:58:47.460128+00:00
 -- url     : https://prove2.me/theorems/1ff27146-0e42-4d92-af86-026c47c487cb
 -- title:

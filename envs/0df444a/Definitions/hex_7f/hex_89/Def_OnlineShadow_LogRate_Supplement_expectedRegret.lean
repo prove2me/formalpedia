@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_89.Def_OnlineShadow_LogRate_Supplement_expectedRegret
 -- name    : OnlineShadow_LogRate_Supplement_expectedRegret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:55:26.761524+00:00
 -- url     : https://prove2.me/theorems/7f890285-0177-48cf-8d30-4f4b70eb428c
 -- title:

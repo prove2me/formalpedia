@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_d6.Thm_PunctSketch_lemma_4_3
 -- name    : PunctSketch.lemma_4_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:30.815693+00:00
 -- url     : https://prove2.me/theorems/acd64f67-43a4-4fb1-9c91-a5cbe590384c
 -- title:

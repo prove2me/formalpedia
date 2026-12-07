@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_c1.Def_CutRankSched_Supplement_HwCircuit
 -- name    : CutRankSched_Supplement_HwCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:42:29.923229+00:00
 -- url     : https://prove2.me/theorems/bec18fde-7a77-4bd6-a5cf-8cc1b19cb706
 -- title:

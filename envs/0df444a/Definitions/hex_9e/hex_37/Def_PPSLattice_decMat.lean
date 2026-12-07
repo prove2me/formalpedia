@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_37.Def_PPSLattice_decMat
 -- name    : PPSLattice_decMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:34:30.137093+00:00
 -- url     : https://prove2.me/theorems/9e373fdb-79ca-479f-bf44-5f2e15f0ab7f
 -- title:

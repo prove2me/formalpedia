@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_af.Thm_QWildMatch_block_reduction
 -- name    : QWildMatch.block_reduction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:18:00.745351+00:00
 -- url     : https://prove2.me/theorems/d0af6939-0933-4aee-b86d-1b7fda5664d5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_c6.Def_MatrixLewis_Supplement_TwoPhase
 -- name    : MatrixLewis_Supplement_TwoPhase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:07:39.572515+00:00
 -- url     : https://prove2.me/theorems/7cc69448-6d3f-4a91-98d6-148ae5f84577
 -- title:

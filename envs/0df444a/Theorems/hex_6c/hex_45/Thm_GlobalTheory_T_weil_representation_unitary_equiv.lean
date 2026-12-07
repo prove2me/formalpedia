@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_45.Thm_GlobalTheory_T_weil_representation_unitary_equiv
 -- name    : GlobalTheory.T.weil_representation_unitary_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:05:33.410602+00:00
 -- url     : https://prove2.me/theorems/6c45e899-d28b-50ca-974a-9bb66a2df10b

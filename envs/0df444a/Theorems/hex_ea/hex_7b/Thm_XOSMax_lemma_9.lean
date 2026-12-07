@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_7b.Thm_XOSMax_lemma_9
 -- name    : XOSMax.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:07.838044+00:00
 -- url     : https://prove2.me/theorems/ea7b7b37-9e00-4d61-afe5-96fdce741cdb
 -- title:

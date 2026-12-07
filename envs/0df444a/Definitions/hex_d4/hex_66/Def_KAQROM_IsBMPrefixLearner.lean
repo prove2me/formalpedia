@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_66.Def_KAQROM_IsBMPrefixLearner
 -- name    : KAQROM_IsBMPrefixLearner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:38.96519+00:00
 -- url     : https://prove2.me/theorems/d4663ddb-f8ca-4304-beab-487a904f6027
 -- title:

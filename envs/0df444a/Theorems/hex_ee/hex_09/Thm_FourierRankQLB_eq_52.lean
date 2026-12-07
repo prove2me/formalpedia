@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_09.Thm_FourierRankQLB_eq_52
 -- name    : FourierRankQLB.eq_52
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:46:03.027411+00:00
 -- url     : https://prove2.me/theorems/ee098b58-ea6c-430d-a2e1-104af642aeb3
 -- title:

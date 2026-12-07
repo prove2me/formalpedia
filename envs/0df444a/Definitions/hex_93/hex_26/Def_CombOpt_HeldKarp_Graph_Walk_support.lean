@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_26.Def_CombOpt_HeldKarp_Graph_Walk_support
 -- name    : CombOpt_HeldKarp_Graph_Walk_support
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:25.557841+00:00
 -- url     : https://prove2.me/theorems/9326fe7e-fb1f-4d80-aed3-35628c56eb8d
 -- title:

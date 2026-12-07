@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_22.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_vacFixOff
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.vacFixOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:05:33.355606+00:00
 -- url     : https://prove2.me/theorems/81227cde-bf5d-5a29-92fc-8efe152e5ee0

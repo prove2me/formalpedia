@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_f6.Thm_QuadSDE_Supplement_theorem_6
 -- name    : QuadSDE.Supplement.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:15:37.040222+00:00
 -- url     : https://prove2.me/theorems/27f62c56-b7da-4a53-80b0-ab7aea047147
 -- title:

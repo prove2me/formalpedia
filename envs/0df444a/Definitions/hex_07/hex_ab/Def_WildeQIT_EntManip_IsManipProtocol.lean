@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_ab.Def_WildeQIT_EntManip_IsManipProtocol
 -- name    : WildeQIT_EntManip_IsManipProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:38:08.267508+00:00
 -- url     : https://prove2.me/theorems/07ab067c-bf85-4ea3-a76d-89a15d938618
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_d7.Def_TiltedCvx_classSec
 -- name    : TiltedCvx_classSec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:41:09.669342+00:00
 -- url     : https://prove2.me/theorems/9ed74a09-5af1-4bbd-b65e-6b2867d34d4f
 -- title:

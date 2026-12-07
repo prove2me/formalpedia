@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_b6.Thm_PoSUndirected_eq_2_3_parameter_margins
 -- name    : PoSUndirected.eq_2_3_parameter_margins
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:04.270194+00:00
 -- url     : https://prove2.me/theorems/78b653f8-eeb5-4c67-8b94-0b0cb6e13215
 -- title:

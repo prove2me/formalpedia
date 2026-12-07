@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_db.Def_AdaptiveSparsify_DynamicGame
 -- name    : AdaptiveSparsify_DynamicGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:50.635804+00:00
 -- url     : https://prove2.me/theorems/05db7cdd-3a7a-457a-bc22-75f8d547ac1f
 -- title:

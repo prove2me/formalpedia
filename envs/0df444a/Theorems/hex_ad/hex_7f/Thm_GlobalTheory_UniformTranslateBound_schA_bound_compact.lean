@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_7f.Thm_GlobalTheory_UniformTranslateBound_schA_bound_compact
 -- name    : GlobalTheory.UniformTranslateBound.schA_bound_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:06:33.314935+00:00
 -- url     : https://prove2.me/theorems/ad7f563a-86db-5d07-a6ab-5a58b1249003

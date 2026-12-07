@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_e4.Def_FirstOrderFG_Alg4_State
 -- name    : FirstOrderFG_Alg4_State
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:25.093816+00:00
 -- url     : https://prove2.me/theorems/a7e40be1-7260-4656-930d-f0b464613733
 -- title:

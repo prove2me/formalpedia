@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_b7.Thm_QNatProofs_lemma_4_6
 -- name    : QNatProofs.lemma_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:04:51.001387+00:00
 -- url     : https://prove2.me/theorems/93b71e02-b63f-499b-bde4-e033eb634b42
 -- title:

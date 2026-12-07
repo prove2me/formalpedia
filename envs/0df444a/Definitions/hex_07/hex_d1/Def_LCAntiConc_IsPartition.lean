@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_d1.Def_LCAntiConc_IsPartition
 -- name    : LCAntiConc_IsPartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:28.038997+00:00
 -- url     : https://prove2.me/theorems/07d16b83-5177-4cc5-8db1-cf5cd25c6875
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_23.Thm_GlobalTheory_T_stableTwistedOrbitalIntegral_integralNormCongruence_product
 -- name    : GlobalTheory.T.stableTwistedOrbitalIntegral_integralNormCongruence_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:25.96349+00:00
 -- url     : https://prove2.me/theorems/da230629-b355-5c0d-8be5-e4b5058c69b2

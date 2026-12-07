@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_1a.Thm_FoundationsRL_LinUCB_confidence_ellipsoid_net
 -- name    : FoundationsRL.LinUCB.confidence_ellipsoid_net
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:23:13.474981+00:00
 -- url     : https://prove2.me/theorems/761a0500-4175-4557-86bc-6381963c7501
 -- title:

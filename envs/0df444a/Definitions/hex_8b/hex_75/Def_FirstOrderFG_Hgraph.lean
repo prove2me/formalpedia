@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_75.Def_FirstOrderFG_Hgraph
 -- name    : FirstOrderFG_Hgraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:39.021502+00:00
 -- url     : https://prove2.me/theorems/8b75f097-6531-4a6f-a44f-dc5adc0c5223
 -- title:

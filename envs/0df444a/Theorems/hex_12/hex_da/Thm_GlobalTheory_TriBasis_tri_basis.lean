@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_da.Thm_GlobalTheory_TriBasis_tri_basis
 -- name    : GlobalTheory.TriBasis.tri_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:53.939546+00:00
 -- url     : https://prove2.me/theorems/12da6ec0-eda9-5033-b972-def142aef8e9

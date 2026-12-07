@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_bf.Thm_GlobalTheory_LeviModulus_HCoord_decomp
 -- name    : GlobalTheory.LeviModulus.HCoord.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:11:39.701249+00:00
 -- url     : https://prove2.me/theorems/61bffd8b-4b51-5abd-9bff-f19f93274d4e

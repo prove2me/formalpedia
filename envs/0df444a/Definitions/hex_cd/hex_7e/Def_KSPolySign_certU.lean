@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_7e.Def_KSPolySign_certU
 -- name    : KSPolySign_certU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:38:22.797938+00:00
 -- url     : https://prove2.me/theorems/cd7ec742-0236-4606-82c9-e5aaa974bf06
 -- title:

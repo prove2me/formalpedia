@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_69.Def_GenSort_answers
 -- name    : GenSort_answers
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:21.038999+00:00
 -- url     : https://prove2.me/theorems/9b6960f5-a5e3-4ab4-b2b1-c0b36e5b876c
 -- title:

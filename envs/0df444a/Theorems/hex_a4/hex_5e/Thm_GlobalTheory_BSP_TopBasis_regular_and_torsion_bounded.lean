@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_5e.Thm_GlobalTheory_BSP_TopBasis_regular_and_torsion_bounded
 -- name    : GlobalTheory.BSP.TopBasis.regular_and_torsion_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:26:58.003477+00:00
 -- url     : https://prove2.me/theorems/a45ec8fb-7f63-5286-9ecc-788daccf4185

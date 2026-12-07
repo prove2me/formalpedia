@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d4.Thm_GlobalTheory_Mem_Col2_TC_level_classes_of
 -- name    : GlobalTheory.Mem.Col2.TC.level_classes_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:46:03.184799+00:00
 -- url     : https://prove2.me/theorems/12d4adb5-811f-5952-b718-f85f0eeea246

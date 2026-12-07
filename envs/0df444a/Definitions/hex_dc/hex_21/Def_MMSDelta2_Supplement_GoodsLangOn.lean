@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_21.Def_MMSDelta2_Supplement_GoodsLangOn
 -- name    : MMSDelta2_Supplement_GoodsLangOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:06:11.475273+00:00
 -- url     : https://prove2.me/theorems/dc217b1b-def4-4e86-a8cf-d04d67276d17
 -- title:

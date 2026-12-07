@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_7a.Thm_AsymSpecConn_theorem_2_4
 -- name    : AsymSpecConn.theorem_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:40:54.696296+00:00
 -- url     : https://prove2.me/theorems/ea7ae5f6-f946-4177-9ff1-97947be5827b
 -- title:

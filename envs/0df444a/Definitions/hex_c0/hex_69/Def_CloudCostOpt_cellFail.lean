@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_69.Def_CloudCostOpt_cellFail
 -- name    : CloudCostOpt_cellFail
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:03:45.943885+00:00
 -- url     : https://prove2.me/theorems/c069fce5-2fe9-4699-89e6-568b169b7785
 -- title:

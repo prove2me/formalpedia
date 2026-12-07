@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_1b.Def_NondualOpt_FOAlgorithm
 -- name    : NondualOpt_FOAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:53.849708+00:00
 -- url     : https://prove2.me/theorems/071b4c1e-30f2-4e32-b908-cc71a3b31f9c
 -- title:

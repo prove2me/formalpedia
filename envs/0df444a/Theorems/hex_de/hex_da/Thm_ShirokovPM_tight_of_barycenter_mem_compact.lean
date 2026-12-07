@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_da.Thm_ShirokovPM_tight_of_barycenter_mem_compact
 -- name    : ShirokovPM.tight_of_barycenter_mem_compact
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:33.194988+00:00
 -- url     : https://prove2.me/theorems/deda162c-3a51-4a22-9f1f-1886948b3499
 -- title:

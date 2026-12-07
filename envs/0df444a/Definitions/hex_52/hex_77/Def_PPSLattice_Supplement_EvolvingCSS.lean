@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_77.Def_PPSLattice_Supplement_EvolvingCSS
 -- name    : PPSLattice_Supplement_EvolvingCSS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T08:08:59.277974+00:00
 -- url     : https://prove2.me/theorems/52771aab-65cc-42c0-86e0-84915de6f5b6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_f3.Def_CritWinSpin_Wpot
 -- name    : CritWinSpin_Wpot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:38:33.492812+00:00
 -- url     : https://prove2.me/theorems/d2f3c282-f057-43b1-873c-71cbc06290d0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_f1.Def_QMCBeyondHK_IsStreamInput
 -- name    : QMCBeyondHK_IsStreamInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:21.580489+00:00
 -- url     : https://prove2.me/theorems/cff1c65e-80bb-4adf-aa6b-54d12c591ae5
 -- title:

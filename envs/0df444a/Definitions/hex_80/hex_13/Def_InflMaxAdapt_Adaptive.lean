@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_13.Def_InflMaxAdapt_Adaptive
 -- name    : InflMaxAdapt_Adaptive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:36:10.260356+00:00
 -- url     : https://prove2.me/theorems/8013e456-2d10-43d2-a296-5196f857efaf
 -- title:

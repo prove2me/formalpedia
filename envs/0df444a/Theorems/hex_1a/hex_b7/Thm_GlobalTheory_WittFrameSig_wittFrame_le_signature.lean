@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_b7.Thm_GlobalTheory_WittFrameSig_wittFrame_le_signature
 -- name    : GlobalTheory.WittFrameSig.wittFrame_le_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:09:56.054408+00:00
 -- url     : https://prove2.me/theorems/1ab7bbe3-782b-524c-9b99-bba30564d884

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_30.Def_ReplicableOL_Wtilde
 -- name    : ReplicableOL_Wtilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:51:14.847193+00:00
 -- url     : https://prove2.me/theorems/3b30b739-7289-46d9-a63e-8950cbe26d4a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_a1.Def_SpatialSorting_what
 -- name    : SpatialSorting_what
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:48:46.936755+00:00
 -- url     : https://prove2.me/theorems/4ba19694-81ea-46be-aea9-ca32ac5b2e6f
 -- title:

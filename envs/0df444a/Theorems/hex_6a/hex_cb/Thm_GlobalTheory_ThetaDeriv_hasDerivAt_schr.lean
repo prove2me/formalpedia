@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_cb.Thm_GlobalTheory_ThetaDeriv_hasDerivAt_schr
 -- name    : GlobalTheory.ThetaDeriv.hasDerivAt_schr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:07:24.78602+00:00
 -- url     : https://prove2.me/theorems/6acb63ef-1d3c-56d9-b5d5-18e3396e2dbc

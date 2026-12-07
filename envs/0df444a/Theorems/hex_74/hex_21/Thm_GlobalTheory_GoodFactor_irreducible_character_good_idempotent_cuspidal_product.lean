@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_21.Thm_GlobalTheory_GoodFactor_irreducible_character_good_idempotent_cuspidal_product
 -- name    : GlobalTheory.GoodFactor.irreducible_character_good_idempotent_cuspidal_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:03:25.690361+00:00
 -- url     : https://prove2.me/theorems/7421e164-181a-5e0d-9eb7-d01ac99cd0ef

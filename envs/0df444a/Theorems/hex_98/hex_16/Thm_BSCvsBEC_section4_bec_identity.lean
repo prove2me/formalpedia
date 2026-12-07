@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_16.Thm_BSCvsBEC_section4_bec_identity
 -- name    : BSCvsBEC.section4_bec_identity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:40:42.757386+00:00
 -- url     : https://prove2.me/theorems/981620a0-f681-4a27-8a62-ea094be7614e
 -- title:

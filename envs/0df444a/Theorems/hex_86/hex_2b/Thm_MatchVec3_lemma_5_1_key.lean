@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_2b.Thm_MatchVec3_lemma_5_1_key
 -- name    : MatchVec3.lemma_5_1_key
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:29.966274+00:00
 -- url     : https://prove2.me/theorems/862bc3a2-863f-4dbd-a11c-78e4fdacdb6f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_0c.Thm_PeriodicEval_deflated_supermartingale
 -- name    : PeriodicEval.deflated_supermartingale
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:09:15.014589+00:00
 -- url     : https://prove2.me/theorems/630cb0f2-ecce-47fb-8b9d-86a0fa36db6d
 -- title:

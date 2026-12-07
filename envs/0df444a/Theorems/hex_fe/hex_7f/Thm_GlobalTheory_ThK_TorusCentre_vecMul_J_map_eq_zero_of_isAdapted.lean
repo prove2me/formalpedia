@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_7f.Thm_GlobalTheory_ThK_TorusCentre_vecMul_J_map_eq_zero_of_isAdapted
 -- name    : GlobalTheory.ThK.TorusCentre.vecMul_J_map_eq_zero_of_isAdapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:09:28.428775+00:00
 -- url     : https://prove2.me/theorems/fe7f6316-4ca8-513f-8dfe-1c2eeecb0c46

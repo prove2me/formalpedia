@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_d0.Def_ConstrSOSP_gridN
 -- name    : ConstrSOSP_gridN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:46.729678+00:00
 -- url     : https://prove2.me/theorems/b8d061e8-18d9-4af8-9460-9b8cfd21deb4
 -- title:

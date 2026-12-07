@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_00.Def_DecrNbhdCover_MaintainEmulator
 -- name    : DecrNbhdCover_MaintainEmulator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:30.774102+00:00
 -- url     : https://prove2.me/theorems/c800bbac-32ea-4fb1-ba73-98e1bf273530
 -- title:

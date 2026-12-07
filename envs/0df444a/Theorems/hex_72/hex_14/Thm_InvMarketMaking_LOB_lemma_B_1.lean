@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_14.Thm_InvMarketMaking_LOB_lemma_B_1
 -- name    : InvMarketMaking.LOB.lemma_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:23.304672+00:00
 -- url     : https://prove2.me/theorems/721419e5-9f9d-41a6-9a99-6e0de54b5673
 -- title:

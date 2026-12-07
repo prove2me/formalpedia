@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_f4.Thm_WassChanceCvx_lemma_3_var_concave
 -- name    : WassChanceCvx.lemma_3_var_concave
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:26:05.782341+00:00
 -- url     : https://prove2.me/theorems/82f46a55-3ef4-4d98-bae4-e12b3ef252eb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_aa.Def_AffDisp4n_State_D3Applicable
 -- name    : AffDisp4n_State_D3Applicable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:49.263816+00:00
 -- url     : https://prove2.me/theorems/a3aaf278-1935-43d7-b8c5-f38cfa787680
 -- title:

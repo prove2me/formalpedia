@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_4f.Def_TiltedCvx_IsRelGrad
 -- name    : TiltedCvx_IsRelGrad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:15.68313+00:00
 -- url     : https://prove2.me/theorems/f44faf18-aa3f-47fa-bd47-0d9806290c0d
 -- title:

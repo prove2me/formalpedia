@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_21.Def_GnpColoring_portGrad
 -- name    : GnpColoring_portGrad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:44.769931+00:00
 -- url     : https://prove2.me/theorems/4421537b-c0a6-4e11-b4f2-8b5e1b716c30
 -- title:

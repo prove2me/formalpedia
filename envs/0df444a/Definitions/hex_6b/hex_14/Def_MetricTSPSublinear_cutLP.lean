@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_14.Def_MetricTSPSublinear_cutLP
 -- name    : MetricTSPSublinear_cutLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:24:14.81146+00:00
 -- url     : https://prove2.me/theorems/6b14e770-0847-41e4-b908-b3ebce325fdc
 -- title:

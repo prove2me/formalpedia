@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_51.Thm_GroundTheory_Global_finite_support_localConductorExponent
 -- name    : GroundTheory.Global.finite_support_localConductorExponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:47:45.386587+00:00
 -- url     : https://prove2.me/theorems/9d518b12-0ed6-5aa6-91f1-7ada3cf608cc

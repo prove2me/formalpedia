@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_6c.Def_HOTrap_LineRule_estimate
 -- name    : HOTrap_LineRule_estimate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:46:57.731195+00:00
 -- url     : https://prove2.me/theorems/ef6c1137-16c5-49d6-814c-b542a98680cb
 -- title:

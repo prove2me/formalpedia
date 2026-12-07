@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_02.Def_VAS5Reach_Supplement_reachLang
 -- name    : VAS5Reach_Supplement_reachLang
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:47:12.602654+00:00
 -- url     : https://prove2.me/theorems/0002d0c1-877e-4171-9a05-2a4c83ec427a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_0d.Def_TestScoreSubmod_mask
 -- name    : TestScoreSubmod_mask
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:47.032537+00:00
 -- url     : https://prove2.me/theorems/2f0d2546-0c0b-4b6d-b0c3-9e0bf5f34104
 -- title:

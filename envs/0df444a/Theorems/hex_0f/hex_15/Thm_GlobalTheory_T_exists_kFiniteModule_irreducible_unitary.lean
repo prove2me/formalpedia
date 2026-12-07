@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_15.Thm_GlobalTheory_T_exists_kFiniteModule_irreducible_unitary
 -- name    : GlobalTheory.T.exists_kFiniteModule_irreducible_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:36.108114+00:00
 -- url     : https://prove2.me/theorems/0f15cb2e-2a53-59f6-a58e-bf39f69b5d58

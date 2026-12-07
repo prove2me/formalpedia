@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a2.Thm_GlobalTheory_RowTransport_scalar_shift
 -- name    : GlobalTheory.RowTransport.scalar_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:50.873333+00:00
 -- url     : https://prove2.me/theorems/a8a201ee-757a-5643-a864-a0adfd9d727e

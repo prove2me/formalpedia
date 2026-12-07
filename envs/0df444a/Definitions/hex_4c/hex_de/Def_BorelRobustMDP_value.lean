@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_de.Def_BorelRobustMDP_value
 -- name    : BorelRobustMDP_value
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:43.156701+00:00
 -- url     : https://prove2.me/theorems/4cde9d00-8fab-4bba-8fdc-c0b4c476436c
 -- title:

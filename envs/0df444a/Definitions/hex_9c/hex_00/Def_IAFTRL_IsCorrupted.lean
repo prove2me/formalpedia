@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_00.Def_IAFTRL_IsCorrupted
 -- name    : IAFTRL_IsCorrupted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:52.477272+00:00
 -- url     : https://prove2.me/theorems/9c000d34-42d0-4b26-aba8-0fdc0b6824c4
 -- title:

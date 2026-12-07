@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_13.Def_MultiThinkCoT_Supplement_passErr
 -- name    : MultiThinkCoT_Supplement_passErr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:56:40.773581+00:00
 -- url     : https://prove2.me/theorems/1513c176-fca3-4b80-85d0-613736ec486b
 -- title:

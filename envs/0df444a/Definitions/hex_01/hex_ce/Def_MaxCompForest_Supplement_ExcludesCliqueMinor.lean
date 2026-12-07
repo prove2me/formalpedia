@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_ce.Def_MaxCompForest_Supplement_ExcludesCliqueMinor
 -- name    : MaxCompForest_Supplement_ExcludesCliqueMinor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:13:39.827324+00:00
 -- url     : https://prove2.me/theorems/01ce6e62-5f25-4ce0-8706-71742605ed59
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_74.Thm_StengelZeroSum_basic_solution_bound55
 -- name    : StengelZeroSum.basic_solution_bound55
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:27.667+00:00
 -- url     : https://prove2.me/theorems/817446cd-6fc3-46ac-9400-a2a8cecff068
 -- title:

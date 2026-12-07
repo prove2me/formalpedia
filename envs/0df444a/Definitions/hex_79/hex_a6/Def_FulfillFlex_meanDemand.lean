@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_a6.Def_FulfillFlex_meanDemand
 -- name    : FulfillFlex_meanDemand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:16.229726+00:00
 -- url     : https://prove2.me/theorems/79a60ee6-4485-4c1c-a185-4b6878b28840
 -- title:

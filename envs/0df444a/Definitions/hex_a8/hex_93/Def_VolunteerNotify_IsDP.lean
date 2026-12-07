@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_93.Def_VolunteerNotify_IsDP
 -- name    : VolunteerNotify_IsDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:37:32.429047+00:00
 -- url     : https://prove2.me/theorems/a8937d16-69fc-4736-9c4e-f06b91d55709
 -- title:

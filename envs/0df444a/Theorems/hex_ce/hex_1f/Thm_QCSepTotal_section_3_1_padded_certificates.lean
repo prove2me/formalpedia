@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_1f.Thm_QCSepTotal_section_3_1_padded_certificates
 -- name    : QCSepTotal.section_3_1_padded_certificates
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:37:58.387831+00:00
 -- url     : https://prove2.me/theorems/ce1ffdf8-1849-4bb8-8653-7cffc2935cca
 -- title:

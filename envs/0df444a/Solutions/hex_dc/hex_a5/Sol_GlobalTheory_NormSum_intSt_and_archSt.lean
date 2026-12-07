@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for GlobalTheory.NormSum.intSt_and_archSt
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-07T18:33:17.646403+00:00
+-- url     : https://prove2.me/submissions/012167af-3d93-4f78-ab09-e3185d4b5c94
+
+import Mathlib
+import Definitions.hex_bc.hex_e7.Def_Development_AbelianVarietyTheory_Definitions_Foundations_NormSumPairRankZeroOfCurveCoordNorm
+import Definitions.hex_f2.hex_b3.Def_Formalism_PairingDivisors_StatementH
+import Definitions.hex_aa.hex_37.Def_Development_AbelianVarietyTheory_Statements_CuspidalUnitaryTwists_ExistsSmallSpherical
+import Definitions.hex_46.hex_65.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ClassSumDenominatorBoundOfCmThetaHypothesesStatement
+import Definitions.hex_f5.hex_08.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ThetaJetClassSumArchimedeanBoundOfCmThetaStatement
+import Definitions.hex_f4.hex_5d.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_CmThetaNormBoundHypothesesSatisfiedStatement
+import Definitions.hex_a8.hex_37.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_IntegralAndArchimedeanBounds
+import Theorems.hex_3b.hex_cf.Thm_GlobalTheory_T_classSumDenominatorBound_of_cmThetaHypotheses
+import Theorems.hex_37.hex_09.Thm_GlobalTheory_T_cmThetaNormBoundHypotheses_satisfied
+import Theorems.hex_27.hex_cc.Thm_GlobalTheory_T_thetaJetClassSum_archimedeanBound_of_cmTheta
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField Classical Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.TaylorLogMetric Formalism.MainNotions.StandardLatticesGL3 GlobalTheory.NormSum
+open scoped BigOperators
+open GlobalTheory GlobalTheory.NormSum
+namespace GlobalTheory.NormSum
+theorem _root_.solution : IntSt ∧ ArchSt :=
+  ⟨GlobalTheory.T.classSumDenominatorBound_of_cmThetaHypotheses GlobalTheory.T.cmThetaNormBoundHypotheses_satisfied, GlobalTheory.T.thetaJetClassSum_archimedeanBound_of_cmTheta GlobalTheory.T.cmThetaNormBoundHypotheses_satisfied⟩
+end GlobalTheory.NormSum

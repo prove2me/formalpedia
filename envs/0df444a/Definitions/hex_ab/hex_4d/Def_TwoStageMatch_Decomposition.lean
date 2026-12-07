@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_4d.Def_TwoStageMatch_Decomposition
 -- name    : TwoStageMatch_Decomposition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:29:54.202583+00:00
 -- url     : https://prove2.me/theorems/ab4d0111-3bb3-49e2-9025-b7f43d77e627
 -- title:

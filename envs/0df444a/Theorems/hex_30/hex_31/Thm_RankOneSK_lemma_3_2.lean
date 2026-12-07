@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_31.Thm_RankOneSK_lemma_3_2
 -- name    : RankOneSK.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:22.71177+00:00
 -- url     : https://prove2.me/theorems/30317334-554a-4892-a56d-d22f8529bcd7
 -- title:

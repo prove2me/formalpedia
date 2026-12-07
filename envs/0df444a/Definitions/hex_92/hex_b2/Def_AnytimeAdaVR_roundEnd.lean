@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_b2.Def_AnytimeAdaVR_roundEnd
 -- name    : AnytimeAdaVR_roundEnd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:59.922896+00:00
 -- url     : https://prove2.me/theorems/92b24c31-3dc3-4d95-b29b-3a88cab4877d
 -- title:

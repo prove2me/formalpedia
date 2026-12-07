@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_29.Thm_MMSDelta2_proposition_4_1
 -- name    : MMSDelta2.proposition_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:00:17.885775+00:00
 -- url     : https://prove2.me/theorems/1529b992-4d6f-4f12-b5e1-1c189c79ed7f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_d5.Thm_HSElemKernel_lemma_4_5
 -- name    : HSElemKernel.lemma_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:28:40.340091+00:00
 -- url     : https://prove2.me/theorems/68d541cf-9cd6-46fe-84dc-19efbd60ab39
 -- title:

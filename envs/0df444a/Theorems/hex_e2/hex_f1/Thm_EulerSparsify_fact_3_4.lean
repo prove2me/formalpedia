@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_f1.Thm_EulerSparsify_fact_3_4
 -- name    : EulerSparsify.fact_3_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:41.447135+00:00
 -- url     : https://prove2.me/theorems/e2f14e68-cf7e-4940-8ee3-3306dc283aea
 -- title:

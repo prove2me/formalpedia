@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_e9.Thm_GlobalTheory_TflipField_phiA_mem
 -- name    : GlobalTheory.TflipField.phiA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:33.552771+00:00
 -- url     : https://prove2.me/theorems/44e95d1a-84bd-5ab9-b418-3ced7db629e8

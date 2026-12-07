@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_8f.Def_DerandSq_dsTree
 -- name    : DerandSq_dsTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:00:53.88654+00:00
 -- url     : https://prove2.me/theorems/f08f808e-d301-490a-be24-d7d627ba7dcd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_83.Def_MonoTestDAG_HasExponents
 -- name    : MonoTestDAG_HasExponents
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:09:27.612655+00:00
 -- url     : https://prove2.me/theorems/eb834334-e2b9-412d-b8d7-1b0a6e6646e0
 -- title:

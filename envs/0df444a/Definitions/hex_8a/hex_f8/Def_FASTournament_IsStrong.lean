@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_f8.Def_FASTournament_IsStrong
 -- name    : FASTournament_IsStrong
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:51.118443+00:00
 -- url     : https://prove2.me/theorems/8af81dec-cfb4-404d-ba76-eef304ed4f59
 -- title:

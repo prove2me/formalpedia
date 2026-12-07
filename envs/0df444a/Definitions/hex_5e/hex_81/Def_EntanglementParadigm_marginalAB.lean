@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_81.Def_EntanglementParadigm_marginalAB
 -- name    : EntanglementParadigm_marginalAB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:59.117386+00:00
 -- url     : https://prove2.me/theorems/5e815664-d85e-4736-8091-32fb8a55e472
 -- title:

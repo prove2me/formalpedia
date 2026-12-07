@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_f5.Def_WICanon_OrRepeat
 -- name    : WICanon_OrRepeat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:57.456178+00:00
 -- url     : https://prove2.me/theorems/08f5ebcd-3a87-4f28-a3fa-4719b72742ec
 -- title:

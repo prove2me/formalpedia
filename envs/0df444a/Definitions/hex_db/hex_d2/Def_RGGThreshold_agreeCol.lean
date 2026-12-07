@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_d2.Def_RGGThreshold_agreeCol
 -- name    : RGGThreshold_agreeCol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:58:51.222188+00:00
 -- url     : https://prove2.me/theorems/dbd20b1d-1157-4484-bf73-8f90a1e7eb41
 -- title:

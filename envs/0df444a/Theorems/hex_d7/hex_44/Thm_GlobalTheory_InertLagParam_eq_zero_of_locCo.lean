@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_44.Thm_GlobalTheory_InertLagParam_eq_zero_of_locCo
 -- name    : GlobalTheory.InertLagParam.eq_zero_of_locCo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:48.076739+00:00
 -- url     : https://prove2.me/theorems/d7449882-6916-57ff-83e0-c944f37a7504

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_57.Thm_LocalBreadth_theorem_2_6
 -- name    : LocalBreadth.theorem_2_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:27.013086+00:00
 -- url     : https://prove2.me/theorems/ca5750b4-d6e2-4658-adc0-5e53e7b64c75
 -- title:

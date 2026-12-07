@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_7f.Thm_CompanionTheory_Rg_BcB_G3_ClsOntoP_only_rho
 -- name    : CompanionTheory.Rg.BcB.G3.ClsOntoP.only_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:51.676249+00:00
 -- url     : https://prove2.me/theorems/027f8e76-711a-50c4-adc1-aeeeb953b409

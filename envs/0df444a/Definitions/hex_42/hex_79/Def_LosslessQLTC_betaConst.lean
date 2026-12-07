@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_79.Def_LosslessQLTC_betaConst
 -- name    : LosslessQLTC_betaConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:18:10.918997+00:00
 -- url     : https://prove2.me/theorems/4279693f-2d0c-4a30-bf1c-33e46394e8bc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_b0.Def_MaxEntOCRS_monomerDimer
 -- name    : MaxEntOCRS_monomerDimer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:39.455856+00:00
 -- url     : https://prove2.me/theorems/9eb0f71b-6b99-4c21-bf91-cd2833555c41
 -- title:

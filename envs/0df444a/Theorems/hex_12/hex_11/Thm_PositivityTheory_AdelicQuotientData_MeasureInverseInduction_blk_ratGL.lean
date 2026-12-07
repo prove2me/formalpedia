@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_11.Thm_PositivityTheory_AdelicQuotientData_MeasureInverseInduction_blk_ratGL
 -- name    : PositivityTheory.AdelicQuotientData.MeasureInverseInduction.blk_ratGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:37.692589+00:00
 -- url     : https://prove2.me/theorems/12115e37-c6f3-5761-ad10-fc5609c4e507

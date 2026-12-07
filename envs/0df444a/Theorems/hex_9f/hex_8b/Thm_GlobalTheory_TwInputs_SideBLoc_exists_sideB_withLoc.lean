@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_8b.Thm_GlobalTheory_TwInputs_SideBLoc_exists_sideB_withLoc
 -- name    : GlobalTheory.TwInputs.SideBLoc.exists_sideB_withLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:32.224488+00:00
 -- url     : https://prove2.me/theorems/9f8be010-ba9e-53cb-87c6-bea6b195e615

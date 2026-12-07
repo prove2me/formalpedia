@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_79.Def_RoundOptVSS_Supplement_Compiler
 -- name    : RoundOptVSS_Supplement_Compiler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:12:48.567064+00:00
 -- url     : https://prove2.me/theorems/36793287-0dfe-4435-a2f7-368d8421a203
 -- title:

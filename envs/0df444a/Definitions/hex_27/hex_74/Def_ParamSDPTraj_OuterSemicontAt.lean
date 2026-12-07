@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_74.Def_ParamSDPTraj_OuterSemicontAt
 -- name    : ParamSDPTraj_OuterSemicontAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:31.380547+00:00
 -- url     : https://prove2.me/theorems/277439d5-970c-40fc-b970-7e7607aab589
 -- title:

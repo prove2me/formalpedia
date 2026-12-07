@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_9e.Thm_SampleRemoval_Supplement_theorem_4_1
 -- name    : SampleRemoval.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:22:23.537916+00:00
 -- url     : https://prove2.me/theorems/e99e01d6-c9a4-4a4c-895c-9dff46efe3c2
 -- title:

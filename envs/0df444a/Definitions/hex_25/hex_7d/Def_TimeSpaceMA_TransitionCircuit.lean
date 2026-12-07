@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_7d.Def_TimeSpaceMA_TransitionCircuit
 -- name    : TimeSpaceMA_TransitionCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:07.099848+00:00
 -- url     : https://prove2.me/theorems/257dc20b-0fc2-4ef3-9373-ae83b8eac0e9
 -- title:

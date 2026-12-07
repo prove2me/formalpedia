@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ce.Thm_GlobalTheory_CoverExp_isExp_family
 -- name    : GlobalTheory.CoverExp.isExp_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:22.912149+00:00
 -- url     : https://prove2.me/theorems/90ce3218-3b24-5247-a75f-8dc93bdf532f

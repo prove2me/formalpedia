@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_5b.Def_QLocalCert_rep1Effect
 -- name    : QLocalCert_rep1Effect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:58.417106+00:00
 -- url     : https://prove2.me/theorems/685b8b9a-9588-41ec-96d5-52bfb9503fbf
 -- title:

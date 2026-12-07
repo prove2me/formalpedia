@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_8e.Def_SingleInteraction_EntriesPolyTime
 -- name    : SingleInteraction_EntriesPolyTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:41.986575+00:00
 -- url     : https://prove2.me/theorems/488ea42a-fa37-4244-8a8a-0bdb7b4d97bc
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_05.Thm_GlobalTheory_BCT_HopLev2_relIndex_eq_prod
 -- name    : GlobalTheory.BCT.HopLev2.relIndex_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:00.668991+00:00
 -- url     : https://prove2.me/theorems/41052384-67b6-5f84-81ed-1c8b682e8fdc

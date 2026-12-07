@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_40.Thm_LosslessQLTC_lemma_2_12
 -- name    : LosslessQLTC.lemma_2_12
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:20:09.331972+00:00
 -- url     : https://prove2.me/theorems/87406f0f-21c0-4eac-bd6c-9a75aa85b562
 -- title:

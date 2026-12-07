@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_29.Def_ShadowBootstrap_tensorEnsemble
 -- name    : ShadowBootstrap_tensorEnsemble
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:19.192622+00:00
 -- url     : https://prove2.me/theorems/c8292998-c10d-4fb1-b98d-670c4844c912
 -- title:

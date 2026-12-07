@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_1d.Thm_GlobalTheory_DiagSq_glue_shiftOf
 -- name    : GlobalTheory.DiagSq.glue_shiftOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:15.929774+00:00
 -- url     : https://prove2.me/theorems/2c1df2b4-974a-59cd-8b27-e8766fcde357

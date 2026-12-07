@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_70.Def_AgnosticTNS_Run
 -- name    : AgnosticTNS_Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:19.187502+00:00
 -- url     : https://prove2.me/theorems/3e700bd7-7a59-4ff7-bfe5-5f2571b253ea
 -- title:

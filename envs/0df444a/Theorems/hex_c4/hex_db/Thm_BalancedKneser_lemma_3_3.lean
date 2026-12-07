@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_db.Thm_BalancedKneser_lemma_3_3
 -- name    : BalancedKneser.lemma_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:11.299216+00:00
 -- url     : https://prove2.me/theorems/c4db3c20-ddd3-4782-844a-e4f787908bb1
 -- title:

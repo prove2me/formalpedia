@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_bf.Thm_GlobalTheory_CompHS_exists_dualLift
 -- name    : GlobalTheory.CompHS.exists_dualLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:22.820287+00:00
 -- url     : https://prove2.me/theorems/12bffc65-d4fe-5c85-8eba-d19e69a36b30

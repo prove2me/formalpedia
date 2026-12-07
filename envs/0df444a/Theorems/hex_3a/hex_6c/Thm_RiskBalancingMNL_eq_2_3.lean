@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_6c.Thm_RiskBalancingMNL_eq_2_3
 -- name    : RiskBalancingMNL.eq_2_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:25.97238+00:00
 -- url     : https://prove2.me/theorems/3a6cbc01-095e-49da-9fa6-5bdc202d5419
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_82.Thm_GlobalTheory_LevModel_genScal_eq
 -- name    : GlobalTheory.LevModel.genScal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:48:24.182214+00:00
 -- url     : https://prove2.me/theorems/cb82a25d-39f2-550c-bae7-59c42d8de5f0

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_43.Def_AvgPHETH_Supplement_IsSeedFamily
 -- name    : AvgPHETH_Supplement_IsSeedFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:58:00.34483+00:00
 -- url     : https://prove2.me/theorems/d9432aaf-25cc-40d1-acd8-237bc138aa3f
 -- title:

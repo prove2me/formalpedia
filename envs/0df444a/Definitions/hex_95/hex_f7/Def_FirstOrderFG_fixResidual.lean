@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_f7.Def_FirstOrderFG_fixResidual
 -- name    : FirstOrderFG_fixResidual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:47:57.66719+00:00
 -- url     : https://prove2.me/theorems/95f7fb9b-deee-4f3f-b3c6-b949991ea80f
 -- title:

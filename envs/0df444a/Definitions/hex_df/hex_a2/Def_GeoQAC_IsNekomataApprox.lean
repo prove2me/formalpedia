@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_a2.Def_GeoQAC_IsNekomataApprox
 -- name    : GeoQAC_IsNekomataApprox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:49.678824+00:00
 -- url     : https://prove2.me/theorems/dfa2d4ed-ec7d-4f26-a0a1-6f68c0d867c3
 -- title:

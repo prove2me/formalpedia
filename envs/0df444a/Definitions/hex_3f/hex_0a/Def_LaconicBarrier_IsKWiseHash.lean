@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_0a.Def_LaconicBarrier_IsKWiseHash
 -- name    : LaconicBarrier_IsKWiseHash
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:27.458847+00:00
 -- url     : https://prove2.me/theorems/3f0a6a1b-cd35-4c6f-9b1c-19b6965a442b
 -- title:

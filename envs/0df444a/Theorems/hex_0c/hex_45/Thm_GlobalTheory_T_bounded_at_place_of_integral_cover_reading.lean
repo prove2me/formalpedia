@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_45.Thm_GlobalTheory_T_bounded_at_place_of_integral_cover_reading
 -- name    : GlobalTheory.T.bounded_at_place_of_integral_cover_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:44:55.249822+00:00
 -- url     : https://prove2.me/theorems/0c45a1b5-30b1-5533-9447-85e387a9d701

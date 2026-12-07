@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_8d.Def_FairReplay_Supplement_gaussianModel
 -- name    : FairReplay_Supplement_gaussianModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:43:07.403872+00:00
 -- url     : https://prove2.me/theorems/658ddbd2-ae06-4d0b-afbc-bf67b9df4fd5
 -- title:

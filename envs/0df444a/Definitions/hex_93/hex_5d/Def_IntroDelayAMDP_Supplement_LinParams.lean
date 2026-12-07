@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_5d.Def_IntroDelayAMDP_Supplement_LinParams
 -- name    : IntroDelayAMDP_Supplement_LinParams
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:49:11.381179+00:00
 -- url     : https://prove2.me/theorems/935d39e3-2d46-4314-95fb-69e84ab5f476
 -- title:

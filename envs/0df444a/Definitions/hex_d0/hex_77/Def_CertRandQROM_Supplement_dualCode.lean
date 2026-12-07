@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_77.Def_CertRandQROM_Supplement_dualCode
 -- name    : CertRandQROM_Supplement_dualCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:41:09.41734+00:00
 -- url     : https://prove2.me/theorems/d0773639-25f7-4c68-9a7d-21c1d5b4d1e4
 -- title:

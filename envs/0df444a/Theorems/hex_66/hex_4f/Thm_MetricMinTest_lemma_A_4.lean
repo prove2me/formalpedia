@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_4f.Thm_MetricMinTest_lemma_A_4
 -- name    : MetricMinTest.lemma_A_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:38.358921+00:00
 -- url     : https://prove2.me/theorems/664f30c6-8567-4054-9843-2c3990356c5f
 -- title:

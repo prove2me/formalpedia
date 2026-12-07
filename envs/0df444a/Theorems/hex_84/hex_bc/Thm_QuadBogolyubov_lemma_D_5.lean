@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_bc.Thm_QuadBogolyubov_lemma_D_5
 -- name    : QuadBogolyubov.lemma_D_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:08:17.598768+00:00
 -- url     : https://prove2.me/theorems/84bcf118-a04e-4b13-a37f-7bc27415df90
 -- title:

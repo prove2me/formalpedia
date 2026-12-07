@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_34.Def_DecodablePOMDP_POMDP
 -- name    : DecodablePOMDP_POMDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:23:04.460957+00:00
 -- url     : https://prove2.me/theorems/4f34211f-21cf-4fa1-a5c6-bdef66d538cf
 -- title:

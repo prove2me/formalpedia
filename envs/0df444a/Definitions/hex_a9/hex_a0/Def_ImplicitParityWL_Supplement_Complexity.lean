@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_a0.Def_ImplicitParityWL_Supplement_Complexity
 -- name    : ImplicitParityWL_Supplement_Complexity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:25:39.0871+00:00
 -- url     : https://prove2.me/theorems/a9a0be17-e159-4e0d-8077-5076a8ede344
 -- title:

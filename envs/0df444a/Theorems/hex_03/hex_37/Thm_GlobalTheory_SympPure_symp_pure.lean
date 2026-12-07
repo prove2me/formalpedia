@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_37.Thm_GlobalTheory_SympPure_symp_pure
 -- name    : GlobalTheory.SympPure.symp_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:18.273918+00:00
 -- url     : https://prove2.me/theorems/0337cae7-45f5-5fc7-8a40-e39f329f593f

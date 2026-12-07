@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_b4.Thm_GlobalTheory_SeeConjRead_mem_deeperLevel_iff_reductions_symmetricUnipotent
 -- name    : GlobalTheory.SeeConjRead.mem_deeperLevel_iff_reductions_symmetricUnipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:42.748734+00:00
 -- url     : https://prove2.me/theorems/6ab49146-90f7-5480-a0e7-fbb779233798

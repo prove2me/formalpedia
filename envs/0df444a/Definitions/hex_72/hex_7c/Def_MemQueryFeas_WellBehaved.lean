@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_7c.Def_MemQueryFeas_WellBehaved
 -- name    : MemQueryFeas_WellBehaved
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:40:01.876204+00:00
 -- url     : https://prove2.me/theorems/727c1212-456c-40b3-90c7-3cb3938f7f9a
 -- title:

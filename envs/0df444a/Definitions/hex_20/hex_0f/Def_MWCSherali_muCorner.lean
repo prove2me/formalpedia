@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_0f.Def_MWCSherali_muCorner
 -- name    : MWCSherali_muCorner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:03.573544+00:00
 -- url     : https://prove2.me/theorems/200f71ab-e7ce-428c-bb41-7e45250a1fd0
 -- title:

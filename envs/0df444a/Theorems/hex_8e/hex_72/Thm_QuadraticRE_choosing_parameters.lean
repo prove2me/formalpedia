@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_72.Thm_QuadraticRE_choosing_parameters
 -- name    : QuadraticRE.choosing_parameters
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:14:31.72667+00:00
 -- url     : https://prove2.me/theorems/8e722e87-7bfe-4bd4-b3f7-8dad52f7f263
 -- title:

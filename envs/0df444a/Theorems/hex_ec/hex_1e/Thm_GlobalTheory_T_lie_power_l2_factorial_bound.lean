@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_1e.Thm_GlobalTheory_T_lie_power_l2_factorial_bound
 -- name    : GlobalTheory.T.lie_power_l2_factorial_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:32.858701+00:00
 -- url     : https://prove2.me/theorems/ec1ed4b3-a30e-544e-9f04-c0f214bd5af7

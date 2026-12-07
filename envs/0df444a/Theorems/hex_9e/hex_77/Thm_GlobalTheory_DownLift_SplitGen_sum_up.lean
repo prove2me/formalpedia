@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_77.Thm_GlobalTheory_DownLift_SplitGen_sum_up
 -- name    : GlobalTheory.DownLift.SplitGen.sum_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:07:09.922254+00:00
 -- url     : https://prove2.me/theorems/9e77dffc-442b-5bc3-a140-b502a8a50d62

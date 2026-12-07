@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_59.Def_AFIsingKS_toGraph
 -- name    : AFIsingKS_toGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:15:23.823161+00:00
 -- url     : https://prove2.me/theorems/5b591bf4-eb0a-41fb-b9b3-89ded80afd4e
 -- title:

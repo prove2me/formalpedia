@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_e7.Def_MaxEntCont_faceDim
 -- name    : MaxEntCont_faceDim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:49.525031+00:00
 -- url     : https://prove2.me/theorems/dfe7a5d4-48c5-4285-a3af-447a09eccf73
 -- title:

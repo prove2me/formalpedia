@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_27.Def_ValiantModel_Supplement_IntersectionClosure
 -- name    : ValiantModel_Supplement_IntersectionClosure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:21:51.939194+00:00
 -- url     : https://prove2.me/theorems/1c2735e8-45c7-4e4a-84f0-3b9a5f8b7e9d
 -- title:

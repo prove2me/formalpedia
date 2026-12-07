@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_e9.Def_MinrankTW_relTransforms
 -- name    : MinrankTW_relTransforms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:04.231271+00:00
 -- url     : https://prove2.me/theorems/7ee913d3-ed2b-4197-b2d9-dd7b651b27ac
 -- title:

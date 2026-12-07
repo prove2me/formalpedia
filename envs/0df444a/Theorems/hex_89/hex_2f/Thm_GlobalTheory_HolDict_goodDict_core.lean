@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_2f.Thm_GlobalTheory_HolDict_goodDict_core
 -- name    : GlobalTheory.HolDict.goodDict_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:08:38.223293+00:00
 -- url     : https://prove2.me/theorems/892fde8a-a8f0-51aa-bb4d-367b58e0a97d

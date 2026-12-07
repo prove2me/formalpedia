@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_e9.Def_MantriCVQ_DT
 -- name    : MantriCVQ_DT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:08.948202+00:00
 -- url     : https://prove2.me/theorems/c7e921a4-2eec-4985-b2fd-ce71dadddfb7
 -- title:

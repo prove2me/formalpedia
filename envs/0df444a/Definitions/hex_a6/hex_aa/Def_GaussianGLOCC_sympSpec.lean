@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_aa.Def_GaussianGLOCC_sympSpec
 -- name    : GaussianGLOCC_sympSpec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:33.617318+00:00
 -- url     : https://prove2.me/theorems/a6aa6035-bf25-4554-a388-3c252f266826
 -- title:

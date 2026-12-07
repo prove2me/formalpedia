@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_4f.Thm_PositivityTheory_Rg_Sw_Glob_DBoundH_mR_cont
 -- name    : PositivityTheory.Rg.Sw.Glob.DBoundH.mR_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:58:56.356268+00:00
 -- url     : https://prove2.me/theorems/c24f61d9-0900-532e-be64-e226ed3beed5

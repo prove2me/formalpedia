@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_6d.Thm_PositivityTheory_ThKG_Loc_Side_act
 -- name    : PositivityTheory.ThKG.Loc.Side.act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:27:51.76+00:00
 -- url     : https://prove2.me/theorems/df6d4b30-58c0-52a5-8d73-9a4be6999817

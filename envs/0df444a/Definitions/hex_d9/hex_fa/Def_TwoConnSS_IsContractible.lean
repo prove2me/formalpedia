@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_fa.Def_TwoConnSS_IsContractible
 -- name    : TwoConnSS_IsContractible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:45.76365+00:00
 -- url     : https://prove2.me/theorems/d9fa0d3a-a06f-4872-ac52-f0e90443d55f
 -- title:

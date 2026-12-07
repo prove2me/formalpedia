@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_2d.Thm_RepellingPairs_claim_8_path_switching
 -- name    : RepellingPairs.claim_8_path_switching
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:36.294314+00:00
 -- url     : https://prove2.me/theorems/3f2d45a1-7776-4763-bb03-db086b15c2ea
 -- title:

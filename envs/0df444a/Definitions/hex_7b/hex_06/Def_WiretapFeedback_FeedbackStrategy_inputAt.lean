@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_06.Def_WiretapFeedback_FeedbackStrategy_inputAt
 -- name    : WiretapFeedback_FeedbackStrategy_inputAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:24:35.596819+00:00
 -- url     : https://prove2.me/theorems/7b0661cc-bf5b-4f9a-8b55-7b9bc2374e40
 -- title:

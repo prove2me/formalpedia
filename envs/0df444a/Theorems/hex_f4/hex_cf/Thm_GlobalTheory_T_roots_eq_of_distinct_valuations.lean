@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_cf.Thm_GlobalTheory_T_roots_eq_of_distinct_valuations
 -- name    : GlobalTheory.T.roots_eq_of_distinct_valuations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:09.228584+00:00
 -- url     : https://prove2.me/theorems/f4cff3fe-6692-52be-a4bb-40a3d4597be4

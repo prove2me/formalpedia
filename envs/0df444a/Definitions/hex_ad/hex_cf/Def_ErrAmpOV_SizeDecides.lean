@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_cf.Def_ErrAmpOV_SizeDecides
 -- name    : ErrAmpOV_SizeDecides
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:29.457379+00:00
 -- url     : https://prove2.me/theorems/adcfb1b5-42de-4d71-a153-95e4e98a309b
 -- title:

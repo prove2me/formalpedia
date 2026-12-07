@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_3f.Thm_ResultantVNP_theorem_3_5
 -- name    : ResultantVNP.theorem_3_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:39:55.661188+00:00
 -- url     : https://prove2.me/theorems/af3ffde0-4836-44a4-9d93-c7d7b45bdf17
 -- title:

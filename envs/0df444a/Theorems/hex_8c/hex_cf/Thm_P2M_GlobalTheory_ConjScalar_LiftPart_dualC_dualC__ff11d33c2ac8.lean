@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_cf.Thm_P2M_GlobalTheory_ConjScalar_LiftPart_dualC_dualC__ff11d33c2ac8
 -- name    : P2M_GlobalTheory_ConjScalar_LiftPart_dualC_dualC__ff11d33c2ac8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:05.507198+00:00
 -- url     : https://prove2.me/theorems/8ccfb150-cf0d-5f26-8796-5496ee1652e2

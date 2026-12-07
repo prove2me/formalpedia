@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_8c.Thm_SubsetConvFPRAS_Supplement_theorem_1_2
 -- name    : SubsetConvFPRAS.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:48:51.017182+00:00
 -- url     : https://prove2.me/theorems/dd8cc871-cb74-4291-b6e4-2af3ae260a80
 -- title:

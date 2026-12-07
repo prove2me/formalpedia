@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_42.Def_PunctSketch_BoruvkaFails
 -- name    : PunctSketch_BoruvkaFails
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:57.645726+00:00
 -- url     : https://prove2.me/theorems/4a42448b-323a-4034-bdfc-ccb8e16025cd
 -- title:

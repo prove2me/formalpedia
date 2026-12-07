@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_57.Def_BaconThesis_DFS_osrEvolve
 -- name    : BaconThesis_DFS_osrEvolve
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:40.781584+00:00
 -- url     : https://prove2.me/theorems/ef57c7a0-6791-46d2-8cd7-fb4a61cfd47f
 -- title:

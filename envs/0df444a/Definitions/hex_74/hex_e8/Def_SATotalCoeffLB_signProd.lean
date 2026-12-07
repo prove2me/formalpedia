@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_e8.Def_SATotalCoeffLB_signProd
 -- name    : SATotalCoeffLB_signProd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:19:54.479297+00:00
 -- url     : https://prove2.me/theorems/74e8cb5a-cfdd-47c8-aad3-2914c8214cc3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_22.Def_AGProxGap_Supplement_ClosureExt
 -- name    : AGProxGap_Supplement_ClosureExt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:16:54.043139+00:00
 -- url     : https://prove2.me/theorems/e2226109-3cbc-4e7c-b2e8-72a506f3639c
 -- title:

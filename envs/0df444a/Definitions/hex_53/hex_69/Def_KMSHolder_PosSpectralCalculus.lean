@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_69.Def_KMSHolder_PosSpectralCalculus
 -- name    : KMSHolder_PosSpectralCalculus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:19.461066+00:00
 -- url     : https://prove2.me/theorems/536976d2-34ed-4731-afec-b748e40272a6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_56.Thm_WildeQIT_AFW_mutualInfo_bounds
 -- name    : WildeQIT.AFW.mutualInfo_bounds
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:59.426512+00:00
 -- url     : https://prove2.me/theorems/2c56f728-9554-48d6-9018-e9e0a0cdd040
 -- title:

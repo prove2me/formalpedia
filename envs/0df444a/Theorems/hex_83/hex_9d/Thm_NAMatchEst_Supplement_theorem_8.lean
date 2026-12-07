@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_9d.Thm_NAMatchEst_Supplement_theorem_8
 -- name    : NAMatchEst.Supplement.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:42:36.518052+00:00
 -- url     : https://prove2.me/theorems/839ddcdb-ea7e-45a3-85cf-a1e2eec7c3c0
 -- title:

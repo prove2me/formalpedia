@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_7b.Thm_DoubleCorrRME_claim_4_6
 -- name    : DoubleCorrRME.claim_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:11.779607+00:00
 -- url     : https://prove2.me/theorems/1d7b29ef-74b4-4903-9ee7-f1c37fbf4a3b
 -- title:

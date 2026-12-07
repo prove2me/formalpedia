@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_1f.Def_CubeSampling_HasExactDegree
 -- name    : CubeSampling_HasExactDegree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:18:00.956409+00:00
 -- url     : https://prove2.me/theorems/241fed19-5df9-478b-8b60-993760fe36e6
 -- title:

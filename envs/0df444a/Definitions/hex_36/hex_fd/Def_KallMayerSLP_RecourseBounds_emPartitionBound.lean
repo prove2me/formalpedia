@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_fd.Def_KallMayerSLP_RecourseBounds_emPartitionBound
 -- name    : KallMayerSLP_RecourseBounds_emPartitionBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:15:05.307294+00:00
 -- url     : https://prove2.me/theorems/36fd133b-dc73-435a-90fb-66bd5d69f258
 -- title:

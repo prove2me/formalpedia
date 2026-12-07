@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_ab.Thm_NondetConn_Supplement_theorem_7_1
 -- name    : NondetConn.Supplement.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:13:10.114205+00:00
 -- url     : https://prove2.me/theorems/f6ab2f62-5ee0-42d5-9d1d-ab7cf36ad233
 -- title:

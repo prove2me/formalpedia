@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_c7.Def_SpinGirth5_gibbsWeight
 -- name    : SpinGirth5_gibbsWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:42.536915+00:00
 -- url     : https://prove2.me/theorems/0dc7e50a-9f76-4dbf-ad35-c1e29079edde
 -- title:

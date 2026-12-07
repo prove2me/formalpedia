@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_7b.Def_ShadowBootstrap_shadowSecondMoment
 -- name    : ShadowBootstrap_shadowSecondMoment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:27.033198+00:00
 -- url     : https://prove2.me/theorems/0d7b0377-1935-4562-8063-1b0d7c2da666
 -- title:

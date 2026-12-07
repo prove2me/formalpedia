@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_de.Def_ZOGlobalLB_Supplement_GoldsteinAdmissible
 -- name    : ZOGlobalLB_Supplement_GoldsteinAdmissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:48:24.152591+00:00
 -- url     : https://prove2.me/theorems/bcde8cc4-f874-45a1-90da-7a42ad7f6677
 -- title:

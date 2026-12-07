@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_b8.Thm_StochAutoreg_lemma_6_1
 -- name    : StochAutoreg.lemma_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:19:55.875988+00:00
 -- url     : https://prove2.me/theorems/2cb85547-8dda-45f6-abe3-0dd1de6ca85d
 -- title:

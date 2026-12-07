@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_39.Thm_QMAvsQCIP_lemma_3
 -- name    : QMAvsQCIP.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:54:11.59878+00:00
 -- url     : https://prove2.me/theorems/a639b705-b609-41dc-b7fe-be380123659b
 -- title:

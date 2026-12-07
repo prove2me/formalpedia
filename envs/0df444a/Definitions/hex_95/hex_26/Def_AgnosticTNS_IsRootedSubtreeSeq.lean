@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_26.Def_AgnosticTNS_IsRootedSubtreeSeq
 -- name    : AgnosticTNS_IsRootedSubtreeSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:19.900201+00:00
 -- url     : https://prove2.me/theorems/9526895c-d90a-4b5a-b629-02cb522b59cf
 -- title:

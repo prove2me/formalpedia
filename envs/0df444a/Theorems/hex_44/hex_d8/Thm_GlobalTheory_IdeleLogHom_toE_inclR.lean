@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d8.Thm_GlobalTheory_IdeleLogHom_toE_inclR
 -- name    : GlobalTheory.IdeleLogHom.toE_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:09:07.495005+00:00
 -- url     : https://prove2.me/theorems/44d86bf9-4823-5297-a93a-2a2985eb3d53

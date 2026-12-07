@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_c1.Thm_TorchFire_OSS_theorem_4_10
 -- name    : TorchFire.OSS.theorem_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:41:01.18398+00:00
 -- url     : https://prove2.me/theorems/40c1f66f-4aa8-4d24-b2d2-838493a05bfa
 -- title:

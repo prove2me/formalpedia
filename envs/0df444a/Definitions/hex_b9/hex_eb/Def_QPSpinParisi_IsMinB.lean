@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_eb.Def_QPSpinParisi_IsMinB
 -- name    : QPSpinParisi_IsMinB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:18:57.510682+00:00
 -- url     : https://prove2.me/theorems/b9ebe12e-eab2-49f2-b4ce-491af28650b1
 -- title:

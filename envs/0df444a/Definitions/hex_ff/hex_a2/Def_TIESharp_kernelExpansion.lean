@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_a2.Def_TIESharp_kernelExpansion
 -- name    : TIESharp_kernelExpansion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:02.958817+00:00
 -- url     : https://prove2.me/theorems/ffa2b69b-1c86-4ce4-a62b-5902cc66f085
 -- title:

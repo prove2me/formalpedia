@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_3f.Thm_QCSepTotal_fact_1
 -- name    : QCSepTotal.fact_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:40:31.676759+00:00
 -- url     : https://prove2.me/theorems/bf3f17e3-17ff-4c1a-9bae-9616298ce355
 -- title:

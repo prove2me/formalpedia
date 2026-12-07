@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_7d.Def_CausalFailureRank_Supplement_paidModel
 -- name    : CausalFailureRank_Supplement_paidModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:52:06.806162+00:00
 -- url     : https://prove2.me/theorems/ec7dc763-76b1-4ef6-b234-f2a94520f99d
 -- title:

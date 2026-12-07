@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_9c.Thm_PositivityTheory_Rg_BcB_CG_GelP_act_mem_CE
 -- name    : PositivityTheory.Rg.BcB.CG.GelP.act_mem_CE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:52:40.093016+00:00
 -- url     : https://prove2.me/theorems/1a9cf153-ad36-58a2-81e9-3cca6d80cb4f

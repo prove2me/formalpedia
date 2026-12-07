@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_71.Def_OverbookBL_IsLocOpt
 -- name    : OverbookBL_IsLocOpt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:52:03.164198+00:00
 -- url     : https://prove2.me/theorems/55719d46-3165-4695-9ab4-4f079c425143
 -- title:

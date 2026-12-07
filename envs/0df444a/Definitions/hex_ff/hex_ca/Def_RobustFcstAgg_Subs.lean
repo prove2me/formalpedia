@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_ca.Def_RobustFcstAgg_Subs
 -- name    : RobustFcstAgg_Subs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:41:00.836956+00:00
 -- url     : https://prove2.me/theorems/ffca9c64-0c26-4530-bc3e-1318e4dd891b
 -- title:

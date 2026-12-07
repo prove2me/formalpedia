@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_15.Thm_MFHeisGibbs_proposition_4
 -- name    : MFHeisGibbs.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:58:02.523441+00:00
 -- url     : https://prove2.me/theorems/d715e4f0-a768-4f71-83eb-d23aff70f1b3
 -- title:

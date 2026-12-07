@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_35.Def_ParityCubes_Supplement_OBP
 -- name    : ParityCubes_Supplement_OBP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:09:54.282214+00:00
 -- url     : https://prove2.me/theorems/ed350bf7-0644-4b16-b6f0-5011a059006b
 -- title:

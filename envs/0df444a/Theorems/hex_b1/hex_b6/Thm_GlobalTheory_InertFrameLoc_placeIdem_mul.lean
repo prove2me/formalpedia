@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_b6.Thm_GlobalTheory_InertFrameLoc_placeIdem_mul
 -- name    : GlobalTheory.InertFrameLoc.placeIdem_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:47:49.348861+00:00
 -- url     : https://prove2.me/theorems/b1b6ed9f-54a0-543a-85c8-c7e757f41376

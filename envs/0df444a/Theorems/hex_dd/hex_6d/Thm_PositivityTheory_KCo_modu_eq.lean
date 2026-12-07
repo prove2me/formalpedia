@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_6d.Thm_PositivityTheory_KCo_modu_eq
 -- name    : PositivityTheory.KCo.modu_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:48:14.962611+00:00
 -- url     : https://prove2.me/theorems/dd6dd2b7-6fb2-5d35-b930-818d58e8fad5

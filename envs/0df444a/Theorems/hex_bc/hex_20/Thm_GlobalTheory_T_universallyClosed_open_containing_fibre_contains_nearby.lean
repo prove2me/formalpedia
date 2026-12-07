@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_20.Thm_GlobalTheory_T_universallyClosed_open_containing_fibre_contains_nearby
 -- name    : GlobalTheory.T.universallyClosed_open_containing_fibre_contains_nearby
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:00.193741+00:00
 -- url     : https://prove2.me/theorems/bc20d560-1b83-5f7f-9572-d30236fa4207

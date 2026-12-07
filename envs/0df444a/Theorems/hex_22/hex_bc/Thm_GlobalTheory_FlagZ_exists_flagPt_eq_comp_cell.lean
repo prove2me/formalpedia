@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_bc.Thm_GlobalTheory_FlagZ_exists_flagPt_eq_comp_cell
 -- name    : GlobalTheory.FlagZ.exists_flagPt_eq_comp_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:22.667213+00:00
 -- url     : https://prove2.me/theorems/22bc7291-b57a-56cd-9d12-8989522f627f

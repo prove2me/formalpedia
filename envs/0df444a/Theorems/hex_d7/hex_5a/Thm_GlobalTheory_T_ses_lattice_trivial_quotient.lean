@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_5a.Thm_GlobalTheory_T_ses_lattice_trivial_quotient
 -- name    : GlobalTheory.T.ses_lattice_trivial_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:29.355576+00:00
 -- url     : https://prove2.me/theorems/d75a3d95-909b-59e5-b4b9-662f7681a822

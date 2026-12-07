@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_10.Def_ManipPotential_CondParticipation
 -- name    : ManipPotential_CondParticipation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:44:58.903441+00:00
 -- url     : https://prove2.me/theorems/d5101e08-de1a-47e5-9482-160628e89f33
 -- title:

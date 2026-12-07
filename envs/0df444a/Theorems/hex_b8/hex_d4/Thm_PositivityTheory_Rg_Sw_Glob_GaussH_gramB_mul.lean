@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_d4.Thm_PositivityTheory_Rg_Sw_Glob_GaussH_gramB_mul
 -- name    : PositivityTheory.Rg.Sw.Glob.GaussH.gramB_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:44.199897+00:00
 -- url     : https://prove2.me/theorems/b8d49166-3e97-5156-9e95-457d92ae5585

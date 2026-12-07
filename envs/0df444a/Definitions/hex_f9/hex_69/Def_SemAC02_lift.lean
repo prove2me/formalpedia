@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_69.Def_SemAC02_lift
 -- name    : SemAC02_lift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:27:57.781211+00:00
 -- url     : https://prove2.me/theorems/f969fe7b-7c1f-4660-a07f-5ca0960c7219
 -- title:

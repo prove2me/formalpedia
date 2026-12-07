@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_96.Def_GraphNNSphere_IsTarget
 -- name    : GraphNNSphere_IsTarget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:56.901991+00:00
 -- url     : https://prove2.me/theorems/f3965e8c-e0b5-4145-9410-7c64a0315255
 -- title:

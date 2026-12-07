@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_51.Thm_SamplingAC0_lemma_15
 -- name    : SamplingAC0.lemma_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:49:01.933545+00:00
 -- url     : https://prove2.me/theorems/e4516034-b354-4b5a-bb97-ceb73f959d07
 -- title:

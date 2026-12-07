@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_4b.Def_BlockBochner_partialWalk
 -- name    : BlockBochner_partialWalk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:21.963183+00:00
 -- url     : https://prove2.me/theorems/574b4b40-4686-485c-82f4-46692b5379a3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_01.Thm_LearnManip_eq_EC_16
 -- name    : LearnManip.eq_EC_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:00:25.328348+00:00
 -- url     : https://prove2.me/theorems/8601b10e-678a-4851-b7b7-1640ce6cb1d1
 -- title:

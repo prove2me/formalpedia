@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_a8.Thm_FourierRankQLB_Supplement_theorem_3_5
 -- name    : FourierRankQLB.Supplement.theorem_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:20:03.41264+00:00
 -- url     : https://prove2.me/theorems/5fa80460-a81c-44a2-8354-0522b5fca7cb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_1a.Def_SkipListConc_dVert
 -- name    : SkipListConc_dVert
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:30.266616+00:00
 -- url     : https://prove2.me/theorems/2b1a8d3f-dc10-4e4b-9325-bf1b20b2071a
 -- title:

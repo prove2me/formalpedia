@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_33.Thm_AC02Frege_eq_49_sampling_tail
 -- name    : AC02Frege.eq_49_sampling_tail
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:46:32.391243+00:00
 -- url     : https://prove2.me/theorems/99333530-849a-4e40-96f9-5893ac45cd5d
 -- title:

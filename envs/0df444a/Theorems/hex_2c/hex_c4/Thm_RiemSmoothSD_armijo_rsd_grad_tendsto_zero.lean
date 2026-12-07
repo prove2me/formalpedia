@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_c4.Thm_RiemSmoothSD_armijo_rsd_grad_tendsto_zero
 -- name    : RiemSmoothSD.armijo_rsd_grad_tendsto_zero
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:36.663579+00:00
 -- url     : https://prove2.me/theorems/2cc496a2-9575-4110-a1ce-ea7cd375c343
 -- title:

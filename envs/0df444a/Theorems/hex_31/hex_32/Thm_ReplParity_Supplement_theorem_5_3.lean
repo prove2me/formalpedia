@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_32.Thm_ReplParity_Supplement_theorem_5_3
 -- name    : ReplParity.Supplement.theorem_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:59:43.080285+00:00
 -- url     : https://prove2.me/theorems/3132e2f2-0d00-4b94-bfca-58ac82c7221c
 -- title:

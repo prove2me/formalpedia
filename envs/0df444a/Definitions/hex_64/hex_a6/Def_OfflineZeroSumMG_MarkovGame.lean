@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_a6.Def_OfflineZeroSumMG_MarkovGame
 -- name    : OfflineZeroSumMG_MarkovGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:17.930267+00:00
 -- url     : https://prove2.me/theorems/64a63f84-0637-466c-8474-368386991a1f
 -- title:

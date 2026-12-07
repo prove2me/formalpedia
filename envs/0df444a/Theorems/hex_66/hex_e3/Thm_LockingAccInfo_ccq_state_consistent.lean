@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_e3.Thm_LockingAccInfo_ccq_state_consistent
 -- name    : LockingAccInfo.ccq_state_consistent
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:17.960049+00:00
 -- url     : https://prove2.me/theorems/66e3d663-45bf-413a-954a-bc0c154cd92e
 -- title:

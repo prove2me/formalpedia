@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c5.Thm_GlobalTheory_TorusPart_PELUnif_pull_charEquivOfKer
 -- name    : GlobalTheory.TorusPart.PELUnif.pull_charEquivOfKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:43:57.164639+00:00
 -- url     : https://prove2.me/theorems/78c5e741-00cb-5bc5-9713-4a84261cccf4

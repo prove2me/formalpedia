@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_d2.Thm_PositivityTheory_Rg_BcB_F_Eig_indexU
 -- name    : PositivityTheory.Rg.BcB.F.Eig.indexU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:58.128697+00:00
 -- url     : https://prove2.me/theorems/81d284a7-4324-5852-823a-294077014048

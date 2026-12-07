@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_82.Thm_CryptoMiningMFG_proposition_3_1
 -- name    : CryptoMiningMFG.proposition_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:09.997993+00:00
 -- url     : https://prove2.me/theorems/bb8277b0-1be3-4fe7-8ceb-ecd9dfefd7f9
 -- title:

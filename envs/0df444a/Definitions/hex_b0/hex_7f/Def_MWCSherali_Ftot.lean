@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_7f.Def_MWCSherali_Ftot
 -- name    : MWCSherali_Ftot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:16:08.180208+00:00
 -- url     : https://prove2.me/theorems/b07f97d4-cdde-4202-bde4-7cab8dd34946
 -- title:

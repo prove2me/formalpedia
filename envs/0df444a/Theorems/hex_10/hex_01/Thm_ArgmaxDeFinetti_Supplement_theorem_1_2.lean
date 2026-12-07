@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_01.Thm_ArgmaxDeFinetti_Supplement_theorem_1_2
 -- name    : ArgmaxDeFinetti.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:43:08.999039+00:00
 -- url     : https://prove2.me/theorems/10012a05-5349-475d-8450-99289e96443c
 -- title:

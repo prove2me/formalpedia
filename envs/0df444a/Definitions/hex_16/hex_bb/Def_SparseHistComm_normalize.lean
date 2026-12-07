@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_bb.Def_SparseHistComm_normalize
 -- name    : SparseHistComm_normalize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:30.475561+00:00
 -- url     : https://prove2.me/theorems/16bb0979-95b2-4326-899d-65853905ec01
 -- title:

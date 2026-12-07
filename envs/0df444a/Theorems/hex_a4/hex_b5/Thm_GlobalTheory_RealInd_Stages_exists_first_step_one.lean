@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b5.Thm_GlobalTheory_RealInd_Stages_exists_first_step_one
 -- name    : GlobalTheory.RealInd.Stages.exists_first_step_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:07:36.637686+00:00
 -- url     : https://prove2.me/theorems/a4b597c4-19c2-5ee8-9fab-97fd1c666a44

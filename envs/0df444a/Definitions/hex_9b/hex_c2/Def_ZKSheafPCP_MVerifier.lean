@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_c2.Def_ZKSheafPCP_MVerifier
 -- name    : ZKSheafPCP_MVerifier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:10:54.871437+00:00
 -- url     : https://prove2.me/theorems/9bc256a2-0e38-4d01-91c3-d6f52cf06a6b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_c4.Def_LCPlanarSteiner_HalfSeparates
 -- name    : LCPlanarSteiner_HalfSeparates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:21.843407+00:00
 -- url     : https://prove2.me/theorems/4fc43cc0-27da-4d29-809e-f8a67220d5e1
 -- title:

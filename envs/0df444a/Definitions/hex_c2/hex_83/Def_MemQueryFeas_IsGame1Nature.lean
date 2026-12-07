@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_83.Def_MemQueryFeas_IsGame1Nature
 -- name    : MemQueryFeas_IsGame1Nature
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:38:12.001599+00:00
 -- url     : https://prove2.me/theorems/c2832369-f353-40e2-b05d-458891bbebab
 -- title:

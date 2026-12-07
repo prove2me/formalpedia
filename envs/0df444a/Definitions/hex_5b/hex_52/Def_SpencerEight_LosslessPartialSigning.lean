@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_52.Def_SpencerEight_LosslessPartialSigning
 -- name    : SpencerEight_LosslessPartialSigning
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:11.946961+00:00
 -- url     : https://prove2.me/theorems/5b5264bb-ea4f-457a-9a32-d4b345b95a28
 -- title:

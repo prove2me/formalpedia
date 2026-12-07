@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_44.Def_DoubleCorrRME_Weights
 -- name    : DoubleCorrRME_Weights
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:22.788797+00:00
 -- url     : https://prove2.me/theorems/c4443a8f-d224-477a-9ef0-9d72f4ee150c
 -- title:

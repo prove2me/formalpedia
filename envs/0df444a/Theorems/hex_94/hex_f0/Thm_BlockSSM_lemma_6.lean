@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_f0.Thm_BlockSSM_lemma_6
 -- name    : BlockSSM.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:29:55.361435+00:00
 -- url     : https://prove2.me/theorems/94f01e31-e283-4dc9-bbf6-f22352a1bc4c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_66.Thm_QuerySampleRev_good_price_separation
 -- name    : QuerySampleRev.good_price_separation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:05.723029+00:00
 -- url     : https://prove2.me/theorems/9966c88e-a972-4a60-8ffe-17311f21dace
 -- title:

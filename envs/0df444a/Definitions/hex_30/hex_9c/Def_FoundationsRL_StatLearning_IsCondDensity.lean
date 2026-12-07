@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_9c.Def_FoundationsRL_StatLearning_IsCondDensity
 -- name    : FoundationsRL_StatLearning_IsCondDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:40.53401+00:00
 -- url     : https://prove2.me/theorems/309ca43d-876a-481b-b96a-7efd8ba6f2d7
 -- title:

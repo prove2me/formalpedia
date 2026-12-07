@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_20.Thm_GlobalTheory_T_twistedOrbitalIntegral_unitGL_eq_hermitianLatticeCount
 -- name    : GlobalTheory.T.twistedOrbitalIntegral_unitGL_eq_hermitianLatticeCount
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:30.366885+00:00
 -- url     : https://prove2.me/theorems/0f20b4c2-5f61-5327-a714-96075eba2a46

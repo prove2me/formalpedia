@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_29.Thm_RandTreeUniv_lemma_3_2
 -- name    : RandTreeUniv.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:18.35402+00:00
 -- url     : https://prove2.me/theorems/fa292fda-3545-4ee1-9a55-e31ba0f84999
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_91.Def_LawLocalComp_Resource_admits
 -- name    : LawLocalComp_Resource_admits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:56.805872+00:00
 -- url     : https://prove2.me/theorems/d7917d66-eeac-4714-8a1e-dc62425b81d0
 -- title:

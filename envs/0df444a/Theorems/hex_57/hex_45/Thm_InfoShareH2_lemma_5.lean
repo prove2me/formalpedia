@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_45.Thm_InfoShareH2_lemma_5
 -- name    : InfoShareH2.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:19.448792+00:00
 -- url     : https://prove2.me/theorems/574500ca-5afc-41cb-b82d-7a742464cb16
 -- title:

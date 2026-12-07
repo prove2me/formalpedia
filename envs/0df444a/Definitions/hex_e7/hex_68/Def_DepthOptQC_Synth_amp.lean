@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_68.Def_DepthOptQC_Synth_amp
 -- name    : DepthOptQC_Synth_amp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:13:57.769479+00:00
 -- url     : https://prove2.me/theorems/e768465c-447a-495d-a460-97c283706880
 -- title:

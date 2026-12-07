@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_95.Thm_TolProdTest_theorem_3_8_statistical
 -- name    : TolProdTest.theorem_3_8_statistical
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:28:17.029996+00:00
 -- url     : https://prove2.me/theorems/bc95f09d-adbf-41c1-a20e-28e3d9ffe644
 -- title:

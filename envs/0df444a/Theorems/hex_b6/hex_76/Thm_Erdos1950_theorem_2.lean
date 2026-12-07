@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_76.Thm_Erdos1950_theorem_2
 -- name    : Erdos1950.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-01T10:35:16.360046+00:00
 -- url     : https://prove2.me/theorems/b676bcb0-355a-57c3-a66e-f7ef5dacf865

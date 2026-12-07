@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_9e.Thm_GlobalTheory_TSetDenom_exists_char
 -- name    : GlobalTheory.TSetDenom.exists_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:36.823335+00:00
 -- url     : https://prove2.me/theorems/989e885e-7e80-528b-a424-371c389ef494

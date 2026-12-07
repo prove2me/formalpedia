@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_62.Def_ForestBackdoorFPT_IsDegenerate
 -- name    : ForestBackdoorFPT_IsDegenerate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:29:32.126192+00:00
 -- url     : https://prove2.me/theorems/cb62d8c2-9f00-485d-bdef-51285f33f5ff
 -- title:

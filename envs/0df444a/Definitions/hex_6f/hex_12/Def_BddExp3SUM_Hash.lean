@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_12.Def_BddExp3SUM_Hash
 -- name    : BddExp3SUM_Hash
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:58:49.507195+00:00
 -- url     : https://prove2.me/theorems/6f12c7da-26f6-4511-9a11-4856de05abb8
 -- title:

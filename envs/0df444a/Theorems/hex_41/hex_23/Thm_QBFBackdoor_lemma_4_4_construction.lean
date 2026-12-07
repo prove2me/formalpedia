@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_23.Thm_QBFBackdoor_lemma_4_4_construction
 -- name    : QBFBackdoor.lemma_4_4_construction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:32:54.846438+00:00
 -- url     : https://prove2.me/theorems/41232e26-57b7-4c8d-a052-5845a056e948
 -- title:

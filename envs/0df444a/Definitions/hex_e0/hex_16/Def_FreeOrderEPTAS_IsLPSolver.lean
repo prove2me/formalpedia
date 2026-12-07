@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_16.Def_FreeOrderEPTAS_IsLPSolver
 -- name    : FreeOrderEPTAS_IsLPSolver
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:03.200808+00:00
 -- url     : https://prove2.me/theorems/e016467c-a4b8-41c4-827c-d11be823b4fd
 -- title:

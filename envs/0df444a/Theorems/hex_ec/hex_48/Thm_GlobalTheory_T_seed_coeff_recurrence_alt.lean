@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_48.Thm_GlobalTheory_T_seed_coeff_recurrence_alt
 -- name    : GlobalTheory.T.seed_coeff_recurrence_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:34:31.159486+00:00
 -- url     : https://prove2.me/theorems/ec482dee-ac01-5153-88dd-bc2307414e4f

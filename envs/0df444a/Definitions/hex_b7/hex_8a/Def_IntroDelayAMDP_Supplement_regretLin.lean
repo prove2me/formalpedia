@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_8a.Def_IntroDelayAMDP_Supplement_regretLin
 -- name    : IntroDelayAMDP_Supplement_regretLin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:46:01.790333+00:00
 -- url     : https://prove2.me/theorems/b78a2b50-af47-47b1-8482-db19a70b2b0b
 -- title:

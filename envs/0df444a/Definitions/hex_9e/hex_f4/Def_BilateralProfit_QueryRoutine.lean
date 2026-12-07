@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_f4.Def_BilateralProfit_QueryRoutine
 -- name    : BilateralProfit_QueryRoutine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:32.88018+00:00
 -- url     : https://prove2.me/theorems/9ef4100c-1d1f-4200-b535-db262ce1d3d8
 -- title:

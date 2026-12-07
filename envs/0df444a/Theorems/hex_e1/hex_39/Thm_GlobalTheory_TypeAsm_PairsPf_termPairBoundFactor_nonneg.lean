@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_39.Thm_GlobalTheory_TypeAsm_PairsPf_termPairBoundFactor_nonneg
 -- name    : GlobalTheory.TypeAsm.PairsPf.termPairBoundFactor_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:43.936499+00:00
 -- url     : https://prove2.me/theorems/e1396573-1270-5aec-acfa-deea474f5dc7

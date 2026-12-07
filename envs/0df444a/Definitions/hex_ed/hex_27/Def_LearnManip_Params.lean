@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_27.Def_LearnManip_Params
 -- name    : LearnManip_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:44.058568+00:00
 -- url     : https://prove2.me/theorems/ed27cf71-19c4-4621-b379-3250e625043c
 -- title:

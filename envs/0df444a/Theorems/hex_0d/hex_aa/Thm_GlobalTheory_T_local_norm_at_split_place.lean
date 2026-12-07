@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_aa.Thm_GlobalTheory_T_local_norm_at_split_place
 -- name    : GlobalTheory.T.local_norm_at_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:57.836634+00:00
 -- url     : https://prove2.me/theorems/0daa2fc8-1b2c-5a0a-8b2c-14b754ae39d7

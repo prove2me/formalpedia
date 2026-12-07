@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_c9.Thm_GlobalTheory_T_artin_twisting_character_delta_good
 -- name    : GlobalTheory.T.artin_twisting_character_delta_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:42:53.465658+00:00
 -- url     : https://prove2.me/theorems/09c9ab38-6952-5be4-885b-fb19789b79b6

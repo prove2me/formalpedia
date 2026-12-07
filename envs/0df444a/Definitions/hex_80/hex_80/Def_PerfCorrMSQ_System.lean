@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_80.Def_PerfCorrMSQ_System
 -- name    : PerfCorrMSQ_System
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:25.378987+00:00
 -- url     : https://prove2.me/theorems/80807e4f-969a-43f6-9fff-23f2d9dfc4ca
 -- title:

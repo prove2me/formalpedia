@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_6b.Thm_P2M_RH_GlobalTheory_LocRatPt_mem_GLint_of_entries_62be75ce00c96ef9
 -- name    : P2M_RH_GlobalTheory_LocRatPt_mem_GLint_of_entries_62be75ce00c96ef9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:23.692818+00:00
 -- url     : https://prove2.me/theorems/166bac7f-d764-53b7-8519-25f59d1bf0a7

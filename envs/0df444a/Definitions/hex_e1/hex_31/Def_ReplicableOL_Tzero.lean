@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_31.Def_ReplicableOL_Tzero
 -- name    : ReplicableOL_Tzero
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:16.360319+00:00
 -- url     : https://prove2.me/theorems/e131a315-ce59-4432-b7e4-b0f3d18c277d
 -- title:

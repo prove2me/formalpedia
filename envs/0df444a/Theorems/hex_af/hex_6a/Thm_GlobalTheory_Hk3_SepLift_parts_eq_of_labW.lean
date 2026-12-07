@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_6a.Thm_GlobalTheory_Hk3_SepLift_parts_eq_of_labW
 -- name    : GlobalTheory.Hk3.SepLift.parts_eq_of_labW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:20:03.83331+00:00
 -- url     : https://prove2.me/theorems/af6afd9d-9c28-5559-a90d-1c6d60723f55

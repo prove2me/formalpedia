@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_c6.Def_PrivLittlestone_seqPMF
 -- name    : PrivLittlestone_seqPMF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:28:40.517735+00:00
 -- url     : https://prove2.me/theorems/47c67e33-3830-4e9f-9c14-277bcb261ad8
 -- title:

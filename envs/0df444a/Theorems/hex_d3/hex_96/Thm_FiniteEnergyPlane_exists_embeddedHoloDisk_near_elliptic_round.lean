@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_96.Thm_FiniteEnergyPlane_exists_embeddedHoloDisk_near_elliptic_round
 -- name    : FiniteEnergyPlane.exists_embeddedHoloDisk_near_elliptic_round
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-11-25T23:10:15.879384+00:00
 -- url     : https://prove2.me/theorems/d3963ae6-5c48-4fdb-9850-1ea77c019c2a

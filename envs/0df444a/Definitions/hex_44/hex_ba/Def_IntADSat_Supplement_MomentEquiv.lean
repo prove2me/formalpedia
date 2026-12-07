@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_ba.Def_IntADSat_Supplement_MomentEquiv
 -- name    : IntADSat_Supplement_MomentEquiv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:43:41.692615+00:00
 -- url     : https://prove2.me/theorems/44bacf45-612c-4e6f-afab-5f781395543a
 -- title:

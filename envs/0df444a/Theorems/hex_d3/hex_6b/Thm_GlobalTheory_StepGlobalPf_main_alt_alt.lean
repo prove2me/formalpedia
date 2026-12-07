@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_6b.Thm_GlobalTheory_StepGlobalPf_main_alt_alt
 -- name    : GlobalTheory.StepGlobalPf.main_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:17:19.248+00:00
 -- url     : https://prove2.me/theorems/d36b8d69-0752-5d1c-b6f2-89eb61254713

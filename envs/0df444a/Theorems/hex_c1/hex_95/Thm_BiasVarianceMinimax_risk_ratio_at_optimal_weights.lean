@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_95.Thm_BiasVarianceMinimax_risk_ratio_at_optimal_weights
 -- name    : BiasVarianceMinimax.risk_ratio_at_optimal_weights
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:36.03963+00:00
 -- url     : https://prove2.me/theorems/c1955a3e-4c79-4cf4-977c-da9931c4f60e
 -- title:

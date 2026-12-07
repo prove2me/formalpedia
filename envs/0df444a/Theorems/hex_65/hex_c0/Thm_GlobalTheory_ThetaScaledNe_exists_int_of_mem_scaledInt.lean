@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_c0.Thm_GlobalTheory_ThetaScaledNe_exists_int_of_mem_scaledInt
 -- name    : GlobalTheory.ThetaScaledNe.exists_int_of_mem_scaledInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:04.578772+00:00
 -- url     : https://prove2.me/theorems/65c01da8-ec7c-592a-b3ae-e59182f33166

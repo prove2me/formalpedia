@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_58.Def_RelDecoding_markedSpace
 -- name    : RelDecoding_markedSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:19:34.91099+00:00
 -- url     : https://prove2.me/theorems/0a58f13d-4512-45b7-aec3-d041ae17380f
 -- title:

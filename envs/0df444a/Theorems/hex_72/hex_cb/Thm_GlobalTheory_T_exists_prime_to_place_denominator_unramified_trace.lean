@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_cb.Thm_GlobalTheory_T_exists_prime_to_place_denominator_unramified_trace
 -- name    : GlobalTheory.T.exists_prime_to_place_denominator_unramified_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:57.595804+00:00
 -- url     : https://prove2.me/theorems/72cb315f-3b95-5c90-a9c1-012cddb4bba2

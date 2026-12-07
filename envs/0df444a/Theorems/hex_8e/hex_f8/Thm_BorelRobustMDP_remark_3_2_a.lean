@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_f8.Thm_BorelRobustMDP_remark_3_2_a
 -- name    : BorelRobustMDP.remark_3_2_a
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:32.85788+00:00
 -- url     : https://prove2.me/theorems/8ef8939a-eae6-401e-b98f-4864c90b13d4
 -- title:

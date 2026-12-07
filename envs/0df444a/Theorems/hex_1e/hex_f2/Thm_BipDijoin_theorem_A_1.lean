@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_f2.Thm_BipDijoin_theorem_A_1
 -- name    : BipDijoin.theorem_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:48:58.627895+00:00
 -- url     : https://prove2.me/theorems/1ef2a591-16fe-43fe-9323-5f70785df3db
 -- title:

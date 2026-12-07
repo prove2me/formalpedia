@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_97.Thm_MLManagesComplexity_cross_entropy_decomposition
 -- name    : MLManagesComplexity.cross_entropy_decomposition
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:39:18.400192+00:00
 -- url     : https://prove2.me/theorems/e8970ae4-2737-4a0f-80fb-3e202bc1d5a2
 -- title:

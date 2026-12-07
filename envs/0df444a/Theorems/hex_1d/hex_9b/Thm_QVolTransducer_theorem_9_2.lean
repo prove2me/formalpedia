@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_9b.Thm_QVolTransducer_theorem_9_2
 -- name    : QVolTransducer.theorem_9_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:11.43574+00:00
 -- url     : https://prove2.me/theorems/1d9b4cc8-249a-4dd5-bc61-94ae913678c8
 -- title:

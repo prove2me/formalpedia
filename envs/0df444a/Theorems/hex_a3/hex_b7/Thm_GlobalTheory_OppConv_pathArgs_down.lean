@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_b7.Thm_GlobalTheory_OppConv_pathArgs_down
 -- name    : GlobalTheory.OppConv.pathArgs_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:06:21.07673+00:00
 -- url     : https://prove2.me/theorems/a3b740a1-453b-5ad8-a1aa-a28988f348cd

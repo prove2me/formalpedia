@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_82.Def_RiskBargaining_IsBargainingSolution
 -- name    : RiskBargaining_IsBargainingSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:30:10.280843+00:00
 -- url     : https://prove2.me/theorems/05823cec-9be4-4540-99e6-902a0259253c
 -- title:

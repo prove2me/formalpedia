@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_f1.Def_MarkovEntanglementExact_LocalValuesDecompose
 -- name    : MarkovEntanglementExact_LocalValuesDecompose
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:23.159082+00:00
 -- url     : https://prove2.me/theorems/2ff1927c-c64b-4141-b70c-c7b7e1d13b77
 -- title:

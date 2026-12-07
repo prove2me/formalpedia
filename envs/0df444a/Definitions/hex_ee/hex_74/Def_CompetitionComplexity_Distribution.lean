@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_74.Def_CompetitionComplexity_Distribution
 -- name    : CompetitionComplexity_Distribution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:54.800902+00:00
 -- url     : https://prove2.me/theorems/ee74c258-60fa-46ed-9dfc-fa32ed3628c5
 -- title:

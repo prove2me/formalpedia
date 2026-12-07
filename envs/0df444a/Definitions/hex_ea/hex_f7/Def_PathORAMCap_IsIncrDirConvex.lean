@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_f7.Def_PathORAMCap_IsIncrDirConvex
 -- name    : PathORAMCap_IsIncrDirConvex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:10.269637+00:00
 -- url     : https://prove2.me/theorems/eaf7059f-fd27-4956-917b-a2b0b38e6d0e
 -- title:

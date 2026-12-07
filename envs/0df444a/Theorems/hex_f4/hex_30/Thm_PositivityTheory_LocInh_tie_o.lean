@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_30.Thm_PositivityTheory_LocInh_tie_o
 -- name    : PositivityTheory.LocInh.tie_o
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:11:27.610841+00:00
 -- url     : https://prove2.me/theorems/f43023cb-48c2-5242-b0d6-d3d5243bd01c

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_90.Def_QuadraticRE_IsRE
 -- name    : QuadraticRE_IsRE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:05:15.438201+00:00
 -- url     : https://prove2.me/theorems/89906aee-6dec-48a7-b9e1-3235b166a463
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_f1.Def_GraphNNSphere_W
 -- name    : GraphNNSphere_W
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:43:01.306192+00:00
 -- url     : https://prove2.me/theorems/cef168d3-8849-485c-ae51-5332e05d2615
 -- title:

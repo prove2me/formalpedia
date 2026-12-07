@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_f4.Def_FirstChoiceDesign_outcome
 -- name    : FirstChoiceDesign_outcome
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:40.13951+00:00
 -- url     : https://prove2.me/theorems/bef4dad0-aeae-4314-aa1c-4459c6628786
 -- title:

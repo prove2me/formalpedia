@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_76.Def_KServerConj_extCost
 -- name    : KServerConj_extCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:50:07.422226+00:00
 -- url     : https://prove2.me/theorems/6776489e-46d3-474c-a8eb-6618ce05edb0
 -- title:

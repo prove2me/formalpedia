@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_d3.Def_CompNonlocal_Family
 -- name    : CompNonlocal_Family
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:29.170553+00:00
 -- url     : https://prove2.me/theorems/e0d323bf-0a02-49ec-b382-281827406790
 -- title:

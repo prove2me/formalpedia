@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_89.Def_PConeEB_affineSet
 -- name    : PConeEB_affineSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:00.622705+00:00
 -- url     : https://prove2.me/theorems/9a89e6f6-59e2-45e3-a774-cd0d032e236e
 -- title:

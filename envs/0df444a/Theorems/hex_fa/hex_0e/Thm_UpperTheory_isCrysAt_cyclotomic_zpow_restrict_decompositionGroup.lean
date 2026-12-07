@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_0e.Thm_UpperTheory_isCrysAt_cyclotomic_zpow_restrict_decompositionGroup
 -- name    : UpperTheory.isCrysAt_cyclotomic_zpow_restrict_decompositionGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:04.17481+00:00
 -- url     : https://prove2.me/theorems/fa0e08f5-e51d-5777-9e52-c9d5024aaa60

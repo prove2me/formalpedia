@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_20.Def_CombOpt_MatroidIntersectionPolytope_intersectionLP
 -- name    : CombOpt_MatroidIntersectionPolytope_intersectionLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:41:37.02148+00:00
 -- url     : https://prove2.me/theorems/1820f56f-6140-4bd9-8a0e-336eff7b8512
 -- title:

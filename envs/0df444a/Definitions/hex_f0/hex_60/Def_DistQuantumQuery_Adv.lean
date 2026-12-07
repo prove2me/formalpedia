@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_60.Def_DistQuantumQuery_Adv
 -- name    : DistQuantumQuery_Adv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:55.746205+00:00
 -- url     : https://prove2.me/theorems/f060e20c-129f-496e-8b5c-7ad9cdc7942d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_fd.Thm_TightQLB_Supplement_theorem_7_9
 -- name    : TightQLB.Supplement.theorem_7_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T16:27:43.37122+00:00
 -- url     : https://prove2.me/theorems/15fdc438-3822-4b44-87df-685be2312dd2
 -- title:

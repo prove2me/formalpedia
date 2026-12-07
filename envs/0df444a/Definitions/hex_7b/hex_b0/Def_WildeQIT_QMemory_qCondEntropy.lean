@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_b0.Def_WildeQIT_QMemory_qCondEntropy
 -- name    : WildeQIT_QMemory_qCondEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:11.950212+00:00
 -- url     : https://prove2.me/theorems/7bb03d3c-0269-4050-bc40-c560e11daef4
 -- title:

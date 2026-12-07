@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_3e.Def_CombOpt_TutteBerge_Multigraph_Path_IsCircuit
 -- name    : CombOpt_TutteBerge_Multigraph_Path_IsCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:31.818084+00:00
 -- url     : https://prove2.me/theorems/db3e4970-5bed-4da2-8ce5-77d4201f6261
 -- title:

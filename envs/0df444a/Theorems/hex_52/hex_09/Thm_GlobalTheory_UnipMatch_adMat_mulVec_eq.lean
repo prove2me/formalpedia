@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_09.Thm_GlobalTheory_UnipMatch_adMat_mulVec_eq
 -- name    : GlobalTheory.UnipMatch.adMat_mulVec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:24.850455+00:00
 -- url     : https://prove2.me/theorems/52098f3c-f509-5846-8964-634e5bb02069

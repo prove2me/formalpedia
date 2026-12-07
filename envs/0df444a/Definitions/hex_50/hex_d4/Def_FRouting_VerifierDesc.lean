@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_d4.Def_FRouting_VerifierDesc
 -- name    : FRouting_VerifierDesc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:55.283311+00:00
 -- url     : https://prove2.me/theorems/50d441bc-fc9a-4a02-8e13-ca951b0f7b6d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_f8.Def_TargetedSamplers_coinProb
 -- name    : TargetedSamplers_coinProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:04:40.127213+00:00
 -- url     : https://prove2.me/theorems/78f8d898-d843-40d9-b1df-8ce885f7dacb
 -- title:

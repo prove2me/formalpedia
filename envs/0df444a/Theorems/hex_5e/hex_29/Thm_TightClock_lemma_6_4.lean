@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_29.Thm_TightClock_lemma_6_4
 -- name    : TightClock.lemma_6_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:01:00.134913+00:00
 -- url     : https://prove2.me/theorems/5e293c20-f898-4ce2-b204-6141118e49b7
 -- title:

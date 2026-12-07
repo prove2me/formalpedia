@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_e3.Thm_GlobalTheory_CompanionTheory_Ar_Flat_germ_degZero
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.germ_degZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:34:36.044961+00:00
 -- url     : https://prove2.me/theorems/89e30564-2e9f-5ec4-9754-7daf640f9501

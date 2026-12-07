@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_93.Def_QSDMixing_GU_stabilizer
 -- name    : QSDMixing_GU_stabilizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:50:40.69245+00:00
 -- url     : https://prove2.me/theorems/3d933da4-3d07-4f91-80c0-0ab7f7532d60
 -- title:

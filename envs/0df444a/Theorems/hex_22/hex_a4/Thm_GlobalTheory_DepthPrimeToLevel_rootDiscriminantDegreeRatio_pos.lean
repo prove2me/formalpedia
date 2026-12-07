@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_a4.Thm_GlobalTheory_DepthPrimeToLevel_rootDiscriminantDegreeRatio_pos
 -- name    : GlobalTheory.DepthPrimeToLevel.rootDiscriminantDegreeRatio_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:54.77846+00:00
 -- url     : https://prove2.me/theorems/22a4da4e-0f7d-537a-942b-ccf0b176e5b6

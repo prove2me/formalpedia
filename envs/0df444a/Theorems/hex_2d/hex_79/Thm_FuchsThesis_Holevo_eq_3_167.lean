@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_79.Thm_FuchsThesis_Holevo_eq_3_167
 -- name    : FuchsThesis.Holevo.eq_3_167
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:58:50.329006+00:00
 -- url     : https://prove2.me/theorems/2d79fb1f-3835-4ebd-8c1e-138f67b2dad9
 -- title:

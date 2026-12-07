@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_cf.Def_SPQPoly_IsSeparable
 -- name    : SPQPoly_IsSeparable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:09.599557+00:00
 -- url     : https://prove2.me/theorems/10cf13a1-0d73-4e89-836d-1291178b0d16
 -- title:

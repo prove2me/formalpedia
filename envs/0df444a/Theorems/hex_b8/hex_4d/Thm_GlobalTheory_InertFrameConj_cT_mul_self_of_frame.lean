@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_4d.Thm_GlobalTheory_InertFrameConj_cT_mul_self_of_frame
 -- name    : GlobalTheory.InertFrameConj.cT_mul_self_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:09.595141+00:00
 -- url     : https://prove2.me/theorems/b84db2c8-f856-5b10-bd5f-3e3ca16ca485

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_eb.Def_GrothendieckLB_B1
 -- name    : GrothendieckLB_B1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:08.558846+00:00
 -- url     : https://prove2.me/theorems/49ebf92e-6fb2-4205-91c1-f873ed0bb3d4
 -- title:

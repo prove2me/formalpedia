@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_39.Thm_GlobalTheory_TwoPlanes_frame_embM
 -- name    : GlobalTheory.TwoPlanes.frame_embM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:58.962519+00:00
 -- url     : https://prove2.me/theorems/a3397adc-3093-5adc-910e-28c5226e73b7

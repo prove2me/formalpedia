@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_7b.Def_SQMeanEstimation_zeroSmall
 -- name    : SQMeanEstimation_zeroSmall
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:59.182931+00:00
 -- url     : https://prove2.me/theorems/617b8078-5308-40d9-8c3a-8315b39a55aa
 -- title:

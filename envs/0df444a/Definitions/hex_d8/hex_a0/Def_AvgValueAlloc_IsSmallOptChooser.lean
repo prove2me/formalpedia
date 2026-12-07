@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_a0.Def_AvgValueAlloc_IsSmallOptChooser
 -- name    : AvgValueAlloc_IsSmallOptChooser
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:48.281+00:00
 -- url     : https://prove2.me/theorems/d8a0b601-3f8c-4168-bde6-4a0257c0af64
 -- title:

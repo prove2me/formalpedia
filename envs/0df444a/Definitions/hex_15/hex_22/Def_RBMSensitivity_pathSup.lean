@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_22.Def_RBMSensitivity_pathSup
 -- name    : RBMSensitivity_pathSup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:35.975906+00:00
 -- url     : https://prove2.me/theorems/15225285-a78c-4bd6-8e8d-ef5770774dd1
 -- title:

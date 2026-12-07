@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_05.Def_FreeSpencer_JPow
 -- name    : FreeSpencer_JPow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:03:23.229968+00:00
 -- url     : https://prove2.me/theorems/5d051cfa-e0f6-4ce5-b9e2-ba6eb1b6d7e5
 -- title:

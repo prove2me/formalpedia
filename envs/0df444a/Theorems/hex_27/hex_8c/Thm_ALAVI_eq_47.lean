@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_8c.Thm_ALAVI_eq_47
 -- name    : ALAVI.eq_47
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:31.212112+00:00
 -- url     : https://prove2.me/theorems/278cd4d0-b37c-415a-8fd3-5493b7f89b73
 -- title:

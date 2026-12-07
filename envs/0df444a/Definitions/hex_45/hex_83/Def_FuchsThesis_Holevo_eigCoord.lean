@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_83.Def_FuchsThesis_Holevo_eigCoord
 -- name    : FuchsThesis_Holevo_eigCoord
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:19.025796+00:00
 -- url     : https://prove2.me/theorems/4583310e-10bf-4c88-9d52-be5970df2710
 -- title:

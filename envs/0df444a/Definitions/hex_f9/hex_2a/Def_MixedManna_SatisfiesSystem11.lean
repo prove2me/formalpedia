@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_2a.Def_MixedManna_SatisfiesSystem11
 -- name    : MixedManna_SatisfiesSystem11
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:35.55998+00:00
 -- url     : https://prove2.me/theorems/f92ad6ed-858f-4588-99dc-965fc0395ae7
 -- title:

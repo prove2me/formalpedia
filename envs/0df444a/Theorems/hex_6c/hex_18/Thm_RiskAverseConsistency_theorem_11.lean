@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_18.Thm_RiskAverseConsistency_theorem_11
 -- name    : RiskAverseConsistency.theorem_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:14.422884+00:00
 -- url     : https://prove2.me/theorems/6c189cad-fb64-4e76-8551-f1706e3e7b5d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_de.Thm_YuStrategic_Optimality_strategicMeasure_existsUnique
 -- name    : YuStrategic.Optimality.strategicMeasure_existsUnique
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:25:12.075685+00:00
 -- url     : https://prove2.me/theorems/30de63c9-f895-4819-82ca-fbd57a77416d
 -- title:

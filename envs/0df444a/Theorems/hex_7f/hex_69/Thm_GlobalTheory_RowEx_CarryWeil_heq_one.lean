@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_69.Thm_GlobalTheory_RowEx_CarryWeil_heq_one
 -- name    : GlobalTheory.RowEx.CarryWeil.heq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:19.161489+00:00
 -- url     : https://prove2.me/theorems/7f692f10-d736-5adb-be80-1ec8b64d6f65

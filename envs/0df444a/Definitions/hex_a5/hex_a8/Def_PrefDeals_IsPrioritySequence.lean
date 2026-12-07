@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_a8.Def_PrefDeals_IsPrioritySequence
 -- name    : PrefDeals_IsPrioritySequence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:41.978714+00:00
 -- url     : https://prove2.me/theorems/a5a8d431-436a-4b94-a2a6-06fdc5ef9b4b
 -- title:

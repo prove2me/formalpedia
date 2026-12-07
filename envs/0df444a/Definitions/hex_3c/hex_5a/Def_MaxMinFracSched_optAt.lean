@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_5a.Def_MaxMinFracSched_optAt
 -- name    : MaxMinFracSched_optAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:21:48.88786+00:00
 -- url     : https://prove2.me/theorems/3c5ab601-8679-4bcf-8cd5-cc497bb41b1b
 -- title:

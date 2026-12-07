@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_ce.Def_ActiveSaddleSGD_Algorithm
 -- name    : ActiveSaddleSGD_Algorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:21.261598+00:00
 -- url     : https://prove2.me/theorems/45ce574a-90f7-493b-bfad-1e3548f83fe0
 -- title:

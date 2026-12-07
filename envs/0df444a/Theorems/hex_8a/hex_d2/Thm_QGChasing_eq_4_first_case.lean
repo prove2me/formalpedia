@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_d2.Thm_QGChasing_eq_4_first_case
 -- name    : QGChasing.eq_4_first_case
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:39.789204+00:00
 -- url     : https://prove2.me/theorems/8ad2d167-d9af-413e-bdd2-9fec1588619c
 -- title:

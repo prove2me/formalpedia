@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_69.Def_DelaunayStretch_InFamilyH
 -- name    : DelaunayStretch_InFamilyH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:53:32.635286+00:00
 -- url     : https://prove2.me/theorems/2a69af46-da0f-408c-ac8c-ce7a9b073128
 -- title:

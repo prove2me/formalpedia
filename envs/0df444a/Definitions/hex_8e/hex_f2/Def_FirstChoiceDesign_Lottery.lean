@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_f2.Def_FirstChoiceDesign_Lottery
 -- name    : FirstChoiceDesign_Lottery
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:53.426466+00:00
 -- url     : https://prove2.me/theorems/8ef258ce-a166-4d1e-97b0-def25249c917
 -- title:

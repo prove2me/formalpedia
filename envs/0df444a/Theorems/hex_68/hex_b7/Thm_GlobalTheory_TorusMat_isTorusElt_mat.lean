@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_b7.Thm_GlobalTheory_TorusMat_isTorusElt_mat
 -- name    : GlobalTheory.TorusMat.isTorusElt_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:58:47.766596+00:00
 -- url     : https://prove2.me/theorems/68b75a0f-bca7-5f93-9212-dcc918ec38bb

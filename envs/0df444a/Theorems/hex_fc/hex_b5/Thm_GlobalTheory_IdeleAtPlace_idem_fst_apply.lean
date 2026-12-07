@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_b5.Thm_GlobalTheory_IdeleAtPlace_idem_fst_apply
 -- name    : GlobalTheory.IdeleAtPlace.idem_fst_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:36.874852+00:00
 -- url     : https://prove2.me/theorems/fcb538df-7f22-52eb-9981-76e5edb6dfef

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_15.Def_RvsCert_TPair
 -- name    : RvsCert_TPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:38:17.149582+00:00
 -- url     : https://prove2.me/theorems/4815afb4-ac96-4aff-b07f-eaec0df8afc8
 -- title:

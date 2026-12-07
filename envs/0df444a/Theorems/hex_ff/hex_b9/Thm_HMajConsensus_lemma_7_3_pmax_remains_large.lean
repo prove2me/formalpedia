@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_b9.Thm_HMajConsensus_lemma_7_3_pmax_remains_large
 -- name    : HMajConsensus.lemma_7_3_pmax_remains_large
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:48.300541+00:00
 -- url     : https://prove2.me/theorems/ffb9c17c-27f9-4f91-a8d7-60145a24964c
 -- title:

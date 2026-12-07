@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_ae.Def_BrownianEnergyRep_IsLeftBrownianRep
 -- name    : BrownianEnergyRep_IsLeftBrownianRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:03:55.075793+00:00
 -- url     : https://prove2.me/theorems/a2ae9537-c17c-4522-b8ef-c26f134571f0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_0b.Def_PricingInvCensored_Model
 -- name    : PricingInvCensored_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:50:26.174056+00:00
 -- url     : https://prove2.me/theorems/a40b7d35-c0c1-442c-9902-313e5e366f5f
 -- title:

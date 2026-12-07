@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_fb.Def_PrivLittlestone_pick
 -- name    : PrivLittlestone_pick
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:35:09.984633+00:00
 -- url     : https://prove2.me/theorems/45fbeedd-7173-4872-beb3-526249cd1506
 -- title:

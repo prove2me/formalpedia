@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ce.Thm_ClassicalShadow_Linear_lemma_1
 -- name    : ClassicalShadow.Linear.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T20:11:50.416419+00:00
 -- url     : https://prove2.me/theorems/84ce918b-2ebe-4f40-8563-f18378e6819b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_ed.Def_SparseBatchBandit_supp
 -- name    : SparseBatchBandit_supp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:56.945226+00:00
 -- url     : https://prove2.me/theorems/62edd97f-61fa-4e7b-9411-b5313cc817ca
 -- title:

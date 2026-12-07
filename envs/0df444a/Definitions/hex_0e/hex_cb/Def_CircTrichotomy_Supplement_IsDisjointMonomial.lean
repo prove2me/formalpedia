@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_cb.Def_CircTrichotomy_Supplement_IsDisjointMonomial
 -- name    : CircTrichotomy_Supplement_IsDisjointMonomial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:14:12.957906+00:00
 -- url     : https://prove2.me/theorems/0ecb15e8-0530-49ad-bca6-c622400e2a9b
 -- title:

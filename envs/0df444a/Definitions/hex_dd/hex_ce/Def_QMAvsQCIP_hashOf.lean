@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_ce.Def_QMAvsQCIP_hashOf
 -- name    : QMAvsQCIP_hashOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:46:19.207075+00:00
 -- url     : https://prove2.me/theorems/ddce24cb-ca2a-4835-ba11-2fd70f3ff865
 -- title:

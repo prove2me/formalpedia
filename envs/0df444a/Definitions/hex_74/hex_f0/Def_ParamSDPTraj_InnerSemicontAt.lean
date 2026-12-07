@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_f0.Def_ParamSDPTraj_InnerSemicontAt
 -- name    : ParamSDPTraj_InnerSemicontAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:43.894141+00:00
 -- url     : https://prove2.me/theorems/74f03fbe-2372-4c94-a0b1-fddec52e4f06
 -- title:

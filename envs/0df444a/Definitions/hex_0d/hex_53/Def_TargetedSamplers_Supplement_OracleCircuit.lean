@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_53.Def_TargetedSamplers_Supplement_OracleCircuit
 -- name    : TargetedSamplers_Supplement_OracleCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:13:54.301213+00:00
 -- url     : https://prove2.me/theorems/0d5307a1-3b6d-4e22-8870-2ae58d57c73e
 -- title:

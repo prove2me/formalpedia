@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_ac.Def_IntervalToDynamic_gammaParam
 -- name    : IntervalToDynamic_gammaParam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:46.682484+00:00
 -- url     : https://prove2.me/theorems/0cac602b-b3d0-45a6-b1d6-c5f4c24f9c2a
 -- title:

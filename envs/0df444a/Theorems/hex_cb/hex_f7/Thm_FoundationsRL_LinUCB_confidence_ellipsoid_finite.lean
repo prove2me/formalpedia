@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_f7.Thm_FoundationsRL_LinUCB_confidence_ellipsoid_finite
 -- name    : FoundationsRL.LinUCB.confidence_ellipsoid_finite
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:22:58.543083+00:00
 -- url     : https://prove2.me/theorems/cbf7ed41-8a5c-4c2c-9d51-37bf4c4e8452
 -- title:

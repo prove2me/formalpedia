@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_00.Thm_AvgValueAlloc_eq_16
 -- name    : AvgValueAlloc.eq_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:15.196133+00:00
 -- url     : https://prove2.me/theorems/2b00bef6-edd0-48c8-9605-0fc07356ec8a
 -- title:

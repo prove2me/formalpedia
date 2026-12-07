@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_c4.Def_BorderDiffEq_SPS
 -- name    : BorderDiffEq_SPS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:14.730115+00:00
 -- url     : https://prove2.me/theorems/c0c46b55-6bc5-4676-abc1-b30e927d75bc
 -- title:

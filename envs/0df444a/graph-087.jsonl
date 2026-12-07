@@ -73394,7 +73394,7 @@
 {"parent": "GlobalTheory.EtC.ConeChase.map_comp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleLocalPropertyCalculusRulesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.ConeChase.map_comp", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DivisorSupportCondition", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.ConeChase.map_comp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SubsingletonHypercohomologyOfLocallyExactOnSuppoStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EtC.ConeChase.map_comp", "child": "GlobalTheory.EtC.SuppAcyc.map_comp", "via": ["statement"]}
+{"parent": "GlobalTheory.EtC.ConeChase.map_comp", "child": "GlobalTheory.EtC.SuppAcyc.map_comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.ConeChase.map_comp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChosenInjectiveResolutionEtaleSheafPropertiesStatement", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.primrec_clipLtListCode", "child": "Scott1980_Neighborhood_UComputablePresentation", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.primrec_clipLtListCode", "child": "Scott1980_Neighborhood_SplitU", "via": ["solution", "statement"]}
@@ -73746,7 +73746,7 @@
 {"parent": "Kyprianou.Ch06.WorkerC.scaledRenewalCountPastFactor", "child": "Kyprianou.Ch06.WorkerC.exponentialMarksUnitScaling", "via": ["solution", "statement"]}
 {"parent": "Loeffen2009.proposition1", "child": "Loeffen2009_Model", "via": ["statement"]}
 {"parent": "NRR.ConvexSubbody.supportFunction_eq_sSup", "child": "NRR_Geometry_ConvexBody_SupportFunctionParametric", "via": ["solution", "statement"]}
-{"parent": "NRR.ConvexSubbody.supportFunction_eq_sSup", "child": "NRR.Geometry.ConvexBody.supportFunction_eq_sSup", "via": ["statement"]}
+{"parent": "NRR.ConvexSubbody.supportFunction_eq_sSup", "child": "NRR.Geometry.ConvexBody.supportFunction_eq_sSup", "via": ["solution", "statement"]}
 {"parent": "NRR.ConvexSubbody.supportFunction_eq_sSup", "child": "NRR_BodySpace_SupportWidthContinuity", "via": ["solution", "statement"]}
 {"parent": "NRR.ConvexSubbody.supportFunction_eq_sSup", "child": "NRR_Geometry_ConvexBody_WidthFamilies", "via": ["solution", "statement"]}
 {"parent": "NRR.ConvexSubbody.supportFunction_eq_sSup", "child": "NRR_BodySpace_PositiveArea", "via": ["solution", "statement"]}
@@ -80147,7 +80147,7 @@
 {"parent": "GlobalTheory.EtC.TwMulInj.res_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistMulDegreeZeroLocallyInjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.TwMulInj.res_zero", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecClass", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.TwMulInj.res_zero", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DivisorSupportCondition", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EtC.TwMulInj.res_zero", "child": "GlobalTheory.TwSec.res_zero", "via": ["statement"]}
+{"parent": "GlobalTheory.EtC.TwMulInj.res_zero", "child": "GlobalTheory.TwSec.res_zero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.TwMulInj.res_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistSectionsLocallyGeneratedStatement", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.MayerVietorisKummerChernClass.res_map", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleCochainEvalOnSimplexDifferentialValuesStatement", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.MayerVietorisKummerChernClass.res_map", "child": "GlobalTheory.EtC.ClsSpec.res_map", "via": ["statement"]}
@@ -90119,7 +90119,7 @@
 {"parent": "PinwheelDensity.ExactRange.Cover.certOK_m5D9p7_w116", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.certOK_m5D9p7_w116", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.certOK_m5D9p7_w116", "child": "PinwheelDensity_ExactRange_Cert_m5D9p7_w116", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EtC.TwMulInj.res_nsmul", "child": "GlobalTheory.TwSec.res_nsmul", "via": ["statement"]}
+{"parent": "GlobalTheory.EtC.TwMulInj.res_nsmul", "child": "GlobalTheory.TwSec.res_nsmul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.TwMulInj.res_nsmul", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistMulDegreeZeroLocallyInjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.TwMulInj.res_nsmul", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecClass", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.TwMulInj.res_nsmul", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DivisorSupportCondition", "via": ["solution", "statement"]}
@@ -90481,7 +90481,7 @@
 {"parent": "GlobalTheory.EtC.SchLocExact.map_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FreeHomSections", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.SchLocExact.map_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNaturalHomotopyEquivChainsConstantPresheafStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.SchLocExact.map_res", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecClass", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EtC.SchLocExact.map_res", "child": "GlobalTheory.EtC.CupSpec.map_res", "via": ["statement"]}
+{"parent": "GlobalTheory.EtC.SchLocExact.map_res", "child": "GlobalTheory.EtC.CupSpec.map_res", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.SchLocExact.map_res", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DivisorSupportCondition", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.SchLocExact.map_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SectionsComplexExactEtaleLocallyOfNoClasses", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity_ExactRange_Cert_m5D9p7_w0", "child": "PinwheelDensity_ExactRange_CoverCodec", "via": ["statement"]}
@@ -91964,7 +91964,7 @@
 {"parent": "UpperTheory.V.Cm.archEq_symm_coe", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_ArchimedeanCompact_InfEmbGrpEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.KummerSeq.appTop_comp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrimitiveRootPowUnitSubProdProperties", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.KummerSeq.appTop_comp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleToSheafifyLocallyBijectiveAndLift", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EtC.KummerSeq.appTop_comp", "child": "GlobalTheory.EtC.PrimLoc.appTop_comp", "via": ["statement"]}
+{"parent": "GlobalTheory.EtC.KummerSeq.appTop_comp", "child": "GlobalTheory.EtC.PrimLoc.appTop_comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.KummerSeq.appTop_comp", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecClass", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.KummerSeq.appTop_comp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleLocalPropertyCalculusRules", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.KummerSeq.appTop_comp", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DivisorSupportCondition", "via": ["solution", "statement"]}
@@ -92644,7 +92644,7 @@
 {"parent": "GlobalTheory.EtC.FreeMonoEpi.map_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FreeHomSectionsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.FreeMonoEpi.map_res", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecClass", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.FreeMonoEpi.map_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleLocalPropertyCalculusRulesStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EtC.FreeMonoEpi.map_res", "child": "GlobalTheory.EtC.CupSpec.map_res", "via": ["statement"]}
+{"parent": "GlobalTheory.EtC.FreeMonoEpi.map_res", "child": "GlobalTheory.EtC.CupSpec.map_res", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.FreeMonoEpi.map_res", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DivisorSupportCondition", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.FreeMonoEpi.map_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BigEtaleModuleSheafMonoEpiIffSectionsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.FreeMonoEpi.map_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FreeEtaleModuleSheafMapMonoEpiIso", "via": ["solution", "statement"]}
@@ -95510,7 +95510,7 @@
 {"parent": "GlobalTheory.UPel.HT.Datum.ER_actReal", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CentralizerAlgO", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UPel.HT.Datum.ER_actReal", "child": "GroundTheory_Brauer_DoubleCentralizer", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UPel.HT.Datum.ER_actReal", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HarrisTaylorOrderFaithfulLattice", "via": ["solution", "statement"]}
-{"parent": "UpperTheory.V.Cm.matEq_apply", "child": "UpperTheory.V.Fb.matEq_apply", "via": ["statement"]}
+{"parent": "UpperTheory.V.Cm.matEq_apply", "child": "UpperTheory.V.Fb.matEq_apply", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Cm.matEq_apply", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SiegelHeights_InfEmbGrpEq", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Cm.matEq_apply", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_ArchimedeanCompact_InfEmbGrpEq", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k1685", "child": "GoldbachSieve", "via": ["solution", "statement"]}

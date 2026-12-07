@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_59.Thm_GlobalTheory_T_exists_good_rational_schroedingerModel
 -- name    : GlobalTheory.T.exists_good_rational_schroedingerModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:39:39.218739+00:00
 -- url     : https://prove2.me/theorems/6259b557-9e52-51bb-9905-0c0db5718567

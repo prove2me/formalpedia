@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_e1.Def_TransvectionMixing_HasDisjointPaths
 -- name    : TransvectionMixing_HasDisjointPaths
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:07.9291+00:00
 -- url     : https://prove2.me/theorems/2ee1a707-1eaa-4b7e-96b8-bb18662998c5
 -- title:

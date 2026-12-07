@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a4.Thm_PositivityTheory_AdelicQuotientData_TransformEmbeddingBlocks_uu_blkU
 -- name    : PositivityTheory.AdelicQuotientData.TransformEmbeddingBlocks.uu_blkU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:15.321133+00:00
 -- url     : https://prove2.me/theorems/caa4535b-f320-5d58-a689-d25563acbc31

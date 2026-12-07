@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_a4.Def_ReplicableDecisions_hopSeparation
 -- name    : ReplicableDecisions_hopSeparation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:04:34.739039+00:00
 -- url     : https://prove2.me/theorems/c7a4fb46-e6f5-4cc7-a97a-ed18d523c611
 -- title:

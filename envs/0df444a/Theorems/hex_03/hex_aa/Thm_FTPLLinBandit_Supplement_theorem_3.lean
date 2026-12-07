@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_aa.Thm_FTPLLinBandit_Supplement_theorem_3
 -- name    : FTPLLinBandit.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:42:38.941191+00:00
 -- url     : https://prove2.me/theorems/03aae472-898e-4fea-8e37-bfe921daa1e6
 -- title:

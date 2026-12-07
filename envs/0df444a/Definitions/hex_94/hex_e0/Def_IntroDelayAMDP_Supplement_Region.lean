@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_e0.Def_IntroDelayAMDP_Supplement_Region
 -- name    : IntroDelayAMDP_Supplement_Region
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:46:20.76252+00:00
 -- url     : https://prove2.me/theorems/94e04de5-9baa-4f37-bdf7-65e108bebcb0
 -- title:

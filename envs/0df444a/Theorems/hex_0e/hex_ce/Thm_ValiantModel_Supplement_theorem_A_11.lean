@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_ce.Thm_ValiantModel_Supplement_theorem_A_11
 -- name    : ValiantModel.Supplement.theorem_A_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:26:24.875736+00:00
 -- url     : https://prove2.me/theorems/0eced695-32ec-47f9-a81f-2423be093c1f
 -- title:

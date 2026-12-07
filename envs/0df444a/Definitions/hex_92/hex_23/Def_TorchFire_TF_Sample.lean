@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_23.Def_TorchFire_TF_Sample
 -- name    : TorchFire_TF_Sample
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:40:18.127196+00:00
 -- url     : https://prove2.me/theorems/92236496-a15e-40ab-aadd-949f7d2455f1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_6a.Thm_HeilmanMax3Cut_eq_2
 -- name    : HeilmanMax3Cut.eq_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:05.547449+00:00
 -- url     : https://prove2.me/theorems/316a62f6-078b-4dcd-9337-6a1eb2aaacb4
 -- title:

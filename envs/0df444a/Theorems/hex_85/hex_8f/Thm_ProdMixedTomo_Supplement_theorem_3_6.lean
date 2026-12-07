@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_8f.Thm_ProdMixedTomo_Supplement_theorem_3_6
 -- name    : ProdMixedTomo.Supplement.theorem_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:33:21.963793+00:00
 -- url     : https://prove2.me/theorems/858f98f4-5bdb-498c-a613-3ad4ee6f0000
 -- title:

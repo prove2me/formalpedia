@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_f9.Def_FractionalSpectralGP_IsSpectralPair
 -- name    : FractionalSpectralGP_IsSpectralPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:50.751718+00:00
 -- url     : https://prove2.me/theorems/fef9fa60-9795-4a23-aa8a-f0e849f08ec6
 -- title:

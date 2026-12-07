@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_0d.Def_LowErrExt_H2
 -- name    : LowErrExt_H2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:28.498204+00:00
 -- url     : https://prove2.me/theorems/430da05a-f2bf-4066-b95e-a931532ffff4
 -- title:

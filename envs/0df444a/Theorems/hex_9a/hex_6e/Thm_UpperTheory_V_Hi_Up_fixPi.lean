@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_6e.Thm_UpperTheory_V_Hi_Up_fixPi
 -- name    : UpperTheory.V.Hi.Up.fixPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:56.230438+00:00
 -- url     : https://prove2.me/theorems/9a6ec195-a47b-50bc-92e2-054f7fade7b9

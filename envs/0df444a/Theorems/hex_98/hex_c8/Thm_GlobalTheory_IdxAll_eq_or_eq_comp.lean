@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c8.Thm_GlobalTheory_IdxAll_eq_or_eq_comp
 -- name    : GlobalTheory.IdxAll.eq_or_eq_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:08:15.303788+00:00
 -- url     : https://prove2.me/theorems/98c846ee-ea06-56c3-b7af-6f43f705d636

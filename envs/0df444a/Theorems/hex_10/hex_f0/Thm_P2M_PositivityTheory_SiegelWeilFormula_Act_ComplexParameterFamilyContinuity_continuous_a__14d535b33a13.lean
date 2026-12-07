@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_f0.Thm_P2M_PositivityTheory_SiegelWeilFormula_Act_ComplexParameterFamilyContinuity_continuous_a__14d535b33a13
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_Act_ComplexParameterFamilyContinuity_continuous_a__14d535b33a13
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:25.817409+00:00
 -- url     : https://prove2.me/theorems/10f04d46-3c46-5ec8-b1b4-18c3c14cd713

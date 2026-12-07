@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_05.Def_ReplicableOL_outputDisagree
 -- name    : ReplicableOL_outputDisagree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:35.789848+00:00
 -- url     : https://prove2.me/theorems/f9054939-641c-41d2-9137-7659e72c24a3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_17.Def_BinaryQueryLB_LocalQuery
 -- name    : BinaryQueryLB_LocalQuery
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:56.880624+00:00
 -- url     : https://prove2.me/theorems/f217672e-e666-4d16-87e6-1d148ff51a84
 -- title:

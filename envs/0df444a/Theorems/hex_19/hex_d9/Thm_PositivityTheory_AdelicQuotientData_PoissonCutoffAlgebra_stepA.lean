@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d9.Thm_PositivityTheory_AdelicQuotientData_PoissonCutoffAlgebra_stepA
 -- name    : PositivityTheory.AdelicQuotientData.PoissonCutoffAlgebra.stepA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:28.822367+00:00
 -- url     : https://prove2.me/theorems/19d96e98-62ab-58d6-8d1c-f1a6ccf00f54

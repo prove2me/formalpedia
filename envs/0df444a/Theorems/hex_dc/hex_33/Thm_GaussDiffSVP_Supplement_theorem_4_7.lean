@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_33.Thm_GaussDiffSVP_Supplement_theorem_4_7
 -- name    : GaussDiffSVP.Supplement.theorem_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:48:12.812798+00:00
 -- url     : https://prove2.me/theorems/dc33e794-338b-4a03-9682-aab0c2db35cc
 -- title:

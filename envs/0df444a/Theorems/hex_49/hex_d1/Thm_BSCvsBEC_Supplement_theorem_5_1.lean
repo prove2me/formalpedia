@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_d1.Thm_BSCvsBEC_Supplement_theorem_5_1
 -- name    : BSCvsBEC.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:42:42.768687+00:00
 -- url     : https://prove2.me/theorems/49d1aae4-ffb6-4a89-bfa0-874d184b5b35
 -- title:

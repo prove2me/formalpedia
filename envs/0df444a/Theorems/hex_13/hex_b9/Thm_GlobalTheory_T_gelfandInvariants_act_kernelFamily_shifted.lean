@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b9.Thm_GlobalTheory_T_gelfandInvariants_act_kernelFamily_shifted
 -- name    : GlobalTheory.T.gelfandInvariants_act_kernelFamily_shifted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:28.395732+00:00
 -- url     : https://prove2.me/theorems/13b94616-9b81-5933-83f5-d26075b2ebe3

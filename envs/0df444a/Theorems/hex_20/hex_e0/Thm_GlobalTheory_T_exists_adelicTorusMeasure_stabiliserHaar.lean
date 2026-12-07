@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_e0.Thm_GlobalTheory_T_exists_adelicTorusMeasure_stabiliserHaar
 -- name    : GlobalTheory.T.exists_adelicTorusMeasure_stabiliserHaar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:15.575619+00:00
 -- url     : https://prove2.me/theorems/20e04b21-52a7-59c1-9057-928df9457fd7

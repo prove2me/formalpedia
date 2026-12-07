@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_dd.Thm_MultiwaySoS_lemma_13
 -- name    : MultiwaySoS.lemma_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:44.754114+00:00
 -- url     : https://prove2.me/theorems/4cdd29f1-170d-4adb-a5e5-f08106d899a2
 -- title:

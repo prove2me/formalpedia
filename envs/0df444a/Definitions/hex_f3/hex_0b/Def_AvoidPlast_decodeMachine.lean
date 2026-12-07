@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_0b.Def_AvoidPlast_decodeMachine
 -- name    : AvoidPlast_decodeMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:50.330338+00:00
 -- url     : https://prove2.me/theorems/f30b15de-7a01-4c84-afee-d344eba495fa
 -- title:

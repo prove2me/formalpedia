@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_12.Thm_GlobalTheory_Cartier_CartierDiv_eq_of_sections_eq
 -- name    : GlobalTheory.Cartier.CartierDiv.eq_of_sections_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:14:36.565837+00:00
 -- url     : https://prove2.me/theorems/54129d8c-5706-5ae8-8ada-c8a53be74f2a

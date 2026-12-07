@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_d6.Def_LPResolvingRM_DualOptimal
 -- name    : LPResolvingRM_DualOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:40:07.492984+00:00
 -- url     : https://prove2.me/theorems/8dd64583-603a-4678-b48c-8c3ff6774225
 -- title:

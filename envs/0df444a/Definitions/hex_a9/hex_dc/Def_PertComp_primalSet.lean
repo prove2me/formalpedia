@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_dc.Def_PertComp_primalSet
 -- name    : PertComp_primalSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:03.120504+00:00
 -- url     : https://prove2.me/theorems/a9dcd927-39cf-4c8f-bf07-9219855ec7e8
 -- title:

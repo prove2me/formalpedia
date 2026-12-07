@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_fb.Def_AsymSpecConn_Supplement_nonCrossing
 -- name    : AsymSpecConn_Supplement_nonCrossing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:23:30.17361+00:00
 -- url     : https://prove2.me/theorems/f7fb46d4-b0c5-4393-8d97-15a3a93e913f
 -- title:

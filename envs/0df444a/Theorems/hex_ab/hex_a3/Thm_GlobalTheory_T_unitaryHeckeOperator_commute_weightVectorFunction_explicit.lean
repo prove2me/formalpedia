@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_a3.Thm_GlobalTheory_T_unitaryHeckeOperator_commute_weightVectorFunction_explicit
 -- name    : GlobalTheory.T.unitaryHeckeOperator_commute_weightVectorFunction_explicit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:07:50.375599+00:00
 -- url     : https://prove2.me/theorems/aba30a47-9ec8-53a6-a5d7-fb4a35452d6b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_2e.Def_CombOpt_MatchingPolytope_IsProperFace
 -- name    : CombOpt_MatchingPolytope_IsProperFace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:16.357129+00:00
 -- url     : https://prove2.me/theorems/d52e18ab-3a41-45b1-a4d2-2e735b5d4057
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_87.Def_MosonyiPetz_weightedInner
 -- name    : MosonyiPetz_weightedInner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:14.535716+00:00
 -- url     : https://prove2.me/theorems/29873cca-e6eb-4db4-8168-9f7d1e8786f5
 -- title:

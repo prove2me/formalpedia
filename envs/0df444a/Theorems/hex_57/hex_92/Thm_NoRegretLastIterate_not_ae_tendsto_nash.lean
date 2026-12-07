@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_92.Thm_NoRegretLastIterate_not_ae_tendsto_nash
 -- name    : NoRegretLastIterate.not_ae_tendsto_nash
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:33:46.5389+00:00
 -- url     : https://prove2.me/theorems/57927791-b9fb-446f-b9c3-770e8463a992
 -- title:

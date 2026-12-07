@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_1d.Def_PDSEquiv_UnknownSize
 -- name    : PDSEquiv_UnknownSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:03:52.302764+00:00
 -- url     : https://prove2.me/theorems/471dc126-eb97-4846-91ae-f9240795af76
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_f5.Def_RegimeDRCVaR_obj11
 -- name    : RegimeDRCVaR_obj11
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:23.632671+00:00
 -- url     : https://prove2.me/theorems/a0f5501a-9d2d-4e8b-9e29-9fc2797d56de
 -- title:

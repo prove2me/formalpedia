@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_4f.Thm_BrownianEnergyRep_proposition_5_4
 -- name    : BrownianEnergyRep.proposition_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:36.631365+00:00
 -- url     : https://prove2.me/theorems/574f90f5-db3c-4430-8e21-af6241288d8d
 -- title:

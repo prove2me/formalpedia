@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_36.Thm_RoughSurfaceScattering_layer_bc1_bound_upper
 -- name    : RoughSurfaceScattering.layer_bc1_bound_upper
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T03:06:25.568169+00:00
 -- url     : https://prove2.me/theorems/80361fa1-ffcb-53fd-9b9b-bfa8e4870f67

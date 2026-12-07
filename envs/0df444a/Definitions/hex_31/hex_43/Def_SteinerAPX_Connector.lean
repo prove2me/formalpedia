@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_43.Def_SteinerAPX_Connector
 -- name    : SteinerAPX_Connector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:55.949479+00:00
 -- url     : https://prove2.me/theorems/3143da49-96f7-46c4-bb9f-2cf06066f593
 -- title:

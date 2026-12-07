@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_a2.Thm_WildeQIT_DiamondDist_lemma_9_1_1
 -- name    : WildeQIT.DiamondDist.lemma_9_1_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:20:00.565612+00:00
 -- url     : https://prove2.me/theorems/fea2980b-16ff-4eb1-be3a-e7ee94f7c1e1
 -- title:

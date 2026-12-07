@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_be.Thm_GlobalTheory_LowerHarm_lower_deg
 -- name    : GlobalTheory.LowerHarm.lower_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:03:43.331543+00:00
 -- url     : https://prove2.me/theorems/7abee568-476b-5557-a1ff-90aae42fa89b

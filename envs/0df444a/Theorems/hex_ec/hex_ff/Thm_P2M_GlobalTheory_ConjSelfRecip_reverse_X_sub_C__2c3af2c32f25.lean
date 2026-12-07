@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ff.Thm_P2M_GlobalTheory_ConjSelfRecip_reverse_X_sub_C__2c3af2c32f25
 -- name    : P2M_GlobalTheory_ConjSelfRecip_reverse_X_sub_C__2c3af2c32f25
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:02.627312+00:00
 -- url     : https://prove2.me/theorems/ecff8469-947c-51d2-9fb4-d31f87e4a167

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_18.Def_AdditiveConvexity_serialSet
 -- name    : AdditiveConvexity_serialSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:03.029436+00:00
 -- url     : https://prove2.me/theorems/af18fa2f-ce00-4fb2-b5a6-e582ac62f96b
 -- title:

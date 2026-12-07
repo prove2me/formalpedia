@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_27.Def_CombOpt_MatroidPolytope_rank
 -- name    : CombOpt_MatroidPolytope_rank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:34.729823+00:00
 -- url     : https://prove2.me/theorems/4a2748ad-60b4-4b8f-8f6f-8a247eb94652
 -- title:

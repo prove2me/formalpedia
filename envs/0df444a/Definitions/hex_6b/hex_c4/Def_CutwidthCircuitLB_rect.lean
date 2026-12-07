@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_c4.Def_CutwidthCircuitLB_rect
 -- name    : CutwidthCircuitLB_rect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:29.319014+00:00
 -- url     : https://prove2.me/theorems/6bc46fa3-2924-4e24-9572-cf5a67491bb8
 -- title:

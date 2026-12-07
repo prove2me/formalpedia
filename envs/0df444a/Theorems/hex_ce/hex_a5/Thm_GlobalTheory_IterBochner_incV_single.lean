@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_a5.Thm_GlobalTheory_IterBochner_incV_single
 -- name    : GlobalTheory.IterBochner.incV_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:09:37.452281+00:00
 -- url     : https://prove2.me/theorems/cea586cd-2ede-58b2-a3e1-5a5cb7fc5584

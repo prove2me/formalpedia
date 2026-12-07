@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_45.Thm_UpperTheory_GalS_goodR_cusp
 -- name    : UpperTheory.GalS.goodR_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:03.556585+00:00
 -- url     : https://prove2.me/theorems/4e455858-6d6c-5a8d-96c5-cf857fc1ed7f

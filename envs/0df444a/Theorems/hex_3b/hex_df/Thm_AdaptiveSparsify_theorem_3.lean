@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_df.Thm_AdaptiveSparsify_theorem_3
 -- name    : AdaptiveSparsify.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:56.160431+00:00
 -- url     : https://prove2.me/theorems/3bdf4b3f-34f5-4808-b53f-742a2fb23a64
 -- title:

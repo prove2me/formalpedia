@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_67.Def_PeriodicEval_Utility
 -- name    : PeriodicEval_Utility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:06:00.861983+00:00
 -- url     : https://prove2.me/theorems/a6673983-05b7-4629-8cfc-30ab1f5da598
 -- title:

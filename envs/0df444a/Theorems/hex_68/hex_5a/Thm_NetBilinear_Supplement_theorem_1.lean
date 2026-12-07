@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_5a.Thm_NetBilinear_Supplement_theorem_1
 -- name    : NetBilinear.Supplement.theorem_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:42:38.363517+00:00
 -- url     : https://prove2.me/theorems/685a6b05-9874-47ca-aa96-ae49b53e0fc0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_fa.Thm_OrgAnalytics_proposition_6_i
 -- name    : OrgAnalytics.proposition_6_i
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:28.702044+00:00
 -- url     : https://prove2.me/theorems/74fa6efd-45de-44cf-acd4-bae18a63b982
 -- title:

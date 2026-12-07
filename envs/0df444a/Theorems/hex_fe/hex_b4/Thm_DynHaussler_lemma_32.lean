@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_b4.Thm_DynHaussler_lemma_32
 -- name    : DynHaussler.lemma_32
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:12.175798+00:00
 -- url     : https://prove2.me/theorems/feb41a83-8e51-4cb5-9f3e-a74d3c037ea2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_92.Def_NearOptOWF_Supplement_NPrNotSubsetIoCoAM
 -- name    : NearOptOWF_Supplement_NPrNotSubsetIoCoAM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:10:01.430692+00:00
 -- url     : https://prove2.me/theorems/ca928fef-da40-4a53-8eae-e355c49227cd
 -- title:

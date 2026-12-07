@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_76.Def_NAMatchEst_pilot
 -- name    : NAMatchEst_pilot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:53:51.811967+00:00
 -- url     : https://prove2.me/theorems/ce766833-22e2-483f-9c91-888b8f143717
 -- title:

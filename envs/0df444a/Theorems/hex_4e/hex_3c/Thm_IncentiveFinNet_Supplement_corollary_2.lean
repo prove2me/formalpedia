@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_3c.Thm_IncentiveFinNet_Supplement_corollary_2
 -- name    : IncentiveFinNet.Supplement.corollary_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:34:06.04033+00:00
 -- url     : https://prove2.me/theorems/4e3c3e86-e142-4946-a942-779250f790f9
 -- title:

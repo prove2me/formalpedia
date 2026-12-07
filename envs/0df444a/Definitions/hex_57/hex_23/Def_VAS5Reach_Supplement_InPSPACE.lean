@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_23.Def_VAS5Reach_Supplement_InPSPACE
 -- name    : VAS5Reach_Supplement_InPSPACE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:47:31.818576+00:00
 -- url     : https://prove2.me/theorems/572331b9-9ecb-4f20-816d-86d9abc12f3a
 -- title:

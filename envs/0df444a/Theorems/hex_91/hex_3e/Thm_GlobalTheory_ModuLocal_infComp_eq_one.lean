@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_3e.Thm_GlobalTheory_ModuLocal_infComp_eq_one
 -- name    : GlobalTheory.ModuLocal.infComp_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:54:44.052306+00:00
 -- url     : https://prove2.me/theorems/913e8858-0a6d-5f36-8c70-78efb4514a09

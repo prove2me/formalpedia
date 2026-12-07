@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_e2.Thm_P2M_PositivityTheory_RL_lieScalar__c4c60e6d27d1
 -- name    : P2M_PositivityTheory_RL_lieScalar__c4c60e6d27d1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:18:49.750486+00:00
 -- url     : https://prove2.me/theorems/33e2e1ce-d917-5bec-a6e8-594b82e4178b

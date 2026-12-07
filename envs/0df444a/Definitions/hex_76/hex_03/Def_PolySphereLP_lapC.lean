@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_03.Def_PolySphereLP_lapC
 -- name    : PolySphereLP_lapC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:16.665675+00:00
 -- url     : https://prove2.me/theorems/76038ac7-d3ac-4af4-a167-3ce2b8a467d3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_62.Def_OneStepProx_scaledProx
 -- name    : OneStepProx_scaledProx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:31.828628+00:00
 -- url     : https://prove2.me/theorems/a062ffd1-10a7-478d-bf1e-17fbfc61bb7f
 -- title:

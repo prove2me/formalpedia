@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_9d.Thm_Max3CutHard_Supplement_theorem_7_1
 -- name    : Max3CutHard.Supplement.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:50:41.117425+00:00
 -- url     : https://prove2.me/theorems/b69d8350-863e-4f2e-9d63-a5cbfb05a685
 -- title:

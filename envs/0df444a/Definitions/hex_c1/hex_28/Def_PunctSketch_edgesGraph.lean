@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_28.Def_PunctSketch_edgesGraph
 -- name    : PunctSketch_edgesGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:18.668818+00:00
 -- url     : https://prove2.me/theorems/c12867dd-9eda-4d02-852e-a37154a97c29
 -- title:

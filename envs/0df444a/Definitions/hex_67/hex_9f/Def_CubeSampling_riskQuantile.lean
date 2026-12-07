@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_9f.Def_CubeSampling_riskQuantile
 -- name    : CubeSampling_riskQuantile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:17:49.348481+00:00
 -- url     : https://prove2.me/theorems/679f2c2f-05bc-4da4-b2e6-63f714c79a77
 -- title:

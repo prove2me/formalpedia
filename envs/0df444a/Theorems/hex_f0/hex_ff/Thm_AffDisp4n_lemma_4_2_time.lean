@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_ff.Thm_AffDisp4n_lemma_4_2_time
 -- name    : AffDisp4n.lemma_4_2_time
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:03:16.17121+00:00
 -- url     : https://prove2.me/theorems/f0ff87c3-de3a-4879-8920-6383c0acc618
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_29.Thm_CertRandQROM_Supplement_theorem_6_6_correctness
 -- name    : CertRandQROM.Supplement.theorem_6_6_correctness
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:47:43.196355+00:00
 -- url     : https://prove2.me/theorems/1929b178-e7f3-4cee-a98f-8dc0e73de21d
 -- title:

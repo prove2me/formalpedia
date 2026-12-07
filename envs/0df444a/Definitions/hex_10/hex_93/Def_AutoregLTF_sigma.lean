@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_93.Def_AutoregLTF_sigma
 -- name    : AutoregLTF_sigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:55:08.632585+00:00
 -- url     : https://prove2.me/theorems/1093ce76-d983-400e-8b44-3aa248bfda3f
 -- title:

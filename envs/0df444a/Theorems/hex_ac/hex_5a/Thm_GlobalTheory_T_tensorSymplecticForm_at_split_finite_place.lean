@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_5a.Thm_GlobalTheory_T_tensorSymplecticForm_at_split_finite_place
 -- name    : GlobalTheory.T.tensorSymplecticForm_at_split_finite_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:09:01.485846+00:00
 -- url     : https://prove2.me/theorems/ac5a8012-b482-58f5-a565-9533f56924af

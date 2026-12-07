@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_1c.Def_MethodFulfillment_IsConservative
 -- name    : MethodFulfillment_IsConservative
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:13:54.377785+00:00
 -- url     : https://prove2.me/theorems/821c4e7f-3120-4e1f-bdb1-8a041b8985b6
 -- title:

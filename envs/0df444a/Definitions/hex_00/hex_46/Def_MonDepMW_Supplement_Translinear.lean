@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_46.Def_MonDepMW_Supplement_Translinear
 -- name    : MonDepMW_Supplement_Translinear
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:32:23.729202+00:00
 -- url     : https://prove2.me/theorems/00469970-9e90-4c9d-a178-b0c57181fc25
 -- title:

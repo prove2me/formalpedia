@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_97.Thm_AsymSpecConn_Supplement_theorem_3_11
 -- name    : AsymSpecConn.Supplement.theorem_3_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:22:19.709403+00:00
 -- url     : https://prove2.me/theorems/8c97cd58-c183-4b3c-b522-c2a95752d790
 -- title:

@@ -1,0 +1,46 @@
+-- Prove2me | Definitions.hex_ec.hex_22.Def_Development_AutomorphicArithmetic_Foundations_LocalLanglands_LocalCentralUnits_JunkEx
+-- name    : Development_AutomorphicArithmetic_Foundations_LocalLanglands_LocalCentralUnits_JunkEx
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-06T18:05:35.838329+00:00
+-- url     : https://prove2.me/theorems/ec22b98d-5b48-5731-b13d-f4ac4d3d9473
+-- title:
+--   Junk Ex
+-- statement:
+--   Definitions and structural lemmas for Junk Ex, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/LocalLanglands/LocalCentralUnits/JunkEx.lean
+
+import Definitions.hex_72.hex_39.Def_Development_AutomorphicArithmetic_Foundations_LocalLanglands_RecTTransport
+import Definitions.hex_61.hex_4d.Def_Development_AutomorphicArithmetic_Foundations_LocalLanglands_LocalCentralUnits_ArtEx
+import Definitions.hex_ce.hex_65.Def_Development_AutomorphicArithmetic_WhittakerHecke_ExistsUnitResidueLogarithmOfRootsOfUnity
+import Definitions.hex_e3.hex_f8.Def_Development_AutomorphicArithmetic_WhittakerHecke_ExistsAdicCompletionRingEquivExtendingOfStable
+import Definitions.hex_11.hex_61.Def_Development_AutomorphicArithmetic_WhittakerHecke_CardResidueFieldAdicCompletionIntegersEqAbsNorm
+import Definitions.hex_6c.hex_0f.Def_Development_AutomorphicArithmetic_WhittakerHecke_ContinuousInertiaRestrictionOfCompat
+import Definitions.hex_a6.hex_52.Def_Development_AutomorphicArithmetic_WhittakerHecke_ExistsNumberFieldExtensionPlaceFrobeniusDegree
+import Definitions.hex_e3.hex_ae.Def_Development_AutomorphicArithmetic_WhittakerHecke_TameInertiaCharacterFrobeniusConjEqPow
+import Definitions.hex_24.hex_c4.Def_Development_DiscreteGroups_GlobalIrreducibility_ExistsIneOfVEqOne
+import Definitions.hex_fb.hex_31.Def_Development_DiscreteGroups_GlobalIrreducibility_DzGalRes
+import Definitions.hex_9a.hex_6c.Def_Development_DiscreteGroups_GlobalIrreducibility_DzApprox
+import Definitions.hex_51.hex_41.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalArtinMapUniqueTransportPlaceIso
+import Definitions.hex_bd.hex_2b.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConjLMemWeil
+import Definitions.hex_56.hex_83.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExtensionUnramifiedAtOnePlace
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+import Theorems.hex_fa.hex_0f.Thm_P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Formalism.ConjugateSelfDual ReciprocityTheory.Gal Polynomial GlobalTheory.WeilDeligne GlobalTheory.LocGL GlobalTheory.LocLanglands GlobalTheory.GLq
+attribute [local instance] GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField
+namespace UpperTheory.Zero.LLC
+end UpperTheory.Zero.LLC
+end
+
+

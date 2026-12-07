@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_2f.Thm_GlobalTheory_GlueCount_loc_ext
 -- name    : GlobalTheory.GlueCount.loc_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:13.70202+00:00
 -- url     : https://prove2.me/theorems/ec2fc760-adc6-5656-9776-bc18d86bae22

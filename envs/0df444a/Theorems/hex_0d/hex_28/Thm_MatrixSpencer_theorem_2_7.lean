@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_28.Thm_MatrixSpencer_theorem_2_7
 -- name    : MatrixSpencer.theorem_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:17.991107+00:00
 -- url     : https://prove2.me/theorems/0d284cfd-dbe2-4470-88d4-98c15eab3e4b
 -- title:

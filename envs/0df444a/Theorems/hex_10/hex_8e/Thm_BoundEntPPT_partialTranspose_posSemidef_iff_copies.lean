@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_8e.Thm_BoundEntPPT_partialTranspose_posSemidef_iff_copies
 -- name    : BoundEntPPT.partialTranspose_posSemidef_iff_copies
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:25:14.928442+00:00
 -- url     : https://prove2.me/theorems/108e8336-ec34-46e6-af86-f7e67e45aa7c
 -- title:

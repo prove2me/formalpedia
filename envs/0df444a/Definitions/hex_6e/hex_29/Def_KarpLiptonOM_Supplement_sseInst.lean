@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_29.Def_KarpLiptonOM_Supplement_sseInst
 -- name    : KarpLiptonOM_Supplement_sseInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:38:59.509525+00:00
 -- url     : https://prove2.me/theorems/6e29db74-f661-423a-b9a7-884c4ffbdc8d
 -- title:

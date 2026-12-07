@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_fd.Def_SecondBestBT_R1
 -- name    : SecondBestBT_R1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:20.112949+00:00
 -- url     : https://prove2.me/theorems/89fd7bae-e405-45a5-9a83-398ba7f597dc
 -- title:

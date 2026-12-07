@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_84.Thm_RainsSep_Distill_four_polynomials_nonneg
 -- name    : RainsSep.Distill.four_polynomials_nonneg
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T16:02:49.408072+00:00
 -- url     : https://prove2.me/theorems/318492c3-0194-469c-b9c2-b617c56d7353
 -- title:

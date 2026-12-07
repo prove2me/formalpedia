@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_8a.Thm_GlobalTheory_TowerRestrict_sympl_mid_left
 -- name    : GlobalTheory.TowerRestrict.sympl_mid_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:35.855631+00:00
 -- url     : https://prove2.me/theorems/808a38e4-39eb-5e60-b1e0-1065ee398f8f

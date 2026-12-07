@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_49.Thm_GlobalTheory_AdTh_RealCompact_om_compact_reads
 -- name    : GlobalTheory.AdTh.RealCompact.om_compact_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:27:57.173967+00:00
 -- url     : https://prove2.me/theorems/4e490d81-e1c4-5a52-863a-66e30a048e5e

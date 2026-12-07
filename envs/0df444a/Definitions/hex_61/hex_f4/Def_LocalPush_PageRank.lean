@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_f4.Def_LocalPush_PageRank
 -- name    : LocalPush_PageRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:04:18.386624+00:00
 -- url     : https://prove2.me/theorems/61f450ab-63f7-4952-86ff-4d532361ffef
 -- title:

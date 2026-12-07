@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_9f.Thm_GlobalTheory_T_isUnramified_of_sphericalVector_dictionary
 -- name    : GlobalTheory.T.isUnramified_of_sphericalVector_dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:29.677116+00:00
 -- url     : https://prove2.me/theorems/db9f04c3-b7f2-57b2-b903-9317ec47cdbe

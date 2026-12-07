@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_40.Thm_GlobalTheory_SeriesTie_ActProof_parLev_eq_of
 -- name    : GlobalTheory.SeriesTie.ActProof.parLev_eq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:55:56.233082+00:00
 -- url     : https://prove2.me/theorems/49408097-63ec-5eeb-9f0d-9967783e2c20

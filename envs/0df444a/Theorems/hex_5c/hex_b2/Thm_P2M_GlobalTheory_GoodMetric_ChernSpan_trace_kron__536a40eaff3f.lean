@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_b2.Thm_P2M_GlobalTheory_GoodMetric_ChernSpan_trace_kron__536a40eaff3f
 -- name    : P2M_GlobalTheory_GoodMetric_ChernSpan_trace_kron__536a40eaff3f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:12.471493+00:00
 -- url     : https://prove2.me/theorems/5cb2a84a-0cf4-5963-95c9-cb2c2cf3b95b

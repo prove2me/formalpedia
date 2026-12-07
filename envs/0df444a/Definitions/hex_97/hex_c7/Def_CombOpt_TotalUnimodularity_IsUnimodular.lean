@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_c7.Def_CombOpt_TotalUnimodularity_IsUnimodular
 -- name    : CombOpt_TotalUnimodularity_IsUnimodular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:19.90183+00:00
 -- url     : https://prove2.me/theorems/97c70e2e-2a2d-4f15-8bdb-7f85479e1345
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_fb.Def_BinaryQueryLB_omegaVol
 -- name    : BinaryQueryLB_omegaVol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:55.491007+00:00
 -- url     : https://prove2.me/theorems/27fb00f8-88f9-4879-a07a-51bd62b971ab
 -- title:

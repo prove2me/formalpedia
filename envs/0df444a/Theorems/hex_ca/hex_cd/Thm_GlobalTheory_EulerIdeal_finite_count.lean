@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_cd.Thm_GlobalTheory_EulerIdeal_finite_count
 -- name    : GlobalTheory.EulerIdeal.finite_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:33:07.966063+00:00
 -- url     : https://prove2.me/theorems/cacd0682-262e-5a8d-9a9c-40115b35a68c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_b2.Thm_GlobalTheory_BSP_exists_ker_vector_mem_OE
 -- name    : GlobalTheory.BSP.exists_ker_vector_mem_OE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:01:00.28229+00:00
 -- url     : https://prove2.me/theorems/15b2bd8c-fe9a-5461-aa9b-46bf51073b09

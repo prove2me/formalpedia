@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_28.Thm_GlobalTheory_CompanionTheory_Ar_RT_Move_const_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Move.const_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:53.342559+00:00
 -- url     : https://prove2.me/theorems/3628d5b0-fb88-5772-a1e9-980575addbca

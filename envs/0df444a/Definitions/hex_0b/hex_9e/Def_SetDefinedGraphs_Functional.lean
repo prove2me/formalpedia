@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_9e.Def_SetDefinedGraphs_Functional
 -- name    : SetDefinedGraphs_Functional
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:24:49.788057+00:00
 -- url     : https://prove2.me/theorems/0b9eed65-a2f8-415f-a5ab-38dd13a925ec
 -- title:

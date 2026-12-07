@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_71.Thm_GlobalTheory_T_free_cell_open_independent
 -- name    : GlobalTheory.T.free_cell_open_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:36:15.509829+00:00
 -- url     : https://prove2.me/theorems/7d716969-3c47-5baf-b228-9268dc7d50d8

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_9f.Thm_PreservePast_lemma_2
 -- name    : PreservePast.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:40:20.084201+00:00
 -- url     : https://prove2.me/theorems/349f999a-304a-4e90-9acc-5c60e8cc85b7
 -- title:

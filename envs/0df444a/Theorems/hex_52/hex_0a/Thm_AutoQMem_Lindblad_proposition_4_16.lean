@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_0a.Thm_AutoQMem_Lindblad_proposition_4_16
 -- name    : AutoQMem.Lindblad.proposition_4_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:11.793169+00:00
 -- url     : https://prove2.me/theorems/520ad61b-560c-43a6-9558-cba61fa0681b
 -- title:

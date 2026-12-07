@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_a8.Thm_GoldProxGap_eq_5_7
 -- name    : GoldProxGap.eq_5_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:05.019199+00:00
 -- url     : https://prove2.me/theorems/4ca8c4e6-6bdf-46db-9dc8-dfe01e6a0e68
 -- title:

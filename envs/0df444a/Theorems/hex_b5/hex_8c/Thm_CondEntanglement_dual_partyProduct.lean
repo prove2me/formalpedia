@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_8c.Thm_CondEntanglement_dual_partyProduct
 -- name    : CondEntanglement.dual_partyProduct
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:03:41.85406+00:00
 -- url     : https://prove2.me/theorems/b58c2775-cbfd-4c91-992e-c32d652d156d
 -- title:

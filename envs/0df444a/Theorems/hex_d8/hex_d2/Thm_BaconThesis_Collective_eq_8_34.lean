@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_d2.Thm_BaconThesis_Collective_eq_8_34
 -- name    : BaconThesis.Collective.eq_8_34
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:14:35.720207+00:00
 -- url     : https://prove2.me/theorems/d8d24cf5-6b7f-4584-a315-70a51281a9a5
 -- title:

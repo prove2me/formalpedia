@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_bb.Thm_GlobalTheory_ThK_locOp_of_fix
 -- name    : GlobalTheory.ThK.locOp_of_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:37.755404+00:00
 -- url     : https://prove2.me/theorems/f2bb1956-a62f-5a5e-8587-f81403f174e2

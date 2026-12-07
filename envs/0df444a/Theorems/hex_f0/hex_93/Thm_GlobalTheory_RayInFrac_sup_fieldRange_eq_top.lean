@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_93.Thm_GlobalTheory_RayInFrac_sup_fieldRange_eq_top
 -- name    : GlobalTheory.RayInFrac.sup_fieldRange_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:46.068994+00:00
 -- url     : https://prove2.me/theorems/f0937e04-caf2-50da-b44e-889a24eeb178

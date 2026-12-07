@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_9a.Thm_RandOrderCSP_claim_4_7
 -- name    : RandOrderCSP.claim_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:11:38.016236+00:00
 -- url     : https://prove2.me/theorems/1a9a4e8b-75fe-4406-bf8d-63d86c7b7f1a
 -- title:

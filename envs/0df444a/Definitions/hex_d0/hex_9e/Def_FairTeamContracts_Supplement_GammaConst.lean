@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_9e.Def_FairTeamContracts_Supplement_GammaConst
 -- name    : FairTeamContracts_Supplement_GammaConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:08:34.933681+00:00
 -- url     : https://prove2.me/theorems/d09ee7b1-9e8c-49e1-aa17-81b080804477
 -- title:

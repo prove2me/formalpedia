@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_58.Def_QuasiStrictNE_Proj
 -- name    : QuasiStrictNE_Proj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:11.166008+00:00
 -- url     : https://prove2.me/theorems/2758cc00-719d-4cd7-8be6-5079f73ed27f
 -- title:

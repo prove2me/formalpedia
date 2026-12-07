@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_fe.Thm_GSRandomOrder_lemma_B_2
 -- name    : GSRandomOrder.lemma_B_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:53.753658+00:00
 -- url     : https://prove2.me/theorems/b2fe20ed-e08f-4413-b5ab-dec46508dbf8
 -- title:

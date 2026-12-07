@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_34.Def_HOTrap_penalizedModel
 -- name    : HOTrap_penalizedModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:46:01.727332+00:00
 -- url     : https://prove2.me/theorems/03345c95-200b-4c5e-957b-21da9da8033d
 -- title:

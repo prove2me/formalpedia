@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_31.Thm_Chi2QEC_Supplement_volumeRatio_not_max_qubit
 -- name    : Chi2QEC.Supplement.volumeRatio_not_max_qubit
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:09:52.168125+00:00
 -- url     : https://prove2.me/theorems/da311899-120f-5916-8aba-b822483bdfe7
 -- title:

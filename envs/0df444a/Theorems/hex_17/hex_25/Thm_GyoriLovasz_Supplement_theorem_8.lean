@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_25.Thm_GyoriLovasz_Supplement_theorem_8
 -- name    : GyoriLovasz.Supplement.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:16:05.612498+00:00
 -- url     : https://prove2.me/theorems/1725e1b5-d535-4c96-9383-c1ff0440a9a8
 -- title:

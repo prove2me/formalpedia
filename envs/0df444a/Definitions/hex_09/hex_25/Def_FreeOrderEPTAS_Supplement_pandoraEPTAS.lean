@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_25.Def_FreeOrderEPTAS_Supplement_pandoraEPTAS
 -- name    : FreeOrderEPTAS_Supplement_pandoraEPTAS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:40:12.05959+00:00
 -- url     : https://prove2.me/theorems/092595ed-8aff-5be2-a37f-f9fe89a9bd2a
 -- title:

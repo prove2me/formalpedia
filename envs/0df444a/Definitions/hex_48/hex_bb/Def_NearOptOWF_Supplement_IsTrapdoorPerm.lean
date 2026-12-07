@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_bb.Def_NearOptOWF_Supplement_IsTrapdoorPerm
 -- name    : NearOptOWF_Supplement_IsTrapdoorPerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:08:55.788871+00:00
 -- url     : https://prove2.me/theorems/48bbf6f3-009e-4f84-9ce0-f261c9874e31
 -- title:

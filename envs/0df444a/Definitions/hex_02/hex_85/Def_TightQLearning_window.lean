@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_85.Def_TightQLearning_window
 -- name    : TightQLearning_window
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:25.638995+00:00
 -- url     : https://prove2.me/theorems/0285cdbc-1134-4f88-b900-4566e4f0377f
 -- title:

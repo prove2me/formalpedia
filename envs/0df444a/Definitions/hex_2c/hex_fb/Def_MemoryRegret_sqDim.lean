@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_fb.Def_MemoryRegret_sqDim
 -- name    : MemoryRegret_sqDim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:25.891896+00:00
 -- url     : https://prove2.me/theorems/2cfb1069-8124-4793-92e9-980d00115cab
 -- title:

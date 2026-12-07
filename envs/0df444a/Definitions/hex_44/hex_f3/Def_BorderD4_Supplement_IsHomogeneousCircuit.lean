@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_f3.Def_BorderD4_Supplement_IsHomogeneousCircuit
 -- name    : BorderD4_Supplement_IsHomogeneousCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:00:24.31126+00:00
 -- url     : https://prove2.me/theorems/44f32213-cf54-42ab-a12d-ffd585fe8b79
 -- title:

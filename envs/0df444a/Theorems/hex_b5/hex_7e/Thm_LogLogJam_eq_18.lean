@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_7e.Thm_LogLogJam_eq_18
 -- name    : LogLogJam.eq_18
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:27:24.23544+00:00
 -- url     : https://prove2.me/theorems/b57e11e1-d3e6-4433-85c1-534b113656c8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_09.Def_ReserveLB_Inst
 -- name    : ReserveLB_Inst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:07.236754+00:00
 -- url     : https://prove2.me/theorems/0209ddb8-53e0-4a13-848f-c0ae314264b6
 -- title:

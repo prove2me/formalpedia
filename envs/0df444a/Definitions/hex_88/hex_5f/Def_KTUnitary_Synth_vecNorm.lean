@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_5f.Def_KTUnitary_Synth_vecNorm
 -- name    : KTUnitary_Synth_vecNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:28:04.676783+00:00
 -- url     : https://prove2.me/theorems/885f1f6c-63f0-4bda-a55d-588fd6d503fd
 -- title:

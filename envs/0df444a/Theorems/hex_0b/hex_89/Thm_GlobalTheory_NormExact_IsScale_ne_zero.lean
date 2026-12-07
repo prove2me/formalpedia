@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_89.Thm_GlobalTheory_NormExact_IsScale_ne_zero
 -- name    : GlobalTheory.NormExact.IsScale.ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:35.104993+00:00
 -- url     : https://prove2.me/theorems/0b8955b4-7a60-53f3-a644-4c0fef36b57f

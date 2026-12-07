@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_d5.Def_ComplementarySourcing_IsBestResponse
 -- name    : ComplementarySourcing_IsBestResponse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:05:29.127968+00:00
 -- url     : https://prove2.me/theorems/51d59a04-8596-49fe-b57e-34af5a9e5877
 -- title:

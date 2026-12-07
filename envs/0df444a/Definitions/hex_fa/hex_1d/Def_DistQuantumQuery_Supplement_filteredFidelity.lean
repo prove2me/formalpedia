@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_1d.Def_DistQuantumQuery_Supplement_filteredFidelity
 -- name    : DistQuantumQuery_Supplement_filteredFidelity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:45:48.634201+00:00
 -- url     : https://prove2.me/theorems/fa1d1a7d-8cb7-4532-b0a5-131237802fe7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_d4.Thm_BauerleRiederMDP_Stopping_theorem_10_1_5
 -- name    : BauerleRiederMDP.Stopping.theorem_10_1_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:30:33.631276+00:00
 -- url     : https://prove2.me/theorems/84d4e0f4-05a8-4a67-abf9-1b4f8127c44f
 -- title:

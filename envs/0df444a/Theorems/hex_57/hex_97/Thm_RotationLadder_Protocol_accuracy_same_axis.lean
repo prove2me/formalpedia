@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_97.Thm_RotationLadder_Protocol_accuracy_same_axis
 -- name    : RotationLadder.Protocol.accuracy_same_axis
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:12.563341+00:00
 -- url     : https://prove2.me/theorems/579783a4-9a34-43aa-82d7-898ae44ab61f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_a6.Thm_KawasakiSOS_Threshold_slow_mixing_short_cycles
 -- name    : KawasakiSOS.Threshold.slow_mixing_short_cycles
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:06:23.717908+00:00
 -- url     : https://prove2.me/theorems/eaa67c02-4f70-495c-82eb-293942adaba4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_7b.Thm_GlobalTheory_T_automorphic_constant_term_parabolic
 -- name    : GlobalTheory.T.automorphic_constant_term_parabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:49:41.558837+00:00
 -- url     : https://prove2.me/theorems/d17b9a95-c8a1-5433-9d2d-085956cf26f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_2e.Thm_GlobalTheory_T_inert_place_stabilizers_fix_weil_lattice_vacuum
 -- name    : GlobalTheory.T.inert_place_stabilizers_fix_weil_lattice_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:32.506838+00:00
 -- url     : https://prove2.me/theorems/552eefc8-e349-53b7-99d5-2fe36ec3ae6b

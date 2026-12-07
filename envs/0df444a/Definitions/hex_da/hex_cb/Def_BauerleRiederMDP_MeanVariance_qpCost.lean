@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_cb.Def_BauerleRiederMDP_MeanVariance_qpCost
 -- name    : BauerleRiederMDP_MeanVariance_qpCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:55.173877+00:00
 -- url     : https://prove2.me/theorems/dacb396a-e4ca-4688-8921-c2cd352aafbd
 -- title:

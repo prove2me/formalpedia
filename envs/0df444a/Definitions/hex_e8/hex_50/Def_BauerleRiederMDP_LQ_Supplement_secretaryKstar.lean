@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_50.Def_BauerleRiederMDP_LQ_Supplement_secretaryKstar
 -- name    : BauerleRiederMDP_LQ_Supplement_secretaryKstar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:46:29.977941+00:00
 -- url     : https://prove2.me/theorems/e850d503-ac1f-4331-9e45-9f7dadcc7201
 -- title:

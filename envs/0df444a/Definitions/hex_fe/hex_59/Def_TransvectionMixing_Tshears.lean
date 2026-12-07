@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_59.Def_TransvectionMixing_Tshears
 -- name    : TransvectionMixing_Tshears
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:27.5122+00:00
 -- url     : https://prove2.me/theorems/fe59196f-8056-4386-af55-a461d3ad0279
 -- title:

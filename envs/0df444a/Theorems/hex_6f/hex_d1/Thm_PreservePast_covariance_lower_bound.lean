@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_d1.Thm_PreservePast_covariance_lower_bound
 -- name    : PreservePast.covariance_lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:43:04.912008+00:00
 -- url     : https://prove2.me/theorems/6fd1f89a-b707-48ae-98fc-4daa76b25775
 -- title:

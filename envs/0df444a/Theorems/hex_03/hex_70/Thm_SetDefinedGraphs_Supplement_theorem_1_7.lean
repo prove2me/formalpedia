@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_70.Thm_SetDefinedGraphs_Supplement_theorem_1_7
 -- name    : SetDefinedGraphs.Supplement.theorem_1_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:45:04.716487+00:00
 -- url     : https://prove2.me/theorems/037002b6-6466-42ef-907b-e7353957c02a
 -- title:

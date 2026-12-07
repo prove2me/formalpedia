@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_f2.Def_MenuCostPricing_Model
 -- name    : MenuCostPricing_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:39.590106+00:00
 -- url     : https://prove2.me/theorems/5af2464e-3b8c-4053-976d-0a957140ee38
 -- title:

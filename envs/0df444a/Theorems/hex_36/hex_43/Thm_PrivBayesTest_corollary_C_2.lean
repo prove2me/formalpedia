@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_43.Thm_PrivBayesTest_corollary_C_2
 -- name    : PrivBayesTest.corollary_C_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:58.335203+00:00
 -- url     : https://prove2.me/theorems/36438964-feb2-4456-bcaf-c9e093623b69
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_de.Def_BinaryQueryLB_ellPiece
 -- name    : BinaryQueryLB_ellPiece
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:34.514249+00:00
 -- url     : https://prove2.me/theorems/e8def844-c188-4ab3-8cf5-52eeced02683
 -- title:

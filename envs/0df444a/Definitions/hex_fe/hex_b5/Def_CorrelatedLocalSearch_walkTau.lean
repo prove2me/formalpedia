@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_b5.Def_CorrelatedLocalSearch_walkTau
 -- name    : CorrelatedLocalSearch_walkTau
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:28.166005+00:00
 -- url     : https://prove2.me/theorems/feb50acb-595c-42a7-a74c-cb629b3fe9f7
 -- title:

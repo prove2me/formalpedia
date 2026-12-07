@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_e0.Thm_GlobalTheory_CompanionTheory_GunrInert_isField_tensor_iff_isField_quot
 -- name    : GlobalTheory.CompanionTheory.GunrInert.isField_tensor_iff_isField_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:00.775924+00:00
 -- url     : https://prove2.me/theorems/e6e02e45-5471-5236-87fa-ae9edca17209

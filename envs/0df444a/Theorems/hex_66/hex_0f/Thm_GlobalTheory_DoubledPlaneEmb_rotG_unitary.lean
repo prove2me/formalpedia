@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_0f.Thm_GlobalTheory_DoubledPlaneEmb_rotG_unitary
 -- name    : GlobalTheory.DoubledPlaneEmb.rotG_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:52.449662+00:00
 -- url     : https://prove2.me/theorems/660f91f0-e9bd-5756-8cf9-f9ce3fb79ab0

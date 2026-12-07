@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_b0.Thm_GlobalTheory_LiftUnfold_form_right
 -- name    : GlobalTheory.LiftUnfold.form_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:18:42.376728+00:00
 -- url     : https://prove2.me/theorems/6fb05e3e-d34c-5482-8678-04de9b5c3989

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_fe.Thm_TightQLB_Supplement_theorem_5_15
 -- name    : TightQLB.Supplement.theorem_5_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:26:29.116113+00:00
 -- url     : https://prove2.me/theorems/c8fe06c5-c5f0-453b-928c-087bdab7f4f2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_10.Thm_RedundancyHT_stability_iff
 -- name    : RedundancyHT.stability_iff
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:04.11855+00:00
 -- url     : https://prove2.me/theorems/df10138b-ac4a-4a6d-9a84-8ea7714d2c31
 -- title:

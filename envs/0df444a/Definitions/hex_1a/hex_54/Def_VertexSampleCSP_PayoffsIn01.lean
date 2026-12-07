@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_54.Def_VertexSampleCSP_PayoffsIn01
 -- name    : VertexSampleCSP_PayoffsIn01
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:40.883465+00:00
 -- url     : https://prove2.me/theorems/1a54ce52-f67f-44d3-aa49-9fd572e803d6
 -- title:

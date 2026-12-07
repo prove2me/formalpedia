@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_13.Thm_GlobalTheory_ThK_coneFin_lin
 -- name    : GlobalTheory.ThK.coneFin_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:12.489628+00:00
 -- url     : https://prove2.me/theorems/1f130973-de72-5c6e-9105-ddb17ecf9339

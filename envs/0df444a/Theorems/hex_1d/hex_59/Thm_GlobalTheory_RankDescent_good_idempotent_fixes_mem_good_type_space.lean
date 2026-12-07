@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_59.Thm_GlobalTheory_RankDescent_good_idempotent_fixes_mem_good_type_space
 -- name    : GlobalTheory.RankDescent.good_idempotent_fixes_mem_good_type_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:28.226638+00:00
 -- url     : https://prove2.me/theorems/1d595ea0-8515-54b0-bef6-d464ebb1a452

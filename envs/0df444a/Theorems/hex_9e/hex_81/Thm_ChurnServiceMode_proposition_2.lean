@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_81.Thm_ChurnServiceMode_proposition_2
 -- name    : ChurnServiceMode.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:54:56.551691+00:00
 -- url     : https://prove2.me/theorems/9e81af4b-2e9c-46da-9430-950e7a8c75bd
 -- title:

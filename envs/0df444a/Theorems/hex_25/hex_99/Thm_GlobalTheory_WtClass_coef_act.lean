@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_99.Thm_GlobalTheory_WtClass_coef_act
 -- name    : GlobalTheory.WtClass.coef_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:03.894917+00:00
 -- url     : https://prove2.me/theorems/2599c31e-b5f0-5b2d-9c60-e127f5562a1f

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_c9.Def_SupplierLearning_Params_firstBestTwo
 -- name    : SupplierLearning_Params_firstBestTwo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:57.584182+00:00
 -- url     : https://prove2.me/theorems/a2c94c0e-0871-485c-8293-9a5181ba8d5f
 -- title:

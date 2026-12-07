@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e3.Thm_GlobalTheory_WrongSignPair_exists_neg_pair
 -- name    : GlobalTheory.WrongSignPair.exists_neg_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:02.637308+00:00
 -- url     : https://prove2.me/theorems/23e3ad6f-3f6d-52ae-9f9d-43c42fba7144

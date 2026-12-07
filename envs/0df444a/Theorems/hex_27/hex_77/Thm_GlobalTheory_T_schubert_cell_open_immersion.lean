@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_77.Thm_GlobalTheory_T_schubert_cell_open_immersion
 -- name    : GlobalTheory.T.schubert_cell_open_immersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:06:50.717183+00:00
 -- url     : https://prove2.me/theorems/27774dab-39dc-5780-a90e-37d83d5e9ceb

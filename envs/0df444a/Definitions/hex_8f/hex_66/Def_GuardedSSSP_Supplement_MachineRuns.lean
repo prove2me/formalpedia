@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_66.Def_GuardedSSSP_Supplement_MachineRuns
 -- name    : GuardedSSSP_Supplement_MachineRuns
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:20:20.727208+00:00
 -- url     : https://prove2.me/theorems/8f66e4fb-3d52-49af-a20f-a7a00bd7db75
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_a0.Def_IntroDelayAMDP_tapeMeasure
 -- name    : IntroDelayAMDP_tapeMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:51.504304+00:00
 -- url     : https://prove2.me/theorems/caa0cf0d-365e-47dd-b7be-aecc13d29b62
 -- title:

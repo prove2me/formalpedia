@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_3f.Thm_GlobalTheory_T_movedTensorFactor_mem_coeffField
 -- name    : GlobalTheory.T.movedTensorFactor_mem_coeffField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:17.68048+00:00
 -- url     : https://prove2.me/theorems/6d3f8052-3c0f-5b10-905f-bf3328aeb1c8

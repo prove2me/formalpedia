@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_aa.Thm_MaxEntOCRS_lemma_6
 -- name    : MaxEntOCRS.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:27.589234+00:00
 -- url     : https://prove2.me/theorems/caaa63f9-0063-4e9b-998d-e8ccd7339bc8
 -- title:

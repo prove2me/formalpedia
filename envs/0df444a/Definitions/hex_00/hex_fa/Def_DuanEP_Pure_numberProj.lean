@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_fa.Def_DuanEP_Pure_numberProj
 -- name    : DuanEP_Pure_numberProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:31.930778+00:00
 -- url     : https://prove2.me/theorems/00fadbb3-0c44-4e20-9d83-ffca4b6027da
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_2f.Def_RefWPHP_Supplement_encodeCNF
 -- name    : RefWPHP_Supplement_encodeCNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:24:26.3952+00:00
 -- url     : https://prove2.me/theorems/242fc3b5-313b-4930-9320-df9b0864533e
 -- title:

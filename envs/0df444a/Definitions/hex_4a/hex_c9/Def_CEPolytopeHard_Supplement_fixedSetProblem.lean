@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_c9.Def_CEPolytopeHard_Supplement_fixedSetProblem
 -- name    : CEPolytopeHard_Supplement_fixedSetProblem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:10:56.434811+00:00
 -- url     : https://prove2.me/theorems/4ac9cdd5-5bbb-4dba-ab30-54b46323b01f
 -- title:

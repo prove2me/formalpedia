@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_58.Def_BaconThesis_Supercoherence_Z1bar
 -- name    : BaconThesis_Supercoherence_Z1bar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:16:58.884342+00:00
 -- url     : https://prove2.me/theorems/cd5842d4-f38a-41ca-859b-adef744a6533
 -- title:

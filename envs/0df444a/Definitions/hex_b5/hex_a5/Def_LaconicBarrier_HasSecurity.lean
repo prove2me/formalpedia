@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_a5.Def_LaconicBarrier_HasSecurity
 -- name    : LaconicBarrier_HasSecurity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:44:02.865744+00:00
 -- url     : https://prove2.me/theorems/b5a56e67-cbdf-493b-936c-5dd71ece76fa
 -- title:

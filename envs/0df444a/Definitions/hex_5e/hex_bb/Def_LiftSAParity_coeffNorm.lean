@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_bb.Def_LiftSAParity_coeffNorm
 -- name    : LiftSAParity_coeffNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:32.219198+00:00
 -- url     : https://prove2.me/theorems/5ebbc63d-d629-4711-bdc4-8eb1da0bf410
 -- title:

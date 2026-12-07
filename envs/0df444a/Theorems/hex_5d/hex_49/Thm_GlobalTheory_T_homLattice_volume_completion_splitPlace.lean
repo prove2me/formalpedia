@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_49.Thm_GlobalTheory_T_homLattice_volume_completion_splitPlace
 -- name    : GlobalTheory.T.homLattice_volume_completion_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:55.848295+00:00
 -- url     : https://prove2.me/theorems/5d493ffd-3cf3-556c-9f1a-d821ad2917cb

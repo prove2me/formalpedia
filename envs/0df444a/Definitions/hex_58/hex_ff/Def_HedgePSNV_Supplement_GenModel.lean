@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_ff.Def_HedgePSNV_Supplement_GenModel
 -- name    : HedgePSNV_Supplement_GenModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:52:47.050796+00:00
 -- url     : https://prove2.me/theorems/58ff5aab-0639-420e-b19b-8d6693e89145
 -- title:

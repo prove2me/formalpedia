@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_95.Def_StabTestMem_AffineConsistent
 -- name    : StabTestMem_AffineConsistent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:09:19.51346+00:00
 -- url     : https://prove2.me/theorems/97957797-7b5c-4c0e-ac8e-79ca9f5cfc66
 -- title:

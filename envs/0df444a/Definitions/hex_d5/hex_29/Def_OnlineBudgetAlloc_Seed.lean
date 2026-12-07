@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_29.Def_OnlineBudgetAlloc_Seed
 -- name    : OnlineBudgetAlloc_Seed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:39.113913+00:00
 -- url     : https://prove2.me/theorems/d529d330-f8a3-460f-b2e9-36ae75fd5696
 -- title:

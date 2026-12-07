@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_9d.Def_ZeroOneSCO_Algorithm
 -- name    : ZeroOneSCO_Algorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:53:07.620415+00:00
 -- url     : https://prove2.me/theorems/609ddf8e-9305-432d-abed-6d2975c410b3
 -- title:

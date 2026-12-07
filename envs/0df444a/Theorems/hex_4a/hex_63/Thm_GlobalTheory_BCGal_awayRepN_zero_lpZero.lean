@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_63.Thm_GlobalTheory_BCGal_awayRepN_zero_lpZero
 -- name    : GlobalTheory.BCGal.awayRepN_zero_lpZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:17.737716+00:00
 -- url     : https://prove2.me/theorems/4a63931f-1b3b-54c9-9c49-552c6266cab3

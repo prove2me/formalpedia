@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_6b.Thm_RankOneSK_lemma_2_8
 -- name    : RankOneSK.lemma_2_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:58.33811+00:00
 -- url     : https://prove2.me/theorems/546b87e4-bdf8-402f-8a87-7e48df424d00
 -- title:

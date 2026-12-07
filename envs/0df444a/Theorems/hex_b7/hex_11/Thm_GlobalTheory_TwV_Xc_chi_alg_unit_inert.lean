@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_11.Thm_GlobalTheory_TwV_Xc_chi_alg_unit_inert
 -- name    : GlobalTheory.TwV.Xc.chi_alg_unit_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:46:41.658108+00:00
 -- url     : https://prove2.me/theorems/b7115a0a-4ba2-511f-9345-811ec1473ab3

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_52.Thm_AvgWorstGap_lemma_3_15_symmetry_of_information
 -- name    : AvgWorstGap.lemma_3_15_symmetry_of_information
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:51:18.198335+00:00
 -- url     : https://prove2.me/theorems/7c5224a1-5e96-4f3f-8def-64fb4c1ad9b9
 -- title:

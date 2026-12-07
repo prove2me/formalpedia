@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_79.Thm_NonlocalFK_proposition_2_4
 -- name    : NonlocalFK.proposition_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:43.953005+00:00
 -- url     : https://prove2.me/theorems/d5799fde-7756-43a7-aa5b-13431869f87f
 -- title:

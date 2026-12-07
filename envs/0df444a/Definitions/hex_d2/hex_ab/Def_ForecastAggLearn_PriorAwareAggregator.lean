@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_ab.Def_ForecastAggLearn_PriorAwareAggregator
 -- name    : ForecastAggLearn_PriorAwareAggregator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:16.406085+00:00
 -- url     : https://prove2.me/theorems/d2abf5f1-a911-492c-b13e-d3e7bf3a46e3
 -- title:

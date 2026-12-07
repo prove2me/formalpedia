@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_7f.Thm_GlobalTheory_InertLagUniq_exists_compl
 -- name    : GlobalTheory.InertLagUniq.exists_compl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:50:04.861477+00:00
 -- url     : https://prove2.me/theorems/737fd303-7188-50be-8ca1-8080d472c6bc

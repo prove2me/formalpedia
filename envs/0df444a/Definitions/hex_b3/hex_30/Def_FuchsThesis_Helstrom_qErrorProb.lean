@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_30.Def_FuchsThesis_Helstrom_qErrorProb
 -- name    : FuchsThesis_Helstrom_qErrorProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:31.391438+00:00
 -- url     : https://prove2.me/theorems/b330abce-1631-4bba-9ae7-b2f210bdf0bf
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_51.Thm_GlobalTheory_ThK_Dbl_polFin
 -- name    : GlobalTheory.ThK.Dbl.polFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:19.303376+00:00
 -- url     : https://prove2.me/theorems/5051fa26-a808-5438-b554-a628c4a0291d

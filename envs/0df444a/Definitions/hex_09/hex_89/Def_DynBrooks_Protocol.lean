@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_89.Def_DynBrooks_Protocol
 -- name    : DynBrooks_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:06:46.243619+00:00
 -- url     : https://prove2.me/theorems/09890a76-2c38-4a1a-a408-37f11953a905
 -- title:

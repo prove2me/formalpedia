@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_40.Def_DHRUniq_E4prime
 -- name    : DHRUniq_E4prime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:53.750435+00:00
 -- url     : https://prove2.me/theorems/6c403a08-372a-477d-8c08-b850bbd7e08f
 -- title:

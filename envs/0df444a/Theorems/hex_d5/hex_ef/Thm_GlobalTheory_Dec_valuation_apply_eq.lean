@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ef.Thm_GlobalTheory_Dec_valuation_apply_eq
 -- name    : GlobalTheory.Dec_valuation_apply_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T18:46:37.961049+00:00
 -- url     : https://prove2.me/theorems/d5efc800-1746-56fb-9763-24e4af30759c

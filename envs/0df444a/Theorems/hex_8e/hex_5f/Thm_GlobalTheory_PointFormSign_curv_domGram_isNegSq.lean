@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_5f.Thm_GlobalTheory_PointFormSign_curv_domGram_isNegSq
 -- name    : GlobalTheory.PointFormSign.curv_domGram_isNegSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:04:04.632967+00:00
 -- url     : https://prove2.me/theorems/8e5f3c50-556d-5432-a076-06cf24f4f375

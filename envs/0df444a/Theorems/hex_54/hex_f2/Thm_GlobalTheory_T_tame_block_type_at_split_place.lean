@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_f2.Thm_GlobalTheory_T_tame_block_type_at_split_place
 -- name    : GlobalTheory.T.tame_block_type_at_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:56:09.136508+00:00
 -- url     : https://prove2.me/theorems/54f2a357-2a4d-5520-9ab9-40e19bc58625

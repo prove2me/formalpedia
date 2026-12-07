@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_ee.Def_PointRedemption_Model
 -- name    : PointRedemption_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:50.569933+00:00
 -- url     : https://prove2.me/theorems/26ee446b-1663-40d4-a755-f74cc391b49b
 -- title:

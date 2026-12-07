@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_2d.Thm_NondetConn_f_closed_form
 -- name    : NondetConn.f_closed_form
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:21:24.779556+00:00
 -- url     : https://prove2.me/theorems/002de6c5-5540-472f-a4a8-d73b71ec0df0
 -- title:

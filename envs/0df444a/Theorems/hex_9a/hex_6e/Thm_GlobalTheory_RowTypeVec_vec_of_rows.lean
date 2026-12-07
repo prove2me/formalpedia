@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_6e.Thm_GlobalTheory_RowTypeVec_vec_of_rows
 -- name    : GlobalTheory.RowTypeVec.vec_of_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:07:22.330455+00:00
 -- url     : https://prove2.me/theorems/9a6e51ef-e8c9-525e-8618-f345801ec630

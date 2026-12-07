@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_bc.Thm_SubsetConvFPRAS_theorem_5_1
 -- name    : SubsetConvFPRAS.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:22:12.81755+00:00
 -- url     : https://prove2.me/theorems/e0bc63bf-d476-48e1-9223-80876e780410
 -- title:

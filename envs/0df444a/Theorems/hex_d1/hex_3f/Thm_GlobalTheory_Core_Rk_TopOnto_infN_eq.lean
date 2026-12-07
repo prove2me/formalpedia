@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_3f.Thm_GlobalTheory_Core_Rk_TopOnto_infN_eq
 -- name    : GlobalTheory.Core.Rk.TopOnto.infN_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:09.090328+00:00
 -- url     : https://prove2.me/theorems/d13f9940-54e2-56fe-8346-2e4a1679205d

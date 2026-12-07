@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_3b.Def_PopRAM_Epidemic
 -- name    : PopRAM_Epidemic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:09.684942+00:00
 -- url     : https://prove2.me/theorems/543bd822-9665-4896-bfe8-2b55972f7968
 -- title:

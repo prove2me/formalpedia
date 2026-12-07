@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_88.Thm_GlobalTheory_T_maximal_compact_of_skew_hermitian_twist
 -- name    : GlobalTheory.T.maximal_compact_of_skew_hermitian_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:29:07.637329+00:00
 -- url     : https://prove2.me/theorems/2c88eecc-d005-5b2e-9380-9852004012db

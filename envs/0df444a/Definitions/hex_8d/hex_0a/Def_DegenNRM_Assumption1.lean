@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_0a.Def_DegenNRM_Assumption1
 -- name    : DegenNRM_Assumption1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:39.158128+00:00
 -- url     : https://prove2.me/theorems/8d0aa2da-3a3d-4cab-8565-67f3829d8e3b
 -- title:

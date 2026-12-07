@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_c7.Thm_GlobalTheory_CompanionTheory_Ar_RT_Inj_I_sum
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Inj.I_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:35.020864+00:00
 -- url     : https://prove2.me/theorems/1bc7af27-9912-515f-ac76-3993aba54ef2

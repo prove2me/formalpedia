@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_86.Def_PADMPriv_IsRDP
 -- name    : PADMPriv_IsRDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:18.59704+00:00
 -- url     : https://prove2.me/theorems/4086b748-dd87-4aa0-8af9-50aba47527e3
 -- title:

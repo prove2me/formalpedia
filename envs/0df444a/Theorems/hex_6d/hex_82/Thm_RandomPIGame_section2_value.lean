@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_82.Thm_RandomPIGame_section2_value
 -- name    : RandomPIGame.section2_value
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:26:34.304973+00:00
 -- url     : https://prove2.me/theorems/6d8217f5-b311-4990-9cbb-8a0a959388c4
 -- title:

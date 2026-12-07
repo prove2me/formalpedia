@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_dd.Def_CompetingSellers_Prop320Condition
 -- name    : CompetingSellers_Prop320Condition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:23.123207+00:00
 -- url     : https://prove2.me/theorems/75dd0b79-20f1-482c-9fe9-3dec2a68cb1c
 -- title:

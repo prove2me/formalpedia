@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_70.Def_AuditAdapt_Supplement_banditAdaptivityCost
 -- name    : AuditAdapt_Supplement_banditAdaptivityCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:35:19.766714+00:00
 -- url     : https://prove2.me/theorems/4870bcb6-2de7-4bbc-9293-132cc0a3f9e3
 -- title:

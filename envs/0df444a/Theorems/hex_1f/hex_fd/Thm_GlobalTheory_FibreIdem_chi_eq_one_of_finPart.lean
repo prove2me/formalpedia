@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_fd.Thm_GlobalTheory_FibreIdem_chi_eq_one_of_finPart
 -- name    : GlobalTheory.FibreIdem.chi_eq_one_of_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:33:19.272517+00:00
 -- url     : https://prove2.me/theorems/1ffd46f5-b179-5671-b34b-1a3ad80ecb1e

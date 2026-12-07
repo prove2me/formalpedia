@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_b1.Thm_GlobalTheory_HoweLocal_NormLift_comp_away
 -- name    : GlobalTheory.HoweLocal.NormLift.comp_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:57.347868+00:00
 -- url     : https://prove2.me/theorems/32b1a8ef-3ac0-594d-bfdc-9d961faf8871

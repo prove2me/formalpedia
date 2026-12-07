@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_f7.Def_WildeQIT_Degradable_tensorPower
 -- name    : WildeQIT_Degradable_tensorPower
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:26.264985+00:00
 -- url     : https://prove2.me/theorems/7df7019c-3d5e-440e-825d-558ad994cc2b
 -- title:

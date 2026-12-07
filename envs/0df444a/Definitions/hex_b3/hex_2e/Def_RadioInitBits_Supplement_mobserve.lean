@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_2e.Def_RadioInitBits_Supplement_mobserve
 -- name    : RadioInitBits_Supplement_mobserve
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:04:21.536232+00:00
 -- url     : https://prove2.me/theorems/b32ee5ed-f1f6-4c9c-8ad1-43b7c2b1fa6d
 -- title:

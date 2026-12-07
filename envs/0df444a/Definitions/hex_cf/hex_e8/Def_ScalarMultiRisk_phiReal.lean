@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_e8.Def_ScalarMultiRisk_phiReal
 -- name    : ScalarMultiRisk_phiReal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:20.881538+00:00
 -- url     : https://prove2.me/theorems/cfe8d2fa-26bf-4a08-9096-852c5438990e
 -- title:

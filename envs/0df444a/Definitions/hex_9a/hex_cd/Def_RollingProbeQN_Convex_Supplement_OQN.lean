@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_cd.Def_RollingProbeQN_Convex_Supplement_OQN
 -- name    : RollingProbeQN_Convex_Supplement_OQN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:45:34.357196+00:00
 -- url     : https://prove2.me/theorems/9acd2d9e-3e30-430d-a750-95ab137c4339
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_4f.Def_KallMayerSLP_Multistage_IsEConvex
 -- name    : KallMayerSLP_Multistage_IsEConvex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:02.680044+00:00
 -- url     : https://prove2.me/theorems/614f3fb7-8734-4ef9-8253-0f08f61a0780
 -- title:

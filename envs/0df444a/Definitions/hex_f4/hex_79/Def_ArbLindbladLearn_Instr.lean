@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_79.Def_ArbLindbladLearn_Instr
 -- name    : ArbLindbladLearn_Instr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:29.781169+00:00
 -- url     : https://prove2.me/theorems/f4798f87-2720-447d-82e1-620d7facb65d
 -- title:

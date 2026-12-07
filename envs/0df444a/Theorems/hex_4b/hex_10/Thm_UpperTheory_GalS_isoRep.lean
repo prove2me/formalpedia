@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_10.Thm_UpperTheory_GalS_isoRep
 -- name    : UpperTheory.GalS.isoRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:37:42.154375+00:00
 -- url     : https://prove2.me/theorems/4b103062-7562-5b4b-b110-a2f283300d2e

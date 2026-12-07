@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_9d.Def_PolySampIso_LogConcave
 -- name    : PolySampIso_LogConcave
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:26:26.785576+00:00
 -- url     : https://prove2.me/theorems/7c9d0c13-85b7-418a-b652-444d7aabcd49
 -- title:

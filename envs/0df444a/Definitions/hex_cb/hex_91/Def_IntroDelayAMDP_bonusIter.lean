@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_91.Def_IntroDelayAMDP_bonusIter
 -- name    : IntroDelayAMDP_bonusIter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:23.133991+00:00
 -- url     : https://prove2.me/theorems/cb913901-ff4f-46d4-9222-bf35ee067399
 -- title:

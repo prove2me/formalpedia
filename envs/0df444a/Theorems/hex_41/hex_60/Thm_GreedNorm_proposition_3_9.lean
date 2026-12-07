@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_60.Thm_GreedNorm_proposition_3_9
 -- name    : GreedNorm.proposition_3_9
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:55.710194+00:00
 -- url     : https://prove2.me/theorems/41608e1e-73fd-49ce-8672-2b1ad8c70414
 -- title:

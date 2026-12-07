@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_65.Def_DerandSq_permMat
 -- name    : DerandSq_permMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:53:02.571968+00:00
 -- url     : https://prove2.me/theorems/dd6541da-09f3-48d6-a6b9-d7a91106530d
 -- title:

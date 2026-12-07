@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_94.Def_InflMaxAdapt_edgeExpInfluence
 -- name    : InflMaxAdapt_edgeExpInfluence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:05.227148+00:00
 -- url     : https://prove2.me/theorems/a594e033-6dd5-4e76-9695-63b94cad9eb3
 -- title:

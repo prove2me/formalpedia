@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_68.Thm_GlobalTheory_BKReal_PiSys_taylor_S
 -- name    : GlobalTheory.BKReal.PiSys.taylor_S
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:40:28.919161+00:00
 -- url     : https://prove2.me/theorems/fe681bd7-ae4d-5cbf-bcfc-b230f1e6b49d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_c5.Def_GlobalSinkhorn_marginalErr
 -- name    : GlobalSinkhorn_marginalErr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T04:21:25.921328+00:00
 -- url     : https://prove2.me/theorems/38c5b947-a884-45c0-8d6f-0111b743cede
 -- title:

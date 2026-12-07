@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_1c.Thm_CondGeoVerif_eq_A_2
 -- name    : CondGeoVerif.eq_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:35:28.0934+00:00
 -- url     : https://prove2.me/theorems/f11c8517-d6ba-416b-bbb8-2e270a9398eb
 -- title:

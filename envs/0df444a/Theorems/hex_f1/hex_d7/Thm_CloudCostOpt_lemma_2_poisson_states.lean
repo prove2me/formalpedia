@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_d7.Thm_CloudCostOpt_lemma_2_poisson_states
 -- name    : CloudCostOpt.lemma_2_poisson_states
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:10:35.454679+00:00
 -- url     : https://prove2.me/theorems/f1d74019-d43e-4cc3-ae94-5542045dbc54
 -- title:

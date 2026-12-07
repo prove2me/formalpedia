@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_72.Thm_ErrAmpOV_hardcode_random_string
 -- name    : ErrAmpOV.hardcode_random_string
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:38.536758+00:00
 -- url     : https://prove2.me/theorems/89722faa-f691-4c3f-9bdb-227d8bca59ae
 -- title:

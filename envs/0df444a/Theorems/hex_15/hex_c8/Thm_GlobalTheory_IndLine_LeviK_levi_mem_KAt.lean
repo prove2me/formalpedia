@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c8.Thm_GlobalTheory_IndLine_LeviK_levi_mem_KAt
 -- name    : GlobalTheory.IndLine.LeviK.levi_mem_KAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:06.105491+00:00
 -- url     : https://prove2.me/theorems/15c8ef72-769e-500b-aa01-3cf1f0643886

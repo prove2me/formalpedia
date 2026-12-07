@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_ef.Def_HardCoreBochner_Dplus
 -- name    : HardCoreBochner_Dplus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:30:10.621207+00:00
 -- url     : https://prove2.me/theorems/58eff1c6-77e9-4954-a921-3a99c5db4fe4
 -- title:

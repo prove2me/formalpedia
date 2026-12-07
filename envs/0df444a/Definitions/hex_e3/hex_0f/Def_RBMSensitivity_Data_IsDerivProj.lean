@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_0f.Def_RBMSensitivity_Data_IsDerivProj
 -- name    : RBMSensitivity_Data_IsDerivProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:33:10.02983+00:00
 -- url     : https://prove2.me/theorems/e30f77f6-c5fa-4669-a08b-4e1293c92af1
 -- title:

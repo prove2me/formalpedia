@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_05.Thm_GlobalTheory_LocOver_TermSame_same
 -- name    : GlobalTheory.LocOver.TermSame.same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:52:58.23557+00:00
 -- url     : https://prove2.me/theorems/24057fdf-e4cb-519e-ab56-766777815ccf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_1c.Thm_GlobalTheory_T_realTrace_archimedeanEmbeddings_nondegenerate
 -- name    : GlobalTheory.T.realTrace_archimedeanEmbeddings_nondegenerate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:13.619516+00:00
 -- url     : https://prove2.me/theorems/9c1c156e-502c-5184-b3dd-ac35e069947c

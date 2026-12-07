@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_f9.Def_SetDefinedGraphs_Supplement_Johnson
 -- name    : SetDefinedGraphs_Supplement_Johnson
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:42:04.980231+00:00
 -- url     : https://prove2.me/theorems/51f9ab5d-ec24-439f-8002-bff0b113d00a
 -- title:

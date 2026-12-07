@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_12.Thm_MinFracProphet_theorem_2
 -- name    : MinFracProphet.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:30.986699+00:00
 -- url     : https://prove2.me/theorems/6312d53f-87bf-41f4-bb05-ea5970707b58
 -- title:

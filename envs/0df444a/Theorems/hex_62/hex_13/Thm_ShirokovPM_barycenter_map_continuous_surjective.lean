@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_13.Thm_ShirokovPM_barycenter_map_continuous_surjective
 -- name    : ShirokovPM.barycenter_map_continuous_surjective
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:51.736143+00:00
 -- url     : https://prove2.me/theorems/62135767-97d9-4060-b316-067ccaaee0a1
 -- title:

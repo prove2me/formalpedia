@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_d9.Thm_ScholtesStab_step4_lower_bound
 -- name    : ScholtesStab.step4_lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:14.164271+00:00
 -- url     : https://prove2.me/theorems/c3d91834-56ca-40e9-a57c-fcd4ffec2e12
 -- title:

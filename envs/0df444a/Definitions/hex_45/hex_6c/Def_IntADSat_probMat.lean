@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_6c.Def_IntADSat_probMat
 -- name    : IntADSat_probMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:16.465195+00:00
 -- url     : https://prove2.me/theorems/456cc0eb-321e-4921-8872-ea731db5350f
 -- title:

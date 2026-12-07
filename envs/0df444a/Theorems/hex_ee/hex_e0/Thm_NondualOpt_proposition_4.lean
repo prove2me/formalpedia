@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_e0.Thm_NondualOpt_proposition_4
 -- name    : NondualOpt.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:03:42.579848+00:00
 -- url     : https://prove2.me/theorems/eee0e23a-a1c9-4f6d-8385-9caf97a4bfab
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_40.Def_HardyCausaloid_Causaloid
 -- name    : HardyCausaloid_Causaloid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:29.746851+00:00
 -- url     : https://prove2.me/theorems/02407ae7-450f-4adb-8b90-2908ac37bd35
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_0a.Thm_GlobalTheory_FreeLev_free_of_unip
 -- name    : GlobalTheory.FreeLev.free_of_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:56.967384+00:00
 -- url     : https://prove2.me/theorems/dd0a139f-061f-5464-8bfc-024a5384928f

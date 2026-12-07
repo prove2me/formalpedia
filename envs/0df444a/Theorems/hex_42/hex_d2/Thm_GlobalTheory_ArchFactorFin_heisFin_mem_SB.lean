@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_d2.Thm_GlobalTheory_ArchFactorFin_heisFin_mem_SB
 -- name    : GlobalTheory.ArchFactorFin.heisFin_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:39:54.60684+00:00
 -- url     : https://prove2.me/theorems/42d2a1e0-15a0-5a58-a2f3-fc90117e7eab

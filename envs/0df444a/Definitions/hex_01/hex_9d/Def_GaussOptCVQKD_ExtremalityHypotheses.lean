@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_9d.Def_GaussOptCVQKD_ExtremalityHypotheses
 -- name    : GaussOptCVQKD_ExtremalityHypotheses
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:59:22.265234+00:00
 -- url     : https://prove2.me/theorems/019d38e8-3b67-4bce-b13e-8a87f2145f33
 -- title:

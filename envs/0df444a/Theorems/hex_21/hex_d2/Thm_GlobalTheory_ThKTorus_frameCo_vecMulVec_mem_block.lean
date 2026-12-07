@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_d2.Thm_GlobalTheory_ThKTorus_frameCo_vecMulVec_mem_block
 -- name    : GlobalTheory.ThKTorus.frameCo_vecMulVec_mem_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:53:30.504547+00:00
 -- url     : https://prove2.me/theorems/21d29780-6e56-528c-9386-94dd0325f6bb

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_ca.Thm_LosslessQLTC_theorem_4_4
 -- name    : LosslessQLTC.theorem_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:21:30.68029+00:00
 -- url     : https://prove2.me/theorems/abca0858-8f17-4775-8035-547a90b0d9fb
 -- title:

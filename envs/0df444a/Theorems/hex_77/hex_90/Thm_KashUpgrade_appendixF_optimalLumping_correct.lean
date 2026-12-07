@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_90.Thm_KashUpgrade_appendixF_optimalLumping_correct
 -- name    : KashUpgrade.appendixF_optimalLumping_correct
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:02.50989+00:00
 -- url     : https://prove2.me/theorems/77909312-13bf-419c-810c-9f39cceb8ed7
 -- title:

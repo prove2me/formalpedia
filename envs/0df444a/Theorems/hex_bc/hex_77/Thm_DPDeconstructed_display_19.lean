@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_77.Thm_DPDeconstructed_display_19
 -- name    : DPDeconstructed.display_19
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:14.002741+00:00
 -- url     : https://prove2.me/theorems/bc7789c3-942b-4e1e-b01f-4ce23e555d30
 -- title:

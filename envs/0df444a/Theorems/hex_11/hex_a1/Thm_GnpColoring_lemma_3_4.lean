@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_a1.Thm_GnpColoring_lemma_3_4
 -- name    : GnpColoring.lemma_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:36:31.881866+00:00
 -- url     : https://prove2.me/theorems/11a1a5c2-adc2-4232-ae39-51cd0589c08e
 -- title:

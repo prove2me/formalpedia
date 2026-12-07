@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_e6.Thm_DNNProj_proposition_5
 -- name    : DNNProj.proposition_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:39.250183+00:00
 -- url     : https://prove2.me/theorems/6ae62e75-810d-40ca-a19e-daebcf6e8717
 -- title:

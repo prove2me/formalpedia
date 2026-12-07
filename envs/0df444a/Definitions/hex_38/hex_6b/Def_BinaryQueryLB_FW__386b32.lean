@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_6b.Def_BinaryQueryLB_FW__386b32
 -- name    : BinaryQueryLB_FW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:47:04.750766+00:00
 -- url     : https://prove2.me/theorems/386b3232-34d2-438e-b795-8fb0329cd975
 -- title:

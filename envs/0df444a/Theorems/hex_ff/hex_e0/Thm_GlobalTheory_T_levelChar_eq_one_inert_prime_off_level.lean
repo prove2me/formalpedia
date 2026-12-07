@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e0.Thm_GlobalTheory_T_levelChar_eq_one_inert_prime_off_level
 -- name    : GlobalTheory.T.levelChar_eq_one_inert_prime_off_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:08:09.681497+00:00
 -- url     : https://prove2.me/theorems/ffe0e03d-252d-55e7-a736-e92843042f4c

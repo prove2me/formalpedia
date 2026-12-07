@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_73.Thm_BoundEntGauss_family_construction
 -- name    : BoundEntGauss.family_construction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:50:03.541061+00:00
 -- url     : https://prove2.me/theorems/9a73275d-55f8-454d-be40-8507b895e8c5
 -- title:

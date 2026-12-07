@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_28.Thm_GlobalTheory_CompanionTheory_Relay_polarized_abelian_part_principal
 -- name    : GlobalTheory.CompanionTheory.Relay.polarized_abelian_part_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:58:16.332892+00:00
 -- url     : https://prove2.me/theorems/a32834df-cf06-5502-acfa-40be51f69ca2

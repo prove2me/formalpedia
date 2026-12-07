@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_3a.Thm_MayersQBC_cheat_ge_fidelity
 -- name    : MayersQBC.cheat_ge_fidelity
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:22.118182+00:00
 -- url     : https://prove2.me/theorems/043aaf2c-fc3c-4e2e-94d9-065a6785fb04
 -- title:

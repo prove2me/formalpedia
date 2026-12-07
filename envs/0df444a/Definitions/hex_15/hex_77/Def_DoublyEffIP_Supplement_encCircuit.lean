@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_77.Def_DoublyEffIP_Supplement_encCircuit
 -- name    : DoublyEffIP_Supplement_encCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:27:39.88573+00:00
 -- url     : https://prove2.me/theorems/15778f75-ad85-4185-a3ee-dd5c17d1893e
 -- title:

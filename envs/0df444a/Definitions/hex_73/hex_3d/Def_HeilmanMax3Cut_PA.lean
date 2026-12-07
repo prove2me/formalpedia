@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_3d.Def_HeilmanMax3Cut_PA
 -- name    : HeilmanMax3Cut_PA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:59.916408+00:00
 -- url     : https://prove2.me/theorems/733de4e7-9f2e-4837-8d64-fbc574e0ff65
 -- title:

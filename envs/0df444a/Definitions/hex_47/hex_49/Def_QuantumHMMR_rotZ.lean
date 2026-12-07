@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_49.Def_QuantumHMMR_rotZ
 -- name    : QuantumHMMR_rotZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:54.791393+00:00
 -- url     : https://prove2.me/theorems/47499184-d49f-4ada-90dd-941fdd8a74a6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_51.Def_FourColorLinear_IsPlaneScheme
 -- name    : FourColorLinear_IsPlaneScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:47.93223+00:00
 -- url     : https://prove2.me/theorems/39513708-8d53-43b4-9b24-a0a00a8948a3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_32.Def_GaussMixHH_MajorityPoly
 -- name    : GaussMixHH_MajorityPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:07.61905+00:00
 -- url     : https://prove2.me/theorems/a332dc8e-1aac-48e8-a6cd-1704d1447b2a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_e9.Thm_GlobalTheory_SupEq_oneT_smul_int
 -- name    : GlobalTheory.SupEq.oneT_smul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:50.421949+00:00
 -- url     : https://prove2.me/theorems/0be9a21d-319a-5810-abb3-2009a77419f7

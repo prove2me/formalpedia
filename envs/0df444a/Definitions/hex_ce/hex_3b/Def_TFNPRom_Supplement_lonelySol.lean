@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_3b.Def_TFNPRom_Supplement_lonelySol
 -- name    : TFNPRom_Supplement_lonelySol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:27:26.287287+00:00
 -- url     : https://prove2.me/theorems/ce3b934d-0bb4-4c4c-aaff-d88553e86a80
 -- title:

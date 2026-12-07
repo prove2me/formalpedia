@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_5c.Def_RiemSmoothSD_RSSDRun
 -- name    : RiemSmoothSD_RSSDRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:59.378198+00:00
 -- url     : https://prove2.me/theorems/3f5c5e38-f2d0-416b-91bb-1ae76cd12f97
 -- title:

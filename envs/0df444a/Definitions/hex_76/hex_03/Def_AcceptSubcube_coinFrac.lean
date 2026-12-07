@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_03.Def_AcceptSubcube_coinFrac
 -- name    : AcceptSubcube_coinFrac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:45.780628+00:00
 -- url     : https://prove2.me/theorems/76031e08-a94e-4ef7-aa4a-91fd5c6ecd30
 -- title:

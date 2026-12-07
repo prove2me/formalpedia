@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_2f.Def_CongestionTaxes_equilibriumCosts
 -- name    : CongestionTaxes_equilibriumCosts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:31.523219+00:00
 -- url     : https://prove2.me/theorems/472f4f95-59e7-4962-85dc-8f96c6109c80
 -- title:

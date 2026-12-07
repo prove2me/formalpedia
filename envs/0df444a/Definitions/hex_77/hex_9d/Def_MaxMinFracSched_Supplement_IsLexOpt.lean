@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_9d.Def_MaxMinFracSched_Supplement_IsLexOpt
 -- name    : MaxMinFracSched_Supplement_IsLexOpt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:12:46.746986+00:00
 -- url     : https://prove2.me/theorems/779d73b2-dbf9-49d9-afa6-d06cae49951a
 -- title:

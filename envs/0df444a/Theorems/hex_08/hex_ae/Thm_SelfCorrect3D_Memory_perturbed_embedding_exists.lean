@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_ae.Thm_SelfCorrect3D_Memory_perturbed_embedding_exists
 -- name    : SelfCorrect3D.Memory.perturbed_embedding_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:48.444859+00:00
 -- url     : https://prove2.me/theorems/08aebc58-1aa0-4f6b-aa39-c5967b0b7071
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_d7.Def_AGProxGap_rpoly
 -- name    : AGProxGap_rpoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:34:29.277709+00:00
 -- url     : https://prove2.me/theorems/3fd7bd35-fcc6-445e-8735-9459edf88a7f
 -- title:

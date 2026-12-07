@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_f7.Def_EnvelopeMSLP_MSLP_IsDualFeasible
 -- name    : EnvelopeMSLP_MSLP_IsDualFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:28:26.592739+00:00
 -- url     : https://prove2.me/theorems/02f77743-578c-4427-bb3f-71bcd90a05c9
 -- title:

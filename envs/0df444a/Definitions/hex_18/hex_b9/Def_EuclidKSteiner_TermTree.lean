@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_b9.Def_EuclidKSteiner_TermTree
 -- name    : EuclidKSteiner_TermTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:44.953515+00:00
 -- url     : https://prove2.me/theorems/18b94cd7-5101-405b-b889-0116d4873b04
 -- title:

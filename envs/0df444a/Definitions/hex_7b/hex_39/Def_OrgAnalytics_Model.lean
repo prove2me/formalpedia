@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_39.Def_OrgAnalytics_Model
 -- name    : OrgAnalytics_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:08:44.881011+00:00
 -- url     : https://prove2.me/theorems/7b39718a-0b6d-40fd-b38b-4a43aa732d6c
 -- title:

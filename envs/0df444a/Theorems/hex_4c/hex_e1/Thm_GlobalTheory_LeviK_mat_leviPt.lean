@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_e1.Thm_GlobalTheory_LeviK_mat_leviPt
 -- name    : GlobalTheory.LeviK.mat_leviPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:04.923484+00:00
 -- url     : https://prove2.me/theorems/4ce17305-40cb-526d-b148-d5db61647abc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_68.Thm_GlobalTheory_T_inertHeckeOperator_through_frame_eval_finitePoints
 -- name    : GlobalTheory.T.inertHeckeOperator_through_frame_eval_finitePoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:59.63556+00:00
 -- url     : https://prove2.me/theorems/f468c160-11b5-5498-89c6-8b4dcef883f8

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_e9.Def_CutwidthCircuitLB_ROBP_Computes
 -- name    : CutwidthCircuitLB_ROBP_Computes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:28:28.996886+00:00
 -- url     : https://prove2.me/theorems/75e97bdf-c4a8-4b36-8abd-0d76ad099375
 -- title:

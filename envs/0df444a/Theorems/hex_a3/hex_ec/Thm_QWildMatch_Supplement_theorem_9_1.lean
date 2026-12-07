@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_ec.Thm_QWildMatch_Supplement_theorem_9_1
 -- name    : QWildMatch.Supplement.theorem_9_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:22:35.926952+00:00
 -- url     : https://prove2.me/theorems/a3ecc15b-67ef-41fc-acad-fdc2027d1251
 -- title:

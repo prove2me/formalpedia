@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_7d.Def_KTUnitary_Synth_outputState
 -- name    : KTUnitary_Synth_outputState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:33:53.419821+00:00
 -- url     : https://prove2.me/theorems/0e7d03ea-afd4-4ead-a81e-25689eb7e717
 -- title:

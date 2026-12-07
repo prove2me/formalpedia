@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_a8.Def_ProxGapTight_Gam
 -- name    : ProxGapTight_Gam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:44:38.079438+00:00
 -- url     : https://prove2.me/theorems/fda8d5ae-2c4a-4ce4-81be-e0649d5611fb
 -- title:

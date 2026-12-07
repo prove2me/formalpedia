@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_05.Thm_GlobalTheory_CuspRepr_exists_allMaps
 -- name    : GlobalTheory.CuspRepr.exists_allMaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:12:07.369284+00:00
 -- url     : https://prove2.me/theorems/27052e05-a2dc-5a5c-82f2-faf793390f19

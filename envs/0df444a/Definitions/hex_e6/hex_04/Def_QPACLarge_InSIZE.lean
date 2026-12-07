@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_04.Def_QPACLarge_InSIZE
 -- name    : QPACLarge_InSIZE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:40.550435+00:00
 -- url     : https://prove2.me/theorems/e60463fa-6db7-45a6-a338-0edc6d483e85
 -- title:

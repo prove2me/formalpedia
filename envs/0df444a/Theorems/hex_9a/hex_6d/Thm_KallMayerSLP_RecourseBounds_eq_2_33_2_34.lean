@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_6d.Thm_KallMayerSLP_RecourseBounds_eq_2_33_2_34
 -- name    : KallMayerSLP.RecourseBounds.eq_2_33_2_34
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:48.707996+00:00
 -- url     : https://prove2.me/theorems/9a6d6b2f-88ef-4100-bac2-339ad27d8663
 -- title:

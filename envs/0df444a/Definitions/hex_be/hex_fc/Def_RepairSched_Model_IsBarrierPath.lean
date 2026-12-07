@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_fc.Def_RepairSched_Model_IsBarrierPath
 -- name    : RepairSched_Model_IsBarrierPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:33.779125+00:00
 -- url     : https://prove2.me/theorems/befcf833-20cb-4f0f-8020-821fa114b963
 -- title:

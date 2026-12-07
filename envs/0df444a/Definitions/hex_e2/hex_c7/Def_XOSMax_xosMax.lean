@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_c7.Def_XOSMax_xosMax
 -- name    : XOSMax_xosMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:32.156135+00:00
 -- url     : https://prove2.me/theorems/e2c764b7-4e50-490d-84cb-baa301cc00eb
 -- title:

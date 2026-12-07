@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_55.Thm_P2M_GlobalTheory_MixedPlane_mul_of__14b011973165
 -- name    : P2M_GlobalTheory_MixedPlane_mul_of__14b011973165
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:36.914689+00:00
 -- url     : https://prove2.me/theorems/b055f20a-8f66-52e5-bac6-d27e6bfd5a60

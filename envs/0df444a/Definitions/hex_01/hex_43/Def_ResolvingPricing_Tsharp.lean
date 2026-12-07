@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_43.Def_ResolvingPricing_Tsharp
 -- name    : ResolvingPricing_Tsharp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:32.693684+00:00
 -- url     : https://prove2.me/theorems/01433218-b2d1-4032-b288-88d91463a12d
 -- title:

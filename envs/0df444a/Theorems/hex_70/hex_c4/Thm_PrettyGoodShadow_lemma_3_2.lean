@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_c4.Thm_PrettyGoodShadow_lemma_3_2
 -- name    : PrettyGoodShadow.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:24:16.862064+00:00
 -- url     : https://prove2.me/theorems/70c4ea7a-dec9-4776-943c-d9889e877712
 -- title:

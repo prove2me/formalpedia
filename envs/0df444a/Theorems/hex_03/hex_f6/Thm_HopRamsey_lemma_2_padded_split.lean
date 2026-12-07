@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_f6.Thm_HopRamsey_lemma_2_padded_split
 -- name    : HopRamsey.lemma_2_padded_split
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:11.314195+00:00
 -- url     : https://prove2.me/theorems/03f63c8b-93c7-4730-810b-363c6904d7d8
 -- title:

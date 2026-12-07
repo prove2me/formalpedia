@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_9b.Thm_SQMeanEstimation_ring_decomposition
 -- name    : SQMeanEstimation.ring_decomposition
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:58.405988+00:00
 -- url     : https://prove2.me/theorems/fc9b5fc5-4a3b-42d4-b224-766261e17819
 -- title:

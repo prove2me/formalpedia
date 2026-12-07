@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_a2.Def_RelaxRoundPoA_RandomBid
 -- name    : RelaxRoundPoA_RandomBid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:16.387828+00:00
 -- url     : https://prove2.me/theorems/5da217aa-03d7-4783-bbe3-3fe5325ed4a5
 -- title:

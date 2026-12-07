@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_50.Def_ConstrSOSP_c0
 -- name    : ConstrSOSP_c0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:47.896097+00:00
 -- url     : https://prove2.me/theorems/6450013e-fb04-4503-8889-f47f6e9cee89
 -- title:

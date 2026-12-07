@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_8c.Thm_ImpuritySim_lemma_B_1
 -- name    : ImpuritySim.lemma_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:36:39.983728+00:00
 -- url     : https://prove2.me/theorems/348c85d6-61e6-46af-82e0-12b4680dcbc1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_d4.Thm_ProxFlatIP_eq_8
 -- name    : ProxFlatIP.eq_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:40.691406+00:00
 -- url     : https://prove2.me/theorems/16d4ea74-1f15-45c0-9946-eb2ffd93d88f
 -- title:

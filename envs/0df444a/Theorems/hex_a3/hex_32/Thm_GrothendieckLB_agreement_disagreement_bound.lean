@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_32.Thm_GrothendieckLB_agreement_disagreement_bound
 -- name    : GrothendieckLB.agreement_disagreement_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:52:45.528578+00:00
 -- url     : https://prove2.me/theorems/a332a604-c7be-46ca-8062-28d2cebd3ce5
 -- title:

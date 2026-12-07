@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_ee.Def_RobustFcstAgg_RandRule_loss
 -- name    : RobustFcstAgg_RandRule_loss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:51:45.700484+00:00
 -- url     : https://prove2.me/theorems/34eef691-bd7e-4740-b4da-1dac41a8658f
 -- title:

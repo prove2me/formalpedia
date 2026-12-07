@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_dc.Def_RockafellianRelax_IsStrictlyExact
 -- name    : RockafellianRelax_IsStrictlyExact
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:04.428465+00:00
 -- url     : https://prove2.me/theorems/59dc1edf-eff5-4fd7-b923-35d18997f908
 -- title:

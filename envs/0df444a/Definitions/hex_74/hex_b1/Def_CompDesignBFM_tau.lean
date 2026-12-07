@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_b1.Def_CompDesignBFM_tau
 -- name    : CompDesignBFM_tau
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:32:36.880071+00:00
 -- url     : https://prove2.me/theorems/74b1ddaa-d479-444a-bdc4-ea79d1cdbf9b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_6a.Thm_GlobalTheory_LowestKType_kop_totalDegree_le
 -- name    : GlobalTheory.LowestKType.kop_totalDegree_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:47:12.109379+00:00
 -- url     : https://prove2.me/theorems/396a7be1-ea0b-5427-9b7f-fbabe4076470

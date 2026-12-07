@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_9f.Def_AnchoredEP_trialMid
 -- name    : AnchoredEP_trialMid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:39.938917+00:00
 -- url     : https://prove2.me/theorems/3a9f5327-fa8b-4455-8f1f-da99a1d1ac9d
 -- title:

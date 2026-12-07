@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_a0.Thm_UpperTheory_ConvolutionTheory_R2_Fo_adW
 -- name    : UpperTheory.ConvolutionTheory.R2.Fo.adW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:19.365567+00:00
 -- url     : https://prove2.me/theorems/3fa0ad82-e4ea-55f6-8f33-c0136ace25f1

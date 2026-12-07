@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_30.Def_DynHaussler_schedPred
 -- name    : DynHaussler_schedPred
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:44.29444+00:00
 -- url     : https://prove2.me/theorems/873078ad-5ec6-4f2e-8559-5008bc2b7e76
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_70.Thm_GlobalTheory_TowerSmooth_contDiff_integral
 -- name    : GlobalTheory.TowerSmooth.contDiff_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:12:41.885131+00:00
 -- url     : https://prove2.me/theorems/9a708db7-d077-5f58-b572-34be2696a7c3

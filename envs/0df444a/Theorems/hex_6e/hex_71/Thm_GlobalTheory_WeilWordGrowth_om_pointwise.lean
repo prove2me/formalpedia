@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_71.Thm_GlobalTheory_WeilWordGrowth_om_pointwise
 -- name    : GlobalTheory.WeilWordGrowth.om_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:29.922481+00:00
 -- url     : https://prove2.me/theorems/6e7195d6-02b4-52d8-8b16-57141b2faae5

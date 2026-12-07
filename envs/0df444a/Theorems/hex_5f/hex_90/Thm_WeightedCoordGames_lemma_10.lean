@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_90.Thm_WeightedCoordGames_lemma_10
 -- name    : WeightedCoordGames.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:59.487978+00:00
 -- url     : https://prove2.me/theorems/5f90f1cc-459d-4d81-9299-dde357e98963
 -- title:

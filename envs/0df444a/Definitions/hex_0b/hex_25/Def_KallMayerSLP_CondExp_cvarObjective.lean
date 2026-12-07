@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_25.Def_KallMayerSLP_CondExp_cvarObjective
 -- name    : KallMayerSLP_CondExp_cvarObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:10:23.0644+00:00
 -- url     : https://prove2.me/theorems/0b25f022-f4bf-493e-962f-76a88970f240
 -- title:

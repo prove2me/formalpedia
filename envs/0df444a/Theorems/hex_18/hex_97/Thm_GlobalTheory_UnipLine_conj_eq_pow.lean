@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_97.Thm_GlobalTheory_UnipLine_conj_eq_pow
 -- name    : GlobalTheory.UnipLine.conj_eq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:55:40.122655+00:00
 -- url     : https://prove2.me/theorems/1897d337-6272-5cb7-af23-fae0ccfd2f74

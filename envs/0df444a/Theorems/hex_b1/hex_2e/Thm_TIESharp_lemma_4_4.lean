@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_2e.Thm_TIESharp_lemma_4_4
 -- name    : TIESharp.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:02.991676+00:00
 -- url     : https://prove2.me/theorems/b12ebf32-4911-4713-ba02-71534410185f
 -- title:

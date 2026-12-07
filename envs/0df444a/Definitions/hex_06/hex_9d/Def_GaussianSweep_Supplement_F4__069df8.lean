@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_9d.Def_GaussianSweep_Supplement_F4__069df8
 -- name    : GaussianSweep_Supplement_F4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:37:15.800839+00:00
 -- url     : https://prove2.me/theorems/069df8ef-f941-495c-9919-3b859f52772f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_e1.Thm_OppenheimRelay_relay_redistribution
 -- name    : OppenheimRelay.relay_redistribution
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:33:36.747897+00:00
 -- url     : https://prove2.me/theorems/80e1f153-53ff-488f-a77f-6ba26165ce0e
 -- title:

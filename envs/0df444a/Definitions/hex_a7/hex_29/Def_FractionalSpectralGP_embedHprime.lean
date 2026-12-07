@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_29.Def_FractionalSpectralGP_embedHprime
 -- name    : FractionalSpectralGP_embedHprime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:22.712256+00:00
 -- url     : https://prove2.me/theorems/a72943ec-7fff-4840-8055-8c65f13e51e1
 -- title:

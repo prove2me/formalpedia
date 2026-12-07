@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_1a.Thm_GlobalTheory_T_linearIndependent_frameForms_baseChange
 -- name    : GlobalTheory.T.linearIndependent_frameForms_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:06.398365+00:00
 -- url     : https://prove2.me/theorems/c01ac5af-ac42-543d-81cc-7c9fbe4bd143

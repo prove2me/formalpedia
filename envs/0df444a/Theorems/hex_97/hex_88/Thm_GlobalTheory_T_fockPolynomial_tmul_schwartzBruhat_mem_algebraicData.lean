@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_88.Thm_GlobalTheory_T_fockPolynomial_tmul_schwartzBruhat_mem_algebraicData
 -- name    : GlobalTheory.T.fockPolynomial_tmul_schwartzBruhat_mem_algebraicData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:24:46.806169+00:00
 -- url     : https://prove2.me/theorems/9788a07b-c7f9-564b-b4b1-cd52ceb17886

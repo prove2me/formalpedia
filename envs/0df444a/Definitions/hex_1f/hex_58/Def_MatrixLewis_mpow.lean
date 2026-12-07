@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_58.Def_MatrixLewis_mpow
 -- name    : MatrixLewis_mpow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:24.216735+00:00
 -- url     : https://prove2.me/theorems/1f58866a-cd51-45af-855d-98e6674c113b
 -- title:

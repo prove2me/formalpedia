@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_5a.Thm_GlobalTheory_T_spec_fraction_field_isPullback_of_unramified_alt
 -- name    : GlobalTheory.T.spec_fraction_field_isPullback_of_unramified_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:30.680101+00:00
 -- url     : https://prove2.me/theorems/085a6cca-c522-5d79-aa68-f1601b438424

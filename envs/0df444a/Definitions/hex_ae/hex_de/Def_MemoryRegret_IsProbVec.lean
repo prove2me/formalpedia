@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_de.Def_MemoryRegret_IsProbVec
 -- name    : MemoryRegret_IsProbVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:38:25.789707+00:00
 -- url     : https://prove2.me/theorems/aedee3be-4d8b-4e95-b0e3-7d05565b772f
 -- title:

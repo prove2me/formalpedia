@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_e1.Thm_KallMayerSLP_GenConcave_theorem_2_8
 -- name    : KallMayerSLP.GenConcave.theorem_2_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:11:35.896999+00:00
 -- url     : https://prove2.me/theorems/d4e18cdf-844e-4749-8116-cc97e6edf967
 -- title:

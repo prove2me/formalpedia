@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_61.Thm_PositivityTheory_Rg_Sw_Glob_DCalc2H_l2conv
 -- name    : PositivityTheory.Rg.Sw.Glob.DCalc2H.l2conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:20:20.020228+00:00
 -- url     : https://prove2.me/theorems/08614a5c-a595-5f7c-9310-908902d93769

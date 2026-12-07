@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_4c.Thm_GlobalTheory_Mem_Top_ColOwe_mem_range_of_pow_g
 -- name    : GlobalTheory.Mem.Top.ColOwe.mem_range_of_pow_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:48:30.333374+00:00
 -- url     : https://prove2.me/theorems/1a4c46c7-ade9-5e1e-bb93-50d409ec61f1

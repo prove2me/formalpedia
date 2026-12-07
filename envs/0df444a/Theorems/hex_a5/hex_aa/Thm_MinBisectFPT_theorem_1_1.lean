@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_aa.Thm_MinBisectFPT_theorem_1_1
 -- name    : MinBisectFPT.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:57:10.003295+00:00
 -- url     : https://prove2.me/theorems/a5aa6218-3746-47be-90cd-f4eeb4c425f1
 -- title:

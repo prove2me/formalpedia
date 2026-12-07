@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_23.Thm_CorrelatedLocalSearch_first_hit_weight
 -- name    : CorrelatedLocalSearch.first_hit_weight
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:25.943382+00:00
 -- url     : https://prove2.me/theorems/c7233be7-796f-4818-a399-4a45a1e48338
 -- title:

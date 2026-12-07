@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_fa.Def_LCAntiConc_pMean
 -- name    : LCAntiConc_pMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:59.166504+00:00
 -- url     : https://prove2.me/theorems/57fa4841-82c4-4536-811b-50cff312425f
 -- title:

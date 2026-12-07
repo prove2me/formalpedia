@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_41.Def_AvoidPlast_Supplement_InDTIME
 -- name    : AvoidPlast_Supplement_InDTIME
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:46:49.739434+00:00
 -- url     : https://prove2.me/theorems/d34136f7-3f47-40b8-a9af-9a4afaf9fea6
 -- title:

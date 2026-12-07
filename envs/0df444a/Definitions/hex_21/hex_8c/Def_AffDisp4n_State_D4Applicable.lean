@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_8c.Def_AffDisp4n_State_D4Applicable
 -- name    : AffDisp4n_State_D4Applicable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:59:57.88201+00:00
 -- url     : https://prove2.me/theorems/218cca64-cffe-428d-9a1b-1c6cacb8e5bf
 -- title:

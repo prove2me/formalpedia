@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_80.Def_ConsModCount_Balance
 -- name    : ConsModCount_Balance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:28:14.886431+00:00
 -- url     : https://prove2.me/theorems/aa80152e-fa64-48bc-be75-4cab4ee9990c
 -- title:

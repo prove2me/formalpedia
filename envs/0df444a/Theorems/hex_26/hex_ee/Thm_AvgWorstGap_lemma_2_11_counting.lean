@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_ee.Thm_AvgWorstGap_lemma_2_11_counting
 -- name    : AvgWorstGap.lemma_2_11_counting
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:50:17.576147+00:00
 -- url     : https://prove2.me/theorems/26ee1edf-8cee-421f-bbf6-8a3a1849d76f
 -- title:

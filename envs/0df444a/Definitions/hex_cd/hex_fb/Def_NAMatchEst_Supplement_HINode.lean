@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_fb.Def_NAMatchEst_Supplement_HINode
 -- name    : NAMatchEst_Supplement_HINode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:36:06.400894+00:00
 -- url     : https://prove2.me/theorems/cdfb1214-62e0-4c2a-b371-716c2384b461
 -- title:

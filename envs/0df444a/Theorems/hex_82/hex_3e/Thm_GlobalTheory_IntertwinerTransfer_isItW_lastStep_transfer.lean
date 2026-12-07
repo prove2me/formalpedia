@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_3e.Thm_GlobalTheory_IntertwinerTransfer_isItW_lastStep_transfer
 -- name    : GlobalTheory.IntertwinerTransfer.isItW_lastStep_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:45.497494+00:00
 -- url     : https://prove2.me/theorems/823e8ecb-86f5-5818-a873-5d005eaa038d

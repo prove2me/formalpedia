@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_ba.Def_GeomDRSub_cZeta
 -- name    : GeomDRSub_cZeta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:09.618864+00:00
 -- url     : https://prove2.me/theorems/1abadda7-095d-4d80-ba68-f529ea3e34c5
 -- title:

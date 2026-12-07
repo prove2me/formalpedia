@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_f7.Thm_HellmanLevy_Bayes_proposition_4_5
 -- name    : HellmanLevy.Bayes.proposition_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:13.50198+00:00
 -- url     : https://prove2.me/theorems/66f742d0-0d1c-42bc-9019-4cbf772ceced
 -- title:

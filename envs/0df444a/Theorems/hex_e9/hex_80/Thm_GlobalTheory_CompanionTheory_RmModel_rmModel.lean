@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_80.Thm_GlobalTheory_CompanionTheory_RmModel_rmModel
 -- name    : GlobalTheory.CompanionTheory.RmModel.rmModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:08:02.761288+00:00
 -- url     : https://prove2.me/theorems/e98092d8-e7b5-50b6-9523-ca027b6749a1

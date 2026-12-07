@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_77.Thm_PhaseEncodedQGE_Supplement_theorem_6_1
 -- name    : PhaseEncodedQGE.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:33:32.082766+00:00
 -- url     : https://prove2.me/theorems/26771d7c-f807-45d5-ac54-421056521b94
 -- title:

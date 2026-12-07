@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_62.Thm_WildeQIT_EntBreaking_entanglementBreaking_eq_cq_comp_qc
 -- name    : WildeQIT.EntBreaking.entanglementBreaking_eq_cq_comp_qc
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:42.251028+00:00
 -- url     : https://prove2.me/theorems/93629c71-9cfa-472b-8261-dcdee10321cb
 -- title:

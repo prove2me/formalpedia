@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_dd.Def_CEPolytopeHard_circuitMap
 -- name    : CEPolytopeHard_circuitMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:53.892514+00:00
 -- url     : https://prove2.me/theorems/2cdd3f8f-0e1c-4a7e-9b3c-afe199047b10
 -- title:

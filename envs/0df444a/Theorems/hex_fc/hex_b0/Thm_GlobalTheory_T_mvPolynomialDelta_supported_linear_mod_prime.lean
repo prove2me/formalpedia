@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_b0.Thm_GlobalTheory_T_mvPolynomialDelta_supported_linear_mod_prime
 -- name    : GlobalTheory.T.mvPolynomialDelta_supported_linear_mod_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:19.825538+00:00
 -- url     : https://prove2.me/theorems/fcb07c3a-5b9e-569c-a79e-8b2a79976a8c

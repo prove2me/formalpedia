@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_23.Thm_GlobalTheory_DownLift_GenSplit_opP_comm
 -- name    : GlobalTheory.DownLift.GenSplit.opP_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:37.659032+00:00
 -- url     : https://prove2.me/theorems/fd237164-45fa-5d2b-a3e6-0a133444624a

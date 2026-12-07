@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_44.Def_WeightedCongestionBR_pConst
 -- name    : WeightedCongestionBR_pConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:03.171205+00:00
 -- url     : https://prove2.me/theorems/1344dbf2-acc3-41b9-9010-1b7bf69fe62e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_06.Thm_GlobalTheory_LevScalar_norm_eq_one_of_herm
 -- name    : GlobalTheory.LevScalar.norm_eq_one_of_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:22.391635+00:00
 -- url     : https://prove2.me/theorems/670663b0-edc8-5d64-a053-a8354067da9f

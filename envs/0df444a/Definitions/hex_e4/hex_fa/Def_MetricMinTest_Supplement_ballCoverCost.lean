@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_fa.Def_MetricMinTest_Supplement_ballCoverCost
 -- name    : MetricMinTest_Supplement_ballCoverCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:29:55.850985+00:00
 -- url     : https://prove2.me/theorems/e4fa18cc-7ae6-4b62-bec5-84554eae5266
 -- title:

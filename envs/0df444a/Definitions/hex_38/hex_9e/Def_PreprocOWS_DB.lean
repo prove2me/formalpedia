@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_9e.Def_PreprocOWS_DB
 -- name    : PreprocOWS_DB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:15:50.179229+00:00
 -- url     : https://prove2.me/theorems/389e393c-f6bd-4241-9159-e2f1926b34ca
 -- title:

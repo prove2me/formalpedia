@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_ee.Def_MonDepMW_Subpolynomial
 -- name    : MonDepMW_Subpolynomial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:00.770046+00:00
 -- url     : https://prove2.me/theorems/54eedeb5-78a1-40ec-ad45-ca36bffff943
 -- title:

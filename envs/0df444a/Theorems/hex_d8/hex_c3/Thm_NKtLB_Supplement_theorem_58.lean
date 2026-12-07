@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_c3.Thm_NKtLB_Supplement_theorem_58
 -- name    : NKtLB.Supplement.theorem_58
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:42:19.338485+00:00
 -- url     : https://prove2.me/theorems/d8c372a1-5831-44fa-a7d9-bd4873361ec1
 -- title:

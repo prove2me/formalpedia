@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_d3.Def_ColumnRandLP_Norms
 -- name    : ColumnRandLP_Norms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:18.533813+00:00
 -- url     : https://prove2.me/theorems/19d37641-13cf-4f21-9463-8b8636a1c67b
 -- title:

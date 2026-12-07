@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_95.Def_DirTeleMC_Supplement_LPSepRun
 -- name    : DirTeleMC_Supplement_LPSepRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:43:19.388561+00:00
 -- url     : https://prove2.me/theorems/ed95d53b-823f-47be-9222-06d226d228e9
 -- title:

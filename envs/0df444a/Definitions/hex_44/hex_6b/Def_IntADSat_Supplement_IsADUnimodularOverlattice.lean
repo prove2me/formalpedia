@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_6b.Def_IntADSat_Supplement_IsADUnimodularOverlattice
 -- name    : IntADSat_Supplement_IsADUnimodularOverlattice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:47:46.712841+00:00
 -- url     : https://prove2.me/theorems/446bd0ff-64ca-45ee-b8b4-dadaa7c72dd3
 -- title:

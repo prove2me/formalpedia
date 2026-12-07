@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_df.Def_MaxWeightInstab_State
 -- name    : MaxWeightInstab_State
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:31.096898+00:00
 -- url     : https://prove2.me/theorems/56dfa354-8f44-4e02-aa57-230f12918912
 -- title:

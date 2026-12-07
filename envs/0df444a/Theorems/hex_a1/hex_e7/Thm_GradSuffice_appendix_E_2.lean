@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_e7.Thm_GradSuffice_appendix_E_2
 -- name    : GradSuffice.appendix_E_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:22:52.538801+00:00
 -- url     : https://prove2.me/theorems/a1e7851b-a35e-45d4-a0b9-983e39452627
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_cb.Thm_GlobalTheory_FullRankCoinv_LeftScale_matInt_sum
 -- name    : GlobalTheory.FullRankCoinv.LeftScale.matInt_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:07:24.743137+00:00
 -- url     : https://prove2.me/theorems/2ecb4235-1e68-58c4-9e19-bb3336e14061

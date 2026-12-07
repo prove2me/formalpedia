@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_6b.Def_KMPMixing_Supplement_hitAndRun
 -- name    : KMPMixing_Supplement_hitAndRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:54:46.636206+00:00
 -- url     : https://prove2.me/theorems/ce6bf086-7d09-4300-808f-decfde2a36ee
 -- title:

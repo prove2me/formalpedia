@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_ee.Def_ManipPotential_Supplement_IsNeutral
 -- name    : ManipPotential_Supplement_IsNeutral
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:08:08.484482+00:00
 -- url     : https://prove2.me/theorems/45ee9e8d-bdbc-46f4-aa48-a0bc972ebcae
 -- title:

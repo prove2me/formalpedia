@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_3b.Def_PCNonBool_Supplement_LinEqEncoding
 -- name    : PCNonBool_Supplement_LinEqEncoding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:28:48.211439+00:00
 -- url     : https://prove2.me/theorems/923ba189-2c17-4c89-971e-5f336975c6ab
 -- title:

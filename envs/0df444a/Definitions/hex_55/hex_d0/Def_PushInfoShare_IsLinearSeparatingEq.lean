@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_d0.Def_PushInfoShare_IsLinearSeparatingEq
 -- name    : PushInfoShare_IsLinearSeparatingEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:49.52597+00:00
 -- url     : https://prove2.me/theorems/55d0bb46-9cdc-4ac8-ac1f-166ba7c51356
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_db.Def_RegevRecon_BPQMUnitaries
 -- name    : RegevRecon_BPQMUnitaries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:04:01.653084+00:00
 -- url     : https://prove2.me/theorems/8edbb43a-1059-4845-b1eb-c7f30e53e18f
 -- title:

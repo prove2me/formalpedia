@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_04.Thm_GlobalTheory_T_weilOperator_keeps_latticeVacuum_of_trivialAt
 -- name    : GlobalTheory.T.weilOperator_keeps_latticeVacuum_of_trivialAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:40.33833+00:00
 -- url     : https://prove2.me/theorems/7f040153-45cb-55a5-a8ae-7dd8afa17bd7

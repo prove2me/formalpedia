@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_30.Thm_SeededShannon_lemma_3_8
 -- name    : SeededShannon.lemma_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T05:22:53.365644+00:00
 -- url     : https://prove2.me/theorems/5230bb5f-14ab-4205-8d9f-2c53f718198e
 -- title:

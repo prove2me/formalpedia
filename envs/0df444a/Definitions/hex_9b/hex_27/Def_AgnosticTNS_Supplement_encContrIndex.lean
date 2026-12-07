@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_27.Def_AgnosticTNS_Supplement_encContrIndex
 -- name    : AgnosticTNS_Supplement_encContrIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:29:38.357202+00:00
 -- url     : https://prove2.me/theorems/9b27f179-de7c-4254-b0bc-ec95c4dc325b
 -- title:

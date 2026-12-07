@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_7a.Thm_ImpatientMatching_theorem_C_1
 -- name    : ImpatientMatching.theorem_C_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:50:44.7702+00:00
 -- url     : https://prove2.me/theorems/6f7a9b23-a602-4eab-89b3-66160a43eefd
 -- title:

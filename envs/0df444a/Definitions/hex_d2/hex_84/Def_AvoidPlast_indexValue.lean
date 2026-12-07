@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_84.Def_AvoidPlast_indexValue
 -- name    : AvoidPlast_indexValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:01.14668+00:00
 -- url     : https://prove2.me/theorems/d284bfab-020f-4e00-9798-b69c058f7b78
 -- title:

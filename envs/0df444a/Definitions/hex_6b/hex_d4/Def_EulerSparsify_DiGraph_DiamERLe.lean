@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_d4.Def_EulerSparsify_DiGraph_DiamERLe
 -- name    : EulerSparsify_DiGraph_DiamERLe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:00.29174+00:00
 -- url     : https://prove2.me/theorems/6bd4d758-27db-47c8-8815-22c7a3d52d51
 -- title:

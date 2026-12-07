@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_89.Def_MaxObjBandit_ucbIndex
 -- name    : MaxObjBandit_ucbIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:58.703877+00:00
 -- url     : https://prove2.me/theorems/a58973a3-edce-4c7b-af2a-3c48351cd6ca
 -- title:

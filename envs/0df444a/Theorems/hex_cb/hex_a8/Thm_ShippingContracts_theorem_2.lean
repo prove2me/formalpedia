@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_a8.Thm_ShippingContracts_theorem_2
 -- name    : ShippingContracts.theorem_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:25.748057+00:00
 -- url     : https://prove2.me/theorems/cba864e3-9d66-4b88-b0fe-3065971f772e
 -- title:

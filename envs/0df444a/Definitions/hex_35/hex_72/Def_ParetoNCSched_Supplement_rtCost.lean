@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_72.Def_ParetoNCSched_Supplement_rtCost
 -- name    : ParetoNCSched_Supplement_rtCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:42:28.985903+00:00
 -- url     : https://prove2.me/theorems/357272c8-734b-445d-a282-2a356be87ca1
 -- title:

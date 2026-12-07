@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_c8.Def_DecDynMatch_selectArm
 -- name    : DecDynMatch_selectArm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:55.436846+00:00
 -- url     : https://prove2.me/theorems/fcc88f96-3dfe-400d-b567-41589176e860
 -- title:

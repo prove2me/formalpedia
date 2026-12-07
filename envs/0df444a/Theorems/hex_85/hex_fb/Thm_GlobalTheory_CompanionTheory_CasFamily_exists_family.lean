@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_fb.Thm_GlobalTheory_CompanionTheory_CasFamily_exists_family
 -- name    : GlobalTheory.CompanionTheory.CasFamily.exists_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:15:24.038766+00:00
 -- url     : https://prove2.me/theorems/85fbb085-be72-535a-9b1e-60bb91de48ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_6a.Thm_GlobalTheory_T_exists_highest_weight_vector_dualWeylModule_upper
 -- name    : GlobalTheory.T.exists_highest_weight_vector_dualWeylModule_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:45:08.24648+00:00
 -- url     : https://prove2.me/theorems/a76ae870-054f-5073-8239-ffb68e04f330

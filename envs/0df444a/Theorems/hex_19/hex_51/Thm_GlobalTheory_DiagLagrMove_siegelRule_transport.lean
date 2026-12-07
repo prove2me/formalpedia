@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_51.Thm_GlobalTheory_DiagLagrMove_siegelRule_transport
 -- name    : GlobalTheory.DiagLagrMove.siegelRule_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:31.498302+00:00
 -- url     : https://prove2.me/theorems/195113a5-26da-5440-98b6-aea74fa822d5

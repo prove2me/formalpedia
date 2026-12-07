@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_43.Def_KnownFidelity_Rank_copyComplexityUnr
 -- name    : KnownFidelity_Rank_copyComplexityUnr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:49:41.753382+00:00
 -- url     : https://prove2.me/theorems/dd43c8da-e5ad-4444-aa3e-dab7048b02e3
 -- title:

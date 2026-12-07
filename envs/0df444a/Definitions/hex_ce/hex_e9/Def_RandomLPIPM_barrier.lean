@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_e9.Def_RandomLPIPM_barrier
 -- name    : RandomLPIPM_barrier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:21.165138+00:00
 -- url     : https://prove2.me/theorems/cee99df8-5c3a-4680-bfc4-a5c5ee829b52
 -- title:

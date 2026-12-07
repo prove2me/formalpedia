@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_b1.Thm_GlobalTheory_UnipSpClosed_unipSp_eq
 -- name    : GlobalTheory.UnipSpClosed.unipSp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:55.297861+00:00
 -- url     : https://prove2.me/theorems/5fb1bf5f-8cfd-58c9-beb4-cfa187d54b1e

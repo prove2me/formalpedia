@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_a4.Def_CombOpt_MinCostFlow_Digraph_IsDualFeasible
 -- name    : CombOpt_MinCostFlow_Digraph_IsDualFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:01.035893+00:00
 -- url     : https://prove2.me/theorems/c5a428ba-9550-495f-9a33-cce5456ecbb0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_9e.Def_MultiSelectPandora_RawSSDP_OPT
 -- name    : MultiSelectPandora_RawSSDP_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:14:19.811562+00:00
 -- url     : https://prove2.me/theorems/c39e689c-8ba4-454f-ae61-a51356b372b7
 -- title:

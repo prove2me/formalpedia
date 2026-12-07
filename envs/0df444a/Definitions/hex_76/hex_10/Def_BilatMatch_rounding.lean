@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_10.Def_BilatMatch_rounding
 -- name    : BilatMatch_rounding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:09:57.422754+00:00
 -- url     : https://prove2.me/theorems/7610bb67-8c27-4eca-9487-47cce39ff225
 -- title:

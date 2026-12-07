@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_d3.Thm_GlobalTheory_BCT_UnitStable_adjt_smul
 -- name    : GlobalTheory.BCT.UnitStable.adjt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:27.341639+00:00
 -- url     : https://prove2.me/theorems/dfd35aa4-4023-5a13-ab5d-080aa5a53686

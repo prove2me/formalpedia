@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_9c.Thm_GlobalTheory_SchADecomp_isOpen_intA
 -- name    : GlobalTheory.SchADecomp.isOpen_intA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:07.900718+00:00
 -- url     : https://prove2.me/theorems/f49c4396-80be-52fb-ab32-a969ee01f233

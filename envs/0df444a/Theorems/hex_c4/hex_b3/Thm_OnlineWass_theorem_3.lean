@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_b3.Thm_OnlineWass_theorem_3
 -- name    : OnlineWass.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:20.880407+00:00
 -- url     : https://prove2.me/theorems/c4b39146-9e4f-4bee-aecf-ef83248fdb60
 -- title:

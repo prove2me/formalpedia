@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_b0.Thm_RSCapacity_lemma_4_1
 -- name    : RSCapacity.lemma_4_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:28:34.437674+00:00
 -- url     : https://prove2.me/theorems/fcb0103f-bb1c-40de-8d74-cef59bc647d9
 -- title:

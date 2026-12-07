@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_3a.Def_ParetoIneff_Mech_IsEq
 -- name    : ParetoIneff_Mech_IsEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:59.247109+00:00
 -- url     : https://prove2.me/theorems/bc3af17a-c00f-4456-b908-c1fd69d88382
 -- title:

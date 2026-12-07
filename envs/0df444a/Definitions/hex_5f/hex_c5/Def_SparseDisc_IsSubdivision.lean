@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_c5.Def_SparseDisc_IsSubdivision
 -- name    : SparseDisc_IsSubdivision
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:29.680249+00:00
 -- url     : https://prove2.me/theorems/5fc5a61d-0c41-4762-b00c-b161da0ba0d8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_28.Thm_GlobalTheory_T_weilDatum_compact_vacuum_reads_det_character
 -- name    : GlobalTheory.T.weilDatum_compact_vacuum_reads_det_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:48.286027+00:00
 -- url     : https://prove2.me/theorems/b2286834-125b-5e66-a48b-dbffdfaac0a1

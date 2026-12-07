@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_3b.Thm_PrefixVR_theorem_1
 -- name    : PrefixVR.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:34.515137+00:00
 -- url     : https://prove2.me/theorems/693bcf59-fa5f-4166-9dd7-c976fa66aed9
 -- title:

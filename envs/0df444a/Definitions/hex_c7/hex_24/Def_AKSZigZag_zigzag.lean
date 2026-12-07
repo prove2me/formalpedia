@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_24.Def_AKSZigZag_zigzag
 -- name    : AKSZigZag_zigzag
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:09.946877+00:00
 -- url     : https://prove2.me/theorems/c72416a0-12af-460b-8c22-9411a5747625
 -- title:

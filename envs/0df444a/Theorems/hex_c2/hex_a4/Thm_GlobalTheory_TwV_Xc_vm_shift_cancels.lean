@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_a4.Thm_GlobalTheory_TwV_Xc_vm_shift_cancels
 -- name    : GlobalTheory.TwV.Xc.vm_shift_cancels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:12:50.352495+00:00
 -- url     : https://prove2.me/theorems/c2a4abf3-1fe0-5367-8d0a-a4bccfd5414e

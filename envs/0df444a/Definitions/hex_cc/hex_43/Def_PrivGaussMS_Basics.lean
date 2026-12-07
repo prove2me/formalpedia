@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_43.Def_PrivGaussMS_Basics
 -- name    : PrivGaussMS_Basics
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:04.555758+00:00
 -- url     : https://prove2.me/theorems/cc435b8e-d291-42a3-ae47-8f3d76398e49
 -- title:

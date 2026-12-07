@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_b6.Thm_GlobalTheory_Glob_vol_eq_massI_of_two_le_rank
 -- name    : GlobalTheory.Glob.vol_eq_massI_of_two_le_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T18:57:14.902378+00:00
 -- url     : https://prove2.me/theorems/33b655e4-bc98-5407-ab6d-486913228ff4

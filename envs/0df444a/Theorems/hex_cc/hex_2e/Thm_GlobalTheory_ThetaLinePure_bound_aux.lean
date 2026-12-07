@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_2e.Thm_GlobalTheory_ThetaLinePure_bound_aux
 -- name    : GlobalTheory.ThetaLinePure.bound_aux
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:19:42.36468+00:00
 -- url     : https://prove2.me/theorems/cc2e19dd-e2f0-538a-8426-d9a3c405eada

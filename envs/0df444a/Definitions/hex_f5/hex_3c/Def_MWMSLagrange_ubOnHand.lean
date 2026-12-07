@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_3c.Def_MWMSLagrange_ubOnHand
 -- name    : MWMSLagrange_ubOnHand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:00:38.424069+00:00
 -- url     : https://prove2.me/theorems/f53c2dce-551e-4004-a9da-febea4c8636b
 -- title:

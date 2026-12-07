@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_c1.Def_KallMayerSLP_ICC_Supplement_entryVec
 -- name    : KallMayerSLP_ICC_Supplement_entryVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:38:45.983496+00:00
 -- url     : https://prove2.me/theorems/33c18f64-84fc-541a-98b5-15289a67f81b
 -- title:

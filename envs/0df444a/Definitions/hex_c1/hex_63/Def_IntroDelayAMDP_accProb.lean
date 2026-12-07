@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_63.Def_IntroDelayAMDP_accProb
 -- name    : IntroDelayAMDP_accProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:23.057266+00:00
 -- url     : https://prove2.me/theorems/c163e3c1-195d-482e-bec4-41512c579e7a
 -- title:

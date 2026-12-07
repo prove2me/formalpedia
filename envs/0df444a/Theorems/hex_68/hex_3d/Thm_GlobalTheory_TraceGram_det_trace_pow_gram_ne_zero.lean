@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_3d.Thm_GlobalTheory_TraceGram_det_trace_pow_gram_ne_zero
 -- name    : GlobalTheory.TraceGram.det_trace_pow_gram_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:07.452686+00:00
 -- url     : https://prove2.me/theorems/683d6228-6ffd-517b-beac-707813d8539d

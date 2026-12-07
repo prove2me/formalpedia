@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_48.Def_MantriCVQ_Supplement_Pthr
 -- name    : MantriCVQ_Supplement_Pthr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:05:53.308488+00:00
 -- url     : https://prove2.me/theorems/c148ac16-350e-496a-9ca4-e94a87231204
 -- title:

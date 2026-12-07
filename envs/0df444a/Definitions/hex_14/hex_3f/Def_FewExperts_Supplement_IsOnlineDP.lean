@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_3f.Def_FewExperts_Supplement_IsOnlineDP
 -- name    : FewExperts_Supplement_IsOnlineDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:53:29.742254+00:00
 -- url     : https://prove2.me/theorems/143f0dda-ee33-4048-ace6-39d42f2e7b9e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_fd.Def_SkewMatching_SkewGraph_IsFlow
 -- name    : SkewMatching_SkewGraph_IsFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:33.963911+00:00
 -- url     : https://prove2.me/theorems/3dfdf503-eda0-430f-8777-1e20bb0e21b0
 -- title:

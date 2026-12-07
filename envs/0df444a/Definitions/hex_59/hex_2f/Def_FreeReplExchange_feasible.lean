@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_2f.Def_FreeReplExchange_feasible
 -- name    : FreeReplExchange_feasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:17:28.8466+00:00
 -- url     : https://prove2.me/theorems/592f2760-0651-404b-880e-1fb2235efe28
 -- title:

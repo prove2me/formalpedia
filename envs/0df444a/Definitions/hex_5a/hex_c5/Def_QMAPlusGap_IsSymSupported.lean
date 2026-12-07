@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_c5.Def_QMAPlusGap_IsSymSupported
 -- name    : QMAPlusGap_IsSymSupported
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:07:51.729913+00:00
 -- url     : https://prove2.me/theorems/5ac534b1-7abf-4ad5-8339-a266b0120e96
 -- title:

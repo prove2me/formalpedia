@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_dd.Thm_GlobalTheory_Mem_SymChar_CharProd_addChar_sum
 -- name    : GlobalTheory.Mem.SymChar.CharProd.addChar_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:38.115257+00:00
 -- url     : https://prove2.me/theorems/41dd87cb-8969-5b73-8a31-5d89480bfa1e

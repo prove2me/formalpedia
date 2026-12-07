@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_bc.Thm_GlobalTheory_CompanionTheory_JoinInfProof_sum_m
 -- name    : GlobalTheory.CompanionTheory.JoinInfProof.sum_m
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:24:03.197102+00:00
 -- url     : https://prove2.me/theorems/80bc1220-be82-5348-be41-88fe54d5cbea

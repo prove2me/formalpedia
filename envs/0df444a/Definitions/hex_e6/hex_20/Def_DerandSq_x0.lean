@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_20.Def_DerandSq_x0
 -- name    : DerandSq_x0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:00:25.708383+00:00
 -- url     : https://prove2.me/theorems/e6202546-cd0e-4148-9c2b-c611674b61f1
 -- title:

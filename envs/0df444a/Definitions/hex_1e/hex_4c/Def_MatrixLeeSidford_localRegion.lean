@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_4c.Def_MatrixLeeSidford_localRegion
 -- name    : MatrixLeeSidford_localRegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:03.599015+00:00
 -- url     : https://prove2.me/theorems/1e4c92de-0117-494d-90b3-3287504403b3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_3e.Thm_GlobalTheory_T_unitaryChar_eq_one_of_trivial_rational_splitPlace
 -- name    : GlobalTheory.T.unitaryChar_eq_one_of_trivial_rational_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:23:27.630615+00:00
 -- url     : https://prove2.me/theorems/8f3e8aec-db79-5e54-a2e7-419a6d11a76e

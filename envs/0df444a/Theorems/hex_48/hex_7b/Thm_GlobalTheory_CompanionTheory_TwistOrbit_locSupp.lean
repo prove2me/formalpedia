@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_7b.Thm_GlobalTheory_CompanionTheory_TwistOrbit_locSupp
 -- name    : GlobalTheory.CompanionTheory.TwistOrbit.locSupp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:44:39.578792+00:00
 -- url     : https://prove2.me/theorems/487b6e9c-0907-5f06-bc4d-d361f4cad0a6

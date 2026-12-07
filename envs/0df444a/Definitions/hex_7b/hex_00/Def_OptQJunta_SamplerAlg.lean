@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_00.Def_OptQJunta_SamplerAlg
 -- name    : OptQJunta_SamplerAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:38.709774+00:00
 -- url     : https://prove2.me/theorems/7b00a9f4-1de2-42bf-b952-dfa06ec58e16
 -- title:

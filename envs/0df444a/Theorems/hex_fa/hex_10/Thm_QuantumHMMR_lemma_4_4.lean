@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_10.Thm_QuantumHMMR_lemma_4_4
 -- name    : QuantumHMMR.lemma_4_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:29.035212+00:00
 -- url     : https://prove2.me/theorems/fa1084be-cc09-49e0-a708-ed4356ca20aa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_0b.Def_OWFLocalDesc_pointProb
 -- name    : OWFLocalDesc_pointProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:18.236531+00:00
 -- url     : https://prove2.me/theorems/b90bc139-c02d-4015-9f9a-59be6029d821
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_0d.Def_NonlinearPriority_Mval
 -- name    : NonlinearPriority_Mval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:37.42275+00:00
 -- url     : https://prove2.me/theorems/a00db63d-875a-4d2f-9d25-a63b79ded1e9
 -- title:

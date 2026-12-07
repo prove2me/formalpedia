@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_91.Def_StochCoordProx_Assumption2
 -- name    : StochCoordProx_Assumption2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:33.767422+00:00
 -- url     : https://prove2.me/theorems/8f91858c-62cb-4c9d-bf80-7fad2e013fbc
 -- title:

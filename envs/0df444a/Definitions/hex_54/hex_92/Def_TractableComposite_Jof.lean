@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_92.Def_TractableComposite_Jof
 -- name    : TractableComposite_Jof
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:11.736218+00:00
 -- url     : https://prove2.me/theorems/5492fe3a-dd7b-4898-9de7-c1b9458b80e6
 -- title:

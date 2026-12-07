@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_90.Thm_GlobalTheory_MemGlintOfEntries_mem_glint_of_entries
 -- name    : GlobalTheory.MemGlintOfEntries.mem_glint_of_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:44.941043+00:00
 -- url     : https://prove2.me/theorems/9d902717-7560-599c-8e69-993cfd28be2b

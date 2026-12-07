@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_52.Def_LIPAlgorithm_RunsWithin
 -- name    : LIPAlgorithm_RunsWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:36.459821+00:00
 -- url     : https://prove2.me/theorems/81529a6c-3d6b-4fde-a888-f701a96434c1
 -- title:

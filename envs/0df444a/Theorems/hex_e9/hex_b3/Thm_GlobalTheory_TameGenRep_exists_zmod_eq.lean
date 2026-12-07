@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_b3.Thm_GlobalTheory_TameGenRep_exists_zmod_eq
 -- name    : GlobalTheory.TameGenRep.exists_zmod_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:17:15.200465+00:00
 -- url     : https://prove2.me/theorems/e9b3d5d6-041a-5690-b60f-7daa4fb50fb5

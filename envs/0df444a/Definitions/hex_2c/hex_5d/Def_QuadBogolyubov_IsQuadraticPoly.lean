@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_5d.Def_QuadBogolyubov_IsQuadraticPoly
 -- name    : QuadBogolyubov_IsQuadraticPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:21.057794+00:00
 -- url     : https://prove2.me/theorems/2c5dcfce-05a9-43c6-a29f-cc5d2ac8d873
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_5c.Thm_PositivityTheory_AdelicQuotientData_global_level_of
 -- name    : PositivityTheory.AdelicQuotientData.global_level_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:48.300492+00:00
 -- url     : https://prove2.me/theorems/185c43d6-9ece-550b-ad15-abecd01fcdeb

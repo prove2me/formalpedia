@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_53.Thm_GlobalTheory_SquareAgree_CoinvPass_isDatum_sub
 -- name    : GlobalTheory.SquareAgree.CoinvPass.isDatum_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:56:36.324612+00:00
 -- url     : https://prove2.me/theorems/7d537117-1cbe-5d19-a302-9918d628b52e

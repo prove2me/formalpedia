@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_68.Thm_PositivityTheory_Rg_Sw_Glob_DBoundH_famPQ_cont
 -- name    : PositivityTheory.Rg.Sw.Glob.DBoundH.famPQ_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:23.736622+00:00
 -- url     : https://prove2.me/theorems/2a680170-7bac-5bca-8808-ed55e1107d95

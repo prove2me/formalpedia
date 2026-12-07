@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_82.Def_GaussOptCVQKD_MeasurementModel
 -- name    : GaussOptCVQKD_MeasurementModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:59:22.561571+00:00
 -- url     : https://prove2.me/theorems/ea829b0e-019c-426f-9aad-739f8be55618
 -- title:

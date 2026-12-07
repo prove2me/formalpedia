@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_45.Thm_GlobalTheory_SourceOperatorLemmas_compact_action_preserves_polynomial_degree
 -- name    : GlobalTheory.SourceOperatorLemmas.compact_action_preserves_polynomial_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:50.539966+00:00
 -- url     : https://prove2.me/theorems/0145d633-7183-59e2-ae57-30e6a273cbe8

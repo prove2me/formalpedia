@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_4a.Def_GhostPenalty_IsViolationStationary
 -- name    : GhostPenalty_IsViolationStationary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:42.162298+00:00
 -- url     : https://prove2.me/theorems/fe4a720d-542c-4615-96fd-e94a8ea84420
 -- title:

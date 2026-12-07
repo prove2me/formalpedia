@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_f8.Def_MaxMinFracSched_RandOnlineAlg
 -- name    : MaxMinFracSched_RandOnlineAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:21:30.022219+00:00
 -- url     : https://prove2.me/theorems/72f83638-b9d6-4dc5-9348-7ba3d5c2ee2c
 -- title:

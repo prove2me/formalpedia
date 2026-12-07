@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_3f.Def_CascadeCC_CCPolicy
 -- name    : CascadeCC_CCPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:49.179296+00:00
 -- url     : https://prove2.me/theorems/133f915c-7873-4cea-a8ec-224b8200bfc6
 -- title:

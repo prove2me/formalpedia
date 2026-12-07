@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_4e.Def_GnpColoring_bochnerOp
 -- name    : GnpColoring_bochnerOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:16.877603+00:00
 -- url     : https://prove2.me/theorems/e54eb874-5ee5-4c10-a83b-6020cf8c9a1c
 -- title:

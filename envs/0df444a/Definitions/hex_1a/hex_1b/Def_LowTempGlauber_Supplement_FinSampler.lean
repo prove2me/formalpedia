@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_1b.Def_LowTempGlauber_Supplement_FinSampler
 -- name    : LowTempGlauber_Supplement_FinSampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:26:25.549673+00:00
 -- url     : https://prove2.me/theorems/1a1b209c-e102-4e84-8aff-7dbd9db93cc8
 -- title:

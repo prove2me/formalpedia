@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_76.Thm_GlobalTheory_ThK_PlaneCo_BlockRead_planeCoef_mul_planeMat
 -- name    : GlobalTheory.ThK.PlaneCo.BlockRead.planeCoef_mul_planeMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:11:56.039392+00:00
 -- url     : https://prove2.me/theorems/a576cdc6-45af-56f3-8280-cc48fd184be3

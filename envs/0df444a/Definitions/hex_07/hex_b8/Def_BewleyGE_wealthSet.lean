@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_b8.Def_BewleyGE_wealthSet
 -- name    : BewleyGE_wealthSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:10.054602+00:00
 -- url     : https://prove2.me/theorems/07b8f575-6a90-4a7c-88b3-528705f100aa
 -- title:

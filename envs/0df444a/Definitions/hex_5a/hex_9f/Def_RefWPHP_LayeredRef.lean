@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_9f.Def_RefWPHP_LayeredRef
 -- name    : RefWPHP_LayeredRef
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T01:59:25.668454+00:00
 -- url     : https://prove2.me/theorems/5a9faec5-c24c-435d-8e06-2a028dc98adf
 -- title:

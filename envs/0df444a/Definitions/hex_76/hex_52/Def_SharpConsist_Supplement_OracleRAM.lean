@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_52.Def_SharpConsist_Supplement_OracleRAM
 -- name    : SharpConsist_Supplement_OracleRAM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:22:14.201298+00:00
 -- url     : https://prove2.me/theorems/76526aae-01c6-44cf-a0f5-8f18ba136855
 -- title:

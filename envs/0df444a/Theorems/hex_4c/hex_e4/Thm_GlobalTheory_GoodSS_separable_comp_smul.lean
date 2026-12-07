@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_e4.Thm_GlobalTheory_GoodSS_separable_comp_smul
 -- name    : GlobalTheory.GoodSS.separable_comp_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:34.847689+00:00
 -- url     : https://prove2.me/theorems/4ce451c8-e416-53d3-b37d-2442871f9faf

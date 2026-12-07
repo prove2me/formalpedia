@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_6b.Def_RepairSched_Model_backorderRatio
 -- name    : RepairSched_Model_backorderRatio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:46.173994+00:00
 -- url     : https://prove2.me/theorems/7a6bfc9e-c525-47cd-954d-18f00ee26f31
 -- title:

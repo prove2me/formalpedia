@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_47.Thm_GlobalTheory_FinLocSchA_compact_support_locally_constant_fin
 -- name    : GlobalTheory.FinLocSchA.compact_support_locally_constant_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:33.12675+00:00
 -- url     : https://prove2.me/theorems/f347a825-8294-518b-b9a9-8347f847e7af

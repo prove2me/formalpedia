@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_4d.Def_SmallBiasPRF_Ftilde
 -- name    : SmallBiasPRF_Ftilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:11:07.730198+00:00
 -- url     : https://prove2.me/theorems/f84dd4a7-3743-4ddc-bc89-233121e9caa1
 -- title:

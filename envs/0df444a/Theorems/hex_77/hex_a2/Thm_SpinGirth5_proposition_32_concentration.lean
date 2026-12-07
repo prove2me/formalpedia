@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_a2.Thm_SpinGirth5_proposition_32_concentration
 -- name    : SpinGirth5.proposition_32_concentration
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:51.613316+00:00
 -- url     : https://prove2.me/theorems/77a2f9d1-3e02-4a07-a234-224fa22dde55
 -- title:

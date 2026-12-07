@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_21.Thm_FirstChoiceDesign_order_irrelevance
 -- name    : FirstChoiceDesign.order_irrelevance
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:44.343252+00:00
 -- url     : https://prove2.me/theorems/f2210c8f-1925-476a-abb1-74a7620e7550
 -- title:

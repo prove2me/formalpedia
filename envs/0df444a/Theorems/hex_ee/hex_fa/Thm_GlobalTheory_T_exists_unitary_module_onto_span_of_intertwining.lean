@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_fa.Thm_GlobalTheory_T_exists_unitary_module_onto_span_of_intertwining
 -- name    : GlobalTheory.T.exists_unitary_module_onto_span_of_intertwining
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:18.128231+00:00
 -- url     : https://prove2.me/theorems/eefa3705-abe8-5291-bfc4-79608c0f870d

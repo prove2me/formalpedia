@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_a5.Thm_PsdPermanent_cnDensity_facts
 -- name    : PsdPermanent.cnDensity_facts
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:22.57338+00:00
 -- url     : https://prove2.me/theorems/61a5e415-8e65-4fe6-91fc-41e71d0f877d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_6c.Thm_PositivityTheory_ThKF_A_trace_nondeg
 -- name    : PositivityTheory.ThKF.A.trace_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:23.098475+00:00
 -- url     : https://prove2.me/theorems/656ca9ce-6dc7-5973-b612-e245b02b6f52

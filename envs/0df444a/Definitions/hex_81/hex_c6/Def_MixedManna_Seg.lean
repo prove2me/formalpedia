@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_c6.Def_MixedManna_Seg
 -- name    : MixedManna_Seg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:41.275014+00:00
 -- url     : https://prove2.me/theorems/81c63c51-6f46-4d15-a8b6-f3921b456c84
 -- title:

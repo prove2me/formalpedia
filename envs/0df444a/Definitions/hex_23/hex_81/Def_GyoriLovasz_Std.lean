@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_81.Def_GyoriLovasz_Std
 -- name    : GyoriLovasz_Std
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:10.496345+00:00
 -- url     : https://prove2.me/theorems/2381a30f-7b93-4250-acb9-7327570e553a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_ee.Def_GrothendieckLB_Pfun
 -- name    : GrothendieckLB_Pfun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:59.571721+00:00
 -- url     : https://prove2.me/theorems/30eedf2b-3905-4765-a3c9-d8b57ed0fd17
 -- title:

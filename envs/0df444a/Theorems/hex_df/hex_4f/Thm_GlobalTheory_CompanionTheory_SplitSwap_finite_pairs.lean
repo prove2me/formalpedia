@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_4f.Thm_GlobalTheory_CompanionTheory_SplitSwap_finite_pairs
 -- name    : GlobalTheory.CompanionTheory.SplitSwap.finite_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:57.150642+00:00
 -- url     : https://prove2.me/theorems/df4f670e-2579-567f-8451-199e3d728a5c

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_22.Thm_HypRecov_lemma_3_2
 -- name    : HypRecov.lemma_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:36:49.051727+00:00
 -- url     : https://prove2.me/theorems/1a22fde4-c031-4f94-a9e7-4973d84ca4e4
 -- title:

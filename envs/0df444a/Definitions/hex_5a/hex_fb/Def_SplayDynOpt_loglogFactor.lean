@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_fb.Def_SplayDynOpt_loglogFactor
 -- name    : SplayDynOpt_loglogFactor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:56:29.170517+00:00
 -- url     : https://prove2.me/theorems/5afb7729-bc5d-4ab4-aa76-d1d3315a7c13
 -- title:

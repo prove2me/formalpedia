@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_5c.Thm_UnobservedWelfare_theorem_3_1
 -- name    : UnobservedWelfare.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:28.741789+00:00
 -- url     : https://prove2.me/theorems/435c08ca-fd55-42f5-9697-b01e15c8c229
 -- title:

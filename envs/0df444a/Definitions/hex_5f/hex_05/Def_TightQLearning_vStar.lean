@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_05.Def_TightQLearning_vStar
 -- name    : TightQLearning_vStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:20.186018+00:00
 -- url     : https://prove2.me/theorems/5f05925e-5370-4d55-a7e2-eff9705175fd
 -- title:

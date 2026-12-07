@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_10.Thm_SplayDynOpt_lemma_10
 -- name    : SplayDynOpt.lemma_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:57:27.64597+00:00
 -- url     : https://prove2.me/theorems/b710832c-1dcb-4997-b606-61b046f67d2e
 -- title:

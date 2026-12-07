@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_e3.Def_MinCostMaj_SimpInst
 -- name    : MinCostMaj_SimpInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:10:07.362129+00:00
 -- url     : https://prove2.me/theorems/95e3d675-93a8-4d69-86b9-586c9b3afeaf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_fd.Def_OnlineBudgetAlloc_Hscale
 -- name    : OnlineBudgetAlloc_Hscale
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:37.394798+00:00
 -- url     : https://prove2.me/theorems/a7fdea37-8a57-41d7-88f8-03fef0a28e40
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_c8.Thm_GlobalTheory_Mem_Isom_IsoMat_gelf_tr
 -- name    : GlobalTheory.Mem.Isom.IsoMat.gelf_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:46:23.618158+00:00
 -- url     : https://prove2.me/theorems/94c8a38e-d9f8-528f-ab35-55311ccb5a63

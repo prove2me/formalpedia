@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_04.Def_CombOpt_MatroidPolytope_IsGreedyOutput
 -- name    : CombOpt_MatroidPolytope_IsGreedyOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:52.799155+00:00
 -- url     : https://prove2.me/theorems/20041f16-d854-4000-a771-e9cd67075cb1
 -- title:

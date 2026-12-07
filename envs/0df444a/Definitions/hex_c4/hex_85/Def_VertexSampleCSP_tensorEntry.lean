@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_85.Def_VertexSampleCSP_tensorEntry
 -- name    : VertexSampleCSP_tensorEntry
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:38.316355+00:00
 -- url     : https://prove2.me/theorems/c4856f38-431c-479d-8c9b-c2ed559c6d89
 -- title:

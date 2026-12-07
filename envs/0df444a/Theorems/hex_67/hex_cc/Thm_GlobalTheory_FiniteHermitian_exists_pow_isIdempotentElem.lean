@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_cc.Thm_GlobalTheory_FiniteHermitian_exists_pow_isIdempotentElem
 -- name    : GlobalTheory.FiniteHermitian.exists_pow_isIdempotentElem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:55.296399+00:00
 -- url     : https://prove2.me/theorems/67cc32cc-9850-5a5b-9e60-706f5255abe0

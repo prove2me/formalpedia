@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_66.Def_MetricMinTest_centerProfile
 -- name    : MetricMinTest_centerProfile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:59.888804+00:00
 -- url     : https://prove2.me/theorems/47665e32-5c6c-4a33-89f2-66bd17df5387
 -- title:

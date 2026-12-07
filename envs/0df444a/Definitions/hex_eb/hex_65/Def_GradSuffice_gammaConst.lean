@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_65.Def_GradSuffice_gammaConst
 -- name    : GradSuffice_gammaConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:33.419597+00:00
 -- url     : https://prove2.me/theorems/eb65552b-2b52-4beb-bd24-76962e444a81
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_08.Thm_GlobalTheory_CompanionTheory_WeilSiegel_FreeLocal_ratTup_free
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.FreeLocal.ratTup_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:45.404565+00:00
 -- url     : https://prove2.me/theorems/7a08826c-3bd5-5a86-a4e8-d751769fa3f8

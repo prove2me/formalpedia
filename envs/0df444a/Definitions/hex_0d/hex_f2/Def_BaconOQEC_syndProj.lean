@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_f2.Def_BaconOQEC_syndProj
 -- name    : BaconOQEC_syndProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:14.158445+00:00
 -- url     : https://prove2.me/theorems/0df20167-aca1-4e2d-a3f1-ffa034ecb815
 -- title:

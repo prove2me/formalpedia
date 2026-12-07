@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_6e.Def_SelfGuidedALP_FALPSGFeasible
 -- name    : SelfGuidedALP_FALPSGFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:47.772278+00:00
 -- url     : https://prove2.me/theorems/7e6e73e8-4e87-40af-b9ef-cacd2a5cecf7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_81.Def_Underdogs_Quality
 -- name    : Underdogs_Quality
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:49:54.644041+00:00
 -- url     : https://prove2.me/theorems/e481d13d-69e3-4a97-b783-656ea402b4b0
 -- title:

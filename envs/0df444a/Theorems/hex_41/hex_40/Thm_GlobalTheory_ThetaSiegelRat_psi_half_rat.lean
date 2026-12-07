@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_40.Thm_GlobalTheory_ThetaSiegelRat_psi_half_rat
 -- name    : GlobalTheory.ThetaSiegelRat.psi_half_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:46.191022+00:00
 -- url     : https://prove2.me/theorems/41404fde-1a08-587d-a0c7-2c629464f296

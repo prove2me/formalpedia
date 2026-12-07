@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_08.Thm_DoubleCorrRME_theorem_1_3
 -- name    : DoubleCorrRME.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:10.996989+00:00
 -- url     : https://prove2.me/theorems/74085e2f-e7d4-46ea-b8b8-79546cc9a3cb
 -- title:

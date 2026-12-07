@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_9c.Def_KTUnitary_Synth_UCircuit
 -- name    : KTUnitary_Synth_UCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:30:17.507714+00:00
 -- url     : https://prove2.me/theorems/f19c7a61-9d63-4e37-8c29-8b2df524af0f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_89.Thm_LawLocalComp_Supplement_theorem_6_2
 -- name    : LawLocalComp.Supplement.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:09:25.45182+00:00
 -- url     : https://prove2.me/theorems/dc89af60-be96-4ea5-88f3-651d6071c52d
 -- title:

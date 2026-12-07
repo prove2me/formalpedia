@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_0a.Def_TSPSDPGap_Bmat
 -- name    : TSPSDPGap_Bmat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:19.394065+00:00
 -- url     : https://prove2.me/theorems/540a1fa7-a7c7-4da8-b501-a03cccfd9d05
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_3f.Def_AnchoredEP_accepted
 -- name    : AnchoredEP_accepted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:41:29.849305+00:00
 -- url     : https://prove2.me/theorems/cd3fcd56-9b5a-4c3a-a1f9-13ed26f5f5a8
 -- title:

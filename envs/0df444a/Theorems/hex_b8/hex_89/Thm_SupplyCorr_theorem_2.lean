@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_89.Thm_SupplyCorr_theorem_2
 -- name    : SupplyCorr.theorem_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:12.667057+00:00
 -- url     : https://prove2.me/theorems/b8891265-15e7-4b46-ba8d-d8df033fb5f6
 -- title:

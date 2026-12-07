@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_54.Thm_NontruthfulPA_envy_free_imp_equilibrium
 -- name    : NontruthfulPA.envy_free_imp_equilibrium
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:20.863172+00:00
 -- url     : https://prove2.me/theorems/bf54035c-b34a-49a7-afde-38c7ddc504a2
 -- title:

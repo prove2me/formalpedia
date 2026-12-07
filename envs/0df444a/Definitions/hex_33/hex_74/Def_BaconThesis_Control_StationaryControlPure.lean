@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_74.Def_BaconThesis_Control_StationaryControlPure
 -- name    : BaconThesis_Control_StationaryControlPure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:45.821044+00:00
 -- url     : https://prove2.me/theorems/337425a8-b9e6-4e81-aea2-a61b09efa87c
 -- title:

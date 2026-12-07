@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_c6.Def_WeaklyCoupledDP_Model_LagrangianLPFeasible
 -- name    : WeaklyCoupledDP_Model_LagrangianLPFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:14:02.845279+00:00
 -- url     : https://prove2.me/theorems/11c6c14b-4df3-45ce-850f-003828175be7
 -- title:

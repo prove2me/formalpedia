@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_33.Thm_GlobalTheory_DefPt_ReadsPt_tval_map
 -- name    : GlobalTheory.DefPt.ReadsPt.tval_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:36.869082+00:00
 -- url     : https://prove2.me/theorems/1933a157-3ae8-5d09-973b-db6cd60a720e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_e0.Def_CatalystQLB_Query_Supplement_extractedWork
 -- name    : CatalystQLB_Query_Supplement_extractedWork
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:01:25.011969+00:00
 -- url     : https://prove2.me/theorems/a7e0a89a-5fbe-438c-88de-8710ba31f08b
 -- title:

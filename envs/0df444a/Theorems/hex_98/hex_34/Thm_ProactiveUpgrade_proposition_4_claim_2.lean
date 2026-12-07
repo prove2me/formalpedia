@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_34.Thm_ProactiveUpgrade_proposition_4_claim_2
 -- name    : ProactiveUpgrade.proposition_4_claim_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:56.805636+00:00
 -- url     : https://prove2.me/theorems/98349e53-2f87-401a-9721-56079d2389ad
 -- title:

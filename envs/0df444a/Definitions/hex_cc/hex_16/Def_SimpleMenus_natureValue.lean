@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_16.Def_SimpleMenus_natureValue
 -- name    : SimpleMenus_natureValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:37:41.033302+00:00
 -- url     : https://prove2.me/theorems/cc16dd67-d4e6-45d0-8a4a-2acee077f210
 -- title:

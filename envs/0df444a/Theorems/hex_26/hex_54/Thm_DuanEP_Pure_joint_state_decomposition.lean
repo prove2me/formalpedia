@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_54.Thm_DuanEP_Pure_joint_state_decomposition
 -- name    : DuanEP.Pure.joint_state_decomposition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:26.421573+00:00
 -- url     : https://prove2.me/theorems/2654163e-67c0-499f-ba7f-18671b263d74
 -- title:

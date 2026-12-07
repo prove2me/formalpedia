@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_79.Thm_Formalism_MainStatements_RowRest_covariance_formula
 -- name    : Formalism.MainStatements.RowRest.covariance_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:13:56.748475+00:00
 -- url     : https://prove2.me/theorems/f0797cf2-9fbf-5de8-b16a-757eb1d3d1d8

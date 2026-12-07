@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_f3.Thm_GlobalTheory_TempSat_not_isSpherical_quotient
 -- name    : GlobalTheory.TempSat.not_isSpherical_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:23:38.283108+00:00
 -- url     : https://prove2.me/theorems/b1f30db5-073f-5599-8c44-e085cfc2f883

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_9f.Thm_GlobalTheory_ThetaTransform_hasDerivAt_heisV_line
 -- name    : GlobalTheory.ThetaTransform.hasDerivAt_heisV_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:55.368299+00:00
 -- url     : https://prove2.me/theorems/4f9f3319-01fe-53a8-9691-55ea77ef8b38

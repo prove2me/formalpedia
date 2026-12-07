@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_6a.Def_RestrictedDec_expIND
 -- name    : RestrictedDec_expIND
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:53:43.003882+00:00
 -- url     : https://prove2.me/theorems/f26a8900-20b3-4126-ac9b-bbd643e7489b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_38.Def_SYKLearn_Coefficients
 -- name    : SYKLearn_Coefficients
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:17:43.704776+00:00
 -- url     : https://prove2.me/theorems/173847d4-8fe2-4e87-bd1d-d363715b2d34
 -- title:

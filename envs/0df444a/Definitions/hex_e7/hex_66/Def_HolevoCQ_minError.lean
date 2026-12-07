@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_66.Def_HolevoCQ_minError
 -- name    : HolevoCQ_minError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:58.036094+00:00
 -- url     : https://prove2.me/theorems/e76636cf-5953-43d1-9a86-6b20ad2bcd72
 -- title:

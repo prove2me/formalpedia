@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_e6.Def_MosonyiPetz_fixedPointsH
 -- name    : MosonyiPetz_fixedPointsH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:55.533478+00:00
 -- url     : https://prove2.me/theorems/31e6ed6e-3ffa-46d1-9a4a-d603040f2cbf
 -- title:

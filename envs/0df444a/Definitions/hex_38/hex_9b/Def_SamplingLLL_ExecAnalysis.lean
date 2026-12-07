@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_9b.Def_SamplingLLL_ExecAnalysis
 -- name    : SamplingLLL_ExecAnalysis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:57:35.292942+00:00
 -- url     : https://prove2.me/theorems/389bd437-c361-4a5e-8bb4-5a9e758629eb
 -- title:

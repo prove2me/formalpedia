@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_d3.Thm_ChenMaxEnt_maxEnt_groundSpace
 -- name    : ChenMaxEnt.maxEnt_groundSpace
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:19.54698+00:00
 -- url     : https://prove2.me/theorems/8fd3e1fb-a034-4e3b-b35b-808c866e09d2
 -- title:

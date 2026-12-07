@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_a1.Thm_GlobalTheory_T_stdFrameLevelCharacter_at_typePlace_eq
 -- name    : GlobalTheory.T.stdFrameLevelCharacter_at_typePlace_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:23.716633+00:00
 -- url     : https://prove2.me/theorems/19a1366d-82db-563b-a3af-dda1bd160a57

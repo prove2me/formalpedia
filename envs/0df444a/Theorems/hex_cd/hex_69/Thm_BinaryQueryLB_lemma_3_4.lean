@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_69.Thm_BinaryQueryLB_lemma_3_4
 -- name    : BinaryQueryLB.lemma_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:48:53.41757+00:00
 -- url     : https://prove2.me/theorems/cd69c949-9213-4764-ac09-853098ce245d
 -- title:

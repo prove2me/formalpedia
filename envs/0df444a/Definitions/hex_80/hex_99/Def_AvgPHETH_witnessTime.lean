@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_99.Def_AvgPHETH_witnessTime
 -- name    : AvgPHETH_witnessTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:29:03.784883+00:00
 -- url     : https://prove2.me/theorems/80993c69-937f-4fe4-be6f-9e5807493487
 -- title:

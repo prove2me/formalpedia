@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_67.Def_CEPolytopeHard_liftG
 -- name    : CEPolytopeHard_liftG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:28.252461+00:00
 -- url     : https://prove2.me/theorems/9567499e-8c02-4bb9-901f-2342691c69d5
 -- title:

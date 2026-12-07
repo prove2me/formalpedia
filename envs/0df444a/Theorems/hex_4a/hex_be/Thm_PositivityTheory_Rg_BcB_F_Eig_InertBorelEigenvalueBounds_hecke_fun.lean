@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_be.Thm_PositivityTheory_Rg_BcB_F_Eig_InertBorelEigenvalueBounds_hecke_fun
 -- name    : PositivityTheory.Rg.BcB.F.Eig.InertBorelEigenvalueBounds.hecke_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:39.775125+00:00
 -- url     : https://prove2.me/theorems/4abe5eeb-f5f0-5e3f-88bb-4bbe44bf4d9c

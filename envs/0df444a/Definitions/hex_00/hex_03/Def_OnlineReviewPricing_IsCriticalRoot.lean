@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_03.Def_OnlineReviewPricing_IsCriticalRoot
 -- name    : OnlineReviewPricing_IsCriticalRoot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:01.256088+00:00
 -- url     : https://prove2.me/theorems/0003cce9-37be-488c-ab41-e50b665db4e8
 -- title:

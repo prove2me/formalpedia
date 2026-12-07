@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_fe.Def_AutoQMem_Lindblad_IsQuantumMemoryUpTo
 -- name    : AutoQMem_Lindblad_IsQuantumMemoryUpTo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:00:21.918037+00:00
 -- url     : https://prove2.me/theorems/63fe1e8a-f26e-4342-a1bd-43505520547d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_01.Def_DepthOneQExp_gamma
 -- name    : DepthOneQExp_gamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:44:12.668513+00:00
 -- url     : https://prove2.me/theorems/ab01423a-1ce1-477e-8356-3e32f5c782eb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_45.Def_SparseBatchBandit_gridBase
 -- name    : SparseBatchBandit_gridBase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:03.8722+00:00
 -- url     : https://prove2.me/theorems/ba450b3f-585d-4386-b755-56d392715fe3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_ef.Def_KnownFidelity_Rank_Lmat
 -- name    : KnownFidelity_Rank_Lmat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:51.070827+00:00
 -- url     : https://prove2.me/theorems/54ef2fe0-e6bc-40f0-a9ce-07c196fc0832
 -- title:

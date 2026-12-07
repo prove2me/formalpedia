@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_2f.Def_MarkdownReadjust_eta
 -- name    : MarkdownReadjust_eta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:45.692319+00:00
 -- url     : https://prove2.me/theorems/712f6161-c645-44eb-b4c6-080fa4c69195
 -- title:

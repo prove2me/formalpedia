@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_d2.Def_GnpColoring_globalBreakpoints
 -- name    : GnpColoring_globalBreakpoints
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:45.632137+00:00
 -- url     : https://prove2.me/theorems/aad2f487-cec2-46db-a1a9-ecfec385619e
 -- title:

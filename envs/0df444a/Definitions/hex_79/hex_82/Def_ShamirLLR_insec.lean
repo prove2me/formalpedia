@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_82.Def_ShamirLLR_insec
 -- name    : ShamirLLR_insec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:26:09.421344+00:00
 -- url     : https://prove2.me/theorems/79821059-56b3-4d05-992f-dd6aa7cfa69e
 -- title:

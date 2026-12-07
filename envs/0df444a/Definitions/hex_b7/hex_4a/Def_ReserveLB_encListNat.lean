@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_4a.Def_ReserveLB_encListNat
 -- name    : ReserveLB_encListNat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:41.534603+00:00
 -- url     : https://prove2.me/theorems/b74a3d38-6a9c-4d3e-8b2a-7a58606a7528
 -- title:

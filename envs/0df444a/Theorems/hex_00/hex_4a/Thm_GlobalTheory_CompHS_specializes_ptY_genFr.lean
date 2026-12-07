@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_4a.Thm_GlobalTheory_CompHS_specializes_ptY_genFr
 -- name    : GlobalTheory.CompHS.specializes_ptY_genFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:28:03.30349+00:00
 -- url     : https://prove2.me/theorems/004a0dd5-91b0-56ca-be89-5048dca38139

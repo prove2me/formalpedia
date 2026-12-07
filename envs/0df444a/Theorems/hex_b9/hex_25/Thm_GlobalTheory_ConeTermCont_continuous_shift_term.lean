@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_25.Thm_GlobalTheory_ConeTermCont_continuous_shift_term
 -- name    : GlobalTheory.ConeTermCont.continuous_shift_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:26:18.391986+00:00
 -- url     : https://prove2.me/theorems/b9256285-d37e-5beb-a8c0-f715f833e1a5

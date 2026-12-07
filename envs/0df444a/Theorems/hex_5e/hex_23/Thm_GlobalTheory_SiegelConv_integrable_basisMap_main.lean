@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_23.Thm_GlobalTheory_SiegelConv_integrable_basisMap_main
 -- name    : GlobalTheory.SiegelConv.integrable_basisMap_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:59:07.058571+00:00
 -- url     : https://prove2.me/theorems/5e236457-d71e-50ce-a17b-ca172347dd4b

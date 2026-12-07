@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_94.Thm_SampleMechDesign_buck_region_count
 -- name    : SampleMechDesign.buck_region_count
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:32.549035+00:00
 -- url     : https://prove2.me/theorems/979414d5-2552-4c67-9471-850e205e68dc
 -- title:

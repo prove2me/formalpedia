@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_33.Thm_PositivityTheory_AdelicQuotientData_tableDegreeThreeBase_integrableOn
 -- name    : PositivityTheory.AdelicQuotientData.tableDegreeThreeBase.integrableOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:43.651113+00:00
 -- url     : https://prove2.me/theorems/1e337741-188f-52cb-ad35-3fe5c3065f9c

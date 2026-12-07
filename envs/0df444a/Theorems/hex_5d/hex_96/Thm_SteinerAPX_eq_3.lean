@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_96.Thm_SteinerAPX_eq_3
 -- name    : SteinerAPX.eq_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:37.343626+00:00
 -- url     : https://prove2.me/theorems/5d96d87e-42e3-4350-88e1-eb13a51a4d80
 -- title:

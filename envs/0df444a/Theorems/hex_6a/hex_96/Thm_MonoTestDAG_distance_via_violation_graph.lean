@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_96.Thm_MonoTestDAG_distance_via_violation_graph
 -- name    : MonoTestDAG.distance_via_violation_graph
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:09:24.000193+00:00
 -- url     : https://prove2.me/theorems/6a964225-e013-45e6-9ed5-97fd2633b3f1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_60.Def_CallCountPOPBR_Instance_IsYes
 -- name    : CallCountPOPBR_Instance_IsYes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:06:17.886716+00:00
 -- url     : https://prove2.me/theorems/eb60b276-5178-43f0-af95-b964b27184e5
 -- title:

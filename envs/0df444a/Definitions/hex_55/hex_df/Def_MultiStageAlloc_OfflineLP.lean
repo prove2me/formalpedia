@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_df.Def_MultiStageAlloc_OfflineLP
 -- name    : MultiStageAlloc_OfflineLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:41.292184+00:00
 -- url     : https://prove2.me/theorems/55df6261-9aca-4fdc-9521-81c66cbe0dc6
 -- title:

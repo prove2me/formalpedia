@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_36.Thm_HardyFLocal_eq20_two_qubit_expansion
 -- name    : HardyFLocal.eq20_two_qubit_expansion
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:10.718729+00:00
 -- url     : https://prove2.me/theorems/37369875-0a28-415d-a646-c21518c9996b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_82.Def_RobustFcstAgg_ivlSet
 -- name    : RobustFcstAgg_ivlSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:41:32.511148+00:00
 -- url     : https://prove2.me/theorems/bd824c2f-8be6-40f9-8dc3-f27a123dd64d
 -- title:

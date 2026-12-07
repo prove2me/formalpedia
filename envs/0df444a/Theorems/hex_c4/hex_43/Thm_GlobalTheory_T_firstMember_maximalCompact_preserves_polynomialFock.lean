@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_43.Thm_GlobalTheory_T_firstMember_maximalCompact_preserves_polynomialFock
 -- name    : GlobalTheory.T.firstMember_maximalCompact_preserves_polynomialFock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:10:22.217695+00:00
 -- url     : https://prove2.me/theorems/c443ef34-b398-5675-b753-2c1e576356c6

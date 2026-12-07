@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_c6.Thm_GlobalTheory_PMon_moore_statement
 -- name    : GlobalTheory.PMon.moore_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:55:30.704883+00:00
 -- url     : https://prove2.me/theorems/0cc60c75-2cb4-597f-a492-37f9fcdf0ad3

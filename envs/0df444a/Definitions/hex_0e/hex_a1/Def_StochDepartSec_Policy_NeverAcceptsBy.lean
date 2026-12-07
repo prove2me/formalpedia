@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_a1.Def_StochDepartSec_Policy_NeverAcceptsBy
 -- name    : StochDepartSec_Policy_NeverAcceptsBy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:42.17802+00:00
 -- url     : https://prove2.me/theorems/0ea14e24-378e-45c5-827f-eb9641b0731a
 -- title:

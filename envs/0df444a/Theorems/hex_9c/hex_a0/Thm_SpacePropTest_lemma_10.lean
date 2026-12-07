@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_a0.Thm_SpacePropTest_lemma_10
 -- name    : SpacePropTest.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:43.934934+00:00
 -- url     : https://prove2.me/theorems/9ca04728-72fd-4286-aee6-fef876d6e6a0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_ac.Thm_HeilmanMax3Cut_Supplement_theorem_A_1
 -- name    : HeilmanMax3Cut.Supplement.theorem_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:11:00.32014+00:00
 -- url     : https://prove2.me/theorems/2cac927d-07cc-458d-a4ba-417600544566
 -- title:

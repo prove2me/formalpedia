@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_a6.Thm_BaconOQEC_syndrome_parity
 -- name    : BaconOQEC.syndrome_parity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:26:32.357515+00:00
 -- url     : https://prove2.me/theorems/f8a6d634-5b81-4932-9c9b-0011d6d42aa1
 -- title:

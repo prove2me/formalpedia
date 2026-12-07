@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_e3.Def_PPSLattice_memCircuit
 -- name    : PPSLattice_memCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:33:52.558221+00:00
 -- url     : https://prove2.me/theorems/61e3bc0f-5538-4586-bc8c-fded96fbc6ff
 -- title:

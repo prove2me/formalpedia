@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_32.Thm_PairwiseRealize_theorem_2_1_existence
 -- name    : PairwiseRealize.theorem_2_1_existence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:55:47.886125+00:00
 -- url     : https://prove2.me/theorems/f232d832-5d4d-4dee-814e-19be0c4347dc
 -- title:

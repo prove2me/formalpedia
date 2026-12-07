@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_3b.Def_TensorAHPE_AHPE
 -- name    : TensorAHPE_AHPE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:59.59465+00:00
 -- url     : https://prove2.me/theorems/ae3b31a0-8707-4c5a-88ad-308510f99667
 -- title:

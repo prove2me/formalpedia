@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_b7.Thm_DynTargetMV_claim_C_14
 -- name    : DynTargetMV.claim_C_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:41.046952+00:00
 -- url     : https://prove2.me/theorems/4cb76145-fd3d-4fbb-8142-10ae9b225d69
 -- title:

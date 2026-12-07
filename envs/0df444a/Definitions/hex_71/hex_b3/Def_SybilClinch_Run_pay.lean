@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_b3.Def_SybilClinch_Run_pay
 -- name    : SybilClinch_Run_pay
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:38:05.591951+00:00
 -- url     : https://prove2.me/theorems/71b34eb6-ac78-4ba9-a458-532b342c4969
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_a0.Thm_GlobalTheory_FullRankPair_pivotMat_row
 -- name    : GlobalTheory.FullRankPair.pivotMat_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:29.681751+00:00
 -- url     : https://prove2.me/theorems/faa0f862-d6f6-5454-8684-c037d687f8ca

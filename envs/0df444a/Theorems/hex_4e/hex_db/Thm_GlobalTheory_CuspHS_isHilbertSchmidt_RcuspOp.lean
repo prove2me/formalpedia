@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_db.Thm_GlobalTheory_CuspHS_isHilbertSchmidt_RcuspOp
 -- name    : GlobalTheory.CuspHS.isHilbertSchmidt_RcuspOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:06:55.062475+00:00
 -- url     : https://prove2.me/theorems/4edbc75c-9de3-5838-86b3-d9ecfa732cfa

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_e8.Def_MinCostMaj_Pattern
 -- name    : MinCostMaj_Pattern
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:09:21.666683+00:00
 -- url     : https://prove2.me/theorems/c7e82343-39ca-4da9-b81a-89675e136d31
 -- title:

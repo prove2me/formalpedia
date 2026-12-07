@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_58.Thm_ReverseLogisticsNEBS_theorem_3
 -- name    : ReverseLogisticsNEBS.theorem_3
 -- status  : Disproved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:59.949947+00:00
 -- url     : https://prove2.me/theorems/f95855f8-a65c-4242-8071-b962cc1ea496
 -- title:

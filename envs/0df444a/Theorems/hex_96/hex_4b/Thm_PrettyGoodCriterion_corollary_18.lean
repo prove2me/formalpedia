@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_4b.Thm_PrettyGoodCriterion_corollary_18
 -- name    : PrettyGoodCriterion.corollary_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:39:19.945716+00:00
 -- url     : https://prove2.me/theorems/964b01e3-39ed-4a72-acd9-01ecd1684326
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_d4.Thm_ReviewInfoShare_eq_5_second_stage_prices
 -- name    : ReviewInfoShare.eq_5_second_stage_prices
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:40:42.368227+00:00
 -- url     : https://prove2.me/theorems/acd475d3-77b3-4f1d-8f2b-3581d22efd27
 -- title:

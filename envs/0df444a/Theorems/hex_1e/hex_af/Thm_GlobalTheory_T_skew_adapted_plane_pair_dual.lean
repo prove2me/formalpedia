@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_af.Thm_GlobalTheory_T_skew_adapted_plane_pair_dual
 -- name    : GlobalTheory.T.skew_adapted_plane_pair_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:23.095756+00:00
 -- url     : https://prove2.me/theorems/1eafe975-6b51-5f4d-8987-85a20eb98e1b

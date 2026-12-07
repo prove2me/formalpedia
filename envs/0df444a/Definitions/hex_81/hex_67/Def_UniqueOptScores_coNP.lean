@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_67.Def_UniqueOptScores_coNP
 -- name    : UniqueOptScores_coNP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:28:12.961409+00:00
 -- url     : https://prove2.me/theorems/816793eb-ab6f-4c06-aa4e-87f80713768d
 -- title:

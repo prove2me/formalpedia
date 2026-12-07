@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_02.Thm_GlobalTheory_T_arch_lie_derivative_exists
 -- name    : GlobalTheory.T.arch_lie_derivative_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:21.676111+00:00
 -- url     : https://prove2.me/theorems/fc02f7ed-f9b9-502a-b67c-e35c75bb58b7

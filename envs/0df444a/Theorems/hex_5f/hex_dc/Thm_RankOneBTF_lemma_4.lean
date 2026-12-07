@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_dc.Thm_RankOneBTF_lemma_4
 -- name    : RankOneBTF.lemma_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:37.776395+00:00
 -- url     : https://prove2.me/theorems/5fdc4fa7-f1a9-4380-a0cc-6d3a9ebda2e6
 -- title:

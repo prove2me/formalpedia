@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_6c.Def_RandLatEnum_uC
 -- name    : RandLatEnum_uC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:19.450193+00:00
 -- url     : https://prove2.me/theorems/586c9067-4036-4372-98f3-9dbd5d48596a
 -- title:

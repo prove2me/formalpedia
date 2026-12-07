@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_ee.Thm_PoSUndirected_Supplement_theorem_4_5
 -- name    : PoSUndirected.Supplement.theorem_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:35:27.248195+00:00
 -- url     : https://prove2.me/theorems/5ceed48f-4940-41ec-9cb1-699dd3a1f5e2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_fe.Def_PlanarDFVSKernel_DirTree
 -- name    : PlanarDFVSKernel_DirTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:23.981579+00:00
 -- url     : https://prove2.me/theorems/08fe0470-0b76-450d-a02c-e06e2da6e0e2
 -- title:

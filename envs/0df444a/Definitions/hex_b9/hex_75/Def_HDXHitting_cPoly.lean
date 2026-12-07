@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_75.Def_HDXHitting_cPoly
 -- name    : HDXHitting_cPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:56:31.559006+00:00
 -- url     : https://prove2.me/theorems/b975fede-5ba7-499c-a777-bdde88e6c875
 -- title:

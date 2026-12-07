@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_a9.Thm_GlobalTheory_FinLatF_IsLatRepF_real_triv
 -- name    : GlobalTheory.FinLatF.IsLatRepF.real_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:41:22.957524+00:00
 -- url     : https://prove2.me/theorems/e6a9ed70-c3f8-5662-8982-0bf500ca7f8f

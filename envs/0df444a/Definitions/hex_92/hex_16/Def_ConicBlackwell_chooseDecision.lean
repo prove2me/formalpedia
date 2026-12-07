@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_16.Def_ConicBlackwell_chooseDecision
 -- name    : ConicBlackwell_chooseDecision
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:16.675413+00:00
 -- url     : https://prove2.me/theorems/9216916f-b9b6-489a-b1e3-e63af09920f3
 -- title:

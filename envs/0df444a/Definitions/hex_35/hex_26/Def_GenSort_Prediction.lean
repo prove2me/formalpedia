@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_26.Def_GenSort_Prediction
 -- name    : GenSort_Prediction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:24.991488+00:00
 -- url     : https://prove2.me/theorems/352664b9-b294-43f1-9b7b-d0af269653e1
 -- title:

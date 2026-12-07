@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_dd.Def_AggStatePG_Supplement_aggQSet
 -- name    : AggStatePG_Supplement_aggQSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:21:08.561809+00:00
 -- url     : https://prove2.me/theorems/a2ddb5f8-d4ea-4f65-98fc-d65a4d8fbad1
 -- title:

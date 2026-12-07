@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_ba.Thm_RobustFracMP_lemma_3_9
 -- name    : RobustFracMP.lemma_3_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:57:48.562196+00:00
 -- url     : https://prove2.me/theorems/87ba0de4-839c-4a9f-8bb3-31d7df006338
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_22.Thm_GlobalTheory_SeeConjAdj_resCP_adjoint
 -- name    : GlobalTheory.SeeConjAdj.resCP_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:28.896057+00:00
 -- url     : https://prove2.me/theorems/592279ea-cbd8-5108-9d43-60c1060845b1

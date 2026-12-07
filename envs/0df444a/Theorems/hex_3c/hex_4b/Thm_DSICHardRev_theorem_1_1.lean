@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_4b.Thm_DSICHardRev_theorem_1_1
 -- name    : DSICHardRev.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:35:51.482355+00:00
 -- url     : https://prove2.me/theorems/3c4b3280-3912-41ac-8b32-b420d0e275b1
 -- title:

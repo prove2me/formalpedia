@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_24.Thm_Max3CutHard_theorem_1_1_soundness
 -- name    : Max3CutHard.theorem_1_1_soundness
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:37.927651+00:00
 -- url     : https://prove2.me/theorems/f6245e44-fad1-4c2a-a0ed-e871211e5386
 -- title:

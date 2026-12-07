@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_0f.Thm_GlobalTheory_OrthW_inner_eq_zero_of_eig
 -- name    : GlobalTheory.OrthW.inner_eq_zero_of_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:50.107609+00:00
 -- url     : https://prove2.me/theorems/6f0f1ef7-a976-5321-a6fa-d7afdd150ded

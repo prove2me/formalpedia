@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_39.Def_HybridXorLift_blockParity
 -- name    : HybridXorLift_blockParity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:45.595598+00:00
 -- url     : https://prove2.me/theorems/cf3932f2-387a-48d4-8c89-28ee74c61004
 -- title:

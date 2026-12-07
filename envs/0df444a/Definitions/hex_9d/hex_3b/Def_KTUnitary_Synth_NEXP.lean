@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_3b.Def_KTUnitary_Synth_NEXP
 -- name    : KTUnitary_Synth_NEXP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:24:21.733904+00:00
 -- url     : https://prove2.me/theorems/9d3b2c4a-67b8-4e83-b053-3fa8d3e890bd
 -- title:

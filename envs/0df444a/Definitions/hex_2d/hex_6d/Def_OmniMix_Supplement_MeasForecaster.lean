@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_6d.Def_OmniMix_Supplement_MeasForecaster
 -- name    : OmniMix_Supplement_MeasForecaster
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:32:20.172348+00:00
 -- url     : https://prove2.me/theorems/2d6d0076-978b-4cd4-8964-c2c81a26fbcf
 -- title:

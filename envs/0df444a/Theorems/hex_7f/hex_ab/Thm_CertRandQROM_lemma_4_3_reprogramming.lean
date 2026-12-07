@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_ab.Thm_CertRandQROM_lemma_4_3_reprogramming
 -- name    : CertRandQROM.lemma_4_3_reprogramming
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:34:14.089683+00:00
 -- url     : https://prove2.me/theorems/7fabf6b6-abc9-45d0-98d9-f6ef3ce558ef
 -- title:

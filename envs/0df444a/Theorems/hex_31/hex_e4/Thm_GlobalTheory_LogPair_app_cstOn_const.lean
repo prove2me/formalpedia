@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_e4.Thm_GlobalTheory_LogPair_app_cstOn_const
 -- name    : GlobalTheory.LogPair.app_cstOn_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:10.061128+00:00
 -- url     : https://prove2.me/theorems/31e4d635-fef6-59e8-9df4-e8c1f34cebc4

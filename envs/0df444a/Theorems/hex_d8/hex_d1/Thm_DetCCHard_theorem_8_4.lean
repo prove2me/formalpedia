@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_d1.Thm_DetCCHard_theorem_8_4
 -- name    : DetCCHard.theorem_8_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:30.106641+00:00
 -- url     : https://prove2.me/theorems/d8d16382-898a-4dcf-b296-6ecd094238fe
 -- title:

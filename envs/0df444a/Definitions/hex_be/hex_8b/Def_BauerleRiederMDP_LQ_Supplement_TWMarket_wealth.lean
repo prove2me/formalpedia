@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_8b.Def_BauerleRiederMDP_LQ_Supplement_TWMarket_wealth
 -- name    : BauerleRiederMDP_LQ_Supplement_TWMarket_wealth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:35:56.966158+00:00
 -- url     : https://prove2.me/theorems/be8b1570-344b-53b3-92b0-84dc43840bac
 -- title:

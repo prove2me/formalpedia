@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_a1.Thm_MatrixLewis_lemma_3_16
 -- name    : MatrixLewis.lemma_3_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:15:22.813204+00:00
 -- url     : https://prove2.me/theorems/52a18287-14c9-4439-beb9-725f956ecddc
 -- title:

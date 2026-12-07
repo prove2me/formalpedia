@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_0f.Thm_DynSort_lemma_8
 -- name    : DynSort.lemma_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:48.282394+00:00
 -- url     : https://prove2.me/theorems/ce0f662f-0c03-4168-bace-70509ba3022f
 -- title:

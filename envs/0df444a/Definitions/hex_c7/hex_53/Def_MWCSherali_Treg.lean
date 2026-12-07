@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_53.Def_MWCSherali_Treg
 -- name    : MWCSherali_Treg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:10.861273+00:00
 -- url     : https://prove2.me/theorems/c753048e-5792-45bd-8cc1-4ad30b8e01c1
 -- title:

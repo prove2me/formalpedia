@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_d7.Thm_RevRedSAT_lemma_4_8
 -- name    : RevRedSAT.lemma_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:48:11.164567+00:00
 -- url     : https://prove2.me/theorems/c1d7924d-8a7b-44c0-8c43-3d2e5255a3a7
 -- title:

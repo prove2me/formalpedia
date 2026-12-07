@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_96.Def_StrategicObfuscation_conditionFiveLHS
 -- name    : StrategicObfuscation_conditionFiveLHS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:21.069355+00:00
 -- url     : https://prove2.me/theorems/c496d92f-e91e-46e8-b021-ee6420641012
 -- title:

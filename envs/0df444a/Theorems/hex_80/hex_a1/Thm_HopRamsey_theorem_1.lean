@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_a1.Thm_HopRamsey_theorem_1
 -- name    : HopRamsey.theorem_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:39.099202+00:00
 -- url     : https://prove2.me/theorems/80a10973-e611-4c13-8038-cdf09e0a7c3a
 -- title:

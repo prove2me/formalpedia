@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_18.Thm_DynOracleConn_corollary_3_3
 -- name    : DynOracleConn.corollary_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:52:34.234063+00:00
 -- url     : https://prove2.me/theorems/cc18c570-885c-456e-9adc-259a036ae8d0
 -- title:

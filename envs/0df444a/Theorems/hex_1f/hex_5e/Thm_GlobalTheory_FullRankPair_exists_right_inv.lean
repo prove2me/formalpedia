@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_5e.Thm_GlobalTheory_FullRankPair_exists_right_inv
 -- name    : GlobalTheory.FullRankPair.exists_right_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:09:36.639055+00:00
 -- url     : https://prove2.me/theorems/1f5e010e-2fe7-54d4-bc65-5a89ed774311

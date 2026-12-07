@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_f7.Def_FairShares_shareGuarantee
 -- name    : FairShares_shareGuarantee
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:20.426256+00:00
 -- url     : https://prove2.me/theorems/d4f7a700-d850-4d11-85c5-bcfa9bfb744c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_e8.Def_FairFacilityLoc_cutOutput
 -- name    : FairFacilityLoc_cutOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:49.235131+00:00
 -- url     : https://prove2.me/theorems/f1e817fe-7025-4be8-bacb-9ea9cf062ce3
 -- title:

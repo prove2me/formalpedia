@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_53.Def_RevisitXor_xorPow
 -- name    : RevisitXor_xorPow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:03:31.610024+00:00
 -- url     : https://prove2.me/theorems/d653d25a-56c5-4682-8c70-2f1d3bc515e6
 -- title:

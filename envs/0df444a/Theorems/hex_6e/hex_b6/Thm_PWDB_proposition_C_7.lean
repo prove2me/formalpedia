@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_b6.Thm_PWDB_proposition_C_7
 -- name    : PWDB.proposition_C_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:59.992572+00:00
 -- url     : https://prove2.me/theorems/6eb6868e-c6aa-4acd-95a1-e4da6bc876e2
 -- title:

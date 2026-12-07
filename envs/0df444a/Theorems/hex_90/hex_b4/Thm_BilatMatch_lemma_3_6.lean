@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_b4.Thm_BilatMatch_lemma_3_6
 -- name    : BilatMatch.lemma_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:12:30.993205+00:00
 -- url     : https://prove2.me/theorems/90b48b89-a8f6-4414-a37d-8dc3ee8d2f1e
 -- title:

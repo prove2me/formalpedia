@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_45.Def_EntangledPIR_Supplement_MultiServer
 -- name    : EntangledPIR_Supplement_MultiServer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:28:40.519229+00:00
 -- url     : https://prove2.me/theorems/d645b27b-a8c0-4329-afbd-aeeb82789af6
 -- title:

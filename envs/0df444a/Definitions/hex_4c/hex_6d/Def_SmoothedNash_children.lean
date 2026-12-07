@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_6d.Def_SmoothedNash_children
 -- name    : SmoothedNash_children
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:51:06.957962+00:00
 -- url     : https://prove2.me/theorems/4c6de515-7648-4211-b046-b8b940b8ba78
 -- title:

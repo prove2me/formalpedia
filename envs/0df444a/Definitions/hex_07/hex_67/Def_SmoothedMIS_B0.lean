@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_67.Def_SmoothedMIS_B0
 -- name    : SmoothedMIS_B0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:43.353444+00:00
 -- url     : https://prove2.me/theorems/0767e730-36d2-4a26-bbdd-f3f4b5213ada
 -- title:

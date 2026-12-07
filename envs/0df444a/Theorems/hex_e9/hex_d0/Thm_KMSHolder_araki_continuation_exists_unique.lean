@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_d0.Thm_KMSHolder_araki_continuation_exists_unique
 -- name    : KMSHolder.araki_continuation_exists_unique
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:40:50.752021+00:00
 -- url     : https://prove2.me/theorems/e9d0e63b-f4d0-4b2a-b784-b4f8398ecc6b
 -- title:

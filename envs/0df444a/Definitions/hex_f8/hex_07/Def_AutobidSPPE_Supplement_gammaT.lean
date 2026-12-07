@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_07.Def_AutobidSPPE_Supplement_gammaT
 -- name    : AutobidSPPE_Supplement_gammaT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:00:31.090467+00:00
 -- url     : https://prove2.me/theorems/f8076a74-bfaf-48d1-9611-23f4523edbcf
 -- title:

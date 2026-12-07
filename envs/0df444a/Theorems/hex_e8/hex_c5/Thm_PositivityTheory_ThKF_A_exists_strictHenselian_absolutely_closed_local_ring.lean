@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_c5.Thm_PositivityTheory_ThKF_A_exists_strictHenselian_absolutely_closed_local_ring
 -- name    : PositivityTheory.ThKF.A.exists_strictHenselian_absolutely_closed_local_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:07.432947+00:00
 -- url     : https://prove2.me/theorems/e8c5febb-2fdd-5480-b0f6-b7d10d5f5179

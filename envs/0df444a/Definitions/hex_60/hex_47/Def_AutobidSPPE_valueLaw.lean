@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_47.Def_AutobidSPPE_valueLaw
 -- name    : AutobidSPPE_valueLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:56:49.311939+00:00
 -- url     : https://prove2.me/theorems/60473f59-2b5d-4ba9-8c5d-0dabd4a94e69
 -- title:

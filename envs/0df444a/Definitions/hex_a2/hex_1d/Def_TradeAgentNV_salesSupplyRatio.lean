@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_1d.Def_TradeAgentNV_salesSupplyRatio
 -- name    : TradeAgentNV_salesSupplyRatio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:29:34.074631+00:00
 -- url     : https://prove2.me/theorems/a21dd96f-62ff-448d-993f-348f33c0fd77
 -- title:

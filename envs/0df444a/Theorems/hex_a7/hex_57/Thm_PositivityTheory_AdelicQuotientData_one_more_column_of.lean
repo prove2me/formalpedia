@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_57.Thm_PositivityTheory_AdelicQuotientData_one_more_column_of
 -- name    : PositivityTheory.AdelicQuotientData.one_more_column_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:39.354675+00:00
 -- url     : https://prove2.me/theorems/a757c3d4-6a6e-541d-b183-6a8d54d1a3eb

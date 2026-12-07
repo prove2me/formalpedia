@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_83.Thm_ForgetAlt_ec_double_paths_eq
 -- name    : ForgetAlt.ec_double_paths_eq
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:25:34.05372+00:00
 -- url     : https://prove2.me/theorems/b9839880-9a92-44ba-a020-cf85427a6780
 -- title:

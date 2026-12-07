@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_96.Thm_UpperTheory_GalS_noDouble_of_live
 -- name    : UpperTheory.GalS.noDouble_of_live
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:42.675276+00:00
 -- url     : https://prove2.me/theorems/73969643-42d5-588f-8aa6-c0e6c8693564

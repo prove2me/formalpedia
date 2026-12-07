@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_a0.Def_DeepQOperator_Supplement_Envelope
 -- name    : DeepQOperator_Supplement_Envelope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:39:33.260135+00:00
 -- url     : https://prove2.me/theorems/5ea0038a-5de3-4013-af19-23d6d94ab746
 -- title:

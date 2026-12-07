@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_76.Thm_SmallLossGraph_proof_thm_3_6_item_1
 -- name    : SmallLossGraph.proof_thm_3_6_item_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:55:17.560503+00:00
 -- url     : https://prove2.me/theorems/5176c1b2-3b39-454f-8c5e-0c0564663d7c
 -- title:

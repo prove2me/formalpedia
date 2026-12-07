@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_68.Def_OnlineCAP_nodeSet
 -- name    : OnlineCAP_nodeSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:34.836208+00:00
 -- url     : https://prove2.me/theorems/9668306b-dbcd-4e6a-887a-ae62ccc569ef
 -- title:

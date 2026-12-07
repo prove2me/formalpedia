@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_dd.Def_RandomOrderCRS_ArrivalModel
 -- name    : RandomOrderCRS_ArrivalModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:03.898859+00:00
 -- url     : https://prove2.me/theorems/dcdd16e6-3209-48df-ac2d-3d330c056ec6
 -- title:

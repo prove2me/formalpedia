@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_93.Def_ZKSheafPCP_LacspParams
 -- name    : ZKSheafPCP_LacspParams
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:16:11.349208+00:00
 -- url     : https://prove2.me/theorems/ee939ac4-259a-4ace-8d94-4aa8f5c31eee
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_58.Def_SampleMechDesign_Supplement_unitDemandLotteryParams
 -- name    : SampleMechDesign_Supplement_unitDemandLotteryParams
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:48:00.144204+00:00
 -- url     : https://prove2.me/theorems/f5589d3a-8dce-48ff-a42e-0c012dd8b520
 -- title:

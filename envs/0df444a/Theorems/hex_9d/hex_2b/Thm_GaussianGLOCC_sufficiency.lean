@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_2b.Thm_GaussianGLOCC_sufficiency
 -- name    : GaussianGLOCC.sufficiency
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:25:19.727145+00:00
 -- url     : https://prove2.me/theorems/9d2b2e78-2f82-4e15-8571-dea1e566c67b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_04.Thm_PolytopeSchedPF_display_14
 -- name    : PolytopeSchedPF.display_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:42.223814+00:00
 -- url     : https://prove2.me/theorems/76041999-cc6b-4318-8a41-1bf42cedb9d0
 -- title:

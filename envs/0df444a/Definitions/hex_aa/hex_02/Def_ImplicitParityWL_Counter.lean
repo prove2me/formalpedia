@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_02.Def_ImplicitParityWL_Counter
 -- name    : ImplicitParityWL_Counter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:14:18.564866+00:00
 -- url     : https://prove2.me/theorems/aa027925-c4b1-42c8-b745-ccaa1a2e21a5
 -- title:

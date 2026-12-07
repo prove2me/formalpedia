@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_c2.Thm_AccessibleMaps_dilation_kraus
 -- name    : AccessibleMaps.dilation_kraus
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:03:15.622832+00:00
 -- url     : https://prove2.me/theorems/78c2c22e-ad8e-4414-9d09-138002372ec4
 -- title:

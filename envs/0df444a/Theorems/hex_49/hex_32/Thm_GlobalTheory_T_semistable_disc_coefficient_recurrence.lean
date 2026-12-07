@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_32.Thm_GlobalTheory_T_semistable_disc_coefficient_recurrence
 -- name    : GlobalTheory.T.semistable_disc_coefficient_recurrence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:37:30.761524+00:00
 -- url     : https://prove2.me/theorems/4932a63d-6324-52a0-86f8-366e8f8ba6bd

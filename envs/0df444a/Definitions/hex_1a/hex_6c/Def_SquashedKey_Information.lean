@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_6c.Def_SquashedKey_Information
 -- name    : SquashedKey_Information
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:55.958399+00:00
 -- url     : https://prove2.me/theorems/1a6c7b2f-902b-4ebf-9495-34cde2bf3191
 -- title:

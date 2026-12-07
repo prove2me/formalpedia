@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_42.Thm_TTTSampling_Supplement_theorem_4_1
 -- name    : TTTSampling.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:00:12.241103+00:00
 -- url     : https://prove2.me/theorems/9b42854c-a03c-4c10-9342-5fc3dd0ca7b2
 -- title:

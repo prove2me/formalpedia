@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_c0.Thm_LinfContractionFP_section_3_clipped_extension
 -- name    : LinfContractionFP.section_3_clipped_extension
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:15:17.5122+00:00
 -- url     : https://prove2.me/theorems/7ec0a72f-5b14-4072-9ff7-be98c1737ca2
 -- title:

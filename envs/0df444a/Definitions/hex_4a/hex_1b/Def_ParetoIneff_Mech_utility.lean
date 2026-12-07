@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_1b.Def_ParetoIneff_Mech_utility
 -- name    : ParetoIneff_Mech_utility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:04.032954+00:00
 -- url     : https://prove2.me/theorems/4a1bae80-1867-4659-aac3-010babfa98b2
 -- title:

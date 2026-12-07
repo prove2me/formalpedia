@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_39.Def_MCPoise_auxGraph
 -- name    : MCPoise_auxGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:28:19.151187+00:00
 -- url     : https://prove2.me/theorems/a339ba4a-c30e-4be3-aed8-a172cdd2185c
 -- title:

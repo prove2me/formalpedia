@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_c9.Def_AndOrSched_pN
 -- name    : AndOrSched_pN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:57.800778+00:00
 -- url     : https://prove2.me/theorems/b7c93ec1-2b30-41c9-92be-3951997ab762
 -- title:

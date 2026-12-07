@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_93.Def_RepairSched_Model_backorderRate
 -- name    : RepairSched_Model_backorderRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:50:00.379714+00:00
 -- url     : https://prove2.me/theorems/da93e0fd-afd1-489a-ac65-edeb87c7ce37
 -- title:

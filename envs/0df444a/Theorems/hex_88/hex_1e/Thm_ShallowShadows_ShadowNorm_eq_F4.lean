@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_1e.Thm_ShallowShadows_ShadowNorm_eq_F4
 -- name    : ShallowShadows.ShadowNorm.eq_F4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:23.399848+00:00
 -- url     : https://prove2.me/theorems/881e3ffd-0ded-4c71-8e6e-739051226a21
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_1b.Def_FourierRankQLB_QueryAlg
 -- name    : FourierRankQLB_QueryAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:21.570634+00:00
 -- url     : https://prove2.me/theorems/201b965a-4fee-4511-8f59-80f4ab563878
 -- title:

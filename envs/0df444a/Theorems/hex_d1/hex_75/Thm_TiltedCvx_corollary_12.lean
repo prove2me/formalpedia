@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_75.Thm_TiltedCvx_corollary_12
 -- name    : TiltedCvx.corollary_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:13.43618+00:00
 -- url     : https://prove2.me/theorems/d1759102-57ca-48a4-bebf-c501c22104ca
 -- title:

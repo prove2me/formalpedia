@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_5a.Thm_FunctorialResolution_EmbeddedResolution_isomorphic_embeddedResolutionRuleOfPrincipalization
 -- name    : FunctorialResolution.EmbeddedResolution.isomorphic_embeddedResolutionRuleOfPrincipalization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:25:41.023471+00:00
 -- url     : https://prove2.me/theorems/9d5a205e-af90-5f03-9cd6-2d69506a60fc

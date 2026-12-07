@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_61.Thm_QVolKLS_lemma_3_5
 -- name    : QVolKLS.lemma_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:38:29.507216+00:00
 -- url     : https://prove2.me/theorems/d26140a4-cdec-4d64-9df7-afbce20a114e
 -- title:

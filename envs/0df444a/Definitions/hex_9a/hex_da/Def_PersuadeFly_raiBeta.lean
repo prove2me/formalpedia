@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_da.Def_PersuadeFly_raiBeta
 -- name    : PersuadeFly_raiBeta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:30:55.086158+00:00
 -- url     : https://prove2.me/theorems/9adadd55-e9b9-4636-b8a5-569725cddae8
 -- title:

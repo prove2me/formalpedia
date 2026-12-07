@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_3d.Def_RSCapacity_DecoderIO
 -- name    : RSCapacity_DecoderIO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:27:51.419561+00:00
 -- url     : https://prove2.me/theorems/643d437c-7c97-4398-b14a-ba8413c83bdc
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_98.Thm_GlobalTheory_VacLine_mkPt_eq
 -- name    : GlobalTheory.VacLine.mkPt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:45.846099+00:00
 -- url     : https://prove2.me/theorems/8298f996-165a-5bfd-bc93-c4d1fd8f2aba

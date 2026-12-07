@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_68.Thm_CommitFrontRun_proposition_2
 -- name    : CommitFrontRun.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:29.596988+00:00
 -- url     : https://prove2.me/theorems/df681906-7ca4-4f90-9553-5337d59f31b9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_38.Def_OmniMix_Supplement_IsAlg1Run
 -- name    : OmniMix_Supplement_IsAlg1Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:36:55.980197+00:00
 -- url     : https://prove2.me/theorems/b238db23-24b6-4853-b560-9100972e4bf1
 -- title:

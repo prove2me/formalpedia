@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_18.Def_BaconThesis_Multilevel_Gmat
 -- name    : BaconThesis_Multilevel_Gmat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:36:39.287543+00:00
 -- url     : https://prove2.me/theorems/c818c4af-bcf1-496c-99bc-d4a908112ee8
 -- title:

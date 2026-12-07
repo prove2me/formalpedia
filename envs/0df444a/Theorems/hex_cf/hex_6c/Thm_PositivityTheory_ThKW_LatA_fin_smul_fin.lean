@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_6c.Thm_PositivityTheory_ThKW_LatA_fin_smul_fin
 -- name    : PositivityTheory.ThKW.LatA.fin_smul_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:45:16.108115+00:00
 -- url     : https://prove2.me/theorems/cf6ccd2c-325a-5049-9129-4b5f3eefa4c2

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_f1.Thm_SATotalCoeffLB_theorem_3
 -- name    : SATotalCoeffLB.theorem_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:21:39.969107+00:00
 -- url     : https://prove2.me/theorems/69f1288d-1abe-48b3-af98-6f176db87530
 -- title:

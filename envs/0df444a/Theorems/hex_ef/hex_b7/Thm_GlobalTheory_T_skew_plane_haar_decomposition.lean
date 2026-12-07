@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b7.Thm_GlobalTheory_T_skew_plane_haar_decomposition
 -- name    : GlobalTheory.T.skew_plane_haar_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:00:12.108375+00:00
 -- url     : https://prove2.me/theorems/efb7f93c-5450-552d-95b8-bf8ef0b85e4a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_6c.Def_OrderedExperts_rank
 -- name    : OrderedExperts_rank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:40.649971+00:00
 -- url     : https://prove2.me/theorems/ec6cf83d-28f6-4583-b83c-87bf536052a3
 -- title:

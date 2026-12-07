@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_77.Def_TightClock_Supplement_ClockProg_react
 -- name    : TightClock_Supplement_ClockProg_react
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:03:42.703457+00:00
 -- url     : https://prove2.me/theorems/c777690c-540a-4234-bf41-4cc9105edff7
 -- title:

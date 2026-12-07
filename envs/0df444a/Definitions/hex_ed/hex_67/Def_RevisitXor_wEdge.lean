@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_67.Def_RevisitXor_wEdge
 -- name    : RevisitXor_wEdge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:06.839317+00:00
 -- url     : https://prove2.me/theorems/ed675443-16a8-4db3-8d92-4c3da2db8a50
 -- title:

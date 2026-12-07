@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_89.Thm_SpikyCVP_eq_3_3
 -- name    : SpikyCVP.eq_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:49:58.840507+00:00
 -- url     : https://prove2.me/theorems/12891cb0-21d6-4747-9609-01e8092ff8ea
 -- title:

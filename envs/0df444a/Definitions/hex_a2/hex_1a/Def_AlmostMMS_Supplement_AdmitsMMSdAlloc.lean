@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_1a.Def_AlmostMMS_Supplement_AdmitsMMSdAlloc
 -- name    : AlmostMMS_Supplement_AdmitsMMSdAlloc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:27:48.008924+00:00
 -- url     : https://prove2.me/theorems/a21a8947-e1d3-4f17-bac7-c3fed84f4d9e
 -- title:

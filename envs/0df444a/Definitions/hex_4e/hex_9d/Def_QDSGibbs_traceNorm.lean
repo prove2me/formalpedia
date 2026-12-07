@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_9d.Def_QDSGibbs_traceNorm
 -- name    : QDSGibbs_traceNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:33:17.292381+00:00
 -- url     : https://prove2.me/theorems/4e9dc903-719a-49fd-8425-a95c2c876e17
 -- title:

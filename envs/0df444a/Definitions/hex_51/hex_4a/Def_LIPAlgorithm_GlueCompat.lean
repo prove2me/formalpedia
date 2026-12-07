@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_4a.Def_LIPAlgorithm_GlueCompat
 -- name    : LIPAlgorithm_GlueCompat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:38.277202+00:00
 -- url     : https://prove2.me/theorems/514a524e-44a5-454f-9a53-cd42ea9a2267
 -- title:

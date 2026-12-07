@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_db.Def_ArgmaxDeFinetti_supportFn
 -- name    : ArgmaxDeFinetti_supportFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:20.597833+00:00
 -- url     : https://prove2.me/theorems/4adb4153-e038-465a-9a8d-5977894979ab
 -- title:

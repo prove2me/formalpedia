@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_85.Def_LEDPCount_IsLocalRandomizer
 -- name    : LEDPCount_IsLocalRandomizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:05:39.99984+00:00
 -- url     : https://prove2.me/theorems/0d85d853-f466-4a06-9fb9-48bd3416fc2a
 -- title:

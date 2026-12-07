@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_a3.Thm_PRUPermLayer_Supplement_theorem_1_3
 -- name    : PRUPermLayer.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:40:55.000002+00:00
 -- url     : https://prove2.me/theorems/87a3dca5-62d2-4176-b778-da2540be698c
 -- title:

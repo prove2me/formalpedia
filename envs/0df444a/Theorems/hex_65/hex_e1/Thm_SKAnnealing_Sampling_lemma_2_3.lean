@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_e1.Thm_SKAnnealing_Sampling_lemma_2_3
 -- name    : SKAnnealing.Sampling.lemma_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:18:16.011198+00:00
 -- url     : https://prove2.me/theorems/65e11c92-a8a9-442a-ba6b-664da33b93ee
 -- title:

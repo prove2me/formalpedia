@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_05.Def_VertexSampleCSP_DeltaS
 -- name    : VertexSampleCSP_DeltaS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:44.364314+00:00
 -- url     : https://prove2.me/theorems/a905d213-aaf2-4fca-b417-2de9ba1fe451
 -- title:

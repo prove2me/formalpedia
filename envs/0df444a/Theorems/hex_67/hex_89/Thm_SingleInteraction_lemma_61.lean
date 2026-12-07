@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_89.Thm_SingleInteraction_lemma_61
 -- name    : SingleInteraction.lemma_61
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:01.361198+00:00
 -- url     : https://prove2.me/theorems/67891dac-1ae8-4fd5-93c0-6cf87662e73f
 -- title:

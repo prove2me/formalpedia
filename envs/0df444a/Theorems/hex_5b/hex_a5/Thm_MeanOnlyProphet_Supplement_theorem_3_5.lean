@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_a5.Thm_MeanOnlyProphet_Supplement_theorem_3_5
 -- name    : MeanOnlyProphet.Supplement.theorem_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:28:49.386839+00:00
 -- url     : https://prove2.me/theorems/5ba562b0-18d5-4db2-8a25-723387750f78
 -- title:

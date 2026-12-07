@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_5c.Def_FixedPriceTrade_Supplement_deltaSharp
 -- name    : FixedPriceTrade_Supplement_deltaSharp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:14:57.831447+00:00
 -- url     : https://prove2.me/theorems/435cdc4f-88cd-49e7-a1d1-832c241d2041
 -- title:

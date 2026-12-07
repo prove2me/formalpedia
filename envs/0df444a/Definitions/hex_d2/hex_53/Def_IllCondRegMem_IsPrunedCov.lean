@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_53.Def_IllCondRegMem_IsPrunedCov
 -- name    : IllCondRegMem_IsPrunedCov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:54:47.8536+00:00
 -- url     : https://prove2.me/theorems/d2531509-be52-43a7-bcd0-1cdd0c20e04c
 -- title:

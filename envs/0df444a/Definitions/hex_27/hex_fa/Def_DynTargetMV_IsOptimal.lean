@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_fa.Def_DynTargetMV_IsOptimal
 -- name    : DynTargetMV_IsOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:19.700978+00:00
 -- url     : https://prove2.me/theorems/27fa5ac5-6d6d-4c3c-90ed-4d3b320e0177
 -- title:

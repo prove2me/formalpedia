@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_83.Def_InflMaxAdapt_ConnSet
 -- name    : InflMaxAdapt_ConnSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:20.991063+00:00
 -- url     : https://prove2.me/theorems/87833da9-4782-4bb1-99f5-855060bfb388
 -- title:

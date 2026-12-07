@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_79.Def_MaxMinFracSched_Supplement_runOp
 -- name    : MaxMinFracSched_Supplement_runOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:18:45.043004+00:00
 -- url     : https://prove2.me/theorems/fd79c2b5-ccd3-49a0-8f3f-4927ca607a5e
 -- title:

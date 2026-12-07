@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_60.Thm_QuasiStrictNE_qsne_mem_ppad
 -- name    : QuasiStrictNE.qsne_mem_ppad
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:11:04.340419+00:00
 -- url     : https://prove2.me/theorems/1760a8f8-58d2-4743-aa8d-36e5f38f7e88
 -- title:

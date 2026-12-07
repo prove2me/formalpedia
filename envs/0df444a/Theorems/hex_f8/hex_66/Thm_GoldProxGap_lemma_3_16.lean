@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_66.Thm_GoldProxGap_lemma_3_16
 -- name    : GoldProxGap.lemma_3_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:12.646217+00:00
 -- url     : https://prove2.me/theorems/f8664aec-a734-441f-a82d-68378b2de7b2
 -- title:

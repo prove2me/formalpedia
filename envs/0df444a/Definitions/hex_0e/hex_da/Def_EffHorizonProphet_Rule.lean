@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_da.Def_EffHorizonProphet_Rule
 -- name    : EffHorizonProphet_Rule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:45.024178+00:00
 -- url     : https://prove2.me/theorems/0eda1ebe-761a-49f7-bb76-473af0bb7adb
 -- title:

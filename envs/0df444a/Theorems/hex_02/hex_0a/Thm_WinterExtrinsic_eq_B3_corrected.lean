@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_0a.Thm_WinterExtrinsic_eq_B3_corrected
 -- name    : WinterExtrinsic.eq_B3_corrected
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:18:09.406575+00:00
 -- url     : https://prove2.me/theorems/020a3585-218e-46af-8c99-04b30c4dac4b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_a4.Def_ImpuritySim_Model
 -- name    : ImpuritySim_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:31:21.147203+00:00
 -- url     : https://prove2.me/theorems/1ca47743-5560-416c-a099-a7a4b21ad255
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_8b.Thm_GlobalTheory_ThetaLevel_periodic_level
 -- name    : GlobalTheory.ThetaLevel.periodic_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:58:52.909173+00:00
 -- url     : https://prove2.me/theorems/f08b90c9-7edc-555e-87d2-604dac298c30

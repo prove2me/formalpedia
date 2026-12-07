@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_d8.Thm_WeaklyCoupledDP_theorem_4_1
 -- name    : WeaklyCoupledDP.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:14:34.020233+00:00
 -- url     : https://prove2.me/theorems/dcd894f8-b0ac-4464-a076-a3d3093a40f9
 -- title:

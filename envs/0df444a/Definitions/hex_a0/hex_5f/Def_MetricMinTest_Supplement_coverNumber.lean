@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_5f.Def_MetricMinTest_Supplement_coverNumber
 -- name    : MetricMinTest_Supplement_coverNumber
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:33:30.238252+00:00
 -- url     : https://prove2.me/theorems/a05fb2dd-c401-4f8c-b6c6-eee39ab53a1b
 -- title:

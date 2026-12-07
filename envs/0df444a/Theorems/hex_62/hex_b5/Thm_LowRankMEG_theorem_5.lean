@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_b5.Thm_LowRankMEG_theorem_5
 -- name    : LowRankMEG.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:53:10.921543+00:00
 -- url     : https://prove2.me/theorems/62b54d0f-53ec-476b-953e-718866534f20
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_4e.Thm_GlobalTheory_NuGood_not_root_of_unity
 -- name    : GlobalTheory.NuGood.not_root_of_unity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:55:26.677489+00:00
 -- url     : https://prove2.me/theorems/cb4ee663-14c1-52db-91c3-7e2400856821

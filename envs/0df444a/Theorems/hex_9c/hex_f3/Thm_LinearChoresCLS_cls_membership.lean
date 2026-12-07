@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_f3.Thm_LinearChoresCLS_cls_membership
 -- name    : LinearChoresCLS.cls_membership
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:48:17.444502+00:00
 -- url     : https://prove2.me/theorems/9cf38925-8549-4141-bc4c-6c735dd3dda0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_08.Thm_QuerySampleRev_Supplement_theorem_39
 -- name    : QuerySampleRev.Supplement.theorem_39
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:25:57.343473+00:00
 -- url     : https://prove2.me/theorems/5908a0e4-09c0-4937-8a14-df4e79b7f778
 -- title:

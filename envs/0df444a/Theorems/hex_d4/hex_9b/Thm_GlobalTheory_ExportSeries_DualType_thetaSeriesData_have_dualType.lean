@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_9b.Thm_GlobalTheory_ExportSeries_DualType_thetaSeriesData_have_dualType
 -- name    : GlobalTheory.ExportSeries.DualType.thetaSeriesData_have_dualType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:43:20.101207+00:00
 -- url     : https://prove2.me/theorems/d49b32a5-4c6e-5fbf-8920-564a49136beb

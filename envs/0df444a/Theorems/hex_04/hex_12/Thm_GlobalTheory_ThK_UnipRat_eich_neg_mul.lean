@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_12.Thm_GlobalTheory_ThK_UnipRat_eich_neg_mul
 -- name    : GlobalTheory.ThK.UnipRat.eich_neg_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:29.338211+00:00
 -- url     : https://prove2.me/theorems/0412bc19-1877-5eda-8e29-b49a98cca0eb

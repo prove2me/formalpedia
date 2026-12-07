@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_74.Def_IntADSat_IsTopSepListing
 -- name    : IntADSat_IsTopSepListing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:28.73653+00:00
 -- url     : https://prove2.me/theorems/3d747116-b87a-47ca-b867-b753a4307411
 -- title:

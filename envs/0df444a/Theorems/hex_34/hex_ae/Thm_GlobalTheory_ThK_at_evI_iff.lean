@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_ae.Thm_GlobalTheory_ThK_at_evI_iff
 -- name    : GlobalTheory.ThK.at_evI_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:56.199855+00:00
 -- url     : https://prove2.me/theorems/34ae595b-fbca-57fb-9080-cb440abe68d3

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_24.Thm_IDEPoA_lemma_3_6
 -- name    : IDEPoA.lemma_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:24.966146+00:00
 -- url     : https://prove2.me/theorems/fa2460ce-bff0-4f09-8024-877bd9a7d710
 -- title:

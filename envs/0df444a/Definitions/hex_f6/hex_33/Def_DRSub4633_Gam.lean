@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_33.Def_DRSub4633_Gam
 -- name    : DRSub4633_Gam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:17.862075+00:00
 -- url     : https://prove2.me/theorems/f6335aa6-8de2-42ee-9735-92e0710a9fee
 -- title:

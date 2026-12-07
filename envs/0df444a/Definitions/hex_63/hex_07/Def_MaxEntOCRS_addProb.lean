@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_07.Def_MaxEntOCRS_addProb
 -- name    : MaxEntOCRS_addProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:24.251771+00:00
 -- url     : https://prove2.me/theorems/63077f11-6439-4b1b-935b-e9edceddfd10
 -- title:

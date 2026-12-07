@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_6a.Thm_KallMayerSLP_NormalCC_theorem_2_7
 -- name    : KallMayerSLP.NormalCC.theorem_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:59.729513+00:00
 -- url     : https://prove2.me/theorems/e16acdb1-7508-4ef5-a05a-dfd5d6b64943
 -- title:

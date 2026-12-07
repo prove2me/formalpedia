@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_6c.Thm_CEPolytopeHard_eq_18
 -- name    : CEPolytopeHard.eq_18
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:30.017637+00:00
 -- url     : https://prove2.me/theorems/5b6c31ea-84bf-46dc-98a6-d0ab820f985f
 -- title:

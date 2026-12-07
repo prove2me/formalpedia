@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_9e.Def_KawasakiSOS_Threshold_transfer
 -- name    : KawasakiSOS_Threshold_transfer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:43.136306+00:00
 -- url     : https://prove2.me/theorems/759e6be8-46ee-488f-a30f-f1531b8e3fbd
 -- title:

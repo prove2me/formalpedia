@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_cd.Def_PartPredAlloc_expect
 -- name    : PartPredAlloc_expect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:21.989985+00:00
 -- url     : https://prove2.me/theorems/89cdb0a3-738d-4a68-b10b-3d9b7a9bc0cc
 -- title:

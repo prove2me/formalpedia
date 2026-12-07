@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_60.Thm_GlobalTheory_CompanionTheory_HCRep_exists_aeval_lapOp_eq_zero
 -- name    : GlobalTheory.CompanionTheory.HCRep.exists_aeval_lapOp_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:15:26.7375+00:00
 -- url     : https://prove2.me/theorems/ca60b456-e181-5877-891f-7675d155bfb2

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_94.Def_DesignTest_Supplement_CAC
 -- name    : DesignTest_Supplement_CAC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:05:53.778062+00:00
 -- url     : https://prove2.me/theorems/6094914f-c645-41dd-a87f-3e4000dbaffc
 -- title:

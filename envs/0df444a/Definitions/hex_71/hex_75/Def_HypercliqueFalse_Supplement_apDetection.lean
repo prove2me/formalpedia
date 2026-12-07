@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_75.Def_HypercliqueFalse_Supplement_apDetection
 -- name    : HypercliqueFalse_Supplement_apDetection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:31:49.108508+00:00
 -- url     : https://prove2.me/theorems/7175283b-a91d-48ad-ac20-9f99d27d27f3
 -- title:

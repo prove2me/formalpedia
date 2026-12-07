@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_7e.Thm_LearnVsOpt_claim_6_4
 -- name    : LearnVsOpt.claim_6_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:24.066954+00:00
 -- url     : https://prove2.me/theorems/9e7e6c02-2839-425f-b570-d5df34fa7674
 -- title:

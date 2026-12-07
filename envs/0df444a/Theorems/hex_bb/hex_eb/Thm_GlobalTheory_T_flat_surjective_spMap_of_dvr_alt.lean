@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_eb.Thm_GlobalTheory_T_flat_surjective_spMap_of_dvr_alt
 -- name    : GlobalTheory.T.flat_surjective_spMap_of_dvr_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:34.884137+00:00
 -- url     : https://prove2.me/theorems/bbeb01e8-0b89-56ae-861f-9735bf344d66

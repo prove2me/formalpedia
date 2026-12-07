@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_5a.Thm_PositivityTheory_SiegelWeilFormula_Gunr_almostGood_ofE
 -- name    : PositivityTheory.SiegelWeilFormula.Gunr.almostGood_ofE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:23.575102+00:00
 -- url     : https://prove2.me/theorems/e05a90d3-b173-5254-8291-e6ebff13433b

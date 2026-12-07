@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_25.Thm_RecoveringBandits_claim_2
 -- name    : RecoveringBandits.claim_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:55:24.100404+00:00
 -- url     : https://prove2.me/theorems/ab256e60-c89b-4950-80bb-f165b7f7edc0
 -- title:

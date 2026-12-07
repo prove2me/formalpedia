@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_e1.Def_ReservationPolicy_Params_sZero
 -- name    : ReservationPolicy_Params_sZero
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:39.376119+00:00
 -- url     : https://prove2.me/theorems/59e1195e-1ced-476d-9d75-e3be3643f75b
 -- title:

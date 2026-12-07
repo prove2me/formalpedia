@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_90.Def_RobustFracMP_optFL
 -- name    : RobustFracMP_optFL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:59:12.546107+00:00
 -- url     : https://prove2.me/theorems/8c90df59-1a6f-4145-8e9f-414e69c25886
 -- title:

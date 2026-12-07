@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_3a.Def_EnvelopeMSLP_genMatrix
 -- name    : EnvelopeMSLP_genMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:40.309778+00:00
 -- url     : https://prove2.me/theorems/023aa3cc-6eda-4ef8-951f-097671f12d9e
 -- title:

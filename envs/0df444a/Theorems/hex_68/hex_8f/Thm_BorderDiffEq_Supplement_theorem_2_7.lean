@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_8f.Thm_BorderDiffEq_Supplement_theorem_2_7
 -- name    : BorderDiffEq.Supplement.theorem_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:58:28.696194+00:00
 -- url     : https://prove2.me/theorems/688fa7df-525d-4325-a290-728cc213c96c
 -- title:

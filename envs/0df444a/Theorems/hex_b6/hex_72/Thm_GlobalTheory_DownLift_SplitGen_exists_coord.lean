@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_72.Thm_GlobalTheory_DownLift_SplitGen_exists_coord
 -- name    : GlobalTheory.DownLift.SplitGen.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:38.623167+00:00
 -- url     : https://prove2.me/theorems/b672ddfb-fc81-5518-b65d-4331cb70838a

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_47.Thm_FairFacilityLoc_theorem_1_1_upper_bound
 -- name    : FairFacilityLoc.theorem_1_1_upper_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:14:20.251808+00:00
 -- url     : https://prove2.me/theorems/16476ccf-46f4-44d5-bd9c-4e886c44a289
 -- title:

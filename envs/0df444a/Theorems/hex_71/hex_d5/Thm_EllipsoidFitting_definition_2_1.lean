@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_d5.Thm_EllipsoidFitting_definition_2_1
 -- name    : EllipsoidFitting.definition_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:29.163993+00:00
 -- url     : https://prove2.me/theorems/71d536d8-191a-4c79-9069-ab9ab3a37f5a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_44.Def_GyoriLovasz_PT
 -- name    : GyoriLovasz_PT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:11.703593+00:00
 -- url     : https://prove2.me/theorems/39441984-d601-4038-a0e0-c9a00ae03140
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_ed.Def_AgnosticTNS_Supplement_rerouteGraph
 -- name    : AgnosticTNS_Supplement_rerouteGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:33:55.011917+00:00
 -- url     : https://prove2.me/theorems/f1ed109e-bbde-4e3f-a9a8-0058abac46a5
 -- title:

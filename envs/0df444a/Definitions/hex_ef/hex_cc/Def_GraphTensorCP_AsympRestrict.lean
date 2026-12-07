@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_cc.Def_GraphTensorCP_AsympRestrict
 -- name    : GraphTensorCP_AsympRestrict
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:15.706147+00:00
 -- url     : https://prove2.me/theorems/efccddd8-e6c7-40cb-8741-da3b67403ecc
 -- title:

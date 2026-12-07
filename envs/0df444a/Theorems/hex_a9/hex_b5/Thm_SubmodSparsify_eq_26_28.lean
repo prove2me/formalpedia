@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_b5.Thm_SubmodSparsify_eq_26_28
 -- name    : SubmodSparsify.eq_26_28
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:32.349005+00:00
 -- url     : https://prove2.me/theorems/a9b553a5-2a53-4ea8-b6d0-7b724f600863
 -- title:

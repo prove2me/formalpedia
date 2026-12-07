@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_cd.Def_CommitFrontRun_Model_payoffA
 -- name    : CommitFrontRun_Model_payoffA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:17.857477+00:00
 -- url     : https://prove2.me/theorems/32cda703-da3a-4fdf-a6fa-d101e31a2bd2
 -- title:

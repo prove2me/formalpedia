@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_9b.Thm_RandomLPIPM_Supplement_theorem_4_1
 -- name    : RandomLPIPM.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:52:17.967027+00:00
 -- url     : https://prove2.me/theorems/039b9b0b-b413-427a-a339-013a8a2b69f4
 -- title:

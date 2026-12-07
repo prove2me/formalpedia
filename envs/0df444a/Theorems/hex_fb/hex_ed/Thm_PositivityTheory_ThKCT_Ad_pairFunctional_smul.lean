@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_ed.Thm_PositivityTheory_ThKCT_Ad_pairFunctional_smul
 -- name    : PositivityTheory.ThKCT.Ad.pairFunctional_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:48.536193+00:00
 -- url     : https://prove2.me/theorems/fbed5dfc-db4f-55ae-a4af-092ef6d03439

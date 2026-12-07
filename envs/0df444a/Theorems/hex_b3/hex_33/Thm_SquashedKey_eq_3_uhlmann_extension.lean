@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_33.Thm_SquashedKey_eq_3_uhlmann_extension
 -- name    : SquashedKey.eq_3_uhlmann_extension
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:57.080748+00:00
 -- url     : https://prove2.me/theorems/b3331862-4059-4f32-9f13-5ba5ecbdfc79
 -- title:

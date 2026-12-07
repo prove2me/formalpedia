@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ac.Thm_GlobalTheory_DownLift_SplitGen_invForm_om
 -- name    : GlobalTheory.DownLift.SplitGen.invForm_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:29.340537+00:00
 -- url     : https://prove2.me/theorems/90acaa2a-6e38-56eb-8b1a-ceaf2e3f5904

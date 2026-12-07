@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_a0.Thm_GlobalTheory_SplitDblPar_shear_diagCols
 -- name    : GlobalTheory.SplitDblPar.shear_diagCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:25.20765+00:00
 -- url     : https://prove2.me/theorems/c4a0d287-3337-5554-b2a3-8554cfe1b96b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_10.Thm_GlobalTheory_BRing_unit_coprime
 -- name    : GlobalTheory.BRing.unit_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:57.619173+00:00
 -- url     : https://prove2.me/theorems/fa107648-e75b-576c-968f-b3929742c13b

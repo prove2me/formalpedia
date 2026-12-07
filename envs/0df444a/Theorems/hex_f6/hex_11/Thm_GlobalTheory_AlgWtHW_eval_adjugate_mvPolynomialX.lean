@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_11.Thm_GlobalTheory_AlgWtHW_eval_adjugate_mvPolynomialX
 -- name    : GlobalTheory.AlgWtHW.eval_adjugate_mvPolynomialX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:20:11.160791+00:00
 -- url     : https://prove2.me/theorems/f6113c02-5f7c-5824-a590-2f79008bfab9

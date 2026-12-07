@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_00.Thm_ProphetMatchingEFGT_ex_ante_reduction
 -- name    : ProphetMatchingEFGT.ex_ante_reduction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:56.747221+00:00
 -- url     : https://prove2.me/theorems/81001d31-aeba-4bbf-9eaf-1f2f85afc884
 -- title:

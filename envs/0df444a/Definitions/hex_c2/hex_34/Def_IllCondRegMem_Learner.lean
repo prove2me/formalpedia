@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_34.Def_IllCondRegMem_Learner
 -- name    : IllCondRegMem_Learner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:43.982796+00:00
 -- url     : https://prove2.me/theorems/c234d400-290a-4f3a-9474-e0567b41a77b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_2f.Thm_RandomRateMSQ_theorem_5_martingale_limits
 -- name    : RandomRateMSQ.theorem_5_martingale_limits
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:28:24.777621+00:00
 -- url     : https://prove2.me/theorems/312ffadc-79bc-4421-a68c-f20747899484
 -- title:

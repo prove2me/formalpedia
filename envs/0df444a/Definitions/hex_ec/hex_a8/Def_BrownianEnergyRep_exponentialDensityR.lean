@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_a8.Def_BrownianEnergyRep_exponentialDensityR
 -- name    : BrownianEnergyRep_exponentialDensityR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:04:15.095291+00:00
 -- url     : https://prove2.me/theorems/eca8ba14-31ac-49d4-ba9b-80686d0a9cb4
 -- title:

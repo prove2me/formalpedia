@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_f5.Def_CongruencyTU_Network
 -- name    : CongruencyTU_Network
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:02.005977+00:00
 -- url     : https://prove2.me/theorems/9af5e9ed-c25d-40a8-b2c4-264612bdea05
 -- title:

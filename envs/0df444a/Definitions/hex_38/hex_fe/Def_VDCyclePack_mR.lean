@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_fe.Def_VDCyclePack_mR
 -- name    : VDCyclePack_mR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:12.589231+00:00
 -- url     : https://prove2.me/theorems/38fe0c9d-102c-4b86-a90f-cde96a84db51
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_69.Thm_NoPerfectRandComp_eq_29
 -- name    : NoPerfectRandComp.eq_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:48:29.222111+00:00
 -- url     : https://prove2.me/theorems/576937fc-5d75-43e8-9603-5119a1e3ee83
 -- title:

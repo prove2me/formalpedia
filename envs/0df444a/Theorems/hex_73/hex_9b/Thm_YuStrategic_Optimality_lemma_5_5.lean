@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_9b.Thm_YuStrategic_Optimality_lemma_5_5
 -- name    : YuStrategic.Optimality.lemma_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:23:08.717538+00:00
 -- url     : https://prove2.me/theorems/739b57d7-35d5-4676-ab70-f8ffbf9b1f65
 -- title:

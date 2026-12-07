@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_d0.Def_PelagicFF_rademacherLaw
 -- name    : PelagicFF_rademacherLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:54:47.553197+00:00
 -- url     : https://prove2.me/theorems/28d075eb-becd-4c06-b1a7-403e40ca3760
 -- title:

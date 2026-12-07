@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_de.Thm_QVolTransducer_Supplement_theorem_3_8
 -- name    : QVolTransducer.Supplement.theorem_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:39:38.82963+00:00
 -- url     : https://prove2.me/theorems/e4de5e83-1d7d-4bd1-a597-727a181bf671
 -- title:

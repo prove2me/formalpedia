@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_a4.Thm_P2M_GlobalTheory_ConjFinArch_eInf_mul__bd92745d92da
 -- name    : P2M_GlobalTheory_ConjFinArch_eInf_mul__bd92745d92da
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:05.643476+00:00
 -- url     : https://prove2.me/theorems/efa460cf-1fe3-586b-a73f-c8285adad6e1

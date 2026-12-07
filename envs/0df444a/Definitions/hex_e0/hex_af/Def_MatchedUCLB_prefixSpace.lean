@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_af.Def_MatchedUCLB_prefixSpace
 -- name    : MatchedUCLB_prefixSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:43.762891+00:00
 -- url     : https://prove2.me/theorems/e0afc065-a05f-4fe0-9298-0681179cdc92
 -- title:

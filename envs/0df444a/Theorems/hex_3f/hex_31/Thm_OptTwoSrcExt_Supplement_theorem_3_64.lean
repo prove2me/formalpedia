@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_31.Thm_OptTwoSrcExt_Supplement_theorem_3_64
 -- name    : OptTwoSrcExt.Supplement.theorem_3_64
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:41:20.285987+00:00
 -- url     : https://prove2.me/theorems/3f31ae1e-488d-4cac-9534-69bd805d9686
 -- title:

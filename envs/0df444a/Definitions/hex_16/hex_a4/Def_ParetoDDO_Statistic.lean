@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_a4.Def_ParetoDDO_Statistic
 -- name    : ParetoDDO_Statistic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:07.893972+00:00
 -- url     : https://prove2.me/theorems/16a41324-806f-4a4a-8a33-85843fb897aa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_c1.Def_MinSumClust_alg5
 -- name    : MinSumClust_alg5
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:46.398376+00:00
 -- url     : https://prove2.me/theorems/59c18ba1-20af-4a9b-80f1-984da53842fe
 -- title:

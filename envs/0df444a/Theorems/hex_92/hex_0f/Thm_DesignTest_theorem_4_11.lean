@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_0f.Thm_DesignTest_theorem_4_11
 -- name    : DesignTest.theorem_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:12:34.319659+00:00
 -- url     : https://prove2.me/theorems/920f0d7c-4803-4006-ad1a-c5d2d0e89088
 -- title:

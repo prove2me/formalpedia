@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_d5.Thm_PositivityTheory_Rg_Sw_Glob_VacJ_rot_gen
 -- name    : PositivityTheory.Rg.Sw.Glob.VacJ.rot_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:14:48.037663+00:00
 -- url     : https://prove2.me/theorems/1dd51d74-3924-5b34-94c1-8f42da145a89

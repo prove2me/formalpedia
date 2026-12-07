@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_17.Def_AvgValueAlloc_coinTape
 -- name    : AvgValueAlloc_coinTape
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:24.32463+00:00
 -- url     : https://prove2.me/theorems/e0177181-3474-4af8-af7b-9d44696c038a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_21.Def_PlatformCournot_AffineDemand
 -- name    : PlatformCournot_AffineDemand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:20.637195+00:00
 -- url     : https://prove2.me/theorems/9b210298-bc10-4ffb-9690-3a64baabe4f7
 -- title:

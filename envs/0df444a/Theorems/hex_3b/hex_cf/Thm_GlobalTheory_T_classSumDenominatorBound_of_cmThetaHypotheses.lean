@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_cf.Thm_GlobalTheory_T_classSumDenominatorBound_of_cmThetaHypotheses
 -- name    : GlobalTheory.T.classSumDenominatorBound_of_cmThetaHypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:16:32.602628+00:00
 -- url     : https://prove2.me/theorems/3bcfd6c1-9eda-50ed-b28e-e5bb4c22343c

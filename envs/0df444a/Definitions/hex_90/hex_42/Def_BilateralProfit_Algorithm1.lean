@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_42.Def_BilateralProfit_Algorithm1
 -- name    : BilateralProfit_Algorithm1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:52.659004+00:00
 -- url     : https://prove2.me/theorems/90428844-c000-4262-80c0-55d5148ce6e4
 -- title:

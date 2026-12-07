@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_22.Thm_OmniMix_eq_15
 -- name    : OmniMix.eq_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:31.550208+00:00
 -- url     : https://prove2.me/theorems/1c22c111-866b-4465-8e91-eccd985e5914
 -- title:

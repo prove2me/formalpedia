@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_8f.Thm_DepthOptQC_Synth_Supplement_theorem_15
 -- name    : DepthOptQC.Synth.Supplement.theorem_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:53:07.965461+00:00
 -- url     : https://prove2.me/theorems/fb8fa3a6-3054-43f5-924f-53f1e9f041fb
 -- title:

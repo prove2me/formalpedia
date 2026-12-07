@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_ac.Thm_SinkhornHall_Supplement_theorem_3_4
 -- name    : SinkhornHall.Supplement.theorem_3_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:09:19.638791+00:00
 -- url     : https://prove2.me/theorems/6dac635a-f78f-5635-8406-1ec882887944
 -- title:

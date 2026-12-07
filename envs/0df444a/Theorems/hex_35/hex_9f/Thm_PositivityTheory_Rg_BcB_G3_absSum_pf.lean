@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_9f.Thm_PositivityTheory_Rg_BcB_G3_absSum_pf
 -- name    : PositivityTheory.Rg.BcB.G3.absSum_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:01.969255+00:00
 -- url     : https://prove2.me/theorems/359fdd47-49d0-5462-bc53-663fd7d856cf

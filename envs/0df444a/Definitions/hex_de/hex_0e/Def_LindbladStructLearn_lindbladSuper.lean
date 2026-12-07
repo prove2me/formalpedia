@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_0e.Def_LindbladStructLearn_lindbladSuper
 -- name    : LindbladStructLearn_lindbladSuper
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:07.931512+00:00
 -- url     : https://prove2.me/theorems/de0ef9e7-70d5-4ceb-8de5-57f675f41988
 -- title:

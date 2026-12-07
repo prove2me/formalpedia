@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_08.Def_SeededShannon_ZeroBitPRC
 -- name    : SeededShannon_ZeroBitPRC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:44:55.272203+00:00
 -- url     : https://prove2.me/theorems/9708b6db-fe8e-47e5-bd2e-8b79f4ce265a
 -- title:

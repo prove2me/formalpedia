@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_11.Def_RobustMultiStop_prevIdx
 -- name    : RobustMultiStop_prevIdx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:53.019296+00:00
 -- url     : https://prove2.me/theorems/0511597d-cabc-4939-b688-5d0bdc2cb496
 -- title:

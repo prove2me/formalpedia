@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_dd.Def_PRUPermLayer_lambdaPlus
 -- name    : PRUPermLayer_lambdaPlus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:27:27.418685+00:00
 -- url     : https://prove2.me/theorems/8cdd867b-8f4e-45db-a01a-0b36067944cc
 -- title:

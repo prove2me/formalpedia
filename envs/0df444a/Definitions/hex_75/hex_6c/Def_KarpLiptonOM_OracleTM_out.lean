@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_6c.Def_KarpLiptonOM_OracleTM_out
 -- name    : KarpLiptonOM_OracleTM_out
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:28.134874+00:00
 -- url     : https://prove2.me/theorems/756c315f-8fca-4a14-a220-23f6145c5e25
 -- title:

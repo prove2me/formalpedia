@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_cc.Thm_CorrelatedLocalSearch_Supplement_theorem_6_2
 -- name    : CorrelatedLocalSearch.Supplement.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:10:04.317302+00:00
 -- url     : https://prove2.me/theorems/38ccc7c9-8e4e-4f4d-a224-22ca01220f97
 -- title:

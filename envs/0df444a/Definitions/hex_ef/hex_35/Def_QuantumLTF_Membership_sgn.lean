@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_35.Def_QuantumLTF_Membership_sgn
 -- name    : QuantumLTF_Membership_sgn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:31:45.094936+00:00
 -- url     : https://prove2.me/theorems/ef352462-bce3-4f8a-96da-aa89275e8a4f
 -- title:

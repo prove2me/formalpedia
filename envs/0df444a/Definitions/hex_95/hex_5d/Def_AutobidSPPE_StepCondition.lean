@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_5d.Def_AutobidSPPE_StepCondition
 -- name    : AutobidSPPE_StepCondition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:09:29.837868+00:00
 -- url     : https://prove2.me/theorems/955d5719-141a-4b3c-9dc5-a3cffb5a39b1
 -- title:

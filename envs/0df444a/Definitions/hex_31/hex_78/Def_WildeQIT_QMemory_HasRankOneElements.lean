@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_78.Def_WildeQIT_QMemory_HasRankOneElements
 -- name    : WildeQIT_QMemory_HasRankOneElements
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:15.838787+00:00
 -- url     : https://prove2.me/theorems/31780468-e7b8-433a-a515-6b3afe482811
 -- title:

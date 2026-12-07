@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_dc.Thm_GlobalTheory_StepLaw_fixesVacAt_nonsplit_of_charFrame
 -- name    : GlobalTheory.StepLaw.fixesVacAt_nonsplit_of_charFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:40.217534+00:00
 -- url     : https://prove2.me/theorems/bbdcc63d-f844-56f3-97ba-2b4389ff0bf2

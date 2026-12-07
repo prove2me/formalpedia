@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_27.Def_DynSort_Supplement_PermanentExtremes
 -- name    : DynSort_Supplement_PermanentExtremes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:38:42.826192+00:00
 -- url     : https://prove2.me/theorems/0d274417-d9d4-4c53-83fd-43b83ac7f908
 -- title:

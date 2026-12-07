@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_cc.Def_EntangledPIR_ServerImpl
 -- name    : EntangledPIR_ServerImpl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:13:36.643494+00:00
 -- url     : https://prove2.me/theorems/d3ccb488-a105-46e3-90a2-929170a49c50
 -- title:

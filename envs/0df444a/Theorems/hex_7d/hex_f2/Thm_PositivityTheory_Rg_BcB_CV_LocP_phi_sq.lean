@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_f2.Thm_PositivityTheory_Rg_BcB_CV_LocP_phi_sq
 -- name    : PositivityTheory.Rg.BcB.CV.LocP.phi_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:28.24694+00:00
 -- url     : https://prove2.me/theorems/7df23ede-696e-5180-ae7d-95e60439a036

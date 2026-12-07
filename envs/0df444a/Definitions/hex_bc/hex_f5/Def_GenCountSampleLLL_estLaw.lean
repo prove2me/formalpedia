@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_f5.Def_GenCountSampleLLL_estLaw
 -- name    : GenCountSampleLLL_estLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:50:39.785753+00:00
 -- url     : https://prove2.me/theorems/bcf5282f-65fe-40b8-a770-7f3ae93549f7
 -- title:

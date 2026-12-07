@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_8a.Thm_GlobalTheory_T_realPlaceDeterminantPower_mul_compactTorusElement
 -- name    : GlobalTheory.T.realPlaceDeterminantPower_mul_compactTorusElement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:30.514824+00:00
 -- url     : https://prove2.me/theorems/4f8a0f04-889f-5ae4-875b-3f058457fe29

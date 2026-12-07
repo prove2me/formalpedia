@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_3b.Def_BipDijoin_BipGraph
 -- name    : BipDijoin_BipGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:39.353654+00:00
 -- url     : https://prove2.me/theorems/0f3b069a-f1c8-4b88-8681-cd482383ee5a
 -- title:

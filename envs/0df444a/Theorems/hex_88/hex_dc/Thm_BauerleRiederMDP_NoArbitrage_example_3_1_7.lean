@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_dc.Thm_BauerleRiederMDP_NoArbitrage_example_3_1_7
 -- name    : BauerleRiederMDP.NoArbitrage.example_3_1_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:28:40.534454+00:00
 -- url     : https://prove2.me/theorems/88dcf1e2-31aa-4402-a5f0-fb390d993c20
 -- title:

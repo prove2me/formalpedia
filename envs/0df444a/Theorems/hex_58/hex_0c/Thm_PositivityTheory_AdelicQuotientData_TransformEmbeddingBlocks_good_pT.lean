@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_0c.Thm_PositivityTheory_AdelicQuotientData_TransformEmbeddingBlocks_good_pT
 -- name    : PositivityTheory.AdelicQuotientData.TransformEmbeddingBlocks.good_pT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:34.918647+00:00
 -- url     : https://prove2.me/theorems/580ccb0c-cfc8-5968-b88b-257f4c097be7

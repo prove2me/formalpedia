@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_b7.Def_BauerleRiederMDP_LQ_Supplement_TWMarket_IsPolicy
 -- name    : BauerleRiederMDP_LQ_Supplement_TWMarket_IsPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:35:32.869812+00:00
 -- url     : https://prove2.me/theorems/51b7de88-e745-493d-87a2-97d103844382
 -- title:

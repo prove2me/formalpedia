@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_e8.Thm_GlobalTheory_ThK_locOpInf_rho
 -- name    : GlobalTheory.ThK.locOpInf_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:02.453632+00:00
 -- url     : https://prove2.me/theorems/e4e85f1c-a4f7-5409-84f9-96ef6d61f660

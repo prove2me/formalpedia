@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_62.Def_DynTargetMV_IsStdBM
 -- name    : DynTargetMV_IsStdBM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:39.092269+00:00
 -- url     : https://prove2.me/theorems/9562ecb3-4a13-4ade-a984-fbbe5c3e2d6d
 -- title:

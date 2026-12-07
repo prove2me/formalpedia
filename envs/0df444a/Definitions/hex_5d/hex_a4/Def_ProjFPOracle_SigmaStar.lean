@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_a4.Def_ProjFPOracle_SigmaStar
 -- name    : ProjFPOracle_SigmaStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:14.656054+00:00
 -- url     : https://prove2.me/theorems/5da45adf-2ef0-4da4-b1f7-8f96f8276f16
 -- title:

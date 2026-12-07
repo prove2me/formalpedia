@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_20.Thm_RandTreeUniv_corollary_2_4
 -- name    : RandTreeUniv.corollary_2_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:10.142564+00:00
 -- url     : https://prove2.me/theorems/dd202af2-1880-42b9-85fc-3c1c02f274d0
 -- title:

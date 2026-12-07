@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_3e.Thm_EulerSparsify_lemma_5_9
 -- name    : EulerSparsify.lemma_5_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:27.385176+00:00
 -- url     : https://prove2.me/theorems/c73e417a-8357-438a-9ef2-edfee022552a
 -- title:

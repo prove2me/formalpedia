@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_2b.Def_PelagicFF_Supplement_APFF
 -- name    : PelagicFF_Supplement_APFF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:26:11.530862+00:00
 -- url     : https://prove2.me/theorems/ef2bfa14-12e9-424c-ae83-cfa2ea24ad1d
 -- title:

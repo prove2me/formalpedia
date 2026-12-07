@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_ae.Thm_RankRobustAssort_Supplement_proposition_EC_3
 -- name    : RankRobustAssort.Supplement.proposition_EC_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:38:31.280458+00:00
 -- url     : https://prove2.me/theorems/59ae4cfa-fb2c-45f3-b2af-52c92941aab3
 -- title:

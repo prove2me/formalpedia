@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_f0.Thm_FermionModewise_pure_fcm_sq
 -- name    : FermionModewise.pure_fcm_sq
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:00.493491+00:00
 -- url     : https://prove2.me/theorems/6af0d3e4-2b19-49e2-9dfe-dc7dc17fc023
 -- title:

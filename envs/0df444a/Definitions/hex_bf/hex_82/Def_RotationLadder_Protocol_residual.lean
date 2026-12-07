@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_82.Def_RotationLadder_Protocol_residual
 -- name    : RotationLadder_Protocol_residual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:40.142328+00:00
 -- url     : https://prove2.me/theorems/bf827f3d-4d85-45f3-9f1a-0e1ed771e1bb
 -- title:

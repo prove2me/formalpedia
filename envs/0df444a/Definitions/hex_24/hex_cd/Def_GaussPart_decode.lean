@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_cd.Def_GaussPart_decode
 -- name    : GaussPart_decode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:08.851127+00:00
 -- url     : https://prove2.me/theorems/24cdbade-c357-4d0e-bbea-921dfe544edb
 -- title:

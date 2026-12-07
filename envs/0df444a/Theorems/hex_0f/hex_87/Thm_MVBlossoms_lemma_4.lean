@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_87.Thm_MVBlossoms_lemma_4
 -- name    : MVBlossoms.lemma_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:44:45.570321+00:00
 -- url     : https://prove2.me/theorems/0f87ef74-5411-4392-a683-c7034f5d40ca
 -- title:

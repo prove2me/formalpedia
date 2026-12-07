@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_2b.Thm_KarpLiptonOM_theorem_A_3_10
 -- name    : KarpLiptonOM.theorem_A_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:01.769182+00:00
 -- url     : https://prove2.me/theorems/8a2bb6db-0df2-4227-b140-ee1cfbbe3f2e
 -- title:

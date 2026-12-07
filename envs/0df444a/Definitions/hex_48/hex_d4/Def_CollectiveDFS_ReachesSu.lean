@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_d4.Def_CollectiveDFS_ReachesSu
 -- name    : CollectiveDFS_ReachesSu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:06:52.020011+00:00
 -- url     : https://prove2.me/theorems/48d4f535-a93f-4e83-83f9-939b97250db0
 -- title:

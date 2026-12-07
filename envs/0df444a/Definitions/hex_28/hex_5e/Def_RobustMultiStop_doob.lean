@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_5e.Def_RobustMultiStop_doob
 -- name    : RobustMultiStop_doob
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:55.137985+00:00
 -- url     : https://prove2.me/theorems/285e37ce-f4a3-48e2-9d54-1058853716da
 -- title:

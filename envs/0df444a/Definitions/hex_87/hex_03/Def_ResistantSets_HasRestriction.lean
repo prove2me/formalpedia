@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_03.Def_ResistantSets_HasRestriction
 -- name    : ResistantSets_HasRestriction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:06.898534+00:00
 -- url     : https://prove2.me/theorems/87030a50-cff2-45da-9e3e-f374df2eeceb
 -- title:

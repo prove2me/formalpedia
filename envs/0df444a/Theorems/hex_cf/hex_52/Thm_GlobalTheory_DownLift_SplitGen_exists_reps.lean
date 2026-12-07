@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_52.Thm_GlobalTheory_DownLift_SplitGen_exists_reps
 -- name    : GlobalTheory.DownLift.SplitGen.exists_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:08:40.352699+00:00
 -- url     : https://prove2.me/theorems/cf529acc-8e48-5daf-859a-67090f78ab31

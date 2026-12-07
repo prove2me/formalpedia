@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_ea.Thm_LineVsPoint_lemma_4_3
 -- name    : LineVsPoint.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:04:56.954459+00:00
 -- url     : https://prove2.me/theorems/e1ea4062-400d-435c-acdf-ce1811353bfb
 -- title:

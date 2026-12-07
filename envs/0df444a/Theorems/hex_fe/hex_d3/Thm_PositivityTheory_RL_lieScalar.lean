@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_d3.Thm_PositivityTheory_RL_lieScalar
 -- name    : PositivityTheory.RL.lieScalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:17:06.588872+00:00
 -- url     : https://prove2.me/theorems/fed324ef-9d2e-5a04-ba7b-024fa1cdfab8

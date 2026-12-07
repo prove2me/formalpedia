@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_18.Def_ParetoIneff_Mech_HasEquilibria
 -- name    : ParetoIneff_Mech_HasEquilibria
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:10.187424+00:00
 -- url     : https://prove2.me/theorems/1918b00e-c808-485d-a52e-2034203b06ae
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_33.Def_ConeL2G_leafGraph
 -- name    : ConeL2G_leafGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:55.521637+00:00
 -- url     : https://prove2.me/theorems/a233f2c9-6434-4ca8-9497-6f0a7e3082ea
 -- title:

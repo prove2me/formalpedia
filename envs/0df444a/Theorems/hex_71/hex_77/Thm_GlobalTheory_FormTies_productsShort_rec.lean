@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_77.Thm_GlobalTheory_FormTies_productsShort_rec
 -- name    : GlobalTheory.FormTies.productsShort_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:16:32.797234+00:00
 -- url     : https://prove2.me/theorems/7177280b-3e37-5eb7-bef4-0a4992c710a7

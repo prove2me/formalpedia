@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_e7.Def_WeightedCoordGames_Model
 -- name    : WeightedCoordGames_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:09.09286+00:00
 -- url     : https://prove2.me/theorems/86e7d2d4-56bd-4c9f-83d3-2f2d7d4f3269
 -- title:

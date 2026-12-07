@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_dc.Def_DRSub4633_affNorm
 -- name    : DRSub4633_affNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:02:44.934675+00:00
 -- url     : https://prove2.me/theorems/56dc8c92-27fe-4e04-b50e-42256a36a9f4
 -- title:

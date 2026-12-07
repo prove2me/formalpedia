@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_1e.Thm_GlobalTheory_PlaceTensorFin_isLocOp_of_isLocal_fin
 -- name    : GlobalTheory.PlaceTensorFin.isLocOp_of_isLocal_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:46:57.56692+00:00
 -- url     : https://prove2.me/theorems/8b1e5bbb-8e03-505a-8918-006ab5e53e9a

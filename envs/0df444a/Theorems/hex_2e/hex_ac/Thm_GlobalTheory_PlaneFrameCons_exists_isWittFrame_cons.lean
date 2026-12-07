@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ac.Thm_GlobalTheory_PlaneFrameCons_exists_isWittFrame_cons
 -- name    : GlobalTheory.PlaneFrameCons.exists_isWittFrame_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:25:56.179465+00:00
 -- url     : https://prove2.me/theorems/2eacb69e-9431-5041-ad09-9048edb0d184

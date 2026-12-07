@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_12.Def_MemQueryFeas_IsMeasurableAdaptive
 -- name    : MemQueryFeas_IsMeasurableAdaptive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:26.40396+00:00
 -- url     : https://prove2.me/theorems/4312e706-1b51-467b-acd7-2bda4dc080ef
 -- title:

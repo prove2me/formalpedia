@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_ce.Thm_NoisyOWMPC_lemma_5_40
 -- name    : NoisyOWMPC.lemma_5_40
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:03:16.003415+00:00
 -- url     : https://prove2.me/theorems/47ce3716-6550-4b9e-822f-268623795c04
 -- title:

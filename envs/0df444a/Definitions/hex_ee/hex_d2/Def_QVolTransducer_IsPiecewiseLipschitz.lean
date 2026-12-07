@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_d2.Def_QVolTransducer_IsPiecewiseLipschitz
 -- name    : QVolTransducer_IsPiecewiseLipschitz
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:11.388452+00:00
 -- url     : https://prove2.me/theorems/eed232af-aec3-4ec6-ae44-c9fe47bdf074
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_1d.Thm_P2M_GlobalTheory_UnipSpNorm_mat_mul__5c9efcf5df51
 -- name    : P2M_GlobalTheory_UnipSpNorm_mat_mul__5c9efcf5df51
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:34.892803+00:00
 -- url     : https://prove2.me/theorems/d31d0a1b-486d-5986-aa40-88463f9e4ac1

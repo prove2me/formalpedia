@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_7d.Def_QAdvFew_PoQOracle_Supplement_EVOWPuzz
 -- name    : QAdvFew_PoQOracle_Supplement_EVOWPuzz
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:21:19.576205+00:00
 -- url     : https://prove2.me/theorems/b77d563d-a410-4529-87ec-5d7dad9d3719
 -- title:

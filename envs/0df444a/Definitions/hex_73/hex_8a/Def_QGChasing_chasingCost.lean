@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_8a.Def_QGChasing_chasingCost
 -- name    : QGChasing_chasingCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:59.602734+00:00
 -- url     : https://prove2.me/theorems/738a138a-5c39-4c61-a997-c14dc1f0b566
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_e6.Def_OnlineShadow_LogRate_Supplement_ContProtocol
 -- name    : OnlineShadow_LogRate_Supplement_ContProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:53:49.380956+00:00
 -- url     : https://prove2.me/theorems/4de6cf4f-813b-46ec-9d01-8b4643587344
 -- title:

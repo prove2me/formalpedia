@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_9e.Thm_DesignTest_eq_64_66
 -- name    : DesignTest.eq_64_66
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:14:15.918202+00:00
 -- url     : https://prove2.me/theorems/fd9ee87a-8816-4ee9-b24c-8eb9b37314cf
 -- title:

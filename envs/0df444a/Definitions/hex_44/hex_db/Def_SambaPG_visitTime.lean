@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_db.Def_SambaPG_visitTime
 -- name    : SambaPG_visitTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:00.921169+00:00
 -- url     : https://prove2.me/theorems/44dbd2e8-c469-49e7-958c-e2eb056ea373
 -- title:

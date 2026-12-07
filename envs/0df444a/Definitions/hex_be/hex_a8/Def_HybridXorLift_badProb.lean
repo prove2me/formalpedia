@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_a8.Def_HybridXorLift_badProb
 -- name    : HybridXorLift_badProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:25:20.079375+00:00
 -- url     : https://prove2.me/theorems/bea85d65-1c97-4b42-84af-4fc519354a1e
 -- title:

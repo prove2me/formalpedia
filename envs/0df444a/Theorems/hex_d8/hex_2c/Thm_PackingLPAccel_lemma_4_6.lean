@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_2c.Thm_PackingLPAccel_lemma_4_6
 -- name    : PackingLPAccel.lemma_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:33.07596+00:00
 -- url     : https://prove2.me/theorems/d82caa16-cd0c-4125-8126-126b004ee94b
 -- title:

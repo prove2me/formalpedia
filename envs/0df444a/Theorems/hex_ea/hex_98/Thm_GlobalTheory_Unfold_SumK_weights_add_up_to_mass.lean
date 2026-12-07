@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_98.Thm_GlobalTheory_Unfold_SumK_weights_add_up_to_mass
 -- name    : GlobalTheory.Unfold.SumK.weights_add_up_to_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:32.555924+00:00
 -- url     : https://prove2.me/theorems/ea98ca64-26ea-5435-a3a8-b055abc78843

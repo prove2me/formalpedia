@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_4c.Def_FairFacilityLoc_sideLength
 -- name    : FairFacilityLoc_sideLength
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:26.629335+00:00
 -- url     : https://prove2.me/theorems/e94c070e-c013-4403-a81f-bd1c3a7dcb05
 -- title:

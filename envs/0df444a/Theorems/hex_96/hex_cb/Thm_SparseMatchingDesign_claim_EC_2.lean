@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_cb.Thm_SparseMatchingDesign_claim_EC_2
 -- name    : SparseMatchingDesign.claim_EC_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:17:44.343664+00:00
 -- url     : https://prove2.me/theorems/96cb1c6f-0cc3-4c84-bb0b-d4089339522f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_76.Def_CompetingSellers_Plan
 -- name    : CompetingSellers_Plan
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:54.753802+00:00
 -- url     : https://prove2.me/theorems/a776dc30-921d-426f-884f-57da94e811ed
 -- title:

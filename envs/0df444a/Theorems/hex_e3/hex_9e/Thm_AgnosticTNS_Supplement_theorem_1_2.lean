@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_9e.Thm_AgnosticTNS_Supplement_theorem_1_2
 -- name    : AgnosticTNS.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:43:07.256423+00:00
 -- url     : https://prove2.me/theorems/e39e5fc4-7947-44ca-a6d6-5c7ef6ed0376
 -- title:

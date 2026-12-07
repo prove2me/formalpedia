@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_1b.Def_StreamColour_StreamModel
 -- name    : StreamColour_StreamModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:51.63237+00:00
 -- url     : https://prove2.me/theorems/9b1ba2ac-08cd-4dbc-94e2-5ee4a749d025
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_ce.Thm_FairReplay_Supplement_theorem_10_2
 -- name    : FairReplay.Supplement.theorem_10_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:51:41.631204+00:00
 -- url     : https://prove2.me/theorems/0ace9d1d-858d-4f90-aa26-e34734739ab9
 -- title:

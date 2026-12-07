@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_f9.Thm_GlobalTheory_WeilContF_continuous_symplOHF
 -- name    : GlobalTheory.WeilContF.continuous_symplOHF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:38:03.207911+00:00
 -- url     : https://prove2.me/theorems/bef9978e-f208-5acb-8411-f10d6484e921

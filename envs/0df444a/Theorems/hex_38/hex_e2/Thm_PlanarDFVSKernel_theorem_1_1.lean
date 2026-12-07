@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_e2.Thm_PlanarDFVSKernel_theorem_1_1
 -- name    : PlanarDFVSKernel.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:36:28.492255+00:00
 -- url     : https://prove2.me/theorems/38e2d60d-5d84-4e8d-a52e-850808c84de9
 -- title:

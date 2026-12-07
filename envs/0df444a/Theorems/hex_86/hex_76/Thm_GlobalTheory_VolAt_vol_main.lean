@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_76.Thm_GlobalTheory_VolAt_vol_main
 -- name    : GlobalTheory.VolAt.vol_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:34.518477+00:00
 -- url     : https://prove2.me/theorems/86760eca-73e0-5fdd-979a-f24020d2859f

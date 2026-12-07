@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_d3.Def_PlatformCournot_potential
 -- name    : PlatformCournot_potential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:25:00.29201+00:00
 -- url     : https://prove2.me/theorems/b5d31aca-4d16-4514-86e1-cb11a2cebd53
 -- title:

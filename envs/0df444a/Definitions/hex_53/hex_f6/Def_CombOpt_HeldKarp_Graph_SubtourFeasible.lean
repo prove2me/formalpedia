@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_f6.Def_CombOpt_HeldKarp_Graph_SubtourFeasible
 -- name    : CombOpt_HeldKarp_Graph_SubtourFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:31.847269+00:00
 -- url     : https://prove2.me/theorems/53f636b5-96b3-49f3-b4f2-5ac2650631b6
 -- title:

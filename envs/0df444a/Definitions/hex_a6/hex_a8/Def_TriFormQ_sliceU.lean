@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_a8.Def_TriFormQ_sliceU
 -- name    : TriFormQ_sliceU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:44.469529+00:00
 -- url     : https://prove2.me/theorems/a6a8ef59-6bfa-455e-8e59-ea850421e6ef
 -- title:

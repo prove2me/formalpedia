@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_0c.Thm_GlobalTheory_T_exp_div_mul_eq_stdAddChar_mul_of_coprime
 -- name    : GlobalTheory.T.exp_div_mul_eq_stdAddChar_mul_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:09.823891+00:00
 -- url     : https://prove2.me/theorems/0a0c20fa-56d5-532e-a50b-f1994c32c0f5

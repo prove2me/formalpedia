@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_18.Thm_FASTournament_claim_1
 -- name    : FASTournament.claim_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:35.90216+00:00
 -- url     : https://prove2.me/theorems/36182b3c-80b4-4aee-af7a-5a20f1e7ded3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_7c.Def_MulticastPoS_IsTreeSupported
 -- name    : MulticastPoS_IsTreeSupported
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:37.312673+00:00
 -- url     : https://prove2.me/theorems/fb7cb6d9-8716-43a2-ae7f-53330930591a
 -- title:

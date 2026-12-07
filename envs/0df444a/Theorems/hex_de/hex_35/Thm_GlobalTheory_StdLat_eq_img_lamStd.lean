@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_35.Thm_GlobalTheory_StdLat_eq_img_lamStd
 -- name    : GlobalTheory.StdLat.eq_img_lamStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:08:36.598098+00:00
 -- url     : https://prove2.me/theorems/de35abfd-65fc-59cf-8509-1179b3ca9b39

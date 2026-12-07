@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_9a.Thm_EntangledPIR_lemma_4_4
 -- name    : EntangledPIR.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:01.649607+00:00
 -- url     : https://prove2.me/theorems/419adc9f-cd2c-4103-bb5e-05d4944e0bcf
 -- title:

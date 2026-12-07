@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_0a.Thm_GlobalTheory_KerConjMean_ratRowAt_big
 -- name    : GlobalTheory.KerConjMean.ratRowAt_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:58.494818+00:00
 -- url     : https://prove2.me/theorems/510a210d-9d9a-5689-baae-631e7c683ffa

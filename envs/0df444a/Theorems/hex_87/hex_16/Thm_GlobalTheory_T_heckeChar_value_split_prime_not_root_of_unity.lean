@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_16.Thm_GlobalTheory_T_heckeChar_value_split_prime_not_root_of_unity
 -- name    : GlobalTheory.T.heckeChar_value_split_prime_not_root_of_unity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:27.324003+00:00
 -- url     : https://prove2.me/theorems/871627e1-23ba-5b9c-93bb-dd11242708f0

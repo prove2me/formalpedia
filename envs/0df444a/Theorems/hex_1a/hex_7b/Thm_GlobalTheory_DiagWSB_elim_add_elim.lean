@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_7b.Thm_GlobalTheory_DiagWSB_elim_add_elim
 -- name    : GlobalTheory.DiagWSB.elim_add_elim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:06:53.813953+00:00
 -- url     : https://prove2.me/theorems/1a7b3577-c88b-56d5-a232-cbe3232bbb71

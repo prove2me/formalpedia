@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_c3.Thm_SYKLearn_theorem_3_10
 -- name    : SYKLearn.theorem_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:16:52.132773+00:00
 -- url     : https://prove2.me/theorems/14c37f84-16b7-441b-80e7-4a39dca3d641
 -- title:

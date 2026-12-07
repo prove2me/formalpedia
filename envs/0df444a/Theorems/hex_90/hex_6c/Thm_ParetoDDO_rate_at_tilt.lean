@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_6c.Thm_ParetoDDO_rate_at_tilt
 -- name    : ParetoDDO.rate_at_tilt
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:20.556029+00:00
 -- url     : https://prove2.me/theorems/906c816c-754e-4035-957f-8849dc09574e
 -- title:

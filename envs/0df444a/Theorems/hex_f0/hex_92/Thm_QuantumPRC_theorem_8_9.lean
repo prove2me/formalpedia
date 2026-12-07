@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_92.Thm_QuantumPRC_theorem_8_9
 -- name    : QuantumPRC.theorem_8_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:27.412287+00:00
 -- url     : https://prove2.me/theorems/f09218c0-eecb-4bbc-8ef5-2c55ecde9e0f
 -- title:

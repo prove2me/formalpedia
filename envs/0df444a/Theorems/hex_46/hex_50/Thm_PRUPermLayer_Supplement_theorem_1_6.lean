@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_50.Thm_PRUPermLayer_Supplement_theorem_1_6
 -- name    : PRUPermLayer.Supplement.theorem_1_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:41:42.617144+00:00
 -- url     : https://prove2.me/theorems/46508a8e-d535-4741-9611-e83c7395391e
 -- title:

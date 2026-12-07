@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_5a.Def_GreedNorm_expansion
 -- name    : GreedNorm_expansion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:03.116516+00:00
 -- url     : https://prove2.me/theorems/c15a48af-3329-48d1-b481-4cb0f1e66097
 -- title:

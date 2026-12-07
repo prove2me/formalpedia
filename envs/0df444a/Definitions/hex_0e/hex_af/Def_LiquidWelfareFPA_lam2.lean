@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_af.Def_LiquidWelfareFPA_lam2
 -- name    : LiquidWelfareFPA_lam2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:29.778025+00:00
 -- url     : https://prove2.me/theorems/0eaf3465-5100-4ad4-bcaf-9615af8f0475
 -- title:

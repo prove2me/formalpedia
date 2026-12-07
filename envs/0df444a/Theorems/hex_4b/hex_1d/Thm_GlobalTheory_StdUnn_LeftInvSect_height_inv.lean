@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_1d.Thm_GlobalTheory_StdUnn_LeftInvSect_height_inv
 -- name    : GlobalTheory.StdUnn.LeftInvSect.height_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:46:25.141095+00:00
 -- url     : https://prove2.me/theorems/4b1df2e4-17d1-5510-b95e-f3aea364c437

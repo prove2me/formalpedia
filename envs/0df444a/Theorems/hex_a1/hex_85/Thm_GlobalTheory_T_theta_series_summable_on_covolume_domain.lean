@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_85.Thm_GlobalTheory_T_theta_series_summable_on_covolume_domain
 -- name    : GlobalTheory.T.theta_series_summable_on_covolume_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:34.219823+00:00
 -- url     : https://prove2.me/theorems/a185a05c-9c0f-5e85-a03b-a6a2eb25cd14

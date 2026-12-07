@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_9c.Def_QuasiStrictNE_labelsP
 -- name    : QuasiStrictNE_labelsP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:23.8008+00:00
 -- url     : https://prove2.me/theorems/da9cb37e-e9f6-4b30-a275-2624f9aeb265
 -- title:

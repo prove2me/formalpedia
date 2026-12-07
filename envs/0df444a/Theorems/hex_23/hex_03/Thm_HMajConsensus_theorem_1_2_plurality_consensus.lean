@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_03.Thm_HMajConsensus_theorem_1_2_plurality_consensus
 -- name    : HMajConsensus.theorem_1_2_plurality_consensus
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:52.693306+00:00
 -- url     : https://prove2.me/theorems/2303b3b8-d773-46c7-8f83-e22ef11985ae
 -- title:

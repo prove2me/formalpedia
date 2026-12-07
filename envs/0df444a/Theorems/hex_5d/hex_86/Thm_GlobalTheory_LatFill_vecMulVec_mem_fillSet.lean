@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_86.Thm_GlobalTheory_LatFill_vecMulVec_mem_fillSet
 -- name    : GlobalTheory.LatFill.vecMulVec_mem_fillSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:48:56.897376+00:00
 -- url     : https://prove2.me/theorems/5d866947-3318-5c7b-a5c1-290524c6e8a4

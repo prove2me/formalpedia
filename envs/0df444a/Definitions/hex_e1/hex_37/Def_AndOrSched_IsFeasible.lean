@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_37.Def_AndOrSched_IsFeasible
 -- name    : AndOrSched_IsFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:06.396774+00:00
 -- url     : https://prove2.me/theorems/e13711d7-4986-4489-843f-db16d1948346
 -- title:

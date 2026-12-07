@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_7d.Def_MetricMinTest_twoRound
 -- name    : MetricMinTest_twoRound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:17.842646+00:00
 -- url     : https://prove2.me/theorems/447de33c-520d-484f-9a78-86dfe2a4e3ed
 -- title:

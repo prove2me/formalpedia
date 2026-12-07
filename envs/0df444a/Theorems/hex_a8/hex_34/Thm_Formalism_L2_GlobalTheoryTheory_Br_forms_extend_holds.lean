@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_34.Thm_Formalism_L2_GlobalTheoryTheory_Br_forms_extend_holds
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.forms_extend_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:58:11.473715+00:00
 -- url     : https://prove2.me/theorems/a834785e-c1b3-52cb-96da-46417d3bee2f

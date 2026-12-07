@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_6a.Def_SubexpPrimes_NetDesc_Evaluable
 -- name    : SubexpPrimes_NetDesc_Evaluable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:48.193208+00:00
 -- url     : https://prove2.me/theorems/0d6afe88-bf1e-4bc5-b5ba-1d228142eac2
 -- title:

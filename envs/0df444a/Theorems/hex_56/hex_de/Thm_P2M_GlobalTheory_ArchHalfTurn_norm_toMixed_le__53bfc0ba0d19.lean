@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_de.Thm_P2M_GlobalTheory_ArchHalfTurn_norm_toMixed_le__53bfc0ba0d19
 -- name    : P2M_GlobalTheory_ArchHalfTurn_norm_toMixed_le__53bfc0ba0d19
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:33.935642+00:00
 -- url     : https://prove2.me/theorems/56dea508-8639-57cf-9a05-3075a5721bb1

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_e8.Def_MultitaskContracts_IsAoN
 -- name    : MultitaskContracts_IsAoN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:31:24.332196+00:00
 -- url     : https://prove2.me/theorems/77e8b21d-3ee6-47ed-953b-dbe023d4ef88
 -- title:

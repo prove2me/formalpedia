@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_dc.Def_GaussDiffSVP_AdmissibleBudget
 -- name    : GaussDiffSVP_AdmissibleBudget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:02:24.181625+00:00
 -- url     : https://prove2.me/theorems/f5dc9d16-00dd-4315-995a-7241d780fd6a
 -- title:

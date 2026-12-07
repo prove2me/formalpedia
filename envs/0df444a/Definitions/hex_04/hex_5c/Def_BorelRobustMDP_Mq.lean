@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_5c.Def_BorelRobustMDP_Mq
 -- name    : BorelRobustMDP_Mq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:16.433147+00:00
 -- url     : https://prove2.me/theorems/045c1a1f-4927-467b-adfd-168b798038f2
 -- title:

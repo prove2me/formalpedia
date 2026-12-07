@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_8e.Def_RiskBargaining_Instance_Admissible
 -- name    : RiskBargaining_Instance_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:29:09.012532+00:00
 -- url     : https://prove2.me/theorems/4d8e7054-458c-4abf-a777-3155bf531f15
 -- title:

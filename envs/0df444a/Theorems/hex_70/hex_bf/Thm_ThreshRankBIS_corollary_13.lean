@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_bf.Thm_ThreshRankBIS_corollary_13
 -- name    : ThreshRankBIS.corollary_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:05:18.940484+00:00
 -- url     : https://prove2.me/theorems/70bf275c-0741-437e-9401-0546f3990591
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_43.Def_SpencerEight_codingB
 -- name    : SpencerEight_codingB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:38.843093+00:00
 -- url     : https://prove2.me/theorems/4e430c60-3a97-46df-8e51-c373e48e006c
 -- title:

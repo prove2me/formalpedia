@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_db.Def_KempeCloning_initState
 -- name    : KempeCloning_initState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:23:15.694527+00:00
 -- url     : https://prove2.me/theorems/46dbbba7-1f21-43b7-8fa8-bc927cc358f9
 -- title:

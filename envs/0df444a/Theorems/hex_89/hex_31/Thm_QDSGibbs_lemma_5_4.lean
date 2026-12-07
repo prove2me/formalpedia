@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_31.Thm_QDSGibbs_lemma_5_4
 -- name    : QDSGibbs.lemma_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:39:06.295586+00:00
 -- url     : https://prove2.me/theorems/89319ac7-1ae9-4488-a163-59f5c4e2a4e6
 -- title:

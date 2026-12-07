@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_d0.Def_AgnosticTNS_Supplement_encTCIndex
 -- name    : AgnosticTNS_Supplement_encTCIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:41:30.835727+00:00
 -- url     : https://prove2.me/theorems/c6d015f0-6bbb-45ae-b79e-0ba95c7baa4c
 -- title:

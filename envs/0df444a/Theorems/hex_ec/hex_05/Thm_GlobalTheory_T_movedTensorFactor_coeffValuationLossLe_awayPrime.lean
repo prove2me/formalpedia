@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_05.Thm_GlobalTheory_T_movedTensorFactor_coeffValuationLossLe_awayPrime
 -- name    : GlobalTheory.T.movedTensorFactor_coeffValuationLossLe_awayPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:22.974039+00:00
 -- url     : https://prove2.me/theorems/ec05fe6e-57c6-56df-93dd-b104636856e5

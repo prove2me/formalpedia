@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_cb.Thm_OptGaussTomo_main_result
 -- name    : OptGaussTomo.main_result
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:57.661053+00:00
 -- url     : https://prove2.me/theorems/6bcb66cb-2a39-4af1-a770-345311cae143
 -- title:

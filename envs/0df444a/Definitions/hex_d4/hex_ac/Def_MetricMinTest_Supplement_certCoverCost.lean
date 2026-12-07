@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_ac.Def_MetricMinTest_Supplement_certCoverCost
 -- name    : MetricMinTest_Supplement_certCoverCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:36:16.299359+00:00
 -- url     : https://prove2.me/theorems/d4ac5b07-2d27-40df-a304-ba4aadd52a14
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_cf.Def_FairFacilityLoc_GroupStructure
 -- name    : FairFacilityLoc_GroupStructure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:07.340594+00:00
 -- url     : https://prove2.me/theorems/4fcfdbab-52ea-4f6b-84e3-ec74d4c8fe17
 -- title:

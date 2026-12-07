@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_4f.Thm_GlobalTheory_CompHS_FunDer_top_le_of_red
 -- name    : GlobalTheory.CompHS.FunDer.top_le_of_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:58.670261+00:00
 -- url     : https://prove2.me/theorems/4c4f5aa6-4f2c-50a1-8e34-68b980573a75

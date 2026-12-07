@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_82.Thm_HypClass1_lemma_8_1
 -- name    : HypClass1.lemma_8_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:34:16.635081+00:00
 -- url     : https://prove2.me/theorems/1482c5e8-2eff-491f-b493-b84d2327bc13
 -- title:

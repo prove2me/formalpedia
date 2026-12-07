@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_f4.Thm_PrivOptTest_search_bad_event
 -- name    : PrivOptTest.search_bad_event
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:00:12.218395+00:00
 -- url     : https://prove2.me/theorems/24f439b3-8abf-4ba5-a392-716c48ac5b0c
 -- title:

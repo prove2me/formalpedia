@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_19.Def_ParetoNCSched_Phis
 -- name    : ParetoNCSched_Phis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:27.314018+00:00
 -- url     : https://prove2.me/theorems/0a19433f-06de-44e9-a2f4-374d2ecdfae2
 -- title:

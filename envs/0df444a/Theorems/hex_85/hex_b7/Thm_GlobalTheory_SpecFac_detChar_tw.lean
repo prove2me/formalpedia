@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_b7.Thm_GlobalTheory_SpecFac_detChar_tw
 -- name    : GlobalTheory.SpecFac.detChar_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:53.635818+00:00
 -- url     : https://prove2.me/theorems/85b75293-c31c-5d31-9abd-826342dd036e

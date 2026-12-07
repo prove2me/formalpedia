@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_a0.Thm_GlobalTheory_FockVecOfVac_fock_of_vac
 -- name    : GlobalTheory.FockVecOfVac.fock_of_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:25.233787+00:00
 -- url     : https://prove2.me/theorems/17a068bc-b5e9-51fe-81da-f406a3c3ad28

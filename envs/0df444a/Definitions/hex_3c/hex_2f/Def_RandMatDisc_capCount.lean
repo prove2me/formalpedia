@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_2f.Def_RandMatDisc_capCount
 -- name    : RandMatDisc_capCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:40:58.672296+00:00
 -- url     : https://prove2.me/theorems/3c2f8c42-fec6-4cd4-ad5f-0ac80df40b70
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_1a.Def_HardCoreBochner_pinGen
 -- name    : HardCoreBochner_pinGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:31:15.332238+00:00
 -- url     : https://prove2.me/theorems/601a5638-5f1a-4ada-8aa9-cef4d6dfca06
 -- title:

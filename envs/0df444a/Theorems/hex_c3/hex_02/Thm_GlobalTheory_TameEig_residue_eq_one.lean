@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_02.Thm_GlobalTheory_TameEig_residue_eq_one
 -- name    : GlobalTheory.TameEig.residue_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:49.824596+00:00
 -- url     : https://prove2.me/theorems/c302a01f-63bf-5c9a-b520-efa71f7ded7e

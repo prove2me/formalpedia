@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_eb.Thm_GlobalTheory_T_inertia_fixes_abelianPart_of_torsionPoint
 -- name    : GlobalTheory.T.inertia_fixes_abelianPart_of_torsionPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:13:55.093634+00:00
 -- url     : https://prove2.me/theorems/2febd20c-8dde-500e-bc6b-dd09ca87e9dc

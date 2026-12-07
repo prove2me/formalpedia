@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_44.Def_OfflineToOnline_IsExtRobust
 -- name    : OfflineToOnline_IsExtRobust
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:23.235194+00:00
 -- url     : https://prove2.me/theorems/0544a00c-68fb-4df8-9952-eb0ec6f52694
 -- title:

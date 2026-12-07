@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_08.Thm_GlobalTheory_InertHomIdx_heisenbergRelativeIndex_inert_move_source
 -- name    : GlobalTheory.InertHomIdx.heisenbergRelativeIndex_inert_move_source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:54.195894+00:00
 -- url     : https://prove2.me/theorems/3508e5c2-13fd-535a-8929-179c102f29e6

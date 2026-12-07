@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_ce.Def_RGGDetect_unifSphere
 -- name    : RGGDetect_unifSphere
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:35:53.265569+00:00
 -- url     : https://prove2.me/theorems/02ce928e-d00c-48e4-a76c-69f0ef149c8e
 -- title:

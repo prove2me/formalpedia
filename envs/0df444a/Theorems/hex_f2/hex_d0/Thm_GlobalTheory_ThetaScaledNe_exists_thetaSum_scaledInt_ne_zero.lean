@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_d0.Thm_GlobalTheory_ThetaScaledNe_exists_thetaSum_scaledInt_ne_zero
 -- name    : GlobalTheory.ThetaScaledNe.exists_thetaSum_scaledInt_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:47.876027+00:00
 -- url     : https://prove2.me/theorems/f2d016eb-9dd7-5743-a17b-9432c2215924

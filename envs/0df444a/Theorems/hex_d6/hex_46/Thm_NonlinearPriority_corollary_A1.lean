@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_46.Thm_NonlinearPriority_corollary_A1
 -- name    : NonlinearPriority.corollary_A1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:25:20.177867+00:00
 -- url     : https://prove2.me/theorems/d6467589-3e3f-43b2-bf4a-a6c24c106d1d
 -- title:

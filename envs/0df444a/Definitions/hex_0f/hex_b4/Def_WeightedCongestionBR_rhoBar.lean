@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_b4.Def_WeightedCongestionBR_rhoBar
 -- name    : WeightedCongestionBR_rhoBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:54.494206+00:00
 -- url     : https://prove2.me/theorems/0fb4e404-1096-48d2-a2c3-872fc17fed04
 -- title:

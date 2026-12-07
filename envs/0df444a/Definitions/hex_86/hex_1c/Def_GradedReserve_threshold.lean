@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_1c.Def_GradedReserve_threshold
 -- name    : GradedReserve_threshold
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:03.045668+00:00
 -- url     : https://prove2.me/theorems/861c5a91-417c-456b-a22c-5b2d63e9ab78
 -- title:

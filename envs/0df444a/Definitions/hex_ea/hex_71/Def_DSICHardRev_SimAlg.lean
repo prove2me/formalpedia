@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_71.Def_DSICHardRev_SimAlg
 -- name    : DSICHardRev_SimAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:35:50.993208+00:00
 -- url     : https://prove2.me/theorems/ea71fe77-7689-493d-a62f-d82fd1b32b97
 -- title:

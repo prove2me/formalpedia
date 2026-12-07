@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_51.Thm_GlobalTheory_FinFibre_schA_struct
 -- name    : GlobalTheory.FinFibre.schA_struct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:33:06.592791+00:00
 -- url     : https://prove2.me/theorems/2c51bec8-bbf0-55d1-9d76-5ed9a86398bc

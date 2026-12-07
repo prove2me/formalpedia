@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_32.Def_BilateralProfit_OneRound
 -- name    : BilateralProfit_OneRound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:57.748812+00:00
 -- url     : https://prove2.me/theorems/9732df4d-c34e-4003-ab7f-dd81eae6159f
 -- title:

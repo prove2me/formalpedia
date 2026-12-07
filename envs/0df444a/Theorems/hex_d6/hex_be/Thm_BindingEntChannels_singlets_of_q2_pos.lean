@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_be.Thm_BindingEntChannels_singlets_of_q2_pos
 -- name    : BindingEntChannels.singlets_of_q2_pos
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:55.016398+00:00
 -- url     : https://prove2.me/theorems/d6bee9b7-1e55-49d8-af0b-6156647fa746
 -- title:

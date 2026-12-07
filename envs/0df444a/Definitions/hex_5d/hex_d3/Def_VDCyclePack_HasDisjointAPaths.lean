@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_d3.Def_VDCyclePack_HasDisjointAPaths
 -- name    : VDCyclePack_HasDisjointAPaths
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:09.506298+00:00
 -- url     : https://prove2.me/theorems/5dd39420-55b4-4996-800e-62528997c2eb
 -- title:

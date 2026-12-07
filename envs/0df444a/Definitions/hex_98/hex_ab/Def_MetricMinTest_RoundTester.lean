@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_ab.Def_MetricMinTest_RoundTester
 -- name    : MetricMinTest_RoundTester
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:40.996361+00:00
 -- url     : https://prove2.me/theorems/98ab2dc7-43b1-496c-86dd-fc88197ccab1
 -- title:

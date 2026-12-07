@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_d0.Def_OmniThreshold_expectedCost
 -- name    : OmniThreshold_expectedCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:35:41.010563+00:00
 -- url     : https://prove2.me/theorems/54d0c3bd-86ec-4e8a-ad74-4137a20cee9e
 -- title:

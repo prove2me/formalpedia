@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_69.Thm_GlobalTheory_FullRankLocalForm_indicator_mem_fullRk
 -- name    : GlobalTheory.FullRankLocalForm.indicator_mem_fullRk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:09.080732+00:00
 -- url     : https://prove2.me/theorems/9869c1fe-0889-5da6-8e35-64ea2a1994b1

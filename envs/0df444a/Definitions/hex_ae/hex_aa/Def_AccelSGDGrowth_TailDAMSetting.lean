@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_aa.Def_AccelSGDGrowth_TailDAMSetting
 -- name    : AccelSGDGrowth_TailDAMSetting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:34.985301+00:00
 -- url     : https://prove2.me/theorems/aeaad9d8-face-45d3-b5b5-8c71e5a66155
 -- title:

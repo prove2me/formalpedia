@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_d1.Thm_GlobalTheory_ThK_TorusCentre_decomp_all
 -- name    : GlobalTheory.ThK.TorusCentre.decomp_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:16.537716+00:00
 -- url     : https://prove2.me/theorems/01d1a302-03c4-58a0-84b7-96c729f67d29

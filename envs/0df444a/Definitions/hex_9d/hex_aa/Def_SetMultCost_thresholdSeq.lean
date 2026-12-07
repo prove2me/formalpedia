@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_aa.Def_SetMultCost_thresholdSeq
 -- name    : SetMultCost_thresholdSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:41.652266+00:00
 -- url     : https://prove2.me/theorems/9daaca48-1314-4d53-a4f4-e63ef117e0a8
 -- title:

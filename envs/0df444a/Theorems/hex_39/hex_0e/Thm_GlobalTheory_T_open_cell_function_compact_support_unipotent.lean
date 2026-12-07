@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_0e.Thm_GlobalTheory_T_open_cell_function_compact_support_unipotent
 -- name    : GlobalTheory.T.open_cell_function_compact_support_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:25:36.08351+00:00
 -- url     : https://prove2.me/theorems/390eb98f-51a6-56f8-b86e-ac7376a03cbe

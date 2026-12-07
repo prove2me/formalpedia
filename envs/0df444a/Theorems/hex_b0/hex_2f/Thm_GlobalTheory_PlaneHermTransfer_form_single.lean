@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_2f.Thm_GlobalTheory_PlaneHermTransfer_form_single
 -- name    : GlobalTheory.PlaneHermTransfer.form_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:23:11.981169+00:00
 -- url     : https://prove2.me/theorems/b02f869e-59fb-5a6a-83c4-bbc9416a8785

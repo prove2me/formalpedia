@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_b3.Def_FoundationsRL_LinUCB_ContextualBanditRun
 -- name    : FoundationsRL_LinUCB_ContextualBanditRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:11.715533+00:00
 -- url     : https://prove2.me/theorems/76b3d73b-b8c1-4480-827d-47d17161e3da
 -- title:

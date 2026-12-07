@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_23.Def_CSPSubsample_Supplement_FreeGame
 -- name    : CSPSubsample_Supplement_FreeGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:53:19.885243+00:00
 -- url     : https://prove2.me/theorems/2a23bfe0-da2c-4713-acc6-295727b1d5f7
 -- title:

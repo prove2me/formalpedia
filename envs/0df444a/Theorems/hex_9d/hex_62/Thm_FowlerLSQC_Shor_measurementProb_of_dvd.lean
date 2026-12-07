@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_62.Thm_FowlerLSQC_Shor_measurementProb_of_dvd
 -- name    : FowlerLSQC.Shor.measurementProb_of_dvd
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:16.711077+00:00
 -- url     : https://prove2.me/theorems/9d6204d3-77f8-4bb0-9404-14eeb993a2a8
 -- title:

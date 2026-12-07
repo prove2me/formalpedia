@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_82.Def_BauerleRiederMDP_LQ_Supplement_BayesModel_IsPolicy
 -- name    : BauerleRiederMDP_LQ_Supplement_BayesModel_IsPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:56:59.332434+00:00
 -- url     : https://prove2.me/theorems/3f82ac22-a9e7-4fd9-b23e-2dc41abdb56f
 -- title:

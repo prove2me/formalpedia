@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_90.Thm_GlobalTheory_FlagBundle_exists_fieldMap_coBear_generic
 -- name    : GlobalTheory.FlagBundle.exists_fieldMap_coBear_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:07:47.287186+00:00
 -- url     : https://prove2.me/theorems/07904bc8-bf28-59e2-bff8-c2bb7eee8f6d

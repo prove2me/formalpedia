@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_2c.Thm_GlobalTheory_CompanionTheory_FormRatio_exists_eq_mul_aeval
 -- name    : GlobalTheory.CompanionTheory.FormRatio.exists_eq_mul_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:25.550437+00:00
 -- url     : https://prove2.me/theorems/402c181f-df4e-5429-874d-066d0830b044

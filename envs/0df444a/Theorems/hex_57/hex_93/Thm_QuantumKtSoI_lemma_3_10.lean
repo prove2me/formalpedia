@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_93.Thm_QuantumKtSoI_lemma_3_10
 -- name    : QuantumKtSoI.lemma_3_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:41:27.998206+00:00
 -- url     : https://prove2.me/theorems/5793a146-d962-4b0a-90c8-6250ef9f4706
 -- title:

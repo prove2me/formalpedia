@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_19.Def_MeanOnlyProphet_Tn
 -- name    : MeanOnlyProphet_Tn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:03.55668+00:00
 -- url     : https://prove2.me/theorems/941984d4-cff1-4704-8ba9-5000200513f6
 -- title:

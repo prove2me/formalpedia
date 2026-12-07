@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_31.Thm_NKtLB_claim_108
 -- name    : NKtLB.claim_108
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:16:26.730358+00:00
 -- url     : https://prove2.me/theorems/0e313946-0876-44ed-9cec-7ce754c912e0
 -- title:

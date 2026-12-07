@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_1e.Thm_GlobalTheory_TraceSelfDual_exists_selfDual_trace
 -- name    : GlobalTheory.TraceSelfDual.exists_selfDual_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:12:00.094031+00:00
 -- url     : https://prove2.me/theorems/4f1e3ebf-11a3-5aa4-a757-e338693400a3

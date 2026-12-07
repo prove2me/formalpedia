@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_22.Thm_GlobalTheory_T_lowerUnipotent_realisedOnAdelicSchwartz
 -- name    : GlobalTheory.T.lowerUnipotent_realisedOnAdelicSchwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:37.735723+00:00
 -- url     : https://prove2.me/theorems/8322a1fe-1786-5bfb-9623-f628c0fc411f

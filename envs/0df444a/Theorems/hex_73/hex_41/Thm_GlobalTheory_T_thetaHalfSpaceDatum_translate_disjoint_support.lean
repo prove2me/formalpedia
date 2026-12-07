@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_41.Thm_GlobalTheory_T_thetaHalfSpaceDatum_translate_disjoint_support
 -- name    : GlobalTheory.T.thetaHalfSpaceDatum_translate_disjoint_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:31.312051+00:00
 -- url     : https://prove2.me/theorems/7341569f-1ade-55c8-999f-2c8e2d20930c

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_68.Def_SampleRemoval_Supplement_IsRadonPartition
 -- name    : SampleRemoval_Supplement_IsRadonPartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:19:57.967187+00:00
 -- url     : https://prove2.me/theorems/e8682f72-a9aa-42ea-ba98-70ac9052b27b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_cc.Thm_GlobalTheory_T_specialised_universal_series_eq_twisted_thetaSeries
 -- name    : GlobalTheory.T.specialised_universal_series_eq_twisted_thetaSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:08.816534+00:00
 -- url     : https://prove2.me/theorems/3ecc2244-eeb3-5c30-a9fd-162ef423b470

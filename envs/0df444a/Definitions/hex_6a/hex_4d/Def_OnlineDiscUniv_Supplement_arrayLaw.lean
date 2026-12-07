@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_4d.Def_OnlineDiscUniv_Supplement_arrayLaw
 -- name    : OnlineDiscUniv_Supplement_arrayLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:28:08.629713+00:00
 -- url     : https://prove2.me/theorems/6a4d1735-434c-474a-a150-a7f49119b6a0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_2d.Thm_GlobalTheory_FrameTransport_Cong_hatL_smul_colLat
 -- name    : GlobalTheory.FrameTransport.Cong.hatL_smul_colLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:03:42.289479+00:00
 -- url     : https://prove2.me/theorems/752d6a78-f1cd-54a5-bb86-797fd662ea63

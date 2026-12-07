@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_9a.Def_DDNNFNeg_BDD_IsUnambiguous
 -- name    : DDNNFNeg_BDD_IsUnambiguous
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:32.257349+00:00
 -- url     : https://prove2.me/theorems/be9a0826-4f2b-42bb-ad4f-51cf68ce220a
 -- title:

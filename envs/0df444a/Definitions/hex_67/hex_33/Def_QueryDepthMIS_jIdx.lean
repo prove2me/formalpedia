@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_33.Def_QueryDepthMIS_jIdx
 -- name    : QueryDepthMIS_jIdx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:33:45.308781+00:00
 -- url     : https://prove2.me/theorems/67332760-5c13-4041-8f67-9f7c2093ff29
 -- title:

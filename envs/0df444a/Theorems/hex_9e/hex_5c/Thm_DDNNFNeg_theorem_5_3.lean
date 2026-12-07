@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_5c.Thm_DDNNFNeg_theorem_5_3
 -- name    : DDNNFNeg.theorem_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:59.516695+00:00
 -- url     : https://prove2.me/theorems/9e5c3e03-5e61-4a48-b37d-961c20b6eea0
 -- title:

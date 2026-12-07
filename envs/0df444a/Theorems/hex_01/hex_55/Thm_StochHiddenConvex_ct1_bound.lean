@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_55.Thm_StochHiddenConvex_ct1_bound
 -- name    : StochHiddenConvex.ct1_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:54:53.865765+00:00
 -- url     : https://prove2.me/theorems/01557943-7bfe-4250-86d9-1d877b51f88a
 -- title:

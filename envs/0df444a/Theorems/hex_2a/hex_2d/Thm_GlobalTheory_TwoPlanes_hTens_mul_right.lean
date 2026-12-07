@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_2d.Thm_GlobalTheory_TwoPlanes_hTens_mul_right
 -- name    : GlobalTheory.TwoPlanes.hTens_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:21.574118+00:00
 -- url     : https://prove2.me/theorems/2a2d97d2-7f72-505f-9283-95410a3a9391

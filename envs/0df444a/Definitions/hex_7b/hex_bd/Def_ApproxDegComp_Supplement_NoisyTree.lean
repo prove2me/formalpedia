@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_bd.Def_ApproxDegComp_Supplement_NoisyTree
 -- name    : ApproxDegComp_Supplement_NoisyTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:58:59.410415+00:00
 -- url     : https://prove2.me/theorems/7bbd7793-afda-47a4-94fc-fadcc51c834e
 -- title:

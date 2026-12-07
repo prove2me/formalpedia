@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_b5.Def_LDPSelect_Obstructions
 -- name    : LDPSelect_Obstructions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:59.69828+00:00
 -- url     : https://prove2.me/theorems/08b59f2d-4879-4d20-9b47-c18c311f4ccc
 -- title:

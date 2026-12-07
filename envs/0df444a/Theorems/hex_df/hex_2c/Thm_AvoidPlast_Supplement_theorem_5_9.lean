@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_2c.Thm_AvoidPlast_Supplement_theorem_5_9
 -- name    : AvoidPlast.Supplement.theorem_5_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T16:48:18.586205+00:00
 -- url     : https://prove2.me/theorems/df2c0df2-e257-4649-a923-9ded2121cb07
 -- title:

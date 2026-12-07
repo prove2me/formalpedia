@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_9c.Thm_ScholtesStab_proposition_1
 -- name    : ScholtesStab.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:18.209455+00:00
 -- url     : https://prove2.me/theorems/039ccc91-e792-4e3a-bf27-ada3ec811dbf
 -- title:

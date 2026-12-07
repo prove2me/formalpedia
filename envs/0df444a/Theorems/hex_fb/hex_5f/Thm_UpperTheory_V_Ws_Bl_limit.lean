@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_5f.Thm_UpperTheory_V_Ws_Bl_limit
 -- name    : UpperTheory.V.Ws.Bl.limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:10.000139+00:00
 -- url     : https://prove2.me/theorems/fb5f7faa-4553-5dc4-9649-b60a4dee16d9

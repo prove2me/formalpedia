@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_0a.Thm_UpperTheory_ConvolutionTheory_R2_datEx
 -- name    : UpperTheory.ConvolutionTheory.R2.datEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:09.428218+00:00
 -- url     : https://prove2.me/theorems/460a7ca7-66fd-538d-b775-c41ef441d9a7

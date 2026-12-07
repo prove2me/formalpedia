@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_50.Def_MaxCompForest_compP
 -- name    : MaxCompForest_compP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:34.897032+00:00
 -- url     : https://prove2.me/theorems/bb509e08-b7f1-4a8f-9683-1d0e6ba31763
 -- title:

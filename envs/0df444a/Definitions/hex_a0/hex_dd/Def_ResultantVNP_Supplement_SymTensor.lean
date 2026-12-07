@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_dd.Def_ResultantVNP_Supplement_SymTensor
 -- name    : ResultantVNP_Supplement_SymTensor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:55:51.721905+00:00
 -- url     : https://prove2.me/theorems/a0ddeca7-d0a7-452c-bc52-1af0e4ca7748
 -- title:

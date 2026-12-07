@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_0a.Def_FairFlows_DecMin
 -- name    : FairFlows_DecMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:21.158981+00:00
 -- url     : https://prove2.me/theorems/630ac4aa-f157-4c3c-a8e4-5bb6117c926c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_a0.Thm_BoolCSPDel_sketch_sparsify
 -- name    : BoolCSPDel.sketch_sparsify
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:55:53.060206+00:00
 -- url     : https://prove2.me/theorems/0aa09ecd-a180-402c-960d-e2ca374a725e
 -- title:

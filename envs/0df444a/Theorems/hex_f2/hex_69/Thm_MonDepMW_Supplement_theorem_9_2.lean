@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_69.Thm_MonDepMW_Supplement_theorem_9_2
 -- name    : MonDepMW.Supplement.theorem_9_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:34:25.308205+00:00
 -- url     : https://prove2.me/theorems/f269d56c-0ff5-4d63-a3b7-314b68c22d25
 -- title:

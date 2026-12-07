@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_d8.Def_RBMSensitivity_Data_M
 -- name    : RBMSensitivity_Data_M
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:34:21.198832+00:00
 -- url     : https://prove2.me/theorems/c7d8859c-8875-411d-bd3e-0533a47befaa
 -- title:

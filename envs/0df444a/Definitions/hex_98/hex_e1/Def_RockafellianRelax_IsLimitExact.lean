@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_e1.Def_RockafellianRelax_IsLimitExact
 -- name    : RockafellianRelax_IsLimitExact
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:50.368087+00:00
 -- url     : https://prove2.me/theorems/98e19cd8-2696-4560-8ff1-8d929ae3f1c0
 -- title:

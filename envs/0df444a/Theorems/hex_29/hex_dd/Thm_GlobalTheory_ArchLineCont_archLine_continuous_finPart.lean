@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_dd.Thm_GlobalTheory_ArchLineCont_archLine_continuous_finPart
 -- name    : GlobalTheory.ArchLineCont.archLine_continuous_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:31:27.095553+00:00
 -- url     : https://prove2.me/theorems/29dd31a9-3047-53ba-a0e0-ef0babf2d81d

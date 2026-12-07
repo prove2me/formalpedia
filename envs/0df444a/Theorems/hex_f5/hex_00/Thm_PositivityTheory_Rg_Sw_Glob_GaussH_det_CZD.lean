@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_00.Thm_PositivityTheory_Rg_Sw_Glob_GaussH_det_CZD
 -- name    : PositivityTheory.Rg.Sw.Glob.GaussH.det_CZD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:48:23.724437+00:00
 -- url     : https://prove2.me/theorems/f500bc79-372d-5777-9a23-dd9e96808e7f

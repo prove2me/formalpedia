@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_85.Thm_RobertsonSeymour1991_GM10_TangleTree_result_9_2
 -- name    : RobertsonSeymour1991.GM10.TangleTree.result_9_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:39:24.796255+00:00
 -- url     : https://prove2.me/theorems/608503b1-f4bc-4924-a792-084fac303092

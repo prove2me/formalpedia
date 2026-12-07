@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_a4.Thm_HedgePSNV_lemma_ec_1
 -- name    : HedgePSNV.lemma_ec_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:04:41.246985+00:00
 -- url     : https://prove2.me/theorems/66a47082-4c94-47f9-9a7d-fcc6fe5e1c2c
 -- title:

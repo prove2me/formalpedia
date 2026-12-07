@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_46.Thm_TreeCoverLB_theorem_4_3_stretch
 -- name    : TreeCoverLB.theorem_4_3_stretch
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:26:36.471381+00:00
 -- url     : https://prove2.me/theorems/f346512c-50b0-431b-8c92-4bb852a0d9f4
 -- title:

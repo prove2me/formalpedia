@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_de.Thm_TractableComposite_eq_15_interpolation
 -- name    : TractableComposite.eq_15_interpolation
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:53:21.442076+00:00
 -- url     : https://prove2.me/theorems/11dee90e-6857-4bbc-a065-73259fad991b
 -- title:

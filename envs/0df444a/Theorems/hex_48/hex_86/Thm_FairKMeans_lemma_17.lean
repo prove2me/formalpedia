@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_86.Thm_FairKMeans_lemma_17
 -- name    : FairKMeans.lemma_17
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:12.559196+00:00
 -- url     : https://prove2.me/theorems/488625a6-a798-41af-9d2a-f906b39b5fed
 -- title:

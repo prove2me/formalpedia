@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_08.Thm_PositivityTheory_ThKOwn_KPol_inter
 -- name    : PositivityTheory.ThKOwn.KPol.inter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:46:29.035216+00:00
 -- url     : https://prove2.me/theorems/7108f562-e9ea-542e-b9f1-d7963039a664

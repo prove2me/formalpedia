@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_c5.Thm_PositivityTheory_AdelicQuotientData_VectorMeasureTranspose_mulVec_eq
 -- name    : PositivityTheory.AdelicQuotientData.VectorMeasureTranspose.mulVec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:03.286414+00:00
 -- url     : https://prove2.me/theorems/c1c530c2-946e-5a7a-b753-774e7d7f4d74

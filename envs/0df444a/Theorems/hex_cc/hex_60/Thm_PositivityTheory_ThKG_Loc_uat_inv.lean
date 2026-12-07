@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_60.Thm_PositivityTheory_ThKG_Loc_uat_inv
 -- name    : PositivityTheory.ThKG.Loc.uat_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:11.292227+00:00
 -- url     : https://prove2.me/theorems/cc607d26-0700-5208-88bc-246e9d258fa2

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_92.Thm_RobustQSC_haar_eq_dirichlet_steinhaus
 -- name    : RobustQSC.haar_eq_dirichlet_steinhaus
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:53:52.327321+00:00
 -- url     : https://prove2.me/theorems/da922443-ad49-4f88-8afc-f245d4dd9a34
 -- title:

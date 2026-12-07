@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_e1.Def_GraphNNSphere_CEvent
 -- name    : GraphNNSphere_CEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:41:03.623803+00:00
 -- url     : https://prove2.me/theorems/31e1f586-71d4-4a31-9440-69e4762228be
 -- title:

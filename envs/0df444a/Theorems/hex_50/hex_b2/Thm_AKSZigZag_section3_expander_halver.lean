@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_b2.Thm_AKSZigZag_section3_expander_halver
 -- name    : AKSZigZag.section3_expander_halver
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:32.580097+00:00
 -- url     : https://prove2.me/theorems/50b2934d-8dad-41cf-99eb-45fc9b6b52e4
 -- title:

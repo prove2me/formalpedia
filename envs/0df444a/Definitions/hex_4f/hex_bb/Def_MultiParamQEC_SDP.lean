@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_bb.Def_MultiParamQEC_SDP
 -- name    : MultiParamQEC_SDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:38:45.521535+00:00
 -- url     : https://prove2.me/theorems/4fbbbfaa-d7c8-4ddf-ae7c-c5c21c809b37
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_be.Def_QCSepTotal_QProtocol
 -- name    : QCSepTotal_QProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:33:18.223928+00:00
 -- url     : https://prove2.me/theorems/46be5d3d-1652-4c2c-a5c3-bed67c4b68de
 -- title:

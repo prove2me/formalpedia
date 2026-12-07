@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_af.Def_BauerleRiederMDP_RegimeSwitching_onePeriodV
 -- name    : BauerleRiederMDP_RegimeSwitching_onePeriodV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:27.040489+00:00
 -- url     : https://prove2.me/theorems/4bafd0e0-0e27-46ba-891d-d683e4fd8abf
 -- title:

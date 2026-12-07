@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_b0.Def_DevContest_IsNash
 -- name    : DevContest_IsNash
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:52:55.252059+00:00
 -- url     : https://prove2.me/theorems/60b090cd-64ae-4003-aed1-9a315ffd5748
 -- title:

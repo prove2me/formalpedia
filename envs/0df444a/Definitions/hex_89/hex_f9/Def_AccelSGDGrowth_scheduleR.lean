@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_f9.Def_AccelSGDGrowth_scheduleR
 -- name    : AccelSGDGrowth_scheduleR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:40.659171+00:00
 -- url     : https://prove2.me/theorems/89f9df3c-02f7-4bc7-8635-80e8bb8bce7a
 -- title:

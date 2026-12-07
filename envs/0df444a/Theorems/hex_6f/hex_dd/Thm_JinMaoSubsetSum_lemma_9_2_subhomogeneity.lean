@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_dd.Thm_JinMaoSubsetSum_lemma_9_2_subhomogeneity
 -- name    : JinMaoSubsetSum.lemma_9_2_subhomogeneity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:39:08.975795+00:00
 -- url     : https://prove2.me/theorems/6fdd22ff-27e0-45a2-a1c8-2d71e5f04981
 -- title:

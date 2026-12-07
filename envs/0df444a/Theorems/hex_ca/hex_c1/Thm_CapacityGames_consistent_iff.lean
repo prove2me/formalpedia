@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_c1.Thm_CapacityGames_consistent_iff
 -- name    : CapacityGames.consistent_iff
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:52.565844+00:00
 -- url     : https://prove2.me/theorems/cac11b47-ef18-413f-a811-08e03160e60c
 -- title:

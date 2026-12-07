@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_49.Thm_GlobalTheory_RealFreq_hTens_rat
 -- name    : GlobalTheory.RealFreq.hTens_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:45:48.745761+00:00
 -- url     : https://prove2.me/theorems/2249de41-6c80-5295-9a64-d00129cfe0e6

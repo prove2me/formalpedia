@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_d8.Thm_CliffordHierTest_lemma_20
 -- name    : CliffordHierTest.lemma_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:49.089936+00:00
 -- url     : https://prove2.me/theorems/b7d86e1c-c869-4488-bb21-b0aa7b5cb72f
 -- title:

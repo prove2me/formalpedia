@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_76.Thm_GlobalTheory_CuspCont_eq_zero_of_locally_holo
 -- name    : GlobalTheory.CuspCont.eq_zero_of_locally_holo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:17.740333+00:00
 -- url     : https://prove2.me/theorems/a5761cda-9cd6-506a-b0cf-b3828e711ded

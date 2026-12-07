@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_19.Thm_GlobalTheory_HoweOne_equiv_unitary_gl
 -- name    : GlobalTheory.HoweOne.equiv_unitary_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:30.486409+00:00
 -- url     : https://prove2.me/theorems/ee19d95d-e203-5322-aadf-bfca7a6be5af

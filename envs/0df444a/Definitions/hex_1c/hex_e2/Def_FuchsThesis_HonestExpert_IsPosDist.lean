@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_e2.Def_FuchsThesis_HonestExpert_IsPosDist
 -- name    : FuchsThesis_HonestExpert_IsPosDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:20:53.676445+00:00
 -- url     : https://prove2.me/theorems/1ce234d4-27a0-428d-99cf-40f5f3ceaa9c
 -- title:

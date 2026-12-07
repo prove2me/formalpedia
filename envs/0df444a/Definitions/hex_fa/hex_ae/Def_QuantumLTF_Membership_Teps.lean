@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_ae.Def_QuantumLTF_Membership_Teps
 -- name    : QuantumLTF_Membership_Teps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:33:01.316393+00:00
 -- url     : https://prove2.me/theorems/faae12e1-7171-4bfa-9bee-5300dfdb993d
 -- title:

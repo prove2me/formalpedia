@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_a1.Def_ConstrSOSP_colourPhi
 -- name    : ConstrSOSP_colourPhi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:36.390593+00:00
 -- url     : https://prove2.me/theorems/01a1074a-60f4-438a-a173-96991613533c
 -- title:

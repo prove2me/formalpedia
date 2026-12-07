@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_ed.Def_NKtLB_Supplement_DTIME
 -- name    : NKtLB_Supplement_DTIME
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:26:42.593927+00:00
 -- url     : https://prove2.me/theorems/89edc926-2e41-438e-893d-f5c5c90d10a3
 -- title:

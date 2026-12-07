@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_c2.Def_VDCyclePack_nuStar
 -- name    : VDCyclePack_nuStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:10:53.850395+00:00
 -- url     : https://prove2.me/theorems/61c26fe9-8f7f-4e02-8188-e25531c35d45
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_84.Thm_QuantumKtSoI_Supplement_theorem_5_22
 -- name    : QuantumKtSoI.Supplement.theorem_5_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:42:41.874254+00:00
 -- url     : https://prove2.me/theorems/b78405c2-50a1-48c4-9134-ec923bb4e3cf
 -- title:

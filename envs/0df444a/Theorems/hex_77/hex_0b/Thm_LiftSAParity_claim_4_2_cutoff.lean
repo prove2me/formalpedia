@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_0b.Thm_LiftSAParity_claim_4_2_cutoff
 -- name    : LiftSAParity.claim_4_2_cutoff
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:10:56.530622+00:00
 -- url     : https://prove2.me/theorems/770bbed0-dbd9-44fb-ad66-682100e9e571
 -- title:

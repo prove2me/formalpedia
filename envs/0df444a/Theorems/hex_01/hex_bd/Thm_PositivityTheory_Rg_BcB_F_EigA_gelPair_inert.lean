@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_bd.Thm_PositivityTheory_Rg_BcB_F_EigA_gelPair_inert
 -- name    : PositivityTheory.Rg.BcB.F.EigA.gelPair_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:33.805484+00:00
 -- url     : https://prove2.me/theorems/01bd5410-69c3-5cf9-8d0a-f6430d192ae3

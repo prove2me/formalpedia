@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_dd.Def_KashUpgrade_totalRevenue
 -- name    : KashUpgrade_totalRevenue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:25:10.699049+00:00
 -- url     : https://prove2.me/theorems/bdddd8ee-43bd-4088-b64a-9787f195cb05
 -- title:

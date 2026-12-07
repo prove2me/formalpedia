@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_3f.Def_BayesClock_uniformPriceValue
 -- name    : BayesClock_uniformPriceValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:08.050041+00:00
 -- url     : https://prove2.me/theorems/163f905a-bed2-4511-a4de-aa37f770a369
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_fe.Def_GeomDRSub_Supplement_Vn
 -- name    : GeomDRSub_Supplement_Vn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:49:38.220887+00:00
 -- url     : https://prove2.me/theorems/03fe0864-b62a-442f-a5a2-d2f800cf2b51
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_e2.Def_ReserveLB_ClassStr_vspeed
 -- name    : ReserveLB_ClassStr_vspeed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:12.102764+00:00
 -- url     : https://prove2.me/theorems/8de204bb-c521-46db-a337-c882601f7bd6
 -- title:

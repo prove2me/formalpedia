@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_88.Def_KallMayerSLP_CondExp_cvar
 -- name    : KallMayerSLP_CondExp_cvar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:11:05.277087+00:00
 -- url     : https://prove2.me/theorems/c488aa85-182b-4c29-8b3c-55ef838c32c5
 -- title:

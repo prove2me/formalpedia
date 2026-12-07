@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_6c.Def_BilatMatch_virtualValue
 -- name    : BilatMatch_virtualValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:09:01.098262+00:00
 -- url     : https://prove2.me/theorems/d06cc0f4-4511-4b2a-89c6-5b9de36d4761
 -- title:

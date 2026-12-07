@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_9c.Thm_FastCore_theorem_1
 -- name    : FastCore.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:33:07.811898+00:00
 -- url     : https://prove2.me/theorems/899cb17a-eec6-463f-a29a-aa2f0cbcd981
 -- title:

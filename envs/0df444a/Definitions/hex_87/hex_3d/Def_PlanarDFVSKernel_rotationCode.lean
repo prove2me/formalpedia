@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_3d.Def_PlanarDFVSKernel_rotationCode
 -- name    : PlanarDFVSKernel_rotationCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:35:07.79622+00:00
 -- url     : https://prove2.me/theorems/873df79c-dc25-47cd-b841-3ba30ee9613e
 -- title:

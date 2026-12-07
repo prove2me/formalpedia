@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_1e.Def_DissolveCDF_LXA
 -- name    : DissolveCDF_LXA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:32:55.639264+00:00
 -- url     : https://prove2.me/theorems/e61ec89e-9850-40cc-9760-9e9fc24dea74
 -- title:

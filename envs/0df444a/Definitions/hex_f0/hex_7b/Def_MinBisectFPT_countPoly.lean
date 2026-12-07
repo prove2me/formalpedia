@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_7b.Def_MinBisectFPT_countPoly
 -- name    : MinBisectFPT_countPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:14.591204+00:00
 -- url     : https://prove2.me/theorems/f07baa40-c03f-45f2-902f-c5c9aa442867
 -- title:

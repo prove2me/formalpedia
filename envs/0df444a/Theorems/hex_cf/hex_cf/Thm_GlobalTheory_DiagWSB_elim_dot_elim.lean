@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_cf.Thm_GlobalTheory_DiagWSB_elim_dot_elim
 -- name    : GlobalTheory.DiagWSB.elim_dot_elim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:07:35.780943+00:00
 -- url     : https://prove2.me/theorems/cfcfce66-e75f-5292-8d3a-9b12c3deb18f

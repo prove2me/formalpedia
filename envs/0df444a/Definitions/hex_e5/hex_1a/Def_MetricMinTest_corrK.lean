@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_1a.Def_MetricMinTest_corrK
 -- name    : MetricMinTest_corrK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:58.100194+00:00
 -- url     : https://prove2.me/theorems/e51af54b-55fe-4e75-afc7-7d1cc4c03d77
 -- title:

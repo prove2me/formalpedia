@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_6f.Def_GL2QFT_Supplement_AGammaGates
 -- name    : GL2QFT_Supplement_AGammaGates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:39:24.964256+00:00
 -- url     : https://prove2.me/theorems/426f8c31-56cd-4294-83a5-cb1f458a1435
 -- title:

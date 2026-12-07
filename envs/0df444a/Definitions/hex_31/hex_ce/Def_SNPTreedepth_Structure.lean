@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_ce.Def_SNPTreedepth_Structure
 -- name    : SNPTreedepth_Structure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:27.664202+00:00
 -- url     : https://prove2.me/theorems/31ce46cf-3c84-4148-8889-255eabae4562
 -- title:

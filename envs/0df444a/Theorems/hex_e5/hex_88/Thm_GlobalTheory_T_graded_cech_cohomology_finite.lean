@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_88.Thm_GlobalTheory_T_graded_cech_cohomology_finite
 -- name    : GlobalTheory.T.graded_cech_cohomology_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:03:22.101681+00:00
 -- url     : https://prove2.me/theorems/e588e882-6df4-54c5-ba3b-790d2ffa7217

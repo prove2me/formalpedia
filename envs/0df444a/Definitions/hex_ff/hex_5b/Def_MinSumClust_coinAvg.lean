@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_5b.Def_MinSumClust_coinAvg
 -- name    : MinSumClust_coinAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:33.420114+00:00
 -- url     : https://prove2.me/theorems/ff5b0509-f2df-42a7-b20f-2d20dbd185cf
 -- title:

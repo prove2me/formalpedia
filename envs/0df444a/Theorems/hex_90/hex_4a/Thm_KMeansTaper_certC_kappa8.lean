@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_4a.Thm_KMeansTaper_certC_kappa8
 -- name    : KMeansTaper.certC_kappa8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:06:19.58766+00:00
 -- url     : https://prove2.me/theorems/904a3eca-0b7d-4f86-abd0-36616ae1785e
 -- title:

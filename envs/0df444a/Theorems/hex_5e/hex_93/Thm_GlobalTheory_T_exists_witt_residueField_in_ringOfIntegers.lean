@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_93.Thm_GlobalTheory_T_exists_witt_residueField_in_ringOfIntegers
 -- name    : GlobalTheory.T.exists_witt_residueField_in_ringOfIntegers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:01.003619+00:00
 -- url     : https://prove2.me/theorems/5e93ba98-8b67-547a-a0cb-321e92cd8a7b

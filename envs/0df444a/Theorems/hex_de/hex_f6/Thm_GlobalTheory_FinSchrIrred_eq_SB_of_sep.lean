@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f6.Thm_GlobalTheory_FinSchrIrred_eq_SB_of_sep
 -- name    : GlobalTheory.FinSchrIrred.eq_SB_of_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:23.741065+00:00
 -- url     : https://prove2.me/theorems/def67888-7ae7-5050-9ea6-ad08eec47bb8

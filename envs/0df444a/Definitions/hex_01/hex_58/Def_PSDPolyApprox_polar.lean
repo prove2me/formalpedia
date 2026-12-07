@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_58.Def_PSDPolyApprox_polar
 -- name    : PSDPolyApprox_polar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:14.698735+00:00
 -- url     : https://prove2.me/theorems/0158776b-b7ed-4536-bc53-c9f4b6193a43
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_8e.Def_PhiSobBayes_gamJoint
 -- name    : PhiSobBayes_gamJoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:05:17.79519+00:00
 -- url     : https://prove2.me/theorems/a48eb155-645c-4777-b4c5-fdc4255eb1f8
 -- title:

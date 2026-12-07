@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_ba.Def_ReplicableOL_Supplement_Seed
 -- name    : ReplicableOL_Supplement_Seed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:15:46.865718+00:00
 -- url     : https://prove2.me/theorems/15ba6330-ecf5-4f62-8850-c5769e8f92fb
 -- title:

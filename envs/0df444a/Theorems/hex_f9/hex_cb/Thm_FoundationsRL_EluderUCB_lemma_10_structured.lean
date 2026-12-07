@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_cb.Thm_FoundationsRL_EluderUCB_lemma_10_structured
 -- name    : FoundationsRL.EluderUCB.lemma_10_structured
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:21:37.386151+00:00
 -- url     : https://prove2.me/theorems/f9cbb87e-0d1d-44df-8441-0a65ba5db1e1
 -- title:

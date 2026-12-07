@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_c0.Thm_GlobalTheory_FlipRun_sand_pathConv_add
 -- name    : GlobalTheory.FlipRun.sand_pathConv_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:26.26817+00:00
 -- url     : https://prove2.me/theorems/a4c0e21f-659a-5136-ae83-32bba55854cf

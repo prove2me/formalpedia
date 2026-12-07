@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_3a.Thm_GlobalTheory_OrdLoc_rtTangent
 -- name    : GlobalTheory.OrdLoc.rtTangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:21:38.476482+00:00
 -- url     : https://prove2.me/theorems/ac3a7692-7141-5ad9-92ae-6bbab74e7404

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_a1.Thm_ShapleyNV_eq_EC_2
 -- name    : ShapleyNV.eq_EC_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:53:50.43747+00:00
 -- url     : https://prove2.me/theorems/c5a12ae4-4d84-491e-b910-9af8c23fcad7
 -- title:

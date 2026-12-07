@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_3d.Thm_GlobalTheory_ArchDecay_dD_zero
 -- name    : GlobalTheory.ArchDecay.dD_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:58.943549+00:00
 -- url     : https://prove2.me/theorems/163dedb4-89af-5f4d-98a3-b1c8a68f008f

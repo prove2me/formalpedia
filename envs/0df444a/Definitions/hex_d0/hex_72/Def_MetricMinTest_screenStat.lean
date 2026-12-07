@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_72.Def_MetricMinTest_screenStat
 -- name    : MetricMinTest_screenStat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:03.743193+00:00
 -- url     : https://prove2.me/theorems/d0726606-144f-461f-bfd0-51c9902ecd6a
 -- title:

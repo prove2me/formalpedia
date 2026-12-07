@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_5f.Def_OnlineBudgetAlloc_inputD
 -- name    : OnlineBudgetAlloc_inputD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:33.225434+00:00
 -- url     : https://prove2.me/theorems/305ffef5-0ae1-4518-8614-f6103ed7eceb
 -- title:

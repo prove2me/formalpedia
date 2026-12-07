@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_8e.Def_DoublyEffIP_Supplement_encFieldPres
 -- name    : DoublyEffIP_Supplement_encFieldPres
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:32:18.001146+00:00
 -- url     : https://prove2.me/theorems/358e0251-abac-4da5-81b6-703179faef2f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_b8.Def_DelaunayStretch_Disk
 -- name    : DelaunayStretch_Disk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:47:25.050876+00:00
 -- url     : https://prove2.me/theorems/8eb82374-a8be-4450-bb58-978771f769e8
 -- title:

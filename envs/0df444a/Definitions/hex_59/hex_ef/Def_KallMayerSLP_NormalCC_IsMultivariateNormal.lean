@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_ef.Def_KallMayerSLP_NormalCC_IsMultivariateNormal
 -- name    : KallMayerSLP_NormalCC_IsMultivariateNormal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:10:05.140996+00:00
 -- url     : https://prove2.me/theorems/59eff472-cbbf-43ce-a48f-87ec0007b5c4
 -- title:

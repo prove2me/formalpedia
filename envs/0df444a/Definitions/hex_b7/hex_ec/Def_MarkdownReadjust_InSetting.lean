@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_ec.Def_MarkdownReadjust_InSetting
 -- name    : MarkdownReadjust_InSetting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:45.8053+00:00
 -- url     : https://prove2.me/theorems/b7ecd5df-435e-47fa-b175-50b96f08a964
 -- title:

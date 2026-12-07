@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_5b.Def_OptRobustCD_BP
 -- name    : OptRobustCD_BP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:51:32.635284+00:00
 -- url     : https://prove2.me/theorems/0f5bcb13-3ef9-4ec3-91ef-adf5992053cf
 -- title:

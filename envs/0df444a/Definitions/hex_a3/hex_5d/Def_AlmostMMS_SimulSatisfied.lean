@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_5d.Def_AlmostMMS_SimulSatisfied
 -- name    : AlmostMMS_SimulSatisfied
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:41.00551+00:00
 -- url     : https://prove2.me/theorems/a35d1065-2650-472e-bfce-f1fac9151d2b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_fc.Thm_DetAuctions_Supplement_theorem_D_1
 -- name    : DetAuctions.Supplement.theorem_D_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:43:49.087205+00:00
 -- url     : https://prove2.me/theorems/4ffc42fa-1515-4b1a-b902-a82cd9a2aacc
 -- title:

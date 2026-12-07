@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_27.Thm_SeqHolevo_eq_9_10
 -- name    : SeqHolevo.eq_9_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:00:38.264033+00:00
 -- url     : https://prove2.me/theorems/e027b738-d446-4fd1-9df6-a993eb36f44e
 -- title:

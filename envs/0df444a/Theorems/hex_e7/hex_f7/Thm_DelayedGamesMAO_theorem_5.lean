@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_f7.Thm_DelayedGamesMAO_theorem_5
 -- name    : DelayedGamesMAO.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:38.074118+00:00
 -- url     : https://prove2.me/theorems/e7f710f4-8e11-4b64-b91a-26e775acf111
 -- title:

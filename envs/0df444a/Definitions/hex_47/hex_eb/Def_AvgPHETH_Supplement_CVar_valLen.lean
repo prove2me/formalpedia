@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_eb.Def_AvgPHETH_Supplement_CVar_valLen
 -- name    : AvgPHETH_Supplement_CVar_valLen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:36:48.88667+00:00
 -- url     : https://prove2.me/theorems/47ebd71f-05a7-4876-af19-77779ae507e6
 -- title:

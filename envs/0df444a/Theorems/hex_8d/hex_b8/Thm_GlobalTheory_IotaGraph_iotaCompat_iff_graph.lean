@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_b8.Thm_GlobalTheory_IotaGraph_iotaCompat_iff_graph
 -- name    : GlobalTheory.IotaGraph.iotaCompat_iff_graph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:45:22.816325+00:00
 -- url     : https://prove2.me/theorems/8db8afb9-91cc-5555-ae1a-ef6ce6176e2b

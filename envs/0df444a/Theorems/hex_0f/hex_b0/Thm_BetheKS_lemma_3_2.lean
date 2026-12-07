@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_b0.Thm_BetheKS_lemma_3_2
 -- name    : BetheKS.lemma_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:48.692171+00:00
 -- url     : https://prove2.me/theorems/0fb0c773-4cfc-459d-994b-28a8c9cae123
 -- title:

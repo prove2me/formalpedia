@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_53.Thm_IntQuotHNP_theorem_4_2
 -- name    : IntQuotHNP.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:59.433494+00:00
 -- url     : https://prove2.me/theorems/75535926-f008-4738-85ba-4566f06aeea4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_5a.Def_CubicProductLB_HasObsRep
 -- name    : CubicProductLB_HasObsRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:17:12.483456+00:00
 -- url     : https://prove2.me/theorems/475a7657-9aed-4a7f-9221-2dfda5c35dd6
 -- title:

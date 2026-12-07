@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_3e.Thm_GlobalTheory_CompanionTheory_IntDec_integral_decomposition
 -- name    : GlobalTheory.CompanionTheory.IntDec.integral_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:07:19.183722+00:00
 -- url     : https://prove2.me/theorems/973e33eb-085d-5a89-a5fe-833aabadbfe8

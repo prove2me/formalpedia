@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_19.Thm_GlobalTheory_HyperbolicDecomp_exists_coords
 -- name    : GlobalTheory.HyperbolicDecomp.exists_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:29.785117+00:00
 -- url     : https://prove2.me/theorems/8e19a210-a08f-534f-8f65-2278bce486c6

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_d7.Thm_ContractionLemma_lemma_A_12_splitting_near_easy_point
 -- name    : ContractionLemma.lemma_A_12_splitting_near_easy_point
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:03:45.329409+00:00
 -- url     : https://prove2.me/theorems/dfd7f8ca-89d0-4268-ae3c-6b4a2510ae9a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_17.Thm_GlobalTheory_WtClass_joint_upper
 -- name    : GlobalTheory.WtClass.joint_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:45.98175+00:00
 -- url     : https://prove2.me/theorems/8917e20a-2f2d-5e3f-892f-0fe8cdf60af6

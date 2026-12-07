@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_98.Def_IntADSat_degOut
 -- name    : IntADSat_degOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:46.639474+00:00
 -- url     : https://prove2.me/theorems/1f986140-034c-4d9c-9571-c51809752311
 -- title:

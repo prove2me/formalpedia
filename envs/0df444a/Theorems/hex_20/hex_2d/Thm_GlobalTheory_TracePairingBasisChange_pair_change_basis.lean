@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_2d.Thm_GlobalTheory_TracePairingBasisChange_pair_change_basis
 -- name    : GlobalTheory.TracePairingBasisChange.pair_change_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:32.778083+00:00
 -- url     : https://prove2.me/theorems/202d2d8d-4773-5f83-b875-4671b8dd5dcf

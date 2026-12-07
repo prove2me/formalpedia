@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_e1.Thm_GlobalTheory_T_intersection_nef_ample_nonneg
 -- name    : GlobalTheory.T.intersection_nef_ample_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:00.319471+00:00
 -- url     : https://prove2.me/theorems/35e1ae4d-1855-5b30-ba06-27493ec0aeb2

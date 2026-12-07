@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_b6.Def_CondGeoVerif_Supplement_MinProjRank
 -- name    : CondGeoVerif_Supplement_MinProjRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:09:44.542722+00:00
 -- url     : https://prove2.me/theorems/99b6ab8e-d382-4a45-a89e-470d0d8fb924
 -- title:

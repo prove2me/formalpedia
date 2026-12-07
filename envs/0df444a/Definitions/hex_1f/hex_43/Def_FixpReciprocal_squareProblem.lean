@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_43.Def_FixpReciprocal_squareProblem
 -- name    : FixpReciprocal_squareProblem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:48:06.250824+00:00
 -- url     : https://prove2.me/theorems/1f43f581-a4c5-4cbf-ba3f-bbe0cf47665e
 -- title:

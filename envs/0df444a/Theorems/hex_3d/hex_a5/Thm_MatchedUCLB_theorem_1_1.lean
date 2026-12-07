@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_a5.Thm_MatchedUCLB_theorem_1_1
 -- name    : MatchedUCLB.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:33:11.466992+00:00
 -- url     : https://prove2.me/theorems/3da581ce-f5d3-4100-b1f8-c9e58b723e97
 -- title:

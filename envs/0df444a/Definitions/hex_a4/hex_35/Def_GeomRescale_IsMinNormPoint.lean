@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_35.Def_GeomRescale_IsMinNormPoint
 -- name    : GeomRescale_IsMinNormPoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:33.529985+00:00
 -- url     : https://prove2.me/theorems/a43519c9-fe9a-4dd3-ac91-fe93ee3e4c30
 -- title:

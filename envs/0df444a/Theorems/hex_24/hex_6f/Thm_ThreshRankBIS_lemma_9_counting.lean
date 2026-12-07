@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_6f.Thm_ThreshRankBIS_lemma_9_counting
 -- name    : ThreshRankBIS.lemma_9_counting
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:57:03.367287+00:00
 -- url     : https://prove2.me/theorems/246fb5a6-4e9e-4c26-85d0-9c77a92fb2fb
 -- title:

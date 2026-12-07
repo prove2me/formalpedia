@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_d4.Def_FermiGaussMix_IsPropagator
 -- name    : FermiGaussMix_IsPropagator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:59:54.795292+00:00
 -- url     : https://prove2.me/theorems/a2d4f320-d186-4f38-84c1-3dabcb2e18b3
 -- title:

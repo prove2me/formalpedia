@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_e8.Def_BauerleRiederMDP_AmericanPut_BinomialMarket_q
 -- name    : BauerleRiederMDP_AmericanPut_BinomialMarket_q
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:30:38.403935+00:00
 -- url     : https://prove2.me/theorems/9ae8b7b9-9258-4f9e-bb00-174f16b8584c
 -- title:

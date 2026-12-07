@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_32.Def_FlexRigidity_hBlock
 -- name    : FlexRigidity_hBlock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:18:44.948339+00:00
 -- url     : https://prove2.me/theorems/2a321510-20b9-4265-906b-a36225a286e8
 -- title:

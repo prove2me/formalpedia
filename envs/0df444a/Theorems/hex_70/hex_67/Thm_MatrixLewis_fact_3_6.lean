@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_67.Thm_MatrixLewis_fact_3_6
 -- name    : MatrixLewis.fact_3_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:29.126975+00:00
 -- url     : https://prove2.me/theorems/706796ac-2a66-46dd-9553-e7b9c37bfceb
 -- title:

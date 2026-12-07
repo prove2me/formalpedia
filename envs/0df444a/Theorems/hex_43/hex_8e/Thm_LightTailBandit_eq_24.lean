@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_8e.Thm_LightTailBandit_eq_24
 -- name    : LightTailBandit.eq_24
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:17.789729+00:00
 -- url     : https://prove2.me/theorems/438ea6e9-6aaa-49b0-bace-cd2a2a6c52fb
 -- title:

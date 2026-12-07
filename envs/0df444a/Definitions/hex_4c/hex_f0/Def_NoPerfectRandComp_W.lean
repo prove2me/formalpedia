@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_f0.Def_NoPerfectRandComp_W
 -- name    : NoPerfectRandComp_W
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:37.946825+00:00
 -- url     : https://prove2.me/theorems/4cf05f89-492d-491b-9846-ca152ef81556
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_5b.Def_ReserveLB_ClassStr_P
 -- name    : ReserveLB_ClassStr_P
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:58.669305+00:00
 -- url     : https://prove2.me/theorems/ed5b89dd-09cf-491a-97e1-56fb63fbdb8b
 -- title:

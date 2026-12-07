@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_2e.Def_PolySampIso_MarkovKernel
 -- name    : PolySampIso_MarkovKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:26:22.104709+00:00
 -- url     : https://prove2.me/theorems/492e3224-41ee-4aba-8538-fa47dccba546
 -- title:

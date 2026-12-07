@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_71.Thm_GlobalTheory_T_matched_real_map_archimedean_action
 -- name    : GlobalTheory.T.matched_real_map_archimedean_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:15:22.476712+00:00
 -- url     : https://prove2.me/theorems/f3714a8e-6df9-5662-b603-186f7b0dce8a

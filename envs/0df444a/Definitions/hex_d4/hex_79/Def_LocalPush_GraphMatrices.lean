@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_79.Def_LocalPush_GraphMatrices
 -- name    : LocalPush_GraphMatrices
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:03:38.382774+00:00
 -- url     : https://prove2.me/theorems/d479c3ee-09ee-431b-bd52-6a5b45f95d46
 -- title:

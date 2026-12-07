@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_af.Def_TentNoise_pathLaw
 -- name    : TentNoise_pathLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:40:04.463121+00:00
 -- url     : https://prove2.me/theorems/c7af21cf-61e5-45f4-bb5d-b8d47b4b1e1c
 -- title:

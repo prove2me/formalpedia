@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ab.Thm_UpperTheory_ConvolutionTheory_R2_Fo_dEx
 -- name    : UpperTheory.ConvolutionTheory.R2.Fo.dEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:21.414686+00:00
 -- url     : https://prove2.me/theorems/d9ab98df-fbd0-5a9a-b7e7-8ad803b6b501

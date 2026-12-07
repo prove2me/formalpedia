@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_71.Thm_ThinShellSampling_corollary_5_3
 -- name    : ThinShellSampling.corollary_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:19.328209+00:00
 -- url     : https://prove2.me/theorems/8671ba80-c6ee-43bb-aa19-ddef47d5f6a4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_f9.Thm_MeanBudgetXC_proposition_3_3
 -- name    : MeanBudgetXC.proposition_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:37.105217+00:00
 -- url     : https://prove2.me/theorems/00f925e7-ffb5-4e07-ba88-5f9d420a7073
 -- title:

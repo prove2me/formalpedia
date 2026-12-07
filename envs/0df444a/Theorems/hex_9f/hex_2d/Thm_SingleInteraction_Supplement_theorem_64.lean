@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_2d.Thm_SingleInteraction_Supplement_theorem_64
 -- name    : SingleInteraction.Supplement.theorem_64
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:10:04.21454+00:00
 -- url     : https://prove2.me/theorems/9f2ddf36-8d2a-47c4-bf2d-3ef162a39042
 -- title:

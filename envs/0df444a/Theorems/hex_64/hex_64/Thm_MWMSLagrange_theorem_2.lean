@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_64.Thm_MWMSLagrange_theorem_2
 -- name    : MWMSLagrange.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:07:06.695353+00:00
 -- url     : https://prove2.me/theorems/6464558e-8db3-4dfa-a09d-d7077cd3018b
 -- title:

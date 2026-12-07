@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_d6.Thm_MarkdownReadjust_lemma_EC_1
 -- name    : MarkdownReadjust.lemma_EC_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:23.605985+00:00
 -- url     : https://prove2.me/theorems/48d643fa-e24c-4760-bee0-313df79d4ed6
 -- title:

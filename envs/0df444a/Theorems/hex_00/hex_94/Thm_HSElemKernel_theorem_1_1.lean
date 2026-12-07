@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_94.Thm_HSElemKernel_theorem_1_1
 -- name    : HSElemKernel.theorem_1_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:25:53.670885+00:00
 -- url     : https://prove2.me/theorems/009453a7-eb95-42ac-8aed-46fc7c911c1d
 -- title:

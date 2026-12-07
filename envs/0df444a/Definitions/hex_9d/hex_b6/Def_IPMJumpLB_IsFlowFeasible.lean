@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_b6.Def_IPMJumpLB_IsFlowFeasible
 -- name    : IPMJumpLB_IsFlowFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:32.499083+00:00
 -- url     : https://prove2.me/theorems/9db6edf8-d624-4aed-b833-618a269eb371
 -- title:

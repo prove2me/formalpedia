@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_6d.Def_GOLiQ_estimatorBias
 -- name    : GOLiQ_estimatorBias
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:34.83422+00:00
 -- url     : https://prove2.me/theorems/636da2ef-dd74-4324-8bfd-afbe45174588
 -- title:

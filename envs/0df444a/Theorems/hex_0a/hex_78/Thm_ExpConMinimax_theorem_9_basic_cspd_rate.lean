@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_78.Thm_ExpConMinimax_theorem_9_basic_cspd_rate
 -- name    : ExpConMinimax.theorem_9_basic_cspd_rate
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:52:57.896988+00:00
 -- url     : https://prove2.me/theorems/0a781032-f245-4a5d-bc87-f7cd8cd6c62e
 -- title:

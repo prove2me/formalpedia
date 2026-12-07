@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_78.Def_AvgCaseTI_normGen
 -- name    : AvgCaseTI_normGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:43:28.723641+00:00
 -- url     : https://prove2.me/theorems/a8785246-5f9c-4b50-9f90-9ddf2dca7b1a
 -- title:

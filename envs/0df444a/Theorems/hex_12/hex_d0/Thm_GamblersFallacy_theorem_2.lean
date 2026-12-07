@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_d0.Thm_GamblersFallacy_theorem_2
 -- name    : GamblersFallacy.theorem_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:45.576027+00:00
 -- url     : https://prove2.me/theorems/12d0fddc-8fba-466f-9039-df77a3ae2b26
 -- title:

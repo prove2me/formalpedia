@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_3d.Thm_GlobalTheory_T_rational_datum_small_field_form_hecke_scalar_unit
 -- name    : GlobalTheory.T.rational_datum_small_field_form_hecke_scalar_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:47:13.469742+00:00
 -- url     : https://prove2.me/theorems/df3dd1a6-523d-5c8f-89cb-f7882154f9c4

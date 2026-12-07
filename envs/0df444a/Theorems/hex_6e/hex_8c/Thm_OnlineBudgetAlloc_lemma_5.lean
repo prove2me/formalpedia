@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_8c.Thm_OnlineBudgetAlloc_lemma_5
 -- name    : OnlineBudgetAlloc.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:01.027234+00:00
 -- url     : https://prove2.me/theorems/6e8cd7b4-ca2a-401e-80db-215d879c293f
 -- title:

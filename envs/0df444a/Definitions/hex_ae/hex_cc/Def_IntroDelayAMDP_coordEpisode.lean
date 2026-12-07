@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_cc.Def_IntroDelayAMDP_coordEpisode
 -- name    : IntroDelayAMDP_coordEpisode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:52.847718+00:00
 -- url     : https://prove2.me/theorems/aecc0a07-939a-4174-9db9-979b391a5419
 -- title:

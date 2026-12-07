@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_ec.Def_NondetConn_Supplement_isDeterministic
 -- name    : NondetConn_Supplement_isDeterministic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:06:08.703039+00:00
 -- url     : https://prove2.me/theorems/9decf834-fbe2-4864-a0d9-60e7f798948d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_06.Thm_GlobalTheory_LeviTorus_conj_dot
 -- name    : GlobalTheory.LeviTorus.conj_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:51.193531+00:00
 -- url     : https://prove2.me/theorems/800675a7-bd30-5fea-a28b-0c322c91cac4

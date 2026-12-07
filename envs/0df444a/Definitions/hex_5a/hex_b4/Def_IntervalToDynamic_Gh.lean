@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_b4.Def_IntervalToDynamic_Gh
 -- name    : IntervalToDynamic_Gh
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:30.302119+00:00
 -- url     : https://prove2.me/theorems/5ab4823f-2a35-4577-8c2d-14ed340a2dc5
 -- title:

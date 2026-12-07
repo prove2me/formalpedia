@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_c2.Def_QVolTransducer_transductionComplexity
 -- name    : QVolTransducer_transductionComplexity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:53.953089+00:00
 -- url     : https://prove2.me/theorems/4cc2f1cb-28f2-430d-9e94-7eebb6cecd0b
 -- title:

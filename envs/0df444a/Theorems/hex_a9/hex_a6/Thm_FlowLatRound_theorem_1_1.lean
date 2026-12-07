@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_a6.Thm_FlowLatRound_theorem_1_1
 -- name    : FlowLatRound.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:59:49.450102+00:00
 -- url     : https://prove2.me/theorems/a9a68194-db81-4ce0-a62f-336f4734d03d
 -- title:

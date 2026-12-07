@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_2a.Thm_GlobalTheory_FlatEisHol_main
 -- name    : GlobalTheory.FlatEisHol.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:03.036682+00:00
 -- url     : https://prove2.me/theorems/3e2ab38b-ae1a-53e0-a1ac-efe0b1f93e9d

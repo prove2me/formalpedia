@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_c7.Def_SemAC02_IsGadget
 -- name    : SemAC02_IsGadget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:27:57.383716+00:00
 -- url     : https://prove2.me/theorems/d6c7638a-5c53-4c53-9132-db780578abb1
 -- title:

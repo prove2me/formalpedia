@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_b4.Def_NoisyOWMPC_Distinguisher
 -- name    : NoisyOWMPC_Distinguisher
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:43:00.742614+00:00
 -- url     : https://prove2.me/theorems/71b47fe9-c466-48b1-98b2-48a114a21318
 -- title:

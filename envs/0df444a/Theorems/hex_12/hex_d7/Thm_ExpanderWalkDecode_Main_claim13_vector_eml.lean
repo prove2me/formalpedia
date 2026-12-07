@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d7.Thm_ExpanderWalkDecode_Main_claim13_vector_eml
 -- name    : ExpanderWalkDecode.Main.claim13_vector_eml
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T03:21:28.545397+00:00
 -- url     : https://prove2.me/theorems/12d78bcb-3816-47d2-b962-f1fb7a052d43

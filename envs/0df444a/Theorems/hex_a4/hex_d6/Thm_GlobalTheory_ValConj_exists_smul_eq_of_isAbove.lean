@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_d6.Thm_GlobalTheory_ValConj_exists_smul_eq_of_isAbove
 -- name    : GlobalTheory.ValConj.exists_smul_eq_of_isAbove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:48.762069+00:00
 -- url     : https://prove2.me/theorems/a4d66b9f-bbc6-569d-8a1c-d55e912493f7

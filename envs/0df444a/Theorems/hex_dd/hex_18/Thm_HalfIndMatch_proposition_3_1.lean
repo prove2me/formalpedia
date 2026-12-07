@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_18.Thm_HalfIndMatch_proposition_3_1
 -- name    : HalfIndMatch.proposition_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:11:55.923436+00:00
 -- url     : https://prove2.me/theorems/dd1892cc-e479-4fcf-8adb-9295f0662a1b
 -- title:

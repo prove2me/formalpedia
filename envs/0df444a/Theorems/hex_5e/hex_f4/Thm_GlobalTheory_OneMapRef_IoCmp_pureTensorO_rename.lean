@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_f4.Thm_GlobalTheory_OneMapRef_IoCmp_pureTensorO_rename
 -- name    : GlobalTheory.OneMapRef.IoCmp.pureTensorO_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:13:21.359069+00:00
 -- url     : https://prove2.me/theorems/5ef4fb6a-6794-599e-ab4d-d5fd2ac49607

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_d8.Def_DegenNRM_policyRun
 -- name    : DegenNRM_policyRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:38.671213+00:00
 -- url     : https://prove2.me/theorems/50d87c41-48b4-4f56-913f-212ef23c7e19
 -- title:

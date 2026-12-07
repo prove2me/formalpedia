@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_af.Thm_FoundationsRL_E2DStructured_dec_hull_eq_dec_sup
 -- name    : FoundationsRL.E2DStructured.dec_hull_eq_dec_sup
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:11.01702+00:00
 -- url     : https://prove2.me/theorems/38afeb71-2976-49d0-86c7-556233273253
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_2c.Def_WeightedCongestionBR_moveBound
 -- name    : WeightedCongestionBR_moveBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:18:13.395407+00:00
 -- url     : https://prove2.me/theorems/362c8a13-61d4-40a6-8f3b-1a34b5e13011
 -- title:

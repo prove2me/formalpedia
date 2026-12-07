@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_c5.Def_JinMaoSubsetSum_CapOut
 -- name    : JinMaoSubsetSum_CapOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:39:06.209201+00:00
 -- url     : https://prove2.me/theorems/76c5663d-f074-4ec0-91d0-bcd951ffbc5a
 -- title:

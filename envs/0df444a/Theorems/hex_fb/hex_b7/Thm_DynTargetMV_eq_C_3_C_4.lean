@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_b7.Thm_DynTargetMV_eq_C_3_C_4
 -- name    : DynTargetMV.eq_C_3_C_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:42:13.929998+00:00
 -- url     : https://prove2.me/theorems/fbb7e575-15ef-4a0c-8c0f-3cd7f2b9799e
 -- title:

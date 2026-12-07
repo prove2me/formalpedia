@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_3b.Def_FairFacilityLoc_Supplement_epsilonEffect
 -- name    : FairFacilityLoc_Supplement_epsilonEffect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:28:11.384459+00:00
 -- url     : https://prove2.me/theorems/c93b3ce0-b043-45e5-9106-fc8f9d7b6ec5
 -- title:

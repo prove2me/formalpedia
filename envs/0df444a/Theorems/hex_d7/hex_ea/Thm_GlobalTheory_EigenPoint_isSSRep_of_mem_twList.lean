@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ea.Thm_GlobalTheory_EigenPoint_isSSRep_of_mem_twList
 -- name    : GlobalTheory.EigenPoint.isSSRep_of_mem_twList
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:16.298248+00:00
 -- url     : https://prove2.me/theorems/d7ea8989-6ae8-5782-a6a0-e8bd2ec016d5

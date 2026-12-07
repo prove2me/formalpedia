@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_46.Thm_GlobalTheory_T_finite_parabolicDoubleCosets_orbitalIntegral
 -- name    : GlobalTheory.T.finite_parabolicDoubleCosets_orbitalIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:05.378721+00:00
 -- url     : https://prove2.me/theorems/e546a7a1-d886-581f-9a4e-ca278e7c0775

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_2d.Def_RandomLPIPM_xMu
 -- name    : RandomLPIPM_xMu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:58.172598+00:00
 -- url     : https://prove2.me/theorems/7c2d1b9a-6385-4a4e-9a05-ab32fde4b95a
 -- title:

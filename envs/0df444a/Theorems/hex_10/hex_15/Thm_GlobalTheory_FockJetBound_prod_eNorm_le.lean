@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_15.Thm_GlobalTheory_FockJetBound_prod_eNorm_le
 -- name    : GlobalTheory.FockJetBound.prod_eNorm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:16.45802+00:00
 -- url     : https://prove2.me/theorems/10158c1a-efbb-5e55-9fb1-0c2a7d76e4a6

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_ed.Def_RandOrderCSP_envelope
 -- name    : RandOrderCSP_envelope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:08.583251+00:00
 -- url     : https://prove2.me/theorems/88ed01f6-c0e5-4cec-8dd1-e22f56705aa6
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_1a.Thm_GlobalTheory_EvAdm_norm_natCast_lt_one_of_dvd
 -- name    : GlobalTheory.EvAdm.norm_natCast_lt_one_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:21.360947+00:00
 -- url     : https://prove2.me/theorems/1b1afe8e-be03-59bc-b2c0-cb06f3aeb816

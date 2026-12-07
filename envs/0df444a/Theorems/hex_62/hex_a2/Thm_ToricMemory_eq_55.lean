@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_a2.Thm_ToricMemory_eq_55
 -- name    : ToricMemory.eq_55
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:24:08.486988+00:00
 -- url     : https://prove2.me/theorems/62a2d26a-56f7-42e3-809c-49bc76e6bdc4
 -- title:

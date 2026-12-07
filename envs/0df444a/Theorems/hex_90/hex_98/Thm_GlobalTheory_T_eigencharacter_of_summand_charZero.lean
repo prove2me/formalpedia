@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_98.Thm_GlobalTheory_T_eigencharacter_of_summand_charZero
 -- name    : GlobalTheory.T.eigencharacter_of_summand_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T18:46:46.844559+00:00
 -- url     : https://prove2.me/theorems/909805bb-8d75-53bc-a0cb-4e2634796f70

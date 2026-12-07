@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_60.Def_FoundationsRL_StatLearning_empLoss
 -- name    : FoundationsRL_StatLearning_empLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:14.191858+00:00
 -- url     : https://prove2.me/theorems/e1609b3d-2354-4513-bc0b-e072d2881115
 -- title:

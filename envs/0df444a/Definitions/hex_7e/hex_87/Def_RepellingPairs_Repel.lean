@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_87.Def_RepellingPairs_Repel
 -- name    : RepellingPairs_Repel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:00:40.609381+00:00
 -- url     : https://prove2.me/theorems/7e871a12-a1d7-46c7-9fd9-fc4caa7f57f1
 -- title:

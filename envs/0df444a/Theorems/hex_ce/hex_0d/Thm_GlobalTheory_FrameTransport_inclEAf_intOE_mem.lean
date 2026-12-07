@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_0d.Thm_GlobalTheory_FrameTransport_inclEAf_intOE_mem
 -- name    : GlobalTheory.FrameTransport.inclEAf_intOE_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:46.165483+00:00
 -- url     : https://prove2.me/theorems/ce0df7b4-d386-592f-a324-9a4db8abd3d4

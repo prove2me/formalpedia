@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_ad.Def_FractionalSpectralGP_Wsigma
 -- name    : FractionalSpectralGP_Wsigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:33.392093+00:00
 -- url     : https://prove2.me/theorems/f7ad4bad-7b6d-4f52-b157-cc120befaa85
 -- title:

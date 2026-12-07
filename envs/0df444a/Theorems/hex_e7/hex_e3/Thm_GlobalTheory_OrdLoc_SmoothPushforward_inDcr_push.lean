@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_e3.Thm_GlobalTheory_OrdLoc_SmoothPushforward_inDcr_push
 -- name    : GlobalTheory.OrdLoc.SmoothPushforward.inDcr_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:57.833385+00:00
 -- url     : https://prove2.me/theorems/e7e3b228-cd57-56d7-8b7e-04e6fa99346f

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_f1.Def_PureDPQR_alg2Law
 -- name    : PureDPQR_alg2Law
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:59:50.125264+00:00
 -- url     : https://prove2.me/theorems/c9f104e4-73d1-442a-b397-5329630cf1af
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_9e.Def_NewtonLCP_FixedKappaNewton
 -- name    : NewtonLCP_FixedKappaNewton
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:19.618299+00:00
 -- url     : https://prove2.me/theorems/419e1481-b6cc-4481-af9c-648d656dae18
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_c8.Thm_NCPComm_claim_3_18
 -- name    : NCPComm.claim_3_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:59:38.022823+00:00
 -- url     : https://prove2.me/theorems/52c80ad0-7be4-434e-9cde-02b1011d900f
 -- title:

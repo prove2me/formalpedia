@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_29.Thm_RealAPSP_observation_5_3
 -- name    : RealAPSP.observation_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:17.970128+00:00
 -- url     : https://prove2.me/theorems/1f296d02-e5a8-43af-9a57-91556702c24f
 -- title:

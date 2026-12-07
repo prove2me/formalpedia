@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_b5.Thm_GlobalTheory_HoweLocal_HoweTransport_admissible_comp_eval
 -- name    : GlobalTheory.HoweLocal.HoweTransport.admissible_comp_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:15.267961+00:00
 -- url     : https://prove2.me/theorems/bab552c5-84f9-59d2-b212-ac8716c91352

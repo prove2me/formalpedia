@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ff.Thm_GlobalTheory_T_weilMatrixCoefficient_vacua_unramifiedPlace
 -- name    : GlobalTheory.T.weilMatrixCoefficient_vacua_unramifiedPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:48:47.840025+00:00
 -- url     : https://prove2.me/theorems/e7ff6152-6c92-5972-942c-293843ea42a7

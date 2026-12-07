@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_d0.Def_PunctSketch_IsCertificate
 -- name    : PunctSketch_IsCertificate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:34.88829+00:00
 -- url     : https://prove2.me/theorems/27d06051-bfe5-4bdb-96a2-e481398a57df
 -- title:

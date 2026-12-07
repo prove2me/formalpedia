@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_da.Def_TreeCoverLB_Supplement_agreementComplexGen
 -- name    : TreeCoverLB_Supplement_agreementComplexGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:22:42.921204+00:00
 -- url     : https://prove2.me/theorems/5cda8b5c-e593-4489-92f9-44c5cd8605d0
 -- title:

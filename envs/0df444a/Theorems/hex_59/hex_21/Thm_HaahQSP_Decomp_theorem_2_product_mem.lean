@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_21.Thm_HaahQSP_Decomp_theorem_2_product_mem
 -- name    : HaahQSP.Decomp.theorem_2_product_mem
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T17:28:29.391814+00:00
 -- url     : https://prove2.me/theorems/5921768e-46db-40a6-92ad-6e00800f0785

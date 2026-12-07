@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_30.Thm_GlobalTheory_ThK_PlaneVac_exists_vacua
 -- name    : GlobalTheory.ThK.PlaneVac.exists_vacua
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:37.364502+00:00
 -- url     : https://prove2.me/theorems/db309290-354b-5749-b210-b3db0b646116

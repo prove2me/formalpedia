@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_11.Def_MultiSelectPandora_RawAct_toAction
 -- name    : MultiSelectPandora_RawAct_toAction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:03:12.863536+00:00
 -- url     : https://prove2.me/theorems/3211f09b-7443-46bf-b686-ed65bc0267a5
 -- title:

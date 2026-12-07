@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_9e.Def_MultiwaySoS_Setting
 -- name    : MultiwaySoS_Setting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:45.155978+00:00
 -- url     : https://prove2.me/theorems/8a9e581f-a684-4562-8336-941935a1946a
 -- title:

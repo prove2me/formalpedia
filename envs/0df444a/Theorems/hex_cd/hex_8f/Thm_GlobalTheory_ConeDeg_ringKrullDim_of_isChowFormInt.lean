@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_8f.Thm_GlobalTheory_ConeDeg_ringKrullDim_of_isChowFormInt
 -- name    : GlobalTheory.ConeDeg.ringKrullDim_of_isChowFormInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:56:26.854431+00:00
 -- url     : https://prove2.me/theorems/cd8f37ca-9886-5cec-879e-108595e80bf0

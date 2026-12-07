@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_cd.Thm_NCQuadLB_pal_dim_le_sum_choose
 -- name    : NCQuadLB.pal_dim_le_sum_choose
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:28:47.223192+00:00
 -- url     : https://prove2.me/theorems/d0cd3899-8dd6-4e2e-b8ba-0716319b3c4a
 -- title:

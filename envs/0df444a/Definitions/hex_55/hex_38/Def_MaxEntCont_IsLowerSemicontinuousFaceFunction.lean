@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_38.Def_MaxEntCont_IsLowerSemicontinuousFaceFunction
 -- name    : MaxEntCont_IsLowerSemicontinuousFaceFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:40.294178+00:00
 -- url     : https://prove2.me/theorems/55389b8e-e6e1-412e-9658-3af89e185b55
 -- title:

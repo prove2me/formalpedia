@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_c2.Def_ReplicableDecisions_IsMaxLikelihood
 -- name    : ReplicableDecisions_IsMaxLikelihood
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:03:12.550774+00:00
 -- url     : https://prove2.me/theorems/53c2d32e-e19c-4d2e-b61a-e73d8b6c8073
 -- title:

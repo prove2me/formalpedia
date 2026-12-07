@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_b8.Def_OracleStateHSP_QueryAlgorithm
 -- name    : OracleStateHSP_QueryAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:30:19.84862+00:00
 -- url     : https://prove2.me/theorems/efb820bd-7069-4c47-bbb3-d1b20f0bec10
 -- title:

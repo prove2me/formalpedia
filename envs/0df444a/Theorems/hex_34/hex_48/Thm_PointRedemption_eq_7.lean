@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_48.Thm_PointRedemption_eq_7
 -- name    : PointRedemption.eq_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:13:39.514575+00:00
 -- url     : https://prove2.me/theorems/3448fe5c-fe8f-4eec-a5fb-ec19253146e9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_d7.Thm_CascadeCC_observation_6
 -- name    : CascadeCC.observation_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:44.081931+00:00
 -- url     : https://prove2.me/theorems/7dd708da-3496-4dd4-9428-44c780eb25b7
 -- title:

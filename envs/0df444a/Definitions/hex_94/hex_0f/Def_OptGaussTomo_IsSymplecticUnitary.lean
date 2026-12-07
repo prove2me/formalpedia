@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_0f.Def_OptGaussTomo_IsSymplecticUnitary
 -- name    : OptGaussTomo_IsSymplecticUnitary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:06:17.292548+00:00
 -- url     : https://prove2.me/theorems/940f3817-4204-463d-a91d-e80f75db921b
 -- title:

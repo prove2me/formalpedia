@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_7e.Def_RepairSched_Model_F0
 -- name    : RepairSched_Model_F0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:13.204073+00:00
 -- url     : https://prove2.me/theorems/4b7e8f05-68c8-438b-8e56-9edf5ed37d79
 -- title:

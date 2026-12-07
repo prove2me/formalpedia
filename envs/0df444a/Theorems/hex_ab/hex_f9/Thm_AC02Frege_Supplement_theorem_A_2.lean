@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_f9.Thm_AC02Frege_Supplement_theorem_A_2
 -- name    : AC02Frege.Supplement.theorem_A_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:00:58.762304+00:00
 -- url     : https://prove2.me/theorems/abf97cf9-9a6f-40cf-be7c-dd45aaf160a8
 -- title:

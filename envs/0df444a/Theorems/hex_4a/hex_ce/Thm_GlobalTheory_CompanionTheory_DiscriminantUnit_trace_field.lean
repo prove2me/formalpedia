@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ce.Thm_GlobalTheory_CompanionTheory_DiscriminantUnit_trace_field
 -- name    : GlobalTheory.CompanionTheory.DiscriminantUnit.trace_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:06:34.186241+00:00
 -- url     : https://prove2.me/theorems/4ace6722-fcf4-5584-a303-60efd9985662

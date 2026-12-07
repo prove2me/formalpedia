@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_fa.Thm_QubitPhaseEst_eq_11_14
 -- name    : QubitPhaseEst.eq_11_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:59.680707+00:00
 -- url     : https://prove2.me/theorems/c1fa00bf-ac67-45b6-bdc5-42778626d2ae
 -- title:

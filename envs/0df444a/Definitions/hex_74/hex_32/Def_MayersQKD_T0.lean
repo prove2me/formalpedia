@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_32.Def_MayersQKD_T0
 -- name    : MayersQKD_T0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:28.194237+00:00
 -- url     : https://prove2.me/theorems/74323209-6543-413b-81be-7227b693a7d4
 -- title:

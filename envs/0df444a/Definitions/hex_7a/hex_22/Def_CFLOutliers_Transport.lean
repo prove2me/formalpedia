@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_22.Def_CFLOutliers_Transport
 -- name    : CFLOutliers_Transport
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:35:17.310912+00:00
 -- url     : https://prove2.me/theorems/7a22ef4b-dc33-47a5-b63c-3d85d4ea66ba
 -- title:

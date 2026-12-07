@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_08.Def_LowAccLTC_IsJAgreementTestable
 -- name    : LowAccLTC_IsJAgreementTestable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:25.86073+00:00
 -- url     : https://prove2.me/theorems/ca0821ca-5ed1-4439-81da-94516be1774c
 -- title:

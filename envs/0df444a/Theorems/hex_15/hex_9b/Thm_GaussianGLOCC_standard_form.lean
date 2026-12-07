@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_9b.Thm_GaussianGLOCC_standard_form
 -- name    : GaussianGLOCC.standard_form
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:24:38.319653+00:00
 -- url     : https://prove2.me/theorems/159b4e1a-1581-4a91-92f1-bd5fb8918b60
 -- title:

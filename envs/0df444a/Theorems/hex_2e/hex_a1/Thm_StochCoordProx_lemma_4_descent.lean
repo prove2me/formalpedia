@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_a1.Thm_StochCoordProx_lemma_4_descent
 -- name    : StochCoordProx.lemma_4_descent
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:03.228125+00:00
 -- url     : https://prove2.me/theorems/2ea11421-5afe-47ae-ab5c-c2167cf83ce3
 -- title:

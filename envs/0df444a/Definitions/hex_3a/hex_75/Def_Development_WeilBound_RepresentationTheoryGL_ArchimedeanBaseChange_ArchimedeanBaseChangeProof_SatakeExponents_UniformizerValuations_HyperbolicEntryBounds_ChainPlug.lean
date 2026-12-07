@@ -1,0 +1,34 @@
+-- Prove2me | Definitions.hex_3a.hex_75.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_HyperbolicEntryBounds_ChainPlug
+-- name    : Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_HyperbolicEntryBounds_ChainPlug
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-06T18:17:34.385263+00:00
+-- url     : https://prove2.me/theorems/3a757c71-cd58-5726-9c01-6ef0058b2fec
+-- title:
+--   Chain Plug
+-- statement:
+--   Definitions and structural lemmas for Chain Plug, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/SatakeExponents/UniformizerValuations/HyperbolicEntryBounds/ChainPlug.lean
+
+import Definitions.hex_f8.hex_b9.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_HyperbolicEntryBounds_InfinitesimalWeightZero
+import Definitions.hex_29.hex_86.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaNormCommutation_FactorFields_Count1
+import Definitions.hex_fc.hex_1b.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaNormCommutation_LocalComparisonSplitting_GlobalCharacterOfFiniteInputs
+import Definitions.hex_5b.hex_e3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_G2OfLocalOrbitCharacterStatement
+import Definitions.hex_f7.hex_b3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EllipticLocalIdentityStatement
+import Definitions.hex_b2.hex_3d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_OrbitalSignAlmostEverywhereStatement
+import Definitions.hex_22.hex_09.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CharacterWeightMapStatement
+import Definitions.hex_61.hex_38.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntegralPointsOpenCompactStatement
+import Definitions.hex_0b.hex_de.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteLevelFactsStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+namespace PositivityTheory.Rg.BcB.F.F0
+end PositivityTheory.Rg.BcB.F.F0
+
+

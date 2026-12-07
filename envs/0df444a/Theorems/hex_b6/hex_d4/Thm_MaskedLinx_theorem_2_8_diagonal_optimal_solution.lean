@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_d4.Thm_MaskedLinx_theorem_2_8_diagonal_optimal_solution
 -- name    : MaskedLinx.theorem_2_8_diagonal_optimal_solution
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:06.070103+00:00
 -- url     : https://prove2.me/theorems/b6d4ae0d-4f9f-4a64-9f8b-b73a369c7de4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b2.Thm_GlobalTheory_ArchIntertw_exists_finprod_ne
 -- name    : GlobalTheory.ArchIntertw.exists_finprod_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:32.675492+00:00
 -- url     : https://prove2.me/theorems/41b2ad8d-bce4-56e5-8650-0240c6a63fa1

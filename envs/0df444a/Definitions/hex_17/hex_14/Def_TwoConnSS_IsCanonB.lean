@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_14.Def_TwoConnSS_IsCanonB
 -- name    : TwoConnSS_IsCanonB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:40.203298+00:00
 -- url     : https://prove2.me/theorems/171484e1-10d7-4eed-a18d-ffbdede71669
 -- title:

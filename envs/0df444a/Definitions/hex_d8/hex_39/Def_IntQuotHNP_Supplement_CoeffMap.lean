@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_39.Def_IntQuotHNP_Supplement_CoeffMap
 -- name    : IntQuotHNP_Supplement_CoeffMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:02:55.462924+00:00
 -- url     : https://prove2.me/theorems/d839c3fe-f7dd-4cc7-bee9-62c7b2f06f05
 -- title:

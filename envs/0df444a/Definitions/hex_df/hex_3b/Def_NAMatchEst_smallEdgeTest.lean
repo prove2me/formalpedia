@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_3b.Def_NAMatchEst_smallEdgeTest
 -- name    : NAMatchEst_smallEdgeTest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:53:37.238975+00:00
 -- url     : https://prove2.me/theorems/df3b4e7e-3f96-4a8b-a9c2-896191b302a6
 -- title:

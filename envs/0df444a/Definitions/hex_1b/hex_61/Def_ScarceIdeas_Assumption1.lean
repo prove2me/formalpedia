@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_61.Def_ScarceIdeas_Assumption1
 -- name    : ScarceIdeas_Assumption1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:03.10345+00:00
 -- url     : https://prove2.me/theorems/1b61892a-2169-475c-9d3a-37842bb1abf0
 -- title:

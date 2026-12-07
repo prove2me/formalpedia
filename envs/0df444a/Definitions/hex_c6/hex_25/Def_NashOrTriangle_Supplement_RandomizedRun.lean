@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_25.Def_NashOrTriangle_Supplement_RandomizedRun
 -- name    : NashOrTriangle_Supplement_RandomizedRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:47:13.458481+00:00
 -- url     : https://prove2.me/theorems/c625e82c-2367-4c3b-b703-f4e993ea5f4b
 -- title:

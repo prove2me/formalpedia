@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_3d.Def_LCPlanarSteiner_StrictForest
 -- name    : LCPlanarSteiner_StrictForest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:05:35.00622+00:00
 -- url     : https://prove2.me/theorems/be3d4a62-821f-4d69-8c7a-d31eac4e26a8
 -- title:

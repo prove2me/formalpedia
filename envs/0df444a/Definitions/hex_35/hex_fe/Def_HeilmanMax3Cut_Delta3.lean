@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_fe.Def_HeilmanMax3Cut_Delta3
 -- name    : HeilmanMax3Cut_Delta3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:26:57.494377+00:00
 -- url     : https://prove2.me/theorems/35fe19e7-06d8-47c8-a68a-2d0ad96508e7
 -- title:

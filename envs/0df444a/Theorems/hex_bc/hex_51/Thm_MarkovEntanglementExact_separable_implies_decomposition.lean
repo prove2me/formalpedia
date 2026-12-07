@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_51.Thm_MarkovEntanglementExact_separable_implies_decomposition
 -- name    : MarkovEntanglementExact.separable_implies_decomposition
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:37.208982+00:00
 -- url     : https://prove2.me/theorems/bc519441-6fc3-4c06-97d6-c00fce5b037a
 -- title:

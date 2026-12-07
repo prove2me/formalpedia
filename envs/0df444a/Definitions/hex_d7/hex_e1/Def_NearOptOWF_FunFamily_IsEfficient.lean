@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_e1.Def_NearOptOWF_FunFamily_IsEfficient
 -- name    : NearOptOWF_FunFamily_IsEfficient
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:22.144204+00:00
 -- url     : https://prove2.me/theorems/d7e14cf1-a2f6-4d47-b403-6f639a50aa45
 -- title:

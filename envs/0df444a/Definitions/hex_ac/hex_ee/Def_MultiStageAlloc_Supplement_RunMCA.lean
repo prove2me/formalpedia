@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_ee.Def_MultiStageAlloc_Supplement_RunMCA
 -- name    : MultiStageAlloc_Supplement_RunMCA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:18:03.413418+00:00
 -- url     : https://prove2.me/theorems/acee6236-c27e-59a0-a89b-fcdeb977e302
 -- title:

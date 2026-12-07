@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_42.Def_InflMaxAdapt_IsUndirected
 -- name    : InflMaxAdapt_IsUndirected
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:32:40.882215+00:00
 -- url     : https://prove2.me/theorems/ff42069c-f378-450a-a012-d7f13255c019
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_94.Thm_GlobalTheory_MixedPlane_g_mul_cols
 -- name    : GlobalTheory.MixedPlane.g_mul_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:08.089288+00:00
 -- url     : https://prove2.me/theorems/fc94014a-22a0-5340-ad24-fb228aeb8ecf

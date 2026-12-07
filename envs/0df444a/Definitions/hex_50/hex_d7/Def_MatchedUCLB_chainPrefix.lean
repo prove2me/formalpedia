@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_d7.Def_MatchedUCLB_chainPrefix
 -- name    : MatchedUCLB_chainPrefix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:02.668223+00:00
 -- url     : https://prove2.me/theorems/50d7d5e9-e579-46d4-a0ce-012eea42e8fc
 -- title:

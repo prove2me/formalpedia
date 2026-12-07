@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_3c.Thm_UpperTheory_Lit_CharWD_embOrbit
 -- name    : UpperTheory.Lit.CharWD.embOrbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:38.408652+00:00
 -- url     : https://prove2.me/theorems/2b3cc0ad-3965-528a-b944-b76ca24fc9fa

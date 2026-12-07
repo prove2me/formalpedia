@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_91.Thm_LDPSelect_Supplement_theorem_18
 -- name    : LDPSelect.Supplement.theorem_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:07:47.271888+00:00
 -- url     : https://prove2.me/theorems/5a915114-2b6d-45ad-9a56-40b83c9d74a7
 -- title:

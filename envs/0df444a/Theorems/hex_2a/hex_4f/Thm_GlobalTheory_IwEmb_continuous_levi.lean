@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_4f.Thm_GlobalTheory_IwEmb_continuous_levi
 -- name    : GlobalTheory.IwEmb.continuous_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:19.485906+00:00
 -- url     : https://prove2.me/theorems/2a4fcdbc-0cde-596b-9110-df4d6e224bc3

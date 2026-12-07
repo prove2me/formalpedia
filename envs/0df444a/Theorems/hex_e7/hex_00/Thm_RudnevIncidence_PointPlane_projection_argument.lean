@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_00.Thm_RudnevIncidence_PointPlane_projection_argument
 -- name    : RudnevIncidence.PointPlane.projection_argument
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T08:16:39.74302+00:00
 -- url     : https://prove2.me/theorems/e70095af-9df7-4240-be9e-8b712ea0af53

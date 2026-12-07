@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_31.Thm_GlobalTheory_WittSect_sub_one_mulVec_eq_zero
 -- name    : GlobalTheory.WittSect.sub_one_mulVec_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:15.378561+00:00
 -- url     : https://prove2.me/theorems/fd31961e-76a7-59e0-825c-f436a2a2a1f4

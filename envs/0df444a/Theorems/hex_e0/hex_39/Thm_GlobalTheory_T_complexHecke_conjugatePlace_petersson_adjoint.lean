@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_39.Thm_GlobalTheory_T_complexHecke_conjugatePlace_petersson_adjoint
 -- name    : GlobalTheory.T.complexHecke_conjugatePlace_petersson_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:19.368694+00:00
 -- url     : https://prove2.me/theorems/e039581f-005e-526f-8fce-586d572b311a

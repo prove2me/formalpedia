@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_87.Def_OmniMix_IsMixable
 -- name    : OmniMix_IsMixable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:52.126287+00:00
 -- url     : https://prove2.me/theorems/9087a624-b07e-42a5-b73f-358170d3a314
 -- title:

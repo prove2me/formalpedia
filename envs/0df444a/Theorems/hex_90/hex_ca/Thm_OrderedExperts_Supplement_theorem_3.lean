@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_ca.Thm_OrderedExperts_Supplement_theorem_3
 -- name    : OrderedExperts.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T06:51:23.701437+00:00
 -- url     : https://prove2.me/theorems/90ca50f1-ebe4-4189-acfa-8b96e0bec650
 -- title:

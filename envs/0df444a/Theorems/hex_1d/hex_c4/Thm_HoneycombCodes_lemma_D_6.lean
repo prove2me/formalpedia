@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_c4.Thm_HoneycombCodes_lemma_D_6
 -- name    : HoneycombCodes.lemma_D_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:29:55.069296+00:00
 -- url     : https://prove2.me/theorems/1dc4c1eb-3de9-4c98-b46c-6c41a0dccec0
 -- title:

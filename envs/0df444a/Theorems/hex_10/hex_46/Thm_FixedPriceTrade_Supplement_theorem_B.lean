@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_46.Thm_FixedPriceTrade_Supplement_theorem_B
 -- name    : FixedPriceTrade.Supplement.theorem_B
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:16:52.327642+00:00
 -- url     : https://prove2.me/theorems/10467fdc-8fe7-4c04-bfe3-8ab06384ea92
 -- title:

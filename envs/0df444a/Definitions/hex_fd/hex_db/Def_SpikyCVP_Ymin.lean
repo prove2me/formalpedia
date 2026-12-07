@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_db.Def_SpikyCVP_Ymin
 -- name    : SpikyCVP_Ymin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:42:20.595405+00:00
 -- url     : https://prove2.me/theorems/fddbfdf4-995b-48c3-867a-08f45402fbcd
 -- title:

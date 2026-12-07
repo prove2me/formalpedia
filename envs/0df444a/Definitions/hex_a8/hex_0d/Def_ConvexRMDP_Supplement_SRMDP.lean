@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_0d.Def_ConvexRMDP_Supplement_SRMDP
 -- name    : ConvexRMDP_Supplement_SRMDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:52:51.71537+00:00
 -- url     : https://prove2.me/theorems/a80d6449-5243-5ebd-bf58-39e63fc27b74
 -- title:

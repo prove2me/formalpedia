@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_bc.Def_RelDecoding_Supplement_pauliGen
 -- name    : RelDecoding_Supplement_pauliGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:12:11.1142+00:00
 -- url     : https://prove2.me/theorems/eebc810c-05a2-410d-946d-8305e424ca70
 -- title:

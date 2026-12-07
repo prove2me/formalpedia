@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_75.Def_FairReplay_IsDeltaCorrect
 -- name    : FairReplay_IsDeltaCorrect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:46:24.902192+00:00
 -- url     : https://prove2.me/theorems/037553a6-6f2d-490a-a1ef-e274dd496c9c
 -- title:

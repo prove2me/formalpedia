@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_6e.Thm_PositivityTheory_Sph_sphFun_of
 -- name    : PositivityTheory.Sph.sphFun_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:41.402678+00:00
 -- url     : https://prove2.me/theorems/a86ee8fc-4cc4-561d-9af6-bf3098ebd23b

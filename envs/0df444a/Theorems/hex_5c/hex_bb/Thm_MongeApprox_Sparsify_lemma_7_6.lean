@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_bb.Thm_MongeApprox_Sparsify_lemma_7_6
 -- name    : MongeApprox.Sparsify.lemma_7_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T15:02:07.620206+00:00
 -- url     : https://prove2.me/theorems/5cbb9bf4-fc9e-42b0-9b43-4d9dff000e3c

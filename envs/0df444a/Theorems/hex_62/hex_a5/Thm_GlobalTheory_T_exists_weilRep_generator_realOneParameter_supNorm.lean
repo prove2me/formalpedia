@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_a5.Thm_GlobalTheory_T_exists_weilRep_generator_realOneParameter_supNorm
 -- name    : GlobalTheory.T.exists_weilRep_generator_realOneParameter_supNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:29.061828+00:00
 -- url     : https://prove2.me/theorems/62a50efa-b631-5133-b5c9-899414a90046

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_23.Def_ComplementarySourcing_Supplement_RecourseS_game
 -- name    : ComplementarySourcing_Supplement_RecourseS_game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:46:55.70292+00:00
 -- url     : https://prove2.me/theorems/5223dc8e-0d12-4581-8d4e-58933c3f4b87
 -- title:

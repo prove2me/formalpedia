@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_31.Def_AdaptiveSparsify_Supplement_GeneralBlocks
 -- name    : AdaptiveSparsify_Supplement_GeneralBlocks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:51:28.100194+00:00
 -- url     : https://prove2.me/theorems/6c311deb-1927-4262-9f72-18c011a358b3
 -- title:

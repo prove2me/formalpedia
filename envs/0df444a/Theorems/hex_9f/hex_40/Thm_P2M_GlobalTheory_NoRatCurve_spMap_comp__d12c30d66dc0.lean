@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_40.Thm_P2M_GlobalTheory_NoRatCurve_spMap_comp__d12c30d66dc0
 -- name    : P2M_GlobalTheory_NoRatCurve_spMap_comp__d12c30d66dc0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:19.043145+00:00
 -- url     : https://prove2.me/theorems/9f40ea3a-812c-5188-bd4c-68f34d7f418d

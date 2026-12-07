@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_da.Thm_GaussToomCook_lemma_9_6
 -- name    : GaussToomCook.lemma_9_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:46:09.845223+00:00
 -- url     : https://prove2.me/theorems/6dda7b96-dc1e-42c7-bda9-18e480e705e5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_aa.Thm_AvgValueAlloc_eq_8
 -- name    : AvgValueAlloc.eq_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:40:53.613866+00:00
 -- url     : https://prove2.me/theorems/02aa5fff-dad8-4748-8d48-8af460c9e2bd
 -- title:

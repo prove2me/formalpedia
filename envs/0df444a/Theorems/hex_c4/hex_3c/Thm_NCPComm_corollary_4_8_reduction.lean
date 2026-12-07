@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_3c.Thm_NCPComm_corollary_4_8_reduction
 -- name    : NCPComm.corollary_4_8_reduction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:03:50.151701+00:00
 -- url     : https://prove2.me/theorems/c43c5795-d7d6-45c4-8955-2865cd061130
 -- title:

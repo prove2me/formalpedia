@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_80.Def_FlexRigidity_IsDistribution
 -- name    : FlexRigidity_IsDistribution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:51.772522+00:00
 -- url     : https://prove2.me/theorems/c8808b06-9c7c-45a1-8683-06d7a01a6c55
 -- title:

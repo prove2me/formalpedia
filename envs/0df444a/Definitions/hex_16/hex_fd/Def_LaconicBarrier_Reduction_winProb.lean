@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_fd.Def_LaconicBarrier_Reduction_winProb
 -- name    : LaconicBarrier_Reduction_winProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:01.976704+00:00
 -- url     : https://prove2.me/theorems/16fdd3cd-9b16-419d-b372-0b0dd9fa2f58
 -- title:

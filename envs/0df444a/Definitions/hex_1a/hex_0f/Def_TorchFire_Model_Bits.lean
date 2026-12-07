@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_0f.Def_TorchFire_Model_Bits
 -- name    : TorchFire_Model_Bits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:26:58.884188+00:00
 -- url     : https://prove2.me/theorems/1a0fa544-bfcb-44bb-9b22-2fd018ed55dd
 -- title:

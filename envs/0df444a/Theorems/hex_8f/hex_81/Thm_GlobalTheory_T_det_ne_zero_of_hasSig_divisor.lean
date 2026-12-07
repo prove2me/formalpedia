@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_81.Thm_GlobalTheory_T_det_ne_zero_of_hasSig_divisor
 -- name    : GlobalTheory.T.det_ne_zero_of_hasSig_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:16:39.662944+00:00
 -- url     : https://prove2.me/theorems/8f810735-b343-53ff-bbac-0f124d3f2b2c

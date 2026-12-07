@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_cb.Def_ParamSDPTraj_Assumption32
 -- name    : ParamSDPTraj_Assumption32
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:13:17.999285+00:00
 -- url     : https://prove2.me/theorems/6ecb641a-23c6-4da4-be69-038dc3e9b668
 -- title:

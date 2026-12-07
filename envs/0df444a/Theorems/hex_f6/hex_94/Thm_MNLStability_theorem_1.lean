@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_94.Thm_MNLStability_theorem_1
 -- name    : MNLStability.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:56.158404+00:00
 -- url     : https://prove2.me/theorems/f694754d-e8b8-4191-82d7-d2daca077693
 -- title:

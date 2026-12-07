@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_03.Def_IAFTRL_Run_hist
 -- name    : IAFTRL_Run_hist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:37.179322+00:00
 -- url     : https://prove2.me/theorems/860320d9-7264-4a69-aa4f-704624034971
 -- title:

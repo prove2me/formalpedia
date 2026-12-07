@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_ce.Def_SupplyRevenue_Supplement_Regularizer
 -- name    : SupplyRevenue_Supplement_Regularizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:33:09.282379+00:00
 -- url     : https://prove2.me/theorems/ddceaa59-f1a3-4612-a931-2c5ba85c23d1
 -- title:

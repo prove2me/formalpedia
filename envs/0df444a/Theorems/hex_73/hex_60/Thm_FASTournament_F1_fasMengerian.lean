@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_60.Thm_FASTournament_F1_fasMengerian
 -- name    : FASTournament.F1_fasMengerian
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:08.971886+00:00
 -- url     : https://prove2.me/theorems/7360486a-93b4-482b-91ef-d1ab1b64bdf5
 -- title:

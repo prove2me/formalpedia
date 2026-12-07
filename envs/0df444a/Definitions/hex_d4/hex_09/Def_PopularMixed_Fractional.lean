@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_09.Def_PopularMixed_Fractional
 -- name    : PopularMixed_Fractional
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:21.623992+00:00
 -- url     : https://prove2.me/theorems/d4092a59-a9eb-4bf9-bc2b-87c3762f7669
 -- title:

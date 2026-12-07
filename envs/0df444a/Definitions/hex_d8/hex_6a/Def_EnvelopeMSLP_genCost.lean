@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_6a.Def_EnvelopeMSLP_genCost
 -- name    : EnvelopeMSLP_genCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:35.535292+00:00
 -- url     : https://prove2.me/theorems/d86ae28b-b3ca-463e-b423-08c04be3f186
 -- title:

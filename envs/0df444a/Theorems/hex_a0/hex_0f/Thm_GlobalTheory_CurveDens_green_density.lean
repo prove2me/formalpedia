@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_0f.Thm_GlobalTheory_CurveDens_green_density
 -- name    : GlobalTheory.CurveDens.green_density
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:29:46.292163+00:00
 -- url     : https://prove2.me/theorems/a00f4ddc-5590-5428-9183-f16f15ac4981

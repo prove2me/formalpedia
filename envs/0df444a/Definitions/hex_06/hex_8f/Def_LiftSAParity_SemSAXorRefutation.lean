@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_8f.Def_LiftSAParity_SemSAXorRefutation
 -- name    : LiftSAParity_SemSAXorRefutation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:41.54822+00:00
 -- url     : https://prove2.me/theorems/068f0f7d-ea89-4726-b4bd-493c7f26acf4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_df.Thm_PositivityTheory_ThKR_PMod_minPar_of_eich
 -- name    : PositivityTheory.ThKR.PMod.minPar_of_eich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:05.288084+00:00
 -- url     : https://prove2.me/theorems/3fdf79bb-16b1-5601-973b-f230aaced43d

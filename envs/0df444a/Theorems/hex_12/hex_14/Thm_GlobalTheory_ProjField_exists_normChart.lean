@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_14.Thm_GlobalTheory_ProjField_exists_normChart
 -- name    : GlobalTheory.ProjField.exists_normChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:20.192325+00:00
 -- url     : https://prove2.me/theorems/1214cc71-dba3-5113-82dc-5b3ccf075bf2

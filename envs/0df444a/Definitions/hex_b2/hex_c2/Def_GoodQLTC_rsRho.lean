@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_c2.Def_GoodQLTC_rsRho
 -- name    : GoodQLTC_rsRho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:41:45.214412+00:00
 -- url     : https://prove2.me/theorems/b2c20a5f-d7bc-4715-b757-9f93de1242d4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_06.Thm_BiasVarianceMinimax_mse_weighted_bias_variance
 -- name    : BiasVarianceMinimax.mse_weighted_bias_variance
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:16.472196+00:00
 -- url     : https://prove2.me/theorems/000690a3-244e-4aed-8a86-c93cbcdb3dbf
 -- title:

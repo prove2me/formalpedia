@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_8c.Def_SelfGuidedALP_EConst
 -- name    : SelfGuidedALP_EConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:58.471999+00:00
 -- url     : https://prove2.me/theorems/388cfe5a-856e-4e1b-a53b-6d1ffb606635
 -- title:

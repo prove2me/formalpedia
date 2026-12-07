@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_3d.Def_KallMayerSLP_GenConcave_concavityExponent
 -- name    : KallMayerSLP_GenConcave_concavityExponent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:55.159457+00:00
 -- url     : https://prove2.me/theorems/063de64f-de39-4c53-b253-15474540705f
 -- title:

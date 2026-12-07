@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_18.Def_QSampVerif_indcpaAdvantage
 -- name    : QSampVerif_indcpaAdvantage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:36:56.979993+00:00
 -- url     : https://prove2.me/theorems/5d18d36c-44d3-4098-8e52-0eae305f480d
 -- title:

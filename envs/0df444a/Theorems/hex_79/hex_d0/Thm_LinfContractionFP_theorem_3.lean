@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_d0.Thm_LinfContractionFP_theorem_3
 -- name    : LinfContractionFP.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:17:36.156047+00:00
 -- url     : https://prove2.me/theorems/79d093a1-1bfa-466a-bf52-ebdfdb110d57
 -- title:

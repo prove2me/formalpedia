@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_2e.Def_EuclidDiamStream_diamGap
 -- name    : EuclidDiamStream_diamGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:25.70043+00:00
 -- url     : https://prove2.me/theorems/a52e8278-698f-4dd9-971e-489d47cf784a
 -- title:

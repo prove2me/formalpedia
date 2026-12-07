@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_f9.Thm_SpencerEight_lemma_8_43
 -- name    : SpencerEight.lemma_8_43
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:32.962437+00:00
 -- url     : https://prove2.me/theorems/1ff9a018-ce7e-4a6c-b09d-28fe5ae138c4
 -- title:

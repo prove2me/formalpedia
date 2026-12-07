@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_6b.Thm_PNormReg_theorem_10_gap
 -- name    : PNormReg.theorem_10_gap
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:49.437202+00:00
 -- url     : https://prove2.me/theorems/2b6ba718-d3b5-4d77-8c40-73fc197d7231
 -- title:

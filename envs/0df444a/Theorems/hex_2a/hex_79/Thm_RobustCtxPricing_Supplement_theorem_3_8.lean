@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_79.Thm_RobustCtxPricing_Supplement_theorem_3_8
 -- name    : RobustCtxPricing.Supplement.theorem_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:05:01.206296+00:00
 -- url     : https://prove2.me/theorems/2a792e9d-d60a-4039-b55d-332d2fc0c3d0
 -- title:

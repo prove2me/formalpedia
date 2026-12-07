@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_20.Def_ContinualCounting_psi
 -- name    : ContinualCounting_psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:20.549503+00:00
 -- url     : https://prove2.me/theorems/9f209dba-eccf-4ee3-8f1c-6b631f27ab3f
 -- title:

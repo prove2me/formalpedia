@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_1a.Thm_GlobalTheory_T_charpoly_mulLeft_generator_eq_map_symm
 -- name    : GlobalTheory.T.charpoly_mulLeft_generator_eq_map_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:47:19.774085+00:00
 -- url     : https://prove2.me/theorems/031a5454-9d26-5e8e-bdda-1e7298248fad

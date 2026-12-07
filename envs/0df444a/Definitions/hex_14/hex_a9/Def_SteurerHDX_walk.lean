@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_a9.Def_SteurerHDX_walk
 -- name    : SteurerHDX_walk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:01.6226+00:00
 -- url     : https://prove2.me/theorems/14a9d85b-a814-4463-9988-1d6ae9ab0ad0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_e2.Def_PertComp_subdiffPre
 -- name    : PertComp_subdiffPre
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:28.508008+00:00
 -- url     : https://prove2.me/theorems/ebe2660f-7b66-4661-8975-3107f0892323
 -- title:

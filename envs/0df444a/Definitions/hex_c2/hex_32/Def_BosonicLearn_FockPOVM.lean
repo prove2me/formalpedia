@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_32.Def_BosonicLearn_FockPOVM
 -- name    : BosonicLearn_FockPOVM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:15:30.519192+00:00
 -- url     : https://prove2.me/theorems/c232480f-7244-4d06-9fa2-42d488b94b7f
 -- title:

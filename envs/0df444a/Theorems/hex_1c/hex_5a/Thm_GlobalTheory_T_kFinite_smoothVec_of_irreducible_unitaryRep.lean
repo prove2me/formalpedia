@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_5a.Thm_GlobalTheory_T_kFinite_smoothVec_of_irreducible_unitaryRep
 -- name    : GlobalTheory.T.kFinite_smoothVec_of_irreducible_unitaryRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:19.351374+00:00
 -- url     : https://prove2.me/theorems/1c5a3ad6-dc4e-54fa-8812-b94c11d18189

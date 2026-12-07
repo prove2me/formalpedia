@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_44.Thm_GlobalTheory_T_pushforward_twist_hom_dual_iso
 -- name    : GlobalTheory.T.pushforward_twist_hom_dual_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:54.268634+00:00
 -- url     : https://prove2.me/theorems/f8444f90-8325-5e51-93ca-43e29e662e78

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c2.Thm_PositivityTheory_ThKG_Loc_Cone_pure_ite
 -- name    : PositivityTheory.ThKG.Loc.Cone.pure_ite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:43:07.614686+00:00
 -- url     : https://prove2.me/theorems/f3c226fa-92b9-5c7b-837b-b6aa476cd481

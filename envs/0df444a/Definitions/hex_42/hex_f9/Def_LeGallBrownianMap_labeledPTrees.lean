@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_f9.Def_LeGallBrownianMap_labeledPTrees
 -- name    : LeGallBrownianMap_labeledPTrees
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:55.38141+00:00
 -- url     : https://prove2.me/theorems/42f93ce8-b6d6-49e6-8534-648c649e09f6
 -- title:

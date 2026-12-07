@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_2a.Def_QMAvsQCIP_qqQueries
 -- name    : QMAvsQCIP_qqQueries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:47:05.068248+00:00
 -- url     : https://prove2.me/theorems/a82acda5-41bc-4710-b51d-b99dae87b5e3
 -- title:

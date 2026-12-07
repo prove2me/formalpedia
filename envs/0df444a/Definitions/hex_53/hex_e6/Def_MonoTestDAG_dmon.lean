@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_e6.Def_MonoTestDAG_dmon
 -- name    : MonoTestDAG_dmon
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:08:35.516924+00:00
 -- url     : https://prove2.me/theorems/53e6ea74-d2b5-4522-94a8-15b3d1a98197
 -- title:

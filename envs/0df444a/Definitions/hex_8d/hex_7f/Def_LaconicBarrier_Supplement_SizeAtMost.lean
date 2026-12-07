@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_7f.Def_LaconicBarrier_Supplement_SizeAtMost
 -- name    : LaconicBarrier_Supplement_SizeAtMost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:29:06.253208+00:00
 -- url     : https://prove2.me/theorems/8d7f8d2c-ff14-4d7f-8345-e514d38c2cdd
 -- title:

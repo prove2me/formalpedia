@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_a0.Def_PhyloCSP_pPred
 -- name    : PhyloCSP_pPred
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:25:49.627556+00:00
 -- url     : https://prove2.me/theorems/0ea03d2a-eaa3-40c2-8521-9ddb2590c813
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_3c.Def_AccelNewtonDinkelbach_Supplement_Grapevine
 -- name    : AccelNewtonDinkelbach_Supplement_Grapevine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:00:25.444169+00:00
 -- url     : https://prove2.me/theorems/d73c1f71-118b-5567-aa76-99e81599da1a
 -- title:

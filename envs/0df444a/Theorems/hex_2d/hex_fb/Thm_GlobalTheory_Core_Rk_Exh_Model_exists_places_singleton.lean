@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_fb.Thm_GlobalTheory_Core_Rk_Exh_Model_exists_places_singleton
 -- name    : GlobalTheory.Core.Rk.Exh.Model.exists_places_singleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:22.118774+00:00
 -- url     : https://prove2.me/theorems/2dfb1fb5-0b0d-5424-bdbd-1bab960627ab

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_dd.Def_KallMayerSLP_ValueOfInfo_TwoStageSLP
 -- name    : KallMayerSLP_ValueOfInfo_TwoStageSLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:36.405132+00:00
 -- url     : https://prove2.me/theorems/3ddd3a1f-1d6a-4e39-acf3-07180d576201
 -- title:

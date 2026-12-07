@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_8b.Def_EntangledPIR_ElemOp
 -- name    : EntangledPIR_ElemOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:54.632201+00:00
 -- url     : https://prove2.me/theorems/f48b51fa-f19a-4225-94ef-38fe6e624587
 -- title:

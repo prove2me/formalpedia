@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_4e.Def_RobustBoolPCSP_Supplement_GaussianTests
 -- name    : RobustBoolPCSP_Supplement_GaussianTests
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:27:50.720999+00:00
 -- url     : https://prove2.me/theorems/134e25af-7ac4-4afb-9efa-3330e861ccc8
 -- title:

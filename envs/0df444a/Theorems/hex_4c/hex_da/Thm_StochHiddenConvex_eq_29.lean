@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_da.Thm_StochHiddenConvex_eq_29
 -- name    : StochHiddenConvex.eq_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:54:25.995446+00:00
 -- url     : https://prove2.me/theorems/4cda9b19-8f30-462b-a9a7-b9a676e313e5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_cb.Def_RobustFcstAgg_Supplement_diffColl
 -- name    : RobustFcstAgg_Supplement_diffColl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:36:09.476924+00:00
 -- url     : https://prove2.me/theorems/51cbc26a-4701-4e98-bbe5-b734eb842e7b
 -- title:

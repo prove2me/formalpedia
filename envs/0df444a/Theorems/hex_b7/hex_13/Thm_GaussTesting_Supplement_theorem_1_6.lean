@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_13.Thm_GaussTesting_Supplement_theorem_1_6
 -- name    : GaussTesting.Supplement.theorem_1_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:27:36.128036+00:00
 -- url     : https://prove2.me/theorems/b713fd98-fb1e-4c56-8aec-58cacc5e5d59
 -- title:

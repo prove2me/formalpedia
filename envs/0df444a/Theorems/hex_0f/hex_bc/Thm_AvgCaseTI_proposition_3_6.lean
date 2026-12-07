@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_bc.Thm_AvgCaseTI_proposition_3_6
 -- name    : AvgCaseTI.proposition_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:40.132693+00:00
 -- url     : https://prove2.me/theorems/0fbcc54a-c5b6-4971-9d9f-8f1ddc0d3ca8
 -- title:

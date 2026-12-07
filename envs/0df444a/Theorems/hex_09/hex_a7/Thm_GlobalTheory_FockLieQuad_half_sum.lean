@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_a7.Thm_GlobalTheory_FockLieQuad_half_sum
 -- name    : GlobalTheory.FockLieQuad.half_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:58.951854+00:00
 -- url     : https://prove2.me/theorems/09a7ba25-cf18-562a-b9a6-253e3d610c8f

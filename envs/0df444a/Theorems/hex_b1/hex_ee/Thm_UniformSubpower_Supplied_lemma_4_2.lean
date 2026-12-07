@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ee.Thm_UniformSubpower_Supplied_lemma_4_2
 -- name    : UniformSubpower.Supplied.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T05:20:39.149022+00:00
 -- url     : https://prove2.me/theorems/b1ee39cd-a2c4-4276-b98e-403ed2823267

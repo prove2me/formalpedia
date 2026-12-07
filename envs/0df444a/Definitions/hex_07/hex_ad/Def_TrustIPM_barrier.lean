@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_ad.Def_TrustIPM_barrier
 -- name    : TrustIPM_barrier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:48.463141+00:00
 -- url     : https://prove2.me/theorems/07ad94e8-cf81-4270-a6a5-37ab1b673cee
 -- title:

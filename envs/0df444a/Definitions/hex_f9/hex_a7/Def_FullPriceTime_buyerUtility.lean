@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_a7.Def_FullPriceTime_buyerUtility
 -- name    : FullPriceTime_buyerUtility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:31.774639+00:00
 -- url     : https://prove2.me/theorems/f9a7e1e5-fa0f-4023-bc5c-639e87db680e
 -- title:

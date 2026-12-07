@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_57.Def_NearOptOWF_nmCAPPYes
 -- name    : NearOptOWF_nmCAPPYes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:50:11.307001+00:00
 -- url     : https://prove2.me/theorems/9957a26e-89d4-497b-9dc0-87c2300e879d
 -- title:

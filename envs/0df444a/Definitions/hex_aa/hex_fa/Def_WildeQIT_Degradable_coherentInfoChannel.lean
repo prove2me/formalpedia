@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_fa.Def_WildeQIT_Degradable_coherentInfoChannel
 -- name    : WildeQIT_Degradable_coherentInfoChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:51.100674+00:00
 -- url     : https://prove2.me/theorems/aafa6a83-9620-46a2-9bc8-87085fa34ce0
 -- title:

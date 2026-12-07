@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_f5.Def_ForecastAggLearn_aggregatorLoss
 -- name    : ForecastAggLearn_aggregatorLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:10.877706+00:00
 -- url     : https://prove2.me/theorems/c2f5699f-6002-4313-98e0-1dc093bc2e06
 -- title:

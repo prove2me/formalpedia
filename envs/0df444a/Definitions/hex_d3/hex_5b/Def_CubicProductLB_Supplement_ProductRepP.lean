@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_5b.Def_CubicProductLB_Supplement_ProductRepP
 -- name    : CubicProductLB_Supplement_ProductRepP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:38:28.900554+00:00
 -- url     : https://prove2.me/theorems/d35b7644-a050-41d9-8be0-acd1d6f88549
 -- title:

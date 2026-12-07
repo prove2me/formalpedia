@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_87.Thm_PopularMixed_lemma_4_1
 -- name    : PopularMixed.lemma_4_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:28.118518+00:00
 -- url     : https://prove2.me/theorems/a487c026-1d41-43d3-94fb-6a0631cf21a2
 -- title:

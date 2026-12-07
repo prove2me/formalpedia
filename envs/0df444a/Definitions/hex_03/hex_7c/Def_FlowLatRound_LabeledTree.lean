@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_7c.Def_FlowLatRound_LabeledTree
 -- name    : FlowLatRound_LabeledTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:41.421997+00:00
 -- url     : https://prove2.me/theorems/037cdc37-257e-4b0a-a0f3-5c97d5c4f612
 -- title:

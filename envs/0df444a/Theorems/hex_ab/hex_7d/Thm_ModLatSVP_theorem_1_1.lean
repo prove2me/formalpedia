@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_7d.Thm_ModLatSVP_theorem_1_1
 -- name    : ModLatSVP.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:17:38.737691+00:00
 -- url     : https://prove2.me/theorems/ab7d787a-8bc6-43c1-b965-215bc879540b
 -- title:

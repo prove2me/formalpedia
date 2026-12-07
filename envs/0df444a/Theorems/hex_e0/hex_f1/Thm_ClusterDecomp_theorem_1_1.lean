@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_f1.Thm_ClusterDecomp_theorem_1_1
 -- name    : ClusterDecomp.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:10:19.800887+00:00
 -- url     : https://prove2.me/theorems/e0f1b362-f284-441d-bffb-70e74e6460fa
 -- title:

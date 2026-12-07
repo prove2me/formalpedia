@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_99.Def_ShallowSym_pairFn
 -- name    : ShallowSym_pairFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:49.602828+00:00
 -- url     : https://prove2.me/theorems/98999b3d-a561-4000-9c44-91d77a688a25
 -- title:

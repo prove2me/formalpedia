@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_8a.Def_AccelSGDGrowth_tailAverage
 -- name    : AccelSGDGrowth_tailAverage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:55.737157+00:00
 -- url     : https://prove2.me/theorems/788a077c-3de3-4c2b-a9f6-1c3041644dce
 -- title:

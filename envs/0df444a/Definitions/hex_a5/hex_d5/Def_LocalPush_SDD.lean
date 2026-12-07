@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_d5.Def_LocalPush_SDD
 -- name    : LocalPush_SDD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:03:37.781981+00:00
 -- url     : https://prove2.me/theorems/a5d56a8f-7697-490b-bda0-ad64ddb8bc34
 -- title:

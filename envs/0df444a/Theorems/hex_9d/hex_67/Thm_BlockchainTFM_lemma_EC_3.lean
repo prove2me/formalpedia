@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_67.Thm_BlockchainTFM_lemma_EC_3
 -- name    : BlockchainTFM.lemma_EC_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:03:44.487232+00:00
 -- url     : https://prove2.me/theorems/9d67b487-b0d8-40c8-b2b8-0fe380c83766
 -- title:

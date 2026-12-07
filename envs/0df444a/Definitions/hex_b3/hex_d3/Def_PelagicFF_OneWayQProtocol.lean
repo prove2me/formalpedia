@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_d3.Def_PelagicFF_OneWayQProtocol
 -- name    : PelagicFF_OneWayQProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:54:44.545198+00:00
 -- url     : https://prove2.me/theorems/b3d39bc6-095e-43df-988b-5d876ef7d9ac
 -- title:

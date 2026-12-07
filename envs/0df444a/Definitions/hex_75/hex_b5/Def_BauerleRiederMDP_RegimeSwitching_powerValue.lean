@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_b5.Def_BauerleRiederMDP_RegimeSwitching_powerValue
 -- name    : BauerleRiederMDP_RegimeSwitching_powerValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:17.086433+00:00
 -- url     : https://prove2.me/theorems/75b53245-8708-4a04-bbe1-ebcb03b5936a
 -- title:

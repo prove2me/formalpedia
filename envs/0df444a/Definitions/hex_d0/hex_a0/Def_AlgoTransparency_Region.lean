@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_a0.Def_AlgoTransparency_Region
 -- name    : AlgoTransparency_Region
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:48:28.352955+00:00
 -- url     : https://prove2.me/theorems/d0a00689-d496-4f57-a245-c1a25cafb025
 -- title:

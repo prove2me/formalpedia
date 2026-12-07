@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_99.Thm_PCLAssort_theorem_6_cardinality_half_approx
 -- name    : PCLAssort.theorem_6_cardinality_half_approx
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:05.751871+00:00
 -- url     : https://prove2.me/theorems/77999b07-6aae-4b21-aafb-02cae770da7a
 -- title:

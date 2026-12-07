@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_bf.Thm_WinLoseMinimax_corollary_2_12
 -- name    : WinLoseMinimax.corollary_2_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:48.349091+00:00
 -- url     : https://prove2.me/theorems/89bf02a2-40be-464d-9ad5-b5753ebfcc87
 -- title:

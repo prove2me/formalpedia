@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_aa.Thm_GlobalTheory_DefPt_ReadsPt_exists_linearMap_reads
 -- name    : GlobalTheory.DefPt.ReadsPt.exists_linearMap_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:11.910747+00:00
 -- url     : https://prove2.me/theorems/e8aab561-04fe-518b-95a4-25915f2e21ea

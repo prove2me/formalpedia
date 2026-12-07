@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_e9.Def_BankLiability_lam
 -- name    : BankLiability_lam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:48:30.729657+00:00
 -- url     : https://prove2.me/theorems/d4e91343-f5a2-44ca-bca6-be31ca5f93dc
 -- title:

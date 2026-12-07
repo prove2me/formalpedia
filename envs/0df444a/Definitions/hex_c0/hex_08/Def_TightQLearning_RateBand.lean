@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_08.Def_TightQLearning_RateBand
 -- name    : TightQLearning_RateBand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:20.488485+00:00
 -- url     : https://prove2.me/theorems/c008197b-174d-49aa-9674-ad7c48299dfb
 -- title:

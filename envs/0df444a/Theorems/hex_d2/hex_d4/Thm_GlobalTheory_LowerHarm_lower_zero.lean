@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_d4.Thm_GlobalTheory_LowerHarm_lower_zero
 -- name    : GlobalTheory.LowerHarm.lower_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:06:12.213183+00:00
 -- url     : https://prove2.me/theorems/d2d4fc07-7b3d-5d6f-9c53-da38cccb10f3

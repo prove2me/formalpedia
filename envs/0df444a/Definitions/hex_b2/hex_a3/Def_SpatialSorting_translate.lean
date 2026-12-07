@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_a3.Def_SpatialSorting_translate
 -- name    : SpatialSorting_translate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:33.99907+00:00
 -- url     : https://prove2.me/theorems/b2a36da5-61f5-46ef-9eef-43cf0f01ea58
 -- title:

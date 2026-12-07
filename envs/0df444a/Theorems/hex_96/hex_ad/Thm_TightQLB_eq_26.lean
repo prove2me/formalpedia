@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_ad.Thm_TightQLB_eq_26
 -- name    : TightQLB.eq_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:05:30.949346+00:00
 -- url     : https://prove2.me/theorems/96ad9a20-8028-4917-9579-58984ba0f5e7
 -- title:

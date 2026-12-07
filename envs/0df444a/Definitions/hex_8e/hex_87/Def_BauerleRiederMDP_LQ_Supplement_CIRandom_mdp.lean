@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_87.Def_BauerleRiederMDP_LQ_Supplement_CIRandom_mdp
 -- name    : BauerleRiederMDP_LQ_Supplement_CIRandom_mdp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:05:54.89563+00:00
 -- url     : https://prove2.me/theorems/8e87bd67-b3c7-432c-b2dd-63e34d71cbf7
 -- title:

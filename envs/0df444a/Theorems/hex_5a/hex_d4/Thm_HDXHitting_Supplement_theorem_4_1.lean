@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_d4.Thm_HDXHitting_Supplement_theorem_4_1
 -- name    : HDXHitting.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:51:39.821136+00:00
 -- url     : https://prove2.me/theorems/5ad42aef-5ddc-4f6e-b18b-1aaa8b319a61
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_87.Thm_BilatMatch_Supplement_theorem_3_9
 -- name    : BilatMatch.Supplement.theorem_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:29:18.59079+00:00
 -- url     : https://prove2.me/theorems/578790ca-f892-4b0b-bfb4-9cefabb041f4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_22.Thm_SingleInteraction_Supplement_theorem_73
 -- name    : SingleInteraction.Supplement.theorem_73
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:12:50.708339+00:00
 -- url     : https://prove2.me/theorems/ba223bc5-9429-4cc8-87c6-949ff2a9830f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_ab.Def_ComplementarySourcing_weightedRisk
 -- name    : ComplementarySourcing_weightedRisk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:06:33.656008+00:00
 -- url     : https://prove2.me/theorems/ddabf437-04d2-4f9f-95b2-d232d84b1629
 -- title:

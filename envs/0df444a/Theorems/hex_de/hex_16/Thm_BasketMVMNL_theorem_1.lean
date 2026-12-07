@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_16.Thm_BasketMVMNL_theorem_1
 -- name    : BasketMVMNL.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:32:06.685075+00:00
 -- url     : https://prove2.me/theorems/de16f27b-7101-4690-ba1e-6c9fd27ce548
 -- title:

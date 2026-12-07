@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_bd.Def_PertComp_lag
 -- name    : PertComp_lag
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:28.854945+00:00
 -- url     : https://prove2.me/theorems/38bd301a-d8a9-46e5-a901-b82b5f4c5fdd
 -- title:

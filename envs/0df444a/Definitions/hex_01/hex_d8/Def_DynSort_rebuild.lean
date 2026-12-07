@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_d8.Def_DynSort_rebuild
 -- name    : DynSort_rebuild
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:33:53.010946+00:00
 -- url     : https://prove2.me/theorems/01d8fac0-921c-42c7-8244-5a0d8969b57b
 -- title:

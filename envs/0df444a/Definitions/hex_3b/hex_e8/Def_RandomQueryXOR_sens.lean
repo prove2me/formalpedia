@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_e8.Def_RandomQueryXOR_sens
 -- name    : RandomQueryXOR_sens
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:54:08.557942+00:00
 -- url     : https://prove2.me/theorems/3be89610-69de-4de9-9557-8d93b5f5c852
 -- title:

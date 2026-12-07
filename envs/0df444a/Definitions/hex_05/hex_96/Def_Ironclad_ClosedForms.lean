@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_96.Def_Ironclad_ClosedForms
 -- name    : Ironclad_ClosedForms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:38.089365+00:00
 -- url     : https://prove2.me/theorems/0596cd18-3965-4f4d-82cb-7284c5071d68
 -- title:

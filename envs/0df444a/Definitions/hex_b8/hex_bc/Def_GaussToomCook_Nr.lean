@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_bc.Def_GaussToomCook_Nr
 -- name    : GaussToomCook_Nr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:04.75347+00:00
 -- url     : https://prove2.me/theorems/b8bc4c33-a8dc-4ea6-8745-bf28c524dd1d
 -- title:

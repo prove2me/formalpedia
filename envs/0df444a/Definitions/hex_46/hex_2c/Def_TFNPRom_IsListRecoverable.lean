@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_2c.Def_TFNPRom_IsListRecoverable
 -- name    : TFNPRom_IsListRecoverable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:59:11.194256+00:00
 -- url     : https://prove2.me/theorems/462cb4af-e29a-4ca3-8c8f-6918d3fe325a
 -- title:

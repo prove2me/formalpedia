@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_35.Thm_GlobalTheory_RawLift_innerNe_spherical
 -- name    : GlobalTheory.RawLift.innerNe_spherical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:52:57.414808+00:00
 -- url     : https://prove2.me/theorems/4a359cde-e602-55f8-81db-c8dbe038a16b

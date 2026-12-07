@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_ce.Def_PhiSobBayes_LogSobolev
 -- name    : PhiSobBayes_LogSobolev
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:06:36.770199+00:00
 -- url     : https://prove2.me/theorems/c0ce8c01-6cf0-4842-ace8-47d12f92ea25
 -- title:

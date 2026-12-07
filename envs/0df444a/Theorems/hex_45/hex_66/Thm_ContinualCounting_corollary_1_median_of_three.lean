@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_66.Thm_ContinualCounting_corollary_1_median_of_three
 -- name    : ContinualCounting.corollary_1_median_of_three
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:16.440198+00:00
 -- url     : https://prove2.me/theorems/4566e3df-195c-4e12-8245-552502b97880
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_19.Thm_RGGThreshold_theorem_1_2
 -- name    : RGGThreshold.theorem_1_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:58:11.26398+00:00
 -- url     : https://prove2.me/theorems/431966dc-770b-4bae-aa53-1fb10409334e
 -- title:

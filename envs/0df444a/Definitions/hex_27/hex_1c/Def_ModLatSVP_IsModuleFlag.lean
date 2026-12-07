@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_1c.Def_ModLatSVP_IsModuleFlag
 -- name    : ModLatSVP_IsModuleFlag
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:54.489116+00:00
 -- url     : https://prove2.me/theorems/271c3c8d-8493-40f2-80ed-0064854ce403
 -- title:

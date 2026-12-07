@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_9d.Def_CubeSampling_olsWorstRisk
 -- name    : CubeSampling_olsWorstRisk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:18:56.3602+00:00
 -- url     : https://prove2.me/theorems/bc9d91f8-b009-4fc2-ab2a-d3b5de9bd611
 -- title:

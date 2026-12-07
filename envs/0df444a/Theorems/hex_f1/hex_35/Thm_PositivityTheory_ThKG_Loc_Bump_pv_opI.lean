@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_35.Thm_PositivityTheory_ThKG_Loc_Bump_pv_opI
 -- name    : PositivityTheory.ThKG.Loc.Bump.pv_opI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:47.719378+00:00
 -- url     : https://prove2.me/theorems/f135aa86-6f87-55fe-8b3a-8e9318eb650b

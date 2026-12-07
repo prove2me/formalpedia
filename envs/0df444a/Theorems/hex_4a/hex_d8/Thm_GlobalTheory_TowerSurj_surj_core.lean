@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_d8.Thm_GlobalTheory_TowerSurj_surj_core
 -- name    : GlobalTheory.TowerSurj.surj_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:04.772274+00:00
 -- url     : https://prove2.me/theorems/4ad84aa1-4760-590b-a411-d8281fa4b503

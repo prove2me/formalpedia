@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_aa.Thm_GlobalTheory_ChrWLocal_chrW_local
 -- name    : GlobalTheory.ChrWLocal.chrW_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:11.510812+00:00
 -- url     : https://prove2.me/theorems/2baa33ef-33e7-5b49-8f73-2ac2afb4b3cb

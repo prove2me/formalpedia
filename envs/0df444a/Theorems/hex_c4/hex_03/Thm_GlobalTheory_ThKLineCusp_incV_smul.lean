@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_03.Thm_GlobalTheory_ThKLineCusp_incV_smul
 -- name    : GlobalTheory.ThKLineCusp.incV_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:53.938342+00:00
 -- url     : https://prove2.me/theorems/c40304f0-c32f-5503-8a6c-84be85b91b8a

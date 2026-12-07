@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_eb.Thm_PhysReaudit_Supplement_theorem_18
 -- name    : PhysReaudit.Supplement.theorem_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:26:13.508588+00:00
 -- url     : https://prove2.me/theorems/38eb182a-8d39-41cb-85b0-f686e5234fc6
 -- title:

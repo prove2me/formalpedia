@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_ca.Thm_HopRamsey_observation_1
 -- name    : HopRamsey.observation_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:44:58.536385+00:00
 -- url     : https://prove2.me/theorems/c9cafad6-e8f0-4f59-8f3f-ad9165ca0625
 -- title:

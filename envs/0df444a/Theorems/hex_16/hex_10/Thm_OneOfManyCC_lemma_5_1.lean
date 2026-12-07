@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_10.Thm_OneOfManyCC_lemma_5_1
 -- name    : OneOfManyCC.lemma_5_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:54.790313+00:00
 -- url     : https://prove2.me/theorems/161028b2-ce04-42a6-b35e-a3a9d7eb0bd9
 -- title:

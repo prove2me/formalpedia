@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_17.Def_SongZhangKLS_cheegerPsi
 -- name    : SongZhangKLS_cheegerPsi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:06:07.937219+00:00
 -- url     : https://prove2.me/theorems/1d17b633-8184-4a95-b861-bd4ab9840d71
 -- title:

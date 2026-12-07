@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_2e.Def_LinearZeroSumMG_bestV1
 -- name    : LinearZeroSumMG_bestV1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:50.056008+00:00
 -- url     : https://prove2.me/theorems/062edd1d-cae1-4b92-ae07-6acaac088b9c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_15.Def_StateSynthNP_warmStart
 -- name    : StateSynthNP_warmStart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:47:37.66267+00:00
 -- url     : https://prove2.me/theorems/3b155f6a-398d-4e80-96b6-ed0b6de99961
 -- title:

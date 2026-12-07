@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_c5.Thm_GlobalTheory_T_exists_familyMember_functional_ne_zero
 -- name    : GlobalTheory.T.exists_familyMember_functional_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:19.416307+00:00
 -- url     : https://prove2.me/theorems/60c593c4-6f68-59f6-bb67-98bf1bc61810

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_49.Thm_P2M_GlobalTheory_CompanionTheory_Ar_OntoDef_pull_inc__mem_vanBd_68e5211a8f6b
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_OntoDef_pull_inc__mem_vanBd_68e5211a8f6b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:11.455054+00:00
 -- url     : https://prove2.me/theorems/fc4938a2-a58a-5b01-8491-759209e40810

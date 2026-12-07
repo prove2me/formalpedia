@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_80.Def_RankOneSK_condGivenY
 -- name    : RankOneSK_condGivenY
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:52.570195+00:00
 -- url     : https://prove2.me/theorems/ee8017dd-8a9c-492a-a346-b90fd995def5
 -- title:

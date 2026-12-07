@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_8c.Def_WildeQIT_Recover_negLog2
 -- name    : WildeQIT_Recover_negLog2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:20:19.634041+00:00
 -- url     : https://prove2.me/theorems/258c5eb6-596f-4f27-8329-4649789a9997
 -- title:

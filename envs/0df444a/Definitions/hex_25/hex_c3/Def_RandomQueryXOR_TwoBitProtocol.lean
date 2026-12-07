@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_c3.Def_RandomQueryXOR_TwoBitProtocol
 -- name    : RandomQueryXOR_TwoBitProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:57:49.607767+00:00
 -- url     : https://prove2.me/theorems/25c383e5-c822-48ef-9dcd-bbaec4065c03
 -- title:

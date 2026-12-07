@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_7e.Def_OracleStateHSP_SimonInst
 -- name    : OracleStateHSP_SimonInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:31:42.316203+00:00
 -- url     : https://prove2.me/theorems/a57e674e-8925-40aa-8056-03c9d83af18e
 -- title:

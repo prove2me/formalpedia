@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_b1.Def_AvgValueAlloc_HsL
 -- name    : AvgValueAlloc_HsL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:36.206225+00:00
 -- url     : https://prove2.me/theorems/f0b148b1-b27b-4829-b482-8d708a7311a3
 -- title:

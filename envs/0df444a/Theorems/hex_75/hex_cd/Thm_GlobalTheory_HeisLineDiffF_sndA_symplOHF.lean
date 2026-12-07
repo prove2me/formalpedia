@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_cd.Thm_GlobalTheory_HeisLineDiffF_sndA_symplOHF
 -- name    : GlobalTheory.HeisLineDiffF.sndA_symplOHF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:39:45.939008+00:00
 -- url     : https://prove2.me/theorems/75cd70fc-26ec-5993-b0bd-2c01c1783d27

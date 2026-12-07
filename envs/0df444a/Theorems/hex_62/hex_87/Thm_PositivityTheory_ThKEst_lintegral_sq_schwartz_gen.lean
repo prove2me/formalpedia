@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_87.Thm_PositivityTheory_ThKEst_lintegral_sq_schwartz_gen
 -- name    : PositivityTheory.ThKEst.lintegral_sq_schwartz_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:17.755793+00:00
 -- url     : https://prove2.me/theorems/62870dbb-5c1a-512f-8734-4371cd92f071

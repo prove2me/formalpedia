@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_69.Def_IAFTRL_IsGOptLaw
 -- name    : IAFTRL_IsGOptLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:58.192476+00:00
 -- url     : https://prove2.me/theorems/5d69033f-6cdc-40d6-941b-7b6f20ae8d9e
 -- title:

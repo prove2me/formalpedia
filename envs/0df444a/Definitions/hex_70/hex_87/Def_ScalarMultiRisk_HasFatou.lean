@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_87.Def_ScalarMultiRisk_HasFatou
 -- name    : ScalarMultiRisk_HasFatou
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:54.104466+00:00
 -- url     : https://prove2.me/theorems/7087e326-608a-47f6-9397-627927297560
 -- title:

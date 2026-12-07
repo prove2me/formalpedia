@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_62.Thm_RennerKoenig_eq_1
 -- name    : RennerKoenig.eq_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:53.03956+00:00
 -- url     : https://prove2.me/theorems/b4629a19-f7d8-4cdb-bb19-3a8efc593c25
 -- title:

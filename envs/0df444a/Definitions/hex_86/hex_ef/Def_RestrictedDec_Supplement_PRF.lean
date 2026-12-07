@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_ef.Def_RestrictedDec_Supplement_PRF
 -- name    : RestrictedDec_Supplement_PRF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:27:54.637985+00:00
 -- url     : https://prove2.me/theorems/86efbf0a-b051-465c-a6bf-32e4bca8e8d0
 -- title:

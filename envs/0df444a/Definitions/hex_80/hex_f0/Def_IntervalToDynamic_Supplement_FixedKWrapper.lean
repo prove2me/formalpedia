@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_f0.Def_IntervalToDynamic_Supplement_FixedKWrapper
 -- name    : IntervalToDynamic_Supplement_FixedKWrapper
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:36:53.498313+00:00
 -- url     : https://prove2.me/theorems/80f0e6a6-36a9-4533-85ca-37084f73b941
 -- title:

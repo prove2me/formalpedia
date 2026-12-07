@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_42.Def_QuadPTFLearn_Regularity
 -- name    : QuadPTFLearn_Regularity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:42.630262+00:00
 -- url     : https://prove2.me/theorems/1b42c7c3-f918-4a79-ba14-3cda78bc6b0b
 -- title:

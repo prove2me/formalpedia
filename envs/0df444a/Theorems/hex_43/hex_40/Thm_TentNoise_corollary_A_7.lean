@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_40.Thm_TentNoise_corollary_A_7
 -- name    : TentNoise.corollary_A_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:45:08.96131+00:00
 -- url     : https://prove2.me/theorems/43409277-97b5-4c2c-9eff-fd9d7848b57b
 -- title:

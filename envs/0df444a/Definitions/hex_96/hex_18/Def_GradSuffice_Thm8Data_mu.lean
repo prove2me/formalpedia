@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_18.Def_GradSuffice_Thm8Data_mu
 -- name    : GradSuffice_Thm8Data_mu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:22:00.328765+00:00
 -- url     : https://prove2.me/theorems/9618d1a8-8c56-4670-84b1-618bb28a1dd5
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b3.Thm_GlobalTheory_ThK_PlaneBij_plane_mat_inr_zero
 -- name    : GlobalTheory.ThK.PlaneBij.plane_mat_inr_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:22.812438+00:00
 -- url     : https://prove2.me/theorems/41b396fa-04c2-5f52-82ff-d32e170885a6

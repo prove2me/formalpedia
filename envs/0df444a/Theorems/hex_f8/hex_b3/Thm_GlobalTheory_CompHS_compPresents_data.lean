@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_b3.Thm_GlobalTheory_CompHS_compPresents_data
 -- name    : GlobalTheory.CompHS.compPresents_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:59:45.796579+00:00
 -- url     : https://prove2.me/theorems/f8b38b42-fc3d-557d-97f7-6dc7e5dafea8

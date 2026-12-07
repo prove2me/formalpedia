@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_28.Def_AffDisp4n_IsAffineOp
 -- name    : AffDisp4n_IsAffineOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:29.899897+00:00
 -- url     : https://prove2.me/theorems/d4288f68-23d5-4ef9-a61d-884058dde69a
 -- title:

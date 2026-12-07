@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_e7.Thm_GlobalTheory_SeriesTie_exists_isRatScalar
 -- name    : GlobalTheory.SeriesTie.exists_isRatScalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:31.062563+00:00
 -- url     : https://prove2.me/theorems/42e71afc-216d-585e-b09a-de035d890f4d

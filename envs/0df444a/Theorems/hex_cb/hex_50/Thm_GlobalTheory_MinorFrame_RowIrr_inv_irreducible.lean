@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_50.Thm_GlobalTheory_MinorFrame_RowIrr_inv_irreducible
 -- name    : GlobalTheory.MinorFrame.RowIrr.inv_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:47.135578+00:00
 -- url     : https://prove2.me/theorems/cb5049bd-4b00-5e1e-83b2-81ced2f46b8d

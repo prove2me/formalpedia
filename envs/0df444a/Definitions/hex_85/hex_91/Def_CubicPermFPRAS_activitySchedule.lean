@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_91.Def_CubicPermFPRAS_activitySchedule
 -- name    : CubicPermFPRAS_activitySchedule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:19.619256+00:00
 -- url     : https://prove2.me/theorems/859147de-960d-446d-bf3b-91a1491798e9
 -- title:

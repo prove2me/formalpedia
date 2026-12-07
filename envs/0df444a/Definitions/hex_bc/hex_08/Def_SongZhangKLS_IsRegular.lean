@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_08.Def_SongZhangKLS_IsRegular
 -- name    : SongZhangKLS_IsRegular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:05:59.193126+00:00
 -- url     : https://prove2.me/theorems/bc082b39-0e1e-4266-9d91-f1f762587d93
 -- title:

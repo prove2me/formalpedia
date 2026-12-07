@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_4a.Def_MultiThinkCoT_Supplement_alg5
 -- name    : MultiThinkCoT_Supplement_alg5
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:57:17.348132+00:00
 -- url     : https://prove2.me/theorems/7b4aa1b3-dc68-4049-954d-a84e45964f14
 -- title:

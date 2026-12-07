@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_bd.Def_AutobidSPPE_Dtri
 -- name    : AutobidSPPE_Dtri
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:02:00.892877+00:00
 -- url     : https://prove2.me/theorems/e6bdf5a3-770b-4d1c-b84d-4fa9dcb37ef0
 -- title:

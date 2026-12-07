@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_32.Def_RobustToDynamics_encLD
 -- name    : RobustToDynamics_encLD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:36.984001+00:00
 -- url     : https://prove2.me/theorems/e532e5e5-27d7-4e0d-b701-3d9e452562ce
 -- title:

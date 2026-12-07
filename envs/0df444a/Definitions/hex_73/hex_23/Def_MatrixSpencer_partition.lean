@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_23.Def_MatrixSpencer_partition
 -- name    : MatrixSpencer_partition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:54.620481+00:00
 -- url     : https://prove2.me/theorems/7323afda-77d4-4607-b71e-989eb25954f1
 -- title:

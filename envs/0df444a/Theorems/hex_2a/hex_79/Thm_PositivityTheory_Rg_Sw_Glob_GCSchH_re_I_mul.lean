@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_79.Thm_PositivityTheory_Rg_Sw_Glob_GCSchH_re_I_mul
 -- name    : PositivityTheory.Rg.Sw.Glob.GCSchH.re_I_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:15.636966+00:00
 -- url     : https://prove2.me/theorems/2a790856-41b9-5bdc-9de9-d77131d231eb

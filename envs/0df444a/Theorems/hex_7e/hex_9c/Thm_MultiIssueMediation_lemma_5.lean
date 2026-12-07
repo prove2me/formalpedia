@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_9c.Thm_MultiIssueMediation_lemma_5
 -- name    : MultiIssueMediation.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:52.14043+00:00
 -- url     : https://prove2.me/theorems/7e9cc14a-386d-4c50-812f-c9a857f3c135
 -- title:

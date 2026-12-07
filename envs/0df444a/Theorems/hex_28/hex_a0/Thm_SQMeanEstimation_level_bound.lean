@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_a0.Thm_SQMeanEstimation_level_bound
 -- name    : SQMeanEstimation.level_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:25.939128+00:00
 -- url     : https://prove2.me/theorems/28a0fe09-64a5-4ed6-8dbd-eb821b54daf7
 -- title:

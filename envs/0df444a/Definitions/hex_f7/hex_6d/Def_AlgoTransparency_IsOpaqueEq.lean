@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_6d.Def_AlgoTransparency_IsOpaqueEq
 -- name    : AlgoTransparency_IsOpaqueEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:52:13.757015+00:00
 -- url     : https://prove2.me/theorems/f76d0531-f63c-495d-8dc4-8cb7a57c7b1f
 -- title:

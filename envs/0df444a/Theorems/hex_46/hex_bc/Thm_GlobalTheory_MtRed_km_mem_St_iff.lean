@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_bc.Thm_GlobalTheory_MtRed_km_mem_St_iff
 -- name    : GlobalTheory.MtRed.km_mem_St_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:01:04.401651+00:00
 -- url     : https://prove2.me/theorems/46bc40f2-2352-5e00-b955-e89f8af50dac

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_2e.Thm_DecQueueLearning_lemma_4_4
 -- name    : DecQueueLearning.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:42:23.04537+00:00
 -- url     : https://prove2.me/theorems/fa2e32a7-528c-4e16-b47e-594cd472389b
 -- title:

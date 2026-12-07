@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_30.Thm_ApproxDegComp_eq_14
 -- name    : ApproxDegComp.eq_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:44.737418+00:00
 -- url     : https://prove2.me/theorems/1d30eafe-cbb8-4c6b-8cf3-28427d9e946c
 -- title:

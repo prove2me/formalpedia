@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_93.Thm_PositivityTheory_AdelicQuotientData_HeightBoundSetup_Setup_shift_J
 -- name    : PositivityTheory.AdelicQuotientData.HeightBoundSetup.Setup.shift_J
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:50.633325+00:00
 -- url     : https://prove2.me/theorems/6f937cd0-6a05-5601-a249-a8c02e5f95e2

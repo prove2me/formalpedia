@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_33.Def_PunctSketch_UpdInput
 -- name    : PunctSketch_UpdInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:39.929952+00:00
 -- url     : https://prove2.me/theorems/d7332d55-faf4-4a1d-9916-7e91472ae785
 -- title:

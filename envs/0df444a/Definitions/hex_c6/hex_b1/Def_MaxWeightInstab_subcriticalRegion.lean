@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_b1.Def_MaxWeightInstab_subcriticalRegion
 -- name    : MaxWeightInstab_subcriticalRegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:23.392977+00:00
 -- url     : https://prove2.me/theorems/c6b1be3f-57b6-4528-ab6b-d43a6838df32
 -- title:

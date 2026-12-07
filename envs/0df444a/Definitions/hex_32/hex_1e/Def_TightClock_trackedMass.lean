@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_1e.Def_TightClock_trackedMass
 -- name    : TightClock_trackedMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:30:38.411906+00:00
 -- url     : https://prove2.me/theorems/321ed746-e10e-4e42-a744-61d46591f10c
 -- title:

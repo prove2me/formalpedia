@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_87.Thm_GivenDegreeSeq_MLE_lemma_4_2
 -- name    : GivenDegreeSeq.MLE.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T05:44:19.327402+00:00
 -- url     : https://prove2.me/theorems/f6873542-12cd-4177-864d-b78938ccd174

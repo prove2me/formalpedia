@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_0e.Thm_GlobalTheory_FockLieQuad_pderiv_quadOp_one
 -- name    : GlobalTheory.FockLieQuad.pderiv_quadOp_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:46.090899+00:00
 -- url     : https://prove2.me/theorems/330e9f6b-f14e-55d4-bfe1-377e0d3de902

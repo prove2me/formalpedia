@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_e8.Thm_GlobalTheory_T_adelic_schwartz_conj_mem
 -- name    : GlobalTheory.T.adelic_schwartz_conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:52:55.799692+00:00
 -- url     : https://prove2.me/theorems/0be8454c-5963-5703-ba12-4e0ad7405d56

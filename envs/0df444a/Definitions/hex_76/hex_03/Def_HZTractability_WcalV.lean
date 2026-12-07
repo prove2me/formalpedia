@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_03.Def_HZTractability_WcalV
 -- name    : HZTractability_WcalV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:13:44.485127+00:00
 -- url     : https://prove2.me/theorems/760388e7-0b54-4980-9865-375be29bb51d
 -- title:

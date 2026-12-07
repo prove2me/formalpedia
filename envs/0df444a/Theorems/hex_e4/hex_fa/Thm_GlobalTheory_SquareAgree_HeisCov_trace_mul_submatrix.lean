@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_fa.Thm_GlobalTheory_SquareAgree_HeisCov_trace_mul_submatrix
 -- name    : GlobalTheory.SquareAgree.HeisCov.trace_mul_submatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:22.733811+00:00
 -- url     : https://prove2.me/theorems/e4fa86ce-f35f-514e-9d8b-1aa8f2cb2a76

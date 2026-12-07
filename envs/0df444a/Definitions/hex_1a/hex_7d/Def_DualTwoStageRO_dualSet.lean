@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_7d.Def_DualTwoStageRO_dualSet
 -- name    : DualTwoStageRO_dualSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:41.081176+00:00
 -- url     : https://prove2.me/theorems/1a7d6c43-7294-4554-a400-8820c48528ea
 -- title:

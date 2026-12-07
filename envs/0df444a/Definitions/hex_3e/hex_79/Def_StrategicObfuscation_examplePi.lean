@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_79.Def_StrategicObfuscation_examplePi
 -- name    : StrategicObfuscation_examplePi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:16.688319+00:00
 -- url     : https://prove2.me/theorems/3e7991b6-3356-4238-be4c-72cbcd89a5cb
 -- title:

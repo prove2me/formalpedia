@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_53.Thm_UpperTheory_V_Ws_Bl_cocT
 -- name    : UpperTheory.V.Ws.Bl.cocT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:05.431376+00:00
 -- url     : https://prove2.me/theorems/2653fa27-0e11-5b2d-ac96-a485a111177f

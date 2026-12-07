@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_44.Def_WassChanceCvx_pessimisticRHSSet
 -- name    : WassChanceCvx_pessimisticRHSSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:27:08.004077+00:00
 -- url     : https://prove2.me/theorems/b2448086-5990-43d4-93e1-479bba4a96fb
 -- title:

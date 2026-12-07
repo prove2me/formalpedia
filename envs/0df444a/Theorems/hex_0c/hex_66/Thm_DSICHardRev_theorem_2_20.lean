@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_66.Thm_DSICHardRev_theorem_2_20
 -- name    : DSICHardRev.theorem_2_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:34:39.429677+00:00
 -- url     : https://prove2.me/theorems/0c6643b0-d076-448c-87d0-6874b19bc387
 -- title:

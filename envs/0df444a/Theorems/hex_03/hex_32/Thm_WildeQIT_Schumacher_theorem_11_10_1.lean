@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_32.Thm_WildeQIT_Schumacher_theorem_11_10_1
 -- name    : WildeQIT.Schumacher.theorem_11_10_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:37.545131+00:00
 -- url     : https://prove2.me/theorems/03320743-14bd-4217-b47e-66266ad8163a
 -- title:

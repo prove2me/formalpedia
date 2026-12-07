@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_73.Thm_GlobalTheory_CompanionTheory_GE_PSupp_propSupp_of_closed_image
 -- name    : GlobalTheory.CompanionTheory.GE.PSupp.propSupp_of_closed_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:22:51.052616+00:00
 -- url     : https://prove2.me/theorems/d8734fe5-6bed-56be-8834-3eb7402f7562

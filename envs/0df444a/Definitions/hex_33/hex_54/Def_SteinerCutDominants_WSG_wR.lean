@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_54.Def_SteinerCutDominants_WSG_wR
 -- name    : SteinerCutDominants_WSG_wR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:14.135336+00:00
 -- url     : https://prove2.me/theorems/3354812b-88a6-48f4-957f-3b2036f6bc32
 -- title:

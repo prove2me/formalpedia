@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_05.Thm_GlobalTheory_TransferHyp_cj_mem_hyp_iff
 -- name    : GlobalTheory.TransferHyp.cj_mem_hyp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:12:44.082708+00:00
 -- url     : https://prove2.me/theorems/f705879b-9bef-5906-a061-ffe7f1a56036

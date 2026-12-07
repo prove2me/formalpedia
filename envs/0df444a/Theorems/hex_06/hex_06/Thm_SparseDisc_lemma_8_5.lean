@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_06.Thm_SparseDisc_lemma_8_5
 -- name    : SparseDisc.lemma_8_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:56:21.435709+00:00
 -- url     : https://prove2.me/theorems/06063181-2e95-45f4-8715-77494197111a
 -- title:

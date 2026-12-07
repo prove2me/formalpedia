@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_d6.Thm_GlobalTheory_CharMulSchA_charMul_mem_schA
 -- name    : GlobalTheory.CharMulSchA.charMul_mem_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:32:03.303659+00:00
 -- url     : https://prove2.me/theorems/20d62dc9-d750-5726-b45c-2c7ef6cfc5f8

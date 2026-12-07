@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_2a.Thm_GlobalTheory_T_heisenbergTranslate_finiteRational_realGaussian
 -- name    : GlobalTheory.T.heisenbergTranslate_finiteRational_realGaussian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:59.569893+00:00
 -- url     : https://prove2.me/theorems/cb2a941d-7e1e-5b41-bf17-2a1bb854a5dd

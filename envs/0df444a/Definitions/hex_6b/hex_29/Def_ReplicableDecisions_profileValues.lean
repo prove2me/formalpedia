@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_29.Def_ReplicableDecisions_profileValues
 -- name    : ReplicableDecisions_profileValues
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:03:12.423725+00:00
 -- url     : https://prove2.me/theorems/6b292b35-9e31-4f8b-8a4f-0ecb2b6908a1
 -- title:

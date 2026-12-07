@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_f5.Thm_GlobalTheory_LiftScalarL_isConjChars_core
 -- name    : GlobalTheory.LiftScalarL.isConjChars_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:37.705836+00:00
 -- url     : https://prove2.me/theorems/2bf59188-0e21-56e9-b1be-d1041d6e7b76

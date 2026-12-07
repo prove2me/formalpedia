@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_dc.Def_ImplicitParityWL_ColoredGraph
 -- name    : ImplicitParityWL_ColoredGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:09:02.504416+00:00
 -- url     : https://prove2.me/theorems/5fdcfbda-8979-40b7-a7b3-7ba568353b5f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_18.Thm_PlantedSubgraphLD_Supplement_theorem_A_3
 -- name    : PlantedSubgraphLD.Supplement.theorem_A_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:59:47.306949+00:00
 -- url     : https://prove2.me/theorems/3218b010-4cef-45bf-b95f-b57e1bdeb862
 -- title:

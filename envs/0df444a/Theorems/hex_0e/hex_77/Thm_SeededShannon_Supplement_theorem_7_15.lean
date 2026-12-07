@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_77.Thm_SeededShannon_Supplement_theorem_7_15
 -- name    : SeededShannon.Supplement.theorem_7_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:46:58.2978+00:00
 -- url     : https://prove2.me/theorems/0e77c061-8edd-45d3-8fbb-1fe650c4c5f0
 -- title:

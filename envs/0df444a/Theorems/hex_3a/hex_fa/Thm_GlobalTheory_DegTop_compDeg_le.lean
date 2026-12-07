@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_fa.Thm_GlobalTheory_DegTop_compDeg_le
 -- name    : GlobalTheory.DegTop.compDeg_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:05:53.524548+00:00
 -- url     : https://prove2.me/theorems/3afa2a94-ab2f-5e9b-89de-b522923bbb53

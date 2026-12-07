@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_62.Def_ALAVI_IsVIP
 -- name    : ALAVI_IsVIP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:52.469188+00:00
 -- url     : https://prove2.me/theorems/786230fe-04fb-40a9-b235-86bee589ced8
 -- title:

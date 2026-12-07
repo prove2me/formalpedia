@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_e8.Def_StabTestMem_iidProb
 -- name    : StabTestMem_iidProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:09:17.433452+00:00
 -- url     : https://prove2.me/theorems/73e889e0-4635-4e5a-8c3d-22d81093f469
 -- title:

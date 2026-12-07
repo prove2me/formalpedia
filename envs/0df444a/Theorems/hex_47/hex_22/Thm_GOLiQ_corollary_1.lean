@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_22.Thm_GOLiQ_corollary_1
 -- name    : GOLiQ.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:54:05.01641+00:00
 -- url     : https://prove2.me/theorems/47222854-db79-4108-b618-5e467eb32d0c
 -- title:

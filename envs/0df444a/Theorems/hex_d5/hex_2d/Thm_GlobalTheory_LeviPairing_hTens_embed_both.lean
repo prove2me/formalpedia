@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_2d.Thm_GlobalTheory_LeviPairing_hTens_embed_both
 -- name    : GlobalTheory.LeviPairing.hTens_embed_both
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:48:56.444746+00:00
 -- url     : https://prove2.me/theorems/d52d9757-3dff-54ce-af2d-0c150f0da449

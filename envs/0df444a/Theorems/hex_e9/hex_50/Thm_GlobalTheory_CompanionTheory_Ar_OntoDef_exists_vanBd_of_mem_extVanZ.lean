@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_50.Thm_GlobalTheory_CompanionTheory_Ar_OntoDef_exists_vanBd_of_mem_extVanZ
 -- name    : GlobalTheory.CompanionTheory.Ar.OntoDef.exists_vanBd_of_mem_extVanZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:18:59.024667+00:00
 -- url     : https://prove2.me/theorems/e9502351-5cd6-52b6-9091-d9f27ab9359b

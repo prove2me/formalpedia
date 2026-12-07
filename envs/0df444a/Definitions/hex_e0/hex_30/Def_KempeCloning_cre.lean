@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_30.Def_KempeCloning_cre
 -- name    : KempeCloning_cre
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:23:20.739955+00:00
 -- url     : https://prove2.me/theorems/e03045e6-30c8-4a53-9805-3db6600dd44d
 -- title:

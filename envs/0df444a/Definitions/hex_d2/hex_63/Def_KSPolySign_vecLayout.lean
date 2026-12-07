@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_63.Def_KSPolySign_vecLayout
 -- name    : KSPolySign_vecLayout
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:30:10.866066+00:00
 -- url     : https://prove2.me/theorems/d2636bb7-6504-488f-bca7-68954fe75532
 -- title:

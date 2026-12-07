@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_83.Def_AvoidPlast_Move
 -- name    : AvoidPlast_Move
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:00.860014+00:00
 -- url     : https://prove2.me/theorems/0483440a-bf7f-4ec4-bfe3-226ece2d6fdb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_cc.Def_SoftmaxAttnFD_RatEnc
 -- name    : SoftmaxAttnFD_RatEnc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:01:34.317147+00:00
 -- url     : https://prove2.me/theorems/b7cc1a3e-829e-4ca8-8354-2ed1bbd1b195
 -- title:

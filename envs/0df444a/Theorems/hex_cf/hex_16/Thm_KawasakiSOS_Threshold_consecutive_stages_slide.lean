@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_16.Thm_KawasakiSOS_Threshold_consecutive_stages_slide
 -- name    : KawasakiSOS.Threshold.consecutive_stages_slide
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:03:28.319359+00:00
 -- url     : https://prove2.me/theorems/cf16a2e3-2b69-481d-84e7-0ee04a4fe26b
 -- title:

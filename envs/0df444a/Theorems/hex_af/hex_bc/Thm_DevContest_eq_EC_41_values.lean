@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_bc.Thm_DevContest_eq_EC_41_values
 -- name    : DevContest.eq_EC_41_values
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:54:39.958476+00:00
 -- url     : https://prove2.me/theorems/afbcadae-b038-45da-bbf5-32b8bcfcf8fe
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_eb.Def_AggStatePG_Supplement_IsAPIRun
 -- name    : AggStatePG_Supplement_IsAPIRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:22:34.603794+00:00
 -- url     : https://prove2.me/theorems/50ebd367-44d1-554e-b338-78899baee643
 -- title:

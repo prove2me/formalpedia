@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_91.Thm_GlobalTheory_HeisDerivSpan_mult_basis
 -- name    : GlobalTheory.HeisDerivSpan.mult_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:47:44.761924+00:00
 -- url     : https://prove2.me/theorems/f791e5c3-8091-547d-b3e4-2df2f143b810

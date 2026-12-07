@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_db.Def_ROLDescent_linkWalk
 -- name    : ROLDescent_linkWalk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:02.454325+00:00
 -- url     : https://prove2.me/theorems/82db3e6e-b987-43cb-a5b9-a6a1fbdf2cc1
 -- title:

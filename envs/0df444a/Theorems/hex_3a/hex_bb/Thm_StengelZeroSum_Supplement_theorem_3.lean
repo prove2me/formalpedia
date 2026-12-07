@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_bb.Thm_StengelZeroSum_Supplement_theorem_3
 -- name    : StengelZeroSum.Supplement.theorem_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:28:27.090883+00:00
 -- url     : https://prove2.me/theorems/3abb8469-8579-4eae-81ef-e87177ade66b
 -- title:

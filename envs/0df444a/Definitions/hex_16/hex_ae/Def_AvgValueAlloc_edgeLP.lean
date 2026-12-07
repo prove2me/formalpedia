@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_ae.Def_AvgValueAlloc_edgeLP
 -- name    : AvgValueAlloc_edgeLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:17.744506+00:00
 -- url     : https://prove2.me/theorems/16ae0611-397c-429a-ae09-0a3eb80c5376
 -- title:

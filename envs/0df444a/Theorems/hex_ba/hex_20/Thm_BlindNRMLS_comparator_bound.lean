@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_20.Thm_BlindNRMLS_comparator_bound
 -- name    : BlindNRMLS.comparator_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:50:00.299947+00:00
 -- url     : https://prove2.me/theorems/ba208edf-dbc3-4a53-81b0-3a4185925261
 -- title:

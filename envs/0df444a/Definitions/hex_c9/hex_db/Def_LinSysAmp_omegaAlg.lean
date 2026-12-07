@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_db.Def_LinSysAmp_omegaAlg
 -- name    : LinSysAmp_omegaAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:57:11.121979+00:00
 -- url     : https://prove2.me/theorems/c9dbe0b4-44f6-4ad1-be42-be7abb3c221d
 -- title:

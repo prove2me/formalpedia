@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_b5.Thm_SYKEdge_Supplement_theorem_5_7
 -- name    : SYKEdge.Supplement.theorem_5_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:23:53.09546+00:00
 -- url     : https://prove2.me/theorems/97b55548-2ebf-4caa-9b56-65a71a9065b9
 -- title:

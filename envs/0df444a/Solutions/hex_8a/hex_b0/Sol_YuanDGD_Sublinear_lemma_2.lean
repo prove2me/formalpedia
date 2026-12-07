@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for YuanDGD.Sublinear.lemma_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @kmehltretter82
 -- created : 2026-11-23T01:15:46.816801+00:00
 -- url     : https://prove2.me/submissions/60d59209-dc00-4b2c-84aa-cf83b3327a2f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_99.hex_50.Def_YuanDGD_Sublinear_Setting

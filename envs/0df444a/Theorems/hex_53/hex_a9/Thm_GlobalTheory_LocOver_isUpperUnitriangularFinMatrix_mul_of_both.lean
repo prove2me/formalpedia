@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_a9.Thm_GlobalTheory_LocOver_isUpperUnitriangularFinMatrix_mul_of_both
 -- name    : GlobalTheory.LocOver.isUpperUnitriangularFinMatrix_mul_of_both
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:30.496488+00:00
 -- url     : https://prove2.me/theorems/53a90ec2-0556-5f79-b884-12e5b92c22a1

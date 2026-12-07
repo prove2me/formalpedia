@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_eb.Def_RoundOptVSS_Supplement_WSSProtocol
 -- name    : RoundOptVSS_Supplement_WSSProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:11:58.566289+00:00
 -- url     : https://prove2.me/theorems/5cebbb99-f451-4f39-bd81-b46f74dc13c4
 -- title:

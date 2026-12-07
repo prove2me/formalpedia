@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_72.Def_PrettyGoodCriterion_holevoUniform
 -- name    : PrettyGoodCriterion_holevoUniform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:29:16.371149+00:00
 -- url     : https://prove2.me/theorems/2c723eb0-5909-4b0c-99c0-dc39e4e787a4
 -- title:

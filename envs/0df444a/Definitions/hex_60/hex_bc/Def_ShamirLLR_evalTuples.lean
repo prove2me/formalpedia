@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_bc.Def_ShamirLLR_evalTuples
 -- name    : ShamirLLR_evalTuples
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:25:56.367218+00:00
 -- url     : https://prove2.me/theorems/60bc277e-320f-485f-9eb2-343cde464aec
 -- title:

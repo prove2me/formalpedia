@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_67.Def_OptGaussTomo_hayashiLaw
 -- name    : OptGaussTomo_hayashiLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:43.469618+00:00
 -- url     : https://prove2.me/theorems/8d67827e-dc95-469b-aeb4-99b9023f8636
 -- title:

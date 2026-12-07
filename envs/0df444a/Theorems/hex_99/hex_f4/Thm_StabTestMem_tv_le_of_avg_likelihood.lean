@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_f4.Thm_StabTestMem_tv_le_of_avg_likelihood
 -- name    : StabTestMem.tv_le_of_avg_likelihood
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:09:25.26756+00:00
 -- url     : https://prove2.me/theorems/99f4715f-26c0-4e96-9482-d50383160f9b
 -- title:

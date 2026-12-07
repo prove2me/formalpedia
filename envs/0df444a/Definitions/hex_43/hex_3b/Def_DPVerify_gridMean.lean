@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_3b.Def_DPVerify_gridMean
 -- name    : DPVerify_gridMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:29.719212+00:00
 -- url     : https://prove2.me/theorems/433bf0dd-c37f-4976-a39a-e41e2ed79332
 -- title:

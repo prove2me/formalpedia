@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_a1.Def_KallMayerSLP_Multistage_omegaNode
 -- name    : KallMayerSLP_Multistage_omegaNode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:16:57.338512+00:00
 -- url     : https://prove2.me/theorems/cda102ae-3582-43a5-87a6-ca374b2c0c2f
 -- title:

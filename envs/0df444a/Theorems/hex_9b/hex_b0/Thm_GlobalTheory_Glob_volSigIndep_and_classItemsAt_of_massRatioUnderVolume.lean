@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_b0.Thm_GlobalTheory_Glob_volSigIndep_and_classItemsAt_of_massRatioUnderVolume
 -- name    : GlobalTheory.Glob.volSigIndep_and_classItemsAt_of_massRatioUnderVolume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:39.242803+00:00
 -- url     : https://prove2.me/theorems/9bb094d6-7e0e-518a-926d-656e8b63d1ab

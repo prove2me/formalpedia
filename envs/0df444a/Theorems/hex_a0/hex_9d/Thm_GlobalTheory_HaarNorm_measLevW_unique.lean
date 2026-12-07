@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_9d.Thm_GlobalTheory_HaarNorm_measLevW_unique
 -- name    : GlobalTheory.HaarNorm.measLevW_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:23.589788+00:00
 -- url     : https://prove2.me/theorems/a09d9a3b-8090-540e-8c0b-cffeaa0dc932

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_83.Def_BernoulliPoA_weight
 -- name    : BernoulliPoA_weight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:12.906599+00:00
 -- url     : https://prove2.me/theorems/e78338c0-36eb-4471-bbd6-58ea529ffe9c
 -- title:

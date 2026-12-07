@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_fa.Thm_GlobalTheory_LvT_Built_UK_fst_of_off
 -- name    : GlobalTheory.LvT.Built.UK.fst_of_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:33.699773+00:00
 -- url     : https://prove2.me/theorems/84fa4bbc-9606-5b67-a40c-d25cb6ed2d3b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_9f.Def_BayesBAI_bestMean
 -- name    : BayesBAI_bestMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:56.901991+00:00
 -- url     : https://prove2.me/theorems/149f776d-01a4-4553-b03b-1550f64e73df
 -- title:

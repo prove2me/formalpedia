@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_08.Thm_GSRandomOrder_lemma_B_4
 -- name    : GSRandomOrder.lemma_B_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:34.467806+00:00
 -- url     : https://prove2.me/theorems/7408b924-8161-4c73-b327-adfcc6b5d681
 -- title:

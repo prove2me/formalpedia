@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_7c.Thm_QDSGibbs_proposition_5_7
 -- name    : QDSGibbs.proposition_5_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:39:08.753938+00:00
 -- url     : https://prove2.me/theorems/e47c31d4-3957-49e4-9e36-39adc96754a9
 -- title:

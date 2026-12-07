@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_89.Thm_GlobalTheory_HL_TermOrbit_lat_mul
 -- name    : GlobalTheory.HL.TermOrbit.lat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:40.934766+00:00
 -- url     : https://prove2.me/theorems/d28936e5-8075-54cc-94c0-1461ed557c00

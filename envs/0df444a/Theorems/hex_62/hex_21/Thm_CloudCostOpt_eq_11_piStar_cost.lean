@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_21.Thm_CloudCostOpt_eq_11_piStar_cost
 -- name    : CloudCostOpt.eq_11_piStar_cost
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:11:39.298567+00:00
 -- url     : https://prove2.me/theorems/62212c25-b068-4f1b-bd1d-100d7ed31e89
 -- title:

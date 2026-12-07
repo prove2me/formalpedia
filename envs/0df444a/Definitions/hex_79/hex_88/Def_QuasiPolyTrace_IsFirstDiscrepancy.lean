@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_88.Def_QuasiPolyTrace_IsFirstDiscrepancy
 -- name    : QuasiPolyTrace_IsFirstDiscrepancy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:14.371639+00:00
 -- url     : https://prove2.me/theorems/798883b0-20b9-4efc-8bca-e1b5670d458f
 -- title:

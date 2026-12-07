@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_a8.Def_FreeReplExchange_Supplement_ReportingMechanism
 -- name    : FreeReplExchange_Supplement_ReportingMechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:32:30.360253+00:00
 -- url     : https://prove2.me/theorems/6ba85c94-9e65-43fb-b047-8bde1cd9cf59
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_f0.Thm_PositivityTheory_ThKCT_Ad_ev_pure
 -- name    : PositivityTheory.ThKCT.Ad.ev_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:23:16.478118+00:00
 -- url     : https://prove2.me/theorems/6cf041b1-cbc3-5850-9aa1-e8574459367b

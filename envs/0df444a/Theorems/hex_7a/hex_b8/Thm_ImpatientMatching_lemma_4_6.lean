@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_b8.Thm_ImpatientMatching_lemma_4_6
 -- name    : ImpatientMatching.lemma_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:52:43.330098+00:00
 -- url     : https://prove2.me/theorems/7ab8e4ad-e715-46ef-85e7-0803c07dc81a
 -- title:

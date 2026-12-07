@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_57.Def_GevreyGibbsSep_partialDeriv
 -- name    : GevreyGibbsSep_partialDeriv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:36:07.35084+00:00
 -- url     : https://prove2.me/theorems/2957c77a-10b3-4ca1-ad51-467a602b4dff
 -- title:

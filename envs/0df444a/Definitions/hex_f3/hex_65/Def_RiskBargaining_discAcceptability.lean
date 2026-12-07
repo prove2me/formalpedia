@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_65.Def_RiskBargaining_discAcceptability
 -- name    : RiskBargaining_discAcceptability
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:25:18.127492+00:00
 -- url     : https://prove2.me/theorems/f36570af-e8b8-406a-a2f4-c9ed43159630
 -- title:

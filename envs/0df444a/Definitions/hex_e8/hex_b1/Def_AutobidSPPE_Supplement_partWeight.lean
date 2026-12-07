@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_b1.Def_AutobidSPPE_Supplement_partWeight
 -- name    : AutobidSPPE_Supplement_partWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:37:47.694606+00:00
 -- url     : https://prove2.me/theorems/e8b1801c-1a6e-4121-914a-5b825e6d33d7
 -- title:

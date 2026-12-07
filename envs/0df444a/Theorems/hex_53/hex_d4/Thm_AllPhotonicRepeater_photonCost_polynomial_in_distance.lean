@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_d4.Thm_AllPhotonicRepeater_photonCost_polynomial_in_distance
 -- name    : AllPhotonicRepeater.photonCost_polynomial_in_distance
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:49.940886+00:00
 -- url     : https://prove2.me/theorems/53d4b230-4fff-46af-b866-9d36ad329ce6
 -- title:

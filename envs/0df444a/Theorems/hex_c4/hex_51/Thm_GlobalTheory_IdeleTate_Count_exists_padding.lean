@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_51.Thm_GlobalTheory_IdeleTate_Count_exists_padding
 -- name    : GlobalTheory.IdeleTate.Count.exists_padding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:56:50.025711+00:00
 -- url     : https://prove2.me/theorems/c45152e4-1d7e-5e98-9ccb-db2b97311cdd

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_df.Def_GaussianSweep_Supplement_rpp
 -- name    : GaussianSweep_Supplement_rpp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:34:37.335618+00:00
 -- url     : https://prove2.me/theorems/7bdf92da-f7c7-4e49-9095-23785400fc29
 -- title:

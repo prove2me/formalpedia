@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_bc.Def_GeomDRSub_OracleNoise
 -- name    : GeomDRSub_OracleNoise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:17:27.973032+00:00
 -- url     : https://prove2.me/theorems/ecbcd7d1-a4e9-425e-9c12-e35cd0c35019
 -- title:

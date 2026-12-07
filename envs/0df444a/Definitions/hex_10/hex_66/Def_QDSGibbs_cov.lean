@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_66.Def_QDSGibbs_cov
 -- name    : QDSGibbs_cov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:33:11.865465+00:00
 -- url     : https://prove2.me/theorems/1066e1d3-92aa-42d4-b1b7-d795a08bf054
 -- title:

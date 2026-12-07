@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_0a.Def_ShrinkingUCB_designMatrix
 -- name    : ShrinkingUCB_designMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:34.353521+00:00
 -- url     : https://prove2.me/theorems/050a1a06-fa13-4e0a-b235-c8e1c59f5981
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_43.Def_UnionVolEst_unionVolume
 -- name    : UnionVolEst_unionVolume
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:02:46.353972+00:00
 -- url     : https://prove2.me/theorems/9343ede8-2a70-40b4-a99a-85251fb6e137
 -- title:

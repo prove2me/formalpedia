@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_21.Def_QNatProofs_IsPRAL
 -- name    : QNatProofs_IsPRAL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:03:10.520197+00:00
 -- url     : https://prove2.me/theorems/912118b1-3a34-4607-b328-a19971e95e69
 -- title:

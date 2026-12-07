@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_30.Def_QaryCVP_matAvg
 -- name    : QaryCVP_matAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:58:19.892199+00:00
 -- url     : https://prove2.me/theorems/e1300215-1b94-451a-babc-14a778922f92
 -- title:

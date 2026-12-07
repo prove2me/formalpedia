@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_68.Thm_MPBSelect_Supplement_theorem_5
 -- name    : MPBSelect.Supplement.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:49:39.816377+00:00
 -- url     : https://prove2.me/theorems/cc68b532-9d2a-49a8-89f4-7828bb0c8010
 -- title:

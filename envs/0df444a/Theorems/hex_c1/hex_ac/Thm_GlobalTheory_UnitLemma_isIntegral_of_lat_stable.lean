@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ac.Thm_GlobalTheory_UnitLemma_isIntegral_of_lat_stable
 -- name    : GlobalTheory.UnitLemma.isIntegral_of_lat_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:12:11.071492+00:00
 -- url     : https://prove2.me/theorems/c1acef7a-96b6-53fc-9281-fb21f6f04a88

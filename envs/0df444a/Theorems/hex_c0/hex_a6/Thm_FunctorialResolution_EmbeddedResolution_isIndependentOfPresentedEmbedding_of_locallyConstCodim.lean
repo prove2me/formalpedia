@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_a6.Thm_FunctorialResolution_EmbeddedResolution_isIndependentOfPresentedEmbedding_of_locallyConstCodim
 -- name    : FunctorialResolution.EmbeddedResolution.isIndependentOfPresentedEmbedding_of_locallyConstCodim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:26:05.223403+00:00
 -- url     : https://prove2.me/theorems/c0a6d052-e89c-5daa-8acf-6c56547aa212

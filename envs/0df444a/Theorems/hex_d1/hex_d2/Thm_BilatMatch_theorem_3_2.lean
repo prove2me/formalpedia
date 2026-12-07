@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_d2.Thm_BilatMatch_theorem_3_2
 -- name    : BilatMatch.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:11:03.986977+00:00
 -- url     : https://prove2.me/theorems/d1d209f1-01f0-447a-81a4-607d1a7477e2
 -- title:

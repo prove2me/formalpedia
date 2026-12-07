@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_34.Thm_MinSumFPT_claim_4
 -- name    : MinSumFPT.claim_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:56.444068+00:00
 -- url     : https://prove2.me/theorems/573438c3-59e6-4f19-97cc-d19d09f8b154
 -- title:

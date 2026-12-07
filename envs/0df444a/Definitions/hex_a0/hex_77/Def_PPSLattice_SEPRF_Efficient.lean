@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_77.Def_PPSLattice_SEPRF_Efficient
 -- name    : PPSLattice_SEPRF_Efficient
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:33:58.912885+00:00
 -- url     : https://prove2.me/theorems/a0776dcd-b165-401e-83e0-330bf64688ff
 -- title:

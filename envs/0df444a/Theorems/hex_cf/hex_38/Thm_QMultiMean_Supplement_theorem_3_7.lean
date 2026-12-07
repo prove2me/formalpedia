@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_38.Thm_QMultiMean_Supplement_theorem_3_7
 -- name    : QMultiMean.Supplement.theorem_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:14:18.914193+00:00
 -- url     : https://prove2.me/theorems/cf382f8e-aea7-49c0-bfb8-a15b8572fb41
 -- title:

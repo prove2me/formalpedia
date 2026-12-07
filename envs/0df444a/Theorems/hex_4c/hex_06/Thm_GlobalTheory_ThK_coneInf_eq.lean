@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_06.Thm_GlobalTheory_ThK_coneInf_eq
 -- name    : GlobalTheory.ThK.coneInf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:27.614683+00:00
 -- url     : https://prove2.me/theorems/4c066830-1198-5813-822c-4d18dc0a1fe4

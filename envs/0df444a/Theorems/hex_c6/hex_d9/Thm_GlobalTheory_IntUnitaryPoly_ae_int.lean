@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_d9.Thm_GlobalTheory_IntUnitaryPoly_ae_int
 -- name    : GlobalTheory.IntUnitaryPoly.ae_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:07:44.772245+00:00
 -- url     : https://prove2.me/theorems/c6d92ef4-e49d-5e3f-8622-ba69d1419014

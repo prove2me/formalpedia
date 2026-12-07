@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_7e.Thm_GlobalTheory_RowEx_gridEx_of_hypotheses
 -- name    : GlobalTheory.RowEx.gridEx_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:44.671345+00:00
 -- url     : https://prove2.me/theorems/3c7ed2d2-1f56-5a7f-81dc-66358d367e0e

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_c7.Thm_RandGraphStates_lemma_4_19
 -- name    : RandGraphStates.lemma_4_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:36.70723+00:00
 -- url     : https://prove2.me/theorems/bac7981f-a7c7-4b83-b0b3-669090f67a4a
 -- title:

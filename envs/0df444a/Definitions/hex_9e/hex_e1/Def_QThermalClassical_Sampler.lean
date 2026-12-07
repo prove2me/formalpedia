@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_e1.Def_QThermalClassical_Sampler
 -- name    : QThermalClassical_Sampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:40.20717+00:00
 -- url     : https://prove2.me/theorems/9ee1b5cd-9af0-449a-8efe-1951b0730ba2
 -- title:

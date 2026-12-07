@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_e2.Def_QLocalCert_DMA
 -- name    : QLocalCert_DMA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:11.104221+00:00
 -- url     : https://prove2.me/theorems/c8e2632d-8fda-4824-b16b-f6ed62532833
 -- title:

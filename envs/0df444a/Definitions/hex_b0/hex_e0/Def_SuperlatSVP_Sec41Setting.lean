@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_e0.Def_SuperlatSVP_Sec41Setting
 -- name    : SuperlatSVP_Sec41Setting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:20.986852+00:00
 -- url     : https://prove2.me/theorems/b0e08e87-10a1-417b-bfd8-88e00f08ae3e
 -- title:

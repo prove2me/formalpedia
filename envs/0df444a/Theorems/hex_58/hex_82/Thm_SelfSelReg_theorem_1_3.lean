@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_82.Thm_SelfSelReg_theorem_1_3
 -- name    : SelfSelReg.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:48:59.243342+00:00
 -- url     : https://prove2.me/theorems/5882fb64-706f-49f1-97b7-7f6f8b4fa8e1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ca.Thm_GlobalTheory_MovedTwist_unitIn_prod
 -- name    : GlobalTheory.MovedTwist.unitIn_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:17.04663+00:00
 -- url     : https://prove2.me/theorems/c2caff05-5075-5c7c-ab7e-d3229153a0dd

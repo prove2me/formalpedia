@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_fd.Def_PrideGuilt_Standing
 -- name    : PrideGuilt_Standing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:41.885561+00:00
 -- url     : https://prove2.me/theorems/b5fd1221-eefc-4b9d-b05a-fedc2e8bb253
 -- title:

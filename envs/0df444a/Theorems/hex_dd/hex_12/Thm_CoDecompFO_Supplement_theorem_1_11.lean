@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_12.Thm_CoDecompFO_Supplement_theorem_1_11
 -- name    : CoDecompFO.Supplement.theorem_1_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:50:20.352979+00:00
 -- url     : https://prove2.me/theorems/dd12c384-e466-4b96-841b-6764950071d4
 -- title:

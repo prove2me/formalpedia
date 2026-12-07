@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_7c.Thm_GlobalTheory_ChainEquiv_toMap_shift
 -- name    : GlobalTheory.ChainEquiv.toMap_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:09.353787+00:00
 -- url     : https://prove2.me/theorems/087c1893-0d98-56f4-9a8d-e113108f5d41

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_ed.Def_HZTractability_decode
 -- name    : HZTractability_decode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:14:35.121373+00:00
 -- url     : https://prove2.me/theorems/79edbc1e-d7f3-4113-b983-8c3e921d2d82
 -- title:

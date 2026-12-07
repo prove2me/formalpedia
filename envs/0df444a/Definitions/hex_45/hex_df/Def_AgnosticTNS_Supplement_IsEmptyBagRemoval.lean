@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_df.Def_AgnosticTNS_Supplement_IsEmptyBagRemoval
 -- name    : AgnosticTNS_Supplement_IsEmptyBagRemoval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:39:09.610967+00:00
 -- url     : https://prove2.me/theorems/45df1600-0d41-4c33-9be7-b4d36b1b6635
 -- title:

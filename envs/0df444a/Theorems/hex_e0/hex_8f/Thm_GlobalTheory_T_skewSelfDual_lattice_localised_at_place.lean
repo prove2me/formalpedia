@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_8f.Thm_GlobalTheory_T_skewSelfDual_lattice_localised_at_place
 -- name    : GlobalTheory.T.skewSelfDual_lattice_localised_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:44.247144+00:00
 -- url     : https://prove2.me/theorems/e08fb656-4231-578f-b789-52629da529a4

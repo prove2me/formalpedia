@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_7c.Def_MatchVec3_IsMVFamily
 -- name    : MatchVec3_IsMVFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:40:49.4412+00:00
 -- url     : https://prove2.me/theorems/2e7cc31f-72ad-4ee2-a61a-38b6251f40bb
 -- title:

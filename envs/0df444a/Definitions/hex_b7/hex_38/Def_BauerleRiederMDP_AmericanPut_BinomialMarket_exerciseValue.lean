@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_38.Def_BauerleRiederMDP_AmericanPut_BinomialMarket_exerciseValue
 -- name    : BauerleRiederMDP_AmericanPut_BinomialMarket_exerciseValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:36.655848+00:00
 -- url     : https://prove2.me/theorems/b7389df4-1bbe-437d-b0cf-9a3b64c7419e
 -- title:

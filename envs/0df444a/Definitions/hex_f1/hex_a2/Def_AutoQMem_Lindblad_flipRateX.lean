@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_a2.Def_AutoQMem_Lindblad_flipRateX
 -- name    : AutoQMem_Lindblad_flipRateX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:50.305834+00:00
 -- url     : https://prove2.me/theorems/f1a2afc6-8831-48e3-9471-e4b03767fba3
 -- title:

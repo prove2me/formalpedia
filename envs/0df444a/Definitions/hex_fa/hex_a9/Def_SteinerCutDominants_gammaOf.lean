@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_a9.Def_SteinerCutDominants_gammaOf
 -- name    : SteinerCutDominants_gammaOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:14.763157+00:00
 -- url     : https://prove2.me/theorems/faa9a368-9b1c-4376-87a7-c68e6418ce3b
 -- title:

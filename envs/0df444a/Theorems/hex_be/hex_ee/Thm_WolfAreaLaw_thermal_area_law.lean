@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_ee.Thm_WolfAreaLaw_thermal_area_law
 -- name    : WolfAreaLaw.thermal_area_law
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:52:03.547666+00:00
 -- url     : https://prove2.me/theorems/beeea9d7-4f13-4fe4-b607-efc981663f74
 -- title:

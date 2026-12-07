@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_06.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_betaInt_holds
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.betaInt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:38:52.222638+00:00
 -- url     : https://prove2.me/theorems/6f06ef28-e0ab-5158-8439-3ce66aca21aa

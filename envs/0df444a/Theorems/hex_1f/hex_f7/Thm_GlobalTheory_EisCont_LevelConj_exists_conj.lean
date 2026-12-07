@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_f7.Thm_GlobalTheory_EisCont_LevelConj_exists_conj
 -- name    : GlobalTheory.EisCont.LevelConj.exists_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:14:09.975632+00:00
 -- url     : https://prove2.me/theorems/1ff76e95-f844-5c74-8eed-2b0cff848f35

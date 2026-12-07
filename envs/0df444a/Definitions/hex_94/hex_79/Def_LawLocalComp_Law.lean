@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_79.Def_LawLocalComp_Law
 -- name    : LawLocalComp_Law
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:18.013703+00:00
 -- url     : https://prove2.me/theorems/947907f9-3efe-4caa-b99e-7e217e9feec4
 -- title:

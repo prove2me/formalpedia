@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_1d.Thm_GlobalTheory_CuspFrechet_isSmoothModRep
 -- name    : GlobalTheory.CuspFrechet.isSmoothModRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:19:54.942804+00:00
 -- url     : https://prove2.me/theorems/e21db0c7-4f37-5003-b729-d33da7461098

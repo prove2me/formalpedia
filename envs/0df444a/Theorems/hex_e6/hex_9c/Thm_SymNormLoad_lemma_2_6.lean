@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_9c.Thm_SymNormLoad_lemma_2_6
 -- name    : SymNormLoad.lemma_2_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:32:41.207247+00:00
 -- url     : https://prove2.me/theorems/e69caa44-d6f4-4b5e-a99e-a4b4e1bc710f
 -- title:

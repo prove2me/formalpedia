@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_7b.Def_DynTradeFinance_Params
 -- name    : DynTradeFinance_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:31.963282+00:00
 -- url     : https://prove2.me/theorems/fe7bc57e-b744-4f45-baab-291e9d3bc901
 -- title:

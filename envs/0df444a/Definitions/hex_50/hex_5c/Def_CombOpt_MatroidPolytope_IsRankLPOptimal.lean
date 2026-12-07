@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_5c.Def_CombOpt_MatroidPolytope_IsRankLPOptimal
 -- name    : CombOpt_MatroidPolytope_IsRankLPOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:24.235489+00:00
 -- url     : https://prove2.me/theorems/505cb1a0-a9fa-448e-8329-eec518d937ce
 -- title:

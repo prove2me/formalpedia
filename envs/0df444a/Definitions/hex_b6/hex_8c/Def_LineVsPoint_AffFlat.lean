@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_8c.Def_LineVsPoint_AffFlat
 -- name    : LineVsPoint_AffFlat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:03:02.495751+00:00
 -- url     : https://prove2.me/theorems/b68c818d-2ff0-41b0-969a-3830bfa59b3f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_e5.Def_OnlineReviewPricing_ell
 -- name    : OnlineReviewPricing_ell
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:37.604833+00:00
 -- url     : https://prove2.me/theorems/ece54ba3-985d-405d-8a6a-aa43794aabfa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_6e.Def_PCNonBool_IsBoundaryExpanderOn
 -- name    : PCNonBool_IsBoundaryExpanderOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:48.296629+00:00
 -- url     : https://prove2.me/theorems/416e6ce5-b40b-4a9a-aaa8-0bffed4d498d
 -- title:

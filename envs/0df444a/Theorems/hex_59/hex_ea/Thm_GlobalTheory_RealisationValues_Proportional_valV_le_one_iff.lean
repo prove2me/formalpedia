@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_ea.Thm_GlobalTheory_RealisationValues_Proportional_valV_le_one_iff
 -- name    : GlobalTheory.RealisationValues.Proportional.valV_le_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:55:45.924519+00:00
 -- url     : https://prove2.me/theorems/59ea7739-a76b-58f7-8ae7-b22acad336c9

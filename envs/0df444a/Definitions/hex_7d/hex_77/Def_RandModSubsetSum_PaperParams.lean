@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_77.Def_RandModSubsetSum_PaperParams
 -- name    : RandModSubsetSum_PaperParams
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:02:39.497192+00:00
 -- url     : https://prove2.me/theorems/7d777cd5-1ff3-4e7e-b6bd-d26237dbab62
 -- title:

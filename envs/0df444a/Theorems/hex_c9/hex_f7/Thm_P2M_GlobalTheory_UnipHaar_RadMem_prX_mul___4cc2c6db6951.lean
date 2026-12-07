@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f7.Thm_P2M_GlobalTheory_UnipHaar_RadMem_prX_mul___4cc2c6db6951
 -- name    : P2M_GlobalTheory_UnipHaar_RadMem_prX_mul___4cc2c6db6951
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:23.12402+00:00
 -- url     : https://prove2.me/theorems/c9f72b22-595a-5340-9d0f-676fd95e1176

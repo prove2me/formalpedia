@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_7e.Def_BeliefDominance_Supplement_StronglyConsistent
 -- name    : BeliefDominance_Supplement_StronglyConsistent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:29:45.124658+00:00
 -- url     : https://prove2.me/theorems/997e63ed-87be-4729-9341-9c7abadaf251
 -- title:

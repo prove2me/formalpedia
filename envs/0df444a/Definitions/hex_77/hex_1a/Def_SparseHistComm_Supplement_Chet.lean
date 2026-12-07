@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_1a.Def_SparseHistComm_Supplement_Chet
 -- name    : SparseHistComm_Supplement_Chet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:40:55.7472+00:00
 -- url     : https://prove2.me/theorems/771a0602-948d-4bd2-8287-b6173cd6d0a4
 -- title:

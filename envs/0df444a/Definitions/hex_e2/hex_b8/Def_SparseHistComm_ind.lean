@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_b8.Def_SparseHistComm_ind
 -- name    : SparseHistComm_ind
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:48.053241+00:00
 -- url     : https://prove2.me/theorems/e2b8ee27-4a17-4631-8e7e-e3ad59f9eb95
 -- title:

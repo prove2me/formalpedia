@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_27.Thm_GlobalTheory_NoRatCurve_extend_to_line
 -- name    : GlobalTheory.NoRatCurve.extend_to_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:45.780493+00:00
 -- url     : https://prove2.me/theorems/d327fda0-d7e8-5ccf-a425-ece0e59b14de

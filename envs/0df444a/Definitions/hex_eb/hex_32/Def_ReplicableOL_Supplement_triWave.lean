@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_32.Def_ReplicableOL_Supplement_triWave
 -- name    : ReplicableOL_Supplement_triWave
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:18:55.407945+00:00
 -- url     : https://prove2.me/theorems/eb32d540-11a5-4001-9460-d9760664aab0
 -- title:

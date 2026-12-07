@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_82.Thm_GlobalTheory_Hk3_howeUnram_holds
 -- name    : GlobalTheory.Hk3.howeUnram_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:44:16.408085+00:00
 -- url     : https://prove2.me/theorems/a8820266-1719-5d99-aa4a-e5ae9252b223

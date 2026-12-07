@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_67.Def_BddExp3SUM_Blocks
 -- name    : BddExp3SUM_Blocks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:59:53.62714+00:00
 -- url     : https://prove2.me/theorems/4367acf4-c535-4fe5-a873-1f6251ce0dc0
 -- title:

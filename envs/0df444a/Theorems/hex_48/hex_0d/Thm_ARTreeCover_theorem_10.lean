@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_0d.Thm_ARTreeCover_theorem_10
 -- name    : ARTreeCover.theorem_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:55:36.13977+00:00
 -- url     : https://prove2.me/theorems/480de967-5add-4ec7-b201-a83636a0112c
 -- title:

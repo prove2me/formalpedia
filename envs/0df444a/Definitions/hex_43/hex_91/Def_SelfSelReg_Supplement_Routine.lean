@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_91.Def_SelfSelReg_Supplement_Routine
 -- name    : SelfSelReg_Supplement_Routine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:15:49.945826+00:00
 -- url     : https://prove2.me/theorems/43918d18-52fc-4900-8de2-fd2cb3ebaf09
 -- title:

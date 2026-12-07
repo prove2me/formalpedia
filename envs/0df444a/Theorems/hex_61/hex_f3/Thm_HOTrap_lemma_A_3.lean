@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_f3.Thm_HOTrap_lemma_A_3
 -- name    : HOTrap.lemma_A_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:47:55.244201+00:00
 -- url     : https://prove2.me/theorems/61f33911-e541-4513-ac64-fef9426e423a
 -- title:

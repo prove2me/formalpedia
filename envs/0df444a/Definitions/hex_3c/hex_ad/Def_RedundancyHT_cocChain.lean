@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_ad.Def_RedundancyHT_cocChain
 -- name    : RedundancyHT_cocChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:33.573171+00:00
 -- url     : https://prove2.me/theorems/3cad3cc9-f5d0-4add-b54e-bc9b0d075eb2
 -- title:

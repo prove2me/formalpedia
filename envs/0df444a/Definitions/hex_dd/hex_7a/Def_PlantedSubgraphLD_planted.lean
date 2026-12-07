@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_7a.Def_PlantedSubgraphLD_planted
 -- name    : PlantedSubgraphLD_planted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:12.85965+00:00
 -- url     : https://prove2.me/theorems/dd7a9408-8446-4a0a-85db-17c052185eec
 -- title:

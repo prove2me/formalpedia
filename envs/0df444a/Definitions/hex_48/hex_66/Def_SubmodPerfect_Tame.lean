@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_66.Def_SubmodPerfect_Tame
 -- name    : SubmodPerfect_Tame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:50.858648+00:00
 -- url     : https://prove2.me/theorems/4866d69e-26de-4ac2-98e6-d8a0690e8c00
 -- title:

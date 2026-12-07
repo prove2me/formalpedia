@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_6f.Def_ReservationPolicy_InvestGroup
 -- name    : ReservationPolicy_InvestGroup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:23:13.881088+00:00
 -- url     : https://prove2.me/theorems/736f1a17-fefd-4fd9-8bc6-6486e01d2d37
 -- title:

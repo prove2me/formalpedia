@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_fa.Def_TightClock_FB
 -- name    : TightClock_FB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:52:04.736058+00:00
 -- url     : https://prove2.me/theorems/73fa86d1-f403-40ec-98e1-b110ec809347
 -- title:

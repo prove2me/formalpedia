@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_3d.Thm_GlobalTheory_ChainEquiv_range_left
 -- name    : GlobalTheory.ChainEquiv.range_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:04.780532+00:00
 -- url     : https://prove2.me/theorems/393d61c7-49bf-51e2-90d6-206dfe03a137

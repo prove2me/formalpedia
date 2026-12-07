@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_62.Def_GaussTesting_distTo
 -- name    : GaussTesting_distTo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:35.029996+00:00
 -- url     : https://prove2.me/theorems/c3624c65-60b1-4f48-8319-d6bed4a30d2d
 -- title:

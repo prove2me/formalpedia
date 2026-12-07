@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_47.Def_MetricMinTest_regionWorkload
 -- name    : MetricMinTest_regionWorkload
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:57.286102+00:00
 -- url     : https://prove2.me/theorems/5d47b8b8-c314-43ed-b156-f2a451704811
 -- title:

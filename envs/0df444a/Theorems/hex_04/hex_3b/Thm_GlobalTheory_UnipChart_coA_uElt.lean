@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_3b.Thm_GlobalTheory_UnipChart_coA_uElt
 -- name    : GlobalTheory.UnipChart.coA_uElt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:48.466051+00:00
 -- url     : https://prove2.me/theorems/043bf675-cae7-582e-b54d-df00c6c824ff

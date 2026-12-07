@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_81.Thm_GlobalTheory_InertHomIdx_idx_latF_moved
 -- name    : GlobalTheory.InertHomIdx.idx_latF_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:17.479287+00:00
 -- url     : https://prove2.me/theorems/af8141ac-bead-51ea-afa1-53975b167da1

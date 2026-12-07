@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_cf.Thm_GlobalTheory_LineDerSum_isRealLine_component
 -- name    : GlobalTheory.LineDerSum.isRealLine_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:55:33.297974+00:00
 -- url     : https://prove2.me/theorems/b4cfa1a5-1414-5bd7-b8f3-7d9c5e43d8a8

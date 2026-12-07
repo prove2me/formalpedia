@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_3c.Thm_FermionModewise_orthogonal_preserves_clifford
 -- name    : FermionModewise.orthogonal_preserves_clifford
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:02.059809+00:00
 -- url     : https://prove2.me/theorems/823cfd73-4c4e-4779-aea3-3d4ac13d19df
 -- title:

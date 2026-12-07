@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_13.Def_CNFLearnMQ_learnCore
 -- name    : CNFLearnMQ_learnCore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:22.331756+00:00
 -- url     : https://prove2.me/theorems/e51325b8-df9e-4f6b-ae41-7d1547cf4d7f
 -- title:

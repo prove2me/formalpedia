@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_08.Thm_GlobalTheory_T_unipotentRadicalMean_eq_volume_mul_rationalMean
 -- name    : GlobalTheory.T.unipotentRadicalMean_eq_volume_mul_rationalMean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:46.858001+00:00
 -- url     : https://prove2.me/theorems/5f082e84-d96b-577a-9859-2e11039c7a93

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_1a.Def_FewInnerTSP_MixedRepr
 -- name    : FewInnerTSP_MixedRepr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:34:08.315093+00:00
 -- url     : https://prove2.me/theorems/f51a858e-8b78-458f-a373-d6cc2b39632f
 -- title:

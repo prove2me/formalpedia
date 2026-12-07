@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_f4.Thm_ZeroOneIALM_theorem_7
 -- name    : ZeroOneIALM.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:31:08.345202+00:00
 -- url     : https://prove2.me/theorems/40f448fd-7ec0-4e2b-a03a-79d5be2deea1
 -- title:

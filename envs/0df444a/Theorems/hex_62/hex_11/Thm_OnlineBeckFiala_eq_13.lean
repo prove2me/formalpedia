@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_11.Thm_OnlineBeckFiala_eq_13
 -- name    : OnlineBeckFiala.eq_13
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:46.574242+00:00
 -- url     : https://prove2.me/theorems/6211fba0-136a-4f82-8f08-f38a54d3aa66
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_87.Thm_DepthOneQExp_lemma_2_15
 -- name    : DepthOneQExp.lemma_2_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:47:56.529857+00:00
 -- url     : https://prove2.me/theorems/7b874b4f-fc5a-467e-9873-f35d76465c9d
 -- title:

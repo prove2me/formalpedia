@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_c5.Def_SeqHolevo_typicalProjector
 -- name    : SeqHolevo_typicalProjector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:58:54.928395+00:00
 -- url     : https://prove2.me/theorems/fec52db9-96e2-4944-99a9-18f3ade4e90d
 -- title:

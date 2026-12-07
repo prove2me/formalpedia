@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_46.Thm_GlobalTheory_T_algebraicForms_levelGroup_eq_twistLevel
 -- name    : GlobalTheory.T.algebraicForms_levelGroup_eq_twistLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:56:16.562926+00:00
 -- url     : https://prove2.me/theorems/19465801-573c-506a-a687-3c0ed9c51cbd

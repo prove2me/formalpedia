@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_b8.Thm_GlobalTheory_DownLift_SplitGen_relation_drop
 -- name    : GlobalTheory.DownLift.SplitGen.relation_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:39.242294+00:00
 -- url     : https://prove2.me/theorems/89b8a569-e4bc-5bb4-a510-a44a3d79cd2c

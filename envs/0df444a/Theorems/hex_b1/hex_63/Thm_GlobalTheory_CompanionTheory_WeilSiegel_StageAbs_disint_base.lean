@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_63.Thm_GlobalTheory_CompanionTheory_WeilSiegel_StageAbs_disint_base
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.StageAbs.disint_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:30:47.181578+00:00
 -- url     : https://prove2.me/theorems/b1638f9a-bf07-56c5-bb1e-909c140b0752

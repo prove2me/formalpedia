@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_ad.Def_KTUnitary_Synth_embedGate
 -- name    : KTUnitary_Synth_embedGate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:27:59.96319+00:00
 -- url     : https://prove2.me/theorems/e5ad0cfb-f1b3-492a-9879-bf516385c4e7
 -- title:

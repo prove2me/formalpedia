@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_9f.Thm_GlobalTheory_TwFour_cT_map_incA
 -- name    : GlobalTheory.TwFour.cT_map_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:17:41.827146+00:00
 -- url     : https://prove2.me/theorems/ac9f04dd-fe81-53d4-a7bb-adef4e7411c4

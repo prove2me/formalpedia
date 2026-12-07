@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_44.Thm_PolySampIso_theorem_2
 -- name    : PolySampIso.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:57.250823+00:00
 -- url     : https://prove2.me/theorems/c444ac60-97a2-4a32-8d1a-92c496e7b8bc
 -- title:

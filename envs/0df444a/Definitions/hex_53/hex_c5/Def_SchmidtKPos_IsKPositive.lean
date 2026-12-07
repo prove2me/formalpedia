@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_c5.Def_SchmidtKPos_IsKPositive
 -- name    : SchmidtKPos_IsKPositive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:50:33.000345+00:00
 -- url     : https://prove2.me/theorems/53c53200-41db-4540-87cb-84cdf5c48680
 -- title:

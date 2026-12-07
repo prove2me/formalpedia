@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_2a.Thm_UpperTheory_V_Ws_H5_eq_twD
 -- name    : UpperTheory.V.Ws.H5.eq_twD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:00.564092+00:00
 -- url     : https://prove2.me/theorems/642a8170-e60d-59da-b503-1f4fa97cd150

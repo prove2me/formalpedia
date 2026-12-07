@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_1c.Thm_CompetingAgents_theorem_17
 -- name    : CompetingAgents.theorem_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:30.539012+00:00
 -- url     : https://prove2.me/theorems/ad1c48c5-f093-4964-8cc0-36df10bd9b77
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_ad.Def_TargetedSamplers_LayeredCircuit
 -- name    : TargetedSamplers_LayeredCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:04:45.816821+00:00
 -- url     : https://prove2.me/theorems/e2adbe22-79f7-47bb-bb19-3641e6366077
 -- title:

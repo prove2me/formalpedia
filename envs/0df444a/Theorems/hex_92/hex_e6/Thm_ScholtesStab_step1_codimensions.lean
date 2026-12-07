@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_e6.Thm_ScholtesStab_step1_codimensions
 -- name    : ScholtesStab.step1_codimensions
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:36.983903+00:00
 -- url     : https://prove2.me/theorems/92e6f83c-10b7-465b-8e6e-a33c7e9a6c9a
 -- title:

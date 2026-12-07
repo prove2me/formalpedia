@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_4d.Def_GrothendieckLB_gaussExp
 -- name    : GrothendieckLB_gaussExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:25.155202+00:00
 -- url     : https://prove2.me/theorems/844ddc69-7adf-4f3e-b838-efba9cb47945
 -- title:

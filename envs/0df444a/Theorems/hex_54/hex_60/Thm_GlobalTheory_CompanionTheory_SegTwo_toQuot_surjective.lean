@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_60.Thm_GlobalTheory_CompanionTheory_SegTwo_toQuot_surjective
 -- name    : GlobalTheory.CompanionTheory.SegTwo.toQuot_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:05.047554+00:00
 -- url     : https://prove2.me/theorems/5460d674-cf96-531e-8b5b-fd91efcb1614

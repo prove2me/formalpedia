@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_00.Thm_GlobalTheory_MixedPlane_colS_det_ne
 -- name    : GlobalTheory.MixedPlane.colS_det_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:34.501801+00:00
 -- url     : https://prove2.me/theorems/9b001f10-924e-5a8e-872f-76569d3a1086

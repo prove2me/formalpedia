@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_6d.Def_ComplementarySourcing_ModelM_supplierProfit
 -- name    : ComplementarySourcing_ModelM_supplierProfit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:07:32.480466+00:00
 -- url     : https://prove2.me/theorems/b26d6cbe-25d7-4c3d-9cd5-8f0bece00ea6
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_00.Thm_GlobalTheory_Mem_R3_Dat_exAt_resRE
 -- name    : GlobalTheory.Mem.R3.Dat.exAt_resRE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:01.449562+00:00
 -- url     : https://prove2.me/theorems/ef009270-7079-5a43-a46b-7fd916b63f85

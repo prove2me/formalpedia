@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_53.Thm_FeedbackSwitching_lemma_7
 -- name    : FeedbackSwitching.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:42:41.97886+00:00
 -- url     : https://prove2.me/theorems/6853c3f7-f2a1-4ef8-981c-c39da49cebdd
 -- title:

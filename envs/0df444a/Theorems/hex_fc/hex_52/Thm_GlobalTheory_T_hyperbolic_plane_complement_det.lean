@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_52.Thm_GlobalTheory_T_hyperbolic_plane_complement_det
 -- name    : GlobalTheory.T.hyperbolic_plane_complement_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:43:33.956086+00:00
 -- url     : https://prove2.me/theorems/fc52088c-729a-520c-8661-bc690e04c07e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_07.Def_NashOrTriangle_HasTriangle
 -- name    : NashOrTriangle_HasTriangle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:23.556684+00:00
 -- url     : https://prove2.me/theorems/1107bf61-d622-437a-80d9-31cfb5c6379a
 -- title:

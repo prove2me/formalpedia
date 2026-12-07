@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_70.Thm_GlobalTheory_TflipField_givenStage_mem
 -- name    : GlobalTheory.TflipField.givenStage_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:35.583938+00:00
 -- url     : https://prove2.me/theorems/1b70d800-f131-55d1-a33a-a673f9dc503e

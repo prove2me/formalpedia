@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_dd.Thm_GlobalTheory_T_exists_twistedConj_delta_of_unit_mod_norms
 -- name    : GlobalTheory.T.exists_twistedConj_delta_of_unit_mod_norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:14.212916+00:00
 -- url     : https://prove2.me/theorems/efdd048c-b969-55ba-b2fb-3629e04fa099

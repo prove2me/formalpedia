@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_26.Thm_GnpColoring_theorem_1_1
 -- name    : GnpColoring.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:56.349928+00:00
 -- url     : https://prove2.me/theorems/0d268436-4bc2-41c6-9264-19d24ed1b7c5
 -- title:

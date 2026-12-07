@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_22.Thm_TimeScaleAvg_lemma_4
 -- name    : TimeScaleAvg.lemma_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:08:58.314273+00:00
 -- url     : https://prove2.me/theorems/b222ac9c-a768-4510-8038-1a7cfd92eeb6
 -- title:

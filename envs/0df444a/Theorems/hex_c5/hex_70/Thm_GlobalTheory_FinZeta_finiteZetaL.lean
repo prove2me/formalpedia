@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_70.Thm_GlobalTheory_FinZeta_finiteZetaL
 -- name    : GlobalTheory.FinZeta.finiteZetaL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:35:32.278423+00:00
 -- url     : https://prove2.me/theorems/c57030d4-2da8-58e8-a679-2522f0c16c56

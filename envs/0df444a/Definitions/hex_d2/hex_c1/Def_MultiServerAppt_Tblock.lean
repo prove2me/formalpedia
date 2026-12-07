@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_c1.Def_MultiServerAppt_Tblock
 -- name    : MultiServerAppt_Tblock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:07.109002+00:00
 -- url     : https://prove2.me/theorems/d2c12507-0f3c-4324-b755-153b1d3582a2
 -- title:

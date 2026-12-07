@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_23.Thm_GlobalTheory_EvAdm_exists_invariant
 -- name    : GlobalTheory.EvAdm.exists_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:19:06.210438+00:00
 -- url     : https://prove2.me/theorems/2d23be47-e2ab-5759-80f5-99dcc1173caa

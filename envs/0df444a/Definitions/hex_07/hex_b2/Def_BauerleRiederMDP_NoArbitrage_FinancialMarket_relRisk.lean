@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_b2.Def_BauerleRiederMDP_NoArbitrage_FinancialMarket_relRisk
 -- name    : BauerleRiederMDP_NoArbitrage_FinancialMarket_relRisk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:37.924184+00:00
 -- url     : https://prove2.me/theorems/07b20312-9768-4788-aa25-e703b0a71357
 -- title:

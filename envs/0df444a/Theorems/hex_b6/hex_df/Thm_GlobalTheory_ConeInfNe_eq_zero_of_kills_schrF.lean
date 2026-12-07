@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_df.Thm_GlobalTheory_ConeInfNe_eq_zero_of_kills_schrF
 -- name    : GlobalTheory.ConeInfNe.eq_zero_of_kills_schrF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:01:50.353028+00:00
 -- url     : https://prove2.me/theorems/b6df43be-f878-5dd6-a2aa-e5215570c894

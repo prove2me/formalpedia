@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_b2.Thm_GlobalTheory_CtLeviCont_ctLevi_continuous
 -- name    : GlobalTheory.CtLeviCont.ctLevi_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:46:24.204876+00:00
 -- url     : https://prove2.me/theorems/1eb2f327-a03e-5ed9-a0ec-fdb35d55505c

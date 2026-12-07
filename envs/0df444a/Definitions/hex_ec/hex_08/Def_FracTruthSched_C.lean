@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_08.Def_FracTruthSched_C
 -- name    : FracTruthSched_C
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:57.031997+00:00
 -- url     : https://prove2.me/theorems/ec080b32-7f74-49dc-b3e1-6cf7d5ecbd66
 -- title:

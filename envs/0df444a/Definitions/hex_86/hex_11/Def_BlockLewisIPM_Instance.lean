@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_11.Def_BlockLewisIPM_Instance
 -- name    : BlockLewisIPM_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:59.419254+00:00
 -- url     : https://prove2.me/theorems/86115824-9a01-4dc6-91e2-754824708b38
 -- title:

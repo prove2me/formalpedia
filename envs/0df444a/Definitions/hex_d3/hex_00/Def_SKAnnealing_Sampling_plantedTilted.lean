@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_00.Def_SKAnnealing_Sampling_plantedTilted
 -- name    : SKAnnealing_Sampling_plantedTilted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:35.868195+00:00
 -- url     : https://prove2.me/theorems/d3005a3e-2242-4ebf-ae27-43a33bf665b2
 -- title:

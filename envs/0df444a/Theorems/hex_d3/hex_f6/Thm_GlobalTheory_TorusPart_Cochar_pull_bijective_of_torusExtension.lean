@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_f6.Thm_GlobalTheory_TorusPart_Cochar_pull_bijective_of_torusExtension
 -- name    : GlobalTheory.TorusPart.Cochar.pull_bijective_of_torusExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:10:24.24294+00:00
 -- url     : https://prove2.me/theorems/d3f6b5ec-51be-5aff-a738-a6b6c2e5e035

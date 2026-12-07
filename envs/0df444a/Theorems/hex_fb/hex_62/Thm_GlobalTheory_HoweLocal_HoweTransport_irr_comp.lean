@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_62.Thm_GlobalTheory_HoweLocal_HoweTransport_irr_comp
 -- name    : GlobalTheory.HoweLocal.HoweTransport.irr_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:34.750681+00:00
 -- url     : https://prove2.me/theorems/fb62c96f-2cf8-5733-bd1e-03fb8397f100

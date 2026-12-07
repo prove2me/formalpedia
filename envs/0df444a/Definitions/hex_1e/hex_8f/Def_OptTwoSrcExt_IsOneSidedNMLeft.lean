@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_8f.Def_OptTwoSrcExt_IsOneSidedNMLeft
 -- name    : OptTwoSrcExt_IsOneSidedNMLeft
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:25:00.662924+00:00
 -- url     : https://prove2.me/theorems/1e8fb313-8225-44aa-bc1a-303634edca6e
 -- title:

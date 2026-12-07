@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_96.Thm_GlobalTheory_CompHS_isConj_atGood
 -- name    : GlobalTheory.CompHS.isConj_atGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:54.701897+00:00
 -- url     : https://prove2.me/theorems/87961d48-77ac-55b3-9bd1-1756af8f1da1

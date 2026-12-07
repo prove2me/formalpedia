@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_a3.Thm_P2M_GlobalTheory_PairLift_LowCusp_liftInt_smul__86a554c199fa
 -- name    : P2M_GlobalTheory_PairLift_LowCusp_liftInt_smul__86a554c199fa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:08.943612+00:00
 -- url     : https://prove2.me/theorems/b2a3c392-d73f-5fb6-98d4-7b5192edc703

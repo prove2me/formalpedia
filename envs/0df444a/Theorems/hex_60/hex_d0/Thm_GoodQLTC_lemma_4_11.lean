@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_d0.Thm_GoodQLTC_lemma_4_11
 -- name    : GoodQLTC.lemma_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:55:59.147652+00:00
 -- url     : https://prove2.me/theorems/60d09c7f-6349-4efb-96e7-3ff0eb8f89c8
 -- title:

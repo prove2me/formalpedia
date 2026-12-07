@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_dd.Thm_HZTractability_hz_general_mem_ppad
 -- name    : HZTractability.hz_general_mem_ppad
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:10:53.13222+00:00
 -- url     : https://prove2.me/theorems/b4dd66b8-1611-4ec9-9269-73dc7b2e4751
 -- title:

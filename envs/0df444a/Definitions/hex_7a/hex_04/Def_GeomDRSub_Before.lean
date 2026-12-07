@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_04.Def_GeomDRSub_Before
 -- name    : GeomDRSub_Before
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:09.731974+00:00
 -- url     : https://prove2.me/theorems/7a04d1c0-876a-4656-b1ba-04f2f92b1c35
 -- title:

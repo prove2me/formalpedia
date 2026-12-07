@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_cf.Def_AvgWorstGap_AvgBPP
 -- name    : AvgWorstGap_AvgBPP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:33.576532+00:00
 -- url     : https://prove2.me/theorems/c4cf32a0-3438-45f4-b004-d781fb5f5e1f
 -- title:

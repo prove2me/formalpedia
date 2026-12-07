@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_96.Def_QVolKLS_Supplement_LatticeWalk
 -- name    : QVolKLS_Supplement_LatticeWalk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:33:15.426206+00:00
 -- url     : https://prove2.me/theorems/ab96eb80-b616-4504-854b-9e88bc2528a8
 -- title:

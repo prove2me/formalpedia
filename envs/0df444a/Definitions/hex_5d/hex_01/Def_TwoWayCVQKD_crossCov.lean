@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_01.Def_TwoWayCVQKD_crossCov
 -- name    : TwoWayCVQKD_crossCov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:40.964232+00:00
 -- url     : https://prove2.me/theorems/5d01abe7-311d-4d66-acd1-6e970ca78315
 -- title:

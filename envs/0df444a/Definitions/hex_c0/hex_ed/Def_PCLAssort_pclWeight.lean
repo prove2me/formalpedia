@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_ed.Def_PCLAssort_pclWeight
 -- name    : PCLAssort_pclWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:29.067754+00:00
 -- url     : https://prove2.me/theorems/c0ed661b-16cf-4534-8d16-947cc7386ea5
 -- title:

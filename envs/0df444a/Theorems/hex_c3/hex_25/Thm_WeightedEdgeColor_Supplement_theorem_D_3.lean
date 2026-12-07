@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_25.Thm_WeightedEdgeColor_Supplement_theorem_D_3
 -- name    : WeightedEdgeColor.Supplement.theorem_D_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:39:39.196479+00:00
 -- url     : https://prove2.me/theorems/c3254a0b-be01-4b94-af1a-3fb8ad5c8445
 -- title:

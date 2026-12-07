@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_99.Thm_GlobalTheory_ConeDeg_degree_growth_integral
 -- name    : GlobalTheory.ConeDeg.degree_growth_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:24:50.884574+00:00
 -- url     : https://prove2.me/theorems/00992866-7012-51a4-98d4-4d5469c8ac0f

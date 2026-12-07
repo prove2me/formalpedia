@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_3a.Thm_GlobalTheory_SeriesTie_ActProof_mem_blockTriangular_twoBlockSizes_of_le
 -- name    : GlobalTheory.SeriesTie.ActProof.mem_blockTriangular_twoBlockSizes_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:00.489578+00:00
 -- url     : https://prove2.me/theorems/023ab397-a1d0-5192-a768-ef48ad500af3

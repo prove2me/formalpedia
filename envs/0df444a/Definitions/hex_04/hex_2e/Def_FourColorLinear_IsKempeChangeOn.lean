@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_2e.Def_FourColorLinear_IsKempeChangeOn
 -- name    : FourColorLinear_IsKempeChangeOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:01.629442+00:00
 -- url     : https://prove2.me/theorems/042ebad8-b611-4afd-a722-e5cdd242a4ae
 -- title:

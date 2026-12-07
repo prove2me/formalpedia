@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_e9.Thm_RedundancyHT_equation_3
 -- name    : RedundancyHT.equation_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:12.661007+00:00
 -- url     : https://prove2.me/theorems/8de9fc42-0897-46c8-aa66-7e567ddd88cc
 -- title:

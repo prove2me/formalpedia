@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_e3.Thm_IterRoundDet_theorem_4_1
 -- name    : IterRoundDet.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:38.70989+00:00
 -- url     : https://prove2.me/theorems/0ce3f30d-a8d4-4de9-a9af-f5f6cde6c5a6
 -- title:

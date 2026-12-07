@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_7a.Def_ConvBoundsQA_convBound
 -- name    : ConvBoundsQA_convBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:53.655702+00:00
 -- url     : https://prove2.me/theorems/d37a5c6a-50dd-4e5a-a10a-214681d5f756
 -- title:

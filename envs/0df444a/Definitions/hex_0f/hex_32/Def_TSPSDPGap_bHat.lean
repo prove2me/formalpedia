@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_32.Def_TSPSDPGap_bHat
 -- name    : TSPSDPGap_bHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:59.275936+00:00
 -- url     : https://prove2.me/theorems/0f326136-499c-4fe0-aeb0-f8ce79172f03
 -- title:

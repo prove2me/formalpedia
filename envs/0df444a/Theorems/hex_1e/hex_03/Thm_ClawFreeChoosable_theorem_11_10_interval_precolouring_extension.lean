@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_03.Thm_ClawFreeChoosable_theorem_11_10_interval_precolouring_extension
 -- name    : ClawFreeChoosable.theorem_11_10_interval_precolouring_extension
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:37.367242+00:00
 -- url     : https://prove2.me/theorems/1e03532d-80fd-4433-a466-d156ac467601
 -- title:

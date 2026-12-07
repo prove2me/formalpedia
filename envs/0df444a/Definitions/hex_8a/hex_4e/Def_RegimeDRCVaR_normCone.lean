@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_4e.Def_RegimeDRCVaR_normCone
 -- name    : RegimeDRCVaR_normCone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:44.952635+00:00
 -- url     : https://prove2.me/theorems/8a4e2c6f-6c5d-4842-a99a-64b3215b40a8
 -- title:

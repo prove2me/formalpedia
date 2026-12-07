@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_eb.Thm_DetCCHard_proposition_5_5
 -- name    : DetCCHard.proposition_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:51.728111+00:00
 -- url     : https://prove2.me/theorems/c3eb575b-10c5-499f-acba-f17d337ce6cf
 -- title:

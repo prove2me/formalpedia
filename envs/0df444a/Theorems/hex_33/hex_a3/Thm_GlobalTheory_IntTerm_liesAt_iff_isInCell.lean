@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a3.Thm_GlobalTheory_IntTerm_liesAt_iff_isInCell
 -- name    : GlobalTheory.IntTerm.liesAt_iff_isInCell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:21.352363+00:00
 -- url     : https://prove2.me/theorems/33a33185-500d-5b2f-b3bc-610de129b890

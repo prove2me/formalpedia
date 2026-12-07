@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_50.Def_StableVotingDistortion_HasDistortionAtMost
 -- name    : StableVotingDistortion_HasDistortionAtMost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:01:21.634204+00:00
 -- url     : https://prove2.me/theorems/74502cab-4a67-4f98-ac27-23d557f95b1a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_db.Def_DetParamSVP_LocallyDense
 -- name    : DetParamSVP_LocallyDense
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:50:37.613656+00:00
 -- url     : https://prove2.me/theorems/49dbbf14-e3e6-4a94-a246-9a1797f8c593
 -- title:

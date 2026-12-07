@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_59.Def_PADMPriv_shiftRenyi
 -- name    : PADMPriv_shiftRenyi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:04.761939+00:00
 -- url     : https://prove2.me/theorems/b3592ff6-d414-4f49-81ac-7d82f9468ff7
 -- title:

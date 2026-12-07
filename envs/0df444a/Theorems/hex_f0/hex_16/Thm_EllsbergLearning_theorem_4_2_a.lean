@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_16.Thm_EllsbergLearning_theorem_4_2_a
 -- name    : EllsbergLearning.theorem_4_2_a
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:23:23.799908+00:00
 -- url     : https://prove2.me/theorems/f01630e1-2b09-4792-8b22-0fd0d98f911f
 -- title:

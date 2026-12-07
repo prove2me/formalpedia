@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_bb.Thm_GlobalTheory_FlipRun_exists_classes_two
 -- name    : GlobalTheory.FlipRun.exists_classes_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:37:34.674168+00:00
 -- url     : https://prove2.me/theorems/9ebb8dd0-481d-5522-a087-3e37c48c55d6

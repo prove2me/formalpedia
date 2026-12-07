@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_86.Def_MatroidEquitability_Supplement_Figure2
 -- name    : MatroidEquitability_Supplement_Figure2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:25:35.039684+00:00
 -- url     : https://prove2.me/theorems/be86abc8-76d8-4ea5-b08b-0520c608312f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_72.Thm_SpatialSorting_adjusted_density_valid
 -- name    : SpatialSorting.adjusted_density_valid
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:56:25.198718+00:00
 -- url     : https://prove2.me/theorems/9e72a6e7-7ff5-40e9-8887-534f32a687bc
 -- title:

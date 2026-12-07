@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_30.Def_EllipsoidFitting_scalarR
 -- name    : EllipsoidFitting_scalarR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:02.680328+00:00
 -- url     : https://prove2.me/theorems/b5303445-f9f0-4981-984f-8b11806aa903
 -- title:

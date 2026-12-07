@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_31.Thm_QIndInf_Supplement_theorem_A_1
 -- name    : QIndInf.Supplement.theorem_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:32:16.577638+00:00
 -- url     : https://prove2.me/theorems/8731fc4b-405d-4695-ae8a-ede6c39ea119
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_f1.Thm_CompetingSellers_Supplement_theorem_1_2_simultaneous_model
 -- name    : CompetingSellers.Supplement.theorem_1_2_simultaneous_model
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:32:54.04154+00:00
 -- url     : https://prove2.me/theorems/daf17cca-eaa4-4cb7-b049-330f0db2d67e
 -- title:

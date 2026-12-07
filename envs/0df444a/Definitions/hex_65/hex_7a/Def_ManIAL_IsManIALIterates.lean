@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_7a.Def_ManIAL_IsManIALIterates
 -- name    : ManIAL_IsManIALIterates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:53.977695+00:00
 -- url     : https://prove2.me/theorems/657a7157-22b7-42c9-a3d4-cb3d21bd0757
 -- title:

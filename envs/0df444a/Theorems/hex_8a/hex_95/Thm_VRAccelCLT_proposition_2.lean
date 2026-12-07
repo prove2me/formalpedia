@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_95.Thm_VRAccelCLT_proposition_2
 -- name    : VRAccelCLT.proposition_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:15.944273+00:00
 -- url     : https://prove2.me/theorems/8a95efc2-9e02-4aa4-8c49-b1f3b2dcea17
 -- title:

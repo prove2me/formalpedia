@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_cf.Def_SelfSelReg_Supplement_RecoveredList
 -- name    : SelfSelReg_Supplement_RecoveredList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:13:45.264982+00:00
 -- url     : https://prove2.me/theorems/12cfc7fb-2995-46d9-bc19-fecdf51895e3
 -- title:

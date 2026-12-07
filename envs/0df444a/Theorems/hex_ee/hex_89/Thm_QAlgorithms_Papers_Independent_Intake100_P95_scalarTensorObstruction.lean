@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_89.Thm_QAlgorithms_Papers_Independent_Intake100_P95_scalarTensorObstruction
 -- name    : QAlgorithms.Papers.Independent.Intake100.P95.scalarTensorObstruction
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T15:52:43.092824+00:00
 -- url     : https://prove2.me/theorems/ee89fb8e-ccb1-4433-beb2-0a4f10115a2f

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_2d.Def_GnpColoring_boundaryAdj
 -- name    : GnpColoring_boundaryAdj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:38.37838+00:00
 -- url     : https://prove2.me/theorems/9e2d43d3-451c-45b6-947e-0afd55031635
 -- title:

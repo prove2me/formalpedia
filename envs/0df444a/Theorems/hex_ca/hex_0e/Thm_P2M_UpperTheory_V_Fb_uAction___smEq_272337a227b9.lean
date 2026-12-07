@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_0e.Thm_P2M_UpperTheory_V_Fb_uAction___smEq_272337a227b9
 -- name    : P2M_UpperTheory_V_Fb_uAction___smEq_272337a227b9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:56:42.635086+00:00
 -- url     : https://prove2.me/theorems/ca0e63db-c562-5997-bb51-b2b1b8cfee70

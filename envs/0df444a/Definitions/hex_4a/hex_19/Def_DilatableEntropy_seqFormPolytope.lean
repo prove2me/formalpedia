@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_19.Def_DilatableEntropy_seqFormPolytope
 -- name    : DilatableEntropy_seqFormPolytope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:59.62979+00:00
 -- url     : https://prove2.me/theorems/4a195007-0ece-49d7-8a4c-8e1f56aac919
 -- title:

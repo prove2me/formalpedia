@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_1b.Def_SecondBestBT_R3
 -- name    : SecondBestBT_R3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:38.137707+00:00
 -- url     : https://prove2.me/theorems/5b1bd1ca-575a-4b74-ba1f-3faff8fb62ed
 -- title:

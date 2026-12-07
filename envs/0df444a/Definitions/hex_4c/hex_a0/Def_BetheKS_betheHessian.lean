@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_a0.Def_BetheKS_betheHessian
 -- name    : BetheKS_betheHessian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:13.717695+00:00
 -- url     : https://prove2.me/theorems/4ca08697-8591-4f8c-84b1-9698e6cfb9e9
 -- title:

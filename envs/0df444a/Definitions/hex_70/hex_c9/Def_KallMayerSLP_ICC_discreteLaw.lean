@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_c9.Def_KallMayerSLP_ICC_discreteLaw
 -- name    : KallMayerSLP_ICC_discreteLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:57.732814+00:00
 -- url     : https://prove2.me/theorems/70c9760a-46d0-41af-8d86-47c102c53d31
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_db.Def_HZTractability_IsUnitBundle
 -- name    : HZTractability_IsUnitBundle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:49.044752+00:00
 -- url     : https://prove2.me/theorems/d3db82f6-9884-4f66-a514-e7d8aeee4842
 -- title:

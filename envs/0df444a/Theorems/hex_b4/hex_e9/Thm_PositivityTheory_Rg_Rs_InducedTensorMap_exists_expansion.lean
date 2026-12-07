@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e9.Thm_PositivityTheory_Rg_Rs_InducedTensorMap_exists_expansion
 -- name    : PositivityTheory.Rg.Rs.InducedTensorMap.exists_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:01:05.32427+00:00
 -- url     : https://prove2.me/theorems/b4e95c71-190f-5589-b3ed-0e1a7e0f150c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_9d.Thm_GlobalTheory_ThKCtFin_LeftInvLevi_incV_add
 -- name    : GlobalTheory.ThKCtFin.LeftInvLevi.incV_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:50:01.079472+00:00
 -- url     : https://prove2.me/theorems/d69de6a5-a32d-5a7d-a58f-d1b5fdd1cf2c

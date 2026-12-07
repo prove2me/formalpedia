@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_96.Thm_GlobalTheory_HeckeLocStep_exists_hecke
 -- name    : GlobalTheory.HeckeLocStep.exists_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:15.302236+00:00
 -- url     : https://prove2.me/theorems/349639c6-2a67-5478-86f6-90295f08a1b8

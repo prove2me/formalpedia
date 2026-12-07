@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_62.Thm_AvgPHETH_lemma_5_1
 -- name    : AvgPHETH.lemma_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:38:19.738684+00:00
 -- url     : https://prove2.me/theorems/51626143-feaa-4d05-93df-15bea527bb0e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_e3.Thm_DeepSets_Supplement_theorem_9_universal_approximation
 -- name    : DeepSets.Supplement.theorem_9_universal_approximation
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:27:19.522181+00:00
 -- url     : https://prove2.me/theorems/d8e3cc41-6877-5f26-9259-c1dd96150ee0
 -- title:

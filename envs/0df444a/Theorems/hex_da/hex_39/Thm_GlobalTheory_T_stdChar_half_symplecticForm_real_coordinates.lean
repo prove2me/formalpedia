@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_39.Thm_GlobalTheory_T_stdChar_half_symplecticForm_real_coordinates
 -- name    : GlobalTheory.T.stdChar_half_symplecticForm_real_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:41.031371+00:00
 -- url     : https://prove2.me/theorems/da393f5e-8488-5714-8a39-315d61cb9e7d

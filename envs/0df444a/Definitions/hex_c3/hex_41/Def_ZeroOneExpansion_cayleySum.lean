@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_41.Def_ZeroOneExpansion_cayleySum
 -- name    : ZeroOneExpansion_cayleySum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:27.418659+00:00
 -- url     : https://prove2.me/theorems/c3416fd6-e8c6-467e-9fce-0ba31072be2c
 -- title:

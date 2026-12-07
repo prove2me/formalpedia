@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_e8.Def_LRTempElim_Supplement_Norms
 -- name    : LRTempElim_Supplement_Norms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:36:20.637915+00:00
 -- url     : https://prove2.me/theorems/8de8a7bb-448a-48cc-92fb-9ed242a49a54
 -- title:

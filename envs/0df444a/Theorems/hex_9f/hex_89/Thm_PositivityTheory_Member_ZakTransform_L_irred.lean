@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_89.Thm_PositivityTheory_Member_ZakTransform_L_irred
 -- name    : PositivityTheory.Member.ZakTransform.L_irred
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:38.789397+00:00
 -- url     : https://prove2.me/theorems/9f89843c-3155-5724-9a68-f958e7dce194

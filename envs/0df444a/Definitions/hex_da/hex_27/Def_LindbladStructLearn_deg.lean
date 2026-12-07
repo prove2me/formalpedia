@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_27.Def_LindbladStructLearn_deg
 -- name    : LindbladStructLearn_deg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:19.456142+00:00
 -- url     : https://prove2.me/theorems/da27a8e4-cb58-420f-8982-dd7b3cd54ae1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_c9.Thm_BauerleRiederMDP_AmericanPut_theorem_11_1_3
 -- name    : BauerleRiederMDP.AmericanPut.theorem_11_1_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:28.640102+00:00
 -- url     : https://prove2.me/theorems/75c950b5-ab06-44ea-9ad5-ad8435d6476f
 -- title:

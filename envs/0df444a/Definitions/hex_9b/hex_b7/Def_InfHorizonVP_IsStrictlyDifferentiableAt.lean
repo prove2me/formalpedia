@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_b7.Def_InfHorizonVP_IsStrictlyDifferentiableAt
 -- name    : InfHorizonVP_IsStrictlyDifferentiableAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:38.852293+00:00
 -- url     : https://prove2.me/theorems/9bb78f12-2789-4bbf-8ab4-1a5be8dab334
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_80.Def_SampleMechDesign_Supplement_Alloc
 -- name    : SampleMechDesign_Supplement_Alloc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:43:49.19963+00:00
 -- url     : https://prove2.me/theorems/458029a7-a2a1-50e2-800f-154b3f08f688
 -- title:

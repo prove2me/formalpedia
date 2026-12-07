@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_81.Thm_DRBaseline_savings_decomposition
 -- name    : DRBaseline.savings_decomposition
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:43:53.28552+00:00
 -- url     : https://prove2.me/theorems/af81e497-fbe9-49cd-8579-2210fa65d786
 -- title:

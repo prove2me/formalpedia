@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_2a.Thm_QuantumNoise_standard_quantum_limit
 -- name    : QuantumNoise.standard_quantum_limit
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:28:05.051493+00:00
 -- url     : https://prove2.me/theorems/f22a4746-1124-412d-a0ba-8073fe67d5fd
 -- title:

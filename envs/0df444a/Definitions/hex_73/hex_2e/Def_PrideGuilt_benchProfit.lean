@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_2e.Def_PrideGuilt_benchProfit
 -- name    : PrideGuilt_benchProfit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:52.509118+00:00
 -- url     : https://prove2.me/theorems/732e785b-1745-4dfd-a97b-4d5b63f54bab
 -- title:

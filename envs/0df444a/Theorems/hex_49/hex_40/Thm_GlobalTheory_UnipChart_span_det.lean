@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_40.Thm_GlobalTheory_UnipChart_span_det
 -- name    : GlobalTheory.UnipChart.span_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:47:14.37158+00:00
 -- url     : https://prove2.me/theorems/494038c3-b56d-5412-b56a-46fa3d39e8b7

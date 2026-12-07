@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_02.Thm_GradedReserve_eq_30_equilibrium
 -- name    : GradedReserve.eq_30_equilibrium
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:34.270529+00:00
 -- url     : https://prove2.me/theorems/eb026fcd-e43e-4208-82d3-719cf93ef6b4
 -- title:

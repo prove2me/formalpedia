@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_dd.Thm_GlobalTheory_Mem_KsBase_exists_base_listField
 -- name    : GlobalTheory.Mem.KsBase.exists_base_listField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:07:43.863852+00:00
 -- url     : https://prove2.me/theorems/7edddf72-e21c-5e36-8d9a-4a11aaedffb2

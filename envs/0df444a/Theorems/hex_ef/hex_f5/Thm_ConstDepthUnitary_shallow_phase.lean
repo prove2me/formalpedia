@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_f5.Thm_ConstDepthUnitary_shallow_phase
 -- name    : ConstDepthUnitary.shallow_phase
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:48:31.025343+00:00
 -- url     : https://prove2.me/theorems/eff51d01-eba3-43c6-ba8c-0ba4c390054a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_24.Def_TemporalAgg_Supplement_ProactiveDue
 -- name    : TemporalAgg_Supplement_ProactiveDue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:16:21.447964+00:00
 -- url     : https://prove2.me/theorems/892430fa-bff1-4f0b-8f29-6d371c2d02d6
 -- title:

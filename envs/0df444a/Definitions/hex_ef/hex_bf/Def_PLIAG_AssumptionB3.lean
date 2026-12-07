@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_bf.Def_PLIAG_AssumptionB3
 -- name    : PLIAG_AssumptionB3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:29:29.18526+00:00
 -- url     : https://prove2.me/theorems/efbfbd8e-8efb-442c-8629-2f75d2ead1b1
 -- title:

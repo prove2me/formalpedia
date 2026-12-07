@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_06.Thm_PolymatroidCover_Supplement_theorem_1_3_packing_generators
 -- name    : PolymatroidCover.Supplement.theorem_1_3_packing_generators
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:52:53.992525+00:00
 -- url     : https://prove2.me/theorems/5b0611df-3cc9-4581-9b68-0dd5dc7e163e
 -- title:

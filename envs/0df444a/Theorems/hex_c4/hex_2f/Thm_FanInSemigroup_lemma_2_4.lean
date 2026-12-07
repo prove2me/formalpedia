@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_2f.Thm_FanInSemigroup_lemma_2_4
 -- name    : FanInSemigroup.lemma_2_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:35.971552+00:00
 -- url     : https://prove2.me/theorems/c42f02d5-f8af-4ae4-89ff-10bb07ef6363
 -- title:

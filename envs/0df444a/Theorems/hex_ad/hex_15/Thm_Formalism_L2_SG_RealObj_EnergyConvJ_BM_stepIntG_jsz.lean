@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_15.Thm_Formalism_L2_SG_RealObj_EnergyConvJ_BM_stepIntG_jsz
 -- name    : Formalism.L2.SG.RealObj.EnergyConvJ.BM.stepIntG_jsz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:39:34.114718+00:00
 -- url     : https://prove2.me/theorems/ad15b27a-213f-52c2-b7f8-6da14c59a1c0

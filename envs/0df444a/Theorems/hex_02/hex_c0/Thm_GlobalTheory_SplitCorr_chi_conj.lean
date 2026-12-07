@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_c0.Thm_GlobalTheory_SplitCorr_chi_conj
 -- name    : GlobalTheory.SplitCorr.chi_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:52.082403+00:00
 -- url     : https://prove2.me/theorems/02c0ac9a-f4f8-5f06-bd7e-33f19fe5c19d

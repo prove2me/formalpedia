@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_11.Thm_Formalism_L2_SG_Pf_ProdEP2Cut_locIdxC_of_count
 -- name    : Formalism.L2.SG.Pf.ProdEP2Cut.locIdxC_of_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:01:26.811538+00:00
 -- url     : https://prove2.me/theorems/1311e12d-c3bc-50a7-ba80-a1583d86d708

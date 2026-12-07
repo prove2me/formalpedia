@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_a1.Thm_GlobalTheory_MinorFrame_RowIrr_inv_finiteDimensional
 -- name    : GlobalTheory.MinorFrame.RowIrr.inv_finiteDimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:52.19081+00:00
 -- url     : https://prove2.me/theorems/80a1e258-35bb-5fac-aa90-e78c776d5c2d

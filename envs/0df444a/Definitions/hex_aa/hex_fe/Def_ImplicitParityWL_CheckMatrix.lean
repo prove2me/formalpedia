@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_fe.Def_ImplicitParityWL_CheckMatrix
 -- name    : ImplicitParityWL_CheckMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:10:35.03521+00:00
 -- url     : https://prove2.me/theorems/aafe45d2-2908-4b72-8e08-e18a96b604ac
 -- title:

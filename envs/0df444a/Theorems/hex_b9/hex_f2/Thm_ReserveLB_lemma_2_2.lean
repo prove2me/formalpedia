@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_f2.Thm_ReserveLB_lemma_2_2
 -- name    : ReserveLB.lemma_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:10.475193+00:00
 -- url     : https://prove2.me/theorems/b9f23856-a4d4-47df-8a92-bbc1538722af
 -- title:

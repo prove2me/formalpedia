@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_70.Def_QPSpinParisi_gaussE3
 -- name    : QPSpinParisi_gaussE3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:02:04.400558+00:00
 -- url     : https://prove2.me/theorems/7370c0bd-60c4-4096-a087-c7aba3af7f10
 -- title:

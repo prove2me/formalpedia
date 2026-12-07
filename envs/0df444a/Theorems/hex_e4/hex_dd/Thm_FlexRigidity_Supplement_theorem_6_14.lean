@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_dd.Thm_FlexRigidity_Supplement_theorem_6_14
 -- name    : FlexRigidity.Supplement.theorem_6_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:19:04.549256+00:00
 -- url     : https://prove2.me/theorems/e4dde00e-e248-413e-90be-5bb6b6e290e2
 -- title:

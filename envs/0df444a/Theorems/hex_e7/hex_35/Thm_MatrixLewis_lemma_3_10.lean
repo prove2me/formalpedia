@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_35.Thm_MatrixLewis_lemma_3_10
 -- name    : MatrixLewis.lemma_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:35.308278+00:00
 -- url     : https://prove2.me/theorems/e735b7f7-a309-47f5-b5ec-1637ee8a656a
 -- title:

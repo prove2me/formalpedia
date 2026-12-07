@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_5c.Thm_ProperHalfspace_proposition_16
 -- name    : ProperHalfspace.proposition_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:07.420122+00:00
 -- url     : https://prove2.me/theorems/305cf5b4-6028-4df0-871e-1b0bd76412b7
 -- title:

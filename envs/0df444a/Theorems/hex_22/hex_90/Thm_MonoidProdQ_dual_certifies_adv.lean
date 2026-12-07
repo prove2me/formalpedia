@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_90.Thm_MonoidProdQ_dual_certifies_adv
 -- name    : MonoidProdQ.dual_certifies_adv
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:54:10.376691+00:00
 -- url     : https://prove2.me/theorems/2290f731-5f56-417f-806c-da41f17cb12b
 -- title:

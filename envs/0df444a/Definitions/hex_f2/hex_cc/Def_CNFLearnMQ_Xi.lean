@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_cc.Def_CNFLearnMQ_Xi
 -- name    : CNFLearnMQ_Xi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:31.830942+00:00
 -- url     : https://prove2.me/theorems/f2cc4121-a8bf-43bf-ae04-55c77155b1eb
 -- title:

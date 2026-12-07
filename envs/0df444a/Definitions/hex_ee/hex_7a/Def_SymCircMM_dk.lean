@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_7a.Def_SymCircMM_dk
 -- name    : SymCircMM_dk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:30:54.707253+00:00
 -- url     : https://prove2.me/theorems/ee7a4c18-c857-4fd1-8a59-060c7eecf4ce
 -- title:

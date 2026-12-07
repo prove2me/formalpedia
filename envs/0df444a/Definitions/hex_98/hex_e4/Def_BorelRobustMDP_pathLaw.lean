@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_e4.Def_BorelRobustMDP_pathLaw
 -- name    : BorelRobustMDP_pathLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:18.685194+00:00
 -- url     : https://prove2.me/theorems/98e48ce1-bda9-482f-9d6f-e66aaacdb4a3
 -- title:

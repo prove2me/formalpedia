@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_b2.Thm_DuanCV_Gauss_gaussian_quadrature_variance
 -- name    : DuanCV.Gauss.gaussian_quadrature_variance
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:57:36.529792+00:00
 -- url     : https://prove2.me/theorems/85b2868d-043a-4b07-9837-7a70cac946e7
 -- title:

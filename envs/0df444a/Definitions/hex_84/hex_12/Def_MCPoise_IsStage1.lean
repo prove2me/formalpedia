@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_12.Def_MCPoise_IsStage1
 -- name    : MCPoise_IsStage1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:29:43.362778+00:00
 -- url     : https://prove2.me/theorems/84125ddb-04e5-451f-8003-64e85d612650
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_4d.Thm_RedundancyHT_feller_convergence
 -- name    : RedundancyHT.feller_convergence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:40.264979+00:00
 -- url     : https://prove2.me/theorems/814d23a6-f64a-4488-98c2-4f0a3fdfae9d
 -- title:

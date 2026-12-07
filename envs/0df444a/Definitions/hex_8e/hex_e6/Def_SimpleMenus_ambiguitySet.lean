@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_e6.Def_SimpleMenus_ambiguitySet
 -- name    : SimpleMenus_ambiguitySet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:57.597317+00:00
 -- url     : https://prove2.me/theorems/8ee6bb0e-82fd-4c12-ad9a-0f2ef1194125
 -- title:

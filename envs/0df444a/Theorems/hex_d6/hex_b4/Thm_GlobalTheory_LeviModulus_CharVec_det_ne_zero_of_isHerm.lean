@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_b4.Thm_GlobalTheory_LeviModulus_CharVec_det_ne_zero_of_isHerm
 -- name    : GlobalTheory.LeviModulus.CharVec.det_ne_zero_of_isHerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:28.729808+00:00
 -- url     : https://prove2.me/theorems/d6b43821-4bb9-57be-9686-434359e9cbce

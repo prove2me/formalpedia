@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_14.Thm_InvMarketMaking_LOB_proposition_6_7
 -- name    : InvMarketMaking.LOB.proposition_6_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:21:12.086171+00:00
 -- url     : https://prove2.me/theorems/bc14d916-55a1-4cf7-ac56-72d4b9ec3ea8
 -- title:

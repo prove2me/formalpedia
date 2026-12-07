@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_5c.Def_GraphNNSphere_Supplement_hDense
 -- name    : GraphNNSphere_Supplement_hDense
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:43:13.144085+00:00
 -- url     : https://prove2.me/theorems/ff5c9d97-b8ad-4024-b7fd-ec68176b1204
 -- title:

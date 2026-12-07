@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_78.Thm_GlobalTheory_CtTypGlob_eq_or_eq
 -- name    : GlobalTheory.CtTypGlob.eq_or_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:41:35.605523+00:00
 -- url     : https://prove2.me/theorems/21789041-d4c8-5068-8a75-9104bd3bf83e

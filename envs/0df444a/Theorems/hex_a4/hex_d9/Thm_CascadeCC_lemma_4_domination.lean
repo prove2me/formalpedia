@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_d9.Thm_CascadeCC_lemma_4_domination
 -- name    : CascadeCC.lemma_4_domination
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:37.419517+00:00
 -- url     : https://prove2.me/theorems/a4d9a8da-0746-4b65-82c0-a98ab1a72554
 -- title:

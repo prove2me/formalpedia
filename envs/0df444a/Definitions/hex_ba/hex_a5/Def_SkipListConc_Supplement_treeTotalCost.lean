@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_a5.Def_SkipListConc_Supplement_treeTotalCost
 -- name    : SkipListConc_Supplement_treeTotalCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:59:45.131898+00:00
 -- url     : https://prove2.me/theorems/baa56eb1-f033-4ebb-a347-db761f192016
 -- title:

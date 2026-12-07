@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_d4.Def_QGChasing_Supplement_robdA
 -- name    : QGChasing_Supplement_robdA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:24:58.906137+00:00
 -- url     : https://prove2.me/theorems/63d474fe-d657-42f5-a28e-b1bf39c6863c
 -- title:

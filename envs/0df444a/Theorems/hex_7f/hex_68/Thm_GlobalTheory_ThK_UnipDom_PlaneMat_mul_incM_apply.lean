@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_68.Thm_GlobalTheory_ThK_UnipDom_PlaneMat_mul_incM_apply
 -- name    : GlobalTheory.ThK.UnipDom.PlaneMat.mul_incM_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:02.463387+00:00
 -- url     : https://prove2.me/theorems/7f68e131-51d7-5126-be5e-1b389b93e78d

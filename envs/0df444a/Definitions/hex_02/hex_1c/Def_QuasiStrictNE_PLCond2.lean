@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_1c.Def_QuasiStrictNE_PLCond2
 -- name    : QuasiStrictNE_PLCond2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:17.42728+00:00
 -- url     : https://prove2.me/theorems/021c6ae9-674b-4d2c-91b5-be99b582d283
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_cd.Def_DSICCompComp_Supplement_optRevBIC
 -- name    : DSICCompComp_Supplement_optRevBIC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:22:51.261972+00:00
 -- url     : https://prove2.me/theorems/76cd9159-d2e0-42f7-9ee5-b92b35644ef9
 -- title:

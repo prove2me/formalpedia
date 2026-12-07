@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_25.Def_KSPolySign_iota
 -- name    : KSPolySign_iota
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:26:25.173252+00:00
 -- url     : https://prove2.me/theorems/a3258245-8357-45f2-97dc-7474c7b827a8
 -- title:

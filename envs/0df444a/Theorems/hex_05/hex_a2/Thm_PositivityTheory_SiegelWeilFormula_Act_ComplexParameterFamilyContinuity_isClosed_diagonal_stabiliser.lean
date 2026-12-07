@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_a2.Thm_PositivityTheory_SiegelWeilFormula_Act_ComplexParameterFamilyContinuity_isClosed_diagonal_stabiliser
 -- name    : PositivityTheory.SiegelWeilFormula.Act.ComplexParameterFamilyContinuity.isClosed_diagonal_stabiliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:22.872074+00:00
 -- url     : https://prove2.me/theorems/05a2e522-fbdc-5ebf-a258-5ef3eec9e2cb

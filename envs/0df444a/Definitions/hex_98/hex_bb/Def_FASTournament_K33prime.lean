@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_bb.Def_FASTournament_K33prime
 -- name    : FASTournament_K33prime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:20.999971+00:00
 -- url     : https://prove2.me/theorems/98bb3340-6c21-47fe-a740-deb102aa5e94
 -- title:

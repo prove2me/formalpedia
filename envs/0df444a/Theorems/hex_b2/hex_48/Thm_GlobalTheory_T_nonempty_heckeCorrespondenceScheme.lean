@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_48.Thm_GlobalTheory_T_nonempty_heckeCorrespondenceScheme
 -- name    : GlobalTheory.T.nonempty_heckeCorrespondenceScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:05:29.760161+00:00
 -- url     : https://prove2.me/theorems/b2488509-829d-5159-b949-b36ea1007c05

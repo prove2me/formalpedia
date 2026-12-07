@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_ec.Def_HardCoreBochner_lamMin
 -- name    : HardCoreBochner_lamMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:30:27.264973+00:00
 -- url     : https://prove2.me/theorems/94ecfa52-8298-4601-b04a-f819ac13fdcd
 -- title:

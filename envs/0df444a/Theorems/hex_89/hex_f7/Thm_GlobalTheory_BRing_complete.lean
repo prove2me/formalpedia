@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_f7.Thm_GlobalTheory_BRing_complete
 -- name    : GlobalTheory.BRing.complete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:48.617964+00:00
 -- url     : https://prove2.me/theorems/89f7474d-768d-5d9f-85fd-13a858f206a2

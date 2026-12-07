@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_7f.Thm_PositivityTheory_ThKF_A_phB_mul
 -- name    : PositivityTheory.ThKF.A.phB_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:54.110341+00:00
 -- url     : https://prove2.me/theorems/9e7feb68-6930-51ff-a18e-b66d52187b0e

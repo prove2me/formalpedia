@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_8c.Def_NearestDSM_Vmat
 -- name    : NearestDSM_Vmat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:14.048385+00:00
 -- url     : https://prove2.me/theorems/808c7145-c75a-45da-b03a-cdc671571e6b
 -- title:

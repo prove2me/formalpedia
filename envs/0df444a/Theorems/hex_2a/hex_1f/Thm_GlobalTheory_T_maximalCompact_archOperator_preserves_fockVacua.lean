@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_1f.Thm_GlobalTheory_T_maximalCompact_archOperator_preserves_fockVacua
 -- name    : GlobalTheory.T.maximalCompact_archOperator_preserves_fockVacua
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:29:29.072726+00:00
 -- url     : https://prove2.me/theorems/2a1f1936-452e-54eb-8de4-ae4d63fb9c3d

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_74.Thm_OnlineSaddlePoint_Supplement_lemma_5
 -- name    : OnlineSaddlePoint.Supplement.lemma_5
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:55:18.527571+00:00
 -- url     : https://prove2.me/theorems/c074d0e2-be3d-4605-a3a5-67cead0a3706
 -- title:

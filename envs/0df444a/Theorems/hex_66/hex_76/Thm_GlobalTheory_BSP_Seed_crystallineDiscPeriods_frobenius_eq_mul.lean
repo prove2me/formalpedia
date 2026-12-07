@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_76.Thm_GlobalTheory_BSP_Seed_crystallineDiscPeriods_frobenius_eq_mul
 -- name    : GlobalTheory.BSP.Seed.crystallineDiscPeriods_frobenius_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:27:50.049684+00:00
 -- url     : https://prove2.me/theorems/66767df1-ad53-5de9-b492-c7efc32e403a

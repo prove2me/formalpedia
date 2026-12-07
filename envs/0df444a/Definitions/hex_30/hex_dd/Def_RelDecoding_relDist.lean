@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_dd.Def_RelDecoding_relDist
 -- name    : RelDecoding_relDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:23:04.610851+00:00
 -- url     : https://prove2.me/theorems/30dd03c5-b334-425c-938a-a20b7966e943
 -- title:

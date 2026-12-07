@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_1b.Thm_GlobalTheory_T_darbouxCoords_transfer_haar_fundamentalDomain_cm
 -- name    : GlobalTheory.T.darbouxCoords_transfer_haar_fundamentalDomain_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:47:28.667249+00:00
 -- url     : https://prove2.me/theorems/c21b4047-45ce-526e-99f6-783613360e6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_73.Thm_GlobalTheory_T_unipotent_coordinate_levi_conjugation
 -- name    : GlobalTheory.T.unipotent_coordinate_levi_conjugation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:56.683478+00:00
 -- url     : https://prove2.me/theorems/af732e7c-3cd8-54a8-be55-9063d588ffc0

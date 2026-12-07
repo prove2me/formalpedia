@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_fe.Def_AnytimeAdaVR_AvgSmooth
 -- name    : AnytimeAdaVR_AvgSmooth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:44.694883+00:00
 -- url     : https://prove2.me/theorems/83fee9ed-0259-4a48-9f9a-47371b48e7e6
 -- title:

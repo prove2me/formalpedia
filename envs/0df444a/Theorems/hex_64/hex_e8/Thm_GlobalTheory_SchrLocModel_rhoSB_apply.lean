@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_e8.Thm_GlobalTheory_SchrLocModel_rhoSB_apply
 -- name    : GlobalTheory.SchrLocModel.rhoSB_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:00.968749+00:00
 -- url     : https://prove2.me/theorems/64e8b6f4-d701-5fe6-a643-222f315ecfc7

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_b1.Def_LovaszECCKernel_decodeInstance
 -- name    : LovaszECCKernel_decodeInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:55.341567+00:00
 -- url     : https://prove2.me/theorems/0bb17997-bc6c-4069-b0d5-1496869d7b62
 -- title:

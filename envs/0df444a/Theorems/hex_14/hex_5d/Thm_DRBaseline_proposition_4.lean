@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_5d.Thm_DRBaseline_proposition_4
 -- name    : DRBaseline.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:43:43.699662+00:00
 -- url     : https://prove2.me/theorems/145df46c-b967-4180-95d3-072a8a40a90d
 -- title:

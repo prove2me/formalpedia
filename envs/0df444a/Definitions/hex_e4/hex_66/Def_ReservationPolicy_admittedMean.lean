@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_66.Def_ReservationPolicy_admittedMean
 -- name    : ReservationPolicy_admittedMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:09.320404+00:00
 -- url     : https://prove2.me/theorems/e466ae05-bcdf-4895-8beb-9d35e914ffc7
 -- title:

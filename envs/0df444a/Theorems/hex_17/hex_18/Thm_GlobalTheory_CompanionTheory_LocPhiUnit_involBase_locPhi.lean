@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_18.Thm_GlobalTheory_CompanionTheory_LocPhiUnit_involBase_locPhi
 -- name    : GlobalTheory.CompanionTheory.LocPhiUnit.involBase_locPhi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:55.707719+00:00
 -- url     : https://prove2.me/theorems/1718f965-c333-5d4b-8812-10b134612597

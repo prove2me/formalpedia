@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_b4.Def_VertexSampleCSP_Instance
 -- name    : VertexSampleCSP_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:28.036993+00:00
 -- url     : https://prove2.me/theorems/9ab4ac82-cdfb-4e79-a527-582ee3b19b06
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_e1.Thm_GlobalTheory_CompanionTheory_DiscriminantUnit_conj_conj
 -- name    : GlobalTheory.CompanionTheory.DiscriminantUnit.conj_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:03:04.356467+00:00
 -- url     : https://prove2.me/theorems/cde151bd-0ef1-5154-81b9-29d5108bc518

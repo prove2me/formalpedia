@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_84.Def_PerspEpi_SeqEpiConv
 -- name    : PerspEpi_SeqEpiConv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:34.29398+00:00
 -- url     : https://prove2.me/theorems/1d844d73-b6c7-431d-ade9-eccd1f111796
 -- title:

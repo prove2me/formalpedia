@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_02.Thm_LiqPremiaEq_corollary_7_8
 -- name    : LiqPremiaEq.corollary_7_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:18.735335+00:00
 -- url     : https://prove2.me/theorems/df02fe24-a690-478a-97f7-2dddf89f30b3
 -- title:

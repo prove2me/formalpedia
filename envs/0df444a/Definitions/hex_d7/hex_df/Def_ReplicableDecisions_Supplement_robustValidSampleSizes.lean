@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_df.Def_ReplicableDecisions_Supplement_robustValidSampleSizes
 -- name    : ReplicableDecisions_Supplement_robustValidSampleSizes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:03:53.919366+00:00
 -- url     : https://prove2.me/theorems/d7dfd3af-f950-4e17-81cd-f2116910b0ad
 -- title:

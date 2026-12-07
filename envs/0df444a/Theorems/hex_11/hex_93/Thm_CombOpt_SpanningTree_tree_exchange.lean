@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_93.Thm_CombOpt_SpanningTree_tree_exchange
 -- name    : CombOpt.SpanningTree.tree_exchange
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:27.755993+00:00
 -- url     : https://prove2.me/theorems/1193b9f3-5fa8-49a2-ae01-712f1622575c
 -- title:

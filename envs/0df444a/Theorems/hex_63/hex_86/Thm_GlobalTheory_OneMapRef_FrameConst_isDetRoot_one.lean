@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_86.Thm_GlobalTheory_OneMapRef_FrameConst_isDetRoot_one
 -- name    : GlobalTheory.OneMapRef.FrameConst.isDetRoot_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:12.193571+00:00
 -- url     : https://prove2.me/theorems/6386ff61-30b9-5a51-a939-8e5443d35a7b

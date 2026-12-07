@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ae.Thm_GlobalTheory_CompanionTheory_Relay_fibre_power_free_conj_injective
 -- name    : GlobalTheory.CompanionTheory.Relay.fibre_power_free_conj_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:59:37.377189+00:00
 -- url     : https://prove2.me/theorems/17aee6be-f0f4-562a-96f7-7fa9fb61ccfb

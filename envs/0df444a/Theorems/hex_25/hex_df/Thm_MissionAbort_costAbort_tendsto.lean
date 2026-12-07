@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_df.Thm_MissionAbort_costAbort_tendsto
 -- name    : MissionAbort.costAbort_tendsto
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:53:20.232169+00:00
 -- url     : https://prove2.me/theorems/25df1bf7-a0d5-4699-981b-a832bf441ece
 -- title:

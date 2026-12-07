@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_70.Thm_GlobalTheory_LineZeroForm_box_mem
 -- name    : GlobalTheory.LineZeroForm.box_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:59:57.777696+00:00
 -- url     : https://prove2.me/theorems/7e70df76-5b2e-5aca-b1a8-d48a9a5a8c37

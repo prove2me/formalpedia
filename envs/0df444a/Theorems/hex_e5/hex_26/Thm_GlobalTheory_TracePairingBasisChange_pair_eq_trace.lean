@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_26.Thm_GlobalTheory_TracePairingBasisChange_pair_eq_trace
 -- name    : GlobalTheory.TracePairingBasisChange.pair_eq_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:32.365507+00:00
 -- url     : https://prove2.me/theorems/e5262988-a66e-5ca1-a2bb-7e8c321b0977

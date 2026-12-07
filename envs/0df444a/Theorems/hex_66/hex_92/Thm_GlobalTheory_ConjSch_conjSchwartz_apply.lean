@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_92.Thm_GlobalTheory_ConjSch_conjSchwartz_apply
 -- name    : GlobalTheory.ConjSch.conjSchwartz_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:51.232869+00:00
 -- url     : https://prove2.me/theorems/6692a6c2-1e87-52a2-aebe-d5ba012bd486

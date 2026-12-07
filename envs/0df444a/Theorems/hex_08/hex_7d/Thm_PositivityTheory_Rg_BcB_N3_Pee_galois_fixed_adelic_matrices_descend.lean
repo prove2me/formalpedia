@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_7d.Thm_PositivityTheory_Rg_BcB_N3_Pee_galois_fixed_adelic_matrices_descend
 -- name    : PositivityTheory.Rg.BcB.N3.Pee.galois_fixed_adelic_matrices_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:30.216513+00:00
 -- url     : https://prove2.me/theorems/087d151d-23bd-5df3-807e-24e3fd161fc7

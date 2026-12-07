@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_5d.Thm_ByzSigT_lemma_4_5
 -- name    : ByzSigT.lemma_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:59:24.8642+00:00
 -- url     : https://prove2.me/theorems/975dea99-e0a7-4918-b231-3db37ac8e27d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_33.Def_BayesBAI_TieBreak
 -- name    : BayesBAI_TieBreak
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:53.180462+00:00
 -- url     : https://prove2.me/theorems/a133c17f-168c-4cc6-8d02-543ea380a2d2
 -- title:

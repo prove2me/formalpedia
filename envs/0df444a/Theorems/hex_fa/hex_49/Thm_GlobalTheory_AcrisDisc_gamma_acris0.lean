@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_49.Thm_GlobalTheory_AcrisDisc_gamma_acris0
 -- name    : GlobalTheory.AcrisDisc.gamma_acris0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:37.392651+00:00
 -- url     : https://prove2.me/theorems/fa49e636-bbe0-520a-b738-342d8cd60a77

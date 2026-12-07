@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_a0.Def_RecoveringBandits_UB
 -- name    : RecoveringBandits_UB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:55:25.915493+00:00
 -- url     : https://prove2.me/theorems/a3a0fd42-adef-431b-8459-a05bf1a53319
 -- title:

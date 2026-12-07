@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_f5.Thm_ChowFormsCH_Supplement_theorem_5_6
 -- name    : ChowFormsCH.Supplement.theorem_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:24:12.503281+00:00
 -- url     : https://prove2.me/theorems/68f5ef49-4b7c-4355-86e5-bfba1118bd88
 -- title:

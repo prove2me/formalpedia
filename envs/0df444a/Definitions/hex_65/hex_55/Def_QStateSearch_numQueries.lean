@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_55.Def_QStateSearch_numQueries
 -- name    : QStateSearch_numQueries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:18.674574+00:00
 -- url     : https://prove2.me/theorems/65557c45-2e38-4f98-a1e4-6cb92c014349
 -- title:

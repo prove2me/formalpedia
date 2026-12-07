@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_a6.Thm_CoDecompFO_Supplement_theorem_1_14
 -- name    : CoDecompFO.Supplement.theorem_1_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:51:03.275479+00:00
 -- url     : https://prove2.me/theorems/86a643b7-3f93-4744-9955-c4e232ed66d8
 -- title:

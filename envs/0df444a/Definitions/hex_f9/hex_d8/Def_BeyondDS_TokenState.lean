@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_d8.Def_BeyondDS_TokenState
 -- name    : BeyondDS_TokenState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:51.226149+00:00
 -- url     : https://prove2.me/theorems/f9d866a7-ebe9-489a-b9a6-c4f334f11295
 -- title:

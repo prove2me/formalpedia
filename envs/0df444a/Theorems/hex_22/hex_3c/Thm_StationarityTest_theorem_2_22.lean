@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_3c.Thm_StationarityTest_theorem_2_22
 -- name    : StationarityTest.theorem_2_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:42.286329+00:00
 -- url     : https://prove2.me/theorems/223ca8f0-4ec3-46d2-88bf-9c4129d04332
 -- title:

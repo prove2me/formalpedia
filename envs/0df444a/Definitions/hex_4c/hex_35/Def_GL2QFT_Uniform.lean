@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_35.Def_GL2QFT_Uniform
 -- name    : GL2QFT_Uniform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:44.010098+00:00
 -- url     : https://prove2.me/theorems/4c354f65-8bc0-4880-8dfa-858b4550d7b6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_55.Thm_FriedgutCoalition_claim_4_4
 -- name    : FriedgutCoalition.claim_4_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:33:28.885569+00:00
 -- url     : https://prove2.me/theorems/3855c262-8592-40af-8c57-d754edad8060
 -- title:

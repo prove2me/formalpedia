@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_5c.Thm_GlobalTheory_OffVTrig_exists_lev_subset
 -- name    : GlobalTheory.OffVTrig.exists_lev_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:08.523997+00:00
 -- url     : https://prove2.me/theorems/0b5c4c5e-93a5-5ace-8782-1efced7512c3

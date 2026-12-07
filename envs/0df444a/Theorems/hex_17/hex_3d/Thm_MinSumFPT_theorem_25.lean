@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_3d.Thm_MinSumFPT_theorem_25
 -- name    : MinSumFPT.theorem_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:12.476199+00:00
 -- url     : https://prove2.me/theorems/173d0bbd-bb57-462f-b283-653664f9362c
 -- title:

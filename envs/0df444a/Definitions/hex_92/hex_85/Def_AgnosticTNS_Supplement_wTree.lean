@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_85.Def_AgnosticTNS_Supplement_wTree
 -- name    : AgnosticTNS_Supplement_wTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:39:39.678575+00:00
 -- url     : https://prove2.me/theorems/928532b6-fcfb-4877-aa8a-b4d8664cb278
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_3d.Thm_GlobalTheory_CoefPsi_exists_equiv_cast
 -- name    : GlobalTheory.CoefPsi.exists_equiv_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:46:54.696631+00:00
 -- url     : https://prove2.me/theorems/7a3d8e87-6151-56af-911c-8ae007349981

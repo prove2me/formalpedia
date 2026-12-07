@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_ad.Def_CubicProductLB_Supplement_signCubeP
 -- name    : CubicProductLB_Supplement_signCubeP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:35:08.028891+00:00
 -- url     : https://prove2.me/theorems/2eadb897-0ac1-431d-8280-3829a6838df8
 -- title:

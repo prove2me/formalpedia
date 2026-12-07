@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_8a.Def_MaxEntSampling_feasD
 -- name    : MaxEntSampling_feasD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:56.755238+00:00
 -- url     : https://prove2.me/theorems/0b8a9b35-063d-4ac2-9f8d-b78eea713a89
 -- title:

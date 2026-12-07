@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_74.Thm_GlobalTheory_KBridgeConv_ofFinT_mem_latHat
 -- name    : GlobalTheory.KBridgeConv.ofFinT_mem_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:36:02.908955+00:00
 -- url     : https://prove2.me/theorems/d0749caf-5741-5ad7-bbb3-81d93d9822fe

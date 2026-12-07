@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_10.Thm_GlobalTheory_CompanionTheory_SplitSwap_twist_eq_FF
 -- name    : GlobalTheory.CompanionTheory.SplitSwap.twist_eq_FF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:56.880497+00:00
 -- url     : https://prove2.me/theorems/68105781-d759-555d-b8b5-fedb87c55a6a

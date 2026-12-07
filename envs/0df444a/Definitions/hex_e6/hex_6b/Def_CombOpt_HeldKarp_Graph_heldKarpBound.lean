@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_6b.Def_CombOpt_HeldKarp_Graph_heldKarpBound
 -- name    : CombOpt_HeldKarp_Graph_heldKarpBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:36.46808+00:00
 -- url     : https://prove2.me/theorems/e66bbe9f-5963-490b-ad79-cd44a04c9d80
 -- title:

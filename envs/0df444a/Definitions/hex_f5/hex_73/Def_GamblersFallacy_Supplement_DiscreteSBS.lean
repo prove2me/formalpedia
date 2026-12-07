@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_73.Def_GamblersFallacy_Supplement_DiscreteSBS
 -- name    : GamblersFallacy_Supplement_DiscreteSBS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:14:50.320678+00:00
 -- url     : https://prove2.me/theorems/f573f905-604f-5f32-b4a7-e6ebfefcb981
 -- title:

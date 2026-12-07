@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_69.Def_RQCMoments_Supplement_blockProb
 -- name    : RQCMoments_Supplement_blockProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:48:00.138034+00:00
 -- url     : https://prove2.me/theorems/b2693c59-2adb-497e-9629-6383cda7fb47
 -- title:

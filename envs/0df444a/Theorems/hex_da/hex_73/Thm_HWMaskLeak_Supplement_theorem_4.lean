@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_73.Thm_HWMaskLeak_Supplement_theorem_4
 -- name    : HWMaskLeak.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:02:13.618201+00:00
 -- url     : https://prove2.me/theorems/da73e203-a882-4c0f-97a8-0f02ff47590b
 -- title:

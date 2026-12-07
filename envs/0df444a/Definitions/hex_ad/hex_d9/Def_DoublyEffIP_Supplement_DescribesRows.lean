@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_d9.Def_DoublyEffIP_Supplement_DescribesRows
 -- name    : DoublyEffIP_Supplement_DescribesRows
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:36:01.455039+00:00
 -- url     : https://prove2.me/theorems/add92454-f1c8-4f4d-84e5-09fb6c2fccdb
 -- title:

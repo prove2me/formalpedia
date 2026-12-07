@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_32.Thm_AltRegret_theorem_1
 -- name    : AltRegret.theorem_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:06:14.778203+00:00
 -- url     : https://prove2.me/theorems/4132ffe5-8654-472d-99da-9f9dd230a1fe
 -- title:

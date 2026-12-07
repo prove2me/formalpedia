@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_c6.Thm_ARTreeCover_Supplement_theorem_16
 -- name    : ARTreeCover.Supplement.theorem_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:05:59.998901+00:00
 -- url     : https://prove2.me/theorems/2dc6bec9-5d8d-4689-9e57-b2d55e2a10c7
 -- title:

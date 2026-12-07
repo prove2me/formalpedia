@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_b5.Thm_GlobalTheory_CircleDop_hasDerivAt_line
 -- name    : GlobalTheory.CircleDop.hasDerivAt_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:09.445524+00:00
 -- url     : https://prove2.me/theorems/cfb5cecd-39a1-5116-b6c5-35887eb9abda

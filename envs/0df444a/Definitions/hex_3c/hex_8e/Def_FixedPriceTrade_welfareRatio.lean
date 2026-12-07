@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_8e.Def_FixedPriceTrade_welfareRatio
 -- name    : FixedPriceTrade_welfareRatio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:52.297767+00:00
 -- url     : https://prove2.me/theorems/3c8ef0f4-3b4b-4108-8bfa-5635ecb0b849
 -- title:

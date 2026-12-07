@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_ed.Def_QuantumHMMR_stabilizerLabels
 -- name    : QuantumHMMR_stabilizerLabels
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:39.582339+00:00
 -- url     : https://prove2.me/theorems/47ed5187-3e95-41ff-b3d6-252c5495c4ef
 -- title:

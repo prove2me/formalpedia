@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_d0.Thm_QMAvsQCIP_theorem_7
 -- name    : QMAvsQCIP.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:53:26.349436+00:00
 -- url     : https://prove2.me/theorems/3dd0778f-f688-4a21-99f1-4fd9908601a0
 -- title:

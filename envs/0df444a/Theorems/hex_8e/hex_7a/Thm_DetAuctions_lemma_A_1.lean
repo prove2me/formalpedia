@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_7a.Thm_DetAuctions_lemma_A_1
 -- name    : DetAuctions.lemma_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:56.370898+00:00
 -- url     : https://prove2.me/theorems/8e7a0a6a-2432-4f68-842d-d6319f12a34f
 -- title:

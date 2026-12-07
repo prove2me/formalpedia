@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_9b.Thm_GlobalTheory_ArchRec_PairOfTens_exists_both
 -- name    : GlobalTheory.ArchRec.PairOfTens.exists_both
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:28:10.489642+00:00
 -- url     : https://prove2.me/theorems/389b945a-332f-51d9-99bc-60eff8b96be7

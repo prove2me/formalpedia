@@ -1,0 +1,47 @@
+-- Prove2me | Definitions.hex_62.hex_90.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_RowsBAndLocalLifts
+-- name    : Development_AbelianVarietyTheory_Proofs_SatakeParameters_RowsBAndLocalLifts
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-06T23:01:38.46331+00:00
+-- url     : https://prove2.me/theorems/62901702-f556-52a6-9ea6-3b1c3af3522e
+-- title:
+--   Rows BAnd Local Lifts
+-- statement:
+--   Definitions and structural lemmas for Rows BAnd Local Lifts, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/SatakeParameters/RowsBAndLocalLifts.lean
+
+import Mathlib
+import Definitions.hex_30.hex_10.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_ThetaMod
+import Definitions.hex_aa.hex_46.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_GoodIdempotentFixesOfOnlySeriesOfLabelActs
+import Definitions.hex_b9.hex_37.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_SplitThetaCorrespondenceOfLocalPairings
+import Definitions.hex_d8.hex_5a.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ImportsBisAlt
+import Definitions.hex_18.hex_a4.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsIrreducibleTwist
+import Definitions.hex_b9.hex_14.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_RowSizeOfUnitarySphericalComponent
+import Definitions.hex_71.hex_31.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_SplitBCOfGalIso
+import Definitions.hex_24.hex_74.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaOneGenusOne
+import Definitions.hex_dd.hex_8f.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_UnitarySphericalComponentOfReading
+import Definitions.hex_95.hex_e5.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_Adm4OfRowsAStatement
+import Definitions.hex_5e.hex_80.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_AwayRepIsoLoc
+import Definitions.hex_25.hex_57.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_PairReadingOfJoinStatement
+import Definitions.hex_fc.hex_04.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsTrueReadingWithLawsStatement
+import Definitions.hex_cf.hex_41.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_LocalRepOfReadingLawsStatement
+import Definitions.hex_82.hex_bd.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsSplitPlaceEq
+import Definitions.hex_94.hex_9d.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_TypeOrthogonalityOfFormStatement
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+import Theorems.hex_fa.hex_0f.Thm_P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.N Formalism.ConjugateSelfDual ReciprocityTheory.Gal ReciprocityTheory.Aut Formalism.AUTREP Formalism.L2 Formalism.L2.Host Formalism.L2.NT NumberField IsDedekindDomain Polynomial GlobalTheory.HeightCounting GlobalTheory.RowTie GlobalTheory.SplitRead GlobalTheory.NPin
+attribute [local instance] GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField
+namespace GlobalTheory.RowsBClosing
+end GlobalTheory.RowsBClosing
+
+

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_88.Def_VDCyclePack_encWNat
 -- name    : VDCyclePack_encWNat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:43.487165+00:00
 -- url     : https://prove2.me/theorems/01889ba4-d0b9-4801-a61f-d0eab43d6c89
 -- title:

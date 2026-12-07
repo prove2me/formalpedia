@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_f4.Def_LZ78Rank_Strings
 -- name    : LZ78Rank_Strings
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:44:37.545206+00:00
 -- url     : https://prove2.me/theorems/bdf4feb9-0d6c-4727-b685-fff16fed6887
 -- title:

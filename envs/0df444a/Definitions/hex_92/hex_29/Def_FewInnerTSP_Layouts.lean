@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_29.Def_FewInnerTSP_Layouts
 -- name    : FewInnerTSP_Layouts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:31:36.616348+00:00
 -- url     : https://prove2.me/theorems/9229e845-237f-4ea2-b9f5-07f7f1af9953
 -- title:

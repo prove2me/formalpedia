@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_b2.Def_ReusableMatching_availableInSubperiod
 -- name    : ReusableMatching_availableInSubperiod
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:33:24.158177+00:00
 -- url     : https://prove2.me/theorems/f3b2469f-37b7-4bfd-9442-80faa78bd21b
 -- title:

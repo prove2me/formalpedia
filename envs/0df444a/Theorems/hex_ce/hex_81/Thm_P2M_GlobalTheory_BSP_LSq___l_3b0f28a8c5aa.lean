@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_81.Thm_P2M_GlobalTheory_BSP_LSq___l_3b0f28a8c5aa
 -- name    : P2M_GlobalTheory_BSP_LSq___l_3b0f28a8c5aa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:58.1402+00:00
 -- url     : https://prove2.me/theorems/ce81e813-8ee8-5a40-8e26-8c9ad34d5d75

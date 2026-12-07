@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_0e.Def_GenSort_k0
 -- name    : GenSort_k0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:24:00.687864+00:00
 -- url     : https://prove2.me/theorems/980e9d5f-db4c-4664-9555-8b97ffe1d2e8
 -- title:

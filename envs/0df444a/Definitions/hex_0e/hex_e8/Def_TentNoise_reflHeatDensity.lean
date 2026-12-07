@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_e8.Def_TentNoise_reflHeatDensity
 -- name    : TentNoise_reflHeatDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:40:03.970206+00:00
 -- url     : https://prove2.me/theorems/0ee88b26-4891-474d-953b-ccf0527f56e8
 -- title:

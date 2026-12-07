@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_c3.Thm_L22EigEst_lemma_4_14
 -- name    : L22EigEst.lemma_4_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:21:07.008633+00:00
 -- url     : https://prove2.me/theorems/2ac3fade-c340-4639-b9c1-d20af34027d3
 -- title:

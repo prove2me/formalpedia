@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_da.Def_MNLStability_expX
 -- name    : MNLStability_expX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:53.923124+00:00
 -- url     : https://prove2.me/theorems/3bdace29-bdcf-474c-b685-213ff31e0261
 -- title:

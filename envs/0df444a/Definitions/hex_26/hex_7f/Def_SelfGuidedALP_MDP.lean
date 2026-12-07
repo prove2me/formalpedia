@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_7f.Def_SelfGuidedALP_MDP
 -- name    : SelfGuidedALP_MDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:41.249317+00:00
 -- url     : https://prove2.me/theorems/267f4091-397f-4b60-92fa-444ed3d4999c
 -- title:

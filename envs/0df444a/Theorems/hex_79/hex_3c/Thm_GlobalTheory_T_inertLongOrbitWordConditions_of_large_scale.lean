@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_3c.Thm_GlobalTheory_T_inertLongOrbitWordConditions_of_large_scale
 -- name    : GlobalTheory.T.inertLongOrbitWordConditions_of_large_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:11:32.146312+00:00
 -- url     : https://prove2.me/theorems/793c9c78-a8e4-5f8a-9626-71494faeaa42

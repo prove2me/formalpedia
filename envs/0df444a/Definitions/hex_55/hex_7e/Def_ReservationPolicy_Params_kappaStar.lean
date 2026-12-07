@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_7e.Def_ReservationPolicy_Params_kappaStar
 -- name    : ReservationPolicy_Params_kappaStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:57.071995+00:00
 -- url     : https://prove2.me/theorems/557e1362-58eb-467c-86db-063be071ffbf
 -- title:

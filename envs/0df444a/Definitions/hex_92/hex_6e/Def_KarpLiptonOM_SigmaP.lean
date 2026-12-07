@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_6e.Def_KarpLiptonOM_SigmaP
 -- name    : KarpLiptonOM_SigmaP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:17.714833+00:00
 -- url     : https://prove2.me/theorems/926e7975-1675-4da4-8039-7ba5cd20ba9b
 -- title:

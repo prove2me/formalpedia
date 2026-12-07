@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_66.Def_GraphNNSphere_cap
 -- name    : GraphNNSphere_cap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:18.103485+00:00
 -- url     : https://prove2.me/theorems/c9665793-095d-4485-94e6-7cad26159eab
 -- title:

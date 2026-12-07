@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_07.Def_ReplicableOL_Vterm
 -- name    : ReplicableOL_Vterm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:49:23.945195+00:00
 -- url     : https://prove2.me/theorems/9407ab2c-0907-4b71-8345-c45affcfad69
 -- title:

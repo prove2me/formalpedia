@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_2b.Thm_GyoriLovasz_theorem_2
 -- name    : GyoriLovasz.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:10.068834+00:00
 -- url     : https://prove2.me/theorems/f82bae44-3ad1-4f26-a06c-84ba6ff501d6
 -- title:

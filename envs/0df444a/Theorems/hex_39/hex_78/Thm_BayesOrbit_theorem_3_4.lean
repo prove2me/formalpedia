@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_78.Thm_BayesOrbit_theorem_3_4
 -- name    : BayesOrbit.theorem_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:16.283092+00:00
 -- url     : https://prove2.me/theorems/39788c42-a554-4883-9d72-d2c1ac617bdb
 -- title:

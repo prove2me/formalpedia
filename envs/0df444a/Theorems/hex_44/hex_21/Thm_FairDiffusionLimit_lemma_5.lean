@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_21.Thm_FairDiffusionLimit_lemma_5
 -- name    : FairDiffusionLimit.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:29:17.092576+00:00
 -- url     : https://prove2.me/theorems/4421621b-2d80-478b-a8c4-7f7e700094a1
 -- title:

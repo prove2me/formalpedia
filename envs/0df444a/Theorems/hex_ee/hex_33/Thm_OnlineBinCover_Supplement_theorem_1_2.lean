@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_33.Thm_OnlineBinCover_Supplement_theorem_1_2
 -- name    : OnlineBinCover.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:04:07.221626+00:00
 -- url     : https://prove2.me/theorems/ee33dda3-1bf2-441e-a2c2-fc98bcb3ec3b
 -- title:

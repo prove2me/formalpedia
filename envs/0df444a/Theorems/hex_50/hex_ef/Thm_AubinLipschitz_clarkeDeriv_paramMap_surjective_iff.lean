@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_ef.Thm_AubinLipschitz_clarkeDeriv_paramMap_surjective_iff
 -- name    : AubinLipschitz.clarkeDeriv_paramMap_surjective_iff
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:50.443821+00:00
 -- url     : https://prove2.me/theorems/50ef2c6e-0c84-4e36-abd5-22dfff96a5d4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_72.Thm_GlobalTheory_Mem_R3_GoodSetExists_exists_goodSet_Ks
 -- name    : GlobalTheory.Mem.R3.GoodSetExists.exists_goodSet_Ks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:02:40.945935+00:00
 -- url     : https://prove2.me/theorems/6e72fe88-660b-5a16-8ab0-1fe1b4914f0e

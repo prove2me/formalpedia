@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_bd.Def_PDSEquiv_Thin
 -- name    : PDSEquiv_Thin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:01:40.421211+00:00
 -- url     : https://prove2.me/theorems/93bd5430-57d0-49c3-9066-a1cea8e16d23
 -- title:

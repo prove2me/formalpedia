@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_9f.Thm_UpperTheory_V_Ws_Po_ambScale
 -- name    : UpperTheory.V.Ws.Po.ambScale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:48.590362+00:00
 -- url     : https://prove2.me/theorems/059f6f39-65a5-576d-9e7a-51eaf1611804

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_37.Thm_GlobalTheory_SplitPlaceExists_exists_isSplitAt
 -- name    : GlobalTheory.SplitPlaceExists.exists_isSplitAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:20.621996+00:00
 -- url     : https://prove2.me/theorems/92376fb6-3e2d-5ec5-ba51-c1c9e1ef20d7

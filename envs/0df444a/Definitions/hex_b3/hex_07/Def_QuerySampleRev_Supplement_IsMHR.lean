@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_07.Def_QuerySampleRev_Supplement_IsMHR
 -- name    : QuerySampleRev_Supplement_IsMHR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:16:57.563338+00:00
 -- url     : https://prove2.me/theorems/b307dd1f-16b9-40a9-b2dd-a5c935ae608c
 -- title:

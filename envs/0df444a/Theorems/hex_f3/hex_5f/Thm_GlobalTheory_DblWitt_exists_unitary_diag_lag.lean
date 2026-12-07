@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_5f.Thm_GlobalTheory_DblWitt_exists_unitary_diag_lag
 -- name    : GlobalTheory.DblWitt.exists_unitary_diag_lag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:55.789897+00:00
 -- url     : https://prove2.me/theorems/f35f7e3e-54f7-50ae-9f84-3cff0c85d1d9

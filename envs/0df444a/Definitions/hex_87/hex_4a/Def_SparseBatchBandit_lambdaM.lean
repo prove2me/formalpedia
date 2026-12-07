@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_4a.Def_SparseBatchBandit_lambdaM
 -- name    : SparseBatchBandit_lambdaM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:29:57.608796+00:00
 -- url     : https://prove2.me/theorems/874a7f3c-7421-4116-b53f-6152a2881d24
 -- title:

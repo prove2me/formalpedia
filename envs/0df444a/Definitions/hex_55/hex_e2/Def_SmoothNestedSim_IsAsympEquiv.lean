@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_e2.Def_SmoothNestedSim_IsAsympEquiv
 -- name    : SmoothNestedSim_IsAsympEquiv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:16.636679+00:00
 -- url     : https://prove2.me/theorems/55e26fc0-0895-41c5-b027-bd76d42cbdaa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_74.Thm_GrothendieckLB_lemma_10_2
 -- name    : GrothendieckLB.lemma_10_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:53:27.916518+00:00
 -- url     : https://prove2.me/theorems/4d748ab9-88e8-46e1-a662-6d457c243c99
 -- title:

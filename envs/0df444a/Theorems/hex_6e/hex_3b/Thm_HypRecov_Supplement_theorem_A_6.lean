@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_3b.Thm_HypRecov_Supplement_theorem_A_6
 -- name    : HypRecov.Supplement.theorem_A_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:31:15.751105+00:00
 -- url     : https://prove2.me/theorems/6e3b1b33-7b57-4458-a0ec-486eea627fba
 -- title:

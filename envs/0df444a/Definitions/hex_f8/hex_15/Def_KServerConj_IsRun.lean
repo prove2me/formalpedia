@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_15.Def_KServerConj_IsRun
 -- name    : KServerConj_IsRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:36.300645+00:00
 -- url     : https://prove2.me/theorems/f8156490-ca0a-41d8-b946-c5c4488218fc
 -- title:

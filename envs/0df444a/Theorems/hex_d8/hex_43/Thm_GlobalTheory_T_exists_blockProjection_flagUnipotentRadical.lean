@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_43.Thm_GlobalTheory_T_exists_blockProjection_flagUnipotentRadical
 -- name    : GlobalTheory.T.exists_blockProjection_flagUnipotentRadical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:43:11.057547+00:00
 -- url     : https://prove2.me/theorems/d843ac3e-0f35-588b-a250-c1302dce91f7

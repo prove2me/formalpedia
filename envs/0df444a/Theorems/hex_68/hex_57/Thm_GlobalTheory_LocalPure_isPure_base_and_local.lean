@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_57.Thm_GlobalTheory_LocalPure_isPure_base_and_local
 -- name    : GlobalTheory.LocalPure.isPure_base_and_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:43.384722+00:00
 -- url     : https://prove2.me/theorems/68575bd2-680b-5f94-a938-1818e26e8aed

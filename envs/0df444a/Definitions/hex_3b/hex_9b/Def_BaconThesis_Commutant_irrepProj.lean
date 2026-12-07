@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_9b.Def_BaconThesis_Commutant_irrepProj
 -- name    : BaconThesis_Commutant_irrepProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:37:29.942979+00:00
 -- url     : https://prove2.me/theorems/3b9b269c-4f8e-440f-ba59-7d723821add4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_cb.Thm_GlobalTheory_Core_Rk_Exh_Model_gap_of_form
 -- name    : GlobalTheory.Core.Rk.Exh.Model.gap_of_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:15.302379+00:00
 -- url     : https://prove2.me/theorems/accbf77f-b4d9-51ba-a9dc-4702da2b0b92

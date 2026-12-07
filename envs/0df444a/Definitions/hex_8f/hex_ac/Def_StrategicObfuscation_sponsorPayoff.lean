@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_ac.Def_StrategicObfuscation_sponsorPayoff
 -- name    : StrategicObfuscation_sponsorPayoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:01.973008+00:00
 -- url     : https://prove2.me/theorems/8fac4eb2-3935-44d4-9af4-0a583d478eb0
 -- title:

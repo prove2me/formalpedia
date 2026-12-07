@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_de.Def_MCPoise_JunctionLPFeasible
 -- name    : MCPoise_JunctionLPFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:27:00.962119+00:00
 -- url     : https://prove2.me/theorems/edde0f15-0c73-49f9-b89e-794d50d298b6
 -- title:

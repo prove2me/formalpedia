@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_fe.Def_FlexRigidity_recordOf
 -- name    : FlexRigidity_recordOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:20:18.71576+00:00
 -- url     : https://prove2.me/theorems/a0fe9a3c-7291-46ff-8884-6a91609bdf09
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_a9.Thm_GlobalTheory_RealMeasOne_infMat_toInf
 -- name    : GlobalTheory.RealMeasOne.infMat_toInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:13:02.918484+00:00
 -- url     : https://prove2.me/theorems/3ca9456f-fcea-5230-ab90-6de446858caa

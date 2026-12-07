@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_24.Def_ImpatientMatching_Value
 -- name    : ImpatientMatching_Value
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:48.245243+00:00
 -- url     : https://prove2.me/theorems/d3246a93-7bd1-47d3-bdc6-988095095582
 -- title:

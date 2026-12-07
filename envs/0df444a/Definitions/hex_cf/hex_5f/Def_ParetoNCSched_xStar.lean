@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_5f.Def_ParetoNCSched_xStar
 -- name    : ParetoNCSched_xStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:38.693797+00:00
 -- url     : https://prove2.me/theorems/cf5fbfc0-a6ba-4b35-9513-ceb39b9d2ca3
 -- title:

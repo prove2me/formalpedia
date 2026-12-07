@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_17.Def_OnlineColoringKYY_Supplement_dLevel
 -- name    : OnlineColoringKYY_Supplement_dLevel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:08:34.138228+00:00
 -- url     : https://prove2.me/theorems/fc17124b-16a5-40ac-bdad-81675639e8e5
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_59.Thm_GlobalTheory_TwPartStab_kStabL_twPart
 -- name    : GlobalTheory.TwPartStab.kStabL_twPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:22:21.79399+00:00
 -- url     : https://prove2.me/theorems/4659b621-92d0-5351-b460-925ed440d928

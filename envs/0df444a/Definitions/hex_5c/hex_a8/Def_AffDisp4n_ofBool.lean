@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_a8.Def_AffDisp4n_ofBool
 -- name    : AffDisp4n_ofBool
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:30.681722+00:00
 -- url     : https://prove2.me/theorems/5ca8cf17-8387-4392-9ba5-4ba3baad2875
 -- title:

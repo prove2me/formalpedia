@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_ea.Def_FourierRankQLB_Supplement_symPart
 -- name    : FourierRankQLB_Supplement_symPart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:13:38.334199+00:00
 -- url     : https://prove2.me/theorems/d4ea1370-9d5e-42de-af33-bca763889cc2
 -- title:

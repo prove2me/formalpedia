@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_90.Def_LCPlanarSteiner_ArrivesBy
 -- name    : LCPlanarSteiner_ArrivesBy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:36.738415+00:00
 -- url     : https://prove2.me/theorems/d79093dc-d39e-4048-9975-0ecdaa2d8f62
 -- title:

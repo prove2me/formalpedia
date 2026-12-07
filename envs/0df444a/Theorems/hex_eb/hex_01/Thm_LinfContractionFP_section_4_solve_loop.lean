@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_01.Thm_LinfContractionFP_section_4_solve_loop
 -- name    : LinfContractionFP.section_4_solve_loop
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:15:50.226194+00:00
 -- url     : https://prove2.me/theorems/eb014c4b-2378-4f12-8018-ec8721444d4c
 -- title:

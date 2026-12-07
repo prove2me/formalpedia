@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_3d.Thm_OnlineBeckFiala_A_derivatives
 -- name    : OnlineBeckFiala.A_derivatives
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:42.525268+00:00
 -- url     : https://prove2.me/theorems/a93d0cdd-4d8c-4bed-a62a-dd6937e9dec8
 -- title:

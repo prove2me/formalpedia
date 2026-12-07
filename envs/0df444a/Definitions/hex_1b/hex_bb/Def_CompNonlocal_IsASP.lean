@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_bb.Def_CompNonlocal_IsASP
 -- name    : CompNonlocal_IsASP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:48:14.186205+00:00
 -- url     : https://prove2.me/theorems/1bbb8065-c846-4442-a60f-9b7750afb6ac
 -- title:

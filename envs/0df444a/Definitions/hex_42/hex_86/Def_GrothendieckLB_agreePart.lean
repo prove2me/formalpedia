@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_86.Def_GrothendieckLB_agreePart
 -- name    : GrothendieckLB_agreePart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:30.128099+00:00
 -- url     : https://prove2.me/theorems/4286f7d5-b12c-4d67-a491-f20c21e748a6
 -- title:

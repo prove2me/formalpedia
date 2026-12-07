@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_5b.Thm_ZeroOneExpansion_fact_5
 -- name    : ZeroOneExpansion.fact_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:21:16.37464+00:00
 -- url     : https://prove2.me/theorems/135be57e-ee6b-4ada-ad2f-c77a92275179
 -- title:

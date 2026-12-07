@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_e5.Thm_HMajConsensus_theorem_5_14_voter_coupling
 -- name    : HMajConsensus.theorem_5_14_voter_coupling
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:51.613104+00:00
 -- url     : https://prove2.me/theorems/a3e53db4-2506-4e49-bafb-b4f4ec77c4af
 -- title:

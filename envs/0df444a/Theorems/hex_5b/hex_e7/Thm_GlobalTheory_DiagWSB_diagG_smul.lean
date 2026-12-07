@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_e7.Thm_GlobalTheory_DiagWSB_diagG_smul
 -- name    : GlobalTheory.DiagWSB.diagG_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:19.880558+00:00
 -- url     : https://prove2.me/theorems/5be7d793-2fdb-5957-9414-ff4a41c72c59

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_fc.Def_PunctSketch_OutInput
 -- name    : PunctSketch_OutInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:51.764189+00:00
 -- url     : https://prove2.me/theorems/e0fce970-f86e-4b6b-a313-281e01992993
 -- title:

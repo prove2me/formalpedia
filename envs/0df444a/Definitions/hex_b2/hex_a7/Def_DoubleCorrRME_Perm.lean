@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_a7.Def_DoubleCorrRME_Perm
 -- name    : DoubleCorrRME_Perm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:08.235322+00:00
 -- url     : https://prove2.me/theorems/b2a72dcc-b97c-442d-923d-175d484bedf5
 -- title:

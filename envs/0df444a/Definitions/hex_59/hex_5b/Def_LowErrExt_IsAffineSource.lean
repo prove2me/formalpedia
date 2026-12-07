@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_5b.Def_LowErrExt_IsAffineSource
 -- name    : LowErrExt_IsAffineSource
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:23.720698+00:00
 -- url     : https://prove2.me/theorems/595b3517-1b15-4419-9280-bd050b4cb91b
 -- title:

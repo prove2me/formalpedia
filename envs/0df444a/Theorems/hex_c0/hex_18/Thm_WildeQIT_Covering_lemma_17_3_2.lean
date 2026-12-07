@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_18.Thm_WildeQIT_Covering_lemma_17_3_2
 -- name    : WildeQIT.Covering.lemma_17_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:13.733867+00:00
 -- url     : https://prove2.me/theorems/c018aea9-3b3c-4076-b0bb-75fe522550f2
 -- title:

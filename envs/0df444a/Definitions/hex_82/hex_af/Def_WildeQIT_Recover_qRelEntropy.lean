@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_af.Def_WildeQIT_Recover_qRelEntropy
 -- name    : WildeQIT_Recover_qRelEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:21:07.740865+00:00
 -- url     : https://prove2.me/theorems/82af282f-aa36-4669-a1b7-81c53e39e6bf
 -- title:

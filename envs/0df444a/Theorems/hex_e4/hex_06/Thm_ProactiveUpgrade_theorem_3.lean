@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_06.Thm_ProactiveUpgrade_theorem_3
 -- name    : ProactiveUpgrade.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:00.65187+00:00
 -- url     : https://prove2.me/theorems/e406ca92-1057-4cd7-8e3d-cdb5b33acd85
 -- title:

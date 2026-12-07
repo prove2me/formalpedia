@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_66.Thm_SchrodingerLinePhase_GlobalTheory_CompanionTheory_SchrLine_phase_line
 -- name    : SchrodingerLinePhase.GlobalTheory.CompanionTheory.SchrLine.phase_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:42.423258+00:00
 -- url     : https://prove2.me/theorems/cb6621cb-d8b4-50f8-9857-ed40cca777df

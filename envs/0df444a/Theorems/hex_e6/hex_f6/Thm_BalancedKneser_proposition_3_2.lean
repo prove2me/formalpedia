@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_f6.Thm_BalancedKneser_proposition_3_2
 -- name    : BalancedKneser.proposition_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:20.5458+00:00
 -- url     : https://prove2.me/theorems/e6f65845-fb3f-4e59-84b1-020c7004dea5
 -- title:

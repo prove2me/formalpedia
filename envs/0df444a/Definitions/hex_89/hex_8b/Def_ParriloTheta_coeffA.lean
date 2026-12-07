@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_8b.Def_ParriloTheta_coeffA
 -- name    : ParriloTheta_coeffA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:20.660928+00:00
 -- url     : https://prove2.me/theorems/898b5fb4-97c2-41b5-b3c7-31cb90429aa8
 -- title:

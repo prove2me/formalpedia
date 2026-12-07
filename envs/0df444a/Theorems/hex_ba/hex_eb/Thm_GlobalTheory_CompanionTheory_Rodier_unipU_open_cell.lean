@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_eb.Thm_GlobalTheory_CompanionTheory_Rodier_unipU_open_cell
 -- name    : GlobalTheory.CompanionTheory.Rodier.unipU_open_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:48:52.620256+00:00
 -- url     : https://prove2.me/theorems/baeb45de-5638-5b86-bd9a-a7e402dbc706

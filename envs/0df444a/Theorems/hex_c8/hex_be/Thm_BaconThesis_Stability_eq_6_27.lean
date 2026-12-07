@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_be.Thm_BaconThesis_Stability_eq_6_27
 -- name    : BaconThesis.Stability.eq_6_27
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:00:04.253277+00:00
 -- url     : https://prove2.me/theorems/c8bee6a0-1b57-40bf-8a15-32f848768042
 -- title:

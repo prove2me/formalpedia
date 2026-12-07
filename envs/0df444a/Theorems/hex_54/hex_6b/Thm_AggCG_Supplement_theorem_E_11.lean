@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_6b.Thm_AggCG_Supplement_theorem_E_11
 -- name    : AggCG.Supplement.theorem_E_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:30:52.054788+00:00
 -- url     : https://prove2.me/theorems/546ba085-e7ff-4867-b7d7-0900205f4a74
 -- title:

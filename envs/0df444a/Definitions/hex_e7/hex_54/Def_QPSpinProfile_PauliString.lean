@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_54.Def_QPSpinProfile_PauliString
 -- name    : QPSpinProfile_PauliString
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:25:18.836192+00:00
 -- url     : https://prove2.me/theorems/e754712b-fe3d-4a3d-9c80-146e836ff14d
 -- title:

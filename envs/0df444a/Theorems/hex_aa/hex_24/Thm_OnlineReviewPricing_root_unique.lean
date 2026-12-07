@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_24.Thm_OnlineReviewPricing_root_unique
 -- name    : OnlineReviewPricing.root_unique
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:40.987991+00:00
 -- url     : https://prove2.me/theorems/aa2468a3-8b7d-4d3d-b274-5f93a939c74d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_31.Thm_StochAutoreg_classF_e2e_unbounded
 -- name    : StochAutoreg.classF_e2e_unbounded
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:28:09.403214+00:00
 -- url     : https://prove2.me/theorems/89311acd-749b-4d5b-8b01-f74db7344d4b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_32.Thm_GlobalTheory_MtRead_WtEmb_psi_rhoVr
 -- name    : GlobalTheory.MtRead.WtEmb.psi_rhoVr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:28:07.454013+00:00
 -- url     : https://prove2.me/theorems/7f325fe0-1629-5171-bc85-37ecf8ac9bd8

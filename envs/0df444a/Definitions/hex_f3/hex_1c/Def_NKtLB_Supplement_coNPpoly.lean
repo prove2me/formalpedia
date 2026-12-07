@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_1c.Def_NKtLB_Supplement_coNPpoly
 -- name    : NKtLB_Supplement_coNPpoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:32:18.765684+00:00
 -- url     : https://prove2.me/theorems/f31c9311-9120-41f0-8326-b58cf3cb64e1
 -- title:

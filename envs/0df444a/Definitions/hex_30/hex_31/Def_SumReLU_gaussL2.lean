@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_31.Def_SumReLU_gaussL2
 -- name    : SumReLU_gaussL2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:25:21.400967+00:00
 -- url     : https://prove2.me/theorems/3031dd8f-ec67-4389-a5ef-085e538e47a5
 -- title:

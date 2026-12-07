@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_e7.Thm_IntroDelayAMDP_lemma_D_2
 -- name    : IntroDelayAMDP.lemma_D_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:48.541876+00:00
 -- url     : https://prove2.me/theorems/1de7333f-c561-4df1-bb7b-a7b6cf73bcd5
 -- title:

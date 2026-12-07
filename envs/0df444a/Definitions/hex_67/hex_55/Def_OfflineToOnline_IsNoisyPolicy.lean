@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_55.Def_OfflineToOnline_IsNoisyPolicy
 -- name    : OfflineToOnline_IsNoisyPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:21.385689+00:00
 -- url     : https://prove2.me/theorems/67553581-c89e-420b-9637-c205d918da41
 -- title:

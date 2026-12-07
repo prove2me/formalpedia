@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_bc.Thm_FermionModewise_annihilator_of_fcm
 -- name    : FermionModewise.annihilator_of_fcm
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:06.89859+00:00
 -- url     : https://prove2.me/theorems/23bc27f6-8be7-4633-9fd7-ecdac2406f62
 -- title:

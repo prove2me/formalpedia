@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_32.Thm_GlobalTheory_ThK_PlaneCo_isoB_planeT
 -- name    : GlobalTheory.ThK.PlaneCo.isoB_planeT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:53.738977+00:00
 -- url     : https://prove2.me/theorems/cc32e44e-41a9-5039-bee2-d657c09058a7

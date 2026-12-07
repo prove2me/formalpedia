@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_f7.Thm_HWMaskLeak_corollary_4
 -- name    : HWMaskLeak.corollary_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:34:30.132431+00:00
 -- url     : https://prove2.me/theorems/43f7eea5-67bc-4bd3-8491-572fc7df0abc
 -- title:

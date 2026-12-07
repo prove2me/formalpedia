@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_c2.Def_KarpLiptonOM_ONP2
 -- name    : KarpLiptonOM_ONP2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:56.860009+00:00
 -- url     : https://prove2.me/theorems/bfc2ec25-a3f9-474a-9246-220aab11100b
 -- title:

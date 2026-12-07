@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_97.Def_GoodQLTC_dualCode
 -- name    : GoodQLTC_dualCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:41:14.47482+00:00
 -- url     : https://prove2.me/theorems/f39702f0-5585-410c-b6bf-3131b9aca684
 -- title:

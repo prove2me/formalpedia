@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_1a.Def_ReviewProvision_secondPeriodPayoff
 -- name    : ReviewProvision_secondPeriodPayoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:51:27.328221+00:00
 -- url     : https://prove2.me/theorems/951a91f8-0aa3-456b-8060-c59a8d9dd2e6
 -- title:

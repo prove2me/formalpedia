@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_31.Thm_GlobalTheory_HkIntegral_exists_frBor_unit
 -- name    : GlobalTheory.HkIntegral.exists_frBor_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:17.497822+00:00
 -- url     : https://prove2.me/theorems/02318be1-2282-5036-b145-5b11905329d0

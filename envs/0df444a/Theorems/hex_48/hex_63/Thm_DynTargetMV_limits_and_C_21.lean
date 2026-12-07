@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_63.Thm_DynTargetMV_limits_and_C_21
 -- name    : DynTargetMV.limits_and_C_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:42:30.907068+00:00
 -- url     : https://prove2.me/theorems/4863e7e2-8c7c-4d7c-8a76-a35c427791f1
 -- title:

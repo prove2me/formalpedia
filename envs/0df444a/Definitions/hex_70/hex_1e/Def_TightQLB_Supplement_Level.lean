@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_1e.Def_TightQLB_Supplement_Level
 -- name    : TightQLB_Supplement_Level
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:19:14.974797+00:00
 -- url     : https://prove2.me/theorems/701e3ee6-200b-413e-8501-5273bf865548
 -- title:

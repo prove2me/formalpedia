@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_25.Def_MaskingHardness_lossObjective
 -- name    : MaskingHardness_lossObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:50:15.478317+00:00
 -- url     : https://prove2.me/theorems/d525b781-bd09-485f-9d42-93ed7ac4cf77
 -- title:

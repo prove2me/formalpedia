@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_33.Def_ContinualCounting_prefixSum
 -- name    : ContinualCounting_prefixSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:40:59.126195+00:00
 -- url     : https://prove2.me/theorems/24333e5a-128b-4949-b72d-0baaf96ddf40
 -- title:

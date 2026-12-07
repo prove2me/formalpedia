@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_93.Def_MatrixLeeSidford_Supplement_statMat
 -- name    : MatrixLeeSidford_Supplement_statMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T15:12:39.293254+00:00
 -- url     : https://prove2.me/theorems/9893ec3a-dbcf-4904-b3aa-228514efb70a
 -- title:

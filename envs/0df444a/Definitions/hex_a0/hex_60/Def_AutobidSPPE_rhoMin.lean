@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_60.Def_AutobidSPPE_rhoMin
 -- name    : AutobidSPPE_rhoMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:56:53.655826+00:00
 -- url     : https://prove2.me/theorems/a06022b6-8f33-42c3-84a9-f99fa301714b
 -- title:

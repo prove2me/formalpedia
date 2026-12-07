@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_f5.Def_FreeSpencer_covMap
 -- name    : FreeSpencer_covMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:59.022202+00:00
 -- url     : https://prove2.me/theorems/35f5389c-f9e6-4b99-8926-24543bb438fb
 -- title:

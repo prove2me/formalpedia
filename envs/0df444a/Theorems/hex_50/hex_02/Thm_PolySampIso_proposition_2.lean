@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_02.Thm_PolySampIso_proposition_2
 -- name    : PolySampIso.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:26.891114+00:00
 -- url     : https://prove2.me/theorems/5002c192-05bf-4812-b65e-fc58d5dc6933
 -- title:

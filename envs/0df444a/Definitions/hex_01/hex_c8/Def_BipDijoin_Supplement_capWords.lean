@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_c8.Def_BipDijoin_Supplement_capWords
 -- name    : BipDijoin_Supplement_capWords
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:50:38.714844+00:00
 -- url     : https://prove2.me/theorems/01c88a96-8612-4e98-8e45-3471260af5eb
 -- title:

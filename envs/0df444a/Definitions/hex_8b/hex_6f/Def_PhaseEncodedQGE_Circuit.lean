@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_6f.Def_PhaseEncodedQGE_Circuit
 -- name    : PhaseEncodedQGE_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:48:42.995102+00:00
 -- url     : https://prove2.me/theorems/8b6fbbcc-9eab-4037-8657-9b092df816f7
 -- title:

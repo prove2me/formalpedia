@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_17.Thm_GlobalTheory_TransferHyp_stab_finComp_iff
 -- name    : GlobalTheory.TransferHyp.stab_finComp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:13:13.859699+00:00
 -- url     : https://prove2.me/theorems/7917db44-f65f-5fb5-8f11-2df0a1d7247f

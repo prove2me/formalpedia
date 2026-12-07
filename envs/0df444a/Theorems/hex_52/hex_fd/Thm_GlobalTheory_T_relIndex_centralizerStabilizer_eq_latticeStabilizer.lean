@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_fd.Thm_GlobalTheory_T_relIndex_centralizerStabilizer_eq_latticeStabilizer
 -- name    : GlobalTheory.T.relIndex_centralizerStabilizer_eq_latticeStabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:10.828853+00:00
 -- url     : https://prove2.me/theorems/52fd3a68-e312-5d65-ac36-84fcb34e9e31

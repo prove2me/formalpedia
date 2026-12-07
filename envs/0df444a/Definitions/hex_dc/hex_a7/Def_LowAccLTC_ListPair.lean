@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_a7.Def_LowAccLTC_ListPair
 -- name    : LowAccLTC_ListPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:35.089622+00:00
 -- url     : https://prove2.me/theorems/dca7866c-6dd1-413e-b5d8-0b00478ec7c4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_82.Thm_GlobalTheory_Amp_SchurNorm_lintegral_hsNormSq_ampJ_le
 -- name    : GlobalTheory.Amp.SchurNorm.lintegral_hsNormSq_ampJ_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:28:59.221+00:00
 -- url     : https://prove2.me/theorems/f5821ccb-dd54-54b1-90ba-b706c6ad3e78

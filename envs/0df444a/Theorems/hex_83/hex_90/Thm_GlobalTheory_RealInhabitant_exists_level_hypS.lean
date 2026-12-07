@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_90.Thm_GlobalTheory_RealInhabitant_exists_level_hypS
 -- name    : GlobalTheory.RealInhabitant.exists_level_hypS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:00:56.254132+00:00
 -- url     : https://prove2.me/theorems/83908b80-5d82-5d45-b732-44e8465bd1c9

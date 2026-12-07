@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_3d.Def_SplayDynOpt_cpg
 -- name    : SplayDynOpt_cpg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:56:44.469494+00:00
 -- url     : https://prove2.me/theorems/973d8557-8baf-43a3-aadc-1bfbb165e620
 -- title:

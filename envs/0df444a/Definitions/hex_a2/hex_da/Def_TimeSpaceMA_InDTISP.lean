@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_da.Def_TimeSpaceMA_InDTISP
 -- name    : TimeSpaceMA_InDTISP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:52.207949+00:00
 -- url     : https://prove2.me/theorems/a2dab8b8-638a-49e2-8513-bc2122ef45d7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_7b.Def_ProcessingNetworks_MArP_jumpCount
 -- name    : ProcessingNetworks_MArP_jumpCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:28.87571+00:00
 -- url     : https://prove2.me/theorems/817be46c-53a5-4504-9f9c-1dc41f100485
 -- title:

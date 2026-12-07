@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_7b.Thm_CombOpt_MatroidPolytope_greedy_charVec_isRankLPOptimal
 -- name    : CombOpt.MatroidPolytope.greedy_charVec_isRankLPOptimal
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:33.751689+00:00
 -- url     : https://prove2.me/theorems/c37bf5b6-5d89-4c1c-b312-18be03b5db97
 -- title:

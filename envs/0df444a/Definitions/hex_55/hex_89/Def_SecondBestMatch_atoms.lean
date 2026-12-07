@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_89.Def_SecondBestMatch_atoms
 -- name    : SecondBestMatch_atoms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:42.320972+00:00
 -- url     : https://prove2.me/theorems/5589a5d0-7175-4245-8a7e-067ac1eb4597
 -- title:

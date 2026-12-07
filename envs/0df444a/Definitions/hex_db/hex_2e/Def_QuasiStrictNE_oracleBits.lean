@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_2e.Def_QuasiStrictNE_oracleBits
 -- name    : QuasiStrictNE_oracleBits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:11.477832+00:00
 -- url     : https://prove2.me/theorems/db2e1072-f8b3-4efa-aafd-4fe4d8d0fe14
 -- title:

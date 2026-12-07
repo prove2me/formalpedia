@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_fb.Def_BilateralRegret_BanditStrategy
 -- name    : BilateralRegret_BanditStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:26.639987+00:00
 -- url     : https://prove2.me/theorems/4bfbe6cf-61fc-491d-b3cf-600cf031e771
 -- title:

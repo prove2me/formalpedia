@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_55.Def_PermInvCC_symbolGraph
 -- name    : PermInvCC_symbolGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:23:02.805226+00:00
 -- url     : https://prove2.me/theorems/c755b887-2674-4275-9feb-6d1ba2abd6ec
 -- title:

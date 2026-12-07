@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_cd.Thm_GlobalTheory_FinFibre_chi_add
 -- name    : GlobalTheory.FinFibre.chi_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:28.729519+00:00
 -- url     : https://prove2.me/theorems/0ecd5d27-d485-51e8-8160-77d1fb59e5cd

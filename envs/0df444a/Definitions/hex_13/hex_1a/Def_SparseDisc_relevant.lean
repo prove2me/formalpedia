@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_1a.Def_SparseDisc_relevant
 -- name    : SparseDisc_relevant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:41.283519+00:00
 -- url     : https://prove2.me/theorems/131ade70-f9d8-4849-be48-3054bcaf03b6
 -- title:

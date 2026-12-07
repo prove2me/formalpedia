@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_a6.Def_ManipPotential_Supplement_posScore
 -- name    : ManipPotential_Supplement_posScore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:56:44.90345+00:00
 -- url     : https://prove2.me/theorems/80a678fd-5301-48d7-b839-d4c3a57722b8
 -- title:

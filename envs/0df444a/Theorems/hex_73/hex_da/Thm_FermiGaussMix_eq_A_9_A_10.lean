@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_da.Thm_FermiGaussMix_eq_A_9_A_10
 -- name    : FermiGaussMix.eq_A_9_A_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:59:34.878302+00:00
 -- url     : https://prove2.me/theorems/73dadc9c-9626-4c49-a307-ab698d0bc0b0
 -- title:

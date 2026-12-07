@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_ad.Def_NearOptOWF_NPNotSubsetIoCoAM
 -- name    : NearOptOWF_NPNotSubsetIoCoAM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:39.014127+00:00
 -- url     : https://prove2.me/theorems/1ead11b0-8da1-4971-8f15-ff1116bce687
 -- title:

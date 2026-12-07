@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_73.Thm_UpperTheory_V_UnitaryThreeInertia_matIrr_cyc
 -- name    : UpperTheory.V.UnitaryThreeInertia.matIrr_cyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:06.570491+00:00
 -- url     : https://prove2.me/theorems/ba73a993-ef02-5486-b56e-c93269de594d

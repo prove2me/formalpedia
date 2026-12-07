@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_2b.Thm_GlobalTheory_WeilAdm_archimedeanUnitIdempotent_smul_mixedSpaceVecPairAsAdeles
 -- name    : GlobalTheory.WeilAdm.archimedeanUnitIdempotent_smul_mixedSpaceVecPairAsAdeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:23.263788+00:00
 -- url     : https://prove2.me/theorems/ab2bde43-e4cc-5d25-bc3b-0ceeac6b8e8d

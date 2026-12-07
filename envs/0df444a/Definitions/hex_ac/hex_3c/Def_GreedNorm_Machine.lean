@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_3c.Def_GreedNorm_Machine
 -- name    : GreedNorm_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:43:49.107386+00:00
 -- url     : https://prove2.me/theorems/ac3c6b1f-4ef5-420c-bf1a-7a2b5de481ca
 -- title:

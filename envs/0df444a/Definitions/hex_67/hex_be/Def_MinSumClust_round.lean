@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_be.Def_MinSumClust_round
 -- name    : MinSumClust_round
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:15.058746+00:00
 -- url     : https://prove2.me/theorems/67be1643-f163-48d3-819d-ff18d88e4b38
 -- title:

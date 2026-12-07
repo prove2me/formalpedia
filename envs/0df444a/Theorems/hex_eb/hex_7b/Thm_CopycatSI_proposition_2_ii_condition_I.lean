@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_7b.Thm_CopycatSI_proposition_2_ii_condition_I
 -- name    : CopycatSI.proposition_2_ii_condition_I
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:03.808182+00:00
 -- url     : https://prove2.me/theorems/eb7b0149-dd8f-4a1a-afdd-dda8a5cbc4d8
 -- title:

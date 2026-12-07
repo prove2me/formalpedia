@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_4a.Thm_PrivBayesTest_Supplement_theorem_4_8
 -- name    : PrivBayesTest.Supplement.theorem_4_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:12:29.889209+00:00
 -- url     : https://prove2.me/theorems/a84a3b61-40fe-4b81-b4e9-10611f4646d4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_4c.Def_TreeMultiflow_encRatInstance
 -- name    : TreeMultiflow_encRatInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:45.495806+00:00
 -- url     : https://prove2.me/theorems/da4c95c6-f2cf-4f73-8f84-baf6c0635d7e
 -- title:

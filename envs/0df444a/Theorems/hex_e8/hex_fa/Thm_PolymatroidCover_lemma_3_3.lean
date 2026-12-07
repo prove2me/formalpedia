@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_fa.Thm_PolymatroidCover_lemma_3_3
 -- name    : PolymatroidCover.lemma_3_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:22:02.432206+00:00
 -- url     : https://prove2.me/theorems/e8fa391c-5ce7-4126-97f5-cba8ec136f77
 -- title:

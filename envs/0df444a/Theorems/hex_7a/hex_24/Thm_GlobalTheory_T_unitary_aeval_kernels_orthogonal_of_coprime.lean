@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_24.Thm_GlobalTheory_T_unitary_aeval_kernels_orthogonal_of_coprime
 -- name    : GlobalTheory.T.unitary_aeval_kernels_orthogonal_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:31.974583+00:00
 -- url     : https://prove2.me/theorems/7a246e00-edb9-5af5-89f3-640af45b413c

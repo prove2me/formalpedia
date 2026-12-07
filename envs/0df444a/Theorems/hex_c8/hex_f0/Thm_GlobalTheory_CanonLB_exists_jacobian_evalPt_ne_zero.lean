@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_f0.Thm_GlobalTheory_CanonLB_exists_jacobian_evalPt_ne_zero
 -- name    : GlobalTheory.CanonLB.exists_jacobian_evalPt_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:23:37.039323+00:00
 -- url     : https://prove2.me/theorems/c8f0e3f1-ea88-5571-b36c-d54921f5075d

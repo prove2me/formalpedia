@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_e4.Thm_InfoShareH2_proposition_6
 -- name    : InfoShareH2.proposition_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:46.796797+00:00
 -- url     : https://prove2.me/theorems/24e40f20-5fbe-4987-887b-4ffb381bc2c9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_d3.Thm_PNormReg_lemma_10
 -- name    : PNormReg.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:16.621071+00:00
 -- url     : https://prove2.me/theorems/f9d31cc2-ff6c-478c-b86f-073dececeb1e
 -- title:

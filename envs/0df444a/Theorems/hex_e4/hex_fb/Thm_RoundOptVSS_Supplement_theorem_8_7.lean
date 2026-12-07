@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_fb.Thm_RoundOptVSS_Supplement_theorem_8_7
 -- name    : RoundOptVSS.Supplement.theorem_8_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:14:43.411201+00:00
 -- url     : https://prove2.me/theorems/e4fb3ac5-730b-4a5b-a6ca-e1557a01df3f
 -- title:

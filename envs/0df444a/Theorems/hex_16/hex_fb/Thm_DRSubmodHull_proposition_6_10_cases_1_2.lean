@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_fb.Thm_DRSubmodHull_proposition_6_10_cases_1_2
 -- name    : DRSubmodHull.proposition_6_10_cases_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:17.992596+00:00
 -- url     : https://prove2.me/theorems/16fbb270-73d0-4b88-bd54-401a18ca56bd
 -- title:

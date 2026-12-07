@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_4d.Def_TightClock_Supplement_Selector
 -- name    : TightClock_Supplement_Selector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:07:42.505397+00:00
 -- url     : https://prove2.me/theorems/b44df8cf-8cbc-449d-83f2-e4649e87500b
 -- title:

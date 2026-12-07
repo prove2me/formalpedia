@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_ce.Def_SpiderDiameter_Noise
 -- name    : SpiderDiameter_Noise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:08.52728+00:00
 -- url     : https://prove2.me/theorems/85ce0a15-25ae-49a4-a320-831c577deec9
 -- title:

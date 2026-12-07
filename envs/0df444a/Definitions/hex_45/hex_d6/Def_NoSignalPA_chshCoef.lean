@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_d6.Def_NoSignalPA_chshCoef
 -- name    : NoSignalPA_chshCoef
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:02:28.096579+00:00
 -- url     : https://prove2.me/theorems/45d61583-c197-4af0-993d-889fdcfc44b1
 -- title:

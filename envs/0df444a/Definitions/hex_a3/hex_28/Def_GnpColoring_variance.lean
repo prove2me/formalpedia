@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_28.Def_GnpColoring_variance
 -- name    : GnpColoring_variance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:42.007008+00:00
 -- url     : https://prove2.me/theorems/a328ba1f-0b81-4c25-9d2d-70680c04f246
 -- title:

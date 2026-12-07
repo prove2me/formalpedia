@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f7.Thm_PositivityTheory_Rg_BcB_CG_Slice_gelB
 -- name    : PositivityTheory.Rg.BcB.CG.Slice.gelB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:09:07.30481+00:00
 -- url     : https://prove2.me/theorems/adf70f1f-ab1f-5a53-ba16-3f9d6c0137d1

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_e7.Def_MonDepMW_MergeSeq
 -- name    : MonDepMW_MergeSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:32.508447+00:00
 -- url     : https://prove2.me/theorems/25e774b9-646b-4f0d-a9ca-88cd110e7e8d
 -- title:

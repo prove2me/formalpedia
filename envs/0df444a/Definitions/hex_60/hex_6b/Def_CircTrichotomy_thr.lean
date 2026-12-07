@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_6b.Def_CircTrichotomy_thr
 -- name    : CircTrichotomy_thr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:07.752579+00:00
 -- url     : https://prove2.me/theorems/606b5dea-29a4-4daa-8459-110790b69a98
 -- title:

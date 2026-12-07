@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_c3.Thm_OptQJunta_corollary_4_6
 -- name    : OptQJunta.corollary_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:21:23.296961+00:00
 -- url     : https://prove2.me/theorems/dac3132e-b921-44ad-81ca-582f7a1253e3
 -- title:

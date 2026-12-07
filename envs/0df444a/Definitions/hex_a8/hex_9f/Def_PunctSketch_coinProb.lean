@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_9f.Def_PunctSketch_coinProb
 -- name    : PunctSketch_coinProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:35.108602+00:00
 -- url     : https://prove2.me/theorems/a89fdc4d-50f2-4319-aaa6-77c931bf83f5
 -- title:

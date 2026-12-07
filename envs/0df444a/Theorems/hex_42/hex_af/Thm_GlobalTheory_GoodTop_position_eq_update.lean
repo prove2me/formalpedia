@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_af.Thm_GlobalTheory_GoodTop_position_eq_update
 -- name    : GlobalTheory.GoodTop.position_eq_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:26.266995+00:00
 -- url     : https://prove2.me/theorems/42af7a08-6bcb-5aba-bf6b-487ba9dfaf1c

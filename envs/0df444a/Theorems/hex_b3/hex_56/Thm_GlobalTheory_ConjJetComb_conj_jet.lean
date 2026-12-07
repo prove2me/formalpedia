@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_56.Thm_GlobalTheory_ConjJetComb_conj_jet
 -- name    : GlobalTheory.ConjJetComb.conj_jet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:25:33.404556+00:00
 -- url     : https://prove2.me/theorems/b356853e-3064-5ca8-aefa-dd89684d023f

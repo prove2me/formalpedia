@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_94.Thm_FisherInfoIneq_fii_smoothed
 -- name    : FisherInfoIneq.fii_smoothed
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:33.685514+00:00
 -- url     : https://prove2.me/theorems/d8940f4d-5172-4fb6-9606-13d41da2b814
 -- title:

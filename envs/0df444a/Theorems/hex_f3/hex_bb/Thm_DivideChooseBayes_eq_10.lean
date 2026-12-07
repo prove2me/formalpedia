@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_bb.Thm_DivideChooseBayes_eq_10
 -- name    : DivideChooseBayes.eq_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:31:10.559742+00:00
 -- url     : https://prove2.me/theorems/f3bb1316-c488-4c29-a3b2-73161963d87d
 -- title:

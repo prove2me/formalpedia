@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_2b.Thm_GlobalTheory_BcSpehProof_baseChange_speh_of_discreteSeries
 -- name    : GlobalTheory.BcSpehProof.baseChange_speh_of_discreteSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:38:51.851361+00:00
 -- url     : https://prove2.me/theorems/6c2b1091-c5ef-55d0-b2ed-ee8f72b0a4de

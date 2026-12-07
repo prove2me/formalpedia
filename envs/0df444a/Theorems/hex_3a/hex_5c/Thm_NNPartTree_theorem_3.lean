@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_5c.Thm_NNPartTree_theorem_3
 -- name    : NNPartTree.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:48.149687+00:00
 -- url     : https://prove2.me/theorems/3a5c4b20-92d6-49b6-8640-e10cccde7a78
 -- title:

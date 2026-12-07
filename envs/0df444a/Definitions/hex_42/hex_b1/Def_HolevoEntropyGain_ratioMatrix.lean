@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_b1.Def_HolevoEntropyGain_ratioMatrix
 -- name    : HolevoEntropyGain_ratioMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:07.384605+00:00
 -- url     : https://prove2.me/theorems/42b18253-4271-431b-91d2-f1bebf415116
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_a6.Def_LatentMixDRO_IsCondRisk
 -- name    : LatentMixDRO_IsCondRisk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:38.842935+00:00
 -- url     : https://prove2.me/theorems/80a685a2-a3b3-4dd5-ade8-cbdbe9c46db7
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_11.Thm_GlobalTheory_T_dualExponential_kernel_cyclotomic_cocycles
 -- name    : GlobalTheory.T.dualExponential_kernel_cyclotomic_cocycles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:34.195172+00:00
 -- url     : https://prove2.me/theorems/f1116152-8211-5bca-b65c-febb3c2ec9e9

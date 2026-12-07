@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_2c.Def_RelaxRoundPoA_vcgMech
 -- name    : RelaxRoundPoA_vcgMech
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:45.537981+00:00
 -- url     : https://prove2.me/theorems/a82ccb2c-c084-45d5-b428-21e31ce4545e
 -- title:

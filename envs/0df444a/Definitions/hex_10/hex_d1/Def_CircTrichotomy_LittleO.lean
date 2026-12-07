@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_d1.Def_CircTrichotomy_LittleO
 -- name    : CircTrichotomy_LittleO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:46.337198+00:00
 -- url     : https://prove2.me/theorems/10d11ecc-1126-42e8-bd6d-9d585fa13144
 -- title:

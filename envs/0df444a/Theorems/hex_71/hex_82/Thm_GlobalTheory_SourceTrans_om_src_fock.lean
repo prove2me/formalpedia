@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_82.Thm_GlobalTheory_SourceTrans_om_src_fock
 -- name    : GlobalTheory.SourceTrans.om_src_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:50:13.15573+00:00
 -- url     : https://prove2.me/theorems/71827840-3196-597a-a0e7-b0a80cf1f636

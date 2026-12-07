@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_49.Def_QuantumLTF_Membership_ltf
 -- name    : QuantumLTF_Membership_ltf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:35:00.724302+00:00
 -- url     : https://prove2.me/theorems/2c499ba0-4fd3-4ae3-93d8-328e86a0f1ea
 -- title:

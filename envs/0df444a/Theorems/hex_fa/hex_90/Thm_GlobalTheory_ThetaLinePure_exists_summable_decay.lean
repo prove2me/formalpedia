@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_90.Thm_GlobalTheory_ThetaLinePure_exists_summable_decay
 -- name    : GlobalTheory.ThetaLinePure.exists_summable_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:19:24.606834+00:00
 -- url     : https://prove2.me/theorems/fa90e17d-1e4e-5919-93d6-c477e746bc01

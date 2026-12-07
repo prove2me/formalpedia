@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_45.Thm_NondetConn_theorem_4_1
 -- name    : NondetConn.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:28:05.423798+00:00
 -- url     : https://prove2.me/theorems/a04500b8-2f7a-4e19-87ea-45b7c1e7e602
 -- title:

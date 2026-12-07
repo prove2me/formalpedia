@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_5e.Thm_QuasiPolyTrace_corollary_34
 -- name    : QuasiPolyTrace.corollary_34
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:56.951022+00:00
 -- url     : https://prove2.me/theorems/915e9974-6558-41ee-99e4-4ae5f5f6284d
 -- title:

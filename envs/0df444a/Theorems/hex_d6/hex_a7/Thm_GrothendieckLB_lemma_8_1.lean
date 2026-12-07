@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_a7.Thm_GrothendieckLB_lemma_8_1
 -- name    : GrothendieckLB.lemma_8_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:50:07.150198+00:00
 -- url     : https://prove2.me/theorems/d6a742db-db55-4ba8-a8dd-b91e6f39a735
 -- title:

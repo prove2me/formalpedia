@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_ac.Def_QuantumKtSoI_Supplement_Thm525For
 -- name    : QuantumKtSoI_Supplement_Thm525For
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:33:49.397987+00:00
 -- url     : https://prove2.me/theorems/19acfe25-a93b-488d-b52b-882bb918f048
 -- title:

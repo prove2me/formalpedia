@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_f7.Def_QuadSDE_Supplement_Kolmogorov
 -- name    : QuadSDE_Supplement_Kolmogorov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:11:56.293453+00:00
 -- url     : https://prove2.me/theorems/52f74fdf-0abf-4d11-9934-de6a758689ea
 -- title:

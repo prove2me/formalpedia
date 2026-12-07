@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_12.Def_DQIShattered_Ensemble
 -- name    : DQIShattered_Ensemble
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:27:41.646124+00:00
 -- url     : https://prove2.me/theorems/09120782-9966-4dff-a298-e88d3f358c51
 -- title:

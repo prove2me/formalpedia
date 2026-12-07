@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_56.Def_WeldedPath_Supplement_cpWT
 -- name    : WeldedPath_Supplement_cpWT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:12:09.878753+00:00
 -- url     : https://prove2.me/theorems/45568d69-b5cf-4088-9f36-121943c9ece6
 -- title:

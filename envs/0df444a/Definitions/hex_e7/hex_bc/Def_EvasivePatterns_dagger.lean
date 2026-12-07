@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_bc.Def_EvasivePatterns_dagger
 -- name    : EvasivePatterns_dagger
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:33.664424+00:00
 -- url     : https://prove2.me/theorems/e7bc26dd-497f-4483-8bd4-f1b7d1cbc2b1
 -- title:

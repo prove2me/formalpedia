@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_07.Thm_DRSubmodHull_lemma_3_3_concave_nonneg_direction
 -- name    : DRSubmodHull.lemma_3_3_concave_nonneg_direction
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:14.693508+00:00
 -- url     : https://prove2.me/theorems/60077376-824f-4182-8305-8ec9f8dd54de
 -- title:

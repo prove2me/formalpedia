@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_45.Def_PushInfoShare_jointWeight
 -- name    : PushInfoShare_jointWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:16.306954+00:00
 -- url     : https://prove2.me/theorems/1c45c7db-4801-4496-839d-1a066a03f4b9
 -- title:

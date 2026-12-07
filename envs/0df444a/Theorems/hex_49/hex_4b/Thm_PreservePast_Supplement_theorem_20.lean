@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_4b.Thm_PreservePast_Supplement_theorem_20
 -- name    : PreservePast.Supplement.theorem_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:43:16.796078+00:00
 -- url     : https://prove2.me/theorems/494b6534-85bd-43db-8caf-01f0d638c145
 -- title:

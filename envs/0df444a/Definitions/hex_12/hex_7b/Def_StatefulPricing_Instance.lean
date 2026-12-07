@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_7b.Def_StatefulPricing_Instance
 -- name    : StatefulPricing_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:24:36.314827+00:00
 -- url     : https://prove2.me/theorems/127b272d-29af-4420-97bf-1311a87246ff
 -- title:

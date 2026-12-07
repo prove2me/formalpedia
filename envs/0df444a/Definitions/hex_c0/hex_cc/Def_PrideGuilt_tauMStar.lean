@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_cc.Def_PrideGuilt_tauMStar
 -- name    : PrideGuilt_tauMStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:31.631418+00:00
 -- url     : https://prove2.me/theorems/c0cc77a6-032a-4336-95e1-53640f6fc053
 -- title:

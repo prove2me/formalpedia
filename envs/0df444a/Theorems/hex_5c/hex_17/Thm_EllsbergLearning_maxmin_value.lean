@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_17.Thm_EllsbergLearning_maxmin_value
 -- name    : EllsbergLearning.maxmin_value
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:23:02.834852+00:00
 -- url     : https://prove2.me/theorems/5c175f29-ff64-4805-b326-7705b8b735bc
 -- title:

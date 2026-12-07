@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_c7.Thm_GlobalTheory_TorusPart_CharOf_comap_act
 -- name    : GlobalTheory.TorusPart.CharOf.comap_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:43:56.126511+00:00
 -- url     : https://prove2.me/theorems/b7c7649c-c391-5a37-b82a-b4a36a132c6b

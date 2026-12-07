@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_3f.Def_OnlineWass_igd
 -- name    : OnlineWass_igd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:52.814255+00:00
 -- url     : https://prove2.me/theorems/d83f92ba-f2d1-4435-b432-94dbe46ee56b
 -- title:

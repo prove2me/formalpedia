@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_40.Thm_GoodQLTC_theorem_9_1
 -- name    : GoodQLTC.theorem_9_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:54:28.207195+00:00
 -- url     : https://prove2.me/theorems/cf409555-2b8d-4721-8f9a-496a719c3a43
 -- title:

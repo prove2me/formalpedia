@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_b6.Def_GapAgnosticGS_Supplement_oracleSum
 -- name    : GapAgnosticGS_Supplement_oracleSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:28:10.660945+00:00
 -- url     : https://prove2.me/theorems/79b6e5fc-9474-4354-987f-f6a1e91e50b3
 -- title:

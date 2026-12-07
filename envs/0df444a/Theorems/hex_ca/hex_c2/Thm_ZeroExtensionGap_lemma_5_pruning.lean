@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_c2.Thm_ZeroExtensionGap_lemma_5_pruning
 -- name    : ZeroExtensionGap.lemma_5_pruning
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:44.665472+00:00
 -- url     : https://prove2.me/theorems/cac25380-e4e9-4eb0-a26f-3a45ba4f2e9c
 -- title:

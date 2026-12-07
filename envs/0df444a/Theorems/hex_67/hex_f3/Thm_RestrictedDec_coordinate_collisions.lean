@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_f3.Thm_RestrictedDec_coordinate_collisions
 -- name    : RestrictedDec.coordinate_collisions
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:33.901037+00:00
 -- url     : https://prove2.me/theorems/67f378ef-307f-429d-a884-657ce56a3c8d
 -- title:

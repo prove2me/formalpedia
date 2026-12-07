@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_cf.Def_MWMSLagrange_Instance
 -- name    : MWMSLagrange_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:00:36.7185+00:00
 -- url     : https://prove2.me/theorems/4acf4896-3657-477e-8d01-ed4f1e1301fe
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_f3.Def_ExpConMinimax_Assumption21
 -- name    : ExpConMinimax_Assumption21
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:28.596978+00:00
 -- url     : https://prove2.me/theorems/46f35868-9c70-442c-a34e-e72ab24afb0a
 -- title:

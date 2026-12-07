@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_65.Def_BauerleRiederMDP_NoArbitrage_Portfolio_IsArbitrage
 -- name    : BauerleRiederMDP_NoArbitrage_Portfolio_IsArbitrage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:26:30.722793+00:00
 -- url     : https://prove2.me/theorems/6f65e698-9c0c-40c9-abf6-0f728c0319c6
 -- title:

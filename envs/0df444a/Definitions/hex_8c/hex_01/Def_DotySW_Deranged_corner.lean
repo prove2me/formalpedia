@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_01.Def_DotySW_Deranged_corner
 -- name    : DotySW_Deranged_corner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:44.167601+00:00
 -- url     : https://prove2.me/theorems/8c01c49b-fc0b-4020-81e1-835457259223
 -- title:

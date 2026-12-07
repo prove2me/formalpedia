@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_63.Def_NSWBetter_tokEntry
 -- name    : NSWBetter_tokEntry
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:52:33.794568+00:00
 -- url     : https://prove2.me/theorems/81637ebc-f776-43a7-a309-ec5067e041ce
 -- title:

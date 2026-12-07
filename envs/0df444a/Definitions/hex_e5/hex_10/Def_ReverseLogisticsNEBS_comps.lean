@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_10.Def_ReverseLogisticsNEBS_comps
 -- name    : ReverseLogisticsNEBS_comps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:50:55.553688+00:00
 -- url     : https://prove2.me/theorems/e5106655-1003-44a1-8952-6adae61ca4a6
 -- title:

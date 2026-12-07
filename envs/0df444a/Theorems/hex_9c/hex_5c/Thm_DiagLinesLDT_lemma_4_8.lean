@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_5c.Thm_DiagLinesLDT_lemma_4_8
 -- name    : DiagLinesLDT.lemma_4_8
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:55:20.479207+00:00
 -- url     : https://prove2.me/theorems/9c5c261b-1abe-40a5-b341-7247cbd07cee
 -- title:

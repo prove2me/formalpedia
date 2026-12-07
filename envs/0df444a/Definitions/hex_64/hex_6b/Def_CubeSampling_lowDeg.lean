@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_6b.Def_CubeSampling_lowDeg
 -- name    : CubeSampling_lowDeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:17:11.55564+00:00
 -- url     : https://prove2.me/theorems/646b5596-d758-4108-b055-fbf169acae6f
 -- title:

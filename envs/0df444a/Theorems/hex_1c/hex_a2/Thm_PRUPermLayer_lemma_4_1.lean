@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_a2.Thm_PRUPermLayer_lemma_4_1
 -- name    : PRUPermLayer.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:29:40.561752+00:00
 -- url     : https://prove2.me/theorems/1ca29940-0ac6-4b42-9cde-045ff8fdfc74
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_8c.Def_PlanarDFVSKernel_dirFacesAt
 -- name    : PlanarDFVSKernel_dirFacesAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:29.091399+00:00
 -- url     : https://prove2.me/theorems/e68cb2c1-025c-49b3-9df8-296dd33d806e
 -- title:

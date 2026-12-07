@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_66.Thm_QPVEntanglement_lemma_6
 -- name    : QPVEntanglement.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:32:23.736885+00:00
 -- url     : https://prove2.me/theorems/f4667b26-8fe4-4323-8ccb-c87172deec18
 -- title:

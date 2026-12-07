@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_69.Def_HOTrap_HolderOn
 -- name    : HOTrap_HolderOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:45:55.068671+00:00
 -- url     : https://prove2.me/theorems/be6962e6-4a46-4f24-8a36-07dc376fd7b2
 -- title:

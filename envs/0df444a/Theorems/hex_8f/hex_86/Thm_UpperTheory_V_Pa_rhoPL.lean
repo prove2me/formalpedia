@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_86.Thm_UpperTheory_V_Pa_rhoPL
 -- name    : UpperTheory.V.Pa.rhoPL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:08.949601+00:00
 -- url     : https://prove2.me/theorems/8f86d505-1034-5d0f-8baa-45f8d9827452

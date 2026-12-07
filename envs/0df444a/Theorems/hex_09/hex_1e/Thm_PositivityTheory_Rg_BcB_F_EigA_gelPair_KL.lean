@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_1e.Thm_PositivityTheory_Rg_BcB_F_EigA_gelPair_KL
 -- name    : PositivityTheory.Rg.BcB.F.EigA.gelPair_KL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:00:51.334572+00:00
 -- url     : https://prove2.me/theorems/091ea035-3159-55eb-a503-fc4aa1794f18

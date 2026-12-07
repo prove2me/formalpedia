@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_b2.Def_AlgoTransparency_beta3
 -- name    : AlgoTransparency_beta3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:44.52964+00:00
 -- url     : https://prove2.me/theorems/6fb2d3c3-c40a-4cd2-a3db-651d16067c1f
 -- title:

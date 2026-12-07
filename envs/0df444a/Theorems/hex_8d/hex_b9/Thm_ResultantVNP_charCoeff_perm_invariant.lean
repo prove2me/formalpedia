@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_b9.Thm_ResultantVNP_charCoeff_perm_invariant
 -- name    : ResultantVNP.charCoeff_perm_invariant
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:40:28.904794+00:00
 -- url     : https://prove2.me/theorems/8db9e1ee-1953-4f79-b0d4-e679fd1e9e24
 -- title:

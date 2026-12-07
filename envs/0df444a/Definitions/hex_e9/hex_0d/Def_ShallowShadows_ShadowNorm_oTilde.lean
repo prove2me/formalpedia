@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_0d.Def_ShallowShadows_ShadowNorm_oTilde
 -- name    : ShallowShadows_ShadowNorm_oTilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:01.840977+00:00
 -- url     : https://prove2.me/theorems/e90d674e-d468-4be7-b1e8-a9dc8850edf9
 -- title:

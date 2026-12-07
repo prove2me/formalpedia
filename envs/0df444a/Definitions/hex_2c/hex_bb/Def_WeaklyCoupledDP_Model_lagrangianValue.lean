@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_bb.Def_WeaklyCoupledDP_Model_lagrangianValue
 -- name    : WeaklyCoupledDP_Model_lagrangianValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:57.212036+00:00
 -- url     : https://prove2.me/theorems/2cbbc1bd-8c6c-4d43-91e8-7f21df316cc2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_4d.Thm_PerturbedWF_lemma_B_1
 -- name    : PerturbedWF.lemma_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:42:06.883887+00:00
 -- url     : https://prove2.me/theorems/784d1489-f469-42aa-be67-4ec1ed018e1c
 -- title:

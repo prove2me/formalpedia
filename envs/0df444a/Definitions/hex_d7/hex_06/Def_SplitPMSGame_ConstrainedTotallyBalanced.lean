@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_06.Def_SplitPMSGame_ConstrainedTotallyBalanced
 -- name    : SplitPMSGame_ConstrainedTotallyBalanced
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:37.195124+00:00
 -- url     : https://prove2.me/theorems/d7066fd5-d018-4d21-8782-bc1f190b1359
 -- title:

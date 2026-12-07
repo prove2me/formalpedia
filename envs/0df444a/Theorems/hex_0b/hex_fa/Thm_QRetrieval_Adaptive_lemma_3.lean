@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_fa.Thm_QRetrieval_Adaptive_lemma_3
 -- name    : QRetrieval.Adaptive.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:52.951882+00:00
 -- url     : https://prove2.me/theorems/0bfae298-d829-46ff-947e-995ef3b69179
 -- title:

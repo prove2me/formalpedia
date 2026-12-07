@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_a1.Thm_ArgmaxDeFinetti_eq_3_6
 -- name    : ArgmaxDeFinetti.eq_3_6
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:33.467231+00:00
 -- url     : https://prove2.me/theorems/76a1c143-6fa2-4298-9f14-5262b6b8667a
 -- title:

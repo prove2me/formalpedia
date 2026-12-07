@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_00.Thm_GlobalTheory_SympRestrict_symp_embed_eq
 -- name    : GlobalTheory.SympRestrict.symp_embed_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:15:39.532484+00:00
 -- url     : https://prove2.me/theorems/3d00adad-3233-5054-a703-a89b01392a4a

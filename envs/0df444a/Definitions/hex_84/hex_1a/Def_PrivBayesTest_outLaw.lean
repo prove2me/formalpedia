@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_1a.Def_PrivBayesTest_outLaw
 -- name    : PrivBayesTest_outLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:55.39231+00:00
 -- url     : https://prove2.me/theorems/841adccf-f716-424b-a07a-278deb00eeab
 -- title:

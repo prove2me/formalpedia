@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_a1.Def_DiagLinesLDT_labelMap
 -- name    : DiagLinesLDT_labelMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:52:51.660648+00:00
 -- url     : https://prove2.me/theorems/d7a11379-c2e0-44bb-bd13-bbecee5badc6
 -- title:

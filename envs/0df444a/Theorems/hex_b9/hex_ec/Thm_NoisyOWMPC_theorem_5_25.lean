@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_ec.Thm_NoisyOWMPC_theorem_5_25
 -- name    : NoisyOWMPC.theorem_5_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:03:19.691857+00:00
 -- url     : https://prove2.me/theorems/b9ec86ae-bdab-4d58-b4b6-148d67207cc7
 -- title:

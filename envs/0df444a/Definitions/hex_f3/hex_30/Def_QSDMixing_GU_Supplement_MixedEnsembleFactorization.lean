@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_30.Def_QSDMixing_GU_Supplement_MixedEnsembleFactorization
 -- name    : QSDMixing_GU_Supplement_MixedEnsembleFactorization
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:40:31.92196+00:00
 -- url     : https://prove2.me/theorems/f3307fbe-5209-4632-84ed-e6757ade3919
 -- title:

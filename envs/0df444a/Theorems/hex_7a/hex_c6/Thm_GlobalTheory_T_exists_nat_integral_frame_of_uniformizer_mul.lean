@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_c6.Thm_GlobalTheory_T_exists_nat_integral_frame_of_uniformizer_mul
 -- name    : GlobalTheory.T.exists_nat_integral_frame_of_uniformizer_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:58.404855+00:00
 -- url     : https://prove2.me/theorems/7ac6a7fa-a619-5a1d-9a16-67c84cf934d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_92.Thm_GlobalTheory_DefPt_ReadsPt_exists_coord
 -- name    : GlobalTheory.DefPt.ReadsPt.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:10.631179+00:00
 -- url     : https://prove2.me/theorems/2c921aa1-709f-5e8f-91ad-80eabd0d77b9

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_e3.Thm_MultiUnitProphet_lemma_7
 -- name    : MultiUnitProphet.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:29.794405+00:00
 -- url     : https://prove2.me/theorems/c8e390c9-d43c-4664-98c6-965bc2d875ec
 -- title:

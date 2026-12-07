@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_d9.Thm_PolygonPack_lemma_C_7
 -- name    : PolygonPack.lemma_C_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:57.183227+00:00
 -- url     : https://prove2.me/theorems/a3d91bf9-eca4-478a-882b-fdfe6e466ad1
 -- title:

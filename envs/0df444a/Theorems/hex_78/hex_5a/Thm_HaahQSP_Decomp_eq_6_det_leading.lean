@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_5a.Thm_HaahQSP_Decomp_eq_6_det_leading
 -- name    : HaahQSP.Decomp.eq_6_det_leading
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T17:28:49.502049+00:00
 -- url     : https://prove2.me/theorems/785a26f0-d942-4a26-9b16-d2637b0b46ea

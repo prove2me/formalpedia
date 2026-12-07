@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_16.Def_CanadaCTP_Supplement_FirstMove
 -- name    : CanadaCTP_Supplement_FirstMove
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:36:59.715296+00:00
 -- url     : https://prove2.me/theorems/9b16158f-f7dc-4d48-a0e7-5def740290c4
 -- title:

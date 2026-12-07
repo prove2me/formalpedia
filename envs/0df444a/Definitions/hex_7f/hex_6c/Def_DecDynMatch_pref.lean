@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_6c.Def_DecDynMatch_pref
 -- name    : DecDynMatch_pref
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:57.368054+00:00
 -- url     : https://prove2.me/theorems/7f6c5b8a-6cce-4ff2-87ab-66e718f2a5bf
 -- title:

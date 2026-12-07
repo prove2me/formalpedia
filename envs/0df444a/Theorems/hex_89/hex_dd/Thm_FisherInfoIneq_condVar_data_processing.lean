@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_dd.Thm_FisherInfoIneq_condVar_data_processing
 -- name    : FisherInfoIneq.condVar_data_processing
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:43.141518+00:00
 -- url     : https://prove2.me/theorems/89dd8ecb-6590-4af0-bda3-54222d6e7d70
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_2c.Def_CausalFailureRank_coefficient
 -- name    : CausalFailureRank_coefficient
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:13:09.835952+00:00
 -- url     : https://prove2.me/theorems/802c1b1f-0765-4a36-bfc1-96c5b2ea39b1
 -- title:

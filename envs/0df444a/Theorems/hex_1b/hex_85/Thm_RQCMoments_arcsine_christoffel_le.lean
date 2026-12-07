@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_85.Thm_RQCMoments_arcsine_christoffel_le
 -- name    : RQCMoments.arcsine_christoffel_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:10:47.665732+00:00
 -- url     : https://prove2.me/theorems/1b85a746-834f-4125-8234-6ceef49eea87
 -- title:

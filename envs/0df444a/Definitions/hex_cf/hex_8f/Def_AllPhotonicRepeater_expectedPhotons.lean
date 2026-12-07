@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_8f.Def_AllPhotonicRepeater_expectedPhotons
 -- name    : AllPhotonicRepeater_expectedPhotons
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:53.282002+00:00
 -- url     : https://prove2.me/theorems/cf8f2243-a557-4d41-a069-ba595b3f0424
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_26.Def_WildeQIT_ErasureClassical_MixedEnsemble
 -- name    : WildeQIT_ErasureClassical_MixedEnsemble
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:57.972594+00:00
 -- url     : https://prove2.me/theorems/d22654b5-e2cc-4f3c-9495-3d21d43682bd
 -- title:

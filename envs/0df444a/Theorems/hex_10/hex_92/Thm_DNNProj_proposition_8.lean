@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_92.Thm_DNNProj_proposition_8
 -- name    : DNNProj.proposition_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:14.76388+00:00
 -- url     : https://prove2.me/theorems/10922551-ffcc-4ff5-87d4-1e6e52e865a5
 -- title:

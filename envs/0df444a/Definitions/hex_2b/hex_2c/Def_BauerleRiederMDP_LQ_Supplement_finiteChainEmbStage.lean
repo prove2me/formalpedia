@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_2c.Def_BauerleRiederMDP_LQ_Supplement_finiteChainEmbStage
 -- name    : BauerleRiederMDP_LQ_Supplement_finiteChainEmbStage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:42:46.636638+00:00
 -- url     : https://prove2.me/theorems/2b2c37c9-ce2a-5311-bbf0-7e724e5a05c9
 -- title:

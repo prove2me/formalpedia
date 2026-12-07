@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_7a.Thm_GlobalTheory_T_extend_splitTorus_hom_over_dvr
 -- name    : GlobalTheory.T.extend_splitTorus_hom_over_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:52:17.10549+00:00
 -- url     : https://prove2.me/theorems/337a82aa-2121-5343-85f2-59665dde449a

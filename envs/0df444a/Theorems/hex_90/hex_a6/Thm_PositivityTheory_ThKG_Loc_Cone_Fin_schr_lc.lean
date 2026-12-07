@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_a6.Thm_PositivityTheory_ThKG_Loc_Cone_Fin_schr_lc
 -- name    : PositivityTheory.ThKG.Loc.Cone.Fin.schr_lc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:12:39.02917+00:00
 -- url     : https://prove2.me/theorems/90a66153-245b-5afd-be1e-5356386f8d2b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_88.Def_StrategicObfuscation_sigmaBarOne
 -- name    : StrategicObfuscation_sigmaBarOne
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:04.578376+00:00
 -- url     : https://prove2.me/theorems/6788fc31-2156-41eb-9e34-4dafbd32e807
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_e2.Def_GapAgnosticGS_OracleAlg_child
 -- name    : GapAgnosticGS_OracleAlg_child
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:30:54.396202+00:00
 -- url     : https://prove2.me/theorems/45e27bae-48af-4bcb-bc3d-822c7854ea05
 -- title:

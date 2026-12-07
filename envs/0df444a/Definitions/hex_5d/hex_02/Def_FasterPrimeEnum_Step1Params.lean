@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_02.Def_FasterPrimeEnum_Step1Params
 -- name    : FasterPrimeEnum_Step1Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:37:58.128715+00:00
 -- url     : https://prove2.me/theorems/5d02f5a5-19a2-4c48-8fb1-d45f89b87395
 -- title:

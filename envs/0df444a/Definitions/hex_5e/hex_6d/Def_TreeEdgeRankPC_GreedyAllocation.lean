@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_6d.Def_TreeEdgeRankPC_GreedyAllocation
 -- name    : TreeEdgeRankPC_GreedyAllocation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:25.339204+00:00
 -- url     : https://prove2.me/theorems/5e6db9e6-5755-456e-9613-7c613e586199
 -- title:

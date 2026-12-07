@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_c5.Thm_PositivityTheory_Rg_BcB_G3_StructP_rho_span
 -- name    : PositivityTheory.Rg.BcB.G3.StructP.rho_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:40.722327+00:00
 -- url     : https://prove2.me/theorems/efc53e21-e266-5308-b70b-6444e3931fd0

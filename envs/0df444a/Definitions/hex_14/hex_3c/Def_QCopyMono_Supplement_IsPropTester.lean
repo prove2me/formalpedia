@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_3c.Def_QCopyMono_Supplement_IsPropTester
 -- name    : QCopyMono_Supplement_IsPropTester
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:20:48.021149+00:00
 -- url     : https://prove2.me/theorems/143cd7be-e033-44a2-9dd3-de543b45f2bc
 -- title:

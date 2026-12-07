@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_c1.Thm_NKtLB_Supplement_theorem_123
 -- name    : NKtLB.Supplement.theorem_123
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:46:43.776122+00:00
 -- url     : https://prove2.me/theorems/d7c16af7-2f5b-47e6-abf2-b619d7e9e334
 -- title:

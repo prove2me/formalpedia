@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_4c.Thm_PositivityTheory_AdelicQuotientData_moderate_growth_of
 -- name    : PositivityTheory.AdelicQuotientData.moderate_growth_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:23.108916+00:00
 -- url     : https://prove2.me/theorems/ba4c3f2c-bc37-5bba-9781-1ffd60b78675

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_56.Thm_SmoothBerr_Supplement_theorem_4_4
 -- name    : SmoothBerr.Supplement.theorem_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:59:59.482354+00:00
 -- url     : https://prove2.me/theorems/2c56ffc2-130f-4af6-8be3-5605e0491dad
 -- title:

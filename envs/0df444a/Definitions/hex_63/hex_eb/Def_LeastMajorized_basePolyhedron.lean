@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_eb.Def_LeastMajorized_basePolyhedron
 -- name    : LeastMajorized_basePolyhedron
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:48:41.839999+00:00
 -- url     : https://prove2.me/theorems/63ebe400-f5d4-4e72-bdc0-80d0c7acd14b
 -- title:

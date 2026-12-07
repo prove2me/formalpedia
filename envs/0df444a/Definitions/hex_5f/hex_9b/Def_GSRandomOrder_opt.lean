@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_9b.Def_GSRandomOrder_opt
 -- name    : GSRandomOrder_opt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:45.945234+00:00
 -- url     : https://prove2.me/theorems/5f9b5395-e482-4e85-8d92-7265537b1a78
 -- title:

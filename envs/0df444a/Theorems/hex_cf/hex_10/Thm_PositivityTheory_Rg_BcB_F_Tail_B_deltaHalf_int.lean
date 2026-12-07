@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_10.Thm_PositivityTheory_Rg_BcB_F_Tail_B_deltaHalf_int
 -- name    : PositivityTheory.Rg.BcB.F.Tail.B.deltaHalf_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:52.243325+00:00
 -- url     : https://prove2.me/theorems/cf108839-17f5-5834-9548-f5587e0c0b25

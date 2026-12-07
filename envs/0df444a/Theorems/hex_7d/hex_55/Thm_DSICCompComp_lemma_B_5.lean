@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_55.Thm_DSICCompComp_lemma_B_5
 -- name    : DSICCompComp.lemma_B_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:32:31.273467+00:00
 -- url     : https://prove2.me/theorems/7d557eb4-8cbb-485a-8f5d-a3c92e846ebe
 -- title:

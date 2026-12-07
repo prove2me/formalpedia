@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_da.Def_CritWinSpin_RandMachine
 -- name    : CritWinSpin_RandMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:34:42.482647+00:00
 -- url     : https://prove2.me/theorems/5cda6ee0-a131-4eea-870e-d8c821f8c55d
 -- title:

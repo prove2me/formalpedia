@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_e9.Thm_GlobalTheory_splitPlace_red_eq_reduction
 -- name    : GlobalTheory.splitPlace_red_eq_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:52.819095+00:00
 -- url     : https://prove2.me/theorems/ace9f91f-c4dd-59c2-9fb6-b6a540374cee

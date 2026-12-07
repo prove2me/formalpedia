@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_cd.Def_MCPoise_Supplement_periodic
 -- name    : MCPoise_Supplement_periodic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:14:38.019867+00:00
 -- url     : https://prove2.me/theorems/f5cd5b30-0d06-488b-a44e-a4dc66fcfaf6
 -- title:

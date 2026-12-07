@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_45.Thm_GlobalTheory_GoodTransfer_mem_of_pow_mem
 -- name    : GlobalTheory.GoodTransfer.mem_of_pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:13.864632+00:00
 -- url     : https://prove2.me/theorems/0545ee08-f136-5e66-b292-89c7e4b01c63

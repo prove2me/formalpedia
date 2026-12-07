@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_2e.Def_MaxCompForest_Supplement_principalDet
 -- name    : MaxCompForest_Supplement_principalDet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:15:38.035854+00:00
 -- url     : https://prove2.me/theorems/1e2eb867-6a05-4fc4-9b5a-35d66ccf7a02
 -- title:

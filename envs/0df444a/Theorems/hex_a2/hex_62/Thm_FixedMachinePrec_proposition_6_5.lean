@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_62.Thm_FixedMachinePrec_proposition_6_5
 -- name    : FixedMachinePrec.proposition_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:31.09874+00:00
 -- url     : https://prove2.me/theorems/a262d4ab-bd1d-4c71-8c9a-27ee9368b4cd
 -- title:

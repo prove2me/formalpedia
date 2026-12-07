@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_28.Def_CubicPermFPRAS_Prog
 -- name    : CubicPermFPRAS_Prog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:19.307866+00:00
 -- url     : https://prove2.me/theorems/ab28c5f1-a1af-4974-9cf2-75ef7849f8ac
 -- title:

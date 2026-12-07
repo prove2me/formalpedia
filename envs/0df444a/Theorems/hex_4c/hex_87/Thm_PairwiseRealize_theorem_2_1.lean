@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_87.Thm_PairwiseRealize_theorem_2_1
 -- name    : PairwiseRealize.theorem_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:59.681649+00:00
 -- url     : https://prove2.me/theorems/4c87bcbb-1e52-4bee-b202-9da81a80e769
 -- title:

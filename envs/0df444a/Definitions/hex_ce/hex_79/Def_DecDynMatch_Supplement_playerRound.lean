@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_79.Def_DecDynMatch_Supplement_playerRound
 -- name    : DecDynMatch_Supplement_playerRound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:29:11.501915+00:00
 -- url     : https://prove2.me/theorems/ce793ee5-7e44-4e2b-a876-2f3606b32d6b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_6d.Thm_QVolKLS_theorem_6_1
 -- name    : QVolKLS.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:40:28.056024+00:00
 -- url     : https://prove2.me/theorems/256dbd43-ac67-4d7a-a8cc-90d3addf37c3
 -- title:

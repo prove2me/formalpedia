@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_82.Thm_ScholtesStab_step5d_upper_bound
 -- name    : ScholtesStab.step5d_upper_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:22.228245+00:00
 -- url     : https://prove2.me/theorems/028217fb-e122-4725-9e04-c708d31feb5e
 -- title:

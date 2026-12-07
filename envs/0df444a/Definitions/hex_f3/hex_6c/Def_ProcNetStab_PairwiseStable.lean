@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_6c.Def_ProcNetStab_PairwiseStable
 -- name    : ProcNetStab_PairwiseStable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:00.451438+00:00
 -- url     : https://prove2.me/theorems/f36cb538-9d8c-4b23-95a6-17f9731e1b96
 -- title:

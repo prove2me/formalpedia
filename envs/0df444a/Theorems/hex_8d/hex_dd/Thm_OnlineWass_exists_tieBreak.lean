@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_dd.Thm_OnlineWass_exists_tieBreak
 -- name    : OnlineWass.exists_tieBreak
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:31.903834+00:00
 -- url     : https://prove2.me/theorems/8ddd516c-9378-4a7c-b898-c5bfa59babb8
 -- title:

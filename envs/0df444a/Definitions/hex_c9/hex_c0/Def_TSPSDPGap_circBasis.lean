@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_c0.Def_TSPSDPGap_circBasis
 -- name    : TSPSDPGap_circBasis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:05.071305+00:00
 -- url     : https://prove2.me/theorems/c9c0ad8a-26b8-4d2b-a1c6-58a8b7753f7c
 -- title:

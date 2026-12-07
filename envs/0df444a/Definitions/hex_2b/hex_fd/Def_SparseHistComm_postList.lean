@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_fd.Def_SparseHistComm_postList
 -- name    : SparseHistComm_postList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:39:29.890856+00:00
 -- url     : https://prove2.me/theorems/2bfd7609-88a6-4b28-8105-f2b0424d8719
 -- title:

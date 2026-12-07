@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_67.Thm_ProphetBipartite_theorem_3_1
 -- name    : ProphetBipartite.theorem_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:06.728614+00:00
 -- url     : https://prove2.me/theorems/3667cc06-36ac-4590-b94c-ce3215d4db15
 -- title:

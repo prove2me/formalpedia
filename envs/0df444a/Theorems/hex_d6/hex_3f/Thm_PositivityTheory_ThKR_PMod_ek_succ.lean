@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_3f.Thm_PositivityTheory_ThKR_PMod_ek_succ
 -- name    : PositivityTheory.ThKR.PMod.ek_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:12.277794+00:00
 -- url     : https://prove2.me/theorems/d63fa780-1e83-50de-ae15-44c36a33559e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_77.Def_AvgPHETH_Supplement_RPar
 -- name    : AvgPHETH_Supplement_RPar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:32:34.276845+00:00
 -- url     : https://prove2.me/theorems/f0774202-0abe-4c8e-a5cf-c588d169a990
 -- title:

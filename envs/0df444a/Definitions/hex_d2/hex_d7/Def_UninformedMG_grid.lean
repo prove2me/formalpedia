@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_d7.Def_UninformedMG_grid
 -- name    : UninformedMG_grid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:15.146626+00:00
 -- url     : https://prove2.me/theorems/d2d7e209-96c0-4583-b681-dc48b2b0d2bd
 -- title:

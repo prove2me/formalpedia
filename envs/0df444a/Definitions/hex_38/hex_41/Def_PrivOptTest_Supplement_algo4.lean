@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_41.Def_PrivOptTest_Supplement_algo4
 -- name    : PrivOptTest_Supplement_algo4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:34:56.114203+00:00
 -- url     : https://prove2.me/theorems/3841563f-ed03-4728-abf4-757053eb2c51
 -- title:

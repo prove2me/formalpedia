@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_4b.Thm_GlobalTheory_BSP_mem_OC_of_pow_eq
 -- name    : GlobalTheory.BSP.mem_OC_of_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:11.998958+00:00
 -- url     : https://prove2.me/theorems/9e4bfe4a-3c2f-5e0c-af74-43bfecd5b7ac

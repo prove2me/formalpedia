@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_c6.Thm_GlobalTheory_KFourier_sum_ker_poly
 -- name    : GlobalTheory.KFourier.sum_ker_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:58:51.318796+00:00
 -- url     : https://prove2.me/theorems/bac693a6-562a-5d62-8362-8625037a506e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_e3.Def_StableCount_Groups
 -- name    : StableCount_Groups
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:51:21.909688+00:00
 -- url     : https://prove2.me/theorems/17e3226b-72a3-4e1a-ac66-d18976f3b0fa
 -- title:

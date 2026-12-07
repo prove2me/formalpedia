@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_be.Def_QSDMixing_GU_tMin
 -- name    : QSDMixing_GU_tMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:54:48.976248+00:00
 -- url     : https://prove2.me/theorems/04be7efa-b705-4a75-a683-8be7b0d1c6f2
 -- title:

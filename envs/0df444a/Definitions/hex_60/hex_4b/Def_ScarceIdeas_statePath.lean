@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_4b.Def_ScarceIdeas_statePath
 -- name    : ScarceIdeas_statePath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:57.547983+00:00
 -- url     : https://prove2.me/theorems/604bd6fd-294d-4bab-b68a-e0611eed3f58
 -- title:

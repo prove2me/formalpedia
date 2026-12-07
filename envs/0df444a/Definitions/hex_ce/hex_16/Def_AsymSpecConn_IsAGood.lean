@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_16.Def_AsymSpecConn_IsAGood
 -- name    : AsymSpecConn_IsAGood
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:00.050958+00:00
 -- url     : https://prove2.me/theorems/ce16b880-a728-4225-ad05-34b557b43dfd
 -- title:

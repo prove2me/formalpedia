@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_0b.Def_AgnGaussTomo_IsSeededProjective
 -- name    : AgnGaussTomo_IsSeededProjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:21:10.945386+00:00
 -- url     : https://prove2.me/theorems/ea0be07b-5922-4e11-b131-06405d20d33e
 -- title:

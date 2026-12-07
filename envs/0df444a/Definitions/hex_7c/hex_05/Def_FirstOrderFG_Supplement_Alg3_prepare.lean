@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_05.Def_FirstOrderFG_Supplement_Alg3_prepare
 -- name    : FirstOrderFG_Supplement_Alg3_prepare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:52:43.042198+00:00
 -- url     : https://prove2.me/theorems/7c05fb97-5682-4d1f-bbf2-0fa0c1a3daa6
 -- title:

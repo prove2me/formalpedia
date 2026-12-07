@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_de.Def_TIESharp_IsWeakPartial
 -- name    : TIESharp_IsWeakPartial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:59.57693+00:00
 -- url     : https://prove2.me/theorems/abde6b13-ad27-4341-a0bc-d314f5e68079
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_b8.Def_ParriloTheta_delNbhd
 -- name    : ParriloTheta_delNbhd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:20.921523+00:00
 -- url     : https://prove2.me/theorems/39b8a595-dd85-411b-a756-e84dab776b43
 -- title:

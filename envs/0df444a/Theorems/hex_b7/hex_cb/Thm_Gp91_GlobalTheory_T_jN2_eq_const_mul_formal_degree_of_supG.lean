@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_cb.Thm_Gp91_GlobalTheory_T_jN2_eq_const_mul_formal_degree_of_supG
 -- name    : Gp91.GlobalTheory.T.jN2_eq_const_mul_formal_degree_of_supG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:54.307206+00:00
 -- url     : https://prove2.me/theorems/b7cb0dc7-cbf7-563b-afeb-2e4a7403705c

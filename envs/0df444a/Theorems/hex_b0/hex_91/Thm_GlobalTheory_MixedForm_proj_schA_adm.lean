@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_91.Thm_GlobalTheory_MixedForm_proj_schA_adm
 -- name    : GlobalTheory.MixedForm.proj_schA_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:42.659003+00:00
 -- url     : https://prove2.me/theorems/b0910d28-49a3-59f3-bfe3-f2f340ea9607

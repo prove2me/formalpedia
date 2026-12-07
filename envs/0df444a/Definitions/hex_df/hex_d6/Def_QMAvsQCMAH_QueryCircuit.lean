@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_d6.Def_QMAvsQCMAH_QueryCircuit
 -- name    : QMAvsQCMAH_QueryCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:19:28.309554+00:00
 -- url     : https://prove2.me/theorems/dfd61713-348e-4d78-a992-3ee8392f56ac
 -- title:

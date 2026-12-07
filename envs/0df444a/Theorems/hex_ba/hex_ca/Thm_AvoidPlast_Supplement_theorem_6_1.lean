@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_ca.Thm_AvoidPlast_Supplement_theorem_6_1
 -- name    : AvoidPlast.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T16:50:41.943095+00:00
 -- url     : https://prove2.me/theorems/baca280d-2fec-4309-a17c-e7b817879887
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_68.Def_SubsetConvFPRAS_JVV
 -- name    : SubsetConvFPRAS_JVV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:45.867897+00:00
 -- url     : https://prove2.me/theorems/8068cd1a-1c49-4dc4-86be-a9c011be88d3
 -- title:

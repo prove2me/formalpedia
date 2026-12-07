@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_fa.Thm_PolarizedLearning_expectedPosterior_props
 -- name    : PolarizedLearning.expectedPosterior_props
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:18:47.567864+00:00
 -- url     : https://prove2.me/theorems/8afa08a7-eb9c-47c0-b234-8adf031af233
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_4a.Thm_SecSampling_lemma_12
 -- name    : SecSampling.lemma_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:50.632813+00:00
 -- url     : https://prove2.me/theorems/9f4a5373-1b32-420a-86a7-94928a4961b2
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_6e.Thm_GlobalTheory_LocBound_bound_charpoly_nrmL
 -- name    : GlobalTheory.LocBound.bound_charpoly_nrmL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:06:54.476935+00:00
 -- url     : https://prove2.me/theorems/c66ea438-a57e-51cd-9d69-39cb00cd4018

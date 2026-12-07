@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_a0.Def_RandPurIso_Completion_relPathRecording
 -- name    : RandPurIso_Completion_relPathRecording
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:30:59.340641+00:00
 -- url     : https://prove2.me/theorems/d2a031a2-7a3c-4476-8b3b-358dafba63d9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_49.Thm_AddXnor_construction_valid
 -- name    : AddXnor.construction_valid
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:57:58.407142+00:00
 -- url     : https://prove2.me/theorems/cb4948e7-f418-48d8-8f44-c13bf6e26f8f
 -- title:

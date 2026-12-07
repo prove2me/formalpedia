@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_64.Thm_P2M_GlobalTheory_SquareAgree_CoinvPass_thetaSum_sub__c05973096dcb
 -- name    : P2M_GlobalTheory_SquareAgree_CoinvPass_thetaSum_sub__c05973096dcb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:00.035062+00:00
 -- url     : https://prove2.me/theorems/1664a554-8401-5eb0-b779-c546607c5123

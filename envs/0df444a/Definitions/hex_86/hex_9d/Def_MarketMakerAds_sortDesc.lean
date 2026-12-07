@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_9d.Def_MarketMakerAds_sortDesc
 -- name    : MarketMakerAds_sortDesc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:01.302425+00:00
 -- url     : https://prove2.me/theorems/869d774e-c7c0-46b7-8c0e-b3d5b27d6665
 -- title:

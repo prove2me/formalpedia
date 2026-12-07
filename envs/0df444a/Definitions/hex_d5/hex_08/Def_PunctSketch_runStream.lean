@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_08.Def_PunctSketch_runStream
 -- name    : PunctSketch_runStream
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:49.013445+00:00
 -- url     : https://prove2.me/theorems/d5089f7b-30d5-411d-8547-465486bece7d
 -- title:

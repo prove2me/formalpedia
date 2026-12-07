@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_5c.Def_CutwidthCircuitLB_Separates
 -- name    : CutwidthCircuitLB_Separates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:29.435688+00:00
 -- url     : https://prove2.me/theorems/065cf206-bead-436b-8580-1f143c9101e5
 -- title:

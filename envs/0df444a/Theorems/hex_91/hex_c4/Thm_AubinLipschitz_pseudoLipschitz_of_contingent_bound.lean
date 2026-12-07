@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_c4.Thm_AubinLipschitz_pseudoLipschitz_of_contingent_bound
 -- name    : AubinLipschitz.pseudoLipschitz_of_contingent_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:53.895223+00:00
 -- url     : https://prove2.me/theorems/91c48689-780f-4247-a592-d60a28302396
 -- title:

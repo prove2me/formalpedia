@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_0d.Thm_DevContest_eq_EC_42_value_duration
 -- name    : DevContest.eq_EC_42_value_duration
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:54:37.899311+00:00
 -- url     : https://prove2.me/theorems/d30d9502-0ece-4d72-9cd9-eb7b1087eff3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_84.Def_FiniteMemPOMDP_mixedReward
 -- name    : FiniteMemPOMDP_mixedReward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:13.253677+00:00
 -- url     : https://prove2.me/theorems/b98406fc-898a-41b9-bceb-ac99cd3ddf68
 -- title:

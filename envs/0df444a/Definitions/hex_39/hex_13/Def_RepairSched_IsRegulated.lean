@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_13.Def_RepairSched_IsRegulated
 -- name    : RepairSched_IsRegulated
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:51.770561+00:00
 -- url     : https://prove2.me/theorems/3913a18c-57a7-4f03-bc41-2e55039dec38
 -- title:

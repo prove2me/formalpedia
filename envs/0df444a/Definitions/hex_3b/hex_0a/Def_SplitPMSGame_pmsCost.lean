@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_0a.Def_SplitPMSGame_pmsCost
 -- name    : SplitPMSGame_pmsCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:16.008497+00:00
 -- url     : https://prove2.me/theorems/3b0a38d0-fad5-454d-a54b-5bc29bd21d32
 -- title:

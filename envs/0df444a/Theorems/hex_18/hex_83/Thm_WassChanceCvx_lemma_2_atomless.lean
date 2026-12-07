@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_83.Thm_WassChanceCvx_lemma_2_atomless
 -- name    : WassChanceCvx.lemma_2_atomless
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:26:41.549074+00:00
 -- url     : https://prove2.me/theorems/1883dd54-fd21-4798-908a-5fa0420d3798
 -- title:

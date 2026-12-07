@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_30.Thm_PelagicFF_quantum_amplitudes
 -- name    : PelagicFF.quantum_amplitudes
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:47.934781+00:00
 -- url     : https://prove2.me/theorems/ee30f2b5-fc85-4c2f-9cb9-a8ec79df9c51
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_fd.Thm_P2M_GlobalTheory_LogResBound_mInt_congr___1e2cd1cc00f3
 -- name    : P2M_GlobalTheory_LogResBound_mInt_congr___1e2cd1cc00f3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:19.658222+00:00
 -- url     : https://prove2.me/theorems/8cfde7dc-57dc-583c-a74b-cfe2468e7930

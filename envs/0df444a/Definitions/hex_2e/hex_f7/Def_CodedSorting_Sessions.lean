@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_f7.Def_CodedSorting_Sessions
 -- name    : CodedSorting_Sessions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:06:57.792745+00:00
 -- url     : https://prove2.me/theorems/2ef719ee-6e9f-470b-9ec8-bc9bca80ffc3
 -- title:

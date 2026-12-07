@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_ab.Def_DetCCHard_interlaceOn
 -- name    : DetCCHard_interlaceOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:23.822252+00:00
 -- url     : https://prove2.me/theorems/0aabb9a0-3cf0-4ea4-9a16-bf2037c5d781
 -- title:

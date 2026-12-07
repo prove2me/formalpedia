@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_db.Def_HOTrap_PolyLE
 -- name    : HOTrap_PolyLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:46:54.948139+00:00
 -- url     : https://prove2.me/theorems/40db38c9-335c-4ae2-9f35-d9c67e01ca5d
 -- title:

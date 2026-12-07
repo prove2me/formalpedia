@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_36.Def_HypercliqueFalse_recStep
 -- name    : HypercliqueFalse_recStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:32:05.029603+00:00
 -- url     : https://prove2.me/theorems/bf36e090-2270-41a8-b2c4-798378825297
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_7d.Thm_OrderedExperts_Supplement_theorem_5
 -- name    : OrderedExperts.Supplement.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T07:01:26.839196+00:00
 -- url     : https://prove2.me/theorems/f77d0c8b-db45-48e1-9730-8134569ea0a0
 -- title:

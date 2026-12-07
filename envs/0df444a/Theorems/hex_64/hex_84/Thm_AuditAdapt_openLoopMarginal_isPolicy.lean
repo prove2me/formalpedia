@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_84.Thm_AuditAdapt_openLoopMarginal_isPolicy
 -- name    : AuditAdapt.openLoopMarginal_isPolicy
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:03:46.23751+00:00
 -- url     : https://prove2.me/theorems/64843a9b-dd13-4e6f-8bf9-4fd395866370
 -- title:

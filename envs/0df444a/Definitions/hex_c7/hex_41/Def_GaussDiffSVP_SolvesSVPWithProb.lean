@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_41.Def_GaussDiffSVP_SolvesSVPWithProb
 -- name    : GaussDiffSVP_SolvesSVPWithProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:04.247651+00:00
 -- url     : https://prove2.me/theorems/c7410194-0e00-4bd6-bdf0-015bac2af60a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_b8.Thm_ParetoDDO_proposition_3_1
 -- name    : ParetoDDO.proposition_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:59.774892+00:00
 -- url     : https://prove2.me/theorems/f0b81ab4-89b2-4359-b4bb-19bc57e6c618
 -- title:

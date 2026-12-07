@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_5c.Def_FractionalSpectralGP_paperFourier
 -- name    : FractionalSpectralGP_paperFourier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:51.403747+00:00
 -- url     : https://prove2.me/theorems/ec5cbd35-800d-44f4-99b9-ac3b3623738d
 -- title:

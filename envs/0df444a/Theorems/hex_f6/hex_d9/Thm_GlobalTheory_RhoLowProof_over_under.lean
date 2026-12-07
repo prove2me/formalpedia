@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_d9.Thm_GlobalTheory_RhoLowProof_over_under
 -- name    : GlobalTheory.RhoLowProof.over_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:34.992011+00:00
 -- url     : https://prove2.me/theorems/f6d9c127-782a-5adc-8e14-f62ab57c2efa

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_cb.Thm_DuanCV_Gauss_lemma_1_standard_form_I
 -- name    : DuanCV.Gauss.lemma_1_standard_form_I
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:03.352987+00:00
 -- url     : https://prove2.me/theorems/cacb0c18-eb91-400b-ab5a-6306e89ff750
 -- title:

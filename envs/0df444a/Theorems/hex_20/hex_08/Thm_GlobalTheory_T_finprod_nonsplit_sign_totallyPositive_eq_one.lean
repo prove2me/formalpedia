@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_08.Thm_GlobalTheory_T_finprod_nonsplit_sign_totallyPositive_eq_one
 -- name    : GlobalTheory.T.finprod_nonsplit_sign_totallyPositive_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:14:32.834598+00:00
 -- url     : https://prove2.me/theorems/2008ed05-45bf-5343-8265-639afeb67490

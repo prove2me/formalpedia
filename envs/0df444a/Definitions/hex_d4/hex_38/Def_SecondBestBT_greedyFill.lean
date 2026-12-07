@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_38.Def_SecondBestBT_greedyFill
 -- name    : SecondBestBT_greedyFill
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:22.858083+00:00
 -- url     : https://prove2.me/theorems/d438230e-74b9-49cf-b268-3e7d43fb7f87
 -- title:

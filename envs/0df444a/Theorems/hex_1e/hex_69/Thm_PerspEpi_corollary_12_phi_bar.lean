@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_69.Thm_PerspEpi_corollary_12_phi_bar
 -- name    : PerspEpi.corollary_12_phi_bar
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:57.434302+00:00
 -- url     : https://prove2.me/theorems/1e696655-b3a3-4c6e-af18-fbff4bf5cc67
 -- title:

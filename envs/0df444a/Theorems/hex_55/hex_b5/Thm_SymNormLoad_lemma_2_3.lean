@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_b5.Thm_SymNormLoad_lemma_2_3
 -- name    : SymNormLoad.lemma_2_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:42.356725+00:00
 -- url     : https://prove2.me/theorems/55b5d60e-370b-4c6c-8ae5-90ff2d3a80f7
 -- title:

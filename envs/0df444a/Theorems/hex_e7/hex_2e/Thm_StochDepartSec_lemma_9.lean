@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_2e.Thm_StochDepartSec_lemma_9
 -- name    : StochDepartSec.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:06.251606+00:00
 -- url     : https://prove2.me/theorems/e72ec0fa-ed23-4a51-9aea-43461370269e
 -- title:

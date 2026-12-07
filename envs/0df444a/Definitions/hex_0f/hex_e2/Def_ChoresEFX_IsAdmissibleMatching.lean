@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_e2.Def_ChoresEFX_IsAdmissibleMatching
 -- name    : ChoresEFX_IsAdmissibleMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:20.578625+00:00
 -- url     : https://prove2.me/theorems/0fe2007a-ebaf-4de3-82c3-8f900e11a037
 -- title:

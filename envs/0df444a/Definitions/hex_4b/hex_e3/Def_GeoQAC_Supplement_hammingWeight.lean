@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_e3.Def_GeoQAC_Supplement_hammingWeight
 -- name    : GeoQAC_Supplement_hammingWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:16:13.133127+00:00
 -- url     : https://prove2.me/theorems/4be39a58-5775-4dd2-ab77-34109a11710f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_4d.Thm_FWIterates_theorem_2_4
 -- name    : FWIterates.theorem_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:17.242093+00:00
 -- url     : https://prove2.me/theorems/0e4dd2db-3f5b-40be-91c2-11255d1615c4
 -- title:

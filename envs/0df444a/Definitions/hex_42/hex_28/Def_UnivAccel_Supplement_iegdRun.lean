@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_28.Def_UnivAccel_Supplement_iegdRun
 -- name    : UnivAccel_Supplement_iegdRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:57:57.820483+00:00
 -- url     : https://prove2.me/theorems/4228d0d4-1ace-4bc2-8ab5-3ac19231a259
 -- title:

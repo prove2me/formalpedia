@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_77.Def_SimpleMenus_IsPiece
 -- name    : SimpleMenus_IsPiece
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:58.266454+00:00
 -- url     : https://prove2.me/theorems/1a778fd8-4ddf-4e16-8162-65fe32cb591a
 -- title:

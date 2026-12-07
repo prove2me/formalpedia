@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_60.Thm_GlobalTheory_stepNormalsG_holds
 -- name    : GlobalTheory.stepNormalsG_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:14:03.142023+00:00
 -- url     : https://prove2.me/theorems/e560adef-f0e7-5f2f-a5a1-9e76dff0b86d

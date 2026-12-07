@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_31.Thm_AutoregLTF_lemma_1
 -- name    : AutoregLTF.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:27.844625+00:00
 -- url     : https://prove2.me/theorems/2031dc3d-b5b7-4c82-af22-aebd2113112c
 -- title:

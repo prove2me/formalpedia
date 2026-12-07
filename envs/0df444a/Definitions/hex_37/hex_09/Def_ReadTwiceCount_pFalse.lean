@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_09.Def_ReadTwiceCount_pFalse
 -- name    : ReadTwiceCount_pFalse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:39.460202+00:00
 -- url     : https://prove2.me/theorems/3709b2a4-d51b-4246-9ee6-54c56460c546
 -- title:

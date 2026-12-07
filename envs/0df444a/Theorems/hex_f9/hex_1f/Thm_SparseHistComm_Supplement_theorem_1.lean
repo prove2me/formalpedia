@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_1f.Thm_SparseHistComm_Supplement_theorem_1
 -- name    : SparseHistComm.Supplement.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:42:56.093765+00:00
 -- url     : https://prove2.me/theorems/f91f7171-b6ce-4744-ae82-2f775b93eb26
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_d0.Thm_P2M_GlobalTheory_Mem_Col2_KerRat_csOf_apply__cffac2a63ad6
 -- name    : P2M_GlobalTheory_Mem_Col2_KerRat_csOf_apply__cffac2a63ad6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:09.008708+00:00
 -- url     : https://prove2.me/theorems/d1d0febb-6a40-5ae4-83d4-c9c5a5ad8f7a

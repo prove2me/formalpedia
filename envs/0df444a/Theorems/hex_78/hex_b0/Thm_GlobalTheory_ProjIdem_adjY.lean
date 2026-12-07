@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_b0.Thm_GlobalTheory_ProjIdem_adjY
 -- name    : GlobalTheory.ProjIdem.adjY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:50.625608+00:00
 -- url     : https://prove2.me/theorems/78b09e9e-3213-5e80-9dbc-0316c647f67f

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_75.Thm_SingleOrSample_lemma_4_5
 -- name    : SingleOrSample.lemma_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:49:56.463012+00:00
 -- url     : https://prove2.me/theorems/5d756521-f1a5-45b1-a604-350e725fca46
 -- title:

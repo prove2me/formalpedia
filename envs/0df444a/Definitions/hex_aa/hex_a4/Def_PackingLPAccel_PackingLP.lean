@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_a4.Def_PackingLPAccel_PackingLP
 -- name    : PackingLPAccel_PackingLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:19.950617+00:00
 -- url     : https://prove2.me/theorems/aaa4de77-74ff-44a7-b4ec-9b6411115b12
 -- title:

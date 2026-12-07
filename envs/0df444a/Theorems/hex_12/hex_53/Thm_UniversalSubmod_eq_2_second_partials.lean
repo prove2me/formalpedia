@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_53.Thm_UniversalSubmod_eq_2_second_partials
 -- name    : UniversalSubmod.eq_2_second_partials
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:51:42.405394+00:00
 -- url     : https://prove2.me/theorems/12532feb-fe9a-408e-97be-3b2a8955a7f9
 -- title:

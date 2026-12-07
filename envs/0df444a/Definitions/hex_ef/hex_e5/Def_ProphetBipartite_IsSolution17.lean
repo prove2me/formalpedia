@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_e5.Def_ProphetBipartite_IsSolution17
 -- name    : ProphetBipartite_IsSolution17
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:16.846868+00:00
 -- url     : https://prove2.me/theorems/efe50ac6-528c-4e9e-8927-bab3fdf4723a
 -- title:

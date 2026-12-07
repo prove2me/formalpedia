@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_bd.Def_SelectiveDPT_Supplement_listRel
 -- name    : SelectiveDPT_Supplement_listRel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:26:19.032221+00:00
 -- url     : https://prove2.me/theorems/96bd14aa-3987-4a5b-b88d-ded642321ce5
 -- title:

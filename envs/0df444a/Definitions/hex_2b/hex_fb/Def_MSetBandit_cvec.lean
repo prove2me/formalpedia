@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_fb.Def_MSetBandit_cvec
 -- name    : MSetBandit_cvec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:44.528091+00:00
 -- url     : https://prove2.me/theorems/2bfbc6cd-acfb-4cc6-8d37-1dba192c6f70
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_75.Thm_SpectrumLB_Supplement_theorem_1_3
 -- name    : SpectrumLB.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:59:40.810487+00:00
 -- url     : https://prove2.me/theorems/5775f08c-b819-41db-8352-6ef831949c68
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_28.Def_SingleInteraction_hamPromise
 -- name    : SingleInteraction_hamPromise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:13.320521+00:00
 -- url     : https://prove2.me/theorems/f828a81e-aced-4b84-a5fd-b42d1f803625
 -- title:

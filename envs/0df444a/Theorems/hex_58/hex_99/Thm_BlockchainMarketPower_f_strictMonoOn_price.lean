@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_99.Thm_BlockchainMarketPower_f_strictMonoOn_price
 -- name    : BlockchainMarketPower.f_strictMonoOn_price
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:12.181101+00:00
 -- url     : https://prove2.me/theorems/5899a831-0aee-441a-bf71-ff3e58469989
 -- title:

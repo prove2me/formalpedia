@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_d3.Thm_FDivToolkit_fenchel_identity
 -- name    : FDivToolkit.fenchel_identity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:24:57.536148+00:00
 -- url     : https://prove2.me/theorems/c3d35d42-5161-4fb8-adb9-6dc6e0bd6ed1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_c7.Thm_GlobalTheory_T_integralChartDepth_le_residueChar_two
 -- name    : GlobalTheory.T.integralChartDepth_le_residueChar_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:34.147631+00:00
 -- url     : https://prove2.me/theorems/76c7ea29-a437-51df-aaf7-e41a372d4296

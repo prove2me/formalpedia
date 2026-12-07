@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_ad.Def_NSWBetter_rrBundle
 -- name    : NSWBetter_rrBundle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:50:46.94154+00:00
 -- url     : https://prove2.me/theorems/77ad953d-29a8-4129-9f3d-055e382ec582
 -- title:

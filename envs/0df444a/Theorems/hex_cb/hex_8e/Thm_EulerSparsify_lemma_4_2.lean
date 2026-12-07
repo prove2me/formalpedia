@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_8e.Thm_EulerSparsify_lemma_4_2
 -- name    : EulerSparsify.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:39.895663+00:00
 -- url     : https://prove2.me/theorems/cb8e4c27-6373-4f00-b64d-d4c6ad368feb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_0d.Def_ThinShellSampling_Prog
 -- name    : ThinShellSampling_Prog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:30.663616+00:00
 -- url     : https://prove2.me/theorems/9d0d9687-6ebd-471e-b7e0-ef7a824faa27
 -- title:

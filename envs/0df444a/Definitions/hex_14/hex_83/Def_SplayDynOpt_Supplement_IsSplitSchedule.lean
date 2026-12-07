@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_83.Def_SplayDynOpt_Supplement_IsSplitSchedule
 -- name    : SplayDynOpt_Supplement_IsSplitSchedule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:08:28.5666+00:00
 -- url     : https://prove2.me/theorems/14830348-22cc-4d33-a9f7-02722aeae014
 -- title:

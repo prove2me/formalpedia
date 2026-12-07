@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_c0.Def_TwoStageMatch_Supplement_Algorithm4
 -- name    : TwoStageMatch_Supplement_Algorithm4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:08:41.588941+00:00
 -- url     : https://prove2.me/theorems/51c00fce-2d86-55dc-a050-e0bfb5936fb2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_54.Def_HierADA_penalty
 -- name    : HierADA_penalty
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:57:14.94811+00:00
 -- url     : https://prove2.me/theorems/8b54dfe1-d697-4dce-886b-700d63258702
 -- title:

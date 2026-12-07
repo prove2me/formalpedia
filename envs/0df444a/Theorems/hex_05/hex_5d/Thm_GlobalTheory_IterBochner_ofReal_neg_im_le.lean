@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_5d.Thm_GlobalTheory_IterBochner_ofReal_neg_im_le
 -- name    : GlobalTheory.IterBochner.ofReal_neg_im_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:09:50.633483+00:00
 -- url     : https://prove2.me/theorems/055d57c6-ebaa-53e7-a03b-abedda47a61f

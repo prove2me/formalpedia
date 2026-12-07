@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_a1.Thm_GyoriLovasz_lemma_4_7
 -- name    : GyoriLovasz.lemma_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:09.08977+00:00
 -- url     : https://prove2.me/theorems/90a1bac5-5584-40d9-9751-956800e84545
 -- title:

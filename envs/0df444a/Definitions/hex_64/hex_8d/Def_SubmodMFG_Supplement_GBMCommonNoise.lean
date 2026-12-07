@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_8d.Def_SubmodMFG_Supplement_GBMCommonNoise
 -- name    : SubmodMFG_Supplement_GBMCommonNoise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:23:03.380079+00:00
 -- url     : https://prove2.me/theorems/648d4dd2-eeb5-516c-9be7-bdf381bcb357
 -- title:

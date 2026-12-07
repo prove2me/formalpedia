@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_5b.Thm_PlantedIQP_Supplement_theorem_60
 -- name    : PlantedIQP.Supplement.theorem_60
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:06:13.38031+00:00
 -- url     : https://prove2.me/theorems/925b79ab-0a62-4d18-bba7-f7b039dfa2ed
 -- title:

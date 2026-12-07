@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_7f.Thm_PhyloCSP_Supplement_theorem_5_2
 -- name    : PhyloCSP.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:26:30.994775+00:00
 -- url     : https://prove2.me/theorems/c57f404a-5e34-44e8-9476-2122f4d7f582
 -- title:

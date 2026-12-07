@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_8a.Thm_RelQueryPTime_tuple_arith
 -- name    : RelQueryPTime.tuple_arith
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:11.726278+00:00
 -- url     : https://prove2.me/theorems/468a0ea1-dec0-4227-8758-83aa288f1a17
 -- title:

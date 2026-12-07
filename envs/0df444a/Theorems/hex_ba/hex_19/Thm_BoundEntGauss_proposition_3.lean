@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_19.Thm_BoundEntGauss_proposition_3
 -- name    : BoundEntGauss.proposition_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:51:38.298171+00:00
 -- url     : https://prove2.me/theorems/ba19b58a-8a76-41e0-8606-990df7bf3be3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_c3.Def_ChowFormsCH_IsChowForm
 -- name    : ChowFormsCH_IsChowForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:16.646916+00:00
 -- url     : https://prove2.me/theorems/78c39454-6452-4203-aeb5-d535704ba304
 -- title:

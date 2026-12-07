@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_29.Thm_PrefixVR_eq_42
 -- name    : PrefixVR.eq_42
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:00.350337+00:00
 -- url     : https://prove2.me/theorems/0c298909-ba5c-4877-b08b-f42985926cb5
 -- title:

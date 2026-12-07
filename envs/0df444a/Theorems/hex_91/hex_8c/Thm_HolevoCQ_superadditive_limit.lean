@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_8c.Thm_HolevoCQ_superadditive_limit
 -- name    : HolevoCQ.superadditive_limit
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:18:49.78907+00:00
 -- url     : https://prove2.me/theorems/918ce712-b0f8-4410-9f20-cb2f859b6460
 -- title:

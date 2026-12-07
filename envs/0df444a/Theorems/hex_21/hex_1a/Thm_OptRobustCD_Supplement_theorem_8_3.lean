@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_1a.Thm_OptRobustCD_Supplement_theorem_8_3
 -- name    : OptRobustCD.Supplement.theorem_8_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:52:04.431548+00:00
 -- url     : https://prove2.me/theorems/211ad8db-ca3d-4631-8882-c971833a8360
 -- title:

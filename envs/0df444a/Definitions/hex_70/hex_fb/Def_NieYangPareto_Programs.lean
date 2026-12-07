@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_fb.Def_NieYangPareto_Programs
 -- name    : NieYangPareto_Programs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:35.863985+00:00
 -- url     : https://prove2.me/theorems/70fb2237-15cd-45b3-95ae-a4edf1cd7f4c
 -- title:

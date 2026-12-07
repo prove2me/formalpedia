@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_36.Thm_PositivityTheory_RgBcC_Bridge_defect_sub
 -- name    : PositivityTheory.RgBcC.Bridge.defect_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:06.381031+00:00
 -- url     : https://prove2.me/theorems/d2360e08-edb4-533e-adc2-3a5a15ab8382

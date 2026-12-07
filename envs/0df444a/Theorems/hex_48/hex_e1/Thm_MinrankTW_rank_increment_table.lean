@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_e1.Thm_MinrankTW_rank_increment_table
 -- name    : MinrankTW.rank_increment_table
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:31.006503+00:00
 -- url     : https://prove2.me/theorems/48e16466-e75b-4d94-bd1a-aefba275757c
 -- title:

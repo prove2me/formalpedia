@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a5.Thm_GlobalTheory_T_weil_eigen_surjective_extends
 -- name    : GlobalTheory.T.weil_eigen_surjective_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:14:54.03486+00:00
 -- url     : https://prove2.me/theorems/34a5d847-a4a5-56b4-8c42-0f3762456812

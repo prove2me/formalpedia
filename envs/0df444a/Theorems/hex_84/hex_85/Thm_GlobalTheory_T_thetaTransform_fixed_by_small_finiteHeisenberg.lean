@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_85.Thm_GlobalTheory_T_thetaTransform_fixed_by_small_finiteHeisenberg
 -- name    : GlobalTheory.T.thetaTransform_fixed_by_small_finiteHeisenberg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:00:11.067416+00:00
 -- url     : https://prove2.me/theorems/84853275-91ac-5252-a836-1a52ff571bdd

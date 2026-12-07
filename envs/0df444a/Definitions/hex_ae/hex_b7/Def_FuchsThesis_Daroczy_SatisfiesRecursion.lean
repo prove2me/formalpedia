@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_b7.Def_FuchsThesis_Daroczy_SatisfiesRecursion
 -- name    : FuchsThesis_Daroczy_SatisfiesRecursion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:44.005484+00:00
 -- url     : https://prove2.me/theorems/aeb7dac2-069b-4fff-9d56-ea707b45c926
 -- title:

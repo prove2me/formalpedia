@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_10.Thm_QiOPoQ_gol90_owf_from_far_indistinguishable
 -- name    : QiOPoQ.gol90_owf_from_far_indistinguishable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:23.685414+00:00
 -- url     : https://prove2.me/theorems/11104cc9-33ae-4b22-913c-20ed19b2a128
 -- title:

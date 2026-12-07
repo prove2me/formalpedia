@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_96.Thm_PositivityTheory_Rg_BcB_F_Tail_B_parab_blk
 -- name    : PositivityTheory.Rg.BcB.F.Tail.B.parab_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:34.25214+00:00
 -- url     : https://prove2.me/theorems/c496b36b-dcab-51bb-8005-69145d11b19d

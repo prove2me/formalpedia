@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_94.Thm_OnlineJRP_LinearDelay_observation_2
 -- name    : OnlineJRP.LinearDelay.observation_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:57:10.667947+00:00
 -- url     : https://prove2.me/theorems/0d94702f-aeaa-40e9-98c4-69dcd177cdf7
 -- title:

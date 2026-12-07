@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_ac.Thm_HardyFLocal_lattice_probabilities_well_defined
 -- name    : HardyFLocal.lattice_probabilities_well_defined
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:23.80813+00:00
 -- url     : https://prove2.me/theorems/cfac9a8f-5a0f-4301-ab89-31d3369c3459
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_a5.Def_MemQueryFeas_Qset
 -- name    : MemQueryFeas_Qset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:44.090864+00:00
 -- url     : https://prove2.me/theorems/96a5fca8-d64a-467d-8164-3cd9e14c8e12
 -- title:

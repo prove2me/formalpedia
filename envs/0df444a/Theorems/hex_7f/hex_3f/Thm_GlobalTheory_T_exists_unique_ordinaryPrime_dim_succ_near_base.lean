@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_3f.Thm_GlobalTheory_T_exists_unique_ordinaryPrime_dim_succ_near_base
 -- name    : GlobalTheory.T.exists_unique_ordinaryPrime_dim_succ_near_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:07:55.826059+00:00
 -- url     : https://prove2.me/theorems/7f3f53ab-d49b-5301-a57c-6bb9f65e947f

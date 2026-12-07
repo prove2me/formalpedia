@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_72.Thm_MatSemiBurnside_theorem_1
 -- name    : MatSemiBurnside.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:12.140271+00:00
 -- url     : https://prove2.me/theorems/6272b6ef-b90e-4be6-84eb-ba5fb6274add
 -- title:

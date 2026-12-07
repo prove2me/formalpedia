@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_d9.Def_QubitPhaseEst_IsStandardBasis
 -- name    : QubitPhaseEst_IsStandardBasis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:40.036403+00:00
 -- url     : https://prove2.me/theorems/f2d9e5f4-9f1e-4819-8c3b-fb3465ead520
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_7d.Def_SparseDisc_IsTwoSparse
 -- name    : SparseDisc_IsTwoSparse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:50:54.719198+00:00
 -- url     : https://prove2.me/theorems/137ddfab-f113-4c05-b572-f29400af9d5e
 -- title:

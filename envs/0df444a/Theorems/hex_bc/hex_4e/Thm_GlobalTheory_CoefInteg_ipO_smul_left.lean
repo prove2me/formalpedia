@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_4e.Thm_GlobalTheory_CoefInteg_ipO_smul_left
 -- name    : GlobalTheory.CoefInteg.ipO_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:41.2132+00:00
 -- url     : https://prove2.me/theorems/bc4e0d0b-12ba-5149-85fe-43b469591153

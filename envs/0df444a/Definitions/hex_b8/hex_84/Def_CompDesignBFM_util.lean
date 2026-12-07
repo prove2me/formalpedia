@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_84.Def_CompDesignBFM_util
 -- name    : CompDesignBFM_util
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:11.874592+00:00
 -- url     : https://prove2.me/theorems/b884a876-8e01-41d0-9ce9-e81caf1cf08a
 -- title:

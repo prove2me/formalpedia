@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_59.Thm_GlobalTheory_StdFrameExist_frames_std_matched
 -- name    : GlobalTheory.StdFrameExist.frames_std_matched
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:05:52.950397+00:00
 -- url     : https://prove2.me/theorems/ad59177c-94b9-57c8-aa8f-05f729561389

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_2a.Def_BinaryQueryLB_Solves
 -- name    : BinaryQueryLB_Solves
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:47:40.011766+00:00
 -- url     : https://prove2.me/theorems/422a334c-1a78-4133-9f00-fbd3eb714c2f
 -- title:

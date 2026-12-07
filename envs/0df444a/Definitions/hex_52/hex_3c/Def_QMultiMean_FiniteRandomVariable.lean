@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_3c.Def_QMultiMean_FiniteRandomVariable
 -- name    : QMultiMean_FiniteRandomVariable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:07:16.534597+00:00
 -- url     : https://prove2.me/theorems/523c8bd2-2373-4b35-bb5a-959b2c35c03c
 -- title:

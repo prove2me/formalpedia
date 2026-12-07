@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_71.Thm_CleveDiVincenzo_Schumacher_try_inverse_correct
 -- name    : CleveDiVincenzo.Schumacher.try_inverse_correct
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:28.943555+00:00
 -- url     : https://prove2.me/theorems/7671781e-8a95-41d3-8f8e-9138a163f188
 -- title:

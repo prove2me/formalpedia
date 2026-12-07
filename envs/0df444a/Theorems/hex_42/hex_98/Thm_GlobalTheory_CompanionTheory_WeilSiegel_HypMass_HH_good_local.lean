@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_98.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypMass_HH_good_local
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypMass.HH.good_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:22:18.842363+00:00
 -- url     : https://prove2.me/theorems/42989eb4-0328-5cc6-8b53-3ffadbc3229a

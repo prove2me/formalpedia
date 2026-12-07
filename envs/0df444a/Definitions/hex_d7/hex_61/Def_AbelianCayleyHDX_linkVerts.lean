@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_61.Def_AbelianCayleyHDX_linkVerts
 -- name    : AbelianCayleyHDX_linkVerts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:25:50.639188+00:00
 -- url     : https://prove2.me/theorems/d761f731-c26b-4c90-875e-c9968232c40d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_29.Thm_SmoothBerr_theorem_2_1
 -- name    : SmoothBerr.theorem_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:27.937282+00:00
 -- url     : https://prove2.me/theorems/dd29757c-0f4a-4575-9435-456f63094b6c
 -- title:

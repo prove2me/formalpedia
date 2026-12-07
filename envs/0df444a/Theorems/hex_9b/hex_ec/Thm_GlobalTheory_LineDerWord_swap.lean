@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ec.Thm_GlobalTheory_LineDerWord_swap
 -- name    : GlobalTheory.LineDerWord.swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:46:47.14318+00:00
 -- url     : https://prove2.me/theorems/9bec11e0-8dd4-5d54-b402-4e75dc68279b

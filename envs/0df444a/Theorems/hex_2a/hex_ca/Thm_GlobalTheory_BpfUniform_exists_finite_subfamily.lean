@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_ca.Thm_GlobalTheory_BpfUniform_exists_finite_subfamily
 -- name    : GlobalTheory.BpfUniform.exists_finite_subfamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:31:35.253185+00:00
 -- url     : https://prove2.me/theorems/2aca27ee-d575-5bf5-8d8c-fa82493945e3

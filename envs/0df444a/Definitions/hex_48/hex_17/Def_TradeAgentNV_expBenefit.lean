@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_17.Def_TradeAgentNV_expBenefit
 -- name    : TradeAgentNV_expBenefit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:30:24.869987+00:00
 -- url     : https://prove2.me/theorems/4817b969-19e3-42b1-bb5e-b13b7ef3a263
 -- title:

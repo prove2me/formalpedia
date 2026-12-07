@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_ba.Def_PPSLattice_Supplement_QBoundedRPPS
 -- name    : PPSLattice_Supplement_QBoundedRPPS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T08:25:43.40605+00:00
 -- url     : https://prove2.me/theorems/09bac798-28c9-4ca0-a54d-1135e1c23ff3
 -- title:

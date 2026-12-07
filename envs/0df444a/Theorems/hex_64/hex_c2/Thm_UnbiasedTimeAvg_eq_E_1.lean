@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_c2.Thm_UnbiasedTimeAvg_eq_E_1
 -- name    : UnbiasedTimeAvg.eq_E_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:50.727895+00:00
 -- url     : https://prove2.me/theorems/64c2c39a-bf23-45a2-8243-44bc0cb1ec08
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_ee.Def_MantriCVQ_Addr
 -- name    : MantriCVQ_Addr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:42.332833+00:00
 -- url     : https://prove2.me/theorems/e1ee3913-49fe-4aad-8d2a-c19a17d4c673
 -- title:

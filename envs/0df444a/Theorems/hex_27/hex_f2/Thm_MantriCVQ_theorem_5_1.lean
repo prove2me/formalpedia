@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_f2.Thm_MantriCVQ_theorem_5_1
 -- name    : MantriCVQ.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:07.438037+00:00
 -- url     : https://prove2.me/theorems/27f221c1-cb81-41c8-ab5e-8a9781c22d53
 -- title:

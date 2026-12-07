@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_3d.Thm_SinkhornHall_Supplement_lemma_3_5
 -- name    : SinkhornHall.Supplement.lemma_3_5
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:10:01.31401+00:00
 -- url     : https://prove2.me/theorems/0d3df1cf-7cde-474e-96ef-83eca4116cb8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_0b.Def_AvgPHETH_PolyPredO
 -- name    : AvgPHETH_PolyPredO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:29:08.259341+00:00
 -- url     : https://prove2.me/theorems/750b9658-7327-4bab-ac4f-b008a46b9904
 -- title:

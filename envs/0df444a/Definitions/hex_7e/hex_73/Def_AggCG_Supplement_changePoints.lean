@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_73.Def_AggCG_Supplement_changePoints
 -- name    : AggCG_Supplement_changePoints
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:20:04.63169+00:00
 -- url     : https://prove2.me/theorems/7e7303a6-0d6b-4bea-a64f-614d5a9c4e6a
 -- title:

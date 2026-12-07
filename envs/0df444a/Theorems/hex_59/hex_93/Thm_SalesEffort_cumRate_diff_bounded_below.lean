@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_93.Thm_SalesEffort_cumRate_diff_bounded_below
 -- name    : SalesEffort.cumRate_diff_bounded_below
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:00.668057+00:00
 -- url     : https://prove2.me/theorems/5993f80b-10a7-468a-8f21-0506bc9b45cc
 -- title:

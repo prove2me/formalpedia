@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_7b.Def_MeanBudgetXC_coeffBody
 -- name    : MeanBudgetXC_coeffBody
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:13.919551+00:00
 -- url     : https://prove2.me/theorems/6d7b004f-3f09-4e02-b670-d49ea451f2cd
 -- title:

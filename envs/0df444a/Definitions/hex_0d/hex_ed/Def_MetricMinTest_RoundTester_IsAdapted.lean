@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_ed.Def_MetricMinTest_RoundTester_IsAdapted
 -- name    : MetricMinTest_RoundTester_IsAdapted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:07.917402+00:00
 -- url     : https://prove2.me/theorems/0ded593d-b23c-4fb4-99d0-e25e113fb711
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_06.Thm_ConvexRMDP_Supplement_proposition_4_1_item_3
 -- name    : ConvexRMDP.Supplement.proposition_4_1_item_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:56:00.448579+00:00
 -- url     : https://prove2.me/theorems/8506611d-4c47-5513-84ea-ac6db4039be8
 -- title:

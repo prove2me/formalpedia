@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_20.Thm_GlobalTheory_BSP_nonempty_bk_of_finExt
 -- name    : GlobalTheory.BSP.nonempty_bk_of_finExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:29:46.117278+00:00
 -- url     : https://prove2.me/theorems/78207510-d06d-560b-9190-69dddc449de9

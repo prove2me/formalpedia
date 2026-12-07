@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_b6.Def_SparseHistComm_Lambda
 -- name    : SparseHistComm_Lambda
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:07.985849+00:00
 -- url     : https://prove2.me/theorems/71b647ca-791b-4bc7-8120-37daa9284f1b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_c0.Def_ModFormPIR_Supplement_Fig4
 -- name    : ModFormPIR_Supplement_Fig4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:46:32.748205+00:00
 -- url     : https://prove2.me/theorems/d7c08cac-5c42-48b6-92b4-4a85dfd563a8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ff.Thm_GlobalTheory_ArchFactorFin_exists_arch_factor_of_comm
 -- name    : GlobalTheory.ArchFactorFin.exists_arch_factor_of_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:04:03.899269+00:00
 -- url     : https://prove2.me/theorems/6fff1cf9-9c91-5c17-b565-f995071c015b

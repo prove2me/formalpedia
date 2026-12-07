@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_1e.Thm_DetParamSVP_theorem_3_4_correct
 -- name    : DetParamSVP.theorem_3_4_correct
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:51:30.470348+00:00
 -- url     : https://prove2.me/theorems/bb1e6e5b-b61f-49a1-955c-f424c2a3aaaf
 -- title:

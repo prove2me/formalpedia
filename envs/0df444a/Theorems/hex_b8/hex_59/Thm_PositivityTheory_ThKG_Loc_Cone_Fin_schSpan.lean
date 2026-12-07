@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_59.Thm_PositivityTheory_ThKG_Loc_Cone_Fin_schSpan
 -- name    : PositivityTheory.ThKG.Loc.Cone.Fin.schSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:26.136076+00:00
 -- url     : https://prove2.me/theorems/b859da6f-11c2-5fa7-8ed3-ad8d0ac92921

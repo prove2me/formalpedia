@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_74.Def_DHRUniq_P4
 -- name    : DHRUniq_P4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:40.889563+00:00
 -- url     : https://prove2.me/theorems/bd741026-ec8e-473b-bb70-426125436775
 -- title:

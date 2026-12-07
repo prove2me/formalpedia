@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_d6.Def_ReservationPolicy_PolicyOutcome
 -- name    : ReservationPolicy_PolicyOutcome
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:19.822508+00:00
 -- url     : https://prove2.me/theorems/f6d6a4a8-361f-47ed-b78c-4a5331e3c674
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_4d.Thm_PositivityTheory_AdelicQuotientData_tableDegreeThreeBase_coe_basis
 -- name    : PositivityTheory.AdelicQuotientData.tableDegreeThreeBase.coe_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:42.229619+00:00
 -- url     : https://prove2.me/theorems/a64d6275-7714-5bd5-b963-621020c19967

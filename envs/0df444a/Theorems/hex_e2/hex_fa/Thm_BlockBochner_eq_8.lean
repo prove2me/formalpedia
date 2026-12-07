@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_fa.Thm_BlockBochner_eq_8
 -- name    : BlockBochner.eq_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:40.82995+00:00
 -- url     : https://prove2.me/theorems/e2fae38f-f477-4a33-8765-39290bf3d426
 -- title:

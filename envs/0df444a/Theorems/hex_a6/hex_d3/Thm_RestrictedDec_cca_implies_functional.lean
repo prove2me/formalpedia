@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_d3.Thm_RestrictedDec_cca_implies_functional
 -- name    : RestrictedDec.cca_implies_functional
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:56:37.569971+00:00
 -- url     : https://prove2.me/theorems/a6d3684e-4bde-476d-ad63-26d8753a63e4
 -- title:

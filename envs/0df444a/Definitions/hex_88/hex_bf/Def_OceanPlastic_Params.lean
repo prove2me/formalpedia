@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_bf.Def_OceanPlastic_Params
 -- name    : OceanPlastic_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:13.883407+00:00
 -- url     : https://prove2.me/theorems/88bf86b6-62f5-4fc0-a497-ab469ed3f239
 -- title:

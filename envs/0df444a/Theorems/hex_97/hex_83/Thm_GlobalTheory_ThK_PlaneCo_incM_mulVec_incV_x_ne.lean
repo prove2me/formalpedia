@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_83.Thm_GlobalTheory_ThK_PlaneCo_incM_mulVec_incV_x_ne
 -- name    : GlobalTheory.ThK.PlaneCo.incM_mulVec_incV_x_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:53.175489+00:00
 -- url     : https://prove2.me/theorems/978390e2-6d10-51e4-b2cb-c7ad908cc041

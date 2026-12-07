@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_63.Thm_QNoiseStab_corollary_2_9
 -- name    : QNoiseStab.corollary_2_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:22:58.140319+00:00
 -- url     : https://prove2.me/theorems/676330cf-55bc-4e3a-9fba-45c0673866be
 -- title:

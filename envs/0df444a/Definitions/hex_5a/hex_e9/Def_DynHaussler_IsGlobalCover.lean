@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_e9.Def_DynHaussler_IsGlobalCover
 -- name    : DynHaussler_IsGlobalCover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:46.242196+00:00
 -- url     : https://prove2.me/theorems/5ae90777-df74-4172-8fe5-2d0690495c39
 -- title:

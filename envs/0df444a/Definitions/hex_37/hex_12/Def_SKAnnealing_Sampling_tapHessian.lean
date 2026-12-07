@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_12.Def_SKAnnealing_Sampling_tapHessian
 -- name    : SKAnnealing_Sampling_tapHessian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:42.502147+00:00
 -- url     : https://prove2.me/theorems/3712fc1b-3af8-46fe-8a30-d277c0001c81
 -- title:

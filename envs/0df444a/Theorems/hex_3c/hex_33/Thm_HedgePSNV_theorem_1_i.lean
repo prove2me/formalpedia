@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_33.Thm_HedgePSNV_theorem_1_i
 -- name    : HedgePSNV.theorem_1_i
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:04:09.857965+00:00
 -- url     : https://prove2.me/theorems/3c33819d-548b-4e97-a058-83db66787253
 -- title:

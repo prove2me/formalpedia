@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_ad.Def_HOTrap_Supplement_hyperrectangle
 -- name    : HOTrap_Supplement_hyperrectangle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:29:21.599764+00:00
 -- url     : https://prove2.me/theorems/42ad5a42-8191-4d8d-9703-05200d250ffc
 -- title:

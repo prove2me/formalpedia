@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_bc.Thm_ReplParity_poly_hash_uniform
 -- name    : ReplParity.poly_hash_uniform
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:42:13.608974+00:00
 -- url     : https://prove2.me/theorems/72bc6fbf-6b8e-4755-a956-fd93dd059823
 -- title:

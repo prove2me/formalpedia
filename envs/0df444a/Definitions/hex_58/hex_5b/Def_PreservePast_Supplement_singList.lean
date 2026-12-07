@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_5b.Def_PreservePast_Supplement_singList
 -- name    : PreservePast_Supplement_singList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:30:10.325329+00:00
 -- url     : https://prove2.me/theorems/585b3687-0bb3-465f-a1d7-01287bc27900
 -- title:

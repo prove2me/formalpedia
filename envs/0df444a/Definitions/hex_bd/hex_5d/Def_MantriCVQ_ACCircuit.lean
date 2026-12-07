@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_5d.Def_MantriCVQ_ACCircuit
 -- name    : MantriCVQ_ACCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:20.830607+00:00
 -- url     : https://prove2.me/theorems/bd5d8662-1907-42d4-a901-d3e2cf49493e
 -- title:

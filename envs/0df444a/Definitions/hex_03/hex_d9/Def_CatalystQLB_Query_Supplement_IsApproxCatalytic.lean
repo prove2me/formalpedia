@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_d9.Def_CatalystQLB_Query_Supplement_IsApproxCatalytic
 -- name    : CatalystQLB_Query_Supplement_IsApproxCatalytic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:58:33.617685+00:00
 -- url     : https://prove2.me/theorems/03d94b8b-7cc7-4175-b6da-f12af10cad3d
 -- title:

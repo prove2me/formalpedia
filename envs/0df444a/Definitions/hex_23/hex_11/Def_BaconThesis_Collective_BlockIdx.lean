@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_11.Def_BaconThesis_Collective_BlockIdx
 -- name    : BaconThesis_Collective_BlockIdx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:09.738455+00:00
 -- url     : https://prove2.me/theorems/23119845-81b5-4464-809a-a5dde5be1647
 -- title:

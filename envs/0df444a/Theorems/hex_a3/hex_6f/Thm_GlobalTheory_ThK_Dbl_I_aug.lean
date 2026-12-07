@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_6f.Thm_GlobalTheory_ThK_Dbl_I_aug
 -- name    : GlobalTheory.ThK.Dbl.I_aug
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:31.725973+00:00
 -- url     : https://prove2.me/theorems/a36fd2e1-62d6-5689-baf9-3546836d7e81

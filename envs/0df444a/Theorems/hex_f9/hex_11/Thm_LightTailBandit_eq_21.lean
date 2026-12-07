@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_11.Thm_LightTailBandit_eq_21
 -- name    : LightTailBandit.eq_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:51.130996+00:00
 -- url     : https://prove2.me/theorems/f9119267-edd2-4669-981e-73f6e782965b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_72.Def_ProactiveUpgrade_subOperators
 -- name    : ProactiveUpgrade_subOperators
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:45.352002+00:00
 -- url     : https://prove2.me/theorems/d07252bb-8f94-4edf-a17d-898907c7b7b7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_22.Def_ZhangCFL_Psi
 -- name    : ZhangCFL_Psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:50:13.19079+00:00
 -- url     : https://prove2.me/theorems/6122cb24-a697-45a4-aa22-2b5ffd86aaf0
 -- title:

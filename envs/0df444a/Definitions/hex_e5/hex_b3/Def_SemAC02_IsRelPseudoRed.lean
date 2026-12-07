@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_b3.Def_SemAC02_IsRelPseudoRed
 -- name    : SemAC02_IsRelPseudoRed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:28:23.706324+00:00
 -- url     : https://prove2.me/theorems/e5b31402-bfe1-44ec-89f5-e74537a21661
 -- title:

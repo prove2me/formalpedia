@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_45.Thm_GlobalTheory_CompanionTheory_IrredMod_span_inf_le
 -- name    : GlobalTheory.CompanionTheory.IrredMod.span_inf_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:06:13.964529+00:00
 -- url     : https://prove2.me/theorems/7d4508f1-f5d6-54d4-a83a-88f8e67dae8d

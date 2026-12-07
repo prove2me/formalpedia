@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_dc.Def_StochAutoreg_Learns
 -- name    : StochAutoreg_Learns
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:16:22.747384+00:00
 -- url     : https://prove2.me/theorems/eedc33d3-faef-4821-af86-0eb1188cee99
 -- title:

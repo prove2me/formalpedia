@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_3d.Thm_GlobalTheory_EvInj_eq_zero_of_pure_eq_zero
 -- name    : GlobalTheory.EvInj.eq_zero_of_pure_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:45:47.908371+00:00
 -- url     : https://prove2.me/theorems/0e3d52d7-8bb4-5370-b280-c95febdee5cb

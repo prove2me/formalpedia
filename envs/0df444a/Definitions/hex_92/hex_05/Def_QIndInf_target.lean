@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_05.Def_QIndInf_target
 -- name    : QIndInf_target
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:27:53.762985+00:00
 -- url     : https://prove2.me/theorems/92054489-a4e1-4e06-a832-5340be141e8b
 -- title:

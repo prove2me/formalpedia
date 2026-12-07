@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_d9.Thm_CopylessCRA_c2_invertible
 -- name    : CopylessCRA.c2_invertible
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:33.891485+00:00
 -- url     : https://prove2.me/theorems/49d94710-9649-4925-bd7b-4f6344b48401
 -- title:

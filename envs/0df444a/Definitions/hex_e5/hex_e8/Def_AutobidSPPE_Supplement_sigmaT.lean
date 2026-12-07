@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_e8.Def_AutobidSPPE_Supplement_sigmaT
 -- name    : AutobidSPPE_Supplement_sigmaT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:59:06.473446+00:00
 -- url     : https://prove2.me/theorems/e5e80495-6564-4c8c-b5c1-da3d3a3bcf32
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_6a.Thm_GlobalTheory_BCT_UnitStable_exists_rep
 -- name    : GlobalTheory.BCT.UnitStable.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:11.751603+00:00
 -- url     : https://prove2.me/theorems/ca6ab4ff-c23e-5bb9-b2fb-6552514d9fdb

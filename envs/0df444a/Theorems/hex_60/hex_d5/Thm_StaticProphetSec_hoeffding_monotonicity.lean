@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_d5.Thm_StaticProphetSec_hoeffding_monotonicity
 -- name    : StaticProphetSec.hoeffding_monotonicity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:32.738761+00:00
 -- url     : https://prove2.me/theorems/60d51eb9-c451-40a2-b535-c655825518e7
 -- title:

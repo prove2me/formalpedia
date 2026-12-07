@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_1f.Thm_FourierRankQLB_theorem_5_1
 -- name    : FourierRankQLB.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:47:09.89609+00:00
 -- url     : https://prove2.me/theorems/9e1fa102-81da-40e5-8848-cea0502a3772
 -- title:

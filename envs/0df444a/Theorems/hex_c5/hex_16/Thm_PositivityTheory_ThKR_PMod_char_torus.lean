@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_16.Thm_PositivityTheory_ThKR_PMod_char_torus
 -- name    : PositivityTheory.ThKR.PMod.char_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:51.28521+00:00
 -- url     : https://prove2.me/theorems/c5161791-8e9e-5b93-887e-fab50007c1c4

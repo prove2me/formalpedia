@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_82.Thm_GlobalTheory_Mem_Col2_PtExist_exists_isPtOf_cm
 -- name    : GlobalTheory.Mem.Col2.PtExist.exists_isPtOf_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:31:35.236505+00:00
 -- url     : https://prove2.me/theorems/598206ed-d0e8-5c9b-8e73-763aa3338614

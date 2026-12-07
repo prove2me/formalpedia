@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_ce.Def_SongZhangKLS_poincareConst
 -- name    : SongZhangKLS_poincareConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:05:56.61942+00:00
 -- url     : https://prove2.me/theorems/93ce7528-b2f9-4f08-b094-1806e9ce5e98
 -- title:

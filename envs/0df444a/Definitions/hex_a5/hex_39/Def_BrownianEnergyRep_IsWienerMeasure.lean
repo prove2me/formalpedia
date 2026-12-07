@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_39.Def_BrownianEnergyRep_IsWienerMeasure
 -- name    : BrownianEnergyRep_IsWienerMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:29.827413+00:00
 -- url     : https://prove2.me/theorems/a539cce1-7ab9-413b-85fd-9948fb81c7e2
 -- title:

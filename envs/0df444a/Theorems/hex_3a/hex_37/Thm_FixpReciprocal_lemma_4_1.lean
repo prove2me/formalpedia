@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_37.Thm_FixpReciprocal_lemma_4_1
 -- name    : FixpReciprocal.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:52:08.517016+00:00
 -- url     : https://prove2.me/theorems/3a3798fb-9572-49f4-a80c-f4310d4b4900
 -- title:

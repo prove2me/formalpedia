@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_63.Def_GraphNNSphere_Supplement_sampleLaw
 -- name    : GraphNNSphere_Supplement_sampleLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:41:54.545315+00:00
 -- url     : https://prove2.me/theorems/a563ca2f-33a4-4482-9f9c-2d9c174cad26
 -- title:

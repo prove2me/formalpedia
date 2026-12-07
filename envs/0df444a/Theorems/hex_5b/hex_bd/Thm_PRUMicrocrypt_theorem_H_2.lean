@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_bd.Thm_PRUMicrocrypt_theorem_H_2
 -- name    : PRUMicrocrypt.theorem_H_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:29:57.725897+00:00
 -- url     : https://prove2.me/theorems/5bbd24e1-0569-4a04-9e1e-7bbf5ee4b50e
 -- title:

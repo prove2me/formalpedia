@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_08.Thm_RoughSurfaceScattering_vCorr_c1_bound_away
 -- name    : RoughSurfaceScattering.vCorr_c1_bound_away
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T14:33:55.703152+00:00
 -- url     : https://prove2.me/theorems/b008c705-3261-52c1-b97c-efa93492161c

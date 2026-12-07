@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_b9.Thm_MenuCostPricing_claim_B_2
 -- name    : MenuCostPricing.claim_B_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:10.518052+00:00
 -- url     : https://prove2.me/theorems/c9b9edb4-c95e-47a5-9a82-5f030bb4d407
 -- title:

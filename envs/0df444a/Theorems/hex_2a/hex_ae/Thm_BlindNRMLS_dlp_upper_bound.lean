@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_ae.Thm_BlindNRMLS_dlp_upper_bound
 -- name    : BlindNRMLS.dlp_upper_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:12.762877+00:00
 -- url     : https://prove2.me/theorems/2aae1342-b4db-4e75-9df4-64fc738a3fa9
 -- title:

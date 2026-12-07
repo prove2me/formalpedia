@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_13.Def_NoPerfectRandComp_core
 -- name    : NoPerfectRandComp_core
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:36.756196+00:00
 -- url     : https://prove2.me/theorems/5813d46b-e4ef-4d97-a495-48c13adc3616
 -- title:

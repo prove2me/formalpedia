@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_6c.Def_FastCore_run
 -- name    : FastCore_run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:32:06.617012+00:00
 -- url     : https://prove2.me/theorems/526c1f10-374b-4f23-859b-b812c0c9f506
 -- title:

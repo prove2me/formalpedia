@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_ba.Def_ModLatSVP_SearchCond
 -- name    : ModLatSVP_SearchCond
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:42.832281+00:00
 -- url     : https://prove2.me/theorems/40ba6ad6-6fb5-4daf-8ece-adabbbe07a18
 -- title:

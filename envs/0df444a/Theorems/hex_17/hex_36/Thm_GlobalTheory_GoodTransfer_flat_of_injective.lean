@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_36.Thm_GlobalTheory_GoodTransfer_flat_of_injective
 -- name    : GlobalTheory.GoodTransfer.flat_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:20.810937+00:00
 -- url     : https://prove2.me/theorems/1736d6aa-db31-5948-b7a9-9f4d510d2cd4

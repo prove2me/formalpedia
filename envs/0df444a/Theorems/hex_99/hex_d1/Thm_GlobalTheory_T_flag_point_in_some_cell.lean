@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_d1.Thm_GlobalTheory_T_flag_point_in_some_cell
 -- name    : GlobalTheory.T.flag_point_in_some_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:07:28.361719+00:00
 -- url     : https://prove2.me/theorems/99d1b64c-c504-59c8-a603-3aa1cd2bf238

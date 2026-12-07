@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_95.Def_PersuadeFly_value
 -- name    : PersuadeFly_value
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:29:00.001756+00:00
 -- url     : https://prove2.me/theorems/a29598a9-b191-48a1-91b1-090aae00040c
 -- title:

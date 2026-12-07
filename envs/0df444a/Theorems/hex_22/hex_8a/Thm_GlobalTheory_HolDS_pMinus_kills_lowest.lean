@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_8a.Thm_GlobalTheory_HolDS_pMinus_kills_lowest
 -- name    : GlobalTheory.HolDS.pMinus_kills_lowest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:44.988688+00:00
 -- url     : https://prove2.me/theorems/228a47d8-86fe-5c72-9101-2a786a079731

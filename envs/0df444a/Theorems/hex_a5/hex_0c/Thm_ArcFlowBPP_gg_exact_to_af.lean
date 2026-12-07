@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_0c.Thm_ArcFlowBPP_gg_exact_to_af
 -- name    : ArcFlowBPP.gg_exact_to_af
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:08:09.989574+00:00
 -- url     : https://prove2.me/theorems/a50c1abc-d72f-4ad9-a2e3-e956c678d4ec
 -- title:

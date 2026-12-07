@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_4e.Def_RotationLadder_Protocol_ladderLaw
 -- name    : RotationLadder_Protocol_ladderLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:57.391001+00:00
 -- url     : https://prove2.me/theorems/594ebbaa-9d6b-4612-8b21-9af53d9731a9
 -- title:

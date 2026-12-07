@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_4e.Thm_GlobalTheory_finite_image_inertia_of_potentialGoodReduction
 -- name    : GlobalTheory.finite_image_inertia_of_potentialGoodReduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:31.646703+00:00
 -- url     : https://prove2.me/theorems/5b4e7290-6fd8-5603-a9a1-53f359401e71

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_2f.Thm_DynTradeFinance_exp_moments
 -- name    : DynTradeFinance.exp_moments
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:11.926542+00:00
 -- url     : https://prove2.me/theorems/7c2f8322-a6b8-4864-bc57-a1a498c146f5
 -- title:

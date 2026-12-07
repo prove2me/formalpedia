@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_e0.Def_GibbsCongestion_baseExchangeDist
 -- name    : GibbsCongestion_baseExchangeDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:00:19.92534+00:00
 -- url     : https://prove2.me/theorems/e1e00a51-3eb9-48f7-974f-286d80f78f0c
 -- title:

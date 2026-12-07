@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_fc.Thm_MalleableSched_Supplement_lemma_28
 -- name    : MalleableSched.Supplement.lemma_28
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:41:06.904206+00:00
 -- url     : https://prove2.me/theorems/94fccb6f-a455-4b4a-ae7a-bb4213345da0
 -- title:

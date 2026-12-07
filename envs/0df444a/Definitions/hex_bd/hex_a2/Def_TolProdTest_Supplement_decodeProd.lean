@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_a2.Def_TolProdTest_Supplement_decodeProd
 -- name    : TolProdTest_Supplement_decodeProd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:07:42.47921+00:00
 -- url     : https://prove2.me/theorems/bda24458-8fc5-4259-bdca-3e9bdaad2eb0
 -- title:

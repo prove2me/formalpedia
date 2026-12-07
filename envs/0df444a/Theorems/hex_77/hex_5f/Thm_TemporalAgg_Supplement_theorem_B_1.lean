@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_5f.Thm_TemporalAgg_Supplement_theorem_B_1
 -- name    : TemporalAgg.Supplement.theorem_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:21:01.645875+00:00
 -- url     : https://prove2.me/theorems/775ff9cd-26f6-4e08-82ad-b5d912d78683
 -- title:

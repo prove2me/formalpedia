@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_4b.Def_ParriloTheta_IsK1Cert
 -- name    : ParriloTheta_IsK1Cert
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:18.099861+00:00
 -- url     : https://prove2.me/theorems/b44b560d-9153-464f-ae21-24808f0c941e
 -- title:

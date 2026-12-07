@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_16.Def_RestrictedDec_Supplement_SepWitness
 -- name    : RestrictedDec_Supplement_SepWitness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:25:55.413053+00:00
 -- url     : https://prove2.me/theorems/8316b960-95d5-4f69-ba3f-7e4bab60dbc5
 -- title:

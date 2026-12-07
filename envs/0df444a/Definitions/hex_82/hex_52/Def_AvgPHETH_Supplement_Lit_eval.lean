@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_52.Def_AvgPHETH_Supplement_Lit_eval
 -- name    : AvgPHETH_Supplement_Lit_eval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:27:20.849979+00:00
 -- url     : https://prove2.me/theorems/82527fa0-a1ff-4ce7-a8c7-744ed517f357
 -- title:

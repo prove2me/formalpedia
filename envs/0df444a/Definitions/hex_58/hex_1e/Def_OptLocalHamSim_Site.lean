@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_1e.Def_OptLocalHamSim_Site
 -- name    : OptLocalHamSim_Site
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:32:38.574241+00:00
 -- url     : https://prove2.me/theorems/581ee150-06c8-4d3e-93d6-fdbb95b04c4f
 -- title:

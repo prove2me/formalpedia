@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_38.Def_ContractionLemma_Supplement_Common
 -- name    : ContractionLemma_Supplement_Common
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:17:12.415375+00:00
 -- url     : https://prove2.me/theorems/bf383193-614d-4868-8f73-cc67f13c4256
 -- title:

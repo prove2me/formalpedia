@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_17.Def_LCPlanarSteiner_plen
 -- name    : LCPlanarSteiner_plen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:03:19.596108+00:00
 -- url     : https://prove2.me/theorems/8917d1b2-4cec-4696-9135-5ce4860d702d
 -- title:

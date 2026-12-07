@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ac.Thm_GlobalTheory_PairLift_LowCusp_multT_ind
 -- name    : GlobalTheory.PairLift.LowCusp.multT_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:59.895978+00:00
 -- url     : https://prove2.me/theorems/4fac8cf8-6a20-5a15-8e44-f89d69dc447a

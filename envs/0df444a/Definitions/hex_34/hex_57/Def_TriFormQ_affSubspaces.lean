@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_57.Def_TriFormQ_affSubspaces
 -- name    : TriFormQ_affSubspaces
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:57.134138+00:00
 -- url     : https://prove2.me/theorems/3457d3da-be64-4659-9e73-82c76c9d0483
 -- title:

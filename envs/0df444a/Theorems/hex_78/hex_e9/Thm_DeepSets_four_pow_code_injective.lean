@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_e9.Thm_DeepSets_four_pow_code_injective
 -- name    : DeepSets.four_pow_code_injective
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:32.761658+00:00
 -- url     : https://prove2.me/theorems/78e9ab0d-725a-46cb-acf8-e2c811df9bce
 -- title:

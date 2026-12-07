@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_cd.Thm_MultiPurchaseMNL_running_time
 -- name    : MultiPurchaseMNL.running_time
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:14:00.20336+00:00
 -- url     : https://prove2.me/theorems/54cdf84e-fe5e-4cfc-a1b1-4b15706d1b77
 -- title:

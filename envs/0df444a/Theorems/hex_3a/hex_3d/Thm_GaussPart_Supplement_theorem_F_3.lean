@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_3d.Thm_GaussPart_Supplement_theorem_F_3
 -- name    : GaussPart.Supplement.theorem_F_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:15:52.622098+00:00
 -- url     : https://prove2.me/theorems/3a3d7a91-c5bf-4be7-8850-9b96b65d8dbf
 -- title:

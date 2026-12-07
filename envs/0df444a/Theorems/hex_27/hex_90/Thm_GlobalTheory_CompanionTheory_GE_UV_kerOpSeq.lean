@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_90.Thm_GlobalTheory_CompanionTheory_GE_UV_kerOpSeq
 -- name    : GlobalTheory.CompanionTheory.GE.UV.kerOpSeq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:17:05.661039+00:00
 -- url     : https://prove2.me/theorems/27909522-cfa4-538b-9e38-7d28594ab6d3

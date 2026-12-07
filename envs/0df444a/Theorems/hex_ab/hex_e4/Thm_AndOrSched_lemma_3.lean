@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_e4.Thm_AndOrSched_lemma_3
 -- name    : AndOrSched.lemma_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:29.717137+00:00
 -- url     : https://prove2.me/theorems/abe4382b-3324-486a-b7ff-938363c175c9
 -- title:

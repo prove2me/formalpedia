@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_09.Def_RollingProbeQN_Convex_RunState
 -- name    : RollingProbeQN_Convex_RunState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:05.087446+00:00
 -- url     : https://prove2.me/theorems/ce09cf38-a541-4c6d-8043-f7a319f1e5cb
 -- title:

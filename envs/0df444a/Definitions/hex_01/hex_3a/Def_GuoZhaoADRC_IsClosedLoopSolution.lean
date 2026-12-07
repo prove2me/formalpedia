@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_3a.Def_GuoZhaoADRC_IsClosedLoopSolution
 -- name    : GuoZhaoADRC_IsClosedLoopSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:45.320981+00:00
 -- url     : https://prove2.me/theorems/013ae296-6459-4ac0-9f75-787336c7807c
 -- title:

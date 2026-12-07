@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_34.Thm_LaconicBarrier_lemma_4_36
 -- name    : LaconicBarrier.lemma_4_36
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:07.446846+00:00
 -- url     : https://prove2.me/theorems/1534a7ed-73ff-4e96-b882-025bdca93fdf
 -- title:

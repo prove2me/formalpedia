@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_c5.Thm_FasterPrimeEnum_theorem_6_1
 -- name    : FasterPrimeEnum.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:40:15.531085+00:00
 -- url     : https://prove2.me/theorems/83c5c371-021c-4b81-a2e9-481f5b9b43a6
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_f3.Thm_PositivityTheory_SiegelWeilFormula_Act_C5_non_lagrangian_cosets_bijection
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C5.non_lagrangian_cosets_bijection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:53:55.944506+00:00
 -- url     : https://prove2.me/theorems/b7f3a56a-7b84-506c-9972-ec5215581890

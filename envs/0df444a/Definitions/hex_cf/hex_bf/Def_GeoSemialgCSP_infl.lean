@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_bf.Def_GeoSemialgCSP_infl
 -- name    : GeoSemialgCSP_infl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:33.94497+00:00
 -- url     : https://prove2.me/theorems/cfbfa3fb-477c-411f-b813-419f281f0a91
 -- title:

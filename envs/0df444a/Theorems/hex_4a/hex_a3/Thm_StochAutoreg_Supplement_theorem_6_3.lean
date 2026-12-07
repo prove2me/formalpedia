@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_a3.Thm_StochAutoreg_Supplement_theorem_6_3
 -- name    : StochAutoreg.Supplement.theorem_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:25:58.935198+00:00
 -- url     : https://prove2.me/theorems/4aa388bb-0248-4171-ac84-00abf6962a7d
 -- title:

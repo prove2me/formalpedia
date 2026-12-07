@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_ee.Def_TightClock_CB
 -- name    : TightClock_CB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:16:58.677495+00:00
 -- url     : https://prove2.me/theorems/77eed572-cf27-4af9-9c6e-7eb185120725
 -- title:

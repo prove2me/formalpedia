@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_77.Def_LightTailBandit_IsUCBRun
 -- name    : LightTailBandit_IsUCBRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:59.966687+00:00
 -- url     : https://prove2.me/theorems/ac775167-0f4c-47ef-a669-778012d14123
 -- title:

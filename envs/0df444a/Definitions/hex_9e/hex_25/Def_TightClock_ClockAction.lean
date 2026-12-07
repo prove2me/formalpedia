@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_25.Def_TightClock_ClockAction
 -- name    : TightClock_ClockAction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:38:29.157678+00:00
 -- url     : https://prove2.me/theorems/9e25661e-040c-46b5-8713-4cfeac4b5e48
 -- title:

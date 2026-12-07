@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_57.Thm_GlobalTheory_ThK_EvUniq_LocFin_evI_archPt
 -- name    : GlobalTheory.ThK.EvUniq.LocFin.evI_archPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:35.669026+00:00
 -- url     : https://prove2.me/theorems/0657ce05-0e05-5374-bf75-124c5ad992a6

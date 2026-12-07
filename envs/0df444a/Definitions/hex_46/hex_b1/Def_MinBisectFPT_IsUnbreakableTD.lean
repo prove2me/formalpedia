@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_b1.Def_MinBisectFPT_IsUnbreakableTD
 -- name    : MinBisectFPT_IsUnbreakableTD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:22.131207+00:00
 -- url     : https://prove2.me/theorems/46b1a9ae-793f-4161-8d08-fed380b2d605
 -- title:

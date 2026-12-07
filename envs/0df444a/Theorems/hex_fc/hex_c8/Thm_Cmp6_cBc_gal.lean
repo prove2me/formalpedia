@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_c8.Thm_Cmp6_cBc_gal
 -- name    : Cmp6.cBc_gal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:38:43.356833+00:00
 -- url     : https://prove2.me/theorems/fcc89b4d-cc66-5f8c-8230-130f19fe39a4

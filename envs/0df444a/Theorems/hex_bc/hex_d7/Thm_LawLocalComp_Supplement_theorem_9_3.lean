@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_d7.Thm_LawLocalComp_Supplement_theorem_9_3
 -- name    : LawLocalComp.Supplement.theorem_9_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:11:14.582261+00:00
 -- url     : https://prove2.me/theorems/bcd7a94a-0e13-43e2-9102-c976e40bd5c6
 -- title:

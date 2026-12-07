@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_4a.Thm_GeoQAC_Supplement_theorem_3_18
 -- name    : GeoQAC.Supplement.theorem_3_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:23:34.089994+00:00
 -- url     : https://prove2.me/theorems/664a1d03-a3e4-4afe-bd62-b6cfbafdc5d4
 -- title:

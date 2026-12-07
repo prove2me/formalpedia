@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_0a.Thm_ResultantVNP_Supplement_theorem_1_11
 -- name    : ResultantVNP.Supplement.theorem_1_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:59:08.464745+00:00
 -- url     : https://prove2.me/theorems/2b0aa023-f57d-4cf3-a60c-f4145a3609d8
 -- title:

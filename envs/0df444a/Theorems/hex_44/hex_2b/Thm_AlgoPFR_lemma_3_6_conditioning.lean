@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_2b.Thm_AlgoPFR_lemma_3_6_conditioning
 -- name    : AlgoPFR.lemma_3_6_conditioning
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:53.476204+00:00
 -- url     : https://prove2.me/theorems/442bed8f-79ac-4b1c-8592-799d8265810c
 -- title:

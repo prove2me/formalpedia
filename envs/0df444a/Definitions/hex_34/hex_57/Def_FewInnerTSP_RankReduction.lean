@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_57.Def_FewInnerTSP_RankReduction
 -- name    : FewInnerTSP_RankReduction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:32:02.0452+00:00
 -- url     : https://prove2.me/theorems/3457598b-6d86-4ee4-b08c-b55bcaaa604b
 -- title:

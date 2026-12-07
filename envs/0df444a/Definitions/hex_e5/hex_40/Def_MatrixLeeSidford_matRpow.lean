@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_40.Def_MatrixLeeSidford_matRpow
 -- name    : MatrixLeeSidford_matRpow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:16.171943+00:00
 -- url     : https://prove2.me/theorems/e5400f44-34e7-4532-8324-85c071bd545c
 -- title:

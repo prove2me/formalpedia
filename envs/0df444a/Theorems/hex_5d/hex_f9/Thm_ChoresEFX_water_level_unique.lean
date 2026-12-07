@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_f9.Thm_ChoresEFX_water_level_unique
 -- name    : ChoresEFX.water_level_unique
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:05:37.309835+00:00
 -- url     : https://prove2.me/theorems/5df9c767-0f23-43a0-883d-d20d2e1efe31
 -- title:

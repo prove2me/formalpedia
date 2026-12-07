@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_f7.Def_DerandSq_LambdaH
 -- name    : DerandSq_LambdaH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:06:08.832602+00:00
 -- url     : https://prove2.me/theorems/15f75c84-9447-4760-ab96-11de27369e94
 -- title:

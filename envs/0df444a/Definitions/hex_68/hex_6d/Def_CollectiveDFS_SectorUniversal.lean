@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_6d.Def_CollectiveDFS_SectorUniversal
 -- name    : CollectiveDFS_SectorUniversal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:08:07.408798+00:00
 -- url     : https://prove2.me/theorems/686d37c9-95d0-4156-92d6-3ab2dece3d07
 -- title:

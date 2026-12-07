@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_88.Def_PrefDeals_AAGRun
 -- name    : PrefDeals_AAGRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:56.912994+00:00
 -- url     : https://prove2.me/theorems/d0881139-b0dd-4d08-94b8-5237cb8ea4ae
 -- title:

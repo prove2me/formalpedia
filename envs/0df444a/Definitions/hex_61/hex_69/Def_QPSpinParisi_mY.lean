@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_69.Def_QPSpinParisi_mY
 -- name    : QPSpinParisi_mY
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:04:35.740617+00:00
 -- url     : https://prove2.me/theorems/616949b4-c2fc-4119-984c-3fe1c4417e50
 -- title:

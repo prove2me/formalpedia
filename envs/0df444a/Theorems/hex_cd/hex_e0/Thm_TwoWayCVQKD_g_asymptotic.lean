@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_e0.Thm_TwoWayCVQKD_g_asymptotic
 -- name    : TwoWayCVQKD.g_asymptotic
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:09.896938+00:00
 -- url     : https://prove2.me/theorems/cde0ebfb-e696-44a9-93d4-71da9dd0a9e9
 -- title:

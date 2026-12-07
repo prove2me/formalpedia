@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_7f.Def_HierADA_regWeights
 -- name    : HierADA_regWeights
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:59:10.067284+00:00
 -- url     : https://prove2.me/theorems/c37f0f8d-ae2c-49c9-8190-23bab404329d
 -- title:

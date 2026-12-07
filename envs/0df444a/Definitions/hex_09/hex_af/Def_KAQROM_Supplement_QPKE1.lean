@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_af.Def_KAQROM_Supplement_QPKE1
 -- name    : KAQROM_Supplement_QPKE1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:50:53.301955+00:00
 -- url     : https://prove2.me/theorems/09af5b9d-7dc0-4f36-8bdd-59c637bc11fa
 -- title:

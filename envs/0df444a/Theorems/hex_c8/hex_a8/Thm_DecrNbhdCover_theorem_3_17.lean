@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_a8.Thm_DecrNbhdCover_theorem_3_17
 -- name    : DecrNbhdCover.theorem_3_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:53.251712+00:00
 -- url     : https://prove2.me/theorems/c8a8520f-14a2-40a3-ba7e-ef7337a3a622
 -- title:

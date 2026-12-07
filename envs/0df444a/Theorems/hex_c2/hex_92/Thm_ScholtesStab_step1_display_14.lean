@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_92.Thm_ScholtesStab_step1_display_14
 -- name    : ScholtesStab.step1_display_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:26.219175+00:00
 -- url     : https://prove2.me/theorems/c292c0e8-3d17-4ff3-8dc4-aa9d0364c9fb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_42.Thm_KallMayerSLP_ProbConstr_eq_2_17_2_18
 -- name    : KallMayerSLP.ProbConstr.eq_2_17_2_18
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:16.530763+00:00
 -- url     : https://prove2.me/theorems/bb4266fb-63c1-4c95-8b8f-3360c0488bc1
 -- title:

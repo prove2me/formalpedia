@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_fb.Def_QubitTracking_Supplement_ndDist95
 -- name    : QubitTracking_Supplement_ndDist95
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:13:06.63405+00:00
 -- url     : https://prove2.me/theorems/37fb839c-862d-4e0c-8dee-ff10d488984f
 -- title:

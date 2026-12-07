@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_17.Def_CommitFrontRun_Model_sends
 -- name    : CommitFrontRun_Model_sends
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:35.038983+00:00
 -- url     : https://prove2.me/theorems/3d17f7d7-9700-4531-91f5-37dc4ee80669
 -- title:

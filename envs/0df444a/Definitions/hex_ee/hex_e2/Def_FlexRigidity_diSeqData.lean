@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_e2.Def_FlexRigidity_diSeqData
 -- name    : FlexRigidity_diSeqData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:32:26.22855+00:00
 -- url     : https://prove2.me/theorems/eee2d5b3-465b-42b9-92ae-c287c5908fe3
 -- title:

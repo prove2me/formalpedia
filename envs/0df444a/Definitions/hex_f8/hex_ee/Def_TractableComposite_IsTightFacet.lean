@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_ee.Def_TractableComposite_IsTightFacet
 -- name    : TractableComposite_IsTightFacet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:46.046993+00:00
 -- url     : https://prove2.me/theorems/f8ee7be4-ff2a-4e18-9fb8-b02c9c16fb5e
 -- title:

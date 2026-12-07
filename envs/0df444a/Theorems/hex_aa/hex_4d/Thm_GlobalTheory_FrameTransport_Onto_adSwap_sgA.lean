@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_4d.Thm_GlobalTheory_FrameTransport_Onto_adSwap_sgA
 -- name    : GlobalTheory.FrameTransport.Onto.adSwap_sgA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:00.203051+00:00
 -- url     : https://prove2.me/theorems/aa4d7995-7831-5635-b622-da080ad53a14

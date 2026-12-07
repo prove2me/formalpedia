@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_91.Thm_BlindNRMLS_theorem_4
 -- name    : BlindNRMLS.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:00.180511+00:00
 -- url     : https://prove2.me/theorems/d891e134-946a-4ceb-a856-f0e2104ff91b
 -- title:

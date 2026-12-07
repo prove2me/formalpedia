@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_77.Thm_GlobalTheory_CompanionTheory_Gunr_TraceDual_det_traceMatrix_base
 -- name    : GlobalTheory.CompanionTheory.Gunr.TraceDual.det_traceMatrix_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:20.167601+00:00
 -- url     : https://prove2.me/theorems/d67722bc-5f55-5841-bad0-6e50d188cf12

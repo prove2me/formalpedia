@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_30.Thm_PrettyGoodShadow_eq_25_entropy_gap
 -- name    : PrettyGoodShadow.eq_25_entropy_gap
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:26:23.137275+00:00
 -- url     : https://prove2.me/theorems/e03095b2-11af-40eb-b068-bd6a0fae4968
 -- title:

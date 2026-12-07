@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_81.Thm_GlobalTheory_CompanionTheory_DualSm_chart_dual
 -- name    : GlobalTheory.CompanionTheory.DualSm.chart_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:22:49.973078+00:00
 -- url     : https://prove2.me/theorems/9181ca29-7862-59aa-9336-c724914aec8b

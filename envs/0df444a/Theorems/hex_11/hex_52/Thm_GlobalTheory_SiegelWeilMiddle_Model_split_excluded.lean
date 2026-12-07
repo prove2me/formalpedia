@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_52.Thm_GlobalTheory_SiegelWeilMiddle_Model_split_excluded
 -- name    : GlobalTheory.SiegelWeilMiddle.Model.split_excluded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:56.188944+00:00
 -- url     : https://prove2.me/theorems/1152dcca-a3a0-5c23-82bc-f9bdf7e742eb

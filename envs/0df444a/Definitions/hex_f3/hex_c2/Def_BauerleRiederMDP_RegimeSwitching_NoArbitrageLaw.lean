@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_c2.Def_BauerleRiederMDP_RegimeSwitching_NoArbitrageLaw
 -- name    : BauerleRiederMDP_RegimeSwitching_NoArbitrageLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:56.430374+00:00
 -- url     : https://prove2.me/theorems/f3c2985d-1ab7-4fed-9f35-41fa8e9815e1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_5f.Thm_CombOpt_MinCut_prop_3_35
 -- name    : CombOpt.MinCut.prop_3_35
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:59.491128+00:00
 -- url     : https://prove2.me/theorems/e85f95d7-fa3e-4171-b581-a84e6ca143dc
 -- title:

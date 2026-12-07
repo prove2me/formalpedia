@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_17.Def_DRSub4633_WTail
 -- name    : DRSub4633_WTail
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:43.052363+00:00
 -- url     : https://prove2.me/theorems/24179d37-9742-4cab-b313-e54d09956795
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_16.Thm_PetzFisher_fisher_quadratic_form_le
 -- name    : PetzFisher.fisher_quadratic_form_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:44.583+00:00
 -- url     : https://prove2.me/theorems/20161ba6-02dc-4da9-a6cb-ad559918ed95
 -- title:

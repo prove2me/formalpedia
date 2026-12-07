@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_80.Def_BinaryQueryLB_Supplement_strongHistory
 -- name    : BinaryQueryLB_Supplement_strongHistory
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:50:32.800771+00:00
 -- url     : https://prove2.me/theorems/ee806869-fb2b-409a-880f-c0e4f3aa96b1
 -- title:

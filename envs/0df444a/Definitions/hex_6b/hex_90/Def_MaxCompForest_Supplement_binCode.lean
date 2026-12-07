@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_90.Def_MaxCompForest_Supplement_binCode
 -- name    : MaxCompForest_Supplement_binCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:18:10.22046+00:00
 -- url     : https://prove2.me/theorems/6b90b734-8742-49e4-b6c6-1b25ec514329
 -- title:

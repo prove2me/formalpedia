@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_d6.Thm_CyclotomicRankTwoSVP_Main_rs_squared_minimum
 -- name    : CyclotomicRankTwoSVP.Main.rs_squared_minimum
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:51:09.200433+00:00
 -- url     : https://prove2.me/theorems/c3d6b704-77c3-42cc-a9bd-640686c4f768

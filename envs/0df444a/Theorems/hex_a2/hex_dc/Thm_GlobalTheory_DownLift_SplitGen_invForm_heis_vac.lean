@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_dc.Thm_GlobalTheory_DownLift_SplitGen_invForm_heis_vac
 -- name    : GlobalTheory.DownLift.SplitGen.invForm_heis_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:07:18.524934+00:00
 -- url     : https://prove2.me/theorems/a2dcb45a-154b-57dc-b1c2-46141fd54e03

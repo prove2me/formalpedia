@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_48.Thm_ReusableMatching_Supplement_claim_2
 -- name    : ReusableMatching.Supplement.claim_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:04:20.394382+00:00
 -- url     : https://prove2.me/theorems/5848a25c-54e1-5798-a83b-8550995ffa62
 -- title:

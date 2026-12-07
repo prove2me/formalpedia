@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_8e.Def_ArbLindbladLearn_gen
 -- name    : ArbLindbladLearn_gen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:41.680035+00:00
 -- url     : https://prove2.me/theorems/f48e9630-159c-40e1-a085-9e6f2b2dce3a
 -- title:

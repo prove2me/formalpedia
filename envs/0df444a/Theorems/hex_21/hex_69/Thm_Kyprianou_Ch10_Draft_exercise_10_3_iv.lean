@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_69.Thm_Kyprianou_Ch10_Draft_exercise_10_3_iv
 -- name    : Kyprianou.Ch10.Draft.exercise_10_3_iv
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-19T15:51:36.196125+00:00
 -- url     : https://prove2.me/theorems/21692c5a-728b-4343-9029-703126ee04c1

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_38.Def_MetricMatchingDistortion_Supplement_IsTruncPSOutput
 -- name    : MetricMatchingDistortion_Supplement_IsTruncPSOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:02:36.539008+00:00
 -- url     : https://prove2.me/theorems/35380e48-4590-43fb-be9e-150ef108009e
 -- title:

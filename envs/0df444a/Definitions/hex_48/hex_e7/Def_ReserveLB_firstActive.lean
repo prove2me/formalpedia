@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_e7.Def_ReserveLB_firstActive
 -- name    : ReserveLB_firstActive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:09.036027+00:00
 -- url     : https://prove2.me/theorems/48e70d8d-a404-4d75-aac8-74f6bf3349ae
 -- title:

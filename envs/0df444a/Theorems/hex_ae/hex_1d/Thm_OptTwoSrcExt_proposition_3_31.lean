@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_1d.Thm_OptTwoSrcExt_proposition_3_31
 -- name    : OptTwoSrcExt.proposition_3_31
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:26:15.654317+00:00
 -- url     : https://prove2.me/theorems/ae1d1a73-909d-45f0-aaa4-8f400076f046
 -- title:

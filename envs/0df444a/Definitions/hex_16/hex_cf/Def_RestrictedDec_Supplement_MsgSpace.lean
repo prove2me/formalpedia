@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_cf.Def_RestrictedDec_Supplement_MsgSpace
 -- name    : RestrictedDec_Supplement_MsgSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:20:06.7083+00:00
 -- url     : https://prove2.me/theorems/16cf4df6-d673-4c15-aa7b-633f397495bd
 -- title:

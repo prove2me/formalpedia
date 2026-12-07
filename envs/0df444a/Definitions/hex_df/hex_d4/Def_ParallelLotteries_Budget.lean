@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_d4.Def_ParallelLotteries_Budget
 -- name    : ParallelLotteries_Budget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:15.174495+00:00
 -- url     : https://prove2.me/theorems/dfd4f08e-0173-425a-ba15-e02944bf3f40
 -- title:

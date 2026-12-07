@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_a8.Thm_GlobalTheory_MtContraHw_omegaV_li
 -- name    : GlobalTheory.MtContraHw.omegaV_li
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:15:16.765567+00:00
 -- url     : https://prove2.me/theorems/15a824fa-d581-58e0-af60-15d1f9deca89

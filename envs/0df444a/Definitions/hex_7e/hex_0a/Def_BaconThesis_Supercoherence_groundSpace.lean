@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_0a.Def_BaconThesis_Supercoherence_groundSpace
 -- name    : BaconThesis_Supercoherence_groundSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:16:46.750912+00:00
 -- url     : https://prove2.me/theorems/7e0a622f-166a-4639-a353-d24635bb9687
 -- title:

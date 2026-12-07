@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_40.Def_MinimalAccess_Mechanism
 -- name    : MinimalAccess_Mechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:42:06.352272+00:00
 -- url     : https://prove2.me/theorems/cb40e732-c06d-4340-86b1-f7907744895b
 -- title:

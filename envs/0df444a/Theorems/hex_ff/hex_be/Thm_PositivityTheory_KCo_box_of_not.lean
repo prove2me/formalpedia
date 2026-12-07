@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_be.Thm_PositivityTheory_KCo_box_of_not
 -- name    : PositivityTheory.KCo.box_of_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:44.884652+00:00
 -- url     : https://prove2.me/theorems/ffbe15d2-aa5f-546d-b25d-13b418814261

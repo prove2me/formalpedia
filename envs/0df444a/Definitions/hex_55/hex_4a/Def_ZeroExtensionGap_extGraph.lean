@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_4a.Def_ZeroExtensionGap_extGraph
 -- name    : ZeroExtensionGap_extGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:18.091115+00:00
 -- url     : https://prove2.me/theorems/554aba7d-79ab-4f60-91ca-a48b7e62839d
 -- title:

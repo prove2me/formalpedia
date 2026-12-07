@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_fc.Def_GnpColoring_vertexWeight
 -- name    : GnpColoring_vertexWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:22.26635+00:00
 -- url     : https://prove2.me/theorems/27fc71ad-c644-431b-9cae-e78e1c3d02c2
 -- title:

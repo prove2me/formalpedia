@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_1d.Def_StretchDepth_Supplement_OCircuit
 -- name    : StretchDepth_Supplement_OCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:11:19.298484+00:00
 -- url     : https://prove2.me/theorems/941dc604-a414-4271-87c4-aed421d3371a
 -- title:

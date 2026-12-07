@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_34.Def_SparseDisc_Supplement_IsTSparse
 -- name    : SparseDisc_Supplement_IsTSparse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:00:43.893035+00:00
 -- url     : https://prove2.me/theorems/8c3442d8-309f-421b-ae27-2fb174b993b8
 -- title:

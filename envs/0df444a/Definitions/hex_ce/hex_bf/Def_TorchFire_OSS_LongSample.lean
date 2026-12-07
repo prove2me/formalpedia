@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_bf.Def_TorchFire_OSS_LongSample
 -- name    : TorchFire_OSS_LongSample
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:37:35.821206+00:00
 -- url     : https://prove2.me/theorems/cebf4a69-5914-4c30-b6de-6a006c60f643
 -- title:

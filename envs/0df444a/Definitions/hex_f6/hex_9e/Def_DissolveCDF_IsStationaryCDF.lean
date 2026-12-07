@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_9e.Def_DissolveCDF_IsStationaryCDF
 -- name    : DissolveCDF_IsStationaryCDF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:59.21272+00:00
 -- url     : https://prove2.me/theorems/f69e86e0-346f-4e17-8b6d-053d89588972
 -- title:

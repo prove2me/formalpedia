@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_66.Thm_GlobalTheory_HeisLineDiffF_differentiableAt_heisOF_line
 -- name    : GlobalTheory.HeisLineDiffF.differentiableAt_heisOF_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:51.963561+00:00
 -- url     : https://prove2.me/theorems/aa660d23-b9dc-5a0f-81df-134a4a598fba

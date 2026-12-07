@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_86.Def_FlexRigidity_SAcc
 -- name    : FlexRigidity_SAcc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:20:29.031864+00:00
 -- url     : https://prove2.me/theorems/31861e11-4141-4335-bcfa-719f8c14c362
 -- title:

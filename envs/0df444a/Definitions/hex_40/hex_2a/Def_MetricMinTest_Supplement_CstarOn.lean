@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_2a.Def_MetricMinTest_Supplement_CstarOn
 -- name    : MetricMinTest_Supplement_CstarOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:26:26.772993+00:00
 -- url     : https://prove2.me/theorems/402a7e1e-9cae-419b-be9a-07ed8a12a653
 -- title:

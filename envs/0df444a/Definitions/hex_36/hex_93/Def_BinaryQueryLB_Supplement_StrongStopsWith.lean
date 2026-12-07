@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_93.Def_BinaryQueryLB_Supplement_StrongStopsWith
 -- name    : BinaryQueryLB_Supplement_StrongStopsWith
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:51:14.962619+00:00
 -- url     : https://prove2.me/theorems/36936cd9-b350-4ee1-b205-15324579feb8
 -- title:

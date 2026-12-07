@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_30.Thm_CombOpt_ChvatalRank_cutting_plane_refutation
 -- name    : CombOpt.ChvatalRank.cutting_plane_refutation
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:25.814851+00:00
 -- url     : https://prove2.me/theorems/cf30f209-5a5d-4ee3-8fd4-b7ec92fda7a2
 -- title:

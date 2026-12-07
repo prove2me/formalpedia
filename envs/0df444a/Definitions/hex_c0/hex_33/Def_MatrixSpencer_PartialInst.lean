@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_33.Def_MatrixSpencer_PartialInst
 -- name    : MatrixSpencer_PartialInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:14.467046+00:00
 -- url     : https://prove2.me/theorems/c033d609-184a-4eff-8946-8c0cfc8ac558
 -- title:

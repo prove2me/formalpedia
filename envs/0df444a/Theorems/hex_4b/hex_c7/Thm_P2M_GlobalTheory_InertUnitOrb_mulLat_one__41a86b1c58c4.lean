@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_c7.Thm_P2M_GlobalTheory_InertUnitOrb_mulLat_one__41a86b1c58c4
 -- name    : P2M_GlobalTheory_InertUnitOrb_mulLat_one__41a86b1c58c4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:30.598586+00:00
 -- url     : https://prove2.me/theorems/4bc7ec83-d15b-5763-a11c-17a48af50081

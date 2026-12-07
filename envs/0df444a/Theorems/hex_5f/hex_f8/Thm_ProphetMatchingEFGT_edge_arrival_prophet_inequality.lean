@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_f8.Thm_ProphetMatchingEFGT_edge_arrival_prophet_inequality
 -- name    : ProphetMatchingEFGT.edge_arrival_prophet_inequality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:47.109828+00:00
 -- url     : https://prove2.me/theorems/5ff80d4d-80ed-4c46-bb3a-7947536f0b17
 -- title:

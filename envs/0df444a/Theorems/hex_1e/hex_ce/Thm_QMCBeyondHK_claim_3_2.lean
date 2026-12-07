@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_ce.Thm_QMCBeyondHK_claim_3_2
 -- name    : QMCBeyondHK.claim_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:04.430204+00:00
 -- url     : https://prove2.me/theorems/1ece3d11-47ec-4398-be56-a12503997b09
 -- title:

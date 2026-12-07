@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_db.Def_IntADSat_Supplement_gmSwitch
 -- name    : IntADSat_Supplement_gmSwitch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:45:45.095578+00:00
 -- url     : https://prove2.me/theorems/1bdbebdb-6c7e-4891-8fc3-68eed004600b
 -- title:

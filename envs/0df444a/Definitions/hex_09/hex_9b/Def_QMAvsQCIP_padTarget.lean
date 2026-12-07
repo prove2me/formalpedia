@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_9b.Def_QMAvsQCIP_padTarget
 -- name    : QMAvsQCIP_padTarget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:44:26.027207+00:00
 -- url     : https://prove2.me/theorems/099b95c9-1240-4980-90bd-69b081297753
 -- title:

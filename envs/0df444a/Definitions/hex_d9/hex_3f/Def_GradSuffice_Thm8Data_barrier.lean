@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_3f.Def_GradSuffice_Thm8Data_barrier
 -- name    : GradSuffice_Thm8Data_barrier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:22:58.574681+00:00
 -- url     : https://prove2.me/theorems/d93fb815-d466-43ce-82bd-395662a4b898
 -- title:

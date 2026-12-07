@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_a7.Def_KempeCloning_hamSector
 -- name    : KempeCloning_hamSector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:26:09.787999+00:00
 -- url     : https://prove2.me/theorems/d9a7b157-b1f1-4def-be17-fa9f02736a0b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_5b.Thm_MayersQBC_cheatProb_ge_expectedFidelity
 -- name    : MayersQBC.cheatProb_ge_expectedFidelity
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:27:10.715391+00:00
 -- url     : https://prove2.me/theorems/385b48a2-c281-4472-be15-087e07d8fa8b
 -- title:

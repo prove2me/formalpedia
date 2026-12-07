@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_9a.Def_QMAvsQCIP_CTree_run
 -- name    : QMAvsQCIP_CTree_run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:46:42.028623+00:00
 -- url     : https://prove2.me/theorems/f89a2111-d6b2-42e7-84b1-9c39083b450a
 -- title:

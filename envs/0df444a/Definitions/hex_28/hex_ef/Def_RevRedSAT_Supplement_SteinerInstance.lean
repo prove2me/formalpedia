@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_ef.Def_RevRedSAT_Supplement_SteinerInstance
 -- name    : RevRedSAT_Supplement_SteinerInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:56:34.612208+00:00
 -- url     : https://prove2.me/theorems/28ef5dab-29e8-4f5f-9d30-941934b56799
 -- title:

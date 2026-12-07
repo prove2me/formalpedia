@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_0f.Def_DecrNbhdCover_ProcReset
 -- name    : DecrNbhdCover_ProcReset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:40.386756+00:00
 -- url     : https://prove2.me/theorems/4d0fa282-940a-4275-901e-cfa9bfc5d356
 -- title:

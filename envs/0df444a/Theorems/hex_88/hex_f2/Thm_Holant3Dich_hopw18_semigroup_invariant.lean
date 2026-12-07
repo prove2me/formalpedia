@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_f2.Thm_Holant3Dich_hopw18_semigroup_invariant
 -- name    : Holant3Dich.hopw18_semigroup_invariant
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:06:08.341522+00:00
 -- url     : https://prove2.me/theorems/88f2b622-93cd-4dc7-8b8d-a67d12d7bed9
 -- title:

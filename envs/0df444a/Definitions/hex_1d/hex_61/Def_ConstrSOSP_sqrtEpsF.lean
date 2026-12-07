@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_61.Def_ConstrSOSP_sqrtEpsF
 -- name    : ConstrSOSP_sqrtEpsF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:50.800086+00:00
 -- url     : https://prove2.me/theorems/1d61a0e5-77e7-48af-a114-d79d2b036366
 -- title:

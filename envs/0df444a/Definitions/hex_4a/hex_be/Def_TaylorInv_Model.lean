@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_be.Def_TaylorInv_Model
 -- name    : TaylorInv_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:24.124333+00:00
 -- url     : https://prove2.me/theorems/4abe683d-a2f1-49d9-a3f9-92d3ae963f8b
 -- title:

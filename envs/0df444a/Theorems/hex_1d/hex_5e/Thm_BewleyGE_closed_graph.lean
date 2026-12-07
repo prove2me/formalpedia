@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_5e.Thm_BewleyGE_closed_graph
 -- name    : BewleyGE.closed_graph
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:36:46.194987+00:00
 -- url     : https://prove2.me/theorems/1d5e542f-c11d-4b02-89e5-0da9e23a5e14
 -- title:

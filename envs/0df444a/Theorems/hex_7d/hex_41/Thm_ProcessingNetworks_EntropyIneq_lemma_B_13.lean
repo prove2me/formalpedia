@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_41.Thm_ProcessingNetworks_EntropyIneq_lemma_B_13
 -- name    : ProcessingNetworks.EntropyIneq.lemma_B_13
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:29:28.21504+00:00
 -- url     : https://prove2.me/theorems/7d41e789-26b3-4856-a4d5-3425b8c6cfdd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_9b.Def_MatroidOptGame_HasTwoDisjointMinBases
 -- name    : MatroidOptGame_HasTwoDisjointMinBases
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:50.518579+00:00
 -- url     : https://prove2.me/theorems/4c9b36be-72ae-4dfb-aa34-15275e3394aa
 -- title:

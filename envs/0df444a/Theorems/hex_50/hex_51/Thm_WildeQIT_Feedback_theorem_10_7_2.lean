@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_51.Thm_WildeQIT_Feedback_theorem_10_7_2
 -- name    : WildeQIT.Feedback.theorem_10_7_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:55.440269+00:00
 -- url     : https://prove2.me/theorems/5051b048-710b-4d5d-9fcc-f842a698c865
 -- title:

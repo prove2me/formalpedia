@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_3a.Def_SelfGuidedALP_Ds
 -- name    : SelfGuidedALP_Ds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:21.11798+00:00
 -- url     : https://prove2.me/theorems/753a0954-0d8c-42e4-a00e-70b286fc61d6
 -- title:

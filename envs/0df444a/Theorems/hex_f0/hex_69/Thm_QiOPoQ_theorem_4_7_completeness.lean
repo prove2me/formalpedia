@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_69.Thm_QiOPoQ_theorem_4_7_completeness
 -- name    : QiOPoQ.theorem_4_7_completeness
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:07:53.049439+00:00
 -- url     : https://prove2.me/theorems/f069c769-cb07-4947-abc4-a8b60e693056
 -- title:

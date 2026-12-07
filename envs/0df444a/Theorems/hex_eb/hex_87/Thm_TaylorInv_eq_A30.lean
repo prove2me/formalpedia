@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_87.Thm_TaylorInv_eq_A30
 -- name    : TaylorInv.eq_A30
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:43.876996+00:00
 -- url     : https://prove2.me/theorems/eb873df3-ec5e-405e-a1b4-4a4c3f4253b8
 -- title:

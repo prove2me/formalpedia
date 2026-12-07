@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_53.Def_CombOpt_HeldKarp_Graph_minOneTreeCost
 -- name    : CombOpt_HeldKarp_Graph_minOneTreeCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:17.762839+00:00
 -- url     : https://prove2.me/theorems/d353e467-9293-493e-b520-b0ba155b4f0d
 -- title:

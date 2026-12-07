@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_e1.Thm_ThinShellSampling_corollary_1_3
 -- name    : ThinShellSampling.corollary_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:47:18.112892+00:00
 -- url     : https://prove2.me/theorems/fce1bed5-ab95-4662-8066-c26950650be8
 -- title:

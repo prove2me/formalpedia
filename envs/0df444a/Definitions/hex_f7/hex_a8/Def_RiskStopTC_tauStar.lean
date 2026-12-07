@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_a8.Def_RiskStopTC_tauStar
 -- name    : RiskStopTC_tauStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:09.438784+00:00
 -- url     : https://prove2.me/theorems/f7a80b13-add3-4577-ae50-5e09a80a9010
 -- title:

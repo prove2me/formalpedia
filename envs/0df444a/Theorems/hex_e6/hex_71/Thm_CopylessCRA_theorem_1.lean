@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_71.Thm_CopylessCRA_theorem_1
 -- name    : CopylessCRA.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:48:38.052223+00:00
 -- url     : https://prove2.me/theorems/e6716cf5-0b55-4e4b-a8a5-2028d48d557c
 -- title:

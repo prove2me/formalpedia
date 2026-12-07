@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_d1.Thm_GlobalTheory_GalOne_PhaseAt_toG_gaStar
 -- name    : GlobalTheory.GalOne.PhaseAt.toG_gaStar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:14.666366+00:00
 -- url     : https://prove2.me/theorems/05d1a2ca-e0cb-5cdf-9842-12d4f1e50a15

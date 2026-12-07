@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_c5.Thm_GlobalTheory_T_linearForm_eq_zero_of_kills_productSchwartzBruhat
 -- name    : GlobalTheory.T.linearForm_eq_zero_of_kills_productSchwartzBruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:18.639064+00:00
 -- url     : https://prove2.me/theorems/fac518ce-e5c5-5a2b-b606-c8a790479878

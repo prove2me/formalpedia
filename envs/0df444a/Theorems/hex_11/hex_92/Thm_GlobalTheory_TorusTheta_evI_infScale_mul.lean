@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_92.Thm_GlobalTheory_TorusTheta_evI_infScale_mul
 -- name    : GlobalTheory.TorusTheta.evI_infScale_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:56:28.043896+00:00
 -- url     : https://prove2.me/theorems/119251e0-d7e8-5820-ab65-bca43c52d1b6

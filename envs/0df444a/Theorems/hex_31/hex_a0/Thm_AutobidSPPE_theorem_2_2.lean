@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_a0.Thm_AutobidSPPE_theorem_2_2
 -- name    : AutobidSPPE.theorem_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:12:23.205545+00:00
 -- url     : https://prove2.me/theorems/31a07757-4e47-4cf5-8d3c-11877a010531
 -- title:

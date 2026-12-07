@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_11.Thm_GlobalTheory_UnipHaar_RadMem_cA_incl
 -- name    : GlobalTheory.UnipHaar.RadMem.cA_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:49.639794+00:00
 -- url     : https://prove2.me/theorems/34114f88-caa6-5602-ab34-7b5129de78d0

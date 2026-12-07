@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_f5.Thm_PositivityTheory_FTA_ZFC_trace_tst
 -- name    : PositivityTheory.FTA.ZFC.trace_tst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:39.673423+00:00
 -- url     : https://prove2.me/theorems/73f5cb0d-7b16-5f9e-be48-aba94434ce16

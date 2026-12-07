@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_21.Def_MetricMinTest_Instance_mean
 -- name    : MetricMinTest_Instance_mean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:47.189618+00:00
 -- url     : https://prove2.me/theorems/1621fb68-fe6c-4f49-93f1-916853f40296
 -- title:

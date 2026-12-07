@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_6f.Def_ShapleyNV_zlow
 -- name    : ShapleyNV_zlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:52:04.984999+00:00
 -- url     : https://prove2.me/theorems/156f7822-e3d3-47d4-bf1d-1f6c6c05cd82
 -- title:

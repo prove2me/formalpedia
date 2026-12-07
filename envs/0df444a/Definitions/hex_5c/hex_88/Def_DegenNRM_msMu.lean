@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_88.Def_DegenNRM_msMu
 -- name    : DegenNRM_msMu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:33:59.791838+00:00
 -- url     : https://prove2.me/theorems/5c88e71e-2fd7-4f02-9339-803141240e55
 -- title:

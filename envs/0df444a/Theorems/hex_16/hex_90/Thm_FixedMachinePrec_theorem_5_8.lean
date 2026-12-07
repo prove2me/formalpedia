@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_90.Thm_FixedMachinePrec_theorem_5_8
 -- name    : FixedMachinePrec.theorem_5_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:31.802861+00:00
 -- url     : https://prove2.me/theorems/1690c8a5-ae80-4af6-b098-5c6c982c6c27
 -- title:

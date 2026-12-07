@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_b8.Thm_SubexpPrimes_Supplement_theorem_7_1_complete_factorization
 -- name    : SubexpPrimes.Supplement.theorem_7_1_complete_factorization
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:47:00.850207+00:00
 -- url     : https://prove2.me/theorems/c2b898d2-6bd1-46df-b639-7865ff4cf705
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_7f.Thm_GlobalTheory_StepVecLaw_levRes_mu
 -- name    : GlobalTheory.StepVecLaw.levRes_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:18.924032+00:00
 -- url     : https://prove2.me/theorems/067f5c0b-c581-5bb0-a49e-6712f7e21e34

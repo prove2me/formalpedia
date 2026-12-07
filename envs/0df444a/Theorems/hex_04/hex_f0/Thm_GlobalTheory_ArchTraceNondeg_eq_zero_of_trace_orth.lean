@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_f0.Thm_GlobalTheory_ArchTraceNondeg_eq_zero_of_trace_orth
 -- name    : GlobalTheory.ArchTraceNondeg.eq_zero_of_trace_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:32.693575+00:00
 -- url     : https://prove2.me/theorems/04f0e66c-8d8e-50dd-9830-176712f71ff2

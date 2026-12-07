@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_04.Thm_GlobalTheory_KFourier_star_mem_top
 -- name    : GlobalTheory.KFourier.star_mem_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:09.524843+00:00
 -- url     : https://prove2.me/theorems/f30431f4-cb96-50b8-acd8-2994fa51e0c4

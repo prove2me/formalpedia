@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_45.Def_LowErrExt_Supplement_IsAffinePartition
 -- name    : LowErrExt_Supplement_IsAffinePartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:32:57.787435+00:00
 -- url     : https://prove2.me/theorems/2845376e-83e6-4bbe-a6c9-e3d56dc7e179
 -- title:

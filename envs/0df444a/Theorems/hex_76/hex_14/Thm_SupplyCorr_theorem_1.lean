@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_14.Thm_SupplyCorr_theorem_1
 -- name    : SupplyCorr.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:51.171544+00:00
 -- url     : https://prove2.me/theorems/761462d8-55d9-4a58-9b67-c343101496c7
 -- title:

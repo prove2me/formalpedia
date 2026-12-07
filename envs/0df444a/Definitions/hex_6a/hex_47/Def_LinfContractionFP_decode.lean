@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_47.Def_LinfContractionFP_decode
 -- name    : LinfContractionFP_decode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:33.249239+00:00
 -- url     : https://prove2.me/theorems/6a474a3d-4e63-4a9c-a333-5205d29199c5
 -- title:

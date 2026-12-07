@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_56.Def_ComplementarySourcing_StackelbergGame_IsFollowerStrategy
 -- name    : ComplementarySourcing_StackelbergGame_IsFollowerStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:06:32.891994+00:00
 -- url     : https://prove2.me/theorems/1056f20d-200a-4f0a-b216-4b262f17aca6
 -- title:

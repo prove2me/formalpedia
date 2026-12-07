@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_54.Thm_StrategicObfuscation_proposition_2
 -- name    : StrategicObfuscation.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:56.501615+00:00
 -- url     : https://prove2.me/theorems/4454e7a2-a695-43bf-9a61-92e4ec0a13dc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_0f.Def_TwoFoldOPI_IsUnorderedPairPOVM
 -- name    : TwoFoldOPI_IsUnorderedPairPOVM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:20.258853+00:00
 -- url     : https://prove2.me/theorems/190f38b5-6ec7-4e50-9660-510d1a9a40b4
 -- title:

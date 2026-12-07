@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_f0.Thm_AlgSemNondet_Main_lemma_4_1
 -- name    : AlgSemNondet.Main.lemma_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T22:46:58.1802+00:00
 -- url     : https://prove2.me/theorems/4bf0e79b-04a4-46ff-bd6f-cf0053e27082

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_bc.Thm_GlobalTheory_T_isDiscreteValuationRing_fixedField_inertia_alt
 -- name    : GlobalTheory.T.isDiscreteValuationRing_fixedField_inertia_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:15.222752+00:00
 -- url     : https://prove2.me/theorems/cfbc3ba2-2b7d-59d4-b5d7-4541cf81b10e

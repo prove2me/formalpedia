@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_09.Thm_GlobalTheory_T_localProduct_acts_of_adelicProduct_acts_first
 -- name    : GlobalTheory.T.localProduct_acts_of_adelicProduct_acts_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:22.166579+00:00
 -- url     : https://prove2.me/theorems/fd092f3b-a639-53fb-b447-52c8b182b1bd

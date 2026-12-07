@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_eb.Thm_SupplyCorr_theorem_2_opt_homogeneous
 -- name    : SupplyCorr.theorem_2_opt_homogeneous
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:18.952398+00:00
 -- url     : https://prove2.me/theorems/a9eba231-841d-401a-b779-400309ee8c1a
 -- title:

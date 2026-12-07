@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_1a.Def_GradedReserve_lossD
 -- name    : GradedReserve_lossD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:09.743198+00:00
 -- url     : https://prove2.me/theorems/8c1a8960-d4ea-4a2c-b725-00d33ee641c7
 -- title:

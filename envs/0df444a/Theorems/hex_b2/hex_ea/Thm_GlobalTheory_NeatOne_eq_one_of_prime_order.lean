@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ea.Thm_GlobalTheory_NeatOne_eq_one_of_prime_order
 -- name    : GlobalTheory.NeatOne.eq_one_of_prime_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:07.10098+00:00
 -- url     : https://prove2.me/theorems/b2eaad59-d212-595f-bd4f-7be2b6098693

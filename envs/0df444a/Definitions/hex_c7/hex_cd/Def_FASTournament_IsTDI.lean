@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_cd.Def_FASTournament_IsTDI
 -- name    : FASTournament_IsTDI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:22.328701+00:00
 -- url     : https://prove2.me/theorems/c7cd72ec-179d-4f47-9519-90d9354d8ef7
 -- title:

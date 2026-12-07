@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_3c.Def_FastMinority_midThr
 -- name    : FastMinority_midThr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:18.24597+00:00
 -- url     : https://prove2.me/theorems/883c1eb3-33d5-4dd1-be0e-dd4b8284b6d5
 -- title:

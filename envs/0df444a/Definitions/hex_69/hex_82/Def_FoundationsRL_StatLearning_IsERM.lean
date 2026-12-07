@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_82.Def_FoundationsRL_StatLearning_IsERM
 -- name    : FoundationsRL_StatLearning_IsERM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:18:28.75714+00:00
 -- url     : https://prove2.me/theorems/69828d49-a337-4bc5-9b4a-016704cb73bf
 -- title:

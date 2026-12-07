@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_12.Def_SecondBestBT_greedyRun
 -- name    : SecondBestBT_greedyRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:33.84202+00:00
 -- url     : https://prove2.me/theorems/ab124bb4-28e4-4131-babb-e1c24ab98910
 -- title:

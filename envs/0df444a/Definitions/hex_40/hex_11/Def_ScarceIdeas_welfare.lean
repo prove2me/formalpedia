@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_11.Def_ScarceIdeas_welfare
 -- name    : ScarceIdeas_welfare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:55.065909+00:00
 -- url     : https://prove2.me/theorems/4011e519-60af-4c83-a2d8-7c1c664f6dbb
 -- title:

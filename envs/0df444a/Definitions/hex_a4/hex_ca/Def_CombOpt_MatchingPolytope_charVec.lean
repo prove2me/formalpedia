@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_ca.Def_CombOpt_MatchingPolytope_charVec
 -- name    : CombOpt_MatchingPolytope_charVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:22.439152+00:00
 -- url     : https://prove2.me/theorems/a4ca6012-0b1a-4c96-8242-974420ca7c29
 -- title:

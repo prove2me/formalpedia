@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_0d.Def_SparseBatchBandit_l0Norm
 -- name    : SparseBatchBandit_l0Norm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:42.05205+00:00
 -- url     : https://prove2.me/theorems/9c0d1078-a25e-4016-a7a6-a62144b39920
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_5a.Def_LowAccLTC_IsVATestable
 -- name    : LowAccLTC_IsVATestable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:39:22.633508+00:00
 -- url     : https://prove2.me/theorems/395a1a44-6a3b-4116-b9f9-caba13268437
 -- title:

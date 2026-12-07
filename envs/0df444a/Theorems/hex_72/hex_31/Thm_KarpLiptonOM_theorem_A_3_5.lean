@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_31.Thm_KarpLiptonOM_theorem_A_3_5
 -- name    : KarpLiptonOM.theorem_A_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:10.096128+00:00
 -- url     : https://prove2.me/theorems/7231224e-e0ac-4ce3-b76f-3c0f695f5a86
 -- title:

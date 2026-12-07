@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_ec.Def_SparseDisc_IsCycle
 -- name    : SparseDisc_IsCycle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:50:01.197763+00:00
 -- url     : https://prove2.me/theorems/fcecaf96-cb12-4299-98b1-2b4382a03ec2
 -- title:

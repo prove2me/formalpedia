@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_ff.Def_MNLStability_greedyLengths
 -- name    : MNLStability_greedyLengths
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:24.980016+00:00
 -- url     : https://prove2.me/theorems/70ff29f4-1871-4c27-8650-0b4cf1e01fbd
 -- title:

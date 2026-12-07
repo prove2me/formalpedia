@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_54.Thm_GlobalTheory_T_seminormBallFamily_pow_le_encard_of_linearIndependent
 -- name    : GlobalTheory.T.seminormBallFamily_pow_le_encard_of_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:09.679558+00:00
 -- url     : https://prove2.me/theorems/0d543931-6813-5323-9e31-89d1ca2e4315

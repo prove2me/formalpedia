@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_26.Thm_GlobalTheory_TwFour_hO_isoPart
 -- name    : GlobalTheory.TwFour.hO_isoPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:09:36.314962+00:00
 -- url     : https://prove2.me/theorems/ac266c24-70af-5d22-b04c-08de70c7c0a0

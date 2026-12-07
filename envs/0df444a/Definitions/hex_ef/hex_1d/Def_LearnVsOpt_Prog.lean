@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_1d.Def_LearnVsOpt_Prog
 -- name    : LearnVsOpt_Prog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:01:21.086608+00:00
 -- url     : https://prove2.me/theorems/ef1d4445-b012-4774-9b92-588468174fc6
 -- title:

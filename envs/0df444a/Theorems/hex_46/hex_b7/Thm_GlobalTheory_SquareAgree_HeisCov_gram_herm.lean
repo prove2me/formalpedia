@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_b7.Thm_GlobalTheory_SquareAgree_HeisCov_gram_herm
 -- name    : GlobalTheory.SquareAgree.HeisCov.gram_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:27.715667+00:00
 -- url     : https://prove2.me/theorems/46b7b723-e741-5a45-9bb9-338998514c80

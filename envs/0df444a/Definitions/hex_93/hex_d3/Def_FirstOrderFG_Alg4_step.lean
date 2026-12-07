@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_d3.Def_FirstOrderFG_Alg4_step
 -- name    : FirstOrderFG_Alg4_step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:53:57.795901+00:00
 -- url     : https://prove2.me/theorems/93d30f32-70f5-4e9e-bbf8-6d5252c3a210
 -- title:

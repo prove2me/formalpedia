@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_8f.Thm_GlobalTheory_ThetaRealDeriv_exists_line
 -- name    : GlobalTheory.ThetaRealDeriv.exists_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:24:21.247999+00:00
 -- url     : https://prove2.me/theorems/398fa9d6-8058-5328-a5c8-6206c5685c45

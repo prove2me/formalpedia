@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_53.Def_OnlineCAP_IsCompetitive
 -- name    : OnlineCAP_IsCompetitive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:25.430338+00:00
 -- url     : https://prove2.me/theorems/b35363de-ca25-47be-9e1d-8d7ebede00d2
 -- title:

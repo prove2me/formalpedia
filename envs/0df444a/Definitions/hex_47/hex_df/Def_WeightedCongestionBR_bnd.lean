@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_df.Def_WeightedCongestionBR_bnd
 -- name    : WeightedCongestionBR_bnd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:18:00.078683+00:00
 -- url     : https://prove2.me/theorems/47df0703-d300-4dd1-99b3-7ba36b678ac1
 -- title:

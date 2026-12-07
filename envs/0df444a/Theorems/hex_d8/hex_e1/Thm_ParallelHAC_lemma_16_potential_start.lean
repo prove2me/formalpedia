@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_e1.Thm_ParallelHAC_lemma_16_potential_start
 -- name    : ParallelHAC.lemma_16_potential_start
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:37.798881+00:00
 -- url     : https://prove2.me/theorems/d8e176ea-917a-4d9a-a259-5cb7a26f696f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_d6.Thm_GlobalTheory_T_integrableOn_poincareAreaDensity_punctured_disc
 -- name    : GlobalTheory.T.integrableOn_poincareAreaDensity_punctured_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:36.773313+00:00
 -- url     : https://prove2.me/theorems/d7d664b6-f37a-508b-b005-34b2d7ae70ca

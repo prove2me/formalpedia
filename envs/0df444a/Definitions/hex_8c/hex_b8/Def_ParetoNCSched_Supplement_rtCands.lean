@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_b8.Def_ParetoNCSched_Supplement_rtCands
 -- name    : ParetoNCSched_Supplement_rtCands
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:37:59.129972+00:00
 -- url     : https://prove2.me/theorems/8cb8bc5f-0b10-425b-ac41-70d4936a0ed2
 -- title:

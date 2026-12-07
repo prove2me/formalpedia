@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_e0.Thm_PopRAM_lemma_3
 -- name    : PopRAM.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:36.739194+00:00
 -- url     : https://prove2.me/theorems/a5e0c195-ec8f-4e78-bb16-d5133a2a8141
 -- title:

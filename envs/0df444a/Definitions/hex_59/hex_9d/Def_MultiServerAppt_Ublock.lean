@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_9d.Def_MultiServerAppt_Ublock
 -- name    : MultiServerAppt_Ublock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:00.801286+00:00
 -- url     : https://prove2.me/theorems/599d4837-e0ae-475a-8a68-c540189be0d8
 -- title:

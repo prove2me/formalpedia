@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_48.Thm_RobustFracMP_claim_3_21
 -- name    : RobustFracMP.claim_3_21
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:59:01.56284+00:00
 -- url     : https://prove2.me/theorems/7948d7ca-a350-46d2-b2fc-d93c88b5fe94
 -- title:

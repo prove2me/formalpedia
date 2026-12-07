@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_f9.Def_ChurnServiceMode_IsReflectedOUPath
 -- name    : ChurnServiceMode_IsReflectedOUPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:38.589654+00:00
 -- url     : https://prove2.me/theorems/abf96429-e96c-4efd-ab5c-f074c0e79c55
 -- title:

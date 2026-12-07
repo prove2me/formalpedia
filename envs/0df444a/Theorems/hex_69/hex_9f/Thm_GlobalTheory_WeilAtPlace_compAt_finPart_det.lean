@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_9f.Thm_GlobalTheory_WeilAtPlace_compAt_finPart_det
 -- name    : GlobalTheory.WeilAtPlace.compAt_finPart_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:02.01452+00:00
 -- url     : https://prove2.me/theorems/699f50bd-7902-5f3e-8ef7-39afd497618f

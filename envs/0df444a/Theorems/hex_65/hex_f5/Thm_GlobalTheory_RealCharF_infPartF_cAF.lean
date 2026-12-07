@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f5.Thm_GlobalTheory_RealCharF_infPartF_cAF
 -- name    : GlobalTheory.RealCharF.infPartF_cAF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:04.784729+00:00
 -- url     : https://prove2.me/theorems/65f59ca1-8bcd-5d03-aaea-0a611563cdc6

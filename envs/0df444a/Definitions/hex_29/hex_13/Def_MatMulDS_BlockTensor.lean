@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_13.Def_MatMulDS_BlockTensor
 -- name    : MatMulDS_BlockTensor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T01:59:28.663688+00:00
 -- url     : https://prove2.me/theorems/2913248e-d9fb-4f37-af29-c9206b6ebbbb
 -- title:

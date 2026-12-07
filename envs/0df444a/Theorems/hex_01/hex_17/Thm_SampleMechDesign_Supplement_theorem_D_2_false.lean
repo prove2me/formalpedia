@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_17.Thm_SampleMechDesign_Supplement_theorem_D_2_false
 -- name    : SampleMechDesign.Supplement.theorem_D_2_false
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:55:05.117636+00:00
 -- url     : https://prove2.me/theorems/01177ecc-6e21-57fb-9f4d-ed1ada30f72b
 -- title:

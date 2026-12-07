@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_c7.Def_FoundationsRL_LinUCB_IsLinUCB
 -- name    : FoundationsRL_LinUCB_IsLinUCB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:22:11.766329+00:00
 -- url     : https://prove2.me/theorems/f8c74c4e-2ed8-46ed-8e3b-e44731a4f6fe
 -- title:

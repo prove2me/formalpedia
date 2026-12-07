@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_19.Thm_UpperTheory_One_M_Old_sphGood
 -- name    : UpperTheory.One.M.Old.sphGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:45:16.550119+00:00
 -- url     : https://prove2.me/theorems/97194f90-8ded-58ae-bd89-cf1a76e891aa

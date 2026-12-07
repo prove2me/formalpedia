@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_b9.Def_MWCSherali_Omega
 -- name    : MWCSherali_Omega
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:29.877207+00:00
 -- url     : https://prove2.me/theorems/49b938b0-9f70-469b-914f-f6a19906679d
 -- title:

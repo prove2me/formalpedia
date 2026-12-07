@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_3c.Def_QPSpinProfile_Hhit
 -- name    : QPSpinProfile_Hhit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:26:51.017938+00:00
 -- url     : https://prove2.me/theorems/9f3c7d7e-af86-4087-836b-73c6ad2a5706
 -- title:

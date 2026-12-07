@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_d3.Thm_GlobalTheory_T_translation_invariant_functional_restrict
 -- name    : GlobalTheory.T.translation_invariant_functional_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:44:55.232866+00:00
 -- url     : https://prove2.me/theorems/e6d359b0-eee2-5e94-b63d-03cbb3e5cbbe

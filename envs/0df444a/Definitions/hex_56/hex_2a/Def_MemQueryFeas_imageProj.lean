@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_2a.Def_MemQueryFeas_imageProj
 -- name    : MemQueryFeas_imageProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:35:21.30993+00:00
 -- url     : https://prove2.me/theorems/562a41b4-393e-43ba-be24-1af1e15a8c55
 -- title:

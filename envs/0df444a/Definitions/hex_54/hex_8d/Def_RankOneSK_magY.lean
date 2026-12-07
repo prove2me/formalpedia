@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_8d.Def_RankOneSK_magY
 -- name    : RankOneSK_magY
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:21.322994+00:00
 -- url     : https://prove2.me/theorems/548d0fa0-0299-408d-a7e3-e5418306efc5
 -- title:

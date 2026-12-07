@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_3f.Def_ForecastAggLearn_barL
 -- name    : ForecastAggLearn_barL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:39.828336+00:00
 -- url     : https://prove2.me/theorems/133f4501-cac1-4f2a-bb07-fd9a2addffef
 -- title:

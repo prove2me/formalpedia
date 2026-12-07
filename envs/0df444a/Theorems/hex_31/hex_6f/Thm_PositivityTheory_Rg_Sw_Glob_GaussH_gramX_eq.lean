@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_6f.Thm_PositivityTheory_Rg_Sw_Glob_GaussH_gramX_eq
 -- name    : PositivityTheory.Rg.Sw.Glob.GaussH.gramX_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:50.029847+00:00
 -- url     : https://prove2.me/theorems/316f8752-a471-51d5-a44f-b1d0cc7b3cca

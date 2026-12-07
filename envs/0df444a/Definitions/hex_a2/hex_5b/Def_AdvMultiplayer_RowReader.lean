@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_5b.Def_AdvMultiplayer_RowReader
 -- name    : AdvMultiplayer_RowReader
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:56:05.467223+00:00
 -- url     : https://prove2.me/theorems/a25b16a6-dc80-46d7-bbde-8df2260cb355
 -- title:

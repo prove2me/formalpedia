@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_22.Def_QIndInf_Supplement_IsQPT
 -- name    : QIndInf_Supplement_IsQPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:19:47.541194+00:00
 -- url     : https://prove2.me/theorems/6622e58f-83e5-4e5a-895d-ce68f34e1553
 -- title:

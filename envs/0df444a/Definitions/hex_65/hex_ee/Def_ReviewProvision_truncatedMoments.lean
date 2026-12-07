@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_ee.Def_ReviewProvision_truncatedMoments
 -- name    : ReviewProvision_truncatedMoments
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:50:37.783123+00:00
 -- url     : https://prove2.me/theorems/65ee3415-a7ce-4862-936f-01df957c6075
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_0e.Def_FairShares_FeasibleAt
 -- name    : FairShares_FeasibleAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:17.878304+00:00
 -- url     : https://prove2.me/theorems/900e1241-0567-4e4c-a732-a3817ce5cecf
 -- title:

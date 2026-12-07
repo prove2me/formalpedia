@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_29.Def_FoundationsRL_DECExamples_codeBit
 -- name    : FoundationsRL_DECExamples_codeBit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:56.687995+00:00
 -- url     : https://prove2.me/theorems/5d2981e1-523e-4e6e-ba9e-6ab9853cf77a
 -- title:

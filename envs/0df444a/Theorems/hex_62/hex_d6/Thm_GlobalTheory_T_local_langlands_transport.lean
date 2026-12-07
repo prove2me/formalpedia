@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_d6.Thm_GlobalTheory_T_local_langlands_transport
 -- name    : GlobalTheory.T.local_langlands_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T17:48:46.310907+00:00
 -- url     : https://prove2.me/theorems/62d64f4b-1727-536e-917c-fcd9480ff38e

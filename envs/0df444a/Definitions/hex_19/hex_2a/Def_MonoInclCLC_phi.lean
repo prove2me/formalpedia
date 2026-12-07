@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_2a.Def_MonoInclCLC_phi
 -- name    : MonoInclCLC_phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:21.598983+00:00
 -- url     : https://prove2.me/theorems/192a0d75-d60a-44c6-9c51-f1a6421f3643
 -- title:

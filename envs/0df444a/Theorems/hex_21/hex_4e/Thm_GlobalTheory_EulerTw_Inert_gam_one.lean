@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_4e.Thm_GlobalTheory_EulerTw_Inert_gam_one
 -- name    : GlobalTheory.EulerTw.Inert.gam_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:55.44987+00:00
 -- url     : https://prove2.me/theorems/214e2ae2-2c00-58c7-9cba-54e50fe0ee9a

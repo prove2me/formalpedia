@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_a9.Thm_GlobalTheory_SandwichRigid_mul_comm_smul_one
 -- name    : GlobalTheory.SandwichRigid.mul_comm_smul_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:42.033812+00:00
 -- url     : https://prove2.me/theorems/aaa9b457-4928-57dd-b00b-71e508776700

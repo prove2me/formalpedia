@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_ed.Thm_CalibeatBandit_eq_C_5
 -- name    : CalibeatBandit.eq_C_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:33.653704+00:00
 -- url     : https://prove2.me/theorems/25ed34f4-11ba-4ee7-a3d7-9371f4fafece
 -- title:

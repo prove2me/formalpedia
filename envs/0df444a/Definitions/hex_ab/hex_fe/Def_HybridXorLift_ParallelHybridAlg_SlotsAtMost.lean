@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_fe.Def_HybridXorLift_ParallelHybridAlg_SlotsAtMost
 -- name    : HybridXorLift_ParallelHybridAlg_SlotsAtMost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:51.427423+00:00
 -- url     : https://prove2.me/theorems/abfe0c22-a886-4d34-85b8-51cf248ce167
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_96.Thm_RoughSurfaceScattering_upper_single_layer_near_gamma_estimate
 -- name    : RoughSurfaceScattering.upper_single_layer_near_gamma_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T11:47:09.514833+00:00
 -- url     : https://prove2.me/theorems/02967a8f-7e04-5464-ac58-c0da9c4aab8e

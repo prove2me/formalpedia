@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_4e.Def_KSATWindow_PoissonTime
 -- name    : KSATWindow_PoissonTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:24.578292+00:00
 -- url     : https://prove2.me/theorems/f24e065e-ed8b-4ac2-9438-2499829db249
 -- title:

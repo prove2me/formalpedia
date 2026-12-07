@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_c5.Thm_GlobalTheory_WtClass_ptOf_one
 -- name    : GlobalTheory.WtClass.ptOf_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:16.042894+00:00
 -- url     : https://prove2.me/theorems/b9c57c09-6de6-5ffc-977c-3c9bf17fc5af

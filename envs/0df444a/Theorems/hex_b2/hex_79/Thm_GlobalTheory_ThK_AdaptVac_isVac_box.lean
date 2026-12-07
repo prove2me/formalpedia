@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_79.Thm_GlobalTheory_ThK_AdaptVac_isVac_box
 -- name    : GlobalTheory.ThK.AdaptVac.isVac_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:24.298966+00:00
 -- url     : https://prove2.me/theorems/b279db95-40f3-5ad1-80d4-9c94958e2409

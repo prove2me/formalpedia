@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a8.Thm_GlobalTheory_InertiaTate_mem_stab_iff
 -- name    : GlobalTheory.InertiaTate.mem_stab_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:01.677958+00:00
 -- url     : https://prove2.me/theorems/2fa8834a-faf8-54f5-9a7d-c995af3dc5fa

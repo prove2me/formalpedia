@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_ca.Thm_PercCubeCycles_corollary_2_5
 -- name    : PercCubeCycles.corollary_2_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:31.538053+00:00
 -- url     : https://prove2.me/theorems/51ca5a82-e010-4bf2-badc-f439e057856f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_98.Thm_GlobalTheory_UnipCocptHerm_mem_unip_iff_h
 -- name    : GlobalTheory.UnipCocptHerm.mem_unip_iff_h
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:22:54.865025+00:00
 -- url     : https://prove2.me/theorems/5e988542-8f50-5865-96a3-7a0740fe7523

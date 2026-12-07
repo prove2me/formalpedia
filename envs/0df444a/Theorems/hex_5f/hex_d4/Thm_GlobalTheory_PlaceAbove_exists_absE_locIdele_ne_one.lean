@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_d4.Thm_GlobalTheory_PlaceAbove_exists_absE_locIdele_ne_one
 -- name    : GlobalTheory.PlaceAbove.exists_absE_locIdele_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:13:51.954881+00:00
 -- url     : https://prove2.me/theorems/5fd4fcc5-7ca7-57c0-a763-008357eb44e8

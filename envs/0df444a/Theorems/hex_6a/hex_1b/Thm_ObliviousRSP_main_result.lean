@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_1b.Thm_ObliviousRSP_main_result
 -- name    : ObliviousRSP.main_result
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:23:12.732994+00:00
 -- url     : https://prove2.me/theorems/6a1be462-3b10-46f8-a255-13457f41954a
 -- title:

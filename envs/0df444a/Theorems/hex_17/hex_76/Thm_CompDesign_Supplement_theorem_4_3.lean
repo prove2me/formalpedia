@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_76.Thm_CompDesign_Supplement_theorem_4_3
 -- name    : CompDesign.Supplement.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:53:45.37853+00:00
 -- url     : https://prove2.me/theorems/17762798-3b0d-43e9-a34b-ae116f55523b
 -- title:

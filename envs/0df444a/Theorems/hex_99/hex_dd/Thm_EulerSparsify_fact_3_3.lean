@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_dd.Thm_EulerSparsify_fact_3_3
 -- name    : EulerSparsify.fact_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:17.3362+00:00
 -- url     : https://prove2.me/theorems/99ddf79a-312a-4112-a060-e6969784d92b
 -- title:

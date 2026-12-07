@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_8d.Thm_PerspEpi_proposition_8_post_composition
 -- name    : PerspEpi.proposition_8_post_composition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:52:36.79378+00:00
 -- url     : https://prove2.me/theorems/c58dd121-2310-4750-be64-11efa470e0bf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_aa.Def_OnlineShadow_LogRate_gibbs
 -- name    : OnlineShadow_LogRate_gibbs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:04:26.166546+00:00
 -- url     : https://prove2.me/theorems/31aaedf6-d4e4-41c0-bc9f-8bc5ecba755c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_bd.Def_MatchedUCLB_tStar
 -- name    : MatchedUCLB_tStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:28.239021+00:00
 -- url     : https://prove2.me/theorems/29bd2648-c930-49c5-a08e-a476b92698f4
 -- title:

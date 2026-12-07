@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_a6.Def_CFLOutliers_Sol
 -- name    : CFLOutliers_Sol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:12.401647+00:00
 -- url     : https://prove2.me/theorems/2ca6a537-eebf-48eb-9e8e-da018113029d
 -- title:

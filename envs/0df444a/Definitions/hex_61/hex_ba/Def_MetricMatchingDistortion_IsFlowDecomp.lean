@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_ba.Def_MetricMatchingDistortion_IsFlowDecomp
 -- name    : MetricMatchingDistortion_IsFlowDecomp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:41.435121+00:00
 -- url     : https://prove2.me/theorems/61bad5ca-3f39-416f-ad18-c0207a2504b8
 -- title:

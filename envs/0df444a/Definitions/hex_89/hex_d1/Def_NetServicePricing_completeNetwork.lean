@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_d1.Def_NetServicePricing_completeNetwork
 -- name    : NetServicePricing_completeNetwork
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:13.134986+00:00
 -- url     : https://prove2.me/theorems/89d1c79f-96f7-42f5-a49c-6d356d745c56
 -- title:

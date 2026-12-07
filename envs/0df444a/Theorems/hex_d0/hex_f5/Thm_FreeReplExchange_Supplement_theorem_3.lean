@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_f5.Thm_FreeReplExchange_Supplement_theorem_3
 -- name    : FreeReplExchange.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:35:25.158086+00:00
 -- url     : https://prove2.me/theorems/d0f52cc4-93d7-4cef-b212-c8ca5ffc0ca5
 -- title:

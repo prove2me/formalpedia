@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_3f.Def_MCPoise_AVert
 -- name    : MCPoise_AVert
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:25:52.824041+00:00
 -- url     : https://prove2.me/theorems/1a3f37ec-c9d7-4a6a-a913-7e57021e30e6
 -- title:

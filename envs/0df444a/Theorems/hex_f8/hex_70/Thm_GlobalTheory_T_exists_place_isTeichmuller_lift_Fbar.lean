@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_70.Thm_GlobalTheory_T_exists_place_isTeichmuller_lift_Fbar
 -- name    : GlobalTheory.T.exists_place_isTeichmuller_lift_Fbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:16.139263+00:00
 -- url     : https://prove2.me/theorems/f8706347-e338-5955-8911-28245a79f76b

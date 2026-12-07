@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_88.Def_TightQLB_NormalForm
 -- name    : TightQLB_NormalForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:01:24.685055+00:00
 -- url     : https://prove2.me/theorems/ec88faa8-475b-4171-b6e9-dc8f80c0e72b
 -- title:

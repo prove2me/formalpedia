@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_22.Def_AvgValueAlloc_OPTinvQ
 -- name    : AvgValueAlloc_OPTinvQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:03.497885+00:00
 -- url     : https://prove2.me/theorems/3622f136-62e5-480d-afe6-f1b6e7335954
 -- title:

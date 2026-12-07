@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_cc.Def_BorderDiffEq_derivMatrix
 -- name    : BorderDiffEq_derivMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:44.12651+00:00
 -- url     : https://prove2.me/theorems/e4cc64e1-0dd4-42b9-a2f8-595a065ef002
 -- title:

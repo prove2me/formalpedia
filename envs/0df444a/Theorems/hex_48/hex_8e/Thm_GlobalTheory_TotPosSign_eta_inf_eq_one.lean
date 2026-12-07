@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_8e.Thm_GlobalTheory_TotPosSign_eta_inf_eq_one
 -- name    : GlobalTheory.TotPosSign.eta_inf_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:48.969281+00:00
 -- url     : https://prove2.me/theorems/488e6ce3-71f7-5bf4-b44e-daffaecd50ec

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_10.Def_FriedgutCoalition_cubeCoalProb
 -- name    : FriedgutCoalition_cubeCoalProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:33:31.582022+00:00
 -- url     : https://prove2.me/theorems/2d102404-9038-4e0a-9b08-c18a3e6f3222
 -- title:

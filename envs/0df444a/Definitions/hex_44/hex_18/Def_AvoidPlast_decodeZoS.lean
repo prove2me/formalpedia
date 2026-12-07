@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_18.Def_AvoidPlast_decodeZoS
 -- name    : AvoidPlast_decodeZoS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:20.75953+00:00
 -- url     : https://prove2.me/theorems/4418757a-5e93-4e80-9de5-79cf7b2df6a1
 -- title:

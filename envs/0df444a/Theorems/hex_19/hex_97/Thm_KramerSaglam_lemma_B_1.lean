@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_97.Thm_KramerSaglam_lemma_B_1
 -- name    : KramerSaglam.lemma_B_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:04:05.663198+00:00
 -- url     : https://prove2.me/theorems/19971863-27e5-48ec-8858-79346f765fef
 -- title:

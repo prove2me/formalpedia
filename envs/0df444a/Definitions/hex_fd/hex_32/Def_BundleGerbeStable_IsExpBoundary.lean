@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_32.Def_BundleGerbeStable_IsExpBoundary
 -- name    : BundleGerbeStable_IsExpBoundary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:39.21092+00:00
 -- url     : https://prove2.me/theorems/fd325b17-b49c-4c19-a99f-a08cfe2e0034
 -- title:

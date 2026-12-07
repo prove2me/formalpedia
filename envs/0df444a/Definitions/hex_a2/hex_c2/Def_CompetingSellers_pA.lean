@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_c2.Def_CompetingSellers_pA
 -- name    : CompetingSellers_pA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:55.777111+00:00
 -- url     : https://prove2.me/theorems/a2c25e8d-3db1-4e1b-8b26-97f43e30ba8c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_55.Def_FirstChoiceDesign_Problem
 -- name    : FirstChoiceDesign_Problem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:54.578443+00:00
 -- url     : https://prove2.me/theorems/7055041d-f606-41ae-ba90-f8c6a1c1062a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_de.Thm_TangleStructTree_lemma_4_2
 -- name    : TangleStructTree.lemma_4_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:55:37.34378+00:00
 -- url     : https://prove2.me/theorems/9edeb5d8-91e4-47ea-853a-65126aca7674
 -- title:

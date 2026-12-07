@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_5c.Thm_MinVolEllipsoid_lemma_2
 -- name    : MinVolEllipsoid.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:35.283308+00:00
 -- url     : https://prove2.me/theorems/225c0054-2881-4c9d-83d6-cbad771883c1
 -- title:

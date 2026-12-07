@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_55.Thm_DRAllocCV_proposition_3
 -- name    : DRAllocCV.proposition_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:14:43.105736+00:00
 -- url     : https://prove2.me/theorems/5b5594e5-6d20-4efc-bb96-898cfb2d48b9
 -- title:

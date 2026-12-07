@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_3c.Def_QuantumLTF_Membership_disagree
 -- name    : QuantumLTF_Membership_disagree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:31:47.652512+00:00
 -- url     : https://prove2.me/theorems/9f3c3321-8c14-4b2c-8dbc-dbaa34c9c644
 -- title:

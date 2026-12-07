@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_72.Def_MethodFulfillment_Instance
 -- name    : MethodFulfillment_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:08.453234+00:00
 -- url     : https://prove2.me/theorems/20728e08-91d7-4168-b3e1-7193e4529cec
 -- title:

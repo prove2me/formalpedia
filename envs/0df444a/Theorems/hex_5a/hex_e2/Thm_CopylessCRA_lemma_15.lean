@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_e2.Thm_CopylessCRA_lemma_15
 -- name    : CopylessCRA.lemma_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:49:00.961864+00:00
 -- url     : https://prove2.me/theorems/5ae29bbf-dc80-4a78-96b7-11d4007aa024
 -- title:

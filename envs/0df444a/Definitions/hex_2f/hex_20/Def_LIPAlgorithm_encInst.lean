@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_20.Def_LIPAlgorithm_encInst
 -- name    : LIPAlgorithm_encInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:31.588252+00:00
 -- url     : https://prove2.me/theorems/2f2068f3-17ae-45f7-bd8a-6465a4d4d5b7
 -- title:

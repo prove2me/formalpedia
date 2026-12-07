@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_b7.Def_TrustIPM_IsTakeStep
 -- name    : TrustIPM_IsTakeStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:56.252207+00:00
 -- url     : https://prove2.me/theorems/74b70dde-e79b-4b12-8680-acee2a0ad245
 -- title:

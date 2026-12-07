@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_dc.Thm_NCPComm_claim_4_14
 -- name    : NCPComm.claim_4_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:04:17.070526+00:00
 -- url     : https://prove2.me/theorems/fadcb616-6bc2-4d3c-a9c6-d3eca15c230b
 -- title:

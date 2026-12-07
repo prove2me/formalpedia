@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_79.Def_LogLogJam_fisherInfo
 -- name    : LogLogJam_fisherInfo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:57.987908+00:00
 -- url     : https://prove2.me/theorems/fb796222-5b19-47d5-8917-4555ec1b9f1b
 -- title:

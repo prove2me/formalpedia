@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_1c.Thm_GlobalTheory_AdjUnfold_integral_val_thF_eq
 -- name    : GlobalTheory.AdjUnfold.integral_val_thF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:47.536709+00:00
 -- url     : https://prove2.me/theorems/8a1c9650-35cd-596b-b79d-a5b03bdb917c

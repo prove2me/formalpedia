@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_03.Thm_TimeScaleAvg_y_weak_tendsto
 -- name    : TimeScaleAvg.y_weak_tendsto
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:07.092107+00:00
 -- url     : https://prove2.me/theorems/b6031634-3d25-4387-82fa-479091be735f
 -- title:

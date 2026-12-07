@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_bd.Def_PertComp_preDom
 -- name    : PertComp_preDom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:19.303678+00:00
 -- url     : https://prove2.me/theorems/16bdc8de-ec29-478f-872e-dcc623171cdb
 -- title:

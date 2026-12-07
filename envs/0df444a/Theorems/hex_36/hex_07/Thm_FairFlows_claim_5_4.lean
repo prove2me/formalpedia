@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_07.Thm_FairFlows_claim_5_4
 -- name    : FairFlows.claim_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:38.222092+00:00
 -- url     : https://prove2.me/theorems/3607dc71-5b1b-4250-9cac-4253212628f8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_b8.Thm_CubicProductLB_theorem_5
 -- name    : CubicProductLB.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:22:26.698731+00:00
 -- url     : https://prove2.me/theorems/d9b88720-3347-4ee2-aba8-e422c52e3116
 -- title:

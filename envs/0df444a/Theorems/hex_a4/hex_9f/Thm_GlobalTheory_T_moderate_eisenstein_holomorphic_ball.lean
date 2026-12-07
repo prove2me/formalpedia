@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_9f.Thm_GlobalTheory_T_moderate_eisenstein_holomorphic_ball
 -- name    : GlobalTheory.T.moderate_eisenstein_holomorphic_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:59:47.711566+00:00
 -- url     : https://prove2.me/theorems/a49fcd5d-4ac5-518b-a8fe-2f07ba24ccb7

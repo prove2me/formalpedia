@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_2d.Thm_GlobalTheory_BigTop_Fun_Model_square_ranks
 -- name    : GlobalTheory.BigTop.Fun.Model.square_ranks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:44.352476+00:00
 -- url     : https://prove2.me/theorems/9d2dfcbf-99a9-55e5-b21a-48869ef45dd6

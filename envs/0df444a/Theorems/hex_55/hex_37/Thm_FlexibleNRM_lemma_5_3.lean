@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_37.Thm_FlexibleNRM_lemma_5_3
 -- name    : FlexibleNRM.lemma_5_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:27:08.458543+00:00
 -- url     : https://prove2.me/theorems/5537f2b4-3818-431a-bf7d-1d5e61ed4e45
 -- title:

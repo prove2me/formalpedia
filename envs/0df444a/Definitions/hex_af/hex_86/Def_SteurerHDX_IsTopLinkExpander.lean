@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_86.Def_SteurerHDX_IsTopLinkExpander
 -- name    : SteurerHDX_IsTopLinkExpander
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:34:23.633029+00:00
 -- url     : https://prove2.me/theorems/af8651ca-0186-4da3-be45-2905307a4b55
 -- title:

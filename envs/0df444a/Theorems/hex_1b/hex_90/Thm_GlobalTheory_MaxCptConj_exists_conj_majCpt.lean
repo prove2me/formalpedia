@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_90.Thm_GlobalTheory_MaxCptConj_exists_conj_majCpt
 -- name    : GlobalTheory.MaxCptConj.exists_conj_majCpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:19:56.717188+00:00
 -- url     : https://prove2.me/theorems/1b90522c-34b7-5994-8fd9-e12efe2d8968

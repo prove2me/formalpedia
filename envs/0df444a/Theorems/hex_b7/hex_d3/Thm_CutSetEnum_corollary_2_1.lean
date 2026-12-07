@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_d3.Thm_CutSetEnum_corollary_2_1
 -- name    : CutSetEnum.corollary_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:16:52.662002+00:00
 -- url     : https://prove2.me/theorems/b7d38c12-d8ed-4164-b41a-4701949f894e
 -- title:

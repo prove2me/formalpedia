@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_62.Thm_HolevoEntropyGain_eq_4
 -- name    : HolevoEntropyGain.eq_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:18:24.909514+00:00
 -- url     : https://prove2.me/theorems/38628500-4c34-4759-9d1e-871c0177b3ac
 -- title:

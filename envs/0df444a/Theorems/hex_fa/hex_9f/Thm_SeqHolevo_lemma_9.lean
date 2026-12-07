@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_9f.Thm_SeqHolevo_lemma_9
 -- name    : SeqHolevo.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:58:15.00901+00:00
 -- url     : https://prove2.me/theorems/fa9f8071-b049-4c1f-95da-4191b2ef1c15
 -- title:

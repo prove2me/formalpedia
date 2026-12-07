@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_a3.Thm_FixedPriceTrade_Supplement_theorem_D
 -- name    : FixedPriceTrade.Supplement.theorem_D
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:17:28.48993+00:00
 -- url     : https://prove2.me/theorems/18a33e0b-8a67-4954-bedf-c02e70fd02fd
 -- title:

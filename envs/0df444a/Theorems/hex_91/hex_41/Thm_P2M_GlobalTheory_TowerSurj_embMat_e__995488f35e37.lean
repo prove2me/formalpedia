@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_41.Thm_P2M_GlobalTheory_TowerSurj_embMat_e__995488f35e37
 -- name    : P2M_GlobalTheory_TowerSurj_embMat_e__995488f35e37
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:43.948508+00:00
 -- url     : https://prove2.me/theorems/91411e43-f700-5aab-b76b-7e7b85537aef

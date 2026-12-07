@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_2a.Thm_DynBrooks_expected_work_4_8_2
 -- name    : DynBrooks.expected_work_4_8_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:08:07.151137+00:00
 -- url     : https://prove2.me/theorems/452a8efe-29b7-4988-81c0-bc5cc9210337
 -- title:

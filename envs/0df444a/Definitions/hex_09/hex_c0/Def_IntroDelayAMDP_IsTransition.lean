@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_c0.Def_IntroDelayAMDP_IsTransition
 -- name    : IntroDelayAMDP_IsTransition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:30.503783+00:00
 -- url     : https://prove2.me/theorems/09c0eb7e-9b40-4a90-a0b0-1eb4dd12e1db
 -- title:

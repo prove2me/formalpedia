@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_22.Def_SybilClinch_IndivRational
 -- name    : SybilClinch_IndivRational
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:38:52.65993+00:00
 -- url     : https://prove2.me/theorems/f32280a5-cb01-4aff-9447-b2f2d2931464
 -- title:

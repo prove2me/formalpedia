@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_e3.Thm_DisjointPathsDAG_lemma_3_1
 -- name    : DisjointPathsDAG.lemma_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:48.482784+00:00
 -- url     : https://prove2.me/theorems/f1e32df7-601b-460f-94ed-8b24cabce233
 -- title:

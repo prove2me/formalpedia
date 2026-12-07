@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_d2.Thm_NSWBetter_theorem_4_21
 -- name    : NSWBetter.theorem_4_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:59:32.009942+00:00
 -- url     : https://prove2.me/theorems/c2d2b98b-63cc-43a6-a3fa-ff52328c34e0
 -- title:

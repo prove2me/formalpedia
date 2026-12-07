@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_93.Def_CutRankSched_Supplement_gNext
 -- name    : CutRankSched_Supplement_gNext
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:44:51.50028+00:00
 -- url     : https://prove2.me/theorems/9c93457d-1e8a-417f-8d53-6c3d63ba97e9
 -- title:

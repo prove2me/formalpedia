@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_16.Thm_GaussTesting_theorem_5_16
 -- name    : GaussTesting.theorem_5_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:45.019019+00:00
 -- url     : https://prove2.me/theorems/09160970-f26b-4ee5-a226-d96ae36871b8
 -- title:

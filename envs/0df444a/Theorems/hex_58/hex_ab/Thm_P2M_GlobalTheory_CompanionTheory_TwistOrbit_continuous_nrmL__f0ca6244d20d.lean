@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ab.Thm_P2M_GlobalTheory_CompanionTheory_TwistOrbit_continuous_nrmL__f0ca6244d20d
 -- name    : P2M_GlobalTheory_CompanionTheory_TwistOrbit_continuous_nrmL__f0ca6244d20d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:50.350407+00:00
 -- url     : https://prove2.me/theorems/58abc6cf-2658-590b-a4b9-04eece2e65e0

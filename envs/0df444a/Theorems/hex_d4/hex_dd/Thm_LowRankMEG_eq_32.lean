@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_dd.Thm_LowRankMEG_eq_32
 -- name    : LowRankMEG.eq_32
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:16.871866+00:00
 -- url     : https://prove2.me/theorems/d4dd9aed-3444-4ebb-aaf0-fd44c5239ffc
 -- title:

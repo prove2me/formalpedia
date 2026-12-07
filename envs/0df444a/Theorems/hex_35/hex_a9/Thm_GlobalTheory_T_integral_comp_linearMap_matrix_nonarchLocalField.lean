@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a9.Thm_GlobalTheory_T_integral_comp_linearMap_matrix_nonarchLocalField
 -- name    : GlobalTheory.T.integral_comp_linearMap_matrix_nonarchLocalField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:43.620132+00:00
 -- url     : https://prove2.me/theorems/35a948e8-2db4-55a9-9ab2-9b6ae3ca5fb1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_80.Thm_GlobalTheory_T_local_hermitian_class_third
 -- name    : GlobalTheory.T.local_hermitian_class_third
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:19.455612+00:00
 -- url     : https://prove2.me/theorems/7f8002fd-c050-53d8-854b-ca971e6ee3b5

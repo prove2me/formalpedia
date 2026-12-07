@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_b5.Thm_GenSort_claim_3_8
 -- name    : GenSort.claim_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:33:46.258801+00:00
 -- url     : https://prove2.me/theorems/28b59eb1-b5c1-4b73-824b-b9d499ba1e53
 -- title:

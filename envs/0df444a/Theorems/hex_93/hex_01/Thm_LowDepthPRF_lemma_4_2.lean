@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_01.Thm_LowDepthPRF_lemma_4_2
 -- name    : LowDepthPRF.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:41.004492+00:00
 -- url     : https://prove2.me/theorems/930158ad-5032-4cc4-87ae-470a761aa096
 -- title:

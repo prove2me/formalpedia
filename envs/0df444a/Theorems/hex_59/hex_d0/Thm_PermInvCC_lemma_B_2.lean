@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_d0.Thm_PermInvCC_lemma_B_2
 -- name    : PermInvCC.lemma_B_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:27:59.516054+00:00
 -- url     : https://prove2.me/theorems/59d0846d-1e18-4202-aeca-0ce87d10634d
 -- title:

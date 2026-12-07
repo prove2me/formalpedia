@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_a1.Thm_BenyOreshkov_AQEC_isChannel_iff_stinespring
 -- name    : BenyOreshkov.AQEC.isChannel_iff_stinespring
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:02.291474+00:00
 -- url     : https://prove2.me/theorems/51a1f0df-3029-446a-b051-2289add9ee2a
 -- title:

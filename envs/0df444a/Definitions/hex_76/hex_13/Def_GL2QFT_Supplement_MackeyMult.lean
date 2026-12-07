@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_13.Def_GL2QFT_Supplement_MackeyMult
 -- name    : GL2QFT_Supplement_MackeyMult
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:37:28.294471+00:00
 -- url     : https://prove2.me/theorems/76131ba3-7f54-4554-84cb-4a04a1d72744
 -- title:

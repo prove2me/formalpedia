@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_3a.Thm_ContractionLemma_lemma_A_12_2_one_monomial_splits
 -- name    : ContractionLemma.lemma_A_12_2_one_monomial_splits
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:06:12.182954+00:00
 -- url     : https://prove2.me/theorems/093ae965-2216-4265-952a-ca3ccd8768f9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_32.Def_FourierRankQLB_SignVec
 -- name    : FourierRankQLB_SignVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:38:13.536244+00:00
 -- url     : https://prove2.me/theorems/89322372-bd42-4df0-ae3a-9e3bbb1b3469
 -- title:

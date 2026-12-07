@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_1c.Def_DRSubmodHull_IsPermFinderOutput
 -- name    : DRSubmodHull_IsPermFinderOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:53.28024+00:00
 -- url     : https://prove2.me/theorems/1f1c8316-c210-4fcd-8d35-46e3c1bb6513
 -- title:

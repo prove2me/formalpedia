@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_d0.Def_RevRedSAT_VCInstance
 -- name    : RevRedSAT_VCInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:50.555788+00:00
 -- url     : https://prove2.me/theorems/69d00b1e-89d1-4c75-a5f3-4b4c8f35f0a4
 -- title:

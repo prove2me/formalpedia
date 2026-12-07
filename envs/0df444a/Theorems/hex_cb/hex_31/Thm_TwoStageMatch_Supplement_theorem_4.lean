@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_31.Thm_TwoStageMatch_Supplement_theorem_4
 -- name    : TwoStageMatch.Supplement.theorem_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:14:08.115077+00:00
 -- url     : https://prove2.me/theorems/cb314350-8478-5568-b8f0-5bd5ea20c887
 -- title:

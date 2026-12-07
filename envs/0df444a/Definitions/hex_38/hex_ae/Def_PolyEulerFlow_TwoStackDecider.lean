@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_ae.Def_PolyEulerFlow_TwoStackDecider
 -- name    : PolyEulerFlow_TwoStackDecider
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:13.091339+00:00
 -- url     : https://prove2.me/theorems/38aeea67-ac52-4a6f-92a0-2fa1e723bf8e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_1a.Thm_SemiBanditSOO_eq_5_9
 -- name    : SemiBanditSOO.eq_5_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:53.838704+00:00
 -- url     : https://prove2.me/theorems/fe1a96ba-98f0-4d59-810d-1b38ff25ac95
 -- title:

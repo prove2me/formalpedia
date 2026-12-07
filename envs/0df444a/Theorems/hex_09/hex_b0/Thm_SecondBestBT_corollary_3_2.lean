@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_b0.Thm_SecondBestBT_corollary_3_2
 -- name    : SecondBestBT.corollary_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:48:45.952692+00:00
 -- url     : https://prove2.me/theorems/09b037b2-96a8-4ece-8f17-6767d5becb55
 -- title:

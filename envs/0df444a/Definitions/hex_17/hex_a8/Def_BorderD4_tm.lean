@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_a8.Def_BorderD4_tm
 -- name    : BorderD4_tm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:18.188767+00:00
 -- url     : https://prove2.me/theorems/17a893bb-206f-4cd6-8a42-c5d9001b0dbd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_34.Def_LearnManip_kappa
 -- name    : LearnManip_kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:30.546028+00:00
 -- url     : https://prove2.me/theorems/053413d9-7848-41a3-8a87-98e86f105d87
 -- title:

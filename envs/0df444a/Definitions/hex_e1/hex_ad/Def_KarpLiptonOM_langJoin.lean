@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_ad.Def_KarpLiptonOM_langJoin
 -- name    : KarpLiptonOM_langJoin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:20.010446+00:00
 -- url     : https://prove2.me/theorems/e1ad281c-ac0b-4804-8a03-7c491bd02b09
 -- title:

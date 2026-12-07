@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_98.Thm_QuantumHMMR_Supplement_theorem_1_4
 -- name    : QuantumHMMR.Supplement.theorem_1_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:19:27.919068+00:00
 -- url     : https://prove2.me/theorems/5c982872-5712-42b2-ba8f-f1bfca530032
 -- title:

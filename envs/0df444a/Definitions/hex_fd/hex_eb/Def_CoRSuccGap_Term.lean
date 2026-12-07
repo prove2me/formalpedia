@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_eb.Def_CoRSuccGap_Term
 -- name    : CoRSuccGap_Term
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:47:38.438392+00:00
 -- url     : https://prove2.me/theorems/fdeb205a-5ff2-4572-a160-80ff1a19c805
 -- title:

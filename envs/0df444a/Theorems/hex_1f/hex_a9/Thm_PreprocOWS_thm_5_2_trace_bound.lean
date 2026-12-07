@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_a9.Thm_PreprocOWS_thm_5_2_trace_bound
 -- name    : PreprocOWS.thm_5_2_trace_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:33:06.738038+00:00
 -- url     : https://prove2.me/theorems/1fa96f66-ff44-4922-a832-b5df88134757
 -- title:

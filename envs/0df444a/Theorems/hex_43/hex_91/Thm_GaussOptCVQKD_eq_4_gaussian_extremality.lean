@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_91.Thm_GaussOptCVQKD_eq_4_gaussian_extremality
 -- name    : GaussOptCVQKD.eq_4_gaussian_extremality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:00:06.853859+00:00
 -- url     : https://prove2.me/theorems/4391ead0-0e65-460e-a796-25b6b2f26c1e
 -- title:

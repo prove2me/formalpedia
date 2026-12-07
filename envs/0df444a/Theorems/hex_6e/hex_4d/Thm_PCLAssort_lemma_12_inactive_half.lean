@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_4d.Thm_PCLAssort_lemma_12_inactive_half
 -- name    : PCLAssort.lemma_12_inactive_half
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:05.821988+00:00
 -- url     : https://prove2.me/theorems/6e4dcc15-1946-48ac-b485-3b2b772ca138
 -- title:

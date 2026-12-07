@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_76.Thm_TransvectionMixing_corollary_3_4_conditional_mixing_from_rational_section
 -- name    : TransvectionMixing.corollary_3_4_conditional_mixing_from_rational_section
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:39.492753+00:00
 -- url     : https://prove2.me/theorems/d6764177-dd8b-4caa-8a05-6e2dfdf60fce
 -- title:

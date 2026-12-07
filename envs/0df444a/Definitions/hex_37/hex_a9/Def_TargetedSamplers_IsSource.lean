@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_a9.Def_TargetedSamplers_IsSource
 -- name    : TargetedSamplers_IsSource
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:04:20.5909+00:00
 -- url     : https://prove2.me/theorems/37a9c033-5a55-48c6-8eb1-3450c7fd377c
 -- title:

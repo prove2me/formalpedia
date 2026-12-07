@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_ba.Def_BinaryQueryLB_AdvState
 -- name    : BinaryQueryLB_AdvState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:43:09.384612+00:00
 -- url     : https://prove2.me/theorems/b0bae723-def8-4cf7-9cbc-2d99f4c8a85e
 -- title:

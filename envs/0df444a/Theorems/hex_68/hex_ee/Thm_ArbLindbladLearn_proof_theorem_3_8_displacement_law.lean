@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_ee.Thm_ArbLindbladLearn_proof_theorem_3_8_displacement_law
 -- name    : ArbLindbladLearn.proof_theorem_3_8_displacement_law
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:30:11.668223+00:00
 -- url     : https://prove2.me/theorems/68ee1a88-38de-45d9-b92d-8d17c6149845
 -- title:

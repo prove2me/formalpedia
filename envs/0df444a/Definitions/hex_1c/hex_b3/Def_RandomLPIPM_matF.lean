@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_b3.Def_RandomLPIPM_matF
 -- name    : RandomLPIPM_matF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:13.807397+00:00
 -- url     : https://prove2.me/theorems/1cb37faa-e0de-4f6a-8c97-a1c5a8ff8809
 -- title:

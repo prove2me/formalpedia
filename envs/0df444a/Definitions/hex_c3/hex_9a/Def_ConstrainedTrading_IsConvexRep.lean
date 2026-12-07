@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_9a.Def_ConstrainedTrading_IsConvexRep
 -- name    : ConstrainedTrading_IsConvexRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:48.014281+00:00
 -- url     : https://prove2.me/theorems/c39a0527-bd95-4a07-a3b5-04cbef43307b
 -- title:

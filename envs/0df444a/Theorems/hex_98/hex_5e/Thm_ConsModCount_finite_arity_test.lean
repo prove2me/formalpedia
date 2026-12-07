@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_5e.Thm_ConsModCount_finite_arity_test
 -- name    : ConsModCount.finite_arity_test
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:29:16.229976+00:00
 -- url     : https://prove2.me/theorems/985ea327-2d74-4b22-ad6f-98d1eaddf194
 -- title:

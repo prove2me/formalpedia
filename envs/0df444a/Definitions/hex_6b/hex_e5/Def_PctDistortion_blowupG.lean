@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_e5.Def_PctDistortion_blowupG
 -- name    : PctDistortion_blowupG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:41:54.93313+00:00
 -- url     : https://prove2.me/theorems/6be5bcd3-507c-4a69-bfd0-5c1ed97221c1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_34.Thm_GlobalTheory_JetDescent_mapVV_rational_form_conj
 -- name    : GlobalTheory.JetDescent.mapVV_rational_form_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:03.004573+00:00
 -- url     : https://prove2.me/theorems/93347d11-4d98-5d5b-b65b-ae1b90ca9449

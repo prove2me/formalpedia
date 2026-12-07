@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_72.Thm_TIEMaximin_eq_19
 -- name    : TIEMaximin.eq_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:43:59.220011+00:00
 -- url     : https://prove2.me/theorems/27727c48-80a4-4d25-b72e-468cf361b784
 -- title:

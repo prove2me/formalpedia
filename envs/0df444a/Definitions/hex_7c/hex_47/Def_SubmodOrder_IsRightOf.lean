@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_47.Def_SubmodOrder_IsRightOf
 -- name    : SubmodOrder_IsRightOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:55.474641+00:00
 -- url     : https://prove2.me/theorems/7c4755e8-080a-47af-9d63-aefb4f8b9f1b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_10.Thm_PositivityTheory_Rg_Sw_Glob_DCalcCH_mR_one
 -- name    : PositivityTheory.Rg.Sw.Glob.DCalcCH.mR_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:16.894711+00:00
 -- url     : https://prove2.me/theorems/bb1096de-c61f-5df7-9f63-36d7e089928b

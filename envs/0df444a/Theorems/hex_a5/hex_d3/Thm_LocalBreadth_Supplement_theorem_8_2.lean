@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_d3.Thm_LocalBreadth_Supplement_theorem_8_2
 -- name    : LocalBreadth.Supplement.theorem_8_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:27:33.222992+00:00
 -- url     : https://prove2.me/theorems/a5d35436-8137-4566-afa5-26c5ddf6ff74
 -- title:

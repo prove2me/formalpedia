@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_19.Def_StaticProphetSec_prophet
 -- name    : StaticProphetSec_prophet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:08:59.477747+00:00
 -- url     : https://prove2.me/theorems/6c19d2d3-8e90-456a-8baf-d79c46ca3819
 -- title:

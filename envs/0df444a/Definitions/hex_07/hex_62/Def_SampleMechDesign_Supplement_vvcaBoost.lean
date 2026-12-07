@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_62.Def_SampleMechDesign_Supplement_vvcaBoost
 -- name    : SampleMechDesign_Supplement_vvcaBoost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:46:06.703811+00:00
 -- url     : https://prove2.me/theorems/0762151c-2446-4895-9aea-23aaba782117
 -- title:

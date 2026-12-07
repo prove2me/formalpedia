@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_d1.Def_ConstrSOSP_Circuit_WF
 -- name    : ConstrSOSP_Circuit_WF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:31.09535+00:00
 -- url     : https://prove2.me/theorems/4ed1ee6d-644e-4d3e-be7d-65eb0ffd1cbf
 -- title:

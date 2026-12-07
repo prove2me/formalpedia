@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_df.Def_OnlineBinCover_Epochs
 -- name    : OnlineBinCover_Epochs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:53:19.639541+00:00
 -- url     : https://prove2.me/theorems/eedf3ba3-6fa1-4a95-9cb1-44fbc64f0d7f
 -- title:

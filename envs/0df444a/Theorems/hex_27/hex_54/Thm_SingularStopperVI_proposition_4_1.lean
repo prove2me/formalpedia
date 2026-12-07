@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_54.Thm_SingularStopperVI_proposition_4_1
 -- name    : SingularStopperVI.proposition_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:06.661741+00:00
 -- url     : https://prove2.me/theorems/2754a589-e60a-4a16-8d14-22237740ab7c
 -- title:

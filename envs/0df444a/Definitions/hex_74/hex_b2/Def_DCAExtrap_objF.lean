@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_b2.Def_DCAExtrap_objF
 -- name    : DCAExtrap_objF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:27.949206+00:00
 -- url     : https://prove2.me/theorems/74b20249-c8bd-418d-a28a-0ee5388cfdb5
 -- title:

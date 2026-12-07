@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_ee.Def_CombOpt_ShortestPath_Digraph_IsIncorrect
 -- name    : CombOpt_ShortestPath_Digraph_IsIncorrect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:54.814122+00:00
 -- url     : https://prove2.me/theorems/51ee20cc-8dfc-418d-bffb-d08ffcee858f
 -- title:

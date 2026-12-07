@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_13.Thm_GlobalTheory_BCT_StTwLevel_lev_hecke
 -- name    : GlobalTheory.BCT.StTwLevel.lev_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:59:16.814804+00:00
 -- url     : https://prove2.me/theorems/1913f660-a7ab-5216-82d8-7d6e775f1f35

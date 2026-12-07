@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_6f.Thm_PositivityTheory_ThKF0_Geo_hasLagrangian_skew_adapted
 -- name    : PositivityTheory.ThKF0.Geo.hasLagrangian_skew_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:19.872541+00:00
 -- url     : https://prove2.me/theorems/236f6046-4abc-520b-a40a-2c2dd21edfcb

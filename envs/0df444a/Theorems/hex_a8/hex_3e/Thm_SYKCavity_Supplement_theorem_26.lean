@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_3e.Thm_SYKCavity_Supplement_theorem_26
 -- name    : SYKCavity.Supplement.theorem_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:48:27.497554+00:00
 -- url     : https://prove2.me/theorems/a83e52f8-cfb7-4c23-b7c9-7a91c704f6c4
 -- title:

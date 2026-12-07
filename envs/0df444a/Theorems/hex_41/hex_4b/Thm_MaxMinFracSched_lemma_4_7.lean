@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_4b.Thm_MaxMinFracSched_lemma_4_7
 -- name    : MaxMinFracSched.lemma_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:08.99197+00:00
 -- url     : https://prove2.me/theorems/414b0f01-704e-496c-b8dc-e983090c9725
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_4e.Def_GaussianSweep_Supplement_bisectionWidth
 -- name    : GaussianSweep_Supplement_bisectionWidth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:34:04.479837+00:00
 -- url     : https://prove2.me/theorems/4d4e753e-15fe-4885-ba7a-7c0c0e1b7a4b
 -- title:

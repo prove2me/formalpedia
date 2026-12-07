@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_cc.Def_MethodFulfillment_arrProb
 -- name    : MethodFulfillment_arrProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:07.543352+00:00
 -- url     : https://prove2.me/theorems/45cc03ec-6e03-4e3b-92c8-8d8c55ee9e81
 -- title:

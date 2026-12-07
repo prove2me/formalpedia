@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_bf.Thm_GlobalTheory_T_runHypotheses_formsScalars_of_parameterConditions
 -- name    : GlobalTheory.T.runHypotheses_formsScalars_of_parameterConditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:17:19.072232+00:00
 -- url     : https://prove2.me/theorems/0abf4488-e876-5f77-99fd-23bc2868cf27

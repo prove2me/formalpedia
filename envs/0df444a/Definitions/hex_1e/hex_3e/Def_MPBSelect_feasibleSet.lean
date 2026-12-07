@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_3e.Def_MPBSelect_feasibleSet
 -- name    : MPBSelect_feasibleSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:41.002984+00:00
 -- url     : https://prove2.me/theorems/1e3ecb7a-49ac-4132-9290-7866cd2ea01c
 -- title:

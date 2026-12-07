@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c6.Thm_GlobalTheory_SoPure_atOp_tens
 -- name    : GlobalTheory.SoPure.atOp_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:00.227854+00:00
 -- url     : https://prove2.me/theorems/01c6db7d-dbec-57a2-b226-2f72ef12b366

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_33.Thm_CalibeatBandit_lemma_C_4
 -- name    : CalibeatBandit.lemma_C_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:03.590061+00:00
 -- url     : https://prove2.me/theorems/3333d5bb-e445-49d0-9f51-8134fb2fba8e
 -- title:

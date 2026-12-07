@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_13.Thm_FairExplore_lemma_9
 -- name    : FairExplore.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:58.731676+00:00
 -- url     : https://prove2.me/theorems/9413b59a-7113-4eda-b581-abff52feec1a
 -- title:

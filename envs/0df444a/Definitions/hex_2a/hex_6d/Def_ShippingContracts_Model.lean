@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_6d.Def_ShippingContracts_Model
 -- name    : ShippingContracts_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:23.614682+00:00
 -- url     : https://prove2.me/theorems/2a6d15c4-e1e4-4ff5-8653-54d44a6af928
 -- title:

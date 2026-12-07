@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_07.Def_GoodProphets_lpObj
 -- name    : GoodProphets_lpObj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:29.736333+00:00
 -- url     : https://prove2.me/theorems/8907d164-5626-4fc1-bdcf-548bb3a21046
 -- title:

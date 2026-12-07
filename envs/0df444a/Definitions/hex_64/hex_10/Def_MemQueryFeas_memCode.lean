@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_10.Def_MemQueryFeas_memCode
 -- name    : MemQueryFeas_memCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:45.524189+00:00
 -- url     : https://prove2.me/theorems/64100e9c-e09c-4f3d-b83e-d7522f7f5907
 -- title:

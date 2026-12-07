@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_2e.Def_BaconOQEC_pauliXZ
 -- name    : BaconOQEC_pauliXZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:36.136352+00:00
 -- url     : https://prove2.me/theorems/252e0204-fb47-4237-a020-9fb8b38995b8
 -- title:

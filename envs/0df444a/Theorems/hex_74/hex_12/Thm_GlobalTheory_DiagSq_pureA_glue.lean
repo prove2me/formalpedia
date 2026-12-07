@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_12.Thm_GlobalTheory_DiagSq_pureA_glue
 -- name    : GlobalTheory.DiagSq.pureA_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:38.836699+00:00
 -- url     : https://prove2.me/theorems/7412f761-d40a-5407-b234-5f1b703ac3c2

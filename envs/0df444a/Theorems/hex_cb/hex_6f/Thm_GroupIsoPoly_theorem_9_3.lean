@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_6f.Thm_GroupIsoPoly_theorem_9_3
 -- name    : GroupIsoPoly.theorem_9_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:54:58.854407+00:00
 -- url     : https://prove2.me/theorems/cb6f4bcd-9837-4ce2-8ea9-cf0bf132474c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_36.Def_MaxCompForest_IsSpanningTree
 -- name    : MaxCompForest_IsSpanningTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:16.473206+00:00
 -- url     : https://prove2.me/theorems/36363316-0dc5-4d92-a1c3-234d790d9cb2
 -- title:

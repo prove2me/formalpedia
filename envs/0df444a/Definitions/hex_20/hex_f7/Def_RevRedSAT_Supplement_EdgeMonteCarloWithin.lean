@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_f7.Def_RevRedSAT_Supplement_EdgeMonteCarloWithin
 -- name    : RevRedSAT_Supplement_EdgeMonteCarloWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:56:05.156594+00:00
 -- url     : https://prove2.me/theorems/20f7cf33-cb73-4533-bce9-54b931ec29e7
 -- title:

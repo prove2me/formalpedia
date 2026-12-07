@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_7f.Thm_RankingCertGap_gStar_ratio
 -- name    : RankingCertGap.gStar_ratio
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:55:28.868663+00:00
 -- url     : https://prove2.me/theorems/147f9e46-09d7-4b42-85f6-7a6c344ccf03
 -- title:

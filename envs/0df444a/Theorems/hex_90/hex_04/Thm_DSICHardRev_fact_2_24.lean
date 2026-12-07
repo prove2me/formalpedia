@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_04.Thm_DSICHardRev_fact_2_24
 -- name    : DSICHardRev.fact_2_24
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:34:41.432193+00:00
 -- url     : https://prove2.me/theorems/9004db35-d013-45c9-8a3d-fb4fd1441d7f
 -- title:

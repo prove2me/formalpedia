@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_46.Thm_TransvectionMixing_theorem_1_1_entry_marginal_mixing
 -- name    : TransvectionMixing.theorem_1_1_entry_marginal_mixing
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:22:07.741779+00:00
 -- url     : https://prove2.me/theorems/9746ccbb-d84d-4f01-bca2-20ab72447126
 -- title:

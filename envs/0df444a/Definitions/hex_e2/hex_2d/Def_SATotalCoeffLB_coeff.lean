@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_2d.Def_SATotalCoeffLB_coeff
 -- name    : SATotalCoeffLB_coeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:55.716761+00:00
 -- url     : https://prove2.me/theorems/e22df6dc-7df6-443a-a5d2-5d8612f9dcb9
 -- title:

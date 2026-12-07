@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_5c.Thm_TargetedSamplers_lemma_4_27
 -- name    : TargetedSamplers.lemma_4_27
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:36.299497+00:00
 -- url     : https://prove2.me/theorems/195c0624-6d6e-4999-8b70-648cd0508896
 -- title:

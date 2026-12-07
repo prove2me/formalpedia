@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_fa.Def_CompPermOracle_PartialPerm
 -- name    : CompPermOracle_PartialPerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:49:35.418204+00:00
 -- url     : https://prove2.me/theorems/dafa84ef-a36c-4259-b8d2-7bcaaa8b0ea5
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_f3.Thm_GlobalTheory_HeisLineF_symplOF_skew
 -- name    : GlobalTheory.HeisLineF.symplOF_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:51:17.002898+00:00
 -- url     : https://prove2.me/theorems/64f328fd-c9ce-57ae-b9d4-9809584ece2c

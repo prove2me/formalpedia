@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_00.Thm_GlobalTheory_DoubledPlaneEmb_rotC_unitary
 -- name    : GlobalTheory.DoubledPlaneEmb.rotC_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:46.48492+00:00
 -- url     : https://prove2.me/theorems/81004b0d-3f49-5dd6-8960-904d4a3fbae2

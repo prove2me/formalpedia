@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_f6.Thm_RLCDiscrepancy_Supplement_theorem_2_14
 -- name    : RLCDiscrepancy.Supplement.theorem_2_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:53:32.44876+00:00
 -- url     : https://prove2.me/theorems/5ff6cfbc-a8df-432b-8f18-94cfa4e59ae2
 -- title:

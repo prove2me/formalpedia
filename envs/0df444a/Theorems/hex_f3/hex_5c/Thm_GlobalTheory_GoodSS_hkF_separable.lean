@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_5c.Thm_GlobalTheory_GoodSS_hkF_separable
 -- name    : GlobalTheory.GoodSS.hkF_separable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:09.579257+00:00
 -- url     : https://prove2.me/theorems/f35c9285-6fb7-5d52-bf7a-5d5adbc2c966

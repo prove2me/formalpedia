@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_5c.Def_AgnosticTNS_TTN_state
 -- name    : AgnosticTNS_TTN_state
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:17.381222+00:00
 -- url     : https://prove2.me/theorems/0f5c006b-dad3-4684-81b4-e726cbc5aca8
 -- title:

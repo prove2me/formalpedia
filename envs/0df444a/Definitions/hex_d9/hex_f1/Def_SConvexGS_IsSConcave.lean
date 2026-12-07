@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_f1.Def_SConvexGS_IsSConcave
 -- name    : SConvexGS_IsSConcave
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:29:06.594464+00:00
 -- url     : https://prove2.me/theorems/d9f1198d-708b-4984-a799-f87caaf72463
 -- title:

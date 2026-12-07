@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_6e.Def_ProcessingNetworks_MArP_nonnegMean
 -- name    : ProcessingNetworks_MArP_nonnegMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:28.000716+00:00
 -- url     : https://prove2.me/theorems/116e562b-ef51-4272-9a62-d4a7f5ff3cf4
 -- title:

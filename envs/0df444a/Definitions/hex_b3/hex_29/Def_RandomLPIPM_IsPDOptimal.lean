@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_29.Def_RandomLPIPM_IsPDOptimal
 -- name    : RandomLPIPM_IsPDOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:16.156201+00:00
 -- url     : https://prove2.me/theorems/b329ec2c-b593-4416-b234-bc40d92f9c52
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_02.Def_MultiStageAlloc_Run
 -- name    : MultiStageAlloc_Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:27.410988+00:00
 -- url     : https://prove2.me/theorems/16029084-549a-4da1-b4d6-b9fd26a61f45
 -- title:

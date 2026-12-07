@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_aa.Def_CFLOutliers_OPT
 -- name    : CFLOutliers_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:37:08.624878+00:00
 -- url     : https://prove2.me/theorems/c5aa7f24-e27e-4d05-bd03-c74527dc2038
 -- title:

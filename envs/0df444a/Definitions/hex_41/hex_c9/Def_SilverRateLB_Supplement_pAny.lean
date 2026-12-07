@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_c9.Def_SilverRateLB_Supplement_pAny
 -- name    : SilverRateLB_Supplement_pAny
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:46:52.793195+00:00
 -- url     : https://prove2.me/theorems/41c952d1-9966-448d-8f4c-78a322cc7bc1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_a2.Def_SKWeakPoincare_fMean
 -- name    : SKWeakPoincare_fMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:03.483205+00:00
 -- url     : https://prove2.me/theorems/8ea22e04-ab53-4238-8cde-44bf6dd4dec8
 -- title:

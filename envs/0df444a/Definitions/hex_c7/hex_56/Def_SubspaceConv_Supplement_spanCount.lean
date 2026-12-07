@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_56.Def_SubspaceConv_Supplement_spanCount
 -- name    : SubspaceConv_Supplement_spanCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:46:26.960211+00:00
 -- url     : https://prove2.me/theorems/c7567f11-02f8-4fd4-9e39-1d4ad2318bc8
 -- title:

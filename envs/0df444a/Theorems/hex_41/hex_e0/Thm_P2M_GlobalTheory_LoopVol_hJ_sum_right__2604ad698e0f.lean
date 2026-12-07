@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_e0.Thm_P2M_GlobalTheory_LoopVol_hJ_sum_right__2604ad698e0f
 -- name    : P2M_GlobalTheory_LoopVol_hJ_sum_right__2604ad698e0f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:09.962803+00:00
 -- url     : https://prove2.me/theorems/41e0d029-099f-546c-8c12-b0fc306e9459

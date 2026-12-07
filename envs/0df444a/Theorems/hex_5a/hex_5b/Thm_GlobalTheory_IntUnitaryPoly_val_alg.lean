@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_5b.Thm_GlobalTheory_IntUnitaryPoly_val_alg
 -- name    : GlobalTheory.IntUnitaryPoly.val_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:08.141836+00:00
 -- url     : https://prove2.me/theorems/5a5bc150-cdfe-5c92-84fa-ba60c575f894

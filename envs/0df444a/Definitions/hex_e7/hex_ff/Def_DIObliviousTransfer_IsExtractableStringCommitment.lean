@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_ff.Def_DIObliviousTransfer_IsExtractableStringCommitment
 -- name    : DIObliviousTransfer_IsExtractableStringCommitment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:08:01.745547+00:00
 -- url     : https://prove2.me/theorems/e7ff780b-abf4-45ab-a3fc-cf4fd4679ccc
 -- title:

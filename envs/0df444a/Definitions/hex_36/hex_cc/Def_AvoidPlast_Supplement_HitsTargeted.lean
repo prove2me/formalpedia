@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_cc.Def_AvoidPlast_Supplement_HitsTargeted
 -- name    : AvoidPlast_Supplement_HitsTargeted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:13:52.738988+00:00
 -- url     : https://prove2.me/theorems/36cc2366-3c5f-47de-a98c-846428b9c177
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_19.Thm_GlobalTheory_T_same_divisor_trans
 -- name    : GlobalTheory.T.same_divisor_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:47.255461+00:00
 -- url     : https://prove2.me/theorems/0a194b32-56b3-5e06-a8b7-69286b0fd5f6

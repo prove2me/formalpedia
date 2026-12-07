@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_67.Thm_UpperTheory_V_Br_quadBC0_of_two
 -- name    : UpperTheory.V.Br.quadBC0_of_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:48.001859+00:00
 -- url     : https://prove2.me/theorems/1567b9c6-83bf-5f0d-b8bc-201cda37c9ea

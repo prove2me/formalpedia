@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_a3.Def_EllipsoidFitting_dualIter
 -- name    : EllipsoidFitting_dualIter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:44.357183+00:00
 -- url     : https://prove2.me/theorems/17a3747b-e3a1-4412-9293-c5e2fe9d5be8
 -- title:

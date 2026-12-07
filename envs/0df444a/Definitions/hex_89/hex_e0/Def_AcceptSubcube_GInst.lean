@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_e0.Def_AcceptSubcube_GInst
 -- name    : AcceptSubcube_GInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:56:50.727863+00:00
 -- url     : https://prove2.me/theorems/89e094f1-a1e2-4b4e-8824-391efc9d2b5d
 -- title:

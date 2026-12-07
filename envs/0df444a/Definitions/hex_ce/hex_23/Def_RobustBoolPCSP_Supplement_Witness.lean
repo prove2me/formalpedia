@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_23.Def_RobustBoolPCSP_Supplement_Witness
 -- name    : RobustBoolPCSP_Supplement_Witness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:22:17.846562+00:00
 -- url     : https://prove2.me/theorems/ce23772e-20d5-4d6f-a483-ee83c6f787e9
 -- title:

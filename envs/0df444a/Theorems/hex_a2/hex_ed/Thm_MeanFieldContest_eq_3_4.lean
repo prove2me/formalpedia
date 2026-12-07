@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_ed.Thm_MeanFieldContest_eq_3_4
 -- name    : MeanFieldContest.eq_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:57.519432+00:00
 -- url     : https://prove2.me/theorems/a2edc544-0367-42c5-b36a-424b23074dda
 -- title:

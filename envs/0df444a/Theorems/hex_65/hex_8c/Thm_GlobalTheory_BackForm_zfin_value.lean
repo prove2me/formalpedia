@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_8c.Thm_GlobalTheory_BackForm_zfin_value
 -- name    : GlobalTheory.BackForm.zfin_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:18:15.493009+00:00
 -- url     : https://prove2.me/theorems/658c4abf-12f4-5c6b-9155-74b52010cbdb

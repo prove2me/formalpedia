@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_03.Thm_CalendarDependentRM_theorem_3_1
 -- name    : CalendarDependentRM.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:07.082849+00:00
 -- url     : https://prove2.me/theorems/63037581-90c1-41c8-8553-7a00e9d77d55
 -- title:

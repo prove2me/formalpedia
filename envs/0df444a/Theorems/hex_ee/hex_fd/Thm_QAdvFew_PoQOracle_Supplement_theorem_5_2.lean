@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_fd.Thm_QAdvFew_PoQOracle_Supplement_theorem_5_2
 -- name    : QAdvFew.PoQOracle.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:24:34.908673+00:00
 -- url     : https://prove2.me/theorems/eefdd90d-9606-420a-8d6f-2b1ec9cc367e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_71.Def_AgnosticTNS_encOp
 -- name    : AgnosticTNS_encOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:37:37.212433+00:00
 -- url     : https://prove2.me/theorems/e0717053-8bca-424e-bd28-c339d5aefcb6
 -- title:

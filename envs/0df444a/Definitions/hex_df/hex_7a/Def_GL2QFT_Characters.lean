@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_7a.Def_GL2QFT_Characters
 -- name    : GL2QFT_Characters
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:01.482298+00:00
 -- url     : https://prove2.me/theorems/df7aa5e0-bc94-4534-bd27-3108891e1886
 -- title:

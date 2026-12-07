@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_c1.Def_Chi2QEC_pumpSubspace
 -- name    : Chi2QEC_pumpSubspace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:30.907415+00:00
 -- url     : https://prove2.me/theorems/55c19487-70f7-4c6c-bc46-18f4366ec240
 -- title:

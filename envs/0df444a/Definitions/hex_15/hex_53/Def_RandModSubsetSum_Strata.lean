@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_53.Def_RandModSubsetSum_Strata
 -- name    : RandModSubsetSum_Strata
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:12.88728+00:00
 -- url     : https://prove2.me/theorems/1553aff5-b77f-4ebe-b477-a396a11f310b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_75.Thm_TolProdTest_Supplement_theorem_4_2
 -- name    : TolProdTest.Supplement.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:09:51.362822+00:00
 -- url     : https://prove2.me/theorems/9f750270-628f-432b-8116-1137c76a3636
 -- title:

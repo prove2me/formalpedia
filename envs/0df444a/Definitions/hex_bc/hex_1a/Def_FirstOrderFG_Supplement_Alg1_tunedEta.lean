@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_1a.Def_FirstOrderFG_Supplement_Alg1_tunedEta
 -- name    : FirstOrderFG_Supplement_Alg1_tunedEta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:46:11.210139+00:00
 -- url     : https://prove2.me/theorems/bc1adf29-51c1-4fbe-b01b-6a0d5e50350e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_72.Def_MemQueryFeas_game1Output
 -- name    : MemQueryFeas_game1Output
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:37:01.372653+00:00
 -- url     : https://prove2.me/theorems/d67257e8-d649-43e6-b580-6c23c23aba12
 -- title:

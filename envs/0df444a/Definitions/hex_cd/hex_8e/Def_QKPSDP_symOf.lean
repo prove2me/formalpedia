@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_8e.Def_QKPSDP_symOf
 -- name    : QKPSDP_symOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:48.73093+00:00
 -- url     : https://prove2.me/theorems/cd8ef433-418b-47ad-b48a-4fcb02b7ba5e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_79.Def_AGProxGap_Supplement_localCoeff
 -- name    : AGProxGap_Supplement_localCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:17:15.285209+00:00
 -- url     : https://prove2.me/theorems/a979bec3-3ac9-4563-8cfa-51ee5a8adfd8
 -- title:

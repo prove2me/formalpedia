@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_2c.Def_DRORSEquiv_worstCaseLoss
 -- name    : DRORSEquiv_worstCaseLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:12.339869+00:00
 -- url     : https://prove2.me/theorems/e12c1db9-a6ce-4805-a8f9-8eff180e0506
 -- title:

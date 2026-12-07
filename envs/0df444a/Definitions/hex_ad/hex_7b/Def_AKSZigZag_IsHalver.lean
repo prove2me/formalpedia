@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_7b.Def_AKSZigZag_IsHalver
 -- name    : AKSZigZag_IsHalver
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:09.081506+00:00
 -- url     : https://prove2.me/theorems/ad7b61db-4458-438d-ab70-5abdd7832afd
 -- title:

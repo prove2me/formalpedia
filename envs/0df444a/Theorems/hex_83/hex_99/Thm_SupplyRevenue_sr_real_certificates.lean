@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_99.Thm_SupplyRevenue_sr_real_certificates
 -- name    : SupplyRevenue.sr_real_certificates
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:51.949544+00:00
 -- url     : https://prove2.me/theorems/83991837-28f4-43bc-bb54-6f40f8198d58
 -- title:

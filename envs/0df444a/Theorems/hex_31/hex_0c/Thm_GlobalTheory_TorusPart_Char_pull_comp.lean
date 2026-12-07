@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_0c.Thm_GlobalTheory_TorusPart_Char_pull_comp
 -- name    : GlobalTheory.TorusPart.Char.pull_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:35:36.673821+00:00
 -- url     : https://prove2.me/theorems/310c19e5-7fda-5124-b277-8313aaeb5db1

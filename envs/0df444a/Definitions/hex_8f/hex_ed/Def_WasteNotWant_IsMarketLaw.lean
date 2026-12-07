@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_ed.Def_WasteNotWant_IsMarketLaw
 -- name    : WasteNotWant_IsMarketLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:42:29.22323+00:00
 -- url     : https://prove2.me/theorems/8fed60c1-2158-4675-8cf3-cfc41948c54f
 -- title:

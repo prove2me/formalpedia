@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_09.Thm_P2M_PositivityTheory_SiegelWeilFormula_Act_C5_Meas_continuous_cA__b1af3a4826de
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_Act_C5_Meas_continuous_cA__b1af3a4826de
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:45:21.987153+00:00
 -- url     : https://prove2.me/theorems/ba091723-cb03-55a3-a8b6-06e6fc7f5972

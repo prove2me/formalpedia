@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_29.Def_AnytimeAdaVR_coefCgamma
 -- name    : AnytimeAdaVR_coefCgamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:45.741268+00:00
 -- url     : https://prove2.me/theorems/a929c090-190a-4393-957c-781d5a8a96b0
 -- title:

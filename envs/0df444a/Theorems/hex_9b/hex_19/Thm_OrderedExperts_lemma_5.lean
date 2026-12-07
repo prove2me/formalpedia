@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_19.Thm_OrderedExperts_lemma_5
 -- name    : OrderedExperts.lemma_5
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:48.757933+00:00
 -- url     : https://prove2.me/theorems/9b198fe0-2ebc-4d4a-8566-669fb3967830
 -- title:

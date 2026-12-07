@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a5.Thm_GlobalTheory_RepsInj_rat_unitary
 -- name    : GlobalTheory.RepsInj.rat_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:15:07.27849+00:00
 -- url     : https://prove2.me/theorems/4ea54406-24f4-5a6e-8626-2276ef802e93

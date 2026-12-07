@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_e4.Thm_PCLAssort_lemma_8_fixed_point
 -- name    : PCLAssort.lemma_8_fixed_point
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:22:38.046342+00:00
 -- url     : https://prove2.me/theorems/70e454ab-0c8e-441b-9484-e5de7d4d9d9b
 -- title:

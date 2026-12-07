@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_c0.Def_ClusterDecomp_Machine
 -- name    : ClusterDecomp_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:48.388141+00:00
 -- url     : https://prove2.me/theorems/4dc04691-6c86-48e6-bd2e-dd395577433e
 -- title:

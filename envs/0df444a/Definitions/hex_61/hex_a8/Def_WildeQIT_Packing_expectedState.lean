@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_a8.Def_WildeQIT_Packing_expectedState
 -- name    : WildeQIT_Packing_expectedState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:07.050355+00:00
 -- url     : https://prove2.me/theorems/61a80991-d49d-49ff-8580-70e9854751f7
 -- title:

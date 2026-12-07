@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_06.Thm_Formalism_L2_GlobalTheoryTheory_Br_norm_bound_of_torsion_character
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.norm_bound_of_torsion_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:48.39439+00:00
 -- url     : https://prove2.me/theorems/d906263c-e9a9-5816-936d-e1b78bb470bd

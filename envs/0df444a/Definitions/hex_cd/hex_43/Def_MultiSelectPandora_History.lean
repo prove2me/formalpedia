@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_43.Def_MultiSelectPandora_History
 -- name    : MultiSelectPandora_History
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:49.151191+00:00
 -- url     : https://prove2.me/theorems/cd43d5d5-8ff2-4a8d-854a-cf8be6b50379
 -- title:

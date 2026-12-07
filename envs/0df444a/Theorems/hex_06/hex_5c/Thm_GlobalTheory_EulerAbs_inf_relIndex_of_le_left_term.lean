@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_5c.Thm_GlobalTheory_EulerAbs_inf_relIndex_of_le_left_term
 -- name    : GlobalTheory.EulerAbs.inf_relIndex_of_le_left_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:54.215489+00:00
 -- url     : https://prove2.me/theorems/065c9e0f-375c-54f3-9fe3-35eaf8052ef3

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_48.Def_CompetitionComplexity_Phi
 -- name    : CompetitionComplexity_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:43.494766+00:00
 -- url     : https://prove2.me/theorems/5848f8e1-d31c-48bb-ac8e-6cd26d1232ef
 -- title:

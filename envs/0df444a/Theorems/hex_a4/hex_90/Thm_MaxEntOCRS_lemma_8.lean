@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_90.Thm_MaxEntOCRS_lemma_8
 -- name    : MaxEntOCRS.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:46.018754+00:00
 -- url     : https://prove2.me/theorems/a4904420-e073-4cf0-913e-9c5279e050a5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_26.Thm_CalibeatBandit_rec_identity_C_1
 -- name    : CalibeatBandit.rec_identity_C_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:02.217173+00:00
 -- url     : https://prove2.me/theorems/71266158-1bed-4011-b0d9-0feb062b93a1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_5c.Thm_UpperTheory_V_Hi_JEx_char_tors
 -- name    : UpperTheory.V.Hi.JEx.char_tors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:09.785538+00:00
 -- url     : https://prove2.me/theorems/af5c15ab-c940-5803-b263-cdd72b55934a

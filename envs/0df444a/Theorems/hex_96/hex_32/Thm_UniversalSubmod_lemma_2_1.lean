@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_32.Thm_UniversalSubmod_lemma_2_1
 -- name    : UniversalSubmod.lemma_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:51:43.529313+00:00
 -- url     : https://prove2.me/theorems/96327bb0-b5c2-4cb9-b971-e8836c2bcf65
 -- title:

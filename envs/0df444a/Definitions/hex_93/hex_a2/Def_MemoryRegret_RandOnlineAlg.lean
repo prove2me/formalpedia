@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_a2.Def_MemoryRegret_RandOnlineAlg
 -- name    : MemoryRegret_RandOnlineAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:19.672528+00:00
 -- url     : https://prove2.me/theorems/93a23549-823b-4eef-966e-ecfa42f811f6
 -- title:

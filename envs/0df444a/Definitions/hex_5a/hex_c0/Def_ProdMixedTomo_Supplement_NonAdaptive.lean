@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_c0.Def_ProdMixedTomo_Supplement_NonAdaptive
 -- name    : ProdMixedTomo_Supplement_NonAdaptive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:31:31.139824+00:00
 -- url     : https://prove2.me/theorems/5ac05b6c-2d17-4b49-86d8-69b9414364f8
 -- title:

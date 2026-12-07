@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_76.Thm_P2M_GlobalTheory_VB_isVB_cokernel_sat__of_split_e4a5b9b842d0
 -- name    : P2M_GlobalTheory_VB_isVB_cokernel_sat__of_split_e4a5b9b842d0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:06:41.119371+00:00
 -- url     : https://prove2.me/theorems/777684bc-340b-5e74-8272-a3871ba060be

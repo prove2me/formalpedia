@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_ac.Def_DHRUniq_P2prime
 -- name    : DHRUniq_P2prime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:05.583179+00:00
 -- url     : https://prove2.me/theorems/bfac80ce-e588-45f6-9e6a-b443dda618cd
 -- title:

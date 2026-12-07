@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_8a.Thm_HeilmanPropeller_eq_6_11
 -- name    : HeilmanPropeller.eq_6_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:13.657199+00:00
 -- url     : https://prove2.me/theorems/618abddd-20d5-47c4-8d4a-da719db75f2b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_e6.Thm_GlobalTheory_T_arithIntersectionCalculus_of_form_mixed_projection
 -- name    : GlobalTheory.T.arithIntersectionCalculus_of_form_mixed_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:20.196418+00:00
 -- url     : https://prove2.me/theorems/92e61016-d1fd-503f-885c-99f581c13712

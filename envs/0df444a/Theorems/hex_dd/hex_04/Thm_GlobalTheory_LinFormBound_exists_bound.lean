@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_04.Thm_GlobalTheory_LinFormBound_exists_bound
 -- name    : GlobalTheory.LinFormBound.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:17.430467+00:00
 -- url     : https://prove2.me/theorems/dd042d0f-321e-59f1-92ae-252cf7b39120

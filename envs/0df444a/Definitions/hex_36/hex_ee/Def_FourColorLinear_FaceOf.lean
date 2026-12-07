@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_ee.Def_FourColorLinear_FaceOf
 -- name    : FourColorLinear_FaceOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:50.128207+00:00
 -- url     : https://prove2.me/theorems/36eec75d-8fd6-4895-9774-4634ff870f6c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_58.Def_LocalSweepFT_Supplement_idealDecodeFailProb
 -- name    : LocalSweepFT_Supplement_idealDecodeFailProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:34:18.757579+00:00
 -- url     : https://prove2.me/theorems/9958ed0e-f09d-45e3-b40c-bdd37a1850dd
 -- title:

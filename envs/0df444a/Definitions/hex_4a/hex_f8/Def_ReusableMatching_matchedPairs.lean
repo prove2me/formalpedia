@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_f8.Def_ReusableMatching_matchedPairs
 -- name    : ReusableMatching_matchedPairs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:13.858601+00:00
 -- url     : https://prove2.me/theorems/4af856a8-3c90-45c4-86aa-05e828bf54c5
 -- title:

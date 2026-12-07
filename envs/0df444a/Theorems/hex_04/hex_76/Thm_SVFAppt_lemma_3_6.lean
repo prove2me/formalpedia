@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_76.Thm_SVFAppt_lemma_3_6
 -- name    : SVFAppt.lemma_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:42.170305+00:00
 -- url     : https://prove2.me/theorems/04766d63-e5db-4e26-92de-b9257237729e
 -- title:

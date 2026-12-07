@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_5f.Thm_GlobalTheory_CircleSmooth_contDiff_archMat_line
 -- name    : GlobalTheory.CircleSmooth.contDiff_archMat_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:50:35.479477+00:00
 -- url     : https://prove2.me/theorems/005f23ce-58a3-5515-b8bf-331833caa300

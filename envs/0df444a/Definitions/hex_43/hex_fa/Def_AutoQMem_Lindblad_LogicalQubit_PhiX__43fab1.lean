@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_fa.Def_AutoQMem_Lindblad_LogicalQubit_PhiX__43fab1
 -- name    : AutoQMem_Lindblad_LogicalQubit_PhiX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:37.383432+00:00
 -- url     : https://prove2.me/theorems/43fab170-f1dc-475c-a0a7-154f69f469a3
 -- title:

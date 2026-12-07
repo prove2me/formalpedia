@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_22.Def_ICSCompute_pmo
 -- name    : ICSCompute_pmo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:47:02.173278+00:00
 -- url     : https://prove2.me/theorems/cb22b474-291a-4fe0-9da9-d985742d4457
 -- title:

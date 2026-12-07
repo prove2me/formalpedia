@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_6e.Def_DistQuantumQuery_Supplement_prodDomain
 -- name    : DistQuantumQuery_Supplement_prodDomain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:45:23.988204+00:00
 -- url     : https://prove2.me/theorems/8a6e0eef-b910-4bec-9248-9cbfc15066a3
 -- title:

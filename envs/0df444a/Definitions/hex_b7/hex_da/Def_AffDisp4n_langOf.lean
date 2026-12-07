@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_da.Def_AffDisp4n_langOf
 -- name    : AffDisp4n_langOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:11.249564+00:00
 -- url     : https://prove2.me/theorems/b7da0455-d8bd-44d1-b9a5-af3c3b9a1cd2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_c3.Def_MISInducedMinor_InducedMinorModel
 -- name    : MISInducedMinor_InducedMinorModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:21.200554+00:00
 -- url     : https://prove2.me/theorems/27c39ffd-f010-492e-9370-c0cd020d8eb1
 -- title:

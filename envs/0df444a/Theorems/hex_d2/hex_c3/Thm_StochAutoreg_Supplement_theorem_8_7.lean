@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_c3.Thm_StochAutoreg_Supplement_theorem_8_7
 -- name    : StochAutoreg.Supplement.theorem_8_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:29:47.407585+00:00
 -- url     : https://prove2.me/theorems/d2c3606b-87b9-4638-882e-3fc1c3f1b05d
 -- title:

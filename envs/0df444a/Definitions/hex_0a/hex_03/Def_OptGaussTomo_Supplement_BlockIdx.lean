@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_03.Def_OptGaussTomo_Supplement_BlockIdx
 -- name    : OptGaussTomo_Supplement_BlockIdx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:44:01.244617+00:00
 -- url     : https://prove2.me/theorems/0a03115a-daad-4d42-8a72-fb21bde740aa
 -- title:

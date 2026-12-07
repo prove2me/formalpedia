@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_47.Def_UnbiasedTimeAvg_coupledChain
 -- name    : UnbiasedTimeAvg_coupledChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:34.846144+00:00
 -- url     : https://prove2.me/theorems/4a47954f-2d41-4741-8093-39cd9114da21
 -- title:

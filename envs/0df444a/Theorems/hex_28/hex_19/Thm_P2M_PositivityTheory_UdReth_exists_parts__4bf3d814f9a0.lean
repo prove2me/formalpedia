@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_19.Thm_P2M_PositivityTheory_UdReth_exists_parts__4bf3d814f9a0
 -- name    : P2M_PositivityTheory_UdReth_exists_parts__4bf3d814f9a0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:04.619417+00:00
 -- url     : https://prove2.me/theorems/281991b5-0023-5aa5-8f65-f68cb126e89f

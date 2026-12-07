@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_98.Def_MinrankTW_dpTable
 -- name    : MinrankTW_dpTable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:59.572994+00:00
 -- url     : https://prove2.me/theorems/e5989132-9242-4d17-8b40-23ca73767fcc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_ff.Thm_CausalFailureRank_reference_cost
 -- name    : CausalFailureRank.reference_cost
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:15:55.162458+00:00
 -- url     : https://prove2.me/theorems/ffff019f-314f-4104-9ea5-23ffce3a8bd5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_ce.Def_OrderedExperts_active
 -- name    : OrderedExperts_active
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:45.727191+00:00
 -- url     : https://prove2.me/theorems/35cedf0a-5f52-4e1c-bd4f-a0e08ea8ea42
 -- title:

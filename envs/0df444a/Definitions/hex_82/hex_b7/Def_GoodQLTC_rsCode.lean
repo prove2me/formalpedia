@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_b7.Def_GoodQLTC_rsCode
 -- name    : GoodQLTC_rsCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:41:34.21147+00:00
 -- url     : https://prove2.me/theorems/82b79035-d373-4734-a57d-ffb78f80a421
 -- title:

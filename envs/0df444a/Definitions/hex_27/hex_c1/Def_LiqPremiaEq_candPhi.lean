@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_c1.Def_LiqPremiaEq_candPhi
 -- name    : LiqPremiaEq_candPhi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:32.510559+00:00
 -- url     : https://prove2.me/theorems/27c17eca-987c-4a47-bf30-fb9cfd140bf0
 -- title:

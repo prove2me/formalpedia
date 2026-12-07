@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_f4.Def_MaxEntOCRS_bothUncoveredProb
 -- name    : MaxEntOCRS_bothUncoveredProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:27.843257+00:00
 -- url     : https://prove2.me/theorems/aef4939c-6b5b-43b6-b155-5c075e170d53
 -- title:

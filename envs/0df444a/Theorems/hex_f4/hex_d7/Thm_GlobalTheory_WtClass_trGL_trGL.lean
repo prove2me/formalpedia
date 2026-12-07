@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_d7.Thm_GlobalTheory_WtClass_trGL_trGL
 -- name    : GlobalTheory.WtClass.trGL_trGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:47.500212+00:00
 -- url     : https://prove2.me/theorems/f4d72efa-9eb9-5bee-9385-8a04ae6c2445

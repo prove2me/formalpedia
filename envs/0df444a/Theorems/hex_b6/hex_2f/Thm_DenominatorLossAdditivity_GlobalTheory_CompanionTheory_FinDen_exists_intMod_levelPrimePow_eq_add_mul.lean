@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_2f.Thm_DenominatorLossAdditivity_GlobalTheory_CompanionTheory_FinDen_exists_intMod_levelPrimePow_eq_add_mul
 -- name    : DenominatorLossAdditivity.GlobalTheory.CompanionTheory.FinDen.exists_intMod_levelPrimePow_eq_add_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:08:00.166136+00:00
 -- url     : https://prove2.me/theorems/b62fa605-997e-5d6a-89aa-b8f00a8e9d75

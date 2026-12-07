@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_69.Def_RandomLPIPM_centralX
 -- name    : RandomLPIPM_centralX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:16.227654+00:00
 -- url     : https://prove2.me/theorems/e1693fd6-7532-4e2c-8c0f-90861db07f33
 -- title:

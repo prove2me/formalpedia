@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_cc.Thm_FirstChoiceDesign_fact_3
 -- name    : FirstChoiceDesign.fact_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:15.117851+00:00
 -- url     : https://prove2.me/theorems/52cc6e2c-83a9-4cbc-8a03-bab57029d419
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_c5.Def_ArbLindbladLearn_initState
 -- name    : ArbLindbladLearn_initState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:39.698911+00:00
 -- url     : https://prove2.me/theorems/4cc51e3b-6a2f-483b-8166-f25e680e7d11
 -- title:

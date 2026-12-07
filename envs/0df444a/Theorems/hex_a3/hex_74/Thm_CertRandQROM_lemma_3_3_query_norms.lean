@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_74.Thm_CertRandQROM_lemma_3_3_query_norms
 -- name    : CertRandQROM.lemma_3_3_query_norms
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:33:12.234995+00:00
 -- url     : https://prove2.me/theorems/a374d158-e505-4879-8b38-0f8c3b0b91d7
 -- title:

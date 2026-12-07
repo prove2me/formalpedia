@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_a0.Thm_GlobalTheory_WeilContF_continuous_mixed_symm
 -- name    : GlobalTheory.WeilContF.continuous_mixed_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:55.283739+00:00
 -- url     : https://prove2.me/theorems/3aa032c3-cceb-54dd-91c9-46f2b681d3f7

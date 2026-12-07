@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_d0.Thm_GlobalTheory_GalLift_conjLift_five
 -- name    : GlobalTheory.GalLift.conjLift_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:18.916436+00:00
 -- url     : https://prove2.me/theorems/fcd0cb25-798a-5aeb-9015-cbcc51428c67

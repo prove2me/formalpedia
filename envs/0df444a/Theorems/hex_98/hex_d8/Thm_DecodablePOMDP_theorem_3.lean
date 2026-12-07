@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_d8.Thm_DecodablePOMDP_theorem_3
 -- name    : DecodablePOMDP.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:00.652673+00:00
 -- url     : https://prove2.me/theorems/98d82b4b-1a81-4387-b36b-8afab9769f9c
 -- title:

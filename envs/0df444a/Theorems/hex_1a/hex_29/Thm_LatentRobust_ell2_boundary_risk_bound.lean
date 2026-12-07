@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_29.Thm_LatentRobust_ell2_boundary_risk_bound
 -- name    : LatentRobust.ell2_boundary_risk_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:49.127739+00:00
 -- url     : https://prove2.me/theorems/1a294580-d349-4fa2-8d9f-ea1b049b58f8
 -- title:

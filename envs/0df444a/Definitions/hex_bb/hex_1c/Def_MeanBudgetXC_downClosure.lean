@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_1c.Def_MeanBudgetXC_downClosure
 -- name    : MeanBudgetXC_downClosure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:34.280276+00:00
 -- url     : https://prove2.me/theorems/bb1c44fc-957e-4282-a462-4edc2c3876cf
 -- title:

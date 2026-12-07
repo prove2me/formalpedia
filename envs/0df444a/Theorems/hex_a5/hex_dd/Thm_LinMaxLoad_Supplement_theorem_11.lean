@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_dd.Thm_LinMaxLoad_Supplement_theorem_11
 -- name    : LinMaxLoad.Supplement.theorem_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:23:26.653978+00:00
 -- url     : https://prove2.me/theorems/a5dd938e-8b18-455c-b27b-63f42b9411e9
 -- title:

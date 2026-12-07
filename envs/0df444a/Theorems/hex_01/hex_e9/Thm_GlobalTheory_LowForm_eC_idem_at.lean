@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_e9.Thm_GlobalTheory_LowForm_eC_idem_at
 -- name    : GlobalTheory.LowForm.eC_idem_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:25:22.222481+00:00
 -- url     : https://prove2.me/theorems/01e99336-7c52-5542-bbd5-d695ca4dd3a1

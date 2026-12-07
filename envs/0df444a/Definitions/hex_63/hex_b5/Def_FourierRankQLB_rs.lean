@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_b5.Def_FourierRankQLB_rs
 -- name    : FourierRankQLB_rs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:42:50.24022+00:00
 -- url     : https://prove2.me/theorems/63b57286-eda1-40cd-a3ab-365f225ceea6
 -- title:

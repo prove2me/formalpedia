@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_90.Def_PottsRapidMixing_Supplement_SwendsenWang
 -- name    : PottsRapidMixing_Supplement_SwendsenWang
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:27:41.741932+00:00
 -- url     : https://prove2.me/theorems/17908cea-bbdd-425c-a442-febc581bd3f5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_df.Thm_CompetitionComplexity_lemma_5
 -- name    : CompetitionComplexity.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:43.75403+00:00
 -- url     : https://prove2.me/theorems/c0dfcb75-104a-471d-92fd-f92e398938a2
 -- title:

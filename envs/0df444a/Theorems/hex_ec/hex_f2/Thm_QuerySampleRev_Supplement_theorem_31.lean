@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_f2.Thm_QuerySampleRev_Supplement_theorem_31
 -- name    : QuerySampleRev.Supplement.theorem_31
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:26:57.522675+00:00
 -- url     : https://prove2.me/theorems/ecf2094f-d9f1-4c88-94a2-14294e188163
 -- title:

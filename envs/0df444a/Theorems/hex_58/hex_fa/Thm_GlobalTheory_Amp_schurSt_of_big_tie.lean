@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_fa.Thm_GlobalTheory_Amp_schurSt_of_big_tie
 -- name    : GlobalTheory.Amp.schurSt_of_big_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:58:08.42426+00:00
 -- url     : https://prove2.me/theorems/58fa70c7-24b1-56e7-ad14-f13a71eeabd6

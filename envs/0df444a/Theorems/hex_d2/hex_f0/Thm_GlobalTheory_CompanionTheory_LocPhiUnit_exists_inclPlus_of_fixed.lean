@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_f0.Thm_GlobalTheory_CompanionTheory_LocPhiUnit_exists_inclPlus_of_fixed
 -- name    : GlobalTheory.CompanionTheory.LocPhiUnit.exists_inclPlus_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:55.406079+00:00
 -- url     : https://prove2.me/theorems/d2f0f6b0-ce2b-567f-bf1b-369b470adaf2

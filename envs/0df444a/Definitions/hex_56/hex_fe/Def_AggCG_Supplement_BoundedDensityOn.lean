@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_fe.Def_AggCG_Supplement_BoundedDensityOn
 -- name    : AggCG_Supplement_BoundedDensityOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:19:48.658201+00:00
 -- url     : https://prove2.me/theorems/56fe08f5-e253-4083-b1f6-7c825fb09af3
 -- title:

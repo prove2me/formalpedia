@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_42.Thm_BlockchainTFM_lemma_EC_4
 -- name    : BlockchainTFM.lemma_EC_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:38.240798+00:00
 -- url     : https://prove2.me/theorems/2f42e73f-d183-4020-968d-be0ba3da8b3a
 -- title:

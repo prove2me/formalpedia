@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_bb.Def_GL2QFT_Supplement_Chain
 -- name    : GL2QFT_Supplement_Chain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:35:28.153184+00:00
 -- url     : https://prove2.me/theorems/94bbf0f4-58dc-4434-85ce-80432413068c
 -- title:

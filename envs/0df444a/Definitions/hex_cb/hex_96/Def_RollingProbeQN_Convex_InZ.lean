@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_96.Def_RollingProbeQN_Convex_InZ
 -- name    : RollingProbeQN_Convex_InZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:18:57.629682+00:00
 -- url     : https://prove2.me/theorems/cb968b9d-3c71-437b-8063-939b8ec120e7
 -- title:

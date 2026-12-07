@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_9d.Def_Underdogs_ofResource
 -- name    : Underdogs_ofResource
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:47.576971+00:00
 -- url     : https://prove2.me/theorems/359d9000-9d85-4bc8-9012-c40ce8c3e08b
 -- title:

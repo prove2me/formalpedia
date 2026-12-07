@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_23.Def_QuantumLTF_Membership_Supplement_ForwardOnly
 -- name    : QuantumLTF_Membership_Supplement_ForwardOnly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:33:50.497418+00:00
 -- url     : https://prove2.me/theorems/97239a53-8201-438a-8c61-fca2d8234fd8
 -- title:

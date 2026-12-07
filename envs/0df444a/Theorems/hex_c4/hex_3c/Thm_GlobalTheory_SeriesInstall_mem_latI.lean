@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_3c.Thm_GlobalTheory_SeriesInstall_mem_latI
 -- name    : GlobalTheory.SeriesInstall.mem_latI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:46.851486+00:00
 -- url     : https://prove2.me/theorems/c43c7e25-f297-504e-99d3-16c40b72dc2e

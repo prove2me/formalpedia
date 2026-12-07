@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_30.Thm_RandomRateMSQ_lemma_2
 -- name    : RandomRateMSQ.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:28:13.172934+00:00
 -- url     : https://prove2.me/theorems/75302872-bffe-43e4-be3b-fcc6aad8fe35
 -- title:

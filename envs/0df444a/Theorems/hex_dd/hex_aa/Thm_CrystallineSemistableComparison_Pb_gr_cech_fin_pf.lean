@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_aa.Thm_CrystallineSemistableComparison_Pb_gr_cech_fin_pf
 -- name    : CrystallineSemistableComparison.Pb.gr_cech_fin_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:05:45.45663+00:00
 -- url     : https://prove2.me/theorems/ddaa5a05-ebc7-5b5c-ac30-ea4d3230653b

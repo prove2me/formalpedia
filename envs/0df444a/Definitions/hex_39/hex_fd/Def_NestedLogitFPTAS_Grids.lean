@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_fd.Def_NestedLogitFPTAS_Grids
 -- name    : NestedLogitFPTAS_Grids
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:35.540491+00:00
 -- url     : https://prove2.me/theorems/39fd89d1-5da7-4ba0-b93a-ce78d55ca713
 -- title:

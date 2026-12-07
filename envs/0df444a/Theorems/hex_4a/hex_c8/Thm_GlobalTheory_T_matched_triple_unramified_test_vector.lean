@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_c8.Thm_GlobalTheory_T_matched_triple_unramified_test_vector
 -- name    : GlobalTheory.T.matched_triple_unramified_test_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:18:46.821491+00:00
 -- url     : https://prove2.me/theorems/4ac891c5-c2fd-58dd-af85-7cd6ff71acfe

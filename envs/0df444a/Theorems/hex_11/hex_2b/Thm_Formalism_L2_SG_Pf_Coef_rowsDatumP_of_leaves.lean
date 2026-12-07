@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_2b.Thm_Formalism_L2_SG_Pf_Coef_rowsDatumP_of_leaves
 -- name    : Formalism.L2.SG.Pf.Coef.rowsDatumP_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:47:06.662076+00:00
 -- url     : https://prove2.me/theorems/112bced1-94c2-5e8c-b8f6-c99b169d01f4

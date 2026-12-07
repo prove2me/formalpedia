@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_01.Thm_PeriodicEval_lambda_stationary
 -- name    : PeriodicEval.lambda_stationary
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:08:55.286996+00:00
 -- url     : https://prove2.me/theorems/90013ec5-5b90-43aa-876b-cc2504747220
 -- title:

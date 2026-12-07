@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_fa.Thm_OnlineSaddlePoint_Supplement_theorem_3
 -- name    : OnlineSaddlePoint.Supplement.theorem_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:56:26.173024+00:00
 -- url     : https://prove2.me/theorems/a6fad193-e677-4783-b158-ac3169096d99
 -- title:

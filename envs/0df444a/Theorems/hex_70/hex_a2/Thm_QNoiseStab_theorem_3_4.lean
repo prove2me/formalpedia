@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_a2.Thm_QNoiseStab_theorem_3_4
 -- name    : QNoiseStab.theorem_3_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:24:12.209941+00:00
 -- url     : https://prove2.me/theorems/70a2fe69-1f27-44eb-81da-8c4f20407abf
 -- title:

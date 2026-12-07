@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_d8.Thm_GlobalTheory_T_supLatticeRationalForm_mem_localUnitBall
 -- name    : GlobalTheory.T.supLatticeRationalForm_mem_localUnitBall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:01.537432+00:00
 -- url     : https://prove2.me/theorems/1dd866c3-30bf-5e42-ab35-01a85a99474b

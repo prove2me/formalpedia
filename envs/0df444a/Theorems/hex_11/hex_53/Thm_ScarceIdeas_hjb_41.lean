@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_53.Thm_ScarceIdeas_hjb_41
 -- name    : ScarceIdeas.hjb_41
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:18:08.30779+00:00
 -- url     : https://prove2.me/theorems/115387d6-77b1-473c-a26f-7f574da3d730
 -- title:

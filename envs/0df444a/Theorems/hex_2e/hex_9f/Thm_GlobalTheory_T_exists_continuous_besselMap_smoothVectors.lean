@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_9f.Thm_GlobalTheory_T_exists_continuous_besselMap_smoothVectors
 -- name    : GlobalTheory.T.exists_continuous_besselMap_smoothVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:09:37.065986+00:00
 -- url     : https://prove2.me/theorems/2e9fff07-934c-5d96-93c7-4000f209f558

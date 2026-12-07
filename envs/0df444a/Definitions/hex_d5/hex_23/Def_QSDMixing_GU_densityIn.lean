@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_23.Def_QSDMixing_GU_densityIn
 -- name    : QSDMixing_GU_densityIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:50:17.870357+00:00
 -- url     : https://prove2.me/theorems/d523f709-8ae5-4075-9c82-8f9e081850ab
 -- title:

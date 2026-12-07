@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f2.Thm_GlobalTheory_trace_mem_of_pow_bdd
 -- name    : GlobalTheory.trace_mem_of_pow_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:35.543718+00:00
 -- url     : https://prove2.me/theorems/fbf2b9f7-9c82-5a98-abc5-aa241187f048

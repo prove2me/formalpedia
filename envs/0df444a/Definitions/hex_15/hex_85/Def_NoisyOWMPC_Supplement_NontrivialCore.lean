@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_85.Def_NoisyOWMPC_Supplement_NontrivialCore
 -- name    : NoisyOWMPC_Supplement_NontrivialCore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:59:28.456106+00:00
 -- url     : https://prove2.me/theorems/1585d7aa-1f97-43b6-af21-18e81109c44f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_f7.Def_GraphonCheeger_cheegerW
 -- name    : GraphonCheeger_cheegerW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:44:21.39575+00:00
 -- url     : https://prove2.me/theorems/ccf7a274-e920-4815-8f5e-10afea78581f
 -- title:

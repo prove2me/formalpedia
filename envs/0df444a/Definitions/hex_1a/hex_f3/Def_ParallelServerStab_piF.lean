@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_f3.Def_ParallelServerStab_piF
 -- name    : ParallelServerStab_piF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:24:21.89831+00:00
 -- url     : https://prove2.me/theorems/1af3b492-7795-4896-b639-f5b198d89983
 -- title:

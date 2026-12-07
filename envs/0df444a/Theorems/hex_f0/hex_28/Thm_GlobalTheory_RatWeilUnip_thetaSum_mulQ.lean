@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_28.Thm_GlobalTheory_RatWeilUnip_thetaSum_mulQ
 -- name    : GlobalTheory.RatWeilUnip.thetaSum_mulQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:53:18.997585+00:00
 -- url     : https://prove2.me/theorems/f028517f-31eb-56a9-bc45-36d87cbf727b

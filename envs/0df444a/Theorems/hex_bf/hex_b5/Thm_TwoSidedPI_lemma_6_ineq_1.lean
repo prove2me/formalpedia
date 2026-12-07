@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_b5.Thm_TwoSidedPI_lemma_6_ineq_1
 -- name    : TwoSidedPI.lemma_6_ineq_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:34.185619+00:00
 -- url     : https://prove2.me/theorems/bfb56d52-f9fb-44e0-8fd8-13f3e70e7be2
 -- title:

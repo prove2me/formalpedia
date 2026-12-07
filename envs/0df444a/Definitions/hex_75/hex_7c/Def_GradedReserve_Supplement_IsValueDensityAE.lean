@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_7c.Def_GradedReserve_Supplement_IsValueDensityAE
 -- name    : GradedReserve_Supplement_IsValueDensityAE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:41:21.276401+00:00
 -- url     : https://prove2.me/theorems/757c9a54-e678-4afa-a9bf-27264ba91555
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_58.Thm_GlobalTheory_T_definite_lastStep_real_intertwiner
 -- name    : GlobalTheory.T.definite_lastStep_real_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:16:26.750544+00:00
 -- url     : https://prove2.me/theorems/3558152f-b021-5700-b787-505a7d1b61d5

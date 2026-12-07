@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_0f.Def_SemiBanditSOO_Model
 -- name    : SemiBanditSOO_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:59.113663+00:00
 -- url     : https://prove2.me/theorems/2f0f3899-8681-4c0b-b601-486c9c91661a
 -- title:

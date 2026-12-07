@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_d2.Def_RiskAverseConsistency_epsSolutionSet
 -- name    : RiskAverseConsistency_epsSolutionSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:26.66313+00:00
 -- url     : https://prove2.me/theorems/06d22ef4-4228-45a1-a83b-173d6cc39d83
 -- title:

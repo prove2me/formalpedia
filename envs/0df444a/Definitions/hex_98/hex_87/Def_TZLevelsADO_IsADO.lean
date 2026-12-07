@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_87.Def_TZLevelsADO_IsADO
 -- name    : TZLevelsADO_IsADO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:34.154609+00:00
 -- url     : https://prove2.me/theorems/98871088-5883-4254-92f2-fe0cd5555264
 -- title:

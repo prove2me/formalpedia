@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_87.Def_ARTreeCover_IsHSTCover
 -- name    : ARTreeCover_IsHSTCover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:53:35.596484+00:00
 -- url     : https://prove2.me/theorems/3d87b607-0c3a-469e-b544-363eab08bb0b
 -- title:

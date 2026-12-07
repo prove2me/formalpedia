@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_9f.Def_DoublyEffIP_Supplement_IsSoundLDPIP
 -- name    : DoublyEffIP_Supplement_IsSoundLDPIP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:43:22.624201+00:00
 -- url     : https://prove2.me/theorems/9a9f8fd7-85b3-47b8-a185-dfb22644726b
 -- title:

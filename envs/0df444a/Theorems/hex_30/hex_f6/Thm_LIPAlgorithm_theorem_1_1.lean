@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_f6.Thm_LIPAlgorithm_theorem_1_1
 -- name    : LIPAlgorithm.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:40.420031+00:00
 -- url     : https://prove2.me/theorems/30f654f2-e2b6-44a1-bc38-46e381f86b0c
 -- title:

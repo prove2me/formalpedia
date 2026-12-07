@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_83.Thm_GlobalTheory_TwoPlanes_frame_spec
 -- name    : GlobalTheory.TwoPlanes.frame_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:51.866556+00:00
 -- url     : https://prove2.me/theorems/3083c46c-126d-5a10-9b71-bc16443e194c

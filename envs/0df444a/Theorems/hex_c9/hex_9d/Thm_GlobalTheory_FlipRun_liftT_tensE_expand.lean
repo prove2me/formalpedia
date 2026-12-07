@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_9d.Thm_GlobalTheory_FlipRun_liftT_tensE_expand
 -- name    : GlobalTheory.FlipRun.liftT_tensE_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:38.2488+00:00
 -- url     : https://prove2.me/theorems/c99d60da-3b18-5281-afb3-b1f701c40f1d

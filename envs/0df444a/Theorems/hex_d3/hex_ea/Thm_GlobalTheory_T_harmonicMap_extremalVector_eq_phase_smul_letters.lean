@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_ea.Thm_GlobalTheory_T_harmonicMap_extremalVector_eq_phase_smul_letters
 -- name    : GlobalTheory.T.harmonicMap_extremalVector_eq_phase_smul_letters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:22:20.750954+00:00
 -- url     : https://prove2.me/theorems/d3ead17e-4348-5ba4-9bbc-a5c47311cc6d

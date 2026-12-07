@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_de.Thm_GlobalTheory_T_algebraic_morse_exists_section_ample_sub_generated
 -- name    : GlobalTheory.T.algebraic_morse_exists_section_ample_sub_generated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:03:36.4963+00:00
 -- url     : https://prove2.me/theorems/e7debdc8-112e-582b-889e-e1e70e3bf5e8

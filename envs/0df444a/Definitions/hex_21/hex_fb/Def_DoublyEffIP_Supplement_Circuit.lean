@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_fb.Def_DoublyEffIP_Supplement_Circuit
 -- name    : DoublyEffIP_Supplement_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:25:03.531288+00:00
 -- url     : https://prove2.me/theorems/21fbe015-03b1-43b4-8df9-d4140ebcf04e
 -- title:

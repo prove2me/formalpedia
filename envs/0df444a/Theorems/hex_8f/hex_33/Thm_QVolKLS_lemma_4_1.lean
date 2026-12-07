@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_33.Thm_QVolKLS_lemma_4_1
 -- name    : QVolKLS.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:42:06.416899+00:00
 -- url     : https://prove2.me/theorems/8f33e18f-1d3e-4835-baf2-9777942c1256
 -- title:

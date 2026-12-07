@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_17.Thm_GlobalTheory_ThK_towerA_and_towerB
 -- name    : GlobalTheory.ThK.towerA_and_towerB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:12:04.10921+00:00
 -- url     : https://prove2.me/theorems/10178743-c41d-51eb-97f4-c527bbf1c5c3

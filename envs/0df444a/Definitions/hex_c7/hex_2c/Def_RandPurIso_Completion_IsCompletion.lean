@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_2c.Def_RandPurIso_Completion_IsCompletion
 -- name    : RandPurIso_Completion_IsCompletion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:27.450576+00:00
 -- url     : https://prove2.me/theorems/c72cdd5a-8749-43ed-af7d-f04ae4634477
 -- title:

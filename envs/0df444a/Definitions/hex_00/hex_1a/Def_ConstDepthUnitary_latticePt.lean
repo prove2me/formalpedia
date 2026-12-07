@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_1a.Def_ConstDepthUnitary_latticePt
 -- name    : ConstDepthUnitary_latticePt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:43:21.494516+00:00
 -- url     : https://prove2.me/theorems/001afd68-53ed-4cf7-8172-863798189b84
 -- title:

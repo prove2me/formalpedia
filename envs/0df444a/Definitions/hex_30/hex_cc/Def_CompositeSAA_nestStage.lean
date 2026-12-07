@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_cc.Def_CompositeSAA_nestStage
 -- name    : CompositeSAA_nestStage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:42.3319+00:00
 -- url     : https://prove2.me/theorems/30cc2f3b-b713-4215-bea5-8a9257304893
 -- title:

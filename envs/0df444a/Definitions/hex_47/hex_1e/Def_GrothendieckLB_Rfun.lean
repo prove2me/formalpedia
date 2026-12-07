@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_1e.Def_GrothendieckLB_Rfun
 -- name    : GrothendieckLB_Rfun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:18.420989+00:00
 -- url     : https://prove2.me/theorems/471e846c-47af-4d99-896d-a41aaee6f451
 -- title:

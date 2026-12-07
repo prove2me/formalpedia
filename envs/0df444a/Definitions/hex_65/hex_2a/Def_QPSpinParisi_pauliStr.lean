@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_2a.Def_QPSpinParisi_pauliStr
 -- name    : QPSpinParisi_pauliStr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:01:52.146004+00:00
 -- url     : https://prove2.me/theorems/652adabf-b236-4cbd-a6d4-425f10eeb7cd
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_84.Thm_GlobalTheory_VacRead_rl_div_scale
 -- name    : GlobalTheory.VacRead.rl_div_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:47:15.915597+00:00
 -- url     : https://prove2.me/theorems/d58402cf-839a-56ae-af92-d42603ec79fe

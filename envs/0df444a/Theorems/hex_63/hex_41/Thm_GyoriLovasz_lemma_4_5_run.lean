@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_41.Thm_GyoriLovasz_lemma_4_5_run
 -- name    : GyoriLovasz.lemma_4_5_run
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:35.503263+00:00
 -- url     : https://prove2.me/theorems/63412bb0-f64b-482d-b3a7-a1aa453c39de
 -- title:

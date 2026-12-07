@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_36.Def_LosslessQLTC_mConst
 -- name    : LosslessQLTC_mConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:08:42.0812+00:00
 -- url     : https://prove2.me/theorems/86369591-fa25-4972-813d-47569a4ad361
 -- title:

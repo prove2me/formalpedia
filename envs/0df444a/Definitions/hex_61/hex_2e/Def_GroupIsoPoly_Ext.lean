@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_2e.Def_GroupIsoPoly_Ext
 -- name    : GroupIsoPoly_Ext
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:51:06.677211+00:00
 -- url     : https://prove2.me/theorems/612e7a87-2295-4236-ae0f-2e5011ad3ac8
 -- title:

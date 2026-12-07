@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_9f.Def_FirstChoiceDesign_Responsive
 -- name    : FirstChoiceDesign_Responsive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:37.36606+00:00
 -- url     : https://prove2.me/theorems/6c9f71c0-c5e5-48c5-8b1f-ce6a2eb85955
 -- title:

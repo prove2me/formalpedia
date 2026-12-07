@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_91.Thm_GlobalTheory_EulerIdeal_idealVal_mul
 -- name    : GlobalTheory.EulerIdeal.idealVal_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:10:19.456026+00:00
 -- url     : https://prove2.me/theorems/5b91ddc7-094a-504b-865e-4cdff7cdbd3d

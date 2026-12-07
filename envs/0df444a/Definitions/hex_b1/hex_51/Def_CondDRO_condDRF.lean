@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_51.Def_CondDRO_condDRF
 -- name    : CondDRO_condDRF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:55.813415+00:00
 -- url     : https://prove2.me/theorems/b1518fc1-dc51-45c2-89d3-0c4b847de85c
 -- title:

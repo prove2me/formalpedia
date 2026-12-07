@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ec.Thm_GlobalTheory_T_triple_adapted_plane_local_factor
 -- name    : GlobalTheory.T.triple_adapted_plane_local_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:01.373315+00:00
 -- url     : https://prove2.me/theorems/8eecda36-2cde-59ee-a84d-c38afa05154a

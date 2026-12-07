@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_ba.Thm_SparseBatchBandit_theorem_2
 -- name    : SparseBatchBandit.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:34:49.857841+00:00
 -- url     : https://prove2.me/theorems/84baaaa0-1b60-40d5-b886-9061198c1517
 -- title:

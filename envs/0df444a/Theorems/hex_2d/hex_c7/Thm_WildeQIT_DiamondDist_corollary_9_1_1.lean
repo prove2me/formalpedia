@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_c7.Thm_WildeQIT_DiamondDist_corollary_9_1_1
 -- name    : WildeQIT.DiamondDist.corollary_9_1_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:20:12.932298+00:00
 -- url     : https://prove2.me/theorems/2dc77021-0381-4a20-b246-db684d083136
 -- title:

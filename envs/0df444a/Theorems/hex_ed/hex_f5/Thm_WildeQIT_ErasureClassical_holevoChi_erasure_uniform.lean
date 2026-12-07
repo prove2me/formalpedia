@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_f5.Thm_WildeQIT_ErasureClassical_holevoChi_erasure_uniform
 -- name    : WildeQIT.ErasureClassical.holevoChi_erasure_uniform
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:50.620893+00:00
 -- url     : https://prove2.me/theorems/edf5aea8-63ea-4148-971f-d2b98df8c216
 -- title:

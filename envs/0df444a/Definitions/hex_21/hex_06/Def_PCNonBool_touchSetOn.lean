@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_06.Def_PCNonBool_touchSetOn
 -- name    : PCNonBool_touchSetOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:56.994675+00:00
 -- url     : https://prove2.me/theorems/21064aca-a187-49d8-af6b-928832f6ae57
 -- title:

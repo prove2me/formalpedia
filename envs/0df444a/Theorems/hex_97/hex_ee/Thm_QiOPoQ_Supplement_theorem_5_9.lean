@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_ee.Thm_QiOPoQ_Supplement_theorem_5_9
 -- name    : QiOPoQ.Supplement.theorem_5_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:14:54.823208+00:00
 -- url     : https://prove2.me/theorems/97ee37dd-5c12-4a0d-bc0e-bcfc6a462467
 -- title:

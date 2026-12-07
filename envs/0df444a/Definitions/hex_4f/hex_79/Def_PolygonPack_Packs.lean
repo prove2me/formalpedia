@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_79.Def_PolygonPack_Packs
 -- name    : PolygonPack_Packs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:17.892086+00:00
 -- url     : https://prove2.me/theorems/4f790869-6f9a-4dbb-b9c0-9934d2718a95
 -- title:

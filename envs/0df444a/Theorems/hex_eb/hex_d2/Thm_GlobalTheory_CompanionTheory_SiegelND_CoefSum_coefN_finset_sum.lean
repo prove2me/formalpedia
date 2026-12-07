@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_d2.Thm_GlobalTheory_CompanionTheory_SiegelND_CoefSum_coefN_finset_sum
 -- name    : GlobalTheory.CompanionTheory.SiegelND.CoefSum.coefN_finset_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:26.60487+00:00
 -- url     : https://prove2.me/theorems/ebd29485-cc60-5dfc-a1b9-6797454eb73f

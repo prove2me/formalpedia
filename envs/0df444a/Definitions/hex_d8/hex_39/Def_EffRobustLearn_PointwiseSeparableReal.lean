@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_39.Def_EffRobustLearn_PointwiseSeparableReal
 -- name    : EffRobustLearn_PointwiseSeparableReal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:31:45.617985+00:00
 -- url     : https://prove2.me/theorems/d8392e51-a55d-4e7b-9bc0-2f04a875081a
 -- title:

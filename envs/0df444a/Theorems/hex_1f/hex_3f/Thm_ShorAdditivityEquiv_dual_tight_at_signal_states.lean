@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_3f.Thm_ShorAdditivityEquiv_dual_tight_at_signal_states
 -- name    : ShorAdditivityEquiv.dual_tight_at_signal_states
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:31:07.783895+00:00
 -- url     : https://prove2.me/theorems/1f3fbf33-fbef-4796-a90f-82847f255e8d
 -- title:

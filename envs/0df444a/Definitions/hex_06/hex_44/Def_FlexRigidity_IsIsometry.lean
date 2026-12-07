@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_44.Def_FlexRigidity_IsIsometry
 -- name    : FlexRigidity_IsIsometry
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:47.982206+00:00
 -- url     : https://prove2.me/theorems/06444ff1-3798-4dc0-8341-194677fefa99
 -- title:

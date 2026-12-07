@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_7a.Thm_GlobalTheory_SoPure_atOp_pure
 -- name    : GlobalTheory.SoPure.atOp_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:54:23.855517+00:00
 -- url     : https://prove2.me/theorems/137a63d7-63fc-51b9-9625-d1d9e5af4e82

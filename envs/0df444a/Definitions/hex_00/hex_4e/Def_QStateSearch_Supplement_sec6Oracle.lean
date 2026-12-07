@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_4e.Def_QStateSearch_Supplement_sec6Oracle
 -- name    : QStateSearch_Supplement_sec6Oracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:23:59.077195+00:00
 -- url     : https://prove2.me/theorems/004e8f57-653f-4109-a034-0187531baea0
 -- title:

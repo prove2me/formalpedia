@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_22.Def_KarpLiptonOM_binW
 -- name    : KarpLiptonOM_binW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:02.678948+00:00
 -- url     : https://prove2.me/theorems/7b228224-c43a-4e2a-a3d3-6c1e3260f95f
 -- title:

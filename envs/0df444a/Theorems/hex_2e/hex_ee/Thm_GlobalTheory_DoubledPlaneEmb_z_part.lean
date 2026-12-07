@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ee.Thm_GlobalTheory_DoubledPlaneEmb_z_part
 -- name    : GlobalTheory.DoubledPlaneEmb.z_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:17.396877+00:00
 -- url     : https://prove2.me/theorems/2eeed4ae-1bd9-5db5-af31-83c0142555bf

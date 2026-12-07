@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_e7.Thm_ProofCryptoSynergy_lemma_15
 -- name    : ProofCryptoSynergy.lemma_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:09.709768+00:00
 -- url     : https://prove2.me/theorems/45e71067-278d-4012-869f-2dae23974bd8
 -- title:

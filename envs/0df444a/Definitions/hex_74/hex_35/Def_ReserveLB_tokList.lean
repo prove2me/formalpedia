@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_35.Def_ReserveLB_tokList
 -- name    : ReserveLB_tokList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:14.169473+00:00
 -- url     : https://prove2.me/theorems/74354932-a6b2-46f6-ba37-78203532e7a9
 -- title:

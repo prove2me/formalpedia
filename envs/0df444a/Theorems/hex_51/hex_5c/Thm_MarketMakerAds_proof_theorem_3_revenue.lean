@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_5c.Thm_MarketMakerAds_proof_theorem_3_revenue
 -- name    : MarketMakerAds.proof_theorem_3_revenue
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:09.321513+00:00
 -- url     : https://prove2.me/theorems/515cebc0-9602-4925-973d-ffebcb7f9f27
 -- title:

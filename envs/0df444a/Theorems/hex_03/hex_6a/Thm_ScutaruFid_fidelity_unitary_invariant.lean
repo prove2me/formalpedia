@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_6a.Thm_ScutaruFid_fidelity_unitary_invariant
 -- name    : ScutaruFid.fidelity_unitary_invariant
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:58:27.127127+00:00
 -- url     : https://prove2.me/theorems/036a3acd-9cdd-444d-9fc4-66cb384b79c6
 -- title:

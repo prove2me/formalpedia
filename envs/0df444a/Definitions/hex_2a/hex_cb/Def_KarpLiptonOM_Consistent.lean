@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_cb.Def_KarpLiptonOM_Consistent
 -- name    : KarpLiptonOM_Consistent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:59.770999+00:00
 -- url     : https://prove2.me/theorems/2acbd573-1082-4f7d-8b86-01f0dbd64d31
 -- title:

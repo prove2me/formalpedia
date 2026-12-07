@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_d8.Def_CodeSW_Supplement_alg1State
 -- name    : CodeSW_Supplement_alg1State
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:49:08.881557+00:00
 -- url     : https://prove2.me/theorems/42d8d37c-760a-4ab3-ba31-3a54b61999dc
 -- title:

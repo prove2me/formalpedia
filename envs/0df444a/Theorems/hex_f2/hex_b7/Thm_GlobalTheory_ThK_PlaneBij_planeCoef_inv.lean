@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_b7.Thm_GlobalTheory_ThK_PlaneBij_planeCoef_inv
 -- name    : GlobalTheory.ThK.PlaneBij.planeCoef_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:43.852788+00:00
 -- url     : https://prove2.me/theorems/f2b7dddb-3278-5ac7-94a0-dac3767bfcba

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_46.Def_MemQueryFeas_PhaseBlock
 -- name    : MemQueryFeas_PhaseBlock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:40:19.23619+00:00
 -- url     : https://prove2.me/theorems/ba46c4ec-b1bf-47a7-a12d-f1b5b3562865
 -- title:

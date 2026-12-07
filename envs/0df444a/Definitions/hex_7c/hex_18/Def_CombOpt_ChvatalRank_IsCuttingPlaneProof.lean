@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_18.Def_CombOpt_ChvatalRank_IsCuttingPlaneProof
 -- name    : CombOpt_ChvatalRank_IsCuttingPlaneProof
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:16.702863+00:00
 -- url     : https://prove2.me/theorems/7c18c24b-2e9a-4a79-9bab-f5c2cdef45d4
 -- title:

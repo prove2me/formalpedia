@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_0a.Thm_UpperTheory_galois_group_phi_condition
 -- name    : UpperTheory.galois_group_phi_condition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:19.325575+00:00
 -- url     : https://prove2.me/theorems/1e0a7d9f-91c4-549d-86d6-c251237e3ac8

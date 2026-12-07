@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_50.Def_UnbiasedTimeAvg_debiasedEstimator
 -- name    : UnbiasedTimeAvg_debiasedEstimator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:29.444522+00:00
 -- url     : https://prove2.me/theorems/1950d393-af82-46d2-b812-3b05b6993792
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_84.Def_PPSLattice_PPS_FullyCompact
 -- name    : PPSLattice_PPS_FullyCompact
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:33:31.878731+00:00
 -- url     : https://prove2.me/theorems/4084a342-c64d-49c4-926d-f54789001e03
 -- title:

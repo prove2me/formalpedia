@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_16.Def_BlockBochner_Supplement_sameTreeProb
 -- name    : BlockBochner_Supplement_sameTreeProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:32:43.858865+00:00
 -- url     : https://prove2.me/theorems/50167feb-70a0-446f-90bf-31ba82a3cee5
 -- title:

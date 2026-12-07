@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_43.Thm_GlobalTheory_SeeConjChar_cast_hA_smul
 -- name    : GlobalTheory.SeeConjChar.cast_hA_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:29.608435+00:00
 -- url     : https://prove2.me/theorems/df430984-3c79-5ac1-9ec0-b05f99af0d04

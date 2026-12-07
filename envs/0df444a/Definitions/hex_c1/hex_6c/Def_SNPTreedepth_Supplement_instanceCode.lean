@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_6c.Def_SNPTreedepth_Supplement_instanceCode
 -- name    : SNPTreedepth_Supplement_instanceCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:54:22.255899+00:00
 -- url     : https://prove2.me/theorems/c16c0b2d-3c9e-482b-afbd-eadb48b97f10
 -- title:

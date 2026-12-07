@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_15.Def_LeGallBrownianMap_distInterp
 -- name    : LeGallBrownianMap_distInterp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:41:20.073979+00:00
 -- url     : https://prove2.me/theorems/cf15a8d5-f0f1-40db-ba0a-76df2ddf00f9
 -- title:

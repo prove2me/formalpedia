@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_24.Thm_DilatableEntropy_dge_strongly_convex_l1
 -- name    : DilatableEntropy.dge_strongly_convex_l1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:55:26.861676+00:00
 -- url     : https://prove2.me/theorems/c5245c77-bb47-4043-8c44-d3316319a61e
 -- title:

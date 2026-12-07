@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_d7.Thm_GlobalTheory_InertFrameConj_eq_of_cT_dg
 -- name    : GlobalTheory.InertFrameConj.eq_of_cT_dg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:39.329609+00:00
 -- url     : https://prove2.me/theorems/f3d79d41-19e4-5771-9438-b52f6f22fd49

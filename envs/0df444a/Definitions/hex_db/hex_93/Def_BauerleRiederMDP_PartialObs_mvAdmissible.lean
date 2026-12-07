@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_93.Def_BauerleRiederMDP_PartialObs_mvAdmissible
 -- name    : BauerleRiederMDP_PartialObs_mvAdmissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:03:18.513182+00:00
 -- url     : https://prove2.me/theorems/db93df5f-70e5-4428-9a47-787fa1ddda5a
 -- title:

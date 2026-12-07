@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_38.Thm_GlobalTheory_InertiaTate_galPts_pow
 -- name    : GlobalTheory.InertiaTate.galPts_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:01.066602+00:00
 -- url     : https://prove2.me/theorems/a83887c5-e4f3-5f8e-9f86-fabf51fa522e

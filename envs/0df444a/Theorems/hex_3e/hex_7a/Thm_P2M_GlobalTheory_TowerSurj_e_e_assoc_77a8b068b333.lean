@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_7a.Thm_P2M_GlobalTheory_TowerSurj_e_e_assoc_77a8b068b333
 -- name    : P2M_GlobalTheory_TowerSurj_e_e_assoc_77a8b068b333
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:19.837722+00:00
 -- url     : https://prove2.me/theorems/3e7a9d38-2781-565a-a2f1-87a8f2db281e

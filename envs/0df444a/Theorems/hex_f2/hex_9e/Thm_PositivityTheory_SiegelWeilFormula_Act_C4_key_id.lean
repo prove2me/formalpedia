@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_9e.Thm_PositivityTheory_SiegelWeilFormula_Act_C4_key_id
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C4.key_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:13.088309+00:00
 -- url     : https://prove2.me/theorems/f29e8bb7-b8a5-5f39-90a9-133dae11c72d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_94.Def_AnytimeAdaVR_coefE
 -- name    : AnytimeAdaVR_coefE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:27:02.361911+00:00
 -- url     : https://prove2.me/theorems/7494d1ae-42a6-4c18-85e1-f03dd450999f
 -- title:

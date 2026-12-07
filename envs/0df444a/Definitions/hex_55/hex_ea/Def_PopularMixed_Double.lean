@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_ea.Def_PopularMixed_Double
 -- name    : PopularMixed_Double
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:40.026261+00:00
 -- url     : https://prove2.me/theorems/55ea9725-cb9f-40c5-bf07-d510767fa3b7
 -- title:

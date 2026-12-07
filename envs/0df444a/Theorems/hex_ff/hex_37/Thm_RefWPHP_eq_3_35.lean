@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_37.Thm_RefWPHP_eq_3_35
 -- name    : RefWPHP.eq_3_35
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:07:54.865333+00:00
 -- url     : https://prove2.me/theorems/ff37f676-5caf-46e8-b289-7d31dbb4d1bb
 -- title:

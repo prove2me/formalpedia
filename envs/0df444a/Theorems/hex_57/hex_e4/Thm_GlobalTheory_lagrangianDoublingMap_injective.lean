@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_e4.Thm_GlobalTheory_lagrangianDoublingMap_injective
 -- name    : GlobalTheory.lagrangianDoublingMap_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:53.008297+00:00
 -- url     : https://prove2.me/theorems/57e45360-9a23-5089-af35-562007e83d5a

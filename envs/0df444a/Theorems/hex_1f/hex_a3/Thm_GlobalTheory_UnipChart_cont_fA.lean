@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a3.Thm_GlobalTheory_UnipChart_cont_fA
 -- name    : GlobalTheory.UnipChart.cont_fA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:12.321395+00:00
 -- url     : https://prove2.me/theorems/1fa37a98-092e-5f48-8416-daeb11b6aace

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_85.Thm_IAFTRL_lemma_C_4
 -- name    : IAFTRL.lemma_C_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:58.771639+00:00
 -- url     : https://prove2.me/theorems/33859104-a7ba-41d9-a038-888988c4ef34
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_61.Thm_IncrementalER_eq_23
 -- name    : IncrementalER.eq_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:05:19.271188+00:00
 -- url     : https://prove2.me/theorems/8861373d-9177-4f92-b5e7-a3d95c836043
 -- title:

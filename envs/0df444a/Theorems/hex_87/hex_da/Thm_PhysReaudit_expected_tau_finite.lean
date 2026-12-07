@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_da.Thm_PhysReaudit_expected_tau_finite
 -- name    : PhysReaudit.expected_tau_finite
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:47:09.691468+00:00
 -- url     : https://prove2.me/theorems/87dac5e4-4207-477c-896f-c3972d7be39e
 -- title:

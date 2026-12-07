@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_a7.Thm_PositivityTheory_AdelicQuotientData_WeightCoefficients_coef_zero
 -- name    : PositivityTheory.AdelicQuotientData.WeightCoefficients.coef_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:09.243388+00:00
 -- url     : https://prove2.me/theorems/daa7acd5-b206-5edf-b08a-1ff71e207843

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_55.Thm_WildeQIT_PinskerRefined_corollary_10_7_2
 -- name    : WildeQIT.PinskerRefined.corollary_10_7_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:20:09.415398+00:00
 -- url     : https://prove2.me/theorems/13557827-64cc-4ce5-b2db-b8cb66a22b5a
 -- title:

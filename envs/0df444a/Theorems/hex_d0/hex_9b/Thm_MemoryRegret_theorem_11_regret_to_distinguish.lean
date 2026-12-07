@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_9b.Thm_MemoryRegret_theorem_11_regret_to_distinguish
 -- name    : MemoryRegret.theorem_11_regret_to_distinguish
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:23.101946+00:00
 -- url     : https://prove2.me/theorems/d09b151f-e317-4522-9cf2-15aa8350a41b
 -- title:

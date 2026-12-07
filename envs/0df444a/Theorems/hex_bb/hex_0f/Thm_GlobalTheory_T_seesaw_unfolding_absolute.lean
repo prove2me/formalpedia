@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_0f.Thm_GlobalTheory_T_seesaw_unfolding_absolute
 -- name    : GlobalTheory.T.seesaw_unfolding_absolute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:26:55.304661+00:00
 -- url     : https://prove2.me/theorems/bb0fb9e3-1339-5e84-8cce-8c010802be15

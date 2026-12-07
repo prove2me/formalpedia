@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_f2.Def_MatMulDS_MM
 -- name    : MatMulDS_MM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:57.221206+00:00
 -- url     : https://prove2.me/theorems/2cf2c839-2791-4551-a6c6-d6d312c21e30
 -- title:

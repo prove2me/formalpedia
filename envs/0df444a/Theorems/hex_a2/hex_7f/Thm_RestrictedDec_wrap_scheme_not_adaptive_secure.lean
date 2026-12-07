@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_7f.Thm_RestrictedDec_wrap_scheme_not_adaptive_secure
 -- name    : RestrictedDec.wrap_scheme_not_adaptive_secure
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:56:11.313874+00:00
 -- url     : https://prove2.me/theorems/a27fab9a-77c6-40c8-9d54-de4a520d58a4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_5c.Def_TriFormQ_Mv
 -- name    : TriFormQ_Mv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:48:15.311987+00:00
 -- url     : https://prove2.me/theorems/075c1eea-5be0-4b2e-9bd5-a7ca0cdc71a4
 -- title:

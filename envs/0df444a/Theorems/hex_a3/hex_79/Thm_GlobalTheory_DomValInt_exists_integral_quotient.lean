@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_79.Thm_GlobalTheory_DomValInt_exists_integral_quotient
 -- name    : GlobalTheory.DomValInt.exists_integral_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:38.640491+00:00
 -- url     : https://prove2.me/theorems/a3790a42-83b0-50aa-bd7f-7198de3723c7

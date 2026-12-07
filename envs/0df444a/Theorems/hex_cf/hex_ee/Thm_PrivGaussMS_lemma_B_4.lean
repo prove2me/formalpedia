@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_ee.Thm_PrivGaussMS_lemma_B_4
 -- name    : PrivGaussMS.lemma_B_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:11:46.366467+00:00
 -- url     : https://prove2.me/theorems/cfee7015-5fdc-41c3-9f11-908c77c586e2
 -- title:

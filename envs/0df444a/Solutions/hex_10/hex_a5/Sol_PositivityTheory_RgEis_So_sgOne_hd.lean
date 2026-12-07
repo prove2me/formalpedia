@@ -1,0 +1,69 @@
+-- Prove2me | solution 1 for PositivityTheory.RgEis.So.sgOne_hd
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-06T13:47:45.900576+00:00
+-- url     : https://prove2.me/submissions/96aae495-5fa5-4766-8247-c743c6419699
+
+import Definitions.hex_ac.hex_fd.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_SiegelOneDescent_SgOneOfParts
+import Definitions.hex_8b.hex_63.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TwistOfSectionLaw
+import Definitions.hex_fe.hex_b5.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_JMapVal
+import Definitions.hex_b4.hex_26.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_Jtop
+import Definitions.hex_35.hex_cf.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_Jcpt
+import Definitions.hex_8e.hex_86.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MemStabLine
+import Definitions.hex_5f.hex_6f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MapMemKGL
+import Definitions.hex_56.hex_ae.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MapScalarVal
+import Definitions.hex_57.hex_b5.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TriangularLowerRightDiag
+import Definitions.hex_45.hex_d2.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_JCh
+import Definitions.hex_04.hex_3e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsHtHalfSub
+import Definitions.hex_2f.hex_0e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsParComap
+import Definitions.hex_df.hex_e5.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AlgebraMapHalfTr
+import Definitions.hex_42.hex_95.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_Brat
+import Definitions.hex_4f.hex_43.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AdeleMapMemIntAdIff
+import Definitions.hex_41.hex_88.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExtensionEmbeddingAlgebraMapOfTotallyReal
+import Definitions.hex_df.hex_f9.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_SchwartzBruhatMajorants_BlgOfDict
+import Definitions.hex_b0.hex_88.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsFinIdele
+import Definitions.hex_f8.hex_f0.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BaseCM
+import Definitions.hex_02.hex_3d.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_SchwartzBruhatMajorants_SgOneHd
+import Theorems.hex_b6.hex_5b.Thm_Formalism_HN_twist
+import Theorems.hex_12.hex_af.Thm_GlobalTheory_CompanionTheory_CMDelta_bDel
+import Theorems.hex_bb.hex_e1.Thm_GlobalTheory_CompanionTheory_EisBrat_brat
+import Theorems.hex_b3.hex_ce.Thm_GlobalTheory_CompanionTheory_EisJMir_jmir
+import Theorems.hex_1e.hex_f8.Thm_GlobalTheory_CompanionTheory_EisJ_jPar
+import Theorems.hex_00.hex_aa.Thm_GlobalTheory_CompanionTheory_EisSec_jSec_of_top
+import Theorems.hex_0a.hex_b0.Thm_GlobalTheory_CompanionTheory_EisSo_jCh
+import Theorems.hex_de.hex_31.Thm_GlobalTheory_CompanionTheory_EisSo_jtop
+import Theorems.hex_bb.hex_05.Thm_GlobalTheory_CompanionTheory_RgDescendWall_descend2
+import Theorems.hex_66.hex_09.Thm_GlobalTheory_CompanionTheory_RgEisBInt_bInt
+import Theorems.hex_7c.hex_54.Thm_GlobalTheory_CompanionTheory_RgEisFix_bFix
+import Theorems.hex_42.hex_97.Thm_GlobalTheory_CompanionTheory_RgEisJRat_jRat
+import Theorems.hex_28.hex_28.Thm_GlobalTheory_CompanionTheory_RgEisSo_Hd_blg_of_dict
+import Theorems.hex_93.hex_ce.Thm_GlobalTheory_CompanionTheory_RgEisSo_JIwaAd_jiwa
+import Theorems.hex_a3.hex_f1.Thm_GlobalTheory_CompanionTheory_RgEisSo_bInf
+import Theorems.hex_91.hex_4e.Thm_GlobalTheory_CompanionTheory_RgEisSo_jcpt
+import Theorems.hex_54.hex_ea.Thm_GlobalTheory_CompanionTheory_RgEisTwist_twist
+import Theorems.hex_cd.hex_c0.Thm_GlobalTheory_CompanionTheory_RgEis_Cover_jEx
+import Theorems.hex_de.hex_bb.Thm_GlobalTheory_CompanionTheory_SgOneBase_baseCM
+import Theorems.hex_58.hex_00.Thm_PositivityTheory_RgEis_So_sgOne_of_parts
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.RgEis PositivityTheory.RgEis.So
+namespace PositivityTheory.RgEis.So
+theorem _root_.solution : SecLaw → WallLaw → Scale → StdGood → Dict → DictInf → CMGood → GrpTop → BdetLaw → ExtLaw → ParLaw →
+    MirGen → SgOne := fun sl _ sc sg dict _ cg gt bl el pl mg =>
+  have jt := GlobalTheory.CompanionTheory.EisSo.jtop
+  have jc := GlobalTheory.CompanionTheory.RgEisSo.jcpt sg gt jt
+  have ji := GlobalTheory.CompanionTheory.RgEisSo.JIwaAd.jiwa sg
+  have jch := GlobalTheory.CompanionTheory.EisSo.jCh sg bl jt
+  sgOne_of_parts
+    (GlobalTheory.CompanionTheory.SgOneBase.baseCM cg GlobalTheory.CompanionTheory.RgEisFix.bFix GlobalTheory.CompanionTheory.EisBrat.brat GlobalTheory.CompanionTheory.RgEisBInt.bInt GlobalTheory.CompanionTheory.RgEisSo.bInf (GlobalTheory.CompanionTheory.RgEisSo.Hd.blg_of_dict dict) GlobalTheory.CompanionTheory.CMDelta.bDel)
+    GlobalTheory.CompanionTheory.RgEis.Cover.jEx jt jc GlobalTheory.CompanionTheory.EisJ.jPar ji GlobalTheory.CompanionTheory.RgEisJRat.jRat (GlobalTheory.CompanionTheory.EisSec.jSec_of_top jt) jch
+    (GlobalTheory.CompanionTheory.EisJMir.jmir sg gt bl el pl jt jc GlobalTheory.CompanionTheory.EisJ.jPar ji GlobalTheory.CompanionTheory.RgEisJRat.jRat jch) (GlobalTheory.CompanionTheory.RgDescendWall.descend2 sl) (GlobalTheory.CompanionTheory.RgEisTwist.twist sl) sc cg gt pl mg
+end PositivityTheory.RgEis.So

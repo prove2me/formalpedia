@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_69.Def_SybilClinch_Run_gain
 -- name    : SybilClinch_Run_gain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:40:10.123461+00:00
 -- url     : https://prove2.me/theorems/df69b959-c295-4ae0-850b-9e58d040695e
 -- title:

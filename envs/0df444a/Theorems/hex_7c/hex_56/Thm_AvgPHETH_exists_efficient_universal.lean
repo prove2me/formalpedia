@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_56.Thm_AvgPHETH_exists_efficient_universal
 -- name    : AvgPHETH.exists_efficient_universal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:30:27.352807+00:00
 -- url     : https://prove2.me/theorems/7c56e16b-434d-4f46-bbb6-e2a79d06f019
 -- title:

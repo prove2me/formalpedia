@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_91.Thm_SupplyRevenue_eq_11_cap_bound
 -- name    : SupplyRevenue.eq_11_cap_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:48:34.643235+00:00
 -- url     : https://prove2.me/theorems/b99178bf-2477-4e21-95b2-19229de4894a
 -- title:

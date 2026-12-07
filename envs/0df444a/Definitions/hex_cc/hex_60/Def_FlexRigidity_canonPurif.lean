@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_60.Def_FlexRigidity_canonPurif
 -- name    : FlexRigidity_canonPurif
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:11.736965+00:00
 -- url     : https://prove2.me/theorems/cc60653b-bcdc-487f-9b2f-0420d2d5ba47
 -- title:

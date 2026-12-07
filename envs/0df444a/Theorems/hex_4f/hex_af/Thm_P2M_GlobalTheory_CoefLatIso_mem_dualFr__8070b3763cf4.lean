@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_af.Thm_P2M_GlobalTheory_CoefLatIso_mem_dualFr__8070b3763cf4
 -- name    : P2M_GlobalTheory_CoefLatIso_mem_dualFr__8070b3763cf4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:34.673717+00:00
 -- url     : https://prove2.me/theorems/4faf0cba-ae2a-515c-b28d-badfa40e314d

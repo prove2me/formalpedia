@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_20.Thm_GlobalTheory_TorusPart_isSpec_pull
 -- name    : GlobalTheory.TorusPart.isSpec_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:21.124049+00:00
 -- url     : https://prove2.me/theorems/46205a6d-69c4-5d4d-89ad-7ad44a79ce1e

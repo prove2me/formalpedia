@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_4e.Thm_UpperTheory_V_Pr_matIrr_open_gd
 -- name    : UpperTheory.V.Pr.matIrr_open_gd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:28.847689+00:00
 -- url     : https://prove2.me/theorems/db4e0ac0-af59-55b4-b5bb-e119de23a7f4

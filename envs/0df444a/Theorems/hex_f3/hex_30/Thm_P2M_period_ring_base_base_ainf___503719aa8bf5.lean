@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_30.Thm_P2M_period_ring_base_base_ainf___503719aa8bf5
 -- name    : P2M_period_ring_base_base_ainf___503719aa8bf5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:17:37.763502+00:00
 -- url     : https://prove2.me/theorems/f33089b1-8223-5991-a1ec-1232ace7592e

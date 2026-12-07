@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_55.Thm_MonDepMW_Supplement_theorem_5_5
 -- name    : MonDepMW.Supplement.theorem_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:33:37.235518+00:00
 -- url     : https://prove2.me/theorems/f455417c-cbdf-4536-8d2f-3624207529c2
 -- title:

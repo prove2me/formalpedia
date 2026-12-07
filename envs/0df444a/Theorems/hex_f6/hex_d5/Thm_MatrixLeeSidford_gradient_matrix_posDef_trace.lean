@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_d5.Thm_MatrixLeeSidford_gradient_matrix_posDef_trace
 -- name    : MatrixLeeSidford.gradient_matrix_posDef_trace
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:37:29.473647+00:00
 -- url     : https://prove2.me/theorems/f6d55371-426d-48b7-b965-0a5c2ea28915
 -- title:

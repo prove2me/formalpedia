@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_72.Thm_DynSort_Supplement_theorem_2
 -- name    : DynSort.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:41:08.032189+00:00
 -- url     : https://prove2.me/theorems/d572b3b7-c05d-4720-afb1-b1ea930dfca4
 -- title:

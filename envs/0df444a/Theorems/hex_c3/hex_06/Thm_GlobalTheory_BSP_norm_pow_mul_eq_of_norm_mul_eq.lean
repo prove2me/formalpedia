@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_06.Thm_GlobalTheory_BSP_norm_pow_mul_eq_of_norm_mul_eq
 -- name    : GlobalTheory.BSP.norm_pow_mul_eq_of_norm_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:18.201044+00:00
 -- url     : https://prove2.me/theorems/c306142f-49f0-5000-8751-12d2bf99abf3

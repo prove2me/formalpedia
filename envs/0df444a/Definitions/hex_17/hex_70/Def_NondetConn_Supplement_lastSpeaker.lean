@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_70.Def_NondetConn_Supplement_lastSpeaker
 -- name    : NondetConn_Supplement_lastSpeaker
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:04:32.138902+00:00
 -- url     : https://prove2.me/theorems/1770fcfb-81ce-4fd9-b08a-2fd19a8f3ed6
 -- title:

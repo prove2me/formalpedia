@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_9e.Def_SteinerAPX_NetworkApproximation
 -- name    : SteinerAPX_NetworkApproximation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:43.417528+00:00
 -- url     : https://prove2.me/theorems/f49e1231-1a1b-4264-addc-83110074e7ea
 -- title:

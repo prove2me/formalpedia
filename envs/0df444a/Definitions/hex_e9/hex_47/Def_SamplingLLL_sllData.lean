@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_47.Def_SamplingLLL_sllData
 -- name    : SamplingLLL_sllData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:57:08.511193+00:00
 -- url     : https://prove2.me/theorems/e947c172-5399-43b5-b136-cc9d46e3ca43
 -- title:

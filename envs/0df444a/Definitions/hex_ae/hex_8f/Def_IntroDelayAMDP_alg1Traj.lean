@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_8f.Def_IntroDelayAMDP_alg1Traj
 -- name    : IntroDelayAMDP_alg1Traj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:52:36.060962+00:00
 -- url     : https://prove2.me/theorems/ae8ffe8f-e5e3-42cd-b253-7c243cccc478
 -- title:

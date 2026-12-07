@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_84.Thm_RandOrderCSP_Supplement_theorem_8_1
 -- name    : RandOrderCSP.Supplement.theorem_8_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:27:50.272119+00:00
 -- url     : https://prove2.me/theorems/0d84e769-3882-4388-b942-a0c882e51089
 -- title:

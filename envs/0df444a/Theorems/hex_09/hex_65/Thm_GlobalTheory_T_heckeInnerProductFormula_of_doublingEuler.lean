@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_65.Thm_GlobalTheory_T_heckeInnerProductFormula_of_doublingEuler
 -- name    : GlobalTheory.T.heckeInnerProductFormula_of_doublingEuler
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:39:06.013155+00:00
 -- url     : https://prove2.me/theorems/09653786-d10d-5684-88b1-0bf635feae0e

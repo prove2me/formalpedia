@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_ed.Thm_EffHorizonProphet_prophet_hard_tendsto
 -- name    : EffHorizonProphet.prophet_hard_tendsto
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:13.870119+00:00
 -- url     : https://prove2.me/theorems/dbed1794-9938-4380-b59e-1ba844332abb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_86.Def_RandLatEnum_IsHaarLatticeMeasure
 -- name    : RandLatEnum_IsHaarLatticeMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:36.458463+00:00
 -- url     : https://prove2.me/theorems/c0869421-ca92-44ee-9fc8-b347070248e3
 -- title:

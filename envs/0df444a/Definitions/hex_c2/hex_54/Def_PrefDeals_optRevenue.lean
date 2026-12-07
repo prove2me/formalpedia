@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_54.Def_PrefDeals_optRevenue
 -- name    : PrefDeals_optRevenue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:38.874689+00:00
 -- url     : https://prove2.me/theorems/c2540cb1-def9-445a-a9af-b89ad473e4f3
 -- title:

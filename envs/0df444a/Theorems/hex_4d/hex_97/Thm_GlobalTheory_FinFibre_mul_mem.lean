@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_97.Thm_GlobalTheory_FinFibre_mul_mem
 -- name    : GlobalTheory.FinFibre.mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:35:02.011317+00:00
 -- url     : https://prove2.me/theorems/4d97d5e8-99f7-5ff3-ac39-f5ac969f541d

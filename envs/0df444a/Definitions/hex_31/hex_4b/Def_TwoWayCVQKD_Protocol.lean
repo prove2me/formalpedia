@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_4b.Def_TwoWayCVQKD_Protocol
 -- name    : TwoWayCVQKD_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:45.210958+00:00
 -- url     : https://prove2.me/theorems/314b16bf-8ace-4281-8e16-f39ca77c1775
 -- title:

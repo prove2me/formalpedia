@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_d1.Thm_RiskBalancingMNL_eq_13_unique_root
 -- name    : RiskBalancingMNL.eq_13_unique_root
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:44:39.25951+00:00
 -- url     : https://prove2.me/theorems/7ed1c6f9-f054-4f4d-b6e1-9b6c556b0f45
 -- title:

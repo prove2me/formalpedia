@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_40.Thm_PercolationGames_identDistrib_value
 -- name    : PercolationGames.identDistrib_value
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:29.573508+00:00
 -- url     : https://prove2.me/theorems/0a407225-a02d-4987-abd1-927e3a0a7610
 -- title:

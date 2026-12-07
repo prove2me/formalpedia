@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_37.Thm_WarrantyMatch_proposition_1
 -- name    : WarrantyMatch.proposition_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:16.625988+00:00
 -- url     : https://prove2.me/theorems/c7372756-4015-4fef-881c-ae73d480b483
 -- title:

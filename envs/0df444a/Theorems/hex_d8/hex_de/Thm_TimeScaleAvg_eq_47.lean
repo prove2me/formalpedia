@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_de.Thm_TimeScaleAvg_eq_47
 -- name    : TimeScaleAvg.eq_47
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:51.791631+00:00
 -- url     : https://prove2.me/theorems/d8deab2c-45b0-4a41-8bd2-7477477f3c94
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_cf.Def_CatalystQLB_Query_Supplement_TD
 -- name    : CatalystQLB_Query_Supplement_TD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:56:41.837194+00:00
 -- url     : https://prove2.me/theorems/dfcffef5-c712-43b4-aecf-fc3bf4b16cae
 -- title:

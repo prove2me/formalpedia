@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_99.Def_BaconThesis_Supercoherence_S2
 -- name    : BaconThesis_Supercoherence_S2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:16:50.783738+00:00
 -- url     : https://prove2.me/theorems/cd9937cb-374d-4eaa-a478-89727ff4767f
 -- title:

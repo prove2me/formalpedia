@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_a1.Def_ImplicitParityWL_WLColor
 -- name    : ImplicitParityWL_WLColor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:10:30.969417+00:00
 -- url     : https://prove2.me/theorems/44a1e035-afc6-4ec0-86ae-ee8b22a8a007
 -- title:

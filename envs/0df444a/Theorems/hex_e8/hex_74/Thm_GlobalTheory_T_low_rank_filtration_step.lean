@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_74.Thm_GlobalTheory_T_low_rank_filtration_step
 -- name    : GlobalTheory.T.low_rank_filtration_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:29.598551+00:00
 -- url     : https://prove2.me/theorems/e8744623-fa87-5fd9-ae91-97ff4f75cbae

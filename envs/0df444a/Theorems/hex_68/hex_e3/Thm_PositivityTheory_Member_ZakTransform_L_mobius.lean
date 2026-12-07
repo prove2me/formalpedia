@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e3.Thm_PositivityTheory_Member_ZakTransform_L_mobius
 -- name    : PositivityTheory.Member.ZakTransform.L_mobius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:04.142939+00:00
 -- url     : https://prove2.me/theorems/68e3e166-081a-58ee-bc43-cdd8709c8e12

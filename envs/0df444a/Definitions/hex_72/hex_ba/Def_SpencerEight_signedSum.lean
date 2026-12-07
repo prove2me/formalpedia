@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_ba.Def_SpencerEight_signedSum
 -- name    : SpencerEight_signedSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:37.309201+00:00
 -- url     : https://prove2.me/theorems/72bab824-183c-408d-9906-374f28d0c866
 -- title:

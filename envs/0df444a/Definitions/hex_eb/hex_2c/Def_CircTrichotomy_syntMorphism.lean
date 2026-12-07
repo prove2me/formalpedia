@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_2c.Def_CircTrichotomy_syntMorphism
 -- name    : CircTrichotomy_syntMorphism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:36.825505+00:00
 -- url     : https://prove2.me/theorems/eb2c15e9-f543-4a73-a774-9366e856b448
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_e8.Thm_NieYangPareto_frontier_iff_frontier_closure
 -- name    : NieYangPareto.frontier_iff_frontier_closure
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:42.169988+00:00
 -- url     : https://prove2.me/theorems/00e87a89-d955-47b9-9de4-1d836eaf5dd5
 -- title:

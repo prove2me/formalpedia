@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_10.Thm_HoneycombCodes_lemma_D_5
 -- name    : HoneycombCodes.lemma_D_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:29:30.777582+00:00
 -- url     : https://prove2.me/theorems/24104100-ffeb-447f-b2da-3501d31f4d37
 -- title:

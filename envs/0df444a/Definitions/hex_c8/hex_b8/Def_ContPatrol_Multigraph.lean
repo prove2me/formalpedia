@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_b8.Def_ContPatrol_Multigraph
 -- name    : ContPatrol_Multigraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:08:52.060988+00:00
 -- url     : https://prove2.me/theorems/c8b8354c-da08-4b43-b720-78920a5c746f
 -- title:

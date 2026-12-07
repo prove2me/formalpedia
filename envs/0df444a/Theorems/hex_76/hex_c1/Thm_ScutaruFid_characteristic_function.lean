@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_c1.Thm_ScutaruFid_characteristic_function
 -- name    : ScutaruFid.characteristic_function
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:58:23.496447+00:00
 -- url     : https://prove2.me/theorems/76c1b87c-f321-4290-8020-b0e2856ad023
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f7.Thm_UpperTheory_V_Pa_hEx
 -- name    : UpperTheory.V.Pa.hEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:54.647226+00:00
 -- url     : https://prove2.me/theorems/40f72cbb-62cd-50ca-a166-9d281c62bf34

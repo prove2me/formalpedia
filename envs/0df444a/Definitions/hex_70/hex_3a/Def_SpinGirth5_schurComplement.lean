@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_3a.Def_SpinGirth5_schurComplement
 -- name    : SpinGirth5_schurComplement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:31.562121+00:00
 -- url     : https://prove2.me/theorems/703a1eaf-0fce-4626-90c6-12e77aedb9d2
 -- title:

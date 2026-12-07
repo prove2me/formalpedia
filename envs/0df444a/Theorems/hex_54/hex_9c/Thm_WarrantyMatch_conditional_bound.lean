@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_9c.Thm_WarrantyMatch_conditional_bound
 -- name    : WarrantyMatch.conditional_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:12.442513+00:00
 -- url     : https://prove2.me/theorems/549c38d0-af08-4f09-933c-6611edc5bb7b
 -- title:

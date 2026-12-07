@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_d0.Def_PlatformCournot_linearCost
 -- name    : PlatformCournot_linearCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:25.767084+00:00
 -- url     : https://prove2.me/theorems/e7d0bb50-0497-41a8-a3a5-6fcee8cd8986
 -- title:

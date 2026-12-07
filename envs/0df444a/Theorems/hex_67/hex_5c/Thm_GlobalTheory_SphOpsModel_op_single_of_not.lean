@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_5c.Thm_GlobalTheory_SphOpsModel_op_single_of_not
 -- name    : GlobalTheory.SphOpsModel.op_single_of_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:08:29.954362+00:00
 -- url     : https://prove2.me/theorems/675cf775-90ba-5d1f-a038-5694a11a2e49

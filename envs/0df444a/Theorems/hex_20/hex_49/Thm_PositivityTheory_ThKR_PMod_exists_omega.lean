@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_49.Thm_PositivityTheory_ThKR_PMod_exists_omega
 -- name    : PositivityTheory.ThKR.PMod.exists_omega
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:42.896928+00:00
 -- url     : https://prove2.me/theorems/20494729-f2b5-5123-8f99-6fc07107653f

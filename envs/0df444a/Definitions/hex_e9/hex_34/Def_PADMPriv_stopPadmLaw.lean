@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_34.Def_PADMPriv_stopPadmLaw
 -- name    : PADMPriv_stopPadmLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:39.311126+00:00
 -- url     : https://prove2.me/theorems/e934a28a-533e-4b4d-a20e-23b1bc57cdf0
 -- title:

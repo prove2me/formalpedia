@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_d9.Def_DecDynMatch_Psi
 -- name    : DecDynMatch_Psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:19.556881+00:00
 -- url     : https://prove2.me/theorems/5cd971e7-13a0-4f72-a164-60acf77dce0f
 -- title:

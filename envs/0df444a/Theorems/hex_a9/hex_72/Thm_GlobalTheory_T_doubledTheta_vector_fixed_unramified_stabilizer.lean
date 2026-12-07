@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_72.Thm_GlobalTheory_T_doubledTheta_vector_fixed_unramified_stabilizer
 -- name    : GlobalTheory.T.doubledTheta_vector_fixed_unramified_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:06:09.52999+00:00
 -- url     : https://prove2.me/theorems/a97243ee-1951-533d-95bf-61eaeb8de3d5

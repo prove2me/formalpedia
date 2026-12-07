@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_86.Thm_PlugInRisk_corollary_3_5
 -- name    : PlugInRisk.corollary_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:02.793951+00:00
 -- url     : https://prove2.me/theorems/86860497-8299-4abf-9a44-c01701600d63
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_3a.Def_ShendeQSD_Synthesis_cnotFromSelect
 -- name    : ShendeQSD_Synthesis_cnotFromSelect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:32.100562+00:00
 -- url     : https://prove2.me/theorems/ef3a3f55-bd25-4f60-8843-33eba7e8731c
 -- title:

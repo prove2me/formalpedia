@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_2f.Def_MemQueryFeas_numLeaves
 -- name    : MemQueryFeas_numLeaves
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:48.538179+00:00
 -- url     : https://prove2.me/theorems/292f27db-cb55-4135-9a66-e2717966fb2f
 -- title:

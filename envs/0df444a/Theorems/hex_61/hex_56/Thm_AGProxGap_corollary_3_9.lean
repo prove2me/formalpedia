@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_56.Thm_AGProxGap_corollary_3_9
 -- name    : AGProxGap.corollary_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:44:22.353117+00:00
 -- url     : https://prove2.me/theorems/61562039-b40f-4ce2-a3c6-ce751632eec0
 -- title:

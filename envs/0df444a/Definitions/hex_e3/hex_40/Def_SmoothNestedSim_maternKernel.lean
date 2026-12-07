@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_40.Def_SmoothNestedSim_maternKernel
 -- name    : SmoothNestedSim_maternKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:18.727379+00:00
 -- url     : https://prove2.me/theorems/e340dc7b-543d-4cb5-9835-5cfe78bdd3d7
 -- title:

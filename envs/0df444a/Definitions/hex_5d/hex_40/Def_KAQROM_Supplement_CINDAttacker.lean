@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_40.Def_KAQROM_Supplement_CINDAttacker
 -- name    : KAQROM_Supplement_CINDAttacker
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:50:05.395562+00:00
 -- url     : https://prove2.me/theorems/5d4039bf-7ec3-43ce-aa4f-9e0266eafdd2
 -- title:

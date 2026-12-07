@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_61.Thm_GlobalTheory_ExportPin_Model_premises_met
 -- name    : GlobalTheory.ExportPin.Model.premises_met
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:33.341368+00:00
 -- url     : https://prove2.me/theorems/d36180b7-0328-512f-b462-8b88abe80fa0

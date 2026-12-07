@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_d0.Thm_GlobalTheory_IntTerm_RecTerm_at_iff_isInCell
 -- name    : GlobalTheory.IntTerm.RecTerm.at_iff_isInCell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:07:34.517458+00:00
 -- url     : https://prove2.me/theorems/c1d040cf-442e-5769-8642-37e3210750ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_2b.Thm_GlobalTheory_LiftAdjointBlock_heckePolyOf_cutOp
 -- name    : GlobalTheory.LiftAdjointBlock.heckePolyOf_cutOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:16.816972+00:00
 -- url     : https://prove2.me/theorems/bc2b4cb7-a0b6-5961-ab16-c472c70fd443

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_cb.Def_SybilClinch_TargetMech_Admissible
 -- name    : SybilClinch_TargetMech_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:54.811082+00:00
 -- url     : https://prove2.me/theorems/89cb2ad5-2cec-4812-939b-4694fd6edc1c
 -- title:

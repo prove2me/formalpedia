@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_69.Def_DeepQOperator_Supplement_AdaptiveAlg
 -- name    : DeepQOperator_Supplement_AdaptiveAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:38:58.068255+00:00
 -- url     : https://prove2.me/theorems/896939e9-02cb-47c1-88a5-9d81aeafccd0
 -- title:

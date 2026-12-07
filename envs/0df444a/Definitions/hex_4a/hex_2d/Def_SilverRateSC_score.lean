@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_2d.Def_SilverRateSC_score
 -- name    : SilverRateSC_score
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:45:03.45366+00:00
 -- url     : https://prove2.me/theorems/4a2dd2bc-3da9-4977-af97-5a3c9f54139b
 -- title:

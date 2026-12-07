@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_54.Def_GradedReserve_Supplement_interimM
 -- name    : GradedReserve_Supplement_interimM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:37:12.523842+00:00
 -- url     : https://prove2.me/theorems/2754d66e-a897-4b74-ae52-6248c2324559
 -- title:

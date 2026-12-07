@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_22.Thm_PertComp_lemma_2_11_i
 -- name    : PertComp.lemma_2_11_i
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:14:38.616496+00:00
 -- url     : https://prove2.me/theorems/c3224382-0fd8-4633-81d4-b15b98468c41
 -- title:

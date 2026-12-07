@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_1a.Thm_DiagLinesLDT_corollary_6_3
 -- name    : DiagLinesLDT.corollary_6_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:56:41.158589+00:00
 -- url     : https://prove2.me/theorems/9d1a833d-1247-43fa-8abb-6d09f3d94346
 -- title:

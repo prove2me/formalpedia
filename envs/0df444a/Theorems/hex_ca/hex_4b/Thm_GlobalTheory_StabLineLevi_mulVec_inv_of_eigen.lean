@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_4b.Thm_GlobalTheory_StabLineLevi_mulVec_inv_of_eigen
 -- name    : GlobalTheory.StabLineLevi.mulVec_inv_of_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:46:37.288563+00:00
 -- url     : https://prove2.me/theorems/ca4bc375-4474-5c07-ad3f-bee0185caf6c

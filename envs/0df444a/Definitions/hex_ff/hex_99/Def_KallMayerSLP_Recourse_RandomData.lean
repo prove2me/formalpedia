@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_99.Def_KallMayerSLP_Recourse_RandomData
 -- name    : KallMayerSLP_Recourse_RandomData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:11:35.490289+00:00
 -- url     : https://prove2.me/theorems/ff991182-f503-4b5c-9a7b-9e4639c4967c
 -- title:

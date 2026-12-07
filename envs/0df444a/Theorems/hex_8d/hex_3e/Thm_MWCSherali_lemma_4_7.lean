@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_3e.Thm_MWCSherali_lemma_4_7
 -- name    : MWCSherali.lemma_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:15:47.172199+00:00
 -- url     : https://prove2.me/theorems/8d3e07f2-c3ec-4bf3-93bc-6ee2382a46c6
 -- title:

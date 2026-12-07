@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_d0.Thm_GlobalTheory_SBBlocks_mem_SB_of_support_subset
 -- name    : GlobalTheory.SBBlocks.mem_SB_of_support_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:54:40.013002+00:00
 -- url     : https://prove2.me/theorems/79d0e164-c31b-57fc-95d0-fce6587e392e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_5b.Thm_GlobalTheory_SplitDblPar_shear_mulVec_inr
 -- name    : GlobalTheory.SplitDblPar.shear_mulVec_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:58.821835+00:00
 -- url     : https://prove2.me/theorems/e85bef51-d340-5821-aba1-45686153c209

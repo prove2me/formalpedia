@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_a1.Thm_GlobalTheory_RowEx_carryW_of_weil
 -- name    : GlobalTheory.RowEx.carryW_of_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:49:16.462975+00:00
 -- url     : https://prove2.me/theorems/aca170ed-2f88-5f31-84b7-ba0c7d7e0f7a

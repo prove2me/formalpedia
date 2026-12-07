@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_b2.Thm_GlobalTheory_DoubledPlaneEmb_extM_dbl_fromRows
 -- name    : GlobalTheory.DoubledPlaneEmb.extM_dbl_fromRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:29.987402+00:00
 -- url     : https://prove2.me/theorems/b0b2e57f-cb65-5c34-bfde-d42601f64060

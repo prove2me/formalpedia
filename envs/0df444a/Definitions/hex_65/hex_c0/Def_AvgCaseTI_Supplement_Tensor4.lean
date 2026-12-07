@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_c0.Def_AvgCaseTI_Supplement_Tensor4
 -- name    : AvgCaseTI_Supplement_Tensor4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:27:51.246929+00:00
 -- url     : https://prove2.me/theorems/65c06172-2170-4b82-93fd-f143f40aee7f
 -- title:

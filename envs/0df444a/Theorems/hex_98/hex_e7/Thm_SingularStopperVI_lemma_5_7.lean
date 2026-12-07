@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_e7.Thm_SingularStopperVI_lemma_5_7
 -- name    : SingularStopperVI.lemma_5_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:37.451987+00:00
 -- url     : https://prove2.me/theorems/98e79b1c-34e1-4fb4-b568-cf2775fffc8c
 -- title:

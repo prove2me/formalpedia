@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_b6.Def_SamplingAC0_Supplement_cellLaw
 -- name    : SamplingAC0_Supplement_cellLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:38:17.718806+00:00
 -- url     : https://prove2.me/theorems/67b6d5d0-3f32-4ae9-976b-2b5c94e7ec0e
 -- title:

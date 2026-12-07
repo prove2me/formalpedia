@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_01.Thm_SelectiveDPT_proposition_2_7
 -- name    : SelectiveDPT.proposition_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:58.762121+00:00
 -- url     : https://prove2.me/theorems/fa019b0e-97fb-45f9-aa2e-2866a6eccc5f
 -- title:

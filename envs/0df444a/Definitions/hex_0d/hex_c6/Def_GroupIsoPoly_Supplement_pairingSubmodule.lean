@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_c6.Def_GroupIsoPoly_Supplement_pairingSubmodule
 -- name    : GroupIsoPoly_Supplement_pairingSubmodule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:27:30.902269+00:00
 -- url     : https://prove2.me/theorems/0dc6a9fc-48d3-476d-8dc7-a7a0438b44a1
 -- title:

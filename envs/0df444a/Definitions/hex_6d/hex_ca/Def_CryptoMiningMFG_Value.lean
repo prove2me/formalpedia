@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_ca.Def_CryptoMiningMFG_Value
 -- name    : CryptoMiningMFG_Value
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:59.547507+00:00
 -- url     : https://prove2.me/theorems/6dca141e-a839-4a91-83ab-75e06bca512c
 -- title:

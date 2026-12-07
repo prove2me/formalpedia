@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_02.Thm_GlobalTheory_CompanionTheory_Ar_RT_Move_continuous_piK
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Move.continuous_piK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:02:57.101613+00:00
 -- url     : https://prove2.me/theorems/0c0225f1-c908-593f-9d0e-7d3e1a4bb391

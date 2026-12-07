@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_a1.Def_CombOpt_TJoin_Graph
 -- name    : CombOpt_TJoin_Graph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:03:41.640348+00:00
 -- url     : https://prove2.me/theorems/b7a15f9d-75d3-4efb-a910-04c7e631df3a
 -- title:

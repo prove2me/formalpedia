@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_b8.Thm_GlobalTheory_BCT_UnitStable_adjt_adjt
 -- name    : GlobalTheory.BCT.UnitStable.adjt_adjt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:36.212348+00:00
 -- url     : https://prove2.me/theorems/1cb8b2ce-98ef-5a05-9c27-bd95804b5dab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ed.Thm_GlobalTheory_T_schrodinger_fixes_scaled_lattice
 -- name    : GlobalTheory.T.schrodinger_fixes_scaled_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:09:44.117174+00:00
 -- url     : https://prove2.me/theorems/0aedb437-3af2-5281-91f6-3b22ceda596e

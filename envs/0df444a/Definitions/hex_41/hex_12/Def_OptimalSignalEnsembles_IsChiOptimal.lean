@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_12.Def_OptimalSignalEnsembles_IsChiOptimal
 -- name    : OptimalSignalEnsembles_IsChiOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:19:41.596994+00:00
 -- url     : https://prove2.me/theorems/41123c00-1736-48cf-8ee1-48f90dfcb248
 -- title:

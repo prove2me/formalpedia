@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_aa.Thm_GlobalTheory_Mem_Col2_TC_StepZero_dn_cast
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.dn_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:51.520618+00:00
 -- url     : https://prove2.me/theorems/92aa98b0-6880-562c-b21d-169d284f9b84

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_0a.Def_KTUnitary_Synth_BPP
 -- name    : KTUnitary_Synth_BPP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:24:27.407868+00:00
 -- url     : https://prove2.me/theorems/030af1d9-0f9d-4e7e-bf81-17a8e70e83d0
 -- title:

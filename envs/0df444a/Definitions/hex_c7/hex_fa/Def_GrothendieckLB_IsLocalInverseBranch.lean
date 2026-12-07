@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_fa.Def_GrothendieckLB_IsLocalInverseBranch
 -- name    : GrothendieckLB_IsLocalInverseBranch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:30.135867+00:00
 -- url     : https://prove2.me/theorems/c7fa0356-87b5-4845-909e-95d7240bd953
 -- title:

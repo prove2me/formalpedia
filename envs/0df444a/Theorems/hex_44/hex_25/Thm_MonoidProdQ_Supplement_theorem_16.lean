@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_25.Thm_MonoidProdQ_Supplement_theorem_16
 -- name    : MonoidProdQ.Supplement.theorem_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:14:59.658528+00:00
 -- url     : https://prove2.me/theorems/4425ee2a-1714-4fdd-b5aa-1e27caa4be43
 -- title:

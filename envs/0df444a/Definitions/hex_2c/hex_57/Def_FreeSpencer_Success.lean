@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_57.Def_FreeSpencer_Success
 -- name    : FreeSpencer_Success
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:03:19.114404+00:00
 -- url     : https://prove2.me/theorems/2c575f8c-4beb-4e43-8178-400e266152af
 -- title:

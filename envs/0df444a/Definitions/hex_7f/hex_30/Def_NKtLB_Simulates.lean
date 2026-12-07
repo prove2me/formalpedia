@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_30.Def_NKtLB_Simulates
 -- name    : NKtLB_Simulates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:02:59.681244+00:00
 -- url     : https://prove2.me/theorems/7f30454f-a6e8-43dd-97dd-f8e6d0ece187
 -- title:

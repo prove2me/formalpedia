@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_3b.Def_SupplierLearning_Params_deferredTerm
 -- name    : SupplierLearning_Params_deferredTerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:52.949571+00:00
 -- url     : https://prove2.me/theorems/043b0895-3430-4d38-9d5d-c5e9feebf442
 -- title:

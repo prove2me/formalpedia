@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_a2.Def_QMAvsQCIP_code
 -- name    : QMAvsQCIP_code
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:48:50.951975+00:00
 -- url     : https://prove2.me/theorems/f6a2f4c8-0d99-4d73-a245-c5556a030f4c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_9d.Def_OmniMix_IsAlg2Run
 -- name    : OmniMix_IsAlg2Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:52.232234+00:00
 -- url     : https://prove2.me/theorems/249dccc2-f224-475a-925d-a9dfb303327e
 -- title:

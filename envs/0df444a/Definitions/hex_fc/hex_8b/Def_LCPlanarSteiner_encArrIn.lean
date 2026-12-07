@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_8b.Def_LCPlanarSteiner_encArrIn
 -- name    : LCPlanarSteiner_encArrIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:59.218922+00:00
 -- url     : https://prove2.me/theorems/fc8baa3e-45d9-4478-810b-10fc42972db9
 -- title:

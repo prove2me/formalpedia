@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_88.Thm_KingDiagonal_eq_15
 -- name    : KingDiagonal.eq_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:04.377631+00:00
 -- url     : https://prove2.me/theorems/ae88894c-59c4-4080-b256-e0d7f3a6d4b3
 -- title:

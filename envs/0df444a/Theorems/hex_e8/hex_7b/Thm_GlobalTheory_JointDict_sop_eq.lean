@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_7b.Thm_GlobalTheory_JointDict_sop_eq
 -- name    : GlobalTheory.JointDict.sop_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:14.477545+00:00
 -- url     : https://prove2.me/theorems/e87b068d-4fd6-51db-9e92-aa6ad16e6781

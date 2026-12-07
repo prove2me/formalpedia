@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_4f.Thm_CausalFailureRank_eq_1_rank_recursion
 -- name    : CausalFailureRank.eq_1_rank_recursion
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:14:09.567378+00:00
 -- url     : https://prove2.me/theorems/934fb8d9-41c6-401b-932a-449d3a952d61
 -- title:

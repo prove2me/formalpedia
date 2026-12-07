@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_ec.Def_SDEConvexOpt_Diffusion
 -- name    : SDEConvexOpt_Diffusion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:24:54.637022+00:00
 -- url     : https://prove2.me/theorems/b8ec4c7d-1a4f-40ca-98cb-0397e2cfe1e2
 -- title:

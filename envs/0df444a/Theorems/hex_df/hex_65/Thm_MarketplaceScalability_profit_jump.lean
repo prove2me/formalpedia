@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_65.Thm_MarketplaceScalability_profit_jump
 -- name    : MarketplaceScalability.profit_jump
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:52:37.080378+00:00
 -- url     : https://prove2.me/theorems/df65a586-b8ef-40ee-a8cf-50fa33997d54
 -- title:

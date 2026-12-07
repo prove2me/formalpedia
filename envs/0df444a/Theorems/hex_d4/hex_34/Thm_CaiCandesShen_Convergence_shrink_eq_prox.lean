@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_34.Thm_CaiCandesShen_Convergence_shrink_eq_prox
 -- name    : CaiCandesShen.Convergence.shrink_eq_prox
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-27T12:14:14.707207+00:00
 -- url     : https://prove2.me/theorems/d434d624-8e91-4917-bfa9-8cf1ff10ee40

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_ac.Thm_AuctionMatroidInt_remark_5_12
 -- name    : AuctionMatroidInt.remark_5_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:05.520921+00:00
 -- url     : https://prove2.me/theorems/1dacac6f-b742-4847-adfd-c99a020a78a3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f5.Thm_GlobalTheory_SquareAgree_CoinvPass_exists_So
 -- name    : GlobalTheory.SquareAgree.CoinvPass.exists_So
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:49.140705+00:00
 -- url     : https://prove2.me/theorems/26f503e4-6cb3-537a-aba4-120bc260359c

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_f4.Def_LawLocalComp_tailMap
 -- name    : LawLocalComp_tailMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:14:26.133703+00:00
 -- url     : https://prove2.me/theorems/47f4ccf3-df7a-461c-9f68-c6f00be2099f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_1c.Def_BauerleRiederMDP_Indifference_Market_dseq
 -- name    : BauerleRiederMDP_Indifference_Market_dseq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:27:52.103379+00:00
 -- url     : https://prove2.me/theorems/cb1c8826-1890-4d5e-95d7-348e3c13adf7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_6d.Def_DynTargetMV_halfQuad
 -- name    : DynTargetMV_halfQuad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:16.670451+00:00
 -- url     : https://prove2.me/theorems/536d5e16-c52e-4443-a5ac-3a39bb5e8aa5
 -- title:

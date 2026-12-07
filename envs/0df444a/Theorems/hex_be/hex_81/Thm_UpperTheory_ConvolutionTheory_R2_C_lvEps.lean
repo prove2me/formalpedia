@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_81.Thm_UpperTheory_ConvolutionTheory_R2_C_lvEps
 -- name    : UpperTheory.ConvolutionTheory.R2.C.lvEps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:41.098195+00:00
 -- url     : https://prove2.me/theorems/be81b7c3-806a-5750-b342-03c9f21db1f7

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_95.Def_LatentMixDRO_BepsCor
 -- name    : LatentMixDRO_BepsCor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:43.670321+00:00
 -- url     : https://prove2.me/theorems/6d95b37e-498f-4fd1-87c5-38aa8f1ac076
 -- title:

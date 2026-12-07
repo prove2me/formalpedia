@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_5f.Def_KawasakiSOS_Threshold_IsConcentration
 -- name    : KawasakiSOS_Threshold_IsConcentration
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:07.945528+00:00
 -- url     : https://prove2.me/theorems/165f56aa-347e-45a4-bfe2-85495777e7ca
 -- title:

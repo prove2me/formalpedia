@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_8b.Def_DCAExtrap_Assumption1
 -- name    : DCAExtrap_Assumption1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:18.931342+00:00
 -- url     : https://prove2.me/theorems/ff8bd041-bf5f-4490-8104-d1ef07f777ce
 -- title:

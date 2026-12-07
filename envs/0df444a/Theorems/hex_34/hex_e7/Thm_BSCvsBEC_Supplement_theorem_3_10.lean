@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_e7.Thm_BSCvsBEC_Supplement_theorem_3_10
 -- name    : BSCvsBEC.Supplement.theorem_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:41:12.06601+00:00
 -- url     : https://prove2.me/theorems/34e71068-b143-4aab-bac1-55ac542fee0a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_ee.Def_SmallLossGraph_Run
 -- name    : SmallLossGraph_Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:07.360988+00:00
 -- url     : https://prove2.me/theorems/79ee1182-3850-48f5-a276-9ef0b45a7ac3
 -- title:

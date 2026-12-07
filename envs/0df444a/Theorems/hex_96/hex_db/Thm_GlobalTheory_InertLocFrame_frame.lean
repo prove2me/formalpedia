@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_db.Thm_GlobalTheory_InertLocFrame_frame
 -- name    : GlobalTheory.InertLocFrame.frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:18:53.907307+00:00
 -- url     : https://prove2.me/theorems/96dbd803-44ca-5d82-8ca1-0cd890c69de5

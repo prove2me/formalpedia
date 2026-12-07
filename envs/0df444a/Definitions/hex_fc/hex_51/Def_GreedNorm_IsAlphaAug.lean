@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_51.Def_GreedNorm_IsAlphaAug
 -- name    : GreedNorm_IsAlphaAug
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:36.951189+00:00
 -- url     : https://prove2.me/theorems/fc515967-a47e-4474-840b-fbe97ba1e243
 -- title:

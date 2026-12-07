@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_44.Thm_ParallelLotteries_lemma_8
 -- name    : ParallelLotteries.lemma_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:48.655416+00:00
 -- url     : https://prove2.me/theorems/4a4468cf-66d3-44ca-b099-7ad50f0cf22c
 -- title:

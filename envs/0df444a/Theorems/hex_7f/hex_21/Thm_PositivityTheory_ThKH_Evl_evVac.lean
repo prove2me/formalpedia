@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_21.Thm_PositivityTheory_ThKH_Evl_evVac
 -- name    : PositivityTheory.ThKH.Evl.evVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:04.747248+00:00
 -- url     : https://prove2.me/theorems/7f21996e-8a6c-58f4-bbb3-87021add74aa

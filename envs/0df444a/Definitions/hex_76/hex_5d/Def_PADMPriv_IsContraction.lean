@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_5d.Def_PADMPriv_IsContraction
 -- name    : PADMPriv_IsContraction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:23.184272+00:00
 -- url     : https://prove2.me/theorems/765d17ea-071b-48ae-aa43-3dc6b3bf9b54
 -- title:

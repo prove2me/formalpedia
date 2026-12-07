@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_57.Thm_SurrogateOps_theorem_12
 -- name    : SurrogateOps.theorem_12
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:29.897679+00:00
 -- url     : https://prove2.me/theorems/d55722a4-efed-4727-9b92-e2bd77775be0
 -- title:

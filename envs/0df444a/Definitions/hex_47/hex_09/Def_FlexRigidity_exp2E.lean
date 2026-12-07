@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_09.Def_FlexRigidity_exp2E
 -- name    : FlexRigidity_exp2E
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:57.640203+00:00
 -- url     : https://prove2.me/theorems/4709b863-3936-4b33-86b5-a4a97d7ee23d
 -- title:

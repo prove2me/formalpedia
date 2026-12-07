@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_a9.Def_HolevoCQ_IsSubPOVM
 -- name    : HolevoCQ_IsSubPOVM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:40.948077+00:00
 -- url     : https://prove2.me/theorems/b0a9e43c-25b0-49c5-8aa5-02867b18c32d
 -- title:

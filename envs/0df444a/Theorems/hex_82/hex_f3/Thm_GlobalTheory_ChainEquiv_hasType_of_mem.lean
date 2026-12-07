@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_f3.Thm_GlobalTheory_ChainEquiv_hasType_of_mem
 -- name    : GlobalTheory.ChainEquiv.hasType_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:13.409906+00:00
 -- url     : https://prove2.me/theorems/82f36dc9-849f-5223-8caf-529e8a0409b6

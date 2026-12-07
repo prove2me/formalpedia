@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_6b.Def_SubmodOrder_OracleProg
 -- name    : SubmodOrder_OracleProg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:13.182427+00:00
 -- url     : https://prove2.me/theorems/c66b2ea7-9bb0-4cae-8e15-c9a01367e074
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_20.Thm_PottsRapidMixing_theorem_4_6
 -- name    : PottsRapidMixing.theorem_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:46.929332+00:00
 -- url     : https://prove2.me/theorems/4a209433-7e5a-4917-9582-3f315c496022
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_e1.Thm_LongShortSI_ssi_threshold
 -- name    : LongShortSI.ssi_threshold
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:51.881866+00:00
 -- url     : https://prove2.me/theorems/c3e1f613-2480-4d6e-8c60-29e8465cf87e
 -- title:

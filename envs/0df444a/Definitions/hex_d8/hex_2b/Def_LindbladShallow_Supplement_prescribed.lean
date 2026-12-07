@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_2b.Def_LindbladShallow_Supplement_prescribed
 -- name    : LindbladShallow_Supplement_prescribed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:18:45.159402+00:00
 -- url     : https://prove2.me/theorems/d82b1d4e-b43a-4169-84d3-432bd8ac9af1
 -- title:

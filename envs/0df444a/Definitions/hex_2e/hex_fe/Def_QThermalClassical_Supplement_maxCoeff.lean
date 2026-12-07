@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_fe.Def_QThermalClassical_Supplement_maxCoeff
 -- name    : QThermalClassical_Supplement_maxCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:36:47.698054+00:00
 -- url     : https://prove2.me/theorems/2efec9ac-3d3b-4010-9b20-26cb27113d9c
 -- title:

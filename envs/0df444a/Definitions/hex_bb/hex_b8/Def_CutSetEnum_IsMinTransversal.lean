@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_b8.Def_CutSetEnum_IsMinTransversal
 -- name    : CutSetEnum_IsMinTransversal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:57.265977+00:00
 -- url     : https://prove2.me/theorems/bbb89902-77ed-4f1e-9b9c-2e3a6506647f
 -- title:

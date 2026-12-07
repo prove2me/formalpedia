@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_86.Thm_AlmostMMS_lemma_5_2
 -- name    : AlmostMMS.lemma_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:50:59.813731+00:00
 -- url     : https://prove2.me/theorems/2586bb00-1b78-4f98-b9b0-a82de0c98878
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_d4.Def_RobustKellyTV_Mck
 -- name    : RobustKellyTV_Mck
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:09.221665+00:00
 -- url     : https://prove2.me/theorems/b6d4a5f7-784a-4e50-bca6-a98e980d01df
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_47.Thm_GlobalTheory_T_degenerateCollision_rowBound_at_sizeData
 -- name    : GlobalTheory.T.degenerateCollision_rowBound_at_sizeData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:47.13124+00:00
 -- url     : https://prove2.me/theorems/f2477ead-190d-5ec4-89ee-a68e827f9fd0

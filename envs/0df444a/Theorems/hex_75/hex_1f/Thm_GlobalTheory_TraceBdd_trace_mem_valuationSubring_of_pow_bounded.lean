@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_1f.Thm_GlobalTheory_TraceBdd_trace_mem_valuationSubring_of_pow_bounded
 -- name    : GlobalTheory.TraceBdd.trace_mem_valuationSubring_of_pow_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:17:37.823021+00:00
 -- url     : https://prove2.me/theorems/751fa151-91d0-5b17-b5fe-282798e1f084

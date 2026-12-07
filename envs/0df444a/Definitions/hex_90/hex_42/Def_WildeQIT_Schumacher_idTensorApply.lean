@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_42.Def_WildeQIT_Schumacher_idTensorApply
 -- name    : WildeQIT_Schumacher_idTensorApply
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:14.971985+00:00
 -- url     : https://prove2.me/theorems/90429a3f-b261-44bf-a1a1-b07b1751823a
 -- title:

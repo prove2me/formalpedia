@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_ad.Def_MWCSherali_cell
 -- name    : MWCSherali_cell
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:10:11.342882+00:00
 -- url     : https://prove2.me/theorems/e8ad375d-759c-47a2-8482-580f60e2c42e
 -- title:

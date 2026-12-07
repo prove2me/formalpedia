@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_c2.Def_UniqueOptScores_Supplement_PH
 -- name    : UniqueOptScores_Supplement_PH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:52:12.736213+00:00
 -- url     : https://prove2.me/theorems/02c292a7-69e0-46b0-b7df-0a2e00394ccf
 -- title:

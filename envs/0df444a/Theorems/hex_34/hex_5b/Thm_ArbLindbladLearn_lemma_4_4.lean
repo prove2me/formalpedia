@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_5b.Thm_ArbLindbladLearn_lemma_4_4
 -- name    : ArbLindbladLearn.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:29:31.139764+00:00
 -- url     : https://prove2.me/theorems/345b5bdb-d753-4516-80aa-2beb33dec9b2
 -- title:

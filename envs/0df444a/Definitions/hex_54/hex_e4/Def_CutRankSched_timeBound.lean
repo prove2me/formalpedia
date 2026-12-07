@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_e4.Def_CutRankSched_timeBound
 -- name    : CutRankSched_timeBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:35:49.639899+00:00
 -- url     : https://prove2.me/theorems/54e41dd2-d676-498c-adaf-7297eea204e3
 -- title:

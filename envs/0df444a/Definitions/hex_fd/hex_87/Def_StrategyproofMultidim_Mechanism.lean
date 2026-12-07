@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_87.Def_StrategyproofMultidim_Mechanism
 -- name    : StrategyproofMultidim_Mechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:43.558011+00:00
 -- url     : https://prove2.me/theorems/fd877acd-9561-4257-b680-71cf937db9c4
 -- title:

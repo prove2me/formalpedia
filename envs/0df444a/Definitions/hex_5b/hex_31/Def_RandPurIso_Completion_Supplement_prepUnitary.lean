@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_31.Def_RandPurIso_Completion_Supplement_prepUnitary
 -- name    : RandPurIso_Completion_Supplement_prepUnitary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:53:08.73908+00:00
 -- url     : https://prove2.me/theorems/5b31ecc0-c057-4f97-95e3-ae2a4d1a71ed
 -- title:

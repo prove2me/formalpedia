@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_44.Thm_GlobalTheory_BCT_IntUnitConj_main
 -- name    : GlobalTheory.BCT.IntUnitConj.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:59.136876+00:00
 -- url     : https://prove2.me/theorems/ce4493bb-afc6-52ed-88d1-4cee56e95a7b

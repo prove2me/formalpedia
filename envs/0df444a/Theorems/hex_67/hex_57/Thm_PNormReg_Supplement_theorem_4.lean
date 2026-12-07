@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_57.Thm_PNormReg_Supplement_theorem_4
 -- name    : PNormReg.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:55:11.495659+00:00
 -- url     : https://prove2.me/theorems/675705e0-b5a4-4181-b48e-20d80413276c
 -- title:

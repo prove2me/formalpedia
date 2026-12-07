@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_b3.Thm_GlobalTheory_CompanionTheory_Gunr_TraceDual_dual_iff
 -- name    : GlobalTheory.CompanionTheory.Gunr.TraceDual.dual_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:00.932499+00:00
 -- url     : https://prove2.me/theorems/a8b3d571-26fb-5575-a88e-fe2dd0d80d87

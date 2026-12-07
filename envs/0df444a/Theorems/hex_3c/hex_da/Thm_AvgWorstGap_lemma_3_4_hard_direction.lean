@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_da.Thm_AvgWorstGap_lemma_3_4_hard_direction
 -- name    : AvgWorstGap.lemma_3_4_hard_direction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:52:58.687282+00:00
 -- url     : https://prove2.me/theorems/3cda094e-ac0e-4268-ae4c-358dc7d26f98
 -- title:

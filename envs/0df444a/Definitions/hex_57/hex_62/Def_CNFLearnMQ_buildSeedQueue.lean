@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_62.Def_CNFLearnMQ_buildSeedQueue
 -- name    : CNFLearnMQ_buildSeedQueue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:31.913665+00:00
 -- url     : https://prove2.me/theorems/57629cab-6501-43c1-a1d7-a0adf9dc9110
 -- title:

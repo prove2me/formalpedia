@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_ea.Def_SYKLearn_Basic
 -- name    : SYKLearn_Basic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:11.651448+00:00
 -- url     : https://prove2.me/theorems/81eab1c3-5961-456e-980b-12e4b7a19f5e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_13.Thm_GuoZhaoADRC_v1_derivative_3_21
 -- name    : GuoZhaoADRC.v1_derivative_3_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:03.759609+00:00
 -- url     : https://prove2.me/theorems/9e13e8a2-b90d-4f23-be23-9238adc32b8d
 -- title:

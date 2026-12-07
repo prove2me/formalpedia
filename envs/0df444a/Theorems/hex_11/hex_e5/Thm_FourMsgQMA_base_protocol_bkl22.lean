@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_e5.Thm_FourMsgQMA_base_protocol_bkl22
 -- name    : FourMsgQMA.base_protocol_bkl22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:34:08.618349+00:00
 -- url     : https://prove2.me/theorems/11e5dcf7-82b3-4b76-862b-4cd96495898a
 -- title:

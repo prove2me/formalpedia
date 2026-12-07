@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ea.Thm_GlobalTheory_ArchLocality_acts_arch
 -- name    : GlobalTheory.ArchLocality.acts_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:30:44.09949+00:00
 -- url     : https://prove2.me/theorems/b7ea69b6-d8ea-5b6a-8cb9-9d532664a732

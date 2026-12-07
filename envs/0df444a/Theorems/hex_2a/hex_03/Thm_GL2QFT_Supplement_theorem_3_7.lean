@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_03.Thm_GL2QFT_Supplement_theorem_3_7
 -- name    : GL2QFT.Supplement.theorem_3_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:40:59.194084+00:00
 -- url     : https://prove2.me/theorems/2a039778-bc4c-4a37-8869-7d8927604775
 -- title:

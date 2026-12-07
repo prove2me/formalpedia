@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_35.Thm_CSPSubsample_claim_4_3
 -- name    : CSPSubsample.claim_4_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:19:13.274922+00:00
 -- url     : https://prove2.me/theorems/12356c09-b14c-43c8-a220-f38e96cfd7e0
 -- title:

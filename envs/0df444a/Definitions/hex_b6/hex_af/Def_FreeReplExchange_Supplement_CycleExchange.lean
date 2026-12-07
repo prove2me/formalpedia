@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_af.Def_FreeReplExchange_Supplement_CycleExchange
 -- name    : FreeReplExchange_Supplement_CycleExchange
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:33:37.760083+00:00
 -- url     : https://prove2.me/theorems/b6af92f6-5c4c-428e-9a34-be0041e42641
 -- title:

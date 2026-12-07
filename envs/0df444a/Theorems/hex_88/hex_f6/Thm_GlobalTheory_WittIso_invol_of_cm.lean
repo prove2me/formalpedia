@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f6.Thm_GlobalTheory_WittIso_invol_of_cm
 -- name    : GlobalTheory.WittIso.invol_of_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:26.152737+00:00
 -- url     : https://prove2.me/theorems/88f640c2-7b5f-5f5d-92b7-a9a48ef9a350

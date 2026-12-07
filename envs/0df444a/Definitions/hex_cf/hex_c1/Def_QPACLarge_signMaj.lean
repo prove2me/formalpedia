@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_c1.Def_QPACLarge_signMaj
 -- name    : QPACLarge_signMaj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:27.040823+00:00
 -- url     : https://prove2.me/theorems/cfc1512e-27ca-4f39-bd6b-6ca0e3e86645
 -- title:

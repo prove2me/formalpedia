@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_00.Def_SamplingLLL_Supplement_itData
 -- name    : SamplingLLL_Supplement_itData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:48:22.596476+00:00
 -- url     : https://prove2.me/theorems/e000d932-1053-4979-9f48-14859695bff5
 -- title:

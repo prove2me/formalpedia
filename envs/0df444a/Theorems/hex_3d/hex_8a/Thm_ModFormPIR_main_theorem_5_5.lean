@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_8a.Thm_ModFormPIR_main_theorem_5_5
 -- name    : ModFormPIR.main_theorem_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:59:28.990007+00:00
 -- url     : https://prove2.me/theorems/3d8aa4a6-0e8f-44b3-9c8f-35af54b3d4ed
 -- title:

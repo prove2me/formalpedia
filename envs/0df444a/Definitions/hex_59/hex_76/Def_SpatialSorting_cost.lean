@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_76.Def_SpatialSorting_cost
 -- name    : SpatialSorting_cost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:41:53.878231+00:00
 -- url     : https://prove2.me/theorems/5976a99e-b7d3-48d4-adb5-213b75358b11
 -- title:

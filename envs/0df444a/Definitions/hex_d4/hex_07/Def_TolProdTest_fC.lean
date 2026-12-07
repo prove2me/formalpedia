@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_07.Def_TolProdTest_fC
 -- name    : TolProdTest_fC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:26:28.722052+00:00
 -- url     : https://prove2.me/theorems/d407bbf4-4e05-4942-9316-dfcfa13907f1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_8c.Thm_OLPDual_proposition_4
 -- name    : OLPDual.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:28.250964+00:00
 -- url     : https://prove2.me/theorems/7e8c1915-e676-497b-a213-7769d971a9ec
 -- title:

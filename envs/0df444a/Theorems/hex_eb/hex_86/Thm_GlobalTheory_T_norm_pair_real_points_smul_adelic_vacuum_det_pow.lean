@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_86.Thm_GlobalTheory_T_norm_pair_real_points_smul_adelic_vacuum_det_pow
 -- name    : GlobalTheory.T.norm_pair_real_points_smul_adelic_vacuum_det_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:25.895195+00:00
 -- url     : https://prove2.me/theorems/eb86e4cb-b6e4-5a0e-ab55-7a0f2982e6bd

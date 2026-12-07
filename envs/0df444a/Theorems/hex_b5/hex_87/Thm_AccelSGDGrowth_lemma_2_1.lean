@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_87.Thm_AccelSGDGrowth_lemma_2_1
 -- name    : AccelSGDGrowth.lemma_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:23.218567+00:00
 -- url     : https://prove2.me/theorems/b587e80f-8e1a-42d4-8677-679481d9d722
 -- title:

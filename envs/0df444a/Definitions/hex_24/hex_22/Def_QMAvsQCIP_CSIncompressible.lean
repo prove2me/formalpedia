@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_22.Def_QMAvsQCIP_CSIncompressible
 -- name    : QMAvsQCIP_CSIncompressible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:48:49.036345+00:00
 -- url     : https://prove2.me/theorems/24229ef5-5f07-4ad9-a164-0265b2c758f3
 -- title:

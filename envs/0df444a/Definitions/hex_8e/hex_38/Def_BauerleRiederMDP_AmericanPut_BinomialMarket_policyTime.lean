@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_38.Def_BauerleRiederMDP_AmericanPut_BinomialMarket_policyTime
 -- name    : BauerleRiederMDP_AmericanPut_BinomialMarket_policyTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:47.341604+00:00
 -- url     : https://prove2.me/theorems/8e385668-e09a-4532-ad66-2257e13905e1
 -- title:

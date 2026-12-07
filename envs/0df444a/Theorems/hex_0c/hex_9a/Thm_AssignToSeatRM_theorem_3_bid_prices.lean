@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_9a.Thm_AssignToSeatRM_theorem_3_bid_prices
 -- name    : AssignToSeatRM.theorem_3_bid_prices
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:36.580817+00:00
 -- url     : https://prove2.me/theorems/0c9a9537-c9eb-4266-b0f6-2270a6e2055c
 -- title:

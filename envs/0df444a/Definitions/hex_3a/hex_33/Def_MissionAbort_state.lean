@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_33.Def_MissionAbort_state
 -- name    : MissionAbort_state
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:47.924135+00:00
 -- url     : https://prove2.me/theorems/3a3328c2-5dea-461e-8f31-32e9136b690f
 -- title:

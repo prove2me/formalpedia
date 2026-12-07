@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_f3.Thm_CallCountPOPBR_Supplement_theorem_6_1
 -- name    : CallCountPOPBR.Supplement.theorem_6_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:06:57.436038+00:00
 -- url     : https://prove2.me/theorems/68f3109b-ac40-48a9-9d8f-58d73a09d4b9
 -- title:

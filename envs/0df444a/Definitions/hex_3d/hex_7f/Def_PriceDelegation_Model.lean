@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_7f.Def_PriceDelegation_Model
 -- name    : PriceDelegation_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:42.875863+00:00
 -- url     : https://prove2.me/theorems/3d7f4927-1111-43f5-b06a-25a7e0ebef4e
 -- title:

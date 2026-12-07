@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_c4.Def_DerandSq_tauRed
 -- name    : DerandSq_tauRed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:01:34.990048+00:00
 -- url     : https://prove2.me/theorems/35c4d395-dafe-43a0-a587-2364f35a2cb9
 -- title:

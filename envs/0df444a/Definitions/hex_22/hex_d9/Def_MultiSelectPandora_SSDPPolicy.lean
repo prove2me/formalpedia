@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_d9.Def_MultiSelectPandora_SSDPPolicy
 -- name    : MultiSelectPandora_SSDPPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:08:37.189784+00:00
 -- url     : https://prove2.me/theorems/22d91094-b690-4295-9f73-806327ecdc85
 -- title:

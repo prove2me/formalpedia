@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_bc.Def_BinaryQueryLB_zPart
 -- name    : BinaryQueryLB_zPart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:43:53.370559+00:00
 -- url     : https://prove2.me/theorems/cbbc2fd6-c582-40a4-8346-baddddac360a
 -- title:

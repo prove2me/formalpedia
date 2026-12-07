@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_c1.Def_GraphNNSphere_Jrate
 -- name    : GraphNNSphere_Jrate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:25.917479+00:00
 -- url     : https://prove2.me/theorems/32c10d86-855a-450f-9fb9-3cf51b772948
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_69.Thm_RGMISFast_proposition_4_2
 -- name    : RGMISFast.proposition_4_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:56.608634+00:00
 -- url     : https://prove2.me/theorems/5e69a892-6699-4adc-a247-a5191c8a6f6f
 -- title:

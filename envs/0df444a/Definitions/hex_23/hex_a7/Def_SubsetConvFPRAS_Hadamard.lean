@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_a7.Def_SubsetConvFPRAS_Hadamard
 -- name    : SubsetConvFPRAS_Hadamard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:36.319061+00:00
 -- url     : https://prove2.me/theorems/23a76e88-4ffe-48e0-a445-a91154324038
 -- title:

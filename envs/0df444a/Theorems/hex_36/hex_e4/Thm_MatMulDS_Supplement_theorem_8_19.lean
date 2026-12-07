@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_e4.Thm_MatMulDS_Supplement_theorem_8_19
 -- name    : MatMulDS.Supplement.theorem_8_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:22:53.265869+00:00
 -- url     : https://prove2.me/theorems/36e4199f-a1a2-435f-a1d0-aebd1775f6db
 -- title:

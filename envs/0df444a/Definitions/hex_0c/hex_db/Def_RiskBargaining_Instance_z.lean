@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_db.Def_RiskBargaining_Instance_z
 -- name    : RiskBargaining_Instance_z
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:28:02.919997+00:00
 -- url     : https://prove2.me/theorems/0cdbc0c0-1da2-4b28-8e11-650b05b14f7a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_2b.Thm_GlobalTheory_Eis_SimplePoleModel_simplePole_iff
 -- name    : GlobalTheory.Eis.SimplePoleModel.simplePole_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:02.178752+00:00
 -- url     : https://prove2.me/theorems/1a2b361a-231c-543d-9d99-9e3a5d6c2fcd

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_c7.Def_PrettyGoodShadow_alg1Law
 -- name    : PrettyGoodShadow_alg1Law
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:26:28.121656+00:00
 -- url     : https://prove2.me/theorems/01c7d4bd-e581-441b-a74e-c0a390364797
 -- title:

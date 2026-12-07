@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_8b.Def_FanInSemigroup_Circuit
 -- name    : FanInSemigroup_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:56.954304+00:00
 -- url     : https://prove2.me/theorems/078bb8e7-8fc7-4629-97ff-37ab267497d1
 -- title:

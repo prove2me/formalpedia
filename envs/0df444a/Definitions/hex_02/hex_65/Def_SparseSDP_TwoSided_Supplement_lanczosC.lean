@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_65.Def_SparseSDP_TwoSided_Supplement_lanczosC
 -- name    : SparseSDP_TwoSided_Supplement_lanczosC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:31:25.973095+00:00
 -- url     : https://prove2.me/theorems/02653b95-9a42-4204-a868-3daf601eee79
 -- title:

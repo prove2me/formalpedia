@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_0c.Thm_IntADSat_lemma_S3_3
 -- name    : IntADSat.lemma_S3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:07.589305+00:00
 -- url     : https://prove2.me/theorems/d20cbdd7-2b1f-426f-ac63-ed6d29b2b136
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_45.Def_GeomDRSub_Supplement_onlineAns
 -- name    : GeomDRSub_Supplement_onlineAns
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:42:08.01459+00:00
 -- url     : https://prove2.me/theorems/a645904c-ec90-4dd9-bb7c-b0446d91113a
 -- title:

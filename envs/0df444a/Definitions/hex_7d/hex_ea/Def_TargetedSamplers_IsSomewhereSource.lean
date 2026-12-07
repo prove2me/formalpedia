@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_ea.Def_TargetedSamplers_IsSomewhereSource
 -- name    : TargetedSamplers_IsSomewhereSource
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:59.833327+00:00
 -- url     : https://prove2.me/theorems/7dea1c87-223c-4b1f-9dc4-f985289f701b
 -- title:

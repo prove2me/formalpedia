@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_03.Def_QuantumLTF_Membership_Supplement_hermCoeff
 -- name    : QuantumLTF_Membership_Supplement_hermCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:37:02.682214+00:00
 -- url     : https://prove2.me/theorems/7c03066e-7f8a-4f0a-b724-b77c89054cbd
 -- title:

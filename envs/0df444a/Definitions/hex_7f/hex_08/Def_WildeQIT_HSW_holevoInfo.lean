@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_08.Def_WildeQIT_HSW_holevoInfo
 -- name    : WildeQIT_HSW_holevoInfo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T19:12:15.30533+00:00
 -- url     : https://prove2.me/theorems/7f08d6d6-74d9-4a5b-862e-97562a03322a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_bf.Thm_GlobalTheory_T_vertical_theta_level_third
 -- name    : GlobalTheory.T.vertical_theta_level_third
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:16:49.321579+00:00
 -- url     : https://prove2.me/theorems/8abff752-f60f-5cf2-b648-0b1c48bef8f7

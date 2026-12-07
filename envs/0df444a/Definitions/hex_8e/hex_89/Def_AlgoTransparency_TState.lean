@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_89.Def_AlgoTransparency_TState
 -- name    : AlgoTransparency_TState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:48:19.369102+00:00
 -- url     : https://prove2.me/theorems/8e89ea28-e3ac-4eb3-97a6-41dddbf496ca
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_d2.Thm_GlobalTheory_RawLiftTrans_hecke_one
 -- name    : GlobalTheory.RawLiftTrans.hecke_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:55:29.133201+00:00
 -- url     : https://prove2.me/theorems/3fd2604b-3ba8-50d9-96c4-464b8776f89d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_a1.Thm_GlobalTheory_PlaceSum_deriv_heisO_eq_sum_dRho
 -- name    : GlobalTheory.PlaceSum.deriv_heisO_eq_sum_dRho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:55.498669+00:00
 -- url     : https://prove2.me/theorems/f1a16840-f614-59cd-a12e-71e2adbed23d

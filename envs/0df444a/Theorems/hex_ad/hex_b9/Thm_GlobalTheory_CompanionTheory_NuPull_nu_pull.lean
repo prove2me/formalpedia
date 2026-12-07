@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b9.Thm_GlobalTheory_CompanionTheory_NuPull_nu_pull
 -- name    : GlobalTheory.CompanionTheory.NuPull.nu_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:38:57.459218+00:00
 -- url     : https://prove2.me/theorems/adb90256-ce76-5489-96a1-25748a3fbd6d

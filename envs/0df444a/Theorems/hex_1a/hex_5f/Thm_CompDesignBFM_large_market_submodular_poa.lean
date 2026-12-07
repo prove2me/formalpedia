@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_5f.Thm_CompDesignBFM_large_market_submodular_poa
 -- name    : CompDesignBFM.large_market_submodular_poa
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:25.776992+00:00
 -- url     : https://prove2.me/theorems/1a5fc5f2-6230-4f06-8b7e-891207447c68
 -- title:

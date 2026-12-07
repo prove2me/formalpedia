@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_33.Def_HDXHitting_vertexMeasure
 -- name    : HDXHitting_vertexMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:56:28.999209+00:00
 -- url     : https://prove2.me/theorems/79331c6a-16f0-4507-964d-106c90a99d1c
 -- title:

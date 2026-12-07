@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_b5.Def_LinMaxLoad_cosetSum
 -- name    : LinMaxLoad_cosetSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:04.292521+00:00
 -- url     : https://prove2.me/theorems/02b5bf9e-26dc-4d8d-9c3c-dba26e80174f
 -- title:

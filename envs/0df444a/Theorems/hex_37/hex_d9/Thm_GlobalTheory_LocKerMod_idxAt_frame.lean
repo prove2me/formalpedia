@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d9.Thm_GlobalTheory_LocKerMod_idxAt_frame
 -- name    : GlobalTheory.LocKerMod.idxAt_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:08:02.341487+00:00
 -- url     : https://prove2.me/theorems/37d9d0af-449a-596d-9049-5b3e672b4de5

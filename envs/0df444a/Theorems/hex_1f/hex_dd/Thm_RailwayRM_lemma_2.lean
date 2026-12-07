@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_dd.Thm_RailwayRM_lemma_2
 -- name    : RailwayRM.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:21.543347+00:00
 -- url     : https://prove2.me/theorems/1fddb629-9cec-48f7-b098-0d966b9be450
 -- title:

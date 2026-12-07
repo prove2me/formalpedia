@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_01.Def_FracMPGA_Assumption1
 -- name    : FracMPGA_Assumption1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:56.408879+00:00
 -- url     : https://prove2.me/theorems/62018ded-2b74-4b38-8e64-95d85bbb17a4
 -- title:

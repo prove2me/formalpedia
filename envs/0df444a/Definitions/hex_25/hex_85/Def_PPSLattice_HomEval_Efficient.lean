@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_85.Def_PPSLattice_HomEval_Efficient
 -- name    : PPSLattice_HomEval_Efficient
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:35:14.913538+00:00
 -- url     : https://prove2.me/theorems/2585a41d-b237-4abf-b54a-3d1e219a6ccb
 -- title:

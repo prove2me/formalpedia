@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_e9.Def_UniqueOptScores_NP
 -- name    : UniqueOptScores_NP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:27:05.882721+00:00
 -- url     : https://prove2.me/theorems/cde9bd80-913a-43a4-ab16-87c4ae601e1f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_ea.Def_ProofCryptoSynergy_InUTIME
 -- name    : ProofCryptoSynergy_InUTIME
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:02.334344+00:00
 -- url     : https://prove2.me/theorems/59eabdd3-1d10-4778-9d98-3a1010f19a66
 -- title:

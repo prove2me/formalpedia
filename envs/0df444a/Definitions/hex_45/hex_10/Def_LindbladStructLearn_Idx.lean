@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_10.Def_LindbladStructLearn_Idx
 -- name    : LindbladStructLearn_Idx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:59.703201+00:00
 -- url     : https://prove2.me/theorems/4510f06f-8284-4899-95fc-a068de8343de
 -- title:

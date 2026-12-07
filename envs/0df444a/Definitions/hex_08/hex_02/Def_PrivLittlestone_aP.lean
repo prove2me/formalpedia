@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_02.Def_PrivLittlestone_aP
 -- name    : PrivLittlestone_aP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:33:42.08771+00:00
 -- url     : https://prove2.me/theorems/0802f164-979d-4cab-b8bc-81a5f2592c9d
 -- title:

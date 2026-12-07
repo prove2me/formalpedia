@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_09.Def_HiddenPartition_adjBits
 -- name    : HiddenPartition_adjBits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:26:26.57469+00:00
 -- url     : https://prove2.me/theorems/d3099458-a1ee-4fc5-8544-1a12401b18a3
 -- title:

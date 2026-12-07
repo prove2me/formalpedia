@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_05.Thm_HolevoEntropyGain_proposition_2
 -- name    : HolevoEntropyGain.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:33.666799+00:00
 -- url     : https://prove2.me/theorems/8e059b2f-fc4a-41f8-ad26-221130f06e31
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_95.Thm_MatroidOptGame_theorem_22
 -- name    : MatroidOptGame.theorem_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:24.307132+00:00
 -- url     : https://prove2.me/theorems/e7954d75-c591-4191-8e30-5780ecc6892b
 -- title:

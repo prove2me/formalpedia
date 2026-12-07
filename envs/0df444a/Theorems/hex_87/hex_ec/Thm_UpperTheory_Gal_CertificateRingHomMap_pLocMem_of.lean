@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ec.Thm_UpperTheory_Gal_CertificateRingHomMap_pLocMem_of
 -- name    : UpperTheory.Gal.CertificateRingHomMap.pLocMem_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:50.237548+00:00
 -- url     : https://prove2.me/theorems/87ec2685-c529-5835-8e24-d1b25f4f3167

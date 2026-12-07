@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_e8.Thm_RelPerfMFG_remark_3_1
 -- name    : RelPerfMFG.remark_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:42.133411+00:00
 -- url     : https://prove2.me/theorems/bee8b011-4385-46f8-8ae7-87adba15f9d5
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_74.Thm_GlobalTheory_OrthoFrame_modN_of_dvd
 -- name    : GlobalTheory.OrthoFrame.modN_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:49:31.06948+00:00
 -- url     : https://prove2.me/theorems/5874be5d-c5cb-593d-93a0-658253357084

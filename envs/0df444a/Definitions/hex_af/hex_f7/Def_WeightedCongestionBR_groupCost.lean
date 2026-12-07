@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_f7.Def_WeightedCongestionBR_groupCost
 -- name    : WeightedCongestionBR_groupCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:53.894437+00:00
 -- url     : https://prove2.me/theorems/aff76c70-db6a-4dfa-a0fc-1f27b896ac2d
 -- title:

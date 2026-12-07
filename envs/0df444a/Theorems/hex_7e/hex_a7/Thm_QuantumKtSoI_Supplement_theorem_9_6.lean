@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_a7.Thm_QuantumKtSoI_Supplement_theorem_9_6
 -- name    : QuantumKtSoI.Supplement.theorem_9_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:49:26.118053+00:00
 -- url     : https://prove2.me/theorems/7ea72dd7-ea65-4435-b210-5b86e282dde0
 -- title:

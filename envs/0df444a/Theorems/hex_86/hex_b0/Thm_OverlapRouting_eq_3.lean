@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_b0.Thm_OverlapRouting_eq_3
 -- name    : OverlapRouting.eq_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:35:50.85798+00:00
 -- url     : https://prove2.me/theorems/86b06f9a-0819-4a89-b0b5-e5450f897e00
 -- title:

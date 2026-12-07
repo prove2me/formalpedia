@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_36.Def_PCNonBool_IsRun
 -- name    : PCNonBool_IsRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:37.75059+00:00
 -- url     : https://prove2.me/theorems/4f363e1c-a84c-4f7b-8881-8052053d5798
 -- title:

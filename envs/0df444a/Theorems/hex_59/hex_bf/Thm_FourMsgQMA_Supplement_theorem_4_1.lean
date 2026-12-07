@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_bf.Thm_FourMsgQMA_Supplement_theorem_4_1
 -- name    : FourMsgQMA.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T16:32:22.112661+00:00
 -- url     : https://prove2.me/theorems/59bf85c0-fd55-4fab-921f-9688d70acff7
 -- title:

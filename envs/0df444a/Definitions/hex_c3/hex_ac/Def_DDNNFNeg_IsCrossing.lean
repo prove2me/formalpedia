@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_ac.Def_DDNNFNeg_IsCrossing
 -- name    : DDNNFNeg_IsCrossing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:16.860648+00:00
 -- url     : https://prove2.me/theorems/c3aceed2-9bf0-4233-b9b3-a284e1661ca6
 -- title:

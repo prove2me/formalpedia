@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_81.Def_AddXnor_Supplement_core
 -- name    : AddXnor_Supplement_core
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:29:32.742527+00:00
 -- url     : https://prove2.me/theorems/67810afd-a7d3-4d14-adca-12a609f49337
 -- title:

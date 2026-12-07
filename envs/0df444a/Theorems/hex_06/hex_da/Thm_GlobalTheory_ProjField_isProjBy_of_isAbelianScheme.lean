@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_da.Thm_GlobalTheory_ProjField_isProjBy_of_isAbelianScheme
 -- name    : GlobalTheory.ProjField.isProjBy_of_isAbelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:57:21.011508+00:00
 -- url     : https://prove2.me/theorems/06da6cb3-2e56-5d49-aba8-971d987278a4

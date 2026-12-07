@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_1f.Thm_GlobalTheory_FrameTransport_Cong_frConj_stab
 -- name    : GlobalTheory.FrameTransport.Cong.frConj_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:04:04.706385+00:00
 -- url     : https://prove2.me/theorems/361f9bf8-dae2-542d-b430-67cd81115c9b

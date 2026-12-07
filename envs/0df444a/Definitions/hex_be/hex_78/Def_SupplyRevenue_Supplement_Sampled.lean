@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_78.Def_SupplyRevenue_Supplement_Sampled
 -- name    : SupplyRevenue_Supplement_Sampled
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:32:34.468476+00:00
 -- url     : https://prove2.me/theorems/be780cde-d4cf-4b3c-a566-222e7c39cf58
 -- title:

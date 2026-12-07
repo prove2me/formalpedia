@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_ae.Thm_AvgPHETH_theorem_4_8
 -- name    : AvgPHETH.theorem_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:35:30.173759+00:00
 -- url     : https://prove2.me/theorems/ffae5ee7-5d26-4232-88a4-70dc91ad357a
 -- title:

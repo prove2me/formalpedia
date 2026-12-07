@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_53.Def_UnitaryQIPPSPACE_unitaryQIPc
 -- name    : UnitaryQIPPSPACE_unitaryQIPc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:35:13.118132+00:00
 -- url     : https://prove2.me/theorems/9e5398b1-498d-4bea-897b-482eef566fd6
 -- title:

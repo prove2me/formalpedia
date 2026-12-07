@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_79.Thm_DynBrooks_theorem_1_1
 -- name    : DynBrooks.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:08:02.82347+00:00
 -- url     : https://prove2.me/theorems/e4797025-3da6-4831-b98e-56e5fb5e3381
 -- title:

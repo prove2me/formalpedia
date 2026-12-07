@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_57.Def_ApproxDegComp_Supplement_noisyR
 -- name    : ApproxDegComp_Supplement_noisyR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:59:29.700932+00:00
 -- url     : https://prove2.me/theorems/4157e4af-cc2f-4c49-93b3-442e2d0591d9
 -- title:

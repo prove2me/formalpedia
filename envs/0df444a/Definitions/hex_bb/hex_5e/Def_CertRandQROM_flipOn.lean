@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_5e.Def_CertRandQROM_flipOn
 -- name    : CertRandQROM_flipOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:10.410371+00:00
 -- url     : https://prove2.me/theorems/bb5ed6e2-254b-4a4a-9e26-461cbfbaf8fb
 -- title:

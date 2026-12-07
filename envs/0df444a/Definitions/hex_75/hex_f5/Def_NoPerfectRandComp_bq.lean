@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_f5.Def_NoPerfectRandComp_bq
 -- name    : NoPerfectRandComp_bq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:09.272815+00:00
 -- url     : https://prove2.me/theorems/75f55556-6983-4c48-a39a-8c4307d2c90f
 -- title:

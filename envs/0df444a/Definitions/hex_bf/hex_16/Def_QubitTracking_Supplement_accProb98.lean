@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_16.Def_QubitTracking_Supplement_accProb98
 -- name    : QubitTracking_Supplement_accProb98
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:13:37.108444+00:00
 -- url     : https://prove2.me/theorems/bf16c2cd-6221-4d6c-9d99-382eb466c0b0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_e0.Def_DynSetCover_Algorithm
 -- name    : DynSetCover_Algorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:32.146701+00:00
 -- url     : https://prove2.me/theorems/68e08ae6-c61d-462e-9877-2ae15055c811
 -- title:

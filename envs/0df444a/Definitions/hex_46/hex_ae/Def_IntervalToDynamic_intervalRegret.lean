@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_ae.Def_IntervalToDynamic_intervalRegret
 -- name    : IntervalToDynamic_intervalRegret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:45.531194+00:00
 -- url     : https://prove2.me/theorems/46ae8940-4d9c-46ec-8d80-cb3dc8450e19
 -- title:

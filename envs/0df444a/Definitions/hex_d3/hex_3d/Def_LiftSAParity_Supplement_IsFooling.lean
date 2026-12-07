@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_3d.Def_LiftSAParity_Supplement_IsFooling
 -- name    : LiftSAParity_Supplement_IsFooling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:14:10.368367+00:00
 -- url     : https://prove2.me/theorems/d33d8e10-5a8e-4ff3-b4bd-f8592ef093c9
 -- title:

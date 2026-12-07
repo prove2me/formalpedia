@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_a7.Def_LCAntiConc_IsStrengthenedAC
 -- name    : LCAntiConc_IsStrengthenedAC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:37.582631+00:00
 -- url     : https://prove2.me/theorems/4ca747fb-1c3a-4d7d-9a5c-2be65c2447eb
 -- title:

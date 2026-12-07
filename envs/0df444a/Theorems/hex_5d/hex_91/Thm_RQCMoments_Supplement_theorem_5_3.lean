@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_91.Thm_RQCMoments_Supplement_theorem_5_3
 -- name    : RQCMoments.Supplement.theorem_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:49:43.821922+00:00
 -- url     : https://prove2.me/theorems/5d9187cf-76f5-4fb8-a143-249c91198edd
 -- title:

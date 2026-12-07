@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_df.Thm_GlobalTheory_GoodSS_aeval_intertwine
 -- name    : GlobalTheory.GoodSS.aeval_intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:32.23185+00:00
 -- url     : https://prove2.me/theorems/15df8392-fe54-5684-bcca-16a1314f0914

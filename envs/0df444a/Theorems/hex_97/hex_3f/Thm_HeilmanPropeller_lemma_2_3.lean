@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_3f.Thm_HeilmanPropeller_lemma_2_3
 -- name    : HeilmanPropeller.lemma_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:19.494201+00:00
 -- url     : https://prove2.me/theorems/973f2993-39f0-4d44-bf75-3dae1eea3e51
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_8d.Thm_MinorityDynamics_Supplement_theorem_1_3_a
 -- name    : MinorityDynamics.Supplement.theorem_1_3_a
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:03:41.599351+00:00
 -- url     : https://prove2.me/theorems/688dd41a-f3bc-413e-a030-32e2266eb8d9
 -- title:

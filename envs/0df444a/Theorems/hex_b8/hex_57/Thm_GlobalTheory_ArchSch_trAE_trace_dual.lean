@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_57.Thm_GlobalTheory_ArchSch_trAE_trace_dual
 -- name    : GlobalTheory.ArchSch.trAE_trace_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:14.533251+00:00
 -- url     : https://prove2.me/theorems/b85740b0-16fd-5266-bbb8-b791455b9755

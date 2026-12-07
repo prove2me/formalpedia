@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_51.Def_OnlineCAP_Supplement_IsDSTHitter
 -- name    : OnlineCAP_Supplement_IsDSTHitter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:18:52.434194+00:00
 -- url     : https://prove2.me/theorems/8751be62-7faa-42f1-9595-c6f9df596414
 -- title:

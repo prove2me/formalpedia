@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_01.Def_SybilClinch_Run_preActive
 -- name    : SybilClinch_Run_preActive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:40:42.938348+00:00
 -- url     : https://prove2.me/theorems/8c01909c-19f6-47c1-9b7d-59586f1d0141
 -- title:

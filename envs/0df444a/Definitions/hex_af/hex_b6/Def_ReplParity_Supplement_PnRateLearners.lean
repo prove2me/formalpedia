@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_b6.Def_ReplParity_Supplement_PnRateLearners
 -- name    : ReplParity_Supplement_PnRateLearners
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:55:47.671738+00:00
 -- url     : https://prove2.me/theorems/afb6eee4-b0be-429a-8a61-e503112cbce8
 -- title:

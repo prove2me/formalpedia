@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_32.Thm_SymTensorNet_eq_12
 -- name    : SymTensorNet.eq_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:52.991836+00:00
 -- url     : https://prove2.me/theorems/8232b59b-f759-43db-8dcc-8a9921462c5c
 -- title:

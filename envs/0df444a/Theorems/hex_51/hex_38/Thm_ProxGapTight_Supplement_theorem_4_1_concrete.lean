@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_38.Thm_ProxGapTight_Supplement_theorem_4_1_concrete
 -- name    : ProxGapTight.Supplement.theorem_4_1_concrete
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:08:30.250204+00:00
 -- url     : https://prove2.me/theorems/5138e032-b553-4101-b343-a304e0d09b4b
 -- title:

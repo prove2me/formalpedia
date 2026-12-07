@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_45.Thm_GlobalTheory_T_exists_inertPlace_local_heisenbergEndomorphism
 -- name    : GlobalTheory.T.exists_inertPlace_local_heisenbergEndomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:05.027033+00:00
 -- url     : https://prove2.me/theorems/21451011-0cc2-5b6f-b4c5-bc52484f4a45

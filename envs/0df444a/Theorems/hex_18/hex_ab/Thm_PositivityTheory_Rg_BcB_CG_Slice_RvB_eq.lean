@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ab.Thm_PositivityTheory_Rg_BcB_CG_Slice_RvB_eq
 -- name    : PositivityTheory.Rg.BcB.CG.Slice.RvB_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:09:00.481105+00:00
 -- url     : https://prove2.me/theorems/18ab9791-60aa-56aa-90eb-8bd4fa777511

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_5a.Thm_GlobalTheory_T_otherInstanceForm_flagPairing_integral_on_frameLattice
 -- name    : GlobalTheory.T.otherInstanceForm_flagPairing_integral_on_frameLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:00.74851+00:00
 -- url     : https://prove2.me/theorems/615a0801-f613-542d-b2d9-481131009939

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_9e.Thm_GlobalTheory_ProjIdem_prods
 -- name    : GlobalTheory.ProjIdem.prods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:42.757314+00:00
 -- url     : https://prove2.me/theorems/219e5a3d-0888-545c-b87e-c610cefd0737

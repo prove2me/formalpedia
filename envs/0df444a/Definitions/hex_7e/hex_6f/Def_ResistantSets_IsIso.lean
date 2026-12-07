@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_6f.Def_ResistantSets_IsIso
 -- name    : ResistantSets_IsIso
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:10.556523+00:00
 -- url     : https://prove2.me/theorems/7e6fa992-f3fe-48f7-b722-b745e8c4ffa9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_68.Thm_CosDensity_lemma_8_4
 -- name    : CosDensity.lemma_8_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:32.418946+00:00
 -- url     : https://prove2.me/theorems/0f68382e-d7e6-413f-8ba2-093fc08dff84
 -- title:

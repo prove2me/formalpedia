@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_02.Thm_GlobalTheory_DiagWSB_integrable_integrand
 -- name    : GlobalTheory.DiagWSB.integrable_integrand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:00.88049+00:00
 -- url     : https://prove2.me/theorems/fc02940b-b7d1-5131-8cca-08449b1a4815

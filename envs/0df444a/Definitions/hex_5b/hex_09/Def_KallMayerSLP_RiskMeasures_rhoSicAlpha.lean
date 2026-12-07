@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_09.Def_KallMayerSLP_RiskMeasures_rhoSicAlpha
 -- name    : KallMayerSLP_RiskMeasures_rhoSicAlpha
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:41:04.261716+00:00
 -- url     : https://prove2.me/theorems/5b099c27-4ff8-4b9f-96b0-16b8c9138e5a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_ad.Def_ObliviousRSP_modifiedBobState
 -- name    : ObliviousRSP_modifiedBobState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:42.467179+00:00
 -- url     : https://prove2.me/theorems/c7ad46e4-9db0-49d3-8186-7f00ed62a2f7
 -- title:

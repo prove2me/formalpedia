@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_ed.Def_BorderDiffEq_Supplement_InBorderSumPowSP
 -- name    : BorderDiffEq_Supplement_InBorderSumPowSP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:51:15.622855+00:00
 -- url     : https://prove2.me/theorems/76ed5499-1612-4053-a17d-e6c60ed0b0e7
 -- title:

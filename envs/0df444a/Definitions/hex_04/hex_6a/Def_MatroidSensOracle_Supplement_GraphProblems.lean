@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_6a.Def_MatroidSensOracle_Supplement_GraphProblems
 -- name    : MatroidSensOracle_Supplement_GraphProblems
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:04:19.477178+00:00
 -- url     : https://prove2.me/theorems/046a204d-c83a-47f8-9f45-e5d341064730
 -- title:

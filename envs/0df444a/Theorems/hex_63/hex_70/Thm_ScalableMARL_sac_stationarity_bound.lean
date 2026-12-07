@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_70.Thm_ScalableMARL_sac_stationarity_bound
 -- name    : ScalableMARL.sac_stationarity_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:33.122933+00:00
 -- url     : https://prove2.me/theorems/63700d94-f371-4300-9d54-55dab0947dab
 -- title:

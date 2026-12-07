@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_a3.Def_ConstrSOSP_Supplement_Sosp1Gen
 -- name    : ConstrSOSP_Supplement_Sosp1Gen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:25:52.896362+00:00
 -- url     : https://prove2.me/theorems/20a3775a-2600-4196-836c-e976c1a785c0
 -- title:

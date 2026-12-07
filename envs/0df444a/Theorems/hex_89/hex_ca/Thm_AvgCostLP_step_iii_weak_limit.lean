@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_ca.Thm_AvgCostLP_step_iii_weak_limit
 -- name    : AvgCostLP.step_iii_weak_limit
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:31:19.224454+00:00
 -- url     : https://prove2.me/theorems/89ca67f0-1b59-4f82-909e-932e633c7cd2
 -- title:

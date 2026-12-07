@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_87.Def_MaxEntOCRS_DeltaMat
 -- name    : MaxEntOCRS_DeltaMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:28.844335+00:00
 -- url     : https://prove2.me/theorems/478717ff-ac53-4fe5-99aa-2dbf39c6bf0b
 -- title:

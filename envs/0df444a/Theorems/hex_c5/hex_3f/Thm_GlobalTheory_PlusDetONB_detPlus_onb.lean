@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_3f.Thm_GlobalTheory_PlusDetONB_detPlus_onb
 -- name    : GlobalTheory.PlusDetONB.detPlus_onb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:10.160014+00:00
 -- url     : https://prove2.me/theorems/c53f3e9b-a10a-5d93-9fd0-68e08fb52209

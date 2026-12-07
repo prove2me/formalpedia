@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_0a.Def_MaxCompForest_encIn
 -- name    : MaxCompForest_encIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:30.546877+00:00
 -- url     : https://prove2.me/theorems/730a193a-3930-48ab-8461-df766a8b30da
 -- title:

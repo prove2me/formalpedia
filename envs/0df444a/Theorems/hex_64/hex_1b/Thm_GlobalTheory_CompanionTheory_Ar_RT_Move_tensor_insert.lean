@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_1b.Thm_GlobalTheory_CompanionTheory_Ar_RT_Move_tensor_insert
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Move.tensor_insert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:50.893209+00:00
 -- url     : https://prove2.me/theorems/641b4d5c-35a0-5a6c-92a3-fdb2a352c0a4

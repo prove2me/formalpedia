@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_3d.Thm_MayersQKD_sampling_bound
 -- name    : MayersQKD.sampling_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:52.336823+00:00
 -- url     : https://prove2.me/theorems/093dc480-cfb9-4ede-a9f8-dfde5230cda9
 -- title:

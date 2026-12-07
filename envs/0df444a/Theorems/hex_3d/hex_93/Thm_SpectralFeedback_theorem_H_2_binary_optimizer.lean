@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_93.Thm_SpectralFeedback_theorem_H_2_binary_optimizer
 -- name    : SpectralFeedback.theorem_H_2_binary_optimizer
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:29:01.289118+00:00
 -- url     : https://prove2.me/theorems/3d93230b-4540-47f7-84f4-0f00eb53dfcf
 -- title:

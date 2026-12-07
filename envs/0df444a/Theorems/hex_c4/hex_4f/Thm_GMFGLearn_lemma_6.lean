@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_4f.Thm_GMFGLearn_lemma_6
 -- name    : GMFGLearn.lemma_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:33.151993+00:00
 -- url     : https://prove2.me/theorems/c44ff29e-c78c-4ebc-8610-98fe42434a78
 -- title:

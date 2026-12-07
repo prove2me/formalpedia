@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_5a.Def_TwoFoldOPI_Supplement_coherentCounts
 -- name    : TwoFoldOPI_Supplement_coherentCounts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:02:09.465899+00:00
 -- url     : https://prove2.me/theorems/685abe9a-3f70-4458-a5c3-7a0bbfff3ab3
 -- title:

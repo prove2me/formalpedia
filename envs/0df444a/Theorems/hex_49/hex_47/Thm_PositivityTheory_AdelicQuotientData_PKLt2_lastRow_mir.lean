@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_47.Thm_PositivityTheory_AdelicQuotientData_PKLt2_lastRow_mir
 -- name    : PositivityTheory.AdelicQuotientData.PKLt2.lastRow_mir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:07.054492+00:00
 -- url     : https://prove2.me/theorems/494707b1-48a4-5312-b4ae-250bb777e6bc

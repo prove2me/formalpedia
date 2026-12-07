@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_4c.Thm_GlobalTheory_ConjSelfRecip_prod_conj_reverse
 -- name    : GlobalTheory.ConjSelfRecip.prod_conj_reverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:28:22.313611+00:00
 -- url     : https://prove2.me/theorems/564c6d36-fe99-5384-9da3-c6d8a6d63137

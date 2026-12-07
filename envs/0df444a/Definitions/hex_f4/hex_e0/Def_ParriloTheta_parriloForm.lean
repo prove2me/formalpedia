@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_e0.Def_ParriloTheta_parriloForm
 -- name    : ParriloTheta_parriloForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:18.779124+00:00
 -- url     : https://prove2.me/theorems/f4e0f033-7054-4043-9fba-037a49bbd2c0
 -- title:

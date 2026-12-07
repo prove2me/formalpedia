@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_af.Thm_SupermodDRO_proposition_1
 -- name    : SupermodDRO.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:28.52947+00:00
 -- url     : https://prove2.me/theorems/03af57ec-9475-456f-9dc2-80aeee9472c9
 -- title:

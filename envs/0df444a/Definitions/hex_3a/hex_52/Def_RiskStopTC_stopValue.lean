@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_52.Def_RiskStopTC_stopValue
 -- name    : RiskStopTC_stopValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:15.300536+00:00
 -- url     : https://prove2.me/theorems/3a529d35-8737-4961-9027-22f6b2052c1b
 -- title:

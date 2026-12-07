@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_57.Def_CombOpt_MatroidPolytope_rankPolytope
 -- name    : CombOpt_MatroidPolytope_rankPolytope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:26.082995+00:00
 -- url     : https://prove2.me/theorems/51577ced-b95d-49e1-9697-10cb4812bd2e
 -- title:

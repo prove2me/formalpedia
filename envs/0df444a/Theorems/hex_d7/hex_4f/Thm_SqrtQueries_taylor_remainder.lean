@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_4f.Thm_SqrtQueries_taylor_remainder
 -- name    : SqrtQueries.taylor_remainder
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:30:28.779091+00:00
 -- url     : https://prove2.me/theorems/d74fedb7-947f-4185-abda-7102c687b485
 -- title:

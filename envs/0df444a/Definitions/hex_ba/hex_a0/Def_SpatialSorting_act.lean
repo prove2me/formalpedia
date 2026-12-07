@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_a0.Def_SpatialSorting_act
 -- name    : SpatialSorting_act
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:20.105562+00:00
 -- url     : https://prove2.me/theorems/baa091fb-9548-4b06-87fb-4fa689d6e88f
 -- title:

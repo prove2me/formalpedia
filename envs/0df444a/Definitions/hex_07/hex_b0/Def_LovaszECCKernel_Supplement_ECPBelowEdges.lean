@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_b0.Def_LovaszECCKernel_Supplement_ECPBelowEdges
 -- name    : LovaszECCKernel_Supplement_ECPBelowEdges
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:11:10.857204+00:00
 -- url     : https://prove2.me/theorems/07b010fb-8e0a-493b-bd8d-3fbe54944e15
 -- title:

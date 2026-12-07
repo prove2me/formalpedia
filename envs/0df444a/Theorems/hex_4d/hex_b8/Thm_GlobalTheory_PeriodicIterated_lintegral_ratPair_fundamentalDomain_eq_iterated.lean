@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b8.Thm_GlobalTheory_PeriodicIterated_lintegral_ratPair_fundamentalDomain_eq_iterated
 -- name    : GlobalTheory.PeriodicIterated.lintegral_ratPair_fundamentalDomain_eq_iterated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:48.280616+00:00
 -- url     : https://prove2.me/theorems/4db89ffe-a7dc-5a6a-bb4f-038ba63ec398

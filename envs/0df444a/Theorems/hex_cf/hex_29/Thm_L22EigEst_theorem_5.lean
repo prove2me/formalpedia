@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_29.Thm_L22EigEst_theorem_5
 -- name    : L22EigEst.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:21:13.131554+00:00
 -- url     : https://prove2.me/theorems/cf29fca9-567f-4119-9b12-19cdf622e850
 -- title:

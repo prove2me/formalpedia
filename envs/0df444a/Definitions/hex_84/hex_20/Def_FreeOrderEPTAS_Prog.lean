@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_20.Def_FreeOrderEPTAS_Prog
 -- name    : FreeOrderEPTAS_Prog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:36.556744+00:00
 -- url     : https://prove2.me/theorems/8420cc8d-e771-4796-9af6-f2a9a9f1ab4e
 -- title:

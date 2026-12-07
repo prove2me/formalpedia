@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_cf.Thm_ConsModCount_exact_unique_witness_compilation
 -- name    : ConsModCount.exact_unique_witness_compilation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:28:27.205306+00:00
 -- url     : https://prove2.me/theorems/1acfd0ab-65dd-4c7d-8a99-341389eca1c6
 -- title:

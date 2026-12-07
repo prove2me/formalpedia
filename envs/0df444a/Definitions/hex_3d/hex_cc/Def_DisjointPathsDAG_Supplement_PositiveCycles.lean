@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_cc.Def_DisjointPathsDAG_Supplement_PositiveCycles
 -- name    : DisjointPathsDAG_Supplement_PositiveCycles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:00:19.335819+00:00
 -- url     : https://prove2.me/theorems/3dcc6875-42f4-4cf9-afc9-608dcaef99c6
 -- title:

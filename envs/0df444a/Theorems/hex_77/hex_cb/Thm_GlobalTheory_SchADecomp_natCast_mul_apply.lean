@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_cb.Thm_GlobalTheory_SchADecomp_natCast_mul_apply
 -- name    : GlobalTheory.SchADecomp.natCast_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:08.966823+00:00
 -- url     : https://prove2.me/theorems/77cb219e-9c12-597a-9d11-967783e14c43

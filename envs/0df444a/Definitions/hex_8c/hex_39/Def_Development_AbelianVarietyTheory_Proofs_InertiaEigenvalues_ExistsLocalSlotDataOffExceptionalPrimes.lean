@@ -1,0 +1,41 @@
+-- Prove2me | Definitions.hex_8c.hex_39.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsLocalSlotDataOffExceptionalPrimes
+-- name    : Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsLocalSlotDataOffExceptionalPrimes
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-07T02:26:32.740276+00:00
+-- url     : https://prove2.me/theorems/8c397d0f-b123-5b2b-9c72-8a5e811d6cdc
+-- title:
+--   Exists Local Slot Data Off Exceptional Primes
+-- statement:
+--   Definitions and structural lemmas for Exists Local Slot Data Off Exceptional Primes, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsLocalSlotDataOffExceptionalPrimes.lean
+
+import Definitions.hex_ca.hex_39.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_BoundAtTwoAndThreeForFamily
+import Definitions.hex_6e.hex_f2.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_GlobalCore
+import Definitions.hex_85.hex_83.Def_Formalism_SharpRestriction_LevelLetterCocycles_IdempotentChoiceDepthZero
+import Definitions.hex_33.hex_8b.Def_Formalism_SharpRestriction_LevelLetterCocycles_TableLineDegreeTwo
+import Definitions.hex_c6.hex_e2.Def_Formalism_SharpRestriction_LevelLetterCocycles_AdmissibleParameterJ
+import Definitions.hex_44.hex_aa.Def_Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_BaseSizes
+import Definitions.hex_39.hex_79.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MemIntPts
+import Definitions.hex_6b.hex_15.Def_Formalism_PadicSubsetSums_StableGradedCounts_TOPSgLe
+import Definitions.hex_75.hex_d3.Def_Formalism_PadicSubsetSums_StableGradedCounts_TOPSgRange
+import Definitions.hex_7d.hex_d8.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ShiftedJumpUpperBoundLeTwistBoundStatement
+import Definitions.hex_2d.hex_35.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_JumpSlotConditionsAtLetterStatement
+import Definitions.hex_00.hex_fe.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SpecialPrimeThresholdNumericsAlongFamilyStatement
+import Definitions.hex_72.hex_90.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LowJumpsAndCloudInWindowsAlongFamilyStatement
+import Definitions.hex_1b.hex_a1.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ParametersBaseSizeBoundsAlongFamilyStatement
+import Definitions.hex_48.hex_f4.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConductorPrimesLtSpecialPrimeThresholdEventuallyStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism Formalism.ConjugateSelfDual ReciprocityTheory.Gal Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.MainNotions Formalism.MainNotions.N Formalism.WeaklyAdmissibleFiltrations GlobalTheory.Pass GlobalTheory.Cut
+namespace GlobalTheory.LocalPositionData
+end GlobalTheory.LocalPositionData
+
+

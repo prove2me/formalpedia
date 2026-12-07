@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_f8.Def_StrategyproofMultidim_util
 -- name    : StrategyproofMultidim_util
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:25.231528+00:00
 -- url     : https://prove2.me/theorems/40f86fb5-9d94-4d84-b2bc-eaaa79c15331
 -- title:

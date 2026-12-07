@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_bd.Def_CNFEncComplexity_encWords
 -- name    : CNFEncComplexity_encWords
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:31:10.291872+00:00
 -- url     : https://prove2.me/theorems/7ebda0e9-20bc-4f32-9819-41352605a4dc
 -- title:

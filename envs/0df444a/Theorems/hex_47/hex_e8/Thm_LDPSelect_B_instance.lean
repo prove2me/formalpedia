@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_e8.Thm_LDPSelect_B_instance
 -- name    : LDPSelect.B_instance
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:11.1842+00:00
 -- url     : https://prove2.me/theorems/47e85308-65c9-43b6-915d-2fd9e41c0b5d
 -- title:

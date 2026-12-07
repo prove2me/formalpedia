@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_d6.Thm_OnDemandCoord_eq_15
 -- name    : OnDemandCoord.eq_15
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:37.116821+00:00
 -- url     : https://prove2.me/theorems/70d6a0bb-2857-472a-aaf7-4ecebde6ea4c
 -- title:

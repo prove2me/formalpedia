@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_ce.Def_IIDMatchHard_Supplement_NPSubsetBPP
 -- name    : IIDMatchHard_Supplement_NPSubsetBPP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:19:09.208792+00:00
 -- url     : https://prove2.me/theorems/85ce4b2a-9d99-47c5-96af-95d35cd8e1b6
 -- title:

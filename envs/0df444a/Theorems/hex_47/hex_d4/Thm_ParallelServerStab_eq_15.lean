@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_d4.Thm_ParallelServerStab_eq_15
 -- name    : ParallelServerStab.eq_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:21.377366+00:00
 -- url     : https://prove2.me/theorems/47d4b71e-0996-4a5d-af07-3d63939e50f9
 -- title:

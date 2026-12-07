@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_25.Thm_ExploreLQMFG_lemma_2_10
 -- name    : ExploreLQMFG.lemma_2_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:36.968093+00:00
 -- url     : https://prove2.me/theorems/60259894-8374-4075-ad8e-435de66c99ae
 -- title:

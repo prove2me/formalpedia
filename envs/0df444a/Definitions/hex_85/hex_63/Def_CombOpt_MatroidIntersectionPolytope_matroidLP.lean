@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_63.Def_CombOpt_MatroidIntersectionPolytope_matroidLP
 -- name    : CombOpt_MatroidIntersectionPolytope_matroidLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:41:23.60805+00:00
 -- url     : https://prove2.me/theorems/85636adc-7376-48fd-b428-fff7fe430eb5
 -- title:

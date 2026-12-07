@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_d6.Def_AC02Frege_majorityExpansion
 -- name    : AC02Frege_majorityExpansion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:50.953593+00:00
 -- url     : https://prove2.me/theorems/81d64637-1bff-4d86-8470-19629ef4e163
 -- title:

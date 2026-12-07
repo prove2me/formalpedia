@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_ff.Def_MinVolEllipsoid_liftCone
 -- name    : MinVolEllipsoid_liftCone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:40.846639+00:00
 -- url     : https://prove2.me/theorems/d8ff30d9-4260-43c2-b8fb-82804de6b4d0
 -- title:

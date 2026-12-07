@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_ff.Def_RedundancyHT_pgfDen
 -- name    : RedundancyHT_pgfDen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:50.535719+00:00
 -- url     : https://prove2.me/theorems/3cff35cc-1ce7-42ed-997b-6955d5da6f6e
 -- title:

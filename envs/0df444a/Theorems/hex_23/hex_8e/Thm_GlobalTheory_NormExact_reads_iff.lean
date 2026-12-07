@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_8e.Thm_GlobalTheory_NormExact_reads_iff
 -- name    : GlobalTheory.NormExact.reads_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:59.158524+00:00
 -- url     : https://prove2.me/theorems/238ee584-eb72-50ed-be36-50f7edac4565

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_09.Def_ParallelHAC_Supplement_wardPromiseMerge
 -- name    : ParallelHAC_Supplement_wardPromiseMerge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:32:50.13048+00:00
 -- url     : https://prove2.me/theorems/a2091c6e-c509-4c61-bb0c-93bfc4f9a430
 -- title:

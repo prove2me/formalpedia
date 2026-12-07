@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_fc.Thm_UpperTheory_V_Ws_H5_pairTw
 -- name    : UpperTheory.V.Ws.H5.pairTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:52.500576+00:00
 -- url     : https://prove2.me/theorems/d7fccb55-3ec8-5704-89c6-58a74ddf9cb6

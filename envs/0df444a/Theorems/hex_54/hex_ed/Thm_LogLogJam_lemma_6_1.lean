@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_ed.Thm_LogLogJam_lemma_6_1
 -- name    : LogLogJam.lemma_6_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:23:56.000028+00:00
 -- url     : https://prove2.me/theorems/54edf665-01ca-4dfb-b0a3-7cd6fb54e82f
 -- title:

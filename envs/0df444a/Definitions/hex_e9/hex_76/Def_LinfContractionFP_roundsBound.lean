@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_76.Def_LinfContractionFP_roundsBound
 -- name    : LinfContractionFP_roundsBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:21.047246+00:00
 -- url     : https://prove2.me/theorems/e976253c-db9d-4065-bec4-1de8ac602c5e
 -- title:

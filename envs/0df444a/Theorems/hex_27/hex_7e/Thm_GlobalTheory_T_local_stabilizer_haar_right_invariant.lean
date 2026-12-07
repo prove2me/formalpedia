@@ -1,0 +1,40 @@
+-- Prove2me | Theorems.hex_27.hex_7e.Thm_GlobalTheory_T_local_stabilizer_haar_right_invariant
+-- name    : GlobalTheory.T.local_stabilizer_haar_right_invariant
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-07T02:09:56.229966+00:00
+-- url     : https://prove2.me/theorems/277e70e7-9fc5-5cce-bda8-30357ac44ad8
+-- title:
+--   T: local stabilizer haar right invariant
+-- statement:
+--   The T construction uses the local stabilizer haar right invariant property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LocalStabilizerHaarRightInvariantStatement.lean#L12-L16
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LocalStabilizerHaarRightInvariantStatement.lean#L12-L16
+
+import Mathlib
+import Definitions.hex_c7.hex_e0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalStabilizerHaarRightInvariant
+import Mathlib
+import Definitions.hex_c7.hex_07.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConeEvFun
+import Definitions.hex_17.hex_07.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbsPowApply
+import Definitions.hex_bb.hex_9f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalStabilizerHaarRightInvariantStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped TensorProduct NNReal Matrix
+open NumberField IsDedekindDomain MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.ThK GlobalTheory.ThK.LemF
+open GlobalTheory.Doubling (absE)
+open GlobalTheory.ThK.LemF.QuotInv
+set_option maxHeartbeats 1000000
+
+theorem GlobalTheory.T.local_stabilizer_haar_right_invariant : ∀ (F E : Type) [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E] (σ : E →ₐ[F] E) (B : Base F E) (b a' : ℕ)
+    (G : Geo σ (b + 2) a') (G₁ : Geo σ b a') (H : Plane E (b + 2) b) (H' : Plane E (b + 2 + a') (b + a')), CfgA B G G₁ H H' →
+    ∀ X om om' om₁ om₁', IsTriple B G X om om' → IsTriple B G₁ X om₁ om₁' → ∀ (v : Pl F),
+    ∀ μ : Measure (stabAt σ G.V (evFin F v) H.x), μ.IsHaarMeasure → μ.IsMulRightInvariant := by sorry

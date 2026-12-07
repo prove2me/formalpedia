@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_4b.Thm_GlobalTheory_UnipSpClosed_isClosed_carrierSet
 -- name    : GlobalTheory.UnipSpClosed.isClosed_carrierSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:25.801761+00:00
 -- url     : https://prove2.me/theorems/804b8f46-09b9-5c91-bbd8-14497059b6ae

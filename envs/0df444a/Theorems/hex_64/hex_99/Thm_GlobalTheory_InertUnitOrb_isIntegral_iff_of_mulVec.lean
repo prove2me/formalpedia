@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_99.Thm_GlobalTheory_InertUnitOrb_isIntegral_iff_of_mulVec
 -- name    : GlobalTheory.InertUnitOrb.isIntegral_iff_of_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:48.521609+00:00
 -- url     : https://prove2.me/theorems/64994c76-45e3-56af-b2f9-5a6d6931cb2c

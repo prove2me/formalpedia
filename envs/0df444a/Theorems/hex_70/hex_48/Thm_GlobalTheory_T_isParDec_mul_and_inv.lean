@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_48.Thm_GlobalTheory_T_isParDec_mul_and_inv
 -- name    : GlobalTheory.T.isParDec_mul_and_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:47:00.864632+00:00
 -- url     : https://prove2.me/theorems/704808db-2e07-5bd9-9b3f-6d468d549922

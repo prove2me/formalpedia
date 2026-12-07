@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_09.Thm_GlobalTheory_FinZeta_AbsConv_transport
 -- name    : GlobalTheory.FinZeta.AbsConv.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:32.740797+00:00
 -- url     : https://prove2.me/theorems/4009ff00-87d7-5e3d-baad-5cbcd1478aae

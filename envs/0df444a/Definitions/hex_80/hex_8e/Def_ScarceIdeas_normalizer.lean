@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_8e.Def_ScarceIdeas_normalizer
 -- name    : ScarceIdeas_normalizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:07.55977+00:00
 -- url     : https://prove2.me/theorems/808ea9b2-6375-4fa9-926a-ef5ee6280cc3
 -- title:

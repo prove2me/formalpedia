@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_64.Def_BeatingGV42_zeta
 -- name    : BeatingGV42_zeta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:58.455655+00:00
 -- url     : https://prove2.me/theorems/f16486a0-f95a-4e96-9ecc-703a1f5b704a
 -- title:

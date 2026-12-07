@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_cd.Thm_P2M_RH_GlobalTheory_LocRatPt_norm_eq_one_of_root_3749dcd3e63eedd4
 -- name    : P2M_RH_GlobalTheory_LocRatPt_norm_eq_one_of_root_3749dcd3e63eedd4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:42.651334+00:00
 -- url     : https://prove2.me/theorems/9ecdc4be-69b2-53e9-a0b3-aab2ca1c9947

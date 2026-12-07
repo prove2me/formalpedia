@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_26.Def_MeanBudgetXC_pairProb
 -- name    : MeanBudgetXC_pairProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:20.110946+00:00
 -- url     : https://prove2.me/theorems/9226020f-5d4c-489e-a4ac-d1129ce3d047
 -- title:

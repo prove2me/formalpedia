@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_69.Def_HWMaskLeak_maskSumDistBin
 -- name    : HWMaskLeak_maskSumDistBin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:17.264459+00:00
 -- url     : https://prove2.me/theorems/3b697bbe-7fdc-42eb-93ee-a4d40c2e0581
 -- title:

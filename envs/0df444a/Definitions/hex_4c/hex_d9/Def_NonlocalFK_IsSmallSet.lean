@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_d9.Def_NonlocalFK_IsSmallSet
 -- name    : NonlocalFK_IsSmallSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:41:44.619988+00:00
 -- url     : https://prove2.me/theorems/4cd9db96-e681-42ef-994f-fac49d4137cc
 -- title:

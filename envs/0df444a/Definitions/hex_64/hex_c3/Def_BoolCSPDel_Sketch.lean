@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_c3.Def_BoolCSPDel_Sketch
 -- name    : BoolCSPDel_Sketch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:46.43077+00:00
 -- url     : https://prove2.me/theorems/64c38765-9cfe-4adf-bb25-eaf16fcc8425
 -- title:

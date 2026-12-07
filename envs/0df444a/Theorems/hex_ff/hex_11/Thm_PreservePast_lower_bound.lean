@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_11.Thm_PreservePast_lower_bound
 -- name    : PreservePast.lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:42:46.213881+00:00
 -- url     : https://prove2.me/theorems/ff11c02c-9479-4c21-89b8-de1567929a64
 -- title:

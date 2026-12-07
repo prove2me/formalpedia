@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_0d.Thm_GlobalTheory_T_exists_etaleBasis_modPow
 -- name    : GlobalTheory.T.exists_etaleBasis_modPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:32:47.921931+00:00
 -- url     : https://prove2.me/theorems/2d0d8dec-49e1-46c2-bbe2-d0c52afa74db

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_4b.Thm_ZOGlobalLB_lemma_E_5
 -- name    : ZOGlobalLB.lemma_E_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:47:56.431086+00:00
 -- url     : https://prove2.me/theorems/f74b1d0c-3d23-44f0-bd96-92b69c0e809f
 -- title:

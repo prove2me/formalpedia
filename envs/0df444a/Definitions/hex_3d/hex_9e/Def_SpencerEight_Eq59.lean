@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_9e.Def_SpencerEight_Eq59
 -- name    : SpencerEight_Eq59
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:49.197443+00:00
 -- url     : https://prove2.me/theorems/3d9e0f99-7d79-4b46-aef1-cd93075245fb
 -- title:

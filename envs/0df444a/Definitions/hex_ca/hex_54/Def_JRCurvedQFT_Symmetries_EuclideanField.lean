@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_54.Def_JRCurvedQFT_Symmetries_EuclideanField
 -- name    : JRCurvedQFT_Symmetries_EuclideanField
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:47.922456+00:00
 -- url     : https://prove2.me/theorems/ca546438-4407-4559-af76-39e853b8dad0
 -- title:

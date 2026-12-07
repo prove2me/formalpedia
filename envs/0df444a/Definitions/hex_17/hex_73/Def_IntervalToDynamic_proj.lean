@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_73.Def_IntervalToDynamic_proj
 -- name    : IntervalToDynamic_proj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:53.4208+00:00
 -- url     : https://prove2.me/theorems/1773e3ae-486b-45ba-80b5-0de29f5c626c
 -- title:

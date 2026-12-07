@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_3c.Def_RandLatEnum_chainCount
 -- name    : RandLatEnum_chainCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:02.033302+00:00
 -- url     : https://prove2.me/theorems/a83c1398-f536-442a-ae98-2a3a84edf83c
 -- title:

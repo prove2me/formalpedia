@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_5c.Def_RealAPSP_Problems
 -- name    : RealAPSP_Problems
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:08.1835+00:00
 -- url     : https://prove2.me/theorems/6b5c6178-1647-4f86-9e90-9706dd015ca9
 -- title:

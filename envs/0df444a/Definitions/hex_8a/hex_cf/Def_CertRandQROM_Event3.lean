@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_cf.Def_CertRandQROM_Event3
 -- name    : CertRandQROM_Event3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:33:07.055999+00:00
 -- url     : https://prove2.me/theorems/8acf804d-0931-4a72-b883-6de14931ce7b
 -- title:

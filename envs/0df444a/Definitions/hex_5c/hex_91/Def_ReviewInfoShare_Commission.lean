@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_91.Def_ReviewInfoShare_Commission
 -- name    : ReviewInfoShare_Commission
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:39:23.771345+00:00
 -- url     : https://prove2.me/theorems/5c91cfed-1980-44ca-91ef-1dd7fa5ff7c0
 -- title:

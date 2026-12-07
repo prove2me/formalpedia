@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_5a.Thm_GlobalTheory_FinFibre_main
 -- name    : GlobalTheory.FinFibre.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:33:32.087156+00:00
 -- url     : https://prove2.me/theorems/5f5ae055-cd1f-5091-985d-e400b1de1624

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_7e.Thm_SteinerCutDominants_facetInducing_iff_definesFacet
 -- name    : SteinerCutDominants.facetInducing_iff_definesFacet
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:17.510988+00:00
 -- url     : https://prove2.me/theorems/507e5e5c-dd24-4cb3-b787-7393a9c18e52
 -- title:

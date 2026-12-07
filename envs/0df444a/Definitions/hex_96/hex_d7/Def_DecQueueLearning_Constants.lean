@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_d7.Def_DecQueueLearning_Constants
 -- name    : DecQueueLearning_Constants
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:39:33.792787+00:00
 -- url     : https://prove2.me/theorems/96d78167-d9cb-4ce8-865d-ef9d5f976307
 -- title:

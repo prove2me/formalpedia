@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_5e.Def_ZeroOneExpansion_IsPolytope
 -- name    : ZeroOneExpansion_IsPolytope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:09.689205+00:00
 -- url     : https://prove2.me/theorems/cf5efed3-0707-4361-a610-c3068bfa6f0a
 -- title:

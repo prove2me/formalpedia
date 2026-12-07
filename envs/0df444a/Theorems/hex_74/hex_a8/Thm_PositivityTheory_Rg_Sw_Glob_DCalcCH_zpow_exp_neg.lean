@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_a8.Thm_PositivityTheory_Rg_Sw_Glob_DCalcCH_zpow_exp_neg
 -- name    : PositivityTheory.Rg.Sw.Glob.DCalcCH.zpow_exp_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:03.993043+00:00
 -- url     : https://prove2.me/theorems/74a8895d-5c1b-5cf3-b1d3-a955a83f832b

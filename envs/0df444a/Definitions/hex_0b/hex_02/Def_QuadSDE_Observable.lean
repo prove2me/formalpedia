@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_02.Def_QuadSDE_Observable
 -- name    : QuadSDE_Observable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:18.443602+00:00
 -- url     : https://prove2.me/theorems/0b02882c-053a-4130-867a-ef743060c48d
 -- title:

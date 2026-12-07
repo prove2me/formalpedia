@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_6a.Def_BauerleRiederMDP_LQ_Supplement_TradeExec_IMcx
 -- name    : BauerleRiederMDP_LQ_Supplement_TradeExec_IMcx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:38:26.917255+00:00
 -- url     : https://prove2.me/theorems/ea6a221a-b320-4be2-8aa2-618b17efd89a
 -- title:

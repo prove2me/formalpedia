@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_13.Thm_SelfSelReg_lemma_5_9
 -- name    : SelfSelReg.lemma_5_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:48:27.912057+00:00
 -- url     : https://prove2.me/theorems/7513b410-8fd3-4435-9292-4950679d20d7
 -- title:

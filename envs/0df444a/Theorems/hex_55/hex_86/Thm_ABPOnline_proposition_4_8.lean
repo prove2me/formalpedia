@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_86.Thm_ABPOnline_proposition_4_8
 -- name    : ABPOnline.proposition_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:48.136847+00:00
 -- url     : https://prove2.me/theorems/558657e4-49fd-4339-aab2-d64f167dd453
 -- title:

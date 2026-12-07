@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_89.Thm_GlobalTheory_WeilAtPlaceSrc_weilDatum_src_inert
 -- name    : GlobalTheory.WeilAtPlaceSrc.weilDatum_src_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:37.408004+00:00
 -- url     : https://prove2.me/theorems/89898736-da22-5269-b655-13178f403a57

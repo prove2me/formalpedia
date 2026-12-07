@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_8f.Thm_GlobalTheory_StabNormal_incV_dot
 -- name    : GlobalTheory.StabNormal.incV_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:15:57.704858+00:00
 -- url     : https://prove2.me/theorems/a58f2a93-fed8-5d2a-bdb2-42808a5970be

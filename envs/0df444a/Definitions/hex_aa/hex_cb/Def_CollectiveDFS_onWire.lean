@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_cb.Def_CollectiveDFS_onWire
 -- name    : CollectiveDFS_onWire
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:01:19.803982+00:00
 -- url     : https://prove2.me/theorems/aacb7b1c-456c-4205-bab8-e9cb1dc8a936
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_21.Def_LinearZeroSumMG_IsPolicy
 -- name    : LinearZeroSumMG_IsPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:13.799003+00:00
 -- url     : https://prove2.me/theorems/7421d135-b707-434e-8b07-4c04ccc0e377
 -- title:

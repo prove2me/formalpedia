@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_ca.Thm_ROGCones_theorem_4
 -- name    : ROGCones.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:49.383537+00:00
 -- url     : https://prove2.me/theorems/57ca9697-d426-4a94-95a1-f9c6ad25eabb
 -- title:

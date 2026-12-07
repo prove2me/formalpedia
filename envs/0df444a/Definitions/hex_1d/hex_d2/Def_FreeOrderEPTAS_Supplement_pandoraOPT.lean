@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_d2.Def_FreeOrderEPTAS_Supplement_pandoraOPT
 -- name    : FreeOrderEPTAS_Supplement_pandoraOPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:36:41.732772+00:00
 -- url     : https://prove2.me/theorems/1dd26198-aacf-524d-865c-b0ee3b155e2a
 -- title:

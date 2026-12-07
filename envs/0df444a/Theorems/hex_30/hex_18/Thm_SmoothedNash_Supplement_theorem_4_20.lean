@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_18.Thm_SmoothedNash_Supplement_theorem_4_20
 -- name    : SmoothedNash.Supplement.theorem_4_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:12:09.583995+00:00
 -- url     : https://prove2.me/theorems/30189285-2986-447b-84eb-0164d539c7c4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_0d.Thm_TangleStructTree_lemma_3_3
 -- name    : TangleStructTree.lemma_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:55:26.162208+00:00
 -- url     : https://prove2.me/theorems/dd0da5b7-baa9-41af-8274-33975fa7995d
 -- title:

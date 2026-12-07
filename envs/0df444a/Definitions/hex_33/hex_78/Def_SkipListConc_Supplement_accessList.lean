@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_78.Def_SkipListConc_Supplement_accessList
 -- name    : SkipListConc_Supplement_accessList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:57:09.417441+00:00
 -- url     : https://prove2.me/theorems/3378db67-d0f4-484f-9c23-7e677cc35079
 -- title:

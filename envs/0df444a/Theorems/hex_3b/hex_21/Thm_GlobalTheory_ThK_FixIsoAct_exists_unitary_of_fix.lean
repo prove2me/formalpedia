@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_21.Thm_GlobalTheory_ThK_FixIsoAct_exists_unitary_of_fix
 -- name    : GlobalTheory.ThK.FixIsoAct.exists_unitary_of_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:19:07.472878+00:00
 -- url     : https://prove2.me/theorems/3b214e82-81bf-5e19-b1f1-027540b62f22

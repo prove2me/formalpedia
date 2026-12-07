@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_0e.Def_QueryDepthMIS_sOcc
 -- name    : QueryDepthMIS_sOcc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:28:31.152162+00:00
 -- url     : https://prove2.me/theorems/170e0dce-0757-433a-8d0f-e8276ac1956a
 -- title:

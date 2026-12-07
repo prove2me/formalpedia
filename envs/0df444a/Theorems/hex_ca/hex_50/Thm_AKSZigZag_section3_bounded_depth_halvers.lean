@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_50.Thm_AKSZigZag_section3_bounded_depth_halvers
 -- name    : AKSZigZag.section3_bounded_depth_halvers
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:38.469302+00:00
 -- url     : https://prove2.me/theorems/ca5014c4-7975-44d4-99a7-0d5160686d07
 -- title:

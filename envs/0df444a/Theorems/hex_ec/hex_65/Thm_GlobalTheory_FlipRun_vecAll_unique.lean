@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_65.Thm_GlobalTheory_FlipRun_vecAll_unique
 -- name    : GlobalTheory.FlipRun.vecAll_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:40.639163+00:00
 -- url     : https://prove2.me/theorems/ec65c0ff-8119-5528-b64e-cfb3ed31b7ad

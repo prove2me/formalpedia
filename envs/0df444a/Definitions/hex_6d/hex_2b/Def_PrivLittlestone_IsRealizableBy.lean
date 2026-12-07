@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_2b.Def_PrivLittlestone_IsRealizableBy
 -- name    : PrivLittlestone_IsRealizableBy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:47.362031+00:00
 -- url     : https://prove2.me/theorems/6d2be6b7-aa83-4973-ad4d-48fbb8b94c6d
 -- title:

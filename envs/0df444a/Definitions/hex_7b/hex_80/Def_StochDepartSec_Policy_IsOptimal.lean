@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_80.Def_StochDepartSec_Policy_IsOptimal
 -- name    : StochDepartSec_Policy_IsOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:36.272499+00:00
 -- url     : https://prove2.me/theorems/7b804d3b-8714-4ff5-8e91-d332f095a680
 -- title:

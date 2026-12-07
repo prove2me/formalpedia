@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_5d.Thm_GlobalTheory_T_exists_good_frame_realisation
 -- name    : GlobalTheory.T.exists_good_frame_realisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:43.283027+00:00
 -- url     : https://prove2.me/theorems/665d1f90-b3e9-53a9-88d0-0b0e6e5c5c13

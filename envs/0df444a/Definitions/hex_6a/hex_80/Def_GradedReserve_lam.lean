@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_80.Def_GradedReserve_lam
 -- name    : GradedReserve_lam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:33:30.158058+00:00
 -- url     : https://prove2.me/theorems/6a80d15d-7443-49be-a84d-e67d5460b395
 -- title:

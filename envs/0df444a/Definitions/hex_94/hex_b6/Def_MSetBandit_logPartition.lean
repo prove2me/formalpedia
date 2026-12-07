@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_b6.Def_MSetBandit_logPartition
 -- name    : MSetBandit_logPartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:43.917802+00:00
 -- url     : https://prove2.me/theorems/94b6fbf2-f7de-4b5f-af7f-d0a4914fe74f
 -- title:

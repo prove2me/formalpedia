@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_28.Def_CEPolytopeHard_nnorm
 -- name    : CEPolytopeHard_nnorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:24.960005+00:00
 -- url     : https://prove2.me/theorems/23284d5c-edc5-4f8c-90cc-58e4f31a7560
 -- title:

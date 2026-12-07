@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_84.Def_ElimAgree_Supplement_CellMass
 -- name    : ElimAgree_Supplement_CellMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:35:16.902124+00:00
 -- url     : https://prove2.me/theorems/2c84820f-eb85-46c8-9923-1470023b71f8
 -- title:

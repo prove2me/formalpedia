@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_27.Thm_MaskingHardness_theorem_3_3
 -- name    : MaskingHardness.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:50:21.828359+00:00
 -- url     : https://prove2.me/theorems/1b279bb0-4f2f-43b1-9937-3dc56fc1b8a4
 -- title:

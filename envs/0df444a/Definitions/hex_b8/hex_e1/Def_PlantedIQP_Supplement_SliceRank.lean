@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_e1.Def_PlantedIQP_Supplement_SliceRank
 -- name    : PlantedIQP_Supplement_SliceRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:01:59.509594+00:00
 -- url     : https://prove2.me/theorems/b8e18d29-3210-4a9a-939e-b51332205dd5
 -- title:

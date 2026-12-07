@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_4f.Def_MantriCVQ_patch
 -- name    : MantriCVQ_patch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:15.201629+00:00
 -- url     : https://prove2.me/theorems/f24f68c4-bb6b-47eb-bc6d-90e7001ac2b2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_0d.Def_GaussDiffSVP_diagM
 -- name    : GaussDiffSVP_diagM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:51.920213+00:00
 -- url     : https://prove2.me/theorems/420d15df-8c1c-48e1-87df-a3440822b83e
 -- title:

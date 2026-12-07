@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_18.Thm_GlobalTheory_KerExpCrys_finite_Ks
 -- name    : GlobalTheory.KerExpCrys.finite_Ks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:30.242483+00:00
 -- url     : https://prove2.me/theorems/b8184a18-bba7-5145-be06-811d1c719ab8

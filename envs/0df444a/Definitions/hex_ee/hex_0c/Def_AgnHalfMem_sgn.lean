@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_0c.Def_AgnHalfMem_sgn
 -- name    : AgnHalfMem_sgn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:10:37.633251+00:00
 -- url     : https://prove2.me/theorems/ee0c1908-b34f-42b4-8409-fcba8e10bfb6
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_c8.Thm_GlobalTheory_T_localSelfDualMeasures_fibreFamily_exist
 -- name    : GlobalTheory.T.localSelfDualMeasures_fibreFamily_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:02.335203+00:00
 -- url     : https://prove2.me/theorems/4bc86987-22f1-5f7b-84db-d522bcd4313e

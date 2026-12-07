@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_6f.Thm_MonoTestDAG_fischer_tester
 -- name    : MonoTestDAG.fischer_tester
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:10:50.920966+00:00
 -- url     : https://prove2.me/theorems/d26f9c4e-87de-49c2-a3cd-5761d2b77f2e
 -- title:

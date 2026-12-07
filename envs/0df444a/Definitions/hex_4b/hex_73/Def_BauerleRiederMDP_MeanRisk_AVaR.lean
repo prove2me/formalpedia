@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_73.Def_BauerleRiederMDP_MeanRisk_AVaR
 -- name    : BauerleRiederMDP_MeanRisk_AVaR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:27:20.660784+00:00
 -- url     : https://prove2.me/theorems/4b73c072-f5f8-4014-848a-ebde21e8c1fc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_f7.Def_FASTournament_IsSingletonOrTriangle
 -- name    : FASTournament_IsSingletonOrTriangle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:52.886428+00:00
 -- url     : https://prove2.me/theorems/bdf75b1f-c722-466c-bee5-b4b956b4f4af
 -- title:

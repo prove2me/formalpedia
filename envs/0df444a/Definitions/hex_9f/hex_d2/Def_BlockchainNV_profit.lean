@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_d2.Def_BlockchainNV_profit
 -- name    : BlockchainNV_profit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:40:36.803994+00:00
 -- url     : https://prove2.me/theorems/9fd2589a-9ee0-41b0-96cf-cc169b3df312
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_ab.Def_PrivPCP_Supplement_ZOSInstance
 -- name    : PrivPCP_Supplement_ZOSInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:56:24.703177+00:00
 -- url     : https://prove2.me/theorems/18abffe6-c506-4ec2-bb5d-c2bdd3d56c29
 -- title:

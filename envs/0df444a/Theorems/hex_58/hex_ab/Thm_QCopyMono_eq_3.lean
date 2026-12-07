@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_ab.Thm_QCopyMono_eq_3
 -- name    : QCopyMono.eq_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:01.779679+00:00
 -- url     : https://prove2.me/theorems/58aba393-e703-4b89-b18e-b2b7a0c992c2
 -- title:

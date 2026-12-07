@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_82.Thm_ImpatientQPTAS_reduction
 -- name    : ImpatientQPTAS.reduction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:56.259199+00:00
 -- url     : https://prove2.me/theorems/2382145b-5a6a-424a-b8f6-b663a9452e57
 -- title:

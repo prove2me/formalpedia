@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_b9.Def_BauerleRiederMDP_NoArbitrage_FinancialMarket_price
 -- name    : BauerleRiederMDP_NoArbitrage_FinancialMarket_price
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:30.960573+00:00
 -- url     : https://prove2.me/theorems/2db91e43-561c-4ece-8db1-de0c651db4f1
 -- title:

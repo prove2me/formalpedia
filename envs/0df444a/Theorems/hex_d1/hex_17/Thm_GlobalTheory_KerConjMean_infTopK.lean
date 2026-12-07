@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_17.Thm_GlobalTheory_KerConjMean_infTopK
 -- name    : GlobalTheory.KerConjMean.infTopK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:05:19.289493+00:00
 -- url     : https://prove2.me/theorems/d1177f15-f10d-5fac-8047-3a9ba6601f32

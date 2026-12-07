@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_69.Def_MNLStability_IsLaw
 -- name    : MNLStability_IsLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:18.424704+00:00
 -- url     : https://prove2.me/theorems/1b69d1c8-05c0-4ead-bd21-4b95579196ae
 -- title:

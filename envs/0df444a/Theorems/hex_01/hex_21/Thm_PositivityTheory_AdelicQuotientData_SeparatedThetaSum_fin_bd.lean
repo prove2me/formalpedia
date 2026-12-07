@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_21.Thm_PositivityTheory_AdelicQuotientData_SeparatedThetaSum_fin_bd
 -- name    : PositivityTheory.AdelicQuotientData.SeparatedThetaSum.fin_bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:13.79559+00:00
 -- url     : https://prove2.me/theorems/012177d7-6766-5262-a825-d97406a28da3

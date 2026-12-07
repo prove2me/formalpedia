@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_8e.Def_GMRDiversity_Supplement_Policy
 -- name    : GMRDiversity_Supplement_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:07:47.041884+00:00
 -- url     : https://prove2.me/theorems/6f8ee396-325e-4369-a9bd-5c39d957ee0d
 -- title:

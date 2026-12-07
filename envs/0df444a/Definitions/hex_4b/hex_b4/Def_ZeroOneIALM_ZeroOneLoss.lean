@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_b4.Def_ZeroOneIALM_ZeroOneLoss
 -- name    : ZeroOneIALM_ZeroOneLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:41.245592+00:00
 -- url     : https://prove2.me/theorems/4bb46ce4-0600-4f32-a529-f67efdc490cf
 -- title:

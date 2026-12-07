@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_bc.Thm_UpperTheory_V_Ws_H5_chi_twD
 -- name    : UpperTheory.V.Ws.H5.chi_twD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:17.440691+00:00
 -- url     : https://prove2.me/theorems/56bcd299-302e-546b-812d-4a5483af19b0

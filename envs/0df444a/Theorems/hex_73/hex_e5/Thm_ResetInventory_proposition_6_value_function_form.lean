@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_e5.Thm_ResetInventory_proposition_6_value_function_form
 -- name    : ResetInventory.proposition_6_value_function_form
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:48.128984+00:00
 -- url     : https://prove2.me/theorems/73e5de21-5a3e-4487-8c75-6e051665205e
 -- title:

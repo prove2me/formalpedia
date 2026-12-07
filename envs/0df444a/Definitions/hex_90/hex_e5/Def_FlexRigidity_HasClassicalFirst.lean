@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_e5.Def_FlexRigidity_HasClassicalFirst
 -- name    : FlexRigidity_HasClassicalFirst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:10.245279+00:00
 -- url     : https://prove2.me/theorems/90e590f3-1e86-4b56-a341-e985920c3699
 -- title:

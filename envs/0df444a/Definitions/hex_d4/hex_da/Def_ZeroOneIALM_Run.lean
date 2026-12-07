@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_da.Def_ZeroOneIALM_Run
 -- name    : ZeroOneIALM_Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:30:09.051868+00:00
 -- url     : https://prove2.me/theorems/d4da557c-1d90-4007-9338-239fb187097a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_66.Def_MemQueryFeas_IsNoiseAddition
 -- name    : MemQueryFeas_IsNoiseAddition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:37:18.250194+00:00
 -- url     : https://prove2.me/theorems/776692cb-aa69-4cf6-9cde-b5db4063c1ff
 -- title:

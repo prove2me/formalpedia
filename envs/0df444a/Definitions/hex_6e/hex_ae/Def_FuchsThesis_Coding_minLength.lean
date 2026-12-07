@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_ae.Def_FuchsThesis_Coding_minLength
 -- name    : FuchsThesis_Coding_minLength
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:37.897818+00:00
 -- url     : https://prove2.me/theorems/6eaec26b-8b3c-4178-9285-6fe43a495c18
 -- title:

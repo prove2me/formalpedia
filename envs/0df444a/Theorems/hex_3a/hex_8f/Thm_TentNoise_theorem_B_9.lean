@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_8f.Thm_TentNoise_theorem_B_9
 -- name    : TentNoise.theorem_B_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:45:24.102379+00:00
 -- url     : https://prove2.me/theorems/3a8f3319-d692-4e8d-bab8-bad92599f70b
 -- title:

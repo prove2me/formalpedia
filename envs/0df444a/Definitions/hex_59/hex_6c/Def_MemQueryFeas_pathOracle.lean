@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_6c.Def_MemQueryFeas_pathOracle
 -- name    : MemQueryFeas_pathOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:36:37.224209+00:00
 -- url     : https://prove2.me/theorems/596c17a7-05dc-4e91-a61b-38359be5ef26
 -- title:

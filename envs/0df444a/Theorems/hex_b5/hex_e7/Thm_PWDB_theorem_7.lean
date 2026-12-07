@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_e7.Thm_PWDB_theorem_7
 -- name    : PWDB.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:39:12.682335+00:00
 -- url     : https://prove2.me/theorems/b5e7b0e1-5418-4674-8660-89c14330c042
 -- title:

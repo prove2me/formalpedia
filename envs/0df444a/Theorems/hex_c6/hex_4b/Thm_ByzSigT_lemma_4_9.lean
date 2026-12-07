@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_4b.Thm_ByzSigT_lemma_4_9
 -- name    : ByzSigT.lemma_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:59:45.562467+00:00
 -- url     : https://prove2.me/theorems/c64b2f24-44a8-495d-a533-a8422529e85a
 -- title:

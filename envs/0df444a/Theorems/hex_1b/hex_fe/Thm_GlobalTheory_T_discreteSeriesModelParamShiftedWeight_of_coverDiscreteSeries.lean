@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_fe.Thm_GlobalTheory_T_discreteSeriesModelParamShiftedWeight_of_coverDiscreteSeries
 -- name    : GlobalTheory.T.discreteSeriesModelParamShiftedWeight_of_coverDiscreteSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:13.785377+00:00
 -- url     : https://prove2.me/theorems/1bfea6c7-5b92-5797-ad50-c39e5135b43b

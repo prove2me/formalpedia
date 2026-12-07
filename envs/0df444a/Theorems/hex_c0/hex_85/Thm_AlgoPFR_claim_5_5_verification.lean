@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_85.Thm_AlgoPFR_claim_5_5_verification
 -- name    : AlgoPFR.claim_5_5_verification
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:05.457326+00:00
 -- url     : https://prove2.me/theorems/c085323c-e45a-4448-8b2b-0552cfa55e26
 -- title:

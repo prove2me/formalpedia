@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_d5.Thm_PositivityTheory_Rg_Sw_Glob_dBoundPQ
 -- name    : PositivityTheory.Rg.Sw.Glob.dBoundPQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:45:53.132482+00:00
 -- url     : https://prove2.me/theorems/2cd586f2-ace6-541a-94bd-37a62f6065aa

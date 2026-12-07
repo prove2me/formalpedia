@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_60.Def_CondGeoVerif_liftEnvelope
 -- name    : CondGeoVerif_liftEnvelope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:25:36.693173+00:00
 -- url     : https://prove2.me/theorems/23609d57-afc3-45c2-98e2-c33f09d6f6c5
 -- title:

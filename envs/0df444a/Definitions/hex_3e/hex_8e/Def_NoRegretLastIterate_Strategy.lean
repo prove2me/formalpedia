@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_8e.Def_NoRegretLastIterate_Strategy
 -- name    : NoRegretLastIterate_Strategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:08.875999+00:00
 -- url     : https://prove2.me/theorems/3e8e454d-cc64-4682-a780-74bfd9560117
 -- title:

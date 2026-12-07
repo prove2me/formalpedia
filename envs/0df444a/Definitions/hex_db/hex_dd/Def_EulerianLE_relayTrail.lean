@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_dd.Def_EulerianLE_relayTrail
 -- name    : EulerianLE_relayTrail
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:01:13.439727+00:00
 -- url     : https://prove2.me/theorems/dbdd2089-20cb-4bcb-a3f6-05823d14aa64
 -- title:

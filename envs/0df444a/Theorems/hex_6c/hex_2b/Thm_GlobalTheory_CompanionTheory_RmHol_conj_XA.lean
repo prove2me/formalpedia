@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_2b.Thm_GlobalTheory_CompanionTheory_RmHol_conj_XA
 -- name    : GlobalTheory.CompanionTheory.RmHol.conj_XA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:16.305605+00:00
 -- url     : https://prove2.me/theorems/6c2bf790-4841-5ec9-a602-72c65f176a98

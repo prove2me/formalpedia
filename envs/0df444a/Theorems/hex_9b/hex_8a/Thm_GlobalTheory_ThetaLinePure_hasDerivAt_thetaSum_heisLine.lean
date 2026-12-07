@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_8a.Thm_GlobalTheory_ThetaLinePure_hasDerivAt_thetaSum_heisLine
 -- name    : GlobalTheory.ThetaLinePure.hasDerivAt_thetaSum_heisLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:17:23.438562+00:00
 -- url     : https://prove2.me/theorems/9b8ab625-7e5f-53b6-8d0f-c294dd329394

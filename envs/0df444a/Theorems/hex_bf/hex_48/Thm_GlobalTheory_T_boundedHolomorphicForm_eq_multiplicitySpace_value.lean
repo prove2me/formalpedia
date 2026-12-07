@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_48.Thm_GlobalTheory_T_boundedHolomorphicForm_eq_multiplicitySpace_value
 -- name    : GlobalTheory.T.boundedHolomorphicForm_eq_multiplicitySpace_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:54:21.589408+00:00
 -- url     : https://prove2.me/theorems/bf488de9-587e-52ec-8d37-ab6a99d0f615

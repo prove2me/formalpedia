@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_32.Thm_GlobalTheory_TwoPlanes_gram_apply
 -- name    : GlobalTheory.TwoPlanes.gram_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:32.81949+00:00
 -- url     : https://prove2.me/theorems/8f32914d-99df-5425-aa2a-e9a7bec2a5d9

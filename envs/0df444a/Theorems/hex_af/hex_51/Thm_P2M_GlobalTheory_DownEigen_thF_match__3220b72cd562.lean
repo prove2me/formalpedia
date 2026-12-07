@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_51.Thm_P2M_GlobalTheory_DownEigen_thF_match__3220b72cd562
 -- name    : P2M_GlobalTheory_DownEigen_thF_match__3220b72cd562
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:26:07.609458+00:00
 -- url     : https://prove2.me/theorems/af51b316-5db7-54ca-99e5-b5461b333a5c

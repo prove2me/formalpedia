@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_5b.Def_MonDepMW_rType
 -- name    : MonDepMW_rType
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:33.449004+00:00
 -- url     : https://prove2.me/theorems/9b5b4818-50aa-46b8-b4e7-3a3fb715a9c5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_00.Def_GyoriLovasz_kappa
 -- name    : GyoriLovasz_kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:50:12.17403+00:00
 -- url     : https://prove2.me/theorems/b5007fa9-3b9e-4a46-9bdd-36a06f09b081
 -- title:

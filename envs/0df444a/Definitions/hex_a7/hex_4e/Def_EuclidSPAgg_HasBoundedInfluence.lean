@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_4e.Def_EuclidSPAgg_HasBoundedInfluence
 -- name    : EuclidSPAgg_HasBoundedInfluence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:28.592904+00:00
 -- url     : https://prove2.me/theorems/a74ede5a-b14e-4835-9fa9-a54e6b0bb3c2
 -- title:

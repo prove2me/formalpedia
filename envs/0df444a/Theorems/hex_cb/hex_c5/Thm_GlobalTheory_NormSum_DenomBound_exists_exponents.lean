@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_c5.Thm_GlobalTheory_NormSum_DenomBound_exists_exponents
 -- name    : GlobalTheory.NormSum.DenomBound.exists_exponents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:47:30.283154+00:00
 -- url     : https://prove2.me/theorems/cbc5a950-dd8c-55a1-881e-e8154894f359

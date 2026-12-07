@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_dd.Thm_GlobalTheory_BSP_seed_gal_periods
 -- name    : GlobalTheory.BSP.seed_gal_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:56:24.029818+00:00
 -- url     : https://prove2.me/theorems/30dd16df-f199-5d01-a7d0-e997920b0e5a

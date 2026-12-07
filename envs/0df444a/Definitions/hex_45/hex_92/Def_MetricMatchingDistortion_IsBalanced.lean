@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_92.Def_MetricMatchingDistortion_IsBalanced
 -- name    : MetricMatchingDistortion_IsBalanced
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:40.699588+00:00
 -- url     : https://prove2.me/theorems/4592917c-9986-46c2-8de6-746187bb711a
 -- title:

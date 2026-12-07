@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_65.Def_MultiServerAppt_alphaInit
 -- name    : MultiServerAppt_alphaInit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:02.84707+00:00
 -- url     : https://prove2.me/theorems/fc65bbdd-84be-47fa-bd33-a88f75c8d1d5
 -- title:

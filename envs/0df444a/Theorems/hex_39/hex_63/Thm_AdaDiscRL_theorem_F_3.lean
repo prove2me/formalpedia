@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_63.Thm_AdaDiscRL_theorem_F_3
 -- name    : AdaDiscRL.theorem_F_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:31:01.454001+00:00
 -- url     : https://prove2.me/theorems/396369cf-347c-40ba-85d0-081d0c70ac53
 -- title:

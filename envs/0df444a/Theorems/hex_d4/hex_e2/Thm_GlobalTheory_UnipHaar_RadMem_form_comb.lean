@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_e2.Thm_GlobalTheory_UnipHaar_RadMem_form_comb
 -- name    : GlobalTheory.UnipHaar.RadMem.form_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:26.620576+00:00
 -- url     : https://prove2.me/theorems/d4e28877-e26f-5e2e-aced-1d4414cb70ae

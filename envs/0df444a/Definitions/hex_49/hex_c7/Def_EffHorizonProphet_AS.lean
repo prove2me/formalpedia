@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_c7.Def_EffHorizonProphet_AS
 -- name    : EffHorizonProphet_AS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:33.258581+00:00
 -- url     : https://prove2.me/theorems/49c788a6-cd44-4082-a238-b12ba1f200a4
 -- title:

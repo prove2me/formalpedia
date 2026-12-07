@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_aa.Def_FreeOrderEPTAS_IsDependentRounding
 -- name    : FreeOrderEPTAS_IsDependentRounding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:58.279023+00:00
 -- url     : https://prove2.me/theorems/9baa6d9f-f485-45b3-8b15-9d8b46112f5a
 -- title:

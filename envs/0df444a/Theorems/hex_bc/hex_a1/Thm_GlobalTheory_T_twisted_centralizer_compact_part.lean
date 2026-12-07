@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a1.Thm_GlobalTheory_T_twisted_centralizer_compact_part
 -- name    : GlobalTheory.T.twisted_centralizer_compact_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:04.011945+00:00
 -- url     : https://prove2.me/theorems/bca1a2a4-bf11-590f-8f78-fd4eaa93f4f8

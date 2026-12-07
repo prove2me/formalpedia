@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_1e.Def_CloudCostOpt_Omega
 -- name    : CloudCostOpt_Omega
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:01:07.19593+00:00
 -- url     : https://prove2.me/theorems/381eff0e-e8f0-42a4-8180-74fa36aa03d3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_bb.Thm_GlobalTheory_UnipCompact_incV_smul
 -- name    : GlobalTheory.UnipCompact.incV_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:46.86117+00:00
 -- url     : https://prove2.me/theorems/f4bb587d-a0ef-5dc6-aa50-72ef74babb15

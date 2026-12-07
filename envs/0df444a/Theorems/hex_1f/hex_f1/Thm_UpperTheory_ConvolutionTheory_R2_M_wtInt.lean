@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_f1.Thm_UpperTheory_ConvolutionTheory_R2_M_wtInt
 -- name    : UpperTheory.ConvolutionTheory.R2.M.wtInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:23.319487+00:00
 -- url     : https://prove2.me/theorems/1ff143e1-40af-5c02-89b1-216a6405c957

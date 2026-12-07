@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_f7.Thm_TreeEdgeRankPC_Supplement_theorem_4_11
 -- name    : TreeEdgeRankPC.Supplement.theorem_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:10:17.760331+00:00
 -- url     : https://prove2.me/theorems/93f72226-4340-465e-9b9b-e4f2a3b602d4
 -- title:

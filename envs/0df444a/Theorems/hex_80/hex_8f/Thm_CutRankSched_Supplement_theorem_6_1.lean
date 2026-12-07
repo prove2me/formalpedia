@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_8f.Thm_CutRankSched_Supplement_theorem_6_1
 -- name    : CutRankSched.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:53:26.753577+00:00
 -- url     : https://prove2.me/theorems/808f6729-a190-4b92-86ed-2a20f1856187
 -- title:

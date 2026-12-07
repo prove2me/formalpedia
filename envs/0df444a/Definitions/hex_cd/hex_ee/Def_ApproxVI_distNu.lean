@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_ee.Def_ApproxVI_distNu
 -- name    : ApproxVI_distNu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:10.232797+00:00
 -- url     : https://prove2.me/theorems/cdee48f1-9bd1-4126-9b05-346b1a6a7545
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_48.Thm_GlobalTheory_OffPartVac_unrOff_mu_locPl
 -- name    : GlobalTheory.OffPartVac.unrOff_mu_locPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:55:41.393486+00:00
 -- url     : https://prove2.me/theorems/0848d00b-a489-5229-85c9-07cef225f1cd

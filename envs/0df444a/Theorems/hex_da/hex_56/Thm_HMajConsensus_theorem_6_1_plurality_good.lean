@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_56.Thm_HMajConsensus_theorem_6_1_plurality_good
 -- name    : HMajConsensus.theorem_6_1_plurality_good
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:53.404944+00:00
 -- url     : https://prove2.me/theorems/da56c73c-0f68-4c75-afbe-c8412411db98
 -- title:

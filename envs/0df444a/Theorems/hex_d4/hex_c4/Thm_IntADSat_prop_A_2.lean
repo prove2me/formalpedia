@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_c4.Thm_IntADSat_prop_A_2
 -- name    : IntADSat.prop_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:53:11.092917+00:00
 -- url     : https://prove2.me/theorems/d4c42329-1cd3-4479-95fa-eebfb05998ec
 -- title:

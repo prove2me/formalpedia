@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_4b.Thm_GlobalTheory_SchOp_hasTemperateGrowth_ech_affine
 -- name    : GlobalTheory.SchOp.hasTemperateGrowth_ech_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:14:46.780868+00:00
 -- url     : https://prove2.me/theorems/3c4b3823-d374-5f58-93b4-34c6228c8150

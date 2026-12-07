@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_a5.Thm_GlobalTheory_IwEmb_gam_apply
 -- name    : GlobalTheory.IwEmb.gam_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:08:19.011632+00:00
 -- url     : https://prove2.me/theorems/3fa5f8f8-8251-52e3-822b-02f34cfed89a

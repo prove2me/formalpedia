@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_bf.Def_RGGDetect_harmPoly
 -- name    : RGGDetect_harmPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:42.42516+00:00
 -- url     : https://prove2.me/theorems/eabf827b-0994-4a1d-b7f0-080ad3afe697
 -- title:

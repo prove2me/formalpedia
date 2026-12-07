@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_3e.Def_ToricMemory_Lattice
 -- name    : ToricMemory_Lattice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:20:44.107138+00:00
 -- url     : https://prove2.me/theorems/fb3e4256-4ee9-4ae8-b1e7-c570641d3c1c
 -- title:

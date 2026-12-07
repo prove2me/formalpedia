@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_6c.Def_KMSHolder_tube
 -- name    : KMSHolder_tube
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:04.317214+00:00
 -- url     : https://prove2.me/theorems/f36cf3f5-61cb-4654-9445-d5c8d4ff7324
 -- title:

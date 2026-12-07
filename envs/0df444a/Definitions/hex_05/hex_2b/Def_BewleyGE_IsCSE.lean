@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_2b.Def_BewleyGE_IsCSE
 -- name    : BewleyGE_IsCSE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:34:23.714242+00:00
 -- url     : https://prove2.me/theorems/052b885d-2189-485e-9d61-d3c2399ddab4
 -- title:

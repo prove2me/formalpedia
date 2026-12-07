@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_3e.Thm_ProdMixedTomo_corollary_3_3
 -- name    : ProdMixedTomo.corollary_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:19:12.714824+00:00
 -- url     : https://prove2.me/theorems/0a3e9ddf-1d72-4347-b645-45fa7ffe3fcb
 -- title:

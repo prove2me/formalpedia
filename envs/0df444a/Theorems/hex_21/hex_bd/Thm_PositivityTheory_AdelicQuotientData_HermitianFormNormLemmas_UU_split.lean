@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_bd.Thm_PositivityTheory_AdelicQuotientData_HermitianFormNormLemmas_UU_split
 -- name    : PositivityTheory.AdelicQuotientData.HermitianFormNormLemmas.UU_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:01.367802+00:00
 -- url     : https://prove2.me/theorems/21bd79b0-049c-57a9-b57b-34ae935423bd

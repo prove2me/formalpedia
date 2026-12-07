@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_a3.Def_ParallelHAC_HACRun
 -- name    : ParallelHAC_HACRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:26:36.20585+00:00
 -- url     : https://prove2.me/theorems/77a3f8e3-21f7-4235-90d6-be24621cc0b0
 -- title:

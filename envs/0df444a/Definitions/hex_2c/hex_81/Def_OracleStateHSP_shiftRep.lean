@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_81.Def_OracleStateHSP_shiftRep
 -- name    : OracleStateHSP_shiftRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:30:47.577312+00:00
 -- url     : https://prove2.me/theorems/2c81c502-8817-49e9-9f28-de6e39997649
 -- title:

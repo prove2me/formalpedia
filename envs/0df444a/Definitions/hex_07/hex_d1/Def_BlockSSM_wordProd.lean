@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_d1.Def_BlockSSM_wordProd
 -- name    : BlockSSM_wordProd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:18:26.932062+00:00
 -- url     : https://prove2.me/theorems/07d17d6d-8488-4d96-be34-181a7eb38eca
 -- title:

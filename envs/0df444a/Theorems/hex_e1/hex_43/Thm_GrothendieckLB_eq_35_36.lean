@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_43.Thm_GrothendieckLB_eq_35_36
 -- name    : GrothendieckLB.eq_35_36
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:52:15.661072+00:00
 -- url     : https://prove2.me/theorems/e143102f-81ff-47e8-abd3-c9d313fc3b43
 -- title:

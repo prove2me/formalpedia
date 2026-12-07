@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_8a.Thm_ResetInventory_lemma_1_monotone_sum
 -- name    : ResetInventory.lemma_1_monotone_sum
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:43.820978+00:00
 -- url     : https://prove2.me/theorems/a68ac39f-e5d9-4e48-a5c3-52d134b0ecc9
 -- title:

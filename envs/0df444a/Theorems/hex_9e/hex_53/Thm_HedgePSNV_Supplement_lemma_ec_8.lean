@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_53.Thm_HedgePSNV_Supplement_lemma_ec_8
 -- name    : HedgePSNV.Supplement.lemma_ec_8
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:55:18.819487+00:00
 -- url     : https://prove2.me/theorems/9e532fab-ed46-542b-9c62-c0b2833a040b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_2a.Def_BauerleRiederMDP_LQ_CashBalance
 -- name    : BauerleRiederMDP_LQ_CashBalance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:34.356059+00:00
 -- url     : https://prove2.me/theorems/282a661d-47f6-4d23-a42e-e19199d6fce4
 -- title:

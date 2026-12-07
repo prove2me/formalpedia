@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_9e.Def_TradeAgentNV_Assumption1
 -- name    : TradeAgentNV_Assumption1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:29:39.159987+00:00
 -- url     : https://prove2.me/theorems/919e6fe1-b50a-401d-8d76-5b47b65fdc0d
 -- title:

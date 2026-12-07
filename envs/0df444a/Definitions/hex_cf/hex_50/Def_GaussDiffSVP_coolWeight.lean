@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_50.Def_GaussDiffSVP_coolWeight
 -- name    : GaussDiffSVP_coolWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:07.812293+00:00
 -- url     : https://prove2.me/theorems/cf500592-8ecd-41de-8c50-d2df2d6fd93d
 -- title:

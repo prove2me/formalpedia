@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_7b.Thm_GlobalTheory_FSDet_det_fubiniStudy_hess
 -- name    : GlobalTheory.FSDet.det_fubiniStudy_hess
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:05:55.840264+00:00
 -- url     : https://prove2.me/theorems/c07b5a31-5010-5674-b3f8-9e7e9a81d89b

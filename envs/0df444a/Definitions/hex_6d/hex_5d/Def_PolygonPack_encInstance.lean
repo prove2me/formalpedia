@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_5d.Def_PolygonPack_encInstance
 -- name    : PolygonPack_encInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:14.394241+00:00
 -- url     : https://prove2.me/theorems/6d5dc24f-b036-4201-90dc-9ec81ab197b6
 -- title:

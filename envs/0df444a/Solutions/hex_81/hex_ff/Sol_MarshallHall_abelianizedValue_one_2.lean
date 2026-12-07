@@ -1,0 +1,22 @@
+-- Prove2me | solution 2 for MarshallHall.abelianizedValue_one
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-07T10:34:36.319112+00:00
+-- url     : https://prove2.me/submissions/57767cfa-480b-4299-bfd7-6b4e41f5b3c3
+
+import Mathlib.GroupTheory.Coprod.Basic
+import Mathlib.GroupTheory.FreeGroup.GeneratorEquiv
+import Mathlib.GroupTheory.Rank
+import Mathlib.GroupTheory.Finiteness
+import Mathlib.LinearAlgebra.Dimension.Finite
+import Mathlib.LinearAlgebra.Dimension.Constructions
+import Mathlib.Tactic
+import Definitions.hex_6c.hex_71.Def_MarshallHall_Grushko
+set_option autoImplicit true
+universe u
+noncomputable section
+open Monoid.Coprod
+open MarshallHall
+theorem solution {α : Type u} :
+    abelianizedValue (1 : FreeGroup α) = 0 := by 
+  first | rfl | exact map_zero _ | exact map_one _ | exact map_add _ _ _ | exact map_sub _ _ _ | exact map_neg _ _ | exact map_mul _ _ _ | exact map_smul _ _ _ | exact map_inv₀ _ _ | simp

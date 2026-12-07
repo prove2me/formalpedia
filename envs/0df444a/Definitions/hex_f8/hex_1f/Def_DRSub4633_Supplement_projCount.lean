@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_1f.Def_DRSub4633_Supplement_projCount
 -- name    : DRSub4633_Supplement_projCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:29:28.848545+00:00
 -- url     : https://prove2.me/theorems/f81f5635-c3a5-4f54-81ed-7e8c2def8a50
 -- title:

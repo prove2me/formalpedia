@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_56.Def_DRBaseline_IsBestResponse
 -- name    : DRBaseline_IsBestResponse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:42:25.280001+00:00
 -- url     : https://prove2.me/theorems/0a566817-0e5a-43ae-8427-317abbed9c1d
 -- title:

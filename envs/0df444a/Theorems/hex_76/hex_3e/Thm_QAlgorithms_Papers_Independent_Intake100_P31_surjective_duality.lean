@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_3e.Thm_QAlgorithms_Papers_Independent_Intake100_P31_surjective_duality
 -- name    : QAlgorithms.Papers.Independent.Intake100.P31.surjective_duality
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T17:44:38.405886+00:00
 -- url     : https://prove2.me/theorems/763efd2c-1008-4658-bc4a-092560c3e40a

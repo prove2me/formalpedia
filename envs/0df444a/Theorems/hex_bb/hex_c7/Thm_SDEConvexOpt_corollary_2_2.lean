@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_c7.Thm_SDEConvexOpt_corollary_2_2
 -- name    : SDEConvexOpt.corollary_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:51.107984+00:00
 -- url     : https://prove2.me/theorems/bbc750d1-6bf8-4893-b837-4c0a06a4a65e
 -- title:

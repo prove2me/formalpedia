@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_a5.Def_AnchoredEP_trialZ
 -- name    : AnchoredEP_trialZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:42.792197+00:00
 -- url     : https://prove2.me/theorems/bba5f7dd-5c47-4075-bb40-f391ae9bee8f
 -- title:

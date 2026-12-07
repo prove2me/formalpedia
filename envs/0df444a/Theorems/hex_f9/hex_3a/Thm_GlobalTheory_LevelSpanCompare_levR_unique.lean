@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_3a.Thm_GlobalTheory_LevelSpanCompare_levR_unique
 -- name    : GlobalTheory.LevelSpanCompare.levR_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:02:34.093662+00:00
 -- url     : https://prove2.me/theorems/f93ac7f9-8350-5cf5-a1bc-36e7559d78a2

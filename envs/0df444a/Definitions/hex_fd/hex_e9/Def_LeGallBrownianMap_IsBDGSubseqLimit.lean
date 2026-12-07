@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_e9.Def_LeGallBrownianMap_IsBDGSubseqLimit
 -- name    : LeGallBrownianMap_IsBDGSubseqLimit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:41.433686+00:00
 -- url     : https://prove2.me/theorems/fde9f533-a3c9-4fb7-a276-0803f6dc1d03
 -- title:

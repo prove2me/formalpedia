@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_db.Def_DuanEP_Pure_pureKernel
 -- name    : DuanEP_Pure_pureKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:20:51.12764+00:00
 -- url     : https://prove2.me/theorems/87dbc936-11ef-47ed-8720-d7e52cd05bc3
 -- title:

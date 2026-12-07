@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_1f.Thm_QStateSearch_measurable_maximizer
 -- name    : QStateSearch.measurable_maximizer
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:21:17.962358+00:00
 -- url     : https://prove2.me/theorems/c11f6480-7cc1-4b9b-a51f-b13320ff30e4
 -- title:

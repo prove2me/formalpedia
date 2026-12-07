@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_f9.Thm_SingleInteraction_Supplement_theorem_80
 -- name    : SingleInteraction.Supplement.theorem_80
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:15:59.075033+00:00
 -- url     : https://prove2.me/theorems/45f92115-6d77-43c0-8a93-de92b08f4bc5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_06.Def_KawasakiSOS_Threshold_IsTeleportWalk
 -- name    : KawasakiSOS_Threshold_IsTeleportWalk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:00:48.205195+00:00
 -- url     : https://prove2.me/theorems/9106f071-9242-4052-ba4f-be8d52a1cf77
 -- title:

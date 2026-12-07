@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_f4.Def_AvgCaseTI_Supplement_OrthCorrectOut
 -- name    : AvgCaseTI_Supplement_OrthCorrectOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:31:11.992692+00:00
 -- url     : https://prove2.me/theorems/1ff4e02e-53dd-413f-afe9-0ff13ec8c1dc
 -- title:

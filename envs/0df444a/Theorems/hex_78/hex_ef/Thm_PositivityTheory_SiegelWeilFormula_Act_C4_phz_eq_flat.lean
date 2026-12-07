@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ef.Thm_PositivityTheory_SiegelWeilFormula_Act_C4_phz_eq_flat
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C4.phz_eq_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:58.611823+00:00
 -- url     : https://prove2.me/theorems/78ef5684-fa34-5436-98f4-17ccab9b8b2c

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_3a.Def_GenSort_sPar
 -- name    : GenSort_sPar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:24:05.68877+00:00
 -- url     : https://prove2.me/theorems/b23a8d0c-2d17-4651-9bb5-7918ecf2d85b
 -- title:

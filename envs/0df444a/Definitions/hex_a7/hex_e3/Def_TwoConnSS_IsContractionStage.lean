@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_e3.Def_TwoConnSS_IsContractionStage
 -- name    : TwoConnSS_IsContractionStage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:49:26.174112+00:00
 -- url     : https://prove2.me/theorems/a7e386fb-dd6a-4fe4-8ce7-5871e83d36b6
 -- title:

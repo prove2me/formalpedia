@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_0f.Thm_FairReplay_eq_138
 -- name    : FairReplay.eq_138
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:48:16.19072+00:00
 -- url     : https://prove2.me/theorems/b60f9df1-f6bd-4633-92dd-7700b334a78a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_e8.Def_MonoTestDAG_rate
 -- name    : MonoTestDAG_rate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:27.126627+00:00
 -- url     : https://prove2.me/theorems/77e855be-cb09-446a-ace6-37bc208ef094
 -- title:

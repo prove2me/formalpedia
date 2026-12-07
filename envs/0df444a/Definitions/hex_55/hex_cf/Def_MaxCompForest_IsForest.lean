@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_cf.Def_MaxCompForest_IsForest
 -- name    : MaxCompForest_IsForest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:24.440344+00:00
 -- url     : https://prove2.me/theorems/55cf27d8-c9ce-4312-aeca-d9fd5b73062c
 -- title:

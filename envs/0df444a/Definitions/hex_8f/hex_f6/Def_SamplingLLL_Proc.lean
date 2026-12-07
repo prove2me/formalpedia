@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_f6.Def_SamplingLLL_Proc
 -- name    : SamplingLLL_Proc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:33.475175+00:00
 -- url     : https://prove2.me/theorems/8ff64e51-e9d9-4321-b3ae-9e22cd6256d1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e7.Thm_GlobalTheory_CompanionTheory_LkShuffle2_leviEmb_drop
 -- name    : GlobalTheory.CompanionTheory.LkShuffle2.leviEmb_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:29.257467+00:00
 -- url     : https://prove2.me/theorems/18e77c9b-bd81-5e56-98f3-9b49e89b5fc7

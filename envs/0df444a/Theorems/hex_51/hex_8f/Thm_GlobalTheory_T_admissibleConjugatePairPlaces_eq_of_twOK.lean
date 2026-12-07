@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_8f.Thm_GlobalTheory_T_admissibleConjugatePairPlaces_eq_of_twOK
 -- name    : GlobalTheory.T.admissibleConjugatePairPlaces_eq_of_twOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:21.373238+00:00
 -- url     : https://prove2.me/theorems/518f5238-e95e-5a81-b0c4-861b1f9f1e7f

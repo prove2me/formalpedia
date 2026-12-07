@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_d2.Def_DynSort_swapHole
 -- name    : DynSort_swapHole
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:40.104568+00:00
 -- url     : https://prove2.me/theorems/aed24c18-e2dd-4ab4-83fe-47afb2aa5c13
 -- title:

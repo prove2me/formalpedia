@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_2a.Thm_GlobalTheory_LatSandwich_sandwich_of_fg
 -- name    : GlobalTheory.LatSandwich.sandwich_of_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:39.5135+00:00
 -- url     : https://prove2.me/theorems/c72a45e1-3a88-536a-a888-a7307a7ccac8

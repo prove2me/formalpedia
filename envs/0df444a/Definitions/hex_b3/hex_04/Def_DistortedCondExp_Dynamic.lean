@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_04.Def_DistortedCondExp_Dynamic
 -- name    : DistortedCondExp_Dynamic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:55.70399+00:00
 -- url     : https://prove2.me/theorems/b304397d-39bd-4506-9a9f-c026f2103fd9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_e2.Thm_SetDefinedGraphs_lemma_4_9
 -- name    : SetDefinedGraphs.lemma_4_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:30.371999+00:00
 -- url     : https://prove2.me/theorems/68e24641-971d-4975-b0fa-0f3aa9711f1d
 -- title:

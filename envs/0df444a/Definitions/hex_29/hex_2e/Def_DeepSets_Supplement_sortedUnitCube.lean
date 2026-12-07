@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_2e.Def_DeepSets_Supplement_sortedUnitCube
 -- name    : DeepSets_Supplement_sortedUnitCube
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:25:15.971778+00:00
 -- url     : https://prove2.me/theorems/292ea530-af12-4622-b568-e4f1f3f89295
 -- title:

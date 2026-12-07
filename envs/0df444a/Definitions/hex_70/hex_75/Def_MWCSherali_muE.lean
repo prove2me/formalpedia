@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_75.Def_MWCSherali_muE
 -- name    : MWCSherali_muE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:53.455957+00:00
 -- url     : https://prove2.me/theorems/7075f8d5-e8d2-4234-bc05-1feb76821cab
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_6b.Def_IncentiveFinNet_Supplement_HigherOrderNashStable
 -- name    : IncentiveFinNet_Supplement_HigherOrderNashStable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:28:19.258594+00:00
 -- url     : https://prove2.me/theorems/a16b9185-1d2f-4db8-ae31-dffe32e60ce4
 -- title:

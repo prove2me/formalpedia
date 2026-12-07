@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_cd.Thm_SepMeasures_claim_3_4
 -- name    : SepMeasures.claim_3_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:09:31.348401+00:00
 -- url     : https://prove2.me/theorems/34cde9b9-ba87-49e9-a079-32d9224fa39c
 -- title:

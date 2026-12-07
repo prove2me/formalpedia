@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_d6.Thm_BanditExpDesign_ec_12
 -- name    : BanditExpDesign.ec_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:31.762538+00:00
 -- url     : https://prove2.me/theorems/94d68bfd-d554-4203-8567-655bbcd409e0
 -- title:

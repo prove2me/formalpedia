@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_23.Thm_SingleOrSample_lemma_4_4
 -- name    : SingleOrSample.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:49:58.205188+00:00
 -- url     : https://prove2.me/theorems/7b23055c-23ca-40b3-9936-4de24126f6d6
 -- title:

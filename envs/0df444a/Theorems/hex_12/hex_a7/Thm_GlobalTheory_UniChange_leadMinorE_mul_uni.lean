@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a7.Thm_GlobalTheory_UniChange_leadMinorE_mul_uni
 -- name    : GlobalTheory.UniChange.leadMinorE_mul_uni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:11:40.226857+00:00
 -- url     : https://prove2.me/theorems/12a75593-396d-5022-a466-595a5996c919

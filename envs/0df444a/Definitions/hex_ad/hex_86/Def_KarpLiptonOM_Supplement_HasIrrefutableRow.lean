@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_86.Def_KarpLiptonOM_Supplement_HasIrrefutableRow
 -- name    : KarpLiptonOM_Supplement_HasIrrefutableRow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:41:53.091882+00:00
 -- url     : https://prove2.me/theorems/ad86a82a-9a69-420c-a1e2-a8658db906fe
 -- title:

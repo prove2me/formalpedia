@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_9e.Def_BlockSSM_Tracker
 -- name    : BlockSSM_Tracker
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:18:22.914146+00:00
 -- url     : https://prove2.me/theorems/359e549b-0a44-4a15-835d-b5d749361d1b
 -- title:

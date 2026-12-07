@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_c8.Def_LearnManip_horizonValue
 -- name    : LearnManip_horizonValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:00:55.473062+00:00
 -- url     : https://prove2.me/theorems/50c88bd1-fd37-418c-bab6-b616700ef4b8
 -- title:

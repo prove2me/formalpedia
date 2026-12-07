@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_43.Def_SybilClinch_OneSidedProfile_Valid
 -- name    : SybilClinch_OneSidedProfile_Valid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:49.337795+00:00
 -- url     : https://prove2.me/theorems/f9434b97-ef26-4e3e-b657-e068310d6525
 -- title:

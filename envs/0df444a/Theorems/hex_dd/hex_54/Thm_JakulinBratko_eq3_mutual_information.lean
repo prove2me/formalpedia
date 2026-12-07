@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_54.Thm_JakulinBratko_eq3_mutual_information
 -- name    : JakulinBratko.eq3_mutual_information
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:03:17.619801+00:00
 -- url     : https://prove2.me/theorems/dd54f11b-2104-45bd-a3a4-6207f49f03c4
 -- title:

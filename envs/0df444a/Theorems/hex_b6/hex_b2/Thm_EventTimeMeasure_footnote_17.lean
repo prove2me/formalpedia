@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_b2.Thm_EventTimeMeasure_footnote_17
 -- name    : EventTimeMeasure.footnote_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:25:37.05147+00:00
 -- url     : https://prove2.me/theorems/b6b23683-9772-4bce-9231-5137458ad31a
 -- title:

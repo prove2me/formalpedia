@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_52.Def_KallMayerSLP_RiskMeasures_rhoA
 -- name    : KallMayerSLP_RiskMeasures_rhoA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:40:09.194662+00:00
 -- url     : https://prove2.me/theorems/5452360f-fd07-4242-97c3-d7cffb348286
 -- title:

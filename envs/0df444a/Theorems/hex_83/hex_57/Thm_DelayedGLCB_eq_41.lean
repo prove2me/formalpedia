@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_57.Thm_DelayedGLCB_eq_41
 -- name    : DelayedGLCB.eq_41
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:26:00.678332+00:00
 -- url     : https://prove2.me/theorems/8357a002-b043-4967-9924-02b4ee5e481f
 -- title:

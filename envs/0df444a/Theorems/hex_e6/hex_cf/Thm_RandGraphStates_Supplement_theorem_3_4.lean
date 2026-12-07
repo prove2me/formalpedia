@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_cf.Thm_RandGraphStates_Supplement_theorem_3_4
 -- name    : RandGraphStates.Supplement.theorem_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:22:22.92573+00:00
 -- url     : https://prove2.me/theorems/e6cf83c6-8816-4cd7-a910-57734d2de27c
 -- title:

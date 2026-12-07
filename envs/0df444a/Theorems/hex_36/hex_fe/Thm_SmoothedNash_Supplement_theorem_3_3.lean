@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_fe.Thm_SmoothedNash_Supplement_theorem_3_3
 -- name    : SmoothedNash.Supplement.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:09:32.167584+00:00
 -- url     : https://prove2.me/theorems/36fe2ac3-db39-46ea-8bcf-56684a3c89b3
 -- title:

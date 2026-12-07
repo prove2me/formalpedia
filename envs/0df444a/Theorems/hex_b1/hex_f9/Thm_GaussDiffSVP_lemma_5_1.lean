@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_f9.Thm_GaussDiffSVP_lemma_5_1
 -- name    : GaussDiffSVP.lemma_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:03:35.741265+00:00
 -- url     : https://prove2.me/theorems/b1f9a12b-ba06-45cc-ac04-e6e88875396e
 -- title:

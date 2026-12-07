@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_57.Def_LiuZhangBRW_Concentration_BRWModel_popCondExp
 -- name    : LiuZhangBRW_Concentration_BRWModel_popCondExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:18.21643+00:00
 -- url     : https://prove2.me/theorems/795758fc-b9b5-4654-88d3-ebb3091202a3
 -- title:

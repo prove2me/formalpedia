@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_3e.Thm_StreamSubmod_concavity
 -- name    : StreamSubmod.concavity
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:25.819982+00:00
 -- url     : https://prove2.me/theorems/5d3e3aff-c22c-4635-85d7-b09650ad7cf8
 -- title:

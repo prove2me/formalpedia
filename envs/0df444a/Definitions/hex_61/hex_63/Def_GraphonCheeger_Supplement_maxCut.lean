@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_63.Def_GraphonCheeger_Supplement_maxCut
 -- name    : GraphonCheeger_Supplement_maxCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:21:20.766723+00:00
 -- url     : https://prove2.me/theorems/616392f5-fe8f-49b1-b081-9cb4c120a6f1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_cd.Def_MemQueryFeas_thetaMax
 -- name    : MemQueryFeas_thetaMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:10.806237+00:00
 -- url     : https://prove2.me/theorems/44cd6b29-8b6f-4703-8610-908cac0452f0
 -- title:

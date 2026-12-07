@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_54.Thm_GlobalTheory_TempSat_isTemperedGL_of_twist
 -- name    : GlobalTheory.TempSat.isTemperedGL_of_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:25:38.395828+00:00
 -- url     : https://prove2.me/theorems/90546eb4-8397-5607-a264-b84203105d2a

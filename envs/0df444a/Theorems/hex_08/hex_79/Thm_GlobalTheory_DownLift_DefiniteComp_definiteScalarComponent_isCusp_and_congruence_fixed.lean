@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_79.Thm_GlobalTheory_DownLift_DefiniteComp_definiteScalarComponent_isCusp_and_congruence_fixed
 -- name    : GlobalTheory.DownLift.DefiniteComp.definiteScalarComponent_isCusp_and_congruence_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:39:23.396715+00:00
 -- url     : https://prove2.me/theorems/08797697-7a69-50b4-861b-f5c9333a16a3

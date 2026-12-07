@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_5e.Thm_HardyCausaloid_causaloid_exists
 -- name    : HardyCausaloid.causaloid_exists
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:28.05057+00:00
 -- url     : https://prove2.me/theorems/b65e1eef-1ebb-4b2b-b52e-fe6915443105
 -- title:

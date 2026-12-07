@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_0f.Def_ScarceIdeas_CostDensity
 -- name    : ScarceIdeas_CostDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:02.959981+00:00
 -- url     : https://prove2.me/theorems/330fdb13-1acf-4a35-a4e4-d3d329994c23
 -- title:

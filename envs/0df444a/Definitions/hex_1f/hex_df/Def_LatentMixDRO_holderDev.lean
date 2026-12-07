@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_df.Def_LatentMixDRO_holderDev
 -- name    : LatentMixDRO_holderDev
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:39.203456+00:00
 -- url     : https://prove2.me/theorems/1fdfcae9-2b0e-4569-997a-bdd4e7a2e187
 -- title:

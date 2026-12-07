@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_6e.Thm_GlobalTheory_IndLine_LeviK_incM_transpose
 -- name    : GlobalTheory.IndLine.LeviK.incM_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:37.908843+00:00
 -- url     : https://prove2.me/theorems/726e0ae2-6878-5911-a7bd-573b78770ce8

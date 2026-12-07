@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_ee.Def_MonDepMW_MismatchLE
 -- name    : MonDepMW_MismatchLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:45.056798+00:00
 -- url     : https://prove2.me/theorems/a7ee3de9-e137-4f64-8bfc-57f94a071ec9
 -- title:

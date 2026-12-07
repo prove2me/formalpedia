@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_6b.Thm_GlobalTheory_PerDecAtRef_perDec0At_std
 -- name    : GlobalTheory.PerDecAtRef.perDec0At_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:44.309631+00:00
 -- url     : https://prove2.me/theorems/0c6b89a1-a7d0-5c35-8e9c-d7a1bbee95e3

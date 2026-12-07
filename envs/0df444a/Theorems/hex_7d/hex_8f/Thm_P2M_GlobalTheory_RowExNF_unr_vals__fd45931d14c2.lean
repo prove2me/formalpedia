@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_8f.Thm_P2M_GlobalTheory_RowExNF_unr_vals__fd45931d14c2
 -- name    : P2M_GlobalTheory_RowExNF_unr_vals__fd45931d14c2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:49.751841+00:00
 -- url     : https://prove2.me/theorems/7d8f1254-dc29-5c67-a066-0e84b927c564

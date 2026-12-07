@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_7e.Def_MatchVec3_IsRestricted
 -- name    : MatchVec3_IsRestricted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:40:51.730002+00:00
 -- url     : https://prove2.me/theorems/f47ed7a2-67ca-4323-b08e-3458411243ac
 -- title:

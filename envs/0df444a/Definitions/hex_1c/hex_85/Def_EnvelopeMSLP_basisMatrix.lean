@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_85.Def_EnvelopeMSLP_basisMatrix
 -- name    : EnvelopeMSLP_basisMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:51.23874+00:00
 -- url     : https://prove2.me/theorems/1c85de00-14cf-4b91-a6fc-91e6a4e72c69
 -- title:

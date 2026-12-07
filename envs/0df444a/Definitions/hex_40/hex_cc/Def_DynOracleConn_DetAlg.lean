@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_cc.Def_DynOracleConn_DetAlg
 -- name    : DynOracleConn_DetAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:47:35.972101+00:00
 -- url     : https://prove2.me/theorems/40cc2f27-d2ea-4888-8292-de5ccd4042ad
 -- title:

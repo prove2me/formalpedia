@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ac.Thm_P2M_RH_GlobalTheory_LocRatPt_eventually_mem_KL_598ab7cfd58ba160
 -- name    : P2M_RH_GlobalTheory_LocRatPt_eventually_mem_KL_598ab7cfd58ba160
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:58.743278+00:00
 -- url     : https://prove2.me/theorems/30acad27-5a23-573d-8e57-73646ee36db4

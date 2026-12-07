@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_c5.Thm_GlobalTheory_LatticeDual_mem_of_mem_doubleOrth
 -- name    : GlobalTheory.LatticeDual.mem_of_mem_doubleOrth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:49.512485+00:00
 -- url     : https://prove2.me/theorems/5fc52f31-8f9f-5ade-9e6e-0f0a10261f98

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_93.Thm_MCPoise_lemma_2_7
 -- name    : MCPoise.lemma_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:34:27.351305+00:00
 -- url     : https://prove2.me/theorems/059384bd-7ea6-4211-94d7-10f5aaced0df
 -- title:

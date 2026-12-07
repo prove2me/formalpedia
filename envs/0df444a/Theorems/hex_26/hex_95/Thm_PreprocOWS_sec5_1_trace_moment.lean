@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_95.Thm_PreprocOWS_sec5_1_trace_moment
 -- name    : PreprocOWS.sec5_1_trace_moment
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:24:12.004205+00:00
 -- url     : https://prove2.me/theorems/26950413-78c1-42b1-af17-b1d2603d5ae1
 -- title:

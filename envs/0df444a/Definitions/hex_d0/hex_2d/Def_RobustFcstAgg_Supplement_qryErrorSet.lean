@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_2d.Def_RobustFcstAgg_Supplement_qryErrorSet
 -- name    : RobustFcstAgg_Supplement_qryErrorSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:38:17.770203+00:00
 -- url     : https://prove2.me/theorems/d02d60e2-6588-4753-8a14-864daef66828
 -- title:

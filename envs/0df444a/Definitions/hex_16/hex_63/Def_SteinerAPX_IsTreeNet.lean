@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_63.Def_SteinerAPX_IsTreeNet
 -- name    : SteinerAPX_IsTreeNet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:01.491021+00:00
 -- url     : https://prove2.me/theorems/1663f1f1-3057-4ea4-8dc0-fba7e3bfdd57
 -- title:

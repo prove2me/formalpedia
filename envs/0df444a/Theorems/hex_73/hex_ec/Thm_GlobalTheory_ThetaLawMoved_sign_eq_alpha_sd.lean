@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ec.Thm_GlobalTheory_ThetaLawMoved_sign_eq_alpha_sd
 -- name    : GlobalTheory.ThetaLawMoved.sign_eq_alpha_sd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:10:54.709042+00:00
 -- url     : https://prove2.me/theorems/73ec99d2-ba56-5b01-b22c-49707615ef4d

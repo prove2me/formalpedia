@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_59.Thm_GlobalTheory_IsoPhase_setIntegral_eq_zero_of_mul_right
 -- name    : GlobalTheory.IsoPhase.setIntegral_eq_zero_of_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:52:27.032764+00:00
 -- url     : https://prove2.me/theorems/ec59e1ea-6c2d-5a1b-98e6-c8199a8b49eb

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_9e.Def_LearnManip_manipObjective
 -- name    : LearnManip_manipObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:43.712168+00:00
 -- url     : https://prove2.me/theorems/4f9e3298-dd21-4503-a2e8-8d8ea9bdf521
 -- title:

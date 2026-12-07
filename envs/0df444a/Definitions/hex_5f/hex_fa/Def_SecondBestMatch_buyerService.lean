@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_fa.Def_SecondBestMatch_buyerService
 -- name    : SecondBestMatch_buyerService
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:18.35719+00:00
 -- url     : https://prove2.me/theorems/5ffad5df-26bc-4179-9c46-6d5a412c2794
 -- title:

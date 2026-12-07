@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_22.Def_VDCyclePack_WeightedFamily
 -- name    : VDCyclePack_WeightedFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:48.324441+00:00
 -- url     : https://prove2.me/theorems/2622e66e-5f35-40f7-b09a-3ef5a126a0fb
 -- title:

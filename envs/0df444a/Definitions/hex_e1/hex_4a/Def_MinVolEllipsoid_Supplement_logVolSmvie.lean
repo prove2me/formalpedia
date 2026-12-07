@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_4a.Def_MinVolEllipsoid_Supplement_logVolSmvie
 -- name    : MinVolEllipsoid_Supplement_logVolSmvie
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:31:36.61203+00:00
 -- url     : https://prove2.me/theorems/e14a696f-cbc5-4490-ac5b-210204e368bd
 -- title:

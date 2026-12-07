@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_34.Def_ProcessingNetworks_CTMCFoster_uniformizedPMF
 -- name    : ProcessingNetworks_CTMCFoster_uniformizedPMF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:47.484299+00:00
 -- url     : https://prove2.me/theorems/e734cfa4-cb71-41e6-bb12-b34f710ad2d9
 -- title:

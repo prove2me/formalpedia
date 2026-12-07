@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_7f.Thm_ShrinkingUCB_delta_antitone
 -- name    : ShrinkingUCB.delta_antitone
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:04.796192+00:00
 -- url     : https://prove2.me/theorems/147f550e-633a-4a8d-bda6-17baa9c791ed
 -- title:

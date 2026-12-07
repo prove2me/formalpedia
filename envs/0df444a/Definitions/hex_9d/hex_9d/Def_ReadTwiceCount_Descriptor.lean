@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_9d.Def_ReadTwiceCount_Descriptor
 -- name    : ReadTwiceCount_Descriptor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:38:48.708566+00:00
 -- url     : https://prove2.me/theorems/9d9d74c7-1450-4dbd-98c6-ab2d8333bf02
 -- title:

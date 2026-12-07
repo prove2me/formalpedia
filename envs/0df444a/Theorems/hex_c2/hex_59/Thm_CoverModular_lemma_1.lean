@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_59.Thm_CoverModular_lemma_1
 -- name    : CoverModular.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:33.280765+00:00
 -- url     : https://prove2.me/theorems/c2591860-5462-42d6-8578-641633196a6f
 -- title:

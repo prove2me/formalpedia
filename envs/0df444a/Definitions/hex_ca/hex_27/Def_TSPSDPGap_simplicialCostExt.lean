@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_27.Def_TSPSDPGap_simplicialCostExt
 -- name    : TSPSDPGap_simplicialCostExt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:27.192049+00:00
 -- url     : https://prove2.me/theorems/ca27233b-7b9f-41b4-b26d-c51791c0d1a4
 -- title:

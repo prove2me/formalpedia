@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_32.Def_OnlineDiscUniv_MomentClass
 -- name    : OnlineDiscUniv_MomentClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:07.919431+00:00
 -- url     : https://prove2.me/theorems/3632eb37-e8f3-469b-9229-5b425ce324c0
 -- title:

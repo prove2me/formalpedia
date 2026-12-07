@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_cc.Def_MaxCompForest_detScore
 -- name    : MaxCompForest_detScore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:32.368834+00:00
 -- url     : https://prove2.me/theorems/bdcc158f-067e-43db-8f4d-d7e0c6658061
 -- title:

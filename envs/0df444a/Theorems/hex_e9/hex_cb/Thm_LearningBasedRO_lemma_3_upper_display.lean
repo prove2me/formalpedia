@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_cb.Thm_LearningBasedRO_lemma_3_upper_display
 -- name    : LearningBasedRO.lemma_3_upper_display
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:00.310819+00:00
 -- url     : https://prove2.me/theorems/e9cb8ace-7944-46f3-a5a4-ac8a4a9c6ff4
 -- title:

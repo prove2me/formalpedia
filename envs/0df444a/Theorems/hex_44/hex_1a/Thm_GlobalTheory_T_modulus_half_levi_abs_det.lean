@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_1a.Thm_GlobalTheory_T_modulus_half_levi_abs_det
 -- name    : GlobalTheory.T.modulus_half_levi_abs_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:59.373491+00:00
 -- url     : https://prove2.me/theorems/441a85d2-fe0c-5721-9ad9-4fb46faf5364

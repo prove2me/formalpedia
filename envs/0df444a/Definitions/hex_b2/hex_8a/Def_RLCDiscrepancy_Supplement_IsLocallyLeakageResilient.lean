@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_8a.Def_RLCDiscrepancy_Supplement_IsLocallyLeakageResilient
 -- name    : RLCDiscrepancy_Supplement_IsLocallyLeakageResilient
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:50:05.409186+00:00
 -- url     : https://prove2.me/theorems/b28a42c1-f1eb-4301-98a2-75ad237ea7b9
 -- title:

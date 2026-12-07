@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_0b.Thm_GlobalTheory_T_torusCharacterRestriction_trait_surjective
 -- name    : GlobalTheory.T.torusCharacterRestriction_trait_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:09:48.008432+00:00
 -- url     : https://prove2.me/theorems/470bbff7-9430-517f-9934-9eb1971b632b

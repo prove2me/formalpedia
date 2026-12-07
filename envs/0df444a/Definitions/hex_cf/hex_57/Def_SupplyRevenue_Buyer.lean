@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_57.Def_SupplyRevenue_Buyer
 -- name    : SupplyRevenue_Buyer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:37.763137+00:00
 -- url     : https://prove2.me/theorems/cf573eb4-d568-41dc-936d-f1ded34df8fc
 -- title:

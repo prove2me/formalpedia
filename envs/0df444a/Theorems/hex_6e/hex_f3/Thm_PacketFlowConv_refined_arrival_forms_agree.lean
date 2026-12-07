@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_f3.Thm_PacketFlowConv_refined_arrival_forms_agree
 -- name    : PacketFlowConv.refined_arrival_forms_agree
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:36.325981+00:00
 -- url     : https://prove2.me/theorems/6ef31927-93bc-4e0d-8eee-a32bc09b169c
 -- title:

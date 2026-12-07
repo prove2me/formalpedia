@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_68.Thm_ShallowSym_factorial_ratio
 -- name    : ShallowSym.factorial_ratio
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:37.717084+00:00
 -- url     : https://prove2.me/theorems/ae68d0b4-0245-458f-b772-aa5393d63600
 -- title:

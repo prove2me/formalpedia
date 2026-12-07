@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_06.Thm_GlobalTheory_EulerTw_Inert_pLoc_prjG_of_not_mem
 -- name    : GlobalTheory.EulerTw.Inert.pLoc_prjG_of_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:40.454356+00:00
 -- url     : https://prove2.me/theorems/6606e2a7-f5c0-556d-916c-99d2490f7894

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_9e.Thm_RSBDDHard_lemma_3_2
 -- name    : RSBDDHard.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:38:43.113587+00:00
 -- url     : https://prove2.me/theorems/169e4ec1-f4e4-4144-9a78-257593e4700c
 -- title:

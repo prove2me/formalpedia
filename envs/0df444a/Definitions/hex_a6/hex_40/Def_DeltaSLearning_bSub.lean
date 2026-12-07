@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_40.Def_DeltaSLearning_bSub
 -- name    : DeltaSLearning_bSub
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:07:17.934588+00:00
 -- url     : https://prove2.me/theorems/a6407c92-fa82-4e60-9d56-f21845a8f26c
 -- title:

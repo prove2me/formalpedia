@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_3d.Thm_GlobalTheory_T_conjugate_row_bound_of_dictionary
 -- name    : GlobalTheory.T.conjugate_row_bound_of_dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:07.910814+00:00
 -- url     : https://prove2.me/theorems/033d19e7-71b6-51e5-892c-190662b5e1db

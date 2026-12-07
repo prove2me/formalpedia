@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_23.Thm_AccessibleMaps_inhomogeneous_traceless
 -- name    : AccessibleMaps.inhomogeneous_traceless
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:08:31.181263+00:00
 -- url     : https://prove2.me/theorems/da23c5bf-a0be-42e5-93d2-1728a691ff2d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_9b.Thm_AutoQMem_Lindblad_proposition_4_13
 -- name    : AutoQMem.Lindblad.proposition_4_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:07.65301+00:00
 -- url     : https://prove2.me/theorems/9d9ba1e9-dc09-4540-a71f-343e9a2a9ee7
 -- title:

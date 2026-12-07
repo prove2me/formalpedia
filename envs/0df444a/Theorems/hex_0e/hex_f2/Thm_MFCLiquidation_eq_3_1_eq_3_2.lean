@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_f2.Thm_MFCLiquidation_eq_3_1_eq_3_2
 -- name    : MFCLiquidation.eq_3_1_eq_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:26.618655+00:00
 -- url     : https://prove2.me/theorems/0ef2434b-868d-44e4-a2d2-4c320a59cbfd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_2a.Def_WildeQIT_Hashing_IsQCommCode
 -- name    : WildeQIT_Hashing_IsQCommCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:20:55.585489+00:00
 -- url     : https://prove2.me/theorems/442af47b-75cb-499f-a691-3abffb76c3ea
 -- title:

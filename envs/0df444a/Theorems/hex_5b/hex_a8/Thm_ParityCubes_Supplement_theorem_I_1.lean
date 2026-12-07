@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_a8.Thm_ParityCubes_Supplement_theorem_I_1
 -- name    : ParityCubes.Supplement.theorem_I_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:17:25.712297+00:00
 -- url     : https://prove2.me/theorems/5ba80973-386e-4759-bb7b-dfe77218b921
 -- title:

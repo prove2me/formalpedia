@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_4a.Def_SupermodDRO_worstCaseCost
 -- name    : SupermodDRO_worstCaseCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:33:12.88435+00:00
 -- url     : https://prove2.me/theorems/334a3c75-5347-4187-ad64-beaf4b29f923
 -- title:

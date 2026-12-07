@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_f8.Def_CollectiveDFS_exchangeLie
 -- name    : CollectiveDFS_exchangeLie
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:02:18.500896+00:00
 -- url     : https://prove2.me/theorems/b3f87a70-ef6a-4ce5-8b19-429cbafac0f9
 -- title:

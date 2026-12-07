@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_f6.Def_CNFLearnMQ_Supplement_CNFGuarantee
 -- name    : CNFLearnMQ_Supplement_CNFGuarantee
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:04:25.780797+00:00
 -- url     : https://prove2.me/theorems/8cf6da7b-6622-40cb-816d-29fada48d9a4
 -- title:

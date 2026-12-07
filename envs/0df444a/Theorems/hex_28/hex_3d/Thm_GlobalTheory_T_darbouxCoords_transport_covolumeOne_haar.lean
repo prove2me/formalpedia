@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_3d.Thm_GlobalTheory_T_darbouxCoords_transport_covolumeOne_haar
 -- name    : GlobalTheory.T.darbouxCoords_transport_covolumeOne_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:20:34.159152+00:00
 -- url     : https://prove2.me/theorems/283d75e3-0b49-5025-8149-e266fa3a935b

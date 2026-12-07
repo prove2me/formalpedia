@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_45.Thm_GlobalTheory_IwaIsoPlane_exists_isLevi_of_hyperbolic_pair
 -- name    : GlobalTheory.IwaIsoPlane.exists_isLevi_of_hyperbolic_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:07:03.173192+00:00
 -- url     : https://prove2.me/theorems/4d455b63-6332-5223-ae8b-ecbe2467e49c

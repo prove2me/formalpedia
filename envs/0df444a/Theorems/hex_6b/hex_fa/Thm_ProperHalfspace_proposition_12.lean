@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_fa.Thm_ProperHalfspace_proposition_12
 -- name    : ProperHalfspace.proposition_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:44.053875+00:00
 -- url     : https://prove2.me/theorems/6bface12-36a1-46e0-aeab-b052640c2a73
 -- title:

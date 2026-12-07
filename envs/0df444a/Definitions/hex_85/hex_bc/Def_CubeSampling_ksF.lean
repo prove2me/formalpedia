@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_bc.Def_CubeSampling_ksF
 -- name    : CubeSampling_ksF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:15:31.742194+00:00
 -- url     : https://prove2.me/theorems/85bca7fd-9fc7-4310-a55f-5342d8d76716
 -- title:

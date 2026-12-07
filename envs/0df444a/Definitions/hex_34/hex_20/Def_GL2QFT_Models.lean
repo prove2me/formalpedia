@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_20.Def_GL2QFT_Models
 -- name    : GL2QFT_Models
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:16:18.268076+00:00
 -- url     : https://prove2.me/theorems/3420755a-1185-4912-bb98-489fc80d2d6e
 -- title:

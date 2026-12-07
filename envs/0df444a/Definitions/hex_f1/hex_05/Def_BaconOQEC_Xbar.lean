@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_05.Def_BaconOQEC_Xbar
 -- name    : BaconOQEC_Xbar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:28.781623+00:00
 -- url     : https://prove2.me/theorems/f105b4f8-a421-4cc6-a635-04bb69b2a572
 -- title:

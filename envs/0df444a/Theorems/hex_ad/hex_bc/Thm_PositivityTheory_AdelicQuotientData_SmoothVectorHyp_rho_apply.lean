@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_bc.Thm_PositivityTheory_AdelicQuotientData_SmoothVectorHyp_rho_apply
 -- name    : PositivityTheory.AdelicQuotientData.SmoothVectorHyp.rho_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:49.988195+00:00
 -- url     : https://prove2.me/theorems/adbc29a8-1dd0-52bd-9bce-713861d8acb4

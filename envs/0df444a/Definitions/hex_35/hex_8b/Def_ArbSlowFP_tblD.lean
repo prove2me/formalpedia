@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_8b.Def_ArbSlowFP_tblD
 -- name    : ArbSlowFP_tblD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:46:49.133353+00:00
 -- url     : https://prove2.me/theorems/358b511c-151f-4bf7-bf02-90f9ba741a20
 -- title:

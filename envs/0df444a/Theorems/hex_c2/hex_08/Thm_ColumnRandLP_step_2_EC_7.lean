@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_08.Thm_ColumnRandLP_step_2_EC_7
 -- name    : ColumnRandLP.step_2_EC_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:40.558564+00:00
 -- url     : https://prove2.me/theorems/c208d54f-3cc1-4c66-a292-c9eebaab1bee
 -- title:

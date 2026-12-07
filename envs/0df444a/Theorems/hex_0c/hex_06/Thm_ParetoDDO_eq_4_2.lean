@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_06.Thm_ParetoDDO_eq_4_2
 -- name    : ParetoDDO.eq_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:18.045903+00:00
 -- url     : https://prove2.me/theorems/0c066b96-bf26-4856-8fcd-597c7a1ba620
 -- title:

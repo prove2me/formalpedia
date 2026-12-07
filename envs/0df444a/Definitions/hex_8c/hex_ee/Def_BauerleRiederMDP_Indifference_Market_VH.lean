@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_ee.Def_BauerleRiederMDP_Indifference_Market_VH
 -- name    : BauerleRiederMDP_Indifference_Market_VH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:28:42.096205+00:00
 -- url     : https://prove2.me/theorems/8ceeed2a-9fe4-4b2d-9c72-e9a1e6735f0a
 -- title:

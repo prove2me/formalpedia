@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_01.Thm_FullHolant_Supplement_theorem_F_A_9
 -- name    : FullHolant.Supplement.theorem_F_A_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:09:45.931235+00:00
 -- url     : https://prove2.me/theorems/43017ec9-757d-4cba-bf5d-2de43bcf64fd
 -- title:

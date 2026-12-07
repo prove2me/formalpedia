@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_4f.Def_DetCCHard_Protocol
 -- name    : DetCCHard_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:00.668123+00:00
 -- url     : https://prove2.me/theorems/224fc02c-0ce8-44ec-acd8-e71d9a1e144b
 -- title:

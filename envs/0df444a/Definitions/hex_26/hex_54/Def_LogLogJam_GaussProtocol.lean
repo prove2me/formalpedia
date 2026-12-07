@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_54.Def_LogLogJam_GaussProtocol
 -- name    : LogLogJam_GaussProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:25:16.587685+00:00
 -- url     : https://prove2.me/theorems/2654b99a-b2cd-4b3b-a515-6b9c319e9a36
 -- title:

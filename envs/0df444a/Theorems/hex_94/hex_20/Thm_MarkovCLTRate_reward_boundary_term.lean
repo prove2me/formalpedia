@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_20.Thm_MarkovCLTRate_reward_boundary_term
 -- name    : MarkovCLTRate.reward_boundary_term
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:19.562738+00:00
 -- url     : https://prove2.me/theorems/94202635-e73e-4f9b-ba02-8a797966e5a9
 -- title:

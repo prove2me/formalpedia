@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_07.Def_DetANN_Supplement_BlockConstruction
 -- name    : DetANN_Supplement_BlockConstruction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:17:30.229172+00:00
 -- url     : https://prove2.me/theorems/b407f78a-e7bc-4c31-b497-ca85393a724f
 -- title:

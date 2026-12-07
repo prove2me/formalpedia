@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_a3.Thm_GlobalTheory_T_quasi_invariant_functional_det_power
 -- name    : GlobalTheory.T.quasi_invariant_functional_det_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:52:50.030781+00:00
 -- url     : https://prove2.me/theorems/a1a38ccf-bddc-5c9c-9307-5e89c7f4ab0c

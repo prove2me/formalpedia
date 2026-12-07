@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_35.Thm_RBMSensitivity_proposition_4_25
 -- name    : RBMSensitivity.proposition_4_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:35:33.749987+00:00
 -- url     : https://prove2.me/theorems/eb354a51-d8ef-49fc-8c83-4766990237c1
 -- title:

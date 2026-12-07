@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_df.Def_AgnGaussTomo_Kop
 -- name    : AgnGaussTomo_Kop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:21:38.424229+00:00
 -- url     : https://prove2.me/theorems/bbdf012e-9816-4435-b755-a92199ecf373
 -- title:

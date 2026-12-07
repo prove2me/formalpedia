@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_dc.Def_WildeQIT_ErasureClassical_erasureChannel
 -- name    : WildeQIT_ErasureClassical_erasureChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:00.926485+00:00
 -- url     : https://prove2.me/theorems/f7dce4b4-5aef-43fe-8d01-68cc4e771752
 -- title:

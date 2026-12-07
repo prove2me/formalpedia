@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_6f.Def_FixedPriceTrade_refCurve
 -- name    : FixedPriceTrade_refCurve
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:19.48858+00:00
 -- url     : https://prove2.me/theorems/e46f891a-d83c-418e-9611-142b2b55e6de
 -- title:

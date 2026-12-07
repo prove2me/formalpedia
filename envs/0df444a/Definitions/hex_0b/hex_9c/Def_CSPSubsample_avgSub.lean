@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_9c.Def_CSPSubsample_avgSub
 -- name    : CSPSubsample_avgSub
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:13:57.420564+00:00
 -- url     : https://prove2.me/theorems/0b9cc80c-34f6-4073-8b37-5a56bdd9533b
 -- title:

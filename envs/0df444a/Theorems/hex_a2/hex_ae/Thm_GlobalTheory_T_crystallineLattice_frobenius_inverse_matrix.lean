@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_ae.Thm_GlobalTheory_T_crystallineLattice_frobenius_inverse_matrix
 -- name    : GlobalTheory.T.crystallineLattice_frobenius_inverse_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:32:12.012553+00:00
 -- url     : https://prove2.me/theorems/a2aec58d-d124-5cf6-b29b-5b629f706317

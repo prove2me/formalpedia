@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_45.Thm_BilateralProfitLB_regret_display
 -- name    : BilateralProfitLB.regret_display
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-13T19:19:19.051836+00:00
 -- url     : https://prove2.me/theorems/d4452858-4c74-4e28-880b-e98b89f039a0
 -- title:

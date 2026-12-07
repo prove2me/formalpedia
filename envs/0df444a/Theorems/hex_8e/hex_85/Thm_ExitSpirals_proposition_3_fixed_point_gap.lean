@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_85.Thm_ExitSpirals_proposition_3_fixed_point_gap
 -- name    : ExitSpirals.proposition_3_fixed_point_gap
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:03:07.038507+00:00
 -- url     : https://prove2.me/theorems/8e85f3ae-1e24-482d-bb1f-2222b99c15d7
 -- title:

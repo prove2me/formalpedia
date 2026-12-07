@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_3a.Thm_MultiCollQ_corollary_3_5
 -- name    : MultiCollQ.corollary_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:16:44.534219+00:00
 -- url     : https://prove2.me/theorems/7c3a5606-e71f-47f4-8ea2-fd5f21ced8f6
 -- title:

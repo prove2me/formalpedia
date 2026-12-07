@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_f0.Thm_DistortedCondExp_q_mem_Ioo
 -- name    : DistortedCondExp.q_mem_Ioo
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:39.29799+00:00
 -- url     : https://prove2.me/theorems/4ff0fbb3-946c-49c8-9cf9-d23c0384c211
 -- title:

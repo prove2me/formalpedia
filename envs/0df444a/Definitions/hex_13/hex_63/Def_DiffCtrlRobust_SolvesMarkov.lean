@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_63.Def_DiffCtrlRobust_SolvesMarkov
 -- name    : DiffCtrlRobust_SolvesMarkov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:45.331065+00:00
 -- url     : https://prove2.me/theorems/13639c00-8fa9-4e98-a597-c504ed36e44f
 -- title:

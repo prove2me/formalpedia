@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_d9.Thm_GlobalTheory_ThetaQuasiRat_thetaTr_ratW_add
 -- name    : GlobalTheory.ThetaQuasiRat.thetaTr_ratW_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:22.106509+00:00
 -- url     : https://prove2.me/theorems/7dd9fbd1-4a3c-5533-8729-0db62bab4f6d

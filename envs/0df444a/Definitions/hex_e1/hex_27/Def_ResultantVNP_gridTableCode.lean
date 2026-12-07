@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_27.Def_ResultantVNP_gridTableCode
 -- name    : ResultantVNP_gridTableCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:31:52.599204+00:00
 -- url     : https://prove2.me/theorems/e12719bb-fb28-4aa6-84cb-a203ef64a464
 -- title:

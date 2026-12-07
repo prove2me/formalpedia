@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_9b.Def_QPVEntanglement_Supplement_CoalitionD_size
 -- name    : QPVEntanglement_Supplement_CoalitionD_size
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:20:15.44321+00:00
 -- url     : https://prove2.me/theorems/cc9ba79a-0453-44d3-a71d-0aa55867696f
 -- title:

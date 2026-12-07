@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_7e.Def_GaussOptCVQKD_KeyRate
 -- name    : GaussOptCVQKD_KeyRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:00:19.633172+00:00
 -- url     : https://prove2.me/theorems/b37eb93d-b3cc-4b59-80c2-b2eb9cf73b71
 -- title:

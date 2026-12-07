@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_b5.Thm_OptGaussTomo_theorem_5_1
 -- name    : OptGaussTomo.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:01.381877+00:00
 -- url     : https://prove2.me/theorems/c4b5b6d5-d7cf-4b03-84a2-7b1bb8531935
 -- title:

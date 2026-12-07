@@ -3001,16 +3001,16 @@
 {"parent": "ClawFreeChoosable.lemma_12_5_peculiar_attachments", "child": "ClawFreeChoosable_IsAttachable", "via": ["statement"]}
 {"parent": "ClawFreeChoosable.lemma_12_5_peculiar_attachments", "child": "ClawFreeChoosable_IsCobipartite", "via": ["statement"]}
 {"parent": "ClawFreeChoosable.lemma_12_5_peculiar_attachments", "child": "ClawFreeChoosable_IsPeculiar", "via": ["statement"]}
-{"parent": "ClawFreeChoosable.lemma_7_3_simplicial_cliques", "child": "ClawFreeChoosable_IsAttachable", "via": ["statement"]}
-{"parent": "ClawFreeChoosable.lemma_7_3_simplicial_cliques", "child": "ClawFreeChoosable_IsClawFree", "via": ["statement"]}
-{"parent": "ClawFreeChoosable.lemma_7_3_simplicial_cliques", "child": "ClawFreeChoosable_IsSimplicialClique", "via": ["statement"]}
-{"parent": "ClawFreeChoosable.lemma_7_3_simplicial_cliques", "child": "ClawFreeChoosable_SatisfiesM", "via": ["statement"]}
-{"parent": "ClawFreeChoosable.lemma_7_3_simplicial_cliques", "child": "ClawFreeChoosable_SatisfiesP", "via": ["statement"]}
-{"parent": "ClawFreeChoosable.lemma_7_3_simplicial_cliques", "child": "ClawFreeChoosable_TrueTwins", "via": ["statement"]}
-{"parent": "ClawFreeChoosable.lemma_7_3_simplicial_cliques", "child": "ClawFreeChoosable_extNbhd", "via": ["statement"]}
-{"parent": "ClawFreeChoosable.lemma_7_3_simplicial_cliques", "child": "ListHadwiger", "via": ["statement"]}
-{"parent": "ClawFreeChoosable.lemma_7_4_minimum_counterexamples", "child": "ClawFreeChoosable_IsSimplicialClique", "via": ["statement"]}
-{"parent": "ClawFreeChoosable.lemma_7_4_minimum_counterexamples", "child": "ClawFreeChoosable_SatisfiesP", "via": ["statement"]}
+{"parent": "ClawFreeChoosable.lemma_7_3_simplicial_cliques", "child": "ClawFreeChoosable_IsAttachable", "via": ["solution", "statement"]}
+{"parent": "ClawFreeChoosable.lemma_7_3_simplicial_cliques", "child": "ClawFreeChoosable_IsClawFree", "via": ["solution", "statement"]}
+{"parent": "ClawFreeChoosable.lemma_7_3_simplicial_cliques", "child": "ClawFreeChoosable_IsSimplicialClique", "via": ["solution", "statement"]}
+{"parent": "ClawFreeChoosable.lemma_7_3_simplicial_cliques", "child": "ClawFreeChoosable_SatisfiesM", "via": ["solution", "statement"]}
+{"parent": "ClawFreeChoosable.lemma_7_3_simplicial_cliques", "child": "ClawFreeChoosable_SatisfiesP", "via": ["solution", "statement"]}
+{"parent": "ClawFreeChoosable.lemma_7_3_simplicial_cliques", "child": "ClawFreeChoosable_TrueTwins", "via": ["solution", "statement"]}
+{"parent": "ClawFreeChoosable.lemma_7_3_simplicial_cliques", "child": "ClawFreeChoosable_extNbhd", "via": ["solution", "statement"]}
+{"parent": "ClawFreeChoosable.lemma_7_3_simplicial_cliques", "child": "ListHadwiger", "via": ["solution", "statement"]}
+{"parent": "ClawFreeChoosable.lemma_7_4_minimum_counterexamples", "child": "ClawFreeChoosable_IsSimplicialClique", "via": ["solution", "statement"]}
+{"parent": "ClawFreeChoosable.lemma_7_4_minimum_counterexamples", "child": "ClawFreeChoosable_SatisfiesP", "via": ["solution", "statement"]}
 {"parent": "ClawFreeChoosable.theorem_10_5_elementary_precolouring_extension", "child": "ClawFreeChoosable_IsElementary", "via": ["statement"]}
 {"parent": "ClawFreeChoosable.theorem_10_5_elementary_precolouring_extension", "child": "ClawFreeChoosable_SatisfiesP", "via": ["statement"]}
 {"parent": "ClawFreeChoosable.theorem_11_10_interval_precolouring_extension", "child": "ClawFreeChoosable_IsIntervalType", "via": ["statement"]}
@@ -3121,12 +3121,12 @@
 {"parent": "CliffordHierTest.lemma_18", "child": "CliffordHierTest_Hierarchy", "via": ["statement"]}
 {"parent": "CliffordHierTest.lemma_20", "child": "CliffordHierTest_Hierarchy", "via": ["statement"]}
 {"parent": "CliffordHierTest.lemma_20", "child": "CliffordHierTest_PNormBias", "via": ["statement"]}
-{"parent": "CliffordHierTest.lemma_5", "child": "CliffordHierTest_PauliNorm", "via": ["statement"]}
-{"parent": "CliffordHierTest.lemma_6", "child": "CliffordHierTest_Hierarchy", "via": ["statement"]}
+{"parent": "CliffordHierTest.lemma_5", "child": "CliffordHierTest_PauliNorm", "via": ["solution", "statement"]}
+{"parent": "CliffordHierTest.lemma_6", "child": "CliffordHierTest_Hierarchy", "via": ["solution", "statement"]}
 {"parent": "CliffordHierTest.proposition_11", "child": "CliffordHierTest_Hierarchy", "via": ["statement"]}
 {"parent": "CliffordHierTest.proposition_13", "child": "CliffordHierTest_Hierarchy", "via": ["statement"]}
 {"parent": "CliffordHierTest.proposition_17", "child": "CliffordHierTest_Hierarchy", "via": ["statement"]}
-{"parent": "CliffordHierTest.proposition_4", "child": "CliffordHierTest_PauliNorm", "via": ["statement"]}
+{"parent": "CliffordHierTest.proposition_4", "child": "CliffordHierTest_PauliNorm", "via": ["solution", "statement"]}
 {"parent": "CliffordHierTest.theorem_1", "child": "CliffordHierTest_Hierarchy", "via": ["statement"]}
 {"parent": "CliffordHierTest.theorem_1", "child": "CliffordHierTest_QueryCircuit", "via": ["statement"]}
 {"parent": "CliffordHierTest.theorem_19", "child": "CliffordHierTest_Hierarchy", "via": ["statement"]}
@@ -3975,19 +3975,19 @@
 {"parent": "ClusterDecomp.Supplement.theorem_1_2", "child": "ClusterDecomp_Supplement_Alg3Run", "via": ["statement"]}
 {"parent": "ClusterDecomp.Supplement.theorem_B_6", "child": "ClusterDecomp_Supplement_Gn", "via": ["statement"]}
 {"parent": "ClusterDecomp.Supplement.theorem_B_6", "child": "ClusterDecomp_Supplement_LemmaB1", "via": ["statement"]}
-{"parent": "ClusterDecomp.algorithm_2_partition", "child": "ClusterDecomp_Alg2Run", "via": ["statement"]}
-{"parent": "ClusterDecomp.claim_3_5", "child": "ClusterDecomp_Alg1Run", "via": ["statement"]}
+{"parent": "ClusterDecomp.algorithm_2_partition", "child": "ClusterDecomp_Alg2Run", "via": ["solution", "statement"]}
+{"parent": "ClusterDecomp.claim_3_5", "child": "ClusterDecomp_Alg1Run", "via": ["solution", "statement"]}
 {"parent": "ClusterDecomp.claim_3_8", "child": "ClusterDecomp_Alg1Run", "via": ["statement"]}
 {"parent": "ClusterDecomp.claim_3_8", "child": "ClusterDecomp_Alg2Run", "via": ["statement"]}
-{"parent": "ClusterDecomp.corollary_3_6", "child": "ClusterDecomp_Alg1Run", "via": ["statement"]}
-{"parent": "ClusterDecomp.eq_2", "child": "ClusterDecomp_Alg1Run", "via": ["statement"]}
+{"parent": "ClusterDecomp.corollary_3_6", "child": "ClusterDecomp_Alg1Run", "via": ["solution", "statement"]}
+{"parent": "ClusterDecomp.eq_2", "child": "ClusterDecomp_Alg1Run", "via": ["solution", "statement"]}
 {"parent": "ClusterDecomp.fair_cut_time", "child": "ClusterDecomp_Instance", "via": ["statement"]}
 {"parent": "ClusterDecomp.fair_cut_time", "child": "ClusterDecomp_IsFairCut", "via": ["statement"]}
-{"parent": "ClusterDecomp.lemma_3_2", "child": "ClusterDecomp_Alg1Run", "via": ["statement"]}
-{"parent": "ClusterDecomp.lemma_3_3", "child": "ClusterDecomp_Alg1Run", "via": ["statement"]}
-{"parent": "ClusterDecomp.lemma_3_4", "child": "ClusterDecomp_Alg1Run", "via": ["statement"]}
+{"parent": "ClusterDecomp.lemma_3_2", "child": "ClusterDecomp_Alg1Run", "via": ["solution", "statement"]}
+{"parent": "ClusterDecomp.lemma_3_3", "child": "ClusterDecomp_Alg1Run", "via": ["solution", "statement"]}
+{"parent": "ClusterDecomp.lemma_3_4", "child": "ClusterDecomp_Alg1Run", "via": ["solution", "statement"]}
 {"parent": "ClusterDecomp.lemma_3_7", "child": "ClusterDecomp_Alg2Run", "via": ["statement"]}
-{"parent": "ClusterDecomp.proposition_3_1", "child": "ClusterDecomp_IsFairCut", "via": ["statement"]}
+{"parent": "ClusterDecomp.proposition_3_1", "child": "ClusterDecomp_IsFairCut", "via": ["solution", "statement"]}
 {"parent": "ClusterDecomp.theorem_1_1", "child": "ClusterDecomp_Instance", "via": ["statement"]}
 {"parent": "ClusterDecomp.theorem_1_1_i_guarantee", "child": "ClusterDecomp_Alg1Run", "via": ["statement"]}
 {"parent": "ClusterDecomp.theorem_1_1_i_size", "child": "ClusterDecomp_Alg1Run", "via": ["statement"]}
@@ -29399,34 +29399,34 @@
 {"parent": "Complement_Readers", "child": "GraphProblems_Sets", "via": ["statement"]}
 {"parent": "Complement_Sets", "child": "Complement_Defs", "via": ["statement"]}
 {"parent": "Complement_Sets", "child": "GraphProblems_Read", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_1", "child": "ComplementarySourcing_StackelbergGame_IsEquilibrium", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_1", "child": "ComplementarySourcing_Supplement_NoRiskM_game", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_1", "child": "ComplementarySourcing_Supplement_NoRiskS_game", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_3", "child": "ComplementarySourcing_StackelbergGame_IsEquilibrium", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_3", "child": "ComplementarySourcing_Supplement_FixedPriceM_game", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_3", "child": "ComplementarySourcing_Supplement_FixedPriceS_game", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_3", "child": "ComplementarySourcing_Supplement_expectedManufacturerProfit", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_3", "child": "ComplementarySourcing_Supplement_expectedSupplierProfit", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_4", "child": "ComplementarySourcing_StackelbergGame_IsEquilibrium", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_4", "child": "ComplementarySourcing_Supplement_PersistentM_game", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_4", "child": "ComplementarySourcing_Supplement_PersistentS_game", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_5", "child": "ComplementarySourcing_StackelbergGame_IsEquilibrium", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_5", "child": "ComplementarySourcing_Supplement_RecourseM_game", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_5", "child": "ComplementarySourcing_Supplement_RecourseS_game", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_a1", "child": "ComplementarySourcing_StackelbergGame_IsEquilibrium", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_a1", "child": "ComplementarySourcing_Supplement_DiscreteM_game", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_a1", "child": "ComplementarySourcing_Supplement_DiscreteS_game", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_a1", "child": "ComplementarySourcing_Supplement_expectedManufacturerProfit", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_a2", "child": "ComplementarySourcing_ModelM_game", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_a2", "child": "ComplementarySourcing_ModelM_supplierProfit", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_a2", "child": "ComplementarySourcing_ModelS_game", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_a2", "child": "ComplementarySourcing_ModelS_manufacturerProfit", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_a2", "child": "ComplementarySourcing_StackelbergGame_IsEquilibrium", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_a3", "child": "ComplementarySourcing_StackelbergGame_IsEquilibrium", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_a3", "child": "ComplementarySourcing_Supplement_FixedPriceM_game", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_a3", "child": "ComplementarySourcing_Supplement_FixedPriceS_game", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_a3", "child": "ComplementarySourcing_Supplement_expectedManufacturerProfit", "via": ["statement"]}
-{"parent": "ComplementarySourcing.Supplement.theorem_a3", "child": "ComplementarySourcing_Supplement_expectedSupplierProfit", "via": ["statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_1", "child": "ComplementarySourcing_StackelbergGame_IsEquilibrium", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_1", "child": "ComplementarySourcing_Supplement_NoRiskM_game", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_1", "child": "ComplementarySourcing_Supplement_NoRiskS_game", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_3", "child": "ComplementarySourcing_StackelbergGame_IsEquilibrium", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_3", "child": "ComplementarySourcing_Supplement_FixedPriceM_game", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_3", "child": "ComplementarySourcing_Supplement_FixedPriceS_game", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_3", "child": "ComplementarySourcing_Supplement_expectedManufacturerProfit", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_3", "child": "ComplementarySourcing_Supplement_expectedSupplierProfit", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_4", "child": "ComplementarySourcing_StackelbergGame_IsEquilibrium", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_4", "child": "ComplementarySourcing_Supplement_PersistentM_game", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_4", "child": "ComplementarySourcing_Supplement_PersistentS_game", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_5", "child": "ComplementarySourcing_StackelbergGame_IsEquilibrium", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_5", "child": "ComplementarySourcing_Supplement_RecourseM_game", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_5", "child": "ComplementarySourcing_Supplement_RecourseS_game", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_a1", "child": "ComplementarySourcing_StackelbergGame_IsEquilibrium", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_a1", "child": "ComplementarySourcing_Supplement_DiscreteM_game", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_a1", "child": "ComplementarySourcing_Supplement_DiscreteS_game", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_a1", "child": "ComplementarySourcing_Supplement_expectedManufacturerProfit", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_a2", "child": "ComplementarySourcing_ModelM_game", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_a2", "child": "ComplementarySourcing_ModelM_supplierProfit", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_a2", "child": "ComplementarySourcing_ModelS_game", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_a2", "child": "ComplementarySourcing_ModelS_manufacturerProfit", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_a2", "child": "ComplementarySourcing_StackelbergGame_IsEquilibrium", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_a3", "child": "ComplementarySourcing_StackelbergGame_IsEquilibrium", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_a3", "child": "ComplementarySourcing_Supplement_FixedPriceM_game", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_a3", "child": "ComplementarySourcing_Supplement_FixedPriceS_game", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_a3", "child": "ComplementarySourcing_Supplement_expectedManufacturerProfit", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.Supplement.theorem_a3", "child": "ComplementarySourcing_Supplement_expectedSupplierProfit", "via": ["solution", "statement"]}
 {"parent": "ComplementarySourcing.corollary_3", "child": "ComplementarySourcing_ModelM_game", "via": ["statement"]}
 {"parent": "ComplementarySourcing.corollary_3", "child": "ComplementarySourcing_ModelM_supplierProfit", "via": ["statement"]}
 {"parent": "ComplementarySourcing.corollary_3", "child": "ComplementarySourcing_ModelS_game", "via": ["statement"]}
@@ -31364,12 +31364,12 @@
 {"parent": "CongestionApproxPNE.display_7", "child": "CongestionApproxPNE_wChoice", "via": ["solution", "statement"]}
 {"parent": "CongestionApproxPNE.g1_tendsto_one", "child": "CongestionApproxPNE_kd", "via": ["solution", "statement"]}
 {"parent": "CongestionApproxPNE.g2_tendsto_zero", "child": "CongestionApproxPNE_kd", "via": ["solution", "statement"]}
-{"parent": "CongestionApproxPNE.gadget_no_approx_pne", "child": "CongestionApproxPNE_IsApproxPNE", "via": ["statement"]}
-{"parent": "CongestionApproxPNE.gadget_no_approx_pne", "child": "CongestionApproxPNE_IsPolyGame", "via": ["statement"]}
-{"parent": "CongestionApproxPNE.gadget_no_approx_pne", "child": "CongestionApproxPNE_gadget", "via": ["statement"]}
-{"parent": "CongestionApproxPNE.gadget_no_approx_pne", "child": "CongestionApproxPNE_ratioOne", "via": ["statement"]}
-{"parent": "CongestionApproxPNE.gadget_no_approx_pne", "child": "CongestionApproxPNE_ratioTwo", "via": ["statement"]}
-{"parent": "CongestionApproxPNE.gadget_no_approx_pne", "child": "HarksKlimm_Consistency_Game", "via": ["statement"]}
+{"parent": "CongestionApproxPNE.gadget_no_approx_pne", "child": "CongestionApproxPNE_IsApproxPNE", "via": ["solution", "statement"]}
+{"parent": "CongestionApproxPNE.gadget_no_approx_pne", "child": "CongestionApproxPNE_IsPolyGame", "via": ["solution", "statement"]}
+{"parent": "CongestionApproxPNE.gadget_no_approx_pne", "child": "CongestionApproxPNE_gadget", "via": ["solution", "statement"]}
+{"parent": "CongestionApproxPNE.gadget_no_approx_pne", "child": "CongestionApproxPNE_ratioOne", "via": ["solution", "statement"]}
+{"parent": "CongestionApproxPNE.gadget_no_approx_pne", "child": "CongestionApproxPNE_ratioTwo", "via": ["solution", "statement"]}
+{"parent": "CongestionApproxPNE.gadget_no_approx_pne", "child": "HarksKlimm_Consistency_Game", "via": ["solution", "statement"]}
 {"parent": "CongestionApproxPNE.lemma_3", "child": "CongestionApproxPNE_kd", "via": ["solution", "statement"]}
 {"parent": "CongestionApproxPNE.param_choice_admissible", "child": "CongestionApproxPNE_betaChoice", "via": ["solution", "statement"]}
 {"parent": "CongestionApproxPNE.param_choice_admissible", "child": "CongestionApproxPNE_kd", "via": ["solution", "statement"]}
@@ -31476,14 +31476,14 @@
 {"parent": "CongestionTaxes.equilibrium_bound", "child": "CongestionTaxes_equilibriumCosts", "via": ["statement"]}
 {"parent": "CongestionTaxes.equilibrium_bound", "child": "CongestionTaxes_minCost", "via": ["statement"]}
 {"parent": "CongestionTaxes.equilibrium_bound", "child": "CongestionTaxes_rhoSup", "via": ["statement"]}
-{"parent": "CongestionTaxes.footnote_3", "child": "CongestionPoA_AsymSum_Model", "via": ["statement"]}
-{"parent": "CongestionTaxes.footnote_3", "child": "CongestionPoA_Mixed_Model", "via": ["statement"]}
-{"parent": "CongestionTaxes.footnote_3", "child": "CongestionTaxes_EqClass", "via": ["statement"]}
-{"parent": "CongestionTaxes.footnote_3", "child": "CongestionTaxes_IsCorrelatedEq", "via": ["statement"]}
-{"parent": "CongestionTaxes.footnote_3", "child": "CongestionTaxes_equilibriumCosts", "via": ["statement"]}
-{"parent": "CongestionTaxes.footnote_3", "child": "CongestionTaxes_perceivedCost", "via": ["statement"]}
-{"parent": "CongestionTaxes.footnote_3", "child": "CongestionTaxes_taxedGame", "via": ["statement"]}
-{"parent": "CongestionTaxes.footnote_3", "child": "RobustPoA_Static_Distribution", "via": ["statement"]}
+{"parent": "CongestionTaxes.footnote_3", "child": "CongestionPoA_AsymSum_Model", "via": ["solution", "statement"]}
+{"parent": "CongestionTaxes.footnote_3", "child": "CongestionPoA_Mixed_Model", "via": ["solution", "statement"]}
+{"parent": "CongestionTaxes.footnote_3", "child": "CongestionTaxes_EqClass", "via": ["solution", "statement"]}
+{"parent": "CongestionTaxes.footnote_3", "child": "CongestionTaxes_IsCorrelatedEq", "via": ["solution", "statement"]}
+{"parent": "CongestionTaxes.footnote_3", "child": "CongestionTaxes_equilibriumCosts", "via": ["solution", "statement"]}
+{"parent": "CongestionTaxes.footnote_3", "child": "CongestionTaxes_perceivedCost", "via": ["solution", "statement"]}
+{"parent": "CongestionTaxes.footnote_3", "child": "CongestionTaxes_taxedGame", "via": ["solution", "statement"]}
+{"parent": "CongestionTaxes.footnote_3", "child": "RobustPoA_Static_Distribution", "via": ["solution", "statement"]}
 {"parent": "CongestionTaxes.lemma_1", "child": "CongestionTaxes_Assumption1", "via": ["statement"]}
 {"parent": "CongestionTaxes.lemma_1", "child": "CongestionTaxes_modifiedCost", "via": ["statement"]}
 {"parent": "CongestionTaxes.lemma_1", "child": "CongestionTaxes_poissonValue", "via": ["statement"]}
@@ -31645,30 +31645,30 @@
 {"parent": "CongruencyTU_Seymour", "child": "CongruencyTU_Network", "via": ["statement"]}
 {"parent": "CongruencyTU_Seymour", "child": "CongruencyTU_Sums", "via": ["statement"]}
 {"parent": "CongruencyTU_Sums", "child": "CongruencyTU_Instance", "via": ["statement"]}
-{"parent": "ConicBlackwell.Supplement.lemma_D_1", "child": "ApproachRegret_ToOLO_AlgorithmOne", "via": ["statement"]}
-{"parent": "ConicBlackwell.Supplement.lemma_D_1", "child": "ConicBlackwell_Supplement_cbaU", "via": ["statement"]}
-{"parent": "ConicBlackwell.Supplement.lemma_D_1", "child": "ConicBlackwell_cbaPlusU", "via": ["statement"]}
-{"parent": "ConicBlackwell.Supplement.lemma_D_1", "child": "PerspEpi_projC", "via": ["statement"]}
-{"parent": "ConicBlackwell.Supplement.theorem_2_1", "child": "ApproachRegret_ToOLO_Cones", "via": ["statement"]}
-{"parent": "ConicBlackwell.Supplement.theorem_2_1", "child": "BubeckCO_PSGD_IsSubgradient", "via": ["statement"]}
-{"parent": "ConicBlackwell.Supplement.theorem_2_1", "child": "ConicBlackwell_weightedRegret", "via": ["statement"]}
-{"parent": "ConicBlackwell.Supplement.theorem_3_1", "child": "ApproachRegret_ToOLO_AlgorithmOne", "via": ["statement"]}
-{"parent": "ConicBlackwell.Supplement.theorem_3_1", "child": "ConicBlackwell_Supplement_cbaU", "via": ["statement"]}
-{"parent": "ConicBlackwell.Supplement.theorem_3_1", "child": "ConicBlackwell_Supplement_cbaX", "via": ["statement"]}
-{"parent": "ConicBlackwell.Supplement.theorem_3_1", "child": "ConicBlackwell_weightedRegret", "via": ["statement"]}
-{"parent": "ConicBlackwell.Supplement.theorem_3_4", "child": "ApproachRegret_ToOLO_AlgorithmOne", "via": ["statement"]}
-{"parent": "ConicBlackwell.Supplement.theorem_3_4", "child": "BubeckCO_PSGD_IsSubgradient", "via": ["statement"]}
-{"parent": "ConicBlackwell.Supplement.theorem_3_4", "child": "ConicBlackwell_Supplement_cbaX", "via": ["statement"]}
-{"parent": "ConicBlackwell.Supplement.theorem_3_4", "child": "ConicBlackwell_cbaPlusX", "via": ["statement"]}
-{"parent": "ConicBlackwell.Supplement.theorem_3_5", "child": "ApproachRegret_ToOLO_Cones", "via": ["statement"]}
-{"parent": "ConicBlackwell.Supplement.theorem_3_5", "child": "BubeckCO_PSGD_IsSubgradient", "via": ["statement"]}
-{"parent": "ConicBlackwell.Supplement.theorem_3_5", "child": "ConicBlackwell_weightedRegret", "via": ["statement"]}
-{"parent": "ConicBlackwell.Supplement.theorem_3_6", "child": "ApproachRegret_ToOLO_AlgorithmOne", "via": ["statement"]}
-{"parent": "ConicBlackwell.Supplement.theorem_3_6", "child": "ConicBlackwell_Supplement_cbaU", "via": ["statement"]}
-{"parent": "ConicBlackwell.Supplement.theorem_3_6", "child": "ConicBlackwell_Supplement_cbaX", "via": ["statement"]}
-{"parent": "ConicBlackwell.Supplement.theorem_3_6", "child": "ConicBlackwell_cbaPlusU", "via": ["statement"]}
-{"parent": "ConicBlackwell.Supplement.theorem_3_6", "child": "ConicBlackwell_cbaPlusX", "via": ["statement"]}
-{"parent": "ConicBlackwell.Supplement.theorem_3_6", "child": "PerspEpi_projC", "via": ["statement"]}
+{"parent": "ConicBlackwell.Supplement.lemma_D_1", "child": "ApproachRegret_ToOLO_AlgorithmOne", "via": ["solution", "statement"]}
+{"parent": "ConicBlackwell.Supplement.lemma_D_1", "child": "ConicBlackwell_Supplement_cbaU", "via": ["solution", "statement"]}
+{"parent": "ConicBlackwell.Supplement.lemma_D_1", "child": "ConicBlackwell_cbaPlusU", "via": ["solution", "statement"]}
+{"parent": "ConicBlackwell.Supplement.lemma_D_1", "child": "PerspEpi_projC", "via": ["solution", "statement"]}
+{"parent": "ConicBlackwell.Supplement.theorem_2_1", "child": "ApproachRegret_ToOLO_Cones", "via": ["solution", "statement"]}
+{"parent": "ConicBlackwell.Supplement.theorem_2_1", "child": "BubeckCO_PSGD_IsSubgradient", "via": ["solution", "statement"]}
+{"parent": "ConicBlackwell.Supplement.theorem_2_1", "child": "ConicBlackwell_weightedRegret", "via": ["solution", "statement"]}
+{"parent": "ConicBlackwell.Supplement.theorem_3_1", "child": "ApproachRegret_ToOLO_AlgorithmOne", "via": ["solution", "statement"]}
+{"parent": "ConicBlackwell.Supplement.theorem_3_1", "child": "ConicBlackwell_Supplement_cbaU", "via": ["solution", "statement"]}
+{"parent": "ConicBlackwell.Supplement.theorem_3_1", "child": "ConicBlackwell_Supplement_cbaX", "via": ["solution", "statement"]}
+{"parent": "ConicBlackwell.Supplement.theorem_3_1", "child": "ConicBlackwell_weightedRegret", "via": ["solution", "statement"]}
+{"parent": "ConicBlackwell.Supplement.theorem_3_4", "child": "ApproachRegret_ToOLO_AlgorithmOne", "via": ["solution", "statement"]}
+{"parent": "ConicBlackwell.Supplement.theorem_3_4", "child": "BubeckCO_PSGD_IsSubgradient", "via": ["solution", "statement"]}
+{"parent": "ConicBlackwell.Supplement.theorem_3_4", "child": "ConicBlackwell_Supplement_cbaX", "via": ["solution", "statement"]}
+{"parent": "ConicBlackwell.Supplement.theorem_3_4", "child": "ConicBlackwell_cbaPlusX", "via": ["solution", "statement"]}
+{"parent": "ConicBlackwell.Supplement.theorem_3_5", "child": "ApproachRegret_ToOLO_Cones", "via": ["solution", "statement"]}
+{"parent": "ConicBlackwell.Supplement.theorem_3_5", "child": "BubeckCO_PSGD_IsSubgradient", "via": ["solution", "statement"]}
+{"parent": "ConicBlackwell.Supplement.theorem_3_5", "child": "ConicBlackwell_weightedRegret", "via": ["solution", "statement"]}
+{"parent": "ConicBlackwell.Supplement.theorem_3_6", "child": "ApproachRegret_ToOLO_AlgorithmOne", "via": ["solution", "statement"]}
+{"parent": "ConicBlackwell.Supplement.theorem_3_6", "child": "ConicBlackwell_Supplement_cbaU", "via": ["solution", "statement"]}
+{"parent": "ConicBlackwell.Supplement.theorem_3_6", "child": "ConicBlackwell_Supplement_cbaX", "via": ["solution", "statement"]}
+{"parent": "ConicBlackwell.Supplement.theorem_3_6", "child": "ConicBlackwell_cbaPlusU", "via": ["solution", "statement"]}
+{"parent": "ConicBlackwell.Supplement.theorem_3_6", "child": "ConicBlackwell_cbaPlusX", "via": ["solution", "statement"]}
+{"parent": "ConicBlackwell.Supplement.theorem_3_6", "child": "PerspEpi_projC", "via": ["solution", "statement"]}
 {"parent": "ConicBlackwell.display_11", "child": "ApproachRegret_ToOLO_AlgorithmOne", "via": ["statement"]}
 {"parent": "ConicBlackwell.display_11", "child": "ConicBlackwell_weightedRegret", "via": ["statement"]}
 {"parent": "ConicBlackwell.display_12", "child": "ApproachRegret_ToOLO_AlgorithmOne", "via": ["statement"]}
@@ -34578,19 +34578,19 @@
 {"parent": "ConstGapCircuits_triangleGap", "child": "ConstGapCircuits_walks", "via": ["statement"]}
 {"parent": "ConstGapCircuits_walks", "child": "ConstGapCircuits_quantumGroups", "via": ["statement"]}
 {"parent": "ConstGapCircuits_walks", "child": "ConstGapCircuits_spectralGap", "via": ["statement"]}
-{"parent": "ConstOverheadCompile.Main.Supplement.lemma_11", "child": "ConstOverheadCompile_Main_Supplement_LCU", "via": ["statement"]}
+{"parent": "ConstOverheadCompile.Main.Supplement.lemma_11", "child": "ConstOverheadCompile_Main_Supplement_LCU", "via": ["solution", "statement"]}
 {"parent": "ConstOverheadCompile.Main.Supplement.lemma_12", "child": "ConstOverheadCompile_Main_GateSets", "via": ["statement"]}
 {"parent": "ConstOverheadCompile.Main.Supplement.lemma_12", "child": "ConstOverheadCompile_Main_Supplement_LCU", "via": ["statement"]}
 {"parent": "ConstOverheadCompile.Main.Supplement.lemma_13", "child": "ConstOverheadCompile_Main_GateSets", "via": ["statement"]}
 {"parent": "ConstOverheadCompile.Main.Supplement.lemma_13", "child": "ConstOverheadCompile_Main_Supplement_LCU", "via": ["statement"]}
 {"parent": "ConstOverheadCompile.Main.Supplement.theorem_10", "child": "ConstOverheadCompile_Main_GateSets", "via": ["statement"]}
-{"parent": "ConstOverheadCompile.Main.Supplement.theorem_10", "child": "ConstOverheadCompile_Main_Supplement_LCU", "via": ["statement"]}
-{"parent": "ConstOverheadCompile.Main.Supplement.theorem_10", "child": "ConstOverheadCompile_Main_Supplement_PhaseGradient", "via": ["statement"]}
+{"parent": "ConstOverheadCompile.Main.Supplement.theorem_10", "child": "ConstOverheadCompile_Main_Supplement_LCU", "via": ["solution", "statement"]}
+{"parent": "ConstOverheadCompile.Main.Supplement.theorem_10", "child": "ConstOverheadCompile_Main_Supplement_PhaseGradient", "via": ["solution", "statement"]}
 {"parent": "ConstOverheadCompile.Main.Supplement.theorem_2", "child": "ConstOverheadCompile_Main_AdaptiveCircuit", "via": ["statement"]}
 {"parent": "ConstOverheadCompile.Main.Supplement.theorem_2", "child": "ConstOverheadCompile_Main_GateSets", "via": ["statement"]}
 {"parent": "ConstOverheadCompile.Main.Supplement.theorem_2", "child": "ConstOverheadCompile_Main_Supplement_PhaseGradient", "via": ["statement"]}
-{"parent": "ConstOverheadCompile.Main.Supplement.theorem_3", "child": "ConstOverheadCompile_Main_GateSets", "via": ["statement"]}
-{"parent": "ConstOverheadCompile.Main.Supplement.theorem_3", "child": "ConstOverheadCompile_Main_Supplement_PhaseGradient", "via": ["statement"]}
+{"parent": "ConstOverheadCompile.Main.Supplement.theorem_3", "child": "ConstOverheadCompile_Main_GateSets", "via": ["solution", "statement"]}
+{"parent": "ConstOverheadCompile.Main.Supplement.theorem_3", "child": "ConstOverheadCompile_Main_Supplement_PhaseGradient", "via": ["solution", "statement"]}
 {"parent": "ConstOverheadCompile.Main.decomposition_cnot_h_rotation", "child": "ConstOverheadCompile_Main_GateSets", "via": ["solution", "statement"]}
 {"parent": "ConstOverheadCompile.Main.proposition_16", "child": "ConstOverheadCompile_Main_Gadgets", "via": ["solution", "statement"]}
 {"parent": "ConstOverheadCompile.Main.ross_selinger_synthesis", "child": "ConstOverheadCompile.Main.decomposition_cnot_h_rotation", "via": ["solution"]}
@@ -36700,12 +36700,12 @@
 {"parent": "ConvexOptimization_IsDampedNewtonSequence", "child": "ConvexOptimization_IsBacktrackingStep", "via": ["statement"]}
 {"parent": "ConvexOptimization_IsLownerJohn", "child": "ConvexOptimization_ellipsoidBody", "via": ["statement"]}
 {"parent": "ConvexOptimization_selfConcordance", "child": "ConvexOptimization_IsBacktrackingStep", "via": ["statement"]}
-{"parent": "ConvexRMDP.Supplement.lemma_5_1", "child": "AubinLipschitz_effDom", "via": ["statement"]}
-{"parent": "ConvexRMDP.Supplement.lemma_5_1", "child": "ConvexRMDP_Supplement_conj", "via": ["statement"]}
-{"parent": "ConvexRMDP.Supplement.lemma_5_1", "child": "TensorAHPE_IsProperClosedConvex", "via": ["statement"]}
-{"parent": "ConvexRMDP.Supplement.lemma_6_1", "child": "ConvexRMDP_Supplement_Assumption61", "via": ["statement"]}
-{"parent": "ConvexRMDP.Supplement.lemma_6_1", "child": "ConvexRMDP_Supplement_SRMDP_tOp", "via": ["statement"]}
-{"parent": "ConvexRMDP.Supplement.lemma_6_1", "child": "ConvexRMDP_Supplement_conj", "via": ["statement"]}
+{"parent": "ConvexRMDP.Supplement.lemma_5_1", "child": "AubinLipschitz_effDom", "via": ["solution", "statement"]}
+{"parent": "ConvexRMDP.Supplement.lemma_5_1", "child": "ConvexRMDP_Supplement_conj", "via": ["solution", "statement"]}
+{"parent": "ConvexRMDP.Supplement.lemma_5_1", "child": "TensorAHPE_IsProperClosedConvex", "via": ["solution", "statement"]}
+{"parent": "ConvexRMDP.Supplement.lemma_6_1", "child": "ConvexRMDP_Supplement_Assumption61", "via": ["solution", "statement"]}
+{"parent": "ConvexRMDP.Supplement.lemma_6_1", "child": "ConvexRMDP_Supplement_SRMDP_tOp", "via": ["solution", "statement"]}
+{"parent": "ConvexRMDP.Supplement.lemma_6_1", "child": "ConvexRMDP_Supplement_conj", "via": ["solution", "statement"]}
 {"parent": "ConvexRMDP.Supplement.proposition_4_1_item_2", "child": "ConvexRMDP_RMDP_regOp", "via": ["solution", "statement"]}
 {"parent": "ConvexRMDP.Supplement.proposition_4_1_item_2", "child": "ConvexRMDP_Supplement_robustOp", "via": ["solution", "statement"]}
 {"parent": "ConvexRMDP.Supplement.proposition_4_1_item_3", "child": "ConvexRMDP_RMDP_regOp", "via": ["solution", "statement"]}
@@ -36714,16 +36714,16 @@
 {"parent": "ConvexRMDP.Supplement.proposition_5_1", "child": "ConvexRMDP_Supplement_Kexp", "via": ["statement"]}
 {"parent": "ConvexRMDP.Supplement.proposition_5_1", "child": "ConvexRMDP_Supplement_geoMean", "via": ["statement"]}
 {"parent": "ConvexRMDP.Supplement.proposition_5_1", "child": "ConvexRMDP_Supplement_persp", "via": ["statement"]}
-{"parent": "ConvexRMDP.Supplement.proposition_5_2", "child": "ConvexRMDP_Supplement_conj", "via": ["statement"]}
-{"parent": "ConvexRMDP.Supplement.proposition_5_2", "child": "ConvexRMDP_Supplement_geoMean", "via": ["statement"]}
-{"parent": "ConvexRMDP.Supplement.theorem_4_2", "child": "ConvexRMDP_RMDP_tOp", "via": ["statement"]}
-{"parent": "ConvexRMDP.Supplement.theorem_4_2", "child": "ConvexRMDP_Supplement_robustOp", "via": ["statement"]}
+{"parent": "ConvexRMDP.Supplement.proposition_5_2", "child": "ConvexRMDP_Supplement_conj", "via": ["solution", "statement"]}
+{"parent": "ConvexRMDP.Supplement.proposition_5_2", "child": "ConvexRMDP_Supplement_geoMean", "via": ["solution", "statement"]}
+{"parent": "ConvexRMDP.Supplement.theorem_4_2", "child": "ConvexRMDP_RMDP_tOp", "via": ["solution", "statement"]}
+{"parent": "ConvexRMDP.Supplement.theorem_4_2", "child": "ConvexRMDP_Supplement_robustOp", "via": ["solution", "statement"]}
 {"parent": "ConvexRMDP.Supplement.theorem_5_1", "child": "ConvexRMDP_Supplement_Assumption51", "via": ["statement"]}
 {"parent": "ConvexRMDP.Supplement.theorem_5_1", "child": "ConvexRMDP_Supplement_feasible510", "via": ["statement"]}
-{"parent": "ConvexRMDP.Supplement.theorem_6_1", "child": "ConvexRMDP_Supplement_SRMDP_regOp", "via": ["statement"]}
-{"parent": "ConvexRMDP.Supplement.theorem_6_1", "child": "ConvexRMDP_Supplement_SRMDP_tOp", "via": ["statement"]}
-{"parent": "ConvexRMDP.Supplement.theorem_6_2", "child": "ConvexRMDP_Supplement_Assumption61", "via": ["statement"]}
-{"parent": "ConvexRMDP.Supplement.theorem_6_2", "child": "ConvexRMDP_Supplement_feasible64", "via": ["statement"]}
+{"parent": "ConvexRMDP.Supplement.theorem_6_1", "child": "ConvexRMDP_Supplement_SRMDP_regOp", "via": ["solution", "statement"]}
+{"parent": "ConvexRMDP.Supplement.theorem_6_1", "child": "ConvexRMDP_Supplement_SRMDP_tOp", "via": ["solution", "statement"]}
+{"parent": "ConvexRMDP.Supplement.theorem_6_2", "child": "ConvexRMDP_Supplement_Assumption61", "via": ["solution", "statement"]}
+{"parent": "ConvexRMDP.Supplement.theorem_6_2", "child": "ConvexRMDP_Supplement_feasible64", "via": ["solution", "statement"]}
 {"parent": "ConvexRMDP.change_of_variables", "child": "ConvexRMDP.decomposition_4_5", "via": ["solution"]}
 {"parent": "ConvexRMDP.change_of_variables", "child": "ConvexRMDP.lemma_4_2", "via": ["solution"]}
 {"parent": "ConvexRMDP.change_of_variables", "child": "ConvexRMDP_RMDP_regOp", "via": ["solution", "statement"]}
@@ -93078,10 +93078,10 @@
 {"parent": "CvitanicKaratzas92_Optimality_Problem", "child": "CvitanicKaratzas92_Optimality_Utility", "via": ["statement"]}
 {"parent": "CvxComposite.Conj.lemma_4", "child": "CvxComposite_Conj_Setting", "via": ["statement"]}
 {"parent": "CvxComposite.Conj.lemma_6", "child": "CvxComposite_Conj_Setting", "via": ["statement"]}
-{"parent": "CvxComposite.Conj.theorem_12_a", "child": "CvxComposite_Conj_Setting", "via": ["statement"]}
-{"parent": "CvxComposite.Conj.theorem_12_b", "child": "CvxComposite_Conj_Setting", "via": ["statement"]}
+{"parent": "CvxComposite.Conj.theorem_12_a", "child": "CvxComposite_Conj_Setting", "via": ["solution", "statement"]}
+{"parent": "CvxComposite.Conj.theorem_12_b", "child": "CvxComposite_Conj_Setting", "via": ["solution", "statement"]}
 {"parent": "CvxComposite.Conj.theorem_12_c", "child": "CvxComposite_Conj_Setting", "via": ["solution", "statement"]}
-{"parent": "CvxComposite.Conj.theorem_2", "child": "CvxComposite_Conj_Setting", "via": ["statement"]}
+{"parent": "CvxComposite.Conj.theorem_2", "child": "CvxComposite_Conj_Setting", "via": ["solution", "statement"]}
 {"parent": "CvxComposite_Conj_Setting", "child": "MoreauProx_Characterization_GammaZero", "via": ["statement"]}
 {"parent": "CvxComposite_Conj_Setting", "child": "MoreauProx_Decomposition_Cones", "via": ["statement"]}
 {"parent": "CxChunkMirror.orthogonal_mirror", "child": "IntMul_Kappa_CxChunkMirror", "via": ["solution", "statement"]}
@@ -93261,11 +93261,11 @@
 {"parent": "CyclotomicRankTwoSVP.Main.checker_identity", "child": "CyclotomicRankTwoSVP_Main_Checker", "via": ["statement"]}
 {"parent": "CyclotomicRankTwoSVP.Main.coefficient_inner_product", "child": "CyclotomicRankTwoSVP_Main_Arithmetic", "via": ["solution", "statement"]}
 {"parent": "CyclotomicRankTwoSVP.Main.coset_checker_bounds", "child": "CyclotomicRankTwoSVP_Main_Checker", "via": ["statement"]}
-{"parent": "CyclotomicRankTwoSVP.Main.lattice_ideal_isomorphism", "child": "CyclotomicRankTwoSVP_Main_Arithmetic", "via": ["statement"]}
+{"parent": "CyclotomicRankTwoSVP.Main.lattice_ideal_isomorphism", "child": "CyclotomicRankTwoSVP_Main_Arithmetic", "via": ["solution", "statement"]}
 {"parent": "CyclotomicRankTwoSVP.Main.multiplication_bounds", "child": "CyclotomicRankTwoSVP_Main_Checker", "via": ["solution", "statement"]}
 {"parent": "CyclotomicRankTwoSVP.Main.offset_separation", "child": "CyclotomicRankTwoSVP_Main_Checker", "via": ["solution", "statement"]}
 {"parent": "CyclotomicRankTwoSVP.Main.power_sum_counts", "child": "CyclotomicRankTwoSVP_Main_Arithmetic", "via": ["statement"]}
-{"parent": "CyclotomicRankTwoSVP.Main.rs_squared_minimum", "child": "CyclotomicRankTwoSVP_Main_Arithmetic", "via": ["statement"]}
+{"parent": "CyclotomicRankTwoSVP.Main.rs_squared_minimum", "child": "CyclotomicRankTwoSVP_Main_Arithmetic", "via": ["solution", "statement"]}
 {"parent": "CyclotomicRankTwoSVP.Main.short_scalar_separation", "child": "CyclotomicRankTwoSVP_Main_Counting", "via": ["statement"]}
 {"parent": "CyclotomicRankTwoSVP.Main.sparse_multiplicity", "child": "CyclotomicRankTwoSVP_Main_Arithmetic", "via": ["solution", "statement"]}
 {"parent": "CyclotomicRankTwoSVP.Main.sparse_representatives", "child": "CyclotomicRankTwoSVP_Main_Arithmetic", "via": ["statement"]}

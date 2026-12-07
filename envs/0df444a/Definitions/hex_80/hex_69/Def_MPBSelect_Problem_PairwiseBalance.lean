@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_69.Def_MPBSelect_Problem_PairwiseBalance
 -- name    : MPBSelect_Problem_PairwiseBalance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:51.521461+00:00
 -- url     : https://prove2.me/theorems/80699c80-4eb7-4531-b2c1-ef7eeef9d4a6
 -- title:

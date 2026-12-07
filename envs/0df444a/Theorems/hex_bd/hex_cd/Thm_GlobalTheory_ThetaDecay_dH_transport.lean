@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_cd.Thm_GlobalTheory_ThetaDecay_dH_transport
 -- name    : GlobalTheory.ThetaDecay.dH_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:23.169607+00:00
 -- url     : https://prove2.me/theorems/bdcd1400-6580-5d1e-a80f-5a73a5cd82fb

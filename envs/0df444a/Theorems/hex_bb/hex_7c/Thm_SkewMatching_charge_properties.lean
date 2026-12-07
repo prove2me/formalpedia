@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_7c.Thm_SkewMatching_charge_properties
 -- name    : SkewMatching.charge_properties
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:39.310057+00:00
 -- url     : https://prove2.me/theorems/bb7c493a-41ef-47ae-b4ad-d8b0ee8be4c9
 -- title:

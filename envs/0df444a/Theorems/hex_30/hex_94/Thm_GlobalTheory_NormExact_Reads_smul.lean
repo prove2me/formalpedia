@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_94.Thm_GlobalTheory_NormExact_Reads_smul
 -- name    : GlobalTheory.NormExact.Reads.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:03.998718+00:00
 -- url     : https://prove2.me/theorems/3094dd74-d12a-542d-8d08-dfb03d68bd9b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ec.Thm_GlobalTheory_AdelicFourierUniq_t2Space_adeleRing_of_numberField
 -- name    : GlobalTheory.AdelicFourierUniq.t2Space_adeleRing_of_numberField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:53.688235+00:00
 -- url     : https://prove2.me/theorems/46ecfa37-b4c0-50cc-9c0b-82720d1b97d1

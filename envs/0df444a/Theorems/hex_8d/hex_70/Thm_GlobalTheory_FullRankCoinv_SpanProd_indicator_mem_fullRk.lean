@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_70.Thm_GlobalTheory_FullRankCoinv_SpanProd_indicator_mem_fullRk
 -- name    : GlobalTheory.FullRankCoinv.SpanProd.indicator_mem_fullRk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:03.888266+00:00
 -- url     : https://prove2.me/theorems/8d7020aa-6a27-51a7-8f24-b7b9dffc11bd

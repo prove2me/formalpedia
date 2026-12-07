@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_f4.Thm_MemoryRegret_theorem_4_distinguishing
 -- name    : MemoryRegret.theorem_4_distinguishing
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:22.657226+00:00
 -- url     : https://prove2.me/theorems/36f49c4e-45ba-46c8-995c-a349ec1987d0
 -- title:

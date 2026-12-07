@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_43.Def_NonlocalFK_IsBoundedSolution
 -- name    : NonlocalFK_IsBoundedSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:41:34.53641+00:00
 -- url     : https://prove2.me/theorems/45431cef-a22d-44a8-8b2e-4146ea01324e
 -- title:

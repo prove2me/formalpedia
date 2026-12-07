@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_4f.Thm_GlobalTheory_IoExtremal_coeff_scale
 -- name    : GlobalTheory.IoExtremal.coeff_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:34.116517+00:00
 -- url     : https://prove2.me/theorems/2d4f3cfc-da58-5f25-a642-a89d18a8326a

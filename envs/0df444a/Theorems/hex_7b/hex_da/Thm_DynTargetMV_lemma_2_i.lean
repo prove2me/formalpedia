@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_da.Thm_DynTargetMV_lemma_2_i
 -- name    : DynTargetMV.lemma_2_i
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:52.019501+00:00
 -- url     : https://prove2.me/theorems/7bda4e2d-593a-4156-9f8e-3b220f7c6f26
 -- title:

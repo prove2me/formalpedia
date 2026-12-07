@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_9f.Def_FowlerLSQC_Canonical_magicQ
 -- name    : FowlerLSQC_Canonical_magicQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:48.952464+00:00
 -- url     : https://prove2.me/theorems/3a9feb22-113b-4780-a1c7-527edea95370
 -- title:

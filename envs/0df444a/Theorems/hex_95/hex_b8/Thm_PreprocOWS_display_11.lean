@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_b8.Thm_PreprocOWS_display_11
 -- name    : PreprocOWS.display_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:37:56.39736+00:00
 -- url     : https://prove2.me/theorems/95b89755-2682-4418-a3eb-919011a0b5e4
 -- title:

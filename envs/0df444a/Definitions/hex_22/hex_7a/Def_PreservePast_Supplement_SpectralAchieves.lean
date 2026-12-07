@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_7a.Def_PreservePast_Supplement_SpectralAchieves
 -- name    : PreservePast_Supplement_SpectralAchieves
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:26:21.950427+00:00
 -- url     : https://prove2.me/theorems/227abc7f-960d-476f-a6cc-9973e3a40b8a
 -- title:

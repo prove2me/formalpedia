@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_bc.Def_SamplingAC0_minEntropy
 -- name    : SamplingAC0_minEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:44:40.291419+00:00
 -- url     : https://prove2.me/theorems/b9bcc677-80f9-4b58-89cd-8fa19f977f4a
 -- title:

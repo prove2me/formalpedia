@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_9a.Def_AdaptiveSparsify_IPM
 -- name    : AdaptiveSparsify_IPM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:14.670891+00:00
 -- url     : https://prove2.me/theorems/cd9a13f6-2707-408b-882a-0827a6368890
 -- title:

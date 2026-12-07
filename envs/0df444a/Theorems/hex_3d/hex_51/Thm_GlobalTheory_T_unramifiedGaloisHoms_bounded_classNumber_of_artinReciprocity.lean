@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_51.Thm_GlobalTheory_T_unramifiedGaloisHoms_bounded_classNumber_of_artinReciprocity
 -- name    : GlobalTheory.T.unramifiedGaloisHoms_bounded_classNumber_of_artinReciprocity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:16:41.062577+00:00
 -- url     : https://prove2.me/theorems/3d51f693-2458-51ca-8825-6b033cf403ac

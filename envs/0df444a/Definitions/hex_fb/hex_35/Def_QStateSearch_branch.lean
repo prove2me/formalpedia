@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_35.Def_QStateSearch_branch
 -- name    : QStateSearch_branch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:49.640531+00:00
 -- url     : https://prove2.me/theorems/fb3534e6-920d-4563-8521-25c8563de144
 -- title:

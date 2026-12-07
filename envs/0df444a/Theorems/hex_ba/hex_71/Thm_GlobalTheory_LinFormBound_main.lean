@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_71.Thm_GlobalTheory_LinFormBound_main
 -- name    : GlobalTheory.LinFormBound.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:31:24.149978+00:00
 -- url     : https://prove2.me/theorems/ba71959a-f2fd-54e3-a0c3-d3f362049160

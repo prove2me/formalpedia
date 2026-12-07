@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_a5.Thm_GraphNNSphere_eq_8_rank_binomial
 -- name    : GraphNNSphere.eq_8_rank_binomial
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:41:47.794181+00:00
 -- url     : https://prove2.me/theorems/c0a52adb-0359-44f8-9d9b-6b085f06d28b
 -- title:

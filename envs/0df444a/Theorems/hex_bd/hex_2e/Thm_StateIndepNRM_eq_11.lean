@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_2e.Thm_StateIndepNRM_eq_11
 -- name    : StateIndepNRM.eq_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:39:11.936624+00:00
 -- url     : https://prove2.me/theorems/bd2ecc5b-8014-479a-89fd-23ec6643f09f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_d4.Def_Max3CutHard_wR
 -- name    : Max3CutHard_wR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:08.822785+00:00
 -- url     : https://prove2.me/theorems/99d4e768-7039-4a9c-a192-4a571d54a460
 -- title:

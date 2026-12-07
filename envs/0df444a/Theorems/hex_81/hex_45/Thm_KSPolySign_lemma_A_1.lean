@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_45.Thm_KSPolySign_lemma_A_1
 -- name    : KSPolySign.lemma_A_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:35:10.688203+00:00
 -- url     : https://prove2.me/theorems/81453bfc-c522-48cc-aa92-33f060feed65
 -- title:

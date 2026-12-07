@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_be.Thm_AKSZigZag_section3_edge_property
 -- name    : AKSZigZag.section3_edge_property
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:13.091215+00:00
 -- url     : https://prove2.me/theorems/d2be9af3-190f-4124-a31e-74db14e45aa1
 -- title:

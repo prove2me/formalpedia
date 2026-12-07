@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_1c.Thm_SqrtQueries_sqrt_clock
 -- name    : SqrtQueries.sqrt_clock
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:30:00.753681+00:00
 -- url     : https://prove2.me/theorems/f81cd291-d03b-4225-9972-bf9389582a39
 -- title:

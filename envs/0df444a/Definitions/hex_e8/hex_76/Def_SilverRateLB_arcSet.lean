@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_76.Def_SilverRateLB_arcSet
 -- name    : SilverRateLB_arcSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:21:17.499645+00:00
 -- url     : https://prove2.me/theorems/e8764d68-48a7-4445-b6f0-3927d0d5811e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_7c.Thm_DRSubmodHull_algorithm_2_output_valid
 -- name    : DRSubmodHull.algorithm_2_output_valid
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:42.232121+00:00
 -- url     : https://prove2.me/theorems/827cfd09-dda9-412d-a6d8-f2c56683a9af
 -- title:

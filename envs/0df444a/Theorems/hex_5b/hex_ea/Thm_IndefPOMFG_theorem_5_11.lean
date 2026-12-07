@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_ea.Thm_IndefPOMFG_theorem_5_11
 -- name    : IndefPOMFG.theorem_5_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:42.367003+00:00
 -- url     : https://prove2.me/theorems/5beab36a-edeb-4d48-95d5-f10191117973
 -- title:

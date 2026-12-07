@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_46.Thm_PositivityTheory_Member_ZakTransform_Z_re_add_fi
 -- name    : PositivityTheory.Member.ZakTransform.Z.re_add_fi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:12.666476+00:00
 -- url     : https://prove2.me/theorems/7a463511-6830-5ff1-8025-0b0b344a9eb5

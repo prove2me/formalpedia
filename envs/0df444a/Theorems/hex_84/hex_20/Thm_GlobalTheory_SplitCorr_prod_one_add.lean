@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_20.Thm_GlobalTheory_SplitCorr_prod_one_add
 -- name    : GlobalTheory.SplitCorr.prod_one_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:11.73497+00:00
 -- url     : https://prove2.me/theorems/8420959d-ccba-56d6-bcd4-9d7522044c47

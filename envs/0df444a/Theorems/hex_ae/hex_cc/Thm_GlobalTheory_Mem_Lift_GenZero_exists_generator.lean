@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_cc.Thm_GlobalTheory_Mem_Lift_GenZero_exists_generator
 -- name    : GlobalTheory.Mem.Lift.GenZero.exists_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:37:36.530125+00:00
 -- url     : https://prove2.me/theorems/aecc28b6-33cf-5081-9a92-99a2e56177d7

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_06.Def_FractionalSpectralGP_QsigmaExt
 -- name    : FractionalSpectralGP_QsigmaExt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:28:34.136692+00:00
 -- url     : https://prove2.me/theorems/e3067d92-5fdb-4664-acf8-3c86f4ac25a3
 -- title:

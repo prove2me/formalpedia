@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_06.Def_ConsModCount_TemplateCode
 -- name    : ConsModCount_TemplateCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:27:24.451986+00:00
 -- url     : https://prove2.me/theorems/22061ab8-c410-40da-88ea-99bb8b6b1562
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_f9.Def_ReserveLB_encRatList
 -- name    : ReserveLB_encRatList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:24.941669+00:00
 -- url     : https://prove2.me/theorems/adf9c0b7-1bf3-4693-84a6-598c104d452b
 -- title:

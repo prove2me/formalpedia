@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_ac.Def_KarpLiptonOM_BPP
 -- name    : KarpLiptonOM_BPP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:31.33489+00:00
 -- url     : https://prove2.me/theorems/9cac2e63-9890-4001-a77c-9e2cea5fb779
 -- title:

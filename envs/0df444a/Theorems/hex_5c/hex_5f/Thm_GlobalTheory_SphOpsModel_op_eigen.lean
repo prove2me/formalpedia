@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_5f.Thm_GlobalTheory_SphOpsModel_op_eigen
 -- name    : GlobalTheory.SphOpsModel.op_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:31.427492+00:00
 -- url     : https://prove2.me/theorems/5c5f1b0f-714a-5220-87b6-811d12e65d5a

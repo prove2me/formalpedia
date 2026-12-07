@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_d7.Thm_KallMayerSLP_ProbConstr_theorem_2_3
 -- name    : KallMayerSLP.ProbConstr.theorem_2_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:19.972785+00:00
 -- url     : https://prove2.me/theorems/cbd74a11-cfaf-450e-8b92-efef01cb01f3
 -- title:

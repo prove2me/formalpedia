@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_1e.Def_VecBalPoly_cleanup
 -- name    : VecBalPoly_cleanup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T23:12:03.628199+00:00
 -- url     : https://prove2.me/theorems/4b1ef3b1-6032-4bc6-83ae-1133066f18a8
 -- title:

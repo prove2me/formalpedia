@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_b7.Thm_SamplingLLL_lemma_A_1
 -- name    : SamplingLLL.lemma_A_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:36.796956+00:00
 -- url     : https://prove2.me/theorems/a1b7a080-a2b4-4fce-ad4c-7071ce3ce7c6
 -- title:

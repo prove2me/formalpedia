@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_95.Def_PolymatroidCover_IsBlockingSet
 -- name    : PolymatroidCover_IsBlockingSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:20.856451+00:00
 -- url     : https://prove2.me/theorems/cc956995-40db-4f9d-b510-971328e76927
 -- title:

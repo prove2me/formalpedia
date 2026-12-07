@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_0b.Def_ConstDepthUnitary_Supplement_quadPhase
 -- name    : ConstDepthUnitary_Supplement_quadPhase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:22:02.900647+00:00
 -- url     : https://prove2.me/theorems/520b08ba-236b-4ead-abda-b1b54e751285
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_c6.Thm_SoftmaxAttnFD_theorem_1_1
 -- name    : SoftmaxAttnFD.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:04:23.636762+00:00
 -- url     : https://prove2.me/theorems/e5c6f239-49f0-4f47-8f63-6c46bd18469b
 -- title:

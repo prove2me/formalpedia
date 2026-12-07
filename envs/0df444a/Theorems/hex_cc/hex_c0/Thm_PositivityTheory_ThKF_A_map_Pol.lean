@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_c0.Thm_PositivityTheory_ThKF_A_map_Pol
 -- name    : PositivityTheory.ThKF.A.map_Pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:25.763648+00:00
 -- url     : https://prove2.me/theorems/ccc0b2ab-e4a3-5686-af60-e3dd30023b48

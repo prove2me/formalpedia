@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_43.Thm_PositivityTheory_AdelicQuotientData_BlockInfGL_blk_infGL
 -- name    : PositivityTheory.AdelicQuotientData.BlockInfGL.blk_infGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:53.232555+00:00
 -- url     : https://prove2.me/theorems/33436037-df43-5095-ab32-e727638116ba

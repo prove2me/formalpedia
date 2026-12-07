@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_cc.Thm_FoundationsRL_DECExamples_igw_cover_value_bound
 -- name    : FoundationsRL.DECExamples.igw_cover_value_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:21:38.80044+00:00
 -- url     : https://prove2.me/theorems/e8cc6d3e-e2d9-4a3a-b9e3-ac68692548c2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_a1.Def_TemporalVoter_metaphaseIndex
 -- name    : TemporalVoter_metaphaseIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:45.630645+00:00
 -- url     : https://prove2.me/theorems/aba14bdd-185a-4afc-8f8f-b2e14111ff73
 -- title:

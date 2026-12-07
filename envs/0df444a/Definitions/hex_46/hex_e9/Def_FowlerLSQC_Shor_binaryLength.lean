@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_e9.Def_FowlerLSQC_Shor_binaryLength
 -- name    : FowlerLSQC_Shor_binaryLength
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:20.93911+00:00
 -- url     : https://prove2.me/theorems/46e9cbdd-711c-499a-9e77-a20b7fdfdd44
 -- title:

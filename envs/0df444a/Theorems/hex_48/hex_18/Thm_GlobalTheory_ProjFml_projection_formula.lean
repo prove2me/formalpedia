@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_18.Thm_GlobalTheory_ProjFml_projection_formula
 -- name    : GlobalTheory.ProjFml.projection_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:07:03.107225+00:00
 -- url     : https://prove2.me/theorems/481898c2-2dba-5395-bc81-8c842b17533e

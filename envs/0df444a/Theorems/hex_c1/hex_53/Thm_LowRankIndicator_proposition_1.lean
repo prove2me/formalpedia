@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_53.Thm_LowRankIndicator_proposition_1
 -- name    : LowRankIndicator.proposition_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:04.797963+00:00
 -- url     : https://prove2.me/theorems/c1539a0f-c29c-49f1-87ca-b30be47cb874
 -- title:

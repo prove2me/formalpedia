@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_aa.Thm_ManipPotential_Supplement_theorem_4_6
 -- name    : ManipPotential.Supplement.theorem_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:12:52.089534+00:00
 -- url     : https://prove2.me/theorems/b4aa2898-848a-4cd2-83a1-4c0486305ed3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_83.Thm_UpperTheory_Gal_InertialTypesAlt_L_cptCpt
 -- name    : UpperTheory.Gal.InertialTypesAlt.L.cptCpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:02:16.776408+00:00
 -- url     : https://prove2.me/theorems/3183cfd3-4f98-5e13-b1e0-4f526bebad31

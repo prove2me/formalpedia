@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_6e.Thm_LCPlanarSteiner_theorem_1_2
 -- name    : LCPlanarSteiner.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:07:06.231767+00:00
 -- url     : https://prove2.me/theorems/c16e5b7d-a8db-45c0-b463-935defaeaaec
 -- title:

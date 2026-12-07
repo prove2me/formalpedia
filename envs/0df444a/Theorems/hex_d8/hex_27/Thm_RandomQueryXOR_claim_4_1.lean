@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_27.Thm_RandomQueryXOR_claim_4_1
 -- name    : RandomQueryXOR.claim_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:07:31.488518+00:00
 -- url     : https://prove2.me/theorems/d827096d-bb60-4eac-8a7f-ac5a74085373
 -- title:

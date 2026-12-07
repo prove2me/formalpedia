@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_e2.Def_MultiIssueMediation_AdjacentRule
 -- name    : MultiIssueMediation_AdjacentRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:46.417417+00:00
 -- url     : https://prove2.me/theorems/c0e22678-2fcd-48f6-98c0-e16b610f284e
 -- title:

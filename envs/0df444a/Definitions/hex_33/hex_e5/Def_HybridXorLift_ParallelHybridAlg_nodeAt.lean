@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_e5.Def_HybridXorLift_ParallelHybridAlg_nodeAt
 -- name    : HybridXorLift_ParallelHybridAlg_nodeAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:15:10.26595+00:00
 -- url     : https://prove2.me/theorems/33e5caf9-a8c6-4ea0-a96f-e1583b7b47bf
 -- title:

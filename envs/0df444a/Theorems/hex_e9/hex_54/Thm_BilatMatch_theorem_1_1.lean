@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_54.Thm_BilatMatch_theorem_1_1
 -- name    : BilatMatch.theorem_1_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:09:52.321772+00:00
 -- url     : https://prove2.me/theorems/e9544f19-35c0-4fea-8bb7-dd12e0c03947
 -- title:

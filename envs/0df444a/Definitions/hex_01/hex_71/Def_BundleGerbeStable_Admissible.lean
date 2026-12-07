@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_71.Def_BundleGerbeStable_Admissible
 -- name    : BundleGerbeStable_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:09.825765+00:00
 -- url     : https://prove2.me/theorems/0171f8a7-cbe8-4e8f-84a1-9df2ccb8443f
 -- title:

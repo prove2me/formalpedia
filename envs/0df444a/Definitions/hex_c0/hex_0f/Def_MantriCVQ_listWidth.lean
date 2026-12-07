@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_0f.Def_MantriCVQ_listWidth
 -- name    : MantriCVQ_listWidth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:07.760987+00:00
 -- url     : https://prove2.me/theorems/c00f1c62-c7b1-4f3b-86d4-8bf5b051afa3
 -- title:

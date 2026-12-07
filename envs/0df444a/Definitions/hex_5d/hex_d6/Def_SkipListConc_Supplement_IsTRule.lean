@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_d6.Def_SkipListConc_Supplement_IsTRule
 -- name    : SkipListConc_Supplement_IsTRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:49:18.171372+00:00
 -- url     : https://prove2.me/theorems/5dd6cc94-3712-4b67-affd-0de3eef4a784
 -- title:

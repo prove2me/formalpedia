@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_09.Thm_GlobalTheory_ThK_PlaneEvSB_map_ev_SB
 -- name    : GlobalTheory.ThK.PlaneEvSB.map_ev_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:04.953757+00:00
 -- url     : https://prove2.me/theorems/6f09a2b4-7e27-5df3-ac64-a93ab33dd9ff

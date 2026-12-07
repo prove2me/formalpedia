@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_0e.Def_PoSUndirected_Supplement_MaxBlockRankLE
 -- name    : PoSUndirected_Supplement_MaxBlockRankLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:30:01.174199+00:00
 -- url     : https://prove2.me/theorems/750e6067-a4f7-42b4-a38a-85a3f4aa40fa
 -- title:

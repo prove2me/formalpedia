@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_ce.Thm_MonoidProdQ_lemma_9
 -- name    : MonoidProdQ.lemma_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:45:20.043209+00:00
 -- url     : https://prove2.me/theorems/12ce3581-b4e1-43c9-b20d-fca66cf95d9e
 -- title:

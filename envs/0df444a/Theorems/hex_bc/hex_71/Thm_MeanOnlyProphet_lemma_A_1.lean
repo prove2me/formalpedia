@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_71.Thm_MeanOnlyProphet_lemma_A_1
 -- name    : MeanOnlyProphet.lemma_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:27:48.262118+00:00
 -- url     : https://prove2.me/theorems/bc7127aa-c051-4f3c-b007-ece73f92a7c0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_16.Def_AdvMultiplayer_Strategy
 -- name    : AdvMultiplayer_Strategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:57.87957+00:00
 -- url     : https://prove2.me/theorems/5416aa20-7a9f-42fc-a0e0-c783fdffee2c
 -- title:

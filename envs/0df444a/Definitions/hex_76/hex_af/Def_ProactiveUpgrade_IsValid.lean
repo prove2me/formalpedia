@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_af.Def_ProactiveUpgrade_IsValid
 -- name    : ProactiveUpgrade_IsValid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:46.618656+00:00
 -- url     : https://prove2.me/theorems/76af7655-4d94-41ac-a576-dd98dd447135
 -- title:

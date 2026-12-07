@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_38.Thm_FlowLatRound_lemma_3_2
 -- name    : FlowLatRound.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:11.381414+00:00
 -- url     : https://prove2.me/theorems/c738b290-b3cf-4f70-a64d-e5a49bb9673b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_df.Def_SPFacilityGraph_IsSP
 -- name    : SPFacilityGraph_IsSP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:56:39.997963+00:00
 -- url     : https://prove2.me/theorems/93df5cd0-0788-4004-aeeb-d60c3a5940a1
 -- title:

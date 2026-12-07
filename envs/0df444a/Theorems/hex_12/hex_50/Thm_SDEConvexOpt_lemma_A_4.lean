@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_50.Thm_SDEConvexOpt_lemma_A_4
 -- name    : SDEConvexOpt.lemma_A_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:11.346783+00:00
 -- url     : https://prove2.me/theorems/1250092c-49be-4dc9-a4ef-d7b0737086bd
 -- title:

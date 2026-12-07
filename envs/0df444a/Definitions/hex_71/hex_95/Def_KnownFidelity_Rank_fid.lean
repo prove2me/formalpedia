@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_95.Def_KnownFidelity_Rank_fid
 -- name    : KnownFidelity_Rank_fid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:42.557341+00:00
 -- url     : https://prove2.me/theorems/71951286-d4be-4ff2-864d-7975d4125310
 -- title:

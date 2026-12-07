@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_6d.Def_KarpLiptonOM_IsTally
 -- name    : KarpLiptonOM_IsTally
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:23.556169+00:00
 -- url     : https://prove2.me/theorems/cb6d6808-1bdd-4bc4-8ea3-e6c5892fbd3b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_63.Thm_GlobalTheory_ThetaProjEquiv_eq_zero_of_no_lift
 -- name    : GlobalTheory.ThetaProjEquiv.eq_zero_of_no_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:33.271003+00:00
 -- url     : https://prove2.me/theorems/0763376d-2d64-517e-84f8-73ba1b99313c

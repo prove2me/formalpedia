@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_97.Thm_OWFLocalDesc_Supplement_theorem_4_6
 -- name    : OWFLocalDesc.Supplement.theorem_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T16:58:46.053204+00:00
 -- url     : https://prove2.me/theorems/b9970fbe-ddbb-4260-b1aa-f64db3198b94
 -- title:

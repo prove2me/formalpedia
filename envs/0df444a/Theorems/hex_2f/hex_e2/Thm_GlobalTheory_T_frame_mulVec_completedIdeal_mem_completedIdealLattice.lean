@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_e2.Thm_GlobalTheory_T_frame_mulVec_completedIdeal_mem_completedIdealLattice
 -- name    : GlobalTheory.T.frame_mulVec_completedIdeal_mem_completedIdealLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:34:08.614643+00:00
 -- url     : https://prove2.me/theorems/2fe2c5c4-3ea6-5010-a58a-e3b88906deb8

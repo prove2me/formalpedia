@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_e0.Def_IntQuotHNP_Sampling
 -- name    : IntQuotHNP_Sampling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:11.18828+00:00
 -- url     : https://prove2.me/theorems/8be0426b-8aec-480b-a505-12a7103149bc
 -- title:

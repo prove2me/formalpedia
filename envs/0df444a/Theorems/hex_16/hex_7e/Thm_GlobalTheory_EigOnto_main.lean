@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_7e.Thm_GlobalTheory_EigOnto_main
 -- name    : GlobalTheory.EigOnto.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:41:09.008263+00:00
 -- url     : https://prove2.me/theorems/167e7da1-302a-56de-9d32-311ba60e7e0c

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_fc.Def_DistQuantumQuery_muMat
 -- name    : DistQuantumQuery_muMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:03.776007+00:00
 -- url     : https://prove2.me/theorems/0dfcba8a-e276-42be-85f8-65dbae179157
 -- title:

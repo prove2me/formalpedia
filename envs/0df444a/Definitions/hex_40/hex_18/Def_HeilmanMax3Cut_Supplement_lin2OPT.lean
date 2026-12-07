@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_18.Def_HeilmanMax3Cut_Supplement_lin2OPT
 -- name    : HeilmanMax3Cut_Supplement_lin2OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:05:49.24933+00:00
 -- url     : https://prove2.me/theorems/4018286b-b0b6-49ba-8afc-ac69f1e444e1
 -- title:

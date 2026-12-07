@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_ae.Thm_BundleGerbeStable_theorem_3_3
 -- name    : BundleGerbeStable.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:50:23.243077+00:00
 -- url     : https://prove2.me/theorems/93ae87cf-4c0e-4d82-8593-b290e3f0d364
 -- title:

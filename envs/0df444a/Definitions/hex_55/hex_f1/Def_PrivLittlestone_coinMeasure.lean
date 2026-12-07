@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_f1.Def_PrivLittlestone_coinMeasure
 -- name    : PrivLittlestone_coinMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:31:16.461194+00:00
 -- url     : https://prove2.me/theorems/55f14802-1a96-4ee5-88c6-a239913c3826
 -- title:

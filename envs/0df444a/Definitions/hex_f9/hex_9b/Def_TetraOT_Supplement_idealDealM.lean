@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_9b.Def_TetraOT_Supplement_idealDealM
 -- name    : TetraOT_Supplement_idealDealM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:37:24.587429+00:00
 -- url     : https://prove2.me/theorems/f99ba213-471a-4902-b8b0-5be870507258
 -- title:

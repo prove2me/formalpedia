@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_01.Def_KallMayerSLP_SimpleRecourse_mixtureH
 -- name    : KallMayerSLP_SimpleRecourse_mixtureH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:29.88954+00:00
 -- url     : https://prove2.me/theorems/91012601-3e2e-462b-b2c6-3da6fb332467
 -- title:

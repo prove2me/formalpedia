@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_91.Thm_PhyloCSP_theorem_8_1
 -- name    : PhyloCSP.theorem_8_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:22:11.600205+00:00
 -- url     : https://prove2.me/theorems/13911702-99d1-4dad-8a4b-fd004c0ba4a2
 -- title:

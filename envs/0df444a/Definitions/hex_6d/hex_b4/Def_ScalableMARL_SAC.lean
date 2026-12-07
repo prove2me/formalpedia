@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_b4.Def_ScalableMARL_SAC
 -- name    : ScalableMARL_SAC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:25.879523+00:00
 -- url     : https://prove2.me/theorems/6db47224-3fdb-401d-b94c-faaad4fc1d74
 -- title:

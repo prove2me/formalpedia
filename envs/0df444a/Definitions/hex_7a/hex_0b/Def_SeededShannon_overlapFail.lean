@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_0b.Def_SeededShannon_overlapFail
 -- name    : SeededShannon_overlapFail
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:57.916254+00:00
 -- url     : https://prove2.me/theorems/7a0ba9b4-ac61-4582-acf6-99bc66292ee1
 -- title:

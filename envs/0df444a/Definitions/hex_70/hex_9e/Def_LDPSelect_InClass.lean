@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_9e.Def_LDPSelect_InClass
 -- name    : LDPSelect_InClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:57.113674+00:00
 -- url     : https://prove2.me/theorems/709e6df5-6455-4d5c-a223-faed732d072c
 -- title:

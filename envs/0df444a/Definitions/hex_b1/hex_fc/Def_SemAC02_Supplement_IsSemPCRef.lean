@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_fc.Def_SemAC02_Supplement_IsSemPCRef
 -- name    : SemAC02_Supplement_IsSemPCRef
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:40:25.224239+00:00
 -- url     : https://prove2.me/theorems/b1fcb936-918f-4f5c-8335-e091a6f2dd30
 -- title:

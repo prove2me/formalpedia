@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_ab.Def_BrionAntiAffine_IsSubGammaLattice
 -- name    : BrionAntiAffine_IsSubGammaLattice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:49.63023+00:00
 -- url     : https://prove2.me/theorems/ebab80b2-448a-48b0-8036-9efd1a2981c1
 -- title:

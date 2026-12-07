@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_4f.Thm_HopRamsey_observation_2
 -- name    : HopRamsey.observation_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:37.547079+00:00
 -- url     : https://prove2.me/theorems/b54fa2d0-5c1a-4441-8d73-008c4292316e
 -- title:

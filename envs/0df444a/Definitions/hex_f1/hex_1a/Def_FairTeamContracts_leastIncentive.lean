@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_1a.Def_FairTeamContracts_leastIncentive
 -- name    : FairTeamContracts_leastIncentive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:57.182266+00:00
 -- url     : https://prove2.me/theorems/f11aa41e-58ca-4223-b1b9-3e024c83caa8
 -- title:

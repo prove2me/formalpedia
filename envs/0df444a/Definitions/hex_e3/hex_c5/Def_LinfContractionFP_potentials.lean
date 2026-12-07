@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_c5.Def_LinfContractionFP_potentials
 -- name    : LinfContractionFP_potentials
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:13.599007+00:00
 -- url     : https://prove2.me/theorems/e3c55e11-b28b-4010-9580-34ef3fd7eafe
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_e2.Def_IAFTRL_IsActionSet
 -- name    : IAFTRL_IsActionSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:37.320835+00:00
 -- url     : https://prove2.me/theorems/9fe295d7-2955-4806-9c37-582cd089eff8
 -- title:

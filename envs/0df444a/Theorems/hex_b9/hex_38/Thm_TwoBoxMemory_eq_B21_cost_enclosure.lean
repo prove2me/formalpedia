@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_38.Thm_TwoBoxMemory_eq_B21_cost_enclosure
 -- name    : TwoBoxMemory.eq_B21_cost_enclosure
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:58.694255+00:00
 -- url     : https://prove2.me/theorems/b938d6d0-852d-4d83-bd55-280112e04d4e
 -- title:

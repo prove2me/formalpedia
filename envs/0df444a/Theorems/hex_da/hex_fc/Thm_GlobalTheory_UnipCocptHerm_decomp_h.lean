@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_fc.Thm_GlobalTheory_UnipCocptHerm_decomp_h
 -- name    : GlobalTheory.UnipCocptHerm.decomp_h
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:22:02.990921+00:00
 -- url     : https://prove2.me/theorems/dafcce48-746e-52dd-adfe-dfba5b3accbd

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_ad.Def_GreedyReusableNet_GRDbar
 -- name    : GreedyReusableNet_GRDbar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:41.863217+00:00
 -- url     : https://prove2.me/theorems/56ad977b-3e7b-4f10-9d3f-0f36fdde5c8d
 -- title:

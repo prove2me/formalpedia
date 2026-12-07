@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_12.Def_EulerianLE_VNode
 -- name    : EulerianLE_VNode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:44.915201+00:00
 -- url     : https://prove2.me/theorems/a712baa6-0220-4da4-8a16-f746fe3b6cb5
 -- title:

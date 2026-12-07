@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_89.Def_ReplicableOL_qf
 -- name    : ReplicableOL_qf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:51.753367+00:00
 -- url     : https://prove2.me/theorems/638914b1-7326-4e35-8826-0d9dc9a99b5a
 -- title:

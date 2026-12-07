@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_e3.Def_KallMayerSLP_Multistage_ex31Data
 -- name    : KallMayerSLP_Multistage_ex31Data
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:15:05.014362+00:00
 -- url     : https://prove2.me/theorems/1ce3df72-cd36-4326-86c5-843896b6f856
 -- title:

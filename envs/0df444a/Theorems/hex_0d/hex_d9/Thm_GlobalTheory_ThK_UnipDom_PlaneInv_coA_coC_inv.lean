@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_d9.Thm_GlobalTheory_ThK_UnipDom_PlaneInv_coA_coC_inv
 -- name    : GlobalTheory.ThK.UnipDom.PlaneInv.coA_coC_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:15.958255+00:00
 -- url     : https://prove2.me/theorems/0dd927c3-ab49-5cb5-bd08-e7bd4583e4e8

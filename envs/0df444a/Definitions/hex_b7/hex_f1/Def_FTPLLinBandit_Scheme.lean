@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_f1.Def_FTPLLinBandit_Scheme
 -- name    : FTPLLinBandit_Scheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:29.306704+00:00
 -- url     : https://prove2.me/theorems/b7f1ea95-643e-4646-a8c9-ed6c8be5031a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_2e.Def_CutRankSched_Supplement_IsHwClifford
 -- name    : CutRankSched_Supplement_IsHwClifford
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:41:55.977915+00:00
 -- url     : https://prove2.me/theorems/3d2eafaf-bbf3-4ad5-9e23-e2d6656374b4
 -- title:

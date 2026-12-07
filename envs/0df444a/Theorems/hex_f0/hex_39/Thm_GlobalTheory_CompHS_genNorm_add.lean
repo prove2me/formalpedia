@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_39.Thm_GlobalTheory_CompHS_genNorm_add
 -- name    : GlobalTheory.CompHS.genNorm_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:29:04.765238+00:00
 -- url     : https://prove2.me/theorems/f0399fa7-e827-53d0-b713-02601f037459

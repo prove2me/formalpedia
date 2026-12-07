@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_f5.Thm_WHMultiplicativity_counterexample
 -- name    : WHMultiplicativity.counterexample
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:25:20.649488+00:00
 -- url     : https://prove2.me/theorems/6ff568d7-8a8f-4b87-bb2c-a05b89486068
 -- title:

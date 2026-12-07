@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_c4.Thm_GlobalTheory_T_heisenbergDeriv_realLine_eq_sum_realPlaces
 -- name    : GlobalTheory.T.heisenbergDeriv_realLine_eq_sum_realPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:32.756093+00:00
 -- url     : https://prove2.me/theorems/bac46e1e-22b7-591c-b108-d4d7adf7de40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_18.Thm_GlobalTheory_ArchUniq_Coord_sympM_add_right
 -- name    : GlobalTheory.ArchUniq.Coord.sympM_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:57.818787+00:00
 -- url     : https://prove2.me/theorems/5818c20b-9902-55fe-9bc5-6acd03560c57

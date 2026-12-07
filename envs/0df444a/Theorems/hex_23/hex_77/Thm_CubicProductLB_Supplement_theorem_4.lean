@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_77.Thm_CubicProductLB_Supplement_theorem_4
 -- name    : CubicProductLB.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:40:25.039126+00:00
 -- url     : https://prove2.me/theorems/237753a0-5c58-467a-a249-cfab0f2634f2
 -- title:

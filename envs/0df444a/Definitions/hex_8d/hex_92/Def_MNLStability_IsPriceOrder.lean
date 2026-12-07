@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_92.Def_MNLStability_IsPriceOrder
 -- name    : MNLStability_IsPriceOrder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:20.349706+00:00
 -- url     : https://prove2.me/theorems/8d928a95-414b-4bee-8ed0-419e7b599e4e
 -- title:

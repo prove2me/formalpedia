@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_60.Thm_ModFormPIR_theorem_12_2
 -- name    : ModFormPIR.theorem_12_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:00:33.073137+00:00
 -- url     : https://prove2.me/theorems/41608544-f5f2-4e3f-9431-0c0875591e10
 -- title:

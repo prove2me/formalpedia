@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_3b.Def_DRSub4633_Supplement_objCount
 -- name    : DRSub4633_Supplement_objCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:29:50.973223+00:00
 -- url     : https://prove2.me/theorems/5d3b9736-365b-4c36-ba91-3f155fbfd554
 -- title:

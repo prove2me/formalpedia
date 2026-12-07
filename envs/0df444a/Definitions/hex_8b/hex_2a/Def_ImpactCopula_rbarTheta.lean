@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_2a.Def_ImpactCopula_rbarTheta
 -- name    : ImpactCopula_rbarTheta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:46.651442+00:00
 -- url     : https://prove2.me/theorems/8b2a0645-07a9-4f26-9b5c-dbd9d8dd6b51
 -- title:

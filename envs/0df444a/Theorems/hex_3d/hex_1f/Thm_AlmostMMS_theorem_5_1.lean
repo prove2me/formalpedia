@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_1f.Thm_AlmostMMS_theorem_5_1
 -- name    : AlmostMMS.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:50:22.806674+00:00
 -- url     : https://prove2.me/theorems/3d1fd06b-2fa3-4095-8f8d-700079b68215
 -- title:

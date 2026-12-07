@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_9a.Def_KallMayerSLP_ProbConstr_probFun
 -- name    : KallMayerSLP_ProbConstr_probFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:10:20.215142+00:00
 -- url     : https://prove2.me/theorems/5e9ad153-2a33-4100-8808-c1dde4ecb45e
 -- title:

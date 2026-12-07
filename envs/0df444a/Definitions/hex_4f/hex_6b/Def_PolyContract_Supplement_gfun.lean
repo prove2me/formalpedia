@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_6b.Def_PolyContract_Supplement_gfun
 -- name    : PolyContract_Supplement_gfun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:59:55.453973+00:00
 -- url     : https://prove2.me/theorems/4f6bf585-8390-4ebb-b2fa-0577845fb46d
 -- title:

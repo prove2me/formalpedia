@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_2e.Def_MultiSelectPandora_ValidAct
 -- name    : MultiSelectPandora_ValidAct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:03:08.203779+00:00
 -- url     : https://prove2.me/theorems/3b2e5243-3afd-4897-9ddf-71db040f06f9
 -- title:

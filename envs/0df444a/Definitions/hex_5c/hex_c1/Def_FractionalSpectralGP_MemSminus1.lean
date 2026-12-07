@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_c1.Def_FractionalSpectralGP_MemSminus1
 -- name    : FractionalSpectralGP_MemSminus1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:09.729574+00:00
 -- url     : https://prove2.me/theorems/5cc1515b-7738-43b5-ab9a-78277995a679
 -- title:

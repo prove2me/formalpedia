@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_d5.Def_AvgCostLP_IsPrimalFeasible
 -- name    : AvgCostLP_IsPrimalFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:26.734583+00:00
 -- url     : https://prove2.me/theorems/50d5a964-2815-42f1-ae52-3e0ca3950da4
 -- title:

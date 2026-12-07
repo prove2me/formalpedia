@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_22.Thm_GlobalTheory_T_conj_unitary_of_same_hermitianMultiplicationModel
 -- name    : GlobalTheory.T.conj_unitary_of_same_hermitianMultiplicationModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:54.645829+00:00
 -- url     : https://prove2.me/theorems/3d22b28c-c2c2-5d6f-9275-a9400ecd6265

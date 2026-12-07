@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_45.Def_NonadaptiveSFT_Machine
 -- name    : NonadaptiveSFT_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:35.824002+00:00
 -- url     : https://prove2.me/theorems/1d457d2b-7f7a-444e-b985-e0064cfe6f6a
 -- title:

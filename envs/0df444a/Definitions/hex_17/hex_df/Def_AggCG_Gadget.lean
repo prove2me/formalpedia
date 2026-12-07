@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_df.Def_AggCG_Gadget
 -- name    : AggCG_Gadget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:07:13.665662+00:00
 -- url     : https://prove2.me/theorems/17dff7f5-5c80-493d-bb5e-e8b77c3a39a5
 -- title:

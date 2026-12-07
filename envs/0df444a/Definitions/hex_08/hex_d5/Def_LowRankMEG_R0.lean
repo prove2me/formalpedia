@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_d5.Def_LowRankMEG_R0
 -- name    : LowRankMEG_R0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:19.330481+00:00
 -- url     : https://prove2.me/theorems/08d575c3-a29f-4785-9ac9-6577e9264d55
 -- title:

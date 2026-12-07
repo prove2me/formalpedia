@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_77.Def_IrrevAccess_Supplement_Ctask
 -- name    : IrrevAccess_Supplement_Ctask
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:57:51.223938+00:00
 -- url     : https://prove2.me/theorems/e07713c0-b356-440e-9f1d-97a0385f1486
 -- title:

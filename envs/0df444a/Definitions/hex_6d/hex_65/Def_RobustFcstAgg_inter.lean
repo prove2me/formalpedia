@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_65.Def_RobustFcstAgg_inter
 -- name    : RobustFcstAgg_inter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:45:09.402586+00:00
 -- url     : https://prove2.me/theorems/6d658425-4108-4e61-8ee4-63996b4925a1
 -- title:

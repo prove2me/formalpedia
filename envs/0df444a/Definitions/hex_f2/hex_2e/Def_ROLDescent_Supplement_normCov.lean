@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_2e.Def_ROLDescent_Supplement_normCov
 -- name    : ROLDescent_Supplement_normCov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:54:47.387201+00:00
 -- url     : https://prove2.me/theorems/f22e0435-e5b3-45db-bae0-5997468cb7fb
 -- title:

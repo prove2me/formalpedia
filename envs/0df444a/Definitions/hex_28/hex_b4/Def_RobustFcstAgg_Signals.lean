@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_b4.Def_RobustFcstAgg_Signals
 -- name    : RobustFcstAgg_Signals
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:42:54.783395+00:00
 -- url     : https://prove2.me/theorems/28b42baf-6500-41b2-9334-bfc6711fb167
 -- title:

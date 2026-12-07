@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_05.Thm_TestScoreSubmod_marginal_bound
 -- name    : TestScoreSubmod.marginal_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:43.08899+00:00
 -- url     : https://prove2.me/theorems/a50534c0-656b-46a4-9ff9-ac43c42d13a0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_12.Thm_PositivityTheory_AdelicQuotientData_primeSetTwoBounds_whit_mul
 -- name    : PositivityTheory.AdelicQuotientData.primeSetTwoBounds.whit_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:22.838866+00:00
 -- url     : https://prove2.me/theorems/4312acf8-34ac-5613-890b-eb5d62329100

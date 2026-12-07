@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_94.Thm_PConeEB_theorem_4_2
 -- name    : PConeEB.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:24.359284+00:00
 -- url     : https://prove2.me/theorems/d094b4db-0aed-4073-90bd-67ddd2008a26
 -- title:

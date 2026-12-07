@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_82.Def_SparseHistComm_clip
 -- name    : SparseHistComm_clip
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:51.511213+00:00
 -- url     : https://prove2.me/theorems/ae82fb0d-c731-4acb-846f-cf5f4b0728f9
 -- title:

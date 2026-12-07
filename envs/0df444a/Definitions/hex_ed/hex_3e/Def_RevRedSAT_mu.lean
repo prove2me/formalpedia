@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_3e.Def_RevRedSAT_mu
 -- name    : RevRedSAT_mu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:33.126194+00:00
 -- url     : https://prove2.me/theorems/ed3e3367-cc7d-416d-8453-4b77e6f59050
 -- title:

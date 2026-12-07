@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_17.Thm_AdaOGD_theorem_3_7
 -- name    : AdaOGD.theorem_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:22.218101+00:00
 -- url     : https://prove2.me/theorems/7417751b-aa8f-48ee-86ab-4e5895d85e80
 -- title:

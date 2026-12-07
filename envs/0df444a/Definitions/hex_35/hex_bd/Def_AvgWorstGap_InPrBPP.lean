@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_bd.Def_AvgWorstGap_InPrBPP
 -- name    : AvgWorstGap_InPrBPP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:01.323048+00:00
 -- url     : https://prove2.me/theorems/35bd2d71-e33e-43da-9eb4-c4a5ae9c1d21
 -- title:

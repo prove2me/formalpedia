@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_a9.Thm_RouzeFranca_LearnGibbs_fast_learning_gibbs
 -- name    : RouzeFranca.LearnGibbs.fast_learning_gibbs
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:48:42.044022+00:00
 -- url     : https://prove2.me/theorems/41a9bc1b-f881-4da0-8f95-36085b50b140
 -- title:

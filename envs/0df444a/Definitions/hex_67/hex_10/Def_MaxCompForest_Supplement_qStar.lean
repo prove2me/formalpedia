@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_10.Def_MaxCompForest_Supplement_qStar
 -- name    : MaxCompForest_Supplement_qStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:13:04.497381+00:00
 -- url     : https://prove2.me/theorems/6710430b-3f50-4dc2-acc6-d13933d220e5
 -- title:

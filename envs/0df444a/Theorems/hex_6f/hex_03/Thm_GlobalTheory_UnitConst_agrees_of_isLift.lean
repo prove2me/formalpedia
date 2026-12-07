@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_03.Thm_GlobalTheory_UnitConst_agrees_of_isLift
 -- name    : GlobalTheory.UnitConst.agrees_of_isLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:01:29.695358+00:00
 -- url     : https://prove2.me/theorems/6f03281d-fb98-5c41-a6c4-1333e9afea0f

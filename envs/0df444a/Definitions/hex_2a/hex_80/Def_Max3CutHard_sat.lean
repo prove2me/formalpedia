@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_80.Def_Max3CutHard_sat
 -- name    : Max3CutHard_sat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:41.750952+00:00
 -- url     : https://prove2.me/theorems/2a80d47e-65ed-49dd-bdda-fbdb02611c6d
 -- title:

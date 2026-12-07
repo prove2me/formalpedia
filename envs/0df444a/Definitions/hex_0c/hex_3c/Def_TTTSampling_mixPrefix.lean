@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_3c.Def_TTTSampling_mixPrefix
 -- name    : TTTSampling_mixPrefix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:04.827307+00:00
 -- url     : https://prove2.me/theorems/0c3c24fa-a2eb-4181-9279-dd10a05dc115
 -- title:

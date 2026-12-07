@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_e7.Thm_BipDijoin_theorem_4_1
 -- name    : BipDijoin.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:49:13.197265+00:00
 -- url     : https://prove2.me/theorems/b3e77cb6-dae2-4dfa-8470-662ccc3cbd75
 -- title:

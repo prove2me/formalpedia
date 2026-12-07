@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_40.Thm_MLManagesComplexity_logLoss_range_and_distinguisher
 -- name    : MLManagesComplexity.logLoss_range_and_distinguisher
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:42:44.989897+00:00
 -- url     : https://prove2.me/theorems/304068f2-0d14-4b17-9af8-640694fba93d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_1a.Def_QGChasing_Supplement_IsROBDRun
 -- name    : QGChasing_Supplement_IsROBDRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:25:52.53901+00:00
 -- url     : https://prove2.me/theorems/771ab7b0-c315-4647-8ade-2b200def32df
 -- title:

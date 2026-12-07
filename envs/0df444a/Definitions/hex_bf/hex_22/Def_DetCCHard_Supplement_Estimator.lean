@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_22.Def_DetCCHard_Supplement_Estimator
 -- name    : DetCCHard_Supplement_Estimator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:56:02.67061+00:00
 -- url     : https://prove2.me/theorems/bf22327c-9dd7-43a3-97a7-8bcdf5ce6f5f
 -- title:

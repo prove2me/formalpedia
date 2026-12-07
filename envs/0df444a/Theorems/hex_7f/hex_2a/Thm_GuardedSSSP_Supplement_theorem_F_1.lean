@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_2a.Thm_GuardedSSSP_Supplement_theorem_F_1
 -- name    : GuardedSSSP.Supplement.theorem_F_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:23:50.811204+00:00
 -- url     : https://prove2.me/theorems/7f2aaec2-c15a-42c2-b027-5299e83fb693
 -- title:

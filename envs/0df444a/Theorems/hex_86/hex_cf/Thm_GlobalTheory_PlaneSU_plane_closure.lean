@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_cf.Thm_GlobalTheory_PlaneSU_plane_closure
 -- name    : GlobalTheory.PlaneSU.plane_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:36:52.123514+00:00
 -- url     : https://prove2.me/theorems/86cf513f-f167-57fb-bec2-ddb06a28583b

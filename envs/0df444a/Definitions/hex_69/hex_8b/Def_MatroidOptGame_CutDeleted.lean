@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_8b.Def_MatroidOptGame_CutDeleted
 -- name    : MatroidOptGame_CutDeleted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:53.327265+00:00
 -- url     : https://prove2.me/theorems/698b5276-6516-460d-94ff-37a1911bcb8f
 -- title:

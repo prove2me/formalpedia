@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_1e.Def_TargetSupplyChain_CVaRSatisficing
 -- name    : TargetSupplyChain_CVaRSatisficing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:10.348541+00:00
 -- url     : https://prove2.me/theorems/f81e5920-7c79-463e-9001-de542604374a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_bb.Def_ObliviousRSP_bobState
 -- name    : ObliviousRSP_bobState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:42.031406+00:00
 -- url     : https://prove2.me/theorems/98bbd331-c7cd-402d-b404-9c51feff052c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_f0.Def_MagnonCode_AQEDC_IsDLocal
 -- name    : MagnonCode_AQEDC_IsDLocal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:38:09.872698+00:00
 -- url     : https://prove2.me/theorems/3ef0f9f4-b060-498c-9221-24dda243cdd5
 -- title:

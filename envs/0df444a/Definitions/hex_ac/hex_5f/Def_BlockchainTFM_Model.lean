@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_5f.Def_BlockchainTFM_Model
 -- name    : BlockchainTFM_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:02.928619+00:00
 -- url     : https://prove2.me/theorems/ac5fc30f-41ec-4928-8f78-f40e4afe1e1e
 -- title:

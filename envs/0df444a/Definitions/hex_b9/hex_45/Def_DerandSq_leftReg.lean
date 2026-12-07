@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_45.Def_DerandSq_leftReg
 -- name    : DerandSq_leftReg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:57:26.049125+00:00
 -- url     : https://prove2.me/theorems/b94513b8-b455-4be8-b729-9aa1c10ea68c
 -- title:

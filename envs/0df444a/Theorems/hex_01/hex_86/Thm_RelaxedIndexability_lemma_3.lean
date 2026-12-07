@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_86.Thm_RelaxedIndexability_lemma_3
 -- name    : RelaxedIndexability.lemma_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:08.04337+00:00
 -- url     : https://prove2.me/theorems/0186acfc-d53a-4dc0-a3e5-018623ac7310
 -- title:

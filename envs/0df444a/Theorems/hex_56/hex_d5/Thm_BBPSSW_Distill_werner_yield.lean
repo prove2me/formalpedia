@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_d5.Thm_BBPSSW_Distill_werner_yield
 -- name    : BBPSSW.Distill.werner_yield
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:46:10.550876+00:00
 -- url     : https://prove2.me/theorems/56d51e7f-5557-41a3-b74f-6e3d78752f3f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_83.Thm_GlobalTheory_ProjLift_thDn_mem
 -- name    : GlobalTheory.ProjLift.thDn_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:19.643064+00:00
 -- url     : https://prove2.me/theorems/9183938a-48da-5fdb-b5c7-01b6440abff6

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_79.Thm_SigRoute_theorem_14
 -- name    : SigRoute.theorem_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:43:25.085203+00:00
 -- url     : https://prove2.me/theorems/b0798d05-0be3-4894-abc0-4765533d7250
 -- title:

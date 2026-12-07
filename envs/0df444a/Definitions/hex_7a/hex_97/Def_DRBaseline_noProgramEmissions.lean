@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_97.Def_DRBaseline_noProgramEmissions
 -- name    : DRBaseline_noProgramEmissions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:39:52.148813+00:00
 -- url     : https://prove2.me/theorems/7a9758bd-f484-448a-a1bd-b1f8efcae19a
 -- title:

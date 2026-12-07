@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_dd.Def_QCSepTotal_IsStrongExtractor
 -- name    : QCSepTotal_IsStrongExtractor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:36:33.336852+00:00
 -- url     : https://prove2.me/theorems/74dd6416-065a-4f1a-887c-4245fe9cb68f
 -- title:

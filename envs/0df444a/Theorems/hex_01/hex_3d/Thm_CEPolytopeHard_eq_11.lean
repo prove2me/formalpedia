@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_3d.Thm_CEPolytopeHard_eq_11
 -- name    : CEPolytopeHard.eq_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:52.760616+00:00
 -- url     : https://prove2.me/theorems/013de2e2-8e8a-48a4-8e4a-6600cb823d65
 -- title:

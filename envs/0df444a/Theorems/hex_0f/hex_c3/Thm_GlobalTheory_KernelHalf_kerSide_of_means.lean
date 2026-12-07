@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_c3.Thm_GlobalTheory_KernelHalf_kerSide_of_means
 -- name    : GlobalTheory.KernelHalf.kerSide_of_means
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:16:59.657977+00:00
 -- url     : https://prove2.me/theorems/0fc39935-8378-5310-90ec-5c1eec542ba1

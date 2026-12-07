@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_e5.Thm_PercolationGames_concentration
 -- name    : PercolationGames.concentration
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:27.398203+00:00
 -- url     : https://prove2.me/theorems/96e59306-6174-4c42-988f-850afeb4a990
 -- title:

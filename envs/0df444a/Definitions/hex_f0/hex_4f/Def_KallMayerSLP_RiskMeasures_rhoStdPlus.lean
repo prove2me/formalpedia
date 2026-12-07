@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_4f.Def_KallMayerSLP_RiskMeasures_rhoStdPlus
 -- name    : KallMayerSLP_RiskMeasures_rhoStdPlus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:40:11.207961+00:00
 -- url     : https://prove2.me/theorems/f04f8d5c-7c38-47b2-a722-51940c6698af
 -- title:

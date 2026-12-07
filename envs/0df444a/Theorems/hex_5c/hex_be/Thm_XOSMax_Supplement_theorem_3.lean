@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_be.Thm_XOSMax_Supplement_theorem_3
 -- name    : XOSMax.Supplement.theorem_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:35:47.487468+00:00
 -- url     : https://prove2.me/theorems/5cbe2145-e56f-490e-9a80-7c837c5d54ea
 -- title:

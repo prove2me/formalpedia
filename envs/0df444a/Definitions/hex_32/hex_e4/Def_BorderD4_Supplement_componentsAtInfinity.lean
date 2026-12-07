@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_e4.Def_BorderD4_Supplement_componentsAtInfinity
 -- name    : BorderD4_Supplement_componentsAtInfinity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:01:33.548656+00:00
 -- url     : https://prove2.me/theorems/32e4ca7f-01c8-44e4-853c-1a55522d19fd
 -- title:

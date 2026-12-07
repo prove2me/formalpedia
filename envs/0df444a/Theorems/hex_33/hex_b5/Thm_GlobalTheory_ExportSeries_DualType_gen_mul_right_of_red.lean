@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_b5.Thm_GlobalTheory_ExportSeries_DualType_gen_mul_right_of_red
 -- name    : GlobalTheory.ExportSeries.DualType.gen_mul_right_of_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:43:48.490724+00:00
 -- url     : https://prove2.me/theorems/33b52bb9-d7b2-52e0-b928-4293a21ec2c1

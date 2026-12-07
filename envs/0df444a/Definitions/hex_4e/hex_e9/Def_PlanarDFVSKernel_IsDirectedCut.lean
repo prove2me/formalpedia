@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_e9.Def_PlanarDFVSKernel_IsDirectedCut
 -- name    : PlanarDFVSKernel_IsDirectedCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:40.139194+00:00
 -- url     : https://prove2.me/theorems/4ee9b8e5-7fb4-4d0d-ab48-ac93ce0ad139
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_0e.Thm_GlobalTheory_FormDictEx_phi_zero
 -- name    : GlobalTheory.FormDictEx.phi_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:51.643655+00:00
 -- url     : https://prove2.me/theorems/540e54c6-2210-52a5-95dc-a522145f2130

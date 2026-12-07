@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_6d.Thm_GlobalTheory_heisenberg_preimage_haar
 -- name    : GlobalTheory.heisenberg_preimage_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:00.571484+00:00
 -- url     : https://prove2.me/theorems/1f6dcb6d-b7bf-5f0e-bfbe-c65bfa5a825b

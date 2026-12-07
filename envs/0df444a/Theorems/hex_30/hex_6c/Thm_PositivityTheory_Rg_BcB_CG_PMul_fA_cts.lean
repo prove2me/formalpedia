@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_6c.Thm_PositivityTheory_Rg_BcB_CG_PMul_fA_cts
 -- name    : PositivityTheory.Rg.BcB.CG.PMul.fA_cts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:47:08.02661+00:00
 -- url     : https://prove2.me/theorems/306c53d7-1a0a-5f7a-a862-1a3896f05bbc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_fa.Thm_GlobalTheory_VacAvg_ops_schrL
 -- name    : GlobalTheory.VacAvg.ops_schrL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:56.952347+00:00
 -- url     : https://prove2.me/theorems/7efafef5-b9d1-5f33-bdd3-d09ce420ed3a

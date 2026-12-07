@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_19.Thm_OnlineGND_lemma_3
 -- name    : OnlineGND.lemma_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:56.468386+00:00
 -- url     : https://prove2.me/theorems/c51951a1-89e0-41c8-8391-e4e3a544b7c0
 -- title:

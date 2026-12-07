@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_cd.Thm_FermionModewise_isotropic_normal_form
 -- name    : FermionModewise.isotropic_normal_form
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:42.580452+00:00
 -- url     : https://prove2.me/theorems/d4cde59b-38ea-43e8-aff2-563071bb1fc8
 -- title:

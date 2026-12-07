@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_d4.Thm_GlobalTheory_Mem_CoefIso_ratMat_unitary
 -- name    : GlobalTheory.Mem.CoefIso.ratMat_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:14:09.700377+00:00
 -- url     : https://prove2.me/theorems/73d40b51-e741-58a8-b003-436f84ab19d1

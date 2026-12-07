@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_cb.Def_QMCBeyondHK_besovSq
 -- name    : QMCBeyondHK_besovSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:56.741035+00:00
 -- url     : https://prove2.me/theorems/96cbc197-c9e4-4cc4-8bb7-7cbe535e093c
 -- title:

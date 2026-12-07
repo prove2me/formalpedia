@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_02.Thm_GlobalTheory_Mem_LiftGen_hasDerivAt_om
 -- name    : GlobalTheory.Mem.LiftGen.hasDerivAt_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:02.425904+00:00
 -- url     : https://prove2.me/theorems/c902b12d-efe3-5531-b89f-290837a2b043

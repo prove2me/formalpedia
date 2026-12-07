@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_92.Thm_TIESharp_lemma_5_8
 -- name    : TIESharp.lemma_5_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:13.994197+00:00
 -- url     : https://prove2.me/theorems/dd921394-b49a-4348-9a54-8aa3958ad682
 -- title:

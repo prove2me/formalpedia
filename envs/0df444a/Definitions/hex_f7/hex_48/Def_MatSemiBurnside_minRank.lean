@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_48.Def_MatSemiBurnside_minRank
 -- name    : MatSemiBurnside_minRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:35.064625+00:00
 -- url     : https://prove2.me/theorems/f748f1d4-86d9-4581-8952-a69a392cd218
 -- title:

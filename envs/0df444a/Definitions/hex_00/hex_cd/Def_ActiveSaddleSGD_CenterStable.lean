@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_cd.Def_ActiveSaddleSGD_CenterStable
 -- name    : ActiveSaddleSGD_CenterStable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:24.821981+00:00
 -- url     : https://prove2.me/theorems/00cdfa7d-8867-463a-9b21-867d4269193c
 -- title:

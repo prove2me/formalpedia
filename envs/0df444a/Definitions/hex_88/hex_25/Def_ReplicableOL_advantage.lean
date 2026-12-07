@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_25.Def_ReplicableOL_advantage
 -- name    : ReplicableOL_advantage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:13.126278+00:00
 -- url     : https://prove2.me/theorems/88252319-0975-4e4e-ab03-a102e3df9cbd
 -- title:

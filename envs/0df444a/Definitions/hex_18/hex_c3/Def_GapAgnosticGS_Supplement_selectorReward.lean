@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_c3.Def_GapAgnosticGS_Supplement_selectorReward
 -- name    : GapAgnosticGS_Supplement_selectorReward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:28:33.313172+00:00
 -- url     : https://prove2.me/theorems/18c3500b-ccb4-4528-97a0-a9c46332e7d3
 -- title:

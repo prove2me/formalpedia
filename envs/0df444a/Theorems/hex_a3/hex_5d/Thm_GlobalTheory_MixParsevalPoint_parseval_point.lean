@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_5d.Thm_GlobalTheory_MixParsevalPoint_parseval_point
 -- name    : GlobalTheory.MixParsevalPoint.parseval_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:48:55.189341+00:00
 -- url     : https://prove2.me/theorems/a35d1111-d21a-5a2b-8ecb-61d5ba492c8f

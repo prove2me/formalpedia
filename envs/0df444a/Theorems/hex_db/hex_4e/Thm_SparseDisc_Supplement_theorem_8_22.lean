@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_4e.Thm_SparseDisc_Supplement_theorem_8_22
 -- name    : SparseDisc.Supplement.theorem_8_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:14:19.797194+00:00
 -- url     : https://prove2.me/theorems/db4e53bd-9413-4450-9378-f4d951d8efca
 -- title:

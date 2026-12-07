@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_47.Thm_QMultiMean_proposition_2_8
 -- name    : QMultiMean.proposition_2_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:08:12.057972+00:00
 -- url     : https://prove2.me/theorems/da474cbe-6a9e-4f97-afbc-4fd78f4cbb7c
 -- title:

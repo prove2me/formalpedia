@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_0d.Def_LowErrExt_Supplement_setBias
 -- name    : LowErrExt_Supplement_setBias
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:31:37.504614+00:00
 -- url     : https://prove2.me/theorems/430de809-aa56-480f-81b3-02f63a932223
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_f3.Thm_KarpLiptonOM_chakaravarthy_roy_PH_eq_P_prMA
 -- name    : KarpLiptonOM.chakaravarthy_roy_PH_eq_P_prMA
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:50:04.884142+00:00
 -- url     : https://prove2.me/theorems/52f34791-4bfa-44a2-bc70-ae8eaa7f81d0
 -- title:

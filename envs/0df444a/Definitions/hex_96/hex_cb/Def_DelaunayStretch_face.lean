@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_cb.Def_DelaunayStretch_face
 -- name    : DelaunayStretch_face
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:49:59.914932+00:00
 -- url     : https://prove2.me/theorems/96cbf0ec-96b1-4674-bc23-6c11e49464ff
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_61.Thm_ContinualCounting_sigma_attained
 -- name    : ContinualCounting.sigma_attained
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:19.747676+00:00
 -- url     : https://prove2.me/theorems/92617f56-3957-4100-9672-5561c03c0630
 -- title:

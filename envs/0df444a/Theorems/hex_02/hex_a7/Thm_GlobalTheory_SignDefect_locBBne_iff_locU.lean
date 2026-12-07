@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_a7.Thm_GlobalTheory_SignDefect_locBBne_iff_locU
 -- name    : GlobalTheory.SignDefect.locBBne_iff_locU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:05.842895+00:00
 -- url     : https://prove2.me/theorems/02a7955e-a0b3-5ea1-b3c5-cd5005031918

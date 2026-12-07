@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_75.Thm_GlobalTheory_RawLift_Eu_scalar_of_eigen
 -- name    : GlobalTheory.RawLift.Eu.scalar_of_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:32.716792+00:00
 -- url     : https://prove2.me/theorems/0975d816-3ac3-5519-a993-56a4df9f8033

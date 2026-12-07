@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_86.Thm_FuchsThesis_HonestExpert_eq_2_67_2_69
 -- name    : FuchsThesis.HonestExpert.eq_2_67_2_69
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:22:21.683224+00:00
 -- url     : https://prove2.me/theorems/6d86c3b3-4aed-4dcf-b861-b5b16fca64e6
 -- title:

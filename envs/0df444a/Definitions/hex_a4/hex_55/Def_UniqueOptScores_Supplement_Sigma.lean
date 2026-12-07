@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_55.Def_UniqueOptScores_Supplement_Sigma
 -- name    : UniqueOptScores_Supplement_Sigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:51:25.43586+00:00
 -- url     : https://prove2.me/theorems/a4559656-4457-4442-afe3-8a3630e5dbb3
 -- title:

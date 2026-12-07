@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_94.Thm_PNormReg_Supplement_theorem_6
 -- name    : PNormReg.Supplement.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:55:47.754691+00:00
 -- url     : https://prove2.me/theorems/dc9435bf-6aea-4bc7-b3d7-ce80146393ed
 -- title:

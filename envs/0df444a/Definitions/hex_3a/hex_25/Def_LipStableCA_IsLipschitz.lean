@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_25.Def_LipStableCA_IsLipschitz
 -- name    : LipStableCA_IsLipschitz
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:48:11.457573+00:00
 -- url     : https://prove2.me/theorems/3a25ec29-58ce-4274-b6a7-136405fbdc0c
 -- title:

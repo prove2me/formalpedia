@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_3c.Thm_WildeQIT_EADamping_qMutualInfo_concave
 -- name    : WildeQIT.EADamping.qMutualInfo_concave
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:41.495092+00:00
 -- url     : https://prove2.me/theorems/033cbcef-74c8-4c2b-86d4-60734e2c7833
 -- title:

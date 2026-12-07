@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_05.Thm_GlobalTheory_ArchBij_bijective_arch
 -- name    : GlobalTheory.ArchBij.bijective_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:14:53.989253+00:00
 -- url     : https://prove2.me/theorems/4b05a237-cd0e-503a-9913-5e161b3aca1e

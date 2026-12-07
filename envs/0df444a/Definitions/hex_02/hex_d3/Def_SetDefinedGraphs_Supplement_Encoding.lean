@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_d3.Def_SetDefinedGraphs_Supplement_Encoding
 -- name    : SetDefinedGraphs_Supplement_Encoding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:43:32.569747+00:00
 -- url     : https://prove2.me/theorems/02d3c8b4-d239-4fbe-a5b8-0a06563f28da
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_a5.Def_FirstOrderFG_Supplement_Alg3_play
 -- name    : FirstOrderFG_Supplement_Alg3_play
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:56:48.214375+00:00
 -- url     : https://prove2.me/theorems/1ca5f426-93b0-44e1-9850-3e0fc36342b5
 -- title:

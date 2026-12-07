@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_65.Def_BauerleRiederMDP_FiniteHorizon_StructureAssumption
 -- name    : BauerleRiederMDP_FiniteHorizon_StructureAssumption
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:28.508195+00:00
 -- url     : https://prove2.me/theorems/4365647a-f439-4979-9094-47a86194ed23
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_16.Def_SpectrumLB_psi
 -- name    : SpectrumLB_psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:42.623185+00:00
 -- url     : https://prove2.me/theorems/c01658ff-9b19-4f70-bb27-54260c3faf6e
 -- title:

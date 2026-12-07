@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_6a.Thm_PNormReg_eq_13_14
 -- name    : PNormReg.eq_13_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:55.119699+00:00
 -- url     : https://prove2.me/theorems/716a9f7c-6979-4531-97ba-1edddc8ec6d8
 -- title:

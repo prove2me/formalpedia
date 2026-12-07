@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_ba.Def_MetricMatchingDistortion_IsPartialFractionalMatching
 -- name    : MetricMatchingDistortion_IsPartialFractionalMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:40.915848+00:00
 -- url     : https://prove2.me/theorems/c1ba69ce-c9e9-441d-bbf7-f43f1b5fc40d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_2a.Thm_GlobalTheory_FullRankPair_exists_bound
 -- name    : GlobalTheory.FullRankPair.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:08.741763+00:00
 -- url     : https://prove2.me/theorems/d92af1e1-9121-5ee4-9e28-3ffe136bccdd

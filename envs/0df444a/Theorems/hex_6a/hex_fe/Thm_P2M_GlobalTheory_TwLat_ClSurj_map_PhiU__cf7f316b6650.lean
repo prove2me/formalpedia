@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_fe.Thm_P2M_GlobalTheory_TwLat_ClSurj_map_PhiU__cf7f316b6650
 -- name    : P2M_GlobalTheory_TwLat_ClSurj_map_PhiU__cf7f316b6650
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:21.935804+00:00
 -- url     : https://prove2.me/theorems/6afed007-1691-56d6-854d-0e86b43abb7a

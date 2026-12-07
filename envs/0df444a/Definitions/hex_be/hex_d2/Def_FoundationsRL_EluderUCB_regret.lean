@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_d2.Def_FoundationsRL_EluderUCB_regret
 -- name    : FoundationsRL_EluderUCB_regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:42.558471+00:00
 -- url     : https://prove2.me/theorems/bed2b1ec-1e6b-4c69-8deb-11fb6f864d1d
 -- title:

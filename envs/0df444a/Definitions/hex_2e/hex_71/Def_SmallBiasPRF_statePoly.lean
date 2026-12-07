@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_71.Def_SmallBiasPRF_statePoly
 -- name    : SmallBiasPRF_statePoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:11:13.415416+00:00
 -- url     : https://prove2.me/theorems/2e711662-3051-4b7d-ab6d-0f5c2b9d981f
 -- title:

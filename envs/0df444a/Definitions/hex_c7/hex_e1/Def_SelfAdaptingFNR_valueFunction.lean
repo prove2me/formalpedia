@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_e1.Def_SelfAdaptingFNR_valueFunction
 -- name    : SelfAdaptingFNR_valueFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:37:55.155518+00:00
 -- url     : https://prove2.me/theorems/c7e14e8e-d955-4966-a97e-6055f97c0c5e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_c2.Thm_BipColorHard_proposition_8
 -- name    : BipColorHard.proposition_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:25.642571+00:00
 -- url     : https://prove2.me/theorems/e2c24bfd-5f71-463d-b334-aa69ffdd802c
 -- title:

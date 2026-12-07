@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_92.Thm_SpectralFeedback_Supplement_theorem_G_8_commuting_loss
 -- name    : SpectralFeedback.Supplement.theorem_G_8_commuting_loss
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:02:29.545137+00:00
 -- url     : https://prove2.me/theorems/c292523f-8c96-4098-b852-734678aa06b2
 -- title:

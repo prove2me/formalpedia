@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_16.Def_DuanEP_Pure_outcomeState
 -- name    : DuanEP_Pure_outcomeState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:32.126423+00:00
 -- url     : https://prove2.me/theorems/a8169775-37f2-4424-b7a1-70f34edd90c2
 -- title:

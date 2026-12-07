@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_8a.Def_QuantumHMMR_stepLaw
 -- name    : QuantumHMMR_stepLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:29.698479+00:00
 -- url     : https://prove2.me/theorems/918a0a49-9e81-41fa-9f33-02328d380896
 -- title:

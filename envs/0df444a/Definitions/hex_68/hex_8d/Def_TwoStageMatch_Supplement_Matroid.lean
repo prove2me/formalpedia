@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_8d.Def_TwoStageMatch_Supplement_Matroid
 -- name    : TwoStageMatch_Supplement_Matroid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:07:29.631315+00:00
 -- url     : https://prove2.me/theorems/688d0923-42bc-42ce-9da1-606462ccd0f1
 -- title:

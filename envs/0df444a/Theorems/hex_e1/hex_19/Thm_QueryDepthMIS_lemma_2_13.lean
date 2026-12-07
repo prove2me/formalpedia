@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_19.Thm_QueryDepthMIS_lemma_2_13
 -- name    : QueryDepthMIS.lemma_2_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:35:50.498203+00:00
 -- url     : https://prove2.me/theorems/e119ba31-1bc2-4470-84db-711a52f3398b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_4a.Def_TalagrandThinning_retention
 -- name    : TalagrandThinning_retention
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:41:42.201821+00:00
 -- url     : https://prove2.me/theorems/1d4ae427-22a0-4f5a-8911-76c7dcaea7df
 -- title:

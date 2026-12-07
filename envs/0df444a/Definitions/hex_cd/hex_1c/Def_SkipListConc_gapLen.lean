@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_1c.Def_SkipListConc_gapLen
 -- name    : SkipListConc_gapLen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:59.159428+00:00
 -- url     : https://prove2.me/theorems/cd1c35cb-bd93-4bb6-ae0a-4cfd361c8766
 -- title:

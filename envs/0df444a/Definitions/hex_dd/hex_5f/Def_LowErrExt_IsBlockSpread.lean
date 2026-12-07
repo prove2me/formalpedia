@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_5f.Def_LowErrExt_IsBlockSpread
 -- name    : LowErrExt_IsBlockSpread
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:43.547346+00:00
 -- url     : https://prove2.me/theorems/dd5ff3e0-4b08-4e6a-a4c4-f66dd9aae570
 -- title:

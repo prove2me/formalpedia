@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_e5.Thm_GlobalTheory_LeviK_proj_mul
 -- name    : GlobalTheory.LeviK.proj_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:08.638679+00:00
 -- url     : https://prove2.me/theorems/dae52cd9-5bad-5cfe-8ce4-5d30263443ad

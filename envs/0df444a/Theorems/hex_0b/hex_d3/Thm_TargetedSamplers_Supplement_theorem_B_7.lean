@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_d3.Thm_TargetedSamplers_Supplement_theorem_B_7
 -- name    : TargetedSamplers.Supplement.theorem_B_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:18:43.606202+00:00
 -- url     : https://prove2.me/theorems/0bd3f26b-8fbb-4ecb-b681-24dd4a8da60e
 -- title:

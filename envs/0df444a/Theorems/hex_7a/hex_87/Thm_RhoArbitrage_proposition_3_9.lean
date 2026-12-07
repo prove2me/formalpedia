@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_87.Thm_RhoArbitrage_proposition_3_9
 -- name    : RhoArbitrage.proposition_3_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:38.456398+00:00
 -- url     : https://prove2.me/theorems/7a8788c6-b362-41bd-aa10-62f64535eb0a
 -- title:

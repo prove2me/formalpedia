@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_30.Thm_LowAccLTC_lemma_4_3_restriction_lists
 -- name    : LowAccLTC.lemma_4_3_restriction_lists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:39:30.161842+00:00
 -- url     : https://prove2.me/theorems/b730a549-052d-42b2-83cb-6eea6a46a6b4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_09.Thm_MultiPurchaseMNL_lemma_1
 -- name    : MultiPurchaseMNL.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:58.668413+00:00
 -- url     : https://prove2.me/theorems/2109ad37-5840-43ad-bc1d-191395d526dc
 -- title:

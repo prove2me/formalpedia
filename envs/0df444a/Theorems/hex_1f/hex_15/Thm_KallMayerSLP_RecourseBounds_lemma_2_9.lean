@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_15.Thm_KallMayerSLP_RecourseBounds_lemma_2_9
 -- name    : KallMayerSLP.RecourseBounds.lemma_2_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:16:33.400888+00:00
 -- url     : https://prove2.me/theorems/1f15d80f-06cf-46d5-9a37-039dcebede6d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_9e.Thm_GlobalTheory_SliceFinDim_triSol_sum
 -- name    : GlobalTheory.SliceFinDim.triSol_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:56.144484+00:00
 -- url     : https://prove2.me/theorems/349ecaeb-bccd-5c6e-97e5-ef5552187a35

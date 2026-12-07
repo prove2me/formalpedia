@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_8b.Def_PLIAG_Gamma
 -- name    : PLIAG_Gamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:29:22.377981+00:00
 -- url     : https://prove2.me/theorems/178b1a9a-4435-4a31-885e-84fcf6786e5b
 -- title:

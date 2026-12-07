@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_72.Def_KashUpgrade_IsOptimalThreshold
 -- name    : KashUpgrade_IsOptimalThreshold
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:11.533436+00:00
 -- url     : https://prove2.me/theorems/ba72cac0-21ca-4f49-83c0-b59eb6686472
 -- title:

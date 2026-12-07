@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_d7.Thm_DoublingMST_lemma_2_4
 -- name    : DoublingMST.lemma_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:28:41.586344+00:00
 -- url     : https://prove2.me/theorems/fbd7b871-bd0f-4908-81b2-659a1fa47747
 -- title:

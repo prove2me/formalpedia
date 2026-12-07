@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_82.Def_UniqueOptScores_Supplement_UOCLIQUE
 -- name    : UniqueOptScores_Supplement_UOCLIQUE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:54:31.659105+00:00
 -- url     : https://prove2.me/theorems/7c82cd61-8a53-4254-9aa4-e350e09bf557
 -- title:

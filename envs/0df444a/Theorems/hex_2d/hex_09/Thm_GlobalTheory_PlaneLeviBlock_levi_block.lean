@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_09.Thm_GlobalTheory_PlaneLeviBlock_levi_block
 -- name    : GlobalTheory.PlaneLeviBlock.levi_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:00:15.795119+00:00
 -- url     : https://prove2.me/theorems/2d096040-5b5f-5855-9ee5-9f448fa0dbe8

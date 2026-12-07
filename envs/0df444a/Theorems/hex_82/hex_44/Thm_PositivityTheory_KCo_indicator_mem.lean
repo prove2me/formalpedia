@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_44.Thm_PositivityTheory_KCo_indicator_mem
 -- name    : PositivityTheory.KCo.indicator_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:24.225801+00:00
 -- url     : https://prove2.me/theorems/82449637-3439-5528-8daa-69916aae8019

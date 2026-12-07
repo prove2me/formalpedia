@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_2e.Thm_GlobalTheory_DoubledPlaneEmb_det_extM
 -- name    : GlobalTheory.DoubledPlaneEmb.det_extM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:52.218626+00:00
 -- url     : https://prove2.me/theorems/e72e5000-e9d9-597e-bf11-e51227bd9508

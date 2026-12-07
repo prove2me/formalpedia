@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_81.Thm_GlobalTheory_SignInvolDarboux_exists_bridge
 -- name    : GlobalTheory.SignInvolDarboux.exists_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:56:40.733685+00:00
 -- url     : https://prove2.me/theorems/0681192c-5b36-56a3-bdee-0ddcd1335a1d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_50.Def_SupplierLearning_Params_slopeGap
 -- name    : SupplierLearning_Params_slopeGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:40.607001+00:00
 -- url     : https://prove2.me/theorems/03507cd9-7dcd-44a7-b77b-47d3b2fd057b
 -- title:

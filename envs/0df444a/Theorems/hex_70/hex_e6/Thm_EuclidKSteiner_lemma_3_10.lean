@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_e6.Thm_EuclidKSteiner_lemma_3_10
 -- name    : EuclidKSteiner.lemma_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:17:47.454635+00:00
 -- url     : https://prove2.me/theorems/70e6302f-8ef2-43d2-bef9-818d96e14b89
 -- title:

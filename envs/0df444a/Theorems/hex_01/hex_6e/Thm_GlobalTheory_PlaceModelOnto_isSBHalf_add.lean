@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_6e.Thm_GlobalTheory_PlaceModelOnto_isSBHalf_add
 -- name    : GlobalTheory.PlaceModelOnto.isSBHalf_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:55.338074+00:00
 -- url     : https://prove2.me/theorems/016e96db-45de-5430-8664-547a168019b4

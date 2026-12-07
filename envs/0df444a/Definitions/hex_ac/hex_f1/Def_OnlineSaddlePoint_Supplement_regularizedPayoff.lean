@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_f1.Def_OnlineSaddlePoint_Supplement_regularizedPayoff
 -- name    : OnlineSaddlePoint_Supplement_regularizedPayoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:50:25.349133+00:00
 -- url     : https://prove2.me/theorems/acf11079-93d0-4394-bcbf-d464653212c3
 -- title:

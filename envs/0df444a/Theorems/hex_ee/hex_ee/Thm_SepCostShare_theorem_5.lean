@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_ee.Thm_SepCostShare_theorem_5
 -- name    : SepCostShare.theorem_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:59.663868+00:00
 -- url     : https://prove2.me/theorems/eeeea24a-380e-4418-916d-b62549a88ac0
 -- title:

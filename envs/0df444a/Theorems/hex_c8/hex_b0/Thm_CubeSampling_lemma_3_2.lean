@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_b0.Thm_CubeSampling_lemma_3_2
 -- name    : CubeSampling.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:18:10.400404+00:00
 -- url     : https://prove2.me/theorems/c8b0ed70-3333-4a10-beb3-37c10e6eeae2
 -- title:

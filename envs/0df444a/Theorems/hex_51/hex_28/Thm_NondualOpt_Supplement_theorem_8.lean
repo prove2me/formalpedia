@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_28.Thm_NondualOpt_Supplement_theorem_8
 -- name    : NondualOpt.Supplement.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:15:25.184729+00:00
 -- url     : https://prove2.me/theorems/5128d77c-bed5-45c8-9fd0-f10ae2124a12
 -- title:

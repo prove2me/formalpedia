@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_c0.Def_LinSSWorst_Supplement_IsMidslice
 -- name    : LinSSWorst_Supplement_IsMidslice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:45:34.461406+00:00
 -- url     : https://prove2.me/theorems/c2c0f8e0-fe4c-4343-a5c2-110af53d9019
 -- title:

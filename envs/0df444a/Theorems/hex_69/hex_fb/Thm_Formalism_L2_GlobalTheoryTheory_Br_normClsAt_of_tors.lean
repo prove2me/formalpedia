@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_fb.Thm_Formalism_L2_GlobalTheoryTheory_Br_normClsAt_of_tors
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.normClsAt_of_tors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:59:50.239385+00:00
 -- url     : https://prove2.me/theorems/69fb9421-11c4-58ca-93c6-b1f17f3b21e7

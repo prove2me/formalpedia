@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_49.Def_MeanBudgetXC_budgetTwoSystem
 -- name    : MeanBudgetXC_budgetTwoSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:24.023067+00:00
 -- url     : https://prove2.me/theorems/314904e6-7851-4ebc-8d49-d66a5d90ad54
 -- title:

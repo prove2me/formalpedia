@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_3d.Thm_RepGQML_commutant_block_diagonal
 -- name    : RepGQML.commutant_block_diagonal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:37.190976+00:00
 -- url     : https://prove2.me/theorems/043dc715-beb1-4237-b7a8-87cd2d21b685
 -- title:

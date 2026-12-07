@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_bd.Thm_PreprocOWS_thm_5_2_step_bound
 -- name    : PreprocOWS.thm_5_2_step_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:34:11.660037+00:00
 -- url     : https://prove2.me/theorems/53bd5f0a-0a6d-4ef3-adaf-ba924ca7d3ee
 -- title:

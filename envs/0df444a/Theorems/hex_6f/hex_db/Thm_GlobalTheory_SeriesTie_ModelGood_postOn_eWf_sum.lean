@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_db.Thm_GlobalTheory_SeriesTie_ModelGood_postOn_eWf_sum
 -- name    : GlobalTheory.SeriesTie.ModelGood.postOn_eWf_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:42.074668+00:00
 -- url     : https://prove2.me/theorems/6fdbf786-10db-5450-907c-421e35aee546

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_73.Def_FourierRankQLB_ad
 -- name    : FourierRankQLB_ad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:41:39.004104+00:00
 -- url     : https://prove2.me/theorems/9473d2b1-15bd-420b-862c-3a65fafe3139
 -- title:

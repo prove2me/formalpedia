@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_41.Thm_RelQueryPTime_proposition_1
 -- name    : RelQueryPTime.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:20.951726+00:00
 -- url     : https://prove2.me/theorems/c541ac10-3985-44e4-a1a7-ad6d5980ea64
 -- title:

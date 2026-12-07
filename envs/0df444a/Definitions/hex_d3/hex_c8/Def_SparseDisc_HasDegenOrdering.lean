@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_c8.Def_SparseDisc_HasDegenOrdering
 -- name    : SparseDisc_HasDegenOrdering
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:05.783207+00:00
 -- url     : https://prove2.me/theorems/d3c88859-a29d-48c8-a345-c2755b2e265d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_b4.Thm_SigmoidWire_Supplement_theorem_6_1
 -- name    : SigmoidWire.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:45:11.793107+00:00
 -- url     : https://prove2.me/theorems/92b4f383-599f-4fc3-ae67-dbd10a61229b
 -- title:

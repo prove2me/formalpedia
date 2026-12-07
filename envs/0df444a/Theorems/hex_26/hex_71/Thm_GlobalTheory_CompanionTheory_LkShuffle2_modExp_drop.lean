@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_71.Thm_GlobalTheory_CompanionTheory_LkShuffle2_modExp_drop
 -- name    : GlobalTheory.CompanionTheory.LkShuffle2.modExp_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:12.221333+00:00
 -- url     : https://prove2.me/theorems/267192ef-6503-5245-a3cb-f93a3c5786df

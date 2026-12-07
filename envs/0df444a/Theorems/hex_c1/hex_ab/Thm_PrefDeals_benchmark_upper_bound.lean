@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_ab.Thm_PrefDeals_benchmark_upper_bound
 -- name    : PrefDeals.benchmark_upper_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:45.939978+00:00
 -- url     : https://prove2.me/theorems/c1abe729-8f6a-4210-bc1a-d27a47052cf5
 -- title:

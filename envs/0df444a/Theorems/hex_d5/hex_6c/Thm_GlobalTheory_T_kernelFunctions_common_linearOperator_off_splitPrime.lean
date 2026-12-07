@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_6c.Thm_GlobalTheory_T_kernelFunctions_common_linearOperator_off_splitPrime
 -- name    : GlobalTheory.T.kernelFunctions_common_linearOperator_off_splitPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:23.489888+00:00
 -- url     : https://prove2.me/theorems/d56c100a-0cc3-5540-8315-edebfb38f882

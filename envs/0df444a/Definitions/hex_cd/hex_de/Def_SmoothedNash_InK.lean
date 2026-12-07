@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_de.Def_SmoothedNash_InK
 -- name    : SmoothedNash_InK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:47.035217+00:00
 -- url     : https://prove2.me/theorems/cdde71d3-694e-40db-be03-b1b7f997f2a4
 -- title:

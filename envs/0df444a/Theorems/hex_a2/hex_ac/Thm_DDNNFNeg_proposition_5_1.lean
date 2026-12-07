@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_ac.Thm_DDNNFNeg_proposition_5_1
 -- name    : DDNNFNeg.proposition_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:22.19731+00:00
 -- url     : https://prove2.me/theorems/a2ac9271-7477-4695-935f-ca07954b7746
 -- title:

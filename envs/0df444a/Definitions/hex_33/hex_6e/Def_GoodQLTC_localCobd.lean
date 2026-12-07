@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_6e.Def_GoodQLTC_localCobd
 -- name    : GoodQLTC_localCobd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:45:38.741329+00:00
 -- url     : https://prove2.me/theorems/336ed148-df7c-4414-ab37-a68e36c664f5
 -- title:

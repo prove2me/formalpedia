@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ab.Thm_GlobalTheory_PlaneProj_exists_levi_proj
 -- name    : GlobalTheory.PlaneProj.exists_levi_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:13:26.900655+00:00
 -- url     : https://prove2.me/theorems/92ab8077-e2aa-5d89-8bf9-fe2c6b9758c0

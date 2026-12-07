@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_e5.Thm_PositivityTheory_Rg_BcB_CG_mult_equivariant
 -- name    : PositivityTheory.Rg.BcB.CG.mult_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:47.077214+00:00
 -- url     : https://prove2.me/theorems/93e54889-d9a4-5601-903c-458c0ee26349

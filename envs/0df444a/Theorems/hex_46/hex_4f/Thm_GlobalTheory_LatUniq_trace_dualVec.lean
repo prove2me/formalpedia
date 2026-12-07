@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_4f.Thm_GlobalTheory_LatUniq_trace_dualVec
 -- name    : GlobalTheory.LatUniq.trace_dualVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:12:48.075486+00:00
 -- url     : https://prove2.me/theorems/464f8a13-82ef-58e1-a7bf-1d7cf25b6122

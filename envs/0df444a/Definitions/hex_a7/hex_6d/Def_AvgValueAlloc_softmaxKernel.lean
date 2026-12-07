@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_6d.Def_AvgValueAlloc_softmaxKernel
 -- name    : AvgValueAlloc_softmaxKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:40:47.142931+00:00
 -- url     : https://prove2.me/theorems/a76d4cfd-53ef-4729-9ec4-18fe3f2d4b29
 -- title:

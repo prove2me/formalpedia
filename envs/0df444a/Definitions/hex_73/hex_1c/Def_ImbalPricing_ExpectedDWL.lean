@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_1c.Def_ImbalPricing_ExpectedDWL
 -- name    : ImbalPricing_ExpectedDWL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:25.854875+00:00
 -- url     : https://prove2.me/theorems/731c8f9a-b1f4-4101-90e1-7a879981afa2
 -- title:

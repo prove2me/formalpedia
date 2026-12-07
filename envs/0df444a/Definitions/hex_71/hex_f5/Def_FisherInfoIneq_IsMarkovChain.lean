@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_f5.Def_FisherInfoIneq_IsMarkovChain
 -- name    : FisherInfoIneq_IsMarkovChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:55:57.395093+00:00
 -- url     : https://prove2.me/theorems/71f50818-b8aa-4fe5-9a83-2e49c267cdd7
 -- title:

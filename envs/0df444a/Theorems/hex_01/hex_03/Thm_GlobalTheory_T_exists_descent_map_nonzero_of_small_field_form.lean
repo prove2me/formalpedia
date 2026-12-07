@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_03.Thm_GlobalTheory_T_exists_descent_map_nonzero_of_small_field_form
 -- name    : GlobalTheory.T.exists_descent_map_nonzero_of_small_field_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:53:24.156634+00:00
 -- url     : https://prove2.me/theorems/01032f0e-51ae-5191-a05a-e910d4b2804d

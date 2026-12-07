@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_61.Thm_GlobalTheory_T_compactRaising_word_mem_span_higherWords
 -- name    : GlobalTheory.T.compactRaising_word_mem_span_higherWords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:31.063622+00:00
 -- url     : https://prove2.me/theorems/666118db-2e2c-54d5-a3ee-73a13b00c505

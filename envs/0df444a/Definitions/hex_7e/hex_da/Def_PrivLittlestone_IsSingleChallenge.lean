@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_da.Def_PrivLittlestone_IsSingleChallenge
 -- name    : PrivLittlestone_IsSingleChallenge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:28:53.976774+00:00
 -- url     : https://prove2.me/theorems/7edaf3ed-4ef5-4904-9c60-ab73ce0537f7
 -- title:

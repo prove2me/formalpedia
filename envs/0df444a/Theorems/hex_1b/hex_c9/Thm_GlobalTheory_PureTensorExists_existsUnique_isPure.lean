@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_c9.Thm_GlobalTheory_PureTensorExists_existsUnique_isPure
 -- name    : GlobalTheory.PureTensorExists.existsUnique_isPure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:41:11.90958+00:00
 -- url     : https://prove2.me/theorems/1bc90e86-479a-51ac-814d-58e611ffc939

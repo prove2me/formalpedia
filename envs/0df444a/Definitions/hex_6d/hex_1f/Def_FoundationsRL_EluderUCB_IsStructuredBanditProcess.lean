@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_1f.Def_FoundationsRL_EluderUCB_IsStructuredBanditProcess
 -- name    : FoundationsRL_EluderUCB_IsStructuredBanditProcess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:41.038331+00:00
 -- url     : https://prove2.me/theorems/6d1f2937-3a07-4ad5-9552-891434abb6ff
 -- title:

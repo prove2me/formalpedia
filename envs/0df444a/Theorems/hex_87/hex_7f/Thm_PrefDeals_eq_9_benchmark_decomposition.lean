@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_7f.Thm_PrefDeals_eq_9_benchmark_decomposition
 -- name    : PrefDeals.eq_9_benchmark_decomposition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:25.043308+00:00
 -- url     : https://prove2.me/theorems/877f1158-1019-4427-850f-b8cbed87013b
 -- title:

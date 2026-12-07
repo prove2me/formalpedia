@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_80.Thm_OmniThreshold_missed_sales_increment
 -- name    : OmniThreshold.missed_sales_increment
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:35:59.371096+00:00
 -- url     : https://prove2.me/theorems/68807c4b-2192-4a9e-81ab-ab202335ee52
 -- title:

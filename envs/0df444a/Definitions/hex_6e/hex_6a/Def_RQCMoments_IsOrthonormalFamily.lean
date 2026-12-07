@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_6a.Def_RQCMoments_IsOrthonormalFamily
 -- name    : RQCMoments_IsOrthonormalFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:08:09.690182+00:00
 -- url     : https://prove2.me/theorems/6e6a24ac-5ca1-4d1b-aa1f-3f4e7348c186
 -- title:

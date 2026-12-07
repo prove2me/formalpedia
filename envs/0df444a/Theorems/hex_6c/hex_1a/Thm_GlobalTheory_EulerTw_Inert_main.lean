@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_1a.Thm_GlobalTheory_EulerTw_Inert_main
 -- name    : GlobalTheory.EulerTw.Inert.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:06:49.079561+00:00
 -- url     : https://prove2.me/theorems/6c1a67cb-7cee-508d-9a1e-ed7abf43020c

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_fc.Thm_PermInvCC_Supplement_theorem_D_8
 -- name    : PermInvCC.Supplement.theorem_D_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:03:38.914879+00:00
 -- url     : https://prove2.me/theorems/50fce906-d2af-49df-8ecb-e8b991062e14
 -- title:

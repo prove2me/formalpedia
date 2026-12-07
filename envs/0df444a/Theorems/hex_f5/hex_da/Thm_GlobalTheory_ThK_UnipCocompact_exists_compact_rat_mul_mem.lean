@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_da.Thm_GlobalTheory_ThK_UnipCocompact_exists_compact_rat_mul_mem
 -- name    : GlobalTheory.ThK.UnipCocompact.exists_compact_rat_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:49.396878+00:00
 -- url     : https://prove2.me/theorems/f5daa079-dda1-5ba2-8034-58d765793322

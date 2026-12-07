@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_a2.Thm_DissolveCDF_proposition_3_8
 -- name    : DissolveCDF.proposition_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:32:22.567075+00:00
 -- url     : https://prove2.me/theorems/48a29400-822c-4073-952c-b5095edaa225
 -- title:

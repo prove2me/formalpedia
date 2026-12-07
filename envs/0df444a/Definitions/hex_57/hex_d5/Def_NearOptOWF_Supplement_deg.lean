@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_d5.Def_NearOptOWF_Supplement_deg
 -- name    : NearOptOWF_Supplement_deg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:05:26.200198+00:00
 -- url     : https://prove2.me/theorems/57d5128c-ece5-43e7-bbc0-b1268cfbb5b5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_07.Def_SpatialSorting_IsLabeling
 -- name    : SpatialSorting_IsLabeling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:00.994213+00:00
 -- url     : https://prove2.me/theorems/a407eb48-46ef-483c-9f76-67cbee349385
 -- title:

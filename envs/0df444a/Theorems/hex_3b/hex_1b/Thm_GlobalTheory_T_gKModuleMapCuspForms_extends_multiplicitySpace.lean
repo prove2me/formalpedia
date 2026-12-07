@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_1b.Thm_GlobalTheory_T_gKModuleMapCuspForms_extends_multiplicitySpace
 -- name    : GlobalTheory.T.gKModuleMapCuspForms_extends_multiplicitySpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:32:16.384399+00:00
 -- url     : https://prove2.me/theorems/3b1b9e89-5ff0-5493-ab3a-7f3427d9a801

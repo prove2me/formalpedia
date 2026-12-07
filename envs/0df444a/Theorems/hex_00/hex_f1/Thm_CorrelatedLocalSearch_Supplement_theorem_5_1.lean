@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_f1.Thm_CorrelatedLocalSearch_Supplement_theorem_5_1
 -- name    : CorrelatedLocalSearch.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:08:42.466208+00:00
 -- url     : https://prove2.me/theorems/00f1bc1c-72b3-47f0-8ec6-7beea954faf2
 -- title:

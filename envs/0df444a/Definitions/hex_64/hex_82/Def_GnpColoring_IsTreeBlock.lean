@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_82.Def_GnpColoring_IsTreeBlock
 -- name    : GnpColoring_IsTreeBlock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:26.774202+00:00
 -- url     : https://prove2.me/theorems/6482f21c-2482-4eee-a5e7-56b436ce56d8
 -- title:

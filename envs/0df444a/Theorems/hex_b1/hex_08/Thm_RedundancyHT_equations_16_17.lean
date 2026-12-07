@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_08.Thm_RedundancyHT_equations_16_17
 -- name    : RedundancyHT.equations_16_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:42.328688+00:00
 -- url     : https://prove2.me/theorems/b108effa-f035-4e96-aa2b-04ffd3796395
 -- title:

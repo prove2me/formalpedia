@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_68.Thm_InflMaxAdapt_theorem_1
 -- name    : InflMaxAdapt.theorem_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:37:39.847797+00:00
 -- url     : https://prove2.me/theorems/7968ca2f-6e06-4c21-8fd4-6789a59407c3
 -- title:

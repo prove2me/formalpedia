@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_50.Thm_PerfCorrMSQ_proposition_5_2_cd
 -- name    : PerfCorrMSQ.proposition_5_2_cd
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:41:19.184806+00:00
 -- url     : https://prove2.me/theorems/f050abad-ee6d-442a-aec0-5408a3395590
 -- title:

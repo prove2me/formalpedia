@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_c7.Def_GhostPenalty_posMax
 -- name    : GhostPenalty_posMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:58.046546+00:00
 -- url     : https://prove2.me/theorems/e6c7fafd-fc8e-4513-81cd-84ad67fba384
 -- title:

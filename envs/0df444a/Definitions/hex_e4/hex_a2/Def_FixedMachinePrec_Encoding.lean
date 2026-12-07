@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_a2.Def_FixedMachinePrec_Encoding
 -- name    : FixedMachinePrec_Encoding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:00.425198+00:00
 -- url     : https://prove2.me/theorems/e4a23395-38d0-4739-b38e-c79f59b15e80
 -- title:

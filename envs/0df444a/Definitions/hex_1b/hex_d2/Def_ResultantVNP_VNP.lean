@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_d2.Def_ResultantVNP_VNP
 -- name    : ResultantVNP_VNP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:34:05.658067+00:00
 -- url     : https://prove2.me/theorems/1bd2e750-1c73-4756-8ebb-6299c4930ba3
 -- title:

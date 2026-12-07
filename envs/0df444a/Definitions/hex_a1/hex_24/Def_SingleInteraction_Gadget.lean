@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_24.Def_SingleInteraction_Gadget
 -- name    : SingleInteraction_Gadget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:14.559134+00:00
 -- url     : https://prove2.me/theorems/a1246f45-68a1-4843-a89f-21043ac536a2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_9d.Def_DelayedGamesMAO_IsMultiAnchorRun
 -- name    : DelayedGamesMAO_IsMultiAnchorRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:07.023713+00:00
 -- url     : https://prove2.me/theorems/099d52da-1fed-4426-ab40-f2a5e9dc135e
 -- title:

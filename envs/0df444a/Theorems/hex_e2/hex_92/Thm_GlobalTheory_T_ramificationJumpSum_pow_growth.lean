@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_92.Thm_GlobalTheory_T_ramificationJumpSum_pow_growth
 -- name    : GlobalTheory.T.ramificationJumpSum_pow_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:11.695921+00:00
 -- url     : https://prove2.me/theorems/e292e18c-733f-5ccc-a5bd-cbc73d0c989c

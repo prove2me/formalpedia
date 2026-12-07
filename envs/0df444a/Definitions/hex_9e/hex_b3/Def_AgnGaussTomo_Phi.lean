@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_b3.Def_AgnGaussTomo_Phi
 -- name    : AgnGaussTomo_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:21:35.461619+00:00
 -- url     : https://prove2.me/theorems/9eb3a53a-7b7c-4f70-87c2-4311439d4840
 -- title:

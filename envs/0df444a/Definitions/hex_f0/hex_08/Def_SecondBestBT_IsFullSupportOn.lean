@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_08.Def_SecondBestBT_IsFullSupportOn
 -- name    : SecondBestBT_IsFullSupportOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:24.0758+00:00
 -- url     : https://prove2.me/theorems/f0087d2d-5bc9-45ea-8745-319adae0e411
 -- title:

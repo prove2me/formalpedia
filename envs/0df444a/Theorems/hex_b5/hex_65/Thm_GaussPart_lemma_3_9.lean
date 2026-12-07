@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_65.Thm_GaussPart_lemma_3_9
 -- name    : GaussPart.lemma_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:52.429257+00:00
 -- url     : https://prove2.me/theorems/b5659cb9-d099-4df9-b5bf-abc13b59868b
 -- title:

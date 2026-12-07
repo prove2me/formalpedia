@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_e1.Thm_RiskAverseConsistency_theorem_4
 -- name    : RiskAverseConsistency.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:29.131198+00:00
 -- url     : https://prove2.me/theorems/2de1e9e5-a2f4-44cb-bd74-99ea6a9aa9fc
 -- title:

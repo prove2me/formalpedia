@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_7d.Thm_GradSuffice_Supplement_theorem_7
 -- name    : GradSuffice.Supplement.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:30:53.640585+00:00
 -- url     : https://prove2.me/theorems/247d8b7d-988f-4ad0-ba49-8509a3e93721
 -- title:

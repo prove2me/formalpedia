@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_18.Thm_CubicPermFPRAS_proposition_16
 -- name    : CubicPermFPRAS.proposition_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:58:56.613294+00:00
 -- url     : https://prove2.me/theorems/c618ce80-c537-4c18-9543-31193be7ea26
 -- title:

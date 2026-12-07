@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_d0.Thm_GlobalTheory_UnitaryToGl_gder_single_X
 -- name    : GlobalTheory.UnitaryToGl.gder_single_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:47.721548+00:00
 -- url     : https://prove2.me/theorems/17d0a591-f332-5ebb-b86c-14482f1f590f

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_aa.Thm_PopRAM_lemma_7
 -- name    : PopRAM.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:24:02.433351+00:00
 -- url     : https://prove2.me/theorems/6baaeba4-ad1a-4461-902d-549c0987ddbd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_8c.Def_RollingProbeQN_Convex_Active
 -- name    : RollingProbeQN_Convex_Active
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:26:52.64249+00:00
 -- url     : https://prove2.me/theorems/1c8cc841-7fda-439b-8c6c-56f2d78b6cc6
 -- title:

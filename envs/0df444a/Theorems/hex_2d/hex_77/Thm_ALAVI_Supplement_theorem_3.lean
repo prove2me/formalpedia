@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_77.Thm_ALAVI_Supplement_theorem_3
 -- name    : ALAVI.Supplement.theorem_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:29:09.844073+00:00
 -- url     : https://prove2.me/theorems/2d77a972-df66-5db6-8b72-9bedd00b96e0
 -- title:

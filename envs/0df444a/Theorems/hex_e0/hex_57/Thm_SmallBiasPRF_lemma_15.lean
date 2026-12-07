@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_57.Thm_SmallBiasPRF_lemma_15
 -- name    : SmallBiasPRF.lemma_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:12:35.468047+00:00
 -- url     : https://prove2.me/theorems/e057c21a-07e0-45f8-ae01-61518e02ad50
 -- title:

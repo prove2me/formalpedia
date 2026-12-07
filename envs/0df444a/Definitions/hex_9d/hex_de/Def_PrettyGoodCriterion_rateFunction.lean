@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_de.Def_PrettyGoodCriterion_rateFunction
 -- name    : PrettyGoodCriterion_rateFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:32:42.003081+00:00
 -- url     : https://prove2.me/theorems/9dde5311-c860-4bd5-a518-d1ff331be90b
 -- title:

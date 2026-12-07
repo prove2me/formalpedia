@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_3e.Def_EnvelopeMSLP_basicSolution
 -- name    : EnvelopeMSLP_basicSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:52.232082+00:00
 -- url     : https://prove2.me/theorems/fe3e8b13-cd66-4b01-88ec-77bbf343382c
 -- title:

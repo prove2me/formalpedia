@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_6f.Def_FreeSpencer_Sigma
 -- name    : FreeSpencer_Sigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:04:13.142219+00:00
 -- url     : https://prove2.me/theorems/a16f7679-20d3-4b54-9b36-019923352b96
 -- title:

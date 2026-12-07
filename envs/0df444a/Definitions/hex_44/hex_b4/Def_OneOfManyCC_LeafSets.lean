@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_b4.Def_OneOfManyCC_LeafSets
 -- name    : OneOfManyCC_LeafSets
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:04.860346+00:00
 -- url     : https://prove2.me/theorems/44b41fe9-9c95-4439-9c28-63bb895e82dd
 -- title:

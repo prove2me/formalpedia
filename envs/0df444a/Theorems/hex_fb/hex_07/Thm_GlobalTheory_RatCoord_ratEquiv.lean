@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_07.Thm_GlobalTheory_RatCoord_ratEquiv
 -- name    : GlobalTheory.RatCoord.ratEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:55:16.4815+00:00
 -- url     : https://prove2.me/theorems/fb07c2fa-37cd-5cce-aec3-85c7fae2c6f6

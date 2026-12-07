@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_82.Def_ScholtesStab_MPCC_IsKKT
 -- name    : ScholtesStab_MPCC_IsKKT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:10.958746+00:00
 -- url     : https://prove2.me/theorems/bf8251eb-70f3-4b8d-ac56-d114fc63e1c8
 -- title:

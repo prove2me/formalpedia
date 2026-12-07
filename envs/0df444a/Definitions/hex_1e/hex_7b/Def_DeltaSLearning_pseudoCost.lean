@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_7b.Def_DeltaSLearning_pseudoCost
 -- name    : DeltaSLearning_pseudoCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:06:33.974463+00:00
 -- url     : https://prove2.me/theorems/1e7bbc96-a988-404f-9335-e9dd5898fb06
 -- title:

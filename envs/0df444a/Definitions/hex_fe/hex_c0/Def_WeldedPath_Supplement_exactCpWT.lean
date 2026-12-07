@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_c0.Def_WeldedPath_Supplement_exactCpWT
 -- name    : WeldedPath_Supplement_exactCpWT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:12:51.693826+00:00
 -- url     : https://prove2.me/theorems/fec0a87f-b0d5-438f-a7b9-87f643719953
 -- title:

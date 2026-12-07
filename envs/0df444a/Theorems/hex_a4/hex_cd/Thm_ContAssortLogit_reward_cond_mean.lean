@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_cd.Thm_ContAssortLogit_reward_cond_mean
 -- name    : ContAssortLogit.reward_cond_mean
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:51.367977+00:00
 -- url     : https://prove2.me/theorems/a4cd5182-e6ca-4efb-a717-3637320d9ea7
 -- title:

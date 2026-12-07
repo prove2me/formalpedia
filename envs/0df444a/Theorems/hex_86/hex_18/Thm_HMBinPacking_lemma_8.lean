@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_18.Thm_HMBinPacking_lemma_8
 -- name    : HMBinPacking.lemma_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:53.39299+00:00
 -- url     : https://prove2.me/theorems/86180e6a-d1a5-4559-828a-7573bf260f23
 -- title:

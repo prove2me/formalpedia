@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_24.Thm_PositivityTheory_AdelicQuotientData_tableDegreeOneUnipotent_integ
 -- name    : PositivityTheory.AdelicQuotientData.tableDegreeOneUnipotent.integ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:24.942615+00:00
 -- url     : https://prove2.me/theorems/c9248edb-28e1-56a9-9744-325a0ac4f374

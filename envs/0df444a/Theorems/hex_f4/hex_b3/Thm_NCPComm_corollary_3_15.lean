@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_b3.Thm_NCPComm_corollary_3_15
 -- name    : NCPComm.corollary_3_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:00:21.759371+00:00
 -- url     : https://prove2.me/theorems/f4b39598-1443-4329-a202-34436159890c
 -- title:

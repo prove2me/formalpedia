@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_e1.Thm_DraftPoA_remark_B_7_i
 -- name    : DraftPoA.remark_B_7_i
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:18.484305+00:00
 -- url     : https://prove2.me/theorems/fbe1bc8d-9d75-40f7-8394-b538e5544123
 -- title:

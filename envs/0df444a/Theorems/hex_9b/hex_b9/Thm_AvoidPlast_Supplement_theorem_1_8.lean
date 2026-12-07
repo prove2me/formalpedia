@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_b9.Thm_AvoidPlast_Supplement_theorem_1_8
 -- name    : AvoidPlast.Supplement.theorem_1_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T16:42:37.739044+00:00
 -- url     : https://prove2.me/theorems/9bb92409-edeb-4f38-b762-8cb2129e800a
 -- title:

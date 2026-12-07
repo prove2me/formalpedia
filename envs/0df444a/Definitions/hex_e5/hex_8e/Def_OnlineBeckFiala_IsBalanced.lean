@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_8e.Def_OnlineBeckFiala_IsBalanced
 -- name    : OnlineBeckFiala_IsBalanced
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:33:03.463525+00:00
 -- url     : https://prove2.me/theorems/e58e4e4b-ec7b-437f-8a2d-7f556de6a817
 -- title:

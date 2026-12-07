@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_de.Def_TargetedSamplers_InPrBPTC
 -- name    : TargetedSamplers_InPrBPTC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:07:39.496937+00:00
 -- url     : https://prove2.me/theorems/a8de6f3d-e09d-4303-8fce-7c586255dbb4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_49.Def_LearnManip_signalKernel
 -- name    : LearnManip_signalKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:44.219+00:00
 -- url     : https://prove2.me/theorems/e7498500-069f-4ee6-87a2-a8810bfa8583
 -- title:

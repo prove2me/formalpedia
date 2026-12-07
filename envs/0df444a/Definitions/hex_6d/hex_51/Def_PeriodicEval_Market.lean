@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_51.Def_PeriodicEval_Market
 -- name    : PeriodicEval_Market
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:06:09.368917+00:00
 -- url     : https://prove2.me/theorems/6d5120f3-afb1-4240-96e0-3badc63553c2
 -- title:

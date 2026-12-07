@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_0f.Def_RegExperiment_Model
 -- name    : RegExperiment_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:54.062602+00:00
 -- url     : https://prove2.me/theorems/6c0fc26f-7a58-4c5d-85e7-7ece6311aa44
 -- title:

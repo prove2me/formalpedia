@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_51.Thm_MeanFieldContest_lemma_3_7
 -- name    : MeanFieldContest.lemma_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:55:18.16601+00:00
 -- url     : https://prove2.me/theorems/e951a7f3-6d62-4785-8d65-41e252af791f
 -- title:

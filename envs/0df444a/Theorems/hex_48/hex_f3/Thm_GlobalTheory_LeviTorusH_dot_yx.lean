@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_f3.Thm_GlobalTheory_LeviTorusH_dot_yx
 -- name    : GlobalTheory.LeviTorusH.dot_yx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:52:45.044069+00:00
 -- url     : https://prove2.me/theorems/48f3bf64-1756-5607-a36f-c8c9d8721f53

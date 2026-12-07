@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_53.Thm_PairwiseRealize_sec_A_2_node_rounding
 -- name    : PairwiseRealize.sec_A_2_node_rounding
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:43.901339+00:00
 -- url     : https://prove2.me/theorems/b7538615-8ebd-44b8-b4f6-3f2f53fbca8e
 -- title:

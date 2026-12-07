@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_94.Thm_ElimAgree_Supplement_theorem_4_2
 -- name    : ElimAgree.Supplement.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:38:55.086287+00:00
 -- url     : https://prove2.me/theorems/5894a8ae-0abc-4439-bab4-a14930b70efc
 -- title:

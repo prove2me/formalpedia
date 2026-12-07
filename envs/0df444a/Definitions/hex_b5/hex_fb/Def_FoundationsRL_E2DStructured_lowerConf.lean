@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_fb.Def_FoundationsRL_E2DStructured_lowerConf
 -- name    : FoundationsRL_E2DStructured_lowerConf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:58.907986+00:00
 -- url     : https://prove2.me/theorems/b5fb48b6-21bb-444c-814b-9c6432ed331f
 -- title:

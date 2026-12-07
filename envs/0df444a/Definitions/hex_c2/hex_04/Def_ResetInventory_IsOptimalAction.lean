@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_04.Def_ResetInventory_IsOptimalAction
 -- name    : ResetInventory_IsOptimalAction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:33.6868+00:00
 -- url     : https://prove2.me/theorems/c2040df8-d862-4bf2-b948-520c59197559
 -- title:

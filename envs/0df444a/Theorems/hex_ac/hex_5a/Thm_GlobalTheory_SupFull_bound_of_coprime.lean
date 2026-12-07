@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_5a.Thm_GlobalTheory_SupFull_bound_of_coprime
 -- name    : GlobalTheory.SupFull.bound_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:29:36.069219+00:00
 -- url     : https://prove2.me/theorems/ac5a2113-5d7f-53a6-813f-7ab9552896f1

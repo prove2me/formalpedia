@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_57.Thm_MonoidProdQ_lemma_20
 -- name    : MonoidProdQ.lemma_20
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:59:09.662204+00:00
 -- url     : https://prove2.me/theorems/63579d6d-7880-4e93-9542-80942db50d0a
 -- title:

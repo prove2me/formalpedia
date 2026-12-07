@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_8f.Thm_UpperTheory_ConvolutionTheory_R2_D_lEx
 -- name    : UpperTheory.ConvolutionTheory.R2.D.lEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:14.596816+00:00
 -- url     : https://prove2.me/theorems/3d8f79cb-424d-5cd4-bfe9-e66d0bec658d

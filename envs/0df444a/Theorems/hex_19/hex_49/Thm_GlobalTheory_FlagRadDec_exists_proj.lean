@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_49.Thm_GlobalTheory_FlagRadDec_exists_proj
 -- name    : GlobalTheory.FlagRadDec.exists_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:20:48.315878+00:00
 -- url     : https://prove2.me/theorems/1949f30b-e14f-5c71-af9c-66ceb389a0e2

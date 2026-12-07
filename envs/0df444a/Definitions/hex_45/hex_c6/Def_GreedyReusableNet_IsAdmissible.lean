@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_c6.Def_GreedyReusableNet_IsAdmissible
 -- name    : GreedyReusableNet_IsAdmissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:38.709625+00:00
 -- url     : https://prove2.me/theorems/45c6f93e-f369-497b-a17a-8dc25b7a5dd0
 -- title:

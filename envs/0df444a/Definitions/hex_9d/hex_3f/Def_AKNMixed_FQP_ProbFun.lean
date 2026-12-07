@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_3f.Def_AKNMixed_FQP_ProbFun
 -- name    : AKNMixed_FQP_ProbFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:28.735272+00:00
 -- url     : https://prove2.me/theorems/9d3fda12-3f2a-4aab-b495-fd5d6f4f2c3d
 -- title:

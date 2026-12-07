@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_0a.Thm_GlobalTheory_T_doubledLatticeHeight_selfDual_lattices_eq_conj
 -- name    : GlobalTheory.T.doubledLatticeHeight_selfDual_lattices_eq_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:34:55.265056+00:00
 -- url     : https://prove2.me/theorems/2d0a03a5-fc7b-5450-967c-85750818c1b5

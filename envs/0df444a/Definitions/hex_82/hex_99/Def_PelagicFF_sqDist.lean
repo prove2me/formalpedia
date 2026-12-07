@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_99.Def_PelagicFF_sqDist
 -- name    : PelagicFF_sqDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:54:45.595265+00:00
 -- url     : https://prove2.me/theorems/82993633-3c96-47d9-9ca6-2e61aa3d34c7
 -- title:

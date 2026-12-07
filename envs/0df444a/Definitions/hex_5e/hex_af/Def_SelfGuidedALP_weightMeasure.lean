@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_af.Def_SelfGuidedALP_weightMeasure
 -- name    : SelfGuidedALP_weightMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:38.32965+00:00
 -- url     : https://prove2.me/theorems/5eaf2190-36d5-4ef3-95fc-4fa4f9227ff2
 -- title:

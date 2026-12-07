@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_6b.Def_BauerleRiederMDP_LQ_Supplement_CIRandom_IsStrategy
 -- name    : BauerleRiederMDP_LQ_Supplement_CIRandom_IsStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:04:52.667307+00:00
 -- url     : https://prove2.me/theorems/916b9371-4c6e-486b-90f6-15ae1b8ab806
 -- title:

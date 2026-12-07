@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_23.Def_ParallelHAC_HACRun_phasePotential
 -- name    : ParallelHAC_HACRun_phasePotential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:13.234607+00:00
 -- url     : https://prove2.me/theorems/2f23b5b7-7615-452d-ace2-91da977d17c3
 -- title:

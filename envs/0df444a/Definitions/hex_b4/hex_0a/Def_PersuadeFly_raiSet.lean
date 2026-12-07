@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_0a.Def_PersuadeFly_raiSet
 -- name    : PersuadeFly_raiSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:30:07.994303+00:00
 -- url     : https://prove2.me/theorems/b40acdf0-9f92-4a01-8851-8c0439e6d81e
 -- title:

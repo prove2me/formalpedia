@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_e8.Thm_GlobalTheory_FourierIsolation_coeff_zero_eq_zero
 -- name    : GlobalTheory.FourierIsolation.coeff_zero_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:35.51262+00:00
 -- url     : https://prove2.me/theorems/6ce8832d-b7a4-5b60-a7aa-576df63e8a53

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_2e.Thm_GlobalTheory_SquareAgree_pureA_mem_algD
 -- name    : GlobalTheory.SquareAgree.pureA_mem_algD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:20:38.297476+00:00
 -- url     : https://prove2.me/theorems/682e1ad0-cf07-56eb-9032-0fc6e7477686

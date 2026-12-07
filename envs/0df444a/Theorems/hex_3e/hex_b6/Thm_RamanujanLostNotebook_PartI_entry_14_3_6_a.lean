@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b6.Thm_RamanujanLostNotebook_PartI_entry_14_3_6_a
 -- name    : RamanujanLostNotebook.PartI.entry_14_3_6_a
--- status  : Open
+-- status  : Proved
 -- author  : @FormallyCorrect
 -- created : 2026-10-11T02:48:54.174235+00:00
 -- url     : https://prove2.me/theorems/3eb6a1f4-f79d-4523-9b68-02065c56152e

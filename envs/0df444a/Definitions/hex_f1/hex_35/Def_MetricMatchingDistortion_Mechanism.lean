@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_35.Def_MetricMatchingDistortion_Mechanism
 -- name    : MetricMatchingDistortion_Mechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:26.356975+00:00
 -- url     : https://prove2.me/theorems/f13538ce-34a6-4db7-a1a5-fe6026323a88
 -- title:

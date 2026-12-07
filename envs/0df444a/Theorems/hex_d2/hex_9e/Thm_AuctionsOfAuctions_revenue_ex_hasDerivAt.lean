@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_9e.Thm_AuctionsOfAuctions_revenue_ex_hasDerivAt
 -- name    : AuctionsOfAuctions.revenue_ex_hasDerivAt
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:25.315979+00:00
 -- url     : https://prove2.me/theorems/d29e170c-7aa2-4d89-bda5-5a4260561f92
 -- title:

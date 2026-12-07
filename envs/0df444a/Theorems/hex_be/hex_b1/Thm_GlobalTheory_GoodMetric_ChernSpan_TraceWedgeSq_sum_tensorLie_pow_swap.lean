@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_b1.Thm_GlobalTheory_GoodMetric_ChernSpan_TraceWedgeSq_sum_tensorLie_pow_swap
 -- name    : GlobalTheory.GoodMetric.ChernSpan.TraceWedgeSq.sum_tensorLie_pow_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:25.503201+00:00
 -- url     : https://prove2.me/theorems/beb18ddf-c48c-5003-a18d-1dc5bcea1b0d

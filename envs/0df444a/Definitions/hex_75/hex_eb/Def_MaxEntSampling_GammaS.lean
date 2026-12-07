@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_eb.Def_MaxEntSampling_GammaS
 -- name    : MaxEntSampling_GammaS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:27.012984+00:00
 -- url     : https://prove2.me/theorems/75eb99b7-79b8-40cf-a25f-9f7b6e27865f
 -- title:

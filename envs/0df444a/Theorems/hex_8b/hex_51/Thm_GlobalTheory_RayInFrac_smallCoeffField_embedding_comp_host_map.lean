@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_51.Thm_GlobalTheory_RayInFrac_smallCoeffField_embedding_comp_host_map
 -- name    : GlobalTheory.RayInFrac.smallCoeffField_embedding_comp_host_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:51.065568+00:00
 -- url     : https://prove2.me/theorems/8b51f351-ba5a-5144-9489-bf9307e59d24

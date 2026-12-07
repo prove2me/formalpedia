@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_8a.Thm_GlobalTheory_HL_TermOrbit_lat_map_grp
 -- name    : GlobalTheory.HL.TermOrbit.lat_map_grp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:26.679162+00:00
 -- url     : https://prove2.me/theorems/828a64c0-3a3c-5997-87cb-c0484f468ec5

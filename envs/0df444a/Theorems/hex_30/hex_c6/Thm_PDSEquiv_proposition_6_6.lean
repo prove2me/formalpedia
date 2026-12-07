@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_c6.Thm_PDSEquiv_proposition_6_6
 -- name    : PDSEquiv.proposition_6_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:04:10.159646+00:00
 -- url     : https://prove2.me/theorems/30c67303-417f-48ae-a551-bbb99e9e18ba
 -- title:

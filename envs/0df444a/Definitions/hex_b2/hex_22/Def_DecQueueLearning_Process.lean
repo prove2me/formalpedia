@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_22.Def_DecQueueLearning_Process
 -- name    : DecQueueLearning_Process
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:41:21.328302+00:00
 -- url     : https://prove2.me/theorems/b22235be-fb2d-490d-a472-f22460824f6c
 -- title:

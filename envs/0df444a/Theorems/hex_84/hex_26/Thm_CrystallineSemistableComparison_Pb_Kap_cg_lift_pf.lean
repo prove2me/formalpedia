@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_26.Thm_CrystallineSemistableComparison_Pb_Kap_cg_lift_pf
 -- name    : CrystallineSemistableComparison.Pb.Kap.cg_lift_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:35:54.424945+00:00
 -- url     : https://prove2.me/theorems/84262eec-8909-5c61-aa3b-615bd754734c

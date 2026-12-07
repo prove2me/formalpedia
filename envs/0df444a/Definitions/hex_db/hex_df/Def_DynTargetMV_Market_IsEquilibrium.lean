@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_df.Def_DynTargetMV_Market_IsEquilibrium
 -- name    : DynTargetMV_Market_IsEquilibrium
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:38.27399+00:00
 -- url     : https://prove2.me/theorems/dbdf3ab3-3fd3-4d86-906f-e1d05c624d08
 -- title:

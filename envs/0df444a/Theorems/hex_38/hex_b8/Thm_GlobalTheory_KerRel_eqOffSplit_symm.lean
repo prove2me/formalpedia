@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_b8.Thm_GlobalTheory_KerRel_eqOffSplit_symm
 -- name    : GlobalTheory.KerRel.eqOffSplit_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:56.190043+00:00
 -- url     : https://prove2.me/theorems/38b84127-f114-55ea-b79f-4ff05c44df3a

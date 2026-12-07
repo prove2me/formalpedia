@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_2f.Thm_UnitaryQIPPSPACE_theorem_1_2
 -- name    : UnitaryQIPPSPACE.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:04.941009+00:00
 -- url     : https://prove2.me/theorems/1d2f993c-9f3c-41ba-b6f6-c498108c6b1b
 -- title:

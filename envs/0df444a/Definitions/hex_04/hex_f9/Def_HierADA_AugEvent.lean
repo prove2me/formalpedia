@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_f9.Def_HierADA_AugEvent
 -- name    : HierADA_AugEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:57:29.995644+00:00
 -- url     : https://prove2.me/theorems/04f9822a-ce0f-4a0d-87a3-f9a876e833ad
 -- title:

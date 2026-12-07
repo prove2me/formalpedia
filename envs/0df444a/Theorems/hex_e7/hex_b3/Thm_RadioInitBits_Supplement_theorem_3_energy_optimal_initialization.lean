@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_b3.Thm_RadioInitBits_Supplement_theorem_3_energy_optimal_initialization
 -- name    : RadioInitBits.Supplement.theorem_3_energy_optimal_initialization
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:05:42.109206+00:00
 -- url     : https://prove2.me/theorems/e7b31d7c-48cd-445d-ae03-97aeb98a8e1f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_cc.Thm_GlobalTheory_MixedPlane_dbl_form
 -- name    : GlobalTheory.MixedPlane.dbl_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:12:38.579554+00:00
 -- url     : https://prove2.me/theorems/afcc115f-3837-501a-9874-4ceeee0bce5a

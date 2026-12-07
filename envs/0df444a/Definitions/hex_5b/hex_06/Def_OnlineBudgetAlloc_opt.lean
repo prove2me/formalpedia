@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_06.Def_OnlineBudgetAlloc_opt
 -- name    : OnlineBudgetAlloc_opt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:17.908236+00:00
 -- url     : https://prove2.me/theorems/5b06d795-7b6a-4d81-972c-64d223381e2f
 -- title:

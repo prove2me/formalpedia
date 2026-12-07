@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_10.Def_TractableComposite_ConcaveExtendable
 -- name    : TractableComposite_ConcaveExtendable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:42.530566+00:00
 -- url     : https://prove2.me/theorems/fb10382b-58f9-454d-8a17-7ff788fc09f3
 -- title:

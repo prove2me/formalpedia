@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_a4.Def_DualRCD_IsStronglyConvexGrad
 -- name    : DualRCD_IsStronglyConvexGrad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:32.534059+00:00
 -- url     : https://prove2.me/theorems/b1a440e3-5ce3-47db-bc93-617c1cd555f8
 -- title:

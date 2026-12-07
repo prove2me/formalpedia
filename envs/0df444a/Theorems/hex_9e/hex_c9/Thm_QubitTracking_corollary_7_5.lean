@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_c9.Thm_QubitTracking_corollary_7_5
 -- name    : QubitTracking.corollary_7_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:33:38.996211+00:00
 -- url     : https://prove2.me/theorems/9ec92669-d0c5-4fdb-a0de-49233c17d008
 -- title:

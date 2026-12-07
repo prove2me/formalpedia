@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_7a.Thm_CongestionApproxPNE_ratio_bounds
 -- name    : CongestionApproxPNE.ratio_bounds
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:18:48.508145+00:00
 -- url     : https://prove2.me/theorems/f57aa946-7bfa-4974-9511-c1457cd2fa63
 -- title:

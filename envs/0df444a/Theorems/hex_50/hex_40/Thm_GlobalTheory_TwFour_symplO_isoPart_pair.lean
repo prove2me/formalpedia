@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_40.Thm_GlobalTheory_TwFour_symplO_isoPart_pair
 -- name    : GlobalTheory.TwFour.symplO_isoPart_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:09:42.049302+00:00
 -- url     : https://prove2.me/theorems/504078d4-8de1-5dbe-9b62-2d459fe68e40

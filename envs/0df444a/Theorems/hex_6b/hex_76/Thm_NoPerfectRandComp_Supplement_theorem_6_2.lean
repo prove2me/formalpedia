@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_76.Thm_NoPerfectRandComp_Supplement_theorem_6_2
 -- name    : NoPerfectRandComp.Supplement.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:23:31.6012+00:00
 -- url     : https://prove2.me/theorems/6b761d9c-3434-4ddf-823c-62aa36ae19cd
 -- title:

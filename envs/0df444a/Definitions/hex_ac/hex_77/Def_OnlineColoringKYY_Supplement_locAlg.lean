@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_77.Def_OnlineColoringKYY_Supplement_locAlg
 -- name    : OnlineColoringKYY_Supplement_locAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:09:30.98763+00:00
 -- url     : https://prove2.me/theorems/ac777ef1-84fa-4832-a431-12aa63a7e256
 -- title:

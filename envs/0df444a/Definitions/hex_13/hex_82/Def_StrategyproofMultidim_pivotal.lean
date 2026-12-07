@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_82.Def_StrategyproofMultidim_pivotal
 -- name    : StrategyproofMultidim_pivotal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:19.037863+00:00
 -- url     : https://prove2.me/theorems/13829c82-d54f-42cb-833a-2e4f68ad3270
 -- title:

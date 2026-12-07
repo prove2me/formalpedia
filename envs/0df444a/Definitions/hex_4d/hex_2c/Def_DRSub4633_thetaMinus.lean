@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_2c.Def_DRSub4633_thetaMinus
 -- name    : DRSub4633_thetaMinus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:29.342205+00:00
 -- url     : https://prove2.me/theorems/4d2c239e-b484-43bb-badd-0394eb436857
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_a3.Def_GraphNNSphere_Supplement_etaGen
 -- name    : GraphNNSphere_Supplement_etaGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:48:32.114149+00:00
 -- url     : https://prove2.me/theorems/4ba38b6c-3708-4c8a-8d96-dc001119f434
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_00.Def_FourMsgQMA_Supplement_ICBase
 -- name    : FourMsgQMA_Supplement_ICBase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:23:06.495256+00:00
 -- url     : https://prove2.me/theorems/98007643-efa6-41e9-8cbf-db2e0e001ee2
 -- title:

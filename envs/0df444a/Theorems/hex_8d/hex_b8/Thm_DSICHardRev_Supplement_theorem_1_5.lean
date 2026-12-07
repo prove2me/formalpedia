@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_b8.Thm_DSICHardRev_Supplement_theorem_1_5
 -- name    : DSICHardRev.Supplement.theorem_1_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:12:15.436203+00:00
 -- url     : https://prove2.me/theorems/8db860b9-a612-46e9-bf8b-2e64c9037dc1
 -- title:

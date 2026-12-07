@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_c9.Def_SelfSelReg_hypK
 -- name    : SelfSelReg_hypK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:27.979855+00:00
 -- url     : https://prove2.me/theorems/b3c9ab28-1245-4a0e-92a6-15fc48102bde
 -- title:

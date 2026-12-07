@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_46.Def_RiskDistMDP_DPP_cost
 -- name    : RiskDistMDP_DPP_cost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:33.640613+00:00
 -- url     : https://prove2.me/theorems/fd46e2f4-45f6-489b-bd75-afd8ef071a55
 -- title:

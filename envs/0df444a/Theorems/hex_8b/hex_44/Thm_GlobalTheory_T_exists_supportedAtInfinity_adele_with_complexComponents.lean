@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_44.Thm_GlobalTheory_T_exists_supportedAtInfinity_adele_with_complexComponents
 -- name    : GlobalTheory.T.exists_supportedAtInfinity_adele_with_complexComponents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:00.237519+00:00
 -- url     : https://prove2.me/theorems/8b446f17-2a2a-54ef-a633-5df0d25d5e79

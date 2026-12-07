@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_03.Def_LocalSepDecomp_Cutouts
 -- name    : LocalSepDecomp_Cutouts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:30.845333+00:00
 -- url     : https://prove2.me/theorems/be031571-1e6f-4942-aad7-4308b417eb6c
 -- title:

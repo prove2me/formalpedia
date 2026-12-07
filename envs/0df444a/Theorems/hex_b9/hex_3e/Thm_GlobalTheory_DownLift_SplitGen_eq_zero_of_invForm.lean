@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_3e.Thm_GlobalTheory_DownLift_SplitGen_eq_zero_of_invForm
 -- name    : GlobalTheory.DownLift.SplitGen.eq_zero_of_invForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:07:43.794051+00:00
 -- url     : https://prove2.me/theorems/b93e4cc6-779b-53cd-892e-90b4039261fb

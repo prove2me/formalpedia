@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_4e.Def_StrategicObfuscation_equilibriumPayoff
 -- name    : StrategicObfuscation_equilibriumPayoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:07.320365+00:00
 -- url     : https://prove2.me/theorems/664e60fb-6b21-46d2-998e-1b3676d5f260
 -- title:

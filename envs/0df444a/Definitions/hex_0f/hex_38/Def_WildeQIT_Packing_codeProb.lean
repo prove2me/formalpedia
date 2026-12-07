@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_38.Def_WildeQIT_Packing_codeProb
 -- name    : WildeQIT_Packing_codeProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:09.120558+00:00
 -- url     : https://prove2.me/theorems/0f38231b-68e8-4095-898b-3ea74f8102ee
 -- title:

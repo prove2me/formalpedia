@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_13.Def_VecBalPoly_IsClean
 -- name    : VecBalPoly_IsClean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T23:11:58.766213+00:00
 -- url     : https://prove2.me/theorems/7f13403e-fc9f-4d2b-b526-c766d30e1d10
 -- title:

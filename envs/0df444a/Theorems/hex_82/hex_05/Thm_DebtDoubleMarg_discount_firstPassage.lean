@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_05.Thm_DebtDoubleMarg_discount_firstPassage
 -- name    : DebtDoubleMarg.discount_firstPassage
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:51.893913+00:00
 -- url     : https://prove2.me/theorems/82050e42-6802-40b6-96ba-ca26ac8a8f0a
 -- title:

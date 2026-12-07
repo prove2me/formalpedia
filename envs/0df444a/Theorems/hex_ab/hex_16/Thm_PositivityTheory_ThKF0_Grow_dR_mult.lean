@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_16.Thm_PositivityTheory_ThKF0_Grow_dR_mult
 -- name    : PositivityTheory.ThKF0.Grow.dR_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:22.637616+00:00
 -- url     : https://prove2.me/theorems/ab16c222-55eb-52ac-9c5c-01bff375f8fc

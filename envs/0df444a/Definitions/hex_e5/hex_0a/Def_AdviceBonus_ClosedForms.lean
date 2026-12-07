@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_0a.Def_AdviceBonus_ClosedForms
 -- name    : AdviceBonus_ClosedForms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:38.236759+00:00
 -- url     : https://prove2.me/theorems/e50a6ad5-c9d3-4827-97cb-f8825b000c82
 -- title:

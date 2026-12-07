@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_66.Def_LCAntiConc_expectQ
 -- name    : LCAntiConc_expectQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:57.349714+00:00
 -- url     : https://prove2.me/theorems/94661401-ae60-4076-9ed0-394c4f44097e
 -- title:

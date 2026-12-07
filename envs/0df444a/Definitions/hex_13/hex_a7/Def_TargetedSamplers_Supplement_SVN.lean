@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_a7.Def_TargetedSamplers_Supplement_SVN
 -- name    : TargetedSamplers_Supplement_SVN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:12:09.600215+00:00
 -- url     : https://prove2.me/theorems/13a72c6a-28fd-4982-86f2-343834ddf3d9
 -- title:

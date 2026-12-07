@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_db.Thm_HedgePSNV_Supplement_lemma_ec_9
 -- name    : HedgePSNV.Supplement.lemma_ec_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:55:47.133813+00:00
 -- url     : https://prove2.me/theorems/fadb61ba-b42a-5125-929f-f1c852f0f94c
 -- title:

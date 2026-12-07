@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_61.Def_MonoidProdQ_IsAperiodic
 -- name    : MonoidProdQ_IsAperiodic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:40:10.14203+00:00
 -- url     : https://prove2.me/theorems/5c61d1ee-e9d6-4814-8b7d-84ad658de8fd
 -- title:

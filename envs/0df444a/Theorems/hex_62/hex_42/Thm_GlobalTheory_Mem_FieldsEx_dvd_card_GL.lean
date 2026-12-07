@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_42.Thm_GlobalTheory_Mem_FieldsEx_dvd_card_GL
 -- name    : GlobalTheory.Mem.FieldsEx.dvd_card_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:22.097484+00:00
 -- url     : https://prove2.me/theorems/6242f5ab-cbfd-532c-a511-899544996d3d

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_a5.Thm_MinSumClust_observation_39
 -- name    : MinSumClust.observation_39
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:03.491565+00:00
 -- url     : https://prove2.me/theorems/c0a516ed-c969-4912-bddb-04b638cd983c
 -- title:

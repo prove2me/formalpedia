@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_c2.Thm_LaconicBarrier_Supplement_theorem_6_10
 -- name    : LaconicBarrier.Supplement.theorem_6_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:36:53.679747+00:00
 -- url     : https://prove2.me/theorems/f9c276a4-6650-43cd-9ab5-c6e0fa4fc751
 -- title:

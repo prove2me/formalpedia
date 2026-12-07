@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_e1.Def_HellmanLevy_Bayes_assocPayoff
 -- name    : HellmanLevy_Bayes_assocPayoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:06.502523+00:00
 -- url     : https://prove2.me/theorems/cbe104f5-eeca-42bd-8da9-80c070f3ccb0
 -- title:

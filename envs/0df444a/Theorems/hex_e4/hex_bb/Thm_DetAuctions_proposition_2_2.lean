@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_bb.Thm_DetAuctions_proposition_2_2
 -- name    : DetAuctions.proposition_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:17:37.357894+00:00
 -- url     : https://prove2.me/theorems/e4bb4b2f-553e-41e6-8402-007fd30ba5d3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_b8.Thm_FairReplay_Supplement_theorem_10_9_vi
 -- name    : FairReplay.Supplement.theorem_10_9_vi
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:03:20.222714+00:00
 -- url     : https://prove2.me/theorems/1bb8a046-04d6-4cd6-9300-c7a0a45b785a
 -- title:

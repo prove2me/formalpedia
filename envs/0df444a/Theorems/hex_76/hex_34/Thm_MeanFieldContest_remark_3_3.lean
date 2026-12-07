@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_34.Thm_MeanFieldContest_remark_3_3
 -- name    : MeanFieldContest.remark_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:59.9883+00:00
 -- url     : https://prove2.me/theorems/76342abb-6915-4406-936b-bdc551d0bdb6
 -- title:

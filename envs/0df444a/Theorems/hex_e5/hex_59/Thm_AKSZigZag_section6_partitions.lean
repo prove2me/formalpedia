@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_59.Thm_AKSZigZag_section6_partitions
 -- name    : AKSZigZag.section6_partitions
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:50.120871+00:00
 -- url     : https://prove2.me/theorems/e55961ba-0a2a-4847-8056-fff0ca27061e
 -- title:

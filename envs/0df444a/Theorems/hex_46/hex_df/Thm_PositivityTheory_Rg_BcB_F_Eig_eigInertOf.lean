@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_df.Thm_PositivityTheory_Rg_BcB_F_Eig_eigInertOf
 -- name    : PositivityTheory.Rg.BcB.F.Eig.eigInertOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:26.272598+00:00
 -- url     : https://prove2.me/theorems/46df077f-38a3-55d0-80ca-e4b5caad1c80

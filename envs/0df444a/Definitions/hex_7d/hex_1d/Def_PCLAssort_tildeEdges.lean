@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_1d.Def_PCLAssort_tildeEdges
 -- name    : PCLAssort_tildeEdges
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:49.62804+00:00
 -- url     : https://prove2.me/theorems/7d1dcf5e-e871-4812-bb14-56cd16d6edf3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_ff.Thm_QFairEx_ralt_isCPInstrument
 -- name    : QFairEx.ralt_isCPInstrument
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:27:40.817094+00:00
 -- url     : https://prove2.me/theorems/04fff1b1-bb39-41de-9056-df98e6ff44c3
 -- title:

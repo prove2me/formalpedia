@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_09.Thm_GlobalTheory_DefPt_Model_exists_defCase
 -- name    : GlobalTheory.DefPt.Model.exists_defCase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:55:29.390829+00:00
 -- url     : https://prove2.me/theorems/8b09fd07-0728-5452-9bef-da102032ec58

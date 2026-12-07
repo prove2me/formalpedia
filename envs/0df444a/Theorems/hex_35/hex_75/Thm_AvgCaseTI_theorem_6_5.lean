@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_75.Thm_AvgCaseTI_theorem_6_5
 -- name    : AvgCaseTI.theorem_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:43:29.267626+00:00
 -- url     : https://prove2.me/theorems/35757bab-fc66-48a1-9b2c-e00869cb2016
 -- title:

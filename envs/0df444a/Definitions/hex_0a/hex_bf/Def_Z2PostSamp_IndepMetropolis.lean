@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_bf.Def_Z2PostSamp_IndepMetropolis
 -- name    : Z2PostSamp_IndepMetropolis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:08.45447+00:00
 -- url     : https://prove2.me/theorems/0abfd22c-cfed-43ea-847f-94b332505a3d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_79.Def_RandLatEnum_revBasis
 -- name    : RandLatEnum_revBasis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:24.077595+00:00
 -- url     : https://prove2.me/theorems/6d79b05a-fa5d-4055-bd5b-e43d825c4e11
 -- title:

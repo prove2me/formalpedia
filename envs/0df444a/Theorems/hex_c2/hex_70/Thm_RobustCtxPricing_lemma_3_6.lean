@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_70.Thm_RobustCtxPricing_lemma_3_6
 -- name    : RobustCtxPricing.lemma_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:55.615305+00:00
 -- url     : https://prove2.me/theorems/c270fa9b-2a14-4206-a947-0014a91d6671
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_8e.Thm_ParallelHAC_Supplement_theorem_9_packing
 -- name    : ParallelHAC.Supplement.theorem_9_packing
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:33:06.101209+00:00
 -- url     : https://prove2.me/theorems/948e7352-dd73-4e20-b27b-39bb1c88ee17
 -- title:

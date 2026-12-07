@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_3d.Thm_AsymSpecConn_Supplement_theorem_4_8
 -- name    : AsymSpecConn.Supplement.theorem_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:27:14.351385+00:00
 -- url     : https://prove2.me/theorems/563dad69-6632-497d-813b-900d84b18e84
 -- title:

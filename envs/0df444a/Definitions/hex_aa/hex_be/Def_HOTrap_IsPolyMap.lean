@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_be.Def_HOTrap_IsPolyMap
 -- name    : HOTrap_IsPolyMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:45:58.687572+00:00
 -- url     : https://prove2.me/theorems/aabeffec-63c8-48a2-be72-c16f35fa462e
 -- title:

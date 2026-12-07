@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_cf.Thm_AdaOGD_eq_3_4
 -- name    : AdaOGD.eq_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:10.974017+00:00
 -- url     : https://prove2.me/theorems/b3cf7454-1ea6-4e1b-8c83-e50b2867d49d
 -- title:

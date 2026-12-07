@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_b9.Def_PreprocOWS_Supplement_prgAdv
 -- name    : PreprocOWS_Supplement_prgAdv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:11:18.732208+00:00
 -- url     : https://prove2.me/theorems/adb9bd20-8b24-423c-8aa6-7f8ab48cd6bd
 -- title:

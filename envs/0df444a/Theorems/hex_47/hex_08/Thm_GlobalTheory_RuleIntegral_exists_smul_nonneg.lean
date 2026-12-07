@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_08.Thm_GlobalTheory_RuleIntegral_exists_smul_nonneg
 -- name    : GlobalTheory.RuleIntegral.exists_smul_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:45.311479+00:00
 -- url     : https://prove2.me/theorems/470876cd-b975-5f0f-aba4-234034f8fccf

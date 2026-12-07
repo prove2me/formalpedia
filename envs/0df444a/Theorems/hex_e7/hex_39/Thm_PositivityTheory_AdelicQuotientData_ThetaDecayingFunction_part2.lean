@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_39.Thm_PositivityTheory_AdelicQuotientData_ThetaDecayingFunction_part2
 -- name    : PositivityTheory.AdelicQuotientData.ThetaDecayingFunction.part2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:18.386254+00:00
 -- url     : https://prove2.me/theorems/e739086b-4656-5953-8ab6-259ce5e0a7ed

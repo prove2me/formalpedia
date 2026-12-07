@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_8f.Def_PrideGuilt_optProfit
 -- name    : PrideGuilt_optProfit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:00:09.78304+00:00
 -- url     : https://prove2.me/theorems/d08fcb7c-92f4-40b6-a5e6-daa208b4cea8
 -- title:

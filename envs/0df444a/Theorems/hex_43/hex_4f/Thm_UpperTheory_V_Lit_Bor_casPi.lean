@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_4f.Thm_UpperTheory_V_Lit_Bor_casPi
 -- name    : UpperTheory.V.Lit.Bor.casPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:29.124489+00:00
 -- url     : https://prove2.me/theorems/434f003c-51b5-5f0c-9d16-76cc4e1e1741

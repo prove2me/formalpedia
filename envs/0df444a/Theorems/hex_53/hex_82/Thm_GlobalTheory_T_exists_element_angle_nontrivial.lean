@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_82.Thm_GlobalTheory_T_exists_element_angle_nontrivial
 -- name    : GlobalTheory.T.exists_element_angle_nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:26.104937+00:00
 -- url     : https://prove2.me/theorems/5382033d-becd-5f52-bb6a-c574a5d98b58

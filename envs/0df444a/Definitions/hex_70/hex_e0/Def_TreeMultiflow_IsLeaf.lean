@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_e0.Def_TreeMultiflow_IsLeaf
 -- name    : TreeMultiflow_IsLeaf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:06.140248+00:00
 -- url     : https://prove2.me/theorems/70e0e91d-a346-4c4f-aa1c-4bdf6de58473
 -- title:

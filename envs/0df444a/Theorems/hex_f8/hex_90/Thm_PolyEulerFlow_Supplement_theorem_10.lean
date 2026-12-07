@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_90.Thm_PolyEulerFlow_Supplement_theorem_10
 -- name    : PolyEulerFlow.Supplement.theorem_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:08:55.341276+00:00
 -- url     : https://prove2.me/theorems/f890ae99-512d-4470-9664-f5588b149fc0
 -- title:

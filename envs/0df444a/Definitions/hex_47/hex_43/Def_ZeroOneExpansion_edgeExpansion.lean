@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_43.Def_ZeroOneExpansion_edgeExpansion
 -- name    : ZeroOneExpansion_edgeExpansion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:52.658195+00:00
 -- url     : https://prove2.me/theorems/4743a6db-a40f-4072-8006-e339303db2a4
 -- title:

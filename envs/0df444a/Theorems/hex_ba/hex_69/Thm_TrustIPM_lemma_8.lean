@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_69.Thm_TrustIPM_lemma_8
 -- name    : TrustIPM.lemma_8
 -- status  : Disproved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:20.193193+00:00
 -- url     : https://prove2.me/theorems/ba691570-642a-420e-ba3e-98108cbe10ad
 -- title:

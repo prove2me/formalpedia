@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_c6.Thm_WildeQIT_Recover_lemma_12_4_1
 -- name    : WildeQIT.Recover.lemma_12_4_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:22:03.164485+00:00
 -- url     : https://prove2.me/theorems/77c6dabb-410d-4f63-8d1f-03452cbe982b
 -- title:

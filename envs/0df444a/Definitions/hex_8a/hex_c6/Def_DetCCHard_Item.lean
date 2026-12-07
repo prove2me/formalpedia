@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_c6.Def_DetCCHard_Item
 -- name    : DetCCHard_Item
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:02.661995+00:00
 -- url     : https://prove2.me/theorems/8ac62750-6598-49b6-8751-0c66e98da304
 -- title:

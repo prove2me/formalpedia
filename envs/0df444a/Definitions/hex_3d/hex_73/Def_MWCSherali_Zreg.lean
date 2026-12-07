@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_73.Def_MWCSherali_Zreg
 -- name    : MWCSherali_Zreg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:09.283526+00:00
 -- url     : https://prove2.me/theorems/3d732fdc-349f-4597-ae30-de38b20570eb
 -- title:

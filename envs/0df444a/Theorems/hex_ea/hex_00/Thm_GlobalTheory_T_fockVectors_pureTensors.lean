@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_00.Thm_GlobalTheory_T_fockVectors_pureTensors
 -- name    : GlobalTheory.T.fockVectors_pureTensors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:14:09.677492+00:00
 -- url     : https://prove2.me/theorems/ea004a58-22c9-5e1f-a307-9969bfbb1719

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_06.Thm_UncrowdedColoring_lemma_4_1
 -- name    : UncrowdedColoring.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:13:15.886642+00:00
 -- url     : https://prove2.me/theorems/e00613c3-b941-41bc-9464-2eb97b199a40
 -- title:

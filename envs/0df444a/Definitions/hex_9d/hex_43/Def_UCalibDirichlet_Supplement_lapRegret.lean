@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_43.Def_UCalibDirichlet_Supplement_lapRegret
 -- name    : UCalibDirichlet_Supplement_lapRegret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:10:17.001058+00:00
 -- url     : https://prove2.me/theorems/9d4334c7-7c85-4798-bce8-a3b7109cd708
 -- title:

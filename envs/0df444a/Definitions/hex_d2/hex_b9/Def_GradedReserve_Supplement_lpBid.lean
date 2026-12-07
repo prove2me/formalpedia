@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_b9.Def_GradedReserve_Supplement_lpBid
 -- name    : GradedReserve_Supplement_lpBid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:43:41.25091+00:00
 -- url     : https://prove2.me/theorems/d2b9294c-bacb-4aa1-bc2a-10a6d3d37c14
 -- title:

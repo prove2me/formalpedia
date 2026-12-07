@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_cd.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_iotaB_of
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.iotaB_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:37:21.558332+00:00
 -- url     : https://prove2.me/theorems/09cd71ff-7661-54b6-a883-88758fbb3ed9

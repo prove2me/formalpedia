@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_cf.Def_MetricMinTest_certWorkload
 -- name    : MetricMinTest_certWorkload
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:41.275467+00:00
 -- url     : https://prove2.me/theorems/94cfb595-b2b6-4dc4-b8c2-54f6c84eb91b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_f7.Def_DotySW_Deranged_NoFixedArc
 -- name    : DotySW_Deranged_NoFixedArc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:54.068303+00:00
 -- url     : https://prove2.me/theorems/ecf79ed8-8597-4636-97b6-de4981aea321
 -- title:

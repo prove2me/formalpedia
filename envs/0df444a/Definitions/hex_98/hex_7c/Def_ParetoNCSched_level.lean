@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_7c.Def_ParetoNCSched_level
 -- name    : ParetoNCSched_level
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:39.270793+00:00
 -- url     : https://prove2.me/theorems/987c2108-7750-4c7b-b209-26d7893bd48b
 -- title:

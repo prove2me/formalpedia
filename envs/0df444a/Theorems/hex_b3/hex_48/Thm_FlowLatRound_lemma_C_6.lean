@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_48.Thm_FlowLatRound_lemma_C_6
 -- name    : FlowLatRound.lemma_C_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:59:39.322199+00:00
 -- url     : https://prove2.me/theorems/b3482ef5-323c-41c9-b251-729a387575ab
 -- title:

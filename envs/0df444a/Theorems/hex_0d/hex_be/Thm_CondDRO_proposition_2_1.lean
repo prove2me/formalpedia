@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_be.Thm_CondDRO_proposition_2_1
 -- name    : CondDRO.proposition_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:25:45.242131+00:00
 -- url     : https://prove2.me/theorems/0dbe57d2-670b-456b-a2e6-7ab95ce0dbea
 -- title:

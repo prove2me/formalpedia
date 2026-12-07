@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_09.Thm_GlobalTheory_T_flagPairingTable_idempotentComponent_one
 -- name    : GlobalTheory.T.flagPairingTable_idempotentComponent_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:09:51.967873+00:00
 -- url     : https://prove2.me/theorems/c509ea74-b158-50b5-9138-73f4b7232269

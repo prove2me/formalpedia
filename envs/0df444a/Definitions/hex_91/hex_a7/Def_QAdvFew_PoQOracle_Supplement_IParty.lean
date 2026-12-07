@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_a7.Def_QAdvFew_PoQOracle_Supplement_IParty
 -- name    : QAdvFew_PoQOracle_Supplement_IParty
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:17:39.684117+00:00
 -- url     : https://prove2.me/theorems/91a74e13-8819-45cc-9df4-a3e20daf4978
 -- title:

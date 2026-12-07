@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_21.Def_QPSpinParisi_gamBeta
 -- name    : QPSpinParisi_gamBeta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:46.32019+00:00
 -- url     : https://prove2.me/theorems/ec211423-c73e-4587-b7c7-0ecfe9672e13
 -- title:

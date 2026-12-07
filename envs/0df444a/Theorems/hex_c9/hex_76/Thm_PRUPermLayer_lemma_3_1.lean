@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_76.Thm_PRUPermLayer_lemma_3_1
 -- name    : PRUPermLayer.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:30:57.575628+00:00
 -- url     : https://prove2.me/theorems/c976bccd-9d99-47ee-8280-fe5f0aa0e453
 -- title:

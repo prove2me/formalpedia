@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_c5.Thm_DecrNbhdCover_claim_2_2
 -- name    : DecrNbhdCover.claim_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:47.664514+00:00
 -- url     : https://prove2.me/theorems/04c5ce42-8ad2-483f-a5fa-b2bd9d8e5c99
 -- title:

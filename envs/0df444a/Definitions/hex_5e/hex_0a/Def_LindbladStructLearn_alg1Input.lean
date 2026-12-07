@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_0a.Def_LindbladStructLearn_alg1Input
 -- name    : LindbladStructLearn_alg1Input
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:52:43.153511+00:00
 -- url     : https://prove2.me/theorems/5e0abd2b-32b8-4bca-a9ae-181d32b3d406
 -- title:

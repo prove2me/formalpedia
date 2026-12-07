@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_2a.Thm_GlobalTheory_HoweOne_ren_X
 -- name    : GlobalTheory.HoweOne.ren_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:21.891281+00:00
 -- url     : https://prove2.me/theorems/ca2a3023-ff16-5df7-acdf-de31a9d6fbc6

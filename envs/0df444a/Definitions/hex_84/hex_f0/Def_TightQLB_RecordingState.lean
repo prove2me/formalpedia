@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_f0.Def_TightQLB_RecordingState
 -- name    : TightQLB_RecordingState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:03:11.862265+00:00
 -- url     : https://prove2.me/theorems/84f0130b-5a8c-4046-9b8f-867e3f19c707
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_d6.Def_BorderDiffEq_Supplement_InBorderExt
 -- name    : BorderDiffEq_Supplement_InBorderExt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:51:33.170967+00:00
 -- url     : https://prove2.me/theorems/06d607b1-5881-4755-8cf3-dd1b8a3b70e3
 -- title:

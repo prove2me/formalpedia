@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_78.Def_ArbLindbladLearn_Stab
 -- name    : ArbLindbladLearn_Stab
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:20.036812+00:00
 -- url     : https://prove2.me/theorems/9f78c104-e4c4-4b29-af59-f7e838e5925e
 -- title:

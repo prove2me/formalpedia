@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_70.Thm_PricingInvCensored_eq_7
 -- name    : PricingInvCensored.eq_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:50:15.206915+00:00
 -- url     : https://prove2.me/theorems/4b704190-a3de-411b-be46-4ab104561dde
 -- title:

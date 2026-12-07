@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_47.Thm_SingleInteraction_eq_32
 -- name    : SingleInteraction.eq_32
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:40.061298+00:00
 -- url     : https://prove2.me/theorems/0347a127-ee0f-4e34-8284-f6aad365ee29
 -- title:

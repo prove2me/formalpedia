@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_89.Def_NKtLB_nKtime
 -- name    : NKtLB_nKtime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:03:38.888857+00:00
 -- url     : https://prove2.me/theorems/6a896463-bcbd-467e-96d7-7bc209846d9b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_e7.Thm_PositivityTheory_AdelicQuotientData_finite_place_of_jump_windows
 -- name    : PositivityTheory.AdelicQuotientData.finite_place_of_jump_windows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:57.906694+00:00
 -- url     : https://prove2.me/theorems/cde7e01f-0e9b-57ba-8b43-95ab954e4108

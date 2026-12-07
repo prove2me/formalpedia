@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_33.Def_DerandLDT_linesAlong
 -- name    : DerandLDT_linesAlong
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:04:48.715879+00:00
 -- url     : https://prove2.me/theorems/9133c083-1586-4f9b-b1d8-802824c57abd
 -- title:

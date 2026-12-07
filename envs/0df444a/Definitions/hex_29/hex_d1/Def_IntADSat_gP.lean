@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_d1.Def_IntADSat_gP
 -- name    : IntADSat_gP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:23.111744+00:00
 -- url     : https://prove2.me/theorems/29d1605c-03ce-43f6-8be2-4fc326f4e428
 -- title:

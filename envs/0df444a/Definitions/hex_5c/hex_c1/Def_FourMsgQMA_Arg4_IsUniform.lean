@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_c1.Def_FourMsgQMA_Arg4_IsUniform
 -- name    : FourMsgQMA_Arg4_IsUniform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:37:28.113869+00:00
 -- url     : https://prove2.me/theorems/5cc1887c-0a24-436e-8c89-aa4bc2f98d5f
 -- title:

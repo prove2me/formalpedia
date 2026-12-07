@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_bc.Def_QIndInf_refCond
 -- name    : QIndInf_refCond
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:29:01.634845+00:00
 -- url     : https://prove2.me/theorems/3cbc490d-854e-4acf-8f0e-08b3ce2ca9df
 -- title:

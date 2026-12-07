@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_e2.Def_SelfGuidedALP_BN
 -- name    : SelfGuidedALP_BN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:50.143175+00:00
 -- url     : https://prove2.me/theorems/47e26844-916c-4aa5-ace4-ea7220cccad4
 -- title:

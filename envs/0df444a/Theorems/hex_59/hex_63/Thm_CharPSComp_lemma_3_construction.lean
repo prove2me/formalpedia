@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_63.Thm_CharPSComp_lemma_3_construction
 -- name    : CharPSComp.lemma_3_construction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:11:03.948699+00:00
 -- url     : https://prove2.me/theorems/5963ae97-d2db-46a1-b744-a0ab45f65e44
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_e9.Def_OnlineGND_Relaxation
 -- name    : OnlineGND_Relaxation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:01.43386+00:00
 -- url     : https://prove2.me/theorems/3be99535-2d1c-47ad-b114-905c9955f443
 -- title:

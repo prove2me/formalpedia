@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_c4.Def_CanadaCTP_Model
 -- name    : CanadaCTP_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:10.586901+00:00
 -- url     : https://prove2.me/theorems/65c4bf71-53be-4d8a-8515-12ba2ab1381c
 -- title:

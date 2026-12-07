@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_b7.Def_MaxMinFracSched_Supplement_driverStep
 -- name    : MaxMinFracSched_Supplement_driverStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:22:15.465483+00:00
 -- url     : https://prove2.me/theorems/6ab79868-9f29-4cfa-bac8-c2f001b21f63
 -- title:

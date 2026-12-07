@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_df.Def_SublinearSteiner_Saving
 -- name    : SublinearSteiner_Saving
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:42:46.588832+00:00
 -- url     : https://prove2.me/theorems/4edf1e8a-b526-4f38-a9b9-b8fb1e887cd4
 -- title:

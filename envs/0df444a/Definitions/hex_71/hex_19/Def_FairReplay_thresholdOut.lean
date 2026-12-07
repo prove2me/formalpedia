@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_19.Def_FairReplay_thresholdOut
 -- name    : FairReplay_thresholdOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:46:14.762599+00:00
 -- url     : https://prove2.me/theorems/71190d1f-f3f1-490a-af3d-17398153c0da
 -- title:

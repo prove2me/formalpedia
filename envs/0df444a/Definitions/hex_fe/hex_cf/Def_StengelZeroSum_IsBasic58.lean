@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_cf.Def_StengelZeroSum_IsBasic58
 -- name    : StengelZeroSum_IsBasic58
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:40.517239+00:00
 -- url     : https://prove2.me/theorems/fecfd6d6-50ce-4968-887e-445fe0a9d827
 -- title:

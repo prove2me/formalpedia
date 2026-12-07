@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_2d.Def_BilateralProfitMHR_InitializeMHR
 -- name    : BilateralProfitMHR_InitializeMHR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-13T19:19:11.400574+00:00
 -- url     : https://prove2.me/theorems/5b2de6f4-8c3a-438e-a4b7-12c59dec0d25
 -- title:

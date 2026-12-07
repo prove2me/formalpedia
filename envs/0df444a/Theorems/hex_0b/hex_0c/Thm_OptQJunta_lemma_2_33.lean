@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_0c.Thm_OptQJunta_lemma_2_33
 -- name    : OptQJunta.lemma_2_33
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:21:34.532466+00:00
 -- url     : https://prove2.me/theorems/0b0c3f65-2e3a-4cb0-9e12-d8bd82729500
 -- title:

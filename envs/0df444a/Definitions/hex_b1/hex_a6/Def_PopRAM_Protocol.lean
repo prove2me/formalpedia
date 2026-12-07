@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_a6.Def_PopRAM_Protocol
 -- name    : PopRAM_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:07.869719+00:00
 -- url     : https://prove2.me/theorems/b1a6345c-f938-4ff9-9357-356f347f3ef0
 -- title:

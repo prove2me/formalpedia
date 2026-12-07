@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_dc.Thm_GlobalTheory_VacUniq_phase
 -- name    : GlobalTheory.VacUniq.phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:26.375072+00:00
 -- url     : https://prove2.me/theorems/1fdc1a06-f0cf-5e24-9877-e276047a4706

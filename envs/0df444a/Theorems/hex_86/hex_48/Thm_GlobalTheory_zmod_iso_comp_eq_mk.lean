@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_48.Thm_GlobalTheory_zmod_iso_comp_eq_mk
 -- name    : GlobalTheory.zmod_iso_comp_eq_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:42.599006+00:00
 -- url     : https://prove2.me/theorems/8648751e-a707-55bf-801f-943ae9a09acb

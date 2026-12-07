@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_b8.Def_HypercliqueFalse_firstMain
 -- name    : HypercliqueFalse_firstMain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:30:58.947835+00:00
 -- url     : https://prove2.me/theorems/51b8b0f2-a4fa-48e3-b376-ce2a50a0a23c
 -- title:

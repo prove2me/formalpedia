@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_78.Def_QuantumKtSoI_Supplement_Thm413For
 -- name    : QuantumKtSoI_Supplement_Thm413For
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:38:59.968823+00:00
 -- url     : https://prove2.me/theorems/da78f60a-7f52-43d0-8eef-9f7a355a619c
 -- title:

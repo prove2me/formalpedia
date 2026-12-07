@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_42.Thm_GlobalTheory_Core_ColRam_trTo_colForm
 -- name    : GlobalTheory.Core.ColRam.trTo_colForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:51.912143+00:00
 -- url     : https://prove2.me/theorems/9b42b780-2b73-5d3c-8dd3-a0ed66a5bdaf

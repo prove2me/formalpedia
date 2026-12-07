@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_71.Def_StrategyproofMultidim_IsContinuous
 -- name    : StrategyproofMultidim_IsContinuous
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:13:09.807337+00:00
 -- url     : https://prove2.me/theorems/d5717166-e6db-4ba4-871f-6e48fc2467ac
 -- title:

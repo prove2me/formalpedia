@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_5d.Thm_GlobalTheory_IndLine_LeviK_blk_unitary
 -- name    : GlobalTheory.IndLine.LeviK.blk_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:08.537638+00:00
 -- url     : https://prove2.me/theorems/3d5da2a8-1eb5-564b-8af6-3339b52564e4

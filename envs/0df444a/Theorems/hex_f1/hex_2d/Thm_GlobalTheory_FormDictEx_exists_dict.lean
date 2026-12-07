@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_2d.Thm_GlobalTheory_FormDictEx_exists_dict
 -- name    : GlobalTheory.FormDictEx.exists_dict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:09.67842+00:00
 -- url     : https://prove2.me/theorems/f12d6a2a-0999-592c-ae57-0e14b18dd0ca

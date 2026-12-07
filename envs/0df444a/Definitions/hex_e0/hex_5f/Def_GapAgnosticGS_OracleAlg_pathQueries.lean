@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_5f.Def_GapAgnosticGS_OracleAlg_pathQueries
 -- name    : GapAgnosticGS_OracleAlg_pathQueries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:30:49.412368+00:00
 -- url     : https://prove2.me/theorems/e05f1c82-a1dd-4ff4-8c7c-7c7eeeaada31
 -- title:

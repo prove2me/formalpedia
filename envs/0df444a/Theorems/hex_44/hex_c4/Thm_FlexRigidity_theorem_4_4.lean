@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_c4.Thm_FlexRigidity_theorem_4_4
 -- name    : FlexRigidity.theorem_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:48.209163+00:00
 -- url     : https://prove2.me/theorems/44c45a10-6814-4d9a-bb62-590e9f726ca0
 -- title:

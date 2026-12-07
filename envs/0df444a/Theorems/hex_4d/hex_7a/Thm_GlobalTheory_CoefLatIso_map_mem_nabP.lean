@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_7a.Thm_GlobalTheory_CoefLatIso_map_mem_nabP
 -- name    : GlobalTheory.CoefLatIso.map_mem_nabP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:09.771016+00:00
 -- url     : https://prove2.me/theorems/4d7ae52e-1bfa-51e8-8177-19dd82173a08

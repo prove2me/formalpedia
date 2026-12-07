@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_3e.Thm_FreeSpencer_proposition_10_1
 -- name    : FreeSpencer.proposition_10_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:48.396203+00:00
 -- url     : https://prove2.me/theorems/cb3e201f-0d48-4470-92d5-50ee7aa856a9
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d0.Thm_GlobalTheory_BKLim_wseed_span_frobenius_stable
 -- name    : GlobalTheory.BKLim.wseed_span_frobenius_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:32:42.24731+00:00
 -- url     : https://prove2.me/theorems/9fd0bd08-6b82-5c3e-aed8-b5cf692da1ba

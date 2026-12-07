@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_18.Thm_GlobalTheory_ThK_EvUniqInf_evFin_eq_zero_of_at
 -- name    : GlobalTheory.ThK.EvUniqInf.evFin_eq_zero_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:55.368487+00:00
 -- url     : https://prove2.me/theorems/e4189035-59d4-5bb0-9288-6cdd77dbf41c

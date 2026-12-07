@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_18.Def_RandTreeUniv_InT2DoublePrime
 -- name    : RandTreeUniv_InT2DoublePrime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:00.958118+00:00
 -- url     : https://prove2.me/theorems/e318cee3-408e-49ca-aa68-8d167cd257ad
 -- title:

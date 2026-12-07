@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_90.Def_TTTSampling_Assumption31
 -- name    : TTTSampling_Assumption31
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:54.491201+00:00
 -- url     : https://prove2.me/theorems/b490f7e2-c46e-4701-a96b-63eb4f2335ea
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_9c.Thm_GlobalTheory_StdPar_unip_maps_colSpan
 -- name    : GlobalTheory.StdPar.unip_maps_colSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:48:02.826743+00:00
 -- url     : https://prove2.me/theorems/ce9c8fe7-3f1a-5e33-b784-c6a1f5d5d200

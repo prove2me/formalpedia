@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_4c.Def_CutRankSched_IsSchedule
 -- name    : CutRankSched_IsSchedule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:33:53.767018+00:00
 -- url     : https://prove2.me/theorems/a24c0905-3dcd-4799-9cfa-3487036d31c4
 -- title:

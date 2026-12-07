@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_4e.Thm_OneOfManyCC_eq_1
 -- name    : OneOfManyCC.eq_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:52.46333+00:00
 -- url     : https://prove2.me/theorems/844e83a2-f9d0-4351-840d-2e625f5a578d
 -- title:

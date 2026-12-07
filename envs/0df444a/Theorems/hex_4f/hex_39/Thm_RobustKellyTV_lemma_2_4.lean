@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_39.Thm_RobustKellyTV_lemma_2_4
 -- name    : RobustKellyTV.lemma_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:25.787122+00:00
 -- url     : https://prove2.me/theorems/4f399411-6267-41d2-978a-34308b2b36cb
 -- title:

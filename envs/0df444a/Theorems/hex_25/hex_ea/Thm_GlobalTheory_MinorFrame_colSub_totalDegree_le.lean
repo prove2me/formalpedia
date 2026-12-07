@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ea.Thm_GlobalTheory_MinorFrame_colSub_totalDegree_le
 -- name    : GlobalTheory.MinorFrame.colSub_totalDegree_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:42.600428+00:00
 -- url     : https://prove2.me/theorems/25eab75b-3beb-5ae1-9461-d069cd55d82d

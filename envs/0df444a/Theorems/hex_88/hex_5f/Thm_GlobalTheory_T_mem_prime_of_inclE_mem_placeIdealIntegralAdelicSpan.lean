@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_5f.Thm_GlobalTheory_T_mem_prime_of_inclE_mem_placeIdealIntegralAdelicSpan
 -- name    : GlobalTheory.T.mem_prime_of_inclE_mem_placeIdealIntegralAdelicSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:40.307842+00:00
 -- url     : https://prove2.me/theorems/885fea7b-f762-53e4-aaf1-0871ba4f685b

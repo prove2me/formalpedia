@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_a7.Def_DSICCompComp_hardDist
 -- name    : DSICCompComp_hardDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:29:56.759807+00:00
 -- url     : https://prove2.me/theorems/7da7e991-6f14-43f8-b54e-345811762b2d
 -- title:

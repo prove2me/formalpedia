@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_37.Thm_GlobalTheory_galTate_eq_one_of_embedding
 -- name    : GlobalTheory.galTate_eq_one_of_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:57.815472+00:00
 -- url     : https://prove2.me/theorems/ed37ee05-98c6-56c4-917e-6028420a50ff

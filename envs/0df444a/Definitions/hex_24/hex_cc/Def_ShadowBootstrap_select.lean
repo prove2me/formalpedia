@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_cc.Def_ShadowBootstrap_select
 -- name    : ShadowBootstrap_select
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:16.859194+00:00
 -- url     : https://prove2.me/theorems/24cc36fd-f793-4aeb-878f-f2489c359c20
 -- title:

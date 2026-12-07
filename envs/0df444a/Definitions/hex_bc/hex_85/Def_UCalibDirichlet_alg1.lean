@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_85.Def_UCalibDirichlet_alg1
 -- name    : UCalibDirichlet_alg1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:25:16.132924+00:00
 -- url     : https://prove2.me/theorems/bc855c11-75dc-48d7-8d9d-f9d4f910611f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_04.Thm_AdaptiveSparsify_Supplement_theorem_2
 -- name    : AdaptiveSparsify.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:53:21.898673+00:00
 -- url     : https://prove2.me/theorems/5504f369-c48c-490d-a529-6c2bf98fe9ca
 -- title:

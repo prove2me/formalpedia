@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_6e.Thm_TrDegJac_basis_vector_mem_jacobian_span
 -- name    : TrDegJac.basis_vector_mem_jacobian_span
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:15.920059+00:00
 -- url     : https://prove2.me/theorems/fb6e6493-aaad-490d-85ec-b596531ce6c8
 -- title:

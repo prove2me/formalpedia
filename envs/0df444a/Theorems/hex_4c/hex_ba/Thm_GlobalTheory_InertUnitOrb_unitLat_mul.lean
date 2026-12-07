@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_ba.Thm_GlobalTheory_InertUnitOrb_unitLat_mul
 -- name    : GlobalTheory.InertUnitOrb.unitLat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:00.090368+00:00
 -- url     : https://prove2.me/theorems/4cbac985-48c7-5f34-bf31-4fe173653262

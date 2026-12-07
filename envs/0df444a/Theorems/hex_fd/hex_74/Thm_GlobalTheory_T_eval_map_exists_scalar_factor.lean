@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_74.Thm_GlobalTheory_T_eval_map_exists_scalar_factor
 -- name    : GlobalTheory.T.eval_map_exists_scalar_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:13:15.949041+00:00
 -- url     : https://prove2.me/theorems/fd744dbc-0632-5cfc-bea1-c4e2f2be5fc7

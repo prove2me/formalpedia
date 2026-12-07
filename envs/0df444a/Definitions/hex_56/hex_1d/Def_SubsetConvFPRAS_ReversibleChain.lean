@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_1d.Def_SubsetConvFPRAS_ReversibleChain
 -- name    : SubsetConvFPRAS_ReversibleChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:47.179347+00:00
 -- url     : https://prove2.me/theorems/561d1e5f-44a3-4bd3-861e-83906c885e93
 -- title:

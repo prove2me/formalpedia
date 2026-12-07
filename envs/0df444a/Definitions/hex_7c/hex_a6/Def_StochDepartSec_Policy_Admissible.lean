@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_a6.Def_StochDepartSec_Policy_Admissible
 -- name    : StochDepartSec_Policy_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:49.426985+00:00
 -- url     : https://prove2.me/theorems/7ca6f868-40f1-49bb-a6a9-102b17a62f33
 -- title:

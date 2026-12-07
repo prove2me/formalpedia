@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_fb.Def_OppenheimRelay_miA_RB
 -- name    : OppenheimRelay_miA_RB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:27:29.619242+00:00
 -- url     : https://prove2.me/theorems/4bfb0c93-9893-4728-8923-fd69b3e924b8
 -- title:

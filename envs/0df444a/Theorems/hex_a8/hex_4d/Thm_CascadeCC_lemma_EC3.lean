@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_4d.Thm_CascadeCC_lemma_EC3
 -- name    : CascadeCC.lemma_EC3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:39.650595+00:00
 -- url     : https://prove2.me/theorems/a84dae49-5077-4e26-8db1-23bfd51a65f5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_12.Def_SpedalieriQHT_sOverlap
 -- name    : SpedalieriQHT_sOverlap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:13.596878+00:00
 -- url     : https://prove2.me/theorems/e712e33f-cc8c-486b-9158-4b5bf249aa1b
 -- title:

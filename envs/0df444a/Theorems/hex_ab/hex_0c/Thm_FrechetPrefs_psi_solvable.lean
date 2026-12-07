@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_0c.Thm_FrechetPrefs_psi_solvable
 -- name    : FrechetPrefs.psi_solvable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:14.146768+00:00
 -- url     : https://prove2.me/theorems/ab0c5f33-9bff-42bf-834d-97611369aac0
 -- title:

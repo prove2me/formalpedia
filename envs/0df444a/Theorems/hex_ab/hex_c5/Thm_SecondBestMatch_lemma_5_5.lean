@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_c5.Thm_SecondBestMatch_lemma_5_5
 -- name    : SecondBestMatch.lemma_5_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:21:32.71873+00:00
 -- url     : https://prove2.me/theorems/abc5c524-0110-46d3-bb7a-442412a55bb1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_3d.Thm_GlobalTheory_T_even_rank_self_dual_unitary
 -- name    : GlobalTheory.T.even_rank_self_dual_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:10:41.034681+00:00
 -- url     : https://prove2.me/theorems/6a3d84f1-2dd2-5354-b0d5-8b055eec3726

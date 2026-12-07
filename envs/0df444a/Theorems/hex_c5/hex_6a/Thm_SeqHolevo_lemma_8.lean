@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_6a.Thm_SeqHolevo_lemma_8
 -- name    : SeqHolevo.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:58:42.446877+00:00
 -- url     : https://prove2.me/theorems/c56a070c-f699-4d8a-a047-03c9d8be421f
 -- title:

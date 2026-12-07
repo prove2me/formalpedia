@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_32.Thm_AubinLipschitz_inverse_function_theorem
 -- name    : AubinLipschitz.inverse_function_theorem
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:25.644858+00:00
 -- url     : https://prove2.me/theorems/38324337-55c6-41a0-9af1-ebe16c3ffe39
 -- title:

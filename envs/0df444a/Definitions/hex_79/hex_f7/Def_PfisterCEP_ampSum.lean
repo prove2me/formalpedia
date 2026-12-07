@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_f7.Def_PfisterCEP_ampSum
 -- name    : PfisterCEP_ampSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:51.449502+00:00
 -- url     : https://prove2.me/theorems/79f7acc3-ac97-4148-bf26-85647c798fd6
 -- title:

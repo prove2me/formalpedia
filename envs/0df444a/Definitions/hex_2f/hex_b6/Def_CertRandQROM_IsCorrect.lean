@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_b6.Def_CertRandQROM_IsCorrect
 -- name    : CertRandQROM_IsCorrect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:27.058617+00:00
 -- url     : https://prove2.me/theorems/2fb6a076-6bef-46f0-9aff-22838d7098fe
 -- title:

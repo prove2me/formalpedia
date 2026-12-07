@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_16.Thm_FreeSpencer_theorem_D_1
 -- name    : FreeSpencer.theorem_D_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:32.408766+00:00
 -- url     : https://prove2.me/theorems/2b16ae27-0fe6-432f-ad36-d0e116e4e8d2
 -- title:

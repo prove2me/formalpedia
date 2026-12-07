@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_86.Def_DepthOneQExp_Supplement_IsRingLocalLayer
 -- name    : DepthOneQExp_Supplement_IsRingLocalLayer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:34:31.50391+00:00
 -- url     : https://prove2.me/theorems/e38656cd-d5d4-4da3-9162-b328b9b690f7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_95.Def_StationarityTest_Geometry
 -- name    : StationarityTest_Geometry
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:56.442231+00:00
 -- url     : https://prove2.me/theorems/d395a819-6ad1-482f-94b8-ccfb6b34615a
 -- title:

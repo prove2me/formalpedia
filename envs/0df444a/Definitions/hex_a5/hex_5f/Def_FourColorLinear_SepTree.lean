@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_5f.Def_FourColorLinear_SepTree
 -- name    : FourColorLinear_SepTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:16.445372+00:00
 -- url     : https://prove2.me/theorems/a55fd253-3051-4b4c-b765-dd6bbec0a4ad
 -- title:

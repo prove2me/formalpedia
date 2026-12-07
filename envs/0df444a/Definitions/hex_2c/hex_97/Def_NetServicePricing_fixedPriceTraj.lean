@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_97.Def_NetServicePricing_fixedPriceTraj
 -- name    : NetServicePricing_fixedPriceTraj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:25.199484+00:00
 -- url     : https://prove2.me/theorems/2c97d2b2-6021-46b3-94fb-06cb0148eb56
 -- title:

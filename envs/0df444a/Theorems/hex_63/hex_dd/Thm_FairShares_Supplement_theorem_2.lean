@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_dd.Thm_FairShares_Supplement_theorem_2
 -- name    : FairShares.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:28:56.826563+00:00
 -- url     : https://prove2.me/theorems/63ddcf90-9ef0-43e8-aa91-ea3e88d15084
 -- title:

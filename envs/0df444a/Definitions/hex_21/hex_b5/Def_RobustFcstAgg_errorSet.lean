@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_b5.Def_RobustFcstAgg_errorSet
 -- name    : RobustFcstAgg_errorSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:01:03.744+00:00
 -- url     : https://prove2.me/theorems/21b5386e-627e-4c73-8cb4-19f404492f85
 -- title:

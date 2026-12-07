@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_e2.Thm_XOSMax_Supplement_lemma_16
 -- name    : XOSMax.Supplement.lemma_16
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:36:21.401357+00:00
 -- url     : https://prove2.me/theorems/8ae2b050-6429-4c2b-a742-ad65c6e25c39
 -- title:

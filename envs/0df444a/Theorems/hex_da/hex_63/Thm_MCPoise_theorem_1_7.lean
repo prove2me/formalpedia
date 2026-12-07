@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_63.Thm_MCPoise_theorem_1_7
 -- name    : MCPoise.theorem_1_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:31:27.816203+00:00
 -- url     : https://prove2.me/theorems/da634e94-939d-4c0e-8bb0-34fca7f6c33d
 -- title:

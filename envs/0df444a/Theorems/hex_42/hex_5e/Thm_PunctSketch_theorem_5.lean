@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_5e.Thm_PunctSketch_theorem_5
 -- name    : PunctSketch.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:32.856045+00:00
 -- url     : https://prove2.me/theorems/425e3c18-e3ac-456d-9b54-8c9534a5ffa0
 -- title:

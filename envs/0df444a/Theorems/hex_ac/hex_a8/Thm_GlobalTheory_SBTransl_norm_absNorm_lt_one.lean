@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_a8.Thm_GlobalTheory_SBTransl_norm_absNorm_lt_one
 -- name    : GlobalTheory.SBTransl.norm_absNorm_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:14.993706+00:00
 -- url     : https://prove2.me/theorems/aca80269-469b-5793-ae5a-fa0e78b43ff3

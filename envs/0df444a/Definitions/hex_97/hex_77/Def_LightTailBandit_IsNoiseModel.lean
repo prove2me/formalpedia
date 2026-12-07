@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_77.Def_LightTailBandit_IsNoiseModel
 -- name    : LightTailBandit_IsNoiseModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:23.034715+00:00
 -- url     : https://prove2.me/theorems/97774bd6-30c2-4d14-8f94-cff749451c3f
 -- title:

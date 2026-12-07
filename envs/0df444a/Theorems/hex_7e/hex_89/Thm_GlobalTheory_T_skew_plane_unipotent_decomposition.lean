@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_89.Thm_GlobalTheory_T_skew_plane_unipotent_decomposition
 -- name    : GlobalTheory.T.skew_plane_unipotent_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:51:03.923081+00:00
 -- url     : https://prove2.me/theorems/7e8956de-c423-5c69-993e-0b7bcaf47010

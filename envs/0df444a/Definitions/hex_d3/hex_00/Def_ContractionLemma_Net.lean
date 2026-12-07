@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_00.Def_ContractionLemma_Net
 -- name    : ContractionLemma_Net
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:56:23.001193+00:00
 -- url     : https://prove2.me/theorems/d3002fb0-eef9-41a3-b219-3c1590443894
 -- title:

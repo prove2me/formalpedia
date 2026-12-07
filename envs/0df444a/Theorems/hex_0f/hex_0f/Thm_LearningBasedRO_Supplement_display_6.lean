@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_0f.Thm_LearningBasedRO_Supplement_display_6
 -- name    : LearningBasedRO.Supplement.display_6
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:15:54.935895+00:00
 -- url     : https://prove2.me/theorems/0f0fbf26-9730-5a1c-b0cc-210acb35dea9
 -- title:

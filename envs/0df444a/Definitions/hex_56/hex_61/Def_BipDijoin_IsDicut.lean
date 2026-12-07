@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_61.Def_BipDijoin_IsDicut
 -- name    : BipDijoin_IsDicut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:29.572181+00:00
 -- url     : https://prove2.me/theorems/5661d526-8546-4fd6-ae51-f567e4d4b2f3
 -- title:

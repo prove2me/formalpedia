@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_26.Thm_DilatableEntropy_relint_mem_Ioc
 -- name    : DilatableEntropy.relint_mem_Ioc
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:05.318123+00:00
 -- url     : https://prove2.me/theorems/3026342e-539e-498b-b3c6-5f8945021a78
 -- title:

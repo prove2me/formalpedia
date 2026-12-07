@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_f1.Thm_GlobalTheory_RowVertexInv_pairFn_apply
 -- name    : GlobalTheory.RowVertexInv.pairFn_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:21.127551+00:00
 -- url     : https://prove2.me/theorems/a9f1ee48-8136-5458-bbd7-3ba4105f4152

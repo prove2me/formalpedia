@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d3.Thm_GlobalTheory_ThKCtFin_LeftInvLevi_ctLevi_principal
 -- name    : GlobalTheory.ThKCtFin.LeftInvLevi.ctLevi_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:49:05.489972+00:00
 -- url     : https://prove2.me/theorems/f7d3170c-bd50-5995-a764-c29e33e451b4

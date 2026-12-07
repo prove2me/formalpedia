@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_e0.Def_MonoidProdQ_IsRTrivial
 -- name    : MonoidProdQ_IsRTrivial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:40:13.459061+00:00
 -- url     : https://prove2.me/theorems/f6e09dbb-9901-447d-8e03-4c4778aa2562
 -- title:

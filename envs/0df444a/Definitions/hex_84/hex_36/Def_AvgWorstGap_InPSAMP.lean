@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_36.Def_AvgWorstGap_InPSAMP
 -- name    : AvgWorstGap_InPSAMP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:43.200625+00:00
 -- url     : https://prove2.me/theorems/8436ce99-921d-401b-92fd-637dfe193496
 -- title:

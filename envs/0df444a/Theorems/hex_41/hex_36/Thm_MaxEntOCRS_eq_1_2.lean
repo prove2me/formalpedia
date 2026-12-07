@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_36.Thm_MaxEntOCRS_eq_1_2
 -- name    : MaxEntOCRS.eq_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:37:06.942968+00:00
 -- url     : https://prove2.me/theorems/41361d16-67e2-48fa-b20d-cdcc2122a4bf
 -- title:

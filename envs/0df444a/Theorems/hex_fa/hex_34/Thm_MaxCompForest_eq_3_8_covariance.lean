@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_34.Thm_MaxCompForest_eq_3_8_covariance
 -- name    : MaxCompForest.eq_3_8_covariance
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:41:28.238453+00:00
 -- url     : https://prove2.me/theorems/fa34b1c7-ca4b-4b02-95c3-c2b9ff38313a
 -- title:

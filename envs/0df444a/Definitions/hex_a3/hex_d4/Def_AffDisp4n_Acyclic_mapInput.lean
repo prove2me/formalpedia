@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_d4.Def_AffDisp4n_Acyclic_mapInput
 -- name    : AffDisp4n_Acyclic_mapInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:57:19.090053+00:00
 -- url     : https://prove2.me/theorems/a3d45b39-5413-41ca-80ad-07abdf4b7cee
 -- title:

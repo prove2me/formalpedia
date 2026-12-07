@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_ae.Def_DecrNbhdCover_Emulator
 -- name    : DecrNbhdCover_Emulator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:01:41.447342+00:00
 -- url     : https://prove2.me/theorems/98ae3a5a-d7ef-4047-88df-186d1846f444
 -- title:

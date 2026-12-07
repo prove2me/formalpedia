@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_8d.Thm_P2M_GlobalTheory_LeviNormal_mat_mul__2d9738bcfc93
 -- name    : P2M_GlobalTheory_LeviNormal_mat_mul__2d9738bcfc93
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:31.763215+00:00
 -- url     : https://prove2.me/theorems/318db1b2-80a7-565e-8a80-41eb1e4da2da

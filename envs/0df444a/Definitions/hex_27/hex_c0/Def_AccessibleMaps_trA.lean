@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_c0.Def_AccessibleMaps_trA
 -- name    : AccessibleMaps_trA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:00:34.204286+00:00
 -- url     : https://prove2.me/theorems/27c06d78-12f3-4f7d-9991-7889b04614c3
 -- title:

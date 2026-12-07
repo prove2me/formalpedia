@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_c7.Def_PhaseEncodedQGE_SortedReadout
 -- name    : PhaseEncodedQGE_SortedReadout
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:50:16.658206+00:00
 -- url     : https://prove2.me/theorems/e5c7e09d-51f7-4e64-ba11-e8205aa33e4b
 -- title:

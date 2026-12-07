@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_7a.Thm_StabTestMem_partialBellDiff_eq
 -- name    : StabTestMem.partialBellDiff_eq
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:14:10.606898+00:00
 -- url     : https://prove2.me/theorems/cc7aa9df-210c-47e8-b6c1-5b5090dc5bd4
 -- title:

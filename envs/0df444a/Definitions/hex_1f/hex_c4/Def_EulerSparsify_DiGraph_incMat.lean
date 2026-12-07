@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_c4.Def_EulerSparsify_DiGraph_incMat
 -- name    : EulerSparsify_DiGraph_incMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:15.883208+00:00
 -- url     : https://prove2.me/theorems/1fc436c3-b232-489d-8220-1bb1a77fc746
 -- title:

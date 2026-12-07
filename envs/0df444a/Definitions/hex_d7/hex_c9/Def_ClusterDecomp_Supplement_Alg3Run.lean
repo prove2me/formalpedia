@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_c9.Def_ClusterDecomp_Supplement_Alg3Run
 -- name    : ClusterDecomp_Supplement_Alg3Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:57:14.212304+00:00
 -- url     : https://prove2.me/theorems/d7c95aba-e15e-4f05-8b8e-c3500804db43
 -- title:

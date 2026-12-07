@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_35.Thm_IntConeFPT_lemma_15
 -- name    : IntConeFPT.lemma_15
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:43:29.442648+00:00
 -- url     : https://prove2.me/theorems/f235eb40-c6c0-4af8-b100-ce78be9c9271
 -- title:

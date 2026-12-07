@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_e9.Def_DPDeconstructed_PlanFactorization
 -- name    : DPDeconstructed_PlanFactorization
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:58.179996+00:00
 -- url     : https://prove2.me/theorems/4ce9bd62-9fd4-4814-86fe-93b6b417f346
 -- title:

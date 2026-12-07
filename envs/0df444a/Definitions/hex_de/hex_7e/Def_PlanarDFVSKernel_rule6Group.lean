@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_7e.Def_PlanarDFVSKernel_rule6Group
 -- name    : PlanarDFVSKernel_rule6Group
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:35:39.00425+00:00
 -- url     : https://prove2.me/theorems/de7e6e2d-93a0-4b7a-8e48-c4b20973edcc
 -- title:

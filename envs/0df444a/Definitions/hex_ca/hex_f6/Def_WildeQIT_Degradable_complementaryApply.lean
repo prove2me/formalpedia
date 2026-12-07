@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_f6.Def_WildeQIT_Degradable_complementaryApply
 -- name    : WildeQIT_Degradable_complementaryApply
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:54.632239+00:00
 -- url     : https://prove2.me/theorems/caf6dad4-fea8-41c0-aed3-97ffa76d8544
 -- title:

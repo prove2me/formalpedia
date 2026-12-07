@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_d0.Def_LindbladStructLearn_Fvec
 -- name    : LindbladStructLearn_Fvec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:00:29.797033+00:00
 -- url     : https://prove2.me/theorems/f9d0c700-5ca9-4390-a5f3-35897ba9b7c8
 -- title:

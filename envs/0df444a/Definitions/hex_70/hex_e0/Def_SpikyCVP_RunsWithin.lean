@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_e0.Def_SpikyCVP_RunsWithin
 -- name    : SpikyCVP_RunsWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:38:06.569825+00:00
 -- url     : https://prove2.me/theorems/70e0f01a-ca7e-414f-a8da-b645deec8ad8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_28.Def_BauerleRiederMDP_LQ_Supplement_BayesModel_posterior
 -- name    : BauerleRiederMDP_LQ_Supplement_BayesModel_posterior
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:59:10.344847+00:00
 -- url     : https://prove2.me/theorems/fd28d510-7e0d-5542-9760-04fb6fdec593
 -- title:

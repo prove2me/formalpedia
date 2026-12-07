@@ -99766,23 +99766,23 @@
 {"parent": "MIQPInNP.SmallSol.theorem_3", "child": "MIQPInNP.SmallSol.lemma_7", "via": ["solution"]}
 {"parent": "MIQPInNP.SmallSol.theorem_3", "child": "MIQPInNP.SmallSol.proposition_4", "via": ["solution"]}
 {"parent": "MIQPInNP.SmallSol.theorem_3", "child": "MIQPInNP_SmallSol_Setting", "via": ["solution", "statement"]}
-{"parent": "MISInducedMinor.alpha_GF_ge", "child": "MISInducedMinor_GF", "via": ["statement"]}
-{"parent": "MISInducedMinor.alpha_GF_ge", "child": "MISInducedMinor_addTerm", "via": ["statement"]}
-{"parent": "MISInducedMinor.alpha_GF_ge", "child": "MISInducedMinor_maxCut", "via": ["statement"]}
-{"parent": "MISInducedMinor.alpha_GF_le", "child": "MISInducedMinor_GF", "via": ["statement"]}
-{"parent": "MISInducedMinor.alpha_GF_le", "child": "MISInducedMinor_addTerm", "via": ["statement"]}
-{"parent": "MISInducedMinor.alpha_GF_le", "child": "MISInducedMinor_maxCut", "via": ["statement"]}
+{"parent": "MISInducedMinor.alpha_GF_ge", "child": "MISInducedMinor_GF", "via": ["solution", "statement"]}
+{"parent": "MISInducedMinor.alpha_GF_ge", "child": "MISInducedMinor_addTerm", "via": ["solution", "statement"]}
+{"parent": "MISInducedMinor.alpha_GF_ge", "child": "MISInducedMinor_maxCut", "via": ["solution", "statement"]}
+{"parent": "MISInducedMinor.alpha_GF_le", "child": "MISInducedMinor_GF", "via": ["solution", "statement"]}
+{"parent": "MISInducedMinor.alpha_GF_le", "child": "MISInducedMinor_addTerm", "via": ["solution", "statement"]}
+{"parent": "MISInducedMinor.alpha_GF_le", "child": "MISInducedMinor_maxCut", "via": ["solution", "statement"]}
 {"parent": "MISInducedMinor.card_keep", "child": "MISInducedMinor_GF", "via": ["solution", "statement"]}
 {"parent": "MISInducedMinor.card_keep", "child": "MISInducedMinor_addTerm", "via": ["solution", "statement"]}
-{"parent": "MISInducedMinor.cycle_meets_both_sides", "child": "MISInducedMinor_bonnetG", "via": ["statement"]}
+{"parent": "MISInducedMinor.cycle_meets_both_sides", "child": "MISInducedMinor_bonnetG", "via": ["solution", "statement"]}
 {"parent": "MISInducedMinor.grid5_threeSeparatedCycles", "child": "MISInducedMinor_ThreeSeparatedCycles", "via": ["solution", "statement"]}
 {"parent": "MISInducedMinor.grid5_threeSeparatedCycles", "child": "MISInducedMinor_grid5", "via": ["solution", "statement"]}
 {"parent": "MISInducedMinor.lemma_3_1", "child": "MISInducedMinor_GF", "via": ["statement"]}
 {"parent": "MISInducedMinor.lemma_3_1", "child": "MISInducedMinor_InducedMinorModel", "via": ["statement"]}
 {"parent": "MISInducedMinor.lemma_3_1", "child": "MISInducedMinor_grid5", "via": ["statement"]}
-{"parent": "MISInducedMinor.lemma_3_2", "child": "MISInducedMinor_GF", "via": ["statement"]}
-{"parent": "MISInducedMinor.lemma_3_2", "child": "MISInducedMinor_addTerm", "via": ["statement"]}
-{"parent": "MISInducedMinor.lemma_3_2", "child": "MISInducedMinor_maxCut", "via": ["statement"]}
+{"parent": "MISInducedMinor.lemma_3_2", "child": "MISInducedMinor_GF", "via": ["solution", "statement"]}
+{"parent": "MISInducedMinor.lemma_3_2", "child": "MISInducedMinor_addTerm", "via": ["solution", "statement"]}
+{"parent": "MISInducedMinor.lemma_3_2", "child": "MISInducedMinor_maxCut", "via": ["solution", "statement"]}
 {"parent": "MISInducedMinor.not_isInducedMinor_of_threeSeparatedCycles", "child": "MISInducedMinor_InducedMinorModel", "via": ["statement"]}
 {"parent": "MISInducedMinor.not_isInducedMinor_of_threeSeparatedCycles", "child": "MISInducedMinor_ThreeSeparatedCycles", "via": ["statement"]}
 {"parent": "MISInducedMinor.not_isInducedMinor_of_threeSeparatedCycles", "child": "MISInducedMinor_bonnetG", "via": ["statement"]}

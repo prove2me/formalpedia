@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_99.Thm_CFLOutliers_lemma_2_2
 -- name    : CFLOutliers.lemma_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:38:46.624194+00:00
 -- url     : https://prove2.me/theorems/a0993c4d-6ec3-4cfa-81ce-ec0d5c70fb90
 -- title:

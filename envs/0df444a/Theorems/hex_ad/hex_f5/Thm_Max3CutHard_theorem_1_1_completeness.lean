@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_f5.Thm_Max3CutHard_theorem_1_1_completeness
 -- name    : Max3CutHard.theorem_1_1_completeness
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:50:19.641415+00:00
 -- url     : https://prove2.me/theorems/adf5c90a-7603-40ff-85e9-9b62e6fe5f3f
 -- title:

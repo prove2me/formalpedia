@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_8d.Thm_LatentMixDRO_lemma_4_1
 -- name    : LatentMixDRO.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:37.862262+00:00
 -- url     : https://prove2.me/theorems/578d0878-dc00-4fd7-bd86-ecae0bc5aa70
 -- title:

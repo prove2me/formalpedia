@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_ef.Thm_GlobalTheory_LieSpanConj_span_conj_lieAt_eq_top
 -- name    : GlobalTheory.LieSpanConj.span_conj_lieAt_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:25.857717+00:00
 -- url     : https://prove2.me/theorems/7aef8150-cb4e-5686-8bc7-aaa2e5b9c3d6

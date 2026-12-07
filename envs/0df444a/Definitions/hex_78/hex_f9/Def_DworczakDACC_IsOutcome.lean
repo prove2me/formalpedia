@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_f9.Def_DworczakDACC_IsOutcome
 -- name    : DworczakDACC_IsOutcome
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:59.393639+00:00
 -- url     : https://prove2.me/theorems/78f9e353-b441-4857-a8db-99062ba33d5b
 -- title:

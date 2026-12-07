@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_cb.Def_HOTrap_trapFn
 -- name    : HOTrap_trapFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:46:01.015507+00:00
 -- url     : https://prove2.me/theorems/e1cb443a-6465-4cfd-ae0d-bba3449b728d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_bc.Thm_SingularStopperVI_theorem_4_11
 -- name    : SingularStopperVI.theorem_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:33.480737+00:00
 -- url     : https://prove2.me/theorems/6dbcb992-8d7d-48e8-a3e5-ec724c5f6bc9
 -- title:

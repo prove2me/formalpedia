@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_7f.Thm_GlobalTheory_Core_Rk_Exh_Model_exists_defin
 -- name    : GlobalTheory.Core.Rk.Exh.Model.exists_defin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:06:03.592233+00:00
 -- url     : https://prove2.me/theorems/e87fd3d8-e730-5cf6-b785-0376d50f0106

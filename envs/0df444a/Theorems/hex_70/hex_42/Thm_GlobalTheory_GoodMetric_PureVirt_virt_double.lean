@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_42.Thm_GlobalTheory_GoodMetric_PureVirt_virt_double
 -- name    : GlobalTheory.GoodMetric.PureVirt.virt_double
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:25.036026+00:00
 -- url     : https://prove2.me/theorems/704230ba-ef2b-5892-8e7c-866f2380f7ef

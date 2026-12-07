@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f7.Thm_GlobalTheory_KHwExist_exists_hw_of_height
 -- name    : GlobalTheory.KHwExist.exists_hw_of_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:54.295829+00:00
 -- url     : https://prove2.me/theorems/00f73f21-93ac-5cde-ac19-9b1147e22524

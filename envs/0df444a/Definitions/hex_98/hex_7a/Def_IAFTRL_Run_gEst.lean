@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_7a.Def_IAFTRL_Run_gEst
 -- name    : IAFTRL_Run_gEst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:48:35.460684+00:00
 -- url     : https://prove2.me/theorems/987aa30f-f4b4-4d2a-9bd9-f7ceb420a6ce
 -- title:

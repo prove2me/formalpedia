@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_b3.Thm_QuadSDE_Supplement_theorem_4
 -- name    : QuadSDE.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:13:48.12124+00:00
 -- url     : https://prove2.me/theorems/b0b3be40-6e4f-4434-a50a-e6a69b2968b8
 -- title:

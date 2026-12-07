@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_8c.Def_BaconThesis_ExchangeUniv_exchangeLie
 -- name    : BaconThesis_ExchangeUniv_exchangeLie
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:50:26.30954+00:00
 -- url     : https://prove2.me/theorems/528c1d76-09d1-4e43-a9e7-ee44159bdf4e
 -- title:

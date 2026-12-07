@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_a1.Thm_CompPermOracle_remark_3_3
 -- name    : CompPermOracle.remark_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:53:46.733266+00:00
 -- url     : https://prove2.me/theorems/42a1fef5-7ec4-478f-a273-3537faa85a5f
 -- title:

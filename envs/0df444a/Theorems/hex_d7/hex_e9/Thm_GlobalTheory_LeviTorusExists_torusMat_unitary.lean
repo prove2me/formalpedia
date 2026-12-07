@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e9.Thm_GlobalTheory_LeviTorusExists_torusMat_unitary
 -- name    : GlobalTheory.LeviTorusExists.torusMat_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:05:01.802+00:00
 -- url     : https://prove2.me/theorems/d7e95395-ae46-5e53-b26f-3cb327e126fc

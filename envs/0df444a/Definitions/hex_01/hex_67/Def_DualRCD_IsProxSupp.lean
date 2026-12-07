@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_67.Def_DualRCD_IsProxSupp
 -- name    : DualRCD_IsProxSupp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:32.031709+00:00
 -- url     : https://prove2.me/theorems/01677837-2c61-4b17-83d1-873da91c5e7e
 -- title:

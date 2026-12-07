@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_bc.Def_AvgPHETH_Supplement_HasUnsetSubtree
 -- name    : AvgPHETH_Supplement_HasUnsetSubtree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:56:43.298918+00:00
 -- url     : https://prove2.me/theorems/d5bc9982-31f4-454d-82c6-e486a4e11e35
 -- title:

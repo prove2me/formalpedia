@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_a5.Thm_PositivityTheory_SiegelWeilFormula_Gunr_locRingE_of
 -- name    : PositivityTheory.SiegelWeilFormula.Gunr.locRingE_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:19.594078+00:00
 -- url     : https://prove2.me/theorems/a2a505fd-cec0-5471-adf7-cca9e93f135a

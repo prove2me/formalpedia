@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_3d.Def_GaussDiffSVP_leafTrial
 -- name    : GaussDiffSVP_leafTrial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:52.03937+00:00
 -- url     : https://prove2.me/theorems/183d0247-ec72-497d-b44f-d51a6b3e4108
 -- title:

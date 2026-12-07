@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_80.Def_AdaDiscRL_IsZoomingDim
 -- name    : AdaDiscRL_IsZoomingDim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:29:36.369997+00:00
 -- url     : https://prove2.me/theorems/2a8075a9-d5dc-448c-97b4-27a0bc4a9f39
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_64.Def_RestrictedDec_probeScheme
 -- name    : RestrictedDec_probeScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:20.728237+00:00
 -- url     : https://prove2.me/theorems/2164404d-9a84-4732-b819-97ab32ddf834
 -- title:

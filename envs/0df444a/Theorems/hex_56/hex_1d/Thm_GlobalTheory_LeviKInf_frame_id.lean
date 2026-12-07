@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_1d.Thm_GlobalTheory_LeviKInf_frame_id
 -- name    : GlobalTheory.LeviKInf.frame_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:09:21.914119+00:00
 -- url     : https://prove2.me/theorems/561de55b-a26b-5e13-8edf-81b6cda10fe7

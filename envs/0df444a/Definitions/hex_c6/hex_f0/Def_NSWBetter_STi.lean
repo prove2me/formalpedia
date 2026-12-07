@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_f0.Def_NSWBetter_STi
 -- name    : NSWBetter_STi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:52:16.926264+00:00
 -- url     : https://prove2.me/theorems/c6f04b54-43b9-461c-b638-3eab6507cbef
 -- title:

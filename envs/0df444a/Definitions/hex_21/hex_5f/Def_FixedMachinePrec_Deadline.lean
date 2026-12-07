@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_5f.Def_FixedMachinePrec_Deadline
 -- name    : FixedMachinePrec_Deadline
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:53.72657+00:00
 -- url     : https://prove2.me/theorems/215f3c47-a5e2-472f-bbe1-ed55f65be6d4
 -- title:

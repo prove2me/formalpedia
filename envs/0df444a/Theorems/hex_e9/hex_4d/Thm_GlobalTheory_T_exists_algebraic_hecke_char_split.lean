@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_4d.Thm_GlobalTheory_T_exists_algebraic_hecke_char_split
 -- name    : GlobalTheory.T.exists_algebraic_hecke_char_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:49.916903+00:00
 -- url     : https://prove2.me/theorems/e94de3ee-0764-5820-a18f-9ec24f3da8a9

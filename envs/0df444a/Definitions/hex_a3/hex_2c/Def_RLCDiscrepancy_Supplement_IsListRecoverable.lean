@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_2c.Def_RLCDiscrepancy_Supplement_IsListRecoverable
 -- name    : RLCDiscrepancy_Supplement_IsListRecoverable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:47:56.383197+00:00
 -- url     : https://prove2.me/theorems/a32c1c46-a33c-4bdb-a921-bb58cd90c23f
 -- title:

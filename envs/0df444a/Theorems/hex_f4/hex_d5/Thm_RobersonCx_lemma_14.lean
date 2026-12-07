@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_d5.Thm_RobersonCx_lemma_14
 -- name    : RobersonCx.lemma_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:58.271368+00:00
 -- url     : https://prove2.me/theorems/f4d5faf2-55a0-48e5-81fa-fc22fdd9683f
 -- title:

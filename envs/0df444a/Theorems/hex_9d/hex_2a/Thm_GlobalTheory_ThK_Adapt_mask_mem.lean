@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_2a.Thm_GlobalTheory_ThK_Adapt_mask_mem
 -- name    : GlobalTheory.ThK.Adapt.mask_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:23.610302+00:00
 -- url     : https://prove2.me/theorems/9d2a9f06-567b-5007-babc-b08dc8de8416

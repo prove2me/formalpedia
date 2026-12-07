@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_5f.Def_DworczakDACC_roundState
 -- name    : DworczakDACC_roundState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:46.723906+00:00
 -- url     : https://prove2.me/theorems/e35f4fe3-543a-4efb-b07a-09e8811b82c1
 -- title:

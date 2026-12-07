@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_62.Def_LawLocalComp_lawOfW
 -- name    : LawLocalComp_lawOfW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:12:21.613955+00:00
 -- url     : https://prove2.me/theorems/5162d4cd-3769-4a0b-ac6a-56bf1a791fb5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_58.Def_FeedbackSwitching_IsTournament
 -- name    : FeedbackSwitching_IsTournament
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:38:58.215879+00:00
 -- url     : https://prove2.me/theorems/d858cbdd-831d-4d31-bf94-4af2ceddebde
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_7d.Thm_RiskExpPG_lemma_3
 -- name    : RiskExpPG.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:27:39.631736+00:00
 -- url     : https://prove2.me/theorems/bf7df866-0a40-4779-934e-8d34f000ebc1
 -- title:

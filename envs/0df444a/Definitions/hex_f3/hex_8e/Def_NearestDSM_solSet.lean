@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_8e.Def_NearestDSM_solSet
 -- name    : NearestDSM_solSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:13.030486+00:00
 -- url     : https://prove2.me/theorems/f38e0c79-8590-4833-b4d1-50e9ca562594
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_01.Def_AKNMixed_FQP_Node
 -- name    : AKNMixed_FQP_Node
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:53.8682+00:00
 -- url     : https://prove2.me/theorems/f601027d-0f21-451c-a997-5c8ea51ebf10
 -- title:

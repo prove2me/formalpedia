@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_8b.Thm_FourierEntropyApprox_theorem_3_1
 -- name    : FourierEntropyApprox.theorem_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:46:21.95135+00:00
 -- url     : https://prove2.me/theorems/5a8bf180-1648-4353-87b0-d89d7bd8c3b3
 -- title:

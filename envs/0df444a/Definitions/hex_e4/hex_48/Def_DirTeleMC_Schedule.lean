@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_48.Def_DirTeleMC_Schedule
 -- name    : DirTeleMC_Schedule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:29:58.994203+00:00
 -- url     : https://prove2.me/theorems/e4484d3a-20a2-4a17-8bb7-5d8dcc61472c
 -- title:

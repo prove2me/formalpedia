@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_78.Thm_GlobalTheory_T_exists_fixedField_point_of_fixed_by_subgroup
 -- name    : GlobalTheory.T.exists_fixedField_point_of_fixed_by_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:06.392477+00:00
 -- url     : https://prove2.me/theorems/4678c507-e82f-5df4-b108-b14c888000c4

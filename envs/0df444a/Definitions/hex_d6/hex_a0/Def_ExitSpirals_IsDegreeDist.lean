@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_a0.Def_ExitSpirals_IsDegreeDist
 -- name    : ExitSpirals_IsDegreeDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:17.622551+00:00
 -- url     : https://prove2.me/theorems/d6a09c02-7215-4f0c-a1e5-80853bbf04bb
 -- title:

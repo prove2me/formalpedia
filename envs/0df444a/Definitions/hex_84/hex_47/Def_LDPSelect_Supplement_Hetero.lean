@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_47.Def_LDPSelect_Supplement_Hetero
 -- name    : LDPSelect_Supplement_Hetero
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:02:37.061357+00:00
 -- url     : https://prove2.me/theorems/8447b76a-7a9e-4698-b03d-08c287a1e22f
 -- title:

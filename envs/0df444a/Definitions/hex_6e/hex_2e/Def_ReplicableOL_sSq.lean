@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_2e.Def_ReplicableOL_sSq
 -- name    : ReplicableOL_sSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:55.488218+00:00
 -- url     : https://prove2.me/theorems/6e2ececa-59f3-44ab-b68d-199feb776077
 -- title:

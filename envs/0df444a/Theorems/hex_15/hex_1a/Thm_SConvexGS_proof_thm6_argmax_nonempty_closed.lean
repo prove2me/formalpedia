@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_1a.Thm_SConvexGS_proof_thm6_argmax_nonempty_closed
 -- name    : SConvexGS.proof_thm6_argmax_nonempty_closed
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:50.146749+00:00
 -- url     : https://prove2.me/theorems/151a803f-7b8a-40f7-949d-f68543c35d86
 -- title:

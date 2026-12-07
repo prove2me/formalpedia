@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_a7.Def_DiagLinesLDT_oddStrategy
 -- name    : DiagLinesLDT_oddStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:54:22.552889+00:00
 -- url     : https://prove2.me/theorems/a9a7648a-7197-4da2-8e8b-b439ddb2b642
 -- title:

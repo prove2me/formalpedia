@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_6d.Thm_FourierRankQLB_Supplement_theorem_3_9
 -- name    : FourierRankQLB.Supplement.theorem_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:20:45.921355+00:00
 -- url     : https://prove2.me/theorems/6c6d60a5-f739-466b-b84a-a2e3e9f72efb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_e4.Def_BauerleRiederMDP_PDMDP_FiniteChain
 -- name    : BauerleRiederMDP_PDMDP_FiniteChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:11.226344+00:00
 -- url     : https://prove2.me/theorems/fde40f8a-c8b6-46f6-a6e1-8e6323b2188b
 -- title:

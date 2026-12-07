@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_8f.Def_QAdvFew_PoQOracle_roMeasure
 -- name    : QAdvFew_PoQOracle_roMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:55.014146+00:00
 -- url     : https://prove2.me/theorems/5f8f32d3-383c-45a9-af55-13062e96aac7
 -- title:

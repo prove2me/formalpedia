@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_c1.Def_HellmanLevy_Graphical_IsHarsanyiEqG
 -- name    : HellmanLevy_Graphical_IsHarsanyiEqG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:27.683142+00:00
 -- url     : https://prove2.me/theorems/bfc1985c-42ee-4386-ace1-1a43ff791393
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_8e.Thm_NonstatNV_lemma_3
 -- name    : NonstatNV.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:35.815019+00:00
 -- url     : https://prove2.me/theorems/998e90ff-cecc-4aa2-b229-cf859f767852
 -- title:

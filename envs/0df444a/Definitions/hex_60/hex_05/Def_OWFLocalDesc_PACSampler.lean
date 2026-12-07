@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_05.Def_OWFLocalDesc_PACSampler
 -- name    : OWFLocalDesc_PACSampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:34.16044+00:00
 -- url     : https://prove2.me/theorems/60057aea-4152-455f-8e44-139b9dece514
 -- title:

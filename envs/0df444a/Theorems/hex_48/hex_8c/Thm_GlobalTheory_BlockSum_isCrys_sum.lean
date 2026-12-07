@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_8c.Thm_GlobalTheory_BlockSum_isCrys_sum
 -- name    : GlobalTheory.BlockSum.isCrys_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:50:14.201779+00:00
 -- url     : https://prove2.me/theorems/488c2e72-a6c4-5726-a8c6-efb5918fe3b6

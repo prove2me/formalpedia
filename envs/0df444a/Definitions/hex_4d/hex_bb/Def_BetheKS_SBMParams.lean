@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_bb.Def_BetheKS_SBMParams
 -- name    : BetheKS_SBMParams
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:07.420512+00:00
 -- url     : https://prove2.me/theorems/4dbb4f30-9d07-4853-bdba-2a1f5dc7e88e
 -- title:

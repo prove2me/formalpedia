@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_c7.Thm_GlobalTheory_ThK_GLTwo_IsHypPlane_decompA
 -- name    : GlobalTheory.ThK.GLTwo.IsHypPlane.decompA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:14:20.661284+00:00
 -- url     : https://prove2.me/theorems/5bc7b28a-5ec1-5fb0-9709-d79a84fbad48

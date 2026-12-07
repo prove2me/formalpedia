@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_1a.Def_ImplicitParityWL_CompiledGraph
 -- name    : ImplicitParityWL_CompiledGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:15:00.935711+00:00
 -- url     : https://prove2.me/theorems/ed1acccf-3dc4-491f-a67f-a11ccabf193b
 -- title:

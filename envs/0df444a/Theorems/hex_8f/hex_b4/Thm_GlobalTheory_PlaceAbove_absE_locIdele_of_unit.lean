@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b4.Thm_GlobalTheory_PlaceAbove_absE_locIdele_of_unit
 -- name    : GlobalTheory.PlaceAbove.absE_locIdele_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:33:59.193604+00:00
 -- url     : https://prove2.me/theorems/8fb486b4-9c96-53ba-b8c1-95d54103300c

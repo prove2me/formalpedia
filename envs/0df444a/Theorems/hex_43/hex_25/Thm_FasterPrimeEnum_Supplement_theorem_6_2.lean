@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_25.Thm_FasterPrimeEnum_Supplement_theorem_6_2
 -- name    : FasterPrimeEnum.Supplement.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:54:01.382191+00:00
 -- url     : https://prove2.me/theorems/4325d2f7-476f-4d25-8baa-7e2e4e1170de
 -- title:

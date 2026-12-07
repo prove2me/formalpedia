@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_0f.Thm_GlobalTheory_DownLift_GenSplit_fin_of_half
 -- name    : GlobalTheory.DownLift.GenSplit.fin_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:25.962505+00:00
 -- url     : https://prove2.me/theorems/c70fc8fb-5caa-5b1e-b7a2-a0ad1bf3a404

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_e0.Thm_PositivityTheory_ThKW_LatA_heis_fin
 -- name    : PositivityTheory.ThKW.LatA.heis_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:47:25.271528+00:00
 -- url     : https://prove2.me/theorems/d1e0c13f-766f-5138-9158-0ed3a76073a0

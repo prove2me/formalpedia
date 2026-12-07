@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_da.Def_HMajConsensus_pathLaw
 -- name    : HMajConsensus_pathLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:13:54.184405+00:00
 -- url     : https://prove2.me/theorems/72daac3c-b938-4768-86bc-43a0ac875db9
 -- title:

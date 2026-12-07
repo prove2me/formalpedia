@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_29.Thm_GlobalTheory_SerVec_scale_symm
 -- name    : GlobalTheory.SerVec.scale_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:01.957886+00:00
 -- url     : https://prove2.me/theorems/7c292cdc-d03b-580b-912f-1875beea29ef

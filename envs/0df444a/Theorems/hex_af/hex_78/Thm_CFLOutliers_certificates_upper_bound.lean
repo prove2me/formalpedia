@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_78.Thm_CFLOutliers_certificates_upper_bound
 -- name    : CFLOutliers.certificates_upper_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:00.142492+00:00
 -- url     : https://prove2.me/theorems/af782aaa-53f8-4098-9c7d-bcde8d7ca2e7
 -- title:

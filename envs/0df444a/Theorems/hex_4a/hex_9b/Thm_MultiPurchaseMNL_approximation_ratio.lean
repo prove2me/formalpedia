@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_9b.Thm_MultiPurchaseMNL_approximation_ratio
 -- name    : MultiPurchaseMNL.approximation_ratio
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:51.493394+00:00
 -- url     : https://prove2.me/theorems/4a9bf29b-922e-4530-a3f7-8dbc85d00340
 -- title:

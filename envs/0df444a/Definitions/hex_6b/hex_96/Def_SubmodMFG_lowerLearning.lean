@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_96.Def_SubmodMFG_lowerLearning
 -- name    : SubmodMFG_lowerLearning
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:52.185033+00:00
 -- url     : https://prove2.me/theorems/6b96423a-cf50-4915-9eb3-4cecb6d534db
 -- title:

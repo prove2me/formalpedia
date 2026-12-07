@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_1e.Thm_GlobalTheory_CompanionTheory_OmNatT_pull_nat
 -- name    : GlobalTheory.CompanionTheory.OmNatT.pull_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:31:30.158248+00:00
 -- url     : https://prove2.me/theorems/a01e4fea-83a5-5ea0-b464-6799e3a1621b

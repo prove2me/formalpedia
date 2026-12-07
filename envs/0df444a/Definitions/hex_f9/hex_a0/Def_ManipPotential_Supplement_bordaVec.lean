@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_a0.Def_ManipPotential_Supplement_bordaVec
 -- name    : ManipPotential_Supplement_bordaVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:58:17.059518+00:00
 -- url     : https://prove2.me/theorems/f9a05445-b13d-4a53-aae0-f4ecde67ca71
 -- title:

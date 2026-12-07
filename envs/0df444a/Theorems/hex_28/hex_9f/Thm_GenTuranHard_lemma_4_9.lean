@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_9f.Thm_GenTuranHard_lemma_4_9
 -- name    : GenTuranHard.lemma_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:38:08.295481+00:00
 -- url     : https://prove2.me/theorems/289f718a-7359-459c-a5c0-9905d1155fb6
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_40.Thm_P2M_GlobalTheory_WeilTwistExists_isHeckeChar_inv__343ea08dd552
 -- name    : P2M_GlobalTheory_WeilTwistExists_isHeckeChar_inv__343ea08dd552
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:57.087936+00:00
 -- url     : https://prove2.me/theorems/d3403d64-a239-5064-95cf-39f279d02e9d

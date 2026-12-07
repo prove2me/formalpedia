@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_98.Thm_GaussDiffSVP_theorem_8_1
 -- name    : GaussDiffSVP.theorem_8_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:02:14.145409+00:00
 -- url     : https://prove2.me/theorems/27984ff7-b28c-4e42-84db-aa325cb6dc7d
 -- title:

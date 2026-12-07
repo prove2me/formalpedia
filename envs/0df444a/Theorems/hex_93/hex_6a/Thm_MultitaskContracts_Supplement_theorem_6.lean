@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_6a.Thm_MultitaskContracts_Supplement_theorem_6
 -- name    : MultitaskContracts.Supplement.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:09:08.40699+00:00
 -- url     : https://prove2.me/theorems/936a4765-3cb5-4ea8-9086-d952e470742b
 -- title:

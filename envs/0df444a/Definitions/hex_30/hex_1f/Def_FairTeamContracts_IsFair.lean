@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_1f.Def_FairTeamContracts_IsFair
 -- name    : FairTeamContracts_IsFair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:56.560283+00:00
 -- url     : https://prove2.me/theorems/301f1d40-d459-4825-b30c-a251109c14eb
 -- title:

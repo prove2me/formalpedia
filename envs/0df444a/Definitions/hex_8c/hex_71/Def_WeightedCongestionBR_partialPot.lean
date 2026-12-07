@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_71.Def_WeightedCongestionBR_partialPot
 -- name    : WeightedCongestionBR_partialPot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:18:12.170142+00:00
 -- url     : https://prove2.me/theorems/8c71fedf-1f0f-4b6c-bfe7-0962d050afaf
 -- title:

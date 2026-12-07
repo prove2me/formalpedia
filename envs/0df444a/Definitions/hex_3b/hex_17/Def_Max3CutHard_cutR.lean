@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_17.Def_Max3CutHard_cutR
 -- name    : Max3CutHard_cutR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:06.248774+00:00
 -- url     : https://prove2.me/theorems/3b1729d9-2d68-4e5a-8e6b-869c06e4c0cb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_f7.Def_SkipListConc_Supplement_IsStationarySource
 -- name    : SkipListConc_Supplement_IsStationarySource
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:57:23.173181+00:00
 -- url     : https://prove2.me/theorems/05f7fad5-0a29-4e00-b90b-a5420910353a
 -- title:

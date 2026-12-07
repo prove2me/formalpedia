@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_60.Thm_GlobalTheory_CompanionTheory_Ar_RT_Inj_pure_arch
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Inj.pure_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:42.681486+00:00
 -- url     : https://prove2.me/theorems/776048ad-b350-5ef1-8635-0384e3aa4966

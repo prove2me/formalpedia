@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_69.Def_BundleGerbeStable_Diffeologies
 -- name    : BundleGerbeStable_Diffeologies
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:29.830665+00:00
 -- url     : https://prove2.me/theorems/b8690ce2-c717-4ac1-9a50-a9a26b344a95
 -- title:

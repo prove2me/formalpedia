@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_8f.Thm_GlobalTheory_UnipHaar_continuous_cA
 -- name    : GlobalTheory.UnipHaar.continuous_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:55.507823+00:00
 -- url     : https://prove2.me/theorems/5f8fd5a0-1d35-53c2-810d-494271749060

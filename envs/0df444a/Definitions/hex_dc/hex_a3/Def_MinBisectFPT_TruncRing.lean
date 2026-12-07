@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_a3.Def_MinBisectFPT_TruncRing
 -- name    : MinBisectFPT_TruncRing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:42.637231+00:00
 -- url     : https://prove2.me/theorems/dca36bd1-8033-4959-abb3-8811d7c1bbfb
 -- title:

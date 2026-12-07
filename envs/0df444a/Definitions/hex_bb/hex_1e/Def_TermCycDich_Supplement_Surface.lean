@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_1e.Def_TermCycDich_Supplement_Surface
 -- name    : TermCycDich_Supplement_Surface
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:45:07.109259+00:00
 -- url     : https://prove2.me/theorems/bb1e7fd6-58f2-4ff3-a26a-14719177a13c
 -- title:

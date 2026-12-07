@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_66.Thm_PositivityTheory_ThKG_Loc_Cone_Fin_exists_smul_y_mem_and_form_eq_of_isAdapted
 -- name    : PositivityTheory.ThKG.Loc.Cone.Fin.exists_smul_y_mem_and_form_eq_of_isAdapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:35.326636+00:00
 -- url     : https://prove2.me/theorems/586652a0-9379-5edb-88bd-b5a880676910

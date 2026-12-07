@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_a1.Thm_GlobalTheory_BlockSupp_main
 -- name    : GlobalTheory.BlockSupp.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:08:24.859198+00:00
 -- url     : https://prove2.me/theorems/1ca14ec1-8ad7-5665-aa1a-9158e9db1d63

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_68.Def_MultiThinkCoT_cotLossClass
 -- name    : MultiThinkCoT_cotLossClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:42:00.844426+00:00
 -- url     : https://prove2.me/theorems/2e6881a7-5475-4ffd-ab8b-c5b7c9d47f88
 -- title:

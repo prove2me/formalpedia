@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_55.Thm_GlobalTheory_InertScalarUnit_exists_inv_at
 -- name    : GlobalTheory.InertScalarUnit.exists_inv_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:45.914982+00:00
 -- url     : https://prove2.me/theorems/0f5540e7-94a4-52a9-9925-a99b8aceeb65

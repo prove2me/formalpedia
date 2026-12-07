@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_cb.Thm_FWIterates_theorem_3_1
 -- name    : FWIterates.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:11.169475+00:00
 -- url     : https://prove2.me/theorems/a8cbb4bf-11c1-482c-b922-7f50a620ed1e
 -- title:

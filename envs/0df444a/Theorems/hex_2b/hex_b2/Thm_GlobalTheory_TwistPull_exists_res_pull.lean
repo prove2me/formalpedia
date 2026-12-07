@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_b2.Thm_GlobalTheory_TwistPull_exists_res_pull
 -- name    : GlobalTheory.TwistPull.exists_res_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:25.082602+00:00
 -- url     : https://prove2.me/theorems/2bb2aba4-02e5-58f8-831c-faa26641f6bb

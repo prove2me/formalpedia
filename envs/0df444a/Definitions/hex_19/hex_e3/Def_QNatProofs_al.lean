@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_e3.Def_QNatProofs_al
 -- name    : QNatProofs_al
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:32.541967+00:00
 -- url     : https://prove2.me/theorems/19e3e9b6-2388-400c-b637-ae7d27d344f7
 -- title:

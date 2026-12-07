@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_e0.Thm_QCopyMono_theorem_4
 -- name    : QCopyMono.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:25.310206+00:00
 -- url     : https://prove2.me/theorems/a6e09e68-becc-4a6f-85ee-ad9d9af7c5ed
 -- title:

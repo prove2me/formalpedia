@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_73.Def_SupplierLearning_Params_expectOutcome
 -- name    : SupplierLearning_Params_expectOutcome
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:23.82924+00:00
 -- url     : https://prove2.me/theorems/4973a575-af8a-42eb-a74f-95fdfeca4b7c
 -- title:

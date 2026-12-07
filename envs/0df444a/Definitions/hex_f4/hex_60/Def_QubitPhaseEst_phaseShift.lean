@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_60.Def_QubitPhaseEst_phaseShift
 -- name    : QubitPhaseEst_phaseShift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:32.605478+00:00
 -- url     : https://prove2.me/theorems/f4606aac-69bb-4e1d-8f8b-e338245d74aa
 -- title:

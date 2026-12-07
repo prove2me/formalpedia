@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ed.Thm_GlobalTheory_NPin_pairRead_of_join_alt
 -- name    : GlobalTheory.NPin.pairRead_of_join_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:01:03.281929+00:00
 -- url     : https://prove2.me/theorems/a1ed48ed-627e-5efa-a49a-c3bb94870d45

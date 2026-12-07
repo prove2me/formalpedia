@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_85.Def_GevreyGibbsSep_gridPt
 -- name    : GevreyGibbsSep_gridPt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:42.291893+00:00
 -- url     : https://prove2.me/theorems/31854ab5-8fa3-441f-83fc-67eb514e1029
 -- title:

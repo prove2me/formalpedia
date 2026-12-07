@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_8f.Def_GaussPart_Supplement_PUILearner
 -- name    : GaussPart_Supplement_PUILearner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:04:01.423983+00:00
 -- url     : https://prove2.me/theorems/748fe517-6166-4a2c-bcbd-20976281a4f9
 -- title:

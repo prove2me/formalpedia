@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_72.Thm_SparseHistComm_Supplement_theorem_5
 -- name    : SparseHistComm.Supplement.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:45:30.53622+00:00
 -- url     : https://prove2.me/theorems/df7217a8-3df5-4fae-b7f0-fb947360cf82
 -- title:

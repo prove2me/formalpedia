@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_bd.Thm_GlobalTheory_T_exists_other_split_place_with_distinct_real_place
 -- name    : GlobalTheory.T.exists_other_split_place_with_distinct_real_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:24.358631+00:00
 -- url     : https://prove2.me/theorems/6fbd2cd2-94a3-506d-9888-3e6b71462fc2

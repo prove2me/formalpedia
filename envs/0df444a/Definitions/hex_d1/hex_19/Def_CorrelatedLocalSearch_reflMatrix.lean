@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_19.Def_CorrelatedLocalSearch_reflMatrix
 -- name    : CorrelatedLocalSearch_reflMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:15.927178+00:00
 -- url     : https://prove2.me/theorems/d1194c74-540e-4a70-afc4-43512d7f8131
 -- title:

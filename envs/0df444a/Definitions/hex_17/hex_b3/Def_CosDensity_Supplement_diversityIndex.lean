@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_b3.Def_CosDensity_Supplement_diversityIndex
 -- name    : CosDensity_Supplement_diversityIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:16:54.690208+00:00
 -- url     : https://prove2.me/theorems/17b3e227-e24e-448b-847f-97862c3ed417
 -- title:

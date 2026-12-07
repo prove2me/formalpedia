@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_3e.Def_MultiServerAppt_IsDPHSModel
 -- name    : MultiServerAppt_IsDPHSModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:33.966141+00:00
 -- url     : https://prove2.me/theorems/843e9794-d0f9-43fb-b557-22b34dd9476d
 -- title:

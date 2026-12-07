@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_8d.Def_MultiServerAppt_clientCount
 -- name    : MultiServerAppt_clientCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:53.696932+00:00
 -- url     : https://prove2.me/theorems/748d9cf8-db44-4d2b-8fe4-d7ceb46fa8fd
 -- title:

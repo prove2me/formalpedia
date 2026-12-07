@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_99.Def_ParityCubes_cubeSum
 -- name    : ParityCubes_cubeSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:15:06.689374+00:00
 -- url     : https://prove2.me/theorems/85999edb-f601-4657-975b-0f3eead0c114
 -- title:

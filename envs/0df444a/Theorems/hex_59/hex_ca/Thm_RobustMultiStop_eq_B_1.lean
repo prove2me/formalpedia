@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_ca.Thm_RobustMultiStop_eq_B_1
 -- name    : RobustMultiStop.eq_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:20.667952+00:00
 -- url     : https://prove2.me/theorems/59cae18a-9e75-48ca-939c-e2a84faefb04
 -- title:

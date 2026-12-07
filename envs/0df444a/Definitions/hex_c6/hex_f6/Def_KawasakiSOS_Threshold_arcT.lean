@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_f6.Def_KawasakiSOS_Threshold_arcT
 -- name    : KawasakiSOS_Threshold_arcT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:00:37.961898+00:00
 -- url     : https://prove2.me/theorems/c6f650c2-d3ec-4760-a7f7-466094439d1f
 -- title:

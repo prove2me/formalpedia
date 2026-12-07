@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_38.Thm_GlobalTheory_KerCommon_kerTh_common_op
 -- name    : GlobalTheory.KerCommon.kerTh_common_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:51.494439+00:00
 -- url     : https://prove2.me/theorems/b638a7ce-b469-58e8-abb8-8a0603ba7f33

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_7a.Thm_ApproxDegComp_lemma_21
 -- name    : ApproxDegComp.lemma_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:58.537745+00:00
 -- url     : https://prove2.me/theorems/e17a5fb9-d98d-423a-8362-8ae3fcd3b8d6
 -- title:

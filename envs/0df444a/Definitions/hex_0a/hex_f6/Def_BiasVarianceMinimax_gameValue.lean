@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_f6.Def_BiasVarianceMinimax_gameValue
 -- name    : BiasVarianceMinimax_gameValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:41.812611+00:00
 -- url     : https://prove2.me/theorems/0af66639-64e3-45a0-84c8-4f92e6415783
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_86.Thm_TiltedCvx_Supplement_theorem_25
 -- name    : TiltedCvx.Supplement.theorem_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:35:59.109392+00:00
 -- url     : https://prove2.me/theorems/2486a202-fb4f-4803-9cb3-812aa2e2bbf6
 -- title:

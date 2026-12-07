@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_f6.Thm_MarketplaceScalability_quasiconcave_pi
 -- name    : MarketplaceScalability.quasiconcave_pi
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:51:49.583572+00:00
 -- url     : https://prove2.me/theorems/0af610ae-54e7-474e-9670-5baa987c75cd
 -- title:

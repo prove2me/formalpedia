@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_85.Thm_SepMeasures_theorem_1_3
 -- name    : SepMeasures.theorem_1_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:12:24.444408+00:00
 -- url     : https://prove2.me/theorems/94857d9d-10d1-4042-80d8-aa4b819d70b1
 -- title:

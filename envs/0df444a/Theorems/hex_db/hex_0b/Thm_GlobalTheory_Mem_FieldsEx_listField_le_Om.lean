@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_0b.Thm_GlobalTheory_Mem_FieldsEx_listField_le_Om
 -- name    : GlobalTheory.Mem.FieldsEx.listField_le_Om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:04:21.319708+00:00
 -- url     : https://prove2.me/theorems/db0b6da6-d923-5e27-8628-a298cdd65cf9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_2c.Thm_GlobalTheory_TopVecPol_beta_eq_integral_inner_tv
 -- name    : GlobalTheory.TopVecPol.beta_eq_integral_inner_tv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:13.695614+00:00
 -- url     : https://prove2.me/theorems/5a2c1ee3-71a4-51e6-9b66-6693a40eb20e

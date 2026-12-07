@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_a7.Thm_EThetaPoula_Risk_law_at_grid
 -- name    : EThetaPoula.Risk.law_at_grid
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:32.996571+00:00
 -- url     : https://prove2.me/theorems/6da7a161-4abd-4e38-b156-831f47a1ff4c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_67.Def_PureDPQR_IsDP
 -- name    : PureDPQR_IsDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:38.046946+00:00
 -- url     : https://prove2.me/theorems/a36708e6-fdae-4bfe-834f-1575bd2d9e5d
 -- title:

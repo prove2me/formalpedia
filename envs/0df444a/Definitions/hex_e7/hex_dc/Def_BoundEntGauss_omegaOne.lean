@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_dc.Def_BoundEntGauss_omegaOne
 -- name    : BoundEntGauss_omegaOne
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:48:02.86133+00:00
 -- url     : https://prove2.me/theorems/e7dc66f1-18d2-4d0c-b272-71a10a8785dc
 -- title:

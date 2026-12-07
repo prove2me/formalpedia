@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_3d.Thm_RoughSurfaceScattering_Gimp_source_uprc
 -- name    : RoughSurfaceScattering.Gimp_source_uprc
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T04:33:40.976489+00:00
 -- url     : https://prove2.me/theorems/6d3d0be2-30bb-5fa1-a06a-eae8c97bfef0

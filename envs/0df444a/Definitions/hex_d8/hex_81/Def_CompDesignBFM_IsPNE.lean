@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_81.Def_CompDesignBFM_IsPNE
 -- name    : CompDesignBFM_IsPNE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:20.716959+00:00
 -- url     : https://prove2.me/theorems/d88134a2-47f2-4319-bcf2-878aa5ee22af
 -- title:

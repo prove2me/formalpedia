@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_7d.Def_TiltedCvx_Supplement_tiltedAffine
 -- name    : TiltedCvx_Supplement_tiltedAffine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:24:15.932086+00:00
 -- url     : https://prove2.me/theorems/9f7d2d28-4a16-4440-89d0-d231e8f8c9a5
 -- title:

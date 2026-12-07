@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_da.Def_SmoothedNash_Supplement_JointDensityBound
 -- name    : SmoothedNash_Supplement_JointDensityBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:59:03.303859+00:00
 -- url     : https://prove2.me/theorems/a9da86b4-255f-4d6d-ace2-4f75f41ad14c
 -- title:

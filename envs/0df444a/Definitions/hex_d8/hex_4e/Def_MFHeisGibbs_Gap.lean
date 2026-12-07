@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_4e.Def_MFHeisGibbs_Gap
 -- name    : MFHeisGibbs_Gap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:55:17.416197+00:00
 -- url     : https://prove2.me/theorems/d84e3173-d424-44dc-9b76-4af00c08c5d9
 -- title:

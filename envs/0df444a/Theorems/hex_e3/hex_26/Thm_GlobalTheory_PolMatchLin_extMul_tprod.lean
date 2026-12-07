@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_26.Thm_GlobalTheory_PolMatchLin_extMul_tprod
 -- name    : GlobalTheory.PolMatchLin.extMul_tprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:52.417781+00:00
 -- url     : https://prove2.me/theorems/e3268925-0043-5bc5-8c97-20a8fccfa0c9

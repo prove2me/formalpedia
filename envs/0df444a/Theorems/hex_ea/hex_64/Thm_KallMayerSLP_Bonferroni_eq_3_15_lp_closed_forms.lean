@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_64.Thm_KallMayerSLP_Bonferroni_eq_3_15_lp_closed_forms
 -- name    : KallMayerSLP.Bonferroni.eq_3_15_lp_closed_forms
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:58.14736+00:00
 -- url     : https://prove2.me/theorems/ea643b35-4a35-4455-a40f-d85861a22b36
 -- title:

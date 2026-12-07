@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_0f.Thm_StateSynthNP_error_propagation
 -- name    : StateSynthNP.error_propagation
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:47:40.16919+00:00
 -- url     : https://prove2.me/theorems/fb0ffec9-bbb0-4890-a125-cd4c65d532ec
 -- title:

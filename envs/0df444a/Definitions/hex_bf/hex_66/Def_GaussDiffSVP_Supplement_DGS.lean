@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_66.Def_GaussDiffSVP_Supplement_DGS
 -- name    : GaussDiffSVP_Supplement_DGS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:46:03.06212+00:00
 -- url     : https://prove2.me/theorems/bf66c690-6838-4cab-be63-5ca6fc0035b5
 -- title:

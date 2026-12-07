@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_2e.Thm_GlobalTheory_LeviSplit_lines_ring
 -- name    : GlobalTheory.LeviSplit.lines_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:35:52.350268+00:00
 -- url     : https://prove2.me/theorems/d92e7a48-cf66-5a7d-84bf-5424829abab1

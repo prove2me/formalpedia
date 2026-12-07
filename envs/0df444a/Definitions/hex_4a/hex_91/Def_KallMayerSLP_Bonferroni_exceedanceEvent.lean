@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_91.Def_KallMayerSLP_Bonferroni_exceedanceEvent
 -- name    : KallMayerSLP_Bonferroni_exceedanceEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:04.640993+00:00
 -- url     : https://prove2.me/theorems/4a918422-816b-4031-a056-f9e4710f8c44
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_78.Def_GeomRescale_Lone
 -- name    : GeomRescale_Lone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:03.631627+00:00
 -- url     : https://prove2.me/theorems/aa78b7a3-c72b-4b32-a0c0-5255f8f24a66
 -- title:

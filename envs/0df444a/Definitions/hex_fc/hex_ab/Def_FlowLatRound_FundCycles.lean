@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_ab.Def_FlowLatRound_FundCycles
 -- name    : FlowLatRound_FundCycles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:28.142357+00:00
 -- url     : https://prove2.me/theorems/fcabef7c-32dd-419e-a451-76b5e656be2f
 -- title:

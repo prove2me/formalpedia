@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_dd.Def_FixedMachinePrec_RAM
 -- name    : FixedMachinePrec_RAM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:09.408984+00:00
 -- url     : https://prove2.me/theorems/75dd7b9f-8f8d-425f-aa2d-2f127445aa50
 -- title:

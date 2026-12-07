@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_ae.Def_AutoQMem_Lindblad_Decoder
 -- name    : AutoQMem_Lindblad_Decoder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:52:51.578066+00:00
 -- url     : https://prove2.me/theorems/3dae1206-e116-440f-b5dd-b2de4e77bfd8
 -- title:

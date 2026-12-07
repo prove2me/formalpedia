@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_6f.Thm_GlobalTheory_T_fockToSchrodingerMapExists_of_archHeisenbergDerivatives
 -- name    : GlobalTheory.T.fockToSchrodingerMapExists_of_archHeisenbergDerivatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:33:58.236768+00:00
 -- url     : https://prove2.me/theorems/1f6f3352-fe91-5a5e-aeb9-123b3065581a

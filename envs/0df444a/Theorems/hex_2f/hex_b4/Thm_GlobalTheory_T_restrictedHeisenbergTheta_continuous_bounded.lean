@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b4.Thm_GlobalTheory_T_restrictedHeisenbergTheta_continuous_bounded
 -- name    : GlobalTheory.T.restrictedHeisenbergTheta_continuous_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:25.238222+00:00
 -- url     : https://prove2.me/theorems/2fb46d18-4d8b-51fe-9f39-82043b4d59cd

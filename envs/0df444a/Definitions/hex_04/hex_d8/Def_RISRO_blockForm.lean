@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_d8.Def_RISRO_blockForm
 -- name    : RISRO_blockForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:30:53.787992+00:00
 -- url     : https://prove2.me/theorems/04d8ac75-f310-49a2-b04e-875459c46f28
 -- title:

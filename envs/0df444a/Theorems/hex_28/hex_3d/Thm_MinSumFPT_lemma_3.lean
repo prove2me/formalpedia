@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_3d.Thm_MinSumFPT_lemma_3
 -- name    : MinSumFPT.lemma_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:08.799516+00:00
 -- url     : https://prove2.me/theorems/283d6d5f-1cf0-4862-a589-50384a999709
 -- title:

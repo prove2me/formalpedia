@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_b9.Def_LowRankMEG_bregman
 -- name    : LowRankMEG_bregman
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:15.020259+00:00
 -- url     : https://prove2.me/theorems/79b94905-2a5f-40a1-aa1b-80b9acd1286c
 -- title:

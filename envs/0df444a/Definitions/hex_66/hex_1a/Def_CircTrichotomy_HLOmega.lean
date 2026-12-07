@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_1a.Def_CircTrichotomy_HLOmega
 -- name    : CircTrichotomy_HLOmega
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:47.076206+00:00
 -- url     : https://prove2.me/theorems/661ac8f7-6436-4aaf-ab18-3786278268d7
 -- title:

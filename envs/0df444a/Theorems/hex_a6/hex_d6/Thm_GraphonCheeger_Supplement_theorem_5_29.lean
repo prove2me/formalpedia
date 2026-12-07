@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_d6.Thm_GraphonCheeger_Supplement_theorem_5_29
 -- name    : GraphonCheeger.Supplement.theorem_5_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:38:00.322011+00:00
 -- url     : https://prove2.me/theorems/a6d6e75e-c1ea-43d9-977c-47824eba6443
 -- title:

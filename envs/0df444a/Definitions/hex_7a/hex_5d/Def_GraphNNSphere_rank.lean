@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_5d.Def_GraphNNSphere_rank
 -- name    : GraphNNSphere_rank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:11.609158+00:00
 -- url     : https://prove2.me/theorems/7a5d7920-9259-4070-a80f-cf3f16d08a96
 -- title:

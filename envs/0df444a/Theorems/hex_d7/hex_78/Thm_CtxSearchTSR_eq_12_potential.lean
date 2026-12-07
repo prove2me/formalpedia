@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_78.Thm_CtxSearchTSR_eq_12_potential
 -- name    : CtxSearchTSR.eq_12_potential
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:21.884244+00:00
 -- url     : https://prove2.me/theorems/d77894ab-ca54-4d2c-9884-5be395bf9a43
 -- title:

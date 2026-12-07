@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_dc.Def_InfHorizonVP_dhSubdiff
 -- name    : InfHorizonVP_dhSubdiff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:24.793106+00:00
 -- url     : https://prove2.me/theorems/9ddc60fe-136f-462c-aa1e-278ded66bb69
 -- title:

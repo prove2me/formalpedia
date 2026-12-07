@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_24.Def_StrategicObfuscation_IsEquilibriumFamily
 -- name    : StrategicObfuscation_IsEquilibriumFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:04.733818+00:00
 -- url     : https://prove2.me/theorems/4124b1bc-9cac-4774-bee5-e04a91f1ece9
 -- title:

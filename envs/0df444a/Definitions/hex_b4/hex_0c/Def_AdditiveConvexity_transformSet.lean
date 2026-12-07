@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_0c.Def_AdditiveConvexity_transformSet
 -- name    : AdditiveConvexity_transformSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:09.636999+00:00
 -- url     : https://prove2.me/theorems/b40cc8ed-af16-4cb1-a079-bda9d01383c1
 -- title:

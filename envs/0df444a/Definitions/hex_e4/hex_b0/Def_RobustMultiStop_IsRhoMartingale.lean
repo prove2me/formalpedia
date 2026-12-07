@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_b0.Def_RobustMultiStop_IsRhoMartingale
 -- name    : RobustMultiStop_IsRhoMartingale
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:09.875622+00:00
 -- url     : https://prove2.me/theorems/e4b077de-d20d-4be7-b39f-e971890dd1dd
 -- title:

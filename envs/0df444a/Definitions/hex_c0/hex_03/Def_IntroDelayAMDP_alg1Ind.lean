@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_03.Def_IntroDelayAMDP_alg1Ind
 -- name    : IntroDelayAMDP_alg1Ind
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:51:58.799199+00:00
 -- url     : https://prove2.me/theorems/c0030493-a311-409c-acd0-2236a5ae0a0b
 -- title:

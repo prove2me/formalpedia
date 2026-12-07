@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_26.Thm_GlobalTheory_SeriesTie_latFG_of_good
 -- name    : GlobalTheory.SeriesTie.latFG_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:14:24.65189+00:00
 -- url     : https://prove2.me/theorems/da263d0a-3143-5058-b7bf-24d43f2e1b47

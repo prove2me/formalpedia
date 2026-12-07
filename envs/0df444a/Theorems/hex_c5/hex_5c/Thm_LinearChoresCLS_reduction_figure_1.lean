@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_5c.Thm_LinearChoresCLS_reduction_figure_1
 -- name    : LinearChoresCLS.reduction_figure_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:48:00.125724+00:00
 -- url     : https://prove2.me/theorems/c55c1d7e-d790-4d06-8e76-820492d2d8cb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_46.Thm_StengelZeroSum_Supplement_tucker_theorem_39
 -- name    : StengelZeroSum.Supplement.tucker_theorem_39
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:29:34.040344+00:00
 -- url     : https://prove2.me/theorems/c44620bb-e86a-400f-b308-e911cb4f50b4
 -- title:

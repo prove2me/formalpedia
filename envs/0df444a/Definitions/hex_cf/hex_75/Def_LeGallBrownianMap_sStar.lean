@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_75.Def_LeGallBrownianMap_sStar
 -- name    : LeGallBrownianMap_sStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:52.372853+00:00
 -- url     : https://prove2.me/theorems/cf751652-7868-4a25-a9de-e1822ce5d6d9
 -- title:

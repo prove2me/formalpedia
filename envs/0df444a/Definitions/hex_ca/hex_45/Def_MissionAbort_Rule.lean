@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_45.Def_MissionAbort_Rule
 -- name    : MissionAbort_Rule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:04.890778+00:00
 -- url     : https://prove2.me/theorems/ca45f1c0-ff87-4f72-9303-7c86293c618d
 -- title:

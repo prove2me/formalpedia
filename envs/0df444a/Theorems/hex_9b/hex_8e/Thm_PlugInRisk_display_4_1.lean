@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_8e.Thm_PlugInRisk_display_4_1
 -- name    : PlugInRisk.display_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:16.894223+00:00
 -- url     : https://prove2.me/theorems/9b8ea31f-9731-4c3e-b13e-a179c4e36a1f
 -- title:

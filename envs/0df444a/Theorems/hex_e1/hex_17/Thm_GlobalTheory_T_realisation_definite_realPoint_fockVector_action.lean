@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_17.Thm_GlobalTheory_T_realisation_definite_realPoint_fockVector_action
 -- name    : GlobalTheory.T.realisation_definite_realPoint_fockVector_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:11:03.916499+00:00
 -- url     : https://prove2.me/theorems/e117bc77-126d-5d45-b067-1bffb79fe908

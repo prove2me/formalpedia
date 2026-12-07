@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_ea.Def_KashUpgrade_lumpingOf
 -- name    : KashUpgrade_lumpingOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:31.186131+00:00
 -- url     : https://prove2.me/theorems/0bea7afa-a1b0-4f1f-9c63-8484b9f2ebfa
 -- title:

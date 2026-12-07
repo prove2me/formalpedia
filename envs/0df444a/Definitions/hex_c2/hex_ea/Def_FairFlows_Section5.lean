@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_ea.Def_FairFlows_Section5
 -- name    : FairFlows_Section5
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:26.240814+00:00
 -- url     : https://prove2.me/theorems/c2eab6cc-2c71-4bd4-b2ea-67d80beace57
 -- title:

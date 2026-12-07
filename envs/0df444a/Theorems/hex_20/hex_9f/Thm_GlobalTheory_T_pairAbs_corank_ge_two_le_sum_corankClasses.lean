@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_9f.Thm_GlobalTheory_T_pairAbs_corank_ge_two_le_sum_corankClasses
 -- name    : GlobalTheory.T.pairAbs_corank_ge_two_le_sum_corankClasses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:50.089506+00:00
 -- url     : https://prove2.me/theorems/209fa9f9-a833-544d-bfde-83e7dcf71cbd

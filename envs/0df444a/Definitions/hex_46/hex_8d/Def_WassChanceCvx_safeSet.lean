@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_8d.Def_WassChanceCvx_safeSet
 -- name    : WassChanceCvx_safeSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:24:58.279304+00:00
 -- url     : https://prove2.me/theorems/468d6889-bf95-4d87-8c55-3530a4814d81
 -- title:

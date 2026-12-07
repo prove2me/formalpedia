@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_31.Def_RepGQML_IsEquivariant
 -- name    : RepGQML_IsEquivariant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:25.595624+00:00
 -- url     : https://prove2.me/theorems/10317087-bafa-449e-8437-79d7c22b2c86
 -- title:

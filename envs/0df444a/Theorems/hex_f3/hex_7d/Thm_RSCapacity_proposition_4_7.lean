@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_7d.Thm_RSCapacity_proposition_4_7
 -- name    : RSCapacity.proposition_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:29:49.195387+00:00
 -- url     : https://prove2.me/theorems/f37dba0a-3b34-48c8-8fd3-7c157346f4e9
 -- title:

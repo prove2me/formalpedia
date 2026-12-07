@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_2f.Def_BauerleRiederMDP_LQ_Supplement_CIRandom_markovWealth
 -- name    : BauerleRiederMDP_LQ_Supplement_CIRandom_markovWealth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:05:22.903807+00:00
 -- url     : https://prove2.me/theorems/be2f4743-7752-540d-a934-244cc32867f9
 -- title:

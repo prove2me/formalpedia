@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_47.Thm_SpectrumLB_lemma_6_3
 -- name    : SpectrumLB.lemma_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:19.997719+00:00
 -- url     : https://prove2.me/theorems/e047ab2e-835b-4592-9dd9-75591428d753
 -- title:

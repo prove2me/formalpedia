@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_db.Def_SingleFactorPricing_LogBound_tightDemand
 -- name    : SingleFactorPricing_LogBound_tightDemand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:59.03056+00:00
 -- url     : https://prove2.me/theorems/e1db4c77-6db8-4b94-aa66-ee8f5c9d5f32
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_00.Def_DynTargetMV_Market_IsWealthFrom
 -- name    : DynTargetMV_Market_IsWealthFrom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:48.184954+00:00
 -- url     : https://prove2.me/theorems/8300f4d5-99a9-4c71-ba77-3dc5ecc8735d
 -- title:

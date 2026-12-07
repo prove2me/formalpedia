@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_18.Def_ConstrainedTrading_MNatConcave
 -- name    : ConstrainedTrading_MNatConcave
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:58.359786+00:00
 -- url     : https://prove2.me/theorems/28188902-bbac-4216-aea1-00d0a93a74f9
 -- title:

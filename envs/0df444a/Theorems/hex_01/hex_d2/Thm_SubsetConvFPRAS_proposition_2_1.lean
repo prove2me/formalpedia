@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_d2.Thm_SubsetConvFPRAS_proposition_2_1
 -- name    : SubsetConvFPRAS.proposition_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:34.453018+00:00
 -- url     : https://prove2.me/theorems/01d237dc-2910-44f0-adbe-65400ed43caa
 -- title:

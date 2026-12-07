@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_4a.Def_KallMayerSLP_RiskMeasures_IsSubadditive
 -- name    : KallMayerSLP_RiskMeasures_IsSubadditive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:40:02.97789+00:00
 -- url     : https://prove2.me/theorems/d94af150-94c2-413f-a00f-bd302719f6c2
 -- title:

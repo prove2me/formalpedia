@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_28.Thm_BorderDiffEq_theorem_2_1
 -- name    : BorderDiffEq.theorem_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:30:37.020044+00:00
 -- url     : https://prove2.me/theorems/df2824bf-bed4-4f1c-9b4e-04df2218677c
 -- title:

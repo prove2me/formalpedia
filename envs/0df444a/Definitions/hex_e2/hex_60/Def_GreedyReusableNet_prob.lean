@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_60.Def_GreedyReusableNet_prob
 -- name    : GreedyReusableNet_prob
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:33:58.046719+00:00
 -- url     : https://prove2.me/theorems/e260368d-79ac-48fa-84a4-7d3627c9d74e
 -- title:

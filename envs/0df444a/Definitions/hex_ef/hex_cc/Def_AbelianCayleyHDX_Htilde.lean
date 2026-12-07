@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_cc.Def_AbelianCayleyHDX_Htilde
 -- name    : AbelianCayleyHDX_Htilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:31:41.77621+00:00
 -- url     : https://prove2.me/theorems/efcc5399-e564-49cc-8289-fd7f0c1af5f2
 -- title:

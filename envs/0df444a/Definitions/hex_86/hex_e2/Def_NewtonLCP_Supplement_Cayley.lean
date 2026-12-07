@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_e2.Def_NewtonLCP_Supplement_Cayley
 -- name    : NewtonLCP_Supplement_Cayley
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:15:35.056274+00:00
 -- url     : https://prove2.me/theorems/86e28a33-38bf-48ae-8b22-55dcc86290f9
 -- title:

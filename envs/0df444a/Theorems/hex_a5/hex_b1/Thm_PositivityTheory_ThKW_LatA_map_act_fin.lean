@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_b1.Thm_PositivityTheory_ThKW_LatA_map_act_fin
 -- name    : PositivityTheory.ThKW.LatA.map_act_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:46:52.949517+00:00
 -- url     : https://prove2.me/theorems/a5b1ab0f-64c6-5913-87f9-0549f1ea6810

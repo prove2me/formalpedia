@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_0e.Def_ScalarMultiRisk_TimeConsistent
 -- name    : ScalarMultiRisk_TimeConsistent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:24.509401+00:00
 -- url     : https://prove2.me/theorems/4f0ead64-8d1e-40fa-ab9f-4a293e0f801c
 -- title:

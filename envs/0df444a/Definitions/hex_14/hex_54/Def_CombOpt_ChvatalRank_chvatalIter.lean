@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_54.Def_CombOpt_ChvatalRank_chvatalIter
 -- name    : CombOpt_ChvatalRank_chvatalIter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:19.35099+00:00
 -- url     : https://prove2.me/theorems/1454eb4d-ed57-4fbc-bc1b-e811a8d82c1c
 -- title:

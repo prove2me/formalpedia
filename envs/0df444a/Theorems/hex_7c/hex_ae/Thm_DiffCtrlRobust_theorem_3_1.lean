@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_ae.Thm_DiffCtrlRobust_theorem_3_1
 -- name    : DiffCtrlRobust.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:37.991717+00:00
 -- url     : https://prove2.me/theorems/7cae2dad-42d2-4acc-9b55-003a6c49c532
 -- title:

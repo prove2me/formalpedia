@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_01.Thm_GlobalTheory_SchrGrowth_pairCLM_apply
 -- name    : GlobalTheory.SchrGrowth.pairCLM_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:21.920228+00:00
 -- url     : https://prove2.me/theorems/9f010f65-4d3e-5c26-8bc0-09aeafe8ccdd

@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.BcB.F.U.unitary_adjoint_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T20:34:10.074484+00:00
+-- url     : https://prove2.me/submissions/7d473b73-2357-467d-91fe-2e828a2f690f
+
+import Definitions.hex_96.hex_60.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_SphericalHeckeUnitary_PuSphHecke
+import Definitions.hex_ba.hex_c1.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_QuadraticCharacterNorms_SphStarUPlug
+import Definitions.hex_14.hex_2b.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DiagonalAlgebraHoldsStatement
+import Definitions.hex_6e.hex_4e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalAlgebraHoldsStatement
+import Definitions.hex_38.hex_7d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SphericalOneOfLocalAlgebraStatement
+import Definitions.hex_d7.hex_6a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CompactUnitHoldsStatement
+import Definitions.hex_c1.hex_60.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_UnitaryAdjointHolds
+import Theorems.hex_bf.hex_45.Thm_GlobalTheory_T_compact_unit_holds
+import Theorems.hex_09.hex_e7.Thm_GlobalTheory_T_diagonal_algebra_holds
+import Theorems.hex_3d.hex_84.Thm_GlobalTheory_T_local_algebra_holds
+import Theorems.hex_bf.hex_6b.Thm_GlobalTheory_T_spherical_one_of_local_algebra
+import Theorems.hex_09.hex_28.Thm_PositivityTheory_Rg_BcB_F_Fok_sphStarU
+import Theorems.hex_d3.hex_1f.Thm_PositivityTheory_Rg_BcB_F_U_UU_uAdjOfU
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.F PositivityTheory.Rg.BcB.F.U
+namespace PositivityTheory.Rg.BcB.F.U
+theorem _root_.solution : UAdj :=
+  UU.uAdjOfU GlobalTheory.T.diagonal_algebra_holds GlobalTheory.T.local_algebra_holds (GlobalTheory.T.spherical_one_of_local_algebra GlobalTheory.T.local_algebra_holds) GlobalTheory.T.compact_unit_holds PositivityTheory.Rg.BcB.F.Fok.sphStarU
+end PositivityTheory.Rg.BcB.F.U

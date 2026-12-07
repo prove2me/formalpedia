@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_8a.Def_TreeMultiflow_RatInstance_weight
 -- name    : TreeMultiflow_RatInstance_weight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:57.989205+00:00
 -- url     : https://prove2.me/theorems/0a8a56ab-3dee-4161-be68-cd4444efdc64
 -- title:

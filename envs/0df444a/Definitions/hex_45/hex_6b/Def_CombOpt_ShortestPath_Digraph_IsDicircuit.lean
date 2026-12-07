@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_6b.Def_CombOpt_ShortestPath_Digraph_IsDicircuit
 -- name    : CombOpt_ShortestPath_Digraph_IsDicircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:52.314791+00:00
 -- url     : https://prove2.me/theorems/456b7595-c967-4389-9d36-8976b94fa668
 -- title:

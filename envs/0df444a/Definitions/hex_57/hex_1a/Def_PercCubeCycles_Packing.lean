@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_1a.Def_PercCubeCycles_Packing
 -- name    : PercCubeCycles_Packing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:43.468014+00:00
 -- url     : https://prove2.me/theorems/571a04d5-3904-42d6-a621-63d1a0f9da77
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_09.Def_TorchFire_OSS_longForgeProb
 -- name    : TorchFire_OSS_longForgeProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:39:17.385335+00:00
 -- url     : https://prove2.me/theorems/74092bdd-9f37-4be0-a1c6-1c20864e40dc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_58.Thm_WildeQIT_PinskerRefined_theorem_10_8_3
 -- name    : WildeQIT.PinskerRefined.theorem_10_8_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:20:35.945173+00:00
 -- url     : https://prove2.me/theorems/fd58e875-1b73-4323-989e-c6889390ebf0
 -- title:

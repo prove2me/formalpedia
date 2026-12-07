@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_60.Thm_Formalism_L2_SG_Pf_ProdEP2Cut_unimod_of_over
 -- name    : Formalism.L2.SG.Pf.ProdEP2Cut.unimod_of_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:05.702248+00:00
 -- url     : https://prove2.me/theorems/68600882-2509-5910-a5d7-59671a93027a

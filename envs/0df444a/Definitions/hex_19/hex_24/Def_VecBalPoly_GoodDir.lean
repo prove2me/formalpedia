@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_24.Def_VecBalPoly_GoodDir
 -- name    : VecBalPoly_GoodDir
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T23:16:20.771874+00:00
 -- url     : https://prove2.me/theorems/1924439a-5dbf-43c5-ad10-df03deb37419
 -- title:

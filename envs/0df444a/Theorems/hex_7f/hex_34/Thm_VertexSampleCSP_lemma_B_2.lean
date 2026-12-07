@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_34.Thm_VertexSampleCSP_lemma_B_2
 -- name    : VertexSampleCSP.lemma_B_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:57:31.193391+00:00
 -- url     : https://prove2.me/theorems/7f34ef6f-aea7-4041-b149-f488e5d7d5bb
 -- title:

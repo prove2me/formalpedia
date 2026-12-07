@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_32.Thm_PositivityTheory_ThKOwn_KPol_evI_half_trace
 -- name    : PositivityTheory.ThKOwn.KPol.evI_half_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:10.391109+00:00
 -- url     : https://prove2.me/theorems/6e32bf02-a12a-5066-a124-62da145cd0ac

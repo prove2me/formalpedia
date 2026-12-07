@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_33.Def_KallMayerSLP_ICC_distFn
 -- name    : KallMayerSLP_ICC_distFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:56.029005+00:00
 -- url     : https://prove2.me/theorems/01338f8a-4449-4fb2-861e-758d88f4dec5
 -- title:

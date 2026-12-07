@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_81.Def_DattaDiscord_outcomeProb
 -- name    : DattaDiscord_outcomeProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:03.788484+00:00
 -- url     : https://prove2.me/theorems/3b811d01-3812-4542-aa75-61071f48bd72
 -- title:

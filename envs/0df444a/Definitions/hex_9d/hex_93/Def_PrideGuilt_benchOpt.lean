@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_93.Def_PrideGuilt_benchOpt
 -- name    : PrideGuilt_benchOpt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:54.142903+00:00
 -- url     : https://prove2.me/theorems/9d937461-7e71-4983-abdd-5d0cd703ac9d
 -- title:

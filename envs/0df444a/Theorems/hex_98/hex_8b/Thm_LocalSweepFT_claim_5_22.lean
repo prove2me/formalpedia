@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_8b.Thm_LocalSweepFT_claim_5_22
 -- name    : LocalSweepFT.claim_5_22
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:40:08.849207+00:00
 -- url     : https://prove2.me/theorems/988be06b-ea62-488c-8856-b582801779ee
 -- title:

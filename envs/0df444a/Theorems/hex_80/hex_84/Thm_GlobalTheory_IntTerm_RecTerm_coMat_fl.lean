@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_84.Thm_GlobalTheory_IntTerm_RecTerm_coMat_fl
 -- name    : GlobalTheory.IntTerm.RecTerm.coMat_fl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:51:25.619343+00:00
 -- url     : https://prove2.me/theorems/8084d593-6c66-5318-a878-975af6f79985

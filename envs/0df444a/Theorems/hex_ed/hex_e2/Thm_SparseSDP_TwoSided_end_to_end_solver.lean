@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_e2.Thm_SparseSDP_TwoSided_end_to_end_solver
 -- name    : SparseSDP.TwoSided.end_to_end_solver
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:00:59.000419+00:00
 -- url     : https://prove2.me/theorems/ede2092b-1ade-480b-a357-87b89b360c28
 -- title:

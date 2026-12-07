@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_ce.Def_DRSub4633_largePos
 -- name    : DRSub4633_largePos
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:18.924103+00:00
 -- url     : https://prove2.me/theorems/f4ce0ddb-d43f-431a-9a2a-dc5aac889815
 -- title:

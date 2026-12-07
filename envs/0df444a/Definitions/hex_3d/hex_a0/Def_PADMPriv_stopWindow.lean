@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_a0.Def_PADMPriv_stopWindow
 -- name    : PADMPriv_stopWindow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:35.105198+00:00
 -- url     : https://prove2.me/theorems/3da047a6-d7f5-4673-bdad-e0eddc833473
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_2e.Def_CombOpt_MatroidIntersectionPolytope_dualFeasible88
 -- name    : CombOpt_MatroidIntersectionPolytope_dualFeasible88
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:40:33.783199+00:00
 -- url     : https://prove2.me/theorems/a82e18a1-2001-4f63-84a3-dfb1fc6e759c
 -- title:

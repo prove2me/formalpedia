@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_64.Def_DelayedGamesMAO_newObs
 -- name    : DelayedGamesMAO_newObs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:23:41.843578+00:00
 -- url     : https://prove2.me/theorems/7564545a-db35-4046-9ce8-7cb4bf21c53d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_6f.Thm_RvsCert_lemma_4
 -- name    : RvsCert.lemma_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:48:45.144858+00:00
 -- url     : https://prove2.me/theorems/dd6f3207-5e6d-4731-a9b8-a23f955df8bf
 -- title:

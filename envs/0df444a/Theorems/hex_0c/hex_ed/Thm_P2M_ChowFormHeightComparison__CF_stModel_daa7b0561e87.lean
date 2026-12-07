@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ed.Thm_P2M_ChowFormHeightComparison__CF_stModel_daa7b0561e87
 -- name    : P2M_ChowFormHeightComparison__CF_stModel_daa7b0561e87
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:12:48.277483+00:00
 -- url     : https://prove2.me/theorems/0ced211c-e9d9-5c0b-a24f-dfc8c5aecd17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_1b.Thm_GlobalTheory_T_exists_norm_of_equal_gram_traceForms
 -- name    : GlobalTheory.T.exists_norm_of_equal_gram_traceForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:43.074037+00:00
 -- url     : https://prove2.me/theorems/631ba071-4650-5c40-b998-d8ff8d8bea06

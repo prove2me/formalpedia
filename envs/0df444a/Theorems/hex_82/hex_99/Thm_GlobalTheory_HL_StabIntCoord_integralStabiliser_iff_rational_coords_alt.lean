@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_99.Thm_GlobalTheory_HL_StabIntCoord_integralStabiliser_iff_rational_coords_alt
 -- name    : GlobalTheory.HL.StabIntCoord.integralStabiliser_iff_rational_coords_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:02:41.462459+00:00
 -- url     : https://prove2.me/theorems/82996baa-ed5d-563d-9c84-46962a23405d

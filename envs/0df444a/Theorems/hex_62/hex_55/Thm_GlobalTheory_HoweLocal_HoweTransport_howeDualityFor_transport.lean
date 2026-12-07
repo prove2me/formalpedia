@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_55.Thm_GlobalTheory_HoweLocal_HoweTransport_howeDualityFor_transport
 -- name    : GlobalTheory.HoweLocal.HoweTransport.howeDualityFor_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:45.534336+00:00
 -- url     : https://prove2.me/theorems/62552f4a-d2e1-5ceb-ae76-8128380d5154

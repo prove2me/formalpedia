@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_ac.Def_DilatableEntropy_dge
 -- name    : DilatableEntropy_dge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:47.686993+00:00
 -- url     : https://prove2.me/theorems/5aacaeed-4da6-4804-9433-28b7a00827a7
 -- title:

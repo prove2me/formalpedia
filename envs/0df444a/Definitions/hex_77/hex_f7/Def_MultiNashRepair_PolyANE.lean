@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_f7.Def_MultiNashRepair_PolyANE
 -- name    : MultiNashRepair_PolyANE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:27:35.165452+00:00
 -- url     : https://prove2.me/theorems/77f7a6b2-c9ab-4999-8351-f24a208e58e3
 -- title:

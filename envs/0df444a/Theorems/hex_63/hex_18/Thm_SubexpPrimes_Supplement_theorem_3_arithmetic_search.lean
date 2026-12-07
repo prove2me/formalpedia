@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_18.Thm_SubexpPrimes_Supplement_theorem_3_arithmetic_search
 -- name    : SubexpPrimes.Supplement.theorem_3_arithmetic_search
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:46:30.337096+00:00
 -- url     : https://prove2.me/theorems/631898dc-e364-4eef-a9f6-e0967f1c9c21
 -- title:

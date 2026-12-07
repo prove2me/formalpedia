@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_42.Thm_PositivityTheory_Rg_BcB_G3_Count2P_mk_eq_iff
 -- name    : PositivityTheory.Rg.BcB.G3.Count2P.mk_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:37.321349+00:00
 -- url     : https://prove2.me/theorems/a142e6f1-79c5-57d0-8bcd-b1f24d0f9c2f

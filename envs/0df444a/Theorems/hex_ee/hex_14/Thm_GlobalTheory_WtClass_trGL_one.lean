@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_14.Thm_GlobalTheory_WtClass_trGL_one
 -- name    : GlobalTheory.WtClass.trGL_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:26.567101+00:00
 -- url     : https://prove2.me/theorems/ee1464d9-767d-5579-ba9a-3982052e606a

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_f8.Thm_SecSampling_Supplement_lemma_22
 -- name    : SecSampling.Supplement.lemma_22
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:02:08.355119+00:00
 -- url     : https://prove2.me/theorems/ebf8456a-447f-558e-9ed2-fd813ee13074
 -- title:

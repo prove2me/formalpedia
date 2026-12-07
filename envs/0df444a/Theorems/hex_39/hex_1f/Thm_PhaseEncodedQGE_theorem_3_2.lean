@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_1f.Thm_PhaseEncodedQGE_theorem_3_2
 -- name    : PhaseEncodedQGE.theorem_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:52:40.697378+00:00
 -- url     : https://prove2.me/theorems/391f9362-86b3-4cc5-84ea-ca91badffe60
 -- title:

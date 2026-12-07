@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_16.Def_QiOPoQ_NUPPT
 -- name    : QiOPoQ_NUPPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:26.548207+00:00
 -- url     : https://prove2.me/theorems/1616074b-6d91-4d9a-82e5-fc69fb881e09
 -- title:

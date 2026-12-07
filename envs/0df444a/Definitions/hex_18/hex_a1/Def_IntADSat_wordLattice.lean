@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_a1.Def_IntADSat_wordLattice
 -- name    : IntADSat_wordLattice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:29.648684+00:00
 -- url     : https://prove2.me/theorems/18a107ed-475c-45e5-9069-95cb2cdbeb06
 -- title:

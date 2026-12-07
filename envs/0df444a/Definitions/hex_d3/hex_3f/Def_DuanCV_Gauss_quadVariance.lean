@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_3f.Def_DuanCV_Gauss_quadVariance
 -- name    : DuanCV_Gauss_quadVariance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:34.797719+00:00
 -- url     : https://prove2.me/theorems/d33f61c8-4112-4368-8b2f-1ec3c0e2cf82
 -- title:

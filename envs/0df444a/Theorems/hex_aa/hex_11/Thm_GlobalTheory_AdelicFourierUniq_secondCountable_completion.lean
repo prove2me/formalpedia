@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_11.Thm_GlobalTheory_AdelicFourierUniq_secondCountable_completion
 -- name    : GlobalTheory.AdelicFourierUniq.secondCountable_completion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:50.804065+00:00
 -- url     : https://prove2.me/theorems/aa111450-75f4-54ff-9bac-a799eabfcf91

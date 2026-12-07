@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_42.Def_MVBlossoms_oddLevelFrom
 -- name    : MVBlossoms_oddLevelFrom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:05.624253+00:00
 -- url     : https://prove2.me/theorems/ee423837-2167-4caf-ac1b-e8fe100e35e5
 -- title:

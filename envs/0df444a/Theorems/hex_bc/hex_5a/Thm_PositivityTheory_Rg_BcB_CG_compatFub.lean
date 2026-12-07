@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_5a.Thm_PositivityTheory_Rg_BcB_CG_compatFub
 -- name    : PositivityTheory.Rg.BcB.CG.compatFub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:53:03.13738+00:00
 -- url     : https://prove2.me/theorems/bc5ae9b3-119f-5bf4-bfe0-e802a0910dcd

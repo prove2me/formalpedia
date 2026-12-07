@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_01.Thm_OnlineBinCover_observation_3_2
 -- name    : OnlineBinCover.observation_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:53:35.646228+00:00
 -- url     : https://prove2.me/theorems/2b01e4f7-dd50-4b73-974c-f66a4fa5a550
 -- title:

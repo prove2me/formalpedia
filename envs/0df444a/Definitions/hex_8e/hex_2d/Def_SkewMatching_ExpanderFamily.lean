@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_2d.Def_SkewMatching_ExpanderFamily
 -- name    : SkewMatching_ExpanderFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:51.388179+00:00
 -- url     : https://prove2.me/theorems/8e2da4dc-b994-4a57-abe8-157f4034770f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_6d.Def_MatrixLewis_lineDeriv
 -- name    : MatrixLewis_lineDeriv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:46.089656+00:00
 -- url     : https://prove2.me/theorems/206d55ec-0c61-45cd-91aa-5e7d2f919df4
 -- title:

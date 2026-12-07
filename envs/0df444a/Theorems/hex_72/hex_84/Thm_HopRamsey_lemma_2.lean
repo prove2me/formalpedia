@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_84.Thm_HopRamsey_lemma_2
 -- name    : HopRamsey.lemma_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:49:30.184466+00:00
 -- url     : https://prove2.me/theorems/7284beb3-54fb-40dc-bbbc-63514a901b54
 -- title:

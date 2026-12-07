@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_f0.Thm_CharPSComp_crt_commutes
 -- name    : CharPSComp.crt_commutes
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:09:05.453059+00:00
 -- url     : https://prove2.me/theorems/60f07858-764b-4cb9-a706-1f22d0aad219
 -- title:

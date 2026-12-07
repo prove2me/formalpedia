@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_83.Thm_GlobalTheory_HTensSplitPair_piW_inclR_eq
 -- name    : GlobalTheory.HTensSplitPair.piW_inclR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:50:09.726332+00:00
 -- url     : https://prove2.me/theorems/7b833fb5-4ea0-56e9-9f77-4b7fc4f9eb4f

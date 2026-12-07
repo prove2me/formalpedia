@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_47.Def_RBMSensitivity_Cadlag
 -- name    : RBMSensitivity_Cadlag
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:38.298384+00:00
 -- url     : https://prove2.me/theorems/f74732f9-cb5a-45cc-8903-fba6b137943d
 -- title:

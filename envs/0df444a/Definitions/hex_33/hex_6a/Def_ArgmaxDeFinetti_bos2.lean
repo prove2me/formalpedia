@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_6a.Def_ArgmaxDeFinetti_bos2
 -- name    : ArgmaxDeFinetti_bos2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:21.229245+00:00
 -- url     : https://prove2.me/theorems/336ab396-5ca6-4de6-a995-d924c2c6a622
 -- title:

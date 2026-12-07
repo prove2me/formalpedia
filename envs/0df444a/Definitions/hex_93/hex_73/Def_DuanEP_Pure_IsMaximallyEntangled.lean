@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_73.Def_DuanEP_Pure_IsMaximallyEntangled
 -- name    : DuanEP_Pure_IsMaximallyEntangled
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:41.885421+00:00
 -- url     : https://prove2.me/theorems/9373bc97-198c-49b5-b2c9-a823428ea6ae
 -- title:

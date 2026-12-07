@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_b3.Thm_MultiThinkCoT_theorem_7
 -- name    : MultiThinkCoT.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:45:59.635307+00:00
 -- url     : https://prove2.me/theorems/18b30a70-75bc-4e1b-8f4b-d30e4716dbc7
 -- title:

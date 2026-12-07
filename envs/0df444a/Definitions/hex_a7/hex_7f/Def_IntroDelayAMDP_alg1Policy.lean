@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_7f.Def_IntroDelayAMDP_alg1Policy
 -- name    : IntroDelayAMDP_alg1Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:51:32.787292+00:00
 -- url     : https://prove2.me/theorems/a77f91c1-c14f-402a-a381-b1f2cd169006
 -- title:

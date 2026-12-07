@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_32.Thm_PositivityTheory_SiegelWeilFormula_Act_firstEq
 -- name    : PositivityTheory.SiegelWeilFormula.Act.firstEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:44:52.136692+00:00
 -- url     : https://prove2.me/theorems/6232d1dc-23a8-555f-938b-96283ccca898

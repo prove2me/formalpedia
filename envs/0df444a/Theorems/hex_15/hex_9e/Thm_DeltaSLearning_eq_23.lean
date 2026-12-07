@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_9e.Thm_DeltaSLearning_eq_23
 -- name    : DeltaSLearning.eq_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:12:00.550658+00:00
 -- url     : https://prove2.me/theorems/159e54b3-8a56-4c6f-9dba-d1a470e9b592
 -- title:

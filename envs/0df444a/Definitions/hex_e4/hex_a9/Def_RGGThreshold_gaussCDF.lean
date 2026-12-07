@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_a9.Def_RGGThreshold_gaussCDF
 -- name    : RGGThreshold_gaussCDF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:57:28.224484+00:00
 -- url     : https://prove2.me/theorems/e4a9661e-ab7f-460c-9535-279c7fa8dc55
 -- title:

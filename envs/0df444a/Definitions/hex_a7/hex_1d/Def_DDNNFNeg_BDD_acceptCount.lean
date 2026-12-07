@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_1d.Def_DDNNFNeg_BDD_acceptCount
 -- name    : DDNNFNeg_BDD_acceptCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:21:44.362219+00:00
 -- url     : https://prove2.me/theorems/a71db841-c403-4fa6-860b-19756ec82df4
 -- title:

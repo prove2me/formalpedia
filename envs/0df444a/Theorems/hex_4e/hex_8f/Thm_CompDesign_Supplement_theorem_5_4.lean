@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_8f.Thm_CompDesign_Supplement_theorem_5_4
 -- name    : CompDesign.Supplement.theorem_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:55:36.437013+00:00
 -- url     : https://prove2.me/theorems/4e8fb229-8e7b-4625-9f60-f0deaa25c5b7
 -- title:

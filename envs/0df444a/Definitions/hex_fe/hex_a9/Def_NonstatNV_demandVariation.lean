@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_a9.Def_NonstatNV_demandVariation
 -- name    : NonstatNV_demandVariation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:01:53.755619+00:00
 -- url     : https://prove2.me/theorems/fea938f2-62be-4119-ae63-3966cb5ff676
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_1e.Def_PelagicFF_maskByChar
 -- name    : PelagicFF_maskByChar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:54:35.565224+00:00
 -- url     : https://prove2.me/theorems/7d1e977d-7538-40c4-bd61-cae5db962689
 -- title:

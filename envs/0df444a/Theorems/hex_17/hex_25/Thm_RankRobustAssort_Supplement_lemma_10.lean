@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_25.Thm_RankRobustAssort_Supplement_lemma_10
 -- name    : RankRobustAssort.Supplement.lemma_10
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:36:38.048683+00:00
 -- url     : https://prove2.me/theorems/1725c1d1-e090-4f9e-98d2-c8c560ea03f0
 -- title:

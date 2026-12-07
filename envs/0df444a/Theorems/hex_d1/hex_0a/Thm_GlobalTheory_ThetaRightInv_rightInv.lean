@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_0a.Thm_GlobalTheory_ThetaRightInv_rightInv
 -- name    : GlobalTheory.ThetaRightInv.rightInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:44.260545+00:00
 -- url     : https://prove2.me/theorems/d10a6c9f-1e6d-5b21-a0cd-d956bbca83cd

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_33.Def_HolevoEntropyGain_matrixCot
 -- name    : HolevoEntropyGain_matrixCot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:49.300198+00:00
 -- url     : https://prove2.me/theorems/0f33fa22-4961-4e72-a151-937492d64637
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_7f.Def_GroupIsoPoly_QFIsometric
 -- name    : GroupIsoPoly_QFIsometric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:51:57.370704+00:00
 -- url     : https://prove2.me/theorems/357fdbd1-2052-4b92-bbb7-861078e239c5
 -- title:

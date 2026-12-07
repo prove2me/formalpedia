@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_1f.Def_BorderDiffEq_shift
 -- name    : BorderDiffEq_shift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:25:18.268789+00:00
 -- url     : https://prove2.me/theorems/701f1062-afd0-4b3c-8e57-a0631eef09e9
 -- title:

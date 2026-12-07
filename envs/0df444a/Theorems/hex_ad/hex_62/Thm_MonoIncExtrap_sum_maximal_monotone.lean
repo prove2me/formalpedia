@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_62.Thm_MonoIncExtrap_sum_maximal_monotone
 -- name    : MonoIncExtrap.sum_maximal_monotone
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:10.264267+00:00
 -- url     : https://prove2.me/theorems/ad62d058-344e-4e12-9276-03cd9f927b1d
 -- title:

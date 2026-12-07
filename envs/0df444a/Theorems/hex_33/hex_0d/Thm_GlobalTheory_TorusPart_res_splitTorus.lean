@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_0d.Thm_GlobalTheory_TorusPart_res_splitTorus
 -- name    : GlobalTheory.TorusPart.res_splitTorus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:45:48.732173+00:00
 -- url     : https://prove2.me/theorems/330d5d3a-bba7-534f-b560-5f9dd2a9d426

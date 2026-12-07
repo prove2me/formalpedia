@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_73.Thm_TFNPRom_fact_2
 -- name    : TFNPRom.fact_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:01:11.617948+00:00
 -- url     : https://prove2.me/theorems/6773d4f2-7fda-43e1-9f2f-474208e79b03
 -- title:

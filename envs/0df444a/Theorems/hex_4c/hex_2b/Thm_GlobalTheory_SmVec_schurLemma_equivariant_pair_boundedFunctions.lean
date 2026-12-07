@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_2b.Thm_GlobalTheory_SmVec_schurLemma_equivariant_pair_boundedFunctions
 -- name    : GlobalTheory.SmVec.schurLemma_equivariant_pair_boundedFunctions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:54.866628+00:00
 -- url     : https://prove2.me/theorems/4c2bcc93-4859-5ba6-908c-815efb669720

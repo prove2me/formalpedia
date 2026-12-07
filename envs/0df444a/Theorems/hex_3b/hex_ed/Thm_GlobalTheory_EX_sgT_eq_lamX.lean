@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ed.Thm_GlobalTheory_EX_sgT_eq_lamX
 -- name    : GlobalTheory.EX.sgT_eq_lamX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:54.712221+00:00
 -- url     : https://prove2.me/theorems/3bed53e1-b22b-569c-9652-ad0064509f21

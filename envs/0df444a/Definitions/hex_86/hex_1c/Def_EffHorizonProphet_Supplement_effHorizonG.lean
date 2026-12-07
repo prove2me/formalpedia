@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_1c.Def_EffHorizonProphet_Supplement_effHorizonG
 -- name    : EffHorizonProphet_Supplement_effHorizonG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:00:40.354348+00:00
 -- url     : https://prove2.me/theorems/861c934f-6d19-4081-bb2d-e0de6daffd79
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_10.Thm_ImpuritySim_Supplement_theorem_C_1
 -- name    : ImpuritySim.Supplement.theorem_C_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:34:14.67095+00:00
 -- url     : https://prove2.me/theorems/b01098c8-f05e-418f-9cbc-87da56eacb7d
 -- title:

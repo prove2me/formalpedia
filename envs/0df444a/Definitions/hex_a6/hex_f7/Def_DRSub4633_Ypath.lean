@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_f7.Def_DRSub4633_Ypath
 -- name    : DRSub4633_Ypath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:05:36.361127+00:00
 -- url     : https://prove2.me/theorems/a6f708c8-20f9-478f-8903-310dddac0c52
 -- title:

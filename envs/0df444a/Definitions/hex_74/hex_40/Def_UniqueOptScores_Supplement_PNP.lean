@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_40.Def_UniqueOptScores_Supplement_PNP
 -- name    : UniqueOptScores_Supplement_PNP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:52:46.3207+00:00
 -- url     : https://prove2.me/theorems/7440d6a0-c4ed-46a2-abcf-64bc6e9859cd
 -- title:

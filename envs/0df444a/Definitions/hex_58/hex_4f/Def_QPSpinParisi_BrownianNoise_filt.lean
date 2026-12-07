@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_4f.Def_QPSpinParisi_BrownianNoise_filt
 -- name    : QPSpinParisi_BrownianNoise_filt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:04:02.857512+00:00
 -- url     : https://prove2.me/theorems/584f4772-dbf0-4e0e-9be7-3065c0e925bc
 -- title:

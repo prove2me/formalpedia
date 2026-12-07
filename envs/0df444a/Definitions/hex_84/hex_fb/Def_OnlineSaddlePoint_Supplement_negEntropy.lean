@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_fb.Def_OnlineSaddlePoint_Supplement_negEntropy
 -- name    : OnlineSaddlePoint_Supplement_negEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:50:56.883689+00:00
 -- url     : https://prove2.me/theorems/84fb2148-d90f-4c75-8509-5377e7cc4933
 -- title:

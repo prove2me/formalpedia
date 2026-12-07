@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_3d.Def_QuantumHMMR_stabDim
 -- name    : QuantumHMMR_stabDim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:36.483993+00:00
 -- url     : https://prove2.me/theorems/163d7e6e-e664-4889-b4f1-1fe44d699ce4
 -- title:

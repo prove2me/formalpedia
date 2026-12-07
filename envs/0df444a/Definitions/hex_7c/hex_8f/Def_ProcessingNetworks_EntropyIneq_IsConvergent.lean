@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_8f.Def_ProcessingNetworks_EntropyIneq_IsConvergent
 -- name    : ProcessingNetworks_EntropyIneq_IsConvergent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:48.227534+00:00
 -- url     : https://prove2.me/theorems/7c8f1261-4377-4ac9-9328-10afebb86695
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_2c.Def_GamblersFallacy_Supplement_DelayPolicy
 -- name    : GamblersFallacy_Supplement_DelayPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:13:27.954066+00:00
 -- url     : https://prove2.me/theorems/1b2c97fe-a6ea-5e1f-ba4c-63fc116ccc01
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_45.Def_TaylorInv_InClass
 -- name    : TaylorInv_InClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:56.399884+00:00
 -- url     : https://prove2.me/theorems/d2458dca-73fa-47be-b337-0586318d972c
 -- title:

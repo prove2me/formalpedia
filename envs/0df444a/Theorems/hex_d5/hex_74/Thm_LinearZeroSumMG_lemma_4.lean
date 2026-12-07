@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_74.Thm_LinearZeroSumMG_lemma_4
 -- name    : LinearZeroSumMG.lemma_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:54:03.668892+00:00
 -- url     : https://prove2.me/theorems/d57458d1-9b39-40c4-8350-7b1481083714
 -- title:

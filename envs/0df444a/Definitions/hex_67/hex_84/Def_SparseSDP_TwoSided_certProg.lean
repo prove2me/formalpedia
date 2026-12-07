@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_84.Def_SparseSDP_TwoSided_certProg
 -- name    : SparseSDP_TwoSided_certProg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:58.52055+00:00
 -- url     : https://prove2.me/theorems/67841245-4185-4cac-bddf-495ee6ecafb1
 -- title:

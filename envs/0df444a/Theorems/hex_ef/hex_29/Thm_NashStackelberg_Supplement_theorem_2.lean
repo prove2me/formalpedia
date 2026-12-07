@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_29.Thm_NashStackelberg_Supplement_theorem_2
 -- name    : NashStackelberg.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:35:45.824623+00:00
 -- url     : https://prove2.me/theorems/ef29b553-fbaa-54fc-9703-a94049ae158b
 -- title:

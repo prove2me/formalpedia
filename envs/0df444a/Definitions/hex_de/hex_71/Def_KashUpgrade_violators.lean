@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_71.Def_KashUpgrade_violators
 -- name    : KashUpgrade_violators
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:46.524256+00:00
 -- url     : https://prove2.me/theorems/de71296c-8439-4795-ba81-7d3500cb79e9
 -- title:

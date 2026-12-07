@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_b4.Thm_RiemSmoothSD_line_search_well_defined
 -- name    : RiemSmoothSD.line_search_well_defined
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:37.819224+00:00
 -- url     : https://prove2.me/theorems/78b4d9ba-c4dc-4f83-a6f7-07e9bde4d6f9
 -- title:

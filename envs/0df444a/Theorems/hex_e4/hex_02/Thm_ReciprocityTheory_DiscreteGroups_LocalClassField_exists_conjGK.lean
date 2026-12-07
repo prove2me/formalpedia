@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_02.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_exists_conjGK
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.exists_conjGK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:55.445474+00:00
 -- url     : https://prove2.me/theorems/e40207b2-9299-560a-940e-1c3bd9542f5a

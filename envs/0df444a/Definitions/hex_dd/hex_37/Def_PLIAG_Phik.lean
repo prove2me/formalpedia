@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_37.Def_PLIAG_Phik
 -- name    : PLIAG_Phik
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:24.680703+00:00
 -- url     : https://prove2.me/theorems/dd379069-8f0c-4083-873c-e1ea43a2276d
 -- title:

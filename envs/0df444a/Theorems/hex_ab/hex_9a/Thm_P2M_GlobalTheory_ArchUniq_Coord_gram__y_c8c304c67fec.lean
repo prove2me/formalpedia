@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_9a.Thm_P2M_GlobalTheory_ArchUniq_Coord_gram__y_c8c304c67fec
 -- name    : P2M_GlobalTheory_ArchUniq_Coord_gram__y_c8c304c67fec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:57.664875+00:00
 -- url     : https://prove2.me/theorems/ab9add55-55ed-58c1-be13-84bacd8290a6

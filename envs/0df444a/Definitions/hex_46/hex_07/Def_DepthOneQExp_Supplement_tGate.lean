@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_07.Def_DepthOneQExp_Supplement_tGate
 -- name    : DepthOneQExp_Supplement_tGate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:32:54.136209+00:00
 -- url     : https://prove2.me/theorems/4607033c-59be-4efa-961f-67d156d12171
 -- title:

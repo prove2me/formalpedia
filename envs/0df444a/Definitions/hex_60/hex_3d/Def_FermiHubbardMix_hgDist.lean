@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_3d.Def_FermiHubbardMix_hgDist
 -- name    : FermiHubbardMix_hgDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:29:27.104658+00:00
 -- url     : https://prove2.me/theorems/603d7e17-0d16-49ee-a91f-798372f79779
 -- title:

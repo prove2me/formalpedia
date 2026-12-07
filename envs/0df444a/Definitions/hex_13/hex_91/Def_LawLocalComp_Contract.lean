@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_91.Def_LawLocalComp_Contract
 -- name    : LawLocalComp_Contract
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:12:36.939754+00:00
 -- url     : https://prove2.me/theorems/1391c324-c98d-4d52-9888-22cd4becd29d
 -- title:

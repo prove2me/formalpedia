@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_9c.Def_MatrixSpencer_encMatInstCoins
 -- name    : MatrixSpencer_encMatInstCoins
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:47.624387+00:00
 -- url     : https://prove2.me/theorems/d59c95e8-d9d0-40f4-9c36-6d1cc608d7db
 -- title:

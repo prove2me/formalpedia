@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_bd.Thm_PositivityTheory_Rg_BcB_CG_PMul_mulM_tens
 -- name    : PositivityTheory.Rg.BcB.CG.PMul.mulM_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:45:06.94687+00:00
 -- url     : https://prove2.me/theorems/99bde354-21ee-5002-899e-30ed53e1e9f6

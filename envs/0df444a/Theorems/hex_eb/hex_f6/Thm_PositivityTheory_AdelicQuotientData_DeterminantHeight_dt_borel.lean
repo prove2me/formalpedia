@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_f6.Thm_PositivityTheory_AdelicQuotientData_DeterminantHeight_dt_borel
 -- name    : PositivityTheory.AdelicQuotientData.DeterminantHeight.dt_borel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:36.877255+00:00
 -- url     : https://prove2.me/theorems/ebf6927b-1932-5854-925a-2c29f57e2253

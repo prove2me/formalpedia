@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e2.Thm_GlobalTheory_IntUnitaryPoly_lemOdd
 -- name    : GlobalTheory.IntUnitaryPoly.lemOdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:34.343157+00:00
 -- url     : https://prove2.me/theorems/7fe29d89-4010-5cb4-aa5d-cf8dbc2cfee2

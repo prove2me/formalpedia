@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_bf.Def_CausalFailureRank_V
 -- name    : CausalFailureRank_V
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:14:48.995387+00:00
 -- url     : https://prove2.me/theorems/dfbf7db4-7ab9-45b8-8763-dea3bb1cec66
 -- title:

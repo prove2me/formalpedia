@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_40.Def_PctDistortion_Supplement_IsRandomizedRule
 -- name    : PctDistortion_Supplement_IsRandomizedRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:27:51.991198+00:00
 -- url     : https://prove2.me/theorems/fb405746-91cc-46dd-bee7-5d3471cdb66b
 -- title:

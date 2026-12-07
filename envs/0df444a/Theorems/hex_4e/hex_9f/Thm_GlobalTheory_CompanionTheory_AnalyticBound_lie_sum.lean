@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_9f.Thm_GlobalTheory_CompanionTheory_AnalyticBound_lie_sum
 -- name    : GlobalTheory.CompanionTheory.AnalyticBound.lie_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:29:43.436391+00:00
 -- url     : https://prove2.me/theorems/4e9f182d-3088-50f2-9bd2-1066cb522bec

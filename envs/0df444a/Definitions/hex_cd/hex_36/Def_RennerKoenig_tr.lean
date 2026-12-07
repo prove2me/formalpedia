@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_36.Def_RennerKoenig_tr
 -- name    : RennerKoenig_tr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:48.286195+00:00
 -- url     : https://prove2.me/theorems/cd36fa51-cdff-44e6-a490-dbedbef2efff
 -- title:

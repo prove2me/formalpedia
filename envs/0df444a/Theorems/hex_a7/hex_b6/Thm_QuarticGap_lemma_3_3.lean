@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_b6.Thm_QuarticGap_lemma_3_3
 -- name    : QuarticGap.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:37.087544+00:00
 -- url     : https://prove2.me/theorems/a7b68bbb-1d8d-4d6f-8fe3-1bdfdf73c18e
 -- title:

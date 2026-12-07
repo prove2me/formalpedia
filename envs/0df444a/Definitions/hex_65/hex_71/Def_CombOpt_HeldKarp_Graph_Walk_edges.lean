@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_71.Def_CombOpt_HeldKarp_Graph_Walk_edges
 -- name    : CombOpt_HeldKarp_Graph_Walk_edges
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:30.854324+00:00
 -- url     : https://prove2.me/theorems/6571d61e-517c-4163-a9b0-ce618eb6a111
 -- title:

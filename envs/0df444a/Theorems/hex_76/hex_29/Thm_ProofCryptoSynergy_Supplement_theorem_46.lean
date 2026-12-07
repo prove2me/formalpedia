@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_29.Thm_ProofCryptoSynergy_Supplement_theorem_46
 -- name    : ProofCryptoSynergy.Supplement.theorem_46
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:52:47.75524+00:00
 -- url     : https://prove2.me/theorems/76298022-9894-491f-9307-c0d3805e1ad0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_1f.Thm_ShirokovPM_atomic_barycenter
 -- name    : ShirokovPM.atomic_barycenter
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:58.76584+00:00
 -- url     : https://prove2.me/theorems/dd1f6648-72d5-411f-b413-8b68fd727391
 -- title:

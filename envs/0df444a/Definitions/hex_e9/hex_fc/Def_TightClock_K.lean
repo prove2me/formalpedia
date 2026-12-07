@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_fc.Def_TightClock_K
 -- name    : TightClock_K
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:44:28.33821+00:00
 -- url     : https://prove2.me/theorems/e9fc4869-9093-4d08-9256-ff7989298944
 -- title:

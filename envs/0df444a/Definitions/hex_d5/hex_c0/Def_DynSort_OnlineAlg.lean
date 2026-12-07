@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_c0.Def_DynSort_OnlineAlg
 -- name    : DynSort_OnlineAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:33:47.956008+00:00
 -- url     : https://prove2.me/theorems/d5c04880-a91d-4aeb-8b28-fbe216997fc8
 -- title:

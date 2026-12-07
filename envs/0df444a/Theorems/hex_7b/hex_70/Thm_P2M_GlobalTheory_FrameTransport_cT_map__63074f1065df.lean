@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_70.Thm_P2M_GlobalTheory_FrameTransport_cT_map__63074f1065df
 -- name    : P2M_GlobalTheory_FrameTransport_cT_map__63074f1065df
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:50.325344+00:00
 -- url     : https://prove2.me/theorems/7b70e8a9-c65c-59fd-be08-96da892c0479

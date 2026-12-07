@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_be.Def_DetCCHard_epsVT
 -- name    : DetCCHard_epsVT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:00.689959+00:00
 -- url     : https://prove2.me/theorems/d9be387a-ff69-4217-8b9b-c94bbe9d98f3
 -- title:

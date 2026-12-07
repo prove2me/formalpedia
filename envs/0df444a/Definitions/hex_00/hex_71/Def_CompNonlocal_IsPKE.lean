@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_71.Def_CompNonlocal_IsPKE
 -- name    : CompNonlocal_IsPKE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:48:22.342307+00:00
 -- url     : https://prove2.me/theorems/0071d159-56ec-4caa-bf58-625b6df4b878
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_cc.Thm_FasterSFM_Supplement_theorem_14
 -- name    : FasterSFM.Supplement.theorem_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:53:32.124633+00:00
 -- url     : https://prove2.me/theorems/9cccd311-d1b5-41b4-ac25-a98b74729b40
 -- title:

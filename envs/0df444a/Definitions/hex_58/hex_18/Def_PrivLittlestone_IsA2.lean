@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_18.Def_PrivLittlestone_IsA2
 -- name    : PrivLittlestone_IsA2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:43:31.396141+00:00
 -- url     : https://prove2.me/theorems/5818213d-261f-4d71-b5fd-4bd77749ee2c
 -- title:

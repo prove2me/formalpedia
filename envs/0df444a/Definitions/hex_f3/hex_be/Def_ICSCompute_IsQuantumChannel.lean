@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_be.Def_ICSCompute_IsQuantumChannel
 -- name    : ICSCompute_IsQuantumChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:17.980737+00:00
 -- url     : https://prove2.me/theorems/f3be6ee2-295d-41b1-ab1c-05e0f7f39d75
 -- title:

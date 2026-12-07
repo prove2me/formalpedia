@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_59.Def_ObsArrivalPricing_Model
 -- name    : ObsArrivalPricing_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:16.613093+00:00
 -- url     : https://prove2.me/theorems/4f597922-5310-4032-88ff-093c04c5e428
 -- title:

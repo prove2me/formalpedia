@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_59.Thm_KTUnitary_Synth_theorem_7_14
 -- name    : KTUnitary.Synth.theorem_7_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:38:08.818667+00:00
 -- url     : https://prove2.me/theorems/5659587a-61ce-44f0-a096-1cda0ac66abf
 -- title:

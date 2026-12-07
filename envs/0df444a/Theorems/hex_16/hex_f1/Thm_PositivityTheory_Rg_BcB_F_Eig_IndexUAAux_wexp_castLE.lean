@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f1.Thm_PositivityTheory_Rg_BcB_F_Eig_IndexUAAux_wexp_castLE
 -- name    : PositivityTheory.Rg.BcB.F.Eig.IndexUAAux.wexp_castLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:12.667326+00:00
 -- url     : https://prove2.me/theorems/16f1b2e5-862d-5591-97e0-fe2841c51590

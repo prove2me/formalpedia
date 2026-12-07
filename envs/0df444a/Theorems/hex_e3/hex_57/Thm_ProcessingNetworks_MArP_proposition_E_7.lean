@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_57.Thm_ProcessingNetworks_MArP_proposition_E_7
 -- name    : ProcessingNetworks.MArP.proposition_E_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:03.940981+00:00
 -- url     : https://prove2.me/theorems/e357a58b-06c9-4673-9d27-bc9679de3c16
 -- title:

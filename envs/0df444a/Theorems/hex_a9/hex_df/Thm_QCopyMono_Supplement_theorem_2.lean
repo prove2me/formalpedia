@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_df.Thm_QCopyMono_Supplement_theorem_2
 -- name    : QCopyMono.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:21:09.846609+00:00
 -- url     : https://prove2.me/theorems/a9dff73d-8f8b-4aad-9b69-ca4bc943af3f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_84.Thm_ExpanderWalkDecode_Main_claim6_matrix_eml
 -- name    : ExpanderWalkDecode.Main.claim6_matrix_eml
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T03:21:37.834207+00:00
 -- url     : https://prove2.me/theorems/a784722a-4ba2-4822-9c7b-a0dbb6be595d

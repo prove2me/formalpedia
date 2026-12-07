@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_01.Def_ProphetMatchingEFGT_MatchingModel
 -- name    : ProphetMatchingEFGT_MatchingModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:49:58.385834+00:00
 -- url     : https://prove2.me/theorems/c2012205-4255-4d08-a1df-664bded634a1
 -- title:

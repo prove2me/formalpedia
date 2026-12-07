@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_e9.Thm_SchmidtKPos_theorem_1
 -- name    : SchmidtKPos.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:52:03.385298+00:00
 -- url     : https://prove2.me/theorems/c9e9c810-b1fe-45dc-b34c-9d12fef1c500
 -- title:

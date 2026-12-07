@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_dd.Def_NSWBetter_IsLargeCount
 -- name    : NSWBetter_IsLargeCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:21.339313+00:00
 -- url     : https://prove2.me/theorems/94dde4f9-0bbe-4040-8b2f-b26fcdfc6734
 -- title:

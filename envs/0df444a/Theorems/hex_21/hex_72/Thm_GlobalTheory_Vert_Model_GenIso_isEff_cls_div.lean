@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_72.Thm_GlobalTheory_Vert_Model_GenIso_isEff_cls_div
 -- name    : GlobalTheory.Vert.Model.GenIso.isEff_cls_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:52.515707+00:00
 -- url     : https://prove2.me/theorems/217255d2-7ac9-518e-85e1-6f02ed3aa83a

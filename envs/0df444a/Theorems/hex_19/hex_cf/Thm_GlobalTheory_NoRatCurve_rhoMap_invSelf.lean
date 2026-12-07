@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_cf.Thm_GlobalTheory_NoRatCurve_rhoMap_invSelf
 -- name    : GlobalTheory.NoRatCurve.rhoMap_invSelf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:41.796045+00:00
 -- url     : https://prove2.me/theorems/19cfd67f-8e65-553b-a445-769f99273ad4

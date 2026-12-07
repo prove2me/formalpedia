@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_d9.Def_UnitaryQIPPSPACE_Supplement_unitaryQIPm
 -- name    : UnitaryQIPPSPACE_Supplement_unitaryQIPm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:43:51.288204+00:00
 -- url     : https://prove2.me/theorems/d0d9f51c-f5f6-40f1-9244-3f73ab5acb51
 -- title:

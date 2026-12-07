@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_26.Def_BauerleRiederMDP_TransactionCosts_coneAmount
 -- name    : BauerleRiederMDP_TransactionCosts_coneAmount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:01.518006+00:00
 -- url     : https://prove2.me/theorems/402697e9-bc22-4daa-8259-21666117058b
 -- title:

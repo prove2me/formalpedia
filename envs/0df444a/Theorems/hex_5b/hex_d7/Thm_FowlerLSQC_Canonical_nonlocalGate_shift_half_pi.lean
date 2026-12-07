@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_d7.Thm_FowlerLSQC_Canonical_nonlocalGate_shift_half_pi
 -- name    : FowlerLSQC.Canonical.nonlocalGate_shift_half_pi
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:04.551772+00:00
 -- url     : https://prove2.me/theorems/5bd700ce-cd34-483a-912c-8eaf5c2d7131
 -- title:

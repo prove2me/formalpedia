@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_87.Def_MinBisectFPT_countSets
 -- name    : MinBisectFPT_countSets
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:27.199208+00:00
 -- url     : https://prove2.me/theorems/4f87f958-e215-4e6d-a190-fd6ac7ce2175
 -- title:

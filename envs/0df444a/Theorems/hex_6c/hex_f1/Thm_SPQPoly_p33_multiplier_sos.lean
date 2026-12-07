@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_f1.Thm_SPQPoly_p33_multiplier_sos
 -- name    : SPQPoly.p33_multiplier_sos
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:09.464682+00:00
 -- url     : https://prove2.me/theorems/6cf142a1-2198-4d47-a9c1-e8b19e612ea5
 -- title:

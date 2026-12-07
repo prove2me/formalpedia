@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_03.Thm_PositivityTheory_SiegelWeilFormula_KFP_jn_arc_fin
 -- name    : PositivityTheory.SiegelWeilFormula.KFP.jn_arc_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:27.865933+00:00
 -- url     : https://prove2.me/theorems/8203036b-fd92-5aa7-822e-2feff40d000c

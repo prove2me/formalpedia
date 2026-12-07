@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_82.Thm_AvgPHETH_zpp_eq_p
 -- name    : AvgPHETH.zpp_eq_p
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:37:12.603229+00:00
 -- url     : https://prove2.me/theorems/8c823875-33ef-4397-b844-833a84dee968
 -- title:

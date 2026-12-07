@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_9a.Thm_GlobalTheory_DimFull_lab_dual
 -- name    : GlobalTheory.DimFull.lab_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:04:12.758914+00:00
 -- url     : https://prove2.me/theorems/909a93c6-7e65-5dc5-8cd0-1dea0b1bec3b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_6e.Thm_GlobalTheory_T_finrank_W_eigenpart_eq_rows_full_hecke
 -- name    : GlobalTheory.T.finrank_W_eigenpart_eq_rows_full_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:52:56.599226+00:00
 -- url     : https://prove2.me/theorems/1f6e978c-1384-5ed9-8bb4-0c91cfc502d4

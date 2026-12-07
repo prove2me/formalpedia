@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_3d.Def_MobilePromo_MLESelector
 -- name    : MobilePromo_MLESelector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:40.114696+00:00
 -- url     : https://prove2.me/theorems/963d206d-defc-4f3b-a5bc-7c753c82c65f
 -- title:

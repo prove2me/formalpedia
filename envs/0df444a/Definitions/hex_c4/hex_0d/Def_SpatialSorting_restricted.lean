@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_0d.Def_SpatialSorting_restricted
 -- name    : SpatialSorting_restricted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:50.236934+00:00
 -- url     : https://prove2.me/theorems/c40de6da-78d7-43fe-b129-917b59684656
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_03.Def_SecondBestBT_IsFeasible
 -- name    : SecondBestBT_IsFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:17.010608+00:00
 -- url     : https://prove2.me/theorems/7803dadf-4e9b-42bf-9d9c-06c2c0ab88b4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_7b.Def_SubspaceConv_Supplement_kernelMul
 -- name    : SubspaceConv_Supplement_kernelMul
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:46:14.407776+00:00
 -- url     : https://prove2.me/theorems/157b9a2a-a419-4c36-a0c1-0f07e941232f
 -- title:

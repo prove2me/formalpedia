@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_37.Def_QSDMixing_GU_Supplement_HeckeDualData
 -- name    : QSDMixing_GU_Supplement_HeckeDualData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:39:29.583194+00:00
 -- url     : https://prove2.me/theorems/ae375b8d-73be-44a4-b209-77d1a49c3619
 -- title:

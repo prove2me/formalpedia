@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_e3.Def_MinrankTW_relOfBlocks
 -- name    : MinrankTW_relOfBlocks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:50.338312+00:00
 -- url     : https://prove2.me/theorems/3ce330a4-7d6b-46e1-b106-4d4c4988911a
 -- title:

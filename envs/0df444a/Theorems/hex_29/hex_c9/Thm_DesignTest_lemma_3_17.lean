@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_c9.Thm_DesignTest_lemma_3_17
 -- name    : DesignTest.lemma_3_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:10:07.412839+00:00
 -- url     : https://prove2.me/theorems/29c9671b-c45c-463d-a526-379724de6ee3
 -- title:

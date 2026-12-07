@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_46.Thm_BddExp3SUM_coefficient_cap
 -- name    : BddExp3SUM.coefficient_cap
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:59:37.338209+00:00
 -- url     : https://prove2.me/theorems/c4464823-2c05-4678-8994-0e21e333d3c0
 -- title:

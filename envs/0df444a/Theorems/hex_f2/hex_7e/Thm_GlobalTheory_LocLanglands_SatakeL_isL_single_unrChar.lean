@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_7e.Thm_GlobalTheory_LocLanglands_SatakeL_isL_single_unrChar
 -- name    : GlobalTheory.LocLanglands.SatakeL.isL_single_unrChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:06:08.300564+00:00
 -- url     : https://prove2.me/theorems/f27e6f12-a381-5a3a-8270-ef32266798c0

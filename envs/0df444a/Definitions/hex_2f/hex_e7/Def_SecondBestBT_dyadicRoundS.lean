@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_e7.Def_SecondBestBT_dyadicRoundS
 -- name    : SecondBestBT_dyadicRoundS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:46.29729+00:00
 -- url     : https://prove2.me/theorems/2fe70ca4-d27b-4667-b842-006c30f34e58
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_79.Def_AgnosticTNS_encC
 -- name    : AgnosticTNS_encC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:28.884576+00:00
 -- url     : https://prove2.me/theorems/3379cdd3-fb91-40b6-b5ca-d17c49ba78db
 -- title:

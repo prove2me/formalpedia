@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_76.Thm_PositivityTheory_AdelicQuotientData_height_param_nonneg_c3
 -- name    : PositivityTheory.AdelicQuotientData.height_param_nonneg.c3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:08:02.739065+00:00
 -- url     : https://prove2.me/theorems/ac762767-159a-59f0-b188-8b2f321e22a0

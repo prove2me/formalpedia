@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_6b.Thm_GlobalTheory_ThK_PlaneBij_planeGram_det_ne_zero
 -- name    : GlobalTheory.ThK.PlaneBij.planeGram_det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:02.29164+00:00
 -- url     : https://prove2.me/theorems/3b6b18da-b223-5111-9d40-a2f0127ae044

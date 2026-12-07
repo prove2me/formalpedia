@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_f5.Thm_LinfContractionFP_lemma_1
 -- name    : LinfContractionFP.lemma_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:15:01.021804+00:00
 -- url     : https://prove2.me/theorems/5cf5591c-ef6c-4faf-bd8d-962653a7cf64
 -- title:

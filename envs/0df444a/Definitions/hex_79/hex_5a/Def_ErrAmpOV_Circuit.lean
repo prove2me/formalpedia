@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_5a.Def_ErrAmpOV_Circuit
 -- name    : ErrAmpOV_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:39.649189+00:00
 -- url     : https://prove2.me/theorems/795a7aca-e531-4f61-b837-2257d149151a
 -- title:

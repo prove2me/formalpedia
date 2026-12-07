@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_cd.Thm_KawasakiSOS_Threshold_canonical_path_bound
 -- name    : KawasakiSOS.Threshold.canonical_path_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:00:28.099651+00:00
 -- url     : https://prove2.me/theorems/32cd4a1a-7e90-4819-bcdb-7396d1862627
 -- title:

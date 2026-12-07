@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_6a.Thm_ContractionLemma_Supplement_theorem_9_common_matching_weight
 -- name    : ContractionLemma.Supplement.theorem_9_common_matching_weight
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:25:25.400791+00:00
 -- url     : https://prove2.me/theorems/576afa50-d916-4ee5-b0e9-a3ff966b847f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_58.Thm_MonoInclCLC_eq_3_10
 -- name    : MonoInclCLC.eq_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:16.422743+00:00
 -- url     : https://prove2.me/theorems/5c58a402-f890-46c7-9e22-e8b451891677
 -- title:

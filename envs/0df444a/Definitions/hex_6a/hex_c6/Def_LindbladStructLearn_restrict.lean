@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_c6.Def_LindbladStructLearn_restrict
 -- name    : LindbladStructLearn_restrict
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:18.393169+00:00
 -- url     : https://prove2.me/theorems/6ac655e2-86a2-4194-8ad4-f157b27a99d3
 -- title:

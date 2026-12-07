@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_f7.Thm_TreeCoverLB_Supplement_theorem_6_1
 -- name    : TreeCoverLB.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:23:19.651535+00:00
 -- url     : https://prove2.me/theorems/a9f77fcb-8703-4c6a-beda-d3cce49a851f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_a7.Def_BayesBAI_recommend
 -- name    : BayesBAI_recommend
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:57:06.159524+00:00
 -- url     : https://prove2.me/theorems/f5a7ecdb-e648-4477-86ba-28a70ba391dc
 -- title:

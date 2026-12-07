@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_49.Def_WeldedPath_singSupport
 -- name    : WeldedPath_singSupport
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:15:28.396618+00:00
 -- url     : https://prove2.me/theorems/214995ab-672e-4bf6-8b90-0088257f3b54
 -- title:

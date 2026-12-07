@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_06.Thm_MatroidOptGame_lemma_2
 -- name    : MatroidOptGame.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:00:20.985622+00:00
 -- url     : https://prove2.me/theorems/8b06d346-0fee-4cea-9543-de4ea1b3111e
 -- title:

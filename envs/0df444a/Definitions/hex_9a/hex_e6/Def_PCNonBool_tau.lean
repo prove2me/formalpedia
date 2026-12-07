@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_e6.Def_PCNonBool_tau
 -- name    : PCNonBool_tau
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:07.427211+00:00
 -- url     : https://prove2.me/theorems/9ae62508-f794-4f3c-a51d-b926e69dcbe6
 -- title:

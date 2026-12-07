@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_ea.Thm_ConsModCount_intrinsic_balance_criterion
 -- name    : ConsModCount.intrinsic_balance_criterion
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:29:05.993275+00:00
 -- url     : https://prove2.me/theorems/8beae7bb-46fe-415f-aa7c-64d5fc6feb85
 -- title:

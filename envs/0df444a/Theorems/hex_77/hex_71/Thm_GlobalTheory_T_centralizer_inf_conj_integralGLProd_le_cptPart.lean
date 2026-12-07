@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_71.Thm_GlobalTheory_T_centralizer_inf_conj_integralGLProd_le_cptPart
 -- name    : GlobalTheory.T.centralizer_inf_conj_integralGLProd_le_cptPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:10.673239+00:00
 -- url     : https://prove2.me/theorems/7771859e-25cd-5756-a586-74f4de79015a

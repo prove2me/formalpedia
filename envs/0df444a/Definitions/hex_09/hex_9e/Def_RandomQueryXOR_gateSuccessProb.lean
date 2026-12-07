@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_9e.Def_RandomQueryXOR_gateSuccessProb
 -- name    : RandomQueryXOR_gateSuccessProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:57:52.782612+00:00
 -- url     : https://prove2.me/theorems/099e44f7-a8d2-465c-8ad5-6c64da61e354
 -- title:

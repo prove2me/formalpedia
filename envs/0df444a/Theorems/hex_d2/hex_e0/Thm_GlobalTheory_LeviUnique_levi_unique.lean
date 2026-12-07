@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_e0.Thm_GlobalTheory_LeviUnique_levi_unique
 -- name    : GlobalTheory.LeviUnique.levi_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:03:05.573459+00:00
 -- url     : https://prove2.me/theorems/d2e085bd-1403-5dc9-ae1c-627df4574d47

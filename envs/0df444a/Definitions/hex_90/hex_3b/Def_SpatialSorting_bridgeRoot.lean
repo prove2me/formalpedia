@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_3b.Def_SpatialSorting_bridgeRoot
 -- name    : SpatialSorting_bridgeRoot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:52:09.011076+00:00
 -- url     : https://prove2.me/theorems/903bac35-7ebf-4792-9802-4b6a7b79fc06
 -- title:

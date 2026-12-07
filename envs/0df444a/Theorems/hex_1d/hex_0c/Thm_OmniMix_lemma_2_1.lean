@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_0c.Thm_OmniMix_lemma_2_1
 -- name    : OmniMix.lemma_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:59.775199+00:00
 -- url     : https://prove2.me/theorems/1d0cc179-8c88-4eb1-95ea-b9fa92e7a443
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_b9.Def_DesignTest_rankOneMoment
 -- name    : DesignTest_rankOneMoment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:08:21.591616+00:00
 -- url     : https://prove2.me/theorems/9db9c9da-ad9c-4784-8e1f-0baed536bf89
 -- title:

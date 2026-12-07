@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_69.Def_CatalystQLB_Query_Supplement_spectralWidth
 -- name    : CatalystQLB_Query_Supplement_spectralWidth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:00:24.102278+00:00
 -- url     : https://prove2.me/theorems/a7699bcc-5b2f-4e6d-b0bd-9abd61c64457
 -- title:

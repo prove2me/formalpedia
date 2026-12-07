@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_30.Thm_GlobalTheory_ConeDeg_growth_rank_le
 -- name    : GlobalTheory.ConeDeg.growth_rank_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:06:29.617935+00:00
 -- url     : https://prove2.me/theorems/24303a55-57c3-5430-a16f-6268aeb02ba2

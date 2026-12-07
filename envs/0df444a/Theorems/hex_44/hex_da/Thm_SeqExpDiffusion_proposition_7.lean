@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_da.Thm_SeqExpDiffusion_proposition_7
 -- name    : SeqExpDiffusion.proposition_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:24.574338+00:00
 -- url     : https://prove2.me/theorems/44da07dd-4ab5-4143-b6e2-63d8c9851c3c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_92.Thm_PositivityTheory_ThKG_Loc_kerF
 -- name    : PositivityTheory.ThKG.Loc.kerF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:27:37.642089+00:00
 -- url     : https://prove2.me/theorems/b19219a1-e4e9-5a71-a585-e170cb9a5a0c

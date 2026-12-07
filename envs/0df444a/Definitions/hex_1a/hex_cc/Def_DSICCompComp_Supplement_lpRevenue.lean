@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_cc.Def_DSICCompComp_Supplement_lpRevenue
 -- name    : DSICCompComp_Supplement_lpRevenue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:27:45.971077+00:00
 -- url     : https://prove2.me/theorems/1accefb6-91a6-4292-a274-75038d61697d
 -- title:

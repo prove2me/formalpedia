@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_25.Thm_ZeroOneSimplex_lemma_5
 -- name    : ZeroOneSimplex.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:20.86533+00:00
 -- url     : https://prove2.me/theorems/c825294d-3a2e-4a38-80b1-f0802ec329ed
 -- title:

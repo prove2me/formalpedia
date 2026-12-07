@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_30.Def_SymNormLoad_loadVec
 -- name    : SymNormLoad_loadVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:43.613328+00:00
 -- url     : https://prove2.me/theorems/42305254-b4ad-429f-81dd-4c385a9aed12
 -- title:

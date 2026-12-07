@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_a7.Thm_GlobalTheory_UnitConst_exists_const
 -- name    : GlobalTheory.UnitConst.exists_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:59:40.411639+00:00
 -- url     : https://prove2.me/theorems/cfa7f4ad-40f8-5847-a46d-1ba87744f6c5

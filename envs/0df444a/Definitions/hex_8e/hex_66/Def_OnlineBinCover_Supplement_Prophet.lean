@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_66.Def_OnlineBinCover_Supplement_Prophet
 -- name    : OnlineBinCover_Supplement_Prophet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:36:04.195001+00:00
 -- url     : https://prove2.me/theorems/8e664a22-c65c-4ccd-bb1a-d1567d76e525
 -- title:

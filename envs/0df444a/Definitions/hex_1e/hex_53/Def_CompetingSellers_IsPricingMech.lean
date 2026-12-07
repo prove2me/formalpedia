@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_53.Def_CompetingSellers_IsPricingMech
 -- name    : CompetingSellers_IsPricingMech
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:53.827942+00:00
 -- url     : https://prove2.me/theorems/1e539958-7014-4fb8-a709-c80d656afcef
 -- title:

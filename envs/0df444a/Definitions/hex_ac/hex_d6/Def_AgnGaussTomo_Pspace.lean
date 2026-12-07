@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_d6.Def_AgnGaussTomo_Pspace
 -- name    : AgnGaussTomo_Pspace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:38.204237+00:00
 -- url     : https://prove2.me/theorems/acd6ee11-ff2c-4051-9464-8d8c01bcb59a
 -- title:

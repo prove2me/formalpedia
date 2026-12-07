@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_23.Def_RollingProbeQN_Convex_Supplement_Assumptions
 -- name    : RollingProbeQN_Convex_Supplement_Assumptions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:41:49.647943+00:00
 -- url     : https://prove2.me/theorems/0b234fd4-7774-4214-8584-42f734ae3981
 -- title:

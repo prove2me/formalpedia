@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_75.Thm_GlobalTheory_T_prime_not_mem_sq_and_delta_not_mem
 -- name    : GlobalTheory.T.prime_not_mem_sq_and_delta_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:12.363709+00:00
 -- url     : https://prove2.me/theorems/46754373-3b18-56cc-8dd9-6596cc3ad705

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_bf.Thm_FoundationsRL_LSVI_lemma_27
 -- name    : FoundationsRL.LSVI.lemma_27
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:57.811328+00:00
 -- url     : https://prove2.me/theorems/f3bfc467-c177-45c6-a2f9-88d2c6c741c4
 -- title:

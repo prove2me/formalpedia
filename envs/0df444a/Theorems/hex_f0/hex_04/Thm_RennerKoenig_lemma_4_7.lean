@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_04.Thm_RennerKoenig_lemma_4_7
 -- name    : RennerKoenig.lemma_4_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:48:46.607591+00:00
 -- url     : https://prove2.me/theorems/f0048769-54b4-49c9-8681-e624163a1987
 -- title:

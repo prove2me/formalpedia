@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_53.Thm_PositivityTheory_AdelicQuotientData_PsiDeterminantFlag_dt_fl
 -- name    : PositivityTheory.AdelicQuotientData.PsiDeterminantFlag.dt_fl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:54.493069+00:00
 -- url     : https://prove2.me/theorems/955316e0-c7f6-58f2-9e1c-0d99846862c9

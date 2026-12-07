@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_ce.Thm_ExitSpirals_lemma_6_greatest_fixed_point
 -- name    : ExitSpirals.lemma_6_greatest_fixed_point
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:03:02.490601+00:00
 -- url     : https://prove2.me/theorems/65ce5eaa-83e4-45f3-9776-dd6f6376d7de
 -- title:

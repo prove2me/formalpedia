@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_43.Def_AvoidPlast_Supplement_oracleTable
 -- name    : AvoidPlast_Supplement_oracleTable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:59:40.582589+00:00
 -- url     : https://prove2.me/theorems/7443cc45-2c4d-4ac9-afa7-050a9bdd1bd4
 -- title:

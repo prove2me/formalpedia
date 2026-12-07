@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_5a.Def_IrrevAccess_Supplement_Rval
 -- name    : IrrevAccess_Supplement_Rval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:58:53.980571+00:00
 -- url     : https://prove2.me/theorems/845a1764-5204-45f5-8312-4948eb56d548
 -- title:

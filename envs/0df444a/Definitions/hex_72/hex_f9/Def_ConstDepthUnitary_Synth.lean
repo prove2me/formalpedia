@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_f9.Def_ConstDepthUnitary_Synth
 -- name    : ConstDepthUnitary_Synth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:48:14.417644+00:00
 -- url     : https://prove2.me/theorems/72f9e7ae-5190-46d2-8e1e-9fa84c73dc92
 -- title:

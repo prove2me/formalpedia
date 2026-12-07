@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_e8.Def_MultiSelectPandora_RawSSDP_Admissible
 -- name    : MultiSelectPandora_RawSSDP_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:17:37.965842+00:00
 -- url     : https://prove2.me/theorems/aae82548-4d0f-4478-9299-36a398ebac24
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_fc.Def_SingleOrSample_chainPrice
 -- name    : SingleOrSample_chainPrice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:46:43.447935+00:00
 -- url     : https://prove2.me/theorems/91fc5474-f1f0-4d95-a680-2049813c71f1
 -- title:

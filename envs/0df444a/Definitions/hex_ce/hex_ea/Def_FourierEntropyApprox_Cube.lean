@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_ea.Def_FourierEntropyApprox_Cube
 -- name    : FourierEntropyApprox_Cube
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:29.601626+00:00
 -- url     : https://prove2.me/theorems/ceea6d5f-decb-479a-9f06-cb1af7395d2e
 -- title:

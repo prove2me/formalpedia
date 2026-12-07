@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_5f.Thm_ShapleyNV_thm1_proof_lambda_pos
 -- name    : ShapleyNV.thm1_proof_lambda_pos
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:53:57.032054+00:00
 -- url     : https://prove2.me/theorems/8e5fd0bc-14a3-4f02-8718-ffbda88924f9
 -- title:

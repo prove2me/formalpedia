@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_19.Thm_PandoraComb_lemma_F_1
 -- name    : PandoraComb.lemma_F_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:08:55.177006+00:00
 -- url     : https://prove2.me/theorems/791947c1-6e82-4d60-b67e-79eca94b4f6a
 -- title:

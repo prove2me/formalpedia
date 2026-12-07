@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_90.Def_TractableComposite_padJ
 -- name    : TractableComposite_padJ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:05.352868+00:00
 -- url     : https://prove2.me/theorems/b790d1b8-7f05-4071-9e80-dfc51a5bd233
 -- title:

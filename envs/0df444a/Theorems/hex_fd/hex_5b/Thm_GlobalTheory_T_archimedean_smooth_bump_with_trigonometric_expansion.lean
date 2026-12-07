@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_5b.Thm_GlobalTheory_T_archimedean_smooth_bump_with_trigonometric_expansion
 -- name    : GlobalTheory.T.archimedean_smooth_bump_with_trigonometric_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:21.776697+00:00
 -- url     : https://prove2.me/theorems/fd5b1e3c-e041-5adb-80bc-e24fa090ff3a

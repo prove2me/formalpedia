@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_d7.Def_FeedbackSwitching_eq28Params
 -- name    : FeedbackSwitching_eq28Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:08.780564+00:00
 -- url     : https://prove2.me/theorems/32d7880b-0618-448b-9eae-68317ac9dd7b
 -- title:

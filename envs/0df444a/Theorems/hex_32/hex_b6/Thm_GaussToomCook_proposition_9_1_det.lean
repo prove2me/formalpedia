@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_b6.Thm_GaussToomCook_proposition_9_1_det
 -- name    : GaussToomCook.proposition_9_1_det
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:56.098841+00:00
 -- url     : https://prove2.me/theorems/32b6eb0c-2b16-4f4a-984e-3f10d73b215b
 -- title:

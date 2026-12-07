@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_33.Def_RecordInaccuracy_Model
 -- name    : RecordInaccuracy_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:03.280206+00:00
 -- url     : https://prove2.me/theorems/8e332148-ff98-416d-a507-821d049ab84e
 -- title:

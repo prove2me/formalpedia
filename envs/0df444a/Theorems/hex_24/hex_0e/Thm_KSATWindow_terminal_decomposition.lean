@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_0e.Thm_KSATWindow_terminal_decomposition
 -- name    : KSATWindow.terminal_decomposition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:42.592189+00:00
 -- url     : https://prove2.me/theorems/240e5769-e5b4-4a20-a5b8-56dec5ff98b7
 -- title:

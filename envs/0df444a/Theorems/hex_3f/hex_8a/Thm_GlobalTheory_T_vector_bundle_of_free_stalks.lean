@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_8a.Thm_GlobalTheory_T_vector_bundle_of_free_stalks
 -- name    : GlobalTheory.T.vector_bundle_of_free_stalks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:10:43.266783+00:00
 -- url     : https://prove2.me/theorems/3f8af34c-7540-5d0e-8eb1-957d032d5be0

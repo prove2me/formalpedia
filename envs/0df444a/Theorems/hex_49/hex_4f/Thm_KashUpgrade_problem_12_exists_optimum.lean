@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_4f.Thm_KashUpgrade_problem_12_exists_optimum
 -- name    : KashUpgrade.problem_12_exists_optimum
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:29.598474+00:00
 -- url     : https://prove2.me/theorems/494fa1c1-5434-4a60-b4c3-a69eb558a1b6
 -- title:

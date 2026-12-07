@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_1e.Thm_QVolKLS_lemma_4_3
 -- name    : QVolKLS.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:36:43.679204+00:00
 -- url     : https://prove2.me/theorems/601e3903-a946-4d56-9bfb-47b970d35da4
 -- title:

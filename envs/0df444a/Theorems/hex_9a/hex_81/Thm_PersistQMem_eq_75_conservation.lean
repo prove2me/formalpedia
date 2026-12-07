@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_81.Thm_PersistQMem_eq_75_conservation
 -- name    : PersistQMem.eq_75_conservation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:35:12.186555+00:00
 -- url     : https://prove2.me/theorems/9a818886-04af-4feb-9b23-7cd8c3c32263
 -- title:

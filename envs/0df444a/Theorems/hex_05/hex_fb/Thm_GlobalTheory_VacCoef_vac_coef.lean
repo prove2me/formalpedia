@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_fb.Thm_GlobalTheory_VacCoef_vac_coef
 -- name    : GlobalTheory.VacCoef.vac_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:41:30.279607+00:00
 -- url     : https://prove2.me/theorems/05fb74c4-f653-5997-be04-a6581036b00a

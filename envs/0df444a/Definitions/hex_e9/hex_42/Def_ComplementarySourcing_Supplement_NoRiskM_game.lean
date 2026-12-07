@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_42.Def_ComplementarySourcing_Supplement_NoRiskM_game
 -- name    : ComplementarySourcing_Supplement_NoRiskM_game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:41:26.822454+00:00
 -- url     : https://prove2.me/theorems/e942e524-c6eb-5005-bbe4-f2daa4026fd5
 -- title:

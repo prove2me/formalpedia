@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_94.Def_QuadPTFLearn_Gaussian
 -- name    : QuadPTFLearn_Gaussian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:21:51.119203+00:00
 -- url     : https://prove2.me/theorems/68944c4c-61f6-48b5-859f-5c7480f323f4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_a0.Thm_GlobalTheory_MuDivides_root_iterate_pow
 -- name    : GlobalTheory.MuDivides.root_iterate_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:51.061711+00:00
 -- url     : https://prove2.me/theorems/97a052b2-b06c-59ee-93b9-c9c3deccbc02

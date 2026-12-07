@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_eb.Def_SecondBestBT_IsBIC
 -- name    : SecondBestBT_IsBIC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:14.798977+00:00
 -- url     : https://prove2.me/theorems/2aeba117-a6db-458e-ba3b-8a4019dee3c7
 -- title:

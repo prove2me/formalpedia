@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_ee.Def_QuadSDE_AlgorithmModel
 -- name    : QuadSDE_AlgorithmModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:16:59.923223+00:00
 -- url     : https://prove2.me/theorems/b0ee0c78-50a8-4ff4-a4bd-13da8ccac0eb
 -- title:

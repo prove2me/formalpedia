@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_99.Thm_GlobalTheory_GoodTop_contDiffOn_dbar_apply
 -- name    : GlobalTheory.GoodTop.contDiffOn_dbar_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:18.954422+00:00
 -- url     : https://prove2.me/theorems/16994be2-846a-5ff3-9a7d-b5ea3e204b67

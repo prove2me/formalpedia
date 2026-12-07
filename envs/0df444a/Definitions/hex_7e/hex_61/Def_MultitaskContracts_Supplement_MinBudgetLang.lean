@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_61.Def_MultitaskContracts_Supplement_MinBudgetLang
 -- name    : MultitaskContracts_Supplement_MinBudgetLang
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:06:25.324167+00:00
 -- url     : https://prove2.me/theorems/7e617a6e-91ba-46c8-88ab-9d098e8e8a17
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_08.Thm_FairReplay_Supplement_eq_51
 -- name    : FairReplay.Supplement.eq_51
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:55:46.759092+00:00
 -- url     : https://prove2.me/theorems/8e088acf-c001-4854-aa95-ec3c18e81094
 -- title:

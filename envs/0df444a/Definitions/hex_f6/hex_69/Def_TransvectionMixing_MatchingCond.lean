@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_69.Def_TransvectionMixing_MatchingCond
 -- name    : TransvectionMixing_MatchingCond
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:09.258906+00:00
 -- url     : https://prove2.me/theorems/f669527e-161b-4b36-a577-9a95f2cfc64f
 -- title:

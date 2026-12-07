@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_a0.Def_PCNonBool_pcSize
 -- name    : PCNonBool_pcSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:04.32853+00:00
 -- url     : https://prove2.me/theorems/18a02299-7538-4c44-a54c-d00153821bdb
 -- title:

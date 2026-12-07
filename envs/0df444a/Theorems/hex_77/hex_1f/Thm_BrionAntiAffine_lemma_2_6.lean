@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_1f.Thm_BrionAntiAffine_lemma_2_6
 -- name    : BrionAntiAffine.lemma_2_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:38.574718+00:00
 -- url     : https://prove2.me/theorems/771f6f7a-e4f4-46fa-95d7-f4959a046cb7
 -- title:

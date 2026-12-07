@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_d3.Def_FirstOrderFG_Xset
 -- name    : FirstOrderFG_Xset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:47:25.056222+00:00
 -- url     : https://prove2.me/theorems/9bd37742-f07d-4934-804f-a375b5ae4ec9
 -- title:

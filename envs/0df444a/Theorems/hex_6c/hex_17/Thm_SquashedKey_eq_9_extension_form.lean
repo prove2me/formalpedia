@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_17.Thm_SquashedKey_eq_9_extension_form
 -- name    : SquashedKey.eq_9_extension_form
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:32:28.300761+00:00
 -- url     : https://prove2.me/theorems/6c17e90a-adf8-44dd-903e-33cb3b3eb7d7
 -- title:

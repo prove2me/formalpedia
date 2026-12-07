@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_6a.Thm_MinrankTW_eq_22_23
 -- name    : MinrankTW.eq_22_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:56.595845+00:00
 -- url     : https://prove2.me/theorems/246af0d9-2ad2-4ad2-a642-da04d5be1bca
 -- title:

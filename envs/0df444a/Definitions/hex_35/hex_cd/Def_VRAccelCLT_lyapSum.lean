@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_cd.Def_VRAccelCLT_lyapSum
 -- name    : VRAccelCLT_lyapSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:13.082317+00:00
 -- url     : https://prove2.me/theorems/35cd553b-c887-40a5-bb64-9a24257634ca
 -- title:

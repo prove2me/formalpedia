@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_41.Def_AvoidPlast_Supplement_altQ
 -- name    : AvoidPlast_Supplement_altQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:49:36.260425+00:00
 -- url     : https://prove2.me/theorems/e8413c4b-935b-4871-bdd2-e9165318b4bf
 -- title:

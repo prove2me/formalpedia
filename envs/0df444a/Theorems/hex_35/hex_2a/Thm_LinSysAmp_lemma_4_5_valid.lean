@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_2a.Thm_LinSysAmp_lemma_4_5_valid
 -- name    : LinSysAmp.lemma_4_5_valid
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:59:24.239207+00:00
 -- url     : https://prove2.me/theorems/352a033e-344a-4aca-8cd2-bef7bb2110c8
 -- title:

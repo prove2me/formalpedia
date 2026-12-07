@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_aa.Def_ClawFreeChoosable_SatisfiesM
 -- name    : ClawFreeChoosable_SatisfiesM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:17.919677+00:00
 -- url     : https://prove2.me/theorems/3faac9ea-c08d-4368-9582-c8526b431bd3
 -- title:

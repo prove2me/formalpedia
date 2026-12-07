@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_14.Thm_WeakSignalBandit_covariance_convergence_A21_A25
 -- name    : WeakSignalBandit.covariance_convergence_A21_A25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:34.078651+00:00
 -- url     : https://prove2.me/theorems/b014b559-bb8a-4b70-b4d7-da70e6995218
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_da.Thm_GlobalTheory_T_embeddingsCurveFieldAbove_finite_nonempty
 -- name    : GlobalTheory.T.embeddingsCurveFieldAbove_finite_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:48:38.443482+00:00
 -- url     : https://prove2.me/theorems/edda8879-0cef-5717-825e-d68d014b55ef

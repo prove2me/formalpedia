@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_37.Def_SpatialSorting_mass
 -- name    : SpatialSorting_mass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:47:55.718935+00:00
 -- url     : https://prove2.me/theorems/d437d071-c174-4a35-a2b8-a8f806130688
 -- title:

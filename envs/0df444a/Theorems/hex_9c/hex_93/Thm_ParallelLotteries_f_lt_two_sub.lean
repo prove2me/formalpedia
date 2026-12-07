@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_93.Thm_ParallelLotteries_f_lt_two_sub
 -- name    : ParallelLotteries.f_lt_two_sub
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:56.337744+00:00
 -- url     : https://prove2.me/theorems/9c937dcc-7e37-406a-82a2-138cc2bb7547
 -- title:

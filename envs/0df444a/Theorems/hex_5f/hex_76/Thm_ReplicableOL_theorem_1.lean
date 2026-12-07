@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_76.Thm_ReplicableOL_theorem_1
 -- name    : ReplicableOL.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:50:10.468868+00:00
 -- url     : https://prove2.me/theorems/5f765460-0cdf-4f67-ab88-81d1ccb6c4b9
 -- title:

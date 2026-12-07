@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_8c.Thm_PositivityTheory_Rg_Sw_Glob_FTD_re_trace_eq
 -- name    : PositivityTheory.Rg.Sw.Glob.FTD.re_trace_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:12.944793+00:00
 -- url     : https://prove2.me/theorems/408cb965-80bb-54c7-a5e0-5922ba26b62a

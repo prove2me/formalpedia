@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_20.Def_TractableComposite_AmapJ
 -- name    : TractableComposite_AmapJ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:52.169992+00:00
 -- url     : https://prove2.me/theorems/c72075b5-f972-4ccf-8c68-b1586aa5e205
 -- title:

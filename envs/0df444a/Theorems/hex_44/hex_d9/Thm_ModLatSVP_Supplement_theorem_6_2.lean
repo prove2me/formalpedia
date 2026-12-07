@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_d9.Thm_ModLatSVP_Supplement_theorem_6_2
 -- name    : ModLatSVP.Supplement.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:24:45.620443+00:00
 -- url     : https://prove2.me/theorems/44d9f3a1-57d6-44f8-ac16-2187d2ef5561
 -- title:

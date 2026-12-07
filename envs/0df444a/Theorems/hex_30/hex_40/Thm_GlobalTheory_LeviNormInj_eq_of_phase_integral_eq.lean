@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_40.Thm_GlobalTheory_LeviNormInj_eq_of_phase_integral_eq
 -- name    : GlobalTheory.LeviNormInj.eq_of_phase_integral_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:51.835489+00:00
 -- url     : https://prove2.me/theorems/30403c04-fbc7-5c08-b61a-54bb3ed750ff

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_1c.Thm_ProofCryptoSynergy_lemma_33
 -- name    : ProofCryptoSynergy.lemma_33
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:57.698919+00:00
 -- url     : https://prove2.me/theorems/131c211b-19a6-4660-874e-ae4099aec931
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_9d.Thm_GlobalTheory_VolBr_isBallFam_pow_le_encard
 -- name    : GlobalTheory.VolBr.isBallFam_pow_le_encard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:15.940211+00:00
 -- url     : https://prove2.me/theorems/099dbca2-7c31-5a91-bec4-753e0f74a19a

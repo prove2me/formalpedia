@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_31.Thm_GlobalTheory_GlueCount_glue_count
 -- name    : GlobalTheory.GlueCount.glue_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:51.765216+00:00
 -- url     : https://prove2.me/theorems/81319e68-e49b-5a48-8648-db528aa9a6aa

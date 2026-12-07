@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_15.Def_ConstrainedTrading_MNatConvexSet
 -- name    : ConstrainedTrading_MNatConvexSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:54.281538+00:00
 -- url     : https://prove2.me/theorems/0b15be0e-f0a1-4407-bb56-a7186792d17f
 -- title:

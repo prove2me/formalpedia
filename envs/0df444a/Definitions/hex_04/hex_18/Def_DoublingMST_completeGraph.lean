@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_18.Def_DoublingMST_completeGraph
 -- name    : DoublingMST_completeGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:26:39.465636+00:00
 -- url     : https://prove2.me/theorems/04182270-5cdd-48e3-a7c6-8d045dcb5566
 -- title:

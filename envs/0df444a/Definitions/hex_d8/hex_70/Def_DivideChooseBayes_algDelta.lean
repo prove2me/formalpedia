@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_70.Def_DivideChooseBayes_algDelta
 -- name    : DivideChooseBayes_algDelta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:15.061879+00:00
 -- url     : https://prove2.me/theorems/d8704915-13ce-44d9-b94e-f85f0b0c0a26
 -- title:

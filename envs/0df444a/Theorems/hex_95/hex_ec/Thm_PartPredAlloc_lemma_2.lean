@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_ec.Thm_PartPredAlloc_lemma_2
 -- name    : PartPredAlloc.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:08.19689+00:00
 -- url     : https://prove2.me/theorems/95ec0780-7fc0-4a0e-9f98-cfb0954c6b38
 -- title:

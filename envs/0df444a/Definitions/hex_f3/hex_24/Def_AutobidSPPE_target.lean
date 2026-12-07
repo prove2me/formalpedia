@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_24.Def_AutobidSPPE_target
 -- name    : AutobidSPPE_target
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:04:22.208119+00:00
 -- url     : https://prove2.me/theorems/f324d4ae-2789-4458-a9fe-e3abfc5be396
 -- title:

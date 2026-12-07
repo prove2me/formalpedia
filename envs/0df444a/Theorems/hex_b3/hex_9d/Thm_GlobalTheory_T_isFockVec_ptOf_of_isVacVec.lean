@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_9d.Thm_GlobalTheory_T_isFockVec_ptOf_of_isVacVec
 -- name    : GlobalTheory.T.isFockVec_ptOf_of_isVacVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:46.591194+00:00
 -- url     : https://prove2.me/theorems/b39d7c40-3b43-5ac6-854f-5b996698da6d

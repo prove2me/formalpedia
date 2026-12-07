@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_cd.Thm_MetricMatchingDistortion_lemma_3_1
 -- name    : MetricMatchingDistortion.lemma_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:52.389953+00:00
 -- url     : https://prove2.me/theorems/b9cd60d4-1972-49a7-99e8-2e0bec6f63f8
 -- title:

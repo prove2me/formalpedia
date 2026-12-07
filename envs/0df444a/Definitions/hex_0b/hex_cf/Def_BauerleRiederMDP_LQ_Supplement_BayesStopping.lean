@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_cf.Def_BauerleRiederMDP_LQ_Supplement_BayesStopping
 -- name    : BauerleRiederMDP_LQ_Supplement_BayesStopping
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:59:24.738373+00:00
 -- url     : https://prove2.me/theorems/0bcf6554-4115-5489-8b9f-bf65442c33ac
 -- title:

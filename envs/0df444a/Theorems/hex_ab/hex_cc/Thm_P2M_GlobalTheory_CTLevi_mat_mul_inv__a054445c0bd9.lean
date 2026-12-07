@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_cc.Thm_P2M_GlobalTheory_CTLevi_mat_mul_inv__a054445c0bd9
 -- name    : P2M_GlobalTheory_CTLevi_mat_mul_inv__a054445c0bd9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:53.160615+00:00
 -- url     : https://prove2.me/theorems/abcc8a81-8939-5287-becc-1de0dfa83851

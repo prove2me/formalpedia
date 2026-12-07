@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_9a.Thm_FOMCMonDep_lemma_5_6
 -- name    : FOMCMonDep.lemma_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:24:35.98822+00:00
 -- url     : https://prove2.me/theorems/3a9a13ff-ae6f-4369-a316-4a42a921d7dc
 -- title:

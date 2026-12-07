@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_3a.Def_FlexRigidity_seqRun
 -- name    : FlexRigidity_seqRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:16:28.513575+00:00
 -- url     : https://prove2.me/theorems/e33ace90-e698-4f8d-861a-7cf0ce29751c
 -- title:

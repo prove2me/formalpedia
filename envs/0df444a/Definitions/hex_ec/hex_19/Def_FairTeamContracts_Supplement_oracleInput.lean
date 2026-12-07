@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_19.Def_FairTeamContracts_Supplement_oracleInput
 -- name    : FairTeamContracts_Supplement_oracleInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:09:19.818788+00:00
 -- url     : https://prove2.me/theorems/ec193bac-506f-4c8d-9893-870a43d7a1c9
 -- title:

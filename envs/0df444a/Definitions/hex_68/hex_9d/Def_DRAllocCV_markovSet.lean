@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_9d.Def_DRAllocCV_markovSet
 -- name    : DRAllocCV_markovSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:50.259085+00:00
 -- url     : https://prove2.me/theorems/689d540e-7bad-421d-b0b2-c42cfa2d73bd
 -- title:

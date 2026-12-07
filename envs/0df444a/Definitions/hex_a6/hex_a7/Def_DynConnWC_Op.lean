@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_a7.Def_DynConnWC_Op
 -- name    : DynConnWC_Op
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:32:26.18222+00:00
 -- url     : https://prove2.me/theorems/a6a7a147-cbaf-47db-a5a0-36042900e81f
 -- title:

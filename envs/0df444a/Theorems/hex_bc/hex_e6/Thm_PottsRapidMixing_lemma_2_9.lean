@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_e6.Thm_PottsRapidMixing_lemma_2_9
 -- name    : PottsRapidMixing.lemma_2_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:53.12496+00:00
 -- url     : https://prove2.me/theorems/bce6bae0-3dbd-424b-b017-c282cd23f893
 -- title:

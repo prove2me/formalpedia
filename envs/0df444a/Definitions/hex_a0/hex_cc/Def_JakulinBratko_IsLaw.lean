@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_cc.Def_JakulinBratko_IsLaw
 -- name    : JakulinBratko_IsLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:00:43.073973+00:00
 -- url     : https://prove2.me/theorems/a0ccbc6d-03f1-427a-a2bb-dda71c6f7ec1
 -- title:

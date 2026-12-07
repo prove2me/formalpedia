@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_7c.Thm_MatrixSpencer_Supplement_theorem_B_2
 -- name    : MatrixSpencer.Supplement.theorem_B_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:30:32.933974+00:00
 -- url     : https://prove2.me/theorems/527c9355-3feb-4d55-be4c-e59316977945
 -- title:

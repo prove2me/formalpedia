@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_9e.Def_NetBilinear_Supplement_Algorithm1
 -- name    : NetBilinear_Supplement_Algorithm1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:44:04.145438+00:00
 -- url     : https://prove2.me/theorems/b59e82a6-23c7-530a-b174-2fb396f92519
 -- title:

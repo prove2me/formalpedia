@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_06.Def_OracleStateHSP_IsStateHSPInstance
 -- name    : OracleStateHSP_IsStateHSPInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:29:34.773686+00:00
 -- url     : https://prove2.me/theorems/d0069ced-7254-4629-97c2-4e09f858bdc1
 -- title:

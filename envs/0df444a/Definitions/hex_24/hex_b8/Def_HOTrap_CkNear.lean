@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_b8.Def_HOTrap_CkNear
 -- name    : HOTrap_CkNear
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:45:57.917869+00:00
 -- url     : https://prove2.me/theorems/24b8634c-bd6a-42b4-9e75-bfd2521cb706
 -- title:

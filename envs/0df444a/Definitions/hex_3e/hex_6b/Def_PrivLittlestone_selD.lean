@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_6b.Def_PrivLittlestone_selD
 -- name    : PrivLittlestone_selD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:37:30.144904+00:00
 -- url     : https://prove2.me/theorems/3e6bb582-bedc-485a-ac82-3ad684d5d6cd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_8a.Def_PhyloCSP_Supplement_Caterpillar
 -- name    : PhyloCSP_Supplement_Caterpillar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:24:23.8862+00:00
 -- url     : https://prove2.me/theorems/4b8a1a36-7da1-417c-ae69-4a16fc80ec49
 -- title:

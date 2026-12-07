@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_53.Thm_IterRoundDet_lemma_2_6
 -- name    : IterRoundDet.lemma_2_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:23.495945+00:00
 -- url     : https://prove2.me/theorems/90532c99-0150-4449-92a1-2fe22bbec7bd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_de.Thm_QSDMixing_GU_Supplement_dual_hypergroup_reduction
 -- name    : QSDMixing.GU.Supplement.dual_hypergroup_reduction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:41:12.486825+00:00
 -- url     : https://prove2.me/theorems/ddde6b8f-7d93-4225-ba20-69795b335a5e
 -- title:

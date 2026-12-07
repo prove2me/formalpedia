@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_9b.Def_KallMayerSLP_Multistage_qFn
 -- name    : KallMayerSLP_Multistage_qFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:21:20.330328+00:00
 -- url     : https://prove2.me/theorems/199b5374-3bd6-4a90-9e53-cebc61f582d4
 -- title:

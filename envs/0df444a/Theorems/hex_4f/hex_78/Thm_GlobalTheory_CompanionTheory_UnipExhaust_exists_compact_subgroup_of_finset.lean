@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_78.Thm_GlobalTheory_CompanionTheory_UnipExhaust_exists_compact_subgroup_of_finset
 -- name    : GlobalTheory.CompanionTheory.UnipExhaust.exists_compact_subgroup_of_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:44:46.318481+00:00
 -- url     : https://prove2.me/theorems/4f78a868-3079-5ed8-b3fe-64d00bf0bc60

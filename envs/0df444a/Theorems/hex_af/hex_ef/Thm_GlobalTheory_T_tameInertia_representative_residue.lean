@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ef.Thm_GlobalTheory_T_tameInertia_representative_residue
 -- name    : GlobalTheory.T.tameInertia_representative_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:11:03.320487+00:00
 -- url     : https://prove2.me/theorems/afef2fe8-8899-538f-831b-4e77aada91e7

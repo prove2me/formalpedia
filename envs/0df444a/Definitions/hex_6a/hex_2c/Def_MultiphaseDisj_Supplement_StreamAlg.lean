@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_2c.Def_MultiphaseDisj_Supplement_StreamAlg
 -- name    : MultiphaseDisj_Supplement_StreamAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:35:09.730144+00:00
 -- url     : https://prove2.me/theorems/6a2c05f1-0bc8-4cb5-9486-959b56b5b2e6
 -- title:

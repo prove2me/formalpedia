@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_2b.Def_PhyloCSP_TreeTransformation
 -- name    : PhyloCSP_TreeTransformation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:54.640052+00:00
 -- url     : https://prove2.me/theorems/5f2b2565-da56-4069-9dad-cb0200f3284d
 -- title:

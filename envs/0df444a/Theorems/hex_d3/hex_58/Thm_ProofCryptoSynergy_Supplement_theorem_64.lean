@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_58.Thm_ProofCryptoSynergy_Supplement_theorem_64
 -- name    : ProofCryptoSynergy.Supplement.theorem_64
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:55:08.301952+00:00
 -- url     : https://prove2.me/theorems/d3583ce8-c624-42bb-97a0-7f541d5ee2a0
 -- title:

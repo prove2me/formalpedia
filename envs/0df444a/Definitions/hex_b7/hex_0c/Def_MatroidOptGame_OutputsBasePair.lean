@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_0c.Def_MatroidOptGame_OutputsBasePair
 -- name    : MatroidOptGame_OutputsBasePair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:59.974956+00:00
 -- url     : https://prove2.me/theorems/b70c5176-86d3-4fbd-9724-243905f2cf32
 -- title:

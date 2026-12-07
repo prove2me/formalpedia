@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_b4.Def_GoldProxGap_quadPoly
 -- name    : GoldProxGap_quadPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:53.757695+00:00
 -- url     : https://prove2.me/theorems/c8b4e96a-0965-41cc-a20f-198632459c7c
 -- title:

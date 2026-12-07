@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_fa.Thm_GlobalTheory_StepFacNe_charL_ne_zero
 -- name    : GlobalTheory.StepFacNe.charL_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:06.099161+00:00
 -- url     : https://prove2.me/theorems/9dfa09ec-d58c-5826-861a-260ace78249e

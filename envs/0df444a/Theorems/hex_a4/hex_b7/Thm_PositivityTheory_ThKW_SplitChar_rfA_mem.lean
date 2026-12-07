@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b7.Thm_PositivityTheory_ThKW_SplitChar_rfA_mem
 -- name    : PositivityTheory.ThKW.SplitChar.rfA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:08:14.847015+00:00
 -- url     : https://prove2.me/theorems/a4b7b2e2-1b14-5bc1-ac0c-b981b8833fe7

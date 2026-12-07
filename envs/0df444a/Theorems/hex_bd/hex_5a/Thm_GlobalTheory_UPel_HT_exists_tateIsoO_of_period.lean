@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_5a.Thm_GlobalTheory_UPel_HT_exists_tateIsoO_of_period
 -- name    : GlobalTheory.UPel.HT.exists_tateIsoO_of_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:13:41.003324+00:00
 -- url     : https://prove2.me/theorems/bd5a8500-721d-5886-b95d-52f43a73c4f9

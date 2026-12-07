@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_63.Thm_GlobalTheory_LowForm_projH_adjoint
 -- name    : GlobalTheory.LowForm.projH_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:25:40.216914+00:00
 -- url     : https://prove2.me/theorems/476355c8-5447-5474-965c-af451b506a13

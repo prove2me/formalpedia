@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_20.Thm_MetricMatchingDistortion_ps_mass
 -- name    : MetricMatchingDistortion.ps_mass
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:27.551897+00:00
 -- url     : https://prove2.me/theorems/d3206cf4-fd65-4738-a583-ffede47058fe
 -- title:

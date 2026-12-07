@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_85.Def_LearnVsOpt_Play
 -- name    : LearnVsOpt_Play
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:06:51.271087+00:00
 -- url     : https://prove2.me/theorems/9f854008-c083-4a79-912c-7f30490f95ae
 -- title:

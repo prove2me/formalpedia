@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_d8.Thm_NoisyOWMPC_lemma_4_6
 -- name    : NoisyOWMPC.lemma_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:50:16.053971+00:00
 -- url     : https://prove2.me/theorems/ddd8a036-b1d5-433e-8709-512d5329f53c
 -- title:

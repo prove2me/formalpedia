@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_66.Thm_OverlapRouting_lemma_3
 -- name    : OverlapRouting.lemma_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:45.199213+00:00
 -- url     : https://prove2.me/theorems/7b665874-5905-4712-9368-83aab495f548
 -- title:

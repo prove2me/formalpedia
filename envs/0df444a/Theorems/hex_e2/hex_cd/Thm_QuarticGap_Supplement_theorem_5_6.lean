@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_cd.Thm_QuarticGap_Supplement_theorem_5_6
 -- name    : QuarticGap.Supplement.theorem_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:57:02.052817+00:00
 -- url     : https://prove2.me/theorems/e2cd9536-90f7-47e1-8192-fbfc7e686d67
 -- title:

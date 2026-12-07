@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_47.Thm_UpperTheory_ConvolutionTheory_R2_Fo_fixEx
 -- name    : UpperTheory.ConvolutionTheory.R2.Fo.fixEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:36.560376+00:00
 -- url     : https://prove2.me/theorems/35477552-acb2-52bc-9afa-187e20cf4484

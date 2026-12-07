@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_f8.Def_IntADSat_Supplement_degStar
 -- name    : IntADSat_Supplement_degStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:42:31.110347+00:00
 -- url     : https://prove2.me/theorems/47f84d15-b53f-4cf8-8b88-932e6848730a
 -- title:

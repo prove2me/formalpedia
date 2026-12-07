@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_1f.Thm_GlobalTheory_circleIntegral_zpow_mul_holo_sum
 -- name    : GlobalTheory.circleIntegral_zpow_mul_holo_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:43.361753+00:00
 -- url     : https://prove2.me/theorems/ca1f5776-ecd4-5677-8855-61163f04840b

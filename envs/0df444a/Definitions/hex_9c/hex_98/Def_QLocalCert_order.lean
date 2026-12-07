@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_98.Def_QLocalCert_order
 -- name    : QLocalCert_order
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:00.966208+00:00
 -- url     : https://prove2.me/theorems/9c983d37-5303-4a26-881d-d0a6cc5e6dcd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_fe.Thm_RobustQSC_proposition_14
 -- name    : RobustQSC.proposition_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:52:20.633214+00:00
 -- url     : https://prove2.me/theorems/15fee8c2-dd6e-4ff6-88c4-74ac276e672f
 -- title:

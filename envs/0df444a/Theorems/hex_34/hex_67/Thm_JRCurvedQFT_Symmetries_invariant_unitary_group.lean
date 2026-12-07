@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_67.Thm_JRCurvedQFT_Symmetries_invariant_unitary_group
 -- name    : JRCurvedQFT.Symmetries.invariant_unitary_group
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:06:40.307345+00:00
 -- url     : https://prove2.me/theorems/3467fa93-0bbf-4b47-978b-ec0352eb098a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_08.Thm_HeilmanMax3Cut_lemma_8_3
 -- name    : HeilmanMax3Cut.lemma_8_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:06.424204+00:00
 -- url     : https://prove2.me/theorems/2b08bcee-530b-46f6-a233-e2b863eddbe1
 -- title:

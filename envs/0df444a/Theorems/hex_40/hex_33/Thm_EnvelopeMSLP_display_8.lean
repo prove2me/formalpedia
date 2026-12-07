@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_33.Thm_EnvelopeMSLP_display_8
 -- name    : EnvelopeMSLP.display_8
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:29:59.313739+00:00
 -- url     : https://prove2.me/theorems/40336b91-551e-4282-bb89-d8e494ea4578
 -- title:

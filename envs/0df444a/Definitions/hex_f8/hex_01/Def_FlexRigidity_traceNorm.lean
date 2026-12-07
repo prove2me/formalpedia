@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_01.Def_FlexRigidity_traceNorm
 -- name    : FlexRigidity_traceNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:47.831043+00:00
 -- url     : https://prove2.me/theorems/f801cbc6-edc8-496d-ac4c-163a4cb03bb8
 -- title:

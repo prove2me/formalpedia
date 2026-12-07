@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_b0.Thm_PositivityTheory_ThKG_Loc_Bump_rho_comm
 -- name    : PositivityTheory.ThKG.Loc.Bump.rho_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:23:35.26874+00:00
 -- url     : https://prove2.me/theorems/bcb0f0b5-439e-5bfa-aee1-3582b4e2f980

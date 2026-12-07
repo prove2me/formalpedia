@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_b4.Def_LinearZeroSumMG_IsApproxCCE
 -- name    : LinearZeroSumMG_IsApproxCCE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:09.846999+00:00
 -- url     : https://prove2.me/theorems/a2b4ff1c-657e-4b7a-b56f-029e5275d09b
 -- title:

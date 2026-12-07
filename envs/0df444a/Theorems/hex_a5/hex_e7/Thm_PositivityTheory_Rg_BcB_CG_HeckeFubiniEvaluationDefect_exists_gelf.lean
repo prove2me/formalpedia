@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e7.Thm_PositivityTheory_Rg_BcB_CG_HeckeFubiniEvaluationDefect_exists_gelf
 -- name    : PositivityTheory.Rg.BcB.CG.HeckeFubiniEvaluationDefect.exists_gelf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:01:38.294227+00:00
 -- url     : https://prove2.me/theorems/a5e7e123-fc6d-5148-b234-0998c6e5cd93

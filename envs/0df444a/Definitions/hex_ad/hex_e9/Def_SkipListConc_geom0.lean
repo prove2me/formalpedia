@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_e9.Def_SkipListConc_geom0
 -- name    : SkipListConc_geom0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:03.748198+00:00
 -- url     : https://prove2.me/theorems/ade96a10-58b7-4d47-b0eb-5ca1024f844d
 -- title:

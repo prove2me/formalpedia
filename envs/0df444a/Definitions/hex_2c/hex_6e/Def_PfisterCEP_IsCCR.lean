@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_6e.Def_PfisterCEP_IsCCR
 -- name    : PfisterCEP_IsCCR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:05.430286+00:00
 -- url     : https://prove2.me/theorems/2c6e216d-3770-414c-a9bb-16976c744fd0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_a6.Def_MNLStability_Weights
 -- name    : MNLStability_Weights
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:18.373603+00:00
 -- url     : https://prove2.me/theorems/73a65b23-628e-4c7a-87d3-f3527dd27909
 -- title:

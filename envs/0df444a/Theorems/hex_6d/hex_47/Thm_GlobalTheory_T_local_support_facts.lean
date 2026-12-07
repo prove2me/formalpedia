@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_47.Thm_GlobalTheory_T_local_support_facts
 -- name    : GlobalTheory.T.local_support_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:00.303304+00:00
 -- url     : https://prove2.me/theorems/6d47532a-4d1b-5468-aeef-3ebba28e91d3

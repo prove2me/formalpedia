@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_40.Thm_PositivityTheory_ThKF_A_rest_of
 -- name    : PositivityTheory.ThKF.A.rest_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:28.468528+00:00
 -- url     : https://prove2.me/theorems/36405136-a2a7-517e-be53-4d1818ebfb33

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_86.Thm_GlobalTheory_T_fullFlagBundle_functionFieldMap_dominates_localRings
 -- name    : GlobalTheory.T.fullFlagBundle_functionFieldMap_dominates_localRings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:25.618053+00:00
 -- url     : https://prove2.me/theorems/5f86c75e-08a1-5a7a-829a-c92a8dc28046

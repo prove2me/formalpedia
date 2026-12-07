@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_5f.Def_RQCMoments_christoffel
 -- name    : RQCMoments_christoffel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:08:12.928068+00:00
 -- url     : https://prove2.me/theorems/e55fc912-86cb-41af-a03d-c14d68365242
 -- title:

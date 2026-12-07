@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_1f.Def_OptHedgeGames_Supplement_MultiRun
 -- name    : OptHedgeGames_Supplement_MultiRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:19:59.428539+00:00
 -- url     : https://prove2.me/theorems/bf1f512f-43ce-4abc-87f3-d00ea09fcfc7
 -- title:

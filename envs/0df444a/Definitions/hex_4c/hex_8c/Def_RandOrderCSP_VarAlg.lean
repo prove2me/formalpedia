@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_8c.Def_RandOrderCSP_VarAlg
 -- name    : RandOrderCSP_VarAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:23.489538+00:00
 -- url     : https://prove2.me/theorems/4c8c2669-c0f3-4639-9223-197bf95e7f28
 -- title:

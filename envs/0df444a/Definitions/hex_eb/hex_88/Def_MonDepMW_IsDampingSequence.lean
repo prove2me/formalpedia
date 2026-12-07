@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_88.Def_MonDepMW_IsDampingSequence
 -- name    : MonDepMW_IsDampingSequence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:51:02.396863+00:00
 -- url     : https://prove2.me/theorems/eb88e2f8-4160-4c95-add3-72962f4b9f8d
 -- title:

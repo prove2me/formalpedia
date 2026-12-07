@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_9c.Thm_SupplyCorr_theorem_2_sufficiency
 -- name    : SupplyCorr.theorem_2_sufficiency
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:58.159223+00:00
 -- url     : https://prove2.me/theorems/fc9ca3c7-b050-4919-a49f-cd46c9e6bae6
 -- title:

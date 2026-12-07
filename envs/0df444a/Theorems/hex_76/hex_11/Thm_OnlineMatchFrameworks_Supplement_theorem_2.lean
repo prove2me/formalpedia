@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_11.Thm_OnlineMatchFrameworks_Supplement_theorem_2
 -- name    : OnlineMatchFrameworks.Supplement.theorem_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:24:46.226054+00:00
 -- url     : https://prove2.me/theorems/7611bfa8-d9e6-4fb6-892f-9ed778defc44
 -- title:

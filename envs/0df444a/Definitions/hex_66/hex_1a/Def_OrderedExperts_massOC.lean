@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_1a.Def_OrderedExperts_massOC
 -- name    : OrderedExperts_massOC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:43.584411+00:00
 -- url     : https://prove2.me/theorems/661a0689-93cc-47f2-8573-22cd31ce0c87
 -- title:

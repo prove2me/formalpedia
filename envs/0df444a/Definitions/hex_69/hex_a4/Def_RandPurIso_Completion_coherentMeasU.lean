@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_a4.Def_RandPurIso_Completion_coherentMeasU
 -- name    : RandPurIso_Completion_coherentMeasU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:23.860893+00:00
 -- url     : https://prove2.me/theorems/69a466de-b459-49a6-a9b8-97430793209d
 -- title:

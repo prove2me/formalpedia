@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_07.Def_SambaPG_SambaNoise
 -- name    : SambaPG_SambaNoise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:43.830604+00:00
 -- url     : https://prove2.me/theorems/7f0723ae-06a9-4564-9877-d8e984877993
 -- title:

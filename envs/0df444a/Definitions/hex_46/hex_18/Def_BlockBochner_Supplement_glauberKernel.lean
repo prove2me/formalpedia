@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_18.Def_BlockBochner_Supplement_glauberKernel
 -- name    : BlockBochner_Supplement_glauberKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:29:32.449678+00:00
 -- url     : https://prove2.me/theorems/46189391-a631-4434-836c-ba34bf3d0487
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_42.Thm_JencovaRenyi_cone_representative
 -- name    : JencovaRenyi.cone_representative
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:40:42.196774+00:00
 -- url     : https://prove2.me/theorems/e14248c5-bdbe-4ad0-8e3b-dc3c99c7ae31
 -- title:

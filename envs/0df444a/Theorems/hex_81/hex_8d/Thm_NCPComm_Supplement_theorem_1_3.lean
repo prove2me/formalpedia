@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_8d.Thm_NCPComm_Supplement_theorem_1_3
 -- name    : NCPComm.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:18:41.115616+00:00
 -- url     : https://prove2.me/theorems/818dacb8-d96b-4cf7-a33f-577c20ea5760
 -- title:

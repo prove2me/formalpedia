@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_d5.Def_AvgPHETH_LDown
 -- name    : AvgPHETH_LDown
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:29:58.36017+00:00
 -- url     : https://prove2.me/theorems/17d5e3ed-c931-4016-b199-a54f3c17b4e7
 -- title:

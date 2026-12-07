@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_6a.Def_AvgCaseTI_hull
 -- name    : AvgCaseTI_hull
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:29.240437+00:00
 -- url     : https://prove2.me/theorems/c56a6d3b-b9d4-471e-ad17-e510755fda85
 -- title:

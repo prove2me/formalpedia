@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_5d.Def_MinCostMaj_CUGReducesTo
 -- name    : MinCostMaj_CUGReducesTo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:28:10.673535+00:00
 -- url     : https://prove2.me/theorems/135ddb25-5fba-4fd5-b63f-35c0d0a122b1
 -- title:

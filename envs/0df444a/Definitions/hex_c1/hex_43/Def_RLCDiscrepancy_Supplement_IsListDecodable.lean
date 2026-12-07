@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_43.Def_RLCDiscrepancy_Supplement_IsListDecodable
 -- name    : RLCDiscrepancy_Supplement_IsListDecodable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:47:40.387193+00:00
 -- url     : https://prove2.me/theorems/c1438f6f-a276-4506-a1d0-a0af6e2d4eee
 -- title:

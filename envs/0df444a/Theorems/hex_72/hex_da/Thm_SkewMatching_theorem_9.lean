@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_da.Thm_SkewMatching_theorem_9
 -- name    : SkewMatching.theorem_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:38.945771+00:00
 -- url     : https://prove2.me/theorems/72da8010-8794-4b5b-8cf1-d1464f281b2e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_dd.Def_GaussDiffSVP_IsCoinKernel
 -- name    : GaussDiffSVP_IsCoinKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:49.745698+00:00
 -- url     : https://prove2.me/theorems/57dde40e-0870-4f94-985d-37918b73b3ac
 -- title:

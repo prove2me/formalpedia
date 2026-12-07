@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_d7.Def_FocusSetRB_IsAperiodicUnichain
 -- name    : FocusSetRB_IsAperiodicUnichain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:40.93902+00:00
 -- url     : https://prove2.me/theorems/7ed71fdc-a88c-4f5a-82e7-ae3e835ccd7f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_1a.Thm_FrechetPrefs_barycenter_quantile_average
 -- name    : FrechetPrefs.barycenter_quantile_average
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:03.309987+00:00
 -- url     : https://prove2.me/theorems/a71a1f11-aa95-4de0-aec2-d9297bf3f953
 -- title:

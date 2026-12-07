@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_d7.Thm_CompNonlocal_theorem_7_asp_implies_ka
 -- name    : CompNonlocal.theorem_7_asp_implies_ka
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:49:46.773311+00:00
 -- url     : https://prove2.me/theorems/23d75476-2432-4cff-b0d5-f949bcf4cdf1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_1e.Def_StochAutoreg_klBernE
 -- name    : StochAutoreg_klBernE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:11:48.650018+00:00
 -- url     : https://prove2.me/theorems/7b1e49b6-4bd9-4953-b6ef-c0c79bdabd17
 -- title:

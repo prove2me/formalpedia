@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_43.Thm_KSATWindow_eq_3_2
 -- name    : KSATWindow.eq_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:39.013241+00:00
 -- url     : https://prove2.me/theorems/3a432a27-e95c-44d5-abc6-dc578af4ec27
 -- title:

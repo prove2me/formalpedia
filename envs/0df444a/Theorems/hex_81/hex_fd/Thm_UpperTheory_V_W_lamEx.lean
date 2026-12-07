@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_fd.Thm_UpperTheory_V_W_lamEx
 -- name    : UpperTheory.V.W.lamEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:15.069476+00:00
 -- url     : https://prove2.me/theorems/81fd0856-950b-57df-a9ad-8f73eff75038

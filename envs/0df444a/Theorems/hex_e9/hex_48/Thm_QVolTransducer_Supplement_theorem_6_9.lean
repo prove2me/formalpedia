@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_48.Thm_QVolTransducer_Supplement_theorem_6_9
 -- name    : QVolTransducer.Supplement.theorem_6_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:41:42.52421+00:00
 -- url     : https://prove2.me/theorems/e9486310-cd0b-4e6c-8b05-4f1d439101cc
 -- title:

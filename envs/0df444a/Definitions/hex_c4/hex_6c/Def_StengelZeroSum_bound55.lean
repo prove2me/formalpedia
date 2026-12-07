@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_6c.Def_StengelZeroSum_bound55
 -- name    : StengelZeroSum_bound55
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:55.914298+00:00
 -- url     : https://prove2.me/theorems/c46cd326-bb3a-4a1a-984f-d52a84b8138f
 -- title:

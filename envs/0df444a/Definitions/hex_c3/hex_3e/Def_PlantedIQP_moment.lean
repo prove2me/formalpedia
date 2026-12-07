@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_3e.Def_PlantedIQP_moment
 -- name    : PlantedIQP_moment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:22:07.114532+00:00
 -- url     : https://prove2.me/theorems/c33e78c4-3786-4edb-877f-6645d0dadad0
 -- title:

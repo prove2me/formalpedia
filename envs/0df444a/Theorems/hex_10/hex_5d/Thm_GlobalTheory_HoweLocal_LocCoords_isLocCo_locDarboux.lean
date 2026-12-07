@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_5d.Thm_GlobalTheory_HoweLocal_LocCoords_isLocCo_locDarboux
 -- name    : GlobalTheory.HoweLocal.LocCoords.isLocCo_locDarboux
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:07.977604+00:00
 -- url     : https://prove2.me/theorems/105ddb01-59d1-5380-812d-90bbc05a6963

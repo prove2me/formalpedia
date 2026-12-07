@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_5f.Thm_ProactiveUpgrade_lemma_A_4
 -- name    : ProactiveUpgrade.lemma_A_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:19.157392+00:00
 -- url     : https://prove2.me/theorems/465f0c01-f26d-4d4f-9f05-7d5b81d9bc4a
 -- title:

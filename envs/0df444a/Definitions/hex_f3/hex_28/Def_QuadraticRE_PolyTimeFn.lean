@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_28.Def_QuadraticRE_PolyTimeFn
 -- name    : QuadraticRE_PolyTimeFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:09:18.73172+00:00
 -- url     : https://prove2.me/theorems/f328f577-4330-4dff-b924-4962775aa0ed
 -- title:

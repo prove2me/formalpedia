@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_07.Thm_SigmoidWire_corollary_4_6_sigmoid_hyp
 -- name    : SigmoidWire.corollary_4_6_sigmoid_hyp
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:05:22.529189+00:00
 -- url     : https://prove2.me/theorems/7607e0cc-9cb8-4b02-b0ed-ab5885747642
 -- title:

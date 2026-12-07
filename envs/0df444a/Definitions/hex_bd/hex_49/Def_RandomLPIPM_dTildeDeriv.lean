@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_49.Def_RandomLPIPM_dTildeDeriv
 -- name    : RandomLPIPM_dTildeDeriv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:20.04297+00:00
 -- url     : https://prove2.me/theorems/bd4976b8-e951-41e2-a3af-7f02eef8ea7c
 -- title:

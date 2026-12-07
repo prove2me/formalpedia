@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_6b.Def_KServerConj_symProd
 -- name    : KServerConj_symProd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:41.198657+00:00
 -- url     : https://prove2.me/theorems/1d6bb05c-99fd-47ad-bb1c-f5f3ad1c7b21
 -- title:

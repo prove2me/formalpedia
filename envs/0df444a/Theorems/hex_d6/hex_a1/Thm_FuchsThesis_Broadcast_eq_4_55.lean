@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_a1.Thm_FuchsThesis_Broadcast_eq_4_55
 -- name    : FuchsThesis.Broadcast.eq_4_55
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:26.224249+00:00
 -- url     : https://prove2.me/theorems/d6a13fb9-835f-486f-ac96-b3a7b11a2b1e
 -- title:

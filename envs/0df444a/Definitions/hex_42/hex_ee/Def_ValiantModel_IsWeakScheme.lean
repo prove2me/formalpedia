@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_ee.Def_ValiantModel_IsWeakScheme
 -- name    : ValiantModel_IsWeakScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:25.870079+00:00
 -- url     : https://prove2.me/theorems/42eed2ea-a921-4407-aad3-aba5c6509e41
 -- title:

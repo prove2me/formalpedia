@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_1d.Def_RiskBalancingMNL_randomProfit
 -- name    : RiskBalancingMNL_randomProfit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:30.367814+00:00
 -- url     : https://prove2.me/theorems/6c1dc0ee-91ab-4d16-ab99-21738161e98e
 -- title:

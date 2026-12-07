@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_7f.Thm_DynHaussler_lemma_14
 -- name    : DynHaussler.lemma_14
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:32.208481+00:00
 -- url     : https://prove2.me/theorems/4e7ffe53-d20d-47e0-8d0b-0b9885924fbf
 -- title:

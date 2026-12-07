@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_29.Thm_GlobalTheory_ThK_DescB_CentreTwoExists_skew_chain
 -- name    : GlobalTheory.ThK.DescB.CentreTwoExists.skew_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:06:24.392384+00:00
 -- url     : https://prove2.me/theorems/0a298765-b423-58fa-91f1-0427ee922b26

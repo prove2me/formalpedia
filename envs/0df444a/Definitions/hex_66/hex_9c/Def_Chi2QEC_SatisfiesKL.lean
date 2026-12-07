@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_9c.Def_Chi2QEC_SatisfiesKL
 -- name    : Chi2QEC_SatisfiesKL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:46.805908+00:00
 -- url     : https://prove2.me/theorems/669cfa6c-04d4-448a-a18a-5dcadc84b50b
 -- title:

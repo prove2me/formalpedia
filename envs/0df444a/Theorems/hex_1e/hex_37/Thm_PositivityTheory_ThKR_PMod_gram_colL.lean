@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_37.Thm_PositivityTheory_ThKR_PMod_gram_colL
 -- name    : PositivityTheory.ThKR.PMod.gram_colL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:16.110872+00:00
 -- url     : https://prove2.me/theorems/1e374e5a-83bc-54f6-befe-c328805b4606

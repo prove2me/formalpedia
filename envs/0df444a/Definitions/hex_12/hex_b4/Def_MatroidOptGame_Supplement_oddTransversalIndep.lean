@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_b4.Def_MatroidOptGame_Supplement_oddTransversalIndep
 -- name    : MatroidOptGame_Supplement_oddTransversalIndep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:50:17.807122+00:00
 -- url     : https://prove2.me/theorems/12b4c126-1b5e-46aa-a9e1-11c0fee23e37
 -- title:

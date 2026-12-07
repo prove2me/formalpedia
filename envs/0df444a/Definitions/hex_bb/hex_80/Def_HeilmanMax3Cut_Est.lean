@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_80.Def_HeilmanMax3Cut_Est
 -- name    : HeilmanMax3Cut_Est
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:11.789194+00:00
 -- url     : https://prove2.me/theorems/bb8087c6-76ba-46cf-8bfb-9ac8aa8c6de6
 -- title:

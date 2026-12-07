@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_b4.Thm_GlobalTheory_T_compact_open_lattice_image
 -- name    : GlobalTheory.T.compact_open_lattice_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:12.192493+00:00
 -- url     : https://prove2.me/theorems/97b4e4ce-36eb-583f-8fbf-fe9cce05f96c

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_3d.Thm_NAMatchEst_Supplement_theorem_10
 -- name    : NAMatchEst.Supplement.theorem_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:43:54.506241+00:00
 -- url     : https://prove2.me/theorems/ac3d5f44-f181-4754-afb1-63ef312c44d1
 -- title:

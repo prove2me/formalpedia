@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_d0.Thm_SubsetConvFPRAS_lemma_A_2
 -- name    : SubsetConvFPRAS.lemma_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:53.010207+00:00
 -- url     : https://prove2.me/theorems/03d09d4f-8fc5-4dea-9be8-f924ef85a8d9
 -- title:

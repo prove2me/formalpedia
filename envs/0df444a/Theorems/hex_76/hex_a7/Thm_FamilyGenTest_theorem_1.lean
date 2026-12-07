@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_a7.Thm_FamilyGenTest_theorem_1
 -- name    : FamilyGenTest.theorem_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:19.062246+00:00
 -- url     : https://prove2.me/theorems/76a702ee-e9e4-42ee-9266-aea675b83195
 -- title:

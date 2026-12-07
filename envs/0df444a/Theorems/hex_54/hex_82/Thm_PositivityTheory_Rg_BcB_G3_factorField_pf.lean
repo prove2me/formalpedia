@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_82.Thm_PositivityTheory_Rg_BcB_G3_factorField_pf
 -- name    : PositivityTheory.Rg.BcB.G3.factorField_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:35.125024+00:00
 -- url     : https://prove2.me/theorems/5482d8d4-e925-567e-97b0-15b77475dfe3

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_7a.Def_AsymSpecConn_Supplement_basicMM
 -- name    : AsymSpecConn_Supplement_basicMM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:20:37.747291+00:00
 -- url     : https://prove2.me/theorems/ed7a78a4-7b9c-452e-a500-3063d785345e
 -- title:

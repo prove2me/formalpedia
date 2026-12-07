@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_32.Def_LowTempGlauber_Supplement_Ising
 -- name    : LowTempGlauber_Supplement_Ising
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:27:27.672595+00:00
 -- url     : https://prove2.me/theorems/e9324700-77bc-455c-8256-1a689a225b22
 -- title:

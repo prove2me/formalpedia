@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_a9.Def_ExactPatternStream_ParseTree
 -- name    : ExactPatternStream_ParseTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:14.232777+00:00
 -- url     : https://prove2.me/theorems/aaa9d3e7-ce33-4cf5-ab7d-3cc919526cba
 -- title:

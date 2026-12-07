@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_a5.Def_MetricMinTest_ball
 -- name    : MetricMinTest_ball
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:43.477141+00:00
 -- url     : https://prove2.me/theorems/7fa50bb2-eac1-445b-8f7e-a5e9c620c603
 -- title:

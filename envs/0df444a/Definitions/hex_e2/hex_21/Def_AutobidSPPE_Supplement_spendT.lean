@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_21.Def_AutobidSPPE_Supplement_spendT
 -- name    : AutobidSPPE_Supplement_spendT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:39:00.326852+00:00
 -- url     : https://prove2.me/theorems/e221f1a5-1921-4275-9ca1-0e3e6173796c
 -- title:

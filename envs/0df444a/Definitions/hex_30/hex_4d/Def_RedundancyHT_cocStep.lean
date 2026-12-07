@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_4d.Def_RedundancyHT_cocStep
 -- name    : RedundancyHT_cocStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:51.848116+00:00
 -- url     : https://prove2.me/theorems/304d6621-ffbf-4fb0-bfff-bcb5a80dc671
 -- title:

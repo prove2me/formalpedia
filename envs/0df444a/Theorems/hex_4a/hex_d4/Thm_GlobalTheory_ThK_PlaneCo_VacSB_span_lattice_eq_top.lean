@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_d4.Thm_GlobalTheory_ThK_PlaneCo_VacSB_span_lattice_eq_top
 -- name    : GlobalTheory.ThK.PlaneCo.VacSB.span_lattice_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:27.977096+00:00
 -- url     : https://prove2.me/theorems/4ad47de9-e92b-5308-a48b-2cab7f1a036d

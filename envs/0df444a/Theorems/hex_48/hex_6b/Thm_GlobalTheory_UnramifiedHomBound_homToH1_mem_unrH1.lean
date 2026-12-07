@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_6b.Thm_GlobalTheory_UnramifiedHomBound_homToH1_mem_unrH1
 -- name    : GlobalTheory.UnramifiedHomBound.homToH1_mem_unrH1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:50.789587+00:00
 -- url     : https://prove2.me/theorems/486b86b0-a79a-54de-8399-2f58ded0487a

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_6c.Thm_RealAPSP_lemma_7_5
 -- name    : RealAPSP.lemma_7_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:59:30.51369+00:00
 -- url     : https://prove2.me/theorems/7d6c90c2-2f6a-4685-aa4b-bea5e8056f16
 -- title:

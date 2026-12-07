@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ae.Thm_GlobalTheory_BKReal_exists_aeval_comp_E_pow_mul
 -- name    : GlobalTheory.BKReal.exists_aeval_comp_E_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:50.45958+00:00
 -- url     : https://prove2.me/theorems/e5ae7123-04b5-57c2-9f0f-6d743ecf7102

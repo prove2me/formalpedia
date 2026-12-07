@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_a8.Thm_PositivityTheory_AdelicQuotientData_PKEq1_law_inf
 -- name    : PositivityTheory.AdelicQuotientData.PKEq1.law_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:11.078069+00:00
 -- url     : https://prove2.me/theorems/55a8d3f4-4ec2-5725-bf1d-c9dde4602db2

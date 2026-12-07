@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_3d.Thm_RepellingPairs_flow_normalization
 -- name    : RepellingPairs.flow_normalization
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:08.414497+00:00
 -- url     : https://prove2.me/theorems/283d42e5-fa04-4ca4-91f3-9a80b51b75ec
 -- title:

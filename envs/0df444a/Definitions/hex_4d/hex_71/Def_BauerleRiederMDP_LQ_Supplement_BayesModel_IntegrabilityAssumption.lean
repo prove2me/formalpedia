@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_71.Def_BauerleRiederMDP_LQ_Supplement_BayesModel_IntegrabilityAssumption
 -- name    : BauerleRiederMDP_LQ_Supplement_BayesModel_IntegrabilityAssumption
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:57:49.536951+00:00
 -- url     : https://prove2.me/theorems/4d71610d-f7b4-533a-870c-6aaf81136098
 -- title:

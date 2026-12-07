@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_c1.Thm_UltrametricFit_integer_point
 -- name    : UltrametricFit.integer_point
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:34.613042+00:00
 -- url     : https://prove2.me/theorems/98c1b8af-0d86-47de-aab9-14b0b60ad610
 -- title:

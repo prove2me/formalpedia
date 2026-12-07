@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_12.Def_ApproxGKR_constK
 -- name    : ApproxGKR_constK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:04.823246+00:00
 -- url     : https://prove2.me/theorems/3c12e4f4-cd4f-4b9c-9e00-4805602daf67
 -- title:

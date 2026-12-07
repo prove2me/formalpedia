@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_ea.Def_BeatingGV42_FunctionFieldOver
 -- name    : BeatingGV42_FunctionFieldOver
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:06.257732+00:00
 -- url     : https://prove2.me/theorems/a5ea2809-4dee-4d38-81d1-3a788be219bc
 -- title:

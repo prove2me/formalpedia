@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_48.Def_DecrNbhdCover_Streams
 -- name    : DecrNbhdCover_Streams
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:01:32.650483+00:00
 -- url     : https://prove2.me/theorems/49481b7b-a0db-4384-ab29-da32fe9e0519
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_e4.Def_AlgoTransparency_OState
 -- name    : AlgoTransparency_OState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:48:18.098209+00:00
 -- url     : https://prove2.me/theorems/9de411b8-7761-41b1-9115-7a5801484528
 -- title:

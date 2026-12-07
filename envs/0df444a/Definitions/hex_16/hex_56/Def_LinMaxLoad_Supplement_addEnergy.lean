@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_56.Def_LinMaxLoad_Supplement_addEnergy
 -- name    : LinMaxLoad_Supplement_addEnergy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:21:12.757908+00:00
 -- url     : https://prove2.me/theorems/1656e0ed-c39a-459f-9ece-200f472c5579
 -- title:

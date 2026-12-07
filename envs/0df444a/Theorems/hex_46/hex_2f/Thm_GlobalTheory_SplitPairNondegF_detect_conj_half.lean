@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_2f.Thm_GlobalTheory_SplitPairNondegF_detect_conj_half
 -- name    : GlobalTheory.SplitPairNondegF.detect_conj_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:17:00.551175+00:00
 -- url     : https://prove2.me/theorems/462f519d-a1b5-5d83-ae30-716b9e8a5106

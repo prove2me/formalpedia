@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_7b.Def_LearnManip_sTH
 -- name    : LearnManip_sTH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:52.041783+00:00
 -- url     : https://prove2.me/theorems/d67b37e9-5ae1-4468-a4e8-d4c54479e607
 -- title:

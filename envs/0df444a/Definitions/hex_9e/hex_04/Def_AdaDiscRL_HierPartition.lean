@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_04.Def_AdaDiscRL_HierPartition
 -- name    : AdaDiscRL_HierPartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:59.813378+00:00
 -- url     : https://prove2.me/theorems/9e04142a-2d13-4614-9439-2db5f4d41a75
 -- title:

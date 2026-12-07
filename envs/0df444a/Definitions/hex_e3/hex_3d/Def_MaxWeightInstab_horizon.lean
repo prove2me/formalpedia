@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_3d.Def_MaxWeightInstab_horizon
 -- name    : MaxWeightInstab_horizon
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:35.790062+00:00
 -- url     : https://prove2.me/theorems/e33d673f-c7ee-44cc-84e1-f2b0a103dc4b
 -- title:

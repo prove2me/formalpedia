@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_55.Def_AccelNewtonDinkelbach_Supplement_Algorithm3
 -- name    : AccelNewtonDinkelbach_Supplement_Algorithm3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:01:36.666819+00:00
 -- url     : https://prove2.me/theorems/785507ac-bbf7-46e9-a975-848db4253852
 -- title:

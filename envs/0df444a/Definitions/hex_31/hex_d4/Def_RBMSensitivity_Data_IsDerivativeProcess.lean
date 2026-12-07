@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_d4.Def_RBMSensitivity_Data_IsDerivativeProcess
 -- name    : RBMSensitivity_Data_IsDerivativeProcess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:33:22.926149+00:00
 -- url     : https://prove2.me/theorems/31d46c00-1cf4-4c84-af7b-77e790e446b4
 -- title:

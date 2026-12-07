@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_08.Def_QCopyMono_PathObservables
 -- name    : QCopyMono_PathObservables
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:21.837408+00:00
 -- url     : https://prove2.me/theorems/bb08a274-6ce3-42be-a5dd-37932fdcf710
 -- title:

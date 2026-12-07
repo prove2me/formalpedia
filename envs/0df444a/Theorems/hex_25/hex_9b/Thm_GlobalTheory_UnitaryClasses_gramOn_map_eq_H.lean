@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_9b.Thm_GlobalTheory_UnitaryClasses_gramOn_map_eq_H
 -- name    : GlobalTheory.UnitaryClasses.gramOn_map_eq_H
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:43.092003+00:00
 -- url     : https://prove2.me/theorems/259b5ca0-f768-5b65-9802-f0c86d347736

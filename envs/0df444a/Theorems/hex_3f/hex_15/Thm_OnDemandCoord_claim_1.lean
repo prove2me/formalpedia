@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_15.Thm_OnDemandCoord_claim_1
 -- name    : OnDemandCoord.claim_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:12.470406+00:00
 -- url     : https://prove2.me/theorems/3f15a3ac-a25f-41fb-9261-a4317902325d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_32.Thm_GlobalTheory_T_frameKeepsMatrices_matches_rationalPoints
 -- name    : GlobalTheory.T.frameKeepsMatrices_matches_rationalPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:08:55.685089+00:00
 -- url     : https://prove2.me/theorems/c932cab1-5225-5a8c-8078-557e20ffb562

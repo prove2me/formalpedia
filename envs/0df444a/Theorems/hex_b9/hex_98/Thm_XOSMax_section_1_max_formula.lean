@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_98.Thm_XOSMax_section_1_max_formula
 -- name    : XOSMax.section_1_max_formula
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:24.386721+00:00
 -- url     : https://prove2.me/theorems/b998aaa2-eb67-4be7-be20-65f3ac1525d7
 -- title:

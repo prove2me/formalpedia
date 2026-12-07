@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_cd.Def_FastCore_Cfg
 -- name    : FastCore_Cfg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:30.182342+00:00
 -- url     : https://prove2.me/theorems/71cdc206-6f65-40fa-b9b2-69f265bdd0c1
 -- title:

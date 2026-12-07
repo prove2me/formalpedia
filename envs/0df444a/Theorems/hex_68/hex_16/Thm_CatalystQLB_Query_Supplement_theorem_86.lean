@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_16.Thm_CatalystQLB_Query_Supplement_theorem_86
 -- name    : CatalystQLB.Query.Supplement.theorem_86
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:04:08.814478+00:00
 -- url     : https://prove2.me/theorems/68160ea7-c94f-4bb3-988a-c0bac7c2d078
 -- title:

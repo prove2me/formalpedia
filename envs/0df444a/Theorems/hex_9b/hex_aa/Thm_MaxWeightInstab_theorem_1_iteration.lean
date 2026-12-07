@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_aa.Thm_MaxWeightInstab_theorem_1_iteration
 -- name    : MaxWeightInstab.theorem_1_iteration
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:27.458145+00:00
 -- url     : https://prove2.me/theorems/9baac984-b49a-4477-a532-ff7f0efa56d9
 -- title:

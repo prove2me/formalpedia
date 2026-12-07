@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_d5.Def_KMeansTaper_CorrectRatio
 -- name    : KMeansTaper_CorrectRatio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:05:17.110583+00:00
 -- url     : https://prove2.me/theorems/85d5db9b-dac0-467a-8b86-17dcdafd9362
 -- title:

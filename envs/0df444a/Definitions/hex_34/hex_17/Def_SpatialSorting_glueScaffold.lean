@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_17.Def_SpatialSorting_glueScaffold
 -- name    : SpatialSorting_glueScaffold
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:20.692169+00:00
 -- url     : https://prove2.me/theorems/3417b469-01bc-42f2-b30e-0f725b0e28b6
 -- title:

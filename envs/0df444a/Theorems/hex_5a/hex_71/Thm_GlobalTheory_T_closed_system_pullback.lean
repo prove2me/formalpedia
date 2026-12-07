@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_71.Thm_GlobalTheory_T_closed_system_pullback
 -- name    : GlobalTheory.T.closed_system_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:04:14.473424+00:00
 -- url     : https://prove2.me/theorems/5a713664-c6ee-5ebd-8986-a61c7c712fa4

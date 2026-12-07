@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_ed.Def_CombOpt_TutteBerge_Multigraph_Path_nodeSet
 -- name    : CombOpt_TutteBerge_Multigraph_Path_nodeSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:12.937069+00:00
 -- url     : https://prove2.me/theorems/65ed42ca-5273-4d43-a3e7-bcef6462381e
 -- title:

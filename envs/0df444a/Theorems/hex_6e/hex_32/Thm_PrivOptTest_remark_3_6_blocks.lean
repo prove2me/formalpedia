@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_32.Thm_PrivOptTest_remark_3_6_blocks
 -- name    : PrivOptTest.remark_3_6_blocks
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:50.525557+00:00
 -- url     : https://prove2.me/theorems/6e32e43f-b3a0-488b-b3f4-15d0c3578431
 -- title:

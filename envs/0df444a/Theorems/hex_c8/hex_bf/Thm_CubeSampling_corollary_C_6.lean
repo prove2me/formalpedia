@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_bf.Thm_CubeSampling_corollary_C_6
 -- name    : CubeSampling.corollary_C_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:21:25.700221+00:00
 -- url     : https://prove2.me/theorems/c8bf4d31-446c-4ef2-9ec9-5a7171536938
 -- title:

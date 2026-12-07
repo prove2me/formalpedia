@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_eb.Thm_GlobalTheory_T_rationalFrameGram_embed_eq_realFrameGram
 -- name    : GlobalTheory.T.rationalFrameGram_embed_eq_realFrameGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:38.342945+00:00
 -- url     : https://prove2.me/theorems/99eb03b1-470c-5442-8512-a0f92269eca7

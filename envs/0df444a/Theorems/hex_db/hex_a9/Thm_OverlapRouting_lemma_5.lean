@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_a9.Thm_OverlapRouting_lemma_5
 -- name    : OverlapRouting.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:37:39.506331+00:00
 -- url     : https://prove2.me/theorems/dba9cb90-3fcd-4fd5-bdcd-f5a5669e5601
 -- title:

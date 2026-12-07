@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d5.Thm_GlobalTheory_RatWeilUnip_hasOp_unip
 -- name    : GlobalTheory.RatWeilUnip.hasOp_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:55:24.758313+00:00
 -- url     : https://prove2.me/theorems/b4d53e8f-13c5-55fb-9895-3a01a4055f4b

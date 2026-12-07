@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_b6.Def_MaxMinFracSched_ScaledNeverIdle
 -- name    : MaxMinFracSched_ScaledNeverIdle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:37.598209+00:00
 -- url     : https://prove2.me/theorems/fcb6a464-066f-413a-93b4-2dd94ec089e5
 -- title:

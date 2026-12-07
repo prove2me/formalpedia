@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_2b.Thm_ReplicableOL_lawP_isProductLaw
 -- name    : ReplicableOL.lawP_isProductLaw
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:49:42.236082+00:00
 -- url     : https://prove2.me/theorems/be2bea42-8123-4cf3-be9b-d356fb1701c5
 -- title:

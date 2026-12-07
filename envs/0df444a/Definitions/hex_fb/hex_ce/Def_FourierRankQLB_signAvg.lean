@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_ce.Def_FourierRankQLB_signAvg
 -- name    : FourierRankQLB_signAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:15.551203+00:00
 -- url     : https://prove2.me/theorems/fbce2277-cb65-4be3-914d-23813408ee83
 -- title:

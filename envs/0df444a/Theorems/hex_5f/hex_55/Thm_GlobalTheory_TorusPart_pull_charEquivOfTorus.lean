@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_55.Thm_GlobalTheory_TorusPart_pull_charEquivOfTorus
 -- name    : GlobalTheory.TorusPart.pull_charEquivOfTorus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:45:12.359051+00:00
 -- url     : https://prove2.me/theorems/5f5550fd-1ef8-57b5-82b5-072633fb39d5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_44.Def_SecondBestMatch_interimSellerService
 -- name    : SecondBestMatch_interimSellerService
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:49.122764+00:00
 -- url     : https://prove2.me/theorems/c2446599-75f0-4f1d-8ea3-393ac057493f
 -- title:

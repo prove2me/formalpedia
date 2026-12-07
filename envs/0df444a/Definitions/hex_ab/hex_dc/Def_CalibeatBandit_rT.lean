@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_dc.Def_CalibeatBandit_rT
 -- name    : CalibeatBandit_rT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:30.764966+00:00
 -- url     : https://prove2.me/theorems/abdc7e8a-1f63-4234-bce6-ce2f79063fef
 -- title:

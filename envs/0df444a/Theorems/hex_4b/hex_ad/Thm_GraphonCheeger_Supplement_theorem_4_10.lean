@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_ad.Thm_GraphonCheeger_Supplement_theorem_4_10
 -- name    : GraphonCheeger.Supplement.theorem_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:30:46.86512+00:00
 -- url     : https://prove2.me/theorems/4bad73af-aa8f-4621-a58b-be7ee436faf9
 -- title:

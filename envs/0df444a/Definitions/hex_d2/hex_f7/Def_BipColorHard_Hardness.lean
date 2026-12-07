@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_f7.Def_BipColorHard_Hardness
 -- name    : BipColorHard_Hardness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:59.267515+00:00
 -- url     : https://prove2.me/theorems/d2f7eaf3-0cd1-48a5-ab14-25265fa9b894
 -- title:

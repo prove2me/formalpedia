@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_b8.Def_KashUpgrade_IsUpgradeBoundAt
 -- name    : KashUpgrade_IsUpgradeBoundAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:17.72048+00:00
 -- url     : https://prove2.me/theorems/33b8968b-cd51-4d87-904b-8ea9637ab583
 -- title:

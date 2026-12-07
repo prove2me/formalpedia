@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_f6.Thm_GlobalTheory_OrdLoc_saturatedOrdinaryIdeal_smooth_at_residualRep
 -- name    : GlobalTheory.OrdLoc.saturatedOrdinaryIdeal_smooth_at_residualRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:52.026717+00:00
 -- url     : https://prove2.me/theorems/fef60eec-48a2-59ff-a728-a00e5755e3af

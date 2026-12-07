@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_d4.Def_ReplParity_Supplement_IsRobustDescription
 -- name    : ReplParity_Supplement_IsRobustDescription
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:57:10.840991+00:00
 -- url     : https://prove2.me/theorems/75d4c45f-789b-4529-95a0-13bd06d6399a
 -- title:

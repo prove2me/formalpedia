@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_09.Thm_GlobalTheory_HeightMeanValueBounds_height_meanVal
 -- name    : GlobalTheory.HeightMeanValueBounds.height_meanVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:35.182206+00:00
 -- url     : https://prove2.me/theorems/de094de5-92d4-5d83-ace5-5dc71e4ba1f8

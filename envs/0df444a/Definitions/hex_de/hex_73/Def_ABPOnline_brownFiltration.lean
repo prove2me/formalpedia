@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_73.Def_ABPOnline_brownFiltration
 -- name    : ABPOnline_brownFiltration
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:56.761246+00:00
 -- url     : https://prove2.me/theorems/de73b3e2-5502-4de6-aa16-157ba55b49a4
 -- title:

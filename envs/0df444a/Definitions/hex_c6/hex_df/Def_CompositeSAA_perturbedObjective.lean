@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_df.Def_CompositeSAA_perturbedObjective
 -- name    : CompositeSAA_perturbedObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:31.637147+00:00
 -- url     : https://prove2.me/theorems/c6df0f6d-1607-4bdb-ae81-e08d5aa08062
 -- title:

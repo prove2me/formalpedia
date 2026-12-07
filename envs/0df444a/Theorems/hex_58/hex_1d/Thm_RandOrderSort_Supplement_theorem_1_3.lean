@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_1d.Thm_RandOrderSort_Supplement_theorem_1_3
 -- name    : RandOrderSort.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:01:23.85528+00:00
 -- url     : https://prove2.me/theorems/581dba2c-0ac4-407a-aaf3-8975e477cce9
 -- title:

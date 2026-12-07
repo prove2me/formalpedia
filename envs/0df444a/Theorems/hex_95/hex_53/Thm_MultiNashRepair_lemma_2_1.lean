@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_53.Thm_MultiNashRepair_lemma_2_1
 -- name    : MultiNashRepair.lemma_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:29:53.09186+00:00
 -- url     : https://prove2.me/theorems/955327b6-f1c8-4a29-9636-0b029acd8d0c
 -- title:

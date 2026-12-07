@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_b0.Thm_ApproxGKR_lemma_C_3
 -- name    : ApproxGKR.lemma_C_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:54.761138+00:00
 -- url     : https://prove2.me/theorems/fcb08809-d558-4b19-a419-e7f447435244
 -- title:

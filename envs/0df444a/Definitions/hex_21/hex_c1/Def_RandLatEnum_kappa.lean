@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_c1.Def_RandLatEnum_kappa
 -- name    : RandLatEnum_kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:08.978449+00:00
 -- url     : https://prove2.me/theorems/21c1a130-f643-4aa4-839f-0445c6f0c31d
 -- title:

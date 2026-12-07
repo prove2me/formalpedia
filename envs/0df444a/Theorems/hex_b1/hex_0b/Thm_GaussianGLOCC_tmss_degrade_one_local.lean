@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_0b.Thm_GaussianGLOCC_tmss_degrade_one_local
 -- name    : GaussianGLOCC.tmss_degrade_one_local
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:25:51.535815+00:00
 -- url     : https://prove2.me/theorems/b10bd5a8-e9da-4387-b413-5bc1042a765e
 -- title:

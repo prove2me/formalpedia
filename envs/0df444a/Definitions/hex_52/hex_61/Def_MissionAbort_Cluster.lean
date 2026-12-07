@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_61.Def_MissionAbort_Cluster
 -- name    : MissionAbort_Cluster
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:49.959249+00:00
 -- url     : https://prove2.me/theorems/526152bc-be70-45dc-b5be-9498a1ba531f
 -- title:

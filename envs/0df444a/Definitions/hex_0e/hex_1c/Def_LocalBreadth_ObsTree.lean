@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_1c.Def_LocalBreadth_ObsTree
 -- name    : LocalBreadth_ObsTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:22.685469+00:00
 -- url     : https://prove2.me/theorems/0e1c18e3-ebe7-4cea-afae-0b41775457ba
 -- title:

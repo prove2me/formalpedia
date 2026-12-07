@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_89.Thm_GlobalTheory_T_twisted_sections_uniform_generators
 -- name    : GlobalTheory.T.twisted_sections_uniform_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:32.936092+00:00
 -- url     : https://prove2.me/theorems/2989ab7a-a3cc-558e-b066-1e2758ed10f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_cf.Thm_PositivityTheory_Rg_BcB_F_Eig_IndexUAAux_mem_IwU_iff
 -- name    : PositivityTheory.Rg.BcB.F.Eig.IndexUAAux.mem_IwU_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:12:10.763923+00:00
 -- url     : https://prove2.me/theorems/fbcfa8fd-9ecb-50c6-b0c2-5b270c502311

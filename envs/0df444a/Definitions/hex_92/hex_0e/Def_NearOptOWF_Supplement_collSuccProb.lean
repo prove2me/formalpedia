@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_0e.Def_NearOptOWF_Supplement_collSuccProb
 -- name    : NearOptOWF_Supplement_collSuccProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:07:21.797898+00:00
 -- url     : https://prove2.me/theorems/920e857c-111e-4205-b333-f18dbcc06a4f
 -- title:

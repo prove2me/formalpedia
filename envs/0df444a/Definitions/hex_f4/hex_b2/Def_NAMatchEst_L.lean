@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_b2.Def_NAMatchEst_L
 -- name    : NAMatchEst_L
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:51:12.502199+00:00
 -- url     : https://prove2.me/theorems/f4b2ca20-3d45-4c7b-a214-28d44bb3b751
 -- title:

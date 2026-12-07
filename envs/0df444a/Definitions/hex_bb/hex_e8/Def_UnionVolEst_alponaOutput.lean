@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_e8.Def_UnionVolEst_alponaOutput
 -- name    : UnionVolEst_alponaOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:03:46.839211+00:00
 -- url     : https://prove2.me/theorems/bbe88f7d-063f-41ae-939a-f35fd0c1f3d0
 -- title:

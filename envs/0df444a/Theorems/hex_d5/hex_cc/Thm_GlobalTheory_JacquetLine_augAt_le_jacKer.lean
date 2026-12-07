@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_cc.Thm_GlobalTheory_JacquetLine_augAt_le_jacKer
 -- name    : GlobalTheory.JacquetLine.augAt_le_jacKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:08:33.341216+00:00
 -- url     : https://prove2.me/theorems/d5cc8801-e64b-512d-940a-278aab76f3ce

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_a5.Def_TractableComposite_phiBar
 -- name    : TractableComposite_phiBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:43.332204+00:00
 -- url     : https://prove2.me/theorems/0ba532b5-3b74-4e91-b2a4-5404b75a4473
 -- title:

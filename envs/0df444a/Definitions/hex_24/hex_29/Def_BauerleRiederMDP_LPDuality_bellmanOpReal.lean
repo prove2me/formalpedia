@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_29.Def_BauerleRiederMDP_LPDuality_bellmanOpReal
 -- name    : BauerleRiederMDP_LPDuality_bellmanOpReal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:29:14.068987+00:00
 -- url     : https://prove2.me/theorems/2429629a-e293-45d0-ae70-0c89f0dcd5c7
 -- title:

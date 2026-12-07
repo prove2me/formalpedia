@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_70.Def_IntroDelayAMDP_pairConstr
 -- name    : IntroDelayAMDP_pairConstr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:16.910737+00:00
 -- url     : https://prove2.me/theorems/2b70df76-cfd4-4e59-960f-17a8fb054b8d
 -- title:

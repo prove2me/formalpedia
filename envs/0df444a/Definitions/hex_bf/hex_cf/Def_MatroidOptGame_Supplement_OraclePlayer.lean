@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_cf.Def_MatroidOptGame_Supplement_OraclePlayer
 -- name    : MatroidOptGame_Supplement_OraclePlayer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:51:03.017663+00:00
 -- url     : https://prove2.me/theorems/bfcf874e-3d45-4f47-b4bb-45e2d45a7c68
 -- title:

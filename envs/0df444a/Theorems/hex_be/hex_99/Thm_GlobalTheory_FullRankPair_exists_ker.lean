@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_99.Thm_GlobalTheory_FullRankPair_exists_ker
 -- name    : GlobalTheory.FullRankPair.exists_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:26.1733+00:00
 -- url     : https://prove2.me/theorems/be99cfd2-c18b-541a-ad39-5f40bb569535

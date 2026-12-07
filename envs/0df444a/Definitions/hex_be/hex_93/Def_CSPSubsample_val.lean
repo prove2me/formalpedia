@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_93.Def_CSPSubsample_val
 -- name    : CSPSubsample_val
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:18:22.334428+00:00
 -- url     : https://prove2.me/theorems/be9300cb-0c4f-48a7-935d-1f42ffe10a34
 -- title:

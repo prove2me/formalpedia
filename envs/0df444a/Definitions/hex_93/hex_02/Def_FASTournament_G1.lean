@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_02.Def_FASTournament_G1
 -- name    : FASTournament_G1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:25.286886+00:00
 -- url     : https://prove2.me/theorems/9302dba4-4105-4621-82d5-1a08a73781b9
 -- title:

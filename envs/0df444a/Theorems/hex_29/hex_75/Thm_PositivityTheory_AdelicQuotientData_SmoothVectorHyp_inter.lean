@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_75.Thm_PositivityTheory_AdelicQuotientData_SmoothVectorHyp_inter
 -- name    : PositivityTheory.AdelicQuotientData.SmoothVectorHyp.inter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:16:11.711571+00:00
 -- url     : https://prove2.me/theorems/2975c802-18ee-5cb9-b286-1fa061a5a947

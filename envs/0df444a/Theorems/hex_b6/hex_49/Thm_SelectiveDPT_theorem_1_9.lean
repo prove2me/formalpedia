@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_49.Thm_SelectiveDPT_theorem_1_9
 -- name    : SelectiveDPT.theorem_1_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:11.947582+00:00
 -- url     : https://prove2.me/theorems/b6497964-69dd-4c50-a223-a60546de2652
 -- title:

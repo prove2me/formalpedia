@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_2d.Thm_MultiphaseDisj_lemma_2_15
 -- name    : MultiphaseDisj.lemma_2_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:14.411581+00:00
 -- url     : https://prove2.me/theorems/942d582f-c4cd-44fb-9298-2356d0e78ceb
 -- title:

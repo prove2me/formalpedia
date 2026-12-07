@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_51.Def_DPVerify_IsDPAlg
 -- name    : DPVerify_IsDPAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:12.643193+00:00
 -- url     : https://prove2.me/theorems/4d510b65-13e2-4668-a73e-bc306a9f3a2f
 -- title:

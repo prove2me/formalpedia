@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_d9.Thm_RSCapacity_corollary_7_1
 -- name    : RSCapacity.corollary_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:29:03.021259+00:00
 -- url     : https://prove2.me/theorems/aed99a15-de5e-4c9a-869c-68145c9861f8
 -- title:

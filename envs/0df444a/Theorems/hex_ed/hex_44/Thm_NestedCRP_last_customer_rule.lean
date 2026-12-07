@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_44.Thm_NestedCRP_last_customer_rule
 -- name    : NestedCRP.last_customer_rule
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:01.082596+00:00
 -- url     : https://prove2.me/theorems/ed44ad10-209f-4c72-8785-f5da7a56b97d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_3b.Def_DirTeleMC_ScheduleRun
 -- name    : DirTeleMC_ScheduleRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:32:31.637368+00:00
 -- url     : https://prove2.me/theorems/3a3bc769-9cec-407c-8cf0-976e2ec7ff97
 -- title:

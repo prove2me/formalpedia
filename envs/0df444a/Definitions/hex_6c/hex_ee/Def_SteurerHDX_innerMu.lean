@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_ee.Def_SteurerHDX_innerMu
 -- name    : SteurerHDX_innerMu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:54.877514+00:00
 -- url     : https://prove2.me/theorems/6cee9109-41aa-4e64-80b3-a927aa908b2a
 -- title:

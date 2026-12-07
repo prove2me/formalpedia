@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_5e.Thm_AlgoPFR_claim_4_13_good_trajectory
 -- name    : AlgoPFR.claim_4_13_good_trajectory
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:32.915199+00:00
 -- url     : https://prove2.me/theorems/015e6084-7e44-417a-b7b7-bfb3620da2e1
 -- title:

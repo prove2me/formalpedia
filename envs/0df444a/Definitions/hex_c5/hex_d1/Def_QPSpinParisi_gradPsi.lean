@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_d1.Def_QPSpinParisi_gradPsi
 -- name    : QPSpinParisi_gradPsi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:17:06.306527+00:00
 -- url     : https://prove2.me/theorems/c5d10d35-1ac9-4ab2-b568-5e00cc4b8cd6
 -- title:

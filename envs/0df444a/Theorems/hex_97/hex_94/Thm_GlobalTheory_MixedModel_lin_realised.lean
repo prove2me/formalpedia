@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_94.Thm_GlobalTheory_MixedModel_lin_realised
 -- name    : GlobalTheory.MixedModel.lin_realised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:56:33.048958+00:00
 -- url     : https://prove2.me/theorems/979483b0-2b7b-548e-bfd0-a4fe64827f76

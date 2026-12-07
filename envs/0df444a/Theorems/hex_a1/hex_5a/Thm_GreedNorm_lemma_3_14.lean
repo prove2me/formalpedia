@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_5a.Thm_GreedNorm_lemma_3_14
 -- name    : GreedNorm.lemma_3_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:01.750226+00:00
 -- url     : https://prove2.me/theorems/a15a05ab-793f-4f58-9ba8-98cbb948b69a
 -- title:

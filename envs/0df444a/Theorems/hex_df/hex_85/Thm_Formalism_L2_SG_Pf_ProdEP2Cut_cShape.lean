@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_85.Thm_Formalism_L2_SG_Pf_ProdEP2Cut_cShape
 -- name    : Formalism.L2.SG.Pf.ProdEP2Cut.cShape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:28:24.39092+00:00
 -- url     : https://prove2.me/theorems/df85314e-df81-502c-aafc-5cbe594a5669

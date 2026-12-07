@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_59.Def_GraphonCheeger_Supplement_GraphonClass
 -- name    : GraphonCheeger_Supplement_GraphonClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:20:21.168104+00:00
 -- url     : https://prove2.me/theorems/ea5917fe-09e9-4d0b-a6ea-ab865e7aabf5
 -- title:

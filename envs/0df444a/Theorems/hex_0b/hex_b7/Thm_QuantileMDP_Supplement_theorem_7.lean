@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_b7.Thm_QuantileMDP_Supplement_theorem_7
 -- name    : QuantileMDP.Supplement.theorem_7
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:54:38.113056+00:00
 -- url     : https://prove2.me/theorems/0bb721c5-d9df-5c9e-be8d-2b96e9cd0c1c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_61.Def_FlexRigidity_condEvent
 -- name    : FlexRigidity_condEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:16:21.469534+00:00
 -- url     : https://prove2.me/theorems/8161f5d3-c1af-44a1-8b38-928119d02b30
 -- title:

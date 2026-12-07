@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_78.Thm_OptQJunta_Supplement_theorem_6_3
 -- name    : OptQJunta.Supplement.theorem_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:20:56.528683+00:00
 -- url     : https://prove2.me/theorems/4278ed72-9f05-4925-8f34-7b6e7a56630b
 -- title:

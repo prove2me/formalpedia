@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_58.Def_LaconicBarrier_WEScheme_source
 -- name    : LaconicBarrier_WEScheme_source
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:51.723508+00:00
 -- url     : https://prove2.me/theorems/fb58a62f-ded5-4368-8f96-3e2cc3e63ee1
 -- title:

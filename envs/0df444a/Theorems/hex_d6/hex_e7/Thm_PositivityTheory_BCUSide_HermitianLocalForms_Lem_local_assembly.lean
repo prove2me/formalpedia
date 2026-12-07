@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e7.Thm_PositivityTheory_BCUSide_HermitianLocalForms_Lem_local_assembly
 -- name    : PositivityTheory.BCUSide.HermitianLocalForms.Lem.local_assembly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:44:07.935576+00:00
 -- url     : https://prove2.me/theorems/d6e71434-227c-5e72-bb3b-d749a4a65ba5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_5c.Def_DDNNFNeg_IsBalanced
 -- name    : DDNNFNeg_IsBalanced
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:03.721194+00:00
 -- url     : https://prove2.me/theorems/715c8b8e-6fdb-427c-aa6e-3798bbaa6f3f
 -- title:

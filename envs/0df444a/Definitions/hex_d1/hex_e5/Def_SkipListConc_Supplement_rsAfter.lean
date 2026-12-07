@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_e5.Def_SkipListConc_Supplement_rsAfter
 -- name    : SkipListConc_Supplement_rsAfter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:51:51.230726+00:00
 -- url     : https://prove2.me/theorems/d1e5d64b-1f51-4246-9d7f-d764b4f5752b
 -- title:

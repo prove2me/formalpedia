@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_8e.Def_BauerleRiederMDP_LQ_Supplement_SeqSuffStat_That
 -- name    : BauerleRiederMDP_LQ_Supplement_SeqSuffStat_That
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:26:43.890084+00:00
 -- url     : https://prove2.me/theorems/9a8ebe09-6fa4-4bfb-ae24-b719b44c3089
 -- title:

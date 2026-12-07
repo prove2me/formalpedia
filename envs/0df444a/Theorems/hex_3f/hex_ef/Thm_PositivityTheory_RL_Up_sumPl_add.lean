@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_ef.Thm_PositivityTheory_RL_Up_sumPl_add
 -- name    : PositivityTheory.RL.Up.sumPl_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:18:48.814613+00:00
 -- url     : https://prove2.me/theorems/3fef0675-ce61-5b54-9751-214fb355fe79

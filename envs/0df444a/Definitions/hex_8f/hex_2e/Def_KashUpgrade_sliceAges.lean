@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_2e.Def_KashUpgrade_sliceAges
 -- name    : KashUpgrade_sliceAges
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:16.468994+00:00
 -- url     : https://prove2.me/theorems/8f2e93ca-6dd8-4d8a-9041-7c77fd59f868
 -- title:

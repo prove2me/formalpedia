@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_b2.Def_QKPSDP_SQKEFeasible
 -- name    : QKPSDP_SQKEFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:50.792131+00:00
 -- url     : https://prove2.me/theorems/d1b2a49a-910a-4852-99a2-e2301d325605
 -- title:

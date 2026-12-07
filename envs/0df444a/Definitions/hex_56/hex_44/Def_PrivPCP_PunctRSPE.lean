@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_44.Def_PrivPCP_PunctRSPE
 -- name    : PrivPCP_PunctRSPE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:43:19.467194+00:00
 -- url     : https://prove2.me/theorems/56447e55-9aef-475d-9e32-5d32d0cd4f64
 -- title:

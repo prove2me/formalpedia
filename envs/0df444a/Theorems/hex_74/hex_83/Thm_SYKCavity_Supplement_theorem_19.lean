@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_83.Thm_SYKCavity_Supplement_theorem_19
 -- name    : SYKCavity.Supplement.theorem_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:47:33.391188+00:00
 -- url     : https://prove2.me/theorems/7483c90f-3472-474e-9555-a7d94fb52fbe
 -- title:

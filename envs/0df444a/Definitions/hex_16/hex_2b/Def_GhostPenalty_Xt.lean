@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_2b.Def_GhostPenalty_Xt
 -- name    : GhostPenalty_Xt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:09.118792+00:00
 -- url     : https://prove2.me/theorems/162b4049-ac7d-4f45-851d-a78e47ba0b1b
 -- title:

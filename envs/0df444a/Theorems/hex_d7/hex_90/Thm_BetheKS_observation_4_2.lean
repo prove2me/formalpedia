@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_90.Thm_BetheKS_observation_4_2
 -- name    : BetheKS.observation_4_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:41.925821+00:00
 -- url     : https://prove2.me/theorems/d790bdf0-6c67-47bc-949b-97d7658beee0
 -- title:

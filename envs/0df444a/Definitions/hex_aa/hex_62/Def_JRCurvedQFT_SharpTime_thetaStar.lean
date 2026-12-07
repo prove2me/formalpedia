@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_62.Def_JRCurvedQFT_SharpTime_thetaStar
 -- name    : JRCurvedQFT_SharpTime_thetaStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:52.815824+00:00
 -- url     : https://prove2.me/theorems/aa620b98-7bca-4276-9d67-6ef5ef68da25
 -- title:

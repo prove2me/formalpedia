@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_4d.Thm_EnvelopeMSLP_theorem_2
 -- name    : EnvelopeMSLP.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:28:12.685504+00:00
 -- url     : https://prove2.me/theorems/ba4d2911-2664-4686-b5eb-913d2ef48b32
 -- title:

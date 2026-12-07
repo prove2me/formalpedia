@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_53.Thm_OfflineToOnline_orthant_dist_iff
 -- name    : OfflineToOnline.orthant_dist_iff
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:56.561821+00:00
 -- url     : https://prove2.me/theorems/a253fb29-c02f-43f2-9954-fc37300e1040
 -- title:

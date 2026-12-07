@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f2.Thm_GlobalTheory_T_normalizedKernelOfVector_smul
 -- name    : GlobalTheory.T.normalizedKernelOfVector_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:50.022191+00:00
 -- url     : https://prove2.me/theorems/72f27243-23cf-5f0e-8688-ab72288ed31f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_47.Thm_GlobalTheory_SoPure_pure_mem_of_span
 -- name    : GlobalTheory.SoPure.pure_mem_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:55:42.526541+00:00
 -- url     : https://prove2.me/theorems/f547700a-ef54-5c5a-a5d7-d0c559cd0523

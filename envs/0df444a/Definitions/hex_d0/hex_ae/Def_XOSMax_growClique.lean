@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_ae.Def_XOSMax_growClique
 -- name    : XOSMax_growClique
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:31.670521+00:00
 -- url     : https://prove2.me/theorems/d0ae0acb-d81c-4a41-bf5a-a1a2d5676004
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_80.Thm_GlobalTheory_ArchUniq_Coord_incM_gram
 -- name    : GlobalTheory.ArchUniq.Coord.incM_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:42.118479+00:00
 -- url     : https://prove2.me/theorems/8e80a753-c116-54d6-a196-43427cb75773

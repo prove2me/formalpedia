@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_ce.Thm_DCAExtrap_theorem_3_1_c
 -- name    : DCAExtrap.theorem_3_1_c
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:35.721769+00:00
 -- url     : https://prove2.me/theorems/83ce1d9b-758c-40b1-8296-33aa12e2db85
 -- title:

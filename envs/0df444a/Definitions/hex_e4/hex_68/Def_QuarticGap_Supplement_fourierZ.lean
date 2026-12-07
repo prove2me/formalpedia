@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_68.Def_QuarticGap_Supplement_fourierZ
 -- name    : QuarticGap_Supplement_fourierZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:50:47.166475+00:00
 -- url     : https://prove2.me/theorems/e46897c6-293a-475b-84b2-dfcb5c6290ca
 -- title:

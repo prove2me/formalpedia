@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_a4.Def_FixpReciprocal_FIXPComplete
 -- name    : FixpReciprocal_FIXPComplete
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:50:34.465091+00:00
 -- url     : https://prove2.me/theorems/58a41750-616e-4794-a89c-7665f9f971af
 -- title:

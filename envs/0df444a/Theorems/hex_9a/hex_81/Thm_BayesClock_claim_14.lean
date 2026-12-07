@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_81.Thm_BayesClock_claim_14
 -- name    : BayesClock.claim_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:37.122739+00:00
 -- url     : https://prove2.me/theorems/9a81adbd-f299-4a72-9063-c13d67da0ac4
 -- title:

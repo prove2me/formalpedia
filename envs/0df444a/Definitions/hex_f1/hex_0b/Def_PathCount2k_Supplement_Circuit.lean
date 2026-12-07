@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_0b.Def_PathCount2k_Supplement_Circuit
 -- name    : PathCount2k_Supplement_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:20:10.5542+00:00
 -- url     : https://prove2.me/theorems/f10b725c-42db-44b5-bf9d-0129169763c2
 -- title:

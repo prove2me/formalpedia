@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_66.Def_MFHeisGibbs_Generators
 -- name    : MFHeisGibbs_Generators
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:16.841+00:00
 -- url     : https://prove2.me/theorems/ed6632c6-ccc2-470a-a66e-d8addd45c107
 -- title:

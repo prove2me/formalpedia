@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_79.Def_QuantumLTF_Membership_Supplement_gaussExampleState
 -- name    : QuantumLTF_Membership_Supplement_gaussExampleState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:35:27.491425+00:00
 -- url     : https://prove2.me/theorems/787949b8-d2a7-4424-ae0e-deb9eaafe8ed
 -- title:

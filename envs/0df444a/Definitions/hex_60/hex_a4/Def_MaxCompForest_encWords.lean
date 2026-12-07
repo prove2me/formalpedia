@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_a4.Def_MaxCompForest_encWords
 -- name    : MaxCompForest_encWords
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:22.490406+00:00
 -- url     : https://prove2.me/theorems/60a4029e-24d4-47f9-844d-7d55a2c78ebf
 -- title:

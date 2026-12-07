@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_56.Thm_InvMarketMaking_LOB_theorem_6_18
 -- name    : InvMarketMaking.LOB.theorem_6_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:31.38723+00:00
 -- url     : https://prove2.me/theorems/7b564e85-efa1-48b2-8abc-fd50620ca5c4
 -- title:

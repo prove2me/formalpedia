@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_68.Thm_SlottingFees_proposition_4
 -- name    : SlottingFees.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:34.524025+00:00
 -- url     : https://prove2.me/theorems/09687af6-4365-4dde-80f8-201aae315c7f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_f2.Def_MaxEntOCRS_acceptProb
 -- name    : MaxEntOCRS_acceptProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:15.809996+00:00
 -- url     : https://prove2.me/theorems/eff2a56f-77d0-4eec-8617-fa70f3cabfc8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_b5.Def_BauerleRiederMDP_PDMDP_Chain
 -- name    : BauerleRiederMDP_PDMDP_Chain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:25.368738+00:00
 -- url     : https://prove2.me/theorems/80b5df36-ff34-421c-b7c7-e38c6160167e
 -- title:

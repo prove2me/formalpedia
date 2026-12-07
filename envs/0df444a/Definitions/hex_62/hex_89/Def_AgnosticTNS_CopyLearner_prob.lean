@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_89.Def_AgnosticTNS_CopyLearner_prob
 -- name    : AgnosticTNS_CopyLearner_prob
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:39:19.034188+00:00
 -- url     : https://prove2.me/theorems/62898c93-1df7-49bf-ab4a-bb53e77e5589
 -- title:

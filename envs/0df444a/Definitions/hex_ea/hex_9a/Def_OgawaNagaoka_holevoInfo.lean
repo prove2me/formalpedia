@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_9a.Def_OgawaNagaoka_holevoInfo
 -- name    : OgawaNagaoka_holevoInfo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:22:41.427713+00:00
 -- url     : https://prove2.me/theorems/ea9a8274-5f5d-4fbe-8260-6f33570b755b
 -- title:

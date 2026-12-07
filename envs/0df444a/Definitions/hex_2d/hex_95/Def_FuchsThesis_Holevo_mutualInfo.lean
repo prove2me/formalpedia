@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_95.Def_FuchsThesis_Holevo_mutualInfo
 -- name    : FuchsThesis_Holevo_mutualInfo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:02.729187+00:00
 -- url     : https://prove2.me/theorems/2d951610-ca2e-4bf1-875e-dc23ba8b7c6a
 -- title:

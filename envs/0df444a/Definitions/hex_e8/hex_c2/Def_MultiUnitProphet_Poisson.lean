@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_c2.Def_MultiUnitProphet_Poisson
 -- name    : MultiUnitProphet_Poisson
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:36.044432+00:00
 -- url     : https://prove2.me/theorems/e8c22f82-3a46-4207-b62d-f34701025d93
 -- title:

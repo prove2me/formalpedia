@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_b5.Def_SpectralFeedback_Supplement_leastMajorant
 -- name    : SpectralFeedback_Supplement_leastMajorant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:54:34.109869+00:00
 -- url     : https://prove2.me/theorems/d7b5fab6-6f14-4b26-a7b2-8a2ee7fcbd94
 -- title:

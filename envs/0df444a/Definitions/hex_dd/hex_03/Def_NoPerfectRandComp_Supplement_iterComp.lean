@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_03.Def_NoPerfectRandComp_Supplement_iterComp
 -- name    : NoPerfectRandComp_Supplement_iterComp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:20:03.355209+00:00
 -- url     : https://prove2.me/theorems/dd03cc54-f92d-43b7-acf2-f10b1142e0f0
 -- title:

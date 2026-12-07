@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_27.Thm_RobersonCx_theorem_11
 -- name    : RobersonCx.theorem_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:39.813723+00:00
 -- url     : https://prove2.me/theorems/3b2746e6-0fd6-40e8-b4ae-ac7a58cd716f
 -- title:

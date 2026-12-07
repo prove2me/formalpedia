@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_37.Thm_GlobalTheory_WeilWordGrowth_norm_moveDir_le
 -- name    : GlobalTheory.WeilWordGrowth.norm_moveDir_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:17.746816+00:00
 -- url     : https://prove2.me/theorems/5b371250-b4cd-56eb-8e86-e47e9f7b1cff

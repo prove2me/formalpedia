@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_dc.Thm_TentNoise_theorem_3_1
 -- name    : TentNoise.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:45:12.459652+00:00
 -- url     : https://prove2.me/theorems/c5dc0ae1-d337-482d-a753-0eca32bdc7be
 -- title:

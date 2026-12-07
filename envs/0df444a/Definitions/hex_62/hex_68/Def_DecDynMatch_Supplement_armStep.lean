@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_68.Def_DecDynMatch_Supplement_armStep
 -- name    : DecDynMatch_Supplement_armStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:29:46.293809+00:00
 -- url     : https://prove2.me/theorems/626808f1-28d2-40c4-950e-31c288a4ec9a
 -- title:

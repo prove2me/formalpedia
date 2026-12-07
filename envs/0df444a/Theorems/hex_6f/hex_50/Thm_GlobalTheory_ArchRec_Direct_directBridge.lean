@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_50.Thm_GlobalTheory_ArchRec_Direct_directBridge
 -- name    : GlobalTheory.ArchRec.Direct.directBridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:18:32.911812+00:00
 -- url     : https://prove2.me/theorems/6f507931-ea10-58ea-91aa-6a20bc6cb216

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_2d.Thm_BlockchainMarketPower_proposition_3_1_manufacturer
 -- name    : BlockchainMarketPower.proposition_3_1_manufacturer
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:12.166547+00:00
 -- url     : https://prove2.me/theorems/1a2de294-2bff-4d72-a52c-5c9bb5d42ac2
 -- title:

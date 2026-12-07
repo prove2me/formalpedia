@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_36.Def_OnlineWass_benchmarks
 -- name    : OnlineWass_benchmarks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:46.555018+00:00
 -- url     : https://prove2.me/theorems/4b3663dd-0886-483a-a64d-a9cda4e3aa65
 -- title:

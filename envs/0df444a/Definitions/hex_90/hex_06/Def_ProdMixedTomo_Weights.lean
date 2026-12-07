@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_06.Def_ProdMixedTomo_Weights
 -- name    : ProdMixedTomo_Weights
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:17:33.371239+00:00
 -- url     : https://prove2.me/theorems/9006e5f3-965c-4d7a-9703-61e532bda3e2
 -- title:

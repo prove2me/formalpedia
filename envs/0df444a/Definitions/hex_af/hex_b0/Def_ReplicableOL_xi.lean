@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_b0.Def_ReplicableOL_xi
 -- name    : ReplicableOL_xi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:49:26.751209+00:00
 -- url     : https://prove2.me/theorems/afb087d1-8b94-43fb-85b8-2c64ec3e8f5a
 -- title:

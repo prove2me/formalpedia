@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_8b.Def_HellmanLevy_Bayes_IsStrongHarsanyiEq
 -- name    : HellmanLevy_Bayes_IsStrongHarsanyiEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:35.62091+00:00
 -- url     : https://prove2.me/theorems/e38b795e-51ef-4c3c-b1a9-5e26ec2ba339
 -- title:

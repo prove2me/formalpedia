@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_ef.Thm_SkipListConc_lemma_3_4
 -- name    : SkipListConc.lemma_3_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:53:11.353972+00:00
 -- url     : https://prove2.me/theorems/39efbfb5-0f46-4da2-be27-3d2f5da79cfd
 -- title:

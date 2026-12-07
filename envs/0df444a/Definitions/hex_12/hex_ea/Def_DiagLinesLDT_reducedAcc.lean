@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_ea.Def_DiagLinesLDT_reducedAcc
 -- name    : DiagLinesLDT_reducedAcc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:52:46.960199+00:00
 -- url     : https://prove2.me/theorems/12ea3b4e-65c0-4ce3-a08b-f1c35589d7b4
 -- title:

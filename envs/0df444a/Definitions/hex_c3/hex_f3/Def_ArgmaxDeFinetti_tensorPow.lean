@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_f3.Def_ArgmaxDeFinetti_tensorPow
 -- name    : ArgmaxDeFinetti_tensorPow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:25.421199+00:00
 -- url     : https://prove2.me/theorems/c3f38e03-e0a0-4dae-ae24-7de5d3a2e311
 -- title:

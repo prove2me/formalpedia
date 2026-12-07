@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_80.Thm_SigRoute_theorem_14_profile_bound
 -- name    : SigRoute.theorem_14_profile_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:43:26.558314+00:00
 -- url     : https://prove2.me/theorems/7b808987-904d-466f-be61-224d7a967361
 -- title:

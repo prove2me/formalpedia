@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_bf.Thm_GlobalTheory_HwUpper_telescope
 -- name    : GlobalTheory.HwUpper.telescope
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:31.404328+00:00
 -- url     : https://prove2.me/theorems/9cbfa431-77b8-5485-8afe-83246c460560

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_71.Def_MFHeisGibbs_Supplement_Generators
 -- name    : MFHeisGibbs_Supplement_Generators
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:16:08.584453+00:00
 -- url     : https://prove2.me/theorems/ea718160-b81d-4c86-a128-374f2d722474
 -- title:

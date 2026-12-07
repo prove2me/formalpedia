@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_16.Thm_BSCvsBEC_theorem_2_12
 -- name    : BSCvsBEC.theorem_2_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:33:27.917816+00:00
 -- url     : https://prove2.me/theorems/db16a6c0-6133-4743-9e46-ac91f411eae6
 -- title:

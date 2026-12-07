@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_4c.Def_MulticastPoS_walkCount
 -- name    : MulticastPoS_walkCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:53.66219+00:00
 -- url     : https://prove2.me/theorems/d34cb4a6-8ef9-4097-ae12-5228e318fdee
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_34.Thm_LevyExtrema_SBA_exists_sbCoupling
 -- name    : LevyExtrema.SBA.exists_sbCoupling
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:09.695245+00:00
 -- url     : https://prove2.me/theorems/75349e65-a5b4-4e67-b8f5-2fc8a82b66e7
 -- title:

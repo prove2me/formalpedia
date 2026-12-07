@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_6a.Thm_P2M_GlobalTheory_ThK_TorusCentre_pair___6e23550ca301
 -- name    : P2M_GlobalTheory_ThK_TorusCentre_pair___6e23550ca301
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:11:43.550155+00:00
 -- url     : https://prove2.me/theorems/b56ad6e3-262d-5a76-af39-e301dd6bd5f9

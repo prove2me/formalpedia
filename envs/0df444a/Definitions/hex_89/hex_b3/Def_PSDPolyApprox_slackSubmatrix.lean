@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_b3.Def_PSDPolyApprox_slackSubmatrix
 -- name    : PSDPolyApprox_slackSubmatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:04.648136+00:00
 -- url     : https://prove2.me/theorems/89b3ec4e-56c2-460d-9a80-f2ce25f1fa44
 -- title:

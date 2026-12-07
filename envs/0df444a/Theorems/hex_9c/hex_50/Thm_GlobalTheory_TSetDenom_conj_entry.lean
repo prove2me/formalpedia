@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_50.Thm_GlobalTheory_TSetDenom_conj_entry
 -- name    : GlobalTheory.TSetDenom.conj_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:04.383623+00:00
 -- url     : https://prove2.me/theorems/9c50a102-655a-5c06-ba56-df29bfb5b3b0

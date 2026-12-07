@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_70.Thm_GlobalTheory_WeilAtPlaceSrc_weilScalar_source_eq_one_nonsplit_unramified
 -- name    : GlobalTheory.WeilAtPlaceSrc.weilScalar_source_eq_one_nonsplit_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:37.514887+00:00
 -- url     : https://prove2.me/theorems/86708ec2-5686-5699-88f8-16a9d2875932

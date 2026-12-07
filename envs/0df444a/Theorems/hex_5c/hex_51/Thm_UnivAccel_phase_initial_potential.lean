@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_51.Thm_UnivAccel_phase_initial_potential
 -- name    : UnivAccel.phase_initial_potential
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:52.580274+00:00
 -- url     : https://prove2.me/theorems/5c513249-f8a1-4c35-ac8b-411598482444
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_59.Thm_PositivityTheory_AutomorphicGaloisHodgeTate_SaturatedBaseChange_compUnique
 -- name    : PositivityTheory.AutomorphicGaloisHodgeTate.SaturatedBaseChange.compUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:54:38.835849+00:00
 -- url     : https://prove2.me/theorems/6659f9f4-d2f6-4f3f-8d08-85703fdfcd86

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_cf.Thm_DeReserve_cbt_sizeMonotone
 -- name    : DeReserve.cbt_sizeMonotone
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:38.062003+00:00
 -- url     : https://prove2.me/theorems/88cfe8aa-66dd-42ed-a85f-c0ca2bbc3196
 -- title:

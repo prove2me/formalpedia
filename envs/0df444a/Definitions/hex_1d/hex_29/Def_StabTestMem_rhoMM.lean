@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_29.Def_StabTestMem_rhoMM
 -- name    : StabTestMem_rhoMM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:09:30.807835+00:00
 -- url     : https://prove2.me/theorems/1d29866b-dd7b-45eb-914e-3e3eb9ee6dfc
 -- title:

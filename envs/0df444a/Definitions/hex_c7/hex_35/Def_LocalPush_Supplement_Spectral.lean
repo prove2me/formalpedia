@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_35.Def_LocalPush_Supplement_Spectral
 -- name    : LocalPush_Supplement_Spectral
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:18:22.002723+00:00
 -- url     : https://prove2.me/theorems/c7351c03-ca67-4fd8-bff7-f9242efb6e84
 -- title:

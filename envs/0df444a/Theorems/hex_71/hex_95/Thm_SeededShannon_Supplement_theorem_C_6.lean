@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_95.Thm_SeededShannon_Supplement_theorem_C_6
 -- name    : SeededShannon.Supplement.theorem_C_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:49:09.534796+00:00
 -- url     : https://prove2.me/theorems/71956f92-9c61-483f-9a58-575968f9e005
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_43.Def_SparseMatchingDesign_emptySubClusterCount
 -- name    : SparseMatchingDesign_emptySubClusterCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:39.021564+00:00
 -- url     : https://prove2.me/theorems/6143a1bd-00f5-4345-9ac0-f559c1b95315
 -- title:

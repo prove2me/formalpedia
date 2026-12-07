@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_8d.Def_DivideChooseBayes_cpFeasibleSet
 -- name    : DivideChooseBayes_cpFeasibleSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:26.197275+00:00
 -- url     : https://prove2.me/theorems/a18dfee7-6901-4b97-997f-a76c853e4eb5
 -- title:

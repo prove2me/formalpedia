@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_9e.Def_PolygonPack_IsTwoTrackSelection
 -- name    : PolygonPack_IsTwoTrackSelection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:09.672301+00:00
 -- url     : https://prove2.me/theorems/ca9e7738-7f2d-4606-9b89-877c4e81bf2c
 -- title:

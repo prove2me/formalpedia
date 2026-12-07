@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_28.Thm_GlobalTheory_ThetaKernelCont_theta_pureA_clm
 -- name    : GlobalTheory.ThetaKernelCont.theta_pureA_clm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:17.469161+00:00
 -- url     : https://prove2.me/theorems/8428d497-ebda-5d67-a5c4-4a96a1514524

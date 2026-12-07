@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_b3.Def_FewExperts_softmin
 -- name    : FewExperts_softmin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:52:21.205564+00:00
 -- url     : https://prove2.me/theorems/6ab30b0b-f609-407a-a0ae-37c5e3657726
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ec.Thm_PositivityTheory_AdelicQuotientData_kernel_equality_first_of
 -- name    : PositivityTheory.AdelicQuotientData.kernel_equality_first_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:42.354645+00:00
 -- url     : https://prove2.me/theorems/91ec824b-3464-5c16-82a2-dbf9afbfd184

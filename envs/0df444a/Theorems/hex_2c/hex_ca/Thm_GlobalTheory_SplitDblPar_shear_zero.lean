@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ca.Thm_GlobalTheory_SplitDblPar_shear_zero
 -- name    : GlobalTheory.SplitDblPar.shear_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:59.647041+00:00
 -- url     : https://prove2.me/theorems/2cca1b41-61f6-5013-8729-b11a883cced0

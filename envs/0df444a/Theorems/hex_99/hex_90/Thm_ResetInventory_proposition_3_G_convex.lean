@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_90.Thm_ResetInventory_proposition_3_G_convex
 -- name    : ResetInventory.proposition_3_G_convex
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:43.468979+00:00
 -- url     : https://prove2.me/theorems/99908c4b-f4c8-41b2-b54f-f2f66784f1ef
 -- title:

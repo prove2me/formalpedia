@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_8f.Def_GeomDRSub_IsDownClosed
 -- name    : GeomDRSub_IsDownClosed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:08.247277+00:00
 -- url     : https://prove2.me/theorems/ef8f6270-02d7-4a2a-a72c-6019ea3fe988
 -- title:

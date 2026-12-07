@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_06.Thm_TwoFoldOPI_lemma_7_2
 -- name    : TwoFoldOPI.lemma_7_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:49:12.186538+00:00
 -- url     : https://prove2.me/theorems/8b067369-bb62-4cf2-aa04-29384c1658b5
 -- title:

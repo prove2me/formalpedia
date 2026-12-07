@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_f4.Def_Chi2QEC_FockIdx
 -- name    : Chi2QEC_FockIdx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:47.337143+00:00
 -- url     : https://prove2.me/theorems/63f4ea7a-1a02-473c-bd86-a8021e4e7d12
 -- title:

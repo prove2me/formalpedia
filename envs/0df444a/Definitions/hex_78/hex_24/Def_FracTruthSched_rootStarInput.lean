@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_24.Def_FracTruthSched_rootStarInput
 -- name    : FracTruthSched_rootStarInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:02.975625+00:00
 -- url     : https://prove2.me/theorems/78248c2b-1c21-44c8-ad03-676de1f01c26
 -- title:

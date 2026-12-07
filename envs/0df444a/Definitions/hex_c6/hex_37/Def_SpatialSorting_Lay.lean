@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_37.Def_SpatialSorting_Lay
 -- name    : SpatialSorting_Lay
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:58.145949+00:00
 -- url     : https://prove2.me/theorems/c637d3c4-67ae-4e28-8929-ee6fe0427504
 -- title:

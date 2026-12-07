@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_48.Def_GeomRescale_sortCost
 -- name    : GeomRescale_sortCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:47.566213+00:00
 -- url     : https://prove2.me/theorems/6a48b959-ad7f-402c-b07b-0532e5109aa2
 -- title:

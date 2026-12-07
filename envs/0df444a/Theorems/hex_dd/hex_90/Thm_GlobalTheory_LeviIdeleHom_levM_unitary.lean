@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_90.Thm_GlobalTheory_LeviIdeleHom_levM_unitary
 -- name    : GlobalTheory.LeviIdeleHom.levM_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:12:08.590478+00:00
 -- url     : https://prove2.me/theorems/dd90cc5a-9b2a-5c13-86ff-13f1727b2af6

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_a4.Def_BewleyGE_maxIncome
 -- name    : BewleyGE_maxIncome
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:11.175958+00:00
 -- url     : https://prove2.me/theorems/85a4edf5-c1d8-495a-88dc-055bc89ae721
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_bd.Thm_PackingLPAccel_lemma_5_11
 -- name    : PackingLPAccel.lemma_5_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:44.263669+00:00
 -- url     : https://prove2.me/theorems/13bd6e2c-734b-4383-8e2c-99e6043b011b
 -- title:

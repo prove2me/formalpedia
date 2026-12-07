@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_06.Def_RandPurIso_Completion_randomCompletion
 -- name    : RandPurIso_Completion_randomCompletion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:26.328177+00:00
 -- url     : https://prove2.me/theorems/6b063434-a0cf-458f-adb4-3ec124a994ce
 -- title:

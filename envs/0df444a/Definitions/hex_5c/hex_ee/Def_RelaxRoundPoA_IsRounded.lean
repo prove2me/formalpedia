@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_ee.Def_RelaxRoundPoA_IsRounded
 -- name    : RelaxRoundPoA_IsRounded
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:57.233798+00:00
 -- url     : https://prove2.me/theorems/5cee658e-15cb-42d5-99ba-b5e661a8fb47
 -- title:

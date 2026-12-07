@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_7a.Def_MantriCVQ_CodeDeg
 -- name    : MantriCVQ_CodeDeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:35.487928+00:00
 -- url     : https://prove2.me/theorems/b77a4905-5cf3-43dc-8bef-b0778f55b438
 -- title:

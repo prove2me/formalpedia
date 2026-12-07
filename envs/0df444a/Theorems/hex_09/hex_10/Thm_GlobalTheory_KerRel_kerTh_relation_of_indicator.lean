@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_10.Thm_GlobalTheory_KerRel_kerTh_relation_of_indicator
 -- name    : GlobalTheory.KerRel.kerTh_relation_of_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:56.1687+00:00
 -- url     : https://prove2.me/theorems/091099f1-9cfb-53f4-8472-97c2d7ab82c8

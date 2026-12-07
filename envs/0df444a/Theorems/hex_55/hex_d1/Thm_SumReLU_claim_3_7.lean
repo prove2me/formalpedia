@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_d1.Thm_SumReLU_claim_3_7
 -- name    : SumReLU.claim_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:26:34.278313+00:00
 -- url     : https://prove2.me/theorems/55d1ff58-1390-45ae-8a61-922bbb4157a6
 -- title:

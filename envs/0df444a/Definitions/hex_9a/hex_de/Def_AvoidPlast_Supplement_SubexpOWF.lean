@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_de.Def_AvoidPlast_Supplement_SubexpOWF
 -- name    : AvoidPlast_Supplement_SubexpOWF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:10:07.744229+00:00
 -- url     : https://prove2.me/theorems/9ade5d57-dbbb-475f-8132-296b0b065772
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_75.Def_LatentRobust_lpNorm
 -- name    : LatentRobust_lpNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:32.728128+00:00
 -- url     : https://prove2.me/theorems/157516c9-5f40-4bbb-9255-5d3b4f2b63c1
 -- title:

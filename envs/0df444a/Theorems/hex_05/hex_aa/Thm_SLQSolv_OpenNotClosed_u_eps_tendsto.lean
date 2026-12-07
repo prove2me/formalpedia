@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_aa.Thm_SLQSolv_OpenNotClosed_u_eps_tendsto
 -- name    : SLQSolv.OpenNotClosed.u_eps_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T09:21:21.285906+00:00
 -- url     : https://prove2.me/theorems/05aa98d0-3d96-4aac-90f3-08ddddfed73a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_d6.Def_FourierRankQLB_rhoPlus
 -- name    : FourierRankQLB_rhoPlus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:38:13.73263+00:00
 -- url     : https://prove2.me/theorems/65d65aee-e931-4d01-b4d7-059bdc36cfa5
 -- title:

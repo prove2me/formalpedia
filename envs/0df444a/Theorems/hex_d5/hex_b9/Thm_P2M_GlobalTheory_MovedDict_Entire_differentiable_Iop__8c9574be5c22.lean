@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_b9.Thm_P2M_GlobalTheory_MovedDict_Entire_differentiable_Iop__8c9574be5c22
 -- name    : P2M_GlobalTheory_MovedDict_Entire_differentiable_Iop__8c9574be5c22
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:13:46.93575+00:00
 -- url     : https://prove2.me/theorems/d5b93ac2-3e37-570e-a07e-eaaef3610fa4

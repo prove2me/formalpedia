@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_2a.Thm_GlobalTheory_EX_adFun_ext
 -- name    : GlobalTheory.EX.adFun_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:04.604309+00:00
 -- url     : https://prove2.me/theorems/402a38a6-6a82-5f66-b995-d50803553491

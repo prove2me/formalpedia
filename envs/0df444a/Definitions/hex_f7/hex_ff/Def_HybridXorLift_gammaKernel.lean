@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_ff.Def_HybridXorLift_gammaKernel
 -- name    : HybridXorLift_gammaKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:32.479363+00:00
 -- url     : https://prove2.me/theorems/f7ffe7ee-0605-45e6-8d76-dd73175281f3
 -- title:

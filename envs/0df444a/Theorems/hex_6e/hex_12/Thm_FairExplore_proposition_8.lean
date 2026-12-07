@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_12.Thm_FairExplore_proposition_8
 -- name    : FairExplore.proposition_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:41.796647+00:00
 -- url     : https://prove2.me/theorems/6e12f42c-f415-4538-8677-2d6fb3b61886
 -- title:

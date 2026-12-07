@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_ae.Def_TIESharp_floorGrid
 -- name    : TIESharp_floorGrid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:58.074766+00:00
 -- url     : https://prove2.me/theorems/96ae71d5-0c9f-47f7-a68a-48369f9606ab
 -- title:

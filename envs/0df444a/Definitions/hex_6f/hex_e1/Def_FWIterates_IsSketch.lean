@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_e1.Def_FWIterates_IsSketch
 -- name    : FWIterates_IsSketch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:26.380612+00:00
 -- url     : https://prove2.me/theorems/6fe1c923-a7be-4eb3-bd47-7f55563005c7
 -- title:

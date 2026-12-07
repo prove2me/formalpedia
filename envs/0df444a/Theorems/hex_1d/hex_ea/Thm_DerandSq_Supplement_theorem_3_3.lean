@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_ea.Thm_DerandSq_Supplement_theorem_3_3
 -- name    : DerandSq.Supplement.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:06:52.034181+00:00
 -- url     : https://prove2.me/theorems/1dea804c-04f8-4916-a779-d6eab7ae9644
 -- title:

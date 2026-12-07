@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_fa.Thm_ProxGapTight_theorem_1_1_johnson_tight
 -- name    : ProxGapTight.theorem_1_1_johnson_tight
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:52:40.787179+00:00
 -- url     : https://prove2.me/theorems/c5fafcac-5208-4000-94f9-2cc251556ab5
 -- title:

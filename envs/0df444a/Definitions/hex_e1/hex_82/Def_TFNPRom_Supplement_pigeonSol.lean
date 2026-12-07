@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_82.Def_TFNPRom_Supplement_pigeonSol
 -- name    : TFNPRom_Supplement_pigeonSol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:26:00.851077+00:00
 -- url     : https://prove2.me/theorems/e182e586-7b2c-4c5f-9e5a-bc1811afe1b4
 -- title:

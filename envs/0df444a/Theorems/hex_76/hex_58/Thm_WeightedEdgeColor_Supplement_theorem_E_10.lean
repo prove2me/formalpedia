@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_58.Thm_WeightedEdgeColor_Supplement_theorem_E_10
 -- name    : WeightedEdgeColor.Supplement.theorem_E_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:41:24.14663+00:00
 -- url     : https://prove2.me/theorems/7658f2d0-77e0-4bf5-836a-85d36463e476
 -- title:

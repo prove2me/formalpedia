@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_ea.Def_MultiCollQ_deltaN
 -- name    : MultiCollQ_deltaN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:33.429042+00:00
 -- url     : https://prove2.me/theorems/eaea5ce6-40c8-412d-b2ba-7f9b09780831
 -- title:

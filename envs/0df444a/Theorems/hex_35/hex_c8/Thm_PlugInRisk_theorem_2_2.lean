@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_c8.Thm_PlugInRisk_theorem_2_2
 -- name    : PlugInRisk.theorem_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:39.313087+00:00
 -- url     : https://prove2.me/theorems/35c8b008-3382-4bdf-9477-db8a3795b1d4
 -- title:

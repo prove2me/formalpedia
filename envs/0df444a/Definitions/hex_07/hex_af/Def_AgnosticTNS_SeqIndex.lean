@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_af.Def_AgnosticTNS_SeqIndex
 -- name    : AgnosticTNS_SeqIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:15.438719+00:00
 -- url     : https://prove2.me/theorems/07af168f-768f-4b6f-ac9c-419109960ba7
 -- title:

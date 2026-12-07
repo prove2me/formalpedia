@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_44.Def_FamilyGenTest_Pmax
 -- name    : FamilyGenTest_Pmax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:13:49.115005+00:00
 -- url     : https://prove2.me/theorems/fb44ec95-cc12-4ffa-a3f5-089109812f4e
 -- title:

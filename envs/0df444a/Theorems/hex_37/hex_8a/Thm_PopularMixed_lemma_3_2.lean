@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_8a.Thm_PopularMixed_lemma_3_2
 -- name    : PopularMixed.lemma_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:28.04334+00:00
 -- url     : https://prove2.me/theorems/378abec5-ad0e-42e8-bb67-1ad43ed55f4d
 -- title:

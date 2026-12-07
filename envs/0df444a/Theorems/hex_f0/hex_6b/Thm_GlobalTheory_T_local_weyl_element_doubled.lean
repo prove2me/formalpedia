@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_6b.Thm_GlobalTheory_T_local_weyl_element_doubled
 -- name    : GlobalTheory.T.local_weyl_element_doubled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:24.043072+00:00
 -- url     : https://prove2.me/theorems/f06b42ed-f3a5-5ccc-8547-fe37240c2c87

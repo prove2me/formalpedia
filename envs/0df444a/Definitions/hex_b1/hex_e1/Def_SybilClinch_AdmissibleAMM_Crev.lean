@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_e1.Def_SybilClinch_AdmissibleAMM_Crev
 -- name    : SybilClinch_AdmissibleAMM_Crev
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:39:03.765577+00:00
 -- url     : https://prove2.me/theorems/b1e1b09f-d0fa-4a65-8509-e50a13ad7d8d
 -- title:

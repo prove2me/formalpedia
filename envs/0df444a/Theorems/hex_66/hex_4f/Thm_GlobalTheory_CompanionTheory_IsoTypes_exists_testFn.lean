@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_4f.Thm_GlobalTheory_CompanionTheory_IsoTypes_exists_testFn
 -- name    : GlobalTheory.CompanionTheory.IsoTypes.exists_testFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:23:09.984486+00:00
 -- url     : https://prove2.me/theorems/664f7fbd-7c60-5e85-af3c-346d6fc065bb

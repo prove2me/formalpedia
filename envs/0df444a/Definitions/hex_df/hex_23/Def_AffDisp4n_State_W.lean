@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_23.Def_AffDisp4n_State_W
 -- name    : AffDisp4n_State_W
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:00:20.808197+00:00
 -- url     : https://prove2.me/theorems/df235ac1-c165-4b6d-9cd5-b7c3392517d0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_c4.Thm_CorrWardrop_proposition_4
 -- name    : CorrWardrop.proposition_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:31.847589+00:00
 -- url     : https://prove2.me/theorems/0bc46d0a-d453-4548-ba2b-b853ca6885d5
 -- title:

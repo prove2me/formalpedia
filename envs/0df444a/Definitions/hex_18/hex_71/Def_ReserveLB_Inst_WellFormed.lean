@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_71.Def_ReserveLB_Inst_WellFormed
 -- name    : ReserveLB_Inst_WellFormed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:17.235219+00:00
 -- url     : https://prove2.me/theorems/1871303b-3d0b-4b57-bc8b-45e104ee79cc
 -- title:

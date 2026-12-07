@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_8c.Def_TwoFoldOPI_Supplement_pStay
 -- name    : TwoFoldOPI_Supplement_pStay
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:50:06.5772+00:00
 -- url     : https://prove2.me/theorems/068c7c60-13e6-4021-9a2b-0bd4d52664a8
 -- title:

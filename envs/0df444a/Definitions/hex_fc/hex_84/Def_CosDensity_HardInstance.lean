@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_84.Def_CosDensity_HardInstance
 -- name    : CosDensity_HardInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:26.707466+00:00
 -- url     : https://prove2.me/theorems/fc84d513-e9d6-4357-a13d-cecbe4ad4bac
 -- title:

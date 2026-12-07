@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_91.Def_ChowFormsCH_IsPrimitiveY1
 -- name    : ChowFormsCH_IsPrimitiveY1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:01:42.681521+00:00
 -- url     : https://prove2.me/theorems/8091e52b-b10c-4085-b05e-510fcabab0cb
 -- title:

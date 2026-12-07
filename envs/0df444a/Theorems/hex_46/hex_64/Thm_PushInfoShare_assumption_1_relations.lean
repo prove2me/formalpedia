@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_64.Thm_PushInfoShare_assumption_1_relations
 -- name    : PushInfoShare.assumption_1_relations
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:12.632665+00:00
 -- url     : https://prove2.me/theorems/4664b9bd-cd2d-4d96-bc7c-5decaff6b5fb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_57.Def_ProperHalfspace_Supplement_SampleMachine
 -- name    : ProperHalfspace_Supplement_SampleMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:49:48.305863+00:00
 -- url     : https://prove2.me/theorems/3e578469-b9e7-4e4b-9ab2-d92e6b1fd4ab
 -- title:

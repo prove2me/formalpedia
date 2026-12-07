@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_81.Def_SweepingDesing_boundarySlice
 -- name    : SweepingDesing_boundarySlice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:08.679089+00:00
 -- url     : https://prove2.me/theorems/0a81d307-91ea-49e4-923f-f543f2a5ee1c
 -- title:

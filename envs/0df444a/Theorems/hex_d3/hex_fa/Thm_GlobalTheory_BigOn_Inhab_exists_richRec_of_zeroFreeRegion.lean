@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_fa.Thm_GlobalTheory_BigOn_Inhab_exists_richRec_of_zeroFreeRegion
 -- name    : GlobalTheory.BigOn.Inhab.exists_richRec_of_zeroFreeRegion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:29:55.920109+00:00
 -- url     : https://prove2.me/theorems/d3fa1c9e-6d8d-5237-b744-a96d4041b4b4

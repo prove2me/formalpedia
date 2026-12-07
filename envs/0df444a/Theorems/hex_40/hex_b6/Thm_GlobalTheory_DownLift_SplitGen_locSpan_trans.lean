@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_b6.Thm_GlobalTheory_DownLift_SplitGen_locSpan_trans
 -- name    : GlobalTheory.DownLift.SplitGen.locSpan_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:22.581372+00:00
 -- url     : https://prove2.me/theorems/40b60dae-f120-5bc1-bdac-6bc2fb15df86

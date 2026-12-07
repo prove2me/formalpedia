@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_77.Def_SkipListConc_Supplement_chargeCost
 -- name    : SkipListConc_Supplement_chargeCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:48:33.331621+00:00
 -- url     : https://prove2.me/theorems/f1773ac5-f409-4e1d-9e55-18c2ce5da584
 -- title:

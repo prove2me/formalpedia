@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_b4.Thm_InsiderDonations_eta_mse
 -- name    : InsiderDonations.eta_mse
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:02.135584+00:00
 -- url     : https://prove2.me/theorems/08b4b070-711a-4480-8e5f-e212fac882c4
 -- title:

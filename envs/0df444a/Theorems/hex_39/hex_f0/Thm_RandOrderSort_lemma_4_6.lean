@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_f0.Thm_RandOrderSort_lemma_4_6
 -- name    : RandOrderSort.lemma_4_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:03:12.454196+00:00
 -- url     : https://prove2.me/theorems/39f037e1-7c53-4675-b479-448d80fec3da
 -- title:

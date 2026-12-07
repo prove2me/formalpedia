@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_6f.Def_ResultantVNP_gridTensor
 -- name    : ResultantVNP_gridTensor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:29:07.014533+00:00
 -- url     : https://prove2.me/theorems/386f275b-c38d-4372-b4e3-01b0a76a69b8
 -- title:

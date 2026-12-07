@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_86.Thm_MultiwaySoS_lemma_10
 -- name    : MultiwaySoS.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:41.260688+00:00
 -- url     : https://prove2.me/theorems/a68649dd-ae60-466f-9674-b668321d67cf
 -- title:

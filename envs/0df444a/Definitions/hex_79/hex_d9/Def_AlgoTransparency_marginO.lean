@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_d9.Def_AlgoTransparency_marginO
 -- name    : AlgoTransparency_marginO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:50:58.06712+00:00
 -- url     : https://prove2.me/theorems/79d9d479-c2d7-44ce-af5b-36041e0691f2
 -- title:

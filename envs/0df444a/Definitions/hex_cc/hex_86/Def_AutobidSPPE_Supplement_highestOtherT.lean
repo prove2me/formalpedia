@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_86.Def_AutobidSPPE_Supplement_highestOtherT
 -- name    : AutobidSPPE_Supplement_highestOtherT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:38:30.179911+00:00
 -- url     : https://prove2.me/theorems/cc8656ba-f1ea-4e82-8e6b-0729a480f070
 -- title:

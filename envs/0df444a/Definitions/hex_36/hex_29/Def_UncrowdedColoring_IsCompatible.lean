@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_29.Def_UncrowdedColoring_IsCompatible
 -- name    : UncrowdedColoring_IsCompatible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:12:28.733944+00:00
 -- url     : https://prove2.me/theorems/3629308e-fb88-4cf1-a7e4-ee883e02c700
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_5e.Thm_GlobalTheory_ChainEquiv_determinantBlock_eq_one_of_rank_le
 -- name    : GlobalTheory.ChainEquiv.determinantBlock_eq_one_of_rank_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:28:15.770642+00:00
 -- url     : https://prove2.me/theorems/515ed649-7191-512e-b4a8-e72c569d3f54

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_c5.Thm_KnapsackFacets_statement_i
 -- name    : KnapsackFacets.statement_i
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:57.0733+00:00
 -- url     : https://prove2.me/theorems/11c59efe-3497-45b1-b6b1-83872c483762
 -- title:

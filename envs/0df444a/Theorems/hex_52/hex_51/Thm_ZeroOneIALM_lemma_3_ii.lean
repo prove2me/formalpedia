@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_51.Thm_ZeroOneIALM_lemma_3_ii
 -- name    : ZeroOneIALM.lemma_3_ii
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:30:45.258224+00:00
 -- url     : https://prove2.me/theorems/525178f4-f114-4425-a38e-9046a9e7222a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_1b.Thm_PositivityTheory_Member_ZakTransform_at_iff
 -- name    : PositivityTheory.Member.ZakTransform.at_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:32:00.823798+00:00
 -- url     : https://prove2.me/theorems/7e1b6b44-82ca-5feb-ae50-b464dd1587ac

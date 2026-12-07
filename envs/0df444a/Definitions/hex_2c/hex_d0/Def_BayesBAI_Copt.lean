@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_d0.Def_BayesBAI_Copt
 -- name    : BayesBAI_Copt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:16.141918+00:00
 -- url     : https://prove2.me/theorems/2cd063c2-b655-44eb-9972-cc952878ee53
 -- title:

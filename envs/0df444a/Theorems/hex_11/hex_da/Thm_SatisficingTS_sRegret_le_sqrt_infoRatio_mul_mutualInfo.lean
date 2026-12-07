@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_da.Thm_SatisficingTS_sRegret_le_sqrt_infoRatio_mul_mutualInfo
 -- name    : SatisficingTS.sRegret_le_sqrt_infoRatio_mul_mutualInfo
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:31.717071+00:00
 -- url     : https://prove2.me/theorems/11dac4ee-5df2-4c84-8146-3e414d0820c7
 -- title:

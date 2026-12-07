@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_bc.Def_StochMatchPoly_edgeLaw
 -- name    : StochMatchPoly_edgeLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:19:00.638582+00:00
 -- url     : https://prove2.me/theorems/19bc5be5-fd89-4bae-9728-72dda2225bff
 -- title:

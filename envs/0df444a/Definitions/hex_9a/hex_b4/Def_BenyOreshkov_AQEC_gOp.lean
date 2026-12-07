@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_b4.Def_BenyOreshkov_AQEC_gOp
 -- name    : BenyOreshkov_AQEC_gOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:20:38.903636+00:00
 -- url     : https://prove2.me/theorems/9ab47dbb-e6f9-448b-9f92-46d3a87a3d83
 -- title:

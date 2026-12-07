@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_9e.Thm_QuantumLTF_Membership_Supplement_theorem_4_1
 -- name    : QuantumLTF.Membership.Supplement.theorem_4_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:43:24.999206+00:00
 -- url     : https://prove2.me/theorems/469e5d0b-e77f-4076-bbb4-165a871e3398
 -- title:

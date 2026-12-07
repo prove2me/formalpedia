@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_71.Thm_GlobalTheory_CompanionTheory_WeilSiegel_Inf0_fibre_rapid_zero_eq_density
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.Inf0.fibre_rapid_zero_eq_density
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:25.357256+00:00
 -- url     : https://prove2.me/theorems/de710190-612c-5a66-a115-20415be54341

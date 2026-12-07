@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_f5.Def_CutRankSched_LegalPrefix
 -- name    : CutRankSched_LegalPrefix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:34:07.355351+00:00
 -- url     : https://prove2.me/theorems/71f508b8-2536-4f77-b944-528e88f6f9e5
 -- title:

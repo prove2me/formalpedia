@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_57.Def_OnlineSaddlePoint_Supplement_IsOnlineMatrixAlgorithm
 -- name    : OnlineSaddlePoint_Supplement_IsOnlineMatrixAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:53:06.69798+00:00
 -- url     : https://prove2.me/theorems/88575a66-e605-4007-85e8-71b8681ff446
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_7c.Thm_OnlineBinCover_lemma_D_3
 -- name    : OnlineBinCover.lemma_D_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:54:11.848203+00:00
 -- url     : https://prove2.me/theorems/ea7cc677-562b-468a-96ac-a8ba541bbcc6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_c5.Def_ProxGapTight_nm
 -- name    : ProxGapTight_nm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:44:50.240209+00:00
 -- url     : https://prove2.me/theorems/80c589f3-ec7b-479e-b287-c51402ecb9af
 -- title:

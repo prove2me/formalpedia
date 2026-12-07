@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c3.Thm_GlobalTheory_TorusHeight_height_torus_le
 -- name    : GlobalTheory.TorusHeight.height_torus_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:57:35.653092+00:00
 -- url     : https://prove2.me/theorems/bdc3ed87-7aa4-5b5f-8089-dafe2dc22401

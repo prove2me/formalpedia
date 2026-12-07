@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_ad.Thm_MultimodularDocks_lemma_3_1
 -- name    : MultimodularDocks.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:13.503986+00:00
 -- url     : https://prove2.me/theorems/80ad1693-3c20-4963-ab16-fd254dbeab0c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_f6.Def_MonoidProdQ_Supplement_IsPreservingRecord
 -- name    : MonoidProdQ_Supplement_IsPreservingRecord
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:11:22.430269+00:00
 -- url     : https://prove2.me/theorems/a6f64301-c1b0-4526-ad1f-37863ecdaf38
 -- title:

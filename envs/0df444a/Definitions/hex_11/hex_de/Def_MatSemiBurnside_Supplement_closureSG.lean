@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_de.Def_MatSemiBurnside_Supplement_closureSG
 -- name    : MatSemiBurnside_Supplement_closureSG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:44:38.651024+00:00
 -- url     : https://prove2.me/theorems/11de0901-05ed-42c4-bf97-927492ea68cb
 -- title:

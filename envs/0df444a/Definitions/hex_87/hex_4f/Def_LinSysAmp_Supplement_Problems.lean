@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_4f.Def_LinSysAmp_Supplement_Problems
 -- name    : LinSysAmp_Supplement_Problems
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:47:26.712223+00:00
 -- url     : https://prove2.me/theorems/874f01d7-b590-44f6-b02a-5d7a1206478a
 -- title:

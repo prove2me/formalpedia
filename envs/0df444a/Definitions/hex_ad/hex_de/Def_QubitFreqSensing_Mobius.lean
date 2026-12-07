@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_de.Def_QubitFreqSensing_Mobius
 -- name    : QubitFreqSensing_Mobius
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:21:59.877448+00:00
 -- url     : https://prove2.me/theorems/adde7204-98f2-482c-a6ee-a3de2aa463d0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_04.Def_RepellingPairs_Multigraph
 -- name    : RepellingPairs_Multigraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:00:39.724186+00:00
 -- url     : https://prove2.me/theorems/850460f3-77ad-4c6a-8a9a-59f04386837b
 -- title:

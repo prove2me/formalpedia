@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_98.Thm_TwoConnSS_lemma_8_2
 -- name    : TwoConnSS.lemma_8_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:47:57.090068+00:00
 -- url     : https://prove2.me/theorems/cf982a79-10ea-4d89-b5ac-b79ffb3fc37b
 -- title:

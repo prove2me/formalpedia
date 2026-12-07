@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_6a.Def_NestedCRP_pathWeight
 -- name    : NestedCRP_pathWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:38.913984+00:00
 -- url     : https://prove2.me/theorems/fd6a313e-1af6-4c84-8260-c1e0e3439f4a
 -- title:

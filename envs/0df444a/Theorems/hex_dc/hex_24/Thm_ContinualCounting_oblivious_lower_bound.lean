@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_24.Thm_ContinualCounting_oblivious_lower_bound
 -- name    : ContinualCounting.oblivious_lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:43.979391+00:00
 -- url     : https://prove2.me/theorems/dc2426ec-6abe-43b0-9082-72cb04294b6f
 -- title:

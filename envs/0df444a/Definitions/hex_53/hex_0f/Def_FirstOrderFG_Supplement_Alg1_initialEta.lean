@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_0f.Def_FirstOrderFG_Supplement_Alg1_initialEta
 -- name    : FirstOrderFG_Supplement_Alg1_initialEta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:45:52.448198+00:00
 -- url     : https://prove2.me/theorems/530fb83d-6eb7-4938-9b83-367a9b538914
 -- title:

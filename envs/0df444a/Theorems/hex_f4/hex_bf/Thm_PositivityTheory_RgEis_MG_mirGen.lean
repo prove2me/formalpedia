@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_bf.Thm_PositivityTheory_RgEis_MG_mirGen
 -- name    : PositivityTheory.RgEis.MG.mirGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:26.299629+00:00
 -- url     : https://prove2.me/theorems/f4bf51a9-9c53-5f64-9bca-691b372eb0e2

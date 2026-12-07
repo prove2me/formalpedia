@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_21.Def_PhysReaudit_sprtS
 -- name    : PhysReaudit_sprtS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:44:11.739992+00:00
 -- url     : https://prove2.me/theorems/dc218dde-28c1-4427-87de-2f95ea846c4b
 -- title:

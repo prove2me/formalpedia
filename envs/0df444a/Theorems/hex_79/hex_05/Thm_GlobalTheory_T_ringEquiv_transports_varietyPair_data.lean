@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_05.Thm_GlobalTheory_T_ringEquiv_transports_varietyPair_data
 -- name    : GlobalTheory.T.ringEquiv_transports_varietyPair_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:53:59.457861+00:00
 -- url     : https://prove2.me/theorems/7905a6fc-2b12-57f2-b976-535161ae34e5

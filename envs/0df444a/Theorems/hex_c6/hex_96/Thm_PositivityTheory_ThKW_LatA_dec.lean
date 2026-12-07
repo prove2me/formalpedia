@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_96.Thm_PositivityTheory_ThKW_LatA_dec
 -- name    : PositivityTheory.ThKW.LatA.dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:45:42.405523+00:00
 -- url     : https://prove2.me/theorems/c6967bf2-7e22-5b00-ad38-5ede72e1856e

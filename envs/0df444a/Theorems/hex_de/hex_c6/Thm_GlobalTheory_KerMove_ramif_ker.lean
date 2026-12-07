@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_c6.Thm_GlobalTheory_KerMove_ramif_ker
 -- name    : GlobalTheory.KerMove.ramif_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:31.256807+00:00
 -- url     : https://prove2.me/theorems/dec62eb8-bbcb-5ec3-bfb4-53bf17db9737

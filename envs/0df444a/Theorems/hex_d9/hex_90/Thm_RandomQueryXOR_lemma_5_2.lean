@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_90.Thm_RandomQueryXOR_lemma_5_2
 -- name    : RandomQueryXOR.lemma_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:08:22.231325+00:00
 -- url     : https://prove2.me/theorems/d990e960-8810-4bee-988e-9e9aef72c990
 -- title:

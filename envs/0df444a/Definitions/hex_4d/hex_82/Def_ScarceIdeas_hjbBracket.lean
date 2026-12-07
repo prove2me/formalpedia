@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_82.Def_ScarceIdeas_hjbBracket
 -- name    : ScarceIdeas_hjbBracket
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:53.468343+00:00
 -- url     : https://prove2.me/theorems/4d82528a-619f-4f7c-9f48-82e416fd91e4
 -- title:

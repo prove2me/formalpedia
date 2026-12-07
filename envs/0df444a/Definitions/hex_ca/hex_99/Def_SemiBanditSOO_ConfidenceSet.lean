@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_99.Def_SemiBanditSOO_ConfidenceSet
 -- name    : SemiBanditSOO_ConfidenceSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:45.263354+00:00
 -- url     : https://prove2.me/theorems/ca9949e0-eaec-476f-98f7-fe5f8d7ae4d1
 -- title:

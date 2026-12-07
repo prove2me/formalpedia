@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_63.Thm_RecruitSmaller_lemma_3_4
 -- name    : RecruitSmaller.lemma_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:10:51.280647+00:00
 -- url     : https://prove2.me/theorems/8663bda8-abaa-4240-8a6e-ac6c422f81dc
 -- title:

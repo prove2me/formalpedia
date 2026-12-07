@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_ea.Def_PreservePast_Ncode
 -- name    : PreservePast_Ncode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:39:48.913844+00:00
 -- url     : https://prove2.me/theorems/6feae5d1-5358-44d8-8caa-c4f66d082bcf
 -- title:

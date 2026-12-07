@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_16.Thm_GlobalTheory_T_exists_parD_matD_eq_diagonalFixingDoublingMatrix
 -- name    : GlobalTheory.T.exists_parD_matD_eq_diagonalFixingDoublingMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:57:37.61758+00:00
 -- url     : https://prove2.me/theorems/3e16960d-b0e8-5c0c-9251-0abe18345337

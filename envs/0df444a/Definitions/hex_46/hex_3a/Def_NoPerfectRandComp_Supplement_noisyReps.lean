@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_3a.Def_NoPerfectRandComp_Supplement_noisyReps
 -- name    : NoPerfectRandComp_Supplement_noisyReps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:19:45.533193+00:00
 -- url     : https://prove2.me/theorems/463a5501-ff9c-4553-9098-25065d33e759
 -- title:

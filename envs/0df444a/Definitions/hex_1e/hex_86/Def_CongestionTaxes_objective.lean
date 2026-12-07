@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_86.Def_CongestionTaxes_objective
 -- name    : CongestionTaxes_objective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:44.960493+00:00
 -- url     : https://prove2.me/theorems/1e866c70-13cd-4b9f-8f13-35c2aa66251d
 -- title:

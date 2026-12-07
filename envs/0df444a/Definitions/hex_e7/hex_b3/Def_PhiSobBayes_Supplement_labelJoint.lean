@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_b3.Def_PhiSobBayes_Supplement_labelJoint
 -- name    : PhiSobBayes_Supplement_labelJoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:44:02.396188+00:00
 -- url     : https://prove2.me/theorems/e7b3ab8d-714d-481f-8399-61f0fae5e53e
 -- title:

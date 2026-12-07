@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_08.Def_HypClass1_IsSpread
 -- name    : HypClass1_IsSpread
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:28:48.516195+00:00
 -- url     : https://prove2.me/theorems/4b081898-15ca-4512-9404-c0f4a2aa43f8
 -- title:

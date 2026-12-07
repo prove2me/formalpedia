@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_e3.Thm_P2M_GlobalTheory_BigTop_Fun_PolBound_log_le_posLog__30e7fb814565
 -- name    : P2M_GlobalTheory_BigTop_Fun_PolBound_log_le_posLog__30e7fb814565
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:02.218322+00:00
 -- url     : https://prove2.me/theorems/7be3118c-0583-58cd-a1a6-20a44cb17989

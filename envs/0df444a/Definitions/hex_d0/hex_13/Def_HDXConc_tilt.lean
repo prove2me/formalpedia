@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_13.Def_HDXConc_tilt
 -- name    : HDXConc_tilt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:25.116204+00:00
 -- url     : https://prove2.me/theorems/d013d184-69e0-4104-b9c8-84dd9f095252
 -- title:

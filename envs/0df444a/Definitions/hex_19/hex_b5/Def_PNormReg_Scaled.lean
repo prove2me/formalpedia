@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_b5.Def_PNormReg_Scaled
 -- name    : PNormReg_Scaled
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:17.354482+00:00
 -- url     : https://prove2.me/theorems/19b52174-d441-4d48-924e-8f87375f5080
 -- title:

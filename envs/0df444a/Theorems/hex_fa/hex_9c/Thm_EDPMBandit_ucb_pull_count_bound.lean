@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_9c.Thm_EDPMBandit_ucb_pull_count_bound
 -- name    : EDPMBandit.ucb_pull_count_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:54.226437+00:00
 -- url     : https://prove2.me/theorems/fa9ca2b1-47f9-47ac-90a4-c123b3e4bb06
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_06.Def_PrettyGoodCriterion_codePGM
 -- name    : PrettyGoodCriterion_codePGM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:32:34.951788+00:00
 -- url     : https://prove2.me/theorems/9d06cc3e-5955-4366-8300-958f784920e9
 -- title:

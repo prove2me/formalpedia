@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_ad.Def_FlexRigidity_weightBlocks
 -- name    : FlexRigidity_weightBlocks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:47.469803+00:00
 -- url     : https://prove2.me/theorems/66adaa12-83b7-4c33-ac5a-861405faf6c6
 -- title:

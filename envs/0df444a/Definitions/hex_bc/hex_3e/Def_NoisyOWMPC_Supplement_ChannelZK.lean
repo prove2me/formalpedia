@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_3e.Def_NoisyOWMPC_Supplement_ChannelZK
 -- name    : NoisyOWMPC_Supplement_ChannelZK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:00:58.988639+00:00
 -- url     : https://prove2.me/theorems/bc3e68fb-7f91-44f1-a35a-a359299329d4
 -- title:

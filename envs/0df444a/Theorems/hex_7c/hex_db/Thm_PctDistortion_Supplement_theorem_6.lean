@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_db.Thm_PctDistortion_Supplement_theorem_6
 -- name    : PctDistortion.Supplement.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:31:39.531631+00:00
 -- url     : https://prove2.me/theorems/7cdb6f69-1f7a-45df-9636-3d2321211682
 -- title:

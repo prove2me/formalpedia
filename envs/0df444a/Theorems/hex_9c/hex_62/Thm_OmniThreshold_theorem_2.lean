@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_62.Thm_OmniThreshold_theorem_2
 -- name    : OmniThreshold.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:44.562597+00:00
 -- url     : https://prove2.me/theorems/9c62c938-7075-47db-8c48-67589689ddd7
 -- title:

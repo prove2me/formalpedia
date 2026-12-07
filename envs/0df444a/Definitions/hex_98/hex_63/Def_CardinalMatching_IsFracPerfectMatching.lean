@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_63.Def_CardinalMatching_IsFracPerfectMatching
 -- name    : CardinalMatching_IsFracPerfectMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:31.385085+00:00
 -- url     : https://prove2.me/theorems/9863926d-82d4-40a0-86c6-25178f98cc2f
 -- title:

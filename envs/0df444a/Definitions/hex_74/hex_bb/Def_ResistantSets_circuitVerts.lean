@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_bb.Def_ResistantSets_circuitVerts
 -- name    : ResistantSets_circuitVerts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:21.097352+00:00
 -- url     : https://prove2.me/theorems/74bb2a40-24e1-4ae5-ae11-3bcf962b666a
 -- title:

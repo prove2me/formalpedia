@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_6b.Thm_ParallelHAC_lemma_14_value_merge
 -- name    : ParallelHAC.lemma_14_value_merge
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:17.679957+00:00
 -- url     : https://prove2.me/theorems/ee6bd425-683a-4cf6-8676-bb373675508a
 -- title:

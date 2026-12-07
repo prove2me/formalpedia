@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_de.Thm_MinCostMaj_lemma_basic_2_absorption
 -- name    : MinCostMaj.lemma_basic_2_absorption
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:19:33.164232+00:00
 -- url     : https://prove2.me/theorems/44dedcc8-5cf7-4c7c-bc72-0c3929b16081
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_c9.Def_ReplicableOL_E1
 -- name    : ReplicableOL_E1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:44.589574+00:00
 -- url     : https://prove2.me/theorems/20c930d7-82d9-4de2-8733-4e28baa64d45
 -- title:

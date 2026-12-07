@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_0b.Thm_TimeVaryingGames_theorem_1
 -- name    : TimeVaryingGames.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:27.558398+00:00
 -- url     : https://prove2.me/theorems/7b0bf287-53f2-4518-b891-a389212a6023
 -- title:

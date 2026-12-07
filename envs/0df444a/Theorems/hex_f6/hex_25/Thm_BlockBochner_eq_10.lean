@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_25.Thm_BlockBochner_eq_10
 -- name    : BlockBochner.eq_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:41:51.371205+00:00
 -- url     : https://prove2.me/theorems/f6256ea2-32f6-41d2-bf84-1e2c0e4069ec
 -- title:

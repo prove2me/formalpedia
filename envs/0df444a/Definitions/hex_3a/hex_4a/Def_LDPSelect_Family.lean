@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_4a.Def_LDPSelect_Family
 -- name    : LDPSelect_Family
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:02.55499+00:00
 -- url     : https://prove2.me/theorems/3a4a1337-f33a-4fca-ba90-743e1598391f
 -- title:

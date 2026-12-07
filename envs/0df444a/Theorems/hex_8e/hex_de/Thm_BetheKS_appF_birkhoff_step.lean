@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_de.Thm_BetheKS_appF_birkhoff_step
 -- name    : BetheKS.appF_birkhoff_step
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:13.929907+00:00
 -- url     : https://prove2.me/theorems/8ede71b7-5130-4add-8ffc-79a9476c291d
 -- title:

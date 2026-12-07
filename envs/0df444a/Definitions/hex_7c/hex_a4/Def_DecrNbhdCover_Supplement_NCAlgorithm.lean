@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_a4.Def_DecrNbhdCover_Supplement_NCAlgorithm
 -- name    : DecrNbhdCover_Supplement_NCAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:29:23.319992+00:00
 -- url     : https://prove2.me/theorems/7ca4af07-bfef-4f13-923d-000945731598
 -- title:

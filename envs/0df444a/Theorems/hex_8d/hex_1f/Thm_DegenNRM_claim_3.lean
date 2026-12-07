@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_1f.Thm_DegenNRM_claim_3
 -- name    : DegenNRM.claim_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:35:45.302388+00:00
 -- url     : https://prove2.me/theorems/8d1fe403-a818-4206-9fe4-e65e76260401
 -- title:

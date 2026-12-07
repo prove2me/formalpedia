@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_c7.Def_QPVEntanglement_Draw
 -- name    : QPVEntanglement_Draw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:30:20.908198+00:00
 -- url     : https://prove2.me/theorems/aac723b7-af92-48be-b25e-4f1f491df1a6
 -- title:

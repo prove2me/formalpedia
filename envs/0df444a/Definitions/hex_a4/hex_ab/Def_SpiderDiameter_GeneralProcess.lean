@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_ab.Def_SpiderDiameter_GeneralProcess
 -- name    : SpiderDiameter_GeneralProcess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:49.260655+00:00
 -- url     : https://prove2.me/theorems/a4ab12ac-e30c-4a57-bcac-a74dbffcad4a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_18.Def_CorrelatedLocalSearch_Supplement_GeneralSource
 -- name    : CorrelatedLocalSearch_Supplement_GeneralSource
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:00:55.627133+00:00
 -- url     : https://prove2.me/theorems/4f1857c9-d813-4295-bc71-e7b9445de571
 -- title:

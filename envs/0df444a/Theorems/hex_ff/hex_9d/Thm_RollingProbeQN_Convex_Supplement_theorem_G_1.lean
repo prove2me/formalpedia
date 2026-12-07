@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_9d.Thm_RollingProbeQN_Convex_Supplement_theorem_G_1
 -- name    : RollingProbeQN.Convex.Supplement.theorem_G_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:47:03.219641+00:00
 -- url     : https://prove2.me/theorems/ff9ddcda-3b90-4828-9d91-aeb7fe05fcea
 -- title:

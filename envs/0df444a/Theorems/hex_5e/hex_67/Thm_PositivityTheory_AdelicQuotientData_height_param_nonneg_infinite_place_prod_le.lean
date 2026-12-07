@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_67.Thm_PositivityTheory_AdelicQuotientData_height_param_nonneg_infinite_place_prod_le
 -- name    : PositivityTheory.AdelicQuotientData.height_param_nonneg.infinite_place_prod_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:30.35924+00:00
 -- url     : https://prove2.me/theorems/5e6736d3-14b8-5bbd-952d-e685c1308d1c

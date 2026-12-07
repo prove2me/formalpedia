@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_22.Def_SteinerCutDominants_cutDominant
 -- name    : SteinerCutDominants_cutDominant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:06.900368+00:00
 -- url     : https://prove2.me/theorems/d422161a-c1bb-4683-a9f0-e9d1d31d49a6
 -- title:

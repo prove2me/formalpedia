@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_6e.Thm_P2M_GlobalTheory_DoubledPlaneEmb_map_mul___31e44c7cc516
 -- name    : P2M_GlobalTheory_DoubledPlaneEmb_map_mul___31e44c7cc516
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:20.085118+00:00
 -- url     : https://prove2.me/theorems/536ed073-b74e-5df7-b2a2-5057776bdb81

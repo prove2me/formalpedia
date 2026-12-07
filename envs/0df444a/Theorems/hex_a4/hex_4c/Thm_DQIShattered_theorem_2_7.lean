@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_4c.Thm_DQIShattered_theorem_2_7
 -- name    : DQIShattered.theorem_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:31:09.554395+00:00
 -- url     : https://prove2.me/theorems/a44cd74c-e77d-444c-843f-4f9f7f23c2a1
 -- title:

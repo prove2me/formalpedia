@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_9b.Def_AvoidPlast_IsPCPP
 -- name    : AvoidPlast_IsPCPP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:48:17.656341+00:00
 -- url     : https://prove2.me/theorems/b99bee99-ab4d-4b01-adaa-56e7d4dd27a6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_ed.Thm_KTCenter_theorem_1_1
 -- name    : KTCenter.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:21.79873+00:00
 -- url     : https://prove2.me/theorems/79edd686-af1c-4440-a498-d0d7305dd75a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_47.Thm_GlobalTheory_TheoremTBRecords_aux_of_blochKato_tateDuality_eulerChar
 -- name    : GlobalTheory.TheoremTBRecords.aux_of_blochKato_tateDuality_eulerChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:23:14.394483+00:00
 -- url     : https://prove2.me/theorems/22470d6a-87ec-5938-a540-91374e53d697

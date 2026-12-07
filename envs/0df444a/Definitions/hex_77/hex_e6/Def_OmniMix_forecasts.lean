@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_e6.Def_OmniMix_forecasts
 -- name    : OmniMix_forecasts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:09.567465+00:00
 -- url     : https://prove2.me/theorems/77e6fcee-f608-412d-a545-070c41b0b6d1
 -- title:

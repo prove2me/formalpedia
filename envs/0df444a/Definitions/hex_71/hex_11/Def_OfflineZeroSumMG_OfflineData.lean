@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_11.Def_OfflineZeroSumMG_OfflineData
 -- name    : OfflineZeroSumMG_OfflineData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:56.973929+00:00
 -- url     : https://prove2.me/theorems/71113363-53bb-4be1-89f7-ed94e0223f64
 -- title:

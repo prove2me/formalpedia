@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_6c.Thm_SYKCavity_Supplement_theorem_31
 -- name    : SYKCavity.Supplement.theorem_31
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:49:00.771443+00:00
 -- url     : https://prove2.me/theorems/fc6c73e7-a78e-42bf-aae5-51b2b528d7b4
 -- title:

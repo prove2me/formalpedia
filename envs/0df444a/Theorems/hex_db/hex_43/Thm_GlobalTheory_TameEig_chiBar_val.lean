@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_43.Thm_GlobalTheory_TameEig_chiBar_val
 -- name    : GlobalTheory.TameEig.chiBar_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:15.595203+00:00
 -- url     : https://prove2.me/theorems/db432f07-fb00-536a-858d-fef9d693f3b0

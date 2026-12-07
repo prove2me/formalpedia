@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_b7.Def_ReplParity_massOutside
 -- name    : ReplParity_massOutside
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:38.470423+00:00
 -- url     : https://prove2.me/theorems/b8b7952d-e37a-4f57-8159-953106586c7e
 -- title:

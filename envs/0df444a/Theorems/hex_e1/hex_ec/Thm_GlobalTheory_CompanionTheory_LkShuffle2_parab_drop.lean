@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ec.Thm_GlobalTheory_CompanionTheory_LkShuffle2_parab_drop
 -- name    : GlobalTheory.CompanionTheory.LkShuffle2.parab_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:13.06371+00:00
 -- url     : https://prove2.me/theorems/e1ec7cc0-96d2-59cb-9905-b8acceb1748a

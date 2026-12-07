@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_8b.Thm_GeoQAC_eq_1_phase_circuit
 -- name    : GeoQAC.eq_1_phase_circuit
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:32:03.46145+00:00
 -- url     : https://prove2.me/theorems/e68b627c-0855-4e20-b870-d33808081de2
 -- title:

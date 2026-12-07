@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_2f.Thm_LawLocalComp_theorem_1_1
 -- name    : LawLocalComp.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:16:21.699286+00:00
 -- url     : https://prove2.me/theorems/a52f15f7-8e6d-4e55-9557-cff961eaebf8
 -- title:

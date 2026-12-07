@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_7b.Thm_GlobalTheory_TorusMat_snd_infScale
 -- name    : GlobalTheory.TorusMat.snd_infScale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:33.64207+00:00
 -- url     : https://prove2.me/theorems/5f7bb283-3ce7-5770-9ee0-50329290825d

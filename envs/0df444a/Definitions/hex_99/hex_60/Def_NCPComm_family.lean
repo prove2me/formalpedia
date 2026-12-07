@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_60.Def_NCPComm_family
 -- name    : NCPComm_family
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:34.948629+00:00
 -- url     : https://prove2.me/theorems/9960b29f-e5fb-46ef-98e2-ae94233c4f15
 -- title:

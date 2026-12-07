@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_87.Thm_TIEMaximin_lemma_2_5
 -- name    : TIEMaximin.lemma_2_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:40:56.570407+00:00
 -- url     : https://prove2.me/theorems/be8747f0-9cc7-4298-bc64-f07c4dd7d6cb
 -- title:

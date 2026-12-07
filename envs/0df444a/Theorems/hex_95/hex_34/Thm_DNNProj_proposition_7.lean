@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_34.Thm_DNNProj_proposition_7
 -- name    : DNNProj.proposition_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:20.564046+00:00
 -- url     : https://prove2.me/theorems/9534f09a-961e-4bd4-84f6-0ccebd160330
 -- title:

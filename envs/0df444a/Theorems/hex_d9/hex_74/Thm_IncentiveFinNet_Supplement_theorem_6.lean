@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_74.Thm_IncentiveFinNet_Supplement_theorem_6
 -- name    : IncentiveFinNet.Supplement.theorem_6
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:33:28.247489+00:00
 -- url     : https://prove2.me/theorems/d974abb5-0ce7-5da7-a707-d5db2819def4
 -- title:

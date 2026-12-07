@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_f1.Def_EllipsoidFitting_matA
 -- name    : EllipsoidFitting_matA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:10.61749+00:00
 -- url     : https://prove2.me/theorems/5df15c98-32a8-4c65-a7f5-d49cd2fc97dd
 -- title:

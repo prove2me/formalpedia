@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_89.Thm_OnlineShadow_LogRate_Supplement_theorem_A_2
 -- name    : OnlineShadow.LogRate.Supplement.theorem_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:56:31.773672+00:00
 -- url     : https://prove2.me/theorems/5089e26c-b822-428d-bc3e-43804ada0716
 -- title:

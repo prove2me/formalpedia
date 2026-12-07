@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_2e.Def_PFRelease_svLaw
 -- name    : PFRelease_svLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:19.651658+00:00
 -- url     : https://prove2.me/theorems/2a2ef5a7-509b-49d7-86a3-101d0e9b0b58
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_de.Def_GaussianSweep_ball
 -- name    : GaussianSweep_ball
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:05.821205+00:00
 -- url     : https://prove2.me/theorems/e1deb717-95a4-4d27-80cf-bec8475e014d
 -- title:

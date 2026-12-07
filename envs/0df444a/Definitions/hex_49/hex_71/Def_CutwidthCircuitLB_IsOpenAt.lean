@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_71.Def_CutwidthCircuitLB_IsOpenAt
 -- name    : CutwidthCircuitLB_IsOpenAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:36.005195+00:00
 -- url     : https://prove2.me/theorems/4971b70f-a021-4c3e-bc92-917638ddf029
 -- title:

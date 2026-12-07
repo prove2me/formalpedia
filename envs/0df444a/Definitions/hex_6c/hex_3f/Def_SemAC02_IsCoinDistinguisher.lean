@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_3f.Def_SemAC02_IsCoinDistinguisher
 -- name    : SemAC02_IsCoinDistinguisher
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:27:43.224996+00:00
 -- url     : https://prove2.me/theorems/6c3f7557-b386-4b6f-977f-db3d91bd6161
 -- title:

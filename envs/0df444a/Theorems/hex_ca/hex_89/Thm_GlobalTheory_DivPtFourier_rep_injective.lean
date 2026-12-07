@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_89.Thm_GlobalTheory_DivPtFourier_rep_injective
 -- name    : GlobalTheory.DivPtFourier.rep_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:22.896624+00:00
 -- url     : https://prove2.me/theorems/ca8984fd-54e6-54d8-aa54-a9fc90fddc6c

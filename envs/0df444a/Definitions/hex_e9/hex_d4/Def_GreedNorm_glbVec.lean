@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_d4.Def_GreedNorm_glbVec
 -- name    : GreedNorm_glbVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:43:44.883067+00:00
 -- url     : https://prove2.me/theorems/e9d48fe4-4bbf-445b-b344-1b9af3745187
 -- title:

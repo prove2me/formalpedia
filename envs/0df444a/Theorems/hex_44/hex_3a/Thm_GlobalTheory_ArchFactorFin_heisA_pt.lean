@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_3a.Thm_GlobalTheory_ArchFactorFin_heisA_pt
 -- name    : GlobalTheory.ArchFactorFin.heisA_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:03:16.276489+00:00
 -- url     : https://prove2.me/theorems/443ac598-16a0-565a-a5eb-91cd512bca3b

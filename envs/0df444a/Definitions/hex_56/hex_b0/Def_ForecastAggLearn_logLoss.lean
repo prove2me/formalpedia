@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_b0.Def_ForecastAggLearn_logLoss
 -- name    : ForecastAggLearn_logLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:17.415358+00:00
 -- url     : https://prove2.me/theorems/56b0371b-4873-4e99-aec5-b83772921153
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_6e.Thm_UCalibDirichlet_lemma_1_5
 -- name    : UCalibDirichlet.lemma_1_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:36.56234+00:00
 -- url     : https://prove2.me/theorems/5a6ef283-2053-44ef-a4e3-1d42294833ce
 -- title:

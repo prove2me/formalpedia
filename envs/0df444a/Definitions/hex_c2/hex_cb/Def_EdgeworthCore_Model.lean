@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_cb.Def_EdgeworthCore_Model
 -- name    : EdgeworthCore_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:13:57.46141+00:00
 -- url     : https://prove2.me/theorems/c2cb0671-88c6-43fd-a3e4-84e25654e6de
 -- title:

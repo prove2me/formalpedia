@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_20.Thm_GlobalTheory_Chain_RealLine_loc_line
 -- name    : GlobalTheory.Chain.RealLine.loc_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:07:50.659911+00:00
 -- url     : https://prove2.me/theorems/b3202d5f-3fbc-5e67-a050-d9f508348690

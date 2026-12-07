@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_6a.Thm_DynTargetMV_theorem_1_iii
 -- name    : DynTargetMV.theorem_1_iii
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:48.089246+00:00
 -- url     : https://prove2.me/theorems/176a2566-40b3-4018-90ef-fb039d10d727
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_b7.Def_LinfContractionFP_unitCube
 -- name    : LinfContractionFP_unitCube
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:55.188059+00:00
 -- url     : https://prove2.me/theorems/b8b73f0a-5042-4742-bffc-891e4a057b4c
 -- title:

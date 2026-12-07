@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_ad.Def_TargetedSamplers_Supplement_IsTargetedSampler
 -- name    : TargetedSamplers_Supplement_IsTargetedSampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:12:59.672971+00:00
 -- url     : https://prove2.me/theorems/80ad3c0f-643d-49bb-a45d-fea59504f206
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_e9.Thm_GlobalTheory_CoefZero_coef_norm_finite_and_zero
 -- name    : GlobalTheory.CoefZero.coef_norm_finite_and_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:07:11.887079+00:00
 -- url     : https://prove2.me/theorems/77e962dd-6d90-5d89-be5a-a1df8c800361

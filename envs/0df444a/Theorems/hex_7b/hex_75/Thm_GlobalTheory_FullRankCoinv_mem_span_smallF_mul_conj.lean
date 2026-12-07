@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_75.Thm_GlobalTheory_FullRankCoinv_mem_span_smallF_mul_conj
 -- name    : GlobalTheory.FullRankCoinv.mem_span_smallF_mul_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:16.106909+00:00
 -- url     : https://prove2.me/theorems/7b75880d-a8a3-5ae0-88ec-ce3be83c1074

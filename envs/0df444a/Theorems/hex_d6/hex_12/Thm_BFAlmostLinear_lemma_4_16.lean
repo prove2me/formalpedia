@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_12.Thm_BFAlmostLinear_lemma_4_16
 -- name    : BFAlmostLinear.lemma_4_16
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:18.566867+00:00
 -- url     : https://prove2.me/theorems/d612deb0-ba85-4d11-aeab-738127e3ca47
 -- title:

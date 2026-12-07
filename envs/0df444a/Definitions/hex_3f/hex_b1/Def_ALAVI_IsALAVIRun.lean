@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_b1.Def_ALAVI_IsALAVIRun
 -- name    : ALAVI_IsALAVIRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:27.284489+00:00
 -- url     : https://prove2.me/theorems/3fb1ff2f-198f-4df2-a172-532ee78198c3
 -- title:

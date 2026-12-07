@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_67.Def_FractionalSpectralGP_s1Norm
 -- name    : FractionalSpectralGP_s1Norm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:25.600689+00:00
 -- url     : https://prove2.me/theorems/b06763bb-a76e-4d02-849b-81f1468d7751
 -- title:

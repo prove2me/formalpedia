@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_29.Def_DesignTest_Supplement_CAI
 -- name    : DesignTest_Supplement_CAI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:06:42.112136+00:00
 -- url     : https://prove2.me/theorems/5729baf4-0ac0-45b2-9596-bf8c334e3ef3
 -- title:

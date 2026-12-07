@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_c3.Def_RegimeDRCVaR_empiricalMeasure
 -- name    : RegimeDRCVaR_empiricalMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:45.339644+00:00
 -- url     : https://prove2.me/theorems/bfc34091-2fd7-4af0-acbe-e89ced758006
 -- title:

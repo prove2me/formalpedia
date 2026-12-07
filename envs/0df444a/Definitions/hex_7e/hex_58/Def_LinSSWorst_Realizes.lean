@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_58.Def_LinSSWorst_Realizes
 -- name    : LinSSWorst_Realizes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:04:49.061039+00:00
 -- url     : https://prove2.me/theorems/7e587dbf-35d8-427b-bdbd-0f871ec70281
 -- title:

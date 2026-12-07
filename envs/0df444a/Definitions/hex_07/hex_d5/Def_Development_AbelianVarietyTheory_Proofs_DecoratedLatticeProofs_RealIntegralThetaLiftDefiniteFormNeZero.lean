@@ -1,0 +1,48 @@
+-- Prove2me | Definitions.hex_07.hex_d5.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_RealIntegralThetaLiftDefiniteFormNeZero
+-- name    : Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_RealIntegralThetaLiftDefiniteFormNeZero
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-06T17:29:32.332082+00:00
+-- url     : https://prove2.me/theorems/07d5a5d4-b70d-5bec-8cfe-b8748fb35cda
+-- title:
+--   Real Integral Theta Lift Definite Form Ne Zero
+-- statement:
+--   Definitions and structural lemmas for Real Integral Theta Lift Definite Form Ne Zero, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/RealIntegralThetaLiftDefiniteFormNeZero.lean
+
+import Mathlib
+import Definitions.hex_eb.hex_49.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_PrinInf
+import Definitions.hex_cd.hex_4f.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsCartanInvOneOfOnb
+import Definitions.hex_1e.hex_28.Def_Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_SqNormIntegralFundamentalDomainEqL2NormSq
+import Definitions.hex_91.hex_94.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_TransferOn
+import Definitions.hex_50.hex_8b.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ParamsEx
+import Definitions.hex_b1.hex_75.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_AdjFormula
+import Definitions.hex_cb.hex_aa.Def_Formalism_LocalToGlobal_IndefiniteReal_LinksStage
+import Definitions.hex_d7.hex_51.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63
+import Definitions.hex_f5.hex_5e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965
+import Definitions.hex_19.hex_d0.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_PairwiseDisjointCell
+import Definitions.hex_64.hex_7b.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HeckeLPartialContinuationHolds
+import Definitions.hex_e1.hex_bc.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IntegralNormSqMatrixCoefficientNeZeroDefiniteStatement
+import Definitions.hex_33.hex_26.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilCoefficientPureTensorEqSmulInnerStatement
+import Definitions.hex_28.hex_28.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MatrixCoeffRightTranslateDefiniteFormScalarStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.MainNotions.S MeasureTheory IsDedekindDomain NumberField Matrix
+open Formalism.L2.Theta Formalism.L2.DIV Formalism.L2.Indef
+open Formalism.IndefR.Lev Formalism.IndefR.Mult Formalism.IndefR.Datum Formalism.IndefR.Cx Formalism.IndefR.Links
+open scoped TensorProduct InnerProductSpace Classical
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory.DownLift GlobalTheory.Core.Rk.Exh
+noncomputable section
+namespace GlobalTheory.Core.Rk.RealOcc
+end GlobalTheory.Core.Rk.RealOcc
+end
+
+

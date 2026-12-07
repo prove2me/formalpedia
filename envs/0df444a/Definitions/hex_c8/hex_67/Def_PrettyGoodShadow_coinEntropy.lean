@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_67.Def_PrettyGoodShadow_coinEntropy
 -- name    : PrettyGoodShadow_coinEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:22:40.074494+00:00
 -- url     : https://prove2.me/theorems/c867ba9c-59c1-4db7-b993-9f20af6a8e19
 -- title:

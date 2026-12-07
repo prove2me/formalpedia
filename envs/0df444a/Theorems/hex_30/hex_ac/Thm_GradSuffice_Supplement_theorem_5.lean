@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_ac.Thm_GradSuffice_Supplement_theorem_5
 -- name    : GradSuffice.Supplement.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:29:28.348351+00:00
 -- url     : https://prove2.me/theorems/30acc97b-0e15-4d1f-ae6b-5ef615539981
 -- title:

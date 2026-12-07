@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_52.Def_RankRobustAssort_lpValue
 -- name    : RankRobustAssort_lpValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:01.523178+00:00
 -- url     : https://prove2.me/theorems/865230bf-01a4-4330-8d16-afcfc9dbe1b5
 -- title:

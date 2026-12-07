@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_0e.Thm_OracleStateHSP_lemma_4_9
 -- name    : OracleStateHSP.lemma_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:33:50.973345+00:00
 -- url     : https://prove2.me/theorems/8d0e5d70-94de-4878-b516-048e9e553557
 -- title:

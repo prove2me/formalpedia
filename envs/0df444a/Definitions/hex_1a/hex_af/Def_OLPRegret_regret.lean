@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_af.Def_OLPRegret_regret
 -- name    : OLPRegret_regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:03:42.661233+00:00
 -- url     : https://prove2.me/theorems/1aaf1c4e-3aca-4b69-83a0-b82f379d1640
 -- title:

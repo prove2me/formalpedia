@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_7c.Thm_ImpliedAmbiguity_theorem_3
 -- name    : ImpliedAmbiguity.theorem_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:07:09.408269+00:00
 -- url     : https://prove2.me/theorems/3d7c235b-15f6-4272-9e63-7cf6a51e401c
 -- title:

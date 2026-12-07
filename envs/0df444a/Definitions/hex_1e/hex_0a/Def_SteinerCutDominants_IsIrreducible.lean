@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_0a.Def_SteinerCutDominants_IsIrreducible
 -- name    : SteinerCutDominants_IsIrreducible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:53.545323+00:00
 -- url     : https://prove2.me/theorems/1e0ac48d-a1f2-4403-a3e4-153f4cf9456c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_a0.Thm_P2M_GlobalTheory_ThK_TorusCentre_orth_y__98fd28ab70df
 -- name    : P2M_GlobalTheory_ThK_TorusCentre_orth_y__98fd28ab70df
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:10:30.605027+00:00
 -- url     : https://prove2.me/theorems/8da05a70-4051-58bc-8675-ddfe60725465

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_b6.Def_CompDesignBFM_M
 -- name    : CompDesignBFM_M
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:32:33.119809+00:00
 -- url     : https://prove2.me/theorems/e4b65663-0247-48d6-9d89-fdaf6f04f681
 -- title:

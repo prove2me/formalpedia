@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f7.Thm_PositivityTheory_Pf1_CLGD_K_LKW_wbc_of
 -- name    : PositivityTheory.Pf1.CLGD.K.LKW.wbc_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:23.597784+00:00
 -- url     : https://prove2.me/theorems/76f7be9d-e37f-515d-ac8c-1250fb12fd5c

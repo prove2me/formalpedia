@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_d9.Def_BinaryQueryLB_StopsWith
 -- name    : BinaryQueryLB_StopsWith
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:19.865275+00:00
 -- url     : https://prove2.me/theorems/a7d994fd-2eef-4d0e-beac-490dca47fd3d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_24.Thm_P2M_GlobalTheory_LeviNormal_mat_one__f89620031ce3
 -- name    : P2M_GlobalTheory_LeviNormal_mat_one__f89620031ce3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:35.045027+00:00
 -- url     : https://prove2.me/theorems/b5244154-0079-501a-8860-29c2e8479ad5

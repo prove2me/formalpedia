@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_80.Thm_GlobalTheory_T_thetaChainStage_wittIndex_lt_and_places_two_split
 -- name    : GlobalTheory.T.thetaChainStage_wittIndex_lt_and_places_two_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:04.899033+00:00
 -- url     : https://prove2.me/theorems/5d80b9cd-3ebb-5ebb-b7ed-a06a1bec6530

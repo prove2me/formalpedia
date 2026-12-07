@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_0a.Def_HZTractability_SRFQ
 -- name    : HZTractability_SRFQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:11:53.456831+00:00
 -- url     : https://prove2.me/theorems/d40a7dbc-1dbe-4c59-8572-12445c52aee9
 -- title:

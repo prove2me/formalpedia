@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_f8.Def_GenTuranHard_FinGraph
 -- name    : GenTuranHard_FinGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:33:36.089321+00:00
 -- url     : https://prove2.me/theorems/90f8b211-77f9-4b9a-b90a-c2e6c16d8996
 -- title:

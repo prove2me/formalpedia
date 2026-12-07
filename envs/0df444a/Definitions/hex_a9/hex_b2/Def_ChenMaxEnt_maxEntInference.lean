@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_b2.Def_ChenMaxEnt_maxEntInference
 -- name    : ChenMaxEnt_maxEntInference
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:31.196069+00:00
 -- url     : https://prove2.me/theorems/a9b215b1-c713-4b61-b05e-88d4280a0bf9
 -- title:

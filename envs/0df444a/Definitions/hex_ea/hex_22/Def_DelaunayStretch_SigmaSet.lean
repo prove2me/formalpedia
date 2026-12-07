@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_22.Def_DelaunayStretch_SigmaSet
 -- name    : DelaunayStretch_SigmaSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:51:54.178262+00:00
 -- url     : https://prove2.me/theorems/ea227ffb-55d4-438b-a8ca-b871c71f9fd8
 -- title:

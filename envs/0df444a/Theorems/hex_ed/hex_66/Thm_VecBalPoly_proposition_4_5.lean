@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_66.Thm_VecBalPoly_proposition_4_5
 -- name    : VecBalPoly.proposition_4_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T23:16:27.854189+00:00
 -- url     : https://prove2.me/theorems/ed66b74c-c0de-48e8-97e7-0ae9119b564e
 -- title:

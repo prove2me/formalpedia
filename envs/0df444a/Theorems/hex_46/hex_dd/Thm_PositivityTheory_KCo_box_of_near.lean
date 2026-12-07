@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_dd.Thm_PositivityTheory_KCo_box_of_near
 -- name    : PositivityTheory.KCo.box_of_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:44.949417+00:00
 -- url     : https://prove2.me/theorems/46ddbb01-a6f0-508d-925b-dc5c5ad71766

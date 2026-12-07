@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_38.Thm_SecSampling_Supplement_lemma_4
 -- name    : SecSampling.Supplement.lemma_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:00:49.360323+00:00
 -- url     : https://prove2.me/theorems/4f38e264-467d-4472-8c23-c8ee1b06d1d6
 -- title:

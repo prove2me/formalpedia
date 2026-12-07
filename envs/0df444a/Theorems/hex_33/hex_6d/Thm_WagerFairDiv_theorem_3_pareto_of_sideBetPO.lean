@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_6d.Thm_WagerFairDiv_theorem_3_pareto_of_sideBetPO
 -- name    : WagerFairDiv.theorem_3_pareto_of_sideBetPO
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:13.157531+00:00
 -- url     : https://prove2.me/theorems/336d34df-6518-46a3-b088-e71d032c63d5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_5f.Def_RobustToDynamics_IsMinimizer
 -- name    : RobustToDynamics_IsMinimizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:17.757556+00:00
 -- url     : https://prove2.me/theorems/aa5f2d9b-221f-4d93-a5b3-92e6084e9892
 -- title:

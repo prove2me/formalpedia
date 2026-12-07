@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_99.Def_BlockchainNV_PiStarO
 -- name    : BlockchainNV_PiStarO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:42:28.165927+00:00
 -- url     : https://prove2.me/theorems/9c99fb3a-e6de-4287-abf2-3ab5be73c80e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_0c.Def_MatrixLewis_barrier
 -- name    : MatrixLewis_barrier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:10.009563+00:00
 -- url     : https://prove2.me/theorems/a10c72c4-0a0e-4a56-9e0e-e4ae54a88d7c
 -- title:

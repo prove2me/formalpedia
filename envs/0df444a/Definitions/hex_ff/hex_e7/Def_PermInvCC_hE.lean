@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_e7.Def_PermInvCC_hE
 -- name    : PermInvCC_hE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:24:00.507258+00:00
 -- url     : https://prove2.me/theorems/ffe789c5-6fd9-4545-ba65-e451bed9d87c
 -- title:

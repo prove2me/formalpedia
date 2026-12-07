@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_21.Thm_CommodityCPC_eq_7_8
 -- name    : CommodityCPC.eq_7_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:46.10095+00:00
 -- url     : https://prove2.me/theorems/2121c700-58ff-4feb-a5a0-223a53cfb3b7
 -- title:

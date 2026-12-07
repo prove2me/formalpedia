@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_4c.Thm_Underdogs_eq12_resource_criterion
 -- name    : Underdogs.eq12_resource_criterion
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:40.013991+00:00
 -- url     : https://prove2.me/theorems/a64cd639-2ecb-4f73-9064-dc7679aaa24c
 -- title:

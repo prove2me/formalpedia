@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_78.Thm_MarketplaceScalability_margins_rewritten
 -- name    : MarketplaceScalability.margins_rewritten
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:53:40.184921+00:00
 -- url     : https://prove2.me/theorems/ea78e376-dc6e-43ba-a313-9ca7ef13e6ee
 -- title:

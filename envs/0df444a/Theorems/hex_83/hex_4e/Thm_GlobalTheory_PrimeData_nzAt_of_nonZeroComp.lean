@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_4e.Thm_GlobalTheory_PrimeData_nzAt_of_nonZeroComp
 -- name    : GlobalTheory.PrimeData.nzAt_of_nonZeroComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:07:20.024785+00:00
 -- url     : https://prove2.me/theorems/834e1897-3d65-5221-b759-508f86454cef

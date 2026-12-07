@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_9d.Thm_P2M_GlobalTheory_UnipHaar_incM_transpose__232f971f1db1
 -- name    : P2M_GlobalTheory_UnipHaar_incM_transpose__232f971f1db1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:04.729508+00:00
 -- url     : https://prove2.me/theorems/779daf53-a34a-55c7-a174-f38baa316d55

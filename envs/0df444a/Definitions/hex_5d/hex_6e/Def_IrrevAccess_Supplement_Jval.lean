@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_6e.Def_IrrevAccess_Supplement_Jval
 -- name    : IrrevAccess_Supplement_Jval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:58:25.499188+00:00
 -- url     : https://prove2.me/theorems/5d6e645a-654d-44d2-a15e-29dee64530ab
 -- title:

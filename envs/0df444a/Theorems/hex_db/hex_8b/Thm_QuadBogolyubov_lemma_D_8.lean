@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_8b.Thm_QuadBogolyubov_lemma_D_8
 -- name    : QuadBogolyubov.lemma_D_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:08:47.330589+00:00
 -- url     : https://prove2.me/theorems/db8bacd1-54ab-421c-bb22-b82f822b4971
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_88.Def_QuantumLTF_Membership_tensorSingle
 -- name    : QuantumLTF_Membership_tensorSingle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:33:51.494453+00:00
 -- url     : https://prove2.me/theorems/ad887640-04c6-4de0-92a8-25f5945526ee
 -- title:

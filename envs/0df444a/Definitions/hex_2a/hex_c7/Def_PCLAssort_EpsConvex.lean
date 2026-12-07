@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_c7.Def_PCLAssort_EpsConvex
 -- name    : PCLAssort_EpsConvex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:16.730036+00:00
 -- url     : https://prove2.me/theorems/2ac7a5dc-c16f-4959-afce-c15f09950d16
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_dd.Def_BauerleRiederMDP_PDMDP_JumpModel_IsUpperBounding
 -- name    : BauerleRiederMDP_PDMDP_JumpModel_IsUpperBounding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:45.713354+00:00
 -- url     : https://prove2.me/theorems/c8ddd74d-efca-4a00-83a4-872f88a04b18
 -- title:

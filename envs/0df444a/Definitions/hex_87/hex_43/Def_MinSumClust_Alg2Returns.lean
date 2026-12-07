@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_43.Def_MinSumClust_Alg2Returns
 -- name    : MinSumClust_Alg2Returns
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:49.97794+00:00
 -- url     : https://prove2.me/theorems/87431cd8-3ad6-458f-b6a2-eab1eabd66c4
 -- title:

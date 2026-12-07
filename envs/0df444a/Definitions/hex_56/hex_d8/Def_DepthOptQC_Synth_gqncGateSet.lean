@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_d8.Def_DepthOptQC_Synth_gqncGateSet
 -- name    : DepthOptQC_Synth_gqncGateSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:15:11.580515+00:00
 -- url     : https://prove2.me/theorems/56d86818-f374-4021-98b0-9828f983851b
 -- title:

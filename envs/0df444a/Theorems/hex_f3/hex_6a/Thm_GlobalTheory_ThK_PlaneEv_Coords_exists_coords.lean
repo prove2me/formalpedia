@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_6a.Thm_GlobalTheory_ThK_PlaneEv_Coords_exists_coords
 -- name    : GlobalTheory.ThK.PlaneEv.Coords.exists_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:58:51.568437+00:00
 -- url     : https://prove2.me/theorems/f36a1448-131e-5b0f-83ca-60adf7f15efe

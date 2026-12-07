@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_e7.Thm_HoneycombCodes_Supplement_theorem_E_1
 -- name    : HoneycombCodes.Supplement.theorem_E_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:41:24.606171+00:00
 -- url     : https://prove2.me/theorems/f4e79353-2389-4b44-92c3-f21c140f9d6e
 -- title:

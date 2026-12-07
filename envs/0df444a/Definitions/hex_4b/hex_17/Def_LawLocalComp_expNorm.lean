@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_17.Def_LawLocalComp_expNorm
 -- name    : LawLocalComp_expNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:11:35.642195+00:00
 -- url     : https://prove2.me/theorems/4b172be8-fa3b-4fab-b919-631073a21129
 -- title:

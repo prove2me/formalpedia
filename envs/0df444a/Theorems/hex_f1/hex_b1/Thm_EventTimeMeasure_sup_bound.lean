@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_b1.Thm_EventTimeMeasure_sup_bound
 -- name    : EventTimeMeasure.sup_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:25:18.555348+00:00
 -- url     : https://prove2.me/theorems/f1b1a9de-d801-4878-bd62-3ee4d5217b3e
 -- title:

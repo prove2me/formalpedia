@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_fc.Def_AutoQMem_Lindblad_sectorGen
 -- name    : AutoQMem_Lindblad_sectorGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:52:53.622926+00:00
 -- url     : https://prove2.me/theorems/6efcae98-6c55-46b8-98e7-836c0b8cdd0e
 -- title:

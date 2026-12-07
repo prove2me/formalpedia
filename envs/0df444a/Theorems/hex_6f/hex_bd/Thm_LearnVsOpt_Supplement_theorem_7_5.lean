@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_bd.Thm_LearnVsOpt_Supplement_theorem_7_5
 -- name    : LearnVsOpt.Supplement.theorem_7_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:24:30.204358+00:00
 -- url     : https://prove2.me/theorems/6fbd8aa3-2b0c-4d91-a142-4f1bfd601fcc
 -- title:

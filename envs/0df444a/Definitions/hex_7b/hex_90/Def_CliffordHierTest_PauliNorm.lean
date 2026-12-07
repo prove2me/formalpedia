@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_90.Def_CliffordHierTest_PauliNorm
 -- name    : CliffordHierTest_PauliNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:01.089857+00:00
 -- url     : https://prove2.me/theorems/7b90cbca-281a-4a43-97df-cb24e77c70cb
 -- title:

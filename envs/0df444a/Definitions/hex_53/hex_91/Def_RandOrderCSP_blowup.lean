@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_91.Def_RandOrderCSP_blowup
 -- name    : RandOrderCSP_blowup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:06:58.907977+00:00
 -- url     : https://prove2.me/theorems/539135a7-1d96-4d63-b328-d417618b09f2
 -- title:

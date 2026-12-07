@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_f6.Thm_FDivToolkit_display_27
 -- name    : FDivToolkit.display_27
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:12.627733+00:00
 -- url     : https://prove2.me/theorems/37f63aa9-0262-4d70-bdb2-c64a290ad6ab
 -- title:

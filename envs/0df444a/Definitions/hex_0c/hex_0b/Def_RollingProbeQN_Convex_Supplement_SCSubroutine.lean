@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_0b.Def_RollingProbeQN_Convex_Supplement_SCSubroutine
 -- name    : RollingProbeQN_Convex_Supplement_SCSubroutine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:42:03.760115+00:00
 -- url     : https://prove2.me/theorems/0c0bc2a0-fb14-45df-b06f-6f64c2e5133f
 -- title:

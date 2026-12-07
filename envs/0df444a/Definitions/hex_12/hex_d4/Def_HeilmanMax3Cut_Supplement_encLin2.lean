@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_d4.Def_HeilmanMax3Cut_Supplement_encLin2
 -- name    : HeilmanMax3Cut_Supplement_encLin2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:06:35.472202+00:00
 -- url     : https://prove2.me/theorems/12d40500-2d3b-4904-a090-57a41f9ce852
 -- title:

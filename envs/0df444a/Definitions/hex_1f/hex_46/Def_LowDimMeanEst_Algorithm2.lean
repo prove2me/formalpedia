@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_46.Def_LowDimMeanEst_Algorithm2
 -- name    : LowDimMeanEst_Algorithm2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:44:25.010829+00:00
 -- url     : https://prove2.me/theorems/1f463c48-e6f5-4d86-8c66-c23428510351
 -- title:

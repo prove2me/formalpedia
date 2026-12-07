@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_e5.Def_EntangledPIR_table
 -- name    : EntangledPIR_table
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:52.156783+00:00
 -- url     : https://prove2.me/theorems/2de51854-f734-4d23-8062-cae6829d38a9
 -- title:

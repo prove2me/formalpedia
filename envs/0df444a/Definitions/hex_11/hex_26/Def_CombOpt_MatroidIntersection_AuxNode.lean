@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_26.Def_CombOpt_MatroidIntersection_AuxNode
 -- name    : CombOpt_MatroidIntersection_AuxNode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:40.432994+00:00
 -- url     : https://prove2.me/theorems/1126c8c0-37c7-4c1a-96e7-9533d7e18770
 -- title:

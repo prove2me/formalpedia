@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_33.Thm_LindenReversibility_eq_13
 -- name    : LindenReversibility.eq_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:19:53.369737+00:00
 -- url     : https://prove2.me/theorems/f533841b-46a2-44b8-b327-ad8560ba0b0c
 -- title:

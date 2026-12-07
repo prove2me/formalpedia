@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_df.Thm_GlobalTheory_WeilAdm_fixSupp_finE_single
 -- name    : GlobalTheory.WeilAdm.fixSupp_finE_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:37.320958+00:00
 -- url     : https://prove2.me/theorems/91df00f8-0a7f-50de-a00e-913e809db3ef

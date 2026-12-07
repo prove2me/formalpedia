@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_22.Thm_InflMaxAdapt_adaptive_le_mul_static_one
 -- name    : InflMaxAdapt.adaptive_le_mul_static_one
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:37:35.55182+00:00
 -- url     : https://prove2.me/theorems/05225efa-1ba9-4904-8d9c-fe0bfef9abc6
 -- title:

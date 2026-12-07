@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_7d.Thm_Gp91_GlobalTheory_T_family_setup_cayley_moment
 -- name    : Gp91.GlobalTheory.T.family_setup_cayley_moment
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:59:11.01147+00:00
 -- url     : https://prove2.me/theorems/397de3d4-d52e-5c61-90ad-9047b792e05c

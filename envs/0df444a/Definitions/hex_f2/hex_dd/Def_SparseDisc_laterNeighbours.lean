@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_dd.Def_SparseDisc_laterNeighbours
 -- name    : SparseDisc_laterNeighbours
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:47.416046+00:00
 -- url     : https://prove2.me/theorems/f2dddca0-4ce4-4361-b570-573f6c77e037
 -- title:

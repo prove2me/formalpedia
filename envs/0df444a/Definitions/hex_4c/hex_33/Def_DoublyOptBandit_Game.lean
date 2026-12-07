@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_33.Def_DoublyOptBandit_Game
 -- name    : DoublyOptBandit_Game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:11.162455+00:00
 -- url     : https://prove2.me/theorems/4c339d62-fb45-4d31-bfa5-11572c7e79cc
 -- title:

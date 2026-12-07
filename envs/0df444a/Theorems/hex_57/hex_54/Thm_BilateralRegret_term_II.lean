@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_54.Thm_BilateralRegret_term_II
 -- name    : BilateralRegret.term_II
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:22.547165+00:00
 -- url     : https://prove2.me/theorems/57541c59-fffe-4974-8c21-3f368870c52f
 -- title:

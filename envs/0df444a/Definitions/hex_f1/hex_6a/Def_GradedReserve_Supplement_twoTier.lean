@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_6a.Def_GradedReserve_Supplement_twoTier
 -- name    : GradedReserve_Supplement_twoTier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:45:57.106875+00:00
 -- url     : https://prove2.me/theorems/f16a4ac1-c9fe-4ca7-8910-1da36a6b7382
 -- title:

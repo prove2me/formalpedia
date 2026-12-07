@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_f6.Thm_GlobalTheory_Mem_Col2_MemChart_yStd_spec
 -- name    : GlobalTheory.Mem.Col2.MemChart.yStd_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:57:03.897313+00:00
 -- url     : https://prove2.me/theorems/55f69f41-103e-5365-b703-6fb6a74cdae5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_ae.Def_SeqExpDiffusion_IsBeliefDiffusion
 -- name    : SeqExpDiffusion_IsBeliefDiffusion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:02.39464+00:00
 -- url     : https://prove2.me/theorems/c1ae92c2-5705-4e05-9b0a-48c24235924d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_19.Def_LocalBreadth_Supplement_HasFiniteCBRank
 -- name    : LocalBreadth_Supplement_HasFiniteCBRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:23:27.521098+00:00
 -- url     : https://prove2.me/theorems/c3198536-e3f5-4bc2-a938-2e182f8588bf
 -- title:

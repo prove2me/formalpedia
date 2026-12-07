@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_cb.Def_IntroDelayAMDP_runState
 -- name    : IntroDelayAMDP_runState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:49:22.327203+00:00
 -- url     : https://prove2.me/theorems/b6cb055f-e537-4e40-9841-5106aa3a0de6
 -- title:

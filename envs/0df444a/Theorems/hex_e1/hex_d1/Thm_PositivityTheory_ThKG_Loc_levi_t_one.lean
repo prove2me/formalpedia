@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_d1.Thm_PositivityTheory_ThKG_Loc_levi_t_one
 -- name    : PositivityTheory.ThKG.Loc.levi_t_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:43:59.974693+00:00
 -- url     : https://prove2.me/theorems/e1d15a45-0726-5543-a0ee-cdf06731aad0

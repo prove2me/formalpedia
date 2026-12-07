@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ae.Thm_GlobalTheory_LiftAdjointBlock_adjoint_eigen
 -- name    : GlobalTheory.LiftAdjointBlock.adjoint_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:19.383171+00:00
 -- url     : https://prove2.me/theorems/cdae0f8e-9dba-597c-974c-01cb3e7702a1

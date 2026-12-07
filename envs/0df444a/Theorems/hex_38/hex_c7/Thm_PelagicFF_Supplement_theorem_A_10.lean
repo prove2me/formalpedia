@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_c7.Thm_PelagicFF_Supplement_theorem_A_10
 -- name    : PelagicFF.Supplement.theorem_A_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:32:27.379081+00:00
 -- url     : https://prove2.me/theorems/38c7b0e4-d812-4e1e-bd02-170145897402
 -- title:

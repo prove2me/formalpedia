@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_9a.Def_KMSHolder_expCut
 -- name    : KMSHolder_expCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:07.239068+00:00
 -- url     : https://prove2.me/theorems/da9aa68e-f406-46e7-b65d-5cdad4e2d8e4
 -- title:

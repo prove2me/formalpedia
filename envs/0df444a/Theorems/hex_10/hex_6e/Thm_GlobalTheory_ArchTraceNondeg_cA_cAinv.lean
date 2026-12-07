@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_6e.Thm_GlobalTheory_ArchTraceNondeg_cA_cAinv
 -- name    : GlobalTheory.ArchTraceNondeg.cA_cAinv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:44:38.625237+00:00
 -- url     : https://prove2.me/theorems/106e2f58-fcd6-50c6-91af-861b62b2b37f

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_4b.Thm_QubitFreqSensing_theorem_5_1
 -- name    : QubitFreqSensing.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:41.394414+00:00
 -- url     : https://prove2.me/theorems/da4bf04d-3db1-4fdf-acc2-90b516614684
 -- title:

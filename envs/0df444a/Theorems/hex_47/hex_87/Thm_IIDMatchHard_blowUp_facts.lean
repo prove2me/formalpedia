@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_87.Thm_IIDMatchHard_blowUp_facts
 -- name    : IIDMatchHard.blowUp_facts
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:05:23.260789+00:00
 -- url     : https://prove2.me/theorems/47879336-297d-4197-a26c-1647f568aef6
 -- title:

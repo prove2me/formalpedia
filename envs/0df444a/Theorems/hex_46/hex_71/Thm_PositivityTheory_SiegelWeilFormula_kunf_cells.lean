@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_71.Thm_PositivityTheory_SiegelWeilFormula_kunf_cells
 -- name    : PositivityTheory.SiegelWeilFormula.kunf.cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:05.828035+00:00
 -- url     : https://prove2.me/theorems/4671686d-4ce2-599e-a588-c55880392f1a

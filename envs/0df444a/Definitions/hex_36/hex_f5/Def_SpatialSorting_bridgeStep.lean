@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_f5.Def_SpatialSorting_bridgeStep
 -- name    : SpatialSorting_bridgeStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:49:07.636931+00:00
 -- url     : https://prove2.me/theorems/36f5876e-79e8-49cd-9465-e6db69cf7880
 -- title:

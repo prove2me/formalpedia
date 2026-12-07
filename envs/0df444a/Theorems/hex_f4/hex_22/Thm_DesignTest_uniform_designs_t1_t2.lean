@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_22.Thm_DesignTest_uniform_designs_t1_t2
 -- name    : DesignTest.uniform_designs_t1_t2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:13:18.055825+00:00
 -- url     : https://prove2.me/theorems/f4221a8b-9bca-4a35-91e7-c508374df8a7
 -- title:

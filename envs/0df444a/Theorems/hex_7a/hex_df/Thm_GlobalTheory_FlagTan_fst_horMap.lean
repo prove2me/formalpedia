@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_df.Thm_GlobalTheory_FlagTan_fst_horMap
 -- name    : GlobalTheory.FlagTan.fst_horMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:08:48.951848+00:00
 -- url     : https://prove2.me/theorems/7adf4af8-6ab4-5d08-9d4d-637624eed00e

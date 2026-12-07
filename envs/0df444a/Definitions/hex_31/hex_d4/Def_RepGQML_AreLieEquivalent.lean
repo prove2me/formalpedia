@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_d4.Def_RepGQML_AreLieEquivalent
 -- name    : RepGQML_AreLieEquivalent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:29.74805+00:00
 -- url     : https://prove2.me/theorems/31d4b322-89d5-447d-884e-6e883ed71e52
 -- title:

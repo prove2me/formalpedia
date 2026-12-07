@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_bd.Thm_GlobalTheory_ThetaSep_evH_algebraMap
 -- name    : GlobalTheory.ThetaSep.evH_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:18:40.228514+00:00
 -- url     : https://prove2.me/theorems/d5bd3241-7a13-55dd-aad4-24c92c9dd833

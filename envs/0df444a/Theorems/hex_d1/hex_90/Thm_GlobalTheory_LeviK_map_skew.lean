@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_90.Thm_GlobalTheory_LeviK_map_skew
 -- name    : GlobalTheory.LeviK.map_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:11.11036+00:00
 -- url     : https://prove2.me/theorems/d190a74a-e5d0-5a65-9fe0-808b5aed32cc

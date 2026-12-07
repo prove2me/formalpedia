@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_b1.Def_MeanBudgetXC_anchorWeight
 -- name    : MeanBudgetXC_anchorWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:03.353962+00:00
 -- url     : https://prove2.me/theorems/ebb12e52-c4d0-4919-b272-00a726e50afa
 -- title:

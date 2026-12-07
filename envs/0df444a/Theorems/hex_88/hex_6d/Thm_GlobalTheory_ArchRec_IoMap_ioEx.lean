@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_6d.Thm_GlobalTheory_ArchRec_IoMap_ioEx
 -- name    : GlobalTheory.ArchRec.IoMap.ioEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:03:31.795847+00:00
 -- url     : https://prove2.me/theorems/886d65a3-4b79-52c2-9566-21241947ea7f

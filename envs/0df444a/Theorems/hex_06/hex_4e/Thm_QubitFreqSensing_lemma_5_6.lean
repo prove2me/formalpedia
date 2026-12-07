@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_4e.Thm_QubitFreqSensing_lemma_5_6
 -- name    : QubitFreqSensing.lemma_5_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:21:55.657806+00:00
 -- url     : https://prove2.me/theorems/064ef65c-c59f-4372-9eeb-278cd9be67ff
 -- title:

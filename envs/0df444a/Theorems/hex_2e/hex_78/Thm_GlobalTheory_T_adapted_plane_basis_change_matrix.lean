@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_78.Thm_GlobalTheory_T_adapted_plane_basis_change_matrix
 -- name    : GlobalTheory.T.adapted_plane_basis_change_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:39:56.290322+00:00
 -- url     : https://prove2.me/theorems/2e78c5a4-aa2d-5f63-8142-d8d37e9eb6dc

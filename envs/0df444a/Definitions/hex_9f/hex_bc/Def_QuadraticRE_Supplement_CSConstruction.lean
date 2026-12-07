@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_bc.Def_QuadraticRE_Supplement_CSConstruction
 -- name    : QuadraticRE_Supplement_CSConstruction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:54:24.130508+00:00
 -- url     : https://prove2.me/theorems/9fbc7e07-5e53-493a-9424-64b2abe42494
 -- title:

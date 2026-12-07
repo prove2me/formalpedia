@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_c3.Def_CompPermOracle_Supplement_sparsity
 -- name    : CompPermOracle_Supplement_sparsity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:47:37.60844+00:00
 -- url     : https://prove2.me/theorems/0ac362dc-db18-4c06-8810-4357e4639797
 -- title:

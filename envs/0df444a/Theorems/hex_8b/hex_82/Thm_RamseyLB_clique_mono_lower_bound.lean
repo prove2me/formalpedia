@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_82.Thm_RamseyLB_clique_mono_lower_bound
 -- name    : RamseyLB.clique_mono_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-04T23:06:06.801474+00:00
 -- url     : https://prove2.me/theorems/8b8296a8-9540-51a6-8a61-79c86acc1f83

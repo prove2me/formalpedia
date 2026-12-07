@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_8a.Thm_CausalFailureRank_Supplement_theorem_3_2
 -- name    : CausalFailureRank.Supplement.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:52:37.361212+00:00
 -- url     : https://prove2.me/theorems/508a8a3a-b2c5-4014-8511-ea5eb8ab5aa2
 -- title:

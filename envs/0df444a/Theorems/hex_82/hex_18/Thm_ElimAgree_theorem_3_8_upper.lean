@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_18.Thm_ElimAgree_theorem_3_8_upper
 -- name    : ElimAgree.theorem_3_8_upper
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:33:08.606759+00:00
 -- url     : https://prove2.me/theorems/821807ef-c32b-4f0e-b4ae-d6576da7ad13
 -- title:

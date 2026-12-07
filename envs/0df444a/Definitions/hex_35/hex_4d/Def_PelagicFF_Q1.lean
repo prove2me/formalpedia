@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_4d.Def_PelagicFF_Q1
 -- name    : PelagicFF_Q1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:38.619555+00:00
 -- url     : https://prove2.me/theorems/354dace3-7a56-4142-b19b-24511df51004
 -- title:

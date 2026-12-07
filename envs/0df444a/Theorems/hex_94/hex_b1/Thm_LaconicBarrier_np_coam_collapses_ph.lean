@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_b1.Thm_LaconicBarrier_np_coam_collapses_ph
 -- name    : LaconicBarrier.np_coam_collapses_ph
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:44:02.462426+00:00
 -- url     : https://prove2.me/theorems/94b1eb2d-9aa7-4a5f-8b3f-06de76b3c4be
 -- title:

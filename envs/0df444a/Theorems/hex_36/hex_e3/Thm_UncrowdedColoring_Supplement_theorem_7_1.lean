@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_e3.Thm_UncrowdedColoring_Supplement_theorem_7_1
 -- name    : UncrowdedColoring.Supplement.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:05:44.957365+00:00
 -- url     : https://prove2.me/theorems/36e3d610-ceb3-4ea4-976c-e4bcfdfd1ff7
 -- title:

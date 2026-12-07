@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_3f.Thm_GlobalTheory_Mem_R3_Res_pins_kapNew
 -- name    : GlobalTheory.Mem.R3.Res.pins_kapNew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:00.359473+00:00
 -- url     : https://prove2.me/theorems/f43f2384-6d4e-5fb5-bea2-1700dfbc90e0

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_b6.Def_GradedReserve_winProb
 -- name    : GradedReserve_winProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:16.655087+00:00
 -- url     : https://prove2.me/theorems/f1b6077b-69c9-4c28-9bbf-39b11a5cfa05
 -- title:

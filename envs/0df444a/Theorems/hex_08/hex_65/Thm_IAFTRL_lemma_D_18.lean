@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_65.Thm_IAFTRL_lemma_D_18
 -- name    : IAFTRL.lemma_D_18
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:50:59.477564+00:00
 -- url     : https://prove2.me/theorems/0865ee5e-51c4-49ef-83fd-5f0242affc48
 -- title:

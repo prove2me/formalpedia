@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_28.Thm_DevContest_belief_above_pbar_quits
 -- name    : DevContest.belief_above_pbar_quits
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:54:51.595756+00:00
 -- url     : https://prove2.me/theorems/1f28d3c9-4742-4d64-875a-9574f080ff60
 -- title:

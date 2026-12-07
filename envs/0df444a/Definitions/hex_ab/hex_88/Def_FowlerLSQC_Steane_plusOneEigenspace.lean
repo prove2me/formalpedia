@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_88.Def_FowlerLSQC_Steane_plusOneEigenspace
 -- name    : FowlerLSQC_Steane_plusOneEigenspace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:15.226729+00:00
 -- url     : https://prove2.me/theorems/ab88fda3-a21c-42c3-a571-61dcd1ccb694
 -- title:

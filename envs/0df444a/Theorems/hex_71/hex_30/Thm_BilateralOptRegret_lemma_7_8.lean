@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_30.Thm_BilateralOptRegret_lemma_7_8
 -- name    : BilateralOptRegret.lemma_7_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:17.526817+00:00
 -- url     : https://prove2.me/theorems/7130cebe-df8a-4699-8e91-8ba43def87c0
 -- title:

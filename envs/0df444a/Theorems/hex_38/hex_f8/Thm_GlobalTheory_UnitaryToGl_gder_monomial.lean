@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_f8.Thm_GlobalTheory_UnitaryToGl_gder_monomial
 -- name    : GlobalTheory.UnitaryToGl.gder_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:55.851477+00:00
 -- url     : https://prove2.me/theorems/38f8ce63-b478-5e38-8b12-3f62dc473c94

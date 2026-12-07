@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b1.Thm_GlobalTheory_NormExact_isCongLevel_intG
 -- name    : GlobalTheory.NormExact.isCongLevel_intG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:54:09.867491+00:00
 -- url     : https://prove2.me/theorems/3eb188b8-4ffa-5e0a-ac55-3158d3dbb005

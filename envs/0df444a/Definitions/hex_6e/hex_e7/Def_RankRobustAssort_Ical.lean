@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_e7.Def_RankRobustAssort_Ical
 -- name    : RankRobustAssort_Ical
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:28:58.939528+00:00
 -- url     : https://prove2.me/theorems/6ee7c624-d30b-41eb-9dbd-d8a48f62e928
 -- title:

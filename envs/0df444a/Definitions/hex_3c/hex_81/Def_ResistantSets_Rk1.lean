@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_81.Def_ResistantSets_Rk1
 -- name    : ResistantSets_Rk1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:43.129056+00:00
 -- url     : https://prove2.me/theorems/3c814462-d63c-4f06-b889-c0f2560bffa0
 -- title:

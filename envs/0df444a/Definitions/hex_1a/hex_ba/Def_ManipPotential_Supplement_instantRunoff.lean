@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_ba.Def_ManipPotential_Supplement_instantRunoff
 -- name    : ManipPotential_Supplement_instantRunoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:04:02.274736+00:00
 -- url     : https://prove2.me/theorems/1aba5b27-5aa5-48ce-99fb-578c286ba9da
 -- title:

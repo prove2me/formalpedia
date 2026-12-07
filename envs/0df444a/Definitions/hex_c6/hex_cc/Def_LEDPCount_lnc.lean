@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_cc.Def_LEDPCount_lnc
 -- name    : LEDPCount_lnc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:06:58.94286+00:00
 -- url     : https://prove2.me/theorems/c6cc6cd3-504c-4c7b-acf3-e083099503a1
 -- title:

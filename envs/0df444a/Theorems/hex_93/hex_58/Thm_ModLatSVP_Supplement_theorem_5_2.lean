@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_58.Thm_ModLatSVP_Supplement_theorem_5_2
 -- name    : ModLatSVP.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:23:40.043637+00:00
 -- url     : https://prove2.me/theorems/9358486f-b6c7-4ac7-9c3f-6bf7742b0ec0
 -- title:

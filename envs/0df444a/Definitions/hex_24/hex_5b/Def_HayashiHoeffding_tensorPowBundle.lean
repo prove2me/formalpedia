@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_5b.Def_HayashiHoeffding_tensorPowBundle
 -- name    : HayashiHoeffding_tensorPowBundle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:12.732196+00:00
 -- url     : https://prove2.me/theorems/245b5f23-8d54-410a-9e8a-d2f0ce390de7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_df.Thm_ShapleyNV_lemma_1_iii
 -- name    : ShapleyNV.lemma_1_iii
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:53:46.825982+00:00
 -- url     : https://prove2.me/theorems/cbdf5ce1-9aec-4a7c-bea8-f78ad75c5884
 -- title:

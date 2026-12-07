@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_75.Thm_GlobalTheory_T_exists_semisimple_galois_rep_weights
 -- name    : GlobalTheory.T.exists_semisimple_galois_rep_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:57:18.215265+00:00
 -- url     : https://prove2.me/theorems/967506fe-9e18-5ee6-bb8a-d42cf61fa4a0

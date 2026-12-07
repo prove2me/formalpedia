@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_d8.Def_DRSub4633_bPar
 -- name    : DRSub4633_bPar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:32.076208+00:00
 -- url     : https://prove2.me/theorems/09d853f6-19de-4a50-b81f-84b77a8bd5cf
 -- title:

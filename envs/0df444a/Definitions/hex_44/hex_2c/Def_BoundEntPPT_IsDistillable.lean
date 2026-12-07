@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_2c.Def_BoundEntPPT_IsDistillable
 -- name    : BoundEntPPT_IsDistillable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:01:11.364498+00:00
 -- url     : https://prove2.me/theorems/442cca45-864a-4dd8-bd37-6007e4d33c91
 -- title:

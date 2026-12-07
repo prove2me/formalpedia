@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_2d.Def_RiskDistMDP_DPP_G
 -- name    : RiskDistMDP_DPP_G
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:55:29.375464+00:00
 -- url     : https://prove2.me/theorems/9a2d9a70-21fa-4521-8f4f-38cd00acf307
 -- title:

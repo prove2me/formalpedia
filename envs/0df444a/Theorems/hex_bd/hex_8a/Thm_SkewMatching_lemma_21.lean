@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_8a.Thm_SkewMatching_lemma_21
 -- name    : SkewMatching.lemma_21
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:46.143675+00:00
 -- url     : https://prove2.me/theorems/bd8a4ca1-e460-44b2-b824-1d72fc060406
 -- title:

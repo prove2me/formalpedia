@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_34.Thm_MixScale_lemma_D_2
 -- name    : MixScale.lemma_D_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:12:01.744183+00:00
 -- url     : https://prove2.me/theorems/253495e3-cbcb-4a29-8e1f-66e62aa1a2dd
 -- title:

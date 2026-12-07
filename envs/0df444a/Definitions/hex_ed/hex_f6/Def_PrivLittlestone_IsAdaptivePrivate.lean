@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_f6.Def_PrivLittlestone_IsAdaptivePrivate
 -- name    : PrivLittlestone_IsAdaptivePrivate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:30:41.186964+00:00
 -- url     : https://prove2.me/theorems/edf6a3da-8659-456e-84bf-bb7013b9408f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_e1.Def_BundleGerbeStable_IsDelta
 -- name    : BundleGerbeStable_IsDelta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:51.518532+00:00
 -- url     : https://prove2.me/theorems/dee1ba37-69a2-40be-a450-2539973dd2d5
 -- title:

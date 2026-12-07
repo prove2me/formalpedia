@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_f1.Thm_GlobalTheory_T_exists_antiInvariant_sign_adele_splitPlace
 -- name    : GlobalTheory.T.exists_antiInvariant_sign_adele_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:36:56.843511+00:00
 -- url     : https://prove2.me/theorems/96f1224d-613f-57b2-a8d6-432650f68e97

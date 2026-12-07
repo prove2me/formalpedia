@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_b1.Def_NonstatNV_Model_IsInstance
 -- name    : NonstatNV_Model_IsInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:36.736679+00:00
 -- url     : https://prove2.me/theorems/bab135aa-bcdd-4b2a-bdc9-0418f98aaac4
 -- title:

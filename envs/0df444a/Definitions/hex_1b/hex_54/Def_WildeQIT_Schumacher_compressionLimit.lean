@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_54.Def_WildeQIT_Schumacher_compressionLimit
 -- name    : WildeQIT_Schumacher_compressionLimit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:38:24.157842+00:00
 -- url     : https://prove2.me/theorems/1b54e55b-3b41-43ea-87a3-c678c12849d2
 -- title:

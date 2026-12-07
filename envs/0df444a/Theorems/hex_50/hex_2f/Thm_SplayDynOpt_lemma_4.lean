@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_2f.Thm_SplayDynOpt_lemma_4
 -- name    : SplayDynOpt.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:57:27.32421+00:00
 -- url     : https://prove2.me/theorems/502f07c5-388c-4d64-8818-748c04dd4254
 -- title:

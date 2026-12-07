@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_91.Thm_MosonyiPetz_cocycle_mem_fixedPoints
 -- name    : MosonyiPetz.cocycle_mem_fixedPoints
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:27.470661+00:00
 -- url     : https://prove2.me/theorems/42910585-b7e8-4c9d-9a2e-d8637491a4ee
 -- title:

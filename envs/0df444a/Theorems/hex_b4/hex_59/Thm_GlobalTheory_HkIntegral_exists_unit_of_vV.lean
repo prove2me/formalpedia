@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_59.Thm_GlobalTheory_HkIntegral_exists_unit_of_vV
 -- name    : GlobalTheory.HkIntegral.exists_unit_of_vV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:41.752997+00:00
 -- url     : https://prove2.me/theorems/b45945ef-ee83-5ab6-a91c-22bd55d0d01f

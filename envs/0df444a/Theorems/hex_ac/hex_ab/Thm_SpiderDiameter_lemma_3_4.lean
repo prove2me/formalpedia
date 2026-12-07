@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_ab.Thm_SpiderDiameter_lemma_3_4
 -- name    : SpiderDiameter.lemma_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:08.225798+00:00
 -- url     : https://prove2.me/theorems/acabe5a1-9707-4da0-9d0b-bf85448a3c38
 -- title:

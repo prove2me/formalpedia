@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_a3.Thm_ScutaruFid_fidelity_gaussian
 -- name    : ScutaruFid.fidelity_gaussian
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:58:58.35825+00:00
 -- url     : https://prove2.me/theorems/36a3a829-e86d-4c4a-a78c-b72b2dd6b33c
 -- title:

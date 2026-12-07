@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_81.Def_ZeroOneIALM_Parameters
 -- name    : ZeroOneIALM_Parameters
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:29:30.94821+00:00
 -- url     : https://prove2.me/theorems/ec81fa1e-b10a-49c5-bf9a-9491aaecc347
 -- title:

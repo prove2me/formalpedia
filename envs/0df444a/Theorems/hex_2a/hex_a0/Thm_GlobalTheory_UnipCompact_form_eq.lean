@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_a0.Thm_GlobalTheory_UnipCompact_form_eq
 -- name    : GlobalTheory.UnipCompact.form_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:42.514236+00:00
 -- url     : https://prove2.me/theorems/2aa06626-56d5-5188-94b9-4e44cc53e788

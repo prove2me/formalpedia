@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_f1.Def_TradeAgentNV_rho
 -- name    : TradeAgentNV_rho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:29:36.645323+00:00
 -- url     : https://prove2.me/theorems/c0f1e8e6-24ac-41d6-adf5-42de2f4ca92b
 -- title:

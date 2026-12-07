@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_10.Def_NashOrTriangle_Supplement_Arithmetical
 -- name    : NashOrTriangle_Supplement_Arithmetical
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:48:02.645638+00:00
 -- url     : https://prove2.me/theorems/2210f10b-9a57-427e-9316-e5bc694b339b
 -- title:

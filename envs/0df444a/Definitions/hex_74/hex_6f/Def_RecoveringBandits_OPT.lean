@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_6f.Def_RecoveringBandits_OPT
 -- name    : RecoveringBandits_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:17.180991+00:00
 -- url     : https://prove2.me/theorems/746f64db-0dd6-41c8-93e1-f925b821788a
 -- title:

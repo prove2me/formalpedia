@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_50.Def_HypRecov_ProcStep
 -- name    : HypRecov_ProcStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:37:26.977318+00:00
 -- url     : https://prove2.me/theorems/f2502573-db0a-454e-98c3-5b4d5142fe69
 -- title:

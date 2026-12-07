@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_4c.Thm_TSPSDPGap_lemma_4_19
 -- name    : TSPSDPGap.lemma_4_19
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:24.171976+00:00
 -- url     : https://prove2.me/theorems/e14c698d-eccc-4da2-9dd5-9d18de5ba35e
 -- title:

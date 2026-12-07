@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_08.Def_PreservePast_Supplement_gaussPopData
 -- name    : PreservePast_Supplement_gaussPopData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:31:07.027389+00:00
 -- url     : https://prove2.me/theorems/3b08d253-3b58-4e73-b40e-7c19f561968e
 -- title:

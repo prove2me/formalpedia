@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_e6.Def_NondualOpt_FinLaw_mean
 -- name    : NondualOpt_FinLaw_mean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:31.772206+00:00
 -- url     : https://prove2.me/theorems/a9e68414-a608-4be4-9811-dc1bacc5ab77
 -- title:

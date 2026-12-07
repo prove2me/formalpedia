@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_54.Thm_UpperTheory_V_Z_Sym_Sig_eqZ
 -- name    : UpperTheory.V.Z.Sym.Sig.eqZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:37:35.612758+00:00
 -- url     : https://prove2.me/theorems/1f549fc3-39df-52e3-b4af-621f16d50182

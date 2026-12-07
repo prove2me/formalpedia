@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_5a.Def_FanInSemigroup_StarfreeExp
 -- name    : FanInSemigroup_StarfreeExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:09.962435+00:00
 -- url     : https://prove2.me/theorems/0e5aabf4-59ae-44b1-a244-dad278517fe5
 -- title:

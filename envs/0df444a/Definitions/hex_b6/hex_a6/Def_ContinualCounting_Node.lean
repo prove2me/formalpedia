@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_a6.Def_ContinualCounting_Node
 -- name    : ContinualCounting_Node
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:04.545841+00:00
 -- url     : https://prove2.me/theorems/b6a63038-95ac-4b1e-ba94-77d1d85175c2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_ab.Def_GeoQAC_Supplement_withOnes
 -- name    : GeoQAC_Supplement_withOnes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:18:01.020254+00:00
 -- url     : https://prove2.me/theorems/dbab4cb2-b9ec-4892-a976-130bf84cddf8
 -- title:

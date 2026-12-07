@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_77.Thm_SemiBanditSOO_eq_5_14_5_16
 -- name    : SemiBanditSOO.eq_5_14_5_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:36.452227+00:00
 -- url     : https://prove2.me/theorems/c177688a-ffd4-453e-ad20-371a7253b3f4
 -- title:

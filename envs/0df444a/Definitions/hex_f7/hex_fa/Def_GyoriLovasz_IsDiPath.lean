@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_fa.Def_GyoriLovasz_IsDiPath
 -- name    : GyoriLovasz_IsDiPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:13.575653+00:00
 -- url     : https://prove2.me/theorems/f7fa3088-d670-496c-97cd-740dd550b69a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_6b.Def_AuditEvasion_Model
 -- name    : AuditEvasion_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:12.587928+00:00
 -- url     : https://prove2.me/theorems/726b8143-df8c-4388-a9b8-ed4e72ae9f24
 -- title:

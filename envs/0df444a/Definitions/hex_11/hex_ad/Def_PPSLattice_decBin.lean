@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_ad.Def_PPSLattice_decBin
 -- name    : PPSLattice_decBin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:22.2252+00:00
 -- url     : https://prove2.me/theorems/11adc486-67ba-4a0d-a725-4dc52a28f548
 -- title:

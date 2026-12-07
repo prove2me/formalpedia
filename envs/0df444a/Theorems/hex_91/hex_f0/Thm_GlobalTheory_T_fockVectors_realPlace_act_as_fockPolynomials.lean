@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f0.Thm_GlobalTheory_T_fockVectors_realPlace_act_as_fockPolynomials
 -- name    : GlobalTheory.T.fockVectors_realPlace_act_as_fockPolynomials
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:04.554694+00:00
 -- url     : https://prove2.me/theorems/91f0d896-e811-592e-894c-c00a99f5ef54

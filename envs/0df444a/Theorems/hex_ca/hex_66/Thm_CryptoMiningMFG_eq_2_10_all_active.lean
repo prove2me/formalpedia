@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_66.Thm_CryptoMiningMFG_eq_2_10_all_active
 -- name    : CryptoMiningMFG.eq_2_10_all_active
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:53.87399+00:00
 -- url     : https://prove2.me/theorems/ca66ab57-2a70-4481-a5e8-8f90bf30664e
 -- title:

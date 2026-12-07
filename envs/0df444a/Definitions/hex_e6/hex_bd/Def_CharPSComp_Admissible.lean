@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_bd.Def_CharPSComp_Admissible
 -- name    : CharPSComp_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:16.283072+00:00
 -- url     : https://prove2.me/theorems/e6bd27ff-aa02-4364-a33e-c2a1a07d969a
 -- title:

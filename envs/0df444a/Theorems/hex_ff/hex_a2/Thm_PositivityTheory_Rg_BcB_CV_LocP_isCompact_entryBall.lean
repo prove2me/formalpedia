@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_a2.Thm_PositivityTheory_Rg_BcB_CV_LocP_isCompact_entryBall
 -- name    : PositivityTheory.Rg.BcB.CV.LocP.isCompact_entryBall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:56.775428+00:00
 -- url     : https://prove2.me/theorems/ffa238a4-81c2-5284-acd1-89e034014a62

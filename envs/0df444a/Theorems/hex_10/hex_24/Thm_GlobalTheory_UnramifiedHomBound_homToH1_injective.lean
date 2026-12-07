@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_24.Thm_GlobalTheory_UnramifiedHomBound_homToH1_injective
 -- name    : GlobalTheory.UnramifiedHomBound.homToH1_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:15.240269+00:00
 -- url     : https://prove2.me/theorems/102482ed-5540-56aa-a9e5-ffb9799cc85d

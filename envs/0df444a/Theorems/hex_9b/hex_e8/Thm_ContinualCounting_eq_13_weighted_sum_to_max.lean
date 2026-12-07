@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_e8.Thm_ContinualCounting_eq_13_weighted_sum_to_max
 -- name    : ContinualCounting.eq_13_weighted_sum_to_max
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:07.936935+00:00
 -- url     : https://prove2.me/theorems/9be8e1a3-2bab-4a1a-9f6e-ce1605b99486
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_17.Thm_PositivityTheory_Rg_BcB_G3_quadField_pf
 -- name    : PositivityTheory.Rg.BcB.G3.quadField_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:19.233826+00:00
 -- url     : https://prove2.me/theorems/b41734c8-e713-5748-86f1-7872ca761e0a

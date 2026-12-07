@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_ab.Def_PrivPCP_NestedCodes
 -- name    : PrivPCP_NestedCodes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:44:03.062241+00:00
 -- url     : https://prove2.me/theorems/63ab33cb-822b-4d13-b023-7dafebe7f134
 -- title:

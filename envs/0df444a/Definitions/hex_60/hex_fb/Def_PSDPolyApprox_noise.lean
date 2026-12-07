@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_fb.Def_PSDPolyApprox_noise
 -- name    : PSDPolyApprox_noise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:38.504254+00:00
 -- url     : https://prove2.me/theorems/60fb8fad-e309-4709-bf9a-75b8f2e8ad11
 -- title:

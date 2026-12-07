@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c8.Thm_GlobalTheory_CompanionTheory_LocAssembly_assembly
 -- name    : GlobalTheory.CompanionTheory.LocAssembly.assembly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:24:34.453367+00:00
 -- url     : https://prove2.me/theorems/d4c8a81c-8fdf-5c9f-b8f7-0ddf0342f783

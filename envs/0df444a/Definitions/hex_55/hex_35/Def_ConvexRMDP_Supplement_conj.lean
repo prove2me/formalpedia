@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_35.Def_ConvexRMDP_Supplement_conj
 -- name    : ConvexRMDP_Supplement_conj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:50:43.181786+00:00
 -- url     : https://prove2.me/theorems/55357ae3-02da-4455-8ced-64792081ea5c
 -- title:

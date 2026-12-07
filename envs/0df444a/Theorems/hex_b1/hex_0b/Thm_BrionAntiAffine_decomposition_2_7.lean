@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_0b.Thm_BrionAntiAffine_decomposition_2_7
 -- name    : BrionAntiAffine.decomposition_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:47.663566+00:00
 -- url     : https://prove2.me/theorems/b10bdd1d-23de-45a9-9e17-6393d38b4a30
 -- title:

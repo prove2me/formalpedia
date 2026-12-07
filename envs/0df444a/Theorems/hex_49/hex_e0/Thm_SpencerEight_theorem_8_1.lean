@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_e0.Thm_SpencerEight_theorem_8_1
 -- name    : SpencerEight.theorem_8_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:47.414574+00:00
 -- url     : https://prove2.me/theorems/49e00c90-48b2-4d76-9edb-65c9e0b0c928
 -- title:

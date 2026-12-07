@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_a2.Def_UniqueOptScores_IsCorrect
 -- name    : UniqueOptScores_IsCorrect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:28:27.886537+00:00
 -- url     : https://prove2.me/theorems/c2a2a1ee-f263-4dc9-b199-9aecd082c459
 -- title:

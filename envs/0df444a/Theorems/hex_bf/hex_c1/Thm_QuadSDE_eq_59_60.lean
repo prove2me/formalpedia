@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_c1.Thm_QuadSDE_eq_59_60
 -- name    : QuadSDE.eq_59_60
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:17:52.671046+00:00
 -- url     : https://prove2.me/theorems/bfc122f6-e644-44ff-91a9-ae0412b9e1c0
 -- title:

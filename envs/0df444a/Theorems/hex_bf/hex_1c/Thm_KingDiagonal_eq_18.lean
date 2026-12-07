@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_1c.Thm_KingDiagonal_eq_18
 -- name    : KingDiagonal.eq_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:40.644478+00:00
 -- url     : https://prove2.me/theorems/bf1c8361-137a-4281-8129-5396bc51d220
 -- title:

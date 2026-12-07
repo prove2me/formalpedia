@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_db.Def_MonoidProdQ_IncrementalSummary
 -- name    : MonoidProdQ_IncrementalSummary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:42:56.11902+00:00
 -- url     : https://prove2.me/theorems/65db75a7-7ac0-4a45-a5e3-f3906684094b
 -- title:

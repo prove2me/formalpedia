@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_2e.Thm_DecrNbhdCover_theorem_3_19
 -- name    : DecrNbhdCover.theorem_3_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:57.166474+00:00
 -- url     : https://prove2.me/theorems/c92e0d1e-0845-40b5-9272-1630ccd40494
 -- title:

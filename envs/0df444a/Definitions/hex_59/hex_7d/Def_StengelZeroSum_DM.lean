@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_7d.Def_StengelZeroSum_DM
 -- name    : StengelZeroSum_DM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:50.62889+00:00
 -- url     : https://prove2.me/theorems/597d4606-c77d-41a4-a488-bf79b8b75923
 -- title:

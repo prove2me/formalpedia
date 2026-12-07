@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_57.Thm_GlobalTheory_WachLattice_main
 -- name    : GlobalTheory.WachLattice.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:53:43.961784+00:00
 -- url     : https://prove2.me/theorems/59577cf3-bf17-5b7e-b0b2-75821395ed83

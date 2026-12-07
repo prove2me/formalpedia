@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_ab.Def_RestrictedDec_famId
 -- name    : RestrictedDec_famId
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:53:19.212862+00:00
 -- url     : https://prove2.me/theorems/96abd8b0-7ab4-47ae-84a5-4fc6be2e3c2c
 -- title:

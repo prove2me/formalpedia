@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_2c.Thm_GlobalTheory_CompanionTheory_WeilSiegel_FreePartner_isReduced_tens
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.FreePartner.isReduced_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:23.093865+00:00
 -- url     : https://prove2.me/theorems/8c2c2406-e8a2-5896-a168-9a3aa5671216

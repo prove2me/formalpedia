@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_12.Thm_PositivityTheory_Rg_BcB_G3_inertBase_pf
 -- name    : PositivityTheory.Rg.BcB.G3.inertBase_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:45.990633+00:00
 -- url     : https://prove2.me/theorems/b612b5c5-1e95-58c3-ae3c-3638ea8c8cc6

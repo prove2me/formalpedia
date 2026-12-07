@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_c5.Def_LocalDOvS_SUS_sampleSizes
 -- name    : LocalDOvS_SUS_sampleSizes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:18.171415+00:00
 -- url     : https://prove2.me/theorems/0ac5a7f9-b0ad-4f10-aae0-a022ab40050a
 -- title:

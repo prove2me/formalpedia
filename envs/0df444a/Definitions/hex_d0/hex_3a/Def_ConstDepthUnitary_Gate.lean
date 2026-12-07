@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_3a.Def_ConstDepthUnitary_Gate
 -- name    : ConstDepthUnitary_Gate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:43:17.692442+00:00
 -- url     : https://prove2.me/theorems/d03ace55-39e9-49c6-9321-763a2c8949d6
 -- title:

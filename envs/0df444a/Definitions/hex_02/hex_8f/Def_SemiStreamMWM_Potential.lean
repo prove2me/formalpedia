@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_8f.Def_SemiStreamMWM_Potential
 -- name    : SemiStreamMWM_Potential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:18:59.041435+00:00
 -- url     : https://prove2.me/theorems/028fdf4a-caa3-4f7f-b64f-4c2c62e1d5e2
 -- title:

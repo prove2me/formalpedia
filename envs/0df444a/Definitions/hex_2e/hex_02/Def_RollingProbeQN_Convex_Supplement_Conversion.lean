@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_02.Def_RollingProbeQN_Convex_Supplement_Conversion
 -- name    : RollingProbeQN_Convex_Supplement_Conversion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:44:56.930678+00:00
 -- url     : https://prove2.me/theorems/2e028746-59fe-4264-bc2f-704188983684
 -- title:

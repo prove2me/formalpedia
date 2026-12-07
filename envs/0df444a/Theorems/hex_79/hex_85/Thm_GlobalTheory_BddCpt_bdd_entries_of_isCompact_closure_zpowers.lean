@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_85.Thm_GlobalTheory_BddCpt_bdd_entries_of_isCompact_closure_zpowers
 -- name    : GlobalTheory.BddCpt.bdd_entries_of_isCompact_closure_zpowers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:56.434842+00:00
 -- url     : https://prove2.me/theorems/798500f1-6a74-5e59-bc63-9536d053a193

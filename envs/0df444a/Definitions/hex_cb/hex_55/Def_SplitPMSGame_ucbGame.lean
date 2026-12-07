@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_55.Def_SplitPMSGame_ucbGame
 -- name    : SplitPMSGame_ucbGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:28.156416+00:00
 -- url     : https://prove2.me/theorems/cb5506a7-093c-422f-a716-3209b98e806f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_fa.Thm_ShendeQSD_Synthesis_demultiplex
 -- name    : ShendeQSD.Synthesis.demultiplex
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:27.97552+00:00
 -- url     : https://prove2.me/theorems/22faad35-b338-4315-83a3-d5f46c76531e
 -- title:

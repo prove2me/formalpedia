@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_b0.Def_PathORAMCap_targetLoads
 -- name    : PathORAMCap_targetLoads
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:16.954362+00:00
 -- url     : https://prove2.me/theorems/88b0f2e2-e196-4fb7-948b-0d433e571890
 -- title:

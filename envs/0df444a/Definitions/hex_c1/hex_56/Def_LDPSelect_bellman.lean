@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_56.Def_LDPSelect_bellman
 -- name    : LDPSelect_bellman
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:55:19.626095+00:00
 -- url     : https://prove2.me/theorems/c156b442-29f0-4f1b-8480-303fdc75f609
 -- title:

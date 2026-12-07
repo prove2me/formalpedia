@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_c2.Def_DoublingMST_Supplement_lineMetric
 -- name    : DoublingMST_Supplement_lineMetric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:16:23.414029+00:00
 -- url     : https://prove2.me/theorems/30c2167e-df12-4061-af84-6c43c66ae070
 -- title:

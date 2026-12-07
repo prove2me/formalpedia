@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_1c.Thm_GlobalTheory_T_thetaLatticeDepth_le_at_places_prime_to_level
 -- name    : GlobalTheory.T.thetaLatticeDepth_le_at_places_prime_to_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:04.99216+00:00
 -- url     : https://prove2.me/theorems/771c683f-4eff-55cf-97df-85c5a7d4f17f

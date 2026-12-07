@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_12.Thm_AGProxGap_Supplement_theorem_4_8
 -- name    : AGProxGap.Supplement.theorem_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:20:23.925872+00:00
 -- url     : https://prove2.me/theorems/4112d6fa-1e19-4324-93ef-56befac36852
 -- title:

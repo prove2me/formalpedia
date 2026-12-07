@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_8c.Thm_GlobalTheory_T_integral_parametric_unfold_rationalTranslates
 -- name    : GlobalTheory.T.integral_parametric_unfold_rationalTranslates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:28.072629+00:00
 -- url     : https://prove2.me/theorems/298ca3bf-4a2c-5539-869b-438b25d56adb

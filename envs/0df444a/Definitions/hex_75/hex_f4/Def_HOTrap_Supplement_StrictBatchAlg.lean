@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_f4.Def_HOTrap_Supplement_StrictBatchAlg
 -- name    : HOTrap_Supplement_StrictBatchAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:28:23.523191+00:00
 -- url     : https://prove2.me/theorems/75f4fe72-8789-490b-adf5-bb3038767ef3
 -- title:

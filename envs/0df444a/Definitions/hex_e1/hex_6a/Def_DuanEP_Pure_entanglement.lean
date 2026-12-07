@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_6a.Def_DuanEP_Pure_entanglement
 -- name    : DuanEP_Pure_entanglement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:42.995992+00:00
 -- url     : https://prove2.me/theorems/e16ac035-83c2-4f78-8d0d-1374886f33e9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_da.Thm_CompNonlocal_Supplement_theorem_9_ucn_implies_owpuzz
 -- name    : CompNonlocal.Supplement.theorem_9_ucn_implies_owpuzz
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:13:58.691859+00:00
 -- url     : https://prove2.me/theorems/ccdaf581-b033-4078-aa5f-6bc46eedecea
 -- title:

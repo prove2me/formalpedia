@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_21.Def_FoundationsRL_E2DStructured_ContextualOnlineRegressionGuarantee
 -- name    : FoundationsRL_E2DStructured_ContextualOnlineRegressionGuarantee
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:46.86499+00:00
 -- url     : https://prove2.me/theorems/f321e17b-c9a8-44d3-88dc-28d7ee2c9975
 -- title:

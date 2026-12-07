@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_dd.Def_EuclidSPAgg_menu
 -- name    : EuclidSPAgg_menu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:34.847755+00:00
 -- url     : https://prove2.me/theorems/f3dd797a-8151-4859-850e-bacc9e090961
 -- title:

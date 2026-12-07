@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_f6.Def_NoPerfectRandComp_Supplement_reachProb
 -- name    : NoPerfectRandComp_Supplement_reachProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:17:21.082476+00:00
 -- url     : https://prove2.me/theorems/53f6517b-edc1-401b-bc18-8ee04976d975
 -- title:

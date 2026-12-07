@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_2f.Def_ScalarMultiRisk_IsScalarRisk
 -- name    : ScalarMultiRisk_IsScalarRisk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:56.53575+00:00
 -- url     : https://prove2.me/theorems/1f2f00cf-4982-4bb2-b6a8-3e7eb6363e19
 -- title:

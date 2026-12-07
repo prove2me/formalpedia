@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_84.Def_SpencerEight_df
 -- name    : SpencerEight_df
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:58.387804+00:00
 -- url     : https://prove2.me/theorems/0784cb2b-b38b-454e-8038-7a94d85269b1
 -- title:

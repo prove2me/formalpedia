@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_0c.Def_SymNormLoad_Supplement_relatedTimes
 -- name    : SymNormLoad_Supplement_relatedTimes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:55:37.167556+00:00
 -- url     : https://prove2.me/theorems/9e0c4950-7147-4170-be79-cd0eac5e3cf3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_38.Thm_IDEPoA_lemma_3_2_window
 -- name    : IDEPoA.lemma_3_2_window
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:30.74781+00:00
 -- url     : https://prove2.me/theorems/c5388240-3b5c-482c-929b-a3efa6aec26e
 -- title:

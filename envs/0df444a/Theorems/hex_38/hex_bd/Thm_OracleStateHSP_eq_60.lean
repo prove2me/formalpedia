@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_bd.Thm_OracleStateHSP_eq_60
 -- name    : OracleStateHSP.eq_60
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:32:42.35942+00:00
 -- url     : https://prove2.me/theorems/38bd36b1-0b79-44b9-b535-ef62dca9446b
 -- title:

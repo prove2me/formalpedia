@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_0b.Thm_GlobalTheory_ThK_coe_coneInf
 -- name    : GlobalTheory.ThK.coe_coneInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:04.458697+00:00
 -- url     : https://prove2.me/theorems/0b0b2f3c-558c-5f9b-b8cd-ad53c83fc7e4

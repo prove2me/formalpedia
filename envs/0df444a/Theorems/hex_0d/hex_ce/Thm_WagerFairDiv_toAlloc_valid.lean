@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_ce.Thm_WagerFairDiv_toAlloc_valid
 -- name    : WagerFairDiv.toAlloc_valid
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:37.639224+00:00
 -- url     : https://prove2.me/theorems/0dcee409-fb1d-4804-85c8-cc0584b5772e
 -- title:

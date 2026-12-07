@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_c4.Def_TechBreakthrough_IsC21On
 -- name    : TechBreakthrough_IsC21On
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:47.239071+00:00
 -- url     : https://prove2.me/theorems/84c44548-2d37-4180-91f6-ca1392d8ea85
 -- title:

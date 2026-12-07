@@ -22658,13 +22658,13 @@
 {"parent": "CalendarDependentRM.lemma_5_1", "child": "CalendarDependentRM_PolicyRun", "via": ["statement"]}
 {"parent": "CalendarDependentRM.lemma_5_2", "child": "CalendarDependentRM_PolicyRun", "via": ["statement"]}
 {"parent": "CalendarDependentRM.lemma_5_3", "child": "CalendarDependentRM_PolicyRun", "via": ["statement"]}
-{"parent": "CalendarDependentRM.lemma_B_1", "child": "CalendarDependentRM_Instance_Jtilde", "via": ["statement"]}
-{"parent": "CalendarDependentRM.lemma_B_2", "child": "CalendarDependentRM_Instance_IsFeasible12", "via": ["statement"]}
+{"parent": "CalendarDependentRM.lemma_B_1", "child": "CalendarDependentRM_Instance_Jtilde", "via": ["solution", "statement"]}
+{"parent": "CalendarDependentRM.lemma_B_2", "child": "CalendarDependentRM_Instance_IsFeasible12", "via": ["solution", "statement"]}
 {"parent": "CalendarDependentRM.lemma_B_3", "child": "CalendarDependentRM_Instance_IsFeasible12", "via": ["statement"]}
-{"parent": "CalendarDependentRM.lemma_J_1", "child": "CalendarDependentRM_DemandChain_Qker", "via": ["statement"]}
+{"parent": "CalendarDependentRM.lemma_J_1", "child": "CalendarDependentRM_DemandChain_Qker", "via": ["solution", "statement"]}
 {"parent": "CalendarDependentRM.lemma_J_2", "child": "CalendarDependentRM_DemandChain", "via": ["statement"]}
 {"parent": "CalendarDependentRM.lemma_J_3", "child": "CalendarDependentRM_PolicyRun", "via": ["statement"]}
-{"parent": "CalendarDependentRM.relaxed_dominates", "child": "CalendarDependentRM_Instance_Jtilde", "via": ["statement"]}
+{"parent": "CalendarDependentRM.relaxed_dominates", "child": "CalendarDependentRM_Instance_Jtilde", "via": ["solution", "statement"]}
 {"parent": "CalendarDependentRM.section_I", "child": "CalendarDependentRM_PolicyRun", "via": ["statement"]}
 {"parent": "CalendarDependentRM.theorem_3_1", "child": "CalendarDependentRM_Instance", "via": ["statement"]}
 {"parent": "CalendarDependentRM.theorem_4_1", "child": "CalendarDependentRM_PolicyRun", "via": ["statement"]}
@@ -23770,14 +23770,14 @@
 {"parent": "CapacitatedKMedianFPT_Main_Encoding", "child": "CapacitatedKMedianFPT_Main_Machine", "via": ["statement"]}
 {"parent": "CapacitatedKMedianFPT_Main_Leaders", "child": "CapacitatedKMedianFPT_Main_Instance", "via": ["statement"]}
 {"parent": "CapacitatedKMedianFPT_Main_Proxy", "child": "CapacitatedKMedianFPT_Main_Instance", "via": ["statement"]}
-{"parent": "CapacityGames.buyer_profit_le", "child": "CapacityGames_Model", "via": ["statement"]}
-{"parent": "CapacityGames.buyer_profit_le", "child": "CapacityGames_SetFunction", "via": ["statement"]}
-{"parent": "CapacityGames.buyer_value_drop_one", "child": "CapacityGames_Model", "via": ["statement"]}
-{"parent": "CapacityGames.buyer_value_drop_one", "child": "CapacityGames_SetFunction", "via": ["statement"]}
+{"parent": "CapacityGames.buyer_profit_le", "child": "CapacityGames_Model", "via": ["solution", "statement"]}
+{"parent": "CapacityGames.buyer_profit_le", "child": "CapacityGames_SetFunction", "via": ["solution", "statement"]}
+{"parent": "CapacityGames.buyer_value_drop_one", "child": "CapacityGames_Model", "via": ["solution", "statement"]}
+{"parent": "CapacityGames.buyer_value_drop_one", "child": "CapacityGames_SetFunction", "via": ["solution", "statement"]}
 {"parent": "CapacityGames.consistent_iff", "child": "CapacityGames_Model", "via": ["solution", "statement"]}
 {"parent": "CapacityGames.consistent_iff", "child": "CapacityGames_SetFunction", "via": ["solution", "statement"]}
-{"parent": "CapacityGames.deviation_profit_le", "child": "CapacityGames_Model", "via": ["statement"]}
-{"parent": "CapacityGames.deviation_profit_le", "child": "CapacityGames_SetFunction", "via": ["statement"]}
+{"parent": "CapacityGames.deviation_profit_le", "child": "CapacityGames_Model", "via": ["solution", "statement"]}
+{"parent": "CapacityGames.deviation_profit_le", "child": "CapacityGames_SetFunction", "via": ["solution", "statement"]}
 {"parent": "CapacityGames.lemma_1", "child": "CapacityGames_SetFunction", "via": ["solution", "statement"]}
 {"parent": "CapacityGames.lemma_2", "child": "CapacityGames_SetFunction", "via": ["solution", "statement"]}
 {"parent": "CapacityGames.profit_decomposition", "child": "CapacityGames_Model", "via": ["solution", "statement"]}
@@ -24159,7 +24159,7 @@
 {"parent": "CartierDual.pow_apply_pow_eq_apply_nsmulAlgHom_pow", "child": "PDivisibleGroup_Basic", "via": ["solution", "statement"]}
 {"parent": "CartierDual.pow_char_apply_mul_of_apply_mul", "child": "HopfAlgebra_CartierDual", "via": ["solution", "statement"]}
 {"parent": "CartierDual.pow_char_apply_mul_of_apply_mul", "child": "P2M_Util", "via": ["solution"]}
-{"parent": "CascadeCC.arrival_deviation_bound", "child": "CascadeCC_Analysis", "via": ["statement"]}
+{"parent": "CascadeCC.arrival_deviation_bound", "child": "CascadeCC_Analysis", "via": ["solution", "statement"]}
 {"parent": "CascadeCC.claim_EC2_permutation", "child": "CascadeCC_Analysis", "via": ["solution", "statement"]}
 {"parent": "CascadeCC.eq_17_rate_expansion", "child": "CascadeCC_Analysis", "via": ["statement"]}
 {"parent": "CascadeCC.lemma_4_domination", "child": "CascadeCC_Analysis", "via": ["statement"]}
@@ -49503,9 +49503,9 @@
 {"parent": "ChaChaTree.DynOpt.lemma_7", "child": "ChaChaTree_DynOpt_Instance", "via": ["statement"]}
 {"parent": "ChaChaTree.DynOpt.lemma_7", "child": "ChaChaTree_DynOpt_Rectangles", "via": ["statement"]}
 {"parent": "ChaChaTree.DynOpt.lemma_7", "child": "ChaChaTree_DynOpt_Split", "via": ["statement"]}
-{"parent": "ChaChaTree.DynOpt.lemma_8", "child": "ChaChaTree_DynOpt_Instance", "via": ["statement"]}
-{"parent": "ChaChaTree.DynOpt.lemma_8", "child": "ChaChaTree_DynOpt_Rectangles", "via": ["statement"]}
-{"parent": "ChaChaTree.DynOpt.lemma_8", "child": "ChaChaTree_DynOpt_Split", "via": ["statement"]}
+{"parent": "ChaChaTree.DynOpt.lemma_8", "child": "ChaChaTree_DynOpt_Instance", "via": ["solution", "statement"]}
+{"parent": "ChaChaTree.DynOpt.lemma_8", "child": "ChaChaTree_DynOpt_Rectangles", "via": ["solution", "statement"]}
+{"parent": "ChaChaTree.DynOpt.lemma_8", "child": "ChaChaTree_DynOpt_Split", "via": ["solution", "statement"]}
 {"parent": "ChaChaTree.DynOpt.lemma_9", "child": "ChaChaTree_DynOpt_Instance", "via": ["statement"]}
 {"parent": "ChaChaTree.DynOpt.lemma_9", "child": "ChaChaTree_DynOpt_Rectangles", "via": ["statement"]}
 {"parent": "ChaChaTree.DynOpt.lemma_9", "child": "ChaChaTree_DynOpt_Split", "via": ["statement"]}
@@ -53696,14 +53696,14 @@
 {"parent": "CharPSComp.crt_commutes", "child": "CharPSComp_J", "via": ["statement"]}
 {"parent": "CharPSComp.crt_commutes", "child": "CharPSComp_crtIdem", "via": ["statement"]}
 {"parent": "CharPSComp.crt_components", "child": "CharPSComp_crtIdem", "via": ["statement"]}
-{"parent": "CharPSComp.eq_1", "child": "CharPSComp_J", "via": ["statement"]}
+{"parent": "CharPSComp.eq_1", "child": "CharPSComp_J", "via": ["solution", "statement"]}
 {"parent": "CharPSComp.eq_10", "child": "CharPSComp_schonhageSum", "via": ["solution", "statement"]}
 {"parent": "CharPSComp.eq_2", "child": "CharPSComp_J", "via": ["statement"]}
 {"parent": "CharPSComp.eq_5", "child": "CharPSComp_rep", "via": ["statement"]}
 {"parent": "CharPSComp.eq_9", "child": "CharPSComp_J", "via": ["statement"]}
-{"parent": "CharPSComp.leaf_values_prime", "child": "CharPSComp_J", "via": ["statement"]}
+{"parent": "CharPSComp.leaf_values_prime", "child": "CharPSComp_J", "via": ["solution", "statement"]}
 {"parent": "CharPSComp.leaf_values_prime_power", "child": "CharPSComp_J", "via": ["statement"]}
-{"parent": "CharPSComp.lemma_1", "child": "CharPSComp_J", "via": ["statement"]}
+{"parent": "CharPSComp.lemma_1", "child": "CharPSComp_J", "via": ["solution", "statement"]}
 {"parent": "CharPSComp.lemma_2", "child": "CharPSComp_Admissible", "via": ["statement"]}
 {"parent": "CharPSComp.lemma_2", "child": "CharPSComp_J", "via": ["statement"]}
 {"parent": "CharPSComp.lemma_2", "child": "CharPSComp_run", "via": ["statement"]}
@@ -53747,7 +53747,7 @@
 {"parent": "CharonChurn.Main.lemma_6", "child": "CharonChurn_Main_Connectivity", "via": ["solution", "statement"]}
 {"parent": "CharonChurn.Main.lemma_7", "child": "CharonChurn_Main_Connectivity", "via": ["solution", "statement"]}
 {"parent": "CharonChurn.Main.lemma_8", "child": "CharonChurn_Main_Network", "via": ["solution", "statement"]}
-{"parent": "CharonChurn.Main.lemma_9", "child": "CharonChurn_Main_Network", "via": ["statement"]}
+{"parent": "CharonChurn.Main.lemma_9", "child": "CharonChurn_Main_Network", "via": ["solution", "statement"]}
 {"parent": "CharonChurn.Main.theorem_1", "child": "CharonChurn_Main_Encoding", "via": ["statement"]}
 {"parent": "CharonChurn.Main.theorem_1", "child": "CharonChurn_Main_Execution", "via": ["statement"]}
 {"parent": "CharonChurn.Main.theorem_12", "child": "CharonChurn_Main_Network", "via": ["statement"]}
@@ -54319,15 +54319,15 @@
 {"parent": "CheungIBOL_General_Inventory", "child": "CheungIBOL_General_Potential", "via": ["statement"]}
 {"parent": "CheungIBOL_General_Oracle", "child": "CheungIBOL_General_Inventory", "via": ["statement"]}
 {"parent": "CheungIBOL_General_Run", "child": "CheungIBOL_General_Oracle", "via": ["statement"]}
-{"parent": "Chi2QEC.Supplement.diffDim_rate", "child": "Chi2QEC_IsNondegenerate", "via": ["statement"]}
-{"parent": "Chi2QEC.Supplement.diffDim_rate", "child": "Chi2QEC_SatisfiesKL", "via": ["statement"]}
-{"parent": "Chi2QEC.Supplement.diffDim_rate", "child": "Chi2QEC_Supplement_rotationError", "via": ["statement"]}
-{"parent": "Chi2QEC.Supplement.rotation_hamming_bound", "child": "Chi2QEC_IsNondegenerate", "via": ["statement"]}
-{"parent": "Chi2QEC.Supplement.rotation_hamming_bound", "child": "Chi2QEC_SatisfiesKL", "via": ["statement"]}
-{"parent": "Chi2QEC.Supplement.rotation_hamming_bound", "child": "Chi2QEC_Supplement_rotationError", "via": ["statement"]}
-{"parent": "Chi2QEC.Supplement.sameDim_rate", "child": "Chi2QEC_IsNondegenerate", "via": ["statement"]}
-{"parent": "Chi2QEC.Supplement.sameDim_rate", "child": "Chi2QEC_SatisfiesKL", "via": ["statement"]}
-{"parent": "Chi2QEC.Supplement.sameDim_rate", "child": "Chi2QEC_Supplement_rotationError", "via": ["statement"]}
+{"parent": "Chi2QEC.Supplement.diffDim_rate", "child": "Chi2QEC_IsNondegenerate", "via": ["solution", "statement"]}
+{"parent": "Chi2QEC.Supplement.diffDim_rate", "child": "Chi2QEC_SatisfiesKL", "via": ["solution", "statement"]}
+{"parent": "Chi2QEC.Supplement.diffDim_rate", "child": "Chi2QEC_Supplement_rotationError", "via": ["solution", "statement"]}
+{"parent": "Chi2QEC.Supplement.rotation_hamming_bound", "child": "Chi2QEC_IsNondegenerate", "via": ["solution", "statement"]}
+{"parent": "Chi2QEC.Supplement.rotation_hamming_bound", "child": "Chi2QEC_SatisfiesKL", "via": ["solution", "statement"]}
+{"parent": "Chi2QEC.Supplement.rotation_hamming_bound", "child": "Chi2QEC_Supplement_rotationError", "via": ["solution", "statement"]}
+{"parent": "Chi2QEC.Supplement.sameDim_rate", "child": "Chi2QEC_IsNondegenerate", "via": ["solution", "statement"]}
+{"parent": "Chi2QEC.Supplement.sameDim_rate", "child": "Chi2QEC_SatisfiesKL", "via": ["solution", "statement"]}
+{"parent": "Chi2QEC.Supplement.sameDim_rate", "child": "Chi2QEC_Supplement_rotationError", "via": ["solution", "statement"]}
 {"parent": "Chi2QEC.Supplement.volumeRatio_not_max_qubit", "child": "Chi2QEC_IsNondegenerate", "via": ["statement"]}
 {"parent": "Chi2QEC.Supplement.volumeRatio_not_max_qubit", "child": "Chi2QEC_SatisfiesKL", "via": ["statement"]}
 {"parent": "Chi2QEC.Supplement.volumeRatio_not_max_qubit", "child": "Chi2QEC_Supplement_rotationError", "via": ["statement"]}
@@ -54621,7 +54621,7 @@
 {"parent": "ChoresEFX.lemma_A_1", "child": "ChoresEFX_AprRun", "via": ["statement"]}
 {"parent": "ChoresEFX.lemma_A_1", "child": "ChoresEFX_IsAdmissibleMatching", "via": ["statement"]}
 {"parent": "ChoresEFX.lemma_A_1", "child": "ChoresEFX_Lambda", "via": ["statement"]}
-{"parent": "ChoresEFX.lemma_B_1", "child": "ChoresEFX_IsAlphaEFX", "via": ["statement"]}
+{"parent": "ChoresEFX.lemma_B_1", "child": "ChoresEFX_IsAlphaEFX", "via": ["solution", "statement"]}
 {"parent": "ChoresEFX.perturbation_transfer", "child": "ChoresEFX_IsAlphaEFX", "via": ["statement"]}
 {"parent": "ChoresEFX.proposition_2_2", "child": "ChoresEFX_IsCappedPriceStructure", "via": ["solution", "statement"]}
 {"parent": "ChoresEFX.theorem_1_1", "child": "ChoresEFX_Inst", "via": ["statement"]}
@@ -56524,8 +56524,8 @@
 {"parent": "CircStability.Main.lemma_2_5", "child": "CircStability_Main_Attachment", "via": ["statement"]}
 {"parent": "CircStability.Main.lemma_2_5", "child": "CircStability_Main_Closure", "via": ["statement"]}
 {"parent": "CircStability.Main.lemma_2_5", "child": "CircStability_Main_Setting", "via": ["statement"]}
-{"parent": "CircStability.Main.lemma_2_6", "child": "CircStability_Main_Closure", "via": ["statement"]}
-{"parent": "CircStability.Main.lemma_2_6", "child": "CircStability_Main_Setting", "via": ["statement"]}
+{"parent": "CircStability.Main.lemma_2_6", "child": "CircStability_Main_Closure", "via": ["solution", "statement"]}
+{"parent": "CircStability.Main.lemma_2_6", "child": "CircStability_Main_Setting", "via": ["solution", "statement"]}
 {"parent": "CircStability.Main.lemma_2_7", "child": "CircStability_Main_Closure", "via": ["statement"]}
 {"parent": "CircStability.Main.lemma_2_7", "child": "CircStability_Main_Setting", "via": ["statement"]}
 {"parent": "CircStability.Main.lemma_2_8", "child": "CircStability_Main_Closure", "via": ["statement"]}
@@ -71984,13 +71984,13 @@
 {"parent": "ClassicalSecretary.tendsto_successProb_cutoffRule", "child": "ClassicalSecretary.successProb_cutoffRule", "via": ["solution"]}
 {"parent": "ClassicalSecretary.tendsto_successProb_cutoffRule", "child": "ClassicalSecretary.successProb_cutoffRule_one", "via": ["solution"]}
 {"parent": "ClassicalSecretary.tendsto_successProb_cutoffRule", "child": "ClassicalSecretary_Model", "via": ["solution", "statement"]}
-{"parent": "ClassicalShadow.Linear.eq_S5", "child": "ClassicalShadow_Linear_Setting", "via": ["statement"]}
-{"parent": "ClassicalShadow.Linear.lemma_1", "child": "ClassicalShadow_Linear_Setting", "via": ["statement"]}
-{"parent": "ClassicalShadow.Linear.measChannelInv_selfAdjoint", "child": "ClassicalShadow_Linear_Setting", "via": ["statement"]}
+{"parent": "ClassicalShadow.Linear.eq_S5", "child": "ClassicalShadow_Linear_Setting", "via": ["solution", "statement"]}
+{"parent": "ClassicalShadow.Linear.lemma_1", "child": "ClassicalShadow_Linear_Setting", "via": ["solution", "statement"]}
+{"parent": "ClassicalShadow.Linear.measChannelInv_selfAdjoint", "child": "ClassicalShadow_Linear_Setting", "via": ["solution", "statement"]}
 {"parent": "ClassicalShadow.Linear.measChannel_isUnit", "child": "ClassicalShadow_Linear_Setting", "via": ["solution", "statement"]}
 {"parent": "ClassicalShadow.Linear.median_of_means", "child": "ClassicalShadow_Linear_Setting", "via": ["statement"]}
 {"parent": "ClassicalShadow.Linear.per_feature_bound", "child": "ClassicalShadow_Linear_Setting", "via": ["statement"]}
-{"parent": "ClassicalShadow.Linear.shadow_trace_unbiased", "child": "ClassicalShadow_Linear_Setting", "via": ["statement"]}
+{"parent": "ClassicalShadow.Linear.shadow_trace_unbiased", "child": "ClassicalShadow_Linear_Setting", "via": ["solution", "statement"]}
 {"parent": "ClassicalShadow.Linear.theorem_1", "child": "ClassicalShadow_Linear_Setting", "via": ["statement"]}
 {"parent": "ClassicalShadow_Linear_Setting", "child": "WildeQIT_FinDist", "via": ["statement"]}
 {"parent": "ClassicalShadow_Linear_Setting", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
@@ -85048,7 +85048,7 @@
 {"parent": "ClauseBound.Alg.Level.sum_map_range", "child": "ClauseBound_Alg_Level", "via": ["solution", "statement"]}
 {"parent": "ClauseBound.Alg.Level.sum_map_range", "child": "Groundwork.PolyT.map", "via": ["solution", "statement"]}
 {"parent": "ClauseBound.Alg.Level.sum_map_range", "child": "Groundwork.PolyT.sum", "via": ["solution", "statement"]}
-{"parent": "ClauseBound.Alg.Level.sum_map_range", "child": "Groundwork.Stepped.sum_map_range", "via": ["statement"]}
+{"parent": "ClauseBound.Alg.Level.sum_map_range", "child": "Groundwork.Stepped.sum_map_range", "via": ["solution", "statement"]}
 {"parent": "ClauseBound.Alg.Level.sum_map_range", "child": "Groundwork.TM.beq_LR", "via": ["solution"]}
 {"parent": "ClauseBound.Alg.Level.sum_map_range", "child": "Groundwork.TM.beq_RL", "via": ["solution"]}
 {"parent": "ClauseBound.Alg.Level.sum_map_range", "child": "Groundwork.TM.beq_bL", "via": ["solution"]}

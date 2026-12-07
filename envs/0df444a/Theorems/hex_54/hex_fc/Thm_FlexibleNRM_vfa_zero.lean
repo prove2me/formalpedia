@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_fc.Thm_FlexibleNRM_vfa_zero
 -- name    : FlexibleNRM.vfa_zero
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:26:59.212992+00:00
 -- url     : https://prove2.me/theorems/54fc242e-94a6-4fc9-8c58-0d345e13f8fc
 -- title:

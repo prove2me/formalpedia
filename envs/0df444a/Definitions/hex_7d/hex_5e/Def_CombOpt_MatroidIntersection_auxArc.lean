@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_5e.Def_CombOpt_MatroidIntersection_auxArc
 -- name    : CombOpt_MatroidIntersection_auxArc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:29.225602+00:00
 -- url     : https://prove2.me/theorems/7d5eee4d-37fc-4825-9842-12d640b31576
 -- title:

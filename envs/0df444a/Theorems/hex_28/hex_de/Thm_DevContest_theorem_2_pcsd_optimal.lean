@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_de.Thm_DevContest_theorem_2_pcsd_optimal
 -- name    : DevContest.theorem_2_pcsd_optimal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:54:11.667476+00:00
 -- url     : https://prove2.me/theorems/28de25e7-769c-470b-bc40-21ed9d3326b6
 -- title:

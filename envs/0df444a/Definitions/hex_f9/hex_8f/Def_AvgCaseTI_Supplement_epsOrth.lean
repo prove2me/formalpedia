@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_8f.Def_AvgCaseTI_Supplement_epsOrth
 -- name    : AvgCaseTI_Supplement_epsOrth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:32:57.597594+00:00
 -- url     : https://prove2.me/theorems/f98f4873-2b19-4fcc-9a91-82f7b66d21ac
 -- title:

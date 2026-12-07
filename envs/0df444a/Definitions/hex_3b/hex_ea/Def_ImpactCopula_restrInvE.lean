@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_ea.Def_ImpactCopula_restrInvE
 -- name    : ImpactCopula_restrInvE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:06.071205+00:00
 -- url     : https://prove2.me/theorems/3bead8ac-6c7f-4493-b98e-5af432d9e94f
 -- title:

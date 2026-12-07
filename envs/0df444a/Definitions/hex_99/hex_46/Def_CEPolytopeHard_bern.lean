@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_46.Def_CEPolytopeHard_bern
 -- name    : CEPolytopeHard_bern
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:23.47275+00:00
 -- url     : https://prove2.me/theorems/9946f176-1ee4-4a39-957c-ea9811a51a9d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_a0.Def_CombOpt_ChvatalRank_IsGomoryChvatalCut
 -- name    : CombOpt_ChvatalRank_IsGomoryChvatalCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:46.923055+00:00
 -- url     : https://prove2.me/theorems/d9a0fb60-39b9-47b1-a124-5edcca93585e
 -- title:

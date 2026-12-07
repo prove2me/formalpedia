@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_23.Def_NondetConn_Supplement_GraphProperty
 -- name    : NondetConn_Supplement_GraphProperty
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:09:27.427291+00:00
 -- url     : https://prove2.me/theorems/ca23f87f-9139-45e6-a2d0-c2000cba0a39
 -- title:

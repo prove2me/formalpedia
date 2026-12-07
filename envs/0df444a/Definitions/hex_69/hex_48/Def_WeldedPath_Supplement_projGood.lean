@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_48.Def_WeldedPath_Supplement_projGood
 -- name    : WeldedPath_Supplement_projGood
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:16:24.62394+00:00
 -- url     : https://prove2.me/theorems/69482780-58b9-4e63-ad44-1dc6c63db08c
 -- title:

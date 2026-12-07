@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_32.Thm_DecodablePOMDP_appendix_a10_derandomization
 -- name    : DecodablePOMDP.appendix_a10_derandomization
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:01.465306+00:00
 -- url     : https://prove2.me/theorems/c43275b0-5bce-4e26-9e6a-099c381f9dbb
 -- title:

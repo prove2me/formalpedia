@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_6b.Thm_GlobalTheory_TwoPlanes_exists_pair
 -- name    : GlobalTheory.TwoPlanes.exists_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:26.411159+00:00
 -- url     : https://prove2.me/theorems/ec6bf544-ee12-57a1-ac59-42f4e0be71f7

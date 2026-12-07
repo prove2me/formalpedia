@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_af.Def_RobustFracMP_Feasible
 -- name    : RobustFracMP_Feasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:56:49.000961+00:00
 -- url     : https://prove2.me/theorems/4dafd2a7-4507-480d-bcaf-201cad794741
 -- title:

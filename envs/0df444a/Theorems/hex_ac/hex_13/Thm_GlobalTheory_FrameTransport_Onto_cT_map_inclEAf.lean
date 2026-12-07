@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_13.Thm_GlobalTheory_FrameTransport_Onto_cT_map_inclEAf
 -- name    : GlobalTheory.FrameTransport.Onto.cT_map_inclEAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:45.445488+00:00
 -- url     : https://prove2.me/theorems/ac13c282-2314-5c76-9e83-6b909b859524

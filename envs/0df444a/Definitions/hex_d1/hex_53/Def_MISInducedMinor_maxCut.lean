@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_53.Def_MISInducedMinor_maxCut
 -- name    : MISInducedMinor_maxCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:29.473758+00:00
 -- url     : https://prove2.me/theorems/d153acc9-991e-4207-bf9b-a21b956bedcd
 -- title:

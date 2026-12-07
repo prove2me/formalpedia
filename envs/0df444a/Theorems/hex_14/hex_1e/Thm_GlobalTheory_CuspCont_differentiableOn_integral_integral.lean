@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_1e.Thm_GlobalTheory_CuspCont_differentiableOn_integral_integral
 -- name    : GlobalTheory.CuspCont.differentiableOn_integral_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:24.56571+00:00
 -- url     : https://prove2.me/theorems/141eac9e-73be-5663-9d50-880bee7cded8

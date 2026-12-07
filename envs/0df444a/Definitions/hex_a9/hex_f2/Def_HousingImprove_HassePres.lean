@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_f2.Def_HousingImprove_HassePres
 -- name    : HousingImprove_HassePres
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:58.97099+00:00
 -- url     : https://prove2.me/theorems/a9f23a7a-6ebb-4775-ba18-b17fee24d89e
 -- title:

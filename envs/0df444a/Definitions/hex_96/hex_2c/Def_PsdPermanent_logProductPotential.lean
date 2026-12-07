@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_2c.Def_PsdPermanent_logProductPotential
 -- name    : PsdPermanent_logProductPotential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:48.030824+00:00
 -- url     : https://prove2.me/theorems/962c5d7b-1844-4e2f-a9be-98debf25cb09
 -- title:

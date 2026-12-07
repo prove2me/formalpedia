@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_64.Def_QFairEx_kronMap
 -- name    : QFairEx_kronMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:05.605455+00:00
 -- url     : https://prove2.me/theorems/3a64e1ec-0d97-45d9-983b-5b9dea0af2c3
 -- title:

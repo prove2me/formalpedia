@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_95.Def_NashStackelberg_NASP
 -- name    : NashStackelberg_NASP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:52.24088+00:00
 -- url     : https://prove2.me/theorems/a695c0fb-90be-4724-86b3-2c3de92daddf
 -- title:

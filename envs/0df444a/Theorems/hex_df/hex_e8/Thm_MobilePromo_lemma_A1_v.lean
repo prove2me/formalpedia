@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_e8.Thm_MobilePromo_lemma_A1_v
 -- name    : MobilePromo.lemma_A1_v
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:58.443211+00:00
 -- url     : https://prove2.me/theorems/dfe843e4-7f69-4a45-96fb-e6e09eddd13d
 -- title:

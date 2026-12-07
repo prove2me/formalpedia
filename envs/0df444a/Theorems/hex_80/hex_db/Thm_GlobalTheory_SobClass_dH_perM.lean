@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_db.Thm_GlobalTheory_SobClass_dH_perM
 -- name    : GlobalTheory.SobClass.dH_perM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:31.57186+00:00
 -- url     : https://prove2.me/theorems/80db5936-a14d-568f-b48a-3039fd24a421

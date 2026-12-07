@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_81.Def_StaticProphetSec_U
 -- name    : StaticProphetSec_U
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:12.682987+00:00
 -- url     : https://prove2.me/theorems/ed8196a1-4918-4079-b5a6-a0ef8e587e2f
 -- title:

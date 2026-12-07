@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_cd.Thm_CompInvestBayes_eq_EC_79
 -- name    : CompInvestBayes.eq_EC_79
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:48.821289+00:00
 -- url     : https://prove2.me/theorems/e7cda6d6-ef1d-4968-9b02-d93e27ecbd6f
 -- title:

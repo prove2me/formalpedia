@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_6a.Thm_NNPartTree_claim_5_6
 -- name    : NNPartTree.claim_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:52.181282+00:00
 -- url     : https://prove2.me/theorems/776a5731-e4f1-4cd5-9ce5-038fb9860be2
 -- title:

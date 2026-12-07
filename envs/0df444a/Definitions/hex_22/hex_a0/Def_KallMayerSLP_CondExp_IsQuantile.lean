@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_a0.Def_KallMayerSLP_CondExp_IsQuantile
 -- name    : KallMayerSLP_CondExp_IsQuantile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:10:23.72961+00:00
 -- url     : https://prove2.me/theorems/22a0d4ae-1c32-46d2-848b-eee15501a7aa
 -- title:

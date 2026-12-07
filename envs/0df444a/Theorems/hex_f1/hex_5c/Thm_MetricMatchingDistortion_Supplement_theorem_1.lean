@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_5c.Thm_MetricMatchingDistortion_Supplement_theorem_1
 -- name    : MetricMatchingDistortion.Supplement.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:04:28.304301+00:00
 -- url     : https://prove2.me/theorems/f15c78a9-a3b4-46c9-9fa9-b0ca6c26ba2c
 -- title:

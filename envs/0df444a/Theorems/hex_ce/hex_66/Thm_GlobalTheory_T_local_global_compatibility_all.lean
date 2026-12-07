@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_66.Thm_GlobalTheory_T_local_global_compatibility_all
 -- name    : GlobalTheory.T.local_global_compatibility_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:09.134812+00:00
 -- url     : https://prove2.me/theorems/ce667423-864c-576a-b283-5b4d675e7f24

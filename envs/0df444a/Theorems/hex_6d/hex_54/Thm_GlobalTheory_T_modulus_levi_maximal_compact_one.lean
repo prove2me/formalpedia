@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_54.Thm_GlobalTheory_T_modulus_levi_maximal_compact_one
 -- name    : GlobalTheory.T.modulus_levi_maximal_compact_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:45.831394+00:00
 -- url     : https://prove2.me/theorems/6d54e567-4f3d-550a-9027-b404d2f44fb5

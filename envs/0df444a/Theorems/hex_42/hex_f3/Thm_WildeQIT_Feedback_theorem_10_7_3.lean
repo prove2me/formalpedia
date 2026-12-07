@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_f3.Thm_WildeQIT_Feedback_theorem_10_7_3
 -- name    : WildeQIT.Feedback.theorem_10_7_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:04.625602+00:00
 -- url     : https://prove2.me/theorems/42f3f3aa-8546-4fba-a1e2-0d840cb37bb8
 -- title:

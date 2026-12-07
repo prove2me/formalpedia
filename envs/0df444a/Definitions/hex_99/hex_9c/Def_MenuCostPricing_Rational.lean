@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_9c.Def_MenuCostPricing_Rational
 -- name    : MenuCostPricing_Rational
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:28.960622+00:00
 -- url     : https://prove2.me/theorems/999c9cff-91c6-4269-8629-bf44cb51bc0b
 -- title:

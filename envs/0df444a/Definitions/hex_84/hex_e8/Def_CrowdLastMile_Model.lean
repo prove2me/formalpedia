@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_e8.Def_CrowdLastMile_Model
 -- name    : CrowdLastMile_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:53.319324+00:00
 -- url     : https://prove2.me/theorems/84e8d3c6-a752-4019-80bc-971f432613eb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_fa.Thm_CodedSorting_theorem_3_1
 -- name    : CodedSorting.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:07:06.116424+00:00
 -- url     : https://prove2.me/theorems/12faeca2-c9ab-4d9b-9e31-38091956da2b
 -- title:

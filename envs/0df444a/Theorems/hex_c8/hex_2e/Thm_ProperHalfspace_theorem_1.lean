@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_2e.Thm_ProperHalfspace_theorem_1
 -- name    : ProperHalfspace.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:07.21345+00:00
 -- url     : https://prove2.me/theorems/c82ede0a-6d03-4bec-9767-10b60faf5484
 -- title:

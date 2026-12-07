@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_27.Thm_PerspEpi_lemma_1_epi_multiplication
 -- name    : PerspEpi.lemma_1_epi_multiplication
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:28.439263+00:00
 -- url     : https://prove2.me/theorems/7b2741c7-67da-4078-a629-d4e9835a2d3e
 -- title:

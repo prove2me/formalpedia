@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_e0.Def_PCLAssort_LP9Feasible
 -- name    : PCLAssort_LP9Feasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:52.623903+00:00
 -- url     : https://prove2.me/theorems/53e04091-1a1d-4317-aa1c-75eec324f625
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_cc.Thm_MultiSelectPandora_Supplement_theorem_4_10
 -- name    : MultiSelectPandora.Supplement.theorem_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:34:20.148758+00:00
 -- url     : https://prove2.me/theorems/e8cc45eb-ade6-40a0-836f-bdcac4f7ef23
 -- title:

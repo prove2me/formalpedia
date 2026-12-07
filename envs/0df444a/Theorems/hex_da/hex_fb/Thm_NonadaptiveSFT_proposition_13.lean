@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_fb.Thm_NonadaptiveSFT_proposition_13
 -- name    : NonadaptiveSFT.proposition_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:39.644088+00:00
 -- url     : https://prove2.me/theorems/dafb4b55-7882-4042-9d40-4e57acb245da
 -- title:

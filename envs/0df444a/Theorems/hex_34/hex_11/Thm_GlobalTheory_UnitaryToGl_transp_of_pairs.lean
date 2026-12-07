@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_11.Thm_GlobalTheory_UnitaryToGl_transp_of_pairs
 -- name    : GlobalTheory.UnitaryToGl.transp_of_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:42.70574+00:00
 -- url     : https://prove2.me/theorems/341187b6-40f1-58f7-bf5e-e61072ef2adc

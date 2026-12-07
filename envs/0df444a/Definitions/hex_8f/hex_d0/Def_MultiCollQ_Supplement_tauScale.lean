@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_d0.Def_MultiCollQ_Supplement_tauScale
 -- name    : MultiCollQ_Supplement_tauScale
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:58:26.548606+00:00
 -- url     : https://prove2.me/theorems/8fd0cdec-c8bc-4e22-9cef-f53f849e166c
 -- title:

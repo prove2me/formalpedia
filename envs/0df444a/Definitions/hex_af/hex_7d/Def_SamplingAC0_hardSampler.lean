@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_7d.Def_SamplingAC0_hardSampler
 -- name    : SamplingAC0_hardSampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:46:34.91145+00:00
 -- url     : https://prove2.me/theorems/af7d31f7-0326-4395-ae17-b9d131924884
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_4e.Def_AllPhotonicRepeater_xSuccess
 -- name    : AllPhotonicRepeater_xSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:25.377008+00:00
 -- url     : https://prove2.me/theorems/9e4edd9a-f149-4ee7-a72d-45d9b0fa75eb
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_23.Thm_PositivityTheory_Rg_BcB_F_Eig_GluingInclusion_p_symm_continuous
 -- name    : PositivityTheory.Rg.BcB.F.Eig.GluingInclusion.p_symm_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:32.412857+00:00
 -- url     : https://prove2.me/theorems/6323f40a-7ea8-531b-ab71-462d9cd8c068

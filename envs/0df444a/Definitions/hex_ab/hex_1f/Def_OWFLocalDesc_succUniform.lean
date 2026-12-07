@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_1f.Def_OWFLocalDesc_succUniform
 -- name    : OWFLocalDesc_succUniform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:49:09.491796+00:00
 -- url     : https://prove2.me/theorems/ab1f8f79-1483-4d4a-a507-cefd2ca48605
 -- title:

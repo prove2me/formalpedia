@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_5f.Def_LowAccLTC_edgeTanner
 -- name    : LowAccLTC_edgeTanner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:45.710228+00:00
 -- url     : https://prove2.me/theorems/325f9dbc-d88c-422b-930f-f3030738c985
 -- title:

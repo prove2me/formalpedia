@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_62.Thm_DecDynMatch_eq_17
 -- name    : DecDynMatch.eq_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:01:16.080776+00:00
 -- url     : https://prove2.me/theorems/dd625734-845f-4662-91d9-f5b6d7c4cccd
 -- title:

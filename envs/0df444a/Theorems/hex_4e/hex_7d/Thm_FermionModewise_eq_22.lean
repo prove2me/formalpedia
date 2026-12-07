@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_7d.Thm_FermionModewise_eq_22
 -- name    : FermionModewise.eq_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:08.987067+00:00
 -- url     : https://prove2.me/theorems/4e7d81ac-2dae-42fc-9ab8-7a68ac01d5fe
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_ab.Def_GibbsCongestion_entropy
 -- name    : GibbsCongestion_entropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:00:20.529114+00:00
 -- url     : https://prove2.me/theorems/22abe471-467e-4d91-a033-a5c7a5640948
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f9.Thm_GlobalTheory_mtRatDual_hw
 -- name    : GlobalTheory.mtRatDual_hw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:15:48.407331+00:00
 -- url     : https://prove2.me/theorems/8ef991a9-63b4-5348-928e-f387efd6aea3

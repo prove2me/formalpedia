@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_4b.Def_WagerFairDiv_WageringProperties
 -- name    : WagerFairDiv_WageringProperties
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:00.250776+00:00
 -- url     : https://prove2.me/theorems/e94b4a66-fc04-4d43-88db-b69c0a685970
 -- title:

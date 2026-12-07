@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_c5.Thm_PrivOptTest_lemma_B_1
 -- name    : PrivOptTest.lemma_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:04.476078+00:00
 -- url     : https://prove2.me/theorems/7cc5fbce-b9ab-4fd6-8fac-2de815e43d8a
 -- title:

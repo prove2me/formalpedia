@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_17.Thm_PositivityTheory_ThKCT_Ad_pairEvaluation_smul
 -- name    : PositivityTheory.ThKCT.Ad.pairEvaluation_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:40.942839+00:00
 -- url     : https://prove2.me/theorems/df170925-ddc9-5daf-8dec-209232255da3

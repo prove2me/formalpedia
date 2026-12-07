@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_70.Thm_GlobalTheory_T_vacuum_fixed_of_fixes_pureTensors_vacuaOutside
 -- name    : GlobalTheory.T.vacuum_fixed_of_fixes_pureTensors_vacuaOutside
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:16:59.588596+00:00
 -- url     : https://prove2.me/theorems/9a70ade2-73e1-5a35-aef4-f975419f8a9b

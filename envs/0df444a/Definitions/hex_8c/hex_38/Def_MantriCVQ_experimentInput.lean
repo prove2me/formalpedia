@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_38.Def_MantriCVQ_experimentInput
 -- name    : MantriCVQ_experimentInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:42.471475+00:00
 -- url     : https://prove2.me/theorems/8c3865dc-dcb8-4bba-9922-f8d47df3addc
 -- title:

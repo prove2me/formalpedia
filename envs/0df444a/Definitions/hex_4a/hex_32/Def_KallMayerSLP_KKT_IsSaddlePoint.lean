@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_32.Def_KallMayerSLP_KKT_IsSaddlePoint
 -- name    : KallMayerSLP_KKT_IsSaddlePoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:33.988995+00:00
 -- url     : https://prove2.me/theorems/4a325c9e-a3f4-441f-9db4-2a838f71e5d0
 -- title:

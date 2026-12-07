@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_46.Def_FirstOrderFG_masterUpdate
 -- name    : FirstOrderFG_masterUpdate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:48:59.922157+00:00
 -- url     : https://prove2.me/theorems/6746486f-51c5-4e80-916b-b5d43cf82a2a
 -- title:

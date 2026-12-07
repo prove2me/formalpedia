@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_fe.Def_ShirokovPM_measuresWithBarycenterIn
 -- name    : ShirokovPM_measuresWithBarycenterIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:57.490793+00:00
 -- url     : https://prove2.me/theorems/ccfe0d28-1a8e-4951-bf14-1d17994817a9
 -- title:

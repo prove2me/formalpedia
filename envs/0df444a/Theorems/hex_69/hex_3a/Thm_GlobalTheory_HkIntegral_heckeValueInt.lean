@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_3a.Thm_GlobalTheory_HkIntegral_heckeValueInt
 -- name    : GlobalTheory.HkIntegral.heckeValueInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:33.461714+00:00
 -- url     : https://prove2.me/theorems/693a7b51-52d6-5d42-8da0-063be14d80a0

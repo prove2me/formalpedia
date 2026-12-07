@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_cf.Def_TIEMaximin_Encoding
 -- name    : TIEMaximin_Encoding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:38:33.461416+00:00
 -- url     : https://prove2.me/theorems/bdcf5a4a-d0f3-49df-96aa-ee851eb376e3
 -- title:

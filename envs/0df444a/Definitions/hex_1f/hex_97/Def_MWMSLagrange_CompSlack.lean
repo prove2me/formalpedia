@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_97.Def_MWMSLagrange_CompSlack
 -- name    : MWMSLagrange_CompSlack
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:28.668276+00:00
 -- url     : https://prove2.me/theorems/1f979de4-9a77-480e-89c4-3b479a69aee0
 -- title:

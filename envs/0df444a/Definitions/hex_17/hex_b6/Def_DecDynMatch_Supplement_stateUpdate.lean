@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_b6.Def_DecDynMatch_Supplement_stateUpdate
 -- name    : DecDynMatch_Supplement_stateUpdate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:26:20.41176+00:00
 -- url     : https://prove2.me/theorems/17b696de-c085-4292-8e9d-f3be7bc71345
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_76.Thm_SYKCavity_lemma_5
 -- name    : SYKCavity.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:22.769734+00:00
 -- url     : https://prove2.me/theorems/34762c1c-65ea-4655-ad32-a71d0264b4ac
 -- title:

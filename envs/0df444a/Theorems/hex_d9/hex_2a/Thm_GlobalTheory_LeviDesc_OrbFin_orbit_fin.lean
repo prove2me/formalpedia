@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_2a.Thm_GlobalTheory_LeviDesc_OrbFin_orbit_fin
 -- name    : GlobalTheory.LeviDesc.OrbFin.orbit_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:46:31.979101+00:00
 -- url     : https://prove2.me/theorems/d92aa89a-534f-5e5f-94b2-7f4ebe83e70f

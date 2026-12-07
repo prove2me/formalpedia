@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_24.Def_TwoFoldOPI_restartSuccess
 -- name    : TwoFoldOPI_restartSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:54.899652+00:00
 -- url     : https://prove2.me/theorems/262489b8-5771-4abd-ad4b-42f9f9d68128
 -- title:

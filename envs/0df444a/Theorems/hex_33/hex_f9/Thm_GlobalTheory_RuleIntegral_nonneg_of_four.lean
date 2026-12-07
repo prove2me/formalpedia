@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_f9.Thm_GlobalTheory_RuleIntegral_nonneg_of_four
 -- name    : GlobalTheory.RuleIntegral.nonneg_of_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:45.387521+00:00
 -- url     : https://prove2.me/theorems/33f93881-3099-5c46-8bcd-e797ae1e1ef5

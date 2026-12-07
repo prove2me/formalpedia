@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_e5.Def_OmniMix_Seta
 -- name    : OmniMix_Seta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:10.264299+00:00
 -- url     : https://prove2.me/theorems/28e5d983-59d7-4cb7-b153-8bca931211ab
 -- title:

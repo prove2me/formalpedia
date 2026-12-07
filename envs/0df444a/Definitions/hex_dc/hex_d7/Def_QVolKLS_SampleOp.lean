@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_d7.Def_QVolKLS_SampleOp
 -- name    : QVolKLS_SampleOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:38:33.429039+00:00
 -- url     : https://prove2.me/theorems/dcd7fbfb-bcae-4081-beb0-85e5965d86d7
 -- title:

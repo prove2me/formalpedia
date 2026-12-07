@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_9e.Thm_TreeEdgeRankPC_tree_edge_ranking_in_p
 -- name    : TreeEdgeRankPC.tree_edge_ranking_in_p
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:36.099909+00:00
 -- url     : https://prove2.me/theorems/979e8a5d-c06f-4d90-a308-d7c14fd1eeec
 -- title:

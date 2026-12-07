@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_47.Def_BrownianEnergyRep_IsFourierWiener
 -- name    : BrownianEnergyRep_IsFourierWiener
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:19.255461+00:00
 -- url     : https://prove2.me/theorems/374710cb-d497-4c34-b7be-b3cdf7cf07f8
 -- title:

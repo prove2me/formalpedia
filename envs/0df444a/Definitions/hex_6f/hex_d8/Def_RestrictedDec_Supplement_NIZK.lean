@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_d8.Def_RestrictedDec_Supplement_NIZK
 -- name    : RestrictedDec_Supplement_NIZK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:28:53.474444+00:00
 -- url     : https://prove2.me/theorems/6fd8a1cd-c754-4077-a06a-df7c61d0e4d0
 -- title:

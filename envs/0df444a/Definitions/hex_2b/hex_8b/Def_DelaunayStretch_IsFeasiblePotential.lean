@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_8b.Def_DelaunayStretch_IsFeasiblePotential
 -- name    : DelaunayStretch_IsFeasiblePotential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:53:09.127819+00:00
 -- url     : https://prove2.me/theorems/2b8b9363-8191-4a19-b570-4bd769203478
 -- title:

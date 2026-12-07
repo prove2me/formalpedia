@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_46.Thm_GlobalTheory_ThK_AdaptEv_exists_vac_adapted_isoA
 -- name    : GlobalTheory.ThK.AdaptEv.exists_vac_adapted_isoA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:19:42.645689+00:00
 -- url     : https://prove2.me/theorems/ec46e983-bbf1-5818-9f24-2e266340df67

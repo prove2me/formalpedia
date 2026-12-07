@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_1f.Thm_GlobalTheory_SphLine_mem_locK
 -- name    : GlobalTheory.SphLine.mem_locK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:35.583672+00:00
 -- url     : https://prove2.me/theorems/951f7915-622a-5825-9c00-e2471e477a66

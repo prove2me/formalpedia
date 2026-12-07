@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_68.Def_LocalDOvS_SUS_simCost
 -- name    : LocalDOvS_SUS_simCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:30:28.415992+00:00
 -- url     : https://prove2.me/theorems/fe681010-f1bc-46cd-bc2d-8f8741c903c1
 -- title:

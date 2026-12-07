@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_38.Def_LearnManip_vk
 -- name    : LearnManip_vk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:05.746168+00:00
 -- url     : https://prove2.me/theorems/06386d78-d754-458c-8f50-1383f9961a48
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_c8.Thm_GuardedSSSP_theorem_3_1
 -- name    : GuardedSSSP.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:35.960376+00:00
 -- url     : https://prove2.me/theorems/fdc8f6e6-f926-4830-b009-3b29d98b001e
 -- title:

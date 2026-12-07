@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_ca.Thm_GlobalTheory_CoverSec_frBor_down
 -- name    : GlobalTheory.CoverSec.frBor_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:08:45.067347+00:00
 -- url     : https://prove2.me/theorems/35ca7542-89e7-5193-9839-2baf4770be3e

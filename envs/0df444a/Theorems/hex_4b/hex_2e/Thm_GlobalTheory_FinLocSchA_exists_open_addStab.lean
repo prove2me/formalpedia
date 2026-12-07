@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_2e.Thm_GlobalTheory_FinLocSchA_exists_open_addStab
 -- name    : GlobalTheory.FinLocSchA.exists_open_addStab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:33:19.534461+00:00
 -- url     : https://prove2.me/theorems/4b2e747c-2391-5269-98aa-eea7505fd4ed

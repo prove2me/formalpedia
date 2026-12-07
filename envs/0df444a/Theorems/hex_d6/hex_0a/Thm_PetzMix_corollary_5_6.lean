@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_0a.Thm_PetzMix_corollary_5_6
 -- name    : PetzMix.corollary_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:16:38.044199+00:00
 -- url     : https://prove2.me/theorems/d60a77e2-ba93-4f35-addf-c78ca41b1956
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_70.Def_SingleFactorPricing_LogBound_TypeRegularity
 -- name    : SingleFactorPricing_LogBound_TypeRegularity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:56.34261+00:00
 -- url     : https://prove2.me/theorems/b770c348-aaab-4609-a180-e075f040d902
 -- title:

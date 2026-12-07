@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_da.Def_CentralityGame_IsConfiguration
 -- name    : CentralityGame_IsConfiguration
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:32.177789+00:00
 -- url     : https://prove2.me/theorems/80dae0b2-50b1-4b0c-8d47-c33248bd13a6
 -- title:

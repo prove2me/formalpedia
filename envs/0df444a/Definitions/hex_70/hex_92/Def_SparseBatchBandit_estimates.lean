@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_92.Def_SparseBatchBandit_estimates
 -- name    : SparseBatchBandit_estimates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:31:25.001097+00:00
 -- url     : https://prove2.me/theorems/70926d13-2e6e-4f5e-bc18-aaa1e3c1f995
 -- title:

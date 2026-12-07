@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_60.Thm_ContractionLemma_lemma_A_7_shift_curve
 -- name    : ContractionLemma.lemma_A_7_shift_curve
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:08.998797+00:00
 -- url     : https://prove2.me/theorems/26604be4-286a-4e3f-ba0e-1e923548d8ad
 -- title:

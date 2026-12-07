@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_e7.Def_ParallelSmallWorlds_SEU_PSW16
 -- name    : ParallelSmallWorlds_SEU_PSW16
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:11.624989+00:00
 -- url     : https://prove2.me/theorems/13e7353c-b36e-4269-8d8e-de7b9de9e807
 -- title:

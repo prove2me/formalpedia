@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_af.Thm_GlobalTheory_TwistNorm_chainStep_twisted_normSq_eq_untwisted_mul_localFactors
 -- name    : GlobalTheory.TwistNorm.chainStep_twisted_normSq_eq_untwisted_mul_localFactors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:12:07.394796+00:00
 -- url     : https://prove2.me/theorems/9baff379-cee3-57a5-b4b1-f9f0412e8071

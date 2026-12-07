@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_55.Def_SPQPoly_NSPQ
 -- name    : SPQPoly_NSPQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:54.090673+00:00
 -- url     : https://prove2.me/theorems/9055d889-b3d1-42a2-a6dd-9b913429f75b
 -- title:

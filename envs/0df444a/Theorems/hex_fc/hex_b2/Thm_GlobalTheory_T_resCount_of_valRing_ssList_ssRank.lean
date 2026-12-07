@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_b2.Thm_GlobalTheory_T_resCount_of_valRing_ssList_ssRank
 -- name    : GlobalTheory.T.resCount_of_valRing_ssList_ssRank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:12:36.937903+00:00
 -- url     : https://prove2.me/theorems/fcb26d8f-2476-56b8-ae2d-3c840a3a3593

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_eb.Thm_AggStatePG_bellman_contraction_fixed_point
 -- name    : AggStatePG.bellman_contraction_fixed_point
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:55.982884+00:00
 -- url     : https://prove2.me/theorems/beebaab8-0547-419b-bb31-82e7eb1f3b0a
 -- title:

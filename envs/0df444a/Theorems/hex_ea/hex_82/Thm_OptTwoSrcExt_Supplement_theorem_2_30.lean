@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_82.Thm_OptTwoSrcExt_Supplement_theorem_2_30
 -- name    : OptTwoSrcExt.Supplement.theorem_2_30
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:37:47.240103+00:00
 -- url     : https://prove2.me/theorems/ea82701f-5d0f-4a1d-9a72-1f9e544b1fa1
 -- title:

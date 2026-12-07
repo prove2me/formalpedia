@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_56.Thm_GlobalTheory_UnramifiedHomBound_length_unrHom_le
 -- name    : GlobalTheory.UnramifiedHomBound.length_unrHom_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:13.47787+00:00
 -- url     : https://prove2.me/theorems/5156b47b-d69d-5d02-b4fc-19929e6bc9fd

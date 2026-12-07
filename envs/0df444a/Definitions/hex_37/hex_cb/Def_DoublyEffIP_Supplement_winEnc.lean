@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_cb.Def_DoublyEffIP_Supplement_winEnc
 -- name    : DoublyEffIP_Supplement_winEnc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:39:31.400248+00:00
 -- url     : https://prove2.me/theorems/37cbd45c-e731-4522-825a-e69fbe7d8b4f
 -- title:

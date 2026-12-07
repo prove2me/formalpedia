@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_72.Thm_NKtLB_Supplement_theorem_57
 -- name    : NKtLB.Supplement.theorem_57
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:41:46.307328+00:00
 -- url     : https://prove2.me/theorems/c4725a20-a370-4f60-8e4c-f1b27a0bf952
 -- title:

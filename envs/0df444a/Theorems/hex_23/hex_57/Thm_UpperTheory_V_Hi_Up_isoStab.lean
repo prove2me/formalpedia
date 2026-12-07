@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_57.Thm_UpperTheory_V_Hi_Up_isoStab
 -- name    : UpperTheory.V.Hi.Up.isoStab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:56.072941+00:00
 -- url     : https://prove2.me/theorems/23571e02-4241-5c3a-9d28-0863f2bca749

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_ad.Def_CompPermOracle_Supplement_sponge
 -- name    : CompPermOracle_Supplement_sponge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:48:22.235187+00:00
 -- url     : https://prove2.me/theorems/e0adb13c-2ad4-474e-ac2e-bbe352ffe937
 -- title:

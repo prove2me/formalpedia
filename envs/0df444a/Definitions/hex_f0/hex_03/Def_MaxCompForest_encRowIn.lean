@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_03.Def_MaxCompForest_encRowIn
 -- name    : MaxCompForest_encRowIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:40.469791+00:00
 -- url     : https://prove2.me/theorems/f0035285-7e67-4b1d-ad2d-156489426358
 -- title:

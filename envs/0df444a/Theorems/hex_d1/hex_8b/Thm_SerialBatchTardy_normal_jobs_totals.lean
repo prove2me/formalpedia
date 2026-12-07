@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_8b.Thm_SerialBatchTardy_normal_jobs_totals
 -- name    : SerialBatchTardy.normal_jobs_totals
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:52.506506+00:00
 -- url     : https://prove2.me/theorems/d18bef90-01d3-447d-bfba-68cd9aba8b62
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_dc.Thm_AvgWorstGap_Supplement_theorem_6_1_relativization_barrier
 -- name    : AvgWorstGap.Supplement.theorem_6_1_relativization_barrier
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:12:23.816161+00:00
 -- url     : https://prove2.me/theorems/51dca30a-c3dd-41df-8e70-0d9e8d8e2e8f
 -- title:

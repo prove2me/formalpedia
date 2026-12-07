@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_5c.Thm_GlobalTheory_WeilAtPlace_scalar_split
 -- name    : GlobalTheory.WeilAtPlace.scalar_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:37.293591+00:00
 -- url     : https://prove2.me/theorems/5a5c6294-8f28-563b-a673-29394900af79

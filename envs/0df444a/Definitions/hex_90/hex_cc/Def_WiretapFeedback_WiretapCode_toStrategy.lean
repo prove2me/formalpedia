@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_cc.Def_WiretapFeedback_WiretapCode_toStrategy
 -- name    : WiretapFeedback_WiretapCode_toStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:24:33.130678+00:00
 -- url     : https://prove2.me/theorems/90cc21c5-d1ef-4371-8622-c6e381c613bb
 -- title:

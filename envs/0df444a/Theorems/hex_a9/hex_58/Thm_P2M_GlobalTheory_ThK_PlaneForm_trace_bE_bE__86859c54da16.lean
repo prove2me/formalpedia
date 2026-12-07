@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_58.Thm_P2M_GlobalTheory_ThK_PlaneForm_trace_bE_bE__86859c54da16
 -- name    : P2M_GlobalTheory_ThK_PlaneForm_trace_bE_bE__86859c54da16
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:54.491081+00:00
 -- url     : https://prove2.me/theorems/a958b526-047a-5073-861b-6c444a907c5d

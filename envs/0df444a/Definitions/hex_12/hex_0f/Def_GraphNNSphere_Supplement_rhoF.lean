@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_0f.Def_GraphNNSphere_Supplement_rhoF
 -- name    : GraphNNSphere_Supplement_rhoF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:42:35.537703+00:00
 -- url     : https://prove2.me/theorems/120fd451-2239-4d8c-9461-f6557b42c818
 -- title:

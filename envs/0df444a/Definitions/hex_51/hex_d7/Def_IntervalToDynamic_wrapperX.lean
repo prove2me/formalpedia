@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_d7.Def_IntervalToDynamic_wrapperX
 -- name    : IntervalToDynamic_wrapperX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:24:57.862427+00:00
 -- url     : https://prove2.me/theorems/51d7b08f-9a71-4dc5-9c88-0cc32cafa8ed
 -- title:

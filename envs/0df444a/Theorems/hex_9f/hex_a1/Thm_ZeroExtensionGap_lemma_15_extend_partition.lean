@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_a1.Thm_ZeroExtensionGap_lemma_15_extend_partition
 -- name    : ZeroExtensionGap.lemma_15_extend_partition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:28.174788+00:00
 -- url     : https://prove2.me/theorems/9fa16616-009e-4c37-b935-170d22798f72
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_de.Thm_CrowdLastMile_first_constraints_iff
 -- name    : CrowdLastMile.first_constraints_iff
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:24:55.581725+00:00
 -- url     : https://prove2.me/theorems/b2de2ba0-1f30-413f-8143-64bee7e32224
 -- title:

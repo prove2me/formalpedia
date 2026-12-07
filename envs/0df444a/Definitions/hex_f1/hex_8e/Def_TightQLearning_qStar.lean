@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_8e.Def_TightQLearning_qStar
 -- name    : TightQLearning_qStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:03.443843+00:00
 -- url     : https://prove2.me/theorems/f18e5f27-1630-46f0-81d1-4b628355b2ee
 -- title:

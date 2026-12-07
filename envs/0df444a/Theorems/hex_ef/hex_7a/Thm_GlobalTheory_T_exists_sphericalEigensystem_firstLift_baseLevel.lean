@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_7a.Thm_GlobalTheory_T_exists_sphericalEigensystem_firstLift_baseLevel
 -- name    : GlobalTheory.T.exists_sphericalEigensystem_firstLift_baseLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:33:37.340567+00:00
 -- url     : https://prove2.me/theorems/ef7a83a3-095e-5133-bbfb-eaccab8bbd77

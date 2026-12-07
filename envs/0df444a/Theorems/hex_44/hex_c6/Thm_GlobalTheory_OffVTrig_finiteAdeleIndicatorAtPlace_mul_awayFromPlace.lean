@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_c6.Thm_GlobalTheory_OffVTrig_finiteAdeleIndicatorAtPlace_mul_awayFromPlace
 -- name    : GlobalTheory.OffVTrig.finiteAdeleIndicatorAtPlace_mul_awayFromPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:08:37.759239+00:00
 -- url     : https://prove2.me/theorems/44c618b5-f923-5e7e-a757-847d93af036f

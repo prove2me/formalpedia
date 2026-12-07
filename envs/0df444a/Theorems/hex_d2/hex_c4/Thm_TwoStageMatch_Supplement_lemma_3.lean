@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_c4.Thm_TwoStageMatch_Supplement_lemma_3
 -- name    : TwoStageMatch.Supplement.lemma_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:12:09.901895+00:00
 -- url     : https://prove2.me/theorems/d2c4ea5c-9cc9-4a10-865e-906d95e1aeb5
 -- title:

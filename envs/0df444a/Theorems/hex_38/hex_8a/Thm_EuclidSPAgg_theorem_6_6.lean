@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_8a.Thm_EuclidSPAgg_theorem_6_6
 -- name    : EuclidSPAgg.theorem_6_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:43:05.141734+00:00
 -- url     : https://prove2.me/theorems/388ac611-da27-4512-9017-fc2fb5ccd52a
 -- title:

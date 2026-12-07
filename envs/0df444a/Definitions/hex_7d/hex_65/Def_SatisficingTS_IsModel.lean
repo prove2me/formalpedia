@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_65.Def_SatisficingTS_IsModel
 -- name    : SatisficingTS_IsModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:51.174995+00:00
 -- url     : https://prove2.me/theorems/7d659c85-4cf5-4559-8f27-553bb3e8c4d2
 -- title:

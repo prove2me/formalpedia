@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_39.Thm_PositivityTheory_Rg_BcB_G3_FactorFieldP_decomp
 -- name    : PositivityTheory.Rg.BcB.G3.FactorFieldP.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:14:59.16092+00:00
 -- url     : https://prove2.me/theorems/2d39c258-9bbd-576e-ae9d-4558b59f6bac

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_be.Def_CompNonlocal_bloch
 -- name    : CompNonlocal_bloch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:35.615276+00:00
 -- url     : https://prove2.me/theorems/f6be459d-7830-4288-8cc3-7f9391bfd1a1
 -- title:

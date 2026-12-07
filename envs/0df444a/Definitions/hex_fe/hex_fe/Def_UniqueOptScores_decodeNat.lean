@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_fe.Def_UniqueOptScores_decodeNat
 -- name    : UniqueOptScores_decodeNat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:50.107887+00:00
 -- url     : https://prove2.me/theorems/fefea6a3-78b0-4e2a-a2e7-e7038efaabbb
 -- title:

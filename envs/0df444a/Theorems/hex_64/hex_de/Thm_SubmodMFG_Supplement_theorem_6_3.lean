@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_de.Thm_SubmodMFG_Supplement_theorem_6_3
 -- name    : SubmodMFG.Supplement.theorem_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:27:21.988116+00:00
 -- url     : https://prove2.me/theorems/64de121a-6155-4c84-81cb-7e1035892e69
 -- title:

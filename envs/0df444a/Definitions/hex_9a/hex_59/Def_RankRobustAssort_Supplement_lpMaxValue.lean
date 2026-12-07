@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_59.Def_RankRobustAssort_Supplement_lpMaxValue
 -- name    : RankRobustAssort_Supplement_lpMaxValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:34:48.112821+00:00
 -- url     : https://prove2.me/theorems/9a59c4ca-b733-4478-a2f0-00d4f21fa80a
 -- title:

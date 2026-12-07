@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_59.Thm_GlobalTheory_TwoPlanes_frame_map
 -- name    : GlobalTheory.TwoPlanes.frame_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:16.230684+00:00
 -- url     : https://prove2.me/theorems/c2593929-1403-5182-af86-b21e55436055

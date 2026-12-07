@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_41.Def_RBMSensitivity_Data_sigma
 -- name    : RBMSensitivity_Data_sigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:26.070157+00:00
 -- url     : https://prove2.me/theorems/1a41ccf1-414d-4109-814a-623439675678
 -- title:

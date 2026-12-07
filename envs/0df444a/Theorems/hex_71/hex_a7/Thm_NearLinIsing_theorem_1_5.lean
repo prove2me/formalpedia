@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_a7.Thm_NearLinIsing_theorem_1_5
 -- name    : NearLinIsing.theorem_1_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:52.888346+00:00
 -- url     : https://prove2.me/theorems/71a70033-d25f-4d88-91c2-9037f7b4ac6c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_46.Def_LearnManip_baseLaw
 -- name    : LearnManip_baseLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:40.864135+00:00
 -- url     : https://prove2.me/theorems/00463d53-431f-45be-995d-1171df10491a
 -- title:

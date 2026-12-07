@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_1c.Def_IntervalToDynamic_roundLoss
 -- name    : IntervalToDynamic_roundLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:21:42.158763+00:00
 -- url     : https://prove2.me/theorems/481c5944-cbff-4a3e-8dff-d499510aa98c
 -- title:

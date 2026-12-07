@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_15.Thm_GlobalTheory_FunObj_SqNum_exists_betaInv_heckeU
 -- name    : GlobalTheory.FunObj.SqNum.exists_betaInv_heckeU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:09:11.698585+00:00
 -- url     : https://prove2.me/theorems/3715a33a-9f65-569b-9b65-401e7d6c5a02

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_85.Def_KnillLaflammeQEC_correctableSet
 -- name    : KnillLaflammeQEC_correctableSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:59.448151+00:00
 -- url     : https://prove2.me/theorems/02853b55-0826-4818-a543-35eac672d64c
 -- title:

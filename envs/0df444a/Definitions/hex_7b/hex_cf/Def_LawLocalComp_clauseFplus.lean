@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_cf.Def_LawLocalComp_clauseFplus
 -- name    : LawLocalComp_clauseFplus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:14:06.053569+00:00
 -- url     : https://prove2.me/theorems/7bcfc015-e8ba-4b7b-88c0-72d79aa5b4f7
 -- title:

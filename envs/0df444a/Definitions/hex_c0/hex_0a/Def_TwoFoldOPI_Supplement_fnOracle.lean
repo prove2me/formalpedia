@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_0a.Def_TwoFoldOPI_Supplement_fnOracle
 -- name    : TwoFoldOPI_Supplement_fnOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:52:42.508818+00:00
 -- url     : https://prove2.me/theorems/c00a3060-246a-4b8e-886b-f632ed8e9c64
 -- title:

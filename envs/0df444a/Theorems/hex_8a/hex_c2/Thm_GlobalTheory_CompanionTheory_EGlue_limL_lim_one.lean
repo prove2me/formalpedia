@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_c2.Thm_GlobalTheory_CompanionTheory_EGlue_limL_lim_one
 -- name    : GlobalTheory.CompanionTheory.EGlue.limL_lim_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:22:56.963911+00:00
 -- url     : https://prove2.me/theorems/8ac2fbaa-06de-516d-9c6a-115ecf6a6f63

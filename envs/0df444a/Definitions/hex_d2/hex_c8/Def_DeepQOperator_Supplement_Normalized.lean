@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_c8.Def_DeepQOperator_Supplement_Normalized
 -- name    : DeepQOperator_Supplement_Normalized
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:40:34.626088+00:00
 -- url     : https://prove2.me/theorems/d2c8bf2f-ac9c-4464-86a5-1074240995e5
 -- title:

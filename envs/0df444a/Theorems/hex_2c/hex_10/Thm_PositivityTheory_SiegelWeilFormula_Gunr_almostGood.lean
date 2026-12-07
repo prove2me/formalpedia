@@ -1,0 +1,42 @@
+-- Prove2me | Theorems.hex_2c.hex_10.Thm_PositivityTheory_SiegelWeilFormula_Gunr_almostGood
+-- name    : PositivityTheory.SiegelWeilFormula.Gunr.almostGood
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-12-06T08:59:20.534526+00:00
+-- url     : https://prove2.me/theorems/2c10379e-6d40-5914-ad24-757a28099124
+-- title:
+--   Gunr: almost Good
+-- statement:
+--   The Gunr construction uses the almost Good property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/AutomorphicKernels/SiegelWeilFormula/UnramifiedWhittaker/AlmostGood.lean#L19-L22
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/AutomorphicKernels/SiegelWeilFormula/UnramifiedWhittaker/AlmostGood.lean#L19-L22
+
+import Definitions.hex_db.hex_86.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_UnramifiedWhittaker_NormLeOneIffMem
+import Definitions.hex_b6.hex_90.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_UnramifiedWhittaker_QuadAtOf
+import Definitions.hex_07.hex_f0.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnramifiedFiniteIntegralStatement
+import Definitions.hex_84.hex_ba.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BasicCharacterLocalComponentStatement
+import Definitions.hex_09.hex_6d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CharacterConductorConditionStatement
+import Definitions.hex_cc.hex_05.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalMatrixIntegralStatement
+import Definitions.hex_ef.hex_a7.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ResidueRingStructureStatement
+import Definitions.hex_51.hex_2c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FixedFieldStructureStatement
+import Definitions.hex_cd.hex_b4.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UniformizerExistenceStatement
+import Definitions.hex_68.hex_c8.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnramifiedQuadraticConditionOneStatement
+import Definitions.hex_00.hex_d7.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnramifiedQuadraticConditionTwoStatement
+import Definitions.hex_6c.hex_d7.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnramifiedQuadraticConditionThreeStatement
+import Definitions.hex_f7.hex_5d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnramifiedQuadraticConditionFourStatement
+import Definitions.hex_c5.hex_73.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnramifiedQuadraticConditionFiveStatement
+import Definitions.hex_9d.hex_16.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TraceDualAtPlaceStatement
+import Definitions.hex_2d.hex_f9.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_UnramifiedWhittaker_AlmostGood
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.SiegelWeilFormula PositivityTheory.SiegelWeilFormula.Gunr
+
+theorem PositivityTheory.SiegelWeilFormula.Gunr.almostGood : AlmostGood := by sorry

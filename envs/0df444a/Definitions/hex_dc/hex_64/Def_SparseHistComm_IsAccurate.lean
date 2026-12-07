@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_64.Def_SparseHistComm_IsAccurate
 -- name    : SparseHistComm_IsAccurate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:39:21.311954+00:00
 -- url     : https://prove2.me/theorems/dc64706a-b14a-4d48-ab32-cc8091702ace
 -- title:

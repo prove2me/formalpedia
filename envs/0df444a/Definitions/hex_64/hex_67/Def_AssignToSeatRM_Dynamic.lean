@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_67.Def_AssignToSeatRM_Dynamic
 -- name    : AssignToSeatRM_Dynamic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:50.665978+00:00
 -- url     : https://prove2.me/theorems/64675438-8d1e-4141-8791-cf403635547c
 -- title:

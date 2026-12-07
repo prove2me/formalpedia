@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_7b.Def_IncrementalER_mwuWeight
 -- name    : IncrementalER_mwuWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:14.242206+00:00
 -- url     : https://prove2.me/theorems/e87bf3e7-bca1-41f9-b861-39f3a86f05b4
 -- title:

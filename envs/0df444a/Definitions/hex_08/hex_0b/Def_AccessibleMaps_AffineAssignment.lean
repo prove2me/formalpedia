@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_0b.Def_AccessibleMaps_AffineAssignment
 -- name    : AccessibleMaps_AffineAssignment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:01:55.174767+00:00
 -- url     : https://prove2.me/theorems/080b3fd2-378b-4527-b829-b3b8fbb12614
 -- title:

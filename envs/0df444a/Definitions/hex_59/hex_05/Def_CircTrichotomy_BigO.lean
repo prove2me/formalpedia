@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_05.Def_CircTrichotomy_BigO
 -- name    : CircTrichotomy_BigO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:45.505899+00:00
 -- url     : https://prove2.me/theorems/59054ae8-f234-4a3e-85d9-b085ac396d2f
 -- title:

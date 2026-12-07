@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_8e.Thm_ElimAgree_Supplement_theorem_B_5
 -- name    : ElimAgree.Supplement.theorem_B_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:42:42.471195+00:00
 -- url     : https://prove2.me/theorems/328eacd1-4e0b-4bf5-b039-8b32c185b698
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_f3.Def_TriFormQ_lam
 -- name    : TriFormQ_lam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:44:10.530806+00:00
 -- url     : https://prove2.me/theorems/c4f31927-f4a1-4f6d-9fdc-f02406be6017
 -- title:

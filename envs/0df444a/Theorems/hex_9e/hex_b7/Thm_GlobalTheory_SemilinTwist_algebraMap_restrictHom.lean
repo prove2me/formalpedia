@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_b7.Thm_GlobalTheory_SemilinTwist_algebraMap_restrictHom
 -- name    : GlobalTheory.SemilinTwist.algebraMap_restrictHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:15.992907+00:00
 -- url     : https://prove2.me/theorems/9eb7e37a-653a-5645-bc24-fc0d9e8ddd17

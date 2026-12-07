@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_11.Thm_GlobalTheory_ThK_PlaneCo_Std_at_adAt
 -- name    : GlobalTheory.ThK.PlaneCo.Std.at_adAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:49.473298+00:00
 -- url     : https://prove2.me/theorems/a911e84e-e63c-5233-8cdf-0df60f5b18c0

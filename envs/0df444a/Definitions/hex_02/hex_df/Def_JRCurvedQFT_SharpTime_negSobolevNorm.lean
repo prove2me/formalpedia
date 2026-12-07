@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_df.Def_JRCurvedQFT_SharpTime_negSobolevNorm
 -- name    : JRCurvedQFT_SharpTime_negSobolevNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:49.331125+00:00
 -- url     : https://prove2.me/theorems/02dfbc34-adeb-4e56-8443-a0dd48bbb8b2
 -- title:

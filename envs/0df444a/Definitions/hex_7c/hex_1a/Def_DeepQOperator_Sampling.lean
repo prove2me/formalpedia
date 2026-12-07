@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_1a.Def_DeepQOperator_Sampling
 -- name    : DeepQOperator_Sampling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:05:56.14286+00:00
 -- url     : https://prove2.me/theorems/7c1ad5de-4653-4329-86fc-db86c43f5595
 -- title:

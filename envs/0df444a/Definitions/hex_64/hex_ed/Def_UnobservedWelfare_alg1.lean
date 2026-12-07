@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_ed.Def_UnobservedWelfare_alg1
 -- name    : UnobservedWelfare_alg1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:40.345412+00:00
 -- url     : https://prove2.me/theorems/64edd46e-97ee-4282-a44f-6aa18fa42107
 -- title:

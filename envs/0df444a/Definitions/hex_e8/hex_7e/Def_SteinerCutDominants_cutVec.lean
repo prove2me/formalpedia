@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_7e.Def_SteinerCutDominants_cutVec
 -- name    : SteinerCutDominants_cutVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:18.530786+00:00
 -- url     : https://prove2.me/theorems/e87e0784-a012-427b-a0e0-aa012e949111
 -- title:

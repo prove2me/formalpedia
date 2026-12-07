@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_2b.Thm_HayashiHoeffding_eq_6_7
 -- name    : HayashiHoeffding.eq_6_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:18:09.920979+00:00
 -- url     : https://prove2.me/theorems/9c2b1399-edc5-4feb-b3a8-8294cd61972f
 -- title:

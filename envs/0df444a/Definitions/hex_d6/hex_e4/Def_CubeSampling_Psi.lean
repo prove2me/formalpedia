@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_e4.Def_CubeSampling_Psi
 -- name    : CubeSampling_Psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:15.781666+00:00
 -- url     : https://prove2.me/theorems/d6e41c7f-79bf-48e1-9d7f-d595bbf59637
 -- title:

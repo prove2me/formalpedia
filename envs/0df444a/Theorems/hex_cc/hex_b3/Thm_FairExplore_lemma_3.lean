@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_b3.Thm_FairExplore_lemma_3
 -- name    : FairExplore.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:26.997099+00:00
 -- url     : https://prove2.me/theorems/ccb3af7c-21f4-45cb-91ab-31a28b0d7669
 -- title:

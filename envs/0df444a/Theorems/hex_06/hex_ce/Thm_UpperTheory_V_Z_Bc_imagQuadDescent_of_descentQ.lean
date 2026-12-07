@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_ce.Thm_UpperTheory_V_Z_Bc_imagQuadDescent_of_descentQ
 -- name    : UpperTheory.V.Z.Bc.imagQuadDescent_of_descentQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:43.926138+00:00
 -- url     : https://prove2.me/theorems/06ce84b0-4442-56b0-a9eb-1f9472264831

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_8a.Thm_Formalism_IndefR_Fin_latSelfDual
 -- name    : Formalism.IndefR.Fin.latSelfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:46:27.840319+00:00
 -- url     : https://prove2.me/theorems/8b8a10d3-924a-5b7d-b823-eecec5c15064

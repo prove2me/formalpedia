@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_66.Thm_QIndInf_Supplement_theorem_5_5
 -- name    : QIndInf.Supplement.theorem_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:30:50.091634+00:00
 -- url     : https://prove2.me/theorems/be66fcaf-9e93-4445-aeec-53e7896bb837
 -- title:

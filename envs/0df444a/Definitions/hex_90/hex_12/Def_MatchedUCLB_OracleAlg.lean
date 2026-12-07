@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_12.Def_MatchedUCLB_OracleAlg
 -- name    : MatchedUCLB_OracleAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:21.967096+00:00
 -- url     : https://prove2.me/theorems/9012ccb2-5109-4a72-b568-aa289b71afc0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_d2.Def_ReactiveCapacity_ClosedForms
 -- name    : ReactiveCapacity_ClosedForms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:18:29.355486+00:00
 -- url     : https://prove2.me/theorems/60d244f8-b540-4b45-ad86-c23bce69d25e
 -- title:

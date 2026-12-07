@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_85.Def_BSCvsBEC_Supplement_qscOut
 -- name    : BSCvsBEC_Supplement_qscOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:33:32.816486+00:00
 -- url     : https://prove2.me/theorems/d485c6b9-dd40-4319-96a7-64ca7bfa1b14
 -- title:

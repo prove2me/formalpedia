@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_7c.Thm_LovaszECCKernel_claim_12
 -- name    : LovaszECCKernel.claim_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:59.896306+00:00
 -- url     : https://prove2.me/theorems/407c0692-3df9-441a-83e4-aaa6653d8c58
 -- title:

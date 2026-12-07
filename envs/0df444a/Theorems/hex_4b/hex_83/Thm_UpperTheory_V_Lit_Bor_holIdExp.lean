@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_83.Thm_UpperTheory_V_Lit_Bor_holIdExp
 -- name    : UpperTheory.V.Lit.Bor.holIdExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:49.363116+00:00
 -- url     : https://prove2.me/theorems/4b8333bf-d79b-5ee9-a782-bbaf7ebc4014

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_99.Thm_ProcessingNetworks_EntropyIneq_Supplement_theorem_D_18
 -- name    : ProcessingNetworks.EntropyIneq.Supplement.theorem_D_18
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:08:50.392895+00:00
 -- url     : https://prove2.me/theorems/b9998dc6-3199-4ddb-8fa4-617de71af8cc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_2b.Thm_RepairSched_theorem_2
 -- name    : RepairSched.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:54:42.396982+00:00
 -- url     : https://prove2.me/theorems/ed2b506f-f5fd-41f9-be72-8261e29a2e22
 -- title:

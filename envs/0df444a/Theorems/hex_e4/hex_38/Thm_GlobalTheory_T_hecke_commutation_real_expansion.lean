@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_38.Thm_GlobalTheory_T_hecke_commutation_real_expansion
 -- name    : GlobalTheory.T.hecke_commutation_real_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:48.452097+00:00
 -- url     : https://prove2.me/theorems/e43846fc-d2ea-5044-84f1-abee53987a17

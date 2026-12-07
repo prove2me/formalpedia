@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_a4.Def_CombOpt_ShortestPath_Digraph_FordStep
 -- name    : CombOpt_ShortestPath_Digraph_FordStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:09.667978+00:00
 -- url     : https://prove2.me/theorems/96a4e4d6-c3da-4382-a74b-0da24e67e8a7
 -- title:

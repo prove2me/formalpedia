@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_85.Def_MeanBudgetXC_budgetZeroSection
 -- name    : MeanBudgetXC_budgetZeroSection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:03.966373+00:00
 -- url     : https://prove2.me/theorems/7185e473-f36a-46ab-84c9-b4d15c871bc5
 -- title:

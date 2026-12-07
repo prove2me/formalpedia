@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_bd.Thm_RoughSurfaceScattering_singleLayer_normal_limits
 -- name    : RoughSurfaceScattering.singleLayer_normal_limits
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T23:55:29.772453+00:00
 -- url     : https://prove2.me/theorems/0fbdb5b2-c3c6-5f3d-8a13-3a201963021d

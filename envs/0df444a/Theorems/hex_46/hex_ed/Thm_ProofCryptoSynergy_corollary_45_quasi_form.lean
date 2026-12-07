@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_ed.Thm_ProofCryptoSynergy_corollary_45_quasi_form
 -- name    : ProofCryptoSynergy.corollary_45_quasi_form
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:04.849293+00:00
 -- url     : https://prove2.me/theorems/46ed472a-4d14-4208-ae33-c5919fea80b0
 -- title:

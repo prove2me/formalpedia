@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_98.Def_FirstOrderFG_Supplement_Alg3_step
 -- name    : FirstOrderFG_Supplement_Alg3_step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:53:45.988726+00:00
 -- url     : https://prove2.me/theorems/be98c7a6-6626-49bd-b2c5-ae7a0715b054
 -- title:

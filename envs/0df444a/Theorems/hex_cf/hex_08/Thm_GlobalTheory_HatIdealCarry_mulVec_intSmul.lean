@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_08.Thm_GlobalTheory_HatIdealCarry_mulVec_intSmul
 -- name    : GlobalTheory.HatIdealCarry.mulVec_intSmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:18.883372+00:00
 -- url     : https://prove2.me/theorems/cf086e28-3232-52bb-9abf-b3cee1698e0c

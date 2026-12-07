@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_67.Def_CombOpt_SpanningTree_Graph_Walk_edges
 -- name    : CombOpt_SpanningTree_Graph_Walk_edges
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:46.748832+00:00
 -- url     : https://prove2.me/theorems/f367745e-7665-40b9-bfa0-dcf5e1bf8680
 -- title:

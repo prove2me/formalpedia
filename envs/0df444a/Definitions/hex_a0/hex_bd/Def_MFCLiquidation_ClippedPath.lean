@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_bd.Def_MFCLiquidation_ClippedPath
 -- name    : MFCLiquidation_ClippedPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:23:42.692779+00:00
 -- url     : https://prove2.me/theorems/a0bd95ba-1380-41a2-9752-4d33defd57ba
 -- title:

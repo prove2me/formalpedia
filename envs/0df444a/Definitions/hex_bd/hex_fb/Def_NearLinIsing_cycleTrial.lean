@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_fb.Def_NearLinIsing_cycleTrial
 -- name    : NearLinIsing_cycleTrial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:41:59.424387+00:00
 -- url     : https://prove2.me/theorems/bdfbb2b5-441a-406e-83dc-571f2fecd80a
 -- title:

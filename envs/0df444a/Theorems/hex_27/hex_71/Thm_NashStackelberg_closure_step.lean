@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_71.Thm_NashStackelberg_closure_step
 -- name    : NashStackelberg.closure_step
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:31.787412+00:00
 -- url     : https://prove2.me/theorems/27715335-0d46-4a20-a9a3-38371fd6fb9c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_3d.Def_GevreyGibbsSep_Supplement_wsSuccessProb
 -- name    : GevreyGibbsSep_Supplement_wsSuccessProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:00:48.324972+00:00
 -- url     : https://prove2.me/theorems/233d98d4-3667-4d0f-875f-0cddba1e961f
 -- title:

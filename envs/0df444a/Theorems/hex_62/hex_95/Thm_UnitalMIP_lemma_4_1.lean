@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_95.Thm_UnitalMIP_lemma_4_1
 -- name    : UnitalMIP.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:42:13.016237+00:00
 -- url     : https://prove2.me/theorems/6295ceba-4147-4e25-b976-f871150cc6b3
 -- title:

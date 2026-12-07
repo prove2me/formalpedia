@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_2f.Thm_MaxEntOCRS_theorem_1
 -- name    : MaxEntOCRS.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:18.817124+00:00
 -- url     : https://prove2.me/theorems/8a2fbd77-7b47-4486-a6a4-9dde14176666
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_a8.Def_MomentSearch_grid
 -- name    : MomentSearch_grid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:58.732068+00:00
 -- url     : https://prove2.me/theorems/f8a800ee-81f1-4e07-9b98-576738846b8c
 -- title:

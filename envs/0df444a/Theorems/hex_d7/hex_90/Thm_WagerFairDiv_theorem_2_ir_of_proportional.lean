@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_90.Thm_WagerFairDiv_theorem_2_ir_of_proportional
 -- name    : WagerFairDiv.theorem_2_ir_of_proportional
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:44.321843+00:00
 -- url     : https://prove2.me/theorems/d7909894-3f9d-422c-9ff3-06338209dc9e
 -- title:

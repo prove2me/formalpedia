@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_16.Def_MemQueryFeas_IsSkeleton
 -- name    : MemQueryFeas_IsSkeleton
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:38:34.717109+00:00
 -- url     : https://prove2.me/theorems/77168b48-9945-4c79-aaa3-b7aefe83f4cf
 -- title:

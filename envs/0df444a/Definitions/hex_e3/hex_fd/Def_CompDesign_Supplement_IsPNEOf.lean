@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_fd.Def_CompDesign_Supplement_IsPNEOf
 -- name    : CompDesign_Supplement_IsPNEOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:48:34.289783+00:00
 -- url     : https://prove2.me/theorems/e3fd1191-dd20-4e33-a64d-15f27eeb7057
 -- title:

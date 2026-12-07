@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_6d.Def_TangleStructTree_Supplement_Sk
 -- name    : TangleStructTree_Supplement_Sk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:05:32.461148+00:00
 -- url     : https://prove2.me/theorems/4c6daa60-59e4-47ea-93ee-d44d89404229
 -- title:

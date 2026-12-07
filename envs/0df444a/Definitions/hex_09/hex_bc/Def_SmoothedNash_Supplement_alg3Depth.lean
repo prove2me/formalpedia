@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_bc.Def_SmoothedNash_Supplement_alg3Depth
 -- name    : SmoothedNash_Supplement_alg3Depth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:00:31.4088+00:00
 -- url     : https://prove2.me/theorems/09bc4385-4490-4b21-8705-36c36afec0e5
 -- title:

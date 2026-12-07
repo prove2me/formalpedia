@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_68.Thm_GlobalTheory_FlipRun_onGrid_comp
 -- name    : GlobalTheory.FlipRun.onGrid_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:02:10.288721+00:00
 -- url     : https://prove2.me/theorems/3d68cfa7-53a6-5232-a682-5959ffa64f18

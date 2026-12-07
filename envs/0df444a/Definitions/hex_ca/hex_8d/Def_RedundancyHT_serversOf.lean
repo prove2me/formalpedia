@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_8d.Def_RedundancyHT_serversOf
 -- name    : RedundancyHT_serversOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:56.878267+00:00
 -- url     : https://prove2.me/theorems/ca8dae66-cd42-403e-8598-44eb930d2b26
 -- title:

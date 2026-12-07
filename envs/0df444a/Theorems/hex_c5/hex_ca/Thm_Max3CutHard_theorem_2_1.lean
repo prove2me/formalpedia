@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_ca.Thm_Max3CutHard_theorem_2_1
 -- name    : Max3CutHard.theorem_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:48:03.684205+00:00
 -- url     : https://prove2.me/theorems/c5ca5bc5-5452-437c-b01f-e2fd225c0266
 -- title:

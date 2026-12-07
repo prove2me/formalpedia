@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_3d.Def_MatroidOptGame_Ended
 -- name    : MatroidOptGame_Ended
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:58.45927+00:00
 -- url     : https://prove2.me/theorems/f73d853f-23df-4b5d-bfb4-ccab6381564a
 -- title:

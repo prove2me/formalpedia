@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_0f.Def_PrefixVR_Supplement_Sample2
 -- name    : PrefixVR_Supplement_Sample2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:50:32.25936+00:00
 -- url     : https://prove2.me/theorems/170f21d8-e0ae-4b0d-8ef1-159be70e3080
 -- title:

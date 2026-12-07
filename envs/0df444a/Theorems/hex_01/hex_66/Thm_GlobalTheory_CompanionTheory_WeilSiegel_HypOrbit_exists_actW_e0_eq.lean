@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_66.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypOrbit_exists_actW_e0_eq
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypOrbit.exists_actW_e0_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:35:48.842303+00:00
 -- url     : https://prove2.me/theorems/01664aa6-7baf-5b8d-a1b2-aab32192607d

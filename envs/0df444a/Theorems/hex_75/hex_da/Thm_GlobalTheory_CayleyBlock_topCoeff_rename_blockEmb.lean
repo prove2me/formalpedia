@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_da.Thm_GlobalTheory_CayleyBlock_topCoeff_rename_blockEmb
 -- name    : GlobalTheory.CayleyBlock.topCoeff_rename_blockEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T18:53:10.881705+00:00
 -- url     : https://prove2.me/theorems/75da0207-4e8d-5505-a13a-d3647f8fe98a

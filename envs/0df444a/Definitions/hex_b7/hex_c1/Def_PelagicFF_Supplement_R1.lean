@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_c1.Def_PelagicFF_Supplement_R1
 -- name    : PelagicFF_Supplement_R1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:25:19.116243+00:00
 -- url     : https://prove2.me/theorems/b7c18fb3-3b0e-4827-8562-27b219365a88
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_bd.Thm_GnpColoring_lemma_5_6
 -- name    : GnpColoring.lemma_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:10.079527+00:00
 -- url     : https://prove2.me/theorems/4dbd8d09-8a6c-49b4-aee9-52b27f8f5ab6
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_fb.Thm_GlobalTheory_FinComm_exists_At_locPt_eq
 -- name    : GlobalTheory.FinComm.exists_At_locPt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:44.951392+00:00
 -- url     : https://prove2.me/theorems/17fb6b80-d5fd-5b4b-a529-5825fe8d6277

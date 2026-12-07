@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_9f.Thm_GlobalTheory_KapOrb_SelfDualPull_exists_orthonormal_of_selfDual
 -- name    : GlobalTheory.KapOrb.SelfDualPull.exists_orthonormal_of_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:06.328087+00:00
 -- url     : https://prove2.me/theorems/d19f8fe0-5a4a-5ec7-bb60-730c0e9f05f6

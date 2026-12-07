@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_74.Thm_GlobalTheory_SpreadRestrict_spread_conj
 -- name    : GlobalTheory.SpreadRestrict.spread_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:56.748723+00:00
 -- url     : https://prove2.me/theorems/c1745828-8225-5c25-8718-6c6c00979a09

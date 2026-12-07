@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_ff.Def_AffDisp4n_State_OutputSimple
 -- name    : AffDisp4n_State_OutputSimple
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:59.595063+00:00
 -- url     : https://prove2.me/theorems/f7ffcf14-e3ad-4787-8648-7f509e3dc068
 -- title:

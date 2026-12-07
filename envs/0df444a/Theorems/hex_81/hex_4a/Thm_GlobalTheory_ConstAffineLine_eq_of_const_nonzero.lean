@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_4a.Thm_GlobalTheory_ConstAffineLine_eq_of_const_nonzero
 -- name    : GlobalTheory.ConstAffineLine.eq_of_const_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T18:54:45.522486+00:00
 -- url     : https://prove2.me/theorems/814ac221-a439-51aa-8b96-83f3dac7550a

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_27.Thm_RandModSubsetSum_lemma_4_3
 -- name    : RandModSubsetSum.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:02:18.880189+00:00
 -- url     : https://prove2.me/theorems/cc27c9e4-e033-4108-ba0e-ff25dc3d9a16
 -- title:

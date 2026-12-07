@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_35.Thm_GlobalTheory_UnipConjSiegel_formA_mat
 -- name    : GlobalTheory.UnipConjSiegel.formA_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:49.987488+00:00
 -- url     : https://prove2.me/theorems/cb35fe99-3134-55f3-bc0d-cf4c6dceaefd

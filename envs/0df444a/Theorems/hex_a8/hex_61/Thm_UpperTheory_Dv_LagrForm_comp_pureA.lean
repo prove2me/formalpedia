@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_61.Thm_UpperTheory_Dv_LagrForm_comp_pureA
 -- name    : UpperTheory.Dv.LagrForm.comp_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:33.024385+00:00
 -- url     : https://prove2.me/theorems/a861783a-6019-5d37-bb22-b33497fb78dc

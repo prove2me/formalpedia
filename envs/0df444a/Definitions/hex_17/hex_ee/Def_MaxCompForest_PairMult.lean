@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_ee.Def_MaxCompForest_PairMult
 -- name    : MaxCompForest_PairMult
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:32.670365+00:00
 -- url     : https://prove2.me/theorems/17eeb4e9-5240-4803-acc2-b7476597ff97
 -- title:

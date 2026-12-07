@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_8f.Def_FiniteMemPOMDP_shift
 -- name    : FiniteMemPOMDP_shift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:12.767774+00:00
 -- url     : https://prove2.me/theorems/108fe25a-d320-493a-9205-af0c28573ebf
 -- title:

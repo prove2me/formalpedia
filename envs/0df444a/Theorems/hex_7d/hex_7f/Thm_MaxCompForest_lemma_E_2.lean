@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_7f.Thm_MaxCompForest_lemma_E_2
 -- name    : MaxCompForest.lemma_E_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:41:45.293782+00:00
 -- url     : https://prove2.me/theorems/7d7f425f-4094-4fb1-bc4a-b08f9d4b26c9
 -- title:

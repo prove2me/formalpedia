@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_ef.Thm_LCAntiConc_theorem_4_9
 -- name    : LCAntiConc.theorem_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:51.184695+00:00
 -- url     : https://prove2.me/theorems/4defeddd-72b6-44e4-8d79-c91f1b38b388
 -- title:

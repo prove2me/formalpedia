@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_48.Def_GyoriLovasz_Supplement_encWInstance
 -- name    : GyoriLovasz_Supplement_encWInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:10:50.266626+00:00
 -- url     : https://prove2.me/theorems/8a482870-caae-4ec5-9ba0-fb56b5c79e3f
 -- title:

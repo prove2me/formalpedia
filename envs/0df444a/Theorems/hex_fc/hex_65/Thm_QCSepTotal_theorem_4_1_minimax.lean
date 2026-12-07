@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_65.Thm_QCSepTotal_theorem_4_1_minimax
 -- name    : QCSepTotal.theorem_4_1_minimax
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:38:12.843264+00:00
 -- url     : https://prove2.me/theorems/fc65bc28-9a82-468c-9641-7296ca3ab096
 -- title:

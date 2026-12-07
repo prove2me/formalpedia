@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_9b.Thm_PositivityTheory_ThKG_Loc_Bump_rho_zero
 -- name    : PositivityTheory.ThKG.Loc.Bump.rho_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:25.884709+00:00
 -- url     : https://prove2.me/theorems/b19b80f5-50ee-5bcc-9a9f-824cdce25efd

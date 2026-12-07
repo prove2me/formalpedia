@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_28.Thm_RandLatEnum_eq_4_5
 -- name    : RandLatEnum.eq_4_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:30.646975+00:00
 -- url     : https://prove2.me/theorems/c92884e5-235f-4e7e-a92b-b838f4bba822
 -- title:

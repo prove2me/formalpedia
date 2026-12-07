@@ -33138,7 +33138,7 @@
 {"parent": "PI.Dv.ProjBW.projB", "child": "PI.Dv.ProjBW.majAt_zero_right", "via": ["solution"]}
 {"parent": "PI.Dv.ProjBW.projB", "child": "PI.Dv.ProjBW.mem_range_iff", "via": ["solution"]}
 {"parent": "PI.Dv.ProjBW.projB", "child": "PI.Dv.ProjBW.mem_zl", "via": ["solution"]}
-{"parent": "PI.Dv.ProjBW.realize_apply", "child": "Formalism.HN.PlaceDecomposition.realize_apply", "via": ["statement"]}
+{"parent": "PI.Dv.ProjBW.realize_apply", "child": "Formalism.HN.PlaceDecomposition.realize_apply", "via": ["solution", "statement"]}
 {"parent": "PI.Dv.ProjBW.realize_apply", "child": "Formalism_HarderNarasimhan_FinalCor", "via": ["solution", "statement"]}
 {"parent": "PI.Dv.ProjBW.realize_apply", "child": "Formalism_PeriodIntegrals_DivisionRowsRationalLattice", "via": ["solution", "statement"]}
 {"parent": "PI.Dv.ProjBW.realize_apply", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_MajorantVanishing_MajAtZeroRight", "via": ["solution", "statement"]}
@@ -44234,7 +44234,7 @@
 {"parent": "PI.LevelKSplit.W.MVA.continuous_first_orbit_map", "child": "PI.LevelKSplit.W.MVA.continuous_crd_symm", "via": ["solution"]}
 {"parent": "PI.LevelKSplit.W.MVA.continuous_lin", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_ContinuousFirstOrbitMap", "via": ["solution", "statement"]}
 {"parent": "PI.LevelKSplit.W.MVA.continuous_lin", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_MapFstConjTranspose", "via": ["solution", "statement"]}
-{"parent": "PI.LevelKSplit.W.MVA.continuous_lin", "child": "PI.LevelKSplit.W.ExC.continuous_lin", "via": ["statement"]}
+{"parent": "PI.LevelKSplit.W.MVA.continuous_lin", "child": "PI.LevelKSplit.W.ExC.continuous_lin", "via": ["solution", "statement"]}
 {"parent": "PI.LevelKSplit.W.MVA.continuous_p2", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_ContinuousFirstOrbitMap", "via": ["solution", "statement"]}
 {"parent": "PI.LevelKSplit.W.MVA.continuous_p2", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_MapFstConjTranspose", "via": ["solution", "statement"]}
 {"parent": "PI.LevelKSplit.W.MVA.continuous_p2", "child": "PI.LevelKSplit.W.MVA.continuous_crd", "via": ["solution"]}
@@ -46892,10 +46892,10 @@
 {"parent": "PI.NUnimodLoc.UnitaryGroupMassFormula.FC.qm_mul_pm", "child": "PI.QuotSetU.UnitaryGroupMassFormula.SW.Hpk_mul_self", "via": ["solution"]}
 {"parent": "PI.NUnimodLoc.UnitaryGroupMassFormula.TR.continuous_lmulQ", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalUnimodularLattice_Development", "via": ["solution", "statement"]}
 {"parent": "PI.NUnimodLoc.UnitaryGroupMassFormula.TR.continuous_lmulQ", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalUnimodularLattice_Transf", "via": ["solution", "statement"]}
-{"parent": "PI.NUnimodLoc.UnitaryGroupMassFormula.TR.continuous_lmulQ", "child": "PI.QuotSetU.UnitaryGroupMassFormula.ModW.continuous_lmulQ", "via": ["statement"]}
+{"parent": "PI.NUnimodLoc.UnitaryGroupMassFormula.TR.continuous_lmulQ", "child": "PI.QuotSetU.UnitaryGroupMassFormula.ModW.continuous_lmulQ", "via": ["solution", "statement"]}
 {"parent": "PI.NUnimodLoc.UnitaryGroupMassFormula.TR.continuous_rmulQ", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalUnimodularLattice_Development", "via": ["solution", "statement"]}
 {"parent": "PI.NUnimodLoc.UnitaryGroupMassFormula.TR.continuous_rmulQ", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalUnimodularLattice_Transf", "via": ["solution", "statement"]}
-{"parent": "PI.NUnimodLoc.UnitaryGroupMassFormula.TR.continuous_rmulQ", "child": "PI.QuotSetU.UnitaryGroupMassFormula.ModW.continuous_rmulQ", "via": ["statement"]}
+{"parent": "PI.NUnimodLoc.UnitaryGroupMassFormula.TR.continuous_rmulQ", "child": "PI.QuotSetU.UnitaryGroupMassFormula.ModW.continuous_rmulQ", "via": ["solution", "statement"]}
 {"parent": "PI.NUnimodLoc.UnitaryGroupMassFormula.TR.transfer_holds", "child": "Formalism.REAL.isClosedEmbeddingMatrix", "via": ["solution"]}
 {"parent": "PI.NUnimodLoc.UnitaryGroupMassFormula.TR.transfer_holds", "child": "Formalism.REAL.range_coeMatrix", "via": ["solution"]}
 {"parent": "PI.NUnimodLoc.UnitaryGroupMassFormula.TR.transfer_holds", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalUnimodularLattice_Development", "via": ["solution", "statement"]}
@@ -62448,7 +62448,7 @@
 {"parent": "PI.UnitaryGroupMassFormula.AdIndexEq.psiV_inclE", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_FiniteAdelicComparison_LocFrom", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.AdIndexEq.psiV_inclE", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_FiniteAdelicComparison_LocInj", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.AdIndexEq.psiV_inclE", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_FiniteAdelicComparison_LocLift", "via": ["solution", "statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.AdIndexEq.psiV_inclE", "child": "PI.FinKW.LocTo.psiV_inclE", "via": ["statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.AdIndexEq.psiV_inclE", "child": "PI.FinKW.LocTo.psiV_inclE", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.AdIndexEq.psiV_sigR", "child": "Formalism.HC.Frame.iotaInv_iota", "via": ["solution"]}
 {"parent": "PI.UnitaryGroupMassFormula.AdIndexEq.psiV_sigR", "child": "Formalism.HC.Frame.iota_iotaInv", "via": ["solution"]}
 {"parent": "PI.UnitaryGroupMassFormula.AdIndexEq.psiV_sigR", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicIndexEquality_Commensurated", "via": ["solution", "statement"]}
@@ -92791,8 +92791,8 @@
 {"parent": "PWDB.remark_C_1", "child": "PWDB_ConvexProgram", "via": ["statement"]}
 {"parent": "PWDB.remark_C_1", "child": "PWDB_Slater", "via": ["statement"]}
 {"parent": "PWDB.remark_C_1", "child": "TensorAHPE_IsProperClosedConvex", "via": ["statement"]}
-{"parent": "PWDB.theorem_1", "child": "PWDB_ConvexProgram", "via": ["statement"]}
-{"parent": "PWDB.theorem_1", "child": "TensorAHPE_IsProperClosedConvex", "via": ["statement"]}
+{"parent": "PWDB.theorem_1", "child": "PWDB_ConvexProgram", "via": ["solution", "statement"]}
+{"parent": "PWDB.theorem_1", "child": "TensorAHPE_IsProperClosedConvex", "via": ["solution", "statement"]}
 {"parent": "PWDB.theorem_2", "child": "PWDB_ConvexProgram", "via": ["statement"]}
 {"parent": "PWDB.theorem_2", "child": "PWDB_Slater", "via": ["statement"]}
 {"parent": "PWDB.theorem_2", "child": "PWDB_Solvable", "via": ["statement"]}

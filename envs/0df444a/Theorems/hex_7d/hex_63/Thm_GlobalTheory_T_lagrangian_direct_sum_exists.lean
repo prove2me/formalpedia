@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_63.Thm_GlobalTheory_T_lagrangian_direct_sum_exists
 -- name    : GlobalTheory.T.lagrangian_direct_sum_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:18.054507+00:00
 -- url     : https://prove2.me/theorems/7d6319a7-bb3c-513b-8852-606262251d61

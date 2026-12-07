@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_5c.Thm_GlobalTheory_T_sections_add_divisor
 -- name    : GlobalTheory.T.sections_add_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:10.036614+00:00
 -- url     : https://prove2.me/theorems/c45c79a4-1df4-5bac-bee3-9d20818bd4a8

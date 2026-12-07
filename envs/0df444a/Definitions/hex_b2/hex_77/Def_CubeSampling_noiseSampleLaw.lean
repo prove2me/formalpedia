@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_77.Def_CubeSampling_noiseSampleLaw
 -- name    : CubeSampling_noiseSampleLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:16:38.572775+00:00
 -- url     : https://prove2.me/theorems/b2775718-68d1-478d-8249-353d170dcf69
 -- title:

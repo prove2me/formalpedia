@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_5e.Def_LovaszECCKernel_cocktailParty
 -- name    : LovaszECCKernel_cocktailParty
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:55:05.307079+00:00
 -- url     : https://prove2.me/theorems/125e62f5-8fb4-4f47-9208-853f0ff60308
 -- title:

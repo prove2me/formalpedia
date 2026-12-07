@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_95.Thm_GlobalTheory_FiniteHermitian_exists_orthonormal_of_finite
 -- name    : GlobalTheory.FiniteHermitian.exists_orthonormal_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:01.871585+00:00
 -- url     : https://prove2.me/theorems/46959162-c2cd-5cc9-a87e-af983ae14756

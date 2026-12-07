@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_b8.Def_SingleInteraction_XYWeightedInstance
 -- name    : SingleInteraction_XYWeightedInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:41.838245+00:00
 -- url     : https://prove2.me/theorems/b0b89414-c5c0-4431-b1c3-7069c3617039
 -- title:

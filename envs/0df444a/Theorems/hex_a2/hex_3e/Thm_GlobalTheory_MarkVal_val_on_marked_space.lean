@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_3e.Thm_GlobalTheory_MarkVal_val_on_marked_space
 -- name    : GlobalTheory.MarkVal.val_on_marked_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:06:29.021626+00:00
 -- url     : https://prove2.me/theorems/a23e3a5e-771d-585c-b58c-07013ba0960e

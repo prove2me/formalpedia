@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_fd.Def_MultiSelectPandora_RawSSDP_terminal
 -- name    : MultiSelectPandora_RawSSDP_terminal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:10:09.971988+00:00
 -- url     : https://prove2.me/theorems/60fd2c2d-1979-4045-a22a-114131c8ab69
 -- title:

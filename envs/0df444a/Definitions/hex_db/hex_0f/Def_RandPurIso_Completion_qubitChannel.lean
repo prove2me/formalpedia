@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_0f.Def_RandPurIso_Completion_qubitChannel
 -- name    : RandPurIso_Completion_qubitChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:28:18.615078+00:00
 -- url     : https://prove2.me/theorems/db0f11f5-1edf-4de2-a24b-a52c83fc0d7c
 -- title:

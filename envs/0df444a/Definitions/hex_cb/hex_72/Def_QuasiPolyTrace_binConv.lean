@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_72.Def_QuasiPolyTrace_binConv
 -- name    : QuasiPolyTrace_binConv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:52.209297+00:00
 -- url     : https://prove2.me/theorems/cb72efe2-35bc-40d6-b847-cd001715ceb0
 -- title:

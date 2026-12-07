@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_e7.Thm_MobilePromo_eq_A5
 -- name    : MobilePromo.eq_A5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:18:35.042993+00:00
 -- url     : https://prove2.me/theorems/20e7c2c2-dcf4-41d1-8574-c08eed2aa268
 -- title:

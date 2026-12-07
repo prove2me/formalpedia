@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_0e.Def_BlockchainTFM_Decomposition
 -- name    : BlockchainTFM_Decomposition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:53.930088+00:00
 -- url     : https://prove2.me/theorems/e10e527b-2b56-4671-8c12-b7d31fd22e86
 -- title:

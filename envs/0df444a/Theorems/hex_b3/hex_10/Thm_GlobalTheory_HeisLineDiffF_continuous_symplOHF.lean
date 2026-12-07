@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_10.Thm_GlobalTheory_HeisLineDiffF_continuous_symplOHF
 -- name    : GlobalTheory.HeisLineDiffF.continuous_symplOHF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:35:00.176407+00:00
 -- url     : https://prove2.me/theorems/b310b3f2-08a8-5e71-9958-af55aa0107b1

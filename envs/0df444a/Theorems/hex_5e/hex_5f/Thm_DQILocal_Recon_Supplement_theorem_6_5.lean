@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_5f.Thm_DQILocal_Recon_Supplement_theorem_6_5
 -- name    : DQILocal.Recon.Supplement.theorem_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:29:48.522413+00:00
 -- url     : https://prove2.me/theorems/5e5f61f0-e548-4533-9655-45fad077e06f
 -- title:

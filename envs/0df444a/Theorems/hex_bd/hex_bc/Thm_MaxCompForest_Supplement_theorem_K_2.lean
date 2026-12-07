@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_bc.Thm_MaxCompForest_Supplement_theorem_K_2
 -- name    : MaxCompForest.Supplement.theorem_K_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:30:48.340644+00:00
 -- url     : https://prove2.me/theorems/bdbc3d37-747b-4b5b-a74c-5b4dda39ab0c
 -- title:

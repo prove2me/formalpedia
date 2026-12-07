@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_89.Def_TiltedCvx_Supplement_IsComparisonMap
 -- name    : TiltedCvx_Supplement_IsComparisonMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:25:55.64152+00:00
 -- url     : https://prove2.me/theorems/b9899e64-7895-4ef1-9bde-504f967d2633
 -- title:

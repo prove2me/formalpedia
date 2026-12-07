@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_8f.Def_QPSpinParisi_BrownianNoise
 -- name    : QPSpinParisi_BrownianNoise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:02:23.320752+00:00
 -- url     : https://prove2.me/theorems/278f3d7d-8023-4e87-9895-0302cf0a9cd6
 -- title:

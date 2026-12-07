@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_73.Def_FairFacilityLoc_medianMechanism
 -- name    : FairFacilityLoc_medianMechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:13:16.533299+00:00
 -- url     : https://prove2.me/theorems/e273c37d-6621-4863-9974-13fd5fc9b70b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_a4.Thm_GlobalTheory_ThK_UnipRat_sf_neg_left
 -- name    : GlobalTheory.ThK.UnipRat.sf_neg_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:40.954111+00:00
 -- url     : https://prove2.me/theorems/10a4dc0f-9861-5418-b89d-bc70654dfd13

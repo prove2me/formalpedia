@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_b5.Thm_GlobalTheory_EX_conjFn_apply
 -- name    : GlobalTheory.EX.conjFn_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:23.231476+00:00
 -- url     : https://prove2.me/theorems/f8b5fcff-f0e8-566d-9618-a09dd43e435b

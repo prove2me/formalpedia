@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_22.Thm_PositivityTheory_ThKF_countable_compactOpen
 -- name    : PositivityTheory.ThKF.countable_compactOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:42.762561+00:00
 -- url     : https://prove2.me/theorems/9722362e-66ee-52d2-b862-f0482475c833

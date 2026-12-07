@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_d4.Thm_GlobalTheory_ExportPin_Model_pin_of_export
 -- name    : GlobalTheory.ExportPin.Model.pin_of_export
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:15.283401+00:00
 -- url     : https://prove2.me/theorems/c7d4b950-c5ce-54b7-950f-26fbc8e8ff0d

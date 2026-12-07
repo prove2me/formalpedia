@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c4.Thm_PositivityTheory_AdelicQuotientData_BaseRankDimension_dt_uu
 -- name    : PositivityTheory.AdelicQuotientData.BaseRankDimension.dt_uu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:12.236681+00:00
 -- url     : https://prove2.me/theorems/14c4cea5-e532-5eff-90f6-c08c8cb0ce26

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_98.Thm_RevisitXor_bounded_variances_W
 -- name    : RevisitXor.bounded_variances_W
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:07:23.041035+00:00
 -- url     : https://prove2.me/theorems/ef98f3ad-36b8-4624-ad80-ad0a94f6e1f4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_1b.Def_GnpColoring_blockLap
 -- name    : GnpColoring_blockLap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:10.618439+00:00
 -- url     : https://prove2.me/theorems/9f1bb5eb-3616-4aa2-b777-9382a762d89a
 -- title:

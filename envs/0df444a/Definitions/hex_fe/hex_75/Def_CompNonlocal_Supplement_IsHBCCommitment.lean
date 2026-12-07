@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_75.Def_CompNonlocal_Supplement_IsHBCCommitment
 -- name    : CompNonlocal_Supplement_IsHBCCommitment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:03:34.191651+00:00
 -- url     : https://prove2.me/theorems/fe7548a5-7a51-46a9-9f2a-dfc6e9f8621b
 -- title:

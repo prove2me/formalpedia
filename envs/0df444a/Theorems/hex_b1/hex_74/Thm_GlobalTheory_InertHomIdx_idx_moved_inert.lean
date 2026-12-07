@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_74.Thm_GlobalTheory_InertHomIdx_idx_moved_inert
 -- name    : GlobalTheory.InertHomIdx.idx_moved_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:19.528205+00:00
 -- url     : https://prove2.me/theorems/b174463e-1dfe-57d1-96ad-9cb90bc26a1b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_4b.Def_SkipListConc_failuresBefore
 -- name    : SkipListConc_failuresBefore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:02.525669+00:00
 -- url     : https://prove2.me/theorems/7c4b671d-4eda-4a59-9e41-9e127a8b353d
 -- title:

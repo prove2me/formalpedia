@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_47.Thm_GlobalTheory_T_exists_nhds_dop_central_eq_holomorphic_smul
 -- name    : GlobalTheory.T.exists_nhds_dop_central_eq_holomorphic_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:50:51.934344+00:00
 -- url     : https://prove2.me/theorems/a947e98b-1993-5f15-918e-7a114e2eec67

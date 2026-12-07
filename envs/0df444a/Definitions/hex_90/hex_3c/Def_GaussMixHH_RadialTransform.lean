@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_3c.Def_GaussMixHH_RadialTransform
 -- name    : GaussMixHH_RadialTransform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:05.799758+00:00
 -- url     : https://prove2.me/theorems/903c8a19-9434-4c1d-81a2-038b1fd7ff72
 -- title:

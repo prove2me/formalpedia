@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_0e.Def_RhoArbitrage_HasFatouOn
 -- name    : RhoArbitrage_HasFatouOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:24:49.925204+00:00
 -- url     : https://prove2.me/theorems/8d0e74a0-b4f1-4576-a05a-8af635aa1b85
 -- title:

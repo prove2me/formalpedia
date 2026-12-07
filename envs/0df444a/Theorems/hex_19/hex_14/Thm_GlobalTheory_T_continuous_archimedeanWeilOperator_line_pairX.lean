@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_14.Thm_GlobalTheory_T_continuous_archimedeanWeilOperator_line_pairX
 -- name    : GlobalTheory.T.continuous_archimedeanWeilOperator_line_pairX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:15.182487+00:00
 -- url     : https://prove2.me/theorems/19146741-d334-59a1-9b37-d0c5801c5bd5

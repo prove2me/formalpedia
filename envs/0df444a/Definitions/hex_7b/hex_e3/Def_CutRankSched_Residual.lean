@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_e3.Def_CutRankSched_Residual
 -- name    : CutRankSched_Residual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:32:45.014227+00:00
 -- url     : https://prove2.me/theorems/7be326dd-c9e1-48e0-97d7-61761aa31eb6
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_8f.Thm_GlobalTheory_ArchTransportDir_archParts_add
 -- name    : GlobalTheory.ArchTransportDir.archParts_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:30:51.564559+00:00
 -- url     : https://prove2.me/theorems/dc8fc583-cf15-5848-b4ef-30bc167fa511

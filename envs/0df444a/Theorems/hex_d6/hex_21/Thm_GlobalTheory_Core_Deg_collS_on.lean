@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_21.Thm_GlobalTheory_Core_Deg_collS_on
 -- name    : GlobalTheory.Core.Deg.collS_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:48.819236+00:00
 -- url     : https://prove2.me/theorems/d621e035-b5c2-53b1-bc56-d226145dc538

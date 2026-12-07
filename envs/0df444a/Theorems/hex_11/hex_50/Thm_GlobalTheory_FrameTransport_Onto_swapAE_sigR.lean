@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_50.Thm_GlobalTheory_FrameTransport_Onto_swapAE_sigR
 -- name    : GlobalTheory.FrameTransport.Onto.swapAE_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:35.333726+00:00
 -- url     : https://prove2.me/theorems/1150db9f-3430-5ab3-b80e-689127df327b

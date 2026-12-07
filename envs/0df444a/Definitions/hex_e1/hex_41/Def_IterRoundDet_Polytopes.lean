@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_41.Def_IterRoundDet_Polytopes
 -- name    : IterRoundDet_Polytopes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:25.067207+00:00
 -- url     : https://prove2.me/theorems/e1414c7a-1b0a-45d2-9adc-223f87e44307
 -- title:

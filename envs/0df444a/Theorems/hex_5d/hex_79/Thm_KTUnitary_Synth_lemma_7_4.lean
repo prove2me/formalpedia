@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_79.Thm_KTUnitary_Synth_lemma_7_4
 -- name    : KTUnitary.Synth.lemma_7_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:39:28.700138+00:00
 -- url     : https://prove2.me/theorems/5d798640-37e6-4375-a358-750459e16f94
 -- title:

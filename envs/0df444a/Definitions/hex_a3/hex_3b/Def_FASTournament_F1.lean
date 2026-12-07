@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_3b.Def_FASTournament_F1
 -- name    : FASTournament_F1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:25.847563+00:00
 -- url     : https://prove2.me/theorems/a33b32b4-1ebf-4ed5-a2cf-4df0dbcb8dc4
 -- title:

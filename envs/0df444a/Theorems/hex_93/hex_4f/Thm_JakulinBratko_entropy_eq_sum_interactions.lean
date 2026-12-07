@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_4f.Thm_JakulinBratko_entropy_eq_sum_interactions
 -- name    : JakulinBratko.entropy_eq_sum_interactions
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:03:26.831455+00:00
 -- url     : https://prove2.me/theorems/934fa365-1d14-40e4-b38b-9854977474aa
 -- title:

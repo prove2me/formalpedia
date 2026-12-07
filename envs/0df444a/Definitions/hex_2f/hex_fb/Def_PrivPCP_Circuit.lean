@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_fb.Def_PrivPCP_Circuit
 -- name    : PrivPCP_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:42:49.754044+00:00
 -- url     : https://prove2.me/theorems/2ffb3dbe-a75b-4ce7-b943-88162af823c1
 -- title:

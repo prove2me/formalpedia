@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_22.Thm_GlobalTheory_TflipField_apow_nat_half_mem
 -- name    : GlobalTheory.TflipField.apow_nat_half_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:03.675314+00:00
 -- url     : https://prove2.me/theorems/8b2254c9-af37-5e06-bd2b-46591ce7f6ca

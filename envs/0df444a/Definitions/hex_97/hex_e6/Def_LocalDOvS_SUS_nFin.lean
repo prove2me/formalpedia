@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_e6.Def_LocalDOvS_SUS_nFin
 -- name    : LocalDOvS_SUS_nFin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:20.042708+00:00
 -- url     : https://prove2.me/theorems/97e6793c-4023-46d3-9161-3325c39afae8
 -- title:

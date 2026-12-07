@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_40.Def_QiOPoQ_IsTwoMsgPoQ
 -- name    : QiOPoQ_IsTwoMsgPoQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:04:18.449469+00:00
 -- url     : https://prove2.me/theorems/ad40de6f-3e00-4e3f-8bca-e1a987adacf9
 -- title:

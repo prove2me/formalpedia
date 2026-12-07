@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_bd.Thm_GlobalTheory_CoefLatIso_map_symm_map
 -- name    : GlobalTheory.CoefLatIso.map_symm_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:27.495758+00:00
 -- url     : https://prove2.me/theorems/17bd088e-661d-5779-a1a5-7901b406b053

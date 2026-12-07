@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_11.Def_PRUPermLayer_Supplement_mixAcceptProb
 -- name    : PRUPermLayer_Supplement_mixAcceptProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:39:01.991938+00:00
 -- url     : https://prove2.me/theorems/ad112983-9998-46e2-bf9d-99f5b585394d
 -- title:

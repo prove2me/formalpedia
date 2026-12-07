@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_5d.Thm_GlobalTheory_T_exists_exponent_inertia_tateModule_finite_residue
 -- name    : GlobalTheory.T.exists_exponent_inertia_tateModule_finite_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:39.167654+00:00
 -- url     : https://prove2.me/theorems/c45da481-ef71-5f9c-8a8a-cabe6cbc9388

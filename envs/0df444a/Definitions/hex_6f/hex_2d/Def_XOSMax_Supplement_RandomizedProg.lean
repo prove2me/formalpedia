@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_2d.Def_XOSMax_Supplement_RandomizedProg
 -- name    : XOSMax_Supplement_RandomizedProg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:31:44.620773+00:00
 -- url     : https://prove2.me/theorems/6f2d505c-274f-4794-962e-791606946b59
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_a6.Def_HellmanLevy_Bayes_gap
 -- name    : HellmanLevy_Bayes_gap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:32.223783+00:00
 -- url     : https://prove2.me/theorems/52a620b6-cca6-4cb0-986e-7bdef8c1c2be
 -- title:

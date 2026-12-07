@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_29.Thm_GlobalTheory_ChainEquiv_places_sep
 -- name    : GlobalTheory.ChainEquiv.places_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:25:00.10304+00:00
 -- url     : https://prove2.me/theorems/b629ea0b-b259-5545-9eae-9a70fb322c8b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_d5.Def_OneOfManyCC_Supplement_Agr2
 -- name    : OneOfManyCC_Supplement_Agr2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:20:38.222198+00:00
 -- url     : https://prove2.me/theorems/2dd537d3-d130-4b1d-af71-c115084d2695
 -- title:

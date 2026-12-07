@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_1a.Thm_CircStability_Main_lemma_2_6
 -- name    : CircStability.Main.lemma_2_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T13:44:25.922919+00:00
 -- url     : https://prove2.me/theorems/e91af46b-ae2c-463f-ae6e-78f20e2d95ec

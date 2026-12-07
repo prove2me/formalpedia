@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_1f.Thm_CombOpt_MatroidIntersection_circuit_unique
 -- name    : CombOpt.MatroidIntersection.circuit_unique
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:21.898984+00:00
 -- url     : https://prove2.me/theorems/c71f856e-88e9-4eb6-b613-f32ad15c7cb3
 -- title:

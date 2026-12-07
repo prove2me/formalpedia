@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_f8.Thm_PrivGaussMS_eq_31
 -- name    : PrivGaussMS.eq_31
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:13:13.057746+00:00
 -- url     : https://prove2.me/theorems/aaf8706d-4aa9-4d55-a59b-72d0d6170a17
 -- title:

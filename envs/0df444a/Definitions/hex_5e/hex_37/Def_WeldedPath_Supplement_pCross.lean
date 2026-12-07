@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_37.Def_WeldedPath_Supplement_pCross
 -- name    : WeldedPath_Supplement_pCross
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:14:23.654586+00:00
 -- url     : https://prove2.me/theorems/5e37670f-8c8f-43ab-867b-660fe13c8d05
 -- title:

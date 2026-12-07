@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_c7.Def_TechBreakthrough_Model_tauB
 -- name    : TechBreakthrough_Model_tauB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:45.588863+00:00
 -- url     : https://prove2.me/theorems/cfc7ae48-9af0-4758-bc49-39dc2d950da7
 -- title:

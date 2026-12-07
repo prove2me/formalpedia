@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_5a.Thm_CubicPermFPRAS_eq_15_update
 -- name    : CubicPermFPRAS.eq_15_update
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:00:00.593691+00:00
 -- url     : https://prove2.me/theorems/af5a9597-ac69-45bf-a358-c88b1dba0e88
 -- title:

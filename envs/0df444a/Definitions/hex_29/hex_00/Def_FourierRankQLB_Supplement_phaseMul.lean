@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_00.Def_FourierRankQLB_Supplement_phaseMul
 -- name    : FourierRankQLB_Supplement_phaseMul
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:12:28.638453+00:00
 -- url     : https://prove2.me/theorems/2900f068-1c88-4488-83b0-e33f108dda91
 -- title:

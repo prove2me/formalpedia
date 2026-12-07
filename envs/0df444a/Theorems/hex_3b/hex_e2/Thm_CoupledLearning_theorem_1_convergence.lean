@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_e2.Thm_CoupledLearning_theorem_1_convergence
 -- name    : CoupledLearning.theorem_1_convergence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:41:11.370639+00:00
 -- url     : https://prove2.me/theorems/3be287cb-024a-46cd-82ad-1a375f53fa42
 -- title:

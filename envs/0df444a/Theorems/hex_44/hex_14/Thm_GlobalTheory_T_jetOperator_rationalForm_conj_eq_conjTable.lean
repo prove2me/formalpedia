@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_14.Thm_GlobalTheory_T_jetOperator_rationalForm_conj_eq_conjTable
 -- name    : GlobalTheory.T.jetOperator_rationalForm_conj_eq_conjTable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:07:20.531481+00:00
 -- url     : https://prove2.me/theorems/441407dd-9b3f-5bc0-9e64-213ce3f6a64d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_8d.Thm_PositivityTheory_AdelicQuotientData_minkowski_bound_of
 -- name    : PositivityTheory.AdelicQuotientData.minkowski_bound_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:48.300958+00:00
 -- url     : https://prove2.me/theorems/668d22a7-9f58-5ad3-9bc6-c23519124d89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_e4.Thm_PositivityTheory_Rg_Sw_Glob_DSiegH_det_ne
 -- name    : PositivityTheory.Rg.Sw.Glob.DSiegH.det_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:17.914576+00:00
 -- url     : https://prove2.me/theorems/88e43298-d2c7-5e3b-9ecf-cc36f5b6126a

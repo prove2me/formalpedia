@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_9b.Thm_HalfIndMatch_lemma_3_2
 -- name    : HalfIndMatch.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:15:55.323348+00:00
 -- url     : https://prove2.me/theorems/559b4e0d-90fe-4cbd-ab00-e0ce8d12aca5
 -- title:

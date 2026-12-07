@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_18.Thm_HardCoreBochner_lemma_2_1
 -- name    : HardCoreBochner.lemma_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:32:22.445784+00:00
 -- url     : https://prove2.me/theorems/4a184946-0b3c-44aa-aafc-f7688c79649e
 -- title:

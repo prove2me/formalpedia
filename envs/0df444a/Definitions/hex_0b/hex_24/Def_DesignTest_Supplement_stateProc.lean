@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_24.Def_DesignTest_Supplement_stateProc
 -- name    : DesignTest_Supplement_stateProc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:03:53.918494+00:00
 -- url     : https://prove2.me/theorems/0b244ac9-ae55-46e2-ab3e-b8281f7271a5
 -- title:

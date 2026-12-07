@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_8a.Thm_PositivityTheory_ThKR_PMod_map_mul_torus_of
 -- name    : PositivityTheory.ThKR.PMod.map_mul_torus_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:02.062739+00:00
 -- url     : https://prove2.me/theorems/6d8a8116-aee0-585a-8d9d-409bec07cb85

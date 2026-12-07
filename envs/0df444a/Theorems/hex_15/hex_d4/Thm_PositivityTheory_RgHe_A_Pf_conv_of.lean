@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d4.Thm_PositivityTheory_RgHe_A_Pf_conv_of
 -- name    : PositivityTheory.RgHe.A.Pf.conv_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:24.739227+00:00
 -- url     : https://prove2.me/theorems/15d4757d-1565-554d-9e34-0af7083add66

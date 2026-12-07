@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a9.Thm_GlobalTheory_EigenPoint_segment_eq_of_eigenvector_chi1
 -- name    : GlobalTheory.EigenPoint.segment_eq_of_eigenvector_chi1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:25.034693+00:00
 -- url     : https://prove2.me/theorems/b0a964f3-8338-5641-8dfd-bb1768e17e2a

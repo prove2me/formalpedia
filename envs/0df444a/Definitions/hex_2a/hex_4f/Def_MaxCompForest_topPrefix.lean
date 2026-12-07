@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_4f.Def_MaxCompForest_topPrefix
 -- name    : MaxCompForest_topPrefix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:45.937309+00:00
 -- url     : https://prove2.me/theorems/2a4f578f-3186-4c85-af97-1b7882cf2d9b
 -- title:

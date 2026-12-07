@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_31.Thm_SelfGuidedALP_proposition_4
 -- name    : SelfGuidedALP.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:29:53.812152+00:00
 -- url     : https://prove2.me/theorems/fe311172-7413-40e3-b30d-62a092d19482
 -- title:

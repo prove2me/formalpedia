@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_9a.Def_ARTreeCover_Supplement_IsBalancedSep
 -- name    : ARTreeCover_Supplement_IsBalancedSep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:59:49.843915+00:00
 -- url     : https://prove2.me/theorems/0b9ab600-e144-470d-b488-2ccd0bc82bc0
 -- title:

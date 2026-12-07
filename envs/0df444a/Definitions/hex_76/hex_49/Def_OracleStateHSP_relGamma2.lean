@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_49.Def_OracleStateHSP_relGamma2
 -- name    : OracleStateHSP_relGamma2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:28:31.335604+00:00
 -- url     : https://prove2.me/theorems/76499342-540b-4ea0-8fb3-7bcdccf12acb
 -- title:

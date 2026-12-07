@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_87.Def_TermCycDich_IsRedMinor
 -- name    : TermCycDich_IsRedMinor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:42:38.845205+00:00
 -- url     : https://prove2.me/theorems/9c870096-429a-4e78-8fbf-9aafadbde42b
 -- title:

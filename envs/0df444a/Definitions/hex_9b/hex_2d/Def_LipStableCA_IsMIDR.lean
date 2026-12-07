@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_2d.Def_LipStableCA_IsMIDR
 -- name    : LipStableCA_IsMIDR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:48:09.585213+00:00
 -- url     : https://prove2.me/theorems/9b2d374c-5046-4b2d-923c-2f62db36c969
 -- title:

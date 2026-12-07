@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_85.Thm_MarkdownReadjust_theorem_4
 -- name    : MarkdownReadjust.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:54.275101+00:00
 -- url     : https://prove2.me/theorems/e58591f0-9418-43c6-a303-cf1b2227ec15
 -- title:

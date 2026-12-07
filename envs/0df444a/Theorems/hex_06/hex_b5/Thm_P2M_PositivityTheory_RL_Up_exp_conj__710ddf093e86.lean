@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_b5.Thm_P2M_PositivityTheory_RL_Up_exp_conj__710ddf093e86
 -- name    : P2M_PositivityTheory_RL_Up_exp_conj__710ddf093e86
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:20:30.769375+00:00
 -- url     : https://prove2.me/theorems/06b5edfd-cc03-54c9-858e-33597b1dd997

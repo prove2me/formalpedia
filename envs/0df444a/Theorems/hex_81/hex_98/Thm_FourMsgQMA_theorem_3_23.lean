@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_98.Thm_FourMsgQMA_theorem_3_23
 -- name    : FourMsgQMA.theorem_3_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:35:16.673806+00:00
 -- url     : https://prove2.me/theorems/8198aac9-1294-4c97-b2d7-7da50082beaa
 -- title:

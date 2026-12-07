@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_74.Thm_P2M_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_bwdTerm__holds_ae1f4c9f2bdf
 -- name    : P2M_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_bwdTerm__holds_ae1f4c9f2bdf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:13.726066+00:00
 -- url     : https://prove2.me/theorems/f374c2ee-817d-5309-9680-28ed117d00db

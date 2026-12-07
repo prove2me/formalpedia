@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_30.Def_SybilClinch_Run
 -- name    : SybilClinch_Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:08.001349+00:00
 -- url     : https://prove2.me/theorems/5630463c-c5ba-47f1-b200-16072b66940e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_8d.Thm_HierADA_lemma_3_1
 -- name    : HierADA.lemma_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:58:00.136633+00:00
 -- url     : https://prove2.me/theorems/808dbad4-e0af-43d9-adf1-3d533ac3babc
 -- title:

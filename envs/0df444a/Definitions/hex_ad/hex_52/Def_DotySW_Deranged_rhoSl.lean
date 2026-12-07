@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_52.Def_DotySW_Deranged_rhoSl
 -- name    : DotySW_Deranged_rhoSl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:17.312142+00:00
 -- url     : https://prove2.me/theorems/ad52cf84-51c7-4735-be88-a01df7792513
 -- title:

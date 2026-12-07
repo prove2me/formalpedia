@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_4d.Thm_NoisyOWMPC_lemma_5_12
 -- name    : NoisyOWMPC.lemma_5_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:03:29.369915+00:00
 -- url     : https://prove2.me/theorems/4f4de548-b617-4773-86c5-6176cb1b8097
 -- title:

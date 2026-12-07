@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_68.Def_EvasivePatterns_distMultiset
 -- name    : EvasivePatterns_distMultiset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:16.913521+00:00
 -- url     : https://prove2.me/theorems/7f6846f0-de32-4e51-bd58-2ef7697ceffd
 -- title:

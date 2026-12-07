@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_bc.Def_WildeQIT_Covering_fakeState
 -- name    : WildeQIT_Covering_fakeState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:49.401075+00:00
 -- url     : https://prove2.me/theorems/75bcd88e-977a-4fa6-86ad-8ca0ad1bcc9b
 -- title:

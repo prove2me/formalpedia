@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_a1.Thm_FractionalSpectralGP_theorem_5_2
 -- name    : FractionalSpectralGP.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:28:21.217228+00:00
 -- url     : https://prove2.me/theorems/63a16d57-cde9-4898-9755-f869b30e3edc
 -- title:

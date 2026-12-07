@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_26.Def_SubsetConvFPRAS_SetWeights
 -- name    : SubsetConvFPRAS_SetWeights
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:49.491332+00:00
 -- url     : https://prove2.me/theorems/e32661fa-68de-4043-afbe-42df70b55750
 -- title:

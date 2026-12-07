@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_e1.Thm_BalancedKneser_Supplement_theorem_1_3
 -- name    : BalancedKneser.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:14:05.735856+00:00
 -- url     : https://prove2.me/theorems/eae1f4a7-318c-48a1-b8e3-b33338518a1f
 -- title:

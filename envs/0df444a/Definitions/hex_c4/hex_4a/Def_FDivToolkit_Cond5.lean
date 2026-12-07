@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_4a.Def_FDivToolkit_Cond5
 -- name    : FDivToolkit_Cond5
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:58.996434+00:00
 -- url     : https://prove2.me/theorems/c44a0b98-28a6-4b0b-b77d-dcb17d399385
 -- title:

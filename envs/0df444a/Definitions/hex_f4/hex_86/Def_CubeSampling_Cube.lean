@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_86.Def_CubeSampling_Cube
 -- name    : CubeSampling_Cube
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:06.32333+00:00
 -- url     : https://prove2.me/theorems/f486e003-def1-4e9f-848e-24c9619fd05b
 -- title:

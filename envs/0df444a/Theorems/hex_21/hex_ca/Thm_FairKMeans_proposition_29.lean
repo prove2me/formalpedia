@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_ca.Thm_FairKMeans_proposition_29
 -- name    : FairKMeans.proposition_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:34:44.969354+00:00
 -- url     : https://prove2.me/theorems/21ca92cc-d9ab-4e0c-bdbd-3ef8c82a1c47
 -- title:

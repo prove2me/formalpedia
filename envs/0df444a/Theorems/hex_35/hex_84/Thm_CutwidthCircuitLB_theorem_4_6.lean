@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_84.Thm_CutwidthCircuitLB_theorem_4_6
 -- name    : CutwidthCircuitLB.theorem_4_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:27:43.918917+00:00
 -- url     : https://prove2.me/theorems/3584c4e7-3920-4694-832a-3cb8eafa0e41
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_10.Def_QAdvFew_PoQOracle_Seed
 -- name    : QAdvFew_PoQOracle_Seed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:10.00982+00:00
 -- url     : https://prove2.me/theorems/6510dc76-962a-4c32-9f29-a2270374f3e7
 -- title:

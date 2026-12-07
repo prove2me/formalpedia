@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_f1.Def_CalibeatBandit_HRecOf
 -- name    : CalibeatBandit_HRecOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:41.743224+00:00
 -- url     : https://prove2.me/theorems/12f1aae9-5372-47be-b0e4-ed3c53943a79
 -- title:

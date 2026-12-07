@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_bb.Def_GapAgnosticGS_vgttInit
 -- name    : GapAgnosticGS_vgttInit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:29:06.970538+00:00
 -- url     : https://prove2.me/theorems/cbbb0fb2-421c-4e33-9af5-8fa294babe55
 -- title:

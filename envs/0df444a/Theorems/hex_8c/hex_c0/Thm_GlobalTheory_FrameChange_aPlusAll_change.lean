@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c0.Thm_GlobalTheory_FrameChange_aPlusAll_change
 -- name    : GlobalTheory.FrameChange.aPlusAll_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:36.359675+00:00
 -- url     : https://prove2.me/theorems/8cc0b95f-19c0-5a62-b06b-e41321908cda

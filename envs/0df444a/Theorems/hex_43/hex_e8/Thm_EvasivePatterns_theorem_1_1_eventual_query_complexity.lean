@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_e8.Thm_EvasivePatterns_theorem_1_1_eventual_query_complexity
 -- name    : EvasivePatterns.theorem_1_1_eventual_query_complexity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:28:14.112586+00:00
 -- url     : https://prove2.me/theorems/43e86ba3-316d-44b7-a1d8-9f1c9bed9716
 -- title:

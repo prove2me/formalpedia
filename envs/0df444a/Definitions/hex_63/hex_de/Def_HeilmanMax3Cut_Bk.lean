@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_de.Def_HeilmanMax3Cut_Bk
 -- name    : HeilmanMax3Cut_Bk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:46.765075+00:00
 -- url     : https://prove2.me/theorems/63de2d0e-4742-43ee-8cd9-f53434243754
 -- title:

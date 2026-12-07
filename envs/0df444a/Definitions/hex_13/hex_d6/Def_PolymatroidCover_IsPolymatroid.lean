@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_d6.Def_PolymatroidCover_IsPolymatroid
 -- name    : PolymatroidCover_IsPolymatroid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:24.611634+00:00
 -- url     : https://prove2.me/theorems/13d6ac36-2dde-4d9a-b8b5-14a892993f4d
 -- title:

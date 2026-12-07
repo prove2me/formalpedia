@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_19.Def_PottsRapidMixing_Supplement_Lattice
 -- name    : PottsRapidMixing_Supplement_Lattice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:28:06.348199+00:00
 -- url     : https://prove2.me/theorems/631996ae-5013-489c-8df1-5d01ff812e9e
 -- title:

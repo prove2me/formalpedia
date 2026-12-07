@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_06.Thm_CompositeSAA_stability_of_beta0_convergence
 -- name    : CompositeSAA.stability_of_beta0_convergence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:07.781964+00:00
 -- url     : https://prove2.me/theorems/120630b6-6a79-495e-900d-9d4a64735cbb
 -- title:

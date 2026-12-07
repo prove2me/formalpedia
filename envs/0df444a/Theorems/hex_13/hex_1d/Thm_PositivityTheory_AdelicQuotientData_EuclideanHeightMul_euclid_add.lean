@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_1d.Thm_PositivityTheory_AdelicQuotientData_EuclideanHeightMul_euclid_add
 -- name    : PositivityTheory.AdelicQuotientData.EuclideanHeightMul.euclid_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:15.449337+00:00
 -- url     : https://prove2.me/theorems/131db4a0-e370-5bcc-9ac0-6feaa5ceeac6

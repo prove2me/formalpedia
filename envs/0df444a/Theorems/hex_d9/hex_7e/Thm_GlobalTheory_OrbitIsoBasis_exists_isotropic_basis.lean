@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_7e.Thm_GlobalTheory_OrbitIsoBasis_exists_isotropic_basis
 -- name    : GlobalTheory.OrbitIsoBasis.exists_isotropic_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:49:51.014247+00:00
 -- url     : https://prove2.me/theorems/d97edb19-a227-58d7-888b-0e24d947e59b

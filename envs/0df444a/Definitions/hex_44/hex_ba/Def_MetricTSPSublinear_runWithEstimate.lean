@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_ba.Def_MetricTSPSublinear_runWithEstimate
 -- name    : MetricTSPSublinear_runWithEstimate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:24:35.757575+00:00
 -- url     : https://prove2.me/theorems/44bacd39-84d9-481b-af38-3b65f778bfa4
 -- title:

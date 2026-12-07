@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_9a.Def_DepthOneQExp_cnotPerm
 -- name    : DepthOneQExp_cnotPerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:45:21.903216+00:00
 -- url     : https://prove2.me/theorems/e49a8d3e-4949-48f7-951f-042438131f33
 -- title:

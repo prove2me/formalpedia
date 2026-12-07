@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_43.Def_DynBrooks_Attempt
 -- name    : DynBrooks_Attempt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:08:07.258476+00:00
 -- url     : https://prove2.me/theorems/aa43f451-e4be-4782-9640-9a70ac2e2361
 -- title:

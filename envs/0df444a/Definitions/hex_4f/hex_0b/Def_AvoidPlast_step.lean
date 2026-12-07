@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_0b.Def_AvoidPlast_step
 -- name    : AvoidPlast_step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:41:24.152423+00:00
 -- url     : https://prove2.me/theorems/4f0b91a5-5ee6-4027-bcc7-bb00a5e4f8a7
 -- title:

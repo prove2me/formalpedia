@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_76.Def_AffDisp4n_State_deg
 -- name    : AffDisp4n_State_deg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:56.775147+00:00
 -- url     : https://prove2.me/theorems/1c762c4b-b332-4227-b137-5b42332dd912
 -- title:

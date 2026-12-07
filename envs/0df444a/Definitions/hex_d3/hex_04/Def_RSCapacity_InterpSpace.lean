@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_04.Def_RSCapacity_InterpSpace
 -- name    : RSCapacity_InterpSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:27:46.179967+00:00
 -- url     : https://prove2.me/theorems/d3044e8c-c7b0-4c96-89f6-67edeeecaa6f
 -- title:

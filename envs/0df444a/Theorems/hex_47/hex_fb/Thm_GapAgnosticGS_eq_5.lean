@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_fb.Thm_GapAgnosticGS_eq_5
 -- name    : GapAgnosticGS.eq_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:30:59.717045+00:00
 -- url     : https://prove2.me/theorems/47fb20e0-cb7e-494e-af3f-0aa375686aff
 -- title:

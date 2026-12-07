@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_16.Thm_SparseHistComm_eq_8_covering_distortion
 -- name    : SparseHistComm.eq_8_covering_distortion
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:18.227445+00:00
 -- url     : https://prove2.me/theorems/f31626e3-2bec-4531-ae49-f8788de97b84
 -- title:

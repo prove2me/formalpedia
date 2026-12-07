@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_27.Thm_HeilmanMax3Cut_corollary_8_4
 -- name    : HeilmanMax3Cut.corollary_8_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:30:30.655025+00:00
 -- url     : https://prove2.me/theorems/b8276592-506d-48e6-aee6-38cbfb238a9a
 -- title:

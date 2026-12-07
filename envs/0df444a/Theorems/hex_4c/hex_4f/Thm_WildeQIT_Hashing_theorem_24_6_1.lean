@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_4f.Thm_WildeQIT_Hashing_theorem_24_6_1
 -- name    : WildeQIT.Hashing.theorem_24_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:20:52.959454+00:00
 -- url     : https://prove2.me/theorems/4c4f71be-12fe-4a81-837b-88da3bb584cb
 -- title:

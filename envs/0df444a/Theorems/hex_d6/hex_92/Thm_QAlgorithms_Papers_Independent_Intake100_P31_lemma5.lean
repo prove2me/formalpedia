@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_92.Thm_QAlgorithms_Papers_Independent_Intake100_P31_lemma5
 -- name    : QAlgorithms.Papers.Independent.Intake100.P31.lemma5
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T17:51:31.02983+00:00
 -- url     : https://prove2.me/theorems/d692ac16-1743-4227-9748-5c32712ca90e

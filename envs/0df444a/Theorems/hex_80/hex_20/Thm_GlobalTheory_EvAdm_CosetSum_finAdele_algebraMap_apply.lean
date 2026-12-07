@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_20.Thm_GlobalTheory_EvAdm_CosetSum_finAdele_algebraMap_apply
 -- name    : GlobalTheory.EvAdm.CosetSum.finAdele_algebraMap_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:17.736069+00:00
 -- url     : https://prove2.me/theorems/80209b96-43e6-5416-8e99-900304bff082

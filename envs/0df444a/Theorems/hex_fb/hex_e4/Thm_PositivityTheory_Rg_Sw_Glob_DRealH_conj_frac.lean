@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_e4.Thm_PositivityTheory_Rg_Sw_Glob_DRealH_conj_frac
 -- name    : PositivityTheory.Rg.Sw.Glob.DRealH.conj_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:16:32.718507+00:00
 -- url     : https://prove2.me/theorems/fbe45130-d6cb-5ae7-a9e4-234f3240e668

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_16.Thm_PunctSketch_products_distinct
 -- name    : PunctSketch.products_distinct
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:17.906644+00:00
 -- url     : https://prove2.me/theorems/c21652d4-0d07-4b70-ab3c-3cd6b65b4006
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_48.Thm_GlobalTheory_ThK_SoPolSplit_sch_sum_apply
 -- name    : GlobalTheory.ThK.SoPolSplit.sch_sum_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:00.603223+00:00
 -- url     : https://prove2.me/theorems/464880a1-4223-5b12-af37-4f46760ab5b6

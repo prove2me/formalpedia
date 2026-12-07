@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_5c.Thm_MarkovSA_proposition_A_1
 -- name    : MarkovSA.proposition_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:03.392407+00:00
 -- url     : https://prove2.me/theorems/175c2746-66d8-4431-9b2d-1401ee963bc4
 -- title:

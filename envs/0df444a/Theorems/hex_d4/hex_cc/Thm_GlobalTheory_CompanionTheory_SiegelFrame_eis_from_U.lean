@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_cc.Thm_GlobalTheory_CompanionTheory_SiegelFrame_eis_from_U
 -- name    : GlobalTheory.CompanionTheory.SiegelFrame.eis_from_U
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:55:19.886436+00:00
 -- url     : https://prove2.me/theorems/d4cc5504-cf40-5526-9027-cbf9ce997ee2

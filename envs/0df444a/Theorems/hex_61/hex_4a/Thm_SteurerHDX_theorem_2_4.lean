@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_4a.Thm_SteurerHDX_theorem_2_4
 -- name    : SteurerHDX.theorem_2_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:35:40.289068+00:00
 -- url     : https://prove2.me/theorems/614ac4c1-dbdd-49b9-b290-2b23064a1993
 -- title:

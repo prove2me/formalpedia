@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_ba.Thm_DissolveCDF_theorem_3_18
 -- name    : DissolveCDF.theorem_3_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:36:12.484666+00:00
 -- url     : https://prove2.me/theorems/0bba5315-5f40-4389-b920-37a75beceaf6
 -- title:

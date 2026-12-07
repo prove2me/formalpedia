@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_93.Thm_GlobalTheory_T_rational_unipotent_groups_lattices_global_coordinates
 -- name    : GlobalTheory.T.rational_unipotent_groups_lattices_global_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:37:18.423167+00:00
 -- url     : https://prove2.me/theorems/5f939060-be77-5829-8145-c88e8afa5b65

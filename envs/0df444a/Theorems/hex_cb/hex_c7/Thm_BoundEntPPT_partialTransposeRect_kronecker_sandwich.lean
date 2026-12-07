@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_c7.Thm_BoundEntPPT_partialTransposeRect_kronecker_sandwich
 -- name    : BoundEntPPT.partialTransposeRect_kronecker_sandwich
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:00:52.436982+00:00
 -- url     : https://prove2.me/theorems/cbc73f0f-2dbc-4cae-84c5-7e935338feb4
 -- title:

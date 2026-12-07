@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_25.Def_PCNonBool_pdegSeq
 -- name    : PCNonBool_pdegSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:51.305461+00:00
 -- url     : https://prove2.me/theorems/b9254ceb-d268-4e09-bf25-e60d13a79e60
 -- title:

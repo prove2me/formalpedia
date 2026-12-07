@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_3f.Thm_StrategicObfuscation_obfuscation_equilibria
 -- name    : StrategicObfuscation.obfuscation_equilibria
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:05.79939+00:00
 -- url     : https://prove2.me/theorems/ae3f3369-8692-406c-a1eb-ec024eb38f2e
 -- title:

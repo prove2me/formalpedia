@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_23.Def_RefWPHP_IsPKDerivation
 -- name    : RefWPHP_IsPKDerivation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:17.866199+00:00
 -- url     : https://prove2.me/theorems/dc23c5a8-a1ac-4f32-afdc-3e0e9fc6d9d8
 -- title:

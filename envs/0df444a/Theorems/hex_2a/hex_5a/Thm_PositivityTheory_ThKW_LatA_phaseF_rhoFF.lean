@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_5a.Thm_PositivityTheory_ThKW_LatA_phaseF_rhoFF
 -- name    : PositivityTheory.ThKW.LatA.phaseF_rhoFF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:47:39.300581+00:00
 -- url     : https://prove2.me/theorems/2a5a751c-c429-5b2a-84b7-9c37598c4f14

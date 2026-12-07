@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_0d.Def_FastCore_Phase
 -- name    : FastCore_Phase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:46.183506+00:00
 -- url     : https://prove2.me/theorems/e30d5809-5450-4355-aed8-620cebc2dd9d
 -- title:

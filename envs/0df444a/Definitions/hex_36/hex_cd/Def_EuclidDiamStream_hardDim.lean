@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_cd.Def_EuclidDiamStream_hardDim
 -- name    : EuclidDiamStream_hardDim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:28.791957+00:00
 -- url     : https://prove2.me/theorems/36cdb953-0597-4aab-99db-f28cbee55b59
 -- title:

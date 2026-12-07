@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_e7.Def_FoundationsRL_E2DStructured_decHull
 -- name    : FoundationsRL_E2DStructured_decHull
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:27.630873+00:00
 -- url     : https://prove2.me/theorems/b8e7d14e-ac15-4ae6-9f23-79219b39ee3a
 -- title:

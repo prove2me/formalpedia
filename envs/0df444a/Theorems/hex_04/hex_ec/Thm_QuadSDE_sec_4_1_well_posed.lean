@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_ec.Thm_QuadSDE_sec_4_1_well_posed
 -- name    : QuadSDE.sec_4_1_well_posed
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:44.797839+00:00
 -- url     : https://prove2.me/theorems/04ec3ef5-8cda-49aa-a9ea-a01ab66b1687
 -- title:

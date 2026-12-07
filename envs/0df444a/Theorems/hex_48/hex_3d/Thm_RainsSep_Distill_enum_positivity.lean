@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_3d.Thm_RainsSep_Distill_enum_positivity
 -- name    : RainsSep.Distill.enum_positivity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T16:02:51.090167+00:00
 -- url     : https://prove2.me/theorems/483dcb29-3bd5-4deb-99c6-c623976c478f
 -- title:

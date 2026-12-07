@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_3f.Def_FreeOrderEPTAS_Schedule
 -- name    : FreeOrderEPTAS_Schedule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:28:08.297096+00:00
 -- url     : https://prove2.me/theorems/f43feab8-2d35-42e9-9ec2-6a6116da50ae
 -- title:

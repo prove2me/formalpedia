@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_ee.Thm_HMajConsensus_theorem_7_1_consensus_time
 -- name    : HMajConsensus.theorem_7_1_consensus_time
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:59.370052+00:00
 -- url     : https://prove2.me/theorems/09ee0a9d-51df-4333-aa3f-92d04aff3de7
 -- title:

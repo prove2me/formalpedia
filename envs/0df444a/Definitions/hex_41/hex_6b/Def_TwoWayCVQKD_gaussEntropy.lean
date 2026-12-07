@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_6b.Def_TwoWayCVQKD_gaussEntropy
 -- name    : TwoWayCVQKD_gaussEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:08.873636+00:00
 -- url     : https://prove2.me/theorems/416b7776-2db3-4d95-8416-03fee62f2402
 -- title:

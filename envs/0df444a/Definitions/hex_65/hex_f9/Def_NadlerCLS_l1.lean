@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_f9.Def_NadlerCLS_l1
 -- name    : NadlerCLS_l1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:52:01.17778+00:00
 -- url     : https://prove2.me/theorems/65f968f0-c531-45fd-85dd-edf38e78a0ec
 -- title:

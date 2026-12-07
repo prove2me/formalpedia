@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_4f.Def_CritWinSpin_BinarySource
 -- name    : CritWinSpin_BinarySource
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:40:15.559145+00:00
 -- url     : https://prove2.me/theorems/024f53e2-eb3f-4adc-9240-2e63d17ef919
 -- title:

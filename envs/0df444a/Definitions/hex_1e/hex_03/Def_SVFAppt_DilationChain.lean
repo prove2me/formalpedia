@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_03.Def_SVFAppt_DilationChain
 -- name    : SVFAppt_DilationChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:22:04.930618+00:00
 -- url     : https://prove2.me/theorems/1e03b1d5-0437-4b2b-acd4-8291c26e2721
 -- title:

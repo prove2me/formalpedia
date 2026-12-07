@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_f8.Def_CombOpt_MatchingPolytope_IsPolytope
 -- name    : CombOpt_MatchingPolytope_IsPolytope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:24.404484+00:00
 -- url     : https://prove2.me/theorems/2cf8afea-a867-4d28-9036-b51005e5e38b
 -- title:

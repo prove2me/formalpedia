@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_fb.Def_PerturbedWF_Supplement_LPPP
 -- name    : PerturbedWF_Supplement_LPPP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:07:41.092673+00:00
 -- url     : https://prove2.me/theorems/f0fb668c-28f6-4e78-825d-44a861c9fec7
 -- title:

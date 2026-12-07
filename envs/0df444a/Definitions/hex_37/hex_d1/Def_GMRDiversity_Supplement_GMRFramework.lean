@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_d1.Def_GMRDiversity_Supplement_GMRFramework
 -- name    : GMRDiversity_Supplement_GMRFramework
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:07:12.786879+00:00
 -- url     : https://prove2.me/theorems/37d1e316-7adc-4af2-baf3-d9f7eaf2961a
 -- title:

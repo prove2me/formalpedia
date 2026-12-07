@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_22.Thm_GlobalTheory_T_realPoint_rationalIsometry_acts_frame_matrix
 -- name    : GlobalTheory.T.realPoint_rationalIsometry_acts_frame_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:37.296305+00:00
 -- url     : https://prove2.me/theorems/13227241-b86b-570d-9a98-816251bb845b

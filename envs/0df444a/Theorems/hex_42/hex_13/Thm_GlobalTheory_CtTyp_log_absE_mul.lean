@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_13.Thm_GlobalTheory_CtTyp_log_absE_mul
 -- name    : GlobalTheory.CtTyp.log_absE_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:03.814724+00:00
 -- url     : https://prove2.me/theorems/421379c9-f827-5085-a72a-a82ed6ddb0dc

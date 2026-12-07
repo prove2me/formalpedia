@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_ad.Def_PSDPolyApprox_densityMatrices
 -- name    : PSDPolyApprox_densityMatrices
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:17.973149+00:00
 -- url     : https://prove2.me/theorems/bfadf148-cebb-4a5e-95f9-4a363d0112ff
 -- title:

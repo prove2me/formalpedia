@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_83.Thm_MultimodularDocks_theorem_1
 -- name    : MultimodularDocks.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:40:58.033713+00:00
 -- url     : https://prove2.me/theorems/5e8335cc-b9b1-467e-8917-5270cb3231b7
 -- title:

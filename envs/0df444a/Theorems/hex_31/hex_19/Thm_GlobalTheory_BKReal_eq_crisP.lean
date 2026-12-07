@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_19.Thm_GlobalTheory_BKReal_eq_crisP
 -- name    : GlobalTheory.BKReal.eq_crisP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:08.924196+00:00
 -- url     : https://prove2.me/theorems/31193632-98ff-5b01-bb61-18cf165bc405

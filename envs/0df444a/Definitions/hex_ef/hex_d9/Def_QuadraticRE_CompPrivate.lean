@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_d9.Def_QuadraticRE_CompPrivate
 -- name    : QuadraticRE_CompPrivate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:18:26.442912+00:00
 -- url     : https://prove2.me/theorems/efd94dec-c752-4fc9-bd0a-85787bda6961
 -- title:

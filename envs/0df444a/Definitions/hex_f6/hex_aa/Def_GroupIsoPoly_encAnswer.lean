@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_aa.Def_GroupIsoPoly_encAnswer
 -- name    : GroupIsoPoly_encAnswer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:50:51.70805+00:00
 -- url     : https://prove2.me/theorems/f6aa3ca3-2db8-4024-a29b-9c66372db9c3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_23.Def_MarkovSA_T32
 -- name    : MarkovSA_T32
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:48.367441+00:00
 -- url     : https://prove2.me/theorems/ba23265c-d41f-42ff-a883-fec666ecb323
 -- title:

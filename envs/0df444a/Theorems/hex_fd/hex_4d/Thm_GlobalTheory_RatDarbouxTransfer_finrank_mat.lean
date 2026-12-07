@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_4d.Thm_GlobalTheory_RatDarbouxTransfer_finrank_mat
 -- name    : GlobalTheory.RatDarbouxTransfer.finrank_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:54:32.065067+00:00
 -- url     : https://prove2.me/theorems/fd4d8b92-53bb-5bba-ba5f-a49d88fe4761

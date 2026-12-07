@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_8d.Def_LearnManip_sepValue
 -- name    : LearnManip_sepValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:42.924221+00:00
 -- url     : https://prove2.me/theorems/648d8c0d-fad9-4e46-9d36-57339639789e
 -- title:

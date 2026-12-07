@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_99.Thm_LipStableCA_observation_4_15
 -- name    : LipStableCA.observation_4_15
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:51:39.460138+00:00
 -- url     : https://prove2.me/theorems/039940a0-08bd-4e17-80c0-1e4805f85d1d
 -- title:

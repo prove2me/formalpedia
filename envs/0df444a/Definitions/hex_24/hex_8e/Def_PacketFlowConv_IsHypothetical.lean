@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_8e.Def_PacketFlowConv_IsHypothetical
 -- name    : PacketFlowConv_IsHypothetical
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:26.753684+00:00
 -- url     : https://prove2.me/theorems/248e3aac-6ac1-485b-b025-5de32795f4d3
 -- title:

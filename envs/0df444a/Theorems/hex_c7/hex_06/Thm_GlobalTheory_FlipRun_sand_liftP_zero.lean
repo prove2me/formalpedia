@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_06.Thm_GlobalTheory_FlipRun_sand_liftP_zero
 -- name    : GlobalTheory.FlipRun.sand_liftP_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:08:34.827075+00:00
 -- url     : https://prove2.me/theorems/c7065eb7-1e07-55f2-b56a-2e83f83feac9

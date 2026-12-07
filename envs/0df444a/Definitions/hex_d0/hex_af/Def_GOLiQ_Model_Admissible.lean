@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_af.Def_GOLiQ_Model_Admissible
 -- name    : GOLiQ_Model_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:52:02.403061+00:00
 -- url     : https://prove2.me/theorems/d0afaa92-1098-42c0-8f99-38e819562f82
 -- title:

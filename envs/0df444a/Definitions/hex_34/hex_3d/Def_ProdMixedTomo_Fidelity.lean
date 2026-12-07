@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_3d.Def_ProdMixedTomo_Fidelity
 -- name    : ProdMixedTomo_Fidelity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:13:46.190492+00:00
 -- url     : https://prove2.me/theorems/343ddf6a-5083-442c-9d32-1a4243eb94eb
 -- title:

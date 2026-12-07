@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_4b.Thm_MatMulTimeLP_lemma_5_17
 -- name    : MatMulTimeLP.lemma_5_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:51:36.926626+00:00
 -- url     : https://prove2.me/theorems/cf4bf2a8-2dbb-45eb-ae72-b288cd95acf7
 -- title:

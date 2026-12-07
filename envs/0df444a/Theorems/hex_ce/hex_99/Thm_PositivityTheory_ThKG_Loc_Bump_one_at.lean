@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_99.Thm_PositivityTheory_ThKG_Loc_Bump_one_at
 -- name    : PositivityTheory.ThKG.Loc.Bump.one_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:20:41.451027+00:00
 -- url     : https://prove2.me/theorems/ce998830-1b10-5359-843b-90881e1f8e16

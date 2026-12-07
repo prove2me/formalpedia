@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_61.Thm_GlobalTheory_RatCorr_sigR_inclR
 -- name    : GlobalTheory.RatCorr.sigR_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:52:53.309275+00:00
 -- url     : https://prove2.me/theorems/4561eabf-9d49-5c14-9c3a-2568f716fa64

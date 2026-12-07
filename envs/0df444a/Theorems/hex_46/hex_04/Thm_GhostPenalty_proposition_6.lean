@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_04.Thm_GhostPenalty_proposition_6
 -- name    : GhostPenalty.proposition_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:33.989996+00:00
 -- url     : https://prove2.me/theorems/46047fca-6911-4027-9397-28bb4cb38172
 -- title:

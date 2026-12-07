@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_c7.Thm_SpectralParab_corollary_3_6
 -- name    : SpectralParab.corollary_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:25.133473+00:00
 -- url     : https://prove2.me/theorems/07c79739-6d5d-437a-ba5f-0281e318a4a4
 -- title:

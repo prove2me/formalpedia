@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_26.Def_ArcFlowBPP_afIP
 -- name    : ArcFlowBPP_afIP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:07:52.963129+00:00
 -- url     : https://prove2.me/theorems/33264d6d-2534-4ccb-9da8-e58bff44cab8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_79.Def_AsymSpecConn_HasACoverProperty
 -- name    : AsymSpecConn_HasACoverProperty
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:46.973134+00:00
 -- url     : https://prove2.me/theorems/6d79f3fa-79ce-40f1-a5cd-4b187bb25d8b
 -- title:

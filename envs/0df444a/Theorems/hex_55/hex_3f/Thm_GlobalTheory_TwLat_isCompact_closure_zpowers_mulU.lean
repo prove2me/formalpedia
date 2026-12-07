@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_3f.Thm_GlobalTheory_TwLat_isCompact_closure_zpowers_mulU
 -- name    : GlobalTheory.TwLat.isCompact_closure_zpowers_mulU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:19:13.620054+00:00
 -- url     : https://prove2.me/theorems/553fe113-413b-51a9-ad7a-1491bb31a9b6

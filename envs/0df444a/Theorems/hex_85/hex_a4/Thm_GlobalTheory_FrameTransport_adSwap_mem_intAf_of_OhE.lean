@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_a4.Thm_GlobalTheory_FrameTransport_adSwap_mem_intAf_of_OhE
 -- name    : GlobalTheory.FrameTransport.adSwap_mem_intAf_of_OhE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:18.300484+00:00
 -- url     : https://prove2.me/theorems/85a4d8ba-ebb0-523e-a4bd-f61f1228a733

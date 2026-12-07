@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_4d.Def_SteurerHDX_IsConnectedComplex
 -- name    : SteurerHDX_IsConnectedComplex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:36.57372+00:00
 -- url     : https://prove2.me/theorems/a84d6661-5797-48c6-a97f-bc11bb69023d
 -- title:

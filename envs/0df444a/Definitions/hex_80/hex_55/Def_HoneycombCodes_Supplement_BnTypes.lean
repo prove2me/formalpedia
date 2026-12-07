@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_55.Def_HoneycombCodes_Supplement_BnTypes
 -- name    : HoneycombCodes_Supplement_BnTypes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:34:25.378846+00:00
 -- url     : https://prove2.me/theorems/80555539-24cc-4f06-9a8b-7593b5663828
 -- title:

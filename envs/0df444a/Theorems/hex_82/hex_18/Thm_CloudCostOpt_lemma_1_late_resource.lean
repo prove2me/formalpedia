@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_18.Thm_CloudCostOpt_lemma_1_late_resource
 -- name    : CloudCostOpt.lemma_1_late_resource
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:03:18.86434+00:00
 -- url     : https://prove2.me/theorems/82189878-85b1-4a05-90e1-b10332d88dac
 -- title:

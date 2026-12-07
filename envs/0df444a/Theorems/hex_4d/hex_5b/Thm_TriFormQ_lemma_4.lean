@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_5b.Thm_TriFormQ_lemma_4
 -- name    : TriFormQ.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:49:08.065207+00:00
 -- url     : https://prove2.me/theorems/4d5bc0fa-1e37-4ce2-a508-f3cc8b6cc1de
 -- title:

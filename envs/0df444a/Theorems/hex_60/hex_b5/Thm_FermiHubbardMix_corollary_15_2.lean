@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_b5.Thm_FermiHubbardMix_corollary_15_2
 -- name    : FermiHubbardMix.corollary_15_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:01.076475+00:00
 -- url     : https://prove2.me/theorems/60b53d26-8318-4e96-8d55-9b6d0df13682
 -- title:

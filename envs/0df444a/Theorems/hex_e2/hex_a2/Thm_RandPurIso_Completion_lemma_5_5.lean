@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_a2.Thm_RandPurIso_Completion_lemma_5_5
 -- name    : RandPurIso.Completion.lemma_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:32:31.864555+00:00
 -- url     : https://prove2.me/theorems/e2a25921-44ca-456d-a6ba-4866e6d039f0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_7b.Def_CutwidthCircuitLB_B2Circuit_prefixValues
 -- name    : CutwidthCircuitLB_B2Circuit_prefixValues
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:43.82075+00:00
 -- url     : https://prove2.me/theorems/797b2625-ef96-4f64-a287-bc5ea9019648
 -- title:

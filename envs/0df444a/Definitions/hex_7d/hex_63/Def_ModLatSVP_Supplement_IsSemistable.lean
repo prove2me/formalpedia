@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_63.Def_ModLatSVP_Supplement_IsSemistable
 -- name    : ModLatSVP_Supplement_IsSemistable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:17:47.037236+00:00
 -- url     : https://prove2.me/theorems/7d63d9a4-e746-4c5d-99f7-669aa996a532
 -- title:

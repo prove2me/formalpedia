@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_e1.Thm_PercolationGames_value_add_ge_concat
 -- name    : PercolationGames.value_add_ge_concat
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:29.101165+00:00
 -- url     : https://prove2.me/theorems/81e1e9cc-1dff-440c-b6b7-44228054ef8c
 -- title:

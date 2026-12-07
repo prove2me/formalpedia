@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_5e.Def_HopRamsey_truncateLabels
 -- name    : HopRamsey_truncateLabels
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:44:11.211978+00:00
 -- url     : https://prove2.me/theorems/dd5ef81f-4fad-44c8-9577-a1e3a9f763f2
 -- title:

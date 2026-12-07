@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_ed.Thm_FairTeamContracts_lemma_4_6
 -- name    : FairTeamContracts.lemma_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:33:13.135599+00:00
 -- url     : https://prove2.me/theorems/76ed9810-0263-4557-a1b6-511c583c49e8
 -- title:

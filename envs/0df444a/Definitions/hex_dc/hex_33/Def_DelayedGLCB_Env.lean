@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_33.Def_DelayedGLCB_Env
 -- name    : DelayedGLCB_Env
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:24:27.958864+00:00
 -- url     : https://prove2.me/theorems/dc330618-3373-4c40-bbf1-6238dd3cd978
 -- title:

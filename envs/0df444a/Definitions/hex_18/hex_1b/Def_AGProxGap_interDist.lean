@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_1b.Def_AGProxGap_interDist
 -- name    : AGProxGap_interDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:35:36.623824+00:00
 -- url     : https://prove2.me/theorems/181b059b-7cdc-4fa1-b576-674fa2f66527
 -- title:

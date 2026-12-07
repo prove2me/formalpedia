@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_41.Def_ParetoNCSched_lamR
 -- name    : ParetoNCSched_lamR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:27.775676+00:00
 -- url     : https://prove2.me/theorems/35412ec5-8963-4edc-9f17-31103143cf12
 -- title:

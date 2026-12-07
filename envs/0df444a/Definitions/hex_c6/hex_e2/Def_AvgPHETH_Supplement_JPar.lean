@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_e2.Def_AvgPHETH_Supplement_JPar
 -- name    : AvgPHETH_Supplement_JPar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:34:52.629802+00:00
 -- url     : https://prove2.me/theorems/c6e28fae-de1c-447f-a722-4cf9324cc08c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_31.Thm_MarkovEntanglementExact_Supplement_tv_entanglement_bound
 -- name    : MarkovEntanglementExact.Supplement.tv_entanglement_bound
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:51:07.206319+00:00
 -- url     : https://prove2.me/theorems/c831bf33-7041-5a7d-ad61-e33ca944af46
 -- title:

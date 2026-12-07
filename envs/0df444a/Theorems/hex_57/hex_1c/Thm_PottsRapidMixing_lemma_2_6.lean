@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_1c.Thm_PottsRapidMixing_lemma_2_6
 -- name    : PottsRapidMixing.lemma_2_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:48.921193+00:00
 -- url     : https://prove2.me/theorems/571ccb14-1821-47ee-abb5-f85b0acd70b5
 -- title:

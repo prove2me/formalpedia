@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_52.Thm_SchaeferGraphRamsey_strongArrowing_in_pi2
 -- name    : SchaeferGraphRamsey.strongArrowing_in_pi2
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-04T22:35:13.174142+00:00
 -- url     : https://prove2.me/theorems/8e520439-0dc1-541e-a09e-08a616149535

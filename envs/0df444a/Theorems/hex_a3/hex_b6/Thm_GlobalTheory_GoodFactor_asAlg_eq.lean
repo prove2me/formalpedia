@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_b6.Thm_GlobalTheory_GoodFactor_asAlg_eq
 -- name    : GlobalTheory.GoodFactor.asAlg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:00:34.93069+00:00
 -- url     : https://prove2.me/theorems/a3b66780-e018-58e0-95e2-a602caf81417

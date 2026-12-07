@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d9.Thm_PositivityTheory_Rg_BcB_F_Eig_InertBorelEigenvalueBounds_main_D
 -- name    : PositivityTheory.Rg.BcB.F.Eig.InertBorelEigenvalueBounds.main_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:32.650557+00:00
 -- url     : https://prove2.me/theorems/9bd9734a-50d7-512a-98a0-9c2a421dfb5b

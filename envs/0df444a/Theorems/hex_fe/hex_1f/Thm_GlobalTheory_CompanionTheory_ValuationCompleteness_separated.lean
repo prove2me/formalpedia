@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_1f.Thm_GlobalTheory_CompanionTheory_ValuationCompleteness_separated
 -- name    : GlobalTheory.CompanionTheory.ValuationCompleteness.separated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:23.633477+00:00
 -- url     : https://prove2.me/theorems/fe1f3059-de0c-5c82-8596-68147f73d342

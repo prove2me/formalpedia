@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_cf.Def_SpatialSorting_rhoMin
 -- name    : SpatialSorting_rhoMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:41.436663+00:00
 -- url     : https://prove2.me/theorems/a0cf5444-b612-47e5-9746-9cf1ec1bf8f8
 -- title:

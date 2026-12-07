@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_b1.Def_BilateralRegret_regret
 -- name    : BilateralRegret_regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:19.309216+00:00
 -- url     : https://prove2.me/theorems/bcb1f24c-b81a-4af6-a135-4447393b4ea7
 -- title:

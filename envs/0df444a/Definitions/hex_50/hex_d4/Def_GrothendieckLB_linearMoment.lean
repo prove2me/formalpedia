@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_d4.Def_GrothendieckLB_linearMoment
 -- name    : GrothendieckLB_linearMoment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:15.583195+00:00
 -- url     : https://prove2.me/theorems/50d4abcd-3b8f-4a56-81f4-69aa5a4d791a
 -- title:

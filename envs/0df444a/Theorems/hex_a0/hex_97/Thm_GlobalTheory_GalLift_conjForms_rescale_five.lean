@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_97.Thm_GlobalTheory_GalLift_conjForms_rescale_five
 -- name    : GlobalTheory.GalLift.conjForms_rescale_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:57.714797+00:00
 -- url     : https://prove2.me/theorems/a0977ce7-8928-5292-a0ed-f3ea2799b75d

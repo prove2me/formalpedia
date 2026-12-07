@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e9.Thm_GlobalTheory_SplitConjPar_symmetricScalarBlockMatrix_mul
 -- name    : GlobalTheory.SplitConjPar.symmetricScalarBlockMatrix_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:23.791789+00:00
 -- url     : https://prove2.me/theorems/68e903f2-cd88-5bdf-9fae-cc8c39e2df1d

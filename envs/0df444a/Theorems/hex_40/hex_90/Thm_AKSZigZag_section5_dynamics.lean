@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_90.Thm_AKSZigZag_section5_dynamics
 -- name    : AKSZigZag.section5_dynamics
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:56.98846+00:00
 -- url     : https://prove2.me/theorems/4090fd39-e0f6-4c91-8a09-7e8b2f835e17
 -- title:

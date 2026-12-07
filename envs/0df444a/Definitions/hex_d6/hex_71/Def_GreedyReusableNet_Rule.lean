@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_71.Def_GreedyReusableNet_Rule
 -- name    : GreedyReusableNet_Rule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:02.596526+00:00
 -- url     : https://prove2.me/theorems/d67114a9-f273-4ca2-af35-ef9cb643e75e
 -- title:

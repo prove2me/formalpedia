@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_15.Def_FulfillFlex_Assumption2
 -- name    : FulfillFlex_Assumption2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:08.921222+00:00
 -- url     : https://prove2.me/theorems/40156fba-177a-450c-8bf6-781221a35568
 -- title:

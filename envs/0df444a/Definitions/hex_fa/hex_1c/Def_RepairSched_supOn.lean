@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_1c.Def_RepairSched_supOn
 -- name    : RepairSched_supOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:08.931277+00:00
 -- url     : https://prove2.me/theorems/fa1cad3a-be8e-4d13-bbbe-dc30fb7e40cb
 -- title:

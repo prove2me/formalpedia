@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_5a.Def_CutRankSched_signature
 -- name    : CutRankSched_signature
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:33:01.122244+00:00
 -- url     : https://prove2.me/theorems/8b5acaf5-7694-4b22-a0d4-8889139cca70
 -- title:

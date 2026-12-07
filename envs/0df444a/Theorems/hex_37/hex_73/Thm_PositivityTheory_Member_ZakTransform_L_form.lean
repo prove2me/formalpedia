@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_73.Thm_PositivityTheory_Member_ZakTransform_L_form
 -- name    : PositivityTheory.Member.ZakTransform.L_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:46.187412+00:00
 -- url     : https://prove2.me/theorems/37730df9-02be-5704-b295-3e09609f49e0

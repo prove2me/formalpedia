@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_4f.Def_SpatialSorting_amin
 -- name    : SpatialSorting_amin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:34.655193+00:00
 -- url     : https://prove2.me/theorems/9f4f49c7-f681-410b-98e6-93ee7d7e55b6
 -- title:

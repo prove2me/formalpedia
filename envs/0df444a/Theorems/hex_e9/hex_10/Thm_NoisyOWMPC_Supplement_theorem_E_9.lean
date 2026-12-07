@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_10.Thm_NoisyOWMPC_Supplement_theorem_E_9
 -- name    : NoisyOWMPC.Supplement.theorem_E_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:08:30.192588+00:00
 -- url     : https://prove2.me/theorems/e910bbf6-6168-46e9-8a48-c4b89eb89bb7
 -- title:

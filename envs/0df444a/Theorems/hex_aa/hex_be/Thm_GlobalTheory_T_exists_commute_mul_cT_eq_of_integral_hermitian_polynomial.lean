@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_be.Thm_GlobalTheory_T_exists_commute_mul_cT_eq_of_integral_hermitian_polynomial
 -- name    : GlobalTheory.T.exists_commute_mul_cT_eq_of_integral_hermitian_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:38:26.055436+00:00
 -- url     : https://prove2.me/theorems/aabef887-d16f-52e0-b0ce-a7b27e2fcdea

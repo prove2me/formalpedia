@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_b0.Thm_ShamirLLR_lemma_7_3
 -- name    : ShamirLLR.lemma_7_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:28:36.778206+00:00
 -- url     : https://prove2.me/theorems/56b044c7-1743-4f45-8d0a-39c481fd1057
 -- title:

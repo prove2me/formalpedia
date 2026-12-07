@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_9b.Def_PancakeHard_Lock
 -- name    : PancakeHard_Lock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:12.626175+00:00
 -- url     : https://prove2.me/theorems/fb9bca25-769f-4d05-8b0a-1bf961fd3d42
 -- title:

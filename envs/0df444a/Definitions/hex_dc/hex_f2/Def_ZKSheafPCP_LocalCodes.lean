@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_f2.Def_ZKSheafPCP_LocalCodes
 -- name    : ZKSheafPCP_LocalCodes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:10:27.788205+00:00
 -- url     : https://prove2.me/theorems/dcf2defd-af9e-446a-9a81-a12863986ab0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_55.Def_PCNonBool_Supplement_redRoot
 -- name    : PCNonBool_Supplement_redRoot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:24:50.209654+00:00
 -- url     : https://prove2.me/theorems/805555ed-599a-4b21-848d-140bac4e4cb8
 -- title:

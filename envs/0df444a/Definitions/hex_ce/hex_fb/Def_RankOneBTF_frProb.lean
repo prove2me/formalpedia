@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_fb.Def_RankOneBTF_frProb
 -- name    : RankOneBTF_frProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:16.573839+00:00
 -- url     : https://prove2.me/theorems/cefb73ff-7273-46b4-ad8b-7a5334d1dea2
 -- title:

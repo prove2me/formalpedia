@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_a3.Def_KarpLiptonOM_circuitCode
 -- name    : KarpLiptonOM_circuitCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:56.21239+00:00
 -- url     : https://prove2.me/theorems/d6a3b074-848a-44d8-9c29-1e7c60d39094
 -- title:

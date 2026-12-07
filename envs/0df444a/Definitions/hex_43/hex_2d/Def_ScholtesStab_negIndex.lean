@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_2d.Def_ScholtesStab_negIndex
 -- name    : ScholtesStab_negIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:28.535582+00:00
 -- url     : https://prove2.me/theorems/432d1e0e-f9f8-4b36-b380-3649d5fe7f56
 -- title:

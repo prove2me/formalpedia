@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_bd.Thm_PositivityTheory_AdelicQuotientData_WeightCoefficients_parseval
 -- name    : PositivityTheory.AdelicQuotientData.WeightCoefficients.parseval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:16.336147+00:00
 -- url     : https://prove2.me/theorems/e4bd9bc5-c5cf-52b5-be7b-078c3cfaf75d

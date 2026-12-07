@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_41.Def_JRCurvedQFT_SharpTime_IsCovGaussianField
 -- name    : JRCurvedQFT_SharpTime_IsCovGaussianField
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:46.018247+00:00
 -- url     : https://prove2.me/theorems/d341919d-e0e3-402d-a990-47b48f097777
 -- title:

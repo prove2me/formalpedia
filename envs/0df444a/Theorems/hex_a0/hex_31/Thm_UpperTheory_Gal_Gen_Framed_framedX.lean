@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_31.Thm_UpperTheory_Gal_Gen_Framed_framedX
 -- name    : UpperTheory.Gal.Gen.Framed.framedX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:28.347972+00:00
 -- url     : https://prove2.me/theorems/a03176f2-f151-5c05-b8e6-eee7e8048932

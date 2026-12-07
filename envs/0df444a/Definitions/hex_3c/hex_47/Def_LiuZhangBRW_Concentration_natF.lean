@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_47.Def_LiuZhangBRW_Concentration_natF
 -- name    : LiuZhangBRW_Concentration_natF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:18:35.141129+00:00
 -- url     : https://prove2.me/theorems/3c470221-fdb6-4089-ae0a-fb5180f5e313
 -- title:

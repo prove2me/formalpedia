@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_f4.Thm_ScalarMultiRisk_proposition_4_7
 -- name    : ScalarMultiRisk.proposition_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:07.565026+00:00
 -- url     : https://prove2.me/theorems/a9f43d89-319f-4455-b9c3-38e867039be6
 -- title:

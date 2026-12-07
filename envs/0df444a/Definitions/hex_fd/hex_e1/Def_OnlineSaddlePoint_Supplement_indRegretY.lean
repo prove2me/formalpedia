@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_e1.Def_OnlineSaddlePoint_Supplement_indRegretY
 -- name    : OnlineSaddlePoint_Supplement_indRegretY
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:52:27.274924+00:00
 -- url     : https://prove2.me/theorems/fde15145-7dc2-59a2-9054-e71fc92de645
 -- title:

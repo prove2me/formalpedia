@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_09.Def_PackingLPAccel_Layout
 -- name    : PackingLPAccel_Layout
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:24.60889+00:00
 -- url     : https://prove2.me/theorems/9f093e41-5a6d-4966-81e6-68f33629a8bc
 -- title:

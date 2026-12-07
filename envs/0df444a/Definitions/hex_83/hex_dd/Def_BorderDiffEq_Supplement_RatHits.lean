@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_dd.Def_BorderDiffEq_Supplement_RatHits
 -- name    : BorderDiffEq_Supplement_RatHits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:53:16.625196+00:00
 -- url     : https://prove2.me/theorems/83dd1dd1-8637-4625-8d74-abfbf252e2c0
 -- title:

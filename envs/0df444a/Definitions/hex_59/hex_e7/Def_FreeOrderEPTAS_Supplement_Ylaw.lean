@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_e7.Def_FreeOrderEPTAS_Supplement_Ylaw
 -- name    : FreeOrderEPTAS_Supplement_Ylaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:37:45.744097+00:00
 -- url     : https://prove2.me/theorems/59e7bcee-ef25-46e4-b277-330941bf4e5d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_5d.Thm_PriceDelegation_lemma_6
 -- name    : PriceDelegation.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:38.717993+00:00
 -- url     : https://prove2.me/theorems/6b5da409-f4df-40e4-83d4-15300b163e91
 -- title:

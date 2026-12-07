@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_68.Def_MultiphaseDisj_DisjStructure
 -- name    : MultiphaseDisj_DisjStructure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:19.457059+00:00
 -- url     : https://prove2.me/theorems/f068caa1-53ed-4855-93f1-a1a35497cab4
 -- title:

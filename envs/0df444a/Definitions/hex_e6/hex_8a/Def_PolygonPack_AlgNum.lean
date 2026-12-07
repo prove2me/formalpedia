@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_8a.Def_PolygonPack_AlgNum
 -- name    : PolygonPack_AlgNum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:26.251849+00:00
 -- url     : https://prove2.me/theorems/e68ae976-942b-4cbc-b7ac-cf2b0906eeca
 -- title:

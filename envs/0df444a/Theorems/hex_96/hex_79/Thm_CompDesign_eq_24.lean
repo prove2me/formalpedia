@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_79.Thm_CompDesign_eq_24
 -- name    : CompDesign.eq_24
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:53:45.250997+00:00
 -- url     : https://prove2.me/theorems/96796701-8661-4d89-a741-2646ad4e493f
 -- title:

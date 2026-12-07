@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_a6.Thm_TermCycDich_excludes_planar_iff_bounded_bidim
 -- name    : TermCycDich.excludes_planar_iff_bounded_bidim
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:32.086041+00:00
 -- url     : https://prove2.me/theorems/1da65e77-bd99-46f0-9c48-ac21467df9f5
 -- title:

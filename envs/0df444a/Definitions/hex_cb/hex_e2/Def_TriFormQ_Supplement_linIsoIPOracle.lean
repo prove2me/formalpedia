@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_e2.Def_TriFormQ_Supplement_linIsoIPOracle
 -- name    : TriFormQ_Supplement_linIsoIPOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:59:15.416518+00:00
 -- url     : https://prove2.me/theorems/cbe2a117-d715-4dd9-abf2-0d36088aa0da
 -- title:

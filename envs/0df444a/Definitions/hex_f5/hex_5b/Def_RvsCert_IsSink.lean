@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_5b.Def_RvsCert_IsSink
 -- name    : RvsCert_IsSink
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:41:14.905106+00:00
 -- url     : https://prove2.me/theorems/f55b19c4-64cd-471f-8284-64f6d78c1785
 -- title:

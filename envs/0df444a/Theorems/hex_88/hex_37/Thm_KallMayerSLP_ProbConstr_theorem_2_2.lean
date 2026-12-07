@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_37.Thm_KallMayerSLP_ProbConstr_theorem_2_2
 -- name    : KallMayerSLP.ProbConstr.theorem_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:21.48099+00:00
 -- url     : https://prove2.me/theorems/883722b1-84bf-442b-884c-85f821588dd4
 -- title:

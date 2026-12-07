@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_f2.Thm_AC02Frege_proposition_5_2_preservation
 -- name    : AC02Frege.proposition_5_2_preservation
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:17.830326+00:00
 -- url     : https://prove2.me/theorems/07f22a6f-9686-472e-8e2b-3868065ac7df
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_85.Thm_SatisficingTS_tsum_condMutualInfo_le_mutualInfo
 -- name    : SatisficingTS.tsum_condMutualInfo_le_mutualInfo
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:16.353242+00:00
 -- url     : https://prove2.me/theorems/4985e9f7-972c-4984-8d83-86be72e10740
 -- title:

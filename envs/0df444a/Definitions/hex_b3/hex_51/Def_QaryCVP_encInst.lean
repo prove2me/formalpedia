@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_51.Def_QaryCVP_encInst
 -- name    : QaryCVP_encInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:59:04.198209+00:00
 -- url     : https://prove2.me/theorems/b3512a33-ba22-4075-a793-aa3a6c17b8a5
 -- title:

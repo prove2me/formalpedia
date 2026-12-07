@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_a8.Def_WildeQIT_EADamping_EACode_errorProb
 -- name    : WildeQIT_EADamping_EACode_errorProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:38:10.734931+00:00
 -- url     : https://prove2.me/theorems/79a86345-059a-47be-9116-4dd67f05897f
 -- title:

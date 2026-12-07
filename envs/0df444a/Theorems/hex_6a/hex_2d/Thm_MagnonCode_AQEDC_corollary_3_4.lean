@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_2d.Thm_MagnonCode_AQEDC_corollary_3_4
 -- name    : MagnonCode.AQEDC.corollary_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:24.647881+00:00
 -- url     : https://prove2.me/theorems/6a2d5d1e-4e92-4457-906a-77b9660906f9
 -- title:

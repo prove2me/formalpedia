@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_0d.Def_LineVsPoint_PlaneTable
 -- name    : LineVsPoint_PlaneTable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:03:54.047139+00:00
 -- url     : https://prove2.me/theorems/6e0d49d1-ac13-49fd-96aa-22566267881a
 -- title:

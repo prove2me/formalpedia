@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_9b.Def_QFairEx_PerfectlySecure
 -- name    : QFairEx_PerfectlySecure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:24:42.788203+00:00
 -- url     : https://prove2.me/theorems/539b8b3f-6b5d-4643-b097-f2816c3012c8
 -- title:

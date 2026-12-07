@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_65.Def_GhostPenalty_negOrthantNormalCone
 -- name    : GhostPenalty_negOrthantNormalCone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:59.109748+00:00
 -- url     : https://prove2.me/theorems/66656fd1-454f-4e1c-baef-c2431bd6dd70
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_1c.Def_BilateralOptRegret_BinS
 -- name    : BilateralOptRegret_BinS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:25.581974+00:00
 -- url     : https://prove2.me/theorems/451c7bb4-cf5d-4f85-9e59-7a444318a4d0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_e1.Def_LocalPush_GoodTraj
 -- name    : LocalPush_GoodTraj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:06:10.673839+00:00
 -- url     : https://prove2.me/theorems/cce1806c-2461-4f67-94c2-fb5913bcd4dd
 -- title:

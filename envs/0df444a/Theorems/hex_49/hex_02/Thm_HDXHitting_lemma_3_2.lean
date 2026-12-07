@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_02.Thm_HDXHitting_lemma_3_2
 -- name    : HDXHitting.lemma_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:58:53.311371+00:00
 -- url     : https://prove2.me/theorems/4902865c-3b0a-4e3e-8638-5ce427fbce46
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ff.Thm_GlobalTheory_MixedPlane_rankMat_mulVec
 -- name    : GlobalTheory.MixedPlane.rankMat_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:57.654795+00:00
 -- url     : https://prove2.me/theorems/47fffe41-72ef-51e0-834c-20347470f7d2

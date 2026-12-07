@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_d4.Def_DHRUniq_P0
 -- name    : DHRUniq_P0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:41.95799+00:00
 -- url     : https://prove2.me/theorems/90d4f9b3-8785-4df4-8d94-05973c25bb61
 -- title:

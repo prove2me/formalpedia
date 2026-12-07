@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_9a.Def_QPSpinProfile_prodStatesOn
 -- name    : QPSpinProfile_prodStatesOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:26:09.070661+00:00
 -- url     : https://prove2.me/theorems/5f9a2f6b-b1f6-4a8a-a834-8cd12bdd206b
 -- title:

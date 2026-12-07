@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_28.Thm_P2M_GlobalTheory_BCT_StTwTens_twOrb_prod__2cf87e1162d2
 -- name    : P2M_GlobalTheory_BCT_StTwTens_twOrb_prod__2cf87e1162d2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:33.859987+00:00
 -- url     : https://prove2.me/theorems/7d286089-7eff-5869-8846-eacc96540fee

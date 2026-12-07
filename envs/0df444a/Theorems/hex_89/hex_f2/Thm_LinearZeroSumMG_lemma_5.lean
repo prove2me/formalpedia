@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_f2.Thm_LinearZeroSumMG_lemma_5
 -- name    : LinearZeroSumMG.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:55:39.352384+00:00
 -- url     : https://prove2.me/theorems/89f25b99-a6c9-47ca-b684-3a5af8090957
 -- title:

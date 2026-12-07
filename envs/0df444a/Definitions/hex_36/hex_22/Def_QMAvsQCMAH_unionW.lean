@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_22.Def_QMAvsQCMAH_unionW
 -- name    : QMAvsQCMAH_unionW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:18:56.132344+00:00
 -- url     : https://prove2.me/theorems/36226cc0-5419-4e47-a31c-7793f8564bfb
 -- title:

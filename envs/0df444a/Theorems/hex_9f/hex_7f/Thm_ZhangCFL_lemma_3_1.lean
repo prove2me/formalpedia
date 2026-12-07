@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_7f.Thm_ZhangCFL_lemma_3_1
 -- name    : ZhangCFL.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:50:15.650667+00:00
 -- url     : https://prove2.me/theorems/9f7faab2-b8ac-4ac0-9f04-c4606bbfb115
 -- title:

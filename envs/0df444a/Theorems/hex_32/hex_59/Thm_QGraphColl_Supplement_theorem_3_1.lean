@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_59.Thm_QGraphColl_Supplement_theorem_3_1
 -- name    : QGraphColl.Supplement.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:32:16.2652+00:00
 -- url     : https://prove2.me/theorems/3259481e-05b3-4028-acd8-1886e6161f1c
 -- title:

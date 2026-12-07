@@ -1,0 +1,31 @@
+-- Prove2me | solution 2 for GlobalTheory.CompanionTheory.RedCov.Levi.cT_sub_row
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-07T16:15:46.007423+00:00
+-- url     : https://prove2.me/submissions/73da4cc9-232d-41cd-93e9-dee0d95d0507
+
+import Mathlib
+import Definitions.hex_56.hex_61.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RatVInjective
+import Definitions.hex_21.hex_d0.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WittFrameReduceRank
+import Theorems.hex_08.hex_d0.Thm_Formalism_L2_Pj_OverLa_bc
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option linter.unusedSectionVars false
+noncomputable section
+open Matrix
+open Formalism.UG (cT cT_mul cT_one UJ bc)
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.RedCov GlobalTheory.CompanionTheory.RedCov.Levi
+variable {R : Type} [CommRing R] {n m : ℕ}
+variable {s : R →+* R} {J : Matrix (Fin n) (Fin n) R} {J' : Matrix (Fin m) (Fin m) R}
+  {P : Matrix (Fin n) (Fin m) R} {Q : Matrix (Fin m) (Fin n) R} {x y : Matrix (Fin n) (Fin 1) R}
+variable {r : ℕ}
+theorem solution {a b : ℕ} (X : Matrix (Fin n) (Fin b) R) (f : Fin a → Fin b) :
+    (cT s X * J).submatrix f id = cT s (X.submatrix id f) * J := by 
+  first | rfl | exact Iff.rfl | (ext; rfl) | simp

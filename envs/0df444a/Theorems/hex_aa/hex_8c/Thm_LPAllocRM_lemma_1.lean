@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_8c.Thm_LPAllocRM_lemma_1
 -- name    : LPAllocRM.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:12.297825+00:00
 -- url     : https://prove2.me/theorems/aa8c1a38-fe83-4133-8023-19c0bd1ff223
 -- title:

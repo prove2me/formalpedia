@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_46.Thm_GlobalTheory_SubintCoords_coordMat_mulVec_inr
 -- name    : GlobalTheory.SubintCoords.coordMat_mulVec_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:34.868458+00:00
 -- url     : https://prove2.me/theorems/ae46704c-aafb-5725-869e-95b2aff7e68b

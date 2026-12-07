@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_1c.Def_RvsCert_quantQC
 -- name    : RvsCert_quantQC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:38:29.819539+00:00
 -- url     : https://prove2.me/theorems/f31cb1f3-cc6e-4a9d-bf99-b260aca1646c
 -- title:

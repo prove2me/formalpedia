@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_54.Thm_GlobalTheory_Core_ColRam_embF_colForm_diaOp
 -- name    : GlobalTheory.Core.ColRam.embF_colForm_diaOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:10.71287+00:00
 -- url     : https://prove2.me/theorems/da5418ce-bb12-5ab8-ba2c-4ade4e5f4ec1

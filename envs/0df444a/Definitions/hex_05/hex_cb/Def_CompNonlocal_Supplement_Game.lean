@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_cb.Def_CompNonlocal_Supplement_Game
 -- name    : CompNonlocal_Supplement_Game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:05:54.991802+00:00
 -- url     : https://prove2.me/theorems/05cba003-f14e-49a2-8d42-1045b48355fb
 -- title:

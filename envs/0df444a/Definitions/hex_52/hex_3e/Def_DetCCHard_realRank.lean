@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_3e.Def_DetCCHard_realRank
 -- name    : DetCCHard_realRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:01.558696+00:00
 -- url     : https://prove2.me/theorems/523e02e7-d791-4381-b8f7-4255e3dd93f1
 -- title:

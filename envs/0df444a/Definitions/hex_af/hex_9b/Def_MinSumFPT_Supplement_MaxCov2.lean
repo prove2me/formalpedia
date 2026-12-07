@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_9b.Def_MinSumFPT_Supplement_MaxCov2
 -- name    : MinSumFPT_Supplement_MaxCov2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:17:01.224194+00:00
 -- url     : https://prove2.me/theorems/af9b0f75-4410-427a-aaf0-e190d13db42d
 -- title:

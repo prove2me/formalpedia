@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_1c.Def_BasketMVMNL_Rounding
 -- name    : BasketMVMNL_Rounding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:30:51.714105+00:00
 -- url     : https://prove2.me/theorems/181cb74a-9265-4c62-aa1a-6a34376b36ec
 -- title:

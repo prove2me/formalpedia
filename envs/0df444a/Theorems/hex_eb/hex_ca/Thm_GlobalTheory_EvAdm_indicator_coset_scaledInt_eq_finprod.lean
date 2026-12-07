@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ca.Thm_GlobalTheory_EvAdm_indicator_coset_scaledInt_eq_finprod
 -- name    : GlobalTheory.EvAdm.indicator_coset_scaledInt_eq_finprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:45:49.160479+00:00
 -- url     : https://prove2.me/theorems/ebcac4c8-5a95-5dfa-8765-6f269768db3b

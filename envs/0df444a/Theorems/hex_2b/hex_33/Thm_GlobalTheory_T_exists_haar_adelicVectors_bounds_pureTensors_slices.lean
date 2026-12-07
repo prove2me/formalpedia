@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_33.Thm_GlobalTheory_T_exists_haar_adelicVectors_bounds_pureTensors_slices
 -- name    : GlobalTheory.T.exists_haar_adelicVectors_bounds_pureTensors_slices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:17.142389+00:00
 -- url     : https://prove2.me/theorems/2b33f582-c678-5c95-a636-4e8e54e5a502

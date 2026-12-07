@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_14.Thm_SimpleMechMRF_lemma_6
 -- name    : SimpleMechMRF.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:04.613879+00:00
 -- url     : https://prove2.me/theorems/4b14a0eb-ab40-44f8-a54c-f8a9450b1194
 -- title:

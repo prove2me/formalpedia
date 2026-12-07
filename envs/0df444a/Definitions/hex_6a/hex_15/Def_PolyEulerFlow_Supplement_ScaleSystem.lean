@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_15.Def_PolyEulerFlow_Supplement_ScaleSystem
 -- name    : PolyEulerFlow_Supplement_ScaleSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:04:27.095592+00:00
 -- url     : https://prove2.me/theorems/6a158b9f-4f8b-4cc0-9d37-d91af814e99b
 -- title:

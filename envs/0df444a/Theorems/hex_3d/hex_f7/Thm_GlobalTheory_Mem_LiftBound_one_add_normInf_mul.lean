@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_f7.Thm_GlobalTheory_Mem_LiftBound_one_add_normInf_mul
 -- name    : GlobalTheory.Mem.LiftBound.one_add_normInf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:47:17.163796+00:00
 -- url     : https://prove2.me/theorems/3df786d4-ab6f-5f4e-9692-7a07bd420dea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_92.Thm_UpperTheory_V_Z_Sym_Sig_suppZ
 -- name    : UpperTheory.V.Z.Sym.Sig.suppZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:09.76143+00:00
 -- url     : https://prove2.me/theorems/459292ca-6ee7-5e9a-93fb-7bd3b7a9925b

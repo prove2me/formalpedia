@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_d5.Def_GeoRobustLearn_StripPartition
 -- name    : GeoRobustLearn_StripPartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:14.312365+00:00
 -- url     : https://prove2.me/theorems/8cd50d84-ae24-404a-a6c4-d9437101760b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_de.Thm_QueueSignal_proposition_1
 -- name    : QueueSignal.proposition_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:06:50.571768+00:00
 -- url     : https://prove2.me/theorems/e3dea1cd-2bbe-4000-b2dd-33b863d18e13
 -- title:

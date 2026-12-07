@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_9d.Thm_ShrinkingUCB_bound_simplified
 -- name    : ShrinkingUCB.bound_simplified
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:27.297817+00:00
 -- url     : https://prove2.me/theorems/cc9d5b9a-3dbb-4526-98a8-1bb9b97a30f4
 -- title:

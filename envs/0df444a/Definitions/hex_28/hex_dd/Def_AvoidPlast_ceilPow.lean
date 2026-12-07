@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_dd.Def_AvoidPlast_ceilPow
 -- name    : AvoidPlast_ceilPow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:27.098306+00:00
 -- url     : https://prove2.me/theorems/28ddd565-34d0-4a84-8aa1-6dab586f5eaf
 -- title:

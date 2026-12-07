@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_04.Def_BauerleRiederMDP_LQ_Supplement_JumpMarket_flow
 -- name    : BauerleRiederMDP_LQ_Supplement_JumpMarket_flow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:13:35.549452+00:00
 -- url     : https://prove2.me/theorems/9f041341-a27c-5522-99a8-7bc2464457bf
 -- title:

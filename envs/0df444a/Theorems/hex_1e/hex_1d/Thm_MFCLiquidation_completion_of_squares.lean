@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_1d.Thm_MFCLiquidation_completion_of_squares
 -- name    : MFCLiquidation.completion_of_squares
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:18.43333+00:00
 -- url     : https://prove2.me/theorems/1e1d4294-8b1a-421a-9060-e4270429463f
 -- title:

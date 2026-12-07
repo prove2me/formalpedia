@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_a8.Def_ProdMixedTomo_States
 -- name    : ProdMixedTomo_States
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:02.885605+00:00
 -- url     : https://prove2.me/theorems/04a8663f-21ff-40a2-8a99-ad7bef6259c8
 -- title:

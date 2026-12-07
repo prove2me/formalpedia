@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_9d.Thm_GlobalTheory_HoweOne_ren_injective
 -- name    : GlobalTheory.HoweOne.ren_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:36.695139+00:00
 -- url     : https://prove2.me/theorems/759daa90-ca68-5369-bb56-eac481d1bbf2

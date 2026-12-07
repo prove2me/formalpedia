@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_29.Thm_RobustFracMP_lemma_3_1_sandwich
 -- name    : RobustFracMP.lemma_3_1_sandwich
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:01:28.340846+00:00
 -- url     : https://prove2.me/theorems/f729ac25-beae-4e01-bc34-0b903bf3fe59
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_dc.Thm_P2M_GlobalTheory_TowerSurj_e_e__assoc_742087819053
 -- name    : P2M_GlobalTheory_TowerSurj_e_e__assoc_742087819053
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:43.822085+00:00
 -- url     : https://prove2.me/theorems/4cdcb18e-fddf-567e-9f62-9149e5e73381

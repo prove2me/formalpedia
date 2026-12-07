@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_a8.Thm_SponsoredAssort_corollary_5_3
 -- name    : SponsoredAssort.corollary_5_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:53:27.193932+00:00
 -- url     : https://prove2.me/theorems/dfa81c39-35b2-45a8-87a9-b6b0d8f5cae4
 -- title:

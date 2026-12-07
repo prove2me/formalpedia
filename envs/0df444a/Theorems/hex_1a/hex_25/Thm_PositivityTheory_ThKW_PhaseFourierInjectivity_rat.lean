@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_25.Thm_PositivityTheory_ThKW_PhaseFourierInjectivity_rat
 -- name    : PositivityTheory.ThKW.PhaseFourierInjectivity.rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:47:12.637987+00:00
 -- url     : https://prove2.me/theorems/1a25f4fc-7d4e-5005-9c7a-81c017e8cd1d

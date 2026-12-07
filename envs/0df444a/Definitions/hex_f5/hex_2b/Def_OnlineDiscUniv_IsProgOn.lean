@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_2b.Def_OnlineDiscUniv_IsProgOn
 -- name    : OnlineDiscUniv_IsProgOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:04.420167+00:00
 -- url     : https://prove2.me/theorems/f52b58eb-258e-427b-bcb7-627f9b826f36
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_1b.Def_PerspEpi_extProx
 -- name    : PerspEpi_extProx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:30.586014+00:00
 -- url     : https://prove2.me/theorems/d91ba123-cffd-4b1f-b4dd-2b56d1b7ad78
 -- title:

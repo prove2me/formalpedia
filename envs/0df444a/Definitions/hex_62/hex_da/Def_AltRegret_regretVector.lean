@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_da.Def_AltRegret_regretVector
 -- name    : AltRegret_regretVector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:05:57.797207+00:00
 -- url     : https://prove2.me/theorems/62da0062-f61f-4954-bc51-df2747780eea
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_f5.Thm_GnpColoring_lemma_3_18
 -- name    : GnpColoring.lemma_3_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:36:12.2795+00:00
 -- url     : https://prove2.me/theorems/f7f5a46e-92ab-4b0b-a597-4e2467fb2134
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_cc.Thm_EulerianLE_corollary_14
 -- name    : EulerianLE.corollary_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:00:20.411608+00:00
 -- url     : https://prove2.me/theorems/d6cc278f-3f59-4343-8eb2-0b4ee9aeb476
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_b2.Def_SybilClinch_domXMech
 -- name    : SybilClinch_domXMech
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:42:50.091425+00:00
 -- url     : https://prove2.me/theorems/7ab2f4ea-997b-41fc-bcce-b77b64a1829b
 -- title:

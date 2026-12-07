@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_33.Def_KTUnitary_Synth_fApx
 -- name    : KTUnitary_Synth_fApx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:29:27.160877+00:00
 -- url     : https://prove2.me/theorems/49334bf7-6000-48cc-8ba3-2a14c529fdba
 -- title:

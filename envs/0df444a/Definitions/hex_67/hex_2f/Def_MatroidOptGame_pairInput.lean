@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_2f.Def_MatroidOptGame_pairInput
 -- name    : MatroidOptGame_pairInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:27.690218+00:00
 -- url     : https://prove2.me/theorems/672f9804-62f0-4c23-9a4c-394d0119f092
 -- title:

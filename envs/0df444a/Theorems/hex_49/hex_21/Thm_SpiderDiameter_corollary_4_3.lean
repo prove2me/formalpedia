@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_21.Thm_SpiderDiameter_corollary_4_3
 -- name    : SpiderDiameter.corollary_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:39:46.944538+00:00
 -- url     : https://prove2.me/theorems/49214657-8b7e-4ad5-b124-5b28a276043b
 -- title:

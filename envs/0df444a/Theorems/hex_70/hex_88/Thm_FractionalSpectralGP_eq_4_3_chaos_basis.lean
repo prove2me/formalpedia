@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_88.Thm_FractionalSpectralGP_eq_4_3_chaos_basis
 -- name    : FractionalSpectralGP.eq_4_3_chaos_basis
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:26:10.716233+00:00
 -- url     : https://prove2.me/theorems/70889514-796a-4c73-acf6-a11d2e672f53
 -- title:

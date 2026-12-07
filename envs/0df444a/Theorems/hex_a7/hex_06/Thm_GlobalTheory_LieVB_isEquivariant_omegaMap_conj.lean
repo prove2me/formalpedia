@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_06.Thm_GlobalTheory_LieVB_isEquivariant_omegaMap_conj
 -- name    : GlobalTheory.LieVB.isEquivariant_omegaMap_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:45.77197+00:00
 -- url     : https://prove2.me/theorems/a7068f68-2c65-5458-b694-31a690b28122

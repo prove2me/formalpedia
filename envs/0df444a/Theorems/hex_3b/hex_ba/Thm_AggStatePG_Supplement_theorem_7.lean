@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_ba.Thm_AggStatePG_Supplement_theorem_7
 -- name    : AggStatePG.Supplement.theorem_7
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:24:41.273365+00:00
 -- url     : https://prove2.me/theorems/3bba525d-ba6a-4167-a1f0-75a8821804d7
 -- title:

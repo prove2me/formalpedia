@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_d6.Def_RobustFcstAgg_chebHat
 -- name    : RobustFcstAgg_chebHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:42:04.526199+00:00
 -- url     : https://prove2.me/theorems/5bd6544e-cdb8-4cdd-98fe-f71b90ead01b
 -- title:

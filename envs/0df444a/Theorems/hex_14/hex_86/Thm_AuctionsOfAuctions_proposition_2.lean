@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_86.Thm_AuctionsOfAuctions_proposition_2
 -- name    : AuctionsOfAuctions.proposition_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:35.944092+00:00
 -- url     : https://prove2.me/theorems/14864e88-500e-42fb-ace1-6820ed221797
 -- title:

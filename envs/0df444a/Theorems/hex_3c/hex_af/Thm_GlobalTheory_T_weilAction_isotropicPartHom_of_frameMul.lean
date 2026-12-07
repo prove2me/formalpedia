@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_af.Thm_GlobalTheory_T_weilAction_isotropicPartHom_of_frameMul
 -- name    : GlobalTheory.T.weilAction_isotropicPartHom_of_frameMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:50.753857+00:00
 -- url     : https://prove2.me/theorems/3cafe3dd-ad58-5043-bc5f-1af80d9b1d96

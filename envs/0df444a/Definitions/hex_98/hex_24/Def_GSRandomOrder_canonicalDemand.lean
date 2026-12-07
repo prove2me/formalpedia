@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_24.Def_GSRandomOrder_canonicalDemand
 -- name    : GSRandomOrder_canonicalDemand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:46.571376+00:00
 -- url     : https://prove2.me/theorems/98241d72-d315-473b-b96c-d1bf5bd60efe
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_40.Def_DuanCV_Gauss_IsQuadratureLaw
 -- name    : DuanCV_Gauss_IsQuadratureLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:28.021006+00:00
 -- url     : https://prove2.me/theorems/7540860b-78db-423f-961d-0b68c52b1799
 -- title:

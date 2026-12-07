@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c7.Thm_GlobalTheory_ThK_TorusCentre_mat_pow
 -- name    : GlobalTheory.ThK.TorusCentre.mat_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:04.566809+00:00
 -- url     : https://prove2.me/theorems/f6c740ef-8fba-541b-bb8c-828cbfad8fce

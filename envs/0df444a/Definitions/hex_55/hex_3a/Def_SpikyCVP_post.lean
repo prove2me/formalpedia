@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_3a.Def_SpikyCVP_post
 -- name    : SpikyCVP_post
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:42:59.918545+00:00
 -- url     : https://prove2.me/theorems/553a5d79-fa96-4cfb-8ab5-c6e9df80c12f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_49.Def_KempeCloning_normSq
 -- name    : KempeCloning_normSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:23:30.045631+00:00
 -- url     : https://prove2.me/theorems/b449b132-e958-4fdb-b933-7ee08b6c1469
 -- title:

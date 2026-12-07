@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_d6.Thm_GlobalTheory_LeviHC_IsLineOf_isRealLine
 -- name    : GlobalTheory.LeviHC.IsLineOf.isRealLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:21:48.901948+00:00
 -- url     : https://prove2.me/theorems/8cd65651-73f2-5852-b73b-33ea3130fd1e

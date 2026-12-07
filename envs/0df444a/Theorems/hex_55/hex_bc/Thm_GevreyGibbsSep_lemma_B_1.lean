@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_bc.Thm_GevreyGibbsSep_lemma_B_1
 -- name    : GevreyGibbsSep.lemma_B_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:40:44.532993+00:00
 -- url     : https://prove2.me/theorems/55bcd015-4c64-4455-9fa0-471bc986c7a2
 -- title:

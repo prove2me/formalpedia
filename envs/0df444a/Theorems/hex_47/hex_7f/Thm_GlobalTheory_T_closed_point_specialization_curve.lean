@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_7f.Thm_GlobalTheory_T_closed_point_specialization_curve
 -- name    : GlobalTheory.T.closed_point_specialization_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:07.416918+00:00
 -- url     : https://prove2.me/theorems/477f8871-99c8-5d0d-a227-ceebdfce2f94

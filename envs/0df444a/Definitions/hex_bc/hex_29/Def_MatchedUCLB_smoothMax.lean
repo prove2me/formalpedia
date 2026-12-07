@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_29.Def_MatchedUCLB_smoothMax
 -- name    : MatchedUCLB_smoothMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:58.580555+00:00
 -- url     : https://prove2.me/theorems/bc292e7d-6b9d-4e92-ac97-cb57b7829378
 -- title:

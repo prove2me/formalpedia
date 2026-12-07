@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_9b.Thm_SepCostShare_lemma_3
 -- name    : SepCostShare.lemma_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:46.083985+00:00
 -- url     : https://prove2.me/theorems/5e9b8b31-3208-4710-93e5-7ebd1d10ee60
 -- title:

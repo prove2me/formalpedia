@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_22.Def_SharpConsist_ConsistentAlg_Valid
 -- name    : SharpConsist_ConsistentAlg_Valid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:32.308828+00:00
 -- url     : https://prove2.me/theorems/2922dd17-52d5-4fd4-b940-3e805e2a1654
 -- title:

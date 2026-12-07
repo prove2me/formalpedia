@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_f6.Thm_GlobalTheory_ArchSch_OrthPlane_hTens_eq_sum
 -- name    : GlobalTheory.ArchSch.OrthPlane.hTens_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:38.029483+00:00
 -- url     : https://prove2.me/theorems/09f62468-c310-535c-a80f-83e7f07d351a

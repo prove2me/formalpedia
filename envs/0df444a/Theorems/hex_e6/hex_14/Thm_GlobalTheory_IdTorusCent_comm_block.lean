@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_14.Thm_GlobalTheory_IdTorusCent_comm_block
 -- name    : GlobalTheory.IdTorusCent.comm_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:17:03.631309+00:00
 -- url     : https://prove2.me/theorems/e61453d7-d21d-551b-90e1-56b8932e14c5

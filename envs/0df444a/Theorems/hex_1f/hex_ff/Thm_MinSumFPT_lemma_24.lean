@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_ff.Thm_MinSumFPT_lemma_24
 -- name    : MinSumFPT.lemma_24
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:21:21.854567+00:00
 -- url     : https://prove2.me/theorems/1fff3060-71b0-4891-baed-6e765c5be6c1
 -- title:

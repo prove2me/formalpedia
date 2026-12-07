@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_c7.Thm_ManIAL_theorem_3_8_oracle_complexity
 -- name    : ManIAL.theorem_3_8_oracle_complexity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:49.66785+00:00
 -- url     : https://prove2.me/theorems/b1c7c3d1-ce66-4384-aa6f-2f17d8bab696
 -- title:

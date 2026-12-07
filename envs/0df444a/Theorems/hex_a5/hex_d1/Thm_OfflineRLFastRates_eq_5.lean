@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_d1.Thm_OfflineRLFastRates_eq_5
 -- name    : OfflineRLFastRates.eq_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:41.807283+00:00
 -- url     : https://prove2.me/theorems/a5d17a62-f6d2-4a8c-9a7d-e1b044462def
 -- title:

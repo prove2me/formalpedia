@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_61.Thm_SilverRateLB_eq_12_chain_invariant
 -- name    : SilverRateLB.eq_12_chain_invariant
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:44.015205+00:00
 -- url     : https://prove2.me/theorems/98614a88-f945-4d12-8e5a-f40131fa1fa0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_c4.Thm_GlobalTheory_T_norm_adelicThetaSum_schroedinger_rationalPair_invariant
 -- name    : GlobalTheory.T.norm_adelicThetaSum_schroedinger_rationalPair_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:42:18.699434+00:00
 -- url     : https://prove2.me/theorems/67c4d0f8-d9bc-56ea-99e8-888605e0abe0

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_bc.Thm_QCSepTotal_claim_1
 -- name    : QCSepTotal.claim_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:33:17.003589+00:00
 -- url     : https://prove2.me/theorems/1bbc7e48-bf02-4609-a7ae-02b8b4999be7
 -- title:

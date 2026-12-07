@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_a6.Def_ResetInventory_HDerivLipschitz
 -- name    : ResetInventory_HDerivLipschitz
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:38.848438+00:00
 -- url     : https://prove2.me/theorems/7fa623e3-1209-4457-9a6b-a7aa690a6ecb
 -- title:

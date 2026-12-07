@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_da.Def_PolyContract_FullPlane
 -- name    : PolyContract_FullPlane
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:47:52.662058+00:00
 -- url     : https://prove2.me/theorems/a3da8dda-573c-4d86-893d-60ac0383f09e
 -- title:

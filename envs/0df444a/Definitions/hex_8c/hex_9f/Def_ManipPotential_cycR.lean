@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_9f.Def_ManipPotential_cycR
 -- name    : ManipPotential_cycR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:57.87313+00:00
 -- url     : https://prove2.me/theorems/8c9fddd9-6920-423f-8f30-e88baa3cab4c
 -- title:

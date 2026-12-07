@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_1c.Thm_AccelNewtonDinkelbach_Supplement_lemma_4_4
 -- name    : AccelNewtonDinkelbach.Supplement.lemma_4_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:03:36.59277+00:00
 -- url     : https://prove2.me/theorems/e51ccd3f-7d4d-5687-ba77-9123dcc05c33
 -- title:

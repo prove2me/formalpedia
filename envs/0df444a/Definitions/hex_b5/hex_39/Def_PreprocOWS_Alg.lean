@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_39.Def_PreprocOWS_Alg
 -- name    : PreprocOWS_Alg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:15:55.870202+00:00
 -- url     : https://prove2.me/theorems/b5390edf-5b2e-4949-8e70-191e5dc42be3
 -- title:

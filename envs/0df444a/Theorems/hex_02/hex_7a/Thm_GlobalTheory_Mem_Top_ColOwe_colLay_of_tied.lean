@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_7a.Thm_GlobalTheory_Mem_Top_ColOwe_colLay_of_tied
 -- name    : GlobalTheory.Mem.Top.ColOwe.colLay_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:20.05567+00:00
 -- url     : https://prove2.me/theorems/027a5d47-a4b8-5471-b397-65d9c13cf741

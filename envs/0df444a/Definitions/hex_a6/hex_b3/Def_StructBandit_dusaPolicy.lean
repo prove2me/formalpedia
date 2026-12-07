@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_b3.Def_StructBandit_dusaPolicy
 -- name    : StructBandit_dusaPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:16.708748+00:00
 -- url     : https://prove2.me/theorems/a6b30617-bb90-4e10-8081-5fd20d85edf0
 -- title:

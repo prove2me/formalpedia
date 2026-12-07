@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_3d.Thm_StateIndepNRM_lemma_1
 -- name    : StateIndepNRM.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:38:44.162698+00:00
 -- url     : https://prove2.me/theorems/023dc339-2128-4af8-a66a-f5bea1748c2c
 -- title:

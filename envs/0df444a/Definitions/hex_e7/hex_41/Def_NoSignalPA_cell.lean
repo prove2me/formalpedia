@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_41.Def_NoSignalPA_cell
 -- name    : NoSignalPA_cell
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:01:44.021082+00:00
 -- url     : https://prove2.me/theorems/e74140a9-2c3c-4eba-8caf-bee4a74ec8cd
 -- title:

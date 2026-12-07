@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_4b.Thm_AdvMultiplayer_proposition_6
 -- name    : AdvMultiplayer.proposition_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:56:44.996187+00:00
 -- url     : https://prove2.me/theorems/7d4b7063-7726-4d09-ba2b-df8360e81495
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_39.Def_F3SubsetSum_SubsetSum
 -- name    : F3SubsetSum_SubsetSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:45.516458+00:00
 -- url     : https://prove2.me/theorems/2f395109-2903-44ff-8a20-b6e7c1fa77ed
 -- title:

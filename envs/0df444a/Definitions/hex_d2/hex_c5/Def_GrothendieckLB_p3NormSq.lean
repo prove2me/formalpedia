@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_c5.Def_GrothendieckLB_p3NormSq
 -- name    : GrothendieckLB_p3NormSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:50.8742+00:00
 -- url     : https://prove2.me/theorems/d2c5df4b-4055-410a-8145-153ff212782a
 -- title:

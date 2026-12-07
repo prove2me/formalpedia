@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_4c.Thm_FixedPriceTrade_lemma_9_2
 -- name    : FixedPriceTrade.lemma_9_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:45.647907+00:00
 -- url     : https://prove2.me/theorems/c74cc3f6-0d19-4d57-ab8e-99ec3f9aa448
 -- title:

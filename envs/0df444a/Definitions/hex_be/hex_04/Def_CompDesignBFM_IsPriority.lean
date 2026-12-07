@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_04.Def_CompDesignBFM_IsPriority
 -- name    : CompDesignBFM_IsPriority
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:32:35.752201+00:00
 -- url     : https://prove2.me/theorems/be04718d-6449-46c2-8bd2-e6bce68b9104
 -- title:

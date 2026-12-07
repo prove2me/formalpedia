@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_c4.Thm_GlobalTheory_Core_Rk_AbsConv_enorm_dblIntegrand
 -- name    : GlobalTheory.Core.Rk.AbsConv.enorm_dblIntegrand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:08:16.671932+00:00
 -- url     : https://prove2.me/theorems/6bc4a2c5-0a5e-569f-ac78-5fae4f552052

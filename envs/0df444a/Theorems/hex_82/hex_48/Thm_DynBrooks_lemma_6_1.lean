@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_48.Thm_DynBrooks_lemma_6_1
 -- name    : DynBrooks.lemma_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:06:31.518194+00:00
 -- url     : https://prove2.me/theorems/82480cdb-dd54-4bff-8069-969be76edf76
 -- title:

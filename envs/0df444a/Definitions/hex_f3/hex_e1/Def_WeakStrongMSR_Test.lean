@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_e1.Def_WeakStrongMSR_Test
 -- name    : WeakStrongMSR_Test
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:30:58.034373+00:00
 -- url     : https://prove2.me/theorems/f3e1ba41-b2ec-4b3e-8eed-cb7063593540
 -- title:

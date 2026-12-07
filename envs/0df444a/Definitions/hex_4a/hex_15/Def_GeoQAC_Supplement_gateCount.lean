@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_15.Def_GeoQAC_Supplement_gateCount
 -- name    : GeoQAC_Supplement_gateCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:18:23.947521+00:00
 -- url     : https://prove2.me/theorems/4a150e95-9f48-465a-9163-6873c8fb4cb5
 -- title:

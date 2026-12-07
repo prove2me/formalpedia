@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_fa.Thm_GlobalTheory_WeilContF_continuous_mixed
 -- name    : GlobalTheory.WeilContF.continuous_mixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:15.974437+00:00
 -- url     : https://prove2.me/theorems/37fa9076-74c8-5c09-9de5-4e3775bbb13d

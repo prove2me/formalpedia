@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_f7.Def_FirstOrderFG_Supplement_SelfAware
 -- name    : FirstOrderFG_Supplement_SelfAware
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:37:35.232221+00:00
 -- url     : https://prove2.me/theorems/b9f7a0b9-7e95-44c5-b077-c0d80fd28001
 -- title:

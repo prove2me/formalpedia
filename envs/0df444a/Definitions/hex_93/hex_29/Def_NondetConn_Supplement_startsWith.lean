@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_29.Def_NondetConn_Supplement_startsWith
 -- name    : NondetConn_Supplement_startsWith
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:04:55.362173+00:00
 -- url     : https://prove2.me/theorems/9329c1ac-279d-4e2f-9045-259e0a414d16
 -- title:

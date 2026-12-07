@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_a2.Def_FirstOrderFG_treeExp
 -- name    : FirstOrderFG_treeExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:26.652213+00:00
 -- url     : https://prove2.me/theorems/d2a23f9f-9ad5-4621-87bb-58c0685f5b73
 -- title:

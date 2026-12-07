@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_d4.Thm_GlobalTheory_FullRankLocalForm_formP
 -- name    : GlobalTheory.FullRankLocalForm.formP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:26.30558+00:00
 -- url     : https://prove2.me/theorems/a9d4e221-13bd-5824-9988-a40a32d9a1fb

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_35.Def_QCSepTotal_RandProtocol
 -- name    : QCSepTotal_RandProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:32:49.200274+00:00
 -- url     : https://prove2.me/theorems/c9358809-039d-4298-a079-a6a254c4752f
 -- title:

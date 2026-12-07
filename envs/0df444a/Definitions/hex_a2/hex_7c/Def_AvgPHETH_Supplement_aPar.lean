@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_7c.Def_AvgPHETH_Supplement_aPar
 -- name    : AvgPHETH_Supplement_aPar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:33:40.27463+00:00
 -- url     : https://prove2.me/theorems/a27c249d-ac71-4035-a8d5-aec20d8dd135
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_a3.Def_TIEMaximin_Basic
 -- name    : TIEMaximin_Basic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:38:12.256207+00:00
 -- url     : https://prove2.me/theorems/7da3c1f6-6c62-46df-880a-fd87a5406a40
 -- title:

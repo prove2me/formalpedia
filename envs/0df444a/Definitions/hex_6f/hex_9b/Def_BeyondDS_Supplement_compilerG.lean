@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_9b.Def_BeyondDS_Supplement_compilerG
 -- name    : BeyondDS_Supplement_compilerG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:09:31.851804+00:00
 -- url     : https://prove2.me/theorems/6f9bf972-1ff6-4088-bcaa-04f4c9f288a3
 -- title:

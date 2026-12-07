@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_7f.Thm_NoRegretLastIterate_competitive_unique_cce
 -- name    : NoRegretLastIterate.competitive_unique_cce
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:04.210782+00:00
 -- url     : https://prove2.me/theorems/cc7fb7b0-c757-4d37-8b0b-a7dd0582451c
 -- title:

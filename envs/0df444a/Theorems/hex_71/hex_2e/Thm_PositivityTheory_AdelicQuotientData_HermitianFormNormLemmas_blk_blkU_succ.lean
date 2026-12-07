@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_2e.Thm_PositivityTheory_AdelicQuotientData_HermitianFormNormLemmas_blk_blkU_succ
 -- name    : PositivityTheory.AdelicQuotientData.HermitianFormNormLemmas.blk_blkU_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:14.565781+00:00
 -- url     : https://prove2.me/theorems/712e957d-9f18-5c15-8893-bbc368be67fd

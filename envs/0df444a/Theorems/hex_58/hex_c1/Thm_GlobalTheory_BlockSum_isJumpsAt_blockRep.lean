@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_c1.Thm_GlobalTheory_BlockSum_isJumpsAt_blockRep
 -- name    : GlobalTheory.BlockSum.isJumpsAt_blockRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:02:15.776015+00:00
 -- url     : https://prove2.me/theorems/58c1ca6b-d58b-525c-91a9-59fdbace83cb

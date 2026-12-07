@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_cf.Thm_UnitalMIP_theorem_3_11
 -- name    : UnitalMIP.theorem_3_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:41:55.497008+00:00
 -- url     : https://prove2.me/theorems/ebcf7281-ce56-48f2-8d81-fc477d7cc8a6
 -- title:

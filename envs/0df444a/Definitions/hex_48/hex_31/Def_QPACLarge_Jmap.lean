@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_31.Def_QPACLarge_Jmap
 -- name    : QPACLarge_Jmap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:15.38422+00:00
 -- url     : https://prove2.me/theorems/4831ad3e-aec8-4c83-b394-80d1737fd9d8
 -- title:

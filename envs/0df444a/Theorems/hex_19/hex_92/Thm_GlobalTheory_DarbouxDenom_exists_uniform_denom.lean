@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_92.Thm_GlobalTheory_DarbouxDenom_exists_uniform_denom
 -- name    : GlobalTheory.DarbouxDenom.exists_uniform_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:28:10.354531+00:00
 -- url     : https://prove2.me/theorems/199241fa-dc32-5be9-9fc5-56f85973c406

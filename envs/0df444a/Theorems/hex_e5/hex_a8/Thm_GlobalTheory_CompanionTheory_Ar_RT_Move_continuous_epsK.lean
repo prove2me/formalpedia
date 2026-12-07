@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_a8.Thm_GlobalTheory_CompanionTheory_Ar_RT_Move_continuous_epsK
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Move.continuous_epsK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:02:53.058678+00:00
 -- url     : https://prove2.me/theorems/e5a8bf5b-4a0e-57f1-99c7-e828bcdb8e61

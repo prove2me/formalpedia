@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_e5.Def_RLCDiscrepancy_Supplement_massey
 -- name    : RLCDiscrepancy_Supplement_massey
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:50:38.635202+00:00
 -- url     : https://prove2.me/theorems/cbe52470-c48f-4853-a10e-1ea16fb84304
 -- title:

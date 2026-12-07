@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_08.Def_Holant3Dich_IsOrth3
 -- name    : Holant3Dich_IsOrth3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:38:51.733001+00:00
 -- url     : https://prove2.me/theorems/a408da27-7aa1-46a7-88e5-4b295cc618fe
 -- title:

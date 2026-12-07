@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_77.Def_QuantumHMMR_IsCliffordGenSet
 -- name    : QuantumHMMR_IsCliffordGenSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:48.087305+00:00
 -- url     : https://prove2.me/theorems/2f7745b5-f951-4e18-ba86-60c85a300c43
 -- title:

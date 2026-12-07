@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_64.Thm_MatrixSpencer_lemma_2_4
 -- name    : MatrixSpencer.lemma_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:18.715452+00:00
 -- url     : https://prove2.me/theorems/1464f8bc-7d28-4e1b-a8c0-ee61db791c05
 -- title:

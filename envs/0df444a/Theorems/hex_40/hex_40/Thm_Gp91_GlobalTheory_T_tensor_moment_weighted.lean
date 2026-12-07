@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_40.Thm_Gp91_GlobalTheory_T_tensor_moment_weighted
 -- name    : Gp91.GlobalTheory.T.tensor_moment_weighted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:16:18.524669+00:00
 -- url     : https://prove2.me/theorems/4040a45e-22f0-5cdb-a642-829fca92a07f

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_96.Thm_BilateralProfitLB_claim_3_6
 -- name    : BilateralProfitLB.claim_3_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-13T19:19:26.514258+00:00
 -- url     : https://prove2.me/theorems/7e96b9be-dbd2-4caf-9b02-03bc12d3ce75
 -- title:

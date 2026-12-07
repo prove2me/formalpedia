@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_0b.Thm_GlobalTheory_FormVal_form_fin_inf
 -- name    : GlobalTheory.FormVal.form_fin_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:45:45.634554+00:00
 -- url     : https://prove2.me/theorems/760bdf9d-6084-5f87-a4af-294daef7f3ab

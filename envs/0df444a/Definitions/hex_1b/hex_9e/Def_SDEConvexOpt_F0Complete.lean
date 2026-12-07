@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_9e.Def_SDEConvexOpt_F0Complete
 -- name    : SDEConvexOpt_F0Complete
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:00.781435+00:00
 -- url     : https://prove2.me/theorems/1b9e131c-610c-43f9-80ef-20ff6f028f0b
 -- title:

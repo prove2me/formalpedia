@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_96.Thm_PunctSketch_lemma_5_1
 -- name    : PunctSketch.lemma_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:44.066614+00:00
 -- url     : https://prove2.me/theorems/2d96562f-a86c-4927-9045-5e2ebd56b9ac
 -- title:

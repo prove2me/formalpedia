@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c6.Thm_GlobalTheory_LeviHC_LineLie_hasLog
 -- name    : GlobalTheory.LeviHC.LineLie.hasLog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:36:09.843733+00:00
 -- url     : https://prove2.me/theorems/01c60e1c-3679-5dfd-97f3-ba011ffa7610

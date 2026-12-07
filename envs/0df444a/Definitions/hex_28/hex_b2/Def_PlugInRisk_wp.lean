@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_b2.Def_PlugInRisk_wp
 -- name    : PlugInRisk_wp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:41.73727+00:00
 -- url     : https://prove2.me/theorems/28b2053f-9ac6-4b0a-a003-eb6ca96d382c
 -- title:

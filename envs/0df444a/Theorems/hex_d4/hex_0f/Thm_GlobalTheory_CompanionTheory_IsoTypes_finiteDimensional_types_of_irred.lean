@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_0f.Thm_GlobalTheory_CompanionTheory_IsoTypes_finiteDimensional_types_of_irred
 -- name    : GlobalTheory.CompanionTheory.IsoTypes.finiteDimensional_types_of_irred
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:23:09.958242+00:00
 -- url     : https://prove2.me/theorems/d40f6a09-b88e-5692-8ef3-bede2918e971

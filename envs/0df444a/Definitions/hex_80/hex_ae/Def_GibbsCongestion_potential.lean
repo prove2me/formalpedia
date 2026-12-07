@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_ae.Def_GibbsCongestion_potential
 -- name    : GibbsCongestion_potential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:01:10.439436+00:00
 -- url     : https://prove2.me/theorems/80ae1a25-5d25-4f83-a4d8-b736b3bb023e
 -- title:

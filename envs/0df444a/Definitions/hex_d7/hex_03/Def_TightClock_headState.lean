@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_03.Def_TightClock_headState
 -- name    : TightClock_headState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:54:08.023476+00:00
 -- url     : https://prove2.me/theorems/d703c8d8-c8a1-49fc-a0d4-5df8d219313a
 -- title:

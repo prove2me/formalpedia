@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_51.Thm_ThreshRankBIS_lemma_6_geometry
 -- name    : ThreshRankBIS.lemma_6_geometry
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:07:25.448366+00:00
 -- url     : https://prove2.me/theorems/0e51649e-5480-4f18-8db4-c991d59113a7
 -- title:

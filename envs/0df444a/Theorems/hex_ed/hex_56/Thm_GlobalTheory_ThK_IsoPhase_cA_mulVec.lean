@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_56.Thm_GlobalTheory_ThK_IsoPhase_cA_mulVec
 -- name    : GlobalTheory.ThK.IsoPhase.cA_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:18.289528+00:00
 -- url     : https://prove2.me/theorems/ed567ed4-6750-5ab7-86fe-211524bcf618

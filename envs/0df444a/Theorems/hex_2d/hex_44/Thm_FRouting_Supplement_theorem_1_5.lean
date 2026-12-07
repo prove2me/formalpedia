@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_44.Thm_FRouting_Supplement_theorem_1_5
 -- name    : FRouting.Supplement.theorem_1_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:23:49.254221+00:00
 -- url     : https://prove2.me/theorems/2d44bc7f-7d3a-499b-9a98-1f6d35c758b5
 -- title:

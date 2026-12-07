@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_48.Def_SmoothedNash_Supplement_rowSigma
 -- name    : SmoothedNash_Supplement_rowSigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:02:42.471458+00:00
 -- url     : https://prove2.me/theorems/034821cc-00c1-4642-8cec-0ecc69d6c58b
 -- title:

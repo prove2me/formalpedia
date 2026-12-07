@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_ed.Thm_RandAssort_theorem_1_conv_reformulation
 -- name    : RandAssort.theorem_1_conv_reformulation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:32:00.817172+00:00
 -- url     : https://prove2.me/theorems/3bed379e-9c93-4825-9c4f-6418061b8e80
 -- title:

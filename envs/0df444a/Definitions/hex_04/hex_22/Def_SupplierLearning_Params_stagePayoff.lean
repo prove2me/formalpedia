@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_22.Def_SupplierLearning_Params_stagePayoff
 -- name    : SupplierLearning_Params_stagePayoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:03.167655+00:00
 -- url     : https://prove2.me/theorems/04228d95-43f6-4e78-b9fe-ce11181b5448
 -- title:

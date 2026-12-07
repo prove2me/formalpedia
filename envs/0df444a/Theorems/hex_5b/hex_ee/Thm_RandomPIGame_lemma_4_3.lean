@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_ee.Thm_RandomPIGame_lemma_4_3
 -- name    : RandomPIGame.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:26:43.669989+00:00
 -- url     : https://prove2.me/theorems/5beeeaed-54cc-4a36-92f0-f0180e8cbcb8
 -- title:

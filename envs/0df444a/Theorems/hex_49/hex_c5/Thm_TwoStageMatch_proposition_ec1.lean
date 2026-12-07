@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_c5.Thm_TwoStageMatch_proposition_ec1
 -- name    : TwoStageMatch.proposition_ec1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:06.849605+00:00
 -- url     : https://prove2.me/theorems/49c54689-babb-4721-9ca3-5a6881941a49
 -- title:

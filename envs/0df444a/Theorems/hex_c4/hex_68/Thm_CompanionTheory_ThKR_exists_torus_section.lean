@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_68.Thm_CompanionTheory_ThKR_exists_torus_section
 -- name    : CompanionTheory.ThKR.exists_torus_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:08.631531+00:00
 -- url     : https://prove2.me/theorems/c4689056-48ba-588b-afa1-cb0959925f42

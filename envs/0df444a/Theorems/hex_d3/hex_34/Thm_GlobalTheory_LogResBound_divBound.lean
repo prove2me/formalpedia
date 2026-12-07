@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_34.Thm_GlobalTheory_LogResBound_divBound
 -- name    : GlobalTheory.LogResBound.divBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:40.528624+00:00
 -- url     : https://prove2.me/theorems/d334486f-ac9e-50d7-828f-5e6e0dedfaee

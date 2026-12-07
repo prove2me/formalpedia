@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_a4.Def_FastMinority_goodSet
 -- name    : FastMinority_goodSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:42.086307+00:00
 -- url     : https://prove2.me/theorems/67a46953-d419-46d5-ab38-88cb8bd333f1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_c5.Thm_CoupledLearning_lemma_4_consistency_rate
 -- name    : CoupledLearning.lemma_4_consistency_rate
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:54.118308+00:00
 -- url     : https://prove2.me/theorems/51c53b82-8f2e-4284-9a73-8309acf73c5f
 -- title:

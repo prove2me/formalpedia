@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_e9.Thm_GoodQLTC_theorem_5_2
 -- name    : GoodQLTC.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:57:51.307454+00:00
 -- url     : https://prove2.me/theorems/49e9c133-d9c5-4601-b026-b34a17ff0937
 -- title:

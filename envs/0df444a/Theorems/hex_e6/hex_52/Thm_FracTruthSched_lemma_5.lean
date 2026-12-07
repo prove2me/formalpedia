@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_52.Thm_FracTruthSched_lemma_5
 -- name    : FracTruthSched.lemma_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:17.655423+00:00
 -- url     : https://prove2.me/theorems/e652f497-554c-479a-97fc-7b389e9fc315
 -- title:

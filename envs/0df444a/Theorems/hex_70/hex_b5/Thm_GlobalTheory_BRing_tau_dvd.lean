@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_b5.Thm_GlobalTheory_BRing_tau_dvd
 -- name    : GlobalTheory.BRing.tau_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:20.460253+00:00
 -- url     : https://prove2.me/theorems/70b5c6ad-562c-5496-8294-23109c83209b

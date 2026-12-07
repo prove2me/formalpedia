@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_75.Thm_GlobalTheory_FockJetBound_jetOp_norm_le
 -- name    : GlobalTheory.FockJetBound.jetOp_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:59:58.488996+00:00
 -- url     : https://prove2.me/theorems/cc752fa3-e6d3-5727-ad20-329802b88c4f

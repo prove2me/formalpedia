@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_41.Def_CombOpt_MinCostFlow_IsIntegralExt
 -- name    : CombOpt_MinCostFlow_IsIntegralExt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:22.460511+00:00
 -- url     : https://prove2.me/theorems/c641a745-eb5d-4396-b1f9-d2b284a87c00
 -- title:

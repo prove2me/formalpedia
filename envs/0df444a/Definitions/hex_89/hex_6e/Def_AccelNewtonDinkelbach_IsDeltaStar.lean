@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_6e.Def_AccelNewtonDinkelbach_IsDeltaStar
 -- name    : AccelNewtonDinkelbach_IsDeltaStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:37.169214+00:00
 -- url     : https://prove2.me/theorems/896ecf17-078b-4b52-8737-76dfd0780f47
 -- title:

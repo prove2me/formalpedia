@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_5a.Def_GeomRescale_omega
 -- name    : GeomRescale_omega
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:54.890993+00:00
 -- url     : https://prove2.me/theorems/a15a05fd-cf54-48a5-a452-a05b8541923e
 -- title:

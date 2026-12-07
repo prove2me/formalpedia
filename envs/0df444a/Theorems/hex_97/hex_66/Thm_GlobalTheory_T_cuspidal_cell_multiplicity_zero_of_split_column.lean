@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_66.Thm_GlobalTheory_T_cuspidal_cell_multiplicity_zero_of_split_column
 -- name    : GlobalTheory.T.cuspidal_cell_multiplicity_zero_of_split_column
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:08:12.568211+00:00
 -- url     : https://prove2.me/theorems/9766a752-338c-597d-b913-54e9ac156609

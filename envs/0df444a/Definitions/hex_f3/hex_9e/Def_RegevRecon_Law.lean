@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_9e.Def_RegevRecon_Law
 -- name    : RegevRecon_Law
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:01:53.870204+00:00
 -- url     : https://prove2.me/theorems/f39ee820-25f2-4093-ba23-f01083c4b6a8
 -- title:

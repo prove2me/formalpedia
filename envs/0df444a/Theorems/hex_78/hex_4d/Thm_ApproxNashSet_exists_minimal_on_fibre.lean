@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_4d.Thm_ApproxNashSet_exists_minimal_on_fibre
 -- name    : ApproxNashSet.exists_minimal_on_fibre
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:47.767009+00:00
 -- url     : https://prove2.me/theorems/784d604b-546b-4da7-bb01-6731e14b21e9
 -- title:

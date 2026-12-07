@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_85.Def_CatalystQLB_Query_Supplement_catErg
 -- name    : CatalystQLB_Query_Supplement_catErg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:00:03.799849+00:00
 -- url     : https://prove2.me/theorems/b4855590-d92d-4f78-af43-94d45d6a1927
 -- title:

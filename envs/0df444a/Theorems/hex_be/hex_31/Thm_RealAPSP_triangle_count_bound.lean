@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_31.Thm_RealAPSP_triangle_count_bound
 -- name    : RealAPSP.triangle_count_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:30.025214+00:00
 -- url     : https://prove2.me/theorems/be311109-4523-4fdb-a59b-58e83f70dee9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_93.Def_CanadaCTP_Supplement_Entries
 -- name    : CanadaCTP_Supplement_Entries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:35:21.472857+00:00
 -- url     : https://prove2.me/theorems/fb93ab97-50c1-4e58-b624-faa9a2b20e1e
 -- title:

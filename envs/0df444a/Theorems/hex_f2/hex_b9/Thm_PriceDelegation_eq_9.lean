@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_b9.Thm_PriceDelegation_eq_9
 -- name    : PriceDelegation.eq_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:29.656534+00:00
 -- url     : https://prove2.me/theorems/f2b91c90-c945-480d-8cc1-bb26ea889923
 -- title:

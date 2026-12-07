@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_ea.Thm_QuantumPRC_theorem_8_13
 -- name    : QuantumPRC.theorem_8_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:50.196427+00:00
 -- url     : https://prove2.me/theorems/3bea6e4d-dc19-4af8-a54f-a7af64abe380
 -- title:

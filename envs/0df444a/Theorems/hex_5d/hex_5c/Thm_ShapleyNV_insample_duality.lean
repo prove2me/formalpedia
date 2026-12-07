@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_5c.Thm_ShapleyNV_insample_duality
 -- name    : ShapleyNV.insample_duality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:54:31.64587+00:00
 -- url     : https://prove2.me/theorems/5d5c31ca-c9f2-46d4-9ef7-2934d7169867
 -- title:

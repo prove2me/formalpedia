@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_a6.Thm_RegExperiment_first_best_low_externality
 -- name    : RegExperiment.first_best_low_externality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:20.434994+00:00
 -- url     : https://prove2.me/theorems/c3a6f00c-6976-4621-a773-296430e50884
 -- title:

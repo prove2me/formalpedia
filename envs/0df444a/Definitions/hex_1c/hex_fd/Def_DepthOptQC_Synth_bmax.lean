@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_fd.Def_DepthOptQC_Synth_bmax
 -- name    : DepthOptQC_Synth_bmax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:13:38.541405+00:00
 -- url     : https://prove2.me/theorems/1cfd9f9b-1359-418b-bbfb-719dab8cec13
 -- title:

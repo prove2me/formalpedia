@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_15.Thm_LocalBreadth_Supplement_theorem_5_1
 -- name    : LocalBreadth.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:24:00.464603+00:00
 -- url     : https://prove2.me/theorems/8715a8d3-a827-4a57-b64f-a9c0ee04cd3a
 -- title:

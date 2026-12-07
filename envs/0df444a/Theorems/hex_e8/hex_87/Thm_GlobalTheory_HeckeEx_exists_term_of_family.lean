@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_87.Thm_GlobalTheory_HeckeEx_exists_term_of_family
 -- name    : GlobalTheory.HeckeEx.exists_term_of_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:08:40.4376+00:00
 -- url     : https://prove2.me/theorems/e88707c6-9150-56bf-aa4e-c6901b537907

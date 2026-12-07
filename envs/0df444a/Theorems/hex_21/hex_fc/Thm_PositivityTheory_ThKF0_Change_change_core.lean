@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_fc.Thm_PositivityTheory_ThKF0_Change_change_core
 -- name    : PositivityTheory.ThKF0.Change.change_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:07:29.984488+00:00
 -- url     : https://prove2.me/theorems/21fce656-c0c0-54cb-a725-f0d46ec91018

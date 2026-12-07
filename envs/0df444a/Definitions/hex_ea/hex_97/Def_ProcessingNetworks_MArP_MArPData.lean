@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_97.Def_ProcessingNetworks_MArP_MArPData
 -- name    : ProcessingNetworks_MArP_MArPData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:29:57.973406+00:00
 -- url     : https://prove2.me/theorems/ea97ebbb-42f2-4e33-822e-57a7bf5c3379
 -- title:

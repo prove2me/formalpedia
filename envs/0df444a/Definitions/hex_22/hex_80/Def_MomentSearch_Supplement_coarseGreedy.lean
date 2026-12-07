@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_80.Def_MomentSearch_Supplement_coarseGreedy
 -- name    : MomentSearch_Supplement_coarseGreedy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:30:02.931573+00:00
 -- url     : https://prove2.me/theorems/2280fb1f-7812-469f-9237-0699b222d5f2
 -- title:

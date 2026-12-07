@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b7.Thm_GlobalTheory_WeilAdm_mixedSpaceVecPair_archimedeanPart_linearMap_apply
 -- name    : GlobalTheory.WeilAdm.mixedSpaceVecPair_archimedeanPart_linearMap_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:14.0502+00:00
 -- url     : https://prove2.me/theorems/09b75e29-d614-554f-ba32-8b5fd38c0b98

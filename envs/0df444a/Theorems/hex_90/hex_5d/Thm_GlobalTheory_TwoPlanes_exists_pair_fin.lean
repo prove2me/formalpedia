@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_5d.Thm_GlobalTheory_TwoPlanes_exists_pair_fin
 -- name    : GlobalTheory.TwoPlanes.exists_pair_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:47.10235+00:00
 -- url     : https://prove2.me/theorems/905d6b1c-a335-5c16-aeb3-ca34c371a509

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_db.Def_PrivPCP_Supplement_circuitMu
 -- name    : PrivPCP_Supplement_circuitMu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:54:37.419217+00:00
 -- url     : https://prove2.me/theorems/84dbc1a3-b62d-4b84-80ea-f200e2a06c5b
 -- title:

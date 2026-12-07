@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_27.Thm_ForecastAggLearn_extreme_period_bound
 -- name    : ForecastAggLearn.extreme_period_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:25.725984+00:00
 -- url     : https://prove2.me/theorems/c627c0c6-3c7a-4117-b95b-a384d0f9c47a
 -- title:

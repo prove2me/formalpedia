@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_6c.Thm_GlobalTheory_Core_Rk_IP_VacFix_main
 -- name    : GlobalTheory.Core.Rk.IP.VacFix.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:02:23.502467+00:00
 -- url     : https://prove2.me/theorems/986c7579-8b39-5972-ac7c-56e822b2961c

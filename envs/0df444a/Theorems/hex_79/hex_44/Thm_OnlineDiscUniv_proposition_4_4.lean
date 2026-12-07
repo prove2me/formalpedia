@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_44.Thm_OnlineDiscUniv_proposition_4_4
 -- name    : OnlineDiscUniv.proposition_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:07.13465+00:00
 -- url     : https://prove2.me/theorems/79441d06-e4d6-45fd-965b-aa9a295f03ce
 -- title:

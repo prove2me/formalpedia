@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_92.Def_MetricMSO_certSP
 -- name    : MetricMSO_certSP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:31.976559+00:00
 -- url     : https://prove2.me/theorems/b5929841-93a5-4626-970a-aa070fd21adf
 -- title:

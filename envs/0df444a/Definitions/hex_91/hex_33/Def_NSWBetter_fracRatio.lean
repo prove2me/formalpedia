@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_33.Def_NSWBetter_fracRatio
 -- name    : NSWBetter_fracRatio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:29.893915+00:00
 -- url     : https://prove2.me/theorems/9133f75a-37d6-409b-8098-4e3393bb417d
 -- title:

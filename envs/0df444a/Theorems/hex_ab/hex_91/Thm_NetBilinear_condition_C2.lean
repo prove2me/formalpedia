@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_91.Thm_NetBilinear_condition_C2
 -- name    : NetBilinear.condition_C2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:30.740993+00:00
 -- url     : https://prove2.me/theorems/ab91d558-8121-4171-960e-6c6ef5060ae2
 -- title:

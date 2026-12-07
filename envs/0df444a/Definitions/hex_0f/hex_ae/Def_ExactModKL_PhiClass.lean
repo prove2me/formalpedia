@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_ae.Def_ExactModKL_PhiClass
 -- name    : ExactModKL_PhiClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:55:50.647513+00:00
 -- url     : https://prove2.me/theorems/0fae5ac0-0f62-4a30-8673-73b9c59975a4
 -- title:

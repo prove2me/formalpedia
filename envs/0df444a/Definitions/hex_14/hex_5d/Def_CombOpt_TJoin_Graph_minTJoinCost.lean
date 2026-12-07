@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_5d.Def_CombOpt_TJoin_Graph_minTJoinCost
 -- name    : CombOpt_TJoin_Graph_minTJoinCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:11.30583+00:00
 -- url     : https://prove2.me/theorems/145d31b5-a4ef-4e9c-b253-3a9fd503f418
 -- title:

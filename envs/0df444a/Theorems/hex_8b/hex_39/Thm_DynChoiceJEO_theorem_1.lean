@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_39.Thm_DynChoiceJEO_theorem_1
 -- name    : DynChoiceJEO.theorem_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:40:41.762434+00:00
 -- url     : https://prove2.me/theorems/8b39e2e1-dcfc-4689-aeb9-f9ebf4f61249
 -- title:

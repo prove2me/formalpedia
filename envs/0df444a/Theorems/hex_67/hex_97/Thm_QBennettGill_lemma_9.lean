@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_97.Thm_QBennettGill_lemma_9
 -- name    : QBennettGill.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:10:37.55971+00:00
 -- url     : https://prove2.me/theorems/67974ad8-0d5a-4947-8d11-a58db8bd42bf
 -- title:

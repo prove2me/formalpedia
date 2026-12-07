@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_7a.Thm_LiquidWelfareFPA_lambda2_expansion
 -- name    : LiquidWelfareFPA.lambda2_expansion
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:37.640456+00:00
 -- url     : https://prove2.me/theorems/457a2790-2a27-4146-905a-15224b4f260a
 -- title:

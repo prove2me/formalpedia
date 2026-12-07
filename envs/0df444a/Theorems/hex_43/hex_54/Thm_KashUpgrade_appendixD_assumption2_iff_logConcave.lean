@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_54.Thm_KashUpgrade_appendixD_assumption2_iff_logConcave
 -- name    : KashUpgrade.appendixD_assumption2_iff_logConcave
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:58.830373+00:00
 -- url     : https://prove2.me/theorems/43544d43-530d-48c6-b296-0a3ed9b34079
 -- title:

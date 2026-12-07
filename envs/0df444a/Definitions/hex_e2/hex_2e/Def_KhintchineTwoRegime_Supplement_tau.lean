@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_2e.Def_KhintchineTwoRegime_Supplement_tau
 -- name    : KhintchineTwoRegime_Supplement_tau
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:23:48.938174+00:00
 -- url     : https://prove2.me/theorems/e22e6518-9375-442b-9896-daa107bed1b7
 -- title:

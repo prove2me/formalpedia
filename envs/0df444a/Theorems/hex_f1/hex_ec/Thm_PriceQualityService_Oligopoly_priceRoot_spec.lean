@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ec.Thm_PriceQualityService_Oligopoly_priceRoot_spec
 -- name    : PriceQualityService.Oligopoly.priceRoot_spec
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T19:19:29.310108+00:00
 -- url     : https://prove2.me/theorems/f1ec4d8e-1b3c-4dc7-98cc-e1ea15f8a271

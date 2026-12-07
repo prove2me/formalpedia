@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_83.Def_MonoidProdQ_Supplement_RecordAgrees
 -- name    : MonoidProdQ_Supplement_RecordAgrees
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:11:37.162796+00:00
 -- url     : https://prove2.me/theorems/ac8334bc-6d17-4de0-9a1b-2ace724c8c5d
 -- title:

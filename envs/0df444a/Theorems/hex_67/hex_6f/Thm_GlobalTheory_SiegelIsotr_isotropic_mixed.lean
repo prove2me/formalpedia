@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_6f.Thm_GlobalTheory_SiegelIsotr_isotropic_mixed
 -- name    : GlobalTheory.SiegelIsotr.isotropic_mixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:58.297737+00:00
 -- url     : https://prove2.me/theorems/676f1e44-178f-5287-9451-f1ac97ccdcbc

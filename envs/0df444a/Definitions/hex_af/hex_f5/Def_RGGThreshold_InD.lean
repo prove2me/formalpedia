@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_f5.Def_RGGThreshold_InD
 -- name    : RGGThreshold_InD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:00:19.463824+00:00
 -- url     : https://prove2.me/theorems/aff56545-3b49-43a9-a9b8-306fde22d6d4
 -- title:

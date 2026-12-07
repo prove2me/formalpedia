@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_77.Def_MWMSLagrange_Instance_CostBound
 -- name    : MWMSLagrange_Instance_CostBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:45.180256+00:00
 -- url     : https://prove2.me/theorems/ae7730f5-42a2-4e90-91d9-1410f71609df
 -- title:

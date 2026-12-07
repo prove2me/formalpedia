@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_13.Thm_GlobalTheory_UnipMass_Unitary_hA_swap
 -- name    : GlobalTheory.UnipMass.Unitary.hA_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:16.353676+00:00
 -- url     : https://prove2.me/theorems/241303d3-8df3-5b1f-bb88-43548cdeefcb

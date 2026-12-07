@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_0a.Thm_WildeQIT_AFW_condMutualInfo_recovery_bound
 -- name    : WildeQIT.AFW.condMutualInfo_recovery_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:38:06.242578+00:00
 -- url     : https://prove2.me/theorems/970a76be-81a4-45d1-811a-a88297981fce
 -- title:

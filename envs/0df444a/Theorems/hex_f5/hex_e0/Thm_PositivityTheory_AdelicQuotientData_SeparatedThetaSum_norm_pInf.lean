@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_e0.Thm_PositivityTheory_AdelicQuotientData_SeparatedThetaSum_norm_pInf
 -- name    : PositivityTheory.AdelicQuotientData.SeparatedThetaSum.norm_pInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:45.445692+00:00
 -- url     : https://prove2.me/theorems/f5e058e6-8316-555a-ac3a-17ba0b90e142

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_b1.Def_Ironclad_Model
 -- name    : Ironclad_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:05.892075+00:00
 -- url     : https://prove2.me/theorems/e1b187fc-b454-4def-ae31-cd9bebf929a9
 -- title:

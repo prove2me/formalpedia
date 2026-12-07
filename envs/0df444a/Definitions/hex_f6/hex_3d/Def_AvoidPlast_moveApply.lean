@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_3d.Def_AvoidPlast_moveApply
 -- name    : AvoidPlast_moveApply
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:57.043607+00:00
 -- url     : https://prove2.me/theorems/f63dc136-a0d3-48a4-8a20-0308db2c6f6b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_27.Def_SecondBestBT_lambdaDD
 -- name    : SecondBestBT_lambdaDD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:07.740701+00:00
 -- url     : https://prove2.me/theorems/de2731d2-8914-4a2a-b638-d6e1fa964b22
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_64.Def_UnknownBudgetAdwords_Augment
 -- name    : UnknownBudgetAdwords_Augment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:08.480414+00:00
 -- url     : https://prove2.me/theorems/c76499aa-b4fa-4d77-a533-66a9f0578852
 -- title:

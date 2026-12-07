@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_20.Thm_EDPMBandit_expected_empirical_eq_pseudo
 -- name    : EDPMBandit.expected_empirical_eq_pseudo
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:20.546378+00:00
 -- url     : https://prove2.me/theorems/7320434e-83ea-4392-87f9-f656d400d08b
 -- title:

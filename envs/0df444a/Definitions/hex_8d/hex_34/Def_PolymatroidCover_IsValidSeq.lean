@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_34.Def_PolymatroidCover_IsValidSeq
 -- name    : PolymatroidCover_IsValidSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:09.812221+00:00
 -- url     : https://prove2.me/theorems/8d3478ab-7fff-4f3b-93be-025e1e259263
 -- title:

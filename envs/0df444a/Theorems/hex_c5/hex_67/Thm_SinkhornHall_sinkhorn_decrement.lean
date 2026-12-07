@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_67.Thm_SinkhornHall_sinkhorn_decrement
 -- name    : SinkhornHall.sinkhorn_decrement
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:16.953039+00:00
 -- url     : https://prove2.me/theorems/c56719a9-2505-4e9f-9270-32045df13e10
 -- title:

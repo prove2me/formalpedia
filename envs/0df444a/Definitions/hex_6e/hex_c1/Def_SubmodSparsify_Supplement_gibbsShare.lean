@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_c1.Def_SubmodSparsify_Supplement_gibbsShare
 -- name    : SubmodSparsify_Supplement_gibbsShare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:09:10.387596+00:00
 -- url     : https://prove2.me/theorems/6ec1ed25-3739-482b-9634-98b1ce060423
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_d3.Def_QuantumLTF_Membership_rho
 -- name    : QuantumLTF_Membership_rho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:33:02.524932+00:00
 -- url     : https://prove2.me/theorems/c8d34b9c-9fa9-4e48-b736-d12fa8e2aadd
 -- title:

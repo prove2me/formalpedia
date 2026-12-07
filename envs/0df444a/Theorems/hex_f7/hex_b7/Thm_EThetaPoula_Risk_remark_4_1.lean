@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_b7.Thm_EThetaPoula_Risk_remark_4_1
 -- name    : EThetaPoula.Risk.remark_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:35.910825+00:00
 -- url     : https://prove2.me/theorems/f7b7bffd-da72-473d-949d-44150f2220f0
 -- title:

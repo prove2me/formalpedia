@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_83.Def_VRAccelCLT_Sigma2
 -- name    : VRAccelCLT_Sigma2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:57.773286+00:00
 -- url     : https://prove2.me/theorems/b583e33c-2b8d-4147-b444-2cc99ce0a868
 -- title:

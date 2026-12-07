@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_01.Def_SmoothedMIS_ERDiamBound
 -- name    : SmoothedMIS_ERDiamBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:33.007198+00:00
 -- url     : https://prove2.me/theorems/a9011230-8a77-438f-befc-d69e91106b66
 -- title:

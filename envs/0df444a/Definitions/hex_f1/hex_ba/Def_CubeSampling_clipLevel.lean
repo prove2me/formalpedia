@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_ba.Def_CubeSampling_clipLevel
 -- name    : CubeSampling_clipLevel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:16:23.696233+00:00
 -- url     : https://prove2.me/theorems/f1bae019-386e-4ef6-adf4-a8c7901f96cc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_31.Thm_FairTeamContracts_lemma_4_4
 -- name    : FairTeamContracts.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:54.0791+00:00
 -- url     : https://prove2.me/theorems/9331c64e-11b4-4d6d-96c4-ecd59750c5a4
 -- title:

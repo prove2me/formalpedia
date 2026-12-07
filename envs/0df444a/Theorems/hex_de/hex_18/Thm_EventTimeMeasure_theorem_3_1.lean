@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_18.Thm_EventTimeMeasure_theorem_3_1
 -- name    : EventTimeMeasure.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:25:26.300691+00:00
 -- url     : https://prove2.me/theorems/de186850-5324-4f6a-af9f-55fd7768a6a9
 -- title:

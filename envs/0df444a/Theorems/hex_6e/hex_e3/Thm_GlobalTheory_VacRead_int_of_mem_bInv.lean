@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_e3.Thm_GlobalTheory_VacRead_int_of_mem_bInv
 -- name    : GlobalTheory.VacRead.int_of_mem_bInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:49:06.083001+00:00
 -- url     : https://prove2.me/theorems/6ee3c076-5bbe-576f-9ead-be201c2ed564

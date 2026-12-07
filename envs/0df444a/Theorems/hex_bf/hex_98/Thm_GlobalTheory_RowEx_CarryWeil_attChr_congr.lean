@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_98.Thm_GlobalTheory_RowEx_CarryWeil_attChr_congr
 -- name    : GlobalTheory.RowEx.CarryWeil.attChr_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:22.313885+00:00
 -- url     : https://prove2.me/theorems/bf98dbdf-66dc-5506-969b-559f1a6a415b

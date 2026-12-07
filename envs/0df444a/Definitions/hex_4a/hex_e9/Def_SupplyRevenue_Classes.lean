@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_e9.Def_SupplyRevenue_Classes
 -- name    : SupplyRevenue_Classes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:32.095258+00:00
 -- url     : https://prove2.me/theorems/4ae93147-79d3-4019-8c01-96d6003cd938
 -- title:

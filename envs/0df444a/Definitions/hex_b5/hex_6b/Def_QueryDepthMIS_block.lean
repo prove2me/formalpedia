@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_6b.Def_QueryDepthMIS_block
 -- name    : QueryDepthMIS_block
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:37:51.429927+00:00
 -- url     : https://prove2.me/theorems/b56bfd42-964c-46ee-9a8e-c54a9487baa3
 -- title:

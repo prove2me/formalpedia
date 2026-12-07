@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_fa.Def_SkipListConc_phiBench
 -- name    : SkipListConc_phiBench
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:04.765026+00:00
 -- url     : https://prove2.me/theorems/36fa7ab7-b145-4a2c-bbf0-81e1aac03eb9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_69.Def_StaticProphetSec_expUtil
 -- name    : StaticProphetSec_expUtil
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:09.177985+00:00
 -- url     : https://prove2.me/theorems/03699e60-6721-4063-b55e-74e5fe24cee7
 -- title:

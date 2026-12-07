@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_f5.Def_SelfCorrect3D_Memory_MemoryFrame
 -- name    : SelfCorrect3D_Memory_MemoryFrame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:24.299927+00:00
 -- url     : https://prove2.me/theorems/faf59a60-e6d3-42d0-bc2b-af579b1390ce
 -- title:

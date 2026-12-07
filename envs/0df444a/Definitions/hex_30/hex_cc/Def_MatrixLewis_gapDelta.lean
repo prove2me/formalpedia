@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_cc.Def_MatrixLewis_gapDelta
 -- name    : MatrixLewis_gapDelta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:37.429064+00:00
 -- url     : https://prove2.me/theorems/30ccb24b-33fe-4d95-8db2-799190be80d8
 -- title:

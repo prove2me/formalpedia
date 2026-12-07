@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_70.Thm_DynSort_claim_16
 -- name    : DynSort.claim_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:38:05.457324+00:00
 -- url     : https://prove2.me/theorems/4a705042-7420-479a-8dc1-7a916b011e13
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_b5.Def_ComplementarySourcing_supplierStageProfit
 -- name    : ComplementarySourcing_supplierStageProfit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:06:32.351396+00:00
 -- url     : https://prove2.me/theorems/67b5be06-ea8b-4ff2-96f2-c7103399309c
 -- title:

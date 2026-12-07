@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_21.Def_ReplicableOL_CVDL
 -- name    : ReplicableOL_CVDL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:38.213105+00:00
 -- url     : https://prove2.me/theorems/f021c660-c04c-4a3b-acde-b6a36a17ad2d
 -- title:

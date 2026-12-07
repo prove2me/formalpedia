@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_2e.Thm_VAS5Reach_Supplement_theorem_1_1
 -- name    : VAS5Reach.Supplement.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:49:57.69762+00:00
 -- url     : https://prove2.me/theorems/b52e40b0-292f-4050-b3e3-c4edbcc2dcef
 -- title:

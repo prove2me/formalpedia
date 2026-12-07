@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_c8.Def_NAMatchEst_bernDist
 -- name    : NAMatchEst_bernDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:47:36.614822+00:00
 -- url     : https://prove2.me/theorems/3ec82b27-0d68-4856-af3c-aba1fad23455
 -- title:

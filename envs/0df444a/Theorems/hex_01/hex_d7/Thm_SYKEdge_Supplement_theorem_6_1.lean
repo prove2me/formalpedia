@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_d7.Thm_SYKEdge_Supplement_theorem_6_1
 -- name    : SYKEdge.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:24:26.395714+00:00
 -- url     : https://prove2.me/theorems/01d78045-a9e3-48a3-9dab-ace36cca0733
 -- title:

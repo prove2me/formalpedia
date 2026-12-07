@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_87.Thm_MinSharing_lemma_3_9
 -- name    : MinSharing.lemma_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:26:02.962965+00:00
 -- url     : https://prove2.me/theorems/2f870fcc-4259-4213-b58a-bc0f8d81b935
 -- title:

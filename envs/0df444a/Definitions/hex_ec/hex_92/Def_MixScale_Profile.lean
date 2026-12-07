@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_92.Def_MixScale_Profile
 -- name    : MixScale_Profile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:06:45.16521+00:00
 -- url     : https://prove2.me/theorems/ec92ee9a-64ad-4e87-85e5-8ad928c179a7
 -- title:

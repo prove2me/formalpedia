@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_40.Thm_TightQLearning_eq_95
 -- name    : TightQLearning.eq_95
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:34.101057+00:00
 -- url     : https://prove2.me/theorems/734080f0-08fd-440c-9ceb-aad1eeced6fd
 -- title:

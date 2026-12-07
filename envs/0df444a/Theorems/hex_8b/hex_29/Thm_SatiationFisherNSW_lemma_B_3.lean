@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_29.Thm_SatiationFisherNSW_lemma_B_3
 -- name    : SatiationFisherNSW.lemma_B_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:43.840613+00:00
 -- url     : https://prove2.me/theorems/8b29895f-d905-4dee-b187-4314fee8e7b4
 -- title:

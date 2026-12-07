@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_18.Thm_GlobalTheory_HolDict_castDict_laws
 -- name    : GlobalTheory.HolDict.castDict_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:52.598486+00:00
 -- url     : https://prove2.me/theorems/a5180f15-7eba-5dd8-ac22-4606b90e7883

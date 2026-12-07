@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_ba.Thm_MarkovCLTRate_lemma_1
 -- name    : MarkovCLTRate.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:11.30836+00:00
 -- url     : https://prove2.me/theorems/07ba20aa-6a2a-4b8b-b3f2-55a7e10405d8
 -- title:

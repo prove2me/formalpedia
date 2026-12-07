@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_83.Thm_GlobalTheory_KerCommon_unimod_iff
 -- name    : GlobalTheory.KerCommon.unimod_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:42.623315+00:00
 -- url     : https://prove2.me/theorems/83839bb3-3840-59e1-aa6e-972172e546db

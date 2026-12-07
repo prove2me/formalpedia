@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_42.Def_BBPSSW_Distill_bellVec
 -- name    : BBPSSW_Distill_bellVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:36.482471+00:00
 -- url     : https://prove2.me/theorems/f942ee99-1631-478f-a8bf-929979adab68
 -- title:

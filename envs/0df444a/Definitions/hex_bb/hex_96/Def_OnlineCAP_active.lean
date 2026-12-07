@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_96.Def_OnlineCAP_active
 -- name    : OnlineCAP_active
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:35.666106+00:00
 -- url     : https://prove2.me/theorems/bb96d5de-fd65-42ca-b7b8-61edc0ef21a7
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_95.Thm_PositivityTheory_AdelicQuotientData_BaseRankDimension_dt_split
 -- name    : PositivityTheory.AdelicQuotientData.BaseRankDimension.dt_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:34.716556+00:00
 -- url     : https://prove2.me/theorems/f7956fe9-5f99-5345-b46e-3587879c2137

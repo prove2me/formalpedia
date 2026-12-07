@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_8b.Thm_GlobalTheory_T_exists_hermitianModel_of_orthonormal_basis
 -- name    : GlobalTheory.T.exists_hermitianModel_of_orthonormal_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:45.301874+00:00
 -- url     : https://prove2.me/theorems/ba8bdcfe-ec8f-5ffa-a9a0-b137f89c8438

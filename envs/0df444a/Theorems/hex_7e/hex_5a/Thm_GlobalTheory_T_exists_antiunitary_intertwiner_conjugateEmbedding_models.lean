@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_5a.Thm_GlobalTheory_T_exists_antiunitary_intertwiner_conjugateEmbedding_models
 -- name    : GlobalTheory.T.exists_antiunitary_intertwiner_conjugateEmbedding_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:47.987907+00:00
 -- url     : https://prove2.me/theorems/7e5ad4b4-3b37-5176-8450-6b7574ffd6c8

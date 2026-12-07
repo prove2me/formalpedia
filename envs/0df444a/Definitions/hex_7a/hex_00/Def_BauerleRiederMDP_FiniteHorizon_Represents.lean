@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_00.Def_BauerleRiederMDP_FiniteHorizon_Represents
 -- name    : BauerleRiederMDP_FiniteHorizon_Represents
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:46.636693+00:00
 -- url     : https://prove2.me/theorems/7a006044-a3b0-4b73-9a9a-e7927023f5ef
 -- title:

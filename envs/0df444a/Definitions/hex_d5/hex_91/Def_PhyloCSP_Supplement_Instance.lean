@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_91.Def_PhyloCSP_Supplement_Instance
 -- name    : PhyloCSP_Supplement_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:22:08.082371+00:00
 -- url     : https://prove2.me/theorems/d5911170-1857-46d6-8865-659ea843fa33
 -- title:

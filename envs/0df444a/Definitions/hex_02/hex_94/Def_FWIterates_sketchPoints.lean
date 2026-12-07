@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_94.Def_FWIterates_sketchPoints
 -- name    : FWIterates_sketchPoints
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:29.255689+00:00
 -- url     : https://prove2.me/theorems/0294b43b-036e-4001-91fb-791e89710a09
 -- title:

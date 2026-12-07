@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_ca.Def_QThermalClassical_Supplement_weightedStrength
 -- name    : QThermalClassical_Supplement_weightedStrength
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:34:59.18422+00:00
 -- url     : https://prove2.me/theorems/8eca197e-1c24-4652-8ba7-b47ee0a04714
 -- title:

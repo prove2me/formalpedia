@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_e4.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStage_local_stages
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStage.local_stages
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:16:23.776652+00:00
 -- url     : https://prove2.me/theorems/cee4a442-6ce1-5d28-acb7-0a8af122f71c

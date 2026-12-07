@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_a4.Thm_BorderDiffEq_proposition_5_4
 -- name    : BorderDiffEq.proposition_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:28:55.619589+00:00
 -- url     : https://prove2.me/theorems/48a40beb-7a3c-4911-b02c-bc2bd75ffd8d
 -- title:

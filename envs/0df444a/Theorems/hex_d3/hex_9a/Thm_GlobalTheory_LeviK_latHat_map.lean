@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_9a.Thm_GlobalTheory_LeviK_latHat_map
 -- name    : GlobalTheory.LeviK.latHat_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:46.397034+00:00
 -- url     : https://prove2.me/theorems/d39a7299-50f6-5cd8-9e71-7a226e0d4ec0

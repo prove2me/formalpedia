@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_bd.Def_HellmanLevy_Bayes_IsHarsanyiEq
 -- name    : HellmanLevy_Bayes_IsHarsanyiEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:42.751201+00:00
 -- url     : https://prove2.me/theorems/d7bdd8e3-b531-4cde-99c3-5fdf6666a5ac
 -- title:

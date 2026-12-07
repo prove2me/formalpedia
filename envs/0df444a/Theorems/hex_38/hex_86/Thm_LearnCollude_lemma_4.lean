@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_86.Thm_LearnCollude_lemma_4
 -- name    : LearnCollude.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:05:06.165978+00:00
 -- url     : https://prove2.me/theorems/388635c5-c7fa-4d6d-b8e8-f5a6fc428f40
 -- title:

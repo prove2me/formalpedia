@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_92.Thm_GlobalTheory_CoefLatIso_vmE_apply
 -- name    : GlobalTheory.CoefLatIso.vmE_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:02:48.936544+00:00
 -- url     : https://prove2.me/theorems/9592f9d7-b9dd-5eb0-9280-ce5073cafff5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_67.Def_RegimeDRCVaR_val11
 -- name    : RegimeDRCVaR_val11
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:15.792043+00:00
 -- url     : https://prove2.me/theorems/35676bee-933f-45fb-9bcd-447220814ebc
 -- title:

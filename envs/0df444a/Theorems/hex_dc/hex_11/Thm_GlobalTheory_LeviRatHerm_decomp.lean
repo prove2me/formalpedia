@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_11.Thm_GlobalTheory_LeviRatHerm_decomp
 -- name    : GlobalTheory.LeviRatHerm.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:50.150688+00:00
 -- url     : https://prove2.me/theorems/dc115e0d-5b04-5190-a5f1-f661de6654c5

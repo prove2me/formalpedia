@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_b9.Def_QuantumLTF_Membership_Supplement_QExLearner
 -- name    : QuantumLTF_Membership_Supplement_QExLearner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:36:37.510258+00:00
 -- url     : https://prove2.me/theorems/5cb9b4a5-fa92-4552-86f3-b0d19b893d6a
 -- title:

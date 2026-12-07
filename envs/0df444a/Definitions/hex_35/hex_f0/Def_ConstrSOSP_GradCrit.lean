@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_f0.Def_ConstrSOSP_GradCrit
 -- name    : ConstrSOSP_GradCrit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:08.426201+00:00
 -- url     : https://prove2.me/theorems/35f0fe44-8130-4846-b6ae-21abf8619f1a
 -- title:

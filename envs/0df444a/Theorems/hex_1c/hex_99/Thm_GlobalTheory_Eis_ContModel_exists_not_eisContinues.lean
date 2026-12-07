@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_99.Thm_GlobalTheory_Eis_ContModel_exists_not_eisContinues
 -- name    : GlobalTheory.Eis.ContModel.exists_not_eisContinues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:44.908747+00:00
 -- url     : https://prove2.me/theorems/1c99227c-1f23-5fb5-98e7-e4e4cf17dea7

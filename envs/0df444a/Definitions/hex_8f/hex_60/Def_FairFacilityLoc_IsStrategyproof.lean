@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_60.Def_FairFacilityLoc_IsStrategyproof
 -- name    : FairFacilityLoc_IsStrategyproof
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:13:01.293623+00:00
 -- url     : https://prove2.me/theorems/8f608868-e45a-4564-8073-f97022cf8003
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_ec.Thm_ProcessingNetworks_MArP_corollary_C_22
 -- name    : ProcessingNetworks.MArP.corollary_C_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:29:20.585117+00:00
 -- url     : https://prove2.me/theorems/48ec08dc-a622-448d-a9f8-908fc5698999
 -- title:

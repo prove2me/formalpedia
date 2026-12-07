@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_a1.Def_CompetingKS_unitOT
 -- name    : CompetingKS_unitOT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:31.663098+00:00
 -- url     : https://prove2.me/theorems/c0a1d293-6ae3-498d-abe0-3ae5cf84aeb9
 -- title:

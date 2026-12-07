@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_45.Def_SamplingLLL_AtomicCSP
 -- name    : SamplingLLL_AtomicCSP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:16.070226+00:00
 -- url     : https://prove2.me/theorems/6545fe2f-f07f-406b-bf8e-3cf3ef077afa
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_c1.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_exists_twist_subgroup_nl
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.exists_twist_subgroup_nl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:41.124309+00:00
 -- url     : https://prove2.me/theorems/8dc1c3fc-3b2f-50ef-b943-4539b55cf288

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_fc.Def_AccelSGDGrowth_lowerL
 -- name    : AccelSGDGrowth_lowerL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:33.750035+00:00
 -- url     : https://prove2.me/theorems/93fce149-4166-4057-80e3-35cf96f10fb2
 -- title:

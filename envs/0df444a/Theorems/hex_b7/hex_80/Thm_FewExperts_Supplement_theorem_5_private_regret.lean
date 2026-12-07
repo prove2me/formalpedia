@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_80.Thm_FewExperts_Supplement_theorem_5_private_regret
 -- name    : FewExperts.Supplement.theorem_5_private_regret
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:56:05.533245+00:00
 -- url     : https://prove2.me/theorems/b7800bd7-2299-4608-a209-38dcd711c068
 -- title:

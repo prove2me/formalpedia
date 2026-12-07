@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_a4.Thm_PositivityTheory_AdelicQuotientData_WeightCoefficients_integral_rhoB
 -- name    : PositivityTheory.AdelicQuotientData.WeightCoefficients.integral_rhoB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:17.906049+00:00
 -- url     : https://prove2.me/theorems/00a4f3cf-7a19-5e84-8ff5-fc31d6fe04ae

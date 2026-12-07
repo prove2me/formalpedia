@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_ce.Def_DegenNRM_arrivalLaw
 -- name    : DegenNRM_arrivalLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:54.728292+00:00
 -- url     : https://prove2.me/theorems/89ce6dcc-327e-4af4-a3b2-592d38801af1
 -- title:

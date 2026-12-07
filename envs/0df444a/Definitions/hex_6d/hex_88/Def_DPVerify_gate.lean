@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_88.Def_DPVerify_gate
 -- name    : DPVerify_gate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:28.908599+00:00
 -- url     : https://prove2.me/theorems/6d88e30c-2149-4453-9b95-56a6b7b2b22b
 -- title:

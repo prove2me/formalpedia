@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_5a.Def_SponsoredAssort_IsIR
 -- name    : SponsoredAssort_IsIR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:53.893076+00:00
 -- url     : https://prove2.me/theorems/925a87e4-7ef5-4b4f-9a4a-3818100d2100
 -- title:

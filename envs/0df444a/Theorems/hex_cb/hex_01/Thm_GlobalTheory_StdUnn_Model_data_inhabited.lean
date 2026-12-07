@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_01.Thm_GlobalTheory_StdUnn_Model_data_inhabited
 -- name    : GlobalTheory.StdUnn.Model.data_inhabited
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:15.112485+00:00
 -- url     : https://prove2.me/theorems/cb0162f7-02c9-5962-82a5-9e94942bb752

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_51.Thm_GlobalTheory_Core_ColZero_exists_colEquiv
 -- name    : GlobalTheory.Core.ColZero.exists_colEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:22.86119+00:00
 -- url     : https://prove2.me/theorems/2d51b1b5-6f96-5249-8629-f83e2433e91f

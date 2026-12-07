@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_56.Def_MeanBudgetXC_entry
 -- name    : MeanBudgetXC_entry
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:40.92996+00:00
 -- url     : https://prove2.me/theorems/ee569aba-84ad-44af-a436-46d5612128b3
 -- title:

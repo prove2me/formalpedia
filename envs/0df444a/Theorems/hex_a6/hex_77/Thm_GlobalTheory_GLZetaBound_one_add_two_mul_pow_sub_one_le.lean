@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_77.Thm_GlobalTheory_GLZetaBound_one_add_two_mul_pow_sub_one_le
 -- name    : GlobalTheory.GLZetaBound.one_add_two_mul_pow_sub_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:13.915+00:00
 -- url     : https://prove2.me/theorems/a677eef2-3ace-530d-ab09-eebb6dbf5e5b

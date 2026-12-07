@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_8c.Thm_GlobalTheory_T_isSelfDual_image_orthonormalFrame_lattice
 -- name    : GlobalTheory.T.isSelfDual_image_orthonormalFrame_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:10:10.215141+00:00
 -- url     : https://prove2.me/theorems/fc8cf482-babb-5ca8-ae3b-633c8016e313

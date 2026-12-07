@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_8e.Def_HardyCausaloid_Conditional
 -- name    : HardyCausaloid_Conditional
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:55.905371+00:00
 -- url     : https://prove2.me/theorems/a38eff1e-af63-4e34-add7-6bf54035aef0
 -- title:

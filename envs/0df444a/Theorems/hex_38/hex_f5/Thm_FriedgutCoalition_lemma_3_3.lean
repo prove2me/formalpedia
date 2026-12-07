@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_f5.Thm_FriedgutCoalition_lemma_3_3
 -- name    : FriedgutCoalition.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:28.691058+00:00
 -- url     : https://prove2.me/theorems/38f5b2a7-922d-4b8e-a74e-aad80b174d96
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_fc.Def_OmniThreshold_fulfillmentNetwork
 -- name    : OmniThreshold_fulfillmentNetwork
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:39.507988+00:00
 -- url     : https://prove2.me/theorems/dcfcbc0f-2552-4145-99f5-b4f0884bb01c
 -- title:

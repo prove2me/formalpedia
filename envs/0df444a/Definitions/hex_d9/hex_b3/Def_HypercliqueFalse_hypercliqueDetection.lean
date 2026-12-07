@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_b3.Def_HypercliqueFalse_hypercliqueDetection
 -- name    : HypercliqueFalse_hypercliqueDetection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:32:07.341259+00:00
 -- url     : https://prove2.me/theorems/d9b3d0f6-5487-499c-8724-9b52244f38f0
 -- title:

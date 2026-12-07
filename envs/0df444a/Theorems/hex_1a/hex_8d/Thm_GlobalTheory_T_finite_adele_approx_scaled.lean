@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_8d.Thm_GlobalTheory_T_finite_adele_approx_scaled
 -- name    : GlobalTheory.T.finite_adele_approx_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:40:04.252997+00:00
 -- url     : https://prove2.me/theorems/1a8da478-9209-5dae-bcd4-4c93f3a0887d

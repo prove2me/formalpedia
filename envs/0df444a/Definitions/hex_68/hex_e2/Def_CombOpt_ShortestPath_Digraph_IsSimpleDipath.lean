@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_e2.Def_CombOpt_ShortestPath_Digraph_IsSimpleDipath
 -- name    : CombOpt_ShortestPath_Digraph_IsSimpleDipath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:49.191448+00:00
 -- url     : https://prove2.me/theorems/68e26b26-6d6c-430e-8069-c2aef1e5f2d7
 -- title:

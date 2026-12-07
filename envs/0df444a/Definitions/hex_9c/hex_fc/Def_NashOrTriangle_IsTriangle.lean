@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_fc.Def_NashOrTriangle_IsTriangle
 -- name    : NashOrTriangle_IsTriangle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:43:30.08998+00:00
 -- url     : https://prove2.me/theorems/9cfccb77-a604-4cc6-8ff2-33267baedf61
 -- title:

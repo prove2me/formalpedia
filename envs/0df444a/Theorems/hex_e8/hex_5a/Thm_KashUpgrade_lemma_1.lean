@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_5a.Thm_KashUpgrade_lemma_1
 -- name    : KashUpgrade.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:24.165576+00:00
 -- url     : https://prove2.me/theorems/e85aff4b-fc76-4837-b0f6-f6842c650f81
 -- title:

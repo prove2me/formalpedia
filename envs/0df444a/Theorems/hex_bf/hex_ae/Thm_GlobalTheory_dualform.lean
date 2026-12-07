@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ae.Thm_GlobalTheory_dualform
 -- name    : GlobalTheory.dualform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:20.721573+00:00
 -- url     : https://prove2.me/theorems/bfae1f58-9082-55a1-8ff6-0e8ee4a383ef

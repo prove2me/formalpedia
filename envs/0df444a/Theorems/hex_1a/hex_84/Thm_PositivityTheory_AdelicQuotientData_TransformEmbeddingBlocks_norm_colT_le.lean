@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_84.Thm_PositivityTheory_AdelicQuotientData_TransformEmbeddingBlocks_norm_colT_le
 -- name    : PositivityTheory.AdelicQuotientData.TransformEmbeddingBlocks.norm_colT_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:28:46.693795+00:00
 -- url     : https://prove2.me/theorems/1a84c807-ea43-50c5-80fd-050b6e08a3b8

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_49.Def_LindbladShallow_Circuit_channel
 -- name    : LindbladShallow_Circuit_channel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:20:53.582225+00:00
 -- url     : https://prove2.me/theorems/5149a2a9-ec2a-4a9a-af91-4d9fc5c406a7
 -- title:

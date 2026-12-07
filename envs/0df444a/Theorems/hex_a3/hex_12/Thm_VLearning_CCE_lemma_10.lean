@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_12.Thm_VLearning_CCE_lemma_10
 -- name    : VLearning.CCE.lemma_10
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T17:28:50.940564+00:00
 -- url     : https://prove2.me/theorems/a312d19d-f5fb-423d-8054-5a22651f882c

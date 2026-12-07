@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_f9.Def_GaussDiffSVP_Supplement_Readout
 -- name    : GaussDiffSVP_Supplement_Readout
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:46:17.971709+00:00
 -- url     : https://prove2.me/theorems/14f98696-9450-4c68-9e81-3c6c1db1e88c
 -- title:

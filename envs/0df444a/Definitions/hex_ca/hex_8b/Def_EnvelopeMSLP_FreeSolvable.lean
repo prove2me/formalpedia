@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_8b.Def_EnvelopeMSLP_FreeSolvable
 -- name    : EnvelopeMSLP_FreeSolvable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:27.675444+00:00
 -- url     : https://prove2.me/theorems/ca8b15d4-f333-4924-9199-af14b6c6037a
 -- title:

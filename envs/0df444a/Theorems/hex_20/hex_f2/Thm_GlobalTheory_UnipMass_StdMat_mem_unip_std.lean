@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_f2.Thm_GlobalTheory_UnipMass_StdMat_mem_unip_std
 -- name    : GlobalTheory.UnipMass.StdMat.mem_unip_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:46.20332+00:00
 -- url     : https://prove2.me/theorems/20f262f7-86de-59b6-ae2a-a6ed99b742a5

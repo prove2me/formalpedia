@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_b1.Def_SharpConsist_RT
 -- name    : SharpConsist_RT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:37.054099+00:00
 -- url     : https://prove2.me/theorems/0cb1cc7e-a72b-482f-873b-0dbbd7c11570
 -- title:

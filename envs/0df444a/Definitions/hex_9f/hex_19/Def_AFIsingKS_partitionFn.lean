@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_19.Def_AFIsingKS_partitionFn
 -- name    : AFIsingKS_partitionFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:14:20.564452+00:00
 -- url     : https://prove2.me/theorems/9f197abc-f083-4589-9e13-3b716932e06c
 -- title:

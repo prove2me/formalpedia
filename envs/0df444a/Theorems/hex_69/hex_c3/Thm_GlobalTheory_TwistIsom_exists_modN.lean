@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_c3.Thm_GlobalTheory_TwistIsom_exists_modN
 -- name    : GlobalTheory.TwistIsom.exists_modN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:50:19.433014+00:00
 -- url     : https://prove2.me/theorems/69c363ab-451f-5264-902e-e05f812810f1

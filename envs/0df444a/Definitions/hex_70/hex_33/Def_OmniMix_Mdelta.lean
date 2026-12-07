@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_33.Def_OmniMix_Mdelta
 -- name    : OmniMix_Mdelta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:19.765548+00:00
 -- url     : https://prove2.me/theorems/7033a869-a2ce-4a24-8309-e67440672e54
 -- title:

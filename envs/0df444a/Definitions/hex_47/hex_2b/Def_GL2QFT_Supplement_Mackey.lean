@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_2b.Def_GL2QFT_Supplement_Mackey
 -- name    : GL2QFT_Supplement_Mackey
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:36:35.28902+00:00
 -- url     : https://prove2.me/theorems/472b0915-d552-45ab-8c4c-0ed4091551e8
 -- title:

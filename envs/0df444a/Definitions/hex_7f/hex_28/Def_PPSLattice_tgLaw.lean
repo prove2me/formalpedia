@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_28.Def_PPSLattice_tgLaw
 -- name    : PPSLattice_tgLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:34:07.815082+00:00
 -- url     : https://prove2.me/theorems/7f28e83c-7234-4f8a-ac35-4714f52ab0b3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_83.Def_AuditEvasion_Gamma
 -- name    : AuditEvasion_Gamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:03.770041+00:00
 -- url     : https://prove2.me/theorems/b583409c-a132-47ae-baf6-15b77c74bb26
 -- title:

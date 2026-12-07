@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_30.Def_DIObliviousTransfer_ComSpec
 -- name    : DIObliviousTransfer_ComSpec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:08:05.05213+00:00
 -- url     : https://prove2.me/theorems/c4304813-2a4a-4684-9307-1fc9d1412a53
 -- title:

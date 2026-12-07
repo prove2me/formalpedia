@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_fb.Def_FairTeamContracts_IsPNE
 -- name    : FairTeamContracts_IsPNE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:29:51.861972+00:00
 -- url     : https://prove2.me/theorems/e1fb4c4d-e64b-46f5-9f78-26b54cc46c5c
 -- title:

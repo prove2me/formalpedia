@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_82.Def_HolevoEntropyGain_minimalEntropyGain
 -- name    : HolevoEntropyGain_minimalEntropyGain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:18:02.282636+00:00
 -- url     : https://prove2.me/theorems/f9820e4a-926f-4e32-99ab-a31f258e094f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_f6.Thm_ClusterDecomp_fair_cut_time
 -- name    : ClusterDecomp.fair_cut_time
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:10:35.662207+00:00
 -- url     : https://prove2.me/theorems/3cf6bc80-101a-43cd-93dd-3ffee4ff3ecd
 -- title:

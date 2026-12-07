@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ae.Thm_GlobalTheory_PlaceTensorStep_wAt_wAt_self
 -- name    : GlobalTheory.PlaceTensorStep.wAt_wAt_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:21.877265+00:00
 -- url     : https://prove2.me/theorems/78ae51bf-703a-5d14-812d-75c82d4367cd

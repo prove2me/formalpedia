@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_19.Thm_GlobalTheory_WrongSignPair_trace_evI
 -- name    : GlobalTheory.WrongSignPair.trace_evI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:01.500476+00:00
 -- url     : https://prove2.me/theorems/5c19aaee-098d-585a-b813-964053c22a3e

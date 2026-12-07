@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_fb.Def_EnvelopeMSLP_IsSmoothCell
 -- name    : EnvelopeMSLP_IsSmoothCell
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:49.97936+00:00
 -- url     : https://prove2.me/theorems/b4fb89bd-4112-4aca-8fb6-ca83b84a5adf
 -- title:

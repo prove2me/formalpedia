@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_5d.Def_HDXHitting_linkWeight
 -- name    : HDXHitting_linkWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:56:30.812372+00:00
 -- url     : https://prove2.me/theorems/765dceb9-3fb0-4f2f-a27d-7bb166305642
 -- title:

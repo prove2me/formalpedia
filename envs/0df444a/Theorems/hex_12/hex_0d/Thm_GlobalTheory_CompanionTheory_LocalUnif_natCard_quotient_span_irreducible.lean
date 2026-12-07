@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_0d.Thm_GlobalTheory_CompanionTheory_LocalUnif_natCard_quotient_span_irreducible
 -- name    : GlobalTheory.CompanionTheory.LocalUnif.natCard_quotient_span_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:50.112792+00:00
 -- url     : https://prove2.me/theorems/120dfd7d-c9dd-58a9-b4c5-f4a26f04b710

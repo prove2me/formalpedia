@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_da.Thm_QGraphColl_Supplement_theorem_6_1
 -- name    : QGraphColl.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:33:28.04343+00:00
 -- url     : https://prove2.me/theorems/62da8f9e-09e6-4a38-b0ee-e8f5f1c0961b
 -- title:

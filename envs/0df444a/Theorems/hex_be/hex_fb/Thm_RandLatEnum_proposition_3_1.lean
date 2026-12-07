@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_fb.Thm_RandLatEnum_proposition_3_1
 -- name    : RandLatEnum.proposition_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:21.274384+00:00
 -- url     : https://prove2.me/theorems/befb5af2-2846-4e10-ae9d-8e88f90e977e
 -- title:

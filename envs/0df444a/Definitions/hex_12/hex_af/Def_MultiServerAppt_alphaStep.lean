@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_af.Def_MultiServerAppt_alphaStep
 -- name    : MultiServerAppt_alphaStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:51.046848+00:00
 -- url     : https://prove2.me/theorems/12af9f1d-c2a0-45da-8444-22df09b4bb94
 -- title:

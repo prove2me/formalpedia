@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_d2.Thm_GlobalTheory_FirstTermIsoCst_siegelCols_isotropic
 -- name    : GlobalTheory.FirstTermIsoCst.siegelCols_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:51.22458+00:00
 -- url     : https://prove2.me/theorems/39d29b18-6a57-53b0-bcf8-bf392c6e308f

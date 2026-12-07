@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_c8.Def_QuerySampleRev_transcript
 -- name    : QuerySampleRev_transcript
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:47.091492+00:00
 -- url     : https://prove2.me/theorems/d5c896df-2234-44bf-b423-566feba39771
 -- title:

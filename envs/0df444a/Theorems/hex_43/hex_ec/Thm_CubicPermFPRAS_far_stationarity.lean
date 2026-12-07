@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_ec.Thm_CubicPermFPRAS_far_stationarity
 -- name    : CubicPermFPRAS.far_stationarity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:55.249199+00:00
 -- url     : https://prove2.me/theorems/43eca0f2-bcda-4b97-bc10-12ba201f6da8
 -- title:

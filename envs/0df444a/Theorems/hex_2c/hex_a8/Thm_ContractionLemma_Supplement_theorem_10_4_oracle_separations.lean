@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_a8.Thm_ContractionLemma_Supplement_theorem_10_4_oracle_separations
 -- name    : ContractionLemma.Supplement.theorem_10_4_oracle_separations
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:30:41.194224+00:00
 -- url     : https://prove2.me/theorems/2ca84749-4d0e-4b42-9691-5a10741f24db
 -- title:

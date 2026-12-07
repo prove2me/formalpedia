@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_3d.Def_ImpactCopula_cdfTheta
 -- name    : ImpactCopula_cdfTheta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:11.821243+00:00
 -- url     : https://prove2.me/theorems/ea3d7d8f-940f-42da-8310-d40ebab496ff
 -- title:

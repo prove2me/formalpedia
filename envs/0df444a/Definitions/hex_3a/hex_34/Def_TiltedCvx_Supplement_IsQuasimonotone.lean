@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_34.Def_TiltedCvx_Supplement_IsQuasimonotone
 -- name    : TiltedCvx_Supplement_IsQuasimonotone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:20:24.079455+00:00
 -- url     : https://prove2.me/theorems/3a3410cb-d68f-485b-abf8-134529c85db5
 -- title:

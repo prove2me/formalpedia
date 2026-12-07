@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_9c.Thm_HeilmanMax3Cut_lemma_9_2
 -- name    : HeilmanMax3Cut.lemma_9_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:22.327566+00:00
 -- url     : https://prove2.me/theorems/e29cfd6d-509e-4d74-9394-d8c7b9c7e565
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_3d.Def_OnlineCAP_OnlineHSInstance_OPTfrac
 -- name    : OnlineCAP_OnlineHSInstance_OPTfrac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:27.142491+00:00
 -- url     : https://prove2.me/theorems/9d3d5f7f-bc4e-400a-93a0-5054aca79f2e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_3b.Def_TemporalAgg_IsGTARun
 -- name    : TemporalAgg_IsGTARun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:14.148096+00:00
 -- url     : https://prove2.me/theorems/dc3b9940-e2ad-4ddc-8e9a-70122efe0325
 -- title:

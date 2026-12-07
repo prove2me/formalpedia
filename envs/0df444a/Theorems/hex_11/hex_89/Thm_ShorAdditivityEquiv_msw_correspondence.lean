@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_89.Thm_ShorAdditivityEquiv_msw_correspondence
 -- name    : ShorAdditivityEquiv.msw_correspondence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:31:06.056735+00:00
 -- url     : https://prove2.me/theorems/1189a05f-9bf4-4b7d-9f0b-c7f3f9a744c1
 -- title:

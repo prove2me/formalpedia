@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_f7.Def_CEPolytopeHard_Supplement_QuadGame
 -- name    : CEPolytopeHard_Supplement_QuadGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:10:19.441978+00:00
 -- url     : https://prove2.me/theorems/0af75131-add3-4436-8649-e16be951c83c
 -- title:

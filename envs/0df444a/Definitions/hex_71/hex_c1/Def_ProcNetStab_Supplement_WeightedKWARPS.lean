@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_c1.Def_ProcNetStab_Supplement_WeightedKWARPS
 -- name    : ProcNetStab_Supplement_WeightedKWARPS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:56:44.500452+00:00
 -- url     : https://prove2.me/theorems/71c1c843-c514-4180-ada4-f3fadb68865b
 -- title:

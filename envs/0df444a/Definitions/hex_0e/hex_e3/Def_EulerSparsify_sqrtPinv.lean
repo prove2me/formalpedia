@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_e3.Def_EulerSparsify_sqrtPinv
 -- name    : EulerSparsify_sqrtPinv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:32.313195+00:00
 -- url     : https://prove2.me/theorems/0ee3d28a-2fdc-4fa4-b1b2-6ad6cdf1d512
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_71.Def_FasterSFM_Machine
 -- name    : FasterSFM_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:33:48.888611+00:00
 -- url     : https://prove2.me/theorems/05718bd5-3f23-416d-91ac-0a159b6c1f40
 -- title:

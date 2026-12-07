@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_a1.Def_CompDesignBFM_IsMonotoneRule
 -- name    : CompDesignBFM_IsMonotoneRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:32:31.758277+00:00
 -- url     : https://prove2.me/theorems/b9a1e6f2-da52-4255-a6b6-8a4091ff24ea
 -- title:

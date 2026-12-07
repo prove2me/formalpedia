@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_58.Thm_GlobalTheory_DblDatumBox_schr_neg_star
 -- name    : GlobalTheory.DblDatumBox.schr_neg_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:51.353349+00:00
 -- url     : https://prove2.me/theorems/cc589ad1-5f02-5489-80fd-6cec39b31689

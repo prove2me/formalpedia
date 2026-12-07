@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_67.Thm_DRAllocCV_theorem_4
 -- name    : DRAllocCV.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:00.846771+00:00
 -- url     : https://prove2.me/theorems/516723bc-1471-4d67-80c7-92b183c8c50e
 -- title:

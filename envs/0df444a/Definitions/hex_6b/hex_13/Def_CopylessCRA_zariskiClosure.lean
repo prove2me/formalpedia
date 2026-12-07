@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_13.Def_CopylessCRA_zariskiClosure
 -- name    : CopylessCRA_zariskiClosure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:39.247197+00:00
 -- url     : https://prove2.me/theorems/6b13c283-9cb2-4a6d-a27a-400a8bd87933
 -- title:

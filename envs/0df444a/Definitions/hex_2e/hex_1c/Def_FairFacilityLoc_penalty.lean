@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_1c.Def_FairFacilityLoc_penalty
 -- name    : FairFacilityLoc_penalty
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:17.721201+00:00
 -- url     : https://prove2.me/theorems/2e1c37fc-2ebe-4129-8303-0da862111a5f
 -- title:

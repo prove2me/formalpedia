@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_6f.Thm_RankOneBTF_eq_48_nu_bound
 -- name    : RankOneBTF.eq_48_nu_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:10.563167+00:00
 -- url     : https://prove2.me/theorems/8f6fb569-5bb4-43d6-a4a0-8cf7b89cd525
 -- title:

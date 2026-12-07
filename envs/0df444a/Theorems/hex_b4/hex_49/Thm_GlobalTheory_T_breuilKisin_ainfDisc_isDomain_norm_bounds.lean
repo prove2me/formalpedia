@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_49.Thm_GlobalTheory_T_breuilKisin_ainfDisc_isDomain_norm_bounds
 -- name    : GlobalTheory.T.breuilKisin_ainfDisc_isDomain_norm_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:36:36.18161+00:00
 -- url     : https://prove2.me/theorems/b449e790-5ad9-5fe2-8454-09e9664a136d

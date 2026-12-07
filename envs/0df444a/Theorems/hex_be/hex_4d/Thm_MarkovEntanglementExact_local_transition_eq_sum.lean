@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_4d.Thm_MarkovEntanglementExact_local_transition_eq_sum
 -- name    : MarkovEntanglementExact.local_transition_eq_sum
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:43.671174+00:00
 -- url     : https://prove2.me/theorems/be4d8012-33f8-42b9-9fc1-458eb25516af
 -- title:

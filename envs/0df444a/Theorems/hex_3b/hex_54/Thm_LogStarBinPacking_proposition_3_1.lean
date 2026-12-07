@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_54.Thm_LogStarBinPacking_proposition_3_1
 -- name    : LogStarBinPacking.proposition_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:32:31.966208+00:00
 -- url     : https://prove2.me/theorems/3b542014-bd47-4691-98ac-5ac2b975a68e
 -- title:

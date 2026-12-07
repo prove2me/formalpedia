@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_c6.Thm_GlobalTheory_LeviFubini_hint_eq_level
 -- name    : GlobalTheory.LeviFubini.hint_eq_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:28.231483+00:00
 -- url     : https://prove2.me/theorems/31c60e81-55d7-5da6-af1c-243298b36529

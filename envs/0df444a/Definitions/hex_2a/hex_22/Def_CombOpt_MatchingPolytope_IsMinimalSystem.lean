@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_22.Def_CombOpt_MatchingPolytope_IsMinimalSystem
 -- name    : CombOpt_MatchingPolytope_IsMinimalSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:00.920456+00:00
 -- url     : https://prove2.me/theorems/2a229327-57a2-4f3c-97a0-2a8c0e44dba1
 -- title:

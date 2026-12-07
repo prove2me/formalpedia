@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_09.Thm_GlobalTheory_HkFam_kerSet_of_isPullback
 -- name    : GlobalTheory.HkFam.kerSet_of_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:02.680871+00:00
 -- url     : https://prove2.me/theorems/f50913d5-ab8f-5a37-9d50-712772c40e9d

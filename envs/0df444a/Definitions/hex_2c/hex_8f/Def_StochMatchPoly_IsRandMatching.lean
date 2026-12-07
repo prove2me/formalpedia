@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_8f.Def_StochMatchPoly_IsRandMatching
 -- name    : StochMatchPoly_IsRandMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:25:48.033854+00:00
 -- url     : https://prove2.me/theorems/2c8f0a9e-965b-444b-8b32-cdd2b2f8e747
 -- title:

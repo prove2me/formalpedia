@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_7b.Def_SemAC02_IsSemRefutation
 -- name    : SemAC02_IsSemRefutation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:27:49.667468+00:00
 -- url     : https://prove2.me/theorems/137b94c5-9a13-4573-8f07-63f5df746fd6
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_3f.Thm_UpperTheory_N_locAll_of
 -- name    : UpperTheory.N.locAll_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:30:03.136031+00:00
 -- url     : https://prove2.me/theorems/693fcda2-fbcc-5718-b7df-1cf8f924e02f

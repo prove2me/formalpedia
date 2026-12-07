@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_8d.Thm_GlobalTheory_BSP_wseed_coeff_recurrence
 -- name    : GlobalTheory.BSP.wseed_coeff_recurrence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:36:04.18586+00:00
 -- url     : https://prove2.me/theorems/288d17d9-0840-5499-8611-b19f6eeee03a

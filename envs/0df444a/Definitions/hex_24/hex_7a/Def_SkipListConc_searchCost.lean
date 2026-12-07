@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_7a.Def_SkipListConc_searchCost
 -- name    : SkipListConc_searchCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:38.99947+00:00
 -- url     : https://prove2.me/theorems/247a5e3d-139a-44c0-8e36-694eae784af5
 -- title:

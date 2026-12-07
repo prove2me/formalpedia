@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_65.Def_LindbladStructLearn_locFourier
 -- name    : LindbladStructLearn_locFourier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:52:37.511714+00:00
 -- url     : https://prove2.me/theorems/326584be-346a-4c62-b9b7-91247077a724
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_ab.Def_EffRobustLearn_majK
 -- name    : EffRobustLearn_majK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:33:27.720995+00:00
 -- url     : https://prove2.me/theorems/5cab0638-db27-4feb-a1b8-c839e96caee8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_5e.Thm_UltrametricFit_gamma_le
 -- name    : UltrametricFit.gamma_le
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:22.311985+00:00
 -- url     : https://prove2.me/theorems/2f5e1020-db0f-4de3-881c-4bf289c1bfd2
 -- title:

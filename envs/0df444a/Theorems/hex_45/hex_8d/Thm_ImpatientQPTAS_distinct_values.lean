@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_8d.Thm_ImpatientQPTAS_distinct_values
 -- name    : ImpatientQPTAS.distinct_values
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:59.31105+00:00
 -- url     : https://prove2.me/theorems/458d0b30-8b92-40c9-a8e3-d1884ffa62d2
 -- title:

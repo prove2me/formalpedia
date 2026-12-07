@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_5b.Thm_StreamSubmod_Supplement_lemma_22
 -- name    : StreamSubmod.Supplement.lemma_22
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:45:07.63831+00:00
 -- url     : https://prove2.me/theorems/525bce42-5521-5bdc-8172-d84c6279d458
 -- title:

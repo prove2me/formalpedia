@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_86.Thm_GlobalTheory_LowerHarm_pderiv_of_deg_zero
 -- name    : GlobalTheory.LowerHarm.pderiv_of_deg_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:50.493632+00:00
 -- url     : https://prove2.me/theorems/d286af3a-19bb-5338-abb1-f2126eb5ea7f

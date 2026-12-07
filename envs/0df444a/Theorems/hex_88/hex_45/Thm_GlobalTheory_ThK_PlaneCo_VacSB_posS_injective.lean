@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_45.Thm_GlobalTheory_ThK_PlaneCo_VacSB_posS_injective
 -- name    : GlobalTheory.ThK.PlaneCo.VacSB.posS_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:02.340878+00:00
 -- url     : https://prove2.me/theorems/884503ed-27e1-5bc9-84b1-4075a40778d4

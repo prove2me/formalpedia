@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_d8.Def_MinrankTW_IsCompletion
 -- name    : MinrankTW_IsCompletion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:45.133384+00:00
 -- url     : https://prove2.me/theorems/f0d8a261-fe0a-46de-b497-af9324f5f407
 -- title:

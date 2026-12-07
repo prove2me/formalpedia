@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_6f.Thm_OnlineCAP_theorem_4_1_rotation
 -- name    : OnlineCAP.theorem_4_1_rotation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:24.152178+00:00
 -- url     : https://prove2.me/theorems/3d6f3f6b-4450-4fc9-a8fd-5cae8bef1789
 -- title:

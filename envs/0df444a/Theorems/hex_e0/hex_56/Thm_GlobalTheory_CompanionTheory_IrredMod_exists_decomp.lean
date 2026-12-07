@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_56.Thm_GlobalTheory_CompanionTheory_IrredMod_exists_decomp
 -- name    : GlobalTheory.CompanionTheory.IrredMod.exists_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:05:21.624475+00:00
 -- url     : https://prove2.me/theorems/e0565526-53fc-5d2a-a388-0afe0436f0e6

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_68.Thm_WHMultiplicativity_eq_10
 -- name    : WHMultiplicativity.eq_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:23:19.623295+00:00
 -- url     : https://prove2.me/theorems/f368461c-60c8-4653-bd32-927d83675c4a
 -- title:

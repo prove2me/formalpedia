@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_ec.Def_RobustFcstAgg_RandRule_IsOrderAgentLE
 -- name    : RobustFcstAgg_RandRule_IsOrderAgentLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:59:14.64858+00:00
 -- url     : https://prove2.me/theorems/9bec7744-f76d-4f8a-ba2b-5a82ac861966
 -- title:

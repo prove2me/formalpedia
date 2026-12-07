@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_2a.Thm_GlobalTheory_WtClass_isPolyRep_tr
 -- name    : GlobalTheory.WtClass.isPolyRep_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:40.525633+00:00
 -- url     : https://prove2.me/theorems/462a5a7a-6964-5664-9bdf-9929cf22a8a5

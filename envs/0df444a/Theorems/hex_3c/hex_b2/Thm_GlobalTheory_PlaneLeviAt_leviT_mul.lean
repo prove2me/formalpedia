@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_b2.Thm_GlobalTheory_PlaneLeviAt_leviT_mul
 -- name    : GlobalTheory.PlaneLeviAt.leviT_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:14:23.469847+00:00
 -- url     : https://prove2.me/theorems/3cb2421c-83a7-505b-9c62-060067832bb8

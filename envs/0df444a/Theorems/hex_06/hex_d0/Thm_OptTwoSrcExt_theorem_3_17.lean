@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_d0.Thm_OptTwoSrcExt_theorem_3_17
 -- name    : OptTwoSrcExt.theorem_3_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:26:39.349997+00:00
 -- url     : https://prove2.me/theorems/06d08305-ccde-4339-aa03-b0358507f768
 -- title:

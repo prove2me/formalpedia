@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_96.Thm_PrivRobustStat_lemma_16
 -- name    : PrivRobustStat.lemma_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:09.040241+00:00
 -- url     : https://prove2.me/theorems/df9623a7-98de-4cde-b534-47175d1426de
 -- title:

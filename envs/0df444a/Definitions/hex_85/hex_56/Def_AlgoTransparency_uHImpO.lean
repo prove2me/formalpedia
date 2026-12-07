@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_56.Def_AlgoTransparency_uHImpO
 -- name    : AlgoTransparency_uHImpO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:08.252989+00:00
 -- url     : https://prove2.me/theorems/85561e08-29e4-4d58-ab3e-6f49656faef4
 -- title:

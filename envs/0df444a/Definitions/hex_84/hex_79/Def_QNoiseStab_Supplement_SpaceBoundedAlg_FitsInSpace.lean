@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_79.Def_QNoiseStab_Supplement_SpaceBoundedAlg_FitsInSpace
 -- name    : QNoiseStab_Supplement_SpaceBoundedAlg_FitsInSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:18:36.639817+00:00
 -- url     : https://prove2.me/theorems/84796c33-2e10-41d4-bcdd-a21bc4c8b0e4
 -- title:

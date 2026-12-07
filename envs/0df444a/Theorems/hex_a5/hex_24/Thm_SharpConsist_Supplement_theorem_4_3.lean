@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_24.Thm_SharpConsist_Supplement_theorem_4_3
 -- name    : SharpConsist.Supplement.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:23:50.337789+00:00
 -- url     : https://prove2.me/theorems/a524b6fd-5d1f-4d51-8836-58c846578579
 -- title:

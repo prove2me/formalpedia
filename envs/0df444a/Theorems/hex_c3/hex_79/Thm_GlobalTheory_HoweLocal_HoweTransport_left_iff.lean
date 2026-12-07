@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_79.Thm_GlobalTheory_HoweLocal_HoweTransport_left_iff
 -- name    : GlobalTheory.HoweLocal.HoweTransport.left_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:00.247032+00:00
 -- url     : https://prove2.me/theorems/c379106a-393e-529e-9e8c-4c33200bca50

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_77.Thm_ImplicitParityWL_Supplement_theorem_1_4
 -- name    : ImplicitParityWL.Supplement.theorem_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:29:22.176575+00:00
 -- url     : https://prove2.me/theorems/f877829c-db6b-4ee4-a3e8-2a3f79f8b58a
 -- title:

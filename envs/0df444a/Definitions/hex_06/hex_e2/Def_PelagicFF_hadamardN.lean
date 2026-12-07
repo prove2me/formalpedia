@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_e2.Def_PelagicFF_hadamardN
 -- name    : PelagicFF_hadamardN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:54:45.16468+00:00
 -- url     : https://prove2.me/theorems/06e27886-85ac-4d50-809a-70c5d1be94fd
 -- title:

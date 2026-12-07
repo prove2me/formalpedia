@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_58.Thm_PositivityTheory_RgBcC_Bridge_bridge
 -- name    : PositivityTheory.RgBcC.Bridge.bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:41:18.344094+00:00
 -- url     : https://prove2.me/theorems/9b586dc2-19f8-50e5-8c5a-a051f12b6e17

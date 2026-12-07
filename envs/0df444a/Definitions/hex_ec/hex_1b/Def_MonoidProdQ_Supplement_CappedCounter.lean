@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_1b.Def_MonoidProdQ_Supplement_CappedCounter
 -- name    : MonoidProdQ_Supplement_CappedCounter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:08:25.438191+00:00
 -- url     : https://prove2.me/theorems/ec1b6e2e-75fa-49a5-8d0b-cc082e1879a0
 -- title:

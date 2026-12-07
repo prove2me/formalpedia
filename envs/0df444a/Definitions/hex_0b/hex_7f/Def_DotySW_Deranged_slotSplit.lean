@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_7f.Def_DotySW_Deranged_slotSplit
 -- name    : DotySW_Deranged_slotSplit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:31.61595+00:00
 -- url     : https://prove2.me/theorems/0b7f39e6-2f79-463b-ab37-3cf7b419e726
 -- title:

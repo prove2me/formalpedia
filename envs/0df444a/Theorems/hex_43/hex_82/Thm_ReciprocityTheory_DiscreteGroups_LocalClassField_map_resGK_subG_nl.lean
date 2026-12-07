@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_82.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_map_resGK_subG_nl
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.map_resGK_subG_nl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:48.488245+00:00
 -- url     : https://prove2.me/theorems/43825550-ac27-59bd-8275-cc5249f71a72

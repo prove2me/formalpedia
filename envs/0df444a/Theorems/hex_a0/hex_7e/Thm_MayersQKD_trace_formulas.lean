@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_7e.Thm_MayersQKD_trace_formulas
 -- name    : MayersQKD.trace_formulas
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:59.567265+00:00
 -- url     : https://prove2.me/theorems/a07e2799-2f50-4ea4-978c-03909ba3a272
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_fe.Thm_GlobalTheory_MixParsevalPoint_coef_eq
 -- name    : GlobalTheory.MixParsevalPoint.coef_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:48:03.60566+00:00
 -- url     : https://prove2.me/theorems/a2fe7012-4d07-5b83-a3d6-0c062bf6671f

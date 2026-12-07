@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_9f.Thm_FOMCMonDep_theorem_6_3
 -- name    : FOMCMonDep.theorem_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:24:54.578204+00:00
 -- url     : https://prove2.me/theorems/949fa5b1-e982-4bce-8641-38416748d609
 -- title:

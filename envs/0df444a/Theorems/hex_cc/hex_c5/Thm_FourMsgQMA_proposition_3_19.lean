@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_c5.Thm_FourMsgQMA_proposition_3_19
 -- name    : FourMsgQMA.proposition_3_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:34:57.687022+00:00
 -- url     : https://prove2.me/theorems/ccc5ac82-b1e6-422c-b1ae-2bb77a7069ca
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_02.Thm_PositivityTheory_AdelicQuotientData_SphericalFunctionIntegral_mem_Ov
 -- name    : PositivityTheory.AdelicQuotientData.SphericalFunctionIntegral.mem_Ov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:48.991068+00:00
 -- url     : https://prove2.me/theorems/ac0247e9-660a-58ee-89e5-2a7a2e921a5c

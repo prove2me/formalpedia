@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_99.Def_MinrankTW_fitCount
 -- name    : MinrankTW_fitCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:45.098021+00:00
 -- url     : https://prove2.me/theorems/b499d12b-bd79-4133-b2ee-3485d28b4713
 -- title:

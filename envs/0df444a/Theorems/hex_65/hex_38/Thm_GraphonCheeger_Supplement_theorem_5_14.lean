@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_38.Thm_GraphonCheeger_Supplement_theorem_5_14
 -- name    : GraphonCheeger.Supplement.theorem_5_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:35:38.250809+00:00
 -- url     : https://prove2.me/theorems/65382130-506b-47f9-97d7-ed8d6d604df0
 -- title:

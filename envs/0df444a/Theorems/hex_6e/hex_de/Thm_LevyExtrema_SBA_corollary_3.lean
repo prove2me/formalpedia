@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_de.Thm_LevyExtrema_SBA_corollary_3
 -- name    : LevyExtrema.SBA.corollary_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:47.191014+00:00
 -- url     : https://prove2.me/theorems/6edea7e6-0fe4-4186-a860-ebac0cbbd84d
 -- title:

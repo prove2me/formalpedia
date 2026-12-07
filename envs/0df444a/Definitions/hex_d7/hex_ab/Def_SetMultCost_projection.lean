@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_ab.Def_SetMultCost_projection
 -- name    : SetMultCost_projection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:56.989927+00:00
 -- url     : https://prove2.me/theorems/d7ab31d2-4cd8-4acb-93cf-07f839a82d85
 -- title:

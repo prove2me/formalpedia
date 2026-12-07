@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ba.Thm_GlobalTheory_UnivGood_splitSet_of_split
 -- name    : GlobalTheory.UnivGood.splitSet_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:57:59.926487+00:00
 -- url     : https://prove2.me/theorems/a4ba1ed3-2b3e-5e3d-9bb0-39e2e8664063

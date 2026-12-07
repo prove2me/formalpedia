@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_e2.Def_AuctionMatroidInt_maxCommonCard
 -- name    : AuctionMatroidInt_maxCommonCard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:25:18.145986+00:00
 -- url     : https://prove2.me/theorems/8ae266e0-e16f-4b1f-aea0-9adc1e2d5315
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_f3.Def_QuasiStrictNE_BR1
 -- name    : QuasiStrictNE_BR1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:01.042641+00:00
 -- url     : https://prove2.me/theorems/3df394b2-95cd-45f4-b896-2173c46f71c5
 -- title:

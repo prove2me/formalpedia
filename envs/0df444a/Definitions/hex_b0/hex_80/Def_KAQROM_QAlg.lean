@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_80.Def_KAQROM_QAlg
 -- name    : KAQROM_QAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:30:42.791224+00:00
 -- url     : https://prove2.me/theorems/b080120d-9a9d-44c8-a401-4d8f69f3a0c8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_38.Def_BudgetCoreExchange_QSAT2
 -- name    : BudgetCoreExchange_QSAT2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:40.026627+00:00
 -- url     : https://prove2.me/theorems/9a38b888-34fe-463a-a9be-48de2e2fe397
 -- title:

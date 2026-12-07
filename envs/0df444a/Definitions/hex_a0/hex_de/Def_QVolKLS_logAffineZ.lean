@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_de.Def_QVolKLS_logAffineZ
 -- name    : QVolKLS_logAffineZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:39:46.764231+00:00
 -- url     : https://prove2.me/theorems/a0de1684-8a6a-42b0-ab80-dc24b0f6360e
 -- title:

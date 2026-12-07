@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_b9.Thm_AlmostMMS_assumption_1
 -- name    : AlmostMMS.assumption_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:21.882478+00:00
 -- url     : https://prove2.me/theorems/e9b9bba5-9d97-4964-b756-c55c62c74651
 -- title:

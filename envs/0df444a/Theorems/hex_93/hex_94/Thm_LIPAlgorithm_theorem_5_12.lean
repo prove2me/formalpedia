@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_94.Thm_LIPAlgorithm_theorem_5_12
 -- name    : LIPAlgorithm.theorem_5_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:22.041193+00:00
 -- url     : https://prove2.me/theorems/93947846-3b13-47a0-ae90-9926a59de116
 -- title:

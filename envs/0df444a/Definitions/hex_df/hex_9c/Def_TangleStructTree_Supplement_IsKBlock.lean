@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_9c.Def_TangleStructTree_Supplement_IsKBlock
 -- name    : TangleStructTree_Supplement_IsKBlock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:09:33.599235+00:00
 -- url     : https://prove2.me/theorems/df9c717b-987c-4b2d-b03b-a507f4ae9a2b
 -- title:

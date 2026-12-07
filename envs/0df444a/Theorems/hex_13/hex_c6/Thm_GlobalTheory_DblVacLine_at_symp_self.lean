@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_c6.Thm_GlobalTheory_DblVacLine_at_symp_self
 -- name    : GlobalTheory.DblVacLine.at_symp_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:25.628238+00:00
 -- url     : https://prove2.me/theorems/13c6c485-1f69-5151-b0d1-42970711eed5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_bc.Def_EvasivePatterns_queryComplexity
 -- name    : EvasivePatterns_queryComplexity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:27:01.770376+00:00
 -- url     : https://prove2.me/theorems/d1bc7b56-ee5f-4484-bdf0-5eab88dc3355
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_94.Thm_DPVerify_constants_display
 -- name    : DPVerify.constants_display
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:26.60176+00:00
 -- url     : https://prove2.me/theorems/1194ac06-ee19-4dca-a776-9608bbc8a2f2
 -- title:

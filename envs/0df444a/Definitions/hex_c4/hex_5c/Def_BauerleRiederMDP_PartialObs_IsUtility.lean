@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_5c.Def_BauerleRiederMDP_PartialObs_IsUtility
 -- name    : BauerleRiederMDP_PartialObs_IsUtility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:00:33.815131+00:00
 -- url     : https://prove2.me/theorems/c45c3d7e-b8ff-41bd-834f-63b385f6d8e7
 -- title:

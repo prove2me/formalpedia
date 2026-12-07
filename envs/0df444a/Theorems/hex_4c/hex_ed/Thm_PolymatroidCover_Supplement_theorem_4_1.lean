@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_ed.Thm_PolymatroidCover_Supplement_theorem_4_1
 -- name    : PolymatroidCover.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:52:16.25938+00:00
 -- url     : https://prove2.me/theorems/4ced88e6-eaa0-4600-b332-a0fe1ad9e12d
 -- title:

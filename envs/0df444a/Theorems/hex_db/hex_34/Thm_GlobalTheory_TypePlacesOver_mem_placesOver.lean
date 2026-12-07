@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_34.Thm_GlobalTheory_TypePlacesOver_mem_placesOver
 -- name    : GlobalTheory.TypePlacesOver.mem_placesOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:19.689247+00:00
 -- url     : https://prove2.me/theorems/db346e98-12fb-5851-bdca-17ddbd512f6c

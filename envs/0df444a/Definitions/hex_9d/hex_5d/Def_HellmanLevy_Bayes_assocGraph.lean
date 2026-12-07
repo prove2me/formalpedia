@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_5d.Def_HellmanLevy_Bayes_assocGraph
 -- name    : HellmanLevy_Bayes_assocGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:10.048058+00:00
 -- url     : https://prove2.me/theorems/9d5d0165-98dd-4177-8199-0cc2f47ea8b6
 -- title:

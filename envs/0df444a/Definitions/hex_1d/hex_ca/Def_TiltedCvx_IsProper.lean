@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_ca.Def_TiltedCvx_IsProper
 -- name    : TiltedCvx_IsProper
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:53.766195+00:00
 -- url     : https://prove2.me/theorems/1dcadeac-ce85-4471-ab64-7903ab496eb3
 -- title:

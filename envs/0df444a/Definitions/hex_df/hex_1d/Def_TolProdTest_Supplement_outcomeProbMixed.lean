@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_1d.Def_TolProdTest_Supplement_outcomeProbMixed
 -- name    : TolProdTest_Supplement_outcomeProbMixed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:07:15.139983+00:00
 -- url     : https://prove2.me/theorems/df1d9f14-291c-41d3-a01a-e27ea786fda6
 -- title:

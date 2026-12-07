@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_e8.Thm_GlobalTheory_HTensSplitPair_hTens_split_pair
 -- name    : GlobalTheory.HTensSplitPair.hTens_split_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:27.692721+00:00
 -- url     : https://prove2.me/theorems/55e83c76-a48f-5263-afc5-2366468728e5

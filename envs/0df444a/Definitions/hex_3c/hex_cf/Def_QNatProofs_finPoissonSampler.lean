@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_cf.Def_QNatProofs_finPoissonSampler
 -- name    : QNatProofs_finPoissonSampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:01:13.136204+00:00
 -- url     : https://prove2.me/theorems/3ccfe309-b1bc-4015-b6f0-1548493e5397
 -- title:

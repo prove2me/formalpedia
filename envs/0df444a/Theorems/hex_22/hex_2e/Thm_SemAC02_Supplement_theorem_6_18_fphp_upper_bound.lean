@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_2e.Thm_SemAC02_Supplement_theorem_6_18_fphp_upper_bound
 -- name    : SemAC02.Supplement.theorem_6_18_fphp_upper_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:52:12.840409+00:00
 -- url     : https://prove2.me/theorems/222e262d-7604-4447-bced-b7fc563c8032
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_4b.Def_DeepQOperator_ScoreMatrix
 -- name    : DeepQOperator_ScoreMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:00:07.980961+00:00
 -- url     : https://prove2.me/theorems/784b1954-2249-48eb-a132-0b42d029da21
 -- title:

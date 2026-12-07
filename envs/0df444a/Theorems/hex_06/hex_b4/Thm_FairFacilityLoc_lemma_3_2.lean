@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_b4.Thm_FairFacilityLoc_lemma_3_2
 -- name    : FairFacilityLoc.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:36.633138+00:00
 -- url     : https://prove2.me/theorems/06b440cd-557f-456c-9ca0-c7a42fa0cf7e
 -- title:

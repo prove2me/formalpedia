@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_68.Def_NontruthfulPA_Model
 -- name    : NontruthfulPA_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:16:39.705228+00:00
 -- url     : https://prove2.me/theorems/fa68b6ea-ffef-4e2e-a139-ec9999d7c192
 -- title:

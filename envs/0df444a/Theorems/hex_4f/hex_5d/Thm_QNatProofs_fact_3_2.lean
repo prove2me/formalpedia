@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_5d.Thm_QNatProofs_fact_3_2
 -- name    : QNatProofs.fact_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:02:33.130426+00:00
 -- url     : https://prove2.me/theorems/4f5de6ca-aefa-454d-9037-d1bf1abf47e2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_f8.Thm_CharPSComp_lemma_3_arithmetic
 -- name    : CharPSComp.lemma_3_arithmetic
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:49.928496+00:00
 -- url     : https://prove2.me/theorems/ccf8a817-3d39-4ccb-9852-86f16ccd4b3b
 -- title:

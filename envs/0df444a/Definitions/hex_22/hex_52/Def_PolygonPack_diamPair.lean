@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_52.Def_PolygonPack_diamPair
 -- name    : PolygonPack_diamPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:27.628241+00:00
 -- url     : https://prove2.me/theorems/2252ada2-908a-48d2-a951-1e5b4f18b9ad
 -- title:

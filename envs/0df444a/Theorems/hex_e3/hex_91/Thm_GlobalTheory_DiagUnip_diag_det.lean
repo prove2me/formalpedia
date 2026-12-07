@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_91.Thm_GlobalTheory_DiagUnip_diag_det
 -- name    : GlobalTheory.DiagUnip.diag_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:03.981793+00:00
 -- url     : https://prove2.me/theorems/e391d8f6-d665-514a-afb8-5d47946be410

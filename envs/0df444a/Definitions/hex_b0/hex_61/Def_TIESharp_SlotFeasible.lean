@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_61.Def_TIESharp_SlotFeasible
 -- name    : TIESharp_SlotFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:58.985449+00:00
 -- url     : https://prove2.me/theorems/b061114e-1054-41d4-8584-36bea5ca6975
 -- title:

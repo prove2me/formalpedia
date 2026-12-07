@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_d0.Def_HypRecov_Supplement_IsCutDegenerate
 -- name    : HypRecov_Supplement_IsCutDegenerate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:22:53.51272+00:00
 -- url     : https://prove2.me/theorems/6dd02033-50f1-47ef-9cef-224fbc18bed4
 -- title:

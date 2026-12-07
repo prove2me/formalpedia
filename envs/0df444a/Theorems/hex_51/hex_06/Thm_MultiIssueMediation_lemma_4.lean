@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_06.Thm_MultiIssueMediation_lemma_4
 -- name    : MultiIssueMediation.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:55.529143+00:00
 -- url     : https://prove2.me/theorems/5106f2df-7bf0-4e18-beab-8fe3760e2bbe
 -- title:

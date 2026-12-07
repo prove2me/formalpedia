@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_5b.Def_ParallelHAC_HACRun_height
 -- name    : ParallelHAC_HACRun_height
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:17.60917+00:00
 -- url     : https://prove2.me/theorems/945b47e6-bbed-444c-bf16-f854743443c2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_35.Def_OnlineBinCover_Basic
 -- name    : OnlineBinCover_Basic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:47:49.61+00:00
 -- url     : https://prove2.me/theorems/ad35ed3b-091d-4e60-bfe4-714bc79e71d3
 -- title:

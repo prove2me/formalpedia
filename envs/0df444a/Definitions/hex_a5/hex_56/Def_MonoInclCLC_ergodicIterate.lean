@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_56.Def_MonoInclCLC_ergodicIterate
 -- name    : MonoInclCLC_ergodicIterate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:22.733194+00:00
 -- url     : https://prove2.me/theorems/a556b6b0-c601-497b-b43b-8384efb0e3a2
 -- title:

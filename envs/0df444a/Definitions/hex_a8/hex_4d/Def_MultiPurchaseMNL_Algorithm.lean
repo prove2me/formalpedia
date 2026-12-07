@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_4d.Def_MultiPurchaseMNL_Algorithm
 -- name    : MultiPurchaseMNL_Algorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:11.881023+00:00
 -- url     : https://prove2.me/theorems/a84dd159-a8f4-4b2f-ab00-4cdba444eecd
 -- title:

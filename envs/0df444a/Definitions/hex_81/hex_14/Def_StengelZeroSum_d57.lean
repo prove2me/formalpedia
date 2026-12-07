@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_14.Def_StengelZeroSum_d57
 -- name    : StengelZeroSum_d57
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:52.10002+00:00
 -- url     : https://prove2.me/theorems/811469ab-90ac-4211-be44-90e942d1179d
 -- title:

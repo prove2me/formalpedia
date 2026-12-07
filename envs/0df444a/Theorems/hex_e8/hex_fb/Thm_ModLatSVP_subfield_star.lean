@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_fb.Thm_ModLatSVP_subfield_star
 -- name    : ModLatSVP.subfield_star
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:11.73532+00:00
 -- url     : https://prove2.me/theorems/e8fb6374-5edd-4759-b87a-b58bbf18fbda
 -- title:

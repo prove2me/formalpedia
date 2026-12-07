@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_e5.Thm_GlobalTheory_HeckeLocLift_exists_hecke_ePart
 -- name    : GlobalTheory.HeckeLocLift.exists_hecke_ePart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:35.319778+00:00
 -- url     : https://prove2.me/theorems/19e508fd-9c90-50fd-80ec-74f72c4faaf5

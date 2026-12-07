@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_6e.Def_PoSUndirected_ndGame
 -- name    : PoSUndirected_ndGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:57:32.279354+00:00
 -- url     : https://prove2.me/theorems/036e8103-6854-43fe-a37a-c6e2944fbfa9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_5e.Def_FuchsThesis_Broadcast_IsClone
 -- name    : FuchsThesis_Broadcast_IsClone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:28.901841+00:00
 -- url     : https://prove2.me/theorems/d75e96b6-71c7-470b-908f-085e452cd02d
 -- title:

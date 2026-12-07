@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_7b.Thm_SambaPG_lemma_7
 -- name    : SambaPG.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:50.479191+00:00
 -- url     : https://prove2.me/theorems/f77bbc1d-360b-4f8a-92e0-106ec055579d
 -- title:

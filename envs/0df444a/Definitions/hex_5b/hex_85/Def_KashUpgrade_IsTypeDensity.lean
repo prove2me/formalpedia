@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_85.Def_KashUpgrade_IsTypeDensity
 -- name    : KashUpgrade_IsTypeDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:59.809997+00:00
 -- url     : https://prove2.me/theorems/5b85c36a-13ab-4f19-ac00-bf7e3e9f8864
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_02.Thm_StaticCalendar_telescoping_bound
 -- name    : StaticCalendar.telescoping_bound
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:44.72914+00:00
 -- url     : https://prove2.me/theorems/b802439e-40d1-4f47-a985-a639559de2d5
 -- title:

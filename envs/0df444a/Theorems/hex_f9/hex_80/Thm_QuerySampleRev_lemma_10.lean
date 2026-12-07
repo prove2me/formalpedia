@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_80.Thm_QuerySampleRev_lemma_10
 -- name    : QuerySampleRev.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:42.738299+00:00
 -- url     : https://prove2.me/theorems/f980e9bd-518d-42c8-ac0a-0541bff79f82
 -- title:

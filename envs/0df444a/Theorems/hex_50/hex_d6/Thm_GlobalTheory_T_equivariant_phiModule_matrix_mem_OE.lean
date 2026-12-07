@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_d6.Thm_GlobalTheory_T_equivariant_phiModule_matrix_mem_OE
 -- name    : GlobalTheory.T.equivariant_phiModule_matrix_mem_OE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:24:24.135252+00:00
 -- url     : https://prove2.me/theorems/50d6f61d-11e1-5daf-add6-9659e1bbdc21

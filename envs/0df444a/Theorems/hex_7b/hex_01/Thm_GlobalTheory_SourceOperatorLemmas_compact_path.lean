@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_01.Thm_GlobalTheory_SourceOperatorLemmas_compact_path
 -- name    : GlobalTheory.SourceOperatorLemmas.compact_path
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:07:43.89457+00:00
 -- url     : https://prove2.me/theorems/7b019c02-82a9-59dc-b882-2f204e31a179

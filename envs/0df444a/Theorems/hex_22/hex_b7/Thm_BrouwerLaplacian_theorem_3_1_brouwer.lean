@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_b7.Thm_BrouwerLaplacian_theorem_3_1_brouwer
 -- name    : BrouwerLaplacian.theorem_3_1_brouwer
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:34.677898+00:00
 -- url     : https://prove2.me/theorems/22b7a1fe-7907-4652-8014-00bc63d3fb19
 -- title:

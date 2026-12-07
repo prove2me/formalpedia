@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_16.Def_MantriCVQ_leafTable
 -- name    : MantriCVQ_leafTable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:43.400198+00:00
 -- url     : https://prove2.me/theorems/a316aa59-cee9-41f1-a9b4-dba868bd159d
 -- title:

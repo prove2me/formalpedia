@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_14.Thm_ProcNetStab_lemma_1
 -- name    : ProcNetStab.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:45:53.261294+00:00
 -- url     : https://prove2.me/theorems/d3140b2b-fda1-423b-939f-750d93e530f2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_b4.Def_FoundationsRL_EluderUCB_ucbIndex
 -- name    : FoundationsRL_EluderUCB_ucbIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:42.744444+00:00
 -- url     : https://prove2.me/theorems/81b4b448-93f9-4796-b768-70b647af8e48
 -- title:

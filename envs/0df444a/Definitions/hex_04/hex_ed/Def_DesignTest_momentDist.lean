@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_ed.Def_DesignTest_momentDist
 -- name    : DesignTest_momentDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:09:58.967125+00:00
 -- url     : https://prove2.me/theorems/04ede708-68a2-4b81-bbe4-0c6be129d972
 -- title:

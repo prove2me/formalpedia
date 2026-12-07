@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_f7.Thm_GlobalTheory_ArchLine_archOp_apply_continuous
 -- name    : GlobalTheory.ArchLine.archOp_apply_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:59:51.167252+00:00
 -- url     : https://prove2.me/theorems/07f725d1-b036-5bcd-b97f-1574e7ba5552

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ff.Thm_GlobalTheory_TowU_FourWeyl_admissibleFunctional_smul
 -- name    : GlobalTheory.TowU.FourWeyl.admissibleFunctional_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:17:33.936279+00:00
 -- url     : https://prove2.me/theorems/13ffe9c0-297c-5d4d-b5ea-31755bca5287

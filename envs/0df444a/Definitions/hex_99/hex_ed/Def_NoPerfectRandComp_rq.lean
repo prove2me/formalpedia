@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_ed.Def_NoPerfectRandComp_rq
 -- name    : NoPerfectRandComp_rq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:07.521498+00:00
 -- url     : https://prove2.me/theorems/99eddfa4-492c-4ad7-9247-489846ec9e68
 -- title:

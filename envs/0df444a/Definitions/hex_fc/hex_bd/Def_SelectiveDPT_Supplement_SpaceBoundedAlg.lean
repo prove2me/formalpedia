@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_bd.Def_SelectiveDPT_Supplement_SpaceBoundedAlg
 -- name    : SelectiveDPT_Supplement_SpaceBoundedAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:27:57.318952+00:00
 -- url     : https://prove2.me/theorems/fcbd9f2d-777f-4460-bbeb-0265b767e1e7
 -- title:

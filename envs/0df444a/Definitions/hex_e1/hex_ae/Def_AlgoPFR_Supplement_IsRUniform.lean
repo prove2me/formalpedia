@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_ae.Def_AlgoPFR_Supplement_IsRUniform
 -- name    : AlgoPFR_Supplement_IsRUniform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:35:42.610292+00:00
 -- url     : https://prove2.me/theorems/e1ae3208-1916-4a3a-8a19-0027ad6e14d1
 -- title:

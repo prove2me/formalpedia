@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_1f.Thm_DDNNFNeg_Supplement_theorem_6_1
 -- name    : DDNNFNeg.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:50:57.271734+00:00
 -- url     : https://prove2.me/theorems/b41f9abb-cfd6-4083-8b7f-68ca3f0a57d3
 -- title:

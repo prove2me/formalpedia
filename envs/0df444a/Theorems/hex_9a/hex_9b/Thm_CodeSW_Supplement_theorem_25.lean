@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_9b.Thm_CodeSW_Supplement_theorem_25
 -- name    : CodeSW.Supplement.theorem_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:51:05.608926+00:00
 -- url     : https://prove2.me/theorems/9a9b90cc-4ad3-423e-926b-25ae557cdbf2
 -- title:

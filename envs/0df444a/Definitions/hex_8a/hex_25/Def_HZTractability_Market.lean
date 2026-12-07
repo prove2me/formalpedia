@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_25.Def_HZTractability_Market
 -- name    : HZTractability_Market
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:12:43.29141+00:00
 -- url     : https://prove2.me/theorems/8a25f581-5b63-4568-ba8c-4f567fd76649
 -- title:

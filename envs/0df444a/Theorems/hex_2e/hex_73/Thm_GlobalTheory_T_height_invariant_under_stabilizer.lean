@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_73.Thm_GlobalTheory_T_height_invariant_under_stabilizer
 -- name    : GlobalTheory.T.height_invariant_under_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:32:10.716428+00:00
 -- url     : https://prove2.me/theorems/2e73d563-c86c-563c-a215-043a83a426e7

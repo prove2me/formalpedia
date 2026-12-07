@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_5e.Thm_GlobalTheory_T_matched_spherical_pairs_commute_composite_lift
 -- name    : GlobalTheory.T.matched_spherical_pairs_commute_composite_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:27.468347+00:00
 -- url     : https://prove2.me/theorems/ae5eafdc-b6cb-57be-82e4-e712585287cf

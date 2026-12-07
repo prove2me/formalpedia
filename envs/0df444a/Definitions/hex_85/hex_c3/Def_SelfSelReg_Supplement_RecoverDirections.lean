@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_c3.Def_SelfSelReg_Supplement_RecoverDirections
 -- name    : SelfSelReg_Supplement_RecoverDirections
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:17:23.094124+00:00
 -- url     : https://prove2.me/theorems/85c3feca-de88-429c-b6e5-81db2a5acc22
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_4c.Def_DecDynMatch_Supplement_Feasible
 -- name    : DecDynMatch_Supplement_Feasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:23:08.823193+00:00
 -- url     : https://prove2.me/theorems/694c2b3d-bb57-401a-a1cb-541ebed17957
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_f5.Def_RandLatEnum_Supplement_IsQuasiHKZ
 -- name    : RandLatEnum_Supplement_IsQuasiHKZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:58:25.096339+00:00
 -- url     : https://prove2.me/theorems/09f52a48-b1cc-4a82-9c87-393cf8c54d3b
 -- title:

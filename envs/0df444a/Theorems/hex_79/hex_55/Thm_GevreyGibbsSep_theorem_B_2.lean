@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_55.Thm_GevreyGibbsSep_theorem_B_2
 -- name    : GevreyGibbsSep.theorem_B_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:41:26.955527+00:00
 -- url     : https://prove2.me/theorems/7955b69f-3c68-4ad7-a611-e12fe7ab32fe
 -- title:

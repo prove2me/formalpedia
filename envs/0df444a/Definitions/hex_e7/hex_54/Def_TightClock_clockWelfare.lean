@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_54.Def_TightClock_clockWelfare
 -- name    : TightClock_clockWelfare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:04:31.279433+00:00
 -- url     : https://prove2.me/theorems/e7548ed8-acd2-4d5b-8017-7756463125c6
 -- title:

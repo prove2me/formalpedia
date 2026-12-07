@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_94.Thm_OptTwoSrcExt_Supplement_theorem_4_17
 -- name    : OptTwoSrcExt.Supplement.theorem_4_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:42:18.480036+00:00
 -- url     : https://prove2.me/theorems/5d945715-f66a-4676-b090-90cb11c5622a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_57.Def_KSPolySign_LamC
 -- name    : KSPolySign_LamC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:31:58.404701+00:00
 -- url     : https://prove2.me/theorems/d257c739-b1a8-4af0-9bcf-e479dada029f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_75.Def_FlexRigidity_omegaTildeCQ
 -- name    : FlexRigidity_omegaTildeCQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:31:38.820887+00:00
 -- url     : https://prove2.me/theorems/b075872b-e22e-4b76-843e-bc35d1e6a09b
 -- title:

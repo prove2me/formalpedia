@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_7d.Def_NoisyOWMPC_Supplement_WiretapScheme
 -- name    : NoisyOWMPC_Supplement_WiretapScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:57:23.71469+00:00
 -- url     : https://prove2.me/theorems/ce7d62b9-1e12-4793-a366-bc05f741f691
 -- title:

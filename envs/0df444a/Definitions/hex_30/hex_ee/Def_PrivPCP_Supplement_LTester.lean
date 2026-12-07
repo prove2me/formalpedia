@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_ee.Def_PrivPCP_Supplement_LTester
 -- name    : PrivPCP_Supplement_LTester
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:53:15.613221+00:00
 -- url     : https://prove2.me/theorems/30ee3766-c0d5-4b81-affb-94a51021d877
 -- title:

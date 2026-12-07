@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_d9.Thm_DepthOptQC_Synth_single_qubit_synthesis
 -- name    : DepthOptQC.Synth.single_qubit_synthesis
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:18:41.496616+00:00
 -- url     : https://prove2.me/theorems/f3d9d5ea-7f84-4fe4-8423-8bc95e369488
 -- title:

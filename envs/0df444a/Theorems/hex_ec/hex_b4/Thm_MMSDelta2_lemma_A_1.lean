@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_b4.Thm_MMSDelta2_lemma_A_1
 -- name    : MMSDelta2.lemma_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:23.637728+00:00
 -- url     : https://prove2.me/theorems/ecb442ce-cf18-41ca-9c5f-17cce01f5f42
 -- title:

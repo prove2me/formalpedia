@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_a1.Def_LawLocalComp_Resource_M
 -- name    : LawLocalComp_Resource_M
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:56.705851+00:00
 -- url     : https://prove2.me/theorems/94a1555f-210e-49f1-9201-5c4f3a0c03e0
 -- title:

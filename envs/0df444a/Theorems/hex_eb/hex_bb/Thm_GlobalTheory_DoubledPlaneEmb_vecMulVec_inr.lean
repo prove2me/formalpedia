@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_bb.Thm_GlobalTheory_DoubledPlaneEmb_vecMulVec_inr
 -- name    : GlobalTheory.DoubledPlaneEmb.vecMulVec_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:28:39.947645+00:00
 -- url     : https://prove2.me/theorems/ebbb41f2-8c64-5653-b1fc-870d2e804916

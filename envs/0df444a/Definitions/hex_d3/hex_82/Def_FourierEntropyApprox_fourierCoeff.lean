@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_82.Def_FourierEntropyApprox_fourierCoeff
 -- name    : FourierEntropyApprox_fourierCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:44:14.790029+00:00
 -- url     : https://prove2.me/theorems/d3824fe8-8f9e-44c0-999c-4d824c5ebc28
 -- title:

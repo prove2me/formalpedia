@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_26.Def_WiretapFeedback_negLog2
 -- name    : WiretapFeedback_negLog2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:49.214493+00:00
 -- url     : https://prove2.me/theorems/29263fbc-4095-4363-85be-8ed158664a8a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_4b.Thm_GlobalTheory_DiagWSB_sb_mul_translate
 -- name    : GlobalTheory.DiagWSB.sb_mul_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:34.864387+00:00
 -- url     : https://prove2.me/theorems/9a4b50a4-b837-510e-8f0c-9ef90c1dcde1

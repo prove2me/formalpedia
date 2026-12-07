@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_4e.Thm_HOTrap_lemma_A_7
 -- name    : HOTrap.lemma_A_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:47:56.68364+00:00
 -- url     : https://prove2.me/theorems/574ea82a-42d2-43f5-ae27-702e16edb53d
 -- title:

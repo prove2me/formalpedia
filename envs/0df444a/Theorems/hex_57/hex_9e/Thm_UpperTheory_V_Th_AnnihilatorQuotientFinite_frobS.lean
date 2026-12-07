@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_9e.Thm_UpperTheory_V_Th_AnnihilatorQuotientFinite_frobS
 -- name    : UpperTheory.V.Th.AnnihilatorQuotientFinite.frobS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:20.190389+00:00
 -- url     : https://prove2.me/theorems/579e6476-d6a4-5782-915e-524a127bafd8

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_f6.Def_SmoothedNash_Supplement_latticePt
 -- name    : SmoothedNash_Supplement_latticePt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:59:20.096139+00:00
 -- url     : https://prove2.me/theorems/c6f650a5-4ae1-4e6a-8f57-7eeabbabdfa9
 -- title:

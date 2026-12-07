@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_a8.Def_DevContest_leaderRace
 -- name    : DevContest_leaderRace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:53:30.260991+00:00
 -- url     : https://prove2.me/theorems/78a8a7c7-36b2-4e61-9bf9-4d4c364c41f9
 -- title:

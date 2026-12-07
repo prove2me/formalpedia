@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_50.Def_DecrNbhdCover_Session
 -- name    : DecrNbhdCover_Session
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:00:53.304988+00:00
 -- url     : https://prove2.me/theorems/d75017c6-5d20-4a3b-87b6-265b0d4a1f36
 -- title:

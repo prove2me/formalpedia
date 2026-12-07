@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_1e.Thm_GlobalTheory_T_galois_hodge_of_cuspidal
 -- name    : GlobalTheory.T.galois_hodge_of_cuspidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:54.803309+00:00
 -- url     : https://prove2.me/theorems/261e72c5-379e-59df-bcb8-75126fe64a50

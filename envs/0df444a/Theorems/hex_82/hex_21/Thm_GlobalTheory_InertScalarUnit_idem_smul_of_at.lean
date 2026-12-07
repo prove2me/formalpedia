@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_21.Thm_GlobalTheory_InertScalarUnit_idem_smul_of_at
 -- name    : GlobalTheory.InertScalarUnit.idem_smul_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:31.013333+00:00
 -- url     : https://prove2.me/theorems/82212f6f-9951-5f6e-97de-571ed0d22442

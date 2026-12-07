@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_89.Def_PersuadeFly_IsRobustlyPersuasive
 -- name    : PersuadeFly_IsRobustlyPersuasive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:30:56.601278+00:00
 -- url     : https://prove2.me/theorems/61895698-2232-4741-96fd-db951de002e5
 -- title:

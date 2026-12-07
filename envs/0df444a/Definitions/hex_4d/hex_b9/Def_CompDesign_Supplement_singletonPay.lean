@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_b9.Def_CompDesign_Supplement_singletonPay
 -- name    : CompDesign_Supplement_singletonPay
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:50:00.799192+00:00
 -- url     : https://prove2.me/theorems/4db97f52-83d9-4d83-b3a6-1649a0fb48c4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_0f.Def_VolunteerNotify_lpValue
 -- name    : VolunteerNotify_lpValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:37:42.666204+00:00
 -- url     : https://prove2.me/theorems/210ff252-27d8-4a44-baa5-62eb33ad5216
 -- title:

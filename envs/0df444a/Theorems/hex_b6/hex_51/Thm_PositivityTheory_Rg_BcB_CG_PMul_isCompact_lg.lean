@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_51.Thm_PositivityTheory_Rg_BcB_CG_PMul_isCompact_lg
 -- name    : PositivityTheory.Rg.BcB.CG.PMul.isCompact_lg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:47:26.602928+00:00
 -- url     : https://prove2.me/theorems/b6519860-eed6-51fa-bac7-b97ab1a2a205

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_68.Thm_GlobalTheory_MixedLagrGram_hTens_restrict
 -- name    : GlobalTheory.MixedLagrGram.hTens_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:04.511201+00:00
 -- url     : https://prove2.me/theorems/7468a817-09b1-56eb-920c-636be9568f0c

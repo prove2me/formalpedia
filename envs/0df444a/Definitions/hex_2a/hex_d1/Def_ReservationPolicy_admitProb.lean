@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_d1.Def_ReservationPolicy_admitProb
 -- name    : ReservationPolicy_admitProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:06.076988+00:00
 -- url     : https://prove2.me/theorems/2ad145d6-e451-42e2-899e-c98e0e295c17
 -- title:

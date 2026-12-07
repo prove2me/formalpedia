@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_63.Def_BlockLewisIPM_ShortStep
 -- name    : BlockLewisIPM_ShortStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:51:12.961212+00:00
 -- url     : https://prove2.me/theorems/4d63b57d-372a-4bf5-9d11-744706c67d27
 -- title:

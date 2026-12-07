@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_6c.Def_PWDB_PWPrimeProgram
 -- name    : PWDB_PWPrimeProgram
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:38:19.542892+00:00
 -- url     : https://prove2.me/theorems/496c374d-7a7e-4cc6-9909-cc1c3e5fa06b
 -- title:

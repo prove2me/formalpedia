@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_40.Def_EffHorizonProphet_Supplement_infProphet
 -- name    : EffHorizonProphet_Supplement_infProphet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:57:39.858202+00:00
 -- url     : https://prove2.me/theorems/e340751a-f6ca-41f9-9bdd-0846f76d5118
 -- title:

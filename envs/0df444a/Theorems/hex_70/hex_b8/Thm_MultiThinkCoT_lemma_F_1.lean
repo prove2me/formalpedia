@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_b8.Thm_MultiThinkCoT_lemma_F_1
 -- name    : MultiThinkCoT.lemma_F_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:43:43.319587+00:00
 -- url     : https://prove2.me/theorems/70b8a470-66c0-4b3d-8534-67bb71bcb28b
 -- title:

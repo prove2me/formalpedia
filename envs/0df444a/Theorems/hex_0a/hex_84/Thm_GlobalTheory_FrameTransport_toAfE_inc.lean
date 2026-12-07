@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_84.Thm_GlobalTheory_FrameTransport_toAfE_inc
 -- name    : GlobalTheory.FrameTransport.toAfE_inc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:11.117865+00:00
 -- url     : https://prove2.me/theorems/0a84885c-b305-5b06-88ca-3776226a1d0f

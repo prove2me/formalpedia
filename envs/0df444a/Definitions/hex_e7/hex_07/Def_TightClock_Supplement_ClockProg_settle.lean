@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_07.Def_TightClock_Supplement_ClockProg_settle
 -- name    : TightClock_Supplement_ClockProg_settle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:03:08.732579+00:00
 -- url     : https://prove2.me/theorems/e707a6b0-be65-4fa8-adb4-4614579f34a4
 -- title:

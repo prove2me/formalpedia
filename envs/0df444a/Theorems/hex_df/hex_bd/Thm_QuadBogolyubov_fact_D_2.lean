@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_bd.Thm_QuadBogolyubov_fact_D_2
 -- name    : QuadBogolyubov.fact_D_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:08:36.688552+00:00
 -- url     : https://prove2.me/theorems/dfbd860c-0f21-402c-8026-dfa86b2e1b8f
 -- title:

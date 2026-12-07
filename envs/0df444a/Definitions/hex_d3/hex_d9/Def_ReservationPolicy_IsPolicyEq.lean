@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_d9.Def_ReservationPolicy_IsPolicyEq
 -- name    : ReservationPolicy_IsPolicyEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:25:02.333608+00:00
 -- url     : https://prove2.me/theorems/d3d960fc-ba59-40f2-8331-3002d8c22a3f
 -- title:

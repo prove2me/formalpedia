@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_bd.Def_MVBlossoms_IsBFSHonest
 -- name    : MVBlossoms_IsBFSHonest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:19.865058+00:00
 -- url     : https://prove2.me/theorems/bcbde27f-7334-4779-993b-317af0980f85
 -- title:

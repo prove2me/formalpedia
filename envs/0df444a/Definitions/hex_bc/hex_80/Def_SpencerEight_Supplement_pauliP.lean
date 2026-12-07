@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_80.Def_SpencerEight_Supplement_pauliP
 -- name    : SpencerEight_Supplement_pauliP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:50:51.569204+00:00
 -- url     : https://prove2.me/theorems/bc80eede-2ea5-4356-a588-51b1c7da9d9d
 -- title:

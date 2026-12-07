@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_5a.Def_WildeQIT_EADamping_IsAchievableEARate
 -- name    : WildeQIT_EADamping_IsAchievableEARate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:39:04.349276+00:00
 -- url     : https://prove2.me/theorems/8f5ab39a-6ed4-46eb-b4e7-82e213e41660
 -- title:

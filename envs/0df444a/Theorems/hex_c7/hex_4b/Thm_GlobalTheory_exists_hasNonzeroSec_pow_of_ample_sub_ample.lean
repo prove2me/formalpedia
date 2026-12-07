@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_4b.Thm_GlobalTheory_exists_hasNonzeroSec_pow_of_ample_sub_ample
 -- name    : GlobalTheory.exists_hasNonzeroSec_pow_of_ample_sub_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T18:46:13.678636+00:00
 -- url     : https://prove2.me/theorems/c74bd4db-bb06-530e-a98c-2afa5238074c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_06.Thm_GlobalTheory_T_isEtaleCoordinatesOnOpen_pull_openImmersion
 -- name    : GlobalTheory.T.isEtaleCoordinatesOnOpen_pull_openImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:38.189091+00:00
 -- url     : https://prove2.me/theorems/22061a4b-c0df-5846-9882-e73b87cc5665

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_d8.Def_SubexpPrimes_Supplement_irrCount
 -- name    : SubexpPrimes_Supplement_irrCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:45:26.423945+00:00
 -- url     : https://prove2.me/theorems/0cd87097-e6a7-4c4c-8913-63451e74ae31
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_c0.Def_OracleStateHSP_Supplement_IsUpdate
 -- name    : OracleStateHSP_Supplement_IsUpdate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:07:55.110314+00:00
 -- url     : https://prove2.me/theorems/17c0a7b6-f25b-494b-9e5e-d72a70d55599
 -- title:

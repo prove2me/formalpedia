@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_74.Def_BSCvsBEC_condEntBEC
 -- name    : BSCvsBEC_condEntBEC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:33:24.788071+00:00
 -- url     : https://prove2.me/theorems/0474554d-c364-4b9e-ab12-4e82f31d849a
 -- title:

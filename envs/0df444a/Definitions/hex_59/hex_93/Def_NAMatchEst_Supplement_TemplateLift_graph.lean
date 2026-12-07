@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_93.Def_NAMatchEst_Supplement_TemplateLift_graph
 -- name    : NAMatchEst_Supplement_TemplateLift_graph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:38:14.259711+00:00
 -- url     : https://prove2.me/theorems/5993990b-5bff-4892-97a8-a71d52182853
 -- title:

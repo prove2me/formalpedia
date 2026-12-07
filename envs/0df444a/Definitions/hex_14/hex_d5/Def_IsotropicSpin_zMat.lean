@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_d5.Def_IsotropicSpin_zMat
 -- name    : IsotropicSpin_zMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:17.085345+00:00
 -- url     : https://prove2.me/theorems/14d5e459-d06a-4ad3-b1fe-042605d42a8a
 -- title:

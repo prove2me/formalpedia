@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_ba.Def_AbelianCayleyHDX_HD
 -- name    : AbelianCayleyHDX_HD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:36:51.25829+00:00
 -- url     : https://prove2.me/theorems/49ba593e-4760-4288-994e-7ab755f450f9
 -- title:

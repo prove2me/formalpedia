@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_7b.Def_DQILocal_Recon_Reconstruction
 -- name    : DQILocal_Recon_Reconstruction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:24.337464+00:00
 -- url     : https://prove2.me/theorems/3b7bed1e-5bce-460b-9a87-835b54bd5d92
 -- title:

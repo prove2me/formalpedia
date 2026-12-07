@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_fe.Def_ForgetAlt_DPInstance
 -- name    : ForgetAlt_DPInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:20:48.889928+00:00
 -- url     : https://prove2.me/theorems/befed2be-f6f0-446d-9c2b-f1485504d45b
 -- title:

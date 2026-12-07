@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_66.Thm_GlobalTheory_TowerSurj_res_surjective
 -- name    : GlobalTheory.TowerSurj.res_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:09:09.152257+00:00
 -- url     : https://prove2.me/theorems/3f660091-6178-51eb-992d-8c4b5f7d686d

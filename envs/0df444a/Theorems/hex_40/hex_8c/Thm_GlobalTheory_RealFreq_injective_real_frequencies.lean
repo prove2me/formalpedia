@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_8c.Thm_GlobalTheory_RealFreq_injective_real_frequencies
 -- name    : GlobalTheory.RealFreq.injective_real_frequencies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:43:47.432629+00:00
 -- url     : https://prove2.me/theorems/408c33d1-2dad-523c-a5b8-b1af1df5222c

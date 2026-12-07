@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_9d.Def_MetricMatchingDistortion_Supplement_Truthful
 -- name    : MetricMatchingDistortion_Supplement_Truthful
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:03:28.734514+00:00
 -- url     : https://prove2.me/theorems/b09d0b6e-dffd-4400-a09e-288e6b17d0b6
 -- title:

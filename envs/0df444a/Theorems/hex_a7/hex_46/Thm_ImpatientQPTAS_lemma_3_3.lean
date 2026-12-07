@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_46.Thm_ImpatientQPTAS_lemma_3_3
 -- name    : ImpatientQPTAS.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:03:01.797662+00:00
 -- url     : https://prove2.me/theorems/a7460eab-fe7e-419d-b951-74ae2f092fa9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_ed.Def_BeyondDS_IsEfficientProtocol
 -- name    : BeyondDS_IsEfficientProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:11:20.089708+00:00
 -- url     : https://prove2.me/theorems/05ed834c-cd02-4b8a-a800-a9541e6257fb
 -- title:

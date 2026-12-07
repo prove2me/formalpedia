@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_16.Def_PLIAG_bregman
 -- name    : PLIAG_bregman
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:31.790631+00:00
 -- url     : https://prove2.me/theorems/02167543-c65e-4b1d-a7ff-37b54c078d96
 -- title:

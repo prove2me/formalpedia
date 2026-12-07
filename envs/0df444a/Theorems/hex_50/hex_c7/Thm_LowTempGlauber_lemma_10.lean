@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_c7.Thm_LowTempGlauber_lemma_10
 -- name    : LowTempGlauber.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:03.963522+00:00
 -- url     : https://prove2.me/theorems/50c7de76-9c03-41c6-95f0-f37d544fbd55
 -- title:

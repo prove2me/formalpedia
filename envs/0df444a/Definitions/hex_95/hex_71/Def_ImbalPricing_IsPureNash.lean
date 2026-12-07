@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_71.Def_ImbalPricing_IsPureNash
 -- name    : ImbalPricing_IsPureNash
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:35:46.291311+00:00
 -- url     : https://prove2.me/theorems/95719e68-becd-4bc2-930d-6230124c1a18
 -- title:

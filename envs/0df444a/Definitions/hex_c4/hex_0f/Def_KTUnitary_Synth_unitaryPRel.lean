@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_0f.Def_KTUnitary_Synth_unitaryPRel
 -- name    : KTUnitary_Synth_unitaryPRel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:32:45.596198+00:00
 -- url     : https://prove2.me/theorems/c40fcd76-9061-4413-ac4c-3223ca0bba8e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_8f.Def_DoublyEffIP_Supplement_IsLogSpaceUniform
 -- name    : DoublyEffIP_Supplement_IsLogSpaceUniform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:29:55.732984+00:00
 -- url     : https://prove2.me/theorems/7c8fbbd2-0d8b-419e-b270-af1c5d731ebf
 -- title:

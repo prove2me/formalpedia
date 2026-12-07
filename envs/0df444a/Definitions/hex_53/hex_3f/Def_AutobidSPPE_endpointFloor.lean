@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_3f.Def_AutobidSPPE_endpointFloor
 -- name    : AutobidSPPE_endpointFloor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:56:56.670471+00:00
 -- url     : https://prove2.me/theorems/533f7ae4-34ba-4108-b99c-a953db2ca28a
 -- title:

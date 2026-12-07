@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_8d.Def_MWMSLagrange_cost
 -- name    : MWMSLagrange_cost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:53.349996+00:00
 -- url     : https://prove2.me/theorems/e68d5efa-7ec4-468a-9581-566d8751c5ce
 -- title:

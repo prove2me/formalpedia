@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_11.Thm_GlobalTheory_T_enveloping_representation_injective
 -- name    : GlobalTheory.T.enveloping_representation_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:52:42.80619+00:00
 -- url     : https://prove2.me/theorems/ce11a94a-9a41-58dc-bfe4-a516b98858fe

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_38.Thm_HighConfRobust_fact_3_3_ii
 -- name    : HighConfRobust.fact_3_3_ii
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:06:56.157167+00:00
 -- url     : https://prove2.me/theorems/7138cf2e-367f-4b11-bc8f-a90d18e69e90
 -- title:

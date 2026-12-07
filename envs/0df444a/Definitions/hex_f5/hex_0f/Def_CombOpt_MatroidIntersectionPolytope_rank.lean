@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_0f.Def_CombOpt_MatroidIntersectionPolytope_rank
 -- name    : CombOpt_MatroidIntersectionPolytope_rank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:40:36.408533+00:00
 -- url     : https://prove2.me/theorems/f50f41e9-74d7-4914-8614-b2ccb71a48aa
 -- title:

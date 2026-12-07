@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_ae.Def_TwoWayCVQKD_muCoef
 -- name    : TwoWayCVQKD_muCoef
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:58.429894+00:00
 -- url     : https://prove2.me/theorems/6eaef294-5403-4fec-b670-c4691fcad1fe
 -- title:

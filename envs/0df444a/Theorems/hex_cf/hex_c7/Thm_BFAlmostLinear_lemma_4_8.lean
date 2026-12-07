@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_c7.Thm_BFAlmostLinear_lemma_4_8
 -- name    : BFAlmostLinear.lemma_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:19.712967+00:00
 -- url     : https://prove2.me/theorems/cfc7a8bf-6be8-4b2a-a5af-dc8043323190
 -- title:

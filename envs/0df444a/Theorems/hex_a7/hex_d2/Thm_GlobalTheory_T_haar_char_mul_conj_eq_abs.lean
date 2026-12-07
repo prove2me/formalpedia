@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_d2.Thm_GlobalTheory_T_haar_char_mul_conj_eq_abs
 -- name    : GlobalTheory.T.haar_char_mul_conj_eq_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:45.65164+00:00
 -- url     : https://prove2.me/theorems/a7d21b6b-c28d-5db0-a3f2-39b8f864a25d

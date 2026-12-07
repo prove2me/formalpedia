@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_80.Thm_QLocalCert_theorem_1
 -- name    : QLocalCert.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:51.772009+00:00
 -- url     : https://prove2.me/theorems/4a804672-41be-46b4-acb3-44302fbb0fd9
 -- title:

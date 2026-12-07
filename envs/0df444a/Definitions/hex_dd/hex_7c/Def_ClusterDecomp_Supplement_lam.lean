@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_7c.Def_ClusterDecomp_Supplement_lam
 -- name    : ClusterDecomp_Supplement_lam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:57:34.685193+00:00
 -- url     : https://prove2.me/theorems/dd7c987b-035d-4f2b-bc50-7f39756f2edc
 -- title:

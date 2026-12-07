@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_9a.Thm_GlobalTheory_InertFrameLoc_latO_frame_int
 -- name    : GlobalTheory.InertFrameLoc.latO_frame_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:35.458376+00:00
 -- url     : https://prove2.me/theorems/919a1c03-a5c3-5c66-856b-25e39c481d9c

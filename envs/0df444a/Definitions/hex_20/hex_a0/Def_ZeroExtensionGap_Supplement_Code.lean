@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_a0.Def_ZeroExtensionGap_Supplement_Code
 -- name    : ZeroExtensionGap_Supplement_Code
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:23:12.1185+00:00
 -- url     : https://prove2.me/theorems/20a01ecb-f6ff-4396-b755-4e36005da74b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_e3.Def_GraphTensorCP_IsDimMatrix
 -- name    : GraphTensorCP_IsDimMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:10.219237+00:00
 -- url     : https://prove2.me/theorems/70e3a003-49a3-4d20-aa47-cda0138b8279
 -- title:

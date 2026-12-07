@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_66.Def_LogLogJam_Vsq
 -- name    : LogLogJam_Vsq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:57.370507+00:00
 -- url     : https://prove2.me/theorems/226662a4-726f-48c6-a8f8-57693a959496
 -- title:

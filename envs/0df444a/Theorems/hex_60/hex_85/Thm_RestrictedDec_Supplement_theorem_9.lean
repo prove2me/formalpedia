@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_85.Thm_RestrictedDec_Supplement_theorem_9
 -- name    : RestrictedDec.Supplement.theorem_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:42:32.839859+00:00
 -- url     : https://prove2.me/theorems/60859649-ad3a-41cb-bd01-e0ab61f618cd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_d9.Thm_QNatProofs_lemma_4_3
 -- name    : QNatProofs.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:02:53.651806+00:00
 -- url     : https://prove2.me/theorems/c3d9d6ee-8f0c-401f-842c-2152fff7b039
 -- title:

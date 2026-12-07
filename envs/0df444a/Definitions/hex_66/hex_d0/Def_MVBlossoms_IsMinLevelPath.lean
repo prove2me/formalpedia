@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_d0.Def_MVBlossoms_IsMinLevelPath
 -- name    : MVBlossoms_IsMinLevelPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:33.850921+00:00
 -- url     : https://prove2.me/theorems/66d0dfa8-dc57-4d35-b911-5536985651c1
 -- title:

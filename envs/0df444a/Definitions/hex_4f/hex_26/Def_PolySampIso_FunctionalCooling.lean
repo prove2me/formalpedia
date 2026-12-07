@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_26.Def_PolySampIso_FunctionalCooling
 -- name    : PolySampIso_FunctionalCooling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:10.212195+00:00
 -- url     : https://prove2.me/theorems/4f262edf-2d69-4f26-a6ec-0719310ee9ba
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_95.Def_MaxWeightInstab_ExtArrivals
 -- name    : MaxWeightInstab_ExtArrivals
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:11:52.530593+00:00
 -- url     : https://prove2.me/theorems/d095923d-a2a9-4116-b89a-3f6533e66152
 -- title:

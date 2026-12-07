@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_ac.Thm_AubinLipschitz_contingent_surjective_of_clarke_surjective
 -- name    : AubinLipschitz.contingent_surjective_of_clarke_surjective
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:17.984158+00:00
 -- url     : https://prove2.me/theorems/afac8228-cfcd-4f5b-84c2-f8094dc2e3bb
 -- title:

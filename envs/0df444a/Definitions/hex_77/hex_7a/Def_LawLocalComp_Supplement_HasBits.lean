@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_7a.Def_LawLocalComp_Supplement_HasBits
 -- name    : LawLocalComp_Supplement_HasBits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:03:37.37106+00:00
 -- url     : https://prove2.me/theorems/777ae16d-8b14-4ede-8be9-678cc9147758
 -- title:

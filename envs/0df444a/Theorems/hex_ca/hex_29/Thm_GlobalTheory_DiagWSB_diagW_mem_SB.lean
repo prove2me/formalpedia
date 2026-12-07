@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_29.Thm_GlobalTheory_DiagWSB_diagW_mem_SB
 -- name    : GlobalTheory.DiagWSB.diagW_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:37.862054+00:00
 -- url     : https://prove2.me/theorems/ca296788-dd9f-5c06-a994-0be6ec1d5dcd

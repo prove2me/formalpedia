@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_28.Thm_PositivityTheory_Rg_BcB_CG_PMul_loc_cts
 -- name    : PositivityTheory.Rg.BcB.CG.PMul.loc_cts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:47:09.533335+00:00
 -- url     : https://prove2.me/theorems/2128c143-009d-5065-a265-5fcb5b76a2a1

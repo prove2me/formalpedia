@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_fc.Thm_ModLatSVP_chain_refinement
 -- name    : ModLatSVP.chain_refinement
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:56.482325+00:00
 -- url     : https://prove2.me/theorems/86fc28d2-e262-4f0f-a8a8-1e2fbc265201
 -- title:

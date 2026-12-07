@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_63.Thm_GlobalTheory_BCT_ClsSupp_finite_supp
 -- name    : GlobalTheory.BCT.ClsSupp.finite_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:20:51.382844+00:00
 -- url     : https://prove2.me/theorems/1a63919e-45bd-533e-a328-3fafd27f232a

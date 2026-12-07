@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_f7.Def_QuadraticRE_rowSamp
 -- name    : QuadraticRE_rowSamp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:11:40.106919+00:00
 -- url     : https://prove2.me/theorems/83f75cdf-2efb-425c-8e0b-56019af932b8
 -- title:

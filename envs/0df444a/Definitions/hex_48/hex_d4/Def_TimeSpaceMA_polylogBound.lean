@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_d4.Def_TimeSpaceMA_polylogBound
 -- name    : TimeSpaceMA_polylogBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:09.983206+00:00
 -- url     : https://prove2.me/theorems/48d47adc-0361-4f46-b39a-64b6f7904aa9
 -- title:

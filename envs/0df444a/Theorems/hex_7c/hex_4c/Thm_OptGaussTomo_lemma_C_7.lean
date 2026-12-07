@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_4c.Thm_OptGaussTomo_lemma_C_7
 -- name    : OptGaussTomo.lemma_C_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:47.732593+00:00
 -- url     : https://prove2.me/theorems/7c4cd89f-7923-4d6e-bcc5-d5da4f5025ca
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_85.Thm_UncrowdedColoring_theorem_1_5
 -- name    : UncrowdedColoring.theorem_1_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:12:20.395206+00:00
 -- url     : https://prove2.me/theorems/c185eef0-b463-4085-b855-8b3258cb589b
 -- title:

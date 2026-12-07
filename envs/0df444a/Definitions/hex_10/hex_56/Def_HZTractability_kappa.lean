@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_56.Def_HZTractability_kappa
 -- name    : HZTractability_kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:39.780374+00:00
 -- url     : https://prove2.me/theorems/10562841-8168-4d0b-b549-078debba9b79
 -- title:

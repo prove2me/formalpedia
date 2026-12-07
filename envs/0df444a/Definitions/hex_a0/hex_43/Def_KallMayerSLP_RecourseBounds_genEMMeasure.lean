@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_43.Def_KallMayerSLP_RecourseBounds_genEMMeasure
 -- name    : KallMayerSLP_RecourseBounds_genEMMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:52.812001+00:00
 -- url     : https://prove2.me/theorems/a043c854-aae5-481a-9180-7a63477741f9
 -- title:

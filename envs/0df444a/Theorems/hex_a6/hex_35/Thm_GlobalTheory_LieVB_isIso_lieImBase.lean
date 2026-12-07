@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_35.Thm_GlobalTheory_LieVB_isIso_lieImBase
 -- name    : GlobalTheory.LieVB.isIso_lieImBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:05.870482+00:00
 -- url     : https://prove2.me/theorems/a63501ef-39b4-5f65-b755-3d7c9cde031b

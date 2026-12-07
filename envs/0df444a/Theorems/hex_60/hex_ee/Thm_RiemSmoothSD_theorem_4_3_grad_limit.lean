@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_ee.Thm_RiemSmoothSD_theorem_4_3_grad_limit
 -- name    : RiemSmoothSD.theorem_4_3_grad_limit
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:28:01.581328+00:00
 -- url     : https://prove2.me/theorems/60ee4724-4634-484e-84bc-d5ea1a4d1aa9
 -- title:

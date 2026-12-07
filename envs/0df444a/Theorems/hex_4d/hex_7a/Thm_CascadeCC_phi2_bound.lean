@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_7a.Thm_CascadeCC_phi2_bound
 -- name    : CascadeCC.phi2_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:28.996187+00:00
 -- url     : https://prove2.me/theorems/4d7a7e2a-f304-44ff-b28e-31463a41822c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_eb.Def_CoverModular_Supplement_alphaBar
 -- name    : CoverModular_Supplement_alphaBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:16:43.392346+00:00
 -- url     : https://prove2.me/theorems/f1eb9930-c07d-53bf-97ab-f45567f8c12d
 -- title:

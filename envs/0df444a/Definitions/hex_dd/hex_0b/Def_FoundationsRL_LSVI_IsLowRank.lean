@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_0b.Def_FoundationsRL_LSVI_IsLowRank
 -- name    : FoundationsRL_LSVI_IsLowRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:23:21.77149+00:00
 -- url     : https://prove2.me/theorems/dd0be158-fc66-4c78-a44e-6080d47df2ea
 -- title:

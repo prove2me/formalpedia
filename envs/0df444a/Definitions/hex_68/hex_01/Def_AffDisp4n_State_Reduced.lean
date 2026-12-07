@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_01.Def_AffDisp4n_State_Reduced
 -- name    : AffDisp4n_State_Reduced
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:02:34.85279+00:00
 -- url     : https://prove2.me/theorems/68017deb-ef6f-4d4a-aa29-b78bcd4e734e
 -- title:

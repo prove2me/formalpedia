@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_88.Thm_GlobalTheory_T_amplitudeBound_at_terms_of_localData
 -- name    : GlobalTheory.T.amplitudeBound_at_terms_of_localData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:29.832498+00:00
 -- url     : https://prove2.me/theorems/478893c9-e5cf-5425-b137-336b2d51af67

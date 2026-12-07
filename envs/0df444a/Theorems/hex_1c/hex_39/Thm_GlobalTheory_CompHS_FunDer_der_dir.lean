@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_39.Thm_GlobalTheory_CompHS_FunDer_der_dir
 -- name    : GlobalTheory.CompHS.FunDer.der_dir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:03:14.985885+00:00
 -- url     : https://prove2.me/theorems/1c39d420-e8eb-5180-a4c5-6741e566c252

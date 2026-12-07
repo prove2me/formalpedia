@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_92.Def_RandLatEnum_treeSize
 -- name    : RandLatEnum_treeSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:18.72602+00:00
 -- url     : https://prove2.me/theorems/1c9213fb-a7f4-4869-862d-7b2bdc263e54
 -- title:

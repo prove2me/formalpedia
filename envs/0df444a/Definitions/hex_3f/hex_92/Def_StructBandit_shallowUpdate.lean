@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_92.Def_StructBandit_shallowUpdate
 -- name    : StructBandit_shallowUpdate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:33:43.327167+00:00
 -- url     : https://prove2.me/theorems/3f928b0c-7627-47ed-a919-6c0f880be8f2
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_80.Thm_GlobalTheory_GLZetaBound_norm_prod_one_sub_sub_one_le
 -- name    : GlobalTheory.GLZetaBound.norm_prod_one_sub_sub_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:13.169423+00:00
 -- url     : https://prove2.me/theorems/fa8090cd-7cd4-5a8f-abe3-ad589a39aef5

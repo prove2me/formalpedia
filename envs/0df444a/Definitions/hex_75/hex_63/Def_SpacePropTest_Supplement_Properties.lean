@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_63.Def_SpacePropTest_Supplement_Properties
 -- name    : SpacePropTest_Supplement_Properties
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:42:13.337502+00:00
 -- url     : https://prove2.me/theorems/7563ec90-7b0d-4fee-ba28-3af2135fd06a
 -- title:

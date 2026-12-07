@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_e7.Def_AFIsingKS_Supplement_secondMomentMain
 -- name    : AFIsingKS_Supplement_secondMomentMain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:22:47.815188+00:00
 -- url     : https://prove2.me/theorems/69e70f96-4ca5-4a61-9f89-64b4a69e1c6e
 -- title:

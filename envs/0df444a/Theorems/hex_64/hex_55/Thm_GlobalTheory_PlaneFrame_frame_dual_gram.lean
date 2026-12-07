@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_55.Thm_GlobalTheory_PlaneFrame_frame_dual_gram
 -- name    : GlobalTheory.PlaneFrame.frame_dual_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:38:19.148842+00:00
 -- url     : https://prove2.me/theorems/6455e106-374c-586f-8f7d-08f077b1ae2a

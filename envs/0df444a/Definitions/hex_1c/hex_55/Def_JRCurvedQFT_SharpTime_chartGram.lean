@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_55.Def_JRCurvedQFT_SharpTime_chartGram
 -- name    : JRCurvedQFT_SharpTime_chartGram
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:42.992582+00:00
 -- url     : https://prove2.me/theorems/1c55420e-459f-48b9-b1f2-80b739072b15
 -- title:

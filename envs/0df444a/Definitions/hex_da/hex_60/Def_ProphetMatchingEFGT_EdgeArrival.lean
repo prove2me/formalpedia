@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_60.Def_ProphetMatchingEFGT_EdgeArrival
 -- name    : ProphetMatchingEFGT_EdgeArrival
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:35.562418+00:00
 -- url     : https://prove2.me/theorems/da60de74-d67d-4c30-b331-8f3daa7341b0
 -- title:

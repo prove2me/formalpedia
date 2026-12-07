@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_7b.Thm_ImpatientMatching_lemma_B_1
 -- name    : ImpatientMatching.lemma_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:51:08.682203+00:00
 -- url     : https://prove2.me/theorems/097b1102-4182-420e-8707-cf41b0aceadc
 -- title:

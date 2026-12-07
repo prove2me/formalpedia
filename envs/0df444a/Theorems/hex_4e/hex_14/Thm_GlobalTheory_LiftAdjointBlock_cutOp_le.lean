@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_14.Thm_GlobalTheory_LiftAdjointBlock_cutOp_le
 -- name    : GlobalTheory.LiftAdjointBlock.cutOp_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:09.211003+00:00
 -- url     : https://prove2.me/theorems/4e14c537-720b-568f-9e0c-b880b0846316

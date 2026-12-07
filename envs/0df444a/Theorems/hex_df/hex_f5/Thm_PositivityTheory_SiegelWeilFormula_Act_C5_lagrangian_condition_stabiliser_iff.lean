@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_f5.Thm_PositivityTheory_SiegelWeilFormula_Act_C5_lagrangian_condition_stabiliser_iff
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C5.lagrangian_condition_stabiliser_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:46:05.484119+00:00
 -- url     : https://prove2.me/theorems/dff5d45b-93dc-5e3e-abb4-37af8ee859d3

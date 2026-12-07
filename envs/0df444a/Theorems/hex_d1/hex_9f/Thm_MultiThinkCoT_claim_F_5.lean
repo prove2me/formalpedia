@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_9f.Thm_MultiThinkCoT_claim_F_5
 -- name    : MultiThinkCoT.claim_F_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:45:44.501794+00:00
 -- url     : https://prove2.me/theorems/d19f0e2f-b109-4f31-95dd-eaccdf5c1b69
 -- title:

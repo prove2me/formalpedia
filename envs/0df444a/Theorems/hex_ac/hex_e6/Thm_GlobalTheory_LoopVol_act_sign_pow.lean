@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_e6.Thm_GlobalTheory_LoopVol_act_sign_pow
 -- name    : GlobalTheory.LoopVol.act_sign_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:23.075+00:00
 -- url     : https://prove2.me/theorems/ace6e90a-a225-5586-9d6a-02f136196279

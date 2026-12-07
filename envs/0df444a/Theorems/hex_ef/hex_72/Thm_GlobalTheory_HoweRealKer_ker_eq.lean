@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_72.Thm_GlobalTheory_HoweRealKer_ker_eq
 -- name    : GlobalTheory.HoweRealKer.ker_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:43.277485+00:00
 -- url     : https://prove2.me/theorems/ef72ce81-5cec-511c-9be0-22c625d932a4

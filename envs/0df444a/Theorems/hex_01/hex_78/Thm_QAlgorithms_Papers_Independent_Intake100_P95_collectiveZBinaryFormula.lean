@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_78.Thm_QAlgorithms_Papers_Independent_Intake100_P95_collectiveZBinaryFormula
 -- name    : QAlgorithms.Papers.Independent.Intake100.P95.collectiveZBinaryFormula
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T16:01:50.18812+00:00
 -- url     : https://prove2.me/theorems/017805a8-57ff-4270-a258-cc4d2c574948

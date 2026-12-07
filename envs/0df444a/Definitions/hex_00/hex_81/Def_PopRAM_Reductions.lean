@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_81.Def_PopRAM_Reductions
 -- name    : PopRAM_Reductions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:23.570295+00:00
 -- url     : https://prove2.me/theorems/0081a2b3-cfa1-493b-b00e-545de7c12d82
 -- title:

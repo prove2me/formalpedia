@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_26.Thm_GlobalTheory_SplitDblIdent_smul_fromRows
 -- name    : GlobalTheory.SplitDblIdent.smul_fromRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:21.248879+00:00
 -- url     : https://prove2.me/theorems/2f26d7bc-d293-5ff8-b065-ea1d94ca2bfd

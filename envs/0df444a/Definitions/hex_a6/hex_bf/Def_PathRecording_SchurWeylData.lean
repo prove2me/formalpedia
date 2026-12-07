@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_bf.Def_PathRecording_SchurWeylData
 -- name    : PathRecording_SchurWeylData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:04:41.56883+00:00
 -- url     : https://prove2.me/theorems/a6bfea7d-09cd-4f89-bdf8-967cbfd86c17
 -- title:

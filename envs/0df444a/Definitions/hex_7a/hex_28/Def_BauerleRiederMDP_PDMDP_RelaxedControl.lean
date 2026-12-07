@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_28.Def_BauerleRiederMDP_PDMDP_RelaxedControl
 -- name    : BauerleRiederMDP_PDMDP_RelaxedControl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:30:04.609637+00:00
 -- url     : https://prove2.me/theorems/7a281e37-f190-411f-9439-18965f977701
 -- title:

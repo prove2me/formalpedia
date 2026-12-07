@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_ec.Thm_PunctSketch_Supplement_theorem_9
 -- name    : PunctSketch.Supplement.theorem_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:52:57.560429+00:00
 -- url     : https://prove2.me/theorems/89ecb336-ec94-4d33-864b-a70e72008d51
 -- title:

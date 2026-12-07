@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_d9.Def_ImpactCopula_mixtureTilde
 -- name    : ImpactCopula_mixtureTilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:56:26.497833+00:00
 -- url     : https://prove2.me/theorems/e0d9da73-2ae6-4929-a3d9-8755ecb14ef6
 -- title:

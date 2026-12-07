@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_90.Thm_RankingCertGap_corollary_1
 -- name    : RankingCertGap.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:52:32.643672+00:00
 -- url     : https://prove2.me/theorems/3a908f1a-29d8-41d7-b3cd-741cc19f08f4
 -- title:

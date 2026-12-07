@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_a1.Def_OnlineColoringKYY_numColors
 -- name    : OnlineColoringKYY_numColors
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:14.506597+00:00
 -- url     : https://prove2.me/theorems/eea134de-2b48-4e4f-8a3a-767e9228174d
 -- title:

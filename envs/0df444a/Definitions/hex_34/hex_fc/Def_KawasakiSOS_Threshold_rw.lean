@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_fc.Def_KawasakiSOS_Threshold_rw
 -- name    : KawasakiSOS_Threshold_rw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:02:11.049523+00:00
 -- url     : https://prove2.me/theorems/34fc4729-4cae-448a-96ee-7c1eb7ed4bf0
 -- title:

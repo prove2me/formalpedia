@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_98.Def_MWCSherali_IsNonOppCut
 -- name    : MWCSherali_IsNonOppCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:20.490936+00:00
 -- url     : https://prove2.me/theorems/9e983552-76d3-4ea0-9c1c-785a690b4dd0
 -- title:

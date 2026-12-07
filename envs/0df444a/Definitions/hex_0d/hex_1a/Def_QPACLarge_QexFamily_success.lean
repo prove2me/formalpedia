@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_1a.Def_QPACLarge_QexFamily_success
 -- name    : QPACLarge_QexFamily_success
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:46.469538+00:00
 -- url     : https://prove2.me/theorems/0d1a7d8d-80d9-4de9-9bb0-5930dcabbb5a
 -- title:

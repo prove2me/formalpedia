@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_3c.Thm_GlobalTheory_T_exists_conj_GL_of_charpoly_eq_of_separable
 -- name    : GlobalTheory.T.exists_conj_GL_of_charpoly_eq_of_separable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:26.506542+00:00
 -- url     : https://prove2.me/theorems/913c6315-2516-59a7-8888-fc242b35ae48

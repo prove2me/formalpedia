@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_0c.Def_OnlineShadow_LogRate_marginal
 -- name    : OnlineShadow_LogRate_marginal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:03:57.298098+00:00
 -- url     : https://prove2.me/theorems/8d0c70d9-bb60-42b4-be5a-50522592633c
 -- title:

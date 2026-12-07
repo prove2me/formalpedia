@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d9.Thm_UpperTheory_V_X_Kato_bkRes
 -- name    : UpperTheory.V.X.Kato.bkRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:31.096034+00:00
 -- url     : https://prove2.me/theorems/e8d9d453-1754-5ac0-84da-a4e419598c3a

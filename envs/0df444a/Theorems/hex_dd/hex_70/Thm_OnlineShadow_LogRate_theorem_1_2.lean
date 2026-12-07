@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_70.Thm_OnlineShadow_LogRate_theorem_1_2
 -- name    : OnlineShadow.LogRate.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:06:57.110236+00:00
 -- url     : https://prove2.me/theorems/dd7015d4-3e0b-4923-b0ba-81ce2a8fc58e
 -- title:

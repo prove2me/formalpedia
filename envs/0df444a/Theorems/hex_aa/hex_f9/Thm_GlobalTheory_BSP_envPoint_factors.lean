@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_f9.Thm_GlobalTheory_BSP_envPoint_factors
 -- name    : GlobalTheory.BSP.envPoint_factors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:56:21.417481+00:00
 -- url     : https://prove2.me/theorems/aaf95f68-dad1-5b3b-9470-3af05e92c103

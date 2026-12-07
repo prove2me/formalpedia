@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_ee.Def_MultimodularDocks_depotCost
 -- name    : MultimodularDocks_depotCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:46.483282+00:00
 -- url     : https://prove2.me/theorems/9cee7447-5c34-41e6-928a-3aadd03eb7c4
 -- title:

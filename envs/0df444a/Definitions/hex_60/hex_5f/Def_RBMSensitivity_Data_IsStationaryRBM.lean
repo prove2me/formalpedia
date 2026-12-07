@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_5f.Def_RBMSensitivity_Data_IsStationaryRBM
 -- name    : RBMSensitivity_Data_IsStationaryRBM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:51.641977+00:00
 -- url     : https://prove2.me/theorems/605f0097-0493-473a-9f8b-5489182fb789
 -- title:

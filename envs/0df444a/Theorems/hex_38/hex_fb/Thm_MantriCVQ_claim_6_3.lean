@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_fb.Thm_MantriCVQ_claim_6_3
 -- name    : MantriCVQ.claim_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:14:03.231646+00:00
 -- url     : https://prove2.me/theorems/38fbd78b-52bb-4cf0-b4a1-812bd139cd1a
 -- title:

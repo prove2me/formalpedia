@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_bc.Def_SelfGuidedALP_IsFELPOptimal
 -- name    : SelfGuidedALP_IsFELPOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:04.478164+00:00
 -- url     : https://prove2.me/theorems/6fbc2067-6786-4b67-bd02-ffc7931c8a7e
 -- title:

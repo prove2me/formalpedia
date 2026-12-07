@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_96.Thm_CombOpt_MinCut_lemma_3_37
 -- name    : CombOpt.MinCut.lemma_3_37
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:44.74843+00:00
 -- url     : https://prove2.me/theorems/849624ca-8f53-4f65-b477-ba40118e5044
 -- title:

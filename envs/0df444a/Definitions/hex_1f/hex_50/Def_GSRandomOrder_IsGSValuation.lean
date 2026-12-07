@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_50.Def_GSRandomOrder_IsGSValuation
 -- name    : GSRandomOrder_IsGSValuation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:35.041447+00:00
 -- url     : https://prove2.me/theorems/1f50ac7f-b638-4d2a-933b-842d3e109e57
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_22.Thm_GlobalTheory_T_sections_zero_divisor
 -- name    : GlobalTheory.T.sections_zero_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:04.828524+00:00
 -- url     : https://prove2.me/theorems/7b221004-c20f-5962-97ef-a07495bacac1

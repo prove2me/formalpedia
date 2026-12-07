@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_fb.Thm_GlobalTheory_T_global_doubling_zeta_form_selfDual_lattice_transfer
 -- name    : GlobalTheory.T.global_doubling_zeta_form_selfDual_lattice_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:02:05.236762+00:00
 -- url     : https://prove2.me/theorems/b8fbae41-34ce-5019-8605-3901dc1fd09c

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_99.Def_BewleyGE_IsValueFunction
 -- name    : BewleyGE_IsValueFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:31:35.491997+00:00
 -- url     : https://prove2.me/theorems/db99d028-1591-46ca-8c25-5f6be5571a3b
 -- title:

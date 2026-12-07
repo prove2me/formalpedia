@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_1d.Thm_GlobalTheory_CompanionTheory_SplitSwap_core
 -- name    : GlobalTheory.CompanionTheory.SplitSwap.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:06.666156+00:00
 -- url     : https://prove2.me/theorems/ef1dbc48-1b1f-544f-809a-c1783ca41d0d

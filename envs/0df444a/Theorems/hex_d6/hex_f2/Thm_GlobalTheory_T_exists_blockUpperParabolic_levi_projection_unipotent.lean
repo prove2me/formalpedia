@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_f2.Thm_GlobalTheory_T_exists_blockUpperParabolic_levi_projection_unipotent
 -- name    : GlobalTheory.T.exists_blockUpperParabolic_levi_projection_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:30.551089+00:00
 -- url     : https://prove2.me/theorems/d6f2e8a2-b11e-57c4-bbb4-efdf0c6c67c1

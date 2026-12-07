@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_28.Thm_GlobalTheory_WeilSchrodinger_matchPair_memS
 -- name    : GlobalTheory.WeilSchrodinger.matchPair_memS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:56.283231+00:00
 -- url     : https://prove2.me/theorems/e3285fc4-2bcc-59b5-80a7-b2de8beb7e4f

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_f4.Def_QuantumPRC_Supplement_PKQScheme
 -- name    : QuantumPRC_Supplement_PKQScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:34:15.01989+00:00
 -- url     : https://prove2.me/theorems/d8f46e11-e788-4e58-9b5c-9b0dab9bea93
 -- title:

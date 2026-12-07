@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_dd.Def_MinSumClust_Alg3State
 -- name    : MinSumClust_Alg3State
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:36.894722+00:00
 -- url     : https://prove2.me/theorems/51dd9c0a-832e-49c1-90ae-b9992729835c
 -- title:

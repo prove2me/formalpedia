@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_dc.Thm_StationarityTest_corollary_A_6
 -- name    : StationarityTest.corollary_A_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:29.040099+00:00
 -- url     : https://prove2.me/theorems/4bdc826d-69f7-4ae9-9533-230f39db3862
 -- title:

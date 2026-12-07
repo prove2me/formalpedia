@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_ec.Thm_ARTreeCover_Supplement_theorem_26
 -- name    : ARTreeCover.Supplement.theorem_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:10:38.781387+00:00
 -- url     : https://prove2.me/theorems/e0ecda4e-0bc1-430b-a310-8db12223afdb
 -- title:

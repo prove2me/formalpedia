@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_36.Def_PolySphereLP_fischerTopC
 -- name    : PolySphereLP_fischerTopC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:17.490189+00:00
 -- url     : https://prove2.me/theorems/ca36627d-e027-46a5-8042-254d0063cde3
 -- title:

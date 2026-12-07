@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ef.Thm_GlobalTheory_T_exists_heckeRepresentatives_rightTranslate_identity
 -- name    : GlobalTheory.T.exists_heckeRepresentatives_rightTranslate_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:09.327098+00:00
 -- url     : https://prove2.me/theorems/30ef4faa-f7b9-5cef-b0f7-523d60c59df4

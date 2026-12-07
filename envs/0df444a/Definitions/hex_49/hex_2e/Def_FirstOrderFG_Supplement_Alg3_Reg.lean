@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_2e.Def_FirstOrderFG_Supplement_Alg3_Reg
 -- name    : FirstOrderFG_Supplement_Alg3_Reg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:00:17.23727+00:00
 -- url     : https://prove2.me/theorems/492eb3f2-9e84-4442-a8a1-039f5046dbe0
 -- title:

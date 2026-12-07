@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_9d.Def_ShamirLLR_classG
 -- name    : ShamirLLR_classG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:27:22.208826+00:00
 -- url     : https://prove2.me/theorems/539d37cb-9ff1-4575-87a9-932b851a41e4
 -- title:

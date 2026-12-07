@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_89.Thm_FermiHubbardMix_Supplement_theorem_9_1
 -- name    : FermiHubbardMix.Supplement.theorem_9_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:07:28.881202+00:00
 -- url     : https://prove2.me/theorems/ab89b16e-25d3-4305-9ef1-a6fe476abb47
 -- title:

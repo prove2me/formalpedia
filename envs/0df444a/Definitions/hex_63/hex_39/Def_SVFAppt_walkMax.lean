@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_39.Def_SVFAppt_walkMax
 -- name    : SVFAppt_walkMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:59.008192+00:00
 -- url     : https://prove2.me/theorems/63395bcf-48c1-4d85-93a3-0626074a1f1f
 -- title:

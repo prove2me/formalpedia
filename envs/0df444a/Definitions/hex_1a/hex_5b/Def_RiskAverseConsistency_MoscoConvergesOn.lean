@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_5b.Def_RiskAverseConsistency_MoscoConvergesOn
 -- name    : RiskAverseConsistency_MoscoConvergesOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:35.611769+00:00
 -- url     : https://prove2.me/theorems/1a5b4ceb-22f1-46df-8c07-4befee4f57b6
 -- title:

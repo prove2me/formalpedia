@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_2e.Def_EventTimeMeasure_MeasureChange
 -- name    : EventTimeMeasure_MeasureChange
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:24:37.929379+00:00
 -- url     : https://prove2.me/theorems/632ecccb-9ece-424a-93f6-169195387947
 -- title:

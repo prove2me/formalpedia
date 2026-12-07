@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_b1.Thm_GlobalTheory_MovedTrans_entry_tr
 -- name    : GlobalTheory.MovedTrans.entry_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:43.001113+00:00
 -- url     : https://prove2.me/theorems/e6b14d6d-e781-553f-bdeb-dde2e8bcb443

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_dd.Thm_PositivityTheory_ThKEnd_Comp_realVanish_of
 -- name    : PositivityTheory.ThKEnd.Comp.realVanish_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:56.572906+00:00
 -- url     : https://prove2.me/theorems/e0dda619-554b-522a-b5ed-d2d7276eb8a6

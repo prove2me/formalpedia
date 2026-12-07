@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_4d.Thm_SymTensorNet_eq_10
 -- name    : SymTensorNet.eq_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:20:21.294153+00:00
 -- url     : https://prove2.me/theorems/1d4df0d0-bf83-406f-ae72-9e7c133d4205
 -- title:

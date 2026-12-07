@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_11.Def_RLCDiscrepancy_selfConv
 -- name    : RLCDiscrepancy_selfConv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:13.002207+00:00
 -- url     : https://prove2.me/theorems/7111965e-88f1-4dc4-994a-e25a1ce7cbbe
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_0e.Thm_GSRandomOrder_theorem_3_1
 -- name    : GSRandomOrder.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:03:58.977997+00:00
 -- url     : https://prove2.me/theorems/d90e4891-412a-4e9f-947e-44901ba25ab0
 -- title:

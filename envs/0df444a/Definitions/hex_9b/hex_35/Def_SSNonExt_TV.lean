@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_35.Def_SSNonExt_TV
 -- name    : SSNonExt_TV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:52:32.83199+00:00
 -- url     : https://prove2.me/theorems/9b351644-9378-443a-9c70-9cd7b97fe028
 -- title:

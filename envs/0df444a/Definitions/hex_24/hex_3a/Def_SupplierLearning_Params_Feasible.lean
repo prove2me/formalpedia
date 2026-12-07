@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_3a.Def_SupplierLearning_Params_Feasible
 -- name    : SupplierLearning_Params_Feasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:50:54.426355+00:00
 -- url     : https://prove2.me/theorems/243ab1a1-4ad8-427b-ae42-d204e6b00c05
 -- title:

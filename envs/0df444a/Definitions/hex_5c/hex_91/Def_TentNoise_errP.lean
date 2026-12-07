@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_91.Def_TentNoise_errP
 -- name    : TentNoise_errP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:41:30.294725+00:00
 -- url     : https://prove2.me/theorems/5c91cedb-017a-442f-a670-443698ab60ad
 -- title:

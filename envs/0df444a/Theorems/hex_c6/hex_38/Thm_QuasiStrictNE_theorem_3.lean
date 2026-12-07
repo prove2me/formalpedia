@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_38.Thm_QuasiStrictNE_theorem_3
 -- name    : QuasiStrictNE.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:10:35.271952+00:00
 -- url     : https://prove2.me/theorems/c6385f84-5e7f-442b-8209-19d8399d8bd5
 -- title:

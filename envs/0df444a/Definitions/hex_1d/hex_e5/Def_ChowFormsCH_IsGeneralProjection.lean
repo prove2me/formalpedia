@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_e5.Def_ChowFormsCH_IsGeneralProjection
 -- name    : ChowFormsCH_IsGeneralProjection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:25.075457+00:00
 -- url     : https://prove2.me/theorems/1de5ec84-f8c2-4c21-a1c0-d35ad08b4619
 -- title:

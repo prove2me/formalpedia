@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_bf.Thm_BlockchainMarketPower_util_b
 -- name    : BlockchainMarketPower.util_b
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:04.081205+00:00
 -- url     : https://prove2.me/theorems/d4bf0d11-60dc-458d-ab9c-21a72f35a0b4
 -- title:

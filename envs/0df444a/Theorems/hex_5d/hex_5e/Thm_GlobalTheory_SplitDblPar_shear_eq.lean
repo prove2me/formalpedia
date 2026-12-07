@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5e.Thm_GlobalTheory_SplitDblPar_shear_eq
 -- name    : GlobalTheory.SplitDblPar.shear_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:16:21.092679+00:00
 -- url     : https://prove2.me/theorems/5d5e17da-4b74-55d4-af01-e8c668493f08

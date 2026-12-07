@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_66.Thm_GlobalTheory_ThK_DescB_PrimeSplit_skew_sp
 -- name    : GlobalTheory.ThK.DescB.PrimeSplit.skew_sp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:49.866193+00:00
 -- url     : https://prove2.me/theorems/b8667614-2e04-5744-903f-b63c2b9f9e03

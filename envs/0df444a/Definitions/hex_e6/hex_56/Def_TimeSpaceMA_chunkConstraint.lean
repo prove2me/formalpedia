@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_56.Def_TimeSpaceMA_chunkConstraint
 -- name    : TimeSpaceMA_chunkConstraint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:54.49224+00:00
 -- url     : https://prove2.me/theorems/e656d9e4-7161-49fe-a8c4-151a49e01b57
 -- title:

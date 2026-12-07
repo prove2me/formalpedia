@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_dd.Thm_GlobalTheory_StabHaar_exists_haar_idele
 -- name    : GlobalTheory.StabHaar.exists_haar_idele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:37.885191+00:00
 -- url     : https://prove2.me/theorems/e9dda31a-01c3-568d-92b8-2e759cf6f37f

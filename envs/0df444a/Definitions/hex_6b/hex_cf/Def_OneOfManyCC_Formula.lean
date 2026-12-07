@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_cf.Def_OneOfManyCC_Formula
 -- name    : OneOfManyCC_Formula
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:08.398313+00:00
 -- url     : https://prove2.me/theorems/6bcfe1d2-0246-4dbb-b022-26466ba9f926
 -- title:

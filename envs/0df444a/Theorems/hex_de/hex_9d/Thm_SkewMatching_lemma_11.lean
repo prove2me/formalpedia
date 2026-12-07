@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_9d.Thm_SkewMatching_lemma_11
 -- name    : SkewMatching.lemma_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:54.520835+00:00
 -- url     : https://prove2.me/theorems/de9d4ef2-52fe-4e57-92e1-374f93592d39
 -- title:

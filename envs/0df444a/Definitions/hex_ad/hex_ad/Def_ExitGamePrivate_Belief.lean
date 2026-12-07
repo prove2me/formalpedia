@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_ad.Def_ExitGamePrivate_Belief
 -- name    : ExitGamePrivate_Belief
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:49.893429+00:00
 -- url     : https://prove2.me/theorems/adadce13-2798-46f3-bb61-6c7b367dd9c9
 -- title:

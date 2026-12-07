@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_b0.Thm_DarkKnights_lemma_1
 -- name    : DarkKnights.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:41:50.622664+00:00
 -- url     : https://prove2.me/theorems/bfb0257c-761a-430d-b437-e36ecf786eaa
 -- title:

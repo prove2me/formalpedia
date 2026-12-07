@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_f8.Def_HierADA_Phi
 -- name    : HierADA_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:59:02.561197+00:00
 -- url     : https://prove2.me/theorems/eaf8564b-6e4e-4483-a43c-271bda2b77a5
 -- title:

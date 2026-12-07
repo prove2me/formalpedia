@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_90.Thm_MonoInclCLC_proposition_2_3
 -- name    : MonoInclCLC.proposition_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:55.548908+00:00
 -- url     : https://prove2.me/theorems/88909533-d32b-4b33-8ab5-31471f8399c6
 -- title:

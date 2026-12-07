@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_a1.Thm_GlobalTheory_UnitaryClasses_SgnConj_sign_mul_norm
 -- name    : GlobalTheory.UnitaryClasses.SgnConj.sign_mul_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:07.700106+00:00
 -- url     : https://prove2.me/theorems/c5a1b1af-4894-5c5f-87fe-cd67fe2c9dcd

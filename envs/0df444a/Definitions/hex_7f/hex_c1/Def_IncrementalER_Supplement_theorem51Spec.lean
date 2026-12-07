@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_c1.Def_IncrementalER_Supplement_theorem51Spec
 -- name    : IncrementalER_Supplement_theorem51Spec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:49:19.164638+00:00
 -- url     : https://prove2.me/theorems/7fc17fcb-dfb1-447a-b6c6-f34388864cc2
 -- title:

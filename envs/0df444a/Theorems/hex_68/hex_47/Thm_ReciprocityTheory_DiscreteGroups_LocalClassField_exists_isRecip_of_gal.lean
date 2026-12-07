@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_47.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_exists_isRecip_of_gal
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.exists_isRecip_of_gal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:00:55.607643+00:00
 -- url     : https://prove2.me/theorems/6847507a-eecb-5e28-b67f-e52e7819a925

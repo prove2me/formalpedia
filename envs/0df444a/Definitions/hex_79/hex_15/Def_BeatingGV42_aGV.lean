@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_15.Def_BeatingGV42_aGV
 -- name    : BeatingGV42_aGV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:22.455911+00:00
 -- url     : https://prove2.me/theorems/7915a629-695f-4897-8406-d9764970cbed
 -- title:

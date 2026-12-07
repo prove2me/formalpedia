@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_65.Def_MNLStability_opt
 -- name    : MNLStability_opt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:05.728589+00:00
 -- url     : https://prove2.me/theorems/79653b72-b861-4173-b962-781d52456b4b
 -- title:

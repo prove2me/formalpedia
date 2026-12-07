@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_0b.Thm_GlobalTheory_PlaceAbove_eq_one_of_isCompact
 -- name    : GlobalTheory.PlaceAbove.eq_one_of_isCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:07.36821+00:00
 -- url     : https://prove2.me/theorems/020b9c8e-757f-55c3-bb5e-91ae0b541b88

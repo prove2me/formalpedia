@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_9e.Thm_GlobalTheory_UnitarySmallSub_exists_open_subgroup_finite_subset
 -- name    : GlobalTheory.UnitarySmallSub.exists_open_subgroup_finite_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:59.225586+00:00
 -- url     : https://prove2.me/theorems/4c9ef530-1d90-5fe5-9662-71668f2bddc8

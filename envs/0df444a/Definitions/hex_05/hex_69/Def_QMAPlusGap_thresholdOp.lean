@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_69.Def_QMAPlusGap_thresholdOp
 -- name    : QMAPlusGap_thresholdOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:06:00.289149+00:00
 -- url     : https://prove2.me/theorems/0569a7ed-adee-43b4-8237-b42c84feb148
 -- title:

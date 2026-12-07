@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_a6.Def_MemQueryFeas_eVec
 -- name    : MemQueryFeas_eVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:55.32274+00:00
 -- url     : https://prove2.me/theorems/e9a64d97-467c-491c-81cc-582741fd1617
 -- title:

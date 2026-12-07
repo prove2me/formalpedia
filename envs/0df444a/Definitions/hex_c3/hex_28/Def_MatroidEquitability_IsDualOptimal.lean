@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_28.Def_MatroidEquitability_IsDualOptimal
 -- name    : MatroidEquitability_IsDualOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:43.093564+00:00
 -- url     : https://prove2.me/theorems/c328ab98-f990-40aa-8f3e-78ffc03c57ce
 -- title:

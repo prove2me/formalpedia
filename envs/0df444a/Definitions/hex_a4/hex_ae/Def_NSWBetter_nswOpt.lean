@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_ae.Def_NSWBetter_nswOpt
 -- name    : NSWBetter_nswOpt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:50:58.253047+00:00
 -- url     : https://prove2.me/theorems/a4ae0c90-364f-484b-8502-88a071fed591
 -- title:

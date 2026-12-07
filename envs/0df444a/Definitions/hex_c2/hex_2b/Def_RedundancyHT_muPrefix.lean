@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_2b.Def_RedundancyHT_muPrefix
 -- name    : RedundancyHT_muPrefix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:34.755898+00:00
 -- url     : https://prove2.me/theorems/c22b91db-92a4-4f00-983f-6fcf92e219aa
 -- title:

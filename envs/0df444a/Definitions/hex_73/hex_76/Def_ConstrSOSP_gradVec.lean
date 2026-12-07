@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_76.Def_ConstrSOSP_gradVec
 -- name    : ConstrSOSP_gradVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:39.770061+00:00
 -- url     : https://prove2.me/theorems/7376c4bc-2553-4f4b-ad7e-2d3c27c28dd7
 -- title:

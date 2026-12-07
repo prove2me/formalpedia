@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_2e.Def_ZKSheafPCP_Supplement_IsLocallySimulatable
 -- name    : ZKSheafPCP_Supplement_IsLocallySimulatable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:55:21.941207+00:00
 -- url     : https://prove2.me/theorems/872e2f8a-ed05-40d1-b468-9da54931289e
 -- title:

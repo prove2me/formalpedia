@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_c6.Thm_XOSMax_theorem_4
 -- name    : XOSMax.theorem_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:53.719236+00:00
 -- url     : https://prove2.me/theorems/86c6d5bb-ff90-43b0-8afd-081981ab2e94
 -- title:

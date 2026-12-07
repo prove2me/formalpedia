@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_f3.Thm_PercolationGames_condExp_increment_le
 -- name    : PercolationGames.condExp_increment_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:52.392051+00:00
 -- url     : https://prove2.me/theorems/44f3c93a-d54f-4c1b-b6d8-8270803698c1
 -- title:

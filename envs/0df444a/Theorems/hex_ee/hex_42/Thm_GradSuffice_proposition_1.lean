@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_42.Thm_GradSuffice_proposition_1
 -- name    : GradSuffice.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:22:06.655602+00:00
 -- url     : https://prove2.me/theorems/ee426e19-cdf6-4426-9dcf-630f019fa462
 -- title:

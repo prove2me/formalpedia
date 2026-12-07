@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_6b.Def_DRSub4633_chi
 -- name    : DRSub4633_chi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:45.531833+00:00
 -- url     : https://prove2.me/theorems/346b7ac7-956b-4c19-bb67-dc1fb7565dfb
 -- title:

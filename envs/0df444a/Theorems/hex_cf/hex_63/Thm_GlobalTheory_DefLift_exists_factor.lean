@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_63.Thm_GlobalTheory_DefLift_exists_factor
 -- name    : GlobalTheory.DefLift.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:59:07.40758+00:00
 -- url     : https://prove2.me/theorems/cf63105c-e372-4889-810d-9caca1c1c151

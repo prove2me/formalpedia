@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_17.Thm_SqrtQueries_entry_bound
 -- name    : SqrtQueries.entry_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:31:21.210232+00:00
 -- url     : https://prove2.me/theorems/3c17269c-e490-417d-ab1a-63fdacbfe782
 -- title:

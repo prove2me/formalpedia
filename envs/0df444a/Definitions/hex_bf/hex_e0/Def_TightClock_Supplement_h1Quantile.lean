@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_e0.Def_TightClock_Supplement_h1Quantile
 -- name    : TightClock_Supplement_h1Quantile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:16:37.4609+00:00
 -- url     : https://prove2.me/theorems/bfe0a540-d7a7-4a01-b999-3944feb46e81
 -- title:

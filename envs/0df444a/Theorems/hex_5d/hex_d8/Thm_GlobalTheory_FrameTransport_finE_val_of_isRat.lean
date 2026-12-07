@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d8.Thm_GlobalTheory_FrameTransport_finE_val_of_isRat
 -- name    : GlobalTheory.FrameTransport.finE_val_of_isRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:59.54432+00:00
 -- url     : https://prove2.me/theorems/5dd84398-f286-5e16-8d39-dad2466f3998

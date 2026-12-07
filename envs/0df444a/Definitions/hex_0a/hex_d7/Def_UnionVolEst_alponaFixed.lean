@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_d7.Def_UnionVolEst_alponaFixed
 -- name    : UnionVolEst_alponaFixed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:03:32.974601+00:00
 -- url     : https://prove2.me/theorems/0ad76511-9e79-468d-b91c-2a704a923849
 -- title:

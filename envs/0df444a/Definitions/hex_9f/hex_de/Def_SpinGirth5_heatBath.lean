@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_de.Def_SpinGirth5_heatBath
 -- name    : SpinGirth5_heatBath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:41.726763+00:00
 -- url     : https://prove2.me/theorems/9fdee32c-ef96-4ce5-b039-90a8ed7b28a1
 -- title:

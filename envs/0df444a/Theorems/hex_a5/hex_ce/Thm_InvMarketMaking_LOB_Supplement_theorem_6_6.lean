@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_ce.Thm_InvMarketMaking_LOB_Supplement_theorem_6_6
 -- name    : InvMarketMaking.LOB.Supplement.theorem_6_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:34:12.475762+00:00
 -- url     : https://prove2.me/theorems/a5ce4309-3600-4e3e-8ac4-1179c8de459d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_6c.Def_DPVerify_Supplement_Instr
 -- name    : DPVerify_Supplement_Instr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:57:22.595289+00:00
 -- url     : https://prove2.me/theorems/c26c872a-84ee-43af-9d6b-83c4d7fde041
 -- title:

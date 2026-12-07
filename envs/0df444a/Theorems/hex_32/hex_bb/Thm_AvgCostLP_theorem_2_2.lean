@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_bb.Thm_AvgCostLP_theorem_2_2
 -- name    : AvgCostLP.theorem_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:53.532785+00:00
 -- url     : https://prove2.me/theorems/32bbf63c-310a-4c0e-8f63-c72a9325fd99
 -- title:

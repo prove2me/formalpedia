@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_97.Def_ROGCones_CondII
 -- name    : ROGCones_CondII
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:50.242045+00:00
 -- url     : https://prove2.me/theorems/e297ff61-2628-4792-aab6-e081d6e7799a
 -- title:

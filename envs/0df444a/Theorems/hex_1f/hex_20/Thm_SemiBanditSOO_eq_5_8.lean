@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_20.Thm_SemiBanditSOO_eq_5_8
 -- name    : SemiBanditSOO.eq_5_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:03.196453+00:00
 -- url     : https://prove2.me/theorems/1f20c02f-872b-40c0-b6b2-6f1ec3a1eb8c
 -- title:

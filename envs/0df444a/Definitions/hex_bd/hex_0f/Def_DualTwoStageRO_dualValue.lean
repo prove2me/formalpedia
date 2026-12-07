@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_0f.Def_DualTwoStageRO_dualValue
 -- name    : DualTwoStageRO_dualValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:41.584174+00:00
 -- url     : https://prove2.me/theorems/bd0f8ce9-7d87-46a5-a74f-eafce2c9e30d
 -- title:

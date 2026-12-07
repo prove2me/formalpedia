@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_3b.Def_NKtLB_nKt
 -- name    : NKtLB_nKt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:04:23.785194+00:00
 -- url     : https://prove2.me/theorems/483b0f72-0f5d-4800-9c0a-fefdadb81a03
 -- title:

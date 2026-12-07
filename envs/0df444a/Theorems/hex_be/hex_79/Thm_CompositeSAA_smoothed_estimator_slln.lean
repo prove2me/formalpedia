@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_79.Thm_CompositeSAA_smoothed_estimator_slln
 -- name    : CompositeSAA.smoothed_estimator_slln
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:31.869761+00:00
 -- url     : https://prove2.me/theorems/be792c9a-6b7e-459b-8480-627204a673d3
 -- title:

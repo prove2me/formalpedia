@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_a8.Def_LindbladShallow_Supplement_commonSpace
 -- name    : LindbladShallow_Supplement_commonSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:21:15.159815+00:00
 -- url     : https://prove2.me/theorems/34a88233-369f-477c-9b5e-dbbc8c7eda58
 -- title:

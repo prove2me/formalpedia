@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_0d.Thm_GlobalTheory_Eis_ContModel_one_le_eisCont_sph
 -- name    : GlobalTheory.Eis.ContModel.one_le_eisCont_sph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:14.267014+00:00
 -- url     : https://prove2.me/theorems/750d0588-ea3a-51fa-9799-cd3a631648dc

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_50.Thm_DepthOptQC_Synth_Supplement_theorem_10
 -- name    : DepthOptQC.Synth.Supplement.theorem_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:48:36.875899+00:00
 -- url     : https://prove2.me/theorems/e8509ffc-2fe4-41eb-b0be-fdfc6101aae9
 -- title:

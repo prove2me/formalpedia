@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_62.Thm_HomotopyProxVM_lemma_14a
 -- name    : HomotopyProxVM.lemma_14a
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:41.979457+00:00
 -- url     : https://prove2.me/theorems/b762720f-e77b-4191-8e00-bdcb91f4c3e9
 -- title:

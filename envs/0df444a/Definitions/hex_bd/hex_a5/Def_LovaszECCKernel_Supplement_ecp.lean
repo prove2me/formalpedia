@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_a5.Def_LovaszECCKernel_Supplement_ecp
 -- name    : LovaszECCKernel_Supplement_ecp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:09:16.955491+00:00
 -- url     : https://prove2.me/theorems/bda50614-653f-46df-bd74-c9f9e9158219
 -- title:

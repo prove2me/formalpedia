@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_0b.Def_StrategicObfuscation_equilibriumEffort
 -- name    : StrategicObfuscation_equilibriumEffort
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:03.977019+00:00
 -- url     : https://prove2.me/theorems/3b0b23cf-d09e-4c01-8504-53bc4e882803
 -- title:

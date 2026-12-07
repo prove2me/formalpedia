@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_23.Def_QuantumLTF_Membership_Supplement_IsQEXCont
 -- name    : QuantumLTF_Membership_Supplement_IsQEXCont
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:35:58.848902+00:00
 -- url     : https://prove2.me/theorems/7223d4b9-2f47-4725-8c0b-6055199efe11
 -- title:

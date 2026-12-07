@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_45.Thm_GlobalTheory_DimFull_killed_union_comp
 -- name    : GlobalTheory.DimFull.killed_union_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:48.696706+00:00
 -- url     : https://prove2.me/theorems/8045f5c1-8c66-5c37-a1a8-7c3d6c217524

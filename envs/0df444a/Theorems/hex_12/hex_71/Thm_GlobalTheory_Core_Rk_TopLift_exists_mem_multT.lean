@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_71.Thm_GlobalTheory_Core_Rk_TopLift_exists_mem_multT
 -- name    : GlobalTheory.Core.Rk.TopLift.exists_mem_multT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:20.993954+00:00
 -- url     : https://prove2.me/theorems/1271a1c8-add8-5880-b0a0-fbae6672af89

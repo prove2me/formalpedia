@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_c1.Thm_GlobalTheory_MinorFrame_RowIrr_lowScal_mem_unitary
 -- name    : GlobalTheory.MinorFrame.RowIrr.lowScal_mem_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:52.075327+00:00
 -- url     : https://prove2.me/theorems/18c1fa0f-92ca-5a0e-823e-f5c0d801d0aa

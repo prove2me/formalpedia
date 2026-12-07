@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_3f.Def_DepthOneQExp_xPerm
 -- name    : DepthOneQExp_xPerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:44:12.074811+00:00
 -- url     : https://prove2.me/theorems/853f4d35-34e9-48be-a13d-c848d3b688c3
 -- title:

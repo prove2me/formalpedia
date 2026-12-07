@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_45.Thm_GlobalTheory_IwEmb_Q_line
 -- name    : GlobalTheory.IwEmb.Q_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:52:27.040023+00:00
 -- url     : https://prove2.me/theorems/c145eeac-31a2-5226-913e-f7c3048c1568

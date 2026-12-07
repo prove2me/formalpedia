@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_96.Thm_GlobalTheory_RaynaudPDiv_exists_pDivGroup_raynaud
 -- name    : GlobalTheory.RaynaudPDiv.exists_pDivGroup_raynaud
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:04:08.749346+00:00
 -- url     : https://prove2.me/theorems/7e9654e2-b1bc-59e3-b4a4-696ca63c58a6

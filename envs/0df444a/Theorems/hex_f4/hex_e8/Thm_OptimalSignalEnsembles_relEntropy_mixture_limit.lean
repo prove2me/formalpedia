@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_e8.Thm_OptimalSignalEnsembles_relEntropy_mixture_limit
 -- name    : OptimalSignalEnsembles.relEntropy_mixture_limit
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:12.21727+00:00
 -- url     : https://prove2.me/theorems/f4e84a04-8e7f-4f3b-9f6a-cc36b4edb075
 -- title:

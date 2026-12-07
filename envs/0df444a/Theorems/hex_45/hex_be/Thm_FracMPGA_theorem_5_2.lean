@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_be.Thm_FracMPGA_theorem_5_2
 -- name    : FracMPGA.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:41:38.444566+00:00
 -- url     : https://prove2.me/theorems/45bead71-5c4c-4559-989d-c4b0ec9037ce
 -- title:

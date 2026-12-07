@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_23.Thm_P2M_GlobalTheory_LeviModulus_HCoord_cA_incV__ae4639431dfe
 -- name    : P2M_GlobalTheory_LeviModulus_HCoord_cA_incV__ae4639431dfe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:44.577947+00:00
 -- url     : https://prove2.me/theorems/dd23fdfa-8753-5e02-8cb2-a0c82ddb1893

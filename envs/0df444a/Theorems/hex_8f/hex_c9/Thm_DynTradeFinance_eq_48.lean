@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_c9.Thm_DynTradeFinance_eq_48
 -- name    : DynTradeFinance.eq_48
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:19.166413+00:00
 -- url     : https://prove2.me/theorems/8fc9fa74-e948-4d2e-93db-a2cd7b0880b7
 -- title:

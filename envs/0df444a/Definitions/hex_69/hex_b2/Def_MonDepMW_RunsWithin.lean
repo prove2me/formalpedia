@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_b2.Def_MonDepMW_RunsWithin
 -- name    : MonDepMW_RunsWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:06.329487+00:00
 -- url     : https://prove2.me/theorems/69b26691-8896-4c5d-bd2c-a1536b7d2742
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_38.Def_SpectralFeedback_Supplement_socpValues
 -- name    : SpectralFeedback_Supplement_socpValues
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:54:53.485593+00:00
 -- url     : https://prove2.me/theorems/5e38039c-d522-4eb2-b636-cf4184e2c346
 -- title:

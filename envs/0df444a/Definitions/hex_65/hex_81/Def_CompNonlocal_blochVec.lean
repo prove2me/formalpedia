@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_81.Def_CompNonlocal_blochVec
 -- name    : CompNonlocal_blochVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:35.874059+00:00
 -- url     : https://prove2.me/theorems/6581fec2-a19b-4f3f-93bb-c0bd5c5a59a1
 -- title:

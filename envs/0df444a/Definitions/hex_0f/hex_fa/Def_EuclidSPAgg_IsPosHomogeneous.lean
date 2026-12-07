@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_fa.Def_EuclidSPAgg_IsPosHomogeneous
 -- name    : EuclidSPAgg_IsPosHomogeneous
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:36.954239+00:00
 -- url     : https://prove2.me/theorems/0ffa1d84-ad69-4036-9eca-3e2f61640ae5
 -- title:

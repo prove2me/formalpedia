@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_09.Thm_Formalism_L2_SG_RealObj_EnergyConvJ_BM_locQuadGG_G_holds
 -- name    : Formalism.L2.SG.RealObj.EnergyConvJ.BM.locQuadGG_G_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:58.600524+00:00
 -- url     : https://prove2.me/theorems/1809580a-c5e9-596b-839c-e01b488da551

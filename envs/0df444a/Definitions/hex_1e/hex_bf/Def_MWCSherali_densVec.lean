@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_bf.Def_MWCSherali_densVec
 -- name    : MWCSherali_densVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:10:18.763484+00:00
 -- url     : https://prove2.me/theorems/1ebff024-4052-4c9e-9365-328978ae7cb5
 -- title:

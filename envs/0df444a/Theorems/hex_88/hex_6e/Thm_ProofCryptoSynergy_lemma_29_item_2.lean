@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_6e.Thm_ProofCryptoSynergy_lemma_29_item_2
 -- name    : ProofCryptoSynergy.lemma_29_item_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:47.655842+00:00
 -- url     : https://prove2.me/theorems/886e41e5-3d5a-43e7-8cca-6a1b520ae6fd
 -- title:

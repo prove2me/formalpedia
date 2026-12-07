@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_d5.Def_RobustBoolPCSP_Supplement_BalancedPair
 -- name    : RobustBoolPCSP_Supplement_BalancedPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:27:34.686831+00:00
 -- url     : https://prove2.me/theorems/3dd5c1b7-9e7a-4b9f-8fe8-ec94e2ec00ac
 -- title:

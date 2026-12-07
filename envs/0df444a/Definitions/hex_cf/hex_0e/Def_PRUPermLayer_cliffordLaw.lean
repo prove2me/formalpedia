@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_0e.Def_PRUPermLayer_cliffordLaw
 -- name    : PRUPermLayer_cliffordLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:50.923205+00:00
 -- url     : https://prove2.me/theorems/cf0eb172-24b0-48ec-90c3-a853e896b587
 -- title:

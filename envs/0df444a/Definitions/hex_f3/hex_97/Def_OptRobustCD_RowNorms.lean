@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_97.Def_OptRobustCD_RowNorms
 -- name    : OptRobustCD_RowNorms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:49:59.225195+00:00
 -- url     : https://prove2.me/theorems/f3976998-01e4-4bbf-b1c0-dbd8d84c1d8b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_fc.Thm_GlobalTheory_T_schrodingerOperator_mem_adelicSchwartz_stdChar
 -- name    : GlobalTheory.T.schrodingerOperator_mem_adelicSchwartz_stdChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:50.980218+00:00
 -- url     : https://prove2.me/theorems/13fc5af8-b35c-50bc-ac14-27ab94fbecd7

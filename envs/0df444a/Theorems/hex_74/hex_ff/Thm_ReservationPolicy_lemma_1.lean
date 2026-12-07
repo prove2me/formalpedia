@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_ff.Thm_ReservationPolicy_lemma_1
 -- name    : ReservationPolicy.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:26:34.334791+00:00
 -- url     : https://prove2.me/theorems/74ff8b5e-877b-44c9-a7a8-5b28a0ea3012
 -- title:

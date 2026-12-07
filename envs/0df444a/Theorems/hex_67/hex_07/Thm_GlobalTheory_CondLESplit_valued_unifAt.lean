@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_07.Thm_GlobalTheory_CondLESplit_valued_unifAt
 -- name    : GlobalTheory.CondLESplit.valued_unifAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:01.818623+00:00
 -- url     : https://prove2.me/theorems/670732ae-f97e-589f-b8b2-148f9acdd70c

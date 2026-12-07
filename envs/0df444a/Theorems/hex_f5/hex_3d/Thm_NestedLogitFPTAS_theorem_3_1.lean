@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_3d.Thm_NestedLogitFPTAS_theorem_3_1
 -- name    : NestedLogitFPTAS.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:07.638653+00:00
 -- url     : https://prove2.me/theorems/f53d12b5-3595-4711-a757-f82c4c558de8
 -- title:

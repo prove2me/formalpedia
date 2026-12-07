@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_54.Thm_GlobalTheory_CompanionTheory_LkSegFine2_two_le_jhMult_of_map
 -- name    : GlobalTheory.CompanionTheory.LkSegFine2.two_le_jhMult_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:10.097732+00:00
 -- url     : https://prove2.me/theorems/9d54858d-2722-5a76-b3af-60b567784739

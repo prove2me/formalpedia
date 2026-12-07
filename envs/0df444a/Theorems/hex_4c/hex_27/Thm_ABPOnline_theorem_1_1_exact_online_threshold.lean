@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_27.Thm_ABPOnline_theorem_1_1_exact_online_threshold
 -- name    : ABPOnline.theorem_1_1_exact_online_threshold
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:42.8332+00:00
 -- url     : https://prove2.me/theorems/4c27fa8d-d5e5-4be4-810b-d3ece0afa66f
 -- title:

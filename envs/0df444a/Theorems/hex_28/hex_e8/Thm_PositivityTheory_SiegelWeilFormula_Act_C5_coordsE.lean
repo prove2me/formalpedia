@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_e8.Thm_PositivityTheory_SiegelWeilFormula_Act_C5_coordsE
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C5.coordsE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:59:52.008348+00:00
 -- url     : https://prove2.me/theorems/28e849b0-1b6e-50a7-bfc0-697e0949d963

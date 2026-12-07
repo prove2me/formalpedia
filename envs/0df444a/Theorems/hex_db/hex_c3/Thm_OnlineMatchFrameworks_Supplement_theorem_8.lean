@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_c3.Thm_OnlineMatchFrameworks_Supplement_theorem_8
 -- name    : OnlineMatchFrameworks.Supplement.theorem_8
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:29:24.167691+00:00
 -- url     : https://prove2.me/theorems/dbc31573-f965-486a-a186-176602e0764a
 -- title:

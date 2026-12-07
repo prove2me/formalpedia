@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_d1.Def_AvoidPlast_Supplement_coAMOne
 -- name    : AvoidPlast_Supplement_coAMOne
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T16:40:20.420975+00:00
 -- url     : https://prove2.me/theorems/8bd172cf-b502-44e5-af7b-1f4789aef36a
 -- title:

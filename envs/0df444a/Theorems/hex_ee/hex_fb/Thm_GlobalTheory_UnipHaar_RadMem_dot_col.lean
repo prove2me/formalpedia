@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_fb.Thm_GlobalTheory_UnipHaar_RadMem_dot_col
 -- name    : GlobalTheory.UnipHaar.RadMem.dot_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:10.413039+00:00
 -- url     : https://prove2.me/theorems/eefbc787-9a30-5b0d-a2d5-d3c9371bcace

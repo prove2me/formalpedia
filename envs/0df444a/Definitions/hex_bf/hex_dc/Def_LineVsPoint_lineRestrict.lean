@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_dc.Def_LineVsPoint_lineRestrict
 -- name    : LineVsPoint_lineRestrict
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:03:03.908873+00:00
 -- url     : https://prove2.me/theorems/bfdc4cdc-01b2-4e9b-87e3-f59faea58a5e
 -- title:

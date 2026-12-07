@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_38.Def_TimeScaleAvg_IsImplicitHessianSolution
 -- name    : TimeScaleAvg_IsImplicitHessianSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:08:56.806503+00:00
 -- url     : https://prove2.me/theorems/58386d20-bc3f-47b4-bebd-19ad7b699c7d
 -- title:

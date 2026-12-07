@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_93.Thm_StableVotingDistortion_eq_27
 -- name    : StableVotingDistortion.eq_27
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:04:00.455447+00:00
 -- url     : https://prove2.me/theorems/a893e27b-2fae-49df-84bf-0a06668a4406
 -- title:

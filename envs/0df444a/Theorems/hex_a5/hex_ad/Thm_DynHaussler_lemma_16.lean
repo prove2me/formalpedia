@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_ad.Thm_DynHaussler_lemma_16
 -- name    : DynHaussler.lemma_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:03.717809+00:00
 -- url     : https://prove2.me/theorems/a5adaea6-39c5-4044-8363-98ffa14b6872
 -- title:

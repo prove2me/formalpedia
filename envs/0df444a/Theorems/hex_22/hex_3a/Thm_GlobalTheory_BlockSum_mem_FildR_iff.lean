@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_3a.Thm_GlobalTheory_BlockSum_mem_FildR_iff
 -- name    : GlobalTheory.BlockSum.mem_FildR_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:08.768105+00:00
 -- url     : https://prove2.me/theorems/223a4dad-fc20-52c7-8cb1-416968b936dc

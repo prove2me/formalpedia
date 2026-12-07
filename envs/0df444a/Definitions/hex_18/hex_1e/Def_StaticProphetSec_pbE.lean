@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_1e.Def_StaticProphetSec_pbE
 -- name    : StaticProphetSec_pbE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:35.422677+00:00
 -- url     : https://prove2.me/theorems/181edee0-2bb1-4c1b-bff1-0b68b8d37fa0
 -- title:

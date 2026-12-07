@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_9d.Def_RobustBoolPCSP_Supplement_PPConstruction
 -- name    : RobustBoolPCSP_Supplement_PPConstruction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:24:40.712187+00:00
 -- url     : https://prove2.me/theorems/8d9d908c-5aca-4c4a-ad55-0627f08ccc30
 -- title:

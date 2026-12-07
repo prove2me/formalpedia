@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_a4.Thm_GlobalTheory_ThK_IsoPhase_gram_step
 -- name    : GlobalTheory.ThK.IsoPhase.gram_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:49.256799+00:00
 -- url     : https://prove2.me/theorems/82a41c09-a782-5780-9765-07e3abb8fc67

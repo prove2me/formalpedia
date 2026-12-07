@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_60.Def_AFIsingKS_plantedE
 -- name    : AFIsingKS_plantedE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:15:08.694427+00:00
 -- url     : https://prove2.me/theorems/f5601ed1-3bac-45cd-a342-b5e177126238
 -- title:

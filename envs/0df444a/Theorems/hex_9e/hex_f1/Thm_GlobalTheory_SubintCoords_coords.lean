@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_f1.Thm_GlobalTheory_SubintCoords_coords
 -- name    : GlobalTheory.SubintCoords.coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:47.743946+00:00
 -- url     : https://prove2.me/theorems/9ef1df7b-92a7-5ca4-9aae-7bed8319c8c7

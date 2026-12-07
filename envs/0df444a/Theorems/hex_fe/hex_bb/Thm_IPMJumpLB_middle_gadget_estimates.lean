@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_bb.Thm_IPMJumpLB_middle_gadget_estimates
 -- name    : IPMJumpLB.middle_gadget_estimates
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:33:30.151353+00:00
 -- url     : https://prove2.me/theorems/febb4150-0244-4269-b635-345f922befb5
 -- title:

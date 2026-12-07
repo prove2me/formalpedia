@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_bd.Def_KnapsackFacets_KnapsackPolytope
 -- name    : KnapsackFacets_KnapsackPolytope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:45.335477+00:00
 -- url     : https://prove2.me/theorems/cbbdb432-c1db-4f48-86d4-560f9047bb99
 -- title:

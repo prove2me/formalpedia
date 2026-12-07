@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_fb.Thm_GlobalTheory_MtLev_inParah_iff
 -- name    : GlobalTheory.MtLev.inParah_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:45:57.778222+00:00
 -- url     : https://prove2.me/theorems/fbfb7d2b-1b32-538f-af5b-d0f2bf7874ce

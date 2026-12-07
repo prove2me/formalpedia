@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_26.Def_ShorEBAdditivity_holevoCapacity
 -- name    : ShorEBAdditivity_holevoCapacity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:18:56.838699+00:00
 -- url     : https://prove2.me/theorems/d426a46f-90bb-413b-aadc-3ab236b4b33f
 -- title:

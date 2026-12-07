@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_b2.Def_CFLOutliers_Inst
 -- name    : CFLOutliers_Inst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:35:26.738069+00:00
 -- url     : https://prove2.me/theorems/ddb280de-f97d-4a62-b87f-bbeeedc0fde6
 -- title:

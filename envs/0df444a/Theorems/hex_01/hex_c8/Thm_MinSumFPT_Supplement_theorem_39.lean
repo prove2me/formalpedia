@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_c8.Thm_MinSumFPT_Supplement_theorem_39
 -- name    : MinSumFPT.Supplement.theorem_39
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:19:01.908275+00:00
 -- url     : https://prove2.me/theorems/01c89f83-c263-471c-8345-1d7cd5e43137
 -- title:

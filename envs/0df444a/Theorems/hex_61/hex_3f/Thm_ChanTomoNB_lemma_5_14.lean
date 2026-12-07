@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_3f.Thm_ChanTomoNB_lemma_5_14
 -- name    : ChanTomoNB.lemma_5_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:30:41.859288+00:00
 -- url     : https://prove2.me/theorems/613f3ef3-28da-4d1b-be34-22272a419f97
 -- title:

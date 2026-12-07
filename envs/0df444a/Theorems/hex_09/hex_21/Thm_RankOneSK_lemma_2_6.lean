@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_21.Thm_RankOneSK_lemma_2_6
 -- name    : RankOneSK.lemma_2_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:59.698395+00:00
 -- url     : https://prove2.me/theorems/0921d6cc-bbee-4297-a273-e7b8f13f5036
 -- title:

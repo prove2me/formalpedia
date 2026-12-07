@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_d1.Thm_GlobalTheory_T_compactUnitary_polynomial_spectral_gap
 -- name    : GlobalTheory.T.compactUnitary_polynomial_spectral_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:10.966829+00:00
 -- url     : https://prove2.me/theorems/38d18595-3849-536b-8a5e-ae7e824548c7

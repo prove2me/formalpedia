@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_c3.Def_TSDRiem_TSDRun_transportBack
 -- name    : TSDRiem_TSDRun_transportBack
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:10.468371+00:00
 -- url     : https://prove2.me/theorems/97c3edea-93bb-4e03-924d-46e6b225cea6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_2d.Def_LowDepthPRF_TaperingGGM
 -- name    : LowDepthPRF_TaperingGGM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:29.11498+00:00
 -- url     : https://prove2.me/theorems/612d092c-62a6-4a64-90b3-ed12d479351e
 -- title:

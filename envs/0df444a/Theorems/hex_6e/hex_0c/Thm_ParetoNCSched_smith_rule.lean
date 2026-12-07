@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_0c.Thm_ParetoNCSched_smith_rule
 -- name    : ParetoNCSched.smith_rule
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:40.276769+00:00
 -- url     : https://prove2.me/theorems/6e0c0800-fa73-46e8-a8fc-a6f46aba5626
 -- title:

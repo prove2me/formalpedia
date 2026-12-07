@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_80.Def_StreamSubmod_threshStep
 -- name    : StreamSubmod_threshStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:15.634666+00:00
 -- url     : https://prove2.me/theorems/68805f96-eb1a-4209-9868-db4f7c26d43c
 -- title:

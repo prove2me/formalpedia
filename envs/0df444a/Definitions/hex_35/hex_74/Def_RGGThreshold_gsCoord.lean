@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_74.Def_RGGThreshold_gsCoord
 -- name    : RGGThreshold_gsCoord
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:58:00.920937+00:00
 -- url     : https://prove2.me/theorems/3574f361-4273-4d17-b704-de4832597894
 -- title:

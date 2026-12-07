@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_88.Thm_BilateralProfit_running_time
 -- name    : BilateralProfit.running_time
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:22:18.304529+00:00
 -- url     : https://prove2.me/theorems/d888a90e-be08-4b7d-84a1-4089d60542e6
 -- title:

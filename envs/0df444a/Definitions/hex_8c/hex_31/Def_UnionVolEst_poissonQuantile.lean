@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_31.Def_UnionVolEst_poissonQuantile
 -- name    : UnionVolEst_poissonQuantile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:02:46.511325+00:00
 -- url     : https://prove2.me/theorems/8c31ed5a-a707-4e03-a252-6dc3a05d3ea3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_0d.Def_SpatialSorting_Zres
 -- name    : SpatialSorting_Zres
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:04.847474+00:00
 -- url     : https://prove2.me/theorems/ff0d33de-24ee-401d-b03b-17d0ccc94db9
 -- title:

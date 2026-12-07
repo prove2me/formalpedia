@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_df.Thm_ChoresEFX_perturbation_transfer
 -- name    : ChoresEFX.perturbation_transfer
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:06:19.026886+00:00
 -- url     : https://prove2.me/theorems/3ddf07f8-ef3f-415a-8930-1b39a4cdf1f7
 -- title:

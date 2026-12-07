@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_be.Thm_PNormReg_lemma_6
 -- name    : PNormReg.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:38:55.718206+00:00
 -- url     : https://prove2.me/theorems/5ebeba83-eeec-461f-82e5-258612037cbd
 -- title:

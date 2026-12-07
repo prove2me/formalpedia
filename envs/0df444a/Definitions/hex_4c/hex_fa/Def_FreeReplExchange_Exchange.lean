@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_fa.Def_FreeReplExchange_Exchange
 -- name    : FreeReplExchange_Exchange
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:16:49.492848+00:00
 -- url     : https://prove2.me/theorems/4cfafa73-59e5-4ae4-aa3b-75afd1658a23
 -- title:

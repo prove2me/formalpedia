@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_7d.Def_ConstDepthUnitary_contF
 -- name    : ConstDepthUnitary_contF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:43:30.116632+00:00
 -- url     : https://prove2.me/theorems/4a7d919a-94e3-4245-8d99-ab0ddf4cf6d9
 -- title:

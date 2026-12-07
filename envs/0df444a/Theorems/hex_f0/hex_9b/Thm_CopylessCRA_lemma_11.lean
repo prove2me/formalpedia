@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_9b.Thm_CopylessCRA_lemma_11
 -- name    : CopylessCRA.lemma_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:37.2573+00:00
 -- url     : https://prove2.me/theorems/f09b24d5-b417-441a-87e3-2613de992fd7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_24.Thm_UnionVolEst_lemma_28
 -- name    : UnionVolEst.lemma_28
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:02:47.848492+00:00
 -- url     : https://prove2.me/theorems/2f2407e4-3a57-48f9-bd0f-68a39373ae27
 -- title:

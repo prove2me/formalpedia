@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_b0.Thm_KMSHolder_araki_lemma_A
 -- name    : KMSHolder.araki_lemma_A
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:44.378437+00:00
 -- url     : https://prove2.me/theorems/aeb012f8-f5b8-4dc2-b30b-88d4634a7fc0
 -- title:

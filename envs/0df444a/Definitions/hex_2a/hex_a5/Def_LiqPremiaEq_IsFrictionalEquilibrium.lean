@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_a5.Def_LiqPremiaEq_IsFrictionalEquilibrium
 -- name    : LiqPremiaEq_IsFrictionalEquilibrium
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:50.910248+00:00
 -- url     : https://prove2.me/theorems/2aa5d3e3-1a8d-4502-976e-5edc8619f149
 -- title:

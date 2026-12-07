@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_f4.Def_CompNonlocal_Supplement_IsCompNonlocal
 -- name    : CompNonlocal_Supplement_IsCompNonlocal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:07:38.506208+00:00
 -- url     : https://prove2.me/theorems/39f4a0b2-b2f5-4e90-b284-8dc80aceb600
 -- title:

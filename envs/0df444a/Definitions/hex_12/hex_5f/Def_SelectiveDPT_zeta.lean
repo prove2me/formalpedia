@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_5f.Def_SelectiveDPT_zeta
 -- name    : SelectiveDPT_zeta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:48:55.202834+00:00
 -- url     : https://prove2.me/theorems/125f83a2-5f7a-40d2-9521-a5179e491cc4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_10.Thm_GlobalTheory_T_heisenbergDiagonalIntegral_mem_schwartzBruhat
 -- name    : GlobalTheory.T.heisenbergDiagonalIntegral_mem_schwartzBruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:32:22.315094+00:00
 -- url     : https://prove2.me/theorems/7f10f8f8-3ab1-540f-b900-b0b7f7198837

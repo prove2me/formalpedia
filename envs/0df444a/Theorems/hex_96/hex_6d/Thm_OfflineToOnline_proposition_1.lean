@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_6d.Thm_OfflineToOnline_proposition_1
 -- name    : OfflineToOnline.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:59.705297+00:00
 -- url     : https://prove2.me/theorems/966d8046-35e3-4ca1-a98e-8ba96edf322a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_53.Def_CausalFailureRank_refController
 -- name    : CausalFailureRank_refController
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:14:42.166235+00:00
 -- url     : https://prove2.me/theorems/3b53864c-b473-4258-80f1-8e0bf6bf3541
 -- title:

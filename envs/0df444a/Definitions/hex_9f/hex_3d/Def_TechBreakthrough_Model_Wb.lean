@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_3d.Def_TechBreakthrough_Model_Wb
 -- name    : TechBreakthrough_Model_Wb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:35:26.525681+00:00
 -- url     : https://prove2.me/theorems/9f3d244d-e9c8-474e-b849-8e31e5d544d7
 -- title:

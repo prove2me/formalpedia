@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_13.Def_ImpactCopula_diniLeftUpper
 -- name    : ImpactCopula_diniLeftUpper
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:06.277894+00:00
 -- url     : https://prove2.me/theorems/5213ba88-32ca-4e4f-bfb5-8ce85f4cdddc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_19.Def_QaryCVP_Supplement_alg4
 -- name    : QaryCVP_Supplement_alg4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:14:24.690795+00:00
 -- url     : https://prove2.me/theorems/7f198615-aa04-4756-93dd-bdbf0bbc7065
 -- title:

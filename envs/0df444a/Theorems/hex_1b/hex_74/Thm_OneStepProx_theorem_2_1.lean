@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_74.Thm_OneStepProx_theorem_2_1
 -- name    : OneStepProx.theorem_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:04.654263+00:00
 -- url     : https://prove2.me/theorems/1b74a723-d6f6-49b1-8235-f94d55ff4618
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_15.Def_LCPlanarSteiner_encRepairIn
 -- name    : LCPlanarSteiner_encRepairIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:08:17.27145+00:00
 -- url     : https://prove2.me/theorems/4f153bd2-a99b-4819-b5e2-eb3d233b4026
 -- title:

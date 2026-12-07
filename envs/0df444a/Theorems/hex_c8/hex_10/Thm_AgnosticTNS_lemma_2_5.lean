@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_10.Thm_AgnosticTNS_lemma_2_5
 -- name    : AgnosticTNS.lemma_2_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:23.523832+00:00
 -- url     : https://prove2.me/theorems/c810c562-79fb-41b4-9acc-cb4416f01ae4
 -- title:

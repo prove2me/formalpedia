@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_e7.Thm_FoundationsRL_TabularRL_lemma17_bellman_residual
 -- name    : FoundationsRL.TabularRL.lemma17_bellman_residual
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:21:41.572674+00:00
 -- url     : https://prove2.me/theorems/5ce77d70-6fe2-488a-b299-290c1e068407
 -- title:

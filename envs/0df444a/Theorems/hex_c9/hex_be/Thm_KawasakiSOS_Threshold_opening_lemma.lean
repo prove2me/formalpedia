@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_be.Thm_KawasakiSOS_Threshold_opening_lemma
 -- name    : KawasakiSOS.Threshold.opening_lemma
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:04:17.325171+00:00
 -- url     : https://prove2.me/theorems/c9be33da-16f3-478a-a21c-57a5444d8112
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_9d.Thm_GlobalTheory_ThK_mem_unitsAt
 -- name    : GlobalTheory.ThK.mem_unitsAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:23.036582+00:00
 -- url     : https://prove2.me/theorems/519d4eb2-c9e4-5180-ac8b-d984194843f7

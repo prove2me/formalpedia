@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_84.Def_GradedReserve_saleProb
 -- name    : GradedReserve_saleProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:06.663107+00:00
 -- url     : https://prove2.me/theorems/d7847138-00ba-43bc-9400-fb9ae2a99d06
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_54.Thm_PairwiseRealize_eq_A_1_A_3_accepted_law
 -- name    : PairwiseRealize.eq_A_1_A_3_accepted_law
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:43.506089+00:00
 -- url     : https://prove2.me/theorems/45547bbc-81e5-463f-946f-e078ca389f6d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_c5.Thm_GlobalTheory_MovedField_moved_mem
 -- name    : GlobalTheory.MovedField.moved_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:46:45.768485+00:00
 -- url     : https://prove2.me/theorems/fdc560ba-072d-5d78-ad6d-2dd3033ea6dc

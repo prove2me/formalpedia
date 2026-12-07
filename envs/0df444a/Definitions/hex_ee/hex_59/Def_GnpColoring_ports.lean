@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_59.Def_GnpColoring_ports
 -- name    : GnpColoring_ports
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:58.606368+00:00
 -- url     : https://prove2.me/theorems/ee594609-91b8-4949-aa12-55ba1c697257
 -- title:

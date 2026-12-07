@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_b2.Def_TimeScaleAvg_yTrajDeriv
 -- name    : TimeScaleAvg_yTrajDeriv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:36.683748+00:00
 -- url     : https://prove2.me/theorems/34b263b6-f731-4526-a734-d8bf58af5abc
 -- title:

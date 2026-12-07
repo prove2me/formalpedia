@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_32.Thm_SchrodingerLinePhase_GlobalTheory_CompanionTheory_SchrLine_exists_hasDerivAt_schr_pureA
 -- name    : SchrodingerLinePhase.GlobalTheory.CompanionTheory.SchrLine.exists_hasDerivAt_schr_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:35.08025+00:00
 -- url     : https://prove2.me/theorems/36328518-cf2f-5277-8ccb-b05759decc04

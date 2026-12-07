@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_bb.Def_CodeSW_fk
 -- name    : CodeSW_fk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:25:00.215794+00:00
 -- url     : https://prove2.me/theorems/81bbc817-8654-4998-ad4c-d2c3fca01d71
 -- title:

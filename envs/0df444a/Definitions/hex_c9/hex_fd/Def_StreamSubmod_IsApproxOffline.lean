@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_fd.Def_StreamSubmod_IsApproxOffline
 -- name    : StreamSubmod_IsApproxOffline
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:13.848967+00:00
 -- url     : https://prove2.me/theorems/c9fd32b6-3e6c-49a4-b63f-e0a308ff3c0f
 -- title:

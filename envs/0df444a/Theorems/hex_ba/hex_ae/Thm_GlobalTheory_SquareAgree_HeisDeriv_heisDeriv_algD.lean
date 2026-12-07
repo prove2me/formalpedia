@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ae.Thm_GlobalTheory_SquareAgree_HeisDeriv_heisDeriv_algD
 -- name    : GlobalTheory.SquareAgree.HeisDeriv.heisDeriv_algD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:07.056135+00:00
 -- url     : https://prove2.me/theorems/baae6c1c-ce7e-5745-b9a7-6736d3c93e60

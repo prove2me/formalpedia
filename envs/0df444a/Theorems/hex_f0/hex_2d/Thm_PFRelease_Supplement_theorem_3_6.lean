@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_2d.Thm_PFRelease_Supplement_theorem_3_6
 -- name    : PFRelease.Supplement.theorem_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:45:46.974334+00:00
 -- url     : https://prove2.me/theorems/f02d8216-9602-4884-95fa-a424f2a1cc65
 -- title:

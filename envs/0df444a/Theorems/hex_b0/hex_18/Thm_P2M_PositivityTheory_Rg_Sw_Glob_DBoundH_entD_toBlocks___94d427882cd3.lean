@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_18.Thm_P2M_PositivityTheory_Rg_Sw_Glob_DBoundH_entD_toBlocks___94d427882cd3
 -- name    : P2M_PositivityTheory_Rg_Sw_Glob_DBoundH_entD_toBlocks___94d427882cd3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:42.124788+00:00
 -- url     : https://prove2.me/theorems/b0181ba3-6086-54a5-85dc-ea4cbc4859e4

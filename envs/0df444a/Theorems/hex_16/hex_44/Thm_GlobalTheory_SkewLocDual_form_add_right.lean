@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_44.Thm_GlobalTheory_SkewLocDual_form_add_right
 -- name    : GlobalTheory.SkewLocDual.form_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:58.179071+00:00
 -- url     : https://prove2.me/theorems/1644f2dc-37c1-5981-9d87-40008ffb2f3b

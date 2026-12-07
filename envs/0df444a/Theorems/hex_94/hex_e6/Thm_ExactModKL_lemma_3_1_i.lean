@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_e6.Thm_ExactModKL_lemma_3_1_i
 -- name    : ExactModKL.lemma_3_1_i
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:56:39.242412+00:00
 -- url     : https://prove2.me/theorems/94e6bd91-5893-465b-b351-24fce263ba22
 -- title:

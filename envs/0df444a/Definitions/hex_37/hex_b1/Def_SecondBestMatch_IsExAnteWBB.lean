@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_b1.Def_SecondBestMatch_IsExAnteWBB
 -- name    : SecondBestMatch_IsExAnteWBB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:21.72374+00:00
 -- url     : https://prove2.me/theorems/37b1ed43-46b7-423b-9707-efa593123ef6
 -- title:

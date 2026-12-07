@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_40.Def_CircTrichotomy_CongT
 -- name    : CircTrichotomy_CongT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:57.613239+00:00
 -- url     : https://prove2.me/theorems/3b405b36-d6d3-444e-845b-aba951781cdf
 -- title:

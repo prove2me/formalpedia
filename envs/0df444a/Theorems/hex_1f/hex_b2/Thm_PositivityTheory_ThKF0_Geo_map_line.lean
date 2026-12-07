@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b2.Thm_PositivityTheory_ThKF0_Geo_map_line
 -- name    : PositivityTheory.ThKF0.Geo.map_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:16:33.203515+00:00
 -- url     : https://prove2.me/theorems/1fb25235-88f3-59b3-b803-8daccb27efc9

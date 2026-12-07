@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_ff.Def_ResultantVNP_Supplement_coeffFamily
 -- name    : ResultantVNP_Supplement_coeffFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:57:05.40509+00:00
 -- url     : https://prove2.me/theorems/69ff90cd-d8dd-40fd-bd10-74de08122cda
 -- title:

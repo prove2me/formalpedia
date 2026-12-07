@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_4f.Def_LatentRobust_boundaryRisk
 -- name    : LatentRobust_boundaryRisk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:20.303008+00:00
 -- url     : https://prove2.me/theorems/384f1d0c-52bf-473b-84d1-f8c3153a66f0
 -- title:

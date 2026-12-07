@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_bc.Thm_GlobalTheory_RowReal_measurable_mul_inv_right
 -- name    : GlobalTheory.RowReal.measurable_mul_inv_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:41:22.453454+00:00
 -- url     : https://prove2.me/theorems/8abc98e6-299d-51cb-ad5b-3626af54eff9

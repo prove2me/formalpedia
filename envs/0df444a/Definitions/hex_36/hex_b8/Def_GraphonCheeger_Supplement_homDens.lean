@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_b8.Def_GraphonCheeger_Supplement_homDens
 -- name    : GraphonCheeger_Supplement_homDens
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:18:13.992026+00:00
 -- url     : https://prove2.me/theorems/36b8355c-21f6-4d88-99ed-af5f357860cf
 -- title:

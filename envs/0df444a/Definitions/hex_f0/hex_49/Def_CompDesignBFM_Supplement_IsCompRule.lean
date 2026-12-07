@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_49.Def_CompDesignBFM_Supplement_IsCompRule
 -- name    : CompDesignBFM_Supplement_IsCompRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:03:23.923872+00:00
 -- url     : https://prove2.me/theorems/f049c0e0-dfe2-4e2a-9f68-f84566759bf7
 -- title:

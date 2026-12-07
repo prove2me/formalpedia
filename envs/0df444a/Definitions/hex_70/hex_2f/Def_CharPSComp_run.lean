@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_2f.Def_CharPSComp_run
 -- name    : CharPSComp_run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:18.653889+00:00
 -- url     : https://prove2.me/theorems/702f181d-a940-47a8-8e25-7b67f493aa09
 -- title:

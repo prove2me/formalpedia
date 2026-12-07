@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_7a.Def_GevreyGibbsSep_outputLaw
 -- name    : GevreyGibbsSep_outputLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:39:24.831225+00:00
 -- url     : https://prove2.me/theorems/ef7a472b-66dd-4a3c-95b6-e2be52c1f669
 -- title:

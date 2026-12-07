@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_bf.Thm_GlobalTheory_blockDiag_unitary_hom
 -- name    : GlobalTheory.blockDiag_unitary_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:38.660866+00:00
 -- url     : https://prove2.me/theorems/3cbfe347-0d8b-5cbb-a719-465974d6eeb0

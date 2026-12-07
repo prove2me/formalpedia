@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_77.Def_LocalPush_Layout
 -- name    : LocalPush_Layout
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:04:22.275815+00:00
 -- url     : https://prove2.me/theorems/7f77395b-1d27-4601-8611-55ca1822b032
 -- title:

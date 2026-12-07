@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_e6.Def_WildeQIT_Activation_IsHalfErasure
 -- name    : WildeQIT_Activation_IsHalfErasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T19:11:47.059417+00:00
 -- url     : https://prove2.me/theorems/6ce6d05a-119e-421c-94d4-c8c80222d6b9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_01.Def_CombOpt_MatroidIntersectionPolytope_polyhedron
 -- name    : CombOpt_MatroidIntersectionPolytope_polyhedron
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:39:53.564428+00:00
 -- url     : https://prove2.me/theorems/d60113aa-5caf-49eb-9430-f2befffae2d7
 -- title:

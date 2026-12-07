@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_62.Def_RandPurIso_Completion_ApproxImpl
 -- name    : RandPurIso_Completion_ApproxImpl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:30:20.583192+00:00
 -- url     : https://prove2.me/theorems/f162b9a3-0856-4e4e-9af8-4f386a77eb46
 -- title:

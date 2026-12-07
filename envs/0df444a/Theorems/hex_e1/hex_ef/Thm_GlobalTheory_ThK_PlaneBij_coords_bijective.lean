@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ef.Thm_GlobalTheory_ThK_PlaneBij_coords_bijective
 -- name    : GlobalTheory.ThK.PlaneBij.coords_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:08.648062+00:00
 -- url     : https://prove2.me/theorems/e1efe756-0b54-54e0-a5eb-1372b8098ad4

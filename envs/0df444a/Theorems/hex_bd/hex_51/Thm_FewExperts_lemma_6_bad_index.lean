@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_51.Thm_FewExperts_lemma_6_bad_index
 -- name    : FewExperts.lemma_6_bad_index
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:03.53808+00:00
 -- url     : https://prove2.me/theorems/bd517c36-538e-44c4-a351-a0d7043d0d94
 -- title:

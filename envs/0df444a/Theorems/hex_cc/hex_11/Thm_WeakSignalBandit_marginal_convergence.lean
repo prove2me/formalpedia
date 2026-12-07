@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_11.Thm_WeakSignalBandit_marginal_convergence
 -- name    : WeakSignalBandit.marginal_convergence
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:04.48815+00:00
 -- url     : https://prove2.me/theorems/cc11d6e2-9407-4f32-8cff-c81fac7eabd5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_48.Thm_BSCvsBEC_lemma_2_3
 -- name    : BSCvsBEC.lemma_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:39:38.360492+00:00
 -- url     : https://prove2.me/theorems/1d4811e6-a6a3-40a6-b463-4fdb18929305
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_1f.Def_DRSub4633_alpha0
 -- name    : DRSub4633_alpha0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:31.473132+00:00
 -- url     : https://prove2.me/theorems/861f8aa6-45cd-4ad1-b83f-3d5552d7e9dd
 -- title:

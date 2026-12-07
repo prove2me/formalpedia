@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_dc.Thm_PositivityTheory_Rg_Sw_Glob_GCSchH_quad_nonneg
 -- name    : PositivityTheory.Rg.Sw.Glob.GCSchH.quad_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:57.201731+00:00
 -- url     : https://prove2.me/theorems/5edc99bd-711b-555b-8fa3-37f67352f8c3

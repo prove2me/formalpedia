@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_b6.Thm_OnlineDiscUniv_Supplement_theorem_6_1
 -- name    : OnlineDiscUniv.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:29:37.65351+00:00
 -- url     : https://prove2.me/theorems/70b6695c-6738-48f6-b541-5a1db0c3be7b
 -- title:

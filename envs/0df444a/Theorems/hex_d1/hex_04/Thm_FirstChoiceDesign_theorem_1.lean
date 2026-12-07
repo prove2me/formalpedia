@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_04.Thm_FirstChoiceDesign_theorem_1
 -- name    : FirstChoiceDesign.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:13.12463+00:00
 -- url     : https://prove2.me/theorems/d1042df7-bdcb-42b4-bd21-08686afc16bb
 -- title:

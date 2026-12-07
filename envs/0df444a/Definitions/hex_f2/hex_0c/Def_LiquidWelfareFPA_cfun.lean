@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_0c.Def_LiquidWelfareFPA_cfun
 -- name    : LiquidWelfareFPA_cfun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:56.303775+00:00
 -- url     : https://prove2.me/theorems/f20c7af7-c58d-44af-95c0-212065e1af2d
 -- title:

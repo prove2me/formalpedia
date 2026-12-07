@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_26.Thm_GlobalTheory_DoubledPlaneEmb_coef_mul_self
 -- name    : GlobalTheory.DoubledPlaneEmb.coef_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:05:21.783322+00:00
 -- url     : https://prove2.me/theorems/ee260294-764f-535f-905c-ada6eab89fe3

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_ab.Def_UnitalMIP_omegaInf
 -- name    : UnitalMIP_omegaInf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:38:48.084197+00:00
 -- url     : https://prove2.me/theorems/a1aba4cc-ae5d-45aa-a2c7-72d6b5fa478f
 -- title:

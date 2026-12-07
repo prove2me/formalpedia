@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_89.Def_KarpLiptonOM_countStr
 -- name    : KarpLiptonOM_countStr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:04.553855+00:00
 -- url     : https://prove2.me/theorems/1a897c9c-a25f-4586-939a-bf6c5861b0f7
 -- title:

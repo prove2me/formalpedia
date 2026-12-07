@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a1.Thm_GlobalTheory_UT_nuGe_zero_iff_span_translates
 -- name    : GlobalTheory.UT.nuGe_zero_iff_span_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:18.63115+00:00
 -- url     : https://prove2.me/theorems/18a1f14b-5e48-513c-8b1a-77e06dead9f4

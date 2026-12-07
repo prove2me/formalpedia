@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_24.Thm_GlobalTheory_MixW_UnipHeis_schr_schr
 -- name    : GlobalTheory.MixW.UnipHeis.schr_schr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:54.196659+00:00
 -- url     : https://prove2.me/theorems/8424a946-c6a5-59c4-a682-ed4773d56e36

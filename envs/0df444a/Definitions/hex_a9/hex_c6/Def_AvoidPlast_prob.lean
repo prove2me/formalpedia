@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_c6.Def_AvoidPlast_prob
 -- name    : AvoidPlast_prob
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:02.088205+00:00
 -- url     : https://prove2.me/theorems/a9c6b0df-44d2-42d4-8cb4-9b27ababdc83
 -- title:

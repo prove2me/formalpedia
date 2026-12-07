@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_7f.Thm_KashUpgrade_theorem_1_discriminatoryPricing_optimal
 -- name    : KashUpgrade.theorem_1_discriminatoryPricing_optimal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:27.281834+00:00
 -- url     : https://prove2.me/theorems/617f8a13-0319-451f-a13d-d91d0fc08dcf
 -- title:

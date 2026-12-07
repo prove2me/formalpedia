@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_0d.Thm_CutRankSched_safe_state_merging
 -- name    : CutRankSched.safe_state_merging
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:36:50.014701+00:00
 -- url     : https://prove2.me/theorems/6b0d1a3e-974d-4c6e-ba44-df16a8f698c9
 -- title:

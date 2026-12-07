@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_99.Def_LocalDOvS_SUS_tapeMeasure
 -- name    : LocalDOvS_SUS_tapeMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:23.982092+00:00
 -- url     : https://prove2.me/theorems/1699cb90-f251-4cd8-86eb-081d70b9797d
 -- title:

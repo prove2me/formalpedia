@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_49.Def_DRAllocCV_WeaklyParetoDominates
 -- name    : DRAllocCV_WeaklyParetoDominates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:14:14.935725+00:00
 -- url     : https://prove2.me/theorems/a84965b2-10e4-4777-b659-f14abd3ecbd5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_6a.Def_AgnGaussTomo_Succeeds
 -- name    : AgnGaussTomo_Succeeds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:21:02.929311+00:00
 -- url     : https://prove2.me/theorems/936a9cad-20c9-4a01-8828-9700baaf9579
 -- title:

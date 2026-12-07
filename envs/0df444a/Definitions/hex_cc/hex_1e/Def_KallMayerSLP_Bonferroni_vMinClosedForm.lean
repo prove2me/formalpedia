@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_1e.Def_KallMayerSLP_Bonferroni_vMinClosedForm
 -- name    : KallMayerSLP_Bonferroni_vMinClosedForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:51.022992+00:00
 -- url     : https://prove2.me/theorems/cc1eac3d-461c-4813-b8b5-098a8a94054a
 -- title:

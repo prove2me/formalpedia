@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_38.Thm_GlobalTheory_OrthoFrame_orthoFinite
 -- name    : GlobalTheory.OrthoFrame.orthoFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:20.472369+00:00
 -- url     : https://prove2.me/theorems/5f38bb08-6192-57af-b52b-df7e93718a0e

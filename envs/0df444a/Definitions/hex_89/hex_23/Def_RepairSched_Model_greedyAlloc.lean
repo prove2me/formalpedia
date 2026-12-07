@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_23.Def_RepairSched_Model_greedyAlloc
 -- name    : RepairSched_Model_greedyAlloc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:18.346579+00:00
 -- url     : https://prove2.me/theorems/8923a579-69a6-46c6-a16e-b0ce81adcb41
 -- title:

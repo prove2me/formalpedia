@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_c4.Thm_GlobalTheory_DownLift_GenFinite_Inert_rel_transfer_at
 -- name    : GlobalTheory.DownLift.GenFinite.Inert.rel_transfer_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:26.746045+00:00
 -- url     : https://prove2.me/theorems/fcc484ef-75c3-5682-992e-d5a897646c79

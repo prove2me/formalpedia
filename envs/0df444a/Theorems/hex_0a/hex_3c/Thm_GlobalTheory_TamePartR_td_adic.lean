@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_3c.Thm_GlobalTheory_TamePartR_td_adic
 -- name    : GlobalTheory.TamePartR.td_adic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:04.689661+00:00
 -- url     : https://prove2.me/theorems/0a3c4c9b-d7ee-5e8a-84c5-771061f802cc

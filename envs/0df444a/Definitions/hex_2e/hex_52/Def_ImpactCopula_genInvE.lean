@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_52.Def_ImpactCopula_genInvE
 -- name    : ImpactCopula_genInvE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:05.448123+00:00
 -- url     : https://prove2.me/theorems/2e522609-58ca-41c1-a218-d5f3cc4d8a18
 -- title:

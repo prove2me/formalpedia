@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_4f.Def_OnlineSaddlePoint_spRegret
 -- name    : OnlineSaddlePoint_spRegret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:55.789098+00:00
 -- url     : https://prove2.me/theorems/384f4853-1cc8-471a-a143-22979954a673
 -- title:

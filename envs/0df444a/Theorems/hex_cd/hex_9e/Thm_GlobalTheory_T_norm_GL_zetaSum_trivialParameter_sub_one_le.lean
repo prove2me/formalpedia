@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_9e.Thm_GlobalTheory_T_norm_GL_zetaSum_trivialParameter_sub_one_le
 -- name    : GlobalTheory.T.norm_GL_zetaSum_trivialParameter_sub_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:08.365808+00:00
 -- url     : https://prove2.me/theorems/cd9e86e6-ab22-5672-b4d5-90d0024fe153

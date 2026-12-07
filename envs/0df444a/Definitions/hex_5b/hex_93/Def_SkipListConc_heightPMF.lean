@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_93.Def_SkipListConc_heightPMF
 -- name    : SkipListConc_heightPMF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:51.342926+00:00
 -- url     : https://prove2.me/theorems/5b93b0dc-a50b-431a-ba2d-842cbc970719
 -- title:

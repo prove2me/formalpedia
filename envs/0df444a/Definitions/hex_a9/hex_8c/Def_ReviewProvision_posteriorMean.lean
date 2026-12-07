@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_8c.Def_ReviewProvision_posteriorMean
 -- name    : ReviewProvision_posteriorMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:54:21.474783+00:00
 -- url     : https://prove2.me/theorems/a98c4cc3-cdf1-42b2-a5c6-c22b5dca5162
 -- title:

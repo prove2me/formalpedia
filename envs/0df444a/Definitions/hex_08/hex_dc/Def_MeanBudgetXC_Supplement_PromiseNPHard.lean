@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_dc.Def_MeanBudgetXC_Supplement_PromiseNPHard
 -- name    : MeanBudgetXC_Supplement_PromiseNPHard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:12:31.155209+00:00
 -- url     : https://prove2.me/theorems/08dc713e-fc0a-4bce-afe1-07eb1c64b1fc
 -- title:

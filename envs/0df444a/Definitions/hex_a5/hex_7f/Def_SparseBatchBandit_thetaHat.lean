@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_7f.Def_SparseBatchBandit_thetaHat
 -- name    : SparseBatchBandit_thetaHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:32:46.489746+00:00
 -- url     : https://prove2.me/theorems/a57f66db-cd20-4566-828f-950b250b233a
 -- title:

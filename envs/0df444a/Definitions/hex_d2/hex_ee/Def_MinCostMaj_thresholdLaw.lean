@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_ee.Def_MinCostMaj_thresholdLaw
 -- name    : MinCostMaj_thresholdLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:06:39.568732+00:00
 -- url     : https://prove2.me/theorems/d2ee9d91-7191-4bed-b764-3cffcacc51bb
 -- title:

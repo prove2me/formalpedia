@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_5c.Def_EuclidSPAgg_ratioAt
 -- name    : EuclidSPAgg_ratioAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:59.134097+00:00
 -- url     : https://prove2.me/theorems/be5c00c2-96a4-49c2-bf7b-6526e8b9c5e5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_d4.Thm_LightTailBandit_pull_count_concentration
 -- name    : LightTailBandit.pull_count_concentration
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:04.726985+00:00
 -- url     : https://prove2.me/theorems/a5d4ea63-3098-4671-a065-87f0c0e6105f
 -- title:

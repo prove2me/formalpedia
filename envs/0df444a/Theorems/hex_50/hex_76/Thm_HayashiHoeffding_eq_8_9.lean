@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_76.Thm_HayashiHoeffding_eq_8_9
 -- name    : HayashiHoeffding.eq_8_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:18:14.104902+00:00
 -- url     : https://prove2.me/theorems/5076efe3-980d-43f6-809a-99e4f847f7ca
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_52.Def_CondEntanglement_cs
 -- name    : CondEntanglement_cs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:05:31.812149+00:00
 -- url     : https://prove2.me/theorems/935257cc-4735-4fa8-9df9-c902d0d5ed34
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_1a.Thm_TightQLB_lemma_4_2
 -- name    : TightQLB.lemma_4_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:02:56.828848+00:00
 -- url     : https://prove2.me/theorems/421a3aba-1c2d-4abf-b684-1448048c7f72
 -- title:

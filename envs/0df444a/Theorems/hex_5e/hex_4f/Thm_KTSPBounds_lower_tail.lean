@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_4f.Thm_KTSPBounds_lower_tail
 -- name    : KTSPBounds.lower_tail
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:05.108845+00:00
 -- url     : https://prove2.me/theorems/5e4fc7bf-083c-4385-85cc-dd382575277a
 -- title:

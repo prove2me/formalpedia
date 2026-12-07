@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_47.Def_MaxObjBandit_adaEtc
 -- name    : MaxObjBandit_adaEtc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:39.41137+00:00
 -- url     : https://prove2.me/theorems/c947b5ec-f32b-436a-8490-b0d25c6e2aec
 -- title:

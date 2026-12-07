@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_95.Def_GOLiQ_Model_objective
 -- name    : GOLiQ_Model_objective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:52.427915+00:00
 -- url     : https://prove2.me/theorems/5f9544b5-88c7-4e8a-a845-0011a8ef0e3e
 -- title:

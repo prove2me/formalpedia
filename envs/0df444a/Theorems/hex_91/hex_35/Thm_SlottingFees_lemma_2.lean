@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_35.Thm_SlottingFees_lemma_2
 -- name    : SlottingFees.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:38.416135+00:00
 -- url     : https://prove2.me/theorems/91354ea5-9568-4065-9a04-2e2b9c7cdb57
 -- title:

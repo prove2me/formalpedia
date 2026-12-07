@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_63.Thm_GlobalTheory_LowerHarm_lower_to_harmonic
 -- name    : GlobalTheory.LowerHarm.lower_to_harmonic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:50.752413+00:00
 -- url     : https://prove2.me/theorems/c263118e-c8b8-52fd-b53f-5c99e04c5300

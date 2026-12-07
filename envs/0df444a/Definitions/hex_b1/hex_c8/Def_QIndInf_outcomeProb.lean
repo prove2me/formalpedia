@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_c8.Def_QIndInf_outcomeProb
 -- name    : QIndInf_outcomeProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:26:58.787686+00:00
 -- url     : https://prove2.me/theorems/b1c88204-f8b0-4e73-8fad-340a387932aa
 -- title:

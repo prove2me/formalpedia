@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_0b.Thm_GlobalTheory_OneMapRef_IoCmp_unitMap_submatrix
 -- name    : GlobalTheory.OneMapRef.IoCmp.unitMap_submatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:29.84496+00:00
 -- url     : https://prove2.me/theorems/8f0be921-e954-5558-b0f5-35e08b90317e

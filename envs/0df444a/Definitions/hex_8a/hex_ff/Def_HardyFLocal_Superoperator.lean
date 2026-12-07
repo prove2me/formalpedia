@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_ff.Def_HardyFLocal_Superoperator
 -- name    : HardyFLocal_Superoperator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:54.746093+00:00
 -- url     : https://prove2.me/theorems/8aff7132-2088-4767-b43d-6e320f17ab6e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_9a.Def_CNFEncComplexity_atMostOne
 -- name    : CNFEncComplexity_atMostOne
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:29:44.886102+00:00
 -- url     : https://prove2.me/theorems/409a951d-ef14-4165-9905-3a716e8b5ca2
 -- title:

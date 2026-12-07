@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_72.Def_WICanon_AIOWF
 -- name    : WICanon_AIOWF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:00:47.983789+00:00
 -- url     : https://prove2.me/theorems/f372d469-e359-4184-a353-6e5e725da5d7
 -- title:

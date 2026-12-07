@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_b0.Def_ProcessingNetworks_MArP_MArPPrimitives
 -- name    : ProcessingNetworks_MArP_MArPPrimitives
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:23.458019+00:00
 -- url     : https://prove2.me/theorems/01b0bee5-e1bc-43e0-88cc-c5ae245486ea
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_f9.Thm_SparseHistComm_eq_34_feasibility
 -- name    : SparseHistComm.eq_34_feasibility
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:42:02.317666+00:00
 -- url     : https://prove2.me/theorems/17f97717-1c68-4536-9280-11006d2da2c3
 -- title:

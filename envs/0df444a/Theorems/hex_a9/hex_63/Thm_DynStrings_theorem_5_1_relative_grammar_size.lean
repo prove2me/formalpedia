@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_63.Thm_DynStrings_theorem_5_1_relative_grammar_size
 -- name    : DynStrings.theorem_5_1_relative_grammar_size
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:55:42.874714+00:00
 -- url     : https://prove2.me/theorems/a9639ee5-11bd-46d8-b4fb-52396cea293d
 -- title:

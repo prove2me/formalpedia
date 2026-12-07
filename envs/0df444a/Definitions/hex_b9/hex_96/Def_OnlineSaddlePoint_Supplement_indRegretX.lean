@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_96.Def_OnlineSaddlePoint_Supplement_indRegretX
 -- name    : OnlineSaddlePoint_Supplement_indRegretX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:52:13.552688+00:00
 -- url     : https://prove2.me/theorems/b996170d-c918-4c29-916f-a3ee068acfd6
 -- title:

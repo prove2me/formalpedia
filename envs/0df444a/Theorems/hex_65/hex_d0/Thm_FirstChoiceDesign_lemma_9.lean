@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_d0.Thm_FirstChoiceDesign_lemma_9
 -- name    : FirstChoiceDesign.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:40.264477+00:00
 -- url     : https://prove2.me/theorems/65d08106-c945-4ae2-9e05-57eed8358fd9
 -- title:

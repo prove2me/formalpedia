@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_af.Thm_ImpliedAmbiguity_lemma_4_S_eq_Sigma
 -- name    : ImpliedAmbiguity.lemma_4_S_eq_Sigma
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:06:49.168833+00:00
 -- url     : https://prove2.me/theorems/20af1deb-d793-4640-b462-07fbc2056974
 -- title:

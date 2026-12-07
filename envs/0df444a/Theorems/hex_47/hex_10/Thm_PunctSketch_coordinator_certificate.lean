@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_10.Thm_PunctSketch_coordinator_certificate
 -- name    : PunctSketch.coordinator_certificate
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:15.8752+00:00
 -- url     : https://prove2.me/theorems/4710fe2a-a3eb-4787-8970-608e0bc2607d
 -- title:

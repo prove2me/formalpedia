@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_b5.Def_ByzSigT_ExistsIn
 -- name    : ByzSigT_ExistsIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:05.943195+00:00
 -- url     : https://prove2.me/theorems/ebb564b3-fca2-498e-8aab-275d1add0b79
 -- title:

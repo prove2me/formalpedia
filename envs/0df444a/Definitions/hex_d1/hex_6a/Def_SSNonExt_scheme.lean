@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_6a.Def_SSNonExt_scheme
 -- name    : SSNonExt_scheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:52:27.801121+00:00
 -- url     : https://prove2.me/theorems/d16adfb0-6442-49fc-9700-118a94619cda
 -- title:

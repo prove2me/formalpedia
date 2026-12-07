@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_a4.Thm_GaussOptCVQKD_first_moments_no_role
 -- name    : GaussOptCVQKD.first_moments_no_role
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:01:43.438991+00:00
 -- url     : https://prove2.me/theorems/e6a487fa-d272-4fd4-9762-c0935655759a
 -- title:

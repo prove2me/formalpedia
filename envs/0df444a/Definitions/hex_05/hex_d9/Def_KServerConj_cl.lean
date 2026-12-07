@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_d9.Def_KServerConj_cl
 -- name    : KServerConj_cl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:42.052526+00:00
 -- url     : https://prove2.me/theorems/05d95b57-6e53-4a3b-b0fe-d08d0b353157
 -- title:

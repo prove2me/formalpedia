@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_6f.Thm_MultiCollQ_Supplement_theorem_4_6
 -- name    : MultiCollQ.Supplement.theorem_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:01:44.162208+00:00
 -- url     : https://prove2.me/theorems/b36f017c-996b-48bd-9766-6e19161f5594
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_a8.Thm_GlobalTheory_T_weightModule_isLattice_of_shortSeries_span
 -- name    : GlobalTheory.T.weightModule_isLattice_of_shortSeries_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:15.906762+00:00
 -- url     : https://prove2.me/theorems/cfa837c3-8070-5c65-8384-62b258b028f1

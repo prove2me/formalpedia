@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_96.Thm_PositivityTheory_AdelicQuotientData_unipotent_integral_of
 -- name    : PositivityTheory.AdelicQuotientData.unipotent_integral_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:08.913797+00:00
 -- url     : https://prove2.me/theorems/3a96bd3c-b71a-54fb-8f1e-42b920c70ff7

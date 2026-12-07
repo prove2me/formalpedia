@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_fe.Thm_GlobalTheory_NHwExist_lamM_eq
 -- name    : GlobalTheory.NHwExist.lamM_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:28.3249+00:00
 -- url     : https://prove2.me/theorems/37fe00e0-5f6c-5fd8-ad7f-158c27f6c39f

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_a7.Thm_SurrogateOps_Supplement_theorem_24
 -- name    : SurrogateOps.Supplement.theorem_24
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:41:17.5051+00:00
 -- url     : https://prove2.me/theorems/66a7d086-a5e7-5f5d-8fa8-f061d414f3c8
 -- title:

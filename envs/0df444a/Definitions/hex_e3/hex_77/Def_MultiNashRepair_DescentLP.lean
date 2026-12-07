@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_77.Def_MultiNashRepair_DescentLP
 -- name    : MultiNashRepair_DescentLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:29:18.697206+00:00
 -- url     : https://prove2.me/theorems/e3771547-600f-4274-831c-2b6e86197069
 -- title:

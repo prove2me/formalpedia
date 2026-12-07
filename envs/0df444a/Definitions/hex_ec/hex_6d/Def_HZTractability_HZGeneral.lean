@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_6d.Def_HZTractability_HZGeneral
 -- name    : HZTractability_HZGeneral
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:08:46.808202+00:00
 -- url     : https://prove2.me/theorems/ec6dbe2f-1f84-4dc9-923c-34aa882fe83d
 -- title:

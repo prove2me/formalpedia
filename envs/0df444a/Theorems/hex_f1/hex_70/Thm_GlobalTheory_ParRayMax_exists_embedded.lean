@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_70.Thm_GlobalTheory_ParRayMax_exists_embedded
 -- name    : GlobalTheory.ParRayMax.exists_embedded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:47.876629+00:00
 -- url     : https://prove2.me/theorems/f170adcf-58b9-51d7-88d0-b99d69805aca

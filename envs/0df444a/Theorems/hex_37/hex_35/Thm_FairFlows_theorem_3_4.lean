@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_35.Thm_FairFlows_theorem_3_4
 -- name    : FairFlows.theorem_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:54.773044+00:00
 -- url     : https://prove2.me/theorems/373592c8-bf35-4756-9025-41e3ea28d3cd
 -- title:

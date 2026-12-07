@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_3e.Def_MarkdownReadjust_rhoD
 -- name    : MarkdownReadjust_rhoD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:39.957208+00:00
 -- url     : https://prove2.me/theorems/ad3efec3-f3c4-498f-8074-9a9bd5704f99
 -- title:

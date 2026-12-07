@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_a0.Thm_GlobalTheory_ThK_evI_realAd_one
 -- name    : GlobalTheory.ThK.evI_realAd_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:54.497763+00:00
 -- url     : https://prove2.me/theorems/7ca0e61a-a9e2-5d2a-b7a5-43ddfb2680cc

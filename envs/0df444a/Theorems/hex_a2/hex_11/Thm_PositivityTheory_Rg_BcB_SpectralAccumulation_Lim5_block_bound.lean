@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_11.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Lim5_block_bound
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Lim5.block_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:44:59.289542+00:00
 -- url     : https://prove2.me/theorems/a211c75a-8edb-4fea-9cb5-18d55e6749d6

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_8e.Thm_ModFormPIR_Supplement_theorem_8_6
 -- name    : ModFormPIR.Supplement.theorem_8_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:49:26.196644+00:00
 -- url     : https://prove2.me/theorems/938eb05f-1fda-4f7f-9267-02f988062b22
 -- title:

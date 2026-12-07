@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_1c.Def_CubicProductLB_Supplement_ListedMonomialP
 -- name    : CubicProductLB_Supplement_ListedMonomialP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:36:51.369128+00:00
 -- url     : https://prove2.me/theorems/c71cd037-b36e-4dea-acc4-a65fb03fb061
 -- title:

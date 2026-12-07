@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_08.Thm_GlobalTheory_T_averaged_series_full_rank_of_complex_span_good
 -- name    : GlobalTheory.T.averaged_series_full_rank_of_complex_span_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:39.50569+00:00
 -- url     : https://prove2.me/theorems/0608b28c-9cbd-57ba-876d-008c0b5c2d4a

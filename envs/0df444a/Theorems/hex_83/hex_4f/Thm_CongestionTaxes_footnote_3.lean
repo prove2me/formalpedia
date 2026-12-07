@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_4f.Thm_CongestionTaxes_footnote_3
 -- name    : CongestionTaxes.footnote_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:28.244594+00:00
 -- url     : https://prove2.me/theorems/834ff5e9-81e2-4064-a3d6-522ca8d92262
 -- title:

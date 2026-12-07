@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_41.Def_LevyExtrema_SBA_betaPlus
 -- name    : LevyExtrema_SBA_betaPlus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:41:12.092151+00:00
 -- url     : https://prove2.me/theorems/29415ce9-69b0-4d85-8b75-85a785dfd0e7
 -- title:

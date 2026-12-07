@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_3d.Def_SharedControl_Feasible
 -- name    : SharedControl_Feasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:51.225156+00:00
 -- url     : https://prove2.me/theorems/f93d43eb-70d5-4a10-aad1-8eca6dbf62b8
 -- title:

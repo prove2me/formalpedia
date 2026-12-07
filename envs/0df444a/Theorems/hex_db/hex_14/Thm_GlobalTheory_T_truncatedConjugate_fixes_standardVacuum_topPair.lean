@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_14.Thm_GlobalTheory_T_truncatedConjugate_fixes_standardVacuum_topPair
 -- name    : GlobalTheory.T.truncatedConjugate_fixes_standardVacuum_topPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:11:18.545375+00:00
 -- url     : https://prove2.me/theorems/db147e34-604b-5083-b1d5-c671fa362446

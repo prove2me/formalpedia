@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_7d.Thm_GlobalTheory_HalfCsd_exists_hchar_norm
 -- name    : GlobalTheory.HalfCsd.exists_hchar_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:31.672906+00:00
 -- url     : https://prove2.me/theorems/3a7de56a-6e7a-54c7-8ddc-11d6a5f4758f

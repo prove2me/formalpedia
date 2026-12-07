@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_9d.Def_JointNonManip_Supplement_UnifiedProtocol
 -- name    : JointNonManip_Supplement_UnifiedProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:29:20.373701+00:00
 -- url     : https://prove2.me/theorems/0c9daf01-0ce7-48cf-90fe-dd3e6a47bbf6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_ef.Thm_FermionModewise_eq_20a
 -- name    : FermionModewise.eq_20a
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:15.471117+00:00
 -- url     : https://prove2.me/theorems/f6ef568c-b2b0-4153-a034-cdd7415239fd
 -- title:

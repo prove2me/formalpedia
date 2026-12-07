@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_da.Thm_GlobalTheory_RowWildTame_main_alt
 -- name    : GlobalTheory.RowWildTame.main_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:56:24.585204+00:00
 -- url     : https://prove2.me/theorems/c0da885d-a0f1-5a0c-bbe7-a5d812fe23db

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_16.Thm_PRUPermLayer_lemma_2_7
 -- name    : PRUPermLayer.lemma_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:27:34.138664+00:00
 -- url     : https://prove2.me/theorems/4416348a-1376-4860-bace-edeb09c3cf3e
 -- title:

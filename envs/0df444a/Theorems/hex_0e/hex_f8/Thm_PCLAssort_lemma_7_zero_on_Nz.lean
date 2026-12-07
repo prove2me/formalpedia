@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_f8.Thm_PCLAssort_lemma_7_zero_on_Nz
 -- name    : PCLAssort.lemma_7_zero_on_Nz
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:22:32.329661+00:00
 -- url     : https://prove2.me/theorems/0ef88348-3532-4cc4-afcc-1eb66c31ab70
 -- title:

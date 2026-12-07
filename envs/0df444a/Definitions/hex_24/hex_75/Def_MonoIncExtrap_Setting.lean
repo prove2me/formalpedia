@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_75.Def_MonoIncExtrap_Setting
 -- name    : MonoIncExtrap_Setting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:45.19686+00:00
 -- url     : https://prove2.me/theorems/2475b43b-8ceb-4f22-adb9-6158e85d37d8
 -- title:

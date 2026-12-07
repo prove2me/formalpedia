@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_6a.Def_AubinLipschitz_contingentDeriv
 -- name    : AubinLipschitz_contingentDeriv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:01.662842+00:00
 -- url     : https://prove2.me/theorems/9c6a273b-646d-49f8-8c87-36a660e4ea10
 -- title:

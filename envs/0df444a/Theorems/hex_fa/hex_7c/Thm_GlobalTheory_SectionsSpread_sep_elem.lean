@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_7c.Thm_GlobalTheory_SectionsSpread_sep_elem
 -- name    : GlobalTheory.SectionsSpread.sep_elem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:06.377523+00:00
 -- url     : https://prove2.me/theorems/fa7cd84a-c44a-5e39-bd79-6eab7d462d2c

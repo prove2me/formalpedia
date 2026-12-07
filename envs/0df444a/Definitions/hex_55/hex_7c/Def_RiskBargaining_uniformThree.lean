@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_7c.Def_RiskBargaining_uniformThree
 -- name    : RiskBargaining_uniformThree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:24:24.00599+00:00
 -- url     : https://prove2.me/theorems/557c65b4-ed78-4b05-994c-b7b40152cb6e
 -- title:

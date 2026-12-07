@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_ab.Thm_SteinerCutDominants_remark_3
 -- name    : SteinerCutDominants.remark_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:10.031101+00:00
 -- url     : https://prove2.me/theorems/7cab5b3e-ba6e-47c7-a17f-a209b83d16f9
 -- title:

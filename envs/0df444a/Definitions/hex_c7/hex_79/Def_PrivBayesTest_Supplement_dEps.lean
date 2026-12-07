@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_79.Def_PrivBayesTest_Supplement_dEps
 -- name    : PrivBayesTest_Supplement_dEps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:10:58.14841+00:00
 -- url     : https://prove2.me/theorems/c7799368-5d33-43cf-afb0-7fe0afcfc9df
 -- title:

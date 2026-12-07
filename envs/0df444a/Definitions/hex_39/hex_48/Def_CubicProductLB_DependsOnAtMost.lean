@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_48.Def_CubicProductLB_DependsOnAtMost
 -- name    : CubicProductLB_DependsOnAtMost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:14:44.164438+00:00
 -- url     : https://prove2.me/theorems/39480591-3bf6-4d21-aa82-37fa36514655
 -- title:

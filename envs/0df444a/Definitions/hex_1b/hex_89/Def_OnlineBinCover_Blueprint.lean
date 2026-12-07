@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_89.Def_OnlineBinCover_Blueprint
 -- name    : OnlineBinCover_Blueprint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:50:36.285933+00:00
 -- url     : https://prove2.me/theorems/1b89bc7b-dd3e-4ecb-9491-a9676f896a33
 -- title:

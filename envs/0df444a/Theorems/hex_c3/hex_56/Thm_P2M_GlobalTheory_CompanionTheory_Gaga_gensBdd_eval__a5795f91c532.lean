@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_56.Thm_P2M_GlobalTheory_CompanionTheory_Gaga_gensBdd_eval__a5795f91c532
 -- name    : P2M_GlobalTheory_CompanionTheory_Gaga_gensBdd_eval__a5795f91c532
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:03.302686+00:00
 -- url     : https://prove2.me/theorems/c3564346-e274-5a61-9c95-9203b40eb108

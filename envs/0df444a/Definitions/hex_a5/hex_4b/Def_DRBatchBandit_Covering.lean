@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_4b.Def_DRBatchBandit_Covering
 -- name    : DRBatchBandit_Covering
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:01.493997+00:00
 -- url     : https://prove2.me/theorems/a54b4895-c0d8-4d9d-8d2e-77b9012e9f81
 -- title:

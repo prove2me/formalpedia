@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_9a.Thm_ContractionLemma_Supplement_theorem_13_separations
 -- name    : ContractionLemma.Supplement.theorem_13_separations
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:29:01.101002+00:00
 -- url     : https://prove2.me/theorems/189a9a86-387f-4588-b008-10dda5820fe0
 -- title:

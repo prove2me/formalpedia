@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_32.Def_DelayedGamesMAO_kappaRun
 -- name    : DelayedGamesMAO_kappaRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:25.379338+00:00
 -- url     : https://prove2.me/theorems/54329890-87c1-449a-a91a-3c2f5b0f7aaa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_e9.Def_StabTestMem_stabFidelity
 -- name    : StabTestMem_stabFidelity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:09:33.453976+00:00
 -- url     : https://prove2.me/theorems/ece9deee-fe7b-4a8d-bfc0-89375f9b514d
 -- title:

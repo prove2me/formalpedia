@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_cd.Def_CubicProductLB_IsMultilinearRep
 -- name    : CubicProductLB_IsMultilinearRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:16:09.055685+00:00
 -- url     : https://prove2.me/theorems/c9cd3e06-47a3-46b7-a04e-7d02325858e4
 -- title:

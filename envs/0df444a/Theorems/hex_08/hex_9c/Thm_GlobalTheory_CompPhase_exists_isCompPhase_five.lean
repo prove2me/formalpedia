@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_9c.Thm_GlobalTheory_CompPhase_exists_isCompPhase_five
 -- name    : GlobalTheory.CompPhase.exists_isCompPhase_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:09.139477+00:00
 -- url     : https://prove2.me/theorems/089cf47d-bf53-5dfe-8886-1df23e205825

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_aa.Thm_GlobalTheory_TameEig_wild_mem_Ine
 -- name    : GlobalTheory.TameEig.wild_mem_Ine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:41:34.742393+00:00
 -- url     : https://prove2.me/theorems/1aaa957b-3b80-5e27-9ef0-aa9a05337e82

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_b1.Def_FastMinority_hitWithin
 -- name    : FastMinority_hitWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:22.572365+00:00
 -- url     : https://prove2.me/theorems/02b16b6c-0d0b-4566-af72-62f28cb9fc2f
 -- title:

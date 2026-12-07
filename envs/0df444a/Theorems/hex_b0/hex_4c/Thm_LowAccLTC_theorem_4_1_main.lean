@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_4c.Thm_LowAccLTC_theorem_4_1_main
 -- name    : LowAccLTC.theorem_4_1_main
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:40:28.979415+00:00
 -- url     : https://prove2.me/theorems/b04cc360-0a5d-4a4d-99c0-34c00b6d3607
 -- title:

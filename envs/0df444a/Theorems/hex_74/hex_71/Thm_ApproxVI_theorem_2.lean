@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_71.Thm_ApproxVI_theorem_2
 -- name    : ApproxVI.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:23.917494+00:00
 -- url     : https://prove2.me/theorems/7471dacc-af75-4925-bb0c-d816b09a7fe5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_b0.Def_NoPerfectRandComp_Supplement_noisyOut
 -- name    : NoPerfectRandComp_Supplement_noisyOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:18:05.044357+00:00
 -- url     : https://prove2.me/theorems/f9b06399-3203-4486-8a15-44bf96957745
 -- title:

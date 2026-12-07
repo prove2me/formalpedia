@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_a2.Thm_GlobalTheory_CompanionTheory_Rodier_LowerOpen_eq_of_mul_eq
 -- name    : GlobalTheory.CompanionTheory.Rodier.LowerOpen.eq_of_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:49.797054+00:00
 -- url     : https://prove2.me/theorems/0ca27901-6ad7-5b2a-b502-99bd889f4f17

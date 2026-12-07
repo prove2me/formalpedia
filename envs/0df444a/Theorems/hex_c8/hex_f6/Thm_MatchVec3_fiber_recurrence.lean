@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_f6.Thm_MatchVec3_fiber_recurrence
 -- name    : MatchVec3.fiber_recurrence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:07.438726+00:00
 -- url     : https://prove2.me/theorems/c8f641b7-5c5f-43e9-93d9-e8a10a8aa6c9
 -- title:

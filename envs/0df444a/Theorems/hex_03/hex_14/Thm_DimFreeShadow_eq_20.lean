@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_14.Thm_DimFreeShadow_eq_20
 -- name    : DimFreeShadow.eq_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:03:59.419203+00:00
 -- url     : https://prove2.me/theorems/0314da65-6c71-4cf1-a0e9-71707ca87124
 -- title:

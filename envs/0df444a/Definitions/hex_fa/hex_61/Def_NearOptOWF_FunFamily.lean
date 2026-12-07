@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_61.Def_NearOptOWF_FunFamily
 -- name    : NearOptOWF_FunFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:28.023313+00:00
 -- url     : https://prove2.me/theorems/fa6177a9-fedf-4088-87e0-c38cf389eec7
 -- title:

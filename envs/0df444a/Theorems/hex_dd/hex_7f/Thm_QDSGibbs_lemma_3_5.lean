@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_7f.Thm_QDSGibbs_lemma_3_5
 -- name    : QDSGibbs.lemma_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:32.510578+00:00
 -- url     : https://prove2.me/theorems/dd7f3655-a7fe-4577-b6e7-b1de7b731612
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_25.Thm_GlobalTheory_HodgeOfTrue_galHodge_galoisReps_of_cgTrue
 -- name    : GlobalTheory.HodgeOfTrue.galHodge_galoisReps_of_cgTrue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:51.334932+00:00
 -- url     : https://prove2.me/theorems/c7253ca7-da44-5786-9bb3-80c619534422

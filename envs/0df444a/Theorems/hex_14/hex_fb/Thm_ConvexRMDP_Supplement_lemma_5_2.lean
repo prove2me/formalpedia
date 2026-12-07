@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_fb.Thm_ConvexRMDP_Supplement_lemma_5_2
 -- name    : ConvexRMDP.Supplement.lemma_5_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:57:54.570776+00:00
 -- url     : https://prove2.me/theorems/14fb13c4-e977-4b0e-95ac-908bf0a16d98
 -- title:

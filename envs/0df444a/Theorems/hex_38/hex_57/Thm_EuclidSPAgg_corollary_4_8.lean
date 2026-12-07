@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_57.Thm_EuclidSPAgg_corollary_4_8
 -- name    : EuclidSPAgg.corollary_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:09.237198+00:00
 -- url     : https://prove2.me/theorems/38570cc3-14ae-4f8a-8d67-353343716031
 -- title:

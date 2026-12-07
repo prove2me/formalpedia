@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_49.Def_QuantumPRC_Assumption5
 -- name    : QuantumPRC_Assumption5
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:35:27.89455+00:00
 -- url     : https://prove2.me/theorems/cc49ca13-87f1-4f2b-9c3a-265927ad17f3
 -- title:

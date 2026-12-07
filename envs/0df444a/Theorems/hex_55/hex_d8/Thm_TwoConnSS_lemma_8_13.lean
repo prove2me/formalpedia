@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_d8.Thm_TwoConnSS_lemma_8_13
 -- name    : TwoConnSS.lemma_8_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:48:24.468103+00:00
 -- url     : https://prove2.me/theorems/55d877fd-32bf-45e0-adcb-1b993143ff38
 -- title:

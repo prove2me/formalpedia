@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_28.Def_PrivLittlestone_Adversary
 -- name    : PrivLittlestone_Adversary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:52.029588+00:00
 -- url     : https://prove2.me/theorems/f72824f4-f35c-464d-bc0c-e7aee8a561cb
 -- title:

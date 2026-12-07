@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_22.Thm_GlobalTheory_BCT_ClsSupp_ne_zero_of_finprod
 -- name    : GlobalTheory.BCT.ClsSupp.ne_zero_of_finprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:20:59.708923+00:00
 -- url     : https://prove2.me/theorems/fc22b119-11d4-5807-833c-ceee825c6831

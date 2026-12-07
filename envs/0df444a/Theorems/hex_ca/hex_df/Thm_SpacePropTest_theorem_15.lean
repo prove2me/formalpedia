@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_df.Thm_SpacePropTest_theorem_15
 -- name    : SpacePropTest.theorem_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:39.388337+00:00
 -- url     : https://prove2.me/theorems/cadffbd9-309e-487b-afa1-793eac35e72a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_c4.Def_ProcessingNetworks_MArP_IsGenerator
 -- name    : ProcessingNetworks_MArP_IsGenerator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:24.618245+00:00
 -- url     : https://prove2.me/theorems/ebc4a915-0b6f-4542-b520-5fe52f894b2a
 -- title:

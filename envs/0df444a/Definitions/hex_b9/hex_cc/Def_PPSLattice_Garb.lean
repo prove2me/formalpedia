@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_cc.Def_PPSLattice_Garb
 -- name    : PPSLattice_Garb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:22.025412+00:00
 -- url     : https://prove2.me/theorems/b9cc7edb-ec86-4103-a8bc-847dc255f5f8
 -- title:

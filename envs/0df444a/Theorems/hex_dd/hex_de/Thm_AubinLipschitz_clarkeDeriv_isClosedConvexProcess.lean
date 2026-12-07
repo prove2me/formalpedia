@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_de.Thm_AubinLipschitz_clarkeDeriv_isClosedConvexProcess
 -- name    : AubinLipschitz.clarkeDeriv_isClosedConvexProcess
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:36.112289+00:00
 -- url     : https://prove2.me/theorems/ddde4f77-c53d-4f79-b843-c6b7134c9914
 -- title:

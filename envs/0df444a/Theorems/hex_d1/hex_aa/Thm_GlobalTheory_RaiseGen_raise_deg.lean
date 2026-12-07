@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_aa.Thm_GlobalTheory_RaiseGen_raise_deg
 -- name    : GlobalTheory.RaiseGen.raise_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:53.496458+00:00
 -- url     : https://prove2.me/theorems/d1aa819f-8977-5d5b-a16f-8fd0f290178c

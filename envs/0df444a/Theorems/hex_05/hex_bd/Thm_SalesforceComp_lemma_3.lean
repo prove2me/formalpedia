@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_bd.Thm_SalesforceComp_lemma_3
 -- name    : SalesforceComp.lemma_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:25:21.968433+00:00
 -- url     : https://prove2.me/theorems/05bd6977-e8e4-4031-9399-5ff573dfe4ed
 -- title:

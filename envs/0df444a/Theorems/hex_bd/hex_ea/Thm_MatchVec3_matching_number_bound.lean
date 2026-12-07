@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_ea.Thm_MatchVec3_matching_number_bound
 -- name    : MatchVec3.matching_number_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:42.874928+00:00
 -- url     : https://prove2.me/theorems/bdeaf885-dd94-43e9-a1dd-1a049556132a
 -- title:

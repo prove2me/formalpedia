@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_20.Def_QAdvFew_PoQOracle_Supplement_BQPU
 -- name    : QAdvFew_PoQOracle_Supplement_BQPU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:13:39.787205+00:00
 -- url     : https://prove2.me/theorems/2420bd58-961a-420b-ba6a-bfaee15edbc1
 -- title:

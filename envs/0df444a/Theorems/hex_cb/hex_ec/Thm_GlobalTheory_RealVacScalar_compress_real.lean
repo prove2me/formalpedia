@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ec.Thm_GlobalTheory_RealVacScalar_compress_real
 -- name    : GlobalTheory.RealVacScalar.compress_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:07:02.008147+00:00
 -- url     : https://prove2.me/theorems/cbec92bf-2366-5278-b459-09123563d412

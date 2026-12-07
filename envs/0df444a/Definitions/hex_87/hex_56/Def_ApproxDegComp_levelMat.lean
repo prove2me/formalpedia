@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_56.Def_ApproxDegComp_levelMat
 -- name    : ApproxDegComp_levelMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:01.106482+00:00
 -- url     : https://prove2.me/theorems/8756256a-2b0f-4e51-ad8a-ece082aa7edd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_23.Def_AuctionMatroidInt_Loopless
 -- name    : AuctionMatroidInt_Loopless
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:25:17.803392+00:00
 -- url     : https://prove2.me/theorems/ae23d1b9-3816-4057-bd9b-911a8c29722e
 -- title:

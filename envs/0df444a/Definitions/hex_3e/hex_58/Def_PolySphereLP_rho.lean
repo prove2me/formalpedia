@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_58.Def_PolySphereLP_rho
 -- name    : PolySphereLP_rho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:28.871205+00:00
 -- url     : https://prove2.me/theorems/3e5830cb-9ec8-4fe7-a49e-f43ed64b2779
 -- title:

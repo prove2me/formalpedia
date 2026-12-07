@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_6c.Thm_GlobalTheory_TopVec_levWeight_nonneg
 -- name    : GlobalTheory.TopVec.levWeight_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:34.926039+00:00
 -- url     : https://prove2.me/theorems/2e6cc707-09d1-5684-bc50-5bda6e2cf9f7

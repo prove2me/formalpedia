@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_be.Def_KashUpgrade_ladderPrice
 -- name    : KashUpgrade_ladderPrice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:23.651377+00:00
 -- url     : https://prove2.me/theorems/ebbe8dca-4dca-4a6c-9725-d8eaeb26a7ab
 -- title:

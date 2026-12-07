@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_41.Thm_TightQLB_lemma_3_2
 -- name    : TightQLB.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:04:05.183632+00:00
 -- url     : https://prove2.me/theorems/ed418429-5f34-4493-bfea-c0ef05e7cc5a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_82.Def_SYKEdge_Majorana
 -- name    : SYKEdge_Majorana
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:04:55.214483+00:00
 -- url     : https://prove2.me/theorems/c882984b-8fd9-4aea-9cf3-683fa7ecd486
 -- title:

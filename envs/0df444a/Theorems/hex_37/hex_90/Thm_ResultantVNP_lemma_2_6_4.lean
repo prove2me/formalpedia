@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_90.Thm_ResultantVNP_lemma_2_6_4
 -- name    : ResultantVNP.lemma_2_6_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:37:41.555973+00:00
 -- url     : https://prove2.me/theorems/37909ca2-1afc-4ce3-86ca-5fa34e916d74
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_bd.Thm_GlobalTheory_T_de_rham_weight_twist_character
 -- name    : GlobalTheory.T.de_rham_weight_twist_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:17:46.353487+00:00
 -- url     : https://prove2.me/theorems/bdbd0b3c-5f8f-57f7-b971-ba4be1116be6

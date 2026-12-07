@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_46.Def_GeoQAC_parityFn
 -- name    : GeoQAC_parityFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:14.229293+00:00
 -- url     : https://prove2.me/theorems/7f46ac03-09c6-495f-95c1-6b2e43580d54
 -- title:

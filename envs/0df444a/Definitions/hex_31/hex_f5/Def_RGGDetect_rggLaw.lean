@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_f5.Def_RGGDetect_rggLaw
 -- name    : RGGDetect_rggLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:54.579544+00:00
 -- url     : https://prove2.me/theorems/31f57378-1bd5-4165-8d3b-d3f91064b937
 -- title:

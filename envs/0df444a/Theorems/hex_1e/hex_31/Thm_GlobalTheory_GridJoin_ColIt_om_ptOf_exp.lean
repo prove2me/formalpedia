@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_31.Thm_GlobalTheory_GridJoin_ColIt_om_ptOf_exp
 -- name    : GlobalTheory.GridJoin.ColIt.om_ptOf_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:23.67076+00:00
 -- url     : https://prove2.me/theorems/1e311648-9224-54f2-a848-2415d2426c87

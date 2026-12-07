@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_19.Thm_PrivOptTest_theorem_1_3
 -- name    : PrivOptTest.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:00:02.905186+00:00
 -- url     : https://prove2.me/theorems/11199b75-3279-4895-828a-e79e5e94fa7f
 -- title:

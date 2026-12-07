@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_0a.Def_BalancedKneser_rookLabelSets
 -- name    : BalancedKneser_rookLabelSets
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:28.019274+00:00
 -- url     : https://prove2.me/theorems/fc0ac129-925c-4bbf-bfb9-19798e51a2bb
 -- title:

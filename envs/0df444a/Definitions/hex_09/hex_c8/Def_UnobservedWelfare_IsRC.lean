@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_c8.Def_UnobservedWelfare_IsRC
 -- name    : UnobservedWelfare_IsRC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:43.611779+00:00
 -- url     : https://prove2.me/theorems/09c88721-a9a5-49f5-acc7-6f557a9c0d3a
 -- title:

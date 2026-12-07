@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_34.Thm_GlobalTheory_DivSum_isCoprime_of_sub
 -- name    : GlobalTheory.DivSum.isCoprime_of_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:17.189591+00:00
 -- url     : https://prove2.me/theorems/bb346f61-8d1c-549e-bdf3-161e7da55b13

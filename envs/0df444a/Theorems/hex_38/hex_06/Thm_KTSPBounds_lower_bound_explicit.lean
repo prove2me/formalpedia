@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_06.Thm_KTSPBounds_lower_bound_explicit
 -- name    : KTSPBounds.lower_bound_explicit
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:01.886774+00:00
 -- url     : https://prove2.me/theorems/380600dd-3416-4b32-a7bb-d0e50902b3ef
 -- title:

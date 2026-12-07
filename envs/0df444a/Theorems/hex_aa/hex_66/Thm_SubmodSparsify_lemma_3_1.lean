@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_66.Thm_SubmodSparsify_lemma_3_1
 -- name    : SubmodSparsify.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:39.024705+00:00
 -- url     : https://prove2.me/theorems/aa66b4a3-dcde-4dd3-8b7e-911b1775aac6
 -- title:

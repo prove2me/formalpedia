@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_df.Def_ParamSDPTraj_IsContinuousBifurcationPoint
 -- name    : ParamSDPTraj_IsContinuousBifurcationPoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:57.555983+00:00
 -- url     : https://prove2.me/theorems/6cdf6174-74bc-469f-9c4d-235571616209
 -- title:

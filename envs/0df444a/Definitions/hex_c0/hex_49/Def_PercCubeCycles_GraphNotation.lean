@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_49.Def_PercCubeCycles_GraphNotation
 -- name    : PercCubeCycles_GraphNotation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:32:26.50519+00:00
 -- url     : https://prove2.me/theorems/c0491c97-9616-405e-a45a-306ef8c1e503
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_ef.Def_FoundationsRL_TabularRL_optQ
 -- name    : FoundationsRL_TabularRL_optQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:43.856031+00:00
 -- url     : https://prove2.me/theorems/b7ef9ba7-62f1-432b-be90-884db61f0499
 -- title:

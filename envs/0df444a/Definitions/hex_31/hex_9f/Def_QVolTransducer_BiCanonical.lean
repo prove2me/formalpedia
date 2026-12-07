@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_9f.Def_QVolTransducer_BiCanonical
 -- name    : QVolTransducer_BiCanonical
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:20.821891+00:00
 -- url     : https://prove2.me/theorems/319f53b0-cc04-4c41-ac88-4ea354f11004
 -- title:

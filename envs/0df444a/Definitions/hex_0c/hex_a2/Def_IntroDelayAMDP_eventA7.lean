@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_a2.Def_IntroDelayAMDP_eventA7
 -- name    : IntroDelayAMDP_eventA7
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:54:22.578202+00:00
 -- url     : https://prove2.me/theorems/0ca29a3c-0e25-4b16-9385-91d788e9b7d4
 -- title:

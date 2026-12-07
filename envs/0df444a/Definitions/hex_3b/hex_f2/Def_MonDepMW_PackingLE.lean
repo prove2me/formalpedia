@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_f2.Def_MonDepMW_PackingLE
 -- name    : MonDepMW_PackingLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:43.961095+00:00
 -- url     : https://prove2.me/theorems/3bf2554a-42e0-44ca-a594-587653e9b452
 -- title:

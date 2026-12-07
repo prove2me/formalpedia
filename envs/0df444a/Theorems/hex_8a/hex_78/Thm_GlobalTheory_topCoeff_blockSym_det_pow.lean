@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_78.Thm_GlobalTheory_topCoeff_blockSym_det_pow
 -- name    : GlobalTheory.topCoeff_blockSym_det_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:52.467477+00:00
 -- url     : https://prove2.me/theorems/8a781b29-43ad-57d4-b425-187190ccd447

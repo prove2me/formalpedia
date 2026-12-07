@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_ee.Thm_LSAPR_rosenthal
 -- name    : LSAPR.rosenthal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:22.017313+00:00
 -- url     : https://prove2.me/theorems/21ee70ca-79f6-430a-91ee-e9d6956665d5
 -- title:

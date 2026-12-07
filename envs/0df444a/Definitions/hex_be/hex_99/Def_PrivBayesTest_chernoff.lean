@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_99.Def_PrivBayesTest_chernoff
 -- name    : PrivBayesTest_chernoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:52.502107+00:00
 -- url     : https://prove2.me/theorems/be9984a6-1b92-4a64-bcf2-5d2bd4cead92
 -- title:

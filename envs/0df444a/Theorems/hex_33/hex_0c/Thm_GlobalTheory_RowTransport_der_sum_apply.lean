@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_0c.Thm_GlobalTheory_RowTransport_der_sum_apply
 -- name    : GlobalTheory.RowTransport.der_sum_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:29.381628+00:00
 -- url     : https://prove2.me/theorems/330c291d-952f-5e4d-9238-b7a264d75712

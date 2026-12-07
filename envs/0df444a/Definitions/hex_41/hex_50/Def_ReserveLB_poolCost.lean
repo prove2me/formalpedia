@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_50.Def_ReserveLB_poolCost
 -- name    : ReserveLB_poolCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:28.532076+00:00
 -- url     : https://prove2.me/theorems/4150f55a-fee2-439b-b87f-08959d39d244
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_0c.Def_ParallelSmallWorlds_SEU_actEU
 -- name    : ParallelSmallWorlds_SEU_actEU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:36.590423+00:00
 -- url     : https://prove2.me/theorems/1c0c77eb-b4f3-427d-99eb-be735cfbf553
 -- title:

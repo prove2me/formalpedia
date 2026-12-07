@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_d3.Thm_GlobalTheory_T_cmPlaceOperator_preserves_type_averages_shape
 -- name    : GlobalTheory.T.cmPlaceOperator_preserves_type_averages_shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:54:16.079679+00:00
 -- url     : https://prove2.me/theorems/2bd307a2-3c5d-5c8a-8528-e541dfe4ff6f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_1a.Thm_GlobalTheory_IsoLineCT_split_of_iso
 -- name    : GlobalTheory.IsoLineCT.split_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:23:23.012724+00:00
 -- url     : https://prove2.me/theorems/b01a1db1-2656-56c2-ac2e-f8c87e2f279f

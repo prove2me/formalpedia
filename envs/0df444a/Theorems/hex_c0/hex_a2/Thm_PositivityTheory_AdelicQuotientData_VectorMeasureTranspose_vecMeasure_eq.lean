@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_a2.Thm_PositivityTheory_AdelicQuotientData_VectorMeasureTranspose_vecMeasure_eq
 -- name    : PositivityTheory.AdelicQuotientData.VectorMeasureTranspose.vecMeasure_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:29.167172+00:00
 -- url     : https://prove2.me/theorems/c0a2b626-9e4c-5ea5-911c-1d458d08af7a

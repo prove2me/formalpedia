@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_eb.Def_SatisficingTS_sRegret
 -- name    : SatisficingTS_sRegret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:46.831663+00:00
 -- url     : https://prove2.me/theorems/62eba6f5-6751-4e83-bd09-cbec506b18db
 -- title:

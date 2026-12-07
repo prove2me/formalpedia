@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_84.Def_DattaDiscord_IsRankOnePOVM
 -- name    : DattaDiscord_IsRankOnePOVM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:14.247434+00:00
 -- url     : https://prove2.me/theorems/b584c667-31dc-4d88-a6d8-8d1d79ffb888
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_18.Def_MethodFulfillment_IsAlg2Rule
 -- name    : MethodFulfillment_IsAlg2Rule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:13:24.120824+00:00
 -- url     : https://prove2.me/theorems/62183907-252f-4790-95bc-41dd52082e75
 -- title:

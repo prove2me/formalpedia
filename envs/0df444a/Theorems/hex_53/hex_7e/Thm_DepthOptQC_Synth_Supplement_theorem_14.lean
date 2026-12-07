@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_7e.Thm_DepthOptQC_Synth_Supplement_theorem_14
 -- name    : DepthOptQC.Synth.Supplement.theorem_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:52:09.805178+00:00
 -- url     : https://prove2.me/theorems/537eada0-48fb-4347-9249-b8508dc8785a
 -- title:

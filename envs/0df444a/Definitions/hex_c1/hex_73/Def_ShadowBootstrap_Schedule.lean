@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_73.Def_ShadowBootstrap_Schedule
 -- name    : ShadowBootstrap_Schedule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:28.961905+00:00
 -- url     : https://prove2.me/theorems/c1734ffb-c8ed-465b-8a8b-367f84aacf27
 -- title:

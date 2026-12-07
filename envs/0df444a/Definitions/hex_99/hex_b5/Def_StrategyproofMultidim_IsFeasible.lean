@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_b5.Def_StrategyproofMultidim_IsFeasible
 -- name    : StrategyproofMultidim_IsFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:37.324556+00:00
 -- url     : https://prove2.me/theorems/99b5e451-a1c3-46af-b38f-d86e6e953c31
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_14.Def_WinLoseMinimax_Families
 -- name    : WinLoseMinimax_Families
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:53.320564+00:00
 -- url     : https://prove2.me/theorems/6414630f-b018-474e-89ff-6a82b760d824
 -- title:

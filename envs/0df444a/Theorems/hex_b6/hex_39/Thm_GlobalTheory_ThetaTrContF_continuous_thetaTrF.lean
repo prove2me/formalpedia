@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_39.Thm_GlobalTheory_ThetaTrContF_continuous_thetaTrF
 -- name    : GlobalTheory.ThetaTrContF.continuous_thetaTrF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:46:31.71081+00:00
 -- url     : https://prove2.me/theorems/b639f317-0758-563b-9ad7-6131814d8d85

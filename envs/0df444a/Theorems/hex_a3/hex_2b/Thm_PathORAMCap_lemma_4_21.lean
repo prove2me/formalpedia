@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_2b.Thm_PathORAMCap_lemma_4_21
 -- name    : PathORAMCap.lemma_4_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:24.555205+00:00
 -- url     : https://prove2.me/theorems/a32b2151-64e8-42d2-9046-c5f328510f9d
 -- title:

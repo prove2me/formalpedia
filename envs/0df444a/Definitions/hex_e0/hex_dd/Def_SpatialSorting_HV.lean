@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_dd.Def_SpatialSorting_HV
 -- name    : SpatialSorting_HV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:40.729504+00:00
 -- url     : https://prove2.me/theorems/e0dd995c-b4f3-4f01-a455-615e12f3b827
 -- title:

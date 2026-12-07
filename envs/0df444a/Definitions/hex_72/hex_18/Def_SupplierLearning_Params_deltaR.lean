@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_18.Def_SupplierLearning_Params_deltaR
 -- name    : SupplierLearning_Params_deltaR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:33.062998+00:00
 -- url     : https://prove2.me/theorems/72188e85-a7d5-403c-a73b-c158cb085b1e
 -- title:

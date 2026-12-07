@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_d6.Def_GreedNorm_Supplement_pwlInitState
 -- name    : GreedNorm_Supplement_pwlInitState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:50:35.042534+00:00
 -- url     : https://prove2.me/theorems/12d60932-0a71-4a6e-b715-de5a8b58f3e1
 -- title:

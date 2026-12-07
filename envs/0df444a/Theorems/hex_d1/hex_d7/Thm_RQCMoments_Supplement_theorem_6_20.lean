@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_d7.Thm_RQCMoments_Supplement_theorem_6_20
 -- name    : RQCMoments.Supplement.theorem_6_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:54:33.986598+00:00
 -- url     : https://prove2.me/theorems/d1d77047-f290-45fd-9468-c4b1386d3005
 -- title:

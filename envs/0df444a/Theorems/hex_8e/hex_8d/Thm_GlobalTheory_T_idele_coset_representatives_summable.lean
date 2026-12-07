@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_8d.Thm_GlobalTheory_T_idele_coset_representatives_summable
 -- name    : GlobalTheory.T.idele_coset_representatives_summable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:06:57.419338+00:00
 -- url     : https://prove2.me/theorems/8e8d0607-9a29-5de0-a2dd-e727227af8ee

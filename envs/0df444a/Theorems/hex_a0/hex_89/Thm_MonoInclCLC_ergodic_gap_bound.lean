@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_89.Thm_MonoInclCLC_ergodic_gap_bound
 -- name    : MonoInclCLC.ergodic_gap_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:22.776853+00:00
 -- url     : https://prove2.me/theorems/a089eeab-e990-42d9-ad12-cc236c3bdfde
 -- title:

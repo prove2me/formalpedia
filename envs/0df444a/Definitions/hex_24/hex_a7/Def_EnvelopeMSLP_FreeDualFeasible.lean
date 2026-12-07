@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_a7.Def_EnvelopeMSLP_FreeDualFeasible
 -- name    : EnvelopeMSLP_FreeDualFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:48.699538+00:00
 -- url     : https://prove2.me/theorems/24a7efff-6df5-414b-b66f-bae12603470a
 -- title:

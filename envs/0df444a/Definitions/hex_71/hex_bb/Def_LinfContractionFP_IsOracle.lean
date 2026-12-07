@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_bb.Def_LinfContractionFP_IsOracle
 -- name    : LinfContractionFP_IsOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:20.345619+00:00
 -- url     : https://prove2.me/theorems/71bb3416-939e-412c-9479-d085002981bf
 -- title:

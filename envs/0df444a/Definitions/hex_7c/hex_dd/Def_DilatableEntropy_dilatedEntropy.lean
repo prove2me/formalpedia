@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_dd.Def_DilatableEntropy_dilatedEntropy
 -- name    : DilatableEntropy_dilatedEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:49.686023+00:00
 -- url     : https://prove2.me/theorems/7cdd9434-7473-4f0e-8d4e-779b2f63752b
 -- title:

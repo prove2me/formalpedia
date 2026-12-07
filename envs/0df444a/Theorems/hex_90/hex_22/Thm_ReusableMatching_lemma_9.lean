@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_22.Thm_ReusableMatching_lemma_9
 -- name    : ReusableMatching.lemma_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:50.825395+00:00
 -- url     : https://prove2.me/theorems/902216ff-1d3b-4a60-888e-dfbacdf9339a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_db.Thm_StationarityTest_Supplement_theorem_4_1
 -- name    : StationarityTest.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:47:50.08421+00:00
 -- url     : https://prove2.me/theorems/cadbf131-b3d6-483d-b95a-514146cae901
 -- title:

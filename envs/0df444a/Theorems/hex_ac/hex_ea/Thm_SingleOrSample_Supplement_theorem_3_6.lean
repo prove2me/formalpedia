@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_ea.Thm_SingleOrSample_Supplement_theorem_3_6
 -- name    : SingleOrSample.Supplement.theorem_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:36:12.472346+00:00
 -- url     : https://prove2.me/theorems/acea3e7e-8824-46bf-9068-fb6baea00429
 -- title:

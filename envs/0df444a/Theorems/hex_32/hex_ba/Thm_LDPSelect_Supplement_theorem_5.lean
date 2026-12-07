@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_ba.Thm_LDPSelect_Supplement_theorem_5
 -- name    : LDPSelect.Supplement.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:06:05.425459+00:00
 -- url     : https://prove2.me/theorems/32bae53c-6584-4fa4-b414-57b9f1bede28
 -- title:

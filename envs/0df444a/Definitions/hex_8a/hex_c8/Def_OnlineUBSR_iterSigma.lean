@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_c8.Def_OnlineUBSR_iterSigma
 -- name    : OnlineUBSR_iterSigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:14.745445+00:00
 -- url     : https://prove2.me/theorems/8ac8777c-061e-473a-ad61-064e0ffceed4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_55.Def_MaxEntOCRS_beta
 -- name    : MaxEntOCRS_beta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:11.336743+00:00
 -- url     : https://prove2.me/theorems/1b552934-d79b-46cc-8e8c-1a8606a8911b
 -- title:

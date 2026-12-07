@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_eb.Def_OWFLocalDesc_hyp
 -- name    : OWFLocalDesc_hyp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:31.237542+00:00
 -- url     : https://prove2.me/theorems/24eb8535-f8a8-41c7-ad6d-762b918b0443
 -- title:

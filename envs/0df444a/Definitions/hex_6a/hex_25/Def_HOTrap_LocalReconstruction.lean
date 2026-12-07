@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_25.Def_HOTrap_LocalReconstruction
 -- name    : HOTrap_LocalReconstruction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:48:06.713204+00:00
 -- url     : https://prove2.me/theorems/6a256360-85b8-4972-943c-0ae4ea3d6288
 -- title:

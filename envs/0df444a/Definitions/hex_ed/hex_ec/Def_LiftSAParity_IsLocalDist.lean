@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_ec.Def_LiftSAParity_IsLocalDist
 -- name    : LiftSAParity_IsLocalDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:14.228182+00:00
 -- url     : https://prove2.me/theorems/edec10b7-06ac-4585-8f8b-cce0aa251b78
 -- title:

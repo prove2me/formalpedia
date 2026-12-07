@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_2b.Thm_P2M_PositivityTheory_RgBcC_Bridge_chart_add__b61c9906abd9
 -- name    : P2M_PositivityTheory_RgBcC_Bridge_chart_add__b61c9906abd9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:15.957424+00:00
 -- url     : https://prove2.me/theorems/6a2b433c-9df9-5c56-9c65-1eefceaa6c0f

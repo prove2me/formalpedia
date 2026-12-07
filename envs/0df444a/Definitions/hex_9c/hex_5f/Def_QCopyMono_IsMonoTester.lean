@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_5f.Def_QCopyMono_IsMonoTester
 -- name    : QCopyMono_IsMonoTester
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:48.919696+00:00
 -- url     : https://prove2.me/theorems/9c5f4a96-88c5-439d-8705-6839fef0beb3
 -- title:

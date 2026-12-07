@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_25.Thm_GlobalTheory_AcrisDisc_main
 -- name    : GlobalTheory.AcrisDisc.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:50:28.929526+00:00
 -- url     : https://prove2.me/theorems/e625c1b4-fd5e-508c-9582-265e3d590e21

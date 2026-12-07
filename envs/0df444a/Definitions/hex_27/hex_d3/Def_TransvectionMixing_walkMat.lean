@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_d3.Def_TransvectionMixing_walkMat
 -- name    : TransvectionMixing_walkMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:27.767193+00:00
 -- url     : https://prove2.me/theorems/27d3331b-52b7-44b4-986d-bb48567a5cff
 -- title:

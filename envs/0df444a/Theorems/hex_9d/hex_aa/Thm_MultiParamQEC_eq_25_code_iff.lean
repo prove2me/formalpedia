@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_aa.Thm_MultiParamQEC_eq_25_code_iff
 -- name    : MultiParamQEC.eq_25_code_iff
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:46.164732+00:00
 -- url     : https://prove2.me/theorems/9daa24a8-206a-485b-94d5-1a08ce937c07
 -- title:

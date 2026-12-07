@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_c6.Thm_GlobalTheory_T_darboux_doubling_schrodinger_formula
 -- name    : GlobalTheory.T.darboux_doubling_schrodinger_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:13:04.995499+00:00
 -- url     : https://prove2.me/theorems/4cc6b1ec-40b4-5882-85be-8b8167463cb1

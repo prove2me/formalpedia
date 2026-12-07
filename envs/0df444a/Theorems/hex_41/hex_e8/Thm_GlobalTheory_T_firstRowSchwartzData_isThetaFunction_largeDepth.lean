@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_e8.Thm_GlobalTheory_T_firstRowSchwartzData_isThetaFunction_largeDepth
 -- name    : GlobalTheory.T.firstRowSchwartzData_isThetaFunction_largeDepth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:09:22.917727+00:00
 -- url     : https://prove2.me/theorems/41e84dd2-bda1-549e-9d69-08bb1bf08b32

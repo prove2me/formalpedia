@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_fe.Def_OptimalSpectrum_Entangled_psiPoly
 -- name    : OptimalSpectrum_Entangled_psiPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:19.486357+00:00
 -- url     : https://prove2.me/theorems/3afe01c6-ec15-4221-b522-6b62f5921dd3
 -- title:

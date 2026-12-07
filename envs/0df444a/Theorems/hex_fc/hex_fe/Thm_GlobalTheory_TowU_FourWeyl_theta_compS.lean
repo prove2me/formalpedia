@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_fe.Thm_GlobalTheory_TowU_FourWeyl_theta_compS
 -- name    : GlobalTheory.TowU.FourWeyl.theta_compS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:17:14.466509+00:00
 -- url     : https://prove2.me/theorems/fcfe6f92-0d02-528e-ba6d-869530abf009

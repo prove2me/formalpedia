@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_1c.Def_HedgePSNV_Supplement_GenHedging
 -- name    : HedgePSNV_Supplement_GenHedging
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:53:13.05006+00:00
 -- url     : https://prove2.me/theorems/bf1c6d8d-0495-5045-b19c-38c1f8b8502f
 -- title:

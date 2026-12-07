@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_64.Def_MaxEntCont_IsStable
 -- name    : MaxEntCont_IsStable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:25.757455+00:00
 -- url     : https://prove2.me/theorems/0c640250-bb91-4c87-ae66-3b64f8e30727
 -- title:

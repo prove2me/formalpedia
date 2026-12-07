@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ae.Thm_GlobalTheory_KummerConj_valuation_val_eq
 -- name    : GlobalTheory.KummerConj.valuation_val_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:19.825061+00:00
 -- url     : https://prove2.me/theorems/71ae8283-895e-5856-ae8f-0d4b859094dd

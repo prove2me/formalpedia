@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_0f.Thm_LatentMixDRO_lemma_D_1
 -- name    : LatentMixDRO.lemma_D_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:44.273528+00:00
 -- url     : https://prove2.me/theorems/5c0fcd4e-cdab-4d8e-95d1-ec31189edd50
 -- title:

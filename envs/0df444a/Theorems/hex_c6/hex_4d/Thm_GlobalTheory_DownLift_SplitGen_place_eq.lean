@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_4d.Thm_GlobalTheory_DownLift_SplitGen_place_eq
 -- name    : GlobalTheory.DownLift.SplitGen.place_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:32.135483+00:00
 -- url     : https://prove2.me/theorems/c64dd1c3-5c8d-5ab7-8dbf-bf131756d3ba

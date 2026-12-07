@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_38.Thm_GlobalTheory_CompanionTheory_RapidDecay_torus_contracts_unipRad
 -- name    : GlobalTheory.CompanionTheory.RapidDecay.torus_contracts_unipRad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T18:53:04.885696+00:00
 -- url     : https://prove2.me/theorems/bd3856ec-f3d5-570e-a81d-d1f756adf239

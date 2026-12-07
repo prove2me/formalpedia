@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_1a.Thm_GlobalTheory_KFourier_exists_parseval
 -- name    : GlobalTheory.KFourier.exists_parseval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:06.850516+00:00
 -- url     : https://prove2.me/theorems/7c1a99a1-115b-52e8-86cc-d4c28067d7bb

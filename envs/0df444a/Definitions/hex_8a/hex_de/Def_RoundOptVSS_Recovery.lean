@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_de.Def_RoundOptVSS_Recovery
 -- name    : RoundOptVSS_Recovery
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:00:43.940092+00:00
 -- url     : https://prove2.me/theorems/8ade8812-2478-4c7f-98d7-ebfd08e0345e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_da.Def_OrderedExperts_revAnchor
 -- name    : OrderedExperts_revAnchor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:42.803938+00:00
 -- url     : https://prove2.me/theorems/48daa0b0-25c4-4f74-9c80-e183e489602f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_fc.Thm_Chi2QEC_singleQudit_corrupted_finrank
 -- name    : Chi2QEC.singleQudit_corrupted_finrank
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:45:26.052777+00:00
 -- url     : https://prove2.me/theorems/29fc0692-6466-44dc-a097-6f937ba6be20
 -- title:

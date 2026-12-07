@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_b0.Thm_PWDB_remark_C_1
 -- name    : PWDB.remark_C_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:38:57.492823+00:00
 -- url     : https://prove2.me/theorems/efb07222-fd2c-482d-b8ed-6bed6f65a78f
 -- title:

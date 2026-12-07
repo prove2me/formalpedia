@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_d8.Def_MetricMinTest_Ddelta
 -- name    : MetricMinTest_Ddelta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:16.167917+00:00
 -- url     : https://prove2.me/theorems/04d8199d-918c-4ead-b7af-b7bf059d6b34
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_97.Def_MaxCompForest_ratFeat
 -- name    : MaxCompForest_ratFeat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:12.360319+00:00
 -- url     : https://prove2.me/theorems/6197e9f2-2019-40fd-8c41-3e742b739762
 -- title:

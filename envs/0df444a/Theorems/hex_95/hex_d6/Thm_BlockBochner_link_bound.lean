@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_d6.Thm_BlockBochner_link_bound
 -- name    : BlockBochner.link_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:35.959184+00:00
 -- url     : https://prove2.me/theorems/95d64532-00c8-4daa-a03a-ea3944d5c7b4
 -- title:

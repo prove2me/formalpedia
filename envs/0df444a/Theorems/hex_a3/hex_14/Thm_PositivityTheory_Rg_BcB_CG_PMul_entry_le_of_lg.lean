@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_14.Thm_PositivityTheory_Rg_BcB_CG_PMul_entry_le_of_lg
 -- name    : PositivityTheory.Rg.BcB.CG.PMul.entry_le_of_lg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:47:21.35783+00:00
 -- url     : https://prove2.me/theorems/a3140f9b-34a2-5e65-92d1-a55ae11151d9

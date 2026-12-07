@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_11.Thm_QSDMixing_GU_Supplement_triangular_feature_mixing
 -- name    : QSDMixing.GU.Supplement.triangular_feature_mixing
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:42:16.853195+00:00
 -- url     : https://prove2.me/theorems/21114454-9d71-41dd-95c5-604bbfde16bc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_bd.Def_KramerSaglam_TailSeries
 -- name    : KramerSaglam_TailSeries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:03:28.397499+00:00
 -- url     : https://prove2.me/theorems/80bd5c2e-be7b-4249-8db4-86f4cc7dc4af
 -- title:

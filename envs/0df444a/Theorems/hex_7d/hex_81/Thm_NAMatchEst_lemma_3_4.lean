@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_81.Thm_NAMatchEst_lemma_3_4
 -- name    : NAMatchEst.lemma_3_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:56:00.973257+00:00
 -- url     : https://prove2.me/theorems/7d814745-7c7c-469a-bc7a-f142c07323e6
 -- title:

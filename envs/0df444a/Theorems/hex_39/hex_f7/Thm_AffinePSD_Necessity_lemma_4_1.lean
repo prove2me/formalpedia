@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_f7.Thm_AffinePSD_Necessity_lemma_4_1
 -- name    : AffinePSD.Necessity.lemma_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T06:46:56.697177+00:00
 -- url     : https://prove2.me/theorems/39f7046a-51b3-446c-8810-2de23b8ece4d

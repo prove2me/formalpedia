@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_87.Thm_LiuZhangBRW_Concentration_doob_martingale_eq_5_4
 -- name    : LiuZhangBRW.Concentration.doob_martingale_eq_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:14.24172+00:00
 -- url     : https://prove2.me/theorems/af87f9ea-38c0-4294-a3a7-ab3338669615
 -- title:

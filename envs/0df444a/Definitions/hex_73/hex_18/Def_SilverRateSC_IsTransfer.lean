@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_18.Def_SilverRateSC_IsTransfer
 -- name    : SilverRateSC_IsTransfer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:45:57.739455+00:00
 -- url     : https://prove2.me/theorems/73182ae9-9937-43f6-800a-060859b4b099
 -- title:

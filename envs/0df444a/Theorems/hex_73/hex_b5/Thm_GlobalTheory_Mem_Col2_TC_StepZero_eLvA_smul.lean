@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b5.Thm_GlobalTheory_Mem_Col2_TC_StepZero_eLvA_smul
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.eLvA_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:54.395614+00:00
 -- url     : https://prove2.me/theorems/73b5f8ea-21e2-5359-8809-7c10c9f925a9

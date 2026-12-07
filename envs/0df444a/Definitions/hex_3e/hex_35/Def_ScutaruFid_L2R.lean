@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_35.Def_ScutaruFid_L2R
 -- name    : ScutaruFid_L2R
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:05.56609+00:00
 -- url     : https://prove2.me/theorems/3e356417-3877-4fe8-af91-7369dd0ab594
 -- title:

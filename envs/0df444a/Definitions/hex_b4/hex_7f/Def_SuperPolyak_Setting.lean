@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_7f.Def_SuperPolyak_Setting
 -- name    : SuperPolyak_Setting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:50.165893+00:00
 -- url     : https://prove2.me/theorems/b47fa41c-b66a-4a67-b043-04f144a6b470
 -- title:

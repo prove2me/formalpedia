@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_03.Def_KTUnitary_Synth_traceDist
 -- name    : KTUnitary_Synth_traceDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:29:46.559193+00:00
 -- url     : https://prove2.me/theorems/a303805a-b241-4fbf-b2e6-6991e1d565e8
 -- title:

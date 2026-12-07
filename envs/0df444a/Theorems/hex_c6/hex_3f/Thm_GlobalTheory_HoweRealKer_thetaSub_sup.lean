@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_3f.Thm_GlobalTheory_HoweRealKer_thetaSub_sup
 -- name    : GlobalTheory.HoweRealKer.thetaSub_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:13.887808+00:00
 -- url     : https://prove2.me/theorems/c63f5d15-7f66-5f2c-9760-87a16a6e1a58

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_35.Thm_DCAExtrap_eq_26_27
 -- name    : DCAExtrap.eq_26_27
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:42.729956+00:00
 -- url     : https://prove2.me/theorems/55357f02-2af4-4ede-89ea-879f7a85a1b0
 -- title:

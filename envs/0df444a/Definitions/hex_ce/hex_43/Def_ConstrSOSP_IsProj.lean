@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_43.Def_ConstrSOSP_IsProj
 -- name    : ConstrSOSP_IsProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:30.558201+00:00
 -- url     : https://prove2.me/theorems/ce43147b-81ac-43d3-846a-6efdc479d1b6
 -- title:

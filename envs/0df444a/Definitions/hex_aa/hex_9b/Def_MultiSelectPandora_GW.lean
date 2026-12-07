@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_9b.Def_MultiSelectPandora_GW
 -- name    : MultiSelectPandora_GW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:12:09.721365+00:00
 -- url     : https://prove2.me/theorems/aa9b7ae6-a3d7-441c-8000-e02804370316
 -- title:

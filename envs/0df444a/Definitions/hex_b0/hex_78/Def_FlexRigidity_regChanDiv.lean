@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_78.Def_FlexRigidity_regChanDiv
 -- name    : FlexRigidity_regChanDiv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:16:50.549444+00:00
 -- url     : https://prove2.me/theorems/b078a33f-bff8-4d21-8e32-c5bb7f783245
 -- title:

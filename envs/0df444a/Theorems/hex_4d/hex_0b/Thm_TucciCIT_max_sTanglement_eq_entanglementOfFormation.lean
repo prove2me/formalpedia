@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_0b.Thm_TucciCIT_max_sTanglement_eq_entanglementOfFormation
 -- name    : TucciCIT.max_sTanglement_eq_entanglementOfFormation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:30:13.331703+00:00
 -- url     : https://prove2.me/theorems/4d0b3874-342a-45af-9e2e-ceb90cdc7648
 -- title:

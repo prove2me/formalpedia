@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_99.Thm_GlobalTheory_CompanionTheory_WeilSiegel_FreePartner_isUnit_det_JR
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.FreePartner.isUnit_det_JR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:18.9439+00:00
 -- url     : https://prove2.me/theorems/18991ccd-9897-519a-8362-3c98ebf4abbd

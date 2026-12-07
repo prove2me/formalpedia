@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_16.Def_MatroidOptGame_Supplement_OracleAction
 -- name    : MatroidOptGame_Supplement_OracleAction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:50:33.321635+00:00
 -- url     : https://prove2.me/theorems/83165d2f-c540-463a-b91e-059cd433ed12
 -- title:

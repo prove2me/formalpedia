@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_36.Thm_PositivityTheory_SiegelWeilFormula_Act_absConv
 -- name    : PositivityTheory.SiegelWeilFormula.Act.absConv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:43:09.098793+00:00
 -- url     : https://prove2.me/theorems/cc360843-6e62-5b32-bd3a-a7f5556a87ec

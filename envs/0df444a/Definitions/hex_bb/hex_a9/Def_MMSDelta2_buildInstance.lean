@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_a9.Def_MMSDelta2_buildInstance
 -- name    : MMSDelta2_buildInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:00:59.875782+00:00
 -- url     : https://prove2.me/theorems/bba97879-45f1-4640-8e98-d071e5288843
 -- title:

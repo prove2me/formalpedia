@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_b5.Def_CubicProductLB_targetBit
 -- name    : CubicProductLB_targetBit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:16:12.143531+00:00
 -- url     : https://prove2.me/theorems/03b5582f-5118-4d62-939b-7fa38359d8df
 -- title:

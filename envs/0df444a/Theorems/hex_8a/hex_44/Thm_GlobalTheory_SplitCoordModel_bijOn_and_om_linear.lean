@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_44.Thm_GlobalTheory_SplitCoordModel_bijOn_and_om_linear
 -- name    : GlobalTheory.SplitCoordModel.bijOn_and_om_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:15:51.523108+00:00
 -- url     : https://prove2.me/theorems/8a44c02c-634a-5f4d-80bd-f8d162207547

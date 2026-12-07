@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_31.Def_LowRankMEG_IsLowRankUpdate
 -- name    : LowRankMEG_IsLowRankUpdate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:44.270274+00:00
 -- url     : https://prove2.me/theorems/2131ec0f-baef-4ce2-8318-247b1c5d60ef
 -- title:

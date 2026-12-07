@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_8f.Def_AbelianCayleyHDX_Phi
 -- name    : AbelianCayleyHDX_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:34:39.138227+00:00
 -- url     : https://prove2.me/theorems/1e8f9d73-d787-4119-9129-5ec6d77529e7
 -- title:

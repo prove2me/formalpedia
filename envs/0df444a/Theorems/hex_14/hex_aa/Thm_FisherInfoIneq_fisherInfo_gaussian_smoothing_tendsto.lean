@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_aa.Thm_FisherInfoIneq_fisherInfo_gaussian_smoothing_tendsto
 -- name    : FisherInfoIneq.fisherInfo_gaussian_smoothing_tendsto
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:38.296072+00:00
 -- url     : https://prove2.me/theorems/14aae3e2-109f-4455-b892-2f8ead7f0509
 -- title:

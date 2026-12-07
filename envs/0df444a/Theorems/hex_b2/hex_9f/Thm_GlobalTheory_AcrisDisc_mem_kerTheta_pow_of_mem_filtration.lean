@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_9f.Thm_GlobalTheory_AcrisDisc_mem_kerTheta_pow_of_mem_filtration
 -- name    : GlobalTheory.AcrisDisc.mem_kerTheta_pow_of_mem_filtration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:59.418608+00:00
 -- url     : https://prove2.me/theorems/b29ff4c7-6768-5ca9-b26b-7f82c0742fda

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_a2.Def_CubicProductLB_Supplement_minCostP
 -- name    : CubicProductLB_Supplement_minCostP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:39:07.98094+00:00
 -- url     : https://prove2.me/theorems/43a29851-96f6-46f1-8e0b-461b7a362708
 -- title:

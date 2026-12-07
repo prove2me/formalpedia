@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_3a.Def_CausalFailureRank_rank
 -- name    : CausalFailureRank_rank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:45.235123+00:00
 -- url     : https://prove2.me/theorems/443a6039-4f2d-4b3a-8481-8a5199e447d0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_bb.Def_FullPriceTime_linearCompensation
 -- name    : FullPriceTime_linearCompensation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:07.845083+00:00
 -- url     : https://prove2.me/theorems/24bbc46b-958e-4b6e-b2f2-0383564847e1
 -- title:

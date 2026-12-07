@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_2e.Thm_QuasiPolyTrace_corollary_6
 -- name    : QuasiPolyTrace.corollary_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:48.615916+00:00
 -- url     : https://prove2.me/theorems/262ee4b4-7669-4634-802a-4a350558b58f
 -- title:

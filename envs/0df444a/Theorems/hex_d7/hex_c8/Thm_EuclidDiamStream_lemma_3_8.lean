@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_c8.Thm_EuclidDiamStream_lemma_3_8
 -- name    : EuclidDiamStream.lemma_3_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:31.636367+00:00
 -- url     : https://prove2.me/theorems/d7c88a99-89d6-479b-a1ac-80381ed6e595
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_f9.Thm_GlobalTheory_RowVertexInv_kkV_smul
 -- name    : GlobalTheory.RowVertexInv.kkV_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:48.232005+00:00
 -- url     : https://prove2.me/theorems/13f94201-605f-53e0-a37c-eeac365fbe96

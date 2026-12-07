@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_72.Thm_GlobalTheory_CutAtGood_isoLoc_perm
 -- name    : GlobalTheory.CutAtGood.isoLoc_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:48.781003+00:00
 -- url     : https://prove2.me/theorems/54729243-a356-5bc8-a87f-2534f6b875a3

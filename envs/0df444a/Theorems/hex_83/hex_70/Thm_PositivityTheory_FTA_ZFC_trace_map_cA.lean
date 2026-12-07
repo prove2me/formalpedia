@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_70.Thm_PositivityTheory_FTA_ZFC_trace_map_cA
 -- name    : PositivityTheory.FTA.ZFC.trace_map_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:02.655139+00:00
 -- url     : https://prove2.me/theorems/8370c099-d5a5-50fa-8690-ce169a78ebb2

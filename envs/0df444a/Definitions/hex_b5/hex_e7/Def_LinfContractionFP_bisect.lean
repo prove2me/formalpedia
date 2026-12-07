@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_e7.Def_LinfContractionFP_bisect
 -- name    : LinfContractionFP_bisect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:21.659146+00:00
 -- url     : https://prove2.me/theorems/b5e7982c-7b61-4f73-8f75-7721a54fbc5a
 -- title:

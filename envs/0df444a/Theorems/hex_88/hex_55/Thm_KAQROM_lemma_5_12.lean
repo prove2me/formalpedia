@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_55.Thm_KAQROM_lemma_5_12
 -- name    : KAQROM.lemma_5_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:36:30.394508+00:00
 -- url     : https://prove2.me/theorems/88558cf3-4ccc-4bf2-981f-21ff436d09a7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_28.Def_IntervalToDynamic_pathLengthOn
 -- name    : IntervalToDynamic_pathLengthOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:48.123112+00:00
 -- url     : https://prove2.me/theorems/5c288fe7-2134-4220-b9e5-4a376c9dbb2c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_d5.Thm_PositivityTheory_Rg_BcB_F_Eig_IndexUAAux_wexp_nonneg
 -- name    : PositivityTheory.Rg.BcB.F.Eig.IndexUAAux.wexp_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:57:04.479569+00:00
 -- url     : https://prove2.me/theorems/afd54a55-1193-5a97-bfdf-cd463bc46808

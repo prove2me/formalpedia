@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_b4.Def_PlantedSubgraphLD_tw
 -- name    : PlantedSubgraphLD_tw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:47.098187+00:00
 -- url     : https://prove2.me/theorems/b6b485b0-a1c1-40f8-8df7-0931f0f50cf1
 -- title:

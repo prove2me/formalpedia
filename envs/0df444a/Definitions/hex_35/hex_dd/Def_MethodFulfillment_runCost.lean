@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_dd.Def_MethodFulfillment_runCost
 -- name    : MethodFulfillment_runCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:10.470203+00:00
 -- url     : https://prove2.me/theorems/35ddc18f-8e6d-43d0-a334-dfe75a3350aa
 -- title:

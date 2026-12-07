@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_e8.Thm_LatentRobust_theorem_3_1
 -- name    : LatentRobust.theorem_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:39.800993+00:00
 -- url     : https://prove2.me/theorems/28e83e07-c0e2-48cf-8f9a-86bfd9342e99
 -- title:

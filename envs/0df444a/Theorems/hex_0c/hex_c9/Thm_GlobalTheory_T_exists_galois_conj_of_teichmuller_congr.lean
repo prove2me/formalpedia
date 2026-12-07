@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_c9.Thm_GlobalTheory_T_exists_galois_conj_of_teichmuller_congr
 -- name    : GlobalTheory.T.exists_galois_conj_of_teichmuller_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:52:48.059856+00:00
 -- url     : https://prove2.me/theorems/0cc98a46-f1aa-5144-a12c-ec7e35ae79e4

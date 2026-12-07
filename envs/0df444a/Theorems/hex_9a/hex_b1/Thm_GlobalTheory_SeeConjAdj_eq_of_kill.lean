@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_b1.Thm_GlobalTheory_SeeConjAdj_eq_of_kill
 -- name    : GlobalTheory.SeeConjAdj.eq_of_kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:35.150214+00:00
 -- url     : https://prove2.me/theorems/9ab17b15-15b9-5dec-bb44-ac476b8e52ef

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_94.Def_VolunteerNotify_Supplement_OnlinePolicy
 -- name    : VolunteerNotify_Supplement_OnlinePolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:23:42.251443+00:00
 -- url     : https://prove2.me/theorems/8394b687-267c-4827-9b15-df73c70d0af5
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_c1.Thm_PositivityTheory_AdelicQuotientData_LogBallEstimates_diffAt
 -- name    : PositivityTheory.AdelicQuotientData.LogBallEstimates.diffAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:37.844816+00:00
 -- url     : https://prove2.me/theorems/aec1e69e-53f2-5f24-bd60-2d130dc2983b

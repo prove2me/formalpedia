@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_ee.Def_FourierRankQLB_Supplement_quadFun
 -- name    : FourierRankQLB_Supplement_quadFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:13:59.398189+00:00
 -- url     : https://prove2.me/theorems/69ee0f25-7ba0-4f6b-9567-8cb9178497a2
 -- title:

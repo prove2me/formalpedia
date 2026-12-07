@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_89.Def_QubitTracking_regState
 -- name    : QubitTracking_regState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:31:34.412147+00:00
 -- url     : https://prove2.me/theorems/e7894dce-0b25-4c90-b072-d9fd82a1dbc3
 -- title:

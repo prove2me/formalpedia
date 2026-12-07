@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_56.Thm_PositivityTheory_FTA_ZFC_trace_incM_rat
 -- name    : PositivityTheory.FTA.ZFC.trace_incM_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:01.591163+00:00
 -- url     : https://prove2.me/theorems/bf5684d0-13f2-58a9-9909-9a2ce7f44fbc

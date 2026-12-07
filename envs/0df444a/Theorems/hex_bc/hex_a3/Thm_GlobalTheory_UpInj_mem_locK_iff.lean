@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a3.Thm_GlobalTheory_UpInj_mem_locK_iff
 -- name    : GlobalTheory.UpInj.mem_locK_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:07:44.491957+00:00
 -- url     : https://prove2.me/theorems/bca368b7-0f65-500a-bfc3-e6b660f1230c

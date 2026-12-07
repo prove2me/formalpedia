@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_0e.Thm_StrategyproofMultidim_pivotal_utility_anonymous
 -- name    : StrategyproofMultidim.pivotal_utility_anonymous
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:17.884246+00:00
 -- url     : https://prove2.me/theorems/7f0eedfb-ad28-43f2-a566-f5fdc13e52e3
 -- title:

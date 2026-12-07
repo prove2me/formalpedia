@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_4b.Def_GrothendieckLB_MixedScheme
 -- name    : GrothendieckLB_MixedScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:44.950195+00:00
 -- url     : https://prove2.me/theorems/614b8dca-92f7-4eaf-9ab4-a7957e148f63
 -- title:

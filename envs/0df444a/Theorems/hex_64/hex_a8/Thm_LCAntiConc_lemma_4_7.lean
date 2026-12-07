@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_a8.Thm_LCAntiConc_lemma_4_7
 -- name    : LCAntiConc.lemma_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:01.456903+00:00
 -- url     : https://prove2.me/theorems/64a860e3-ab0a-48ec-9512-9c018b256aaa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_0f.Def_TemporalVoter_voterLaw
 -- name    : TemporalVoter_voterLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:04.875015+00:00
 -- url     : https://prove2.me/theorems/af0f31b9-a39e-4b4d-8f89-ccc255faded5
 -- title:

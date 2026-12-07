@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_97.Def_RevRedSAT_Supplement_SCInstance
 -- name    : RevRedSAT_Supplement_SCInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:57:31.870421+00:00
 -- url     : https://prove2.me/theorems/96975e4c-6b49-40a8-bb3a-34d20d8843f2
 -- title:

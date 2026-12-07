@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_02.Def_LatentRobust_glmLaw
 -- name    : LatentRobust_glmLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:24.925428+00:00
 -- url     : https://prove2.me/theorems/b7029842-bb45-43ab-abaa-82420567db26
 -- title:

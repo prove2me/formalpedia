@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_98.Def_FirstOrderFG_uComp
 -- name    : FirstOrderFG_uComp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:47:34.034169+00:00
 -- url     : https://prove2.me/theorems/719851bc-6099-4f17-bf95-35ffba7c54c8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_4d.Def_SpectralParab_EigBlocks
 -- name    : SpectralParab_EigBlocks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:16.613985+00:00
 -- url     : https://prove2.me/theorems/894d4522-865d-4c38-aea4-55c5e26f42be
 -- title:

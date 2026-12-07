@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_69.Def_JinMaoSubsetSum_qvol
 -- name    : JinMaoSubsetSum_qvol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:38:07.560227+00:00
 -- url     : https://prove2.me/theorems/f66915f3-e575-46d4-b468-10e99beecc87
 -- title:

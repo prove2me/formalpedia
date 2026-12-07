@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_91.Thm_GlobalTheory_UnipMass_StdMat_hA_incV_eq
 -- name    : GlobalTheory.UnipMass.StdMat.hA_incV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:32.058944+00:00
 -- url     : https://prove2.me/theorems/3a913fdc-38dd-5b13-9bd6-2cbc744ac6ff

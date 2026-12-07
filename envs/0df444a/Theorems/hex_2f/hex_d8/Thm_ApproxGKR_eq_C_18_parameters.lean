@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_d8.Thm_ApproxGKR_eq_C_18_parameters
 -- name    : ApproxGKR.eq_C_18_parameters
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:55.992313+00:00
 -- url     : https://prove2.me/theorems/2fd88caf-eb91-468f-9688-c1961c77db85
 -- title:

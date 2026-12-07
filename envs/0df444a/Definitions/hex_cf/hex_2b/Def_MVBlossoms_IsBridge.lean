@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_2b.Def_MVBlossoms_IsBridge
 -- name    : MVBlossoms_IsBridge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:43:30.202917+00:00
 -- url     : https://prove2.me/theorems/cf2b9168-fbbb-4d49-8205-df07d40a159a
 -- title:

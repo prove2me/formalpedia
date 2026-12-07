@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_25.Def_SubexpPrimes_Circuit
 -- name    : SubexpPrimes_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:56:39.30387+00:00
 -- url     : https://prove2.me/theorems/5825f43d-2e2c-4186-b9cb-61dc8275a615
 -- title:

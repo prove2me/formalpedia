@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_0e.Thm_Gp91_GlobalTheory_T_bessel_gap_pairing
 -- name    : Gp91.GlobalTheory.T.bessel_gap_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:53:11.897544+00:00
 -- url     : https://prove2.me/theorems/a60e38e8-d2e1-5611-90e2-e929a7d56519

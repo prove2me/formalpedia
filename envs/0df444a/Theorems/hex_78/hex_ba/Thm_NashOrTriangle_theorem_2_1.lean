@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_ba.Thm_NashOrTriangle_theorem_2_1
 -- name    : NashOrTriangle.theorem_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:54:43.330357+00:00
 -- url     : https://prove2.me/theorems/78ba0d62-7893-46a1-b6de-7cf65e9ce4a6
 -- title:

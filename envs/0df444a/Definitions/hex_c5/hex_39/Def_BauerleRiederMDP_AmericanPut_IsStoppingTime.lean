@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_39.Def_BauerleRiederMDP_AmericanPut_IsStoppingTime
 -- name    : BauerleRiederMDP_AmericanPut_IsStoppingTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:29:50.829892+00:00
 -- url     : https://prove2.me/theorems/c539a43d-6a9a-40ad-8f18-35692648ca0a
 -- title:

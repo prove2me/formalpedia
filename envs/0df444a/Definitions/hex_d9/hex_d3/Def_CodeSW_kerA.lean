@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_d3.Def_CodeSW_kerA
 -- name    : CodeSW_kerA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:23:22.368303+00:00
 -- url     : https://prove2.me/theorems/d9d388b4-4ad7-4766-861e-c1634703c344
 -- title:

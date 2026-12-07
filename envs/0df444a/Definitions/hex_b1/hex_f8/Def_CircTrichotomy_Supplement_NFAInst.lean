@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_f8.Def_CircTrichotomy_Supplement_NFAInst
 -- name    : CircTrichotomy_Supplement_NFAInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:12:59.41885+00:00
 -- url     : https://prove2.me/theorems/b1f83b9f-182b-4365-b004-adf8fa80ed65
 -- title:

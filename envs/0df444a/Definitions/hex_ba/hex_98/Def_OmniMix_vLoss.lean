@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_98.Def_OmniMix_vLoss
 -- name    : OmniMix_vLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:59.366544+00:00
 -- url     : https://prove2.me/theorems/ba987b3d-966d-4c8c-ac51-0b0a90ea636c
 -- title:

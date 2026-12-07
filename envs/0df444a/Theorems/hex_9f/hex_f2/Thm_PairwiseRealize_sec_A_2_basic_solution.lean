@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_f2.Thm_PairwiseRealize_sec_A_2_basic_solution
 -- name    : PairwiseRealize.sec_A_2_basic_solution
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:36.097255+00:00
 -- url     : https://prove2.me/theorems/9ff29e7b-c8cc-42cd-8e22-5c7ffa82af4c
 -- title:

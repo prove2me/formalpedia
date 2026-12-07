@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_c5.Thm_SpacePropTest_lemma_27
 -- name    : SpacePropTest.lemma_27
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:42.648629+00:00
 -- url     : https://prove2.me/theorems/0ec57034-c36c-4d0d-967d-cbd16cd728dc
 -- title:

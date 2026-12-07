@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e7.Thm_GlobalTheory_ThK_PlaneCo_VacSB_fRat_surjective
 -- name    : GlobalTheory.ThK.PlaneCo.VacSB.fRat_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:55.475535+00:00
 -- url     : https://prove2.me/theorems/4ee78d7f-4434-5b34-a2c8-171fd708ad62

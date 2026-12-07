@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_45.Thm_GlobalTheory_T_localComponent_mem_maxCompactGL_iff_mem_maxCompact
 -- name    : GlobalTheory.T.localComponent_mem_maxCompactGL_iff_mem_maxCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:48.418215+00:00
 -- url     : https://prove2.me/theorems/e84507f3-c1a8-5df4-9aae-4522266101b5

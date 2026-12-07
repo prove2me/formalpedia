@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_53.Def_FlexRigidity_SeqData
 -- name    : FlexRigidity_SeqData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:16:39.710325+00:00
 -- url     : https://prove2.me/theorems/b6530262-730d-4912-a3aa-6b1cd65de4c0
 -- title:

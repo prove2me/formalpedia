@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_f2.Def_ModLatSVP_RepresentsModule
 -- name    : ModLatSVP_RepresentsModule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:45.328213+00:00
 -- url     : https://prove2.me/theorems/dcf29b03-ec92-4fc0-8fb2-0e6bdbf73aa5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_43.Def_ScutaruFid_IsWeylOperator
 -- name    : ScutaruFid_IsWeylOperator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:58.463698+00:00
 -- url     : https://prove2.me/theorems/c343ffa0-e951-4ab5-bcff-4bc6ff409f0c
 -- title:

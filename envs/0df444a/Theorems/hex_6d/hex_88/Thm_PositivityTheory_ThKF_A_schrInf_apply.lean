@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_88.Thm_PositivityTheory_ThKF_A_schrInf_apply
 -- name    : PositivityTheory.ThKF.A.schrInf_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:43.022973+00:00
 -- url     : https://prove2.me/theorems/6d88894e-0e28-583a-8bde-aaae36669469

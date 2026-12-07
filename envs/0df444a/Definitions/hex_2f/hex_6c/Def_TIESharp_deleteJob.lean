@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_6c.Def_TIESharp_deleteJob
 -- name    : TIESharp_deleteJob
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:58.112699+00:00
 -- url     : https://prove2.me/theorems/2f6c361e-2855-44d7-aa74-fb7786401b36
 -- title:

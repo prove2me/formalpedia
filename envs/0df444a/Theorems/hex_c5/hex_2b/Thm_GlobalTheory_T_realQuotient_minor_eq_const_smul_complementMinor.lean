@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_2b.Thm_GlobalTheory_T_realQuotient_minor_eq_const_smul_complementMinor
 -- name    : GlobalTheory.T.realQuotient_minor_eq_const_smul_complementMinor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:47:02.626733+00:00
 -- url     : https://prove2.me/theorems/c52b2377-ac0f-52db-b307-5effb49b61e5

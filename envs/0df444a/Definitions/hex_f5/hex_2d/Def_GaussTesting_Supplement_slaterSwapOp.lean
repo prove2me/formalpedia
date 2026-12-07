@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_2d.Def_GaussTesting_Supplement_slaterSwapOp
 -- name    : GaussTesting_Supplement_slaterSwapOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:27:04.375451+00:00
 -- url     : https://prove2.me/theorems/f52d8681-7992-47a2-be36-2b6b515d3a07
 -- title:

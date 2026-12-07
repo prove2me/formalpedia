@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_5a.Thm_LindenReversibility_eq_22
 -- name    : LindenReversibility.eq_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:19:46.581039+00:00
 -- url     : https://prove2.me/theorems/245ae682-639b-4576-844e-283df9bc8134
 -- title:

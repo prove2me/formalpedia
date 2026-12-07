@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_0b.Thm_GlobalTheory_IdealTorsion_eq_one_of_idealTorsion_comp_eq_one
 -- name    : GlobalTheory.IdealTorsion.eq_one_of_idealTorsion_comp_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:44.056245+00:00
 -- url     : https://prove2.me/theorems/330ba388-e0d5-59a0-88f8-13fb2fd72383

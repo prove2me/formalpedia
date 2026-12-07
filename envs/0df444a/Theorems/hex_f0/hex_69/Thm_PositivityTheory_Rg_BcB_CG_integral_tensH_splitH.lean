@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_69.Thm_PositivityTheory_Rg_BcB_CG_integral_tensH_splitH
 -- name    : PositivityTheory.Rg.BcB.CG.integral_tensH_splitH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:53:16.106595+00:00
 -- url     : https://prove2.me/theorems/f0698e62-992f-5bc1-8f11-abd5d361fe4e

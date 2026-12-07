@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_00.Def_GuardedSSSP_Supplement_phaseOutput
 -- name    : GuardedSSSP_Supplement_phaseOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:19:53.815791+00:00
 -- url     : https://prove2.me/theorems/1d00198d-7f56-4ff0-94c6-76e070a4eec7
 -- title:

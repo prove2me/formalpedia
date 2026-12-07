@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_68.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_IsRecip_mem_subG_of_mem_normGrp
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.IsRecip.mem_subG_of_mem_normGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:56.433598+00:00
 -- url     : https://prove2.me/theorems/9968bd0d-9c14-5ff9-8cbd-0e65c9d1ae65

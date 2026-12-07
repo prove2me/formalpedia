@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_e6.Def_FracTruthSched_schedMakespan
 -- name    : FracTruthSched_schedMakespan
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:13.138983+00:00
 -- url     : https://prove2.me/theorems/43e62ecc-d7eb-485d-9af9-0f915c844a57
 -- title:

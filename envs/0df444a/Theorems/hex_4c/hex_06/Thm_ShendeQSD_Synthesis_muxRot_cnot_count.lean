@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_06.Thm_ShendeQSD_Synthesis_muxRot_cnot_count
 -- name    : ShendeQSD.Synthesis.muxRot_cnot_count
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:45.250271+00:00
 -- url     : https://prove2.me/theorems/4c062c9d-df4f-4856-9269-05f42ba8c3db
 -- title:

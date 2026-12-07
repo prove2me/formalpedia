@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_34.Thm_PositivityTheory_AdelicQuotientData_MeasureInverseInduction_nuD_ne_zero
 -- name    : PositivityTheory.AdelicQuotientData.MeasureInverseInduction.nuD_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:47.948485+00:00
 -- url     : https://prove2.me/theorems/3b34c45d-b9b5-5bfc-94f8-a7303e68d876

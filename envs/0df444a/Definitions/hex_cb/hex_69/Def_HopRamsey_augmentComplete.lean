@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_69.Def_HopRamsey_augmentComplete
 -- name    : HopRamsey_augmentComplete
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:44:00.076209+00:00
 -- url     : https://prove2.me/theorems/cb69e552-b354-4b9a-8bb2-2d96530c5621
 -- title:

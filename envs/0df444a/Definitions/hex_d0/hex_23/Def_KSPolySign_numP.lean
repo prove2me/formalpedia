@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_23.Def_KSPolySign_numP
 -- name    : KSPolySign_numP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:36:15.181114+00:00
 -- url     : https://prove2.me/theorems/d0234318-1b95-4725-b37f-3fffa7601e09
 -- title:

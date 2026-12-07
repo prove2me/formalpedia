@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_54.Def_PolySampIso_LLT
 -- name    : PolySampIso_LLT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:06.362135+00:00
 -- url     : https://prove2.me/theorems/0d54486f-0445-4b15-957c-3f662acb97c7
 -- title:

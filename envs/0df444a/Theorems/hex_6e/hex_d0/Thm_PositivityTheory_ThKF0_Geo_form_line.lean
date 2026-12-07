@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_d0.Thm_PositivityTheory_ThKF0_Geo_form_line
 -- name    : PositivityTheory.ThKF0.Geo.form_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:10.691882+00:00
 -- url     : https://prove2.me/theorems/6ed09575-f5fd-5d44-9d7e-3830cad57a75

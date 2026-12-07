@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_0b.Def_RGGThreshold_signedTri
 -- name    : RGGThreshold_signedTri
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:59:03.277138+00:00
 -- url     : https://prove2.me/theorems/f70b6f12-1491-4d68-9f68-9d1ca8b118bf
 -- title:

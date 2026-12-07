@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b0.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_single_one_mul_idempotent_eq_zero_of_notMem
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.single_one_mul_idempotent_eq_zero_of_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:18:11.107869+00:00
 -- url     : https://prove2.me/theorems/f6b03d77-d482-5890-806f-282b476fa816

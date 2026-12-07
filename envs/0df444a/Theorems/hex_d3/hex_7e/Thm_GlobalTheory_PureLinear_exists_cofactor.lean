@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_7e.Thm_GlobalTheory_PureLinear_exists_cofactor
 -- name    : GlobalTheory.PureLinear.exists_cofactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:44.066191+00:00
 -- url     : https://prove2.me/theorems/d37e091e-189b-53ff-a567-7af35fc96591

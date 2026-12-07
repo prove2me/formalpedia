@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_fd.Thm_FermionModewise_clifford
 -- name    : FermionModewise.clifford
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:29.141063+00:00
 -- url     : https://prove2.me/theorems/52fd8c73-8391-4352-9576-89aadc86f51a
 -- title:

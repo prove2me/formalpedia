@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_d9.Def_GMRDiversity_Supplement_MemoryPolicy
 -- name    : GMRDiversity_Supplement_MemoryPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:09:21.237205+00:00
 -- url     : https://prove2.me/theorems/8dd93ba4-dd94-415c-b473-15dd1807858c
 -- title:

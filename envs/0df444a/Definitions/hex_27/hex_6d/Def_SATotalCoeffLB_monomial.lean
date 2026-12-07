@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_6d.Def_SATotalCoeffLB_monomial
 -- name    : SATotalCoeffLB_monomial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:56.342678+00:00
 -- url     : https://prove2.me/theorems/276ded4d-796c-47c0-8d8c-9dec97a6c244
 -- title:

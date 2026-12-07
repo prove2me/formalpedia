@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_02.Def_RobustFcstAgg_Supplement_diffQuery
 -- name    : RobustFcstAgg_Supplement_diffQuery
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:35:35.394534+00:00
 -- url     : https://prove2.me/theorems/5502669b-b9bf-428b-9f67-653e92d56792
 -- title:

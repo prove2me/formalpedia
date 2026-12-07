@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_6e.Def_RvsCert_IsUnambiguous1Cover
 -- name    : RvsCert_IsUnambiguous1Cover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:38:06.172972+00:00
 -- url     : https://prove2.me/theorems/6e6eebec-dce4-48ef-a5c2-b85fb1958126
 -- title:

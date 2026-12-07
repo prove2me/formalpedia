@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_61.Thm_PreservePast_Supplement_theorem_11
 -- name    : PreservePast.Supplement.theorem_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:37:02.685564+00:00
 -- url     : https://prove2.me/theorems/23617e68-586d-4f0b-aed8-8f30d393d59a
 -- title:

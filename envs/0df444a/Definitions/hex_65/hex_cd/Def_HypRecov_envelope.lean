@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_cd.Def_HypRecov_envelope
 -- name    : HypRecov_envelope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:37:26.094881+00:00
 -- url     : https://prove2.me/theorems/65cda426-bfe4-4454-9651-221bbbcb931c
 -- title:

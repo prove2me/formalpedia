@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_3c.Def_ReserveLB_OPTk
 -- name    : ReserveLB_OPTk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:08.735495+00:00
 -- url     : https://prove2.me/theorems/9b3ce86c-d0fc-4581-b9fe-bb627a4238a7
 -- title:

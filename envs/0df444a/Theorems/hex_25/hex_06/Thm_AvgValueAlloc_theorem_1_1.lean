@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_06.Thm_AvgValueAlloc_theorem_1_1
 -- name    : AvgValueAlloc.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:42:10.869696+00:00
 -- url     : https://prove2.me/theorems/25062666-5bd8-41b8-aa94-b5f2d1b7dcc3
 -- title:

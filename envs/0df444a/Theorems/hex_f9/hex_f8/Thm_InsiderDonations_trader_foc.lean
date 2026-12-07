@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_f8.Thm_InsiderDonations_trader_foc
 -- name    : InsiderDonations.trader_foc
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:38.674377+00:00
 -- url     : https://prove2.me/theorems/f9f83d00-74c3-4e20-a4cc-d3eadbe317cf
 -- title:

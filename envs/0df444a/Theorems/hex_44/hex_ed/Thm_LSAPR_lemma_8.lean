@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_ed.Thm_LSAPR_lemma_8
 -- name    : LSAPR.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:53.849994+00:00
 -- url     : https://prove2.me/theorems/44ed5e6d-49a8-4f5c-be84-991fb37cf353
 -- title:

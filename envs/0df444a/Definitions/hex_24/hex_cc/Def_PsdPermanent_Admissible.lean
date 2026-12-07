@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_cc.Def_PsdPermanent_Admissible
 -- name    : PsdPermanent_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:08.00341+00:00
 -- url     : https://prove2.me/theorems/24cccf8a-b66f-4243-9814-850c0cfe95ed
 -- title:

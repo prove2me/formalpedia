@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_bc.Def_DissolveCDF_rhoX
 -- name    : DissolveCDF_rhoX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:31:46.51127+00:00
 -- url     : https://prove2.me/theorems/5bbc4c15-664e-4673-9842-3301138df1dc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_4f.Thm_DworczakDACC_claim_3
 -- name    : DworczakDACC.claim_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:51.384667+00:00
 -- url     : https://prove2.me/theorems/d24f7ae9-4152-49a4-8204-d47e2549cf85
 -- title:

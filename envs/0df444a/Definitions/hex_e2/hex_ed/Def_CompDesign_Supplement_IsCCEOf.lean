@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_ed.Def_CompDesign_Supplement_IsCCEOf
 -- name    : CompDesign_Supplement_IsCCEOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:48:57.14165+00:00
 -- url     : https://prove2.me/theorems/e2ed5b77-46fe-4f18-8a0a-21d6a6bc3eae
 -- title:

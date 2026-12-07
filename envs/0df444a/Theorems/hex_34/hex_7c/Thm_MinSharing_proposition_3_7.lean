@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_7c.Thm_MinSharing_proposition_3_7
 -- name    : MinSharing.proposition_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:26:13.966926+00:00
 -- url     : https://prove2.me/theorems/347c7869-1ecc-42aa-af8b-37e588b6f229
 -- title:

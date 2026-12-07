@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_01.Thm_MarkovCLTRate_eq_14_15_covariance_sums
 -- name    : MarkovCLTRate.eq_14_15_covariance_sums
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:50.716764+00:00
 -- url     : https://prove2.me/theorems/2b017448-f678-49c2-98da-b9fef7049299
 -- title:

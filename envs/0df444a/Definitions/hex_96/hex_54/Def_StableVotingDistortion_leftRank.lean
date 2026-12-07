@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_54.Def_StableVotingDistortion_leftRank
 -- name    : StableVotingDistortion_leftRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:07.181835+00:00
 -- url     : https://prove2.me/theorems/9654f30d-1dcf-4f8d-a184-e046337e1779
 -- title:

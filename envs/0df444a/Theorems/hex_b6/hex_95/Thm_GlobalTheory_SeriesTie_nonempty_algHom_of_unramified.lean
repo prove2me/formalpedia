@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_95.Thm_GlobalTheory_SeriesTie_nonempty_algHom_of_unramified
 -- name    : GlobalTheory.SeriesTie.nonempty_algHom_of_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:44.735074+00:00
 -- url     : https://prove2.me/theorems/b695e1e4-0ef9-516a-a36d-d06ef8c558a6

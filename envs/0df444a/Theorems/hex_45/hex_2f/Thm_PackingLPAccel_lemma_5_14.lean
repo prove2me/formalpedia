@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_2f.Thm_PackingLPAccel_lemma_5_14
 -- name    : PackingLPAccel.lemma_5_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:38.117022+00:00
 -- url     : https://prove2.me/theorems/452fd4d8-ae43-4b3e-beee-7582087b6c59
 -- title:

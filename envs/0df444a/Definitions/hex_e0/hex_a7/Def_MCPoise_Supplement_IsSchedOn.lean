@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_a7.Def_MCPoise_Supplement_IsSchedOn
 -- name    : MCPoise_Supplement_IsSchedOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:13:10.386529+00:00
 -- url     : https://prove2.me/theorems/e0a738e2-3175-40bd-bcf5-9fd0f7f88d4f
 -- title:

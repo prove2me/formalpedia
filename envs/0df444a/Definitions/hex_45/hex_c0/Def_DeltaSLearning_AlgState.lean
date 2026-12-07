@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_c0.Def_DeltaSLearning_AlgState
 -- name    : DeltaSLearning_AlgState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:05:44.534989+00:00
 -- url     : https://prove2.me/theorems/45c01b5e-c96a-4f14-a1fb-98d35f381fbb
 -- title:

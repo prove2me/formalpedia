@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_09.Thm_StabTestMem_movingSector_bias_le
 -- name    : StabTestMem.movingSector_bias_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:13:24.266438+00:00
 -- url     : https://prove2.me/theorems/6b0936fb-66f8-4fe0-8196-27ff471b3497
 -- title:

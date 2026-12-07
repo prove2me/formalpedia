@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_08.Def_OnlineCAP_IsLeftless
 -- name    : OnlineCAP_IsLeftless
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:34.279271+00:00
 -- url     : https://prove2.me/theorems/8d080d7a-ed1b-42c6-9fe4-82f0974ad785
 -- title:

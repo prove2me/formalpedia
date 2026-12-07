@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_33.Thm_FasterPrimeEnum_Supplement_theorem_5_2
 -- name    : FasterPrimeEnum.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:52:38.130073+00:00
 -- url     : https://prove2.me/theorems/8a332316-41d5-4e40-bbf9-16d5bcf8ec3d
 -- title:

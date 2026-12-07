@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_86.Thm_GlobalTheory_FormDictEx_fy_inf
 -- name    : GlobalTheory.FormDictEx.fy_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:58:22.484865+00:00
 -- url     : https://prove2.me/theorems/7a867e89-a38f-5820-ada9-c13b391808e8

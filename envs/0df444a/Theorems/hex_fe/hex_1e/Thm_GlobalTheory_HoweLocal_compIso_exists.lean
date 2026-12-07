@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_1e.Thm_GlobalTheory_HoweLocal_compIso_exists
 -- name    : GlobalTheory.HoweLocal.compIso_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:56.950223+00:00
 -- url     : https://prove2.me/theorems/fe1eb562-f48b-5585-8d97-1e28cc1a812d

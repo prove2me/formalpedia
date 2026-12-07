@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_ae.Def_DynConnWC_Cutset
 -- name    : DynConnWC_Cutset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:32:15.808122+00:00
 -- url     : https://prove2.me/theorems/3eaea859-1d48-439d-86fa-be4bc5a1ecd9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_d5.Def_CombOpt_SpanningTree_Graph_IsMST
 -- name    : CombOpt_SpanningTree_Graph_IsMST
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:28.439115+00:00
 -- url     : https://prove2.me/theorems/a1d539ae-2a08-43b7-9f30-e7475afbca86
 -- title:

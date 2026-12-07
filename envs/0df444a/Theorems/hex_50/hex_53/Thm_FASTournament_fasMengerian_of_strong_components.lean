@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_53.Thm_FASTournament_fasMengerian_of_strong_components
 -- name    : FASTournament.fasMengerian_of_strong_components
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:19.378171+00:00
 -- url     : https://prove2.me/theorems/5053de08-ef49-47e6-9625-c82488fdfa74
 -- title:

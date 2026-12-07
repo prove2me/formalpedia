@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_57.Def_KnownFidelity_Rank_ginibreLaw
 -- name    : KnownFidelity_Rank_ginibreLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:57.977757+00:00
 -- url     : https://prove2.me/theorems/b8570233-71f7-4cce-a70e-5914b1499316
 -- title:

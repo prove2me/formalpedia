@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_4c.Def_TermCycDich_Supplement_Village
 -- name    : TermCycDich_Supplement_Village
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:47:00.488282+00:00
 -- url     : https://prove2.me/theorems/b04c8edd-d094-4f16-95a2-935b578724b6
 -- title:

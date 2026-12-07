@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_62.Thm_GlobalTheory_ThetaSep_trace_one_ne
 -- name    : GlobalTheory.ThetaSep.trace_one_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:01.079744+00:00
 -- url     : https://prove2.me/theorems/8a62709d-a0be-5d13-a083-90fdfc41e8d5

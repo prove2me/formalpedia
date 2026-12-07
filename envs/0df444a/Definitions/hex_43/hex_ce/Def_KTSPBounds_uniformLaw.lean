@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_ce.Def_KTSPBounds_uniformLaw
 -- name    : KTSPBounds_uniformLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:12.216991+00:00
 -- url     : https://prove2.me/theorems/43ce6300-007d-46ce-8c3c-4167e5d7b1ac
 -- title:

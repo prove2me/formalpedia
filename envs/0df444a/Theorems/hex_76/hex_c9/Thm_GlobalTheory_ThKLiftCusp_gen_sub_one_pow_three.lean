@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_c9.Thm_GlobalTheory_ThKLiftCusp_gen_sub_one_pow_three
 -- name    : GlobalTheory.ThKLiftCusp.gen_sub_one_pow_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:39.963976+00:00
 -- url     : https://prove2.me/theorems/76c92521-ad90-5741-962a-6092fd773678

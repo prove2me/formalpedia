@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_fe.Thm_DynConnWC_lemma_28
 -- name    : DynConnWC.lemma_28
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:30:44.909135+00:00
 -- url     : https://prove2.me/theorems/23fe11dc-74e7-46f3-8724-cea3548ad2cf
 -- title:

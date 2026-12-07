@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_62.Def_TechBreakthrough_Model_V
 -- name    : TechBreakthrough_Model_V
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:33.966779+00:00
 -- url     : https://prove2.me/theorems/2f62acbd-f5ba-40a0-9f00-fc573a09f7ff
 -- title:

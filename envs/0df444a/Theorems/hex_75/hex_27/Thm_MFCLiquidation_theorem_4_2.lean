@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_27.Thm_MFCLiquidation_theorem_4_2
 -- name    : MFCLiquidation.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:41.994681+00:00
 -- url     : https://prove2.me/theorems/75277dc5-8e22-46d0-a648-fbe1004867af
 -- title:

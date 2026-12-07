@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_27.Thm_PositivityTheory_ThKW_weil_rep_unitary_pair_equivariant
 -- name    : PositivityTheory.ThKW.weil_rep_unitary_pair_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:52:19.397679+00:00
 -- url     : https://prove2.me/theorems/82276ef3-319e-5ed5-b2c0-2b4939b8be9f

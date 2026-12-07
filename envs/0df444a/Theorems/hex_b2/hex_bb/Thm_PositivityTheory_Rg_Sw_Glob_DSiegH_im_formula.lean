@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_bb.Thm_PositivityTheory_Rg_Sw_Glob_DSiegH_im_formula
 -- name    : PositivityTheory.Rg.Sw.Glob.DSiegH.im_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:23.794829+00:00
 -- url     : https://prove2.me/theorems/b2bb1726-03bf-5f0c-9e65-b8b704668c9b

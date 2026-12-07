@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_15.Def_DynStrings_Novelty
 -- name    : DynStrings_Novelty
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:24.761613+00:00
 -- url     : https://prove2.me/theorems/b315028b-7af3-4ffa-a29b-d278754e1465
 -- title:

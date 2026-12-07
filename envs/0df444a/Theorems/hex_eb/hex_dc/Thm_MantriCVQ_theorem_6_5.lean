@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_dc.Thm_MantriCVQ_theorem_6_5
 -- name    : MantriCVQ.theorem_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:13:29.14245+00:00
 -- url     : https://prove2.me/theorems/ebdc24c3-2b12-4e3d-a5e7-4d54e9620ea9
 -- title:

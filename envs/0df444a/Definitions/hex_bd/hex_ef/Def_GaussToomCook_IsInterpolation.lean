@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_ef.Def_GaussToomCook_IsInterpolation
 -- name    : GaussToomCook_IsInterpolation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:46:04.208691+00:00
 -- url     : https://prove2.me/theorems/bdef589e-0d95-43ec-a313-e828c3b80b92
 -- title:

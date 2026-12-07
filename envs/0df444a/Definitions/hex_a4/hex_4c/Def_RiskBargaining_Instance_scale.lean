@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_4c.Def_RiskBargaining_Instance_scale
 -- name    : RiskBargaining_Instance_scale
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:25:51.989962+00:00
 -- url     : https://prove2.me/theorems/a44c681e-d975-4b65-8d64-a6d14710a4d3
 -- title:

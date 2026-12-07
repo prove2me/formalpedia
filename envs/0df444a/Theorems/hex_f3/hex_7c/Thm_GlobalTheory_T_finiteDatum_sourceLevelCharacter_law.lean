@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_7c.Thm_GlobalTheory_T_finiteDatum_sourceLevelCharacter_law
 -- name    : GlobalTheory.T.finiteDatum_sourceLevelCharacter_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:14:03.411364+00:00
 -- url     : https://prove2.me/theorems/f37c1334-6da2-5160-b42a-dc66d731cc62

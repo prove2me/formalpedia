@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_94.Thm_GlobalTheory_VacBridge_eq_of_at_map
 -- name    : GlobalTheory.VacBridge.eq_of_at_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:07.78633+00:00
 -- url     : https://prove2.me/theorems/9b941cbf-b23e-5be7-b0b1-20dee6bfb821

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_a3.Thm_GlobalTheory_CoefUniq_mem_of_coords
 -- name    : GlobalTheory.CoefUniq.mem_of_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:03:11.811726+00:00
 -- url     : https://prove2.me/theorems/cda3463f-d948-5a73-a139-9c3b0893b620

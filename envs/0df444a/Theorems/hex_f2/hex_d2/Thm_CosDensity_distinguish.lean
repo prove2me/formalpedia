@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_d2.Thm_CosDensity_distinguish
 -- name    : CosDensity.distinguish
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:26.320239+00:00
 -- url     : https://prove2.me/theorems/f2d2c9ed-d1cb-494c-a123-b97b5be023f3
 -- title:

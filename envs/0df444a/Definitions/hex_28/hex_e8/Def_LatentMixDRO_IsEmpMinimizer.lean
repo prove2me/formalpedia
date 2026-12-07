@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_e8.Def_LatentMixDRO_IsEmpMinimizer
 -- name    : LatentMixDRO_IsEmpMinimizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:44.837873+00:00
 -- url     : https://prove2.me/theorems/28e87c2c-8bf8-46d7-8cf1-0caf442a55bf
 -- title:

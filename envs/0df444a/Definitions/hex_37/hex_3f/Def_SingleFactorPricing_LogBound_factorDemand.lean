@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_3f.Def_SingleFactorPricing_LogBound_factorDemand
 -- name    : SingleFactorPricing_LogBound_factorDemand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:58.735446+00:00
 -- url     : https://prove2.me/theorems/373f09a6-4c6e-4187-933b-e601bcad1370
 -- title:

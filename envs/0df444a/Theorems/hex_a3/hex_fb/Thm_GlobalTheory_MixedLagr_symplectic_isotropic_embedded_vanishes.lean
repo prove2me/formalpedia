@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_fb.Thm_GlobalTheory_MixedLagr_symplectic_isotropic_embedded_vanishes
 -- name    : GlobalTheory.MixedLagr.symplectic_isotropic_embedded_vanishes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:12:37.235543+00:00
 -- url     : https://prove2.me/theorems/a3fbe57b-50c8-5f4f-ab1d-79dae3ce2077

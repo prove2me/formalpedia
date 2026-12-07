@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ba.Thm_GlobalTheory_T_exists_open_nhd_one_in_unitary_principal_congruence
 -- name    : GlobalTheory.T.exists_open_nhd_one_in_unitary_principal_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:19:46.473416+00:00
 -- url     : https://prove2.me/theorems/81ba4f6d-128d-5d97-96b0-d5377de706f5

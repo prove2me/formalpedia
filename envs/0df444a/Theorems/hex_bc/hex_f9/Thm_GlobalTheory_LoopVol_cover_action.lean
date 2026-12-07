@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f9.Thm_GlobalTheory_LoopVol_cover_action
 -- name    : GlobalTheory.LoopVol.cover_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:11.508709+00:00
 -- url     : https://prove2.me/theorems/bcf97ed6-3e38-5d6c-9cad-2086df90dd26

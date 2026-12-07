@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_fa.Def_SpatialSorting_Zord
 -- name    : SpatialSorting_Zord
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:43:23.980483+00:00
 -- url     : https://prove2.me/theorems/78fa3b11-7117-4099-846f-1072edc052fd
 -- title:

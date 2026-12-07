@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_23.Thm_FairKMeans_lemma_21
 -- name    : FairKMeans.lemma_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:33:45.390483+00:00
 -- url     : https://prove2.me/theorems/a5237626-f5ba-4ffc-8c9b-c957b5716bf2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_59.Def_BSCvsBEC_condEntPSC
 -- name    : BSCvsBEC_condEntPSC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:29:51.107192+00:00
 -- url     : https://prove2.me/theorems/d0596f53-794b-4ae0-a177-9c2f2501db8b
 -- title:

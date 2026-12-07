@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_30.Thm_OptLocalHamSim_lemma_10
 -- name    : OptLocalHamSim.lemma_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:33:38.195222+00:00
 -- url     : https://prove2.me/theorems/2a30806b-fcd0-4c9f-835f-49e3a41fcc81
 -- title:

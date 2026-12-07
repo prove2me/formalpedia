@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_71.Def_FairFacilityLoc_hbar
 -- name    : FairFacilityLoc_hbar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:06.63588+00:00
 -- url     : https://prove2.me/theorems/57714b16-c221-424f-9e8e-d7978cd7fb45
 -- title:

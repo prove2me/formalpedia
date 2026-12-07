@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_a9.Def_LawLocalComp_Supplement_NormContract2
 -- name    : LawLocalComp_Supplement_NormContract2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:06:38.091726+00:00
 -- url     : https://prove2.me/theorems/eaa961d4-22f4-490c-9caa-63ab61624109
 -- title:

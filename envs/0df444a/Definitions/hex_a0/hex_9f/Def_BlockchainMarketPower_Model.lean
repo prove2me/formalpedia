@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_9f.Def_BlockchainMarketPower_Model
 -- name    : BlockchainMarketPower_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:53.335371+00:00
 -- url     : https://prove2.me/theorems/a09fd923-fb1b-47ce-86d6-db20d837a4b0
 -- title:

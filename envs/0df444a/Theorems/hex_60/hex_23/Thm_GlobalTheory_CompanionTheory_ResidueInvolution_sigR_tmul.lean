@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_23.Thm_GlobalTheory_CompanionTheory_ResidueInvolution_sigR_tmul
 -- name    : GlobalTheory.CompanionTheory.ResidueInvolution.sigR_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:06:37.371698+00:00
 -- url     : https://prove2.me/theorems/602330b7-f5b2-5e2f-babd-cb547e5f76a8

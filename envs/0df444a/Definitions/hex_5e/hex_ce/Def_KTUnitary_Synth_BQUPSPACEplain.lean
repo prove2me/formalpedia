@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_ce.Def_KTUnitary_Synth_BQUPSPACEplain
 -- name    : KTUnitary_Synth_BQUPSPACEplain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:32:27.694204+00:00
 -- url     : https://prove2.me/theorems/5ece7b5b-fb65-4f06-ada9-351d626fabc8
 -- title:

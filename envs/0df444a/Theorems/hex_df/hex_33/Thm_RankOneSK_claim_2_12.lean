@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_33.Thm_RankOneSK_claim_2_12
 -- name    : RankOneSK.claim_2_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:18.666719+00:00
 -- url     : https://prove2.me/theorems/df3364d7-5769-4d0a-aff2-b8018ab0d125
 -- title:

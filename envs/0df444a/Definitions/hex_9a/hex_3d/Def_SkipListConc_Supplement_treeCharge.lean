@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_3d.Def_SkipListConc_Supplement_treeCharge
 -- name    : SkipListConc_Supplement_treeCharge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:58:58.663097+00:00
 -- url     : https://prove2.me/theorems/9a3d2142-58c2-4e71-ba25-df0e1918fd16
 -- title:

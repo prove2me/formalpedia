@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_61.Def_TightClock_Supplement_windowProg
 -- name    : TightClock_Supplement_windowProg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:17:26.7812+00:00
 -- url     : https://prove2.me/theorems/ca61153a-e0c6-44b4-958f-f5870ba23277
 -- title:

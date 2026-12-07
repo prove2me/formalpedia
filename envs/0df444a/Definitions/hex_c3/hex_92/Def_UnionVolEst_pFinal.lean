@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_92.Def_UnionVolEst_pFinal
 -- name    : UnionVolEst_pFinal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:03:58.133612+00:00
 -- url     : https://prove2.me/theorems/c3922e96-8c76-4b0e-8b04-c9bfda33db3a
 -- title:

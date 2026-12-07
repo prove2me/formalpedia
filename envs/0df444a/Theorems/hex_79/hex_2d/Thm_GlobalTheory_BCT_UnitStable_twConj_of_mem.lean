@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_2d.Thm_GlobalTheory_BCT_UnitStable_twConj_of_mem
 -- name    : GlobalTheory.BCT.UnitStable.twConj_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:51:30.567592+00:00
 -- url     : https://prove2.me/theorems/792ddd20-4b19-5764-9cfd-6c4d5a16d257

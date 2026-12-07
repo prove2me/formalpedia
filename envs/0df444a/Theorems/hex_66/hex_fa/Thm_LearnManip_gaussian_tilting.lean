@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_fa.Thm_LearnManip_gaussian_tilting
 -- name    : LearnManip.gaussian_tilting
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:57.785363+00:00
 -- url     : https://prove2.me/theorems/66fa08c4-4d2e-440e-9124-f5e0a16f3165
 -- title:

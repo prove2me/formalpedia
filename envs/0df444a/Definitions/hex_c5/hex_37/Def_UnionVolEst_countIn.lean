@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_37.Def_UnionVolEst_countIn
 -- name    : UnionVolEst_countIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:02:49.074215+00:00
 -- url     : https://prove2.me/theorems/c5375039-c6b2-428e-8626-6e44bacdc799
 -- title:

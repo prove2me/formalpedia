@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d9.Thm_GlobalTheory_T_unitary_iwahori_orbital_support
 -- name    : GlobalTheory.T.unitary_iwahori_orbital_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:11:39.035834+00:00
 -- url     : https://prove2.me/theorems/b6d97f85-daa4-5326-bc70-fb785bb7cc73

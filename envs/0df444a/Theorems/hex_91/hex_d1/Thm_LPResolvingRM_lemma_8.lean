@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_d1.Thm_LPResolvingRM_lemma_8
 -- name    : LPResolvingRM.lemma_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:39:23.216523+00:00
 -- url     : https://prove2.me/theorems/91d1b12c-0f58-482c-92aa-a93b71ff21a8
 -- title:

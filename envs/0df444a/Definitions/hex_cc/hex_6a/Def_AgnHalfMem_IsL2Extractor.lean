@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_6a.Def_AgnHalfMem_IsL2Extractor
 -- name    : AgnHalfMem_IsL2Extractor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:11:59.454302+00:00
 -- url     : https://prove2.me/theorems/cc6af024-7285-4976-aff4-c25d298618a6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_99.Thm_QuasiPolyTrace_proposition_37
 -- name    : QuasiPolyTrace.proposition_37
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:52.805957+00:00
 -- url     : https://prove2.me/theorems/1a99892b-9497-448e-a1d9-c17903138f89
 -- title:

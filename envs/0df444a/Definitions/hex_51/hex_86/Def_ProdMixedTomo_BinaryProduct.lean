@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_86.Def_ProdMixedTomo_BinaryProduct
 -- name    : ProdMixedTomo_BinaryProduct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:19.523787+00:00
 -- url     : https://prove2.me/theorems/518664c5-d00a-4f1d-b2dd-ca762e013ff6
 -- title:

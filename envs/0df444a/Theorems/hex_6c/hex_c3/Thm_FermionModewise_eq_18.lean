@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_c3.Thm_FermionModewise_eq_18
 -- name    : FermionModewise.eq_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:04.293192+00:00
 -- url     : https://prove2.me/theorems/6cc3b91f-5690-4a75-bea9-346c7e08ff59
 -- title:

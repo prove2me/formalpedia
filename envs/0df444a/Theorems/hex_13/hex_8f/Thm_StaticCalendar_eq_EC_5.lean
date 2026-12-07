@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_8f.Thm_StaticCalendar_eq_EC_5
 -- name    : StaticCalendar.eq_EC_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:29.777305+00:00
 -- url     : https://prove2.me/theorems/138f99ca-4a9b-48ea-ade4-77acf776da86
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_99.Def_MeanOnlyProphet_prophetMean
 -- name    : MeanOnlyProphet_prophetMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:06.188909+00:00
 -- url     : https://prove2.me/theorems/ac9997cf-c19b-4786-ab96-0364af70b72a
 -- title:

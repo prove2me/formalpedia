@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ad.Thm_GlobalTheory_T_archimedeanWeilOperator_transports_heisenbergLineDerivative
 -- name    : GlobalTheory.T.archimedeanWeilOperator_transports_heisenbergLineDerivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:33.288562+00:00
 -- url     : https://prove2.me/theorems/c6ad8c0a-5175-5666-ba64-7c5e59cfbb91

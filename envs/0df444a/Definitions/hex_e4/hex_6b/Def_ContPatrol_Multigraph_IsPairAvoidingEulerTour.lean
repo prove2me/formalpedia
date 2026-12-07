@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_6b.Def_ContPatrol_Multigraph_IsPairAvoidingEulerTour
 -- name    : ContPatrol_Multigraph_IsPairAvoidingEulerTour
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:41.966879+00:00
 -- url     : https://prove2.me/theorems/e46ba901-77ee-4f28-9a9d-efa52d126342
 -- title:

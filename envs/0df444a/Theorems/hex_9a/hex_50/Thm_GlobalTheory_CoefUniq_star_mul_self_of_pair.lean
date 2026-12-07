@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_50.Thm_GlobalTheory_CoefUniq_star_mul_self_of_pair
 -- name    : GlobalTheory.CoefUniq.star_mul_self_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:01:35.00368+00:00
 -- url     : https://prove2.me/theorems/9a503c40-bc65-5b4c-b624-3ebd5a36e9a4

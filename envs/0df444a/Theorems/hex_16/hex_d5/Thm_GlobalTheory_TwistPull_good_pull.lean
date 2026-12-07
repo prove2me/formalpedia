@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_d5.Thm_GlobalTheory_TwistPull_good_pull
 -- name    : GlobalTheory.TwistPull.good_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:42.030932+00:00
 -- url     : https://prove2.me/theorems/16d57817-a8a2-5c21-81d3-8556695ae191

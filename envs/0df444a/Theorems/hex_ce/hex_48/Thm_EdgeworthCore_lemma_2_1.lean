@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_48.Thm_EdgeworthCore_lemma_2_1
 -- name    : EdgeworthCore.lemma_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:53.073815+00:00
 -- url     : https://prove2.me/theorems/ce4834fb-bcb1-4fed-810d-7782af3b07fe
 -- title:

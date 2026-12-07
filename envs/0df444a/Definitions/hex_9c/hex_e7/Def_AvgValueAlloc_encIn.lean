@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_e7.Def_AvgValueAlloc_encIn
 -- name    : AvgValueAlloc_encIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:27.20819+00:00
 -- url     : https://prove2.me/theorems/9ce7b744-bb25-4eb6-b2fb-bf8b85fb6db6
 -- title:

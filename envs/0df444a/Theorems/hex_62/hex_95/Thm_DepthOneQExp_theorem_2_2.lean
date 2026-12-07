@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_95.Thm_DepthOneQExp_theorem_2_2
 -- name    : DepthOneQExp.theorem_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:51:25.382512+00:00
 -- url     : https://prove2.me/theorems/62959680-b3a1-4946-9d18-a24ad8b10da5
 -- title:

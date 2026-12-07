@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_9b.Thm_ExitSpirals_lemmas_3_6_lower
 -- name    : ExitSpirals.lemmas_3_6_lower
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:03:24.160967+00:00
 -- url     : https://prove2.me/theorems/2b9b6ac4-a2b8-4eb5-a61b-2db38fbd7cb0
 -- title:

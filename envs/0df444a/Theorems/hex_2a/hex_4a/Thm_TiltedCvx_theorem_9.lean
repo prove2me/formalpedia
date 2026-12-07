@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_4a.Thm_TiltedCvx_theorem_9
 -- name    : TiltedCvx.theorem_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:14.176479+00:00
 -- url     : https://prove2.me/theorems/2a4a4f08-4484-4d1f-b65f-58cd2ac438dd
 -- title:

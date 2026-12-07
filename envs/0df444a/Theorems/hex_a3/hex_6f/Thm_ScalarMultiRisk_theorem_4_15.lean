@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_6f.Thm_ScalarMultiRisk_theorem_4_15
 -- name    : ScalarMultiRisk.theorem_4_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:06.164657+00:00
 -- url     : https://prove2.me/theorems/a36fbe6a-5258-468f-bb0e-eaaa5d2adfdf
 -- title:

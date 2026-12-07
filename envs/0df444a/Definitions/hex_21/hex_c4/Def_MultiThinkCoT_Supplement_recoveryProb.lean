@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_c4.Def_MultiThinkCoT_Supplement_recoveryProb
 -- name    : MultiThinkCoT_Supplement_recoveryProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:58:20.435103+00:00
 -- url     : https://prove2.me/theorems/21c45e22-0a1c-485f-b9f4-5ca3d815d372
 -- title:

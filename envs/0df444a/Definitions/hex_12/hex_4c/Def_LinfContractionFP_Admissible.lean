@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_4c.Def_LinfContractionFP_Admissible
 -- name    : LinfContractionFP_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:07.274633+00:00
 -- url     : https://prove2.me/theorems/124cdb0e-844f-4140-9bbf-1497deffcea1
 -- title:

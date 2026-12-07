@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_9d.Thm_GlobalTheory_KerExpCrys_cob_cris_of_expStar_zero
 -- name    : GlobalTheory.KerExpCrys.cob_cris_of_expStar_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:23.436223+00:00
 -- url     : https://prove2.me/theorems/259d73e2-c438-5f2a-ac74-11b37f833e79

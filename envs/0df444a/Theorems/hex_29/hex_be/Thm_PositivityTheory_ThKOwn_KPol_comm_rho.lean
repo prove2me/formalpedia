@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_be.Thm_PositivityTheory_ThKOwn_KPol_comm_rho
 -- name    : PositivityTheory.ThKOwn.KPol.comm_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:14.326613+00:00
 -- url     : https://prove2.me/theorems/29bec5be-0a90-512c-9dfd-0daf9206e504

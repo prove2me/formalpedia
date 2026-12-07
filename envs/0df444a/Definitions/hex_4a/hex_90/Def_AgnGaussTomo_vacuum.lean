@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_90.Def_AgnGaussTomo_vacuum
 -- name    : AgnGaussTomo_vacuum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:38.127218+00:00
 -- url     : https://prove2.me/theorems/4a90c489-26e4-4ed2-9ce5-ac4cc099aabb
 -- title:

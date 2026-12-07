@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_0a.Thm_GlobalTheory_ColPeriod_vAdd_prod_of_ne
 -- name    : GlobalTheory.ColPeriod.vAdd_prod_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:09.837688+00:00
 -- url     : https://prove2.me/theorems/e60a22a6-8c28-52a9-acc9-9157c6231ee5

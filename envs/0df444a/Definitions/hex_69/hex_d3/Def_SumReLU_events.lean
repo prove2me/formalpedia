@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_d3.Def_SumReLU_events
 -- name    : SumReLU_events
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:26:28.877276+00:00
 -- url     : https://prove2.me/theorems/69d3bf0e-b644-4dba-a5fb-ba0b4fd1fef6
 -- title:

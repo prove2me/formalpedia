@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_41.Thm_CalibeatBandit_theorem_3_2
 -- name    : CalibeatBandit.theorem_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:29.889049+00:00
 -- url     : https://prove2.me/theorems/2041fd94-4c49-472b-9521-95e503b94ea3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_41.Def_CSPSubsample_multinomialExp
 -- name    : CSPSubsample_multinomialExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:14:38.708126+00:00
 -- url     : https://prove2.me/theorems/af418919-ae55-4034-8eea-9f9a71163ff9
 -- title:

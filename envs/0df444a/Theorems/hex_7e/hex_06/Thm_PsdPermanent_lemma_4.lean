@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_06.Thm_PsdPermanent_lemma_4
 -- name    : PsdPermanent.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:13.427193+00:00
 -- url     : https://prove2.me/theorems/7e0617d1-eafc-4125-8054-87cd36034856
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_79.Def_QuantumLTF_Membership_Supplement_dirAmp
 -- name    : QuantumLTF_Membership_Supplement_dirAmp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:39:12.423719+00:00
 -- url     : https://prove2.me/theorems/d479bc5f-ed99-4272-9a43-bbf9e47b7e8b
 -- title:

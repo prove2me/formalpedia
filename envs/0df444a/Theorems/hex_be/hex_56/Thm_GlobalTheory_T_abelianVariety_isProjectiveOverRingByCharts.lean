@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_56.Thm_GlobalTheory_T_abelianVariety_isProjectiveOverRingByCharts
 -- name    : GlobalTheory.T.abelianVariety_isProjectiveOverRingByCharts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:08:56.256554+00:00
 -- url     : https://prove2.me/theorems/be56c0b0-b1a6-52ca-9929-a56aeec93d93

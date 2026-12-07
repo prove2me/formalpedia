@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_26.Def_DHRUniq_IsSeparable
 -- name    : DHRUniq_IsSeparable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:50.004372+00:00
 -- url     : https://prove2.me/theorems/e6267200-85a9-4c1b-9bee-58c479be663e
 -- title:

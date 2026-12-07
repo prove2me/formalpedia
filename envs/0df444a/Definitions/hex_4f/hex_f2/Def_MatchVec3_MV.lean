@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_f2.Def_MatchVec3_MV
 -- name    : MatchVec3_MV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:30.279691+00:00
 -- url     : https://prove2.me/theorems/4ff2ec42-e3aa-4fdc-9500-df4f3bb4a3d5
 -- title:

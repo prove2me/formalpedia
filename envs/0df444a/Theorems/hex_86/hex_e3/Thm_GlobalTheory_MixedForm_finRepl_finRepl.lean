@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_e3.Thm_GlobalTheory_MixedForm_finRepl_finRepl
 -- name    : GlobalTheory.MixedForm.finRepl_finRepl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:27.032356+00:00
 -- url     : https://prove2.me/theorems/86e30a56-9192-5e77-9798-b4f9e9e01e3c

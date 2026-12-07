@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_9e.Def_GlobalSinkhorn_rowNormalize
 -- name    : GlobalSinkhorn_rowNormalize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T04:21:27.730735+00:00
 -- url     : https://prove2.me/theorems/2a9ef496-d7c1-42c7-aa4e-80e0f01cf51a
 -- title:

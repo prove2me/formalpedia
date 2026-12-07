@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_04.Thm_DynSort_lemma_29
 -- name    : DynSort.lemma_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:39.735936+00:00
 -- url     : https://prove2.me/theorems/a104f7c0-3c7b-41ef-ab1b-962de482c520
 -- title:

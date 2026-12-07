@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_40.Def_ScalarMultiRisk_NoArbitrage
 -- name    : ScalarMultiRisk_NoArbitrage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:11.346993+00:00
 -- url     : https://prove2.me/theorems/8740085c-606e-425d-bbfa-f1677ec455f9
 -- title:

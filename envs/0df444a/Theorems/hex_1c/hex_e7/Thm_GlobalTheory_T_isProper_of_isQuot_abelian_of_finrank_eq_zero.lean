@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e7.Thm_GlobalTheory_T_isProper_of_isQuot_abelian_of_finrank_eq_zero
 -- name    : GlobalTheory.T.isProper_of_isQuot_abelian_of_finrank_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:11.76647+00:00
 -- url     : https://prove2.me/theorems/1ce7f857-29ae-5236-9fd5-b608f5eb5e96

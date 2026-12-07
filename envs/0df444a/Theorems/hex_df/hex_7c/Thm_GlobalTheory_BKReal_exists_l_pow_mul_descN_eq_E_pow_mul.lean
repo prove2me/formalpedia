@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_7c.Thm_GlobalTheory_BKReal_exists_l_pow_mul_descN_eq_E_pow_mul
 -- name    : GlobalTheory.BKReal.exists_l_pow_mul_descN_eq_E_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:28.417936+00:00
 -- url     : https://prove2.me/theorems/df7c97f3-11ee-5d56-9d17-24c77e2a7c46

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_94.Def_FairReplay_Supplement_Qthr
 -- name    : FairReplay_Supplement_Qthr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:45:59.331195+00:00
 -- url     : https://prove2.me/theorems/35945da2-73d1-4de7-935b-d94c89bc3b25
 -- title:

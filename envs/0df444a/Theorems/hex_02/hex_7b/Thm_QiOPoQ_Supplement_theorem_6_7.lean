@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_7b.Thm_QiOPoQ_Supplement_theorem_6_7
 -- name    : QiOPoQ.Supplement.theorem_6_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:16:49.318199+00:00
 -- url     : https://prove2.me/theorems/027b4021-0e09-48d4-b254-3e5ca7f0d8fe
 -- title:

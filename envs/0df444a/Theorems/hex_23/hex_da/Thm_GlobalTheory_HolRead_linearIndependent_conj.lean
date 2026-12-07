@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_da.Thm_GlobalTheory_HolRead_linearIndependent_conj
 -- name    : GlobalTheory.HolRead.linearIndependent_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:35.332565+00:00
 -- url     : https://prove2.me/theorems/23daa1c5-8ea1-56f6-810b-aea387a5348b

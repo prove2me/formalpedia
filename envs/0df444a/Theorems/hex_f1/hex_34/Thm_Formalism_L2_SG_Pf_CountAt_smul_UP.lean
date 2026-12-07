@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_34.Thm_Formalism_L2_SG_Pf_CountAt_smul_UP
 -- name    : Formalism.L2.SG.Pf.CountAt.smul_UP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:02:51.036296+00:00
 -- url     : https://prove2.me/theorems/f134a478-8674-5648-813c-42024f9c4435

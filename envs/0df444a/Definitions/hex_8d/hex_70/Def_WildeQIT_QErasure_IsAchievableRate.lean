@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_70.Def_WildeQIT_QErasure_IsAchievableRate
 -- name    : WildeQIT_QErasure_IsAchievableRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:38:55.901691+00:00
 -- url     : https://prove2.me/theorems/8d706877-4b6f-40a5-a5f7-0d0e1c1a7993
 -- title:

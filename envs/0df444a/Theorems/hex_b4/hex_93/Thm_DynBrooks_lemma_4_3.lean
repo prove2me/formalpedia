@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_93.Thm_DynBrooks_lemma_4_3
 -- name    : DynBrooks.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:10:41.069547+00:00
 -- url     : https://prove2.me/theorems/b493438e-4d53-4f8d-84ca-75c0177509cd
 -- title:

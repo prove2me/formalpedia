@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_1e.Thm_NonadaptiveSFT_proposition_9
 -- name    : NonadaptiveSFT.proposition_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:22.195841+00:00
 -- url     : https://prove2.me/theorems/591e63cd-f04b-41cc-a840-5dbcb529678d
 -- title:

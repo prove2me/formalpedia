@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_fb.Thm_GlobalTheory_RaynaudTower_exists_pDivGroup_raynaud_tower
 -- name    : GlobalTheory.RaynaudTower.exists_pDivGroup_raynaud_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:06:20.66393+00:00
 -- url     : https://prove2.me/theorems/14fb629b-e5ac-5bd2-83af-69b72d3f562f

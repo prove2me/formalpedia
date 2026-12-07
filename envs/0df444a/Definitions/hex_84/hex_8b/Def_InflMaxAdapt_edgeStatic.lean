@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_8b.Def_InflMaxAdapt_edgeStatic
 -- name    : InflMaxAdapt_edgeStatic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:36:17.630589+00:00
 -- url     : https://prove2.me/theorems/848bcba7-ac37-4fe8-9cf8-63a0949af3a4
 -- title:

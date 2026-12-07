@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_fc.Thm_PADMPriv_proposition_5_1
 -- name    : PADMPriv.proposition_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:12.337748+00:00
 -- url     : https://prove2.me/theorems/acfc1f67-89cb-4e0c-b43b-201b1374f9c3
 -- title:

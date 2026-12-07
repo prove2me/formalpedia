@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_d0.Thm_GlobalTheory_CompHS_volMeasure_compl
 -- name    : GlobalTheory.CompHS.volMeasure_compl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:46.066157+00:00
 -- url     : https://prove2.me/theorems/a5d05dce-597c-53d6-880e-9f8e5225aaa0

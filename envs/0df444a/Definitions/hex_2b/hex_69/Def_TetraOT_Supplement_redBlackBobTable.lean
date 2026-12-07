@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_69.Def_TetraOT_Supplement_redBlackBobTable
 -- name    : TetraOT_Supplement_redBlackBobTable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:38:12.610107+00:00
 -- url     : https://prove2.me/theorems/2b69d749-cb00-4983-86f8-7569e1d451e1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_ad.Thm_RandomRateMSQ_theorem_5
 -- name    : RandomRateMSQ.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:29:23.048188+00:00
 -- url     : https://prove2.me/theorems/29ade496-aa1f-450a-9bde-2436c7b6c05a
 -- title:

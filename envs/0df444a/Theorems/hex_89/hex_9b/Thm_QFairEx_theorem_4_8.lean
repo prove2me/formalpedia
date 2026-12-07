@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_9b.Thm_QFairEx_theorem_4_8
 -- name    : QFairEx.theorem_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:36.139216+00:00
 -- url     : https://prove2.me/theorems/899b84af-b79c-42a0-851f-e2ae2a461515
 -- title:

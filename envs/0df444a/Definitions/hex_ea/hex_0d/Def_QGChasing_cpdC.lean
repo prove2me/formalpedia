@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_0d.Def_QGChasing_cpdC
 -- name    : QGChasing_cpdC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:58.577007+00:00
 -- url     : https://prove2.me/theorems/ea0da157-36e1-4794-a692-cc6120f5be1d
 -- title:

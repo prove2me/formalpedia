@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_84.Def_SeqExpDiffusion_IsHatC2With
 -- name    : SeqExpDiffusion_IsHatC2With
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:08:56.637726+00:00
 -- url     : https://prove2.me/theorems/a984668b-ae12-4799-9dbe-dfae9cb315f9
 -- title:

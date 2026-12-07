@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_b5.Thm_P2M_GlobalTheory_UnipCT_mat_mul_inv__8cd78f72affe
 -- name    : P2M_GlobalTheory_UnipCT_mat_mul_inv__8cd78f72affe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:48.519511+00:00
 -- url     : https://prove2.me/theorems/15b5b408-b0c2-5652-aee0-016abca69fbc

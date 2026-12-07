@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_43.Thm_MultiServerAppt_waiting_time_cdf
 -- name    : MultiServerAppt.waiting_time_cdf
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:00.788237+00:00
 -- url     : https://prove2.me/theorems/be43258f-fb83-4fd1-a28b-93899fe376df
 -- title:

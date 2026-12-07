@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_f2.Thm_SysBathGibbs_theorem_8_3
 -- name    : SysBathGibbs.theorem_8_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:04.528935+00:00
 -- url     : https://prove2.me/theorems/18f2cde5-80da-4bfc-9ba6-629d436e7e7a
 -- title:

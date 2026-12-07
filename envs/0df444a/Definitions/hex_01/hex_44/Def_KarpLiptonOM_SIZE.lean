@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_44.Def_KarpLiptonOM_SIZE
 -- name    : KarpLiptonOM_SIZE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:27.932011+00:00
 -- url     : https://prove2.me/theorems/01446739-09e7-4ecf-b291-0b819df46f7b
 -- title:

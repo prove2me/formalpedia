@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_ef.Thm_DimFreeShadow_app_b_2_label_recovery
 -- name    : DimFreeShadow.app_b_2_label_recovery
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:03:39.619528+00:00
 -- url     : https://prove2.me/theorems/12ef01a5-1753-46bd-8477-19c08061dc33
 -- title:

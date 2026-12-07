@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_65.Thm_GlobalTheory_DblVacSiegel_lDiag_box_ne_zero
 -- name    : GlobalTheory.DblVacSiegel.lDiag_box_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:36:01.521313+00:00
 -- url     : https://prove2.me/theorems/7165a6e3-73a7-5101-97df-f2bd82394603

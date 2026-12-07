@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_eb.Def_WiretapFeedback_FeedbackStrategy_runLaw
 -- name    : WiretapFeedback_FeedbackStrategy_runLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:59:55.46692+00:00
 -- url     : https://prove2.me/theorems/22eb4f0e-8941-4bc7-81a1-5ec7f3da9509
 -- title:

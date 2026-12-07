@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_e0.Thm_PositivityTheory_LocInh_loc2_map_comp
 -- name    : PositivityTheory.LocInh.loc2_map_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:54.114136+00:00
 -- url     : https://prove2.me/theorems/f0e0cd80-0efc-506d-a0d6-2f552e57032e

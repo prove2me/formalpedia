@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_05.Def_MonoidProdQ_dualCost
 -- name    : MonoidProdQ_dualCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:42:52.658038+00:00
 -- url     : https://prove2.me/theorems/a605fc8d-291c-456a-b8f1-00dee32df231
 -- title:

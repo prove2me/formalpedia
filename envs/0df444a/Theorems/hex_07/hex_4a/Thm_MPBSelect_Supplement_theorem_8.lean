@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_4a.Thm_MPBSelect_Supplement_theorem_8
 -- name    : MPBSelect.Supplement.theorem_8
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:51:19.831805+00:00
 -- url     : https://prove2.me/theorems/074a6755-75b9-4bae-b263-f142fe96b83b
 -- title:

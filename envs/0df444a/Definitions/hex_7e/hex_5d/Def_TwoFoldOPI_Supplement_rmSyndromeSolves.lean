@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_5d.Def_TwoFoldOPI_Supplement_rmSyndromeSolves
 -- name    : TwoFoldOPI_Supplement_rmSyndromeSolves
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:54:50.839209+00:00
 -- url     : https://prove2.me/theorems/7e5d29d4-5d16-4307-868d-d337c043233e
 -- title:

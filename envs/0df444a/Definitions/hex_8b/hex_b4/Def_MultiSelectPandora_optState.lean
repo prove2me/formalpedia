@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_b4.Def_MultiSelectPandora_optState
 -- name    : MultiSelectPandora_optState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:04:25.414684+00:00
 -- url     : https://prove2.me/theorems/8bb43c49-78c3-4a80-915d-249c8fe29ead
 -- title:

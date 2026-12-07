@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_63.Def_EffRobustLearn_certificate
 -- name    : EffRobustLearn_certificate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:32:40.690885+00:00
 -- url     : https://prove2.me/theorems/c363d73b-1f74-4076-8fe1-abb12b07e256
 -- title:

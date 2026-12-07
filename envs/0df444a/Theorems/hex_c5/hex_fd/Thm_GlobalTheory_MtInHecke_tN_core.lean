@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_fd.Thm_GlobalTheory_MtInHecke_tN_core
 -- name    : GlobalTheory.MtInHecke.tN_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:41:42.677088+00:00
 -- url     : https://prove2.me/theorems/c5fdf1b6-b5b0-5624-9d12-24438ffb7712

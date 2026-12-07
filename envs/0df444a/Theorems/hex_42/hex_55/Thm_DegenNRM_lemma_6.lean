@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_55.Thm_DegenNRM_lemma_6
 -- name    : DegenNRM.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:37:48.301215+00:00
 -- url     : https://prove2.me/theorems/4255a41f-3ab1-4021-9c52-9def5644eb0f
 -- title:

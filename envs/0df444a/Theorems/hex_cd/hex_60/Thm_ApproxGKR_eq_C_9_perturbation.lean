@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_60.Thm_ApproxGKR_eq_C_9_perturbation
 -- name    : ApproxGKR.eq_C_9_perturbation
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:22.348524+00:00
 -- url     : https://prove2.me/theorems/cd60acb7-afcc-49da-8058-324f525f9e9b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_19.Thm_GlobalTheory_LowestKType_fadj_mul
 -- name    : GlobalTheory.LowestKType.fadj_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:03.959905+00:00
 -- url     : https://prove2.me/theorems/7119bc64-5c2a-5394-866e-bd59481795fb

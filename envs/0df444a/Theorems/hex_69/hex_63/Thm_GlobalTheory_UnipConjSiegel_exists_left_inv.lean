@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_63.Thm_GlobalTheory_UnipConjSiegel_exists_left_inv
 -- name    : GlobalTheory.UnipConjSiegel.exists_left_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:41.09451+00:00
 -- url     : https://prove2.me/theorems/6963bfd1-20f6-501b-a2c7-564b1408ef80

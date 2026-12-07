@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_7e.Def_DecDynMatch_J
 -- name    : DecDynMatch_J
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:09.347699+00:00
 -- url     : https://prove2.me/theorems/bf7e864b-4645-4e2c-9226-c6a75005237b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_5f.Thm_AlgoPFR_lemma_4_7_bucketing
 -- name    : AlgoPFR.lemma_4_7_bucketing
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:35.679743+00:00
 -- url     : https://prove2.me/theorems/a45f2327-5a1b-4ab5-8c4d-fe30ee74f52c
 -- title:

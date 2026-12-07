@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_be.Thm_SubsetConvFPRAS_corollary_5_6
 -- name    : SubsetConvFPRAS.corollary_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:22:01.039781+00:00
 -- url     : https://prove2.me/theorems/cdbef144-65ca-41f3-8aa7-9728a907dd65
 -- title:

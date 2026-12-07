@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_46.Thm_InsiderDonations_proposition_3
 -- name    : InsiderDonations.proposition_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:52.282106+00:00
 -- url     : https://prove2.me/theorems/2c46089a-ad4c-4834-a2f7-b0cd9b5f8af9
 -- title:

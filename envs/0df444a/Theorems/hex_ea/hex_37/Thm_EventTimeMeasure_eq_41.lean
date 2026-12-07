@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_37.Thm_EventTimeMeasure_eq_41
 -- name    : EventTimeMeasure.eq_41
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:25:55.309095+00:00
 -- url     : https://prove2.me/theorems/ea37ef5e-5533-420b-bdf3-954cd2c91b01
 -- title:

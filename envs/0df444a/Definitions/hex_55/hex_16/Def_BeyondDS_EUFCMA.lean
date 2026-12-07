@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_16.Def_BeyondDS_EUFCMA
 -- name    : BeyondDS_EUFCMA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:12:51.649201+00:00
 -- url     : https://prove2.me/theorems/551627fb-afb3-4887-9ea1-747ded80389d
 -- title:

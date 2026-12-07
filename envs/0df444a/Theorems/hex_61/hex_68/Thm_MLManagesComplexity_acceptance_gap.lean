@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_68.Thm_MLManagesComplexity_acceptance_gap
 -- name    : MLManagesComplexity.acceptance_gap
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:42:28.462118+00:00
 -- url     : https://prove2.me/theorems/6168fb93-c41c-42ee-9f5b-9e52807efef1
 -- title:

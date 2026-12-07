@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_e7.Def_SecondBestBT_Supplement_IsAdmissible
 -- name    : SecondBestBT_Supplement_IsAdmissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:32:54.690192+00:00
 -- url     : https://prove2.me/theorems/cee7888c-0da7-44ee-9305-5e165c498a55
 -- title:

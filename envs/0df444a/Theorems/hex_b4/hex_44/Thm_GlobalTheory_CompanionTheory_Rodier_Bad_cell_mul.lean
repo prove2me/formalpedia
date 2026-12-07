@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_44.Thm_GlobalTheory_CompanionTheory_Rodier_Bad_cell_mul
 -- name    : GlobalTheory.CompanionTheory.Rodier.Bad.cell_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:04:15.976881+00:00
 -- url     : https://prove2.me/theorems/b444f651-b7f5-5a4c-a02a-0cbbba97df85

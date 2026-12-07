@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_cc.Thm_GlobalTheory_ArchUniq_exists_pairing_coords
 -- name    : GlobalTheory.ArchUniq.exists_pairing_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:37:24.662752+00:00
 -- url     : https://prove2.me/theorems/24cce5c8-2494-5439-b001-17a31188dac5

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_19.Thm_QuadraticRE_Supplement_theorem_5_5
 -- name    : QuadraticRE.Supplement.theorem_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:56:30.932786+00:00
 -- url     : https://prove2.me/theorems/1219f486-0c74-4306-984f-c3ad8bc92cbd
 -- title:

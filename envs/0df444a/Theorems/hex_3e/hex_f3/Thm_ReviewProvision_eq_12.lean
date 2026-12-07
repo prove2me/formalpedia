@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_f3.Thm_ReviewProvision_eq_12
 -- name    : ReviewProvision.eq_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:58:07.573623+00:00
 -- url     : https://prove2.me/theorems/3ef35851-6459-42ec-ad3b-23dd0c781cce
 -- title:

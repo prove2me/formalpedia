@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_97.Thm_GlobalTheory_CoefUniq_schur_scalar
 -- name    : GlobalTheory.CoefUniq.schur_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:51.322301+00:00
 -- url     : https://prove2.me/theorems/95977a91-50be-57c2-98aa-bcdbaba45dea

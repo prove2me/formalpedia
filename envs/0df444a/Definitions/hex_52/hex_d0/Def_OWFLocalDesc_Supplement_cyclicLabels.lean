@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_d0.Def_OWFLocalDesc_Supplement_cyclicLabels
 -- name    : OWFLocalDesc_Supplement_cyclicLabels
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:41:47.158966+00:00
 -- url     : https://prove2.me/theorems/52d0fc8e-ca6c-4fa0-a388-fa2f914de932
 -- title:

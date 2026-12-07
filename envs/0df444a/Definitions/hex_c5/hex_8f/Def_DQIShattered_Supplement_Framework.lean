@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_8f.Def_DQIShattered_Supplement_Framework
 -- name    : DQIShattered_Supplement_Framework
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:33:43.816809+00:00
 -- url     : https://prove2.me/theorems/c58f11bb-7434-43cf-ae19-b62576b58219
 -- title:

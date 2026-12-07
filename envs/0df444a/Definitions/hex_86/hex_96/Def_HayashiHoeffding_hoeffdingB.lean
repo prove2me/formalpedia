@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_96.Def_HayashiHoeffding_hoeffdingB
 -- name    : HayashiHoeffding_hoeffdingB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:18:12.291546+00:00
 -- url     : https://prove2.me/theorems/8696fdb1-70f2-421a-8413-2f3a9f4e437c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_ce.Def_RotationLadder_Protocol_IsClosestRule
 -- name    : RotationLadder_Protocol_IsClosestRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:50.87588+00:00
 -- url     : https://prove2.me/theorems/f5ce9f1f-f467-4181-bf8c-bdbc81ff270b
 -- title:

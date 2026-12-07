@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_f2.Def_FirstOrderFG_Pset
 -- name    : FirstOrderFG_Pset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:04.160231+00:00
 -- url     : https://prove2.me/theorems/7ff21fdd-b13d-4ae1-8450-648147d17794
 -- title:

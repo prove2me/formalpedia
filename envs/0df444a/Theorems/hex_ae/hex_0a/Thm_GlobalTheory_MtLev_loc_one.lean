@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_0a.Thm_GlobalTheory_MtLev_loc_one
 -- name    : GlobalTheory.MtLev.loc_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:45:42.766483+00:00
 -- url     : https://prove2.me/theorems/ae0af532-bef1-52c0-ba39-bd15fa6f2ca0

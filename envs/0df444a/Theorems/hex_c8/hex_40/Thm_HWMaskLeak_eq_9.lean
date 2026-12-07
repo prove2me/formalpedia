@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_40.Thm_HWMaskLeak_eq_9
 -- name    : HWMaskLeak.eq_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:52.09589+00:00
 -- url     : https://prove2.me/theorems/c840609a-b51d-4781-8ffc-54022a0f1abe
 -- title:

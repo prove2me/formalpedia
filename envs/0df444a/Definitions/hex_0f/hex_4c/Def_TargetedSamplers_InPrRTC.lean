@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_4c.Def_TargetedSamplers_InPrRTC
 -- name    : TargetedSamplers_InPrRTC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:06:10.906006+00:00
 -- url     : https://prove2.me/theorems/0f4c53a9-1b7d-48dd-8a84-27633ba7d988
 -- title:

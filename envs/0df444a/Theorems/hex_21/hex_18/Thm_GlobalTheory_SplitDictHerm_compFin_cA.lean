@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_18.Thm_GlobalTheory_SplitDictHerm_compFin_cA
 -- name    : GlobalTheory.SplitDictHerm.compFin_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:36.495921+00:00
 -- url     : https://prove2.me/theorems/21188ea4-e752-58fe-8437-f595929918c4

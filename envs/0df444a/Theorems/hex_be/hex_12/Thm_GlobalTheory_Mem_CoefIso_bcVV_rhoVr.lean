@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_12.Thm_GlobalTheory_Mem_CoefIso_bcVV_rhoVr
 -- name    : GlobalTheory.Mem.CoefIso.bcVV_rhoVr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:15:20.126269+00:00
 -- url     : https://prove2.me/theorems/be12b7d4-68c5-5b87-8a9d-352f5af1cca6

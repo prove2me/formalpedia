@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_ff.Def_OnlineShadow_LogRate_Supplement_IsMeasurableAdversary
 -- name    : OnlineShadow_LogRate_Supplement_IsMeasurableAdversary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:54:24.513556+00:00
 -- url     : https://prove2.me/theorems/31ff5ab1-4a49-4cb4-bc9a-b62903c68d06
 -- title:

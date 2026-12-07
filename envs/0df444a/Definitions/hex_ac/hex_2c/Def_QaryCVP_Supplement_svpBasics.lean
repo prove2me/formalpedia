@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_2c.Def_QaryCVP_Supplement_svpBasics
 -- name    : QaryCVP_Supplement_svpBasics
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:12:34.493723+00:00
 -- url     : https://prove2.me/theorems/ac2c92d6-20e1-49e4-b597-6d9399e3fbd1
 -- title:

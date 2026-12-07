@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_5e.Def_GeoQAC_ReflLayer
 -- name    : GeoQAC_ReflLayer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:23.156195+00:00
 -- url     : https://prove2.me/theorems/a95e68ad-cbf9-4bf1-8b37-2feee100aba5
 -- title:

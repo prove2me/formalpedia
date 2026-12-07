@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_ef.Thm_EulerianLE_Supplement_theorem_40
 -- name    : EulerianLE.Supplement.theorem_40
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:19:51.456401+00:00
 -- url     : https://prove2.me/theorems/e5ef36ae-1f76-4924-a0f3-62f09da56a77
 -- title:

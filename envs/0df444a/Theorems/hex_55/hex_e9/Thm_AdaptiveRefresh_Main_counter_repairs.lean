@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_e9.Thm_AdaptiveRefresh_Main_counter_repairs
 -- name    : AdaptiveRefresh.Main.counter_repairs
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T07:03:30.183564+00:00
 -- url     : https://prove2.me/theorems/55e9120c-ead9-4776-b018-e277c355e6b3

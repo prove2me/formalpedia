@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_42.Thm_GlobalTheory_T_adelicSchwartz_determined_by_schrodingerThetaValues
 -- name    : GlobalTheory.T.adelicSchwartz_determined_by_schrodingerThetaValues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:57.40486+00:00
 -- url     : https://prove2.me/theorems/9342d0aa-e9b7-59f7-afa5-7f3d888d4186

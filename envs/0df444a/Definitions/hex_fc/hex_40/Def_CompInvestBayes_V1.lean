@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_40.Def_CompInvestBayes_V1
 -- name    : CompInvestBayes_V1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:07:13.298284+00:00
 -- url     : https://prove2.me/theorems/fc4068fa-cbb0-4a4d-93dc-55e24858b398
 -- title:

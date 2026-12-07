@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_73.Def_FASTournament_ContainsSubgraph
 -- name    : FASTournament_ContainsSubgraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:26.537209+00:00
 -- url     : https://prove2.me/theorems/4e73a240-9c20-48e1-911e-f867ae70714d
 -- title:

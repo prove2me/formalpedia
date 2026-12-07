@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_66.Def_PermInvCC_typeAvgAccept
 -- name    : PermInvCC_typeAvgAccept
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:24:15.945994+00:00
 -- url     : https://prove2.me/theorems/bb660371-5c3b-4ded-9c9f-8968d304b1e2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_28.Thm_QuantumLTF_Membership_Supplement_theorem_5_4
 -- name    : QuantumLTF.Membership.Supplement.theorem_5_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:48:28.230455+00:00
 -- url     : https://prove2.me/theorems/f3285103-2bf6-4246-a5d6-3a00f42cf679
 -- title:

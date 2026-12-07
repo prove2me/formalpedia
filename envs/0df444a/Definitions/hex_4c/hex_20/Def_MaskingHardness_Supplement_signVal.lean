@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_20.Def_MaskingHardness_Supplement_signVal
 -- name    : MaskingHardness_Supplement_signVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:27:11.44253+00:00
 -- url     : https://prove2.me/theorems/4c20ae05-2538-4809-bd67-0090b84eae95
 -- title:

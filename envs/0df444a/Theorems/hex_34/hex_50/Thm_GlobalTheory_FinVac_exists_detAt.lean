@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_50.Thm_GlobalTheory_FinVac_exists_detAt
 -- name    : GlobalTheory.FinVac.exists_detAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:17:16.778486+00:00
 -- url     : https://prove2.me/theorems/3450b4a9-786c-5f0c-94f3-d014f35b5721

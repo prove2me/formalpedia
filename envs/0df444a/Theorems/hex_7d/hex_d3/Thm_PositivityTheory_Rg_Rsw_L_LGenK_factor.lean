@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_d3.Thm_PositivityTheory_Rg_Rsw_L_LGenK_factor
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:55.802859+00:00
 -- url     : https://prove2.me/theorems/7dd3a183-d9a3-5bb6-8ddf-5b5feb299b85

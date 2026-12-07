@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_5f.Def_ContractionLemma_Splitting_betaTerm
 -- name    : ContractionLemma_Splitting_betaTerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:02:30.329603+00:00
 -- url     : https://prove2.me/theorems/4d5f9e23-5527-4199-bab9-e53d77bf38fa
 -- title:

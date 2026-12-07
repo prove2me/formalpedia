@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_b9.Def_QNatProofs_haar
 -- name    : QNatProofs_haar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:15.28083+00:00
 -- url     : https://prove2.me/theorems/71b9caf9-3c65-4379-8eb4-9c9a08235be7
 -- title:

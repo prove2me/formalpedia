@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_be.Thm_WalkTreeCluster_theorem_1_3
 -- name    : WalkTreeCluster.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:45:21.400505+00:00
 -- url     : https://prove2.me/theorems/7cbebfe7-b14d-4034-b956-9fb3b5ffd7c5
 -- title:

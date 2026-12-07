@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_f3.Def_DynStrings_Supplement_WordRAM
 -- name    : DynStrings_Supplement_WordRAM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:50:36.633483+00:00
 -- url     : https://prove2.me/theorems/33f3cbe1-4c8b-4559-a80a-393fbc82e974
 -- title:

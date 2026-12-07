@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b4.Thm_PositivityTheory_ThKR_PMod_colK_of_minPar
 -- name    : PositivityTheory.ThKR.PMod.colK_of_minPar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:50.126152+00:00
 -- url     : https://prove2.me/theorems/23b4d59c-1d4c-5221-b797-c51156ed9664

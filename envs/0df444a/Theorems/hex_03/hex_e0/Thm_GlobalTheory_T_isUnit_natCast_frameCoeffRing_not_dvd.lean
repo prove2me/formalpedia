@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e0.Thm_GlobalTheory_T_isUnit_natCast_frameCoeffRing_not_dvd
 -- name    : GlobalTheory.T.isUnit_natCast_frameCoeffRing_not_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:27.07807+00:00
 -- url     : https://prove2.me/theorems/03e06484-0934-5d5a-9179-9fc44fa16dfd

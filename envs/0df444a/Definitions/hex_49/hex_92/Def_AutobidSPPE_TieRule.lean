@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_92.Def_AutobidSPPE_TieRule
 -- name    : AutobidSPPE_TieRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:56:54.429751+00:00
 -- url     : https://prove2.me/theorems/499203ba-a38f-487d-9b05-ea1c3602cfd5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_e4.Def_DDNNFNeg_Supplement_PolyTimeFun
 -- name    : DDNNFNeg_Supplement_PolyTimeFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:45:57.007064+00:00
 -- url     : https://prove2.me/theorems/bde41d80-b8bd-432a-aeee-db724d3b3a29
 -- title:

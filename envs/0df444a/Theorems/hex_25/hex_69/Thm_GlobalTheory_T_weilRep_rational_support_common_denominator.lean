@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_69.Thm_GlobalTheory_T_weilRep_rational_support_common_denominator
 -- name    : GlobalTheory.T.weilRep_rational_support_common_denominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:20:13.520495+00:00
 -- url     : https://prove2.me/theorems/25697d16-78e2-56fe-8db7-dba13a80195b

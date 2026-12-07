@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_51.Def_MaskingHardness_combo
 -- name    : MaskingHardness_combo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:45:46.353926+00:00
 -- url     : https://prove2.me/theorems/d751e1fd-40c9-427e-bfa0-fc15e5a18e48
 -- title:

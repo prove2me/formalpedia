@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_92.Thm_GlobalTheory_CoefInteg_integrable_of_translates
 -- name    : GlobalTheory.CoefInteg.integrable_of_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:49.944931+00:00
 -- url     : https://prove2.me/theorems/519246a4-c12e-5e84-8c7d-ec082d920cb9

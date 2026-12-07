@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_0a.Thm_GradedReserve_eq_26_root
 -- name    : GradedReserve.eq_26_root
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:32.198111+00:00
 -- url     : https://prove2.me/theorems/380ae002-b2f7-4d0f-8284-2602f98ab73e
 -- title:

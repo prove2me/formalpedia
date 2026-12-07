@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_4a.Thm_PositivityTheory_SiegelWeilFormula_Gunr_mem_basisSet_two
 -- name    : PositivityTheory.SiegelWeilFormula.Gunr.mem_basisSet_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:27.342618+00:00
 -- url     : https://prove2.me/theorems/5b4aed8b-bf86-5d4e-bf2c-ba592373bb99

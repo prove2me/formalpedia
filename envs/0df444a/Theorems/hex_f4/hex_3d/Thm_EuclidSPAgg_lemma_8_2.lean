@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_3d.Thm_EuclidSPAgg_lemma_8_2
 -- name    : EuclidSPAgg.lemma_8_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:43:09.027517+00:00
 -- url     : https://prove2.me/theorems/f43d9524-8619-43ca-a039-ea59ca9cae26
 -- title:

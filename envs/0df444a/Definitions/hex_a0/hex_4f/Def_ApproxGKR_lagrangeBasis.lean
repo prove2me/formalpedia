@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_4f.Def_ApproxGKR_lagrangeBasis
 -- name    : ApproxGKR_lagrangeBasis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:47.753324+00:00
 -- url     : https://prove2.me/theorems/a04f542a-e56a-44bf-a8db-154946a3f4f9
 -- title:

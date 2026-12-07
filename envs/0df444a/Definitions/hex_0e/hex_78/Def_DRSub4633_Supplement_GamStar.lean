@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_78.Def_DRSub4633_Supplement_GamStar
 -- name    : DRSub4633_Supplement_GamStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:33:16.966309+00:00
 -- url     : https://prove2.me/theorems/0e78d811-6c15-47c6-abc2-a567704869ae
 -- title:

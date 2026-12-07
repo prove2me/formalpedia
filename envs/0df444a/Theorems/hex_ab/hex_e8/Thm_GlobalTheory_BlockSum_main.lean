@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_e8.Thm_GlobalTheory_BlockSum_main
 -- name    : GlobalTheory.BlockSum.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:45:38.034147+00:00
 -- url     : https://prove2.me/theorems/abe8d00d-2610-5148-a0a3-ea9bab15206d

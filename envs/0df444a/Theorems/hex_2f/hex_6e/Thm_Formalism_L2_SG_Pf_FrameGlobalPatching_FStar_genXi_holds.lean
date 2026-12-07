@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_6e.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_genXi_holds
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.genXi_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:56:50.604019+00:00
 -- url     : https://prove2.me/theorems/2f6ed845-6f67-5fda-b772-f02c57db5905

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_d3.Thm_PositivityTheory_ThKOwn_KPol_hl_schwartz
 -- name    : PositivityTheory.ThKOwn.KPol.hl_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:11.051619+00:00
 -- url     : https://prove2.me/theorems/04d39000-bb2d-5e9e-8996-e38de9d4302d

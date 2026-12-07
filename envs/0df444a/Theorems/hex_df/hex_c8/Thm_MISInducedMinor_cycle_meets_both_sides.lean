@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_c8.Thm_MISInducedMinor_cycle_meets_both_sides
 -- name    : MISInducedMinor.cycle_meets_both_sides
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:43.019206+00:00
 -- url     : https://prove2.me/theorems/dfc8d829-9023-4d09-af90-daafe4d5d104
 -- title:

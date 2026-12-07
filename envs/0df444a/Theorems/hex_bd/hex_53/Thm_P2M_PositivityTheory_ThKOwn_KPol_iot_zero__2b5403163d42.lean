@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_53.Thm_P2M_PositivityTheory_ThKOwn_KPol_iot_zero__2b5403163d42
 -- name    : P2M_PositivityTheory_ThKOwn_KPol_iot_zero__2b5403163d42
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:02.833648+00:00
 -- url     : https://prove2.me/theorems/bd53f71e-2059-5f9b-93e4-acbd8b6deed5

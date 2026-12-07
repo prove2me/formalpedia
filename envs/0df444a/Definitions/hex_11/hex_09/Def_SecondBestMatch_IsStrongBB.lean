@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_09.Def_SecondBestMatch_IsStrongBB
 -- name    : SecondBestMatch_IsStrongBB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:42.847786+00:00
 -- url     : https://prove2.me/theorems/11090a49-89ac-47f7-9780-8c71fe7574a4
 -- title:

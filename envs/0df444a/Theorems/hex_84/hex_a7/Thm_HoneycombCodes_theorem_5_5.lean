@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_a7.Thm_HoneycombCodes_theorem_5_5
 -- name    : HoneycombCodes.theorem_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:30:42.363825+00:00
 -- url     : https://prove2.me/theorems/84a7af31-aafe-4c8f-83ae-74dc241836fc
 -- title:

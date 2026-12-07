@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_ed.Thm_QubitPhaseEst_eq_8
 -- name    : QubitPhaseEst.eq_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:26.930887+00:00
 -- url     : https://prove2.me/theorems/d6ed3fcb-bdf0-41df-bd26-abfe09ed33d2
 -- title:

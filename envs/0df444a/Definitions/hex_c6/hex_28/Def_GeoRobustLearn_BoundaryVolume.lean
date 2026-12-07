@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_28.Def_GeoRobustLearn_BoundaryVolume
 -- name    : GeoRobustLearn_BoundaryVolume
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:15.276292+00:00
 -- url     : https://prove2.me/theorems/c628286c-9de0-4f0b-870a-daf808ff3793
 -- title:

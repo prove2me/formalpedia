@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_8b.Def_KingDiagonal_weightMatrix
 -- name    : KingDiagonal_weightMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:21.548984+00:00
 -- url     : https://prove2.me/theorems/4d8b9019-a250-4062-a4f9-4d96988e83ac
 -- title:

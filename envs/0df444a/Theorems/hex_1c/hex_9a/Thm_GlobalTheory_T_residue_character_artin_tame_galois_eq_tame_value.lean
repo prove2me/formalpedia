@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_9a.Thm_GlobalTheory_T_residue_character_artin_tame_galois_eq_tame_value
 -- name    : GlobalTheory.T.residue_character_artin_tame_galois_eq_tame_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:25:55.483015+00:00
 -- url     : https://prove2.me/theorems/1c9a23df-b68c-5408-a913-7040559789d2

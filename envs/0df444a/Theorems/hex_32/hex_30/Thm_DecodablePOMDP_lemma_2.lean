@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_30.Thm_DecodablePOMDP_lemma_2
 -- name    : DecodablePOMDP.lemma_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:04.885347+00:00
 -- url     : https://prove2.me/theorems/323019f7-e9d1-4379-bf10-873dac806627
 -- title:

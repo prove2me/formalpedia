@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_57.Def_RiskDistMDP_DPP_drmInf
 -- name    : RiskDistMDP_DPP_drmInf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:48.798931+00:00
 -- url     : https://prove2.me/theorems/5757bbde-cab9-41d1-8fa6-8afa378a25a5
 -- title:

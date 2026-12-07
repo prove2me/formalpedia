@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_1c.Thm_AlgoTransparency_eq_12_thresholds
 -- name    : AlgoTransparency.eq_12_thresholds
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:52:40.633269+00:00
 -- url     : https://prove2.me/theorems/db1cb4b7-9d52-4b9b-9d6f-1bc18b784e7d
 -- title:

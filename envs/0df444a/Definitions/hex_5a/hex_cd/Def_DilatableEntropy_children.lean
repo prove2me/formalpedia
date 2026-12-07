@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_cd.Def_DilatableEntropy_children
 -- name    : DilatableEntropy_children
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:48.579006+00:00
 -- url     : https://prove2.me/theorems/5acdd7e6-3a4a-41eb-a987-34ed763f6970
 -- title:

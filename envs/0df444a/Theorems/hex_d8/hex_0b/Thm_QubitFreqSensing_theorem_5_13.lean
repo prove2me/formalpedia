@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_0b.Thm_QubitFreqSensing_theorem_5_13
 -- name    : QubitFreqSensing.theorem_5_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:50.590653+00:00
 -- url     : https://prove2.me/theorems/d80b90d5-c49e-4f4b-88d4-8175c4b8070c
 -- title:

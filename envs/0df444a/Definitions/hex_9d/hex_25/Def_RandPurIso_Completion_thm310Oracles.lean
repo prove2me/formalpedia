@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_25.Def_RandPurIso_Completion_thm310Oracles
 -- name    : RandPurIso_Completion_thm310Oracles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:31:00.165122+00:00
 -- url     : https://prove2.me/theorems/9d25dc2a-45d4-4111-b8f7-1a87a7a4bd2a
 -- title:

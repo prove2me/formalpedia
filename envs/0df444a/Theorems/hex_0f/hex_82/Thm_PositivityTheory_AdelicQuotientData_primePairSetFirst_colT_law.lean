@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_82.Thm_PositivityTheory_AdelicQuotientData_primePairSetFirst_colT_law
 -- name    : PositivityTheory.AdelicQuotientData.primePairSetFirst.colT_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:38:00.614676+00:00
 -- url     : https://prove2.me/theorems/0f822b46-02cd-5e36-be57-03f926bfa8d5

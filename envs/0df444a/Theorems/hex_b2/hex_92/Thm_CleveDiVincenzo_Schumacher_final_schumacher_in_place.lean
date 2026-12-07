@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_92.Thm_CleveDiVincenzo_Schumacher_final_schumacher_in_place
 -- name    : CleveDiVincenzo.Schumacher.final_schumacher_in_place
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:16.373613+00:00
 -- url     : https://prove2.me/theorems/b2926d9c-f938-4379-8f7f-76352188790c
 -- title:

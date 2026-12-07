@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_48.Def_MatrixLewis_gram
 -- name    : MatrixLewis_gram
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:15.166992+00:00
 -- url     : https://prove2.me/theorems/c148b4b0-f4f9-4d28-805b-39f0eb29279e
 -- title:

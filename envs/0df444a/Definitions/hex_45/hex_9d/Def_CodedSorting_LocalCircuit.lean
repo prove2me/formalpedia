@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_9d.Def_CodedSorting_LocalCircuit
 -- name    : CodedSorting_LocalCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:07:26.301773+00:00
 -- url     : https://prove2.me/theorems/459d3aa2-8fa5-492c-afc9-7f6ae1a2e6d9
 -- title:

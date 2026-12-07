@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_2f.Thm_GlobalTheory_KleimanDim_interNum_nonneg_of_ample_tens_nef
 -- name    : GlobalTheory.KleimanDim.interNum_nonneg_of_ample_tens_nef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:07:35.015585+00:00
 -- url     : https://prove2.me/theorems/632f523a-7b07-552c-8d45-5fb4484dea66

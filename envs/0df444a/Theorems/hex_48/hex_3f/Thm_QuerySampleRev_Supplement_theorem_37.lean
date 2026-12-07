@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_3f.Thm_QuerySampleRev_Supplement_theorem_37
 -- name    : QuerySampleRev.Supplement.theorem_37
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:21:25.632503+00:00
 -- url     : https://prove2.me/theorems/483ff644-cbeb-4ce6-acb1-744f04f59102
 -- title:

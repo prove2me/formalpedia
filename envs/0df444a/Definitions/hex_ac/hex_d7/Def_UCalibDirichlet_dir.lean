@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_d7.Def_UCalibDirichlet_dir
 -- name    : UCalibDirichlet_dir
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:18.959992+00:00
 -- url     : https://prove2.me/theorems/acd760ae-5c0b-468b-8c5e-9aabee3ea253
 -- title:

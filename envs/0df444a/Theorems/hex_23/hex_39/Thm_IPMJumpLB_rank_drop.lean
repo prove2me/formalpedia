@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_39.Thm_IPMJumpLB_rank_drop
 -- name    : IPMJumpLB.rank_drop
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:33:32.97683+00:00
 -- url     : https://prove2.me/theorems/23394391-b83f-4bb2-915f-1961bc6246a4
 -- title:

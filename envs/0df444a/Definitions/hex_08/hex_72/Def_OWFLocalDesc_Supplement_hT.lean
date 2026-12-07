@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_72.Def_OWFLocalDesc_Supplement_hT
 -- name    : OWFLocalDesc_Supplement_hT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:40:48.268982+00:00
 -- url     : https://prove2.me/theorems/0872a5a7-d7d7-4747-b0b2-384ea59e8725
 -- title:

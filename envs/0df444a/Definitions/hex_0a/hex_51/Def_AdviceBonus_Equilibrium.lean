@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_51.Def_AdviceBonus_Equilibrium
 -- name    : AdviceBonus_Equilibrium
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:32.773895+00:00
 -- url     : https://prove2.me/theorems/0a51385b-6550-4184-a6e9-25c477fe61b8
 -- title:

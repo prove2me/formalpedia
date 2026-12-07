@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_b7.Def_RSBDDHard_recipProd
 -- name    : RSBDDHard_recipProd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:37:52.932404+00:00
 -- url     : https://prove2.me/theorems/87b79256-5c66-44cf-ac58-a942f82df419
 -- title:

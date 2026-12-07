@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_e0.Thm_GlobalTheory_StepLaw_last_step_law
 -- name    : GlobalTheory.StepLaw.last_step_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:53:55.029289+00:00
 -- url     : https://prove2.me/theorems/74e0d599-b09b-52b2-b41b-b50307cc6eff

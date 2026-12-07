@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_50.Def_LowDepthPRF_HybridFamily
 -- name    : LowDepthPRF_HybridFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:57.307445+00:00
 -- url     : https://prove2.me/theorems/0d508954-7ca8-46a6-82b9-7ba9bae6a4b7
 -- title:

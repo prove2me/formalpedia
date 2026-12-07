@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_71.Thm_SerialBatchTardy_lemma_8
 -- name    : SerialBatchTardy.lemma_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:57.247919+00:00
 -- url     : https://prove2.me/theorems/b2717169-3117-429a-9b9d-5688a8e3cd47
 -- title:

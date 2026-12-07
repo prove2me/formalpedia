@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_88.Thm_MultiwayCut_karger_reduction
 -- name    : MultiwayCut.karger_reduction
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:41.059591+00:00
 -- url     : https://prove2.me/theorems/51889ea1-77d3-4eb6-97a9-55257c979f14
 -- title:

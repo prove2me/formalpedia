@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_a8.Def_FoundationsRL_E2DStructured_maxValue
 -- name    : FoundationsRL_E2DStructured_maxValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:50.852637+00:00
 -- url     : https://prove2.me/theorems/d5a8d4d0-1cf4-4ed9-802b-e6948730c081
 -- title:

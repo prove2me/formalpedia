@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_6c.Def_SuperlatSVP_unifMean
 -- name    : SuperlatSVP_unifMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:57.428206+00:00
 -- url     : https://prove2.me/theorems/f96cec32-2ed8-43f4-9393-41170d71329d
 -- title:

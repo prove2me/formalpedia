@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_f5.Thm_ProcNetStab_Supplement_theorem_2
 -- name    : ProcNetStab.Supplement.theorem_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:58:36.384059+00:00
 -- url     : https://prove2.me/theorems/65f5860c-8a52-47b4-8fb8-36828a9568ff
 -- title:

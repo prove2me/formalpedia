@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_15.Def_SubexpPrimes_PolyInstance
 -- name    : SubexpPrimes_PolyInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:59:41.441511+00:00
 -- url     : https://prove2.me/theorems/3a15136e-318b-44be-8b49-634b4ffff3b2
 -- title:

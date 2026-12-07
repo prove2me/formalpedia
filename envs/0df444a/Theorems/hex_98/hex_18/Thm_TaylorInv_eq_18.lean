@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_18.Thm_TaylorInv_eq_18
 -- name    : TaylorInv.eq_18
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:29.622829+00:00
 -- url     : https://prove2.me/theorems/98182d48-016f-43c5-854a-3aa7639cf1b6
 -- title:

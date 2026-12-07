@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_71.Def_SemAC02_Supplement_clauseAx
 -- name    : SemAC02_Supplement_clauseAx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:41:09.899278+00:00
 -- url     : https://prove2.me/theorems/6e7124a2-0920-4c05-85ee-eb7ad39d2e93
 -- title:

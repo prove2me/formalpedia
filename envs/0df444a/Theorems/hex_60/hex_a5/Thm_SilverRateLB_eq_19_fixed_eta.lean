@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_a5.Thm_SilverRateLB_eq_19_fixed_eta
 -- name    : SilverRateLB.eq_19_fixed_eta
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:34.682798+00:00
 -- url     : https://prove2.me/theorems/60a53ec4-44bd-496d-a65e-5c01b7569559
 -- title:

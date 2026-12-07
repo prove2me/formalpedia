@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_60.Thm_GlobalTheory_HatIdealCarry_intOf_smul_mem
 -- name    : GlobalTheory.HatIdealCarry.intOf_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:16.336972+00:00
 -- url     : https://prove2.me/theorems/04601bea-4fa0-53f6-9ca7-45f577c20657

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_fd.Def_OnlineBinCover_Alg3
 -- name    : OnlineBinCover_Alg3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:52:06.70885+00:00
 -- url     : https://prove2.me/theorems/3afdeef1-be64-406e-aba4-542438cfd2ae
 -- title:

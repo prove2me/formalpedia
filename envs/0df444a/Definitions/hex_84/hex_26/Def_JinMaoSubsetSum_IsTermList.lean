@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_26.Def_JinMaoSubsetSum_IsTermList
 -- name    : JinMaoSubsetSum_IsTermList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:38:12.16759+00:00
 -- url     : https://prove2.me/theorems/842626ef-7ef8-4998-b736-242ba4a567fe
 -- title:

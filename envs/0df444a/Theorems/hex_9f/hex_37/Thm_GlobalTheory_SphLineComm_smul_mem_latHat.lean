@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_37.Thm_GlobalTheory_SphLineComm_smul_mem_latHat
 -- name    : GlobalTheory.SphLineComm.smul_mem_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:59.714811+00:00
 -- url     : https://prove2.me/theorems/9f379288-300f-5c26-9f68-ad4532125c47

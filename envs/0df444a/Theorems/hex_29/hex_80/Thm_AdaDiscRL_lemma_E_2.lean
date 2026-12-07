@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_80.Thm_AdaDiscRL_lemma_E_2
 -- name    : AdaDiscRL.lemma_E_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:48.570982+00:00
 -- url     : https://prove2.me/theorems/298098be-0d15-4d8e-bee1-c646e25ec5f2
 -- title:

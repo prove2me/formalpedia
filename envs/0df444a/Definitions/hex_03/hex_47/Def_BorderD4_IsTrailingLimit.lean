@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_47.Def_BorderD4_IsTrailingLimit
 -- name    : BorderD4_IsTrailingLimit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:00:50.558194+00:00
 -- url     : https://prove2.me/theorems/03471b5a-1415-43b1-bd64-60ee5dfac43d
 -- title:

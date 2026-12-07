@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_20.Thm_AlgoTransparency_transparent_cases_4_9_not_equilibria
 -- name    : AlgoTransparency.transparent_cases_4_9_not_equilibria
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:52:51.103965+00:00
 -- url     : https://prove2.me/theorems/6e20b2b3-25df-474f-a8f6-59f27c06a98f
 -- title:

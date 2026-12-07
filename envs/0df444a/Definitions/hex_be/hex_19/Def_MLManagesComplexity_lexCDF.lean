@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_19.Def_MLManagesComplexity_lexCDF
 -- name    : MLManagesComplexity_lexCDF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:39:10.577549+00:00
 -- url     : https://prove2.me/theorems/be190568-91aa-4111-b35d-fc2260e8cfd1
 -- title:

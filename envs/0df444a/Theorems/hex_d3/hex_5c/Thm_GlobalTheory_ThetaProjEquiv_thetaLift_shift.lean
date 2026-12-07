@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_5c.Thm_GlobalTheory_ThetaProjEquiv_thetaLift_shift
 -- name    : GlobalTheory.ThetaProjEquiv.thetaLift_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:54.285645+00:00
 -- url     : https://prove2.me/theorems/d35cb200-6bbf-5171-b630-40a062e01d5b

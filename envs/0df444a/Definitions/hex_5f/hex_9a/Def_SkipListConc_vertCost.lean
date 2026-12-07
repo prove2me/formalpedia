@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_9a.Def_SkipListConc_vertCost
 -- name    : SkipListConc_vertCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:26.9804+00:00
 -- url     : https://prove2.me/theorems/5f9a9ab4-7986-48fb-b64a-c374992d7b02
 -- title:

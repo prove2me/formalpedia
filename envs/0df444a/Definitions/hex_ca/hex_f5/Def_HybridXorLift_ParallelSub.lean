@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_f5.Def_HybridXorLift_ParallelSub
 -- name    : HybridXorLift_ParallelSub
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:02.780345+00:00
 -- url     : https://prove2.me/theorems/caf55f55-67e2-4053-b4c2-465da6f559d0
 -- title:

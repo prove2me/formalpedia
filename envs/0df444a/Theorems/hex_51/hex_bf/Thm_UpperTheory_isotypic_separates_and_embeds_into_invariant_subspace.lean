@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_bf.Thm_UpperTheory_isotypic_separates_and_embeds_into_invariant_subspace
 -- name    : UpperTheory.isotypic_separates_and_embeds_into_invariant_subspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:10.65313+00:00
 -- url     : https://prove2.me/theorems/51bfe3f6-f201-570e-8ce5-89a8e3e5afc4

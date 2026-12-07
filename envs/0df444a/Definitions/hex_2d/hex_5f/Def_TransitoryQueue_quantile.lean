@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_5f.Def_TransitoryQueue_quantile
 -- name    : TransitoryQueue_quantile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:26.470457+00:00
 -- url     : https://prove2.me/theorems/2d5fee7f-85b1-4fcf-9656-330e40e5fbb7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_55.Def_CryptoMiningMFG_optRate
 -- name    : CryptoMiningMFG_optRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:46.280302+00:00
 -- url     : https://prove2.me/theorems/77555f20-d131-4160-aefb-d5fd313858e5
 -- title:

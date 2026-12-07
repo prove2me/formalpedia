@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_7b.Thm_GlobalTheory_WittBound_wittIndex_le
 -- name    : GlobalTheory.WittBound.wittIndex_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:59:39.963743+00:00
 -- url     : https://prove2.me/theorems/dc7b2efd-d41c-5ed3-9bfe-eb752e084983

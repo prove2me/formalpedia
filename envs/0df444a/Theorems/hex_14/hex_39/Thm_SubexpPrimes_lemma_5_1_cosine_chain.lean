@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_39.Thm_SubexpPrimes_lemma_5_1_cosine_chain
 -- name    : SubexpPrimes.lemma_5_1_cosine_chain
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:00:59.555746+00:00
 -- url     : https://prove2.me/theorems/1439120e-b582-4e3e-97b4-d466f003712a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_df.Thm_GlobalTheory_SchrIrred_map_mul_eq_zero_of_char
 -- name    : GlobalTheory.SchrIrred.map_mul_eq_zero_of_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:34.729347+00:00
 -- url     : https://prove2.me/theorems/fcdf6810-a99f-5d50-88fe-efb9b3bab796

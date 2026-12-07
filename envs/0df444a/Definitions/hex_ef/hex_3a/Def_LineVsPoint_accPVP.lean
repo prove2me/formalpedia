@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_3a.Def_LineVsPoint_accPVP
 -- name    : LineVsPoint_accPVP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:04:44.242088+00:00
 -- url     : https://prove2.me/theorems/ef3a4b79-96ab-4ce7-b6aa-f61a56e93726
 -- title:

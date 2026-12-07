@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_19.Thm_AffDisp4n_affine_reparameterisation
 -- name    : AffDisp4n.affine_reparameterisation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:04:25.460006+00:00
 -- url     : https://prove2.me/theorems/3d199fbd-c171-45e1-92b9-29dd6b563c31
 -- title:

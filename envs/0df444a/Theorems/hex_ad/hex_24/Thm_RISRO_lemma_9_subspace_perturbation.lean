@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_24.Thm_RISRO_lemma_9_subspace_perturbation
 -- name    : RISRO.lemma_9_subspace_perturbation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:32:17.729002+00:00
 -- url     : https://prove2.me/theorems/ad24823c-1e77-4144-b20d-7a83ced4da26
 -- title:

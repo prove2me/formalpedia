@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_0e.Thm_CollatzFrontier_syracuse_cycle_min_ge_one_hundred_thousand_one
 -- name    : CollatzFrontier.syracuse_cycle_min_ge_one_hundred_thousand_one
--- status  : Open
+-- status  : Proved
 -- author  : @opfromthestart
 -- created : 2026-12-03T15:18:16.401042+00:00
 -- url     : https://prove2.me/theorems/390e3483-2e12-513a-9ebc-54e257e90a0a

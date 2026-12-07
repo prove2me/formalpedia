@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_79.Def_LindbladStructLearn_recordPair
 -- name    : LindbladStructLearn_recordPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:49:52.764703+00:00
 -- url     : https://prove2.me/theorems/5379f925-f10d-4eed-8c40-df3bc2b652e8
 -- title:

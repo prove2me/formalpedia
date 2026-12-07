@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_68.Thm_GlobalTheory_ThK_DescB_PrimeSplit_isLevi_mul
 -- name    : GlobalTheory.ThK.DescB.PrimeSplit.isLevi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:09.067146+00:00
 -- url     : https://prove2.me/theorems/7b683882-ae74-5093-8530-b902c8ff902d

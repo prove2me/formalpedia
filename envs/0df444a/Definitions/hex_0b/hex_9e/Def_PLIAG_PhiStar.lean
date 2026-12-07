@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_9e.Def_PLIAG_PhiStar
 -- name    : PLIAG_PhiStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:31.838246+00:00
 -- url     : https://prove2.me/theorems/0b9e0649-250a-4808-a140-ea2b28f98fb3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_37.Thm_RiskBargaining_theorem_1
 -- name    : RiskBargaining.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:31:47.008001+00:00
 -- url     : https://prove2.me/theorems/fd3782bc-1b13-4839-b8c1-6ee4a00394ce
 -- title:

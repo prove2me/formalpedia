@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_4f.Def_ReserveLB_vExact
 -- name    : ReserveLB_vExact
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:03.297186+00:00
 -- url     : https://prove2.me/theorems/e14fd979-1afe-49d5-82a8-e2efa934f1ac
 -- title:

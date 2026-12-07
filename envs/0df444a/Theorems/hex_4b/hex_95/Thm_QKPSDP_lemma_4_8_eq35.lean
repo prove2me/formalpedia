@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_95.Thm_QKPSDP_lemma_4_8_eq35
 -- name    : QKPSDP.lemma_4_8_eq35
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:12.036017+00:00
 -- url     : https://prove2.me/theorems/4b9517c7-f3f2-46e0-b8c3-c8dbdf94f926
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_b2.Def_BoundEntGauss_HasCovarianceBlocks
 -- name    : BoundEntGauss_HasCovarianceBlocks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:48:28.096352+00:00
 -- url     : https://prove2.me/theorems/ceb2f956-fb87-4957-b47a-0676703a19e0
 -- title:

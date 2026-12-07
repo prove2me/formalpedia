@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_9d.Def_QuantumHMMR_walkLaw
 -- name    : QuantumHMMR_walkLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:17.036381+00:00
 -- url     : https://prove2.me/theorems/f99deea1-38ba-4e2b-9191-209a034ea9de
 -- title:

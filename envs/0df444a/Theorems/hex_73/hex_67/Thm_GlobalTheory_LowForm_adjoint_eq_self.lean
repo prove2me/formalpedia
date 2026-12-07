@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_67.Thm_GlobalTheory_LowForm_adjoint_eq_self
 -- name    : GlobalTheory.LowForm.adjoint_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:25:31.760199+00:00
 -- url     : https://prove2.me/theorems/736781a0-9d0e-5311-a42d-41c1530e778b

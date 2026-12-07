@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_03.Thm_GlobalTheory_WtClass_exists_covec
 -- name    : GlobalTheory.WtClass.exists_covec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:54.398974+00:00
 -- url     : https://prove2.me/theorems/3b032972-8709-5fe5-acd9-9dd03f7d83a0

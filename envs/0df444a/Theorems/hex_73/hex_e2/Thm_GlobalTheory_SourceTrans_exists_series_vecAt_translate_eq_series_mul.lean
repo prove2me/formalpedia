@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e2.Thm_GlobalTheory_SourceTrans_exists_series_vecAt_translate_eq_series_mul
 -- name    : GlobalTheory.SourceTrans.exists_series_vecAt_translate_eq_series_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:49:56.736859+00:00
 -- url     : https://prove2.me/theorems/73e29922-4a1d-5b0f-bdd2-64e1be88d7b1

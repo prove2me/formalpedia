@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_82.Def_OptimalSpectrum_Entangled_cCoef
 -- name    : OptimalSpectrum_Entangled_cCoef
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:21:54.684849+00:00
 -- url     : https://prove2.me/theorems/2f82c15a-5608-4139-8b79-287d37f1482a
 -- title:

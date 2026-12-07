@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_37.Def_EnvelopeMSLP_MSLP_Solvable
 -- name    : EnvelopeMSLP_MSLP_Solvable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:30:43.850279+00:00
 -- url     : https://prove2.me/theorems/56379e81-5a57-449c-b790-a1be39342fc5
 -- title:

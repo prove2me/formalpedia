@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_4b.Def_SemiBanditSOO_OptimisticDP
 -- name    : SemiBanditSOO_OptimisticDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:49.850362+00:00
 -- url     : https://prove2.me/theorems/114b159b-dd4b-41c6-85ac-3113676fa0ac
 -- title:

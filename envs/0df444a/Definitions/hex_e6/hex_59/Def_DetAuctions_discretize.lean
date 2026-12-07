@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_59.Def_DetAuctions_discretize
 -- name    : DetAuctions_discretize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:08.486365+00:00
 -- url     : https://prove2.me/theorems/e659f0b3-b338-4fb9-a7af-3f201947b10b
 -- title:

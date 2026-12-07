@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_a1.Def_PottsCIZeroFree_softKernel
 -- name    : PottsCIZeroFree_softKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:27:47.841693+00:00
 -- url     : https://prove2.me/theorems/1ca1e5ee-04b3-4be2-be4d-29affb25f9df
 -- title:

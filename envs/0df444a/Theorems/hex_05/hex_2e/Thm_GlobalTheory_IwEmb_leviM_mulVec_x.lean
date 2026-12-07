@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_2e.Thm_GlobalTheory_IwEmb_leviM_mulVec_x
 -- name    : GlobalTheory.IwEmb.leviM_mulVec_x
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:55:29.702399+00:00
 -- url     : https://prove2.me/theorems/052e7bb5-bd38-517b-b660-658afcaae73e

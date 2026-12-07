@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_9e.Thm_GlobalTheory_PrimeData_data_of_real
 -- name    : GlobalTheory.PrimeData.data_of_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:10.831198+00:00
 -- url     : https://prove2.me/theorems/669ed31e-184a-53e1-8c2c-7c839cd9afa4

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_e0.Def_RefWPHP_Supplement_ontoPhpCNF
 -- name    : RefWPHP_Supplement_ontoPhpCNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:19:59.966278+00:00
 -- url     : https://prove2.me/theorems/d8e08167-fc37-4c27-8a51-96ac665df47e
 -- title:

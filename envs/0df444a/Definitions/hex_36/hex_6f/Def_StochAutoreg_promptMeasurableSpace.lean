@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_6f.Def_StochAutoreg_promptMeasurableSpace
 -- name    : StochAutoreg_promptMeasurableSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:11:50.470973+00:00
 -- url     : https://prove2.me/theorems/366f7261-05b6-4343-8641-9fbca025e5bb
 -- title:

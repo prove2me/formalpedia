@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_6d.Thm_PositivityTheory_AdelicQuotientData_height_param_nonneg_dt_infGL_le
 -- name    : PositivityTheory.AdelicQuotientData.height_param_nonneg.dt_infGL_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:12.533167+00:00
 -- url     : https://prove2.me/theorems/f06ded0e-b24e-5dfe-b8aa-585702ababa5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_86.Def_CalendarDependentRM_Instance_Jtilde
 -- name    : CalendarDependentRM_Instance_Jtilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:35:56.786347+00:00
 -- url     : https://prove2.me/theorems/bc862702-85af-48c6-9bc1-c780931b013f
 -- title:

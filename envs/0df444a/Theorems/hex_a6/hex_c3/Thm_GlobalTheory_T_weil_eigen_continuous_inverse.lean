@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_c3.Thm_GlobalTheory_T_weil_eigen_continuous_inverse
 -- name    : GlobalTheory.T.weil_eigen_continuous_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:13:09.717683+00:00
 -- url     : https://prove2.me/theorems/a6c3665c-8139-519d-b943-e38015e09b8c

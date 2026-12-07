@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_8c.Thm_PositivityTheory_Sph_fn_val
 -- name    : PositivityTheory.Sph.fn_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:33.332167+00:00
 -- url     : https://prove2.me/theorems/bc8cabbc-725b-53d1-9f62-9e80e004cce6

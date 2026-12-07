@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_b5.Thm_GhostPenalty_lemma_1_ii
 -- name    : GhostPenalty.lemma_1_ii
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:57.742797+00:00
 -- url     : https://prove2.me/theorems/6cb5cca2-cad6-47a4-8581-786b77271604
 -- title:

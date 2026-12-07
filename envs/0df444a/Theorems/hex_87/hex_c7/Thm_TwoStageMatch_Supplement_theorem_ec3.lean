@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_c7.Thm_TwoStageMatch_Supplement_theorem_ec3
 -- name    : TwoStageMatch.Supplement.theorem_ec3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:15:19.302948+00:00
 -- url     : https://prove2.me/theorems/87c7b061-61bd-50f4-bd45-09967dad95a3
 -- title:

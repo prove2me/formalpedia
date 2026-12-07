@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_27.Def_ReserveLB_poolDensity
 -- name    : ReserveLB_poolDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:30.11033+00:00
 -- url     : https://prove2.me/theorems/c82797e0-6fc6-432e-a916-14966b057509
 -- title:

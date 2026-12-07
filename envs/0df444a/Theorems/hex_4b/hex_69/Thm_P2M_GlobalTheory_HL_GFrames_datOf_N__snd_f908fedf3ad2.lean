@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_69.Thm_P2M_GlobalTheory_HL_GFrames_datOf_N__snd_f908fedf3ad2
 -- name    : P2M_GlobalTheory_HL_GFrames_datOf_N__snd_f908fedf3ad2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:57.772921+00:00
 -- url     : https://prove2.me/theorems/4b69e3ab-283e-559c-81a7-36b1b63ab02c

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_fa.Def_MissionAbort_initialProb
 -- name    : MissionAbort_initialProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:04.618997+00:00
 -- url     : https://prove2.me/theorems/75fa9d3f-90fc-460c-83cd-ad41ecb7d18d
 -- title:

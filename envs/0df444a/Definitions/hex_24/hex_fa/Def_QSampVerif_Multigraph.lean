@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_fa.Def_QSampVerif_Multigraph
 -- name    : QSampVerif_Multigraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:27:10.693203+00:00
 -- url     : https://prove2.me/theorems/24fae282-beb4-45e2-aab0-d06c6c088b1c
 -- title:

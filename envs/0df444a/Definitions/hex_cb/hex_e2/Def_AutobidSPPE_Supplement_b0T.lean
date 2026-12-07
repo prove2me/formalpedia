@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_e2.Def_AutobidSPPE_Supplement_b0T
 -- name    : AutobidSPPE_Supplement_b0T
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:50:44.200627+00:00
 -- url     : https://prove2.me/theorems/cbe208a4-1a22-4757-a47a-6183b31fb4dd
 -- title:

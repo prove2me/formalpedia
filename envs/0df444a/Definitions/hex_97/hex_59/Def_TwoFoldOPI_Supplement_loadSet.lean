@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_59.Def_TwoFoldOPI_Supplement_loadSet
 -- name    : TwoFoldOPI_Supplement_loadSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:50:24.091008+00:00
 -- url     : https://prove2.me/theorems/9759f165-42b1-4cf4-b821-ca1be9ed0943
 -- title:

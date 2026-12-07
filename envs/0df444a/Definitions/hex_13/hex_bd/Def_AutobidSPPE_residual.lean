@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_bd.Def_AutobidSPPE_residual
 -- name    : AutobidSPPE_residual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:02:52.379287+00:00
 -- url     : https://prove2.me/theorems/13bd4c48-0422-41ec-bd35-8d9f4247e0bf
 -- title:

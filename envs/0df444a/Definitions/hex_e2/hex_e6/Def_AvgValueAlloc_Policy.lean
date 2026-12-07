@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_e6.Def_AvgValueAlloc_Policy
 -- name    : AvgValueAlloc_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:06.633617+00:00
 -- url     : https://prove2.me/theorems/e2e61755-065a-440b-b92e-a8ef32834840
 -- title:

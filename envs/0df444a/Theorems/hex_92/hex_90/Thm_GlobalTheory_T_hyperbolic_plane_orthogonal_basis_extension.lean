@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_90.Thm_GlobalTheory_T_hyperbolic_plane_orthogonal_basis_extension
 -- name    : GlobalTheory.T.hyperbolic_plane_orthogonal_basis_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:12:24.672427+00:00
 -- url     : https://prove2.me/theorems/9290b676-5ad1-5451-9a1e-fd6739a5b486

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_50.Thm_GlobalTheory_Published_Amb_dim_closure_image
 -- name    : GlobalTheory.Published.Amb.dim_closure_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:58:26.191495+00:00
 -- url     : https://prove2.me/theorems/025011f8-47a9-5dec-aafc-b470811a910f

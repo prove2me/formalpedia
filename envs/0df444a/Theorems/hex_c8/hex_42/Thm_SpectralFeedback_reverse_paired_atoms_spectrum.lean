@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_42.Thm_SpectralFeedback_reverse_paired_atoms_spectrum
 -- name    : SpectralFeedback.reverse_paired_atoms_spectrum
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:28:31.47766+00:00
 -- url     : https://prove2.me/theorems/c8428b35-ff02-42ce-8ec2-b960d461dc19
 -- title:

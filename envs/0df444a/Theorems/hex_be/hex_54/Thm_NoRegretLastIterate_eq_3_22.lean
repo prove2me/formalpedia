@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_54.Thm_NoRegretLastIterate_eq_3_22
 -- name    : NoRegretLastIterate.eq_3_22
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:17.381623+00:00
 -- url     : https://prove2.me/theorems/be540c5d-1bb8-4f07-82a7-d9cd09a33496
 -- title:

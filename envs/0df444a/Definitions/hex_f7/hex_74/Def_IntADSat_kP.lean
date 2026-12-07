@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_74.Def_IntADSat_kP
 -- name    : IntADSat_kP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:15.11444+00:00
 -- url     : https://prove2.me/theorems/f774f839-eb12-4dc3-88ea-d3817c60e9b9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_71.Def_QCSepTotal_tv
 -- name    : QCSepTotal_tv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:29:27.585252+00:00
 -- url     : https://prove2.me/theorems/3971a81b-15bf-4db7-b294-639d3ae8db4e
 -- title:

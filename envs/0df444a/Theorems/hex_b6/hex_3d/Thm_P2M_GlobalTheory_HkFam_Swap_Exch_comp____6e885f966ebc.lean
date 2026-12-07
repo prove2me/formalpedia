@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_3d.Thm_P2M_GlobalTheory_HkFam_Swap_Exch_comp____6e885f966ebc
 -- name    : P2M_GlobalTheory_HkFam_Swap_Exch_comp____6e885f966ebc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:44.475593+00:00
 -- url     : https://prove2.me/theorems/b63d63fa-baa9-588f-b362-58d7a4d305d7

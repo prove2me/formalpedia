@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_ad.Thm_HMajConsensus_corollary_5_12_winner_order
 -- name    : HMajConsensus.corollary_5_12_winner_order
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:13:48.607885+00:00
 -- url     : https://prove2.me/theorems/c8ad81f1-939c-4a26-bc53-981a4a8aaa35
 -- title:

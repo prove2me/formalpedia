@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_a6.Def_F3SubsetSum_Supplement_SubsetSumQ
 -- name    : F3SubsetSum_Supplement_SubsetSumQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:29:33.855418+00:00
 -- url     : https://prove2.me/theorems/62a64e45-df5d-43c3-977e-17b968839b3c
 -- title:

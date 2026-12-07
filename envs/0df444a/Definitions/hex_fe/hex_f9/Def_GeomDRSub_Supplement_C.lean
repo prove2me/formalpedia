@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_f9.Def_GeomDRSub_Supplement_C
 -- name    : GeomDRSub_Supplement_C
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:50:44.745658+00:00
 -- url     : https://prove2.me/theorems/fef94e89-ada5-4059-aaa3-ede44ab8a52a
 -- title:

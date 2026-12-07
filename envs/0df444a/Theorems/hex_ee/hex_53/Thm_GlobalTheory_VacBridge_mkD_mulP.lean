@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_53.Thm_GlobalTheory_VacBridge_mkD_mulP
 -- name    : GlobalTheory.VacBridge.mkD_mulP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:48:09.871613+00:00
 -- url     : https://prove2.me/theorems/ee534968-0ad5-513e-939e-4d4e32f2f1d3

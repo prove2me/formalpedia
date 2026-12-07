@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_10.Def_GrothendieckLB_Supplement_multiCorr
 -- name    : GrothendieckLB_Supplement_multiCorr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:37:00.72186+00:00
 -- url     : https://prove2.me/theorems/3f10d92b-d326-4847-ac14-a9a1789a7a05
 -- title:

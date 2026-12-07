@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_30.Thm_PositivityTheory_Rg_Sw_Glob_DCalcCH_trace_sdiag
 -- name    : PositivityTheory.Rg.Sw.Glob.DCalcCH.trace_sdiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:42.719018+00:00
 -- url     : https://prove2.me/theorems/683095be-90f2-5d51-b93b-3b663aeb7dba

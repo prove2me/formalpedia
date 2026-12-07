@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_f7.Def_FirstOrderFG_sigmaConst
 -- name    : FirstOrderFG_sigmaConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:48:23.518837+00:00
 -- url     : https://prove2.me/theorems/1df76994-e8dc-4814-9448-382526cf0583
 -- title:

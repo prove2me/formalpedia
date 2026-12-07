@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_a6.Def_OfflineToOnline_fullHistoryPlay
 -- name    : OfflineToOnline_fullHistoryPlay
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:17.163813+00:00
 -- url     : https://prove2.me/theorems/4ba6f767-98cd-46ff-a5a1-dc12eb21e817
 -- title:

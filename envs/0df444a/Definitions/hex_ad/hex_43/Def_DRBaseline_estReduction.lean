@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_43.Def_DRBaseline_estReduction
 -- name    : DRBaseline_estReduction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:39:50.14917+00:00
 -- url     : https://prove2.me/theorems/ad431028-b31e-4f61-a961-e02d1138a0a0
 -- title:

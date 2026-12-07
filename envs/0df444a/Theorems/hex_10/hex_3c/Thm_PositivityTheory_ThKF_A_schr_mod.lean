@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_3c.Thm_PositivityTheory_ThKF_A_schr_mod
 -- name    : PositivityTheory.ThKF.A.schr_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:41.576649+00:00
 -- url     : https://prove2.me/theorems/103cec3c-5868-58a5-b114-2072bc79617d

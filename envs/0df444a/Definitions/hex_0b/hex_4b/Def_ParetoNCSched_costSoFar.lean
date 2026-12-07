@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_4b.Def_ParetoNCSched_costSoFar
 -- name    : ParetoNCSched_costSoFar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:23.875129+00:00
 -- url     : https://prove2.me/theorems/0b4b80c2-113d-4eb0-8dae-467e6a36d9e3
 -- title:

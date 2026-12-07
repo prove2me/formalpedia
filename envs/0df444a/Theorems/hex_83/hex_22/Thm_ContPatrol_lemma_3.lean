@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_22.Thm_ContPatrol_lemma_3
 -- name    : ContPatrol.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:42.507821+00:00
 -- url     : https://prove2.me/theorems/83220322-3803-4948-b621-c61dd978cc75
 -- title:

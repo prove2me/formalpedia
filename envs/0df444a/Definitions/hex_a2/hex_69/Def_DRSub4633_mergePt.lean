@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_69.Def_DRSub4633_mergePt
 -- name    : DRSub4633_mergePt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:06.861644+00:00
 -- url     : https://prove2.me/theorems/a269ed63-f94e-4fc9-90c2-eb75fb4be4c7
 -- title:

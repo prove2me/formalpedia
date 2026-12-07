@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_e0.Def_TwoFoldOPI_minDist
 -- name    : TwoFoldOPI_minDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:22.045725+00:00
 -- url     : https://prove2.me/theorems/49e06273-c167-4273-bf8a-98ff2ca3825c
 -- title:

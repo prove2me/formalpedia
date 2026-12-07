@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_27.Thm_GlobalTheory_OneMapRef_FrameConst_le_of_isAA
 -- name    : GlobalTheory.OneMapRef.FrameConst.le_of_isAA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:45.695642+00:00
 -- url     : https://prove2.me/theorems/5d27c3aa-2c72-5cec-9baf-1adf023b59ad

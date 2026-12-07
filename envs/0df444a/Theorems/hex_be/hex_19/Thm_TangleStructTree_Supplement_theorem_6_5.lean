@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_19.Thm_TangleStructTree_Supplement_theorem_6_5
 -- name    : TangleStructTree.Supplement.theorem_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:13:38.743169+00:00
 -- url     : https://prove2.me/theorems/be196c00-9c4e-46bf-a8fc-00cdb67d95cc
 -- title:

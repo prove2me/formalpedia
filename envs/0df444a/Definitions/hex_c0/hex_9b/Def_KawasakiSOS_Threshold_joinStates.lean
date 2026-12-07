@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_9b.Def_KawasakiSOS_Threshold_joinStates
 -- name    : KawasakiSOS_Threshold_joinStates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:02:07.543066+00:00
 -- url     : https://prove2.me/theorems/c09bce34-6e17-49cf-bda9-05b56f988aa0
 -- title:

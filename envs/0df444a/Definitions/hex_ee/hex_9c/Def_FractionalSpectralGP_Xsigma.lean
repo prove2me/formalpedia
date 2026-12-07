@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_9c.Def_FractionalSpectralGP_Xsigma
 -- name    : FractionalSpectralGP_Xsigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:29:43.105181+00:00
 -- url     : https://prove2.me/theorems/ee9cff0e-2401-466b-8aed-cdf297465c80
 -- title:

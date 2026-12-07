@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_cb.Thm_GlobalTheory_HermSelfDualLoc_isIntegral_iff_mem_range
 -- name    : GlobalTheory.HermSelfDualLoc.isIntegral_iff_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:24.889693+00:00
 -- url     : https://prove2.me/theorems/88cb20f2-f372-5e1b-8056-263f82bf30c1

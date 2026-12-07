@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_32.Thm_FoundationsRL_EluderUCB_sum_width_le
 -- name    : FoundationsRL.EluderUCB.sum_width_le
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:23:22.588466+00:00
 -- url     : https://prove2.me/theorems/54322fc9-0066-4afe-af10-529dfaf30bca
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_b6.Thm_GlobalTheory_ThK_PlaneCo_VacSB_bA_repr_inclR
 -- name    : GlobalTheory.ThK.PlaneCo.VacSB.bA_repr_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:42.883781+00:00
 -- url     : https://prove2.me/theorems/ebb64303-4c8f-56a1-97ad-9204d3185eeb

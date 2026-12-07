@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_4e.Thm_GlobalTheory_HL_TermOrbit_gmap_one
 -- name    : GlobalTheory.HL.TermOrbit.gmap_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:37.925483+00:00
 -- url     : https://prove2.me/theorems/d34e97ae-681f-5bd9-969d-eeae2add5931

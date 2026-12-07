@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_bb.Thm_GlobalTheory_ProjIdem_skew_flip
 -- name    : GlobalTheory.ProjIdem.skew_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:11.117737+00:00
 -- url     : https://prove2.me/theorems/25bba2cd-cb39-5a55-9a1a-b67930fb0d24

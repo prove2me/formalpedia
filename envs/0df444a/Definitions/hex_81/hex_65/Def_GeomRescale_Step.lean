@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_65.Def_GeomRescale_Step
 -- name    : GeomRescale_Step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:55.144317+00:00
 -- url     : https://prove2.me/theorems/81655393-035b-4bb5-91aa-5a65e3a8fcaf
 -- title:

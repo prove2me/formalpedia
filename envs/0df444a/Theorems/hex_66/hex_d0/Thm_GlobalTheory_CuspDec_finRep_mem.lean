@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_d0.Thm_GlobalTheory_CuspDec_finRep_mem
 -- name    : GlobalTheory.CuspDec.finRep_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:36.675647+00:00
 -- url     : https://prove2.me/theorems/66d054c6-2701-5210-8f9f-1888398234bc

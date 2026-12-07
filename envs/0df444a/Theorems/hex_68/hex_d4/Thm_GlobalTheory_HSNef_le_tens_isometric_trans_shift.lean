@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_d4.Thm_GlobalTheory_HSNef_le_tens_isometric_trans_shift
 -- name    : GlobalTheory.HSNef.le_tens_isometric_trans_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:11.12156+00:00
 -- url     : https://prove2.me/theorems/68d416b5-3f1a-575d-9022-834681837e19

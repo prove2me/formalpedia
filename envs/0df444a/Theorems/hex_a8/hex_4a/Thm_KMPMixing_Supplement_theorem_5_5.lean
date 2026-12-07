@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_4a.Thm_KMPMixing_Supplement_theorem_5_5
 -- name    : KMPMixing.Supplement.theorem_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:55:53.131302+00:00
 -- url     : https://prove2.me/theorems/a84ab5e3-0445-49d3-b16e-b809970c988d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_9d.Thm_HousingImprove_step_invariants
 -- name    : HousingImprove.step_invariants
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:32.923163+00:00
 -- url     : https://prove2.me/theorems/4f9d48be-069a-4c8e-ac68-e787fdd74e4e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_09.Thm_GlobalTheory_GalOne_PhaseAt_inner_of_int
 -- name    : GlobalTheory.GalOne.PhaseAt.inner_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:04.670052+00:00
 -- url     : https://prove2.me/theorems/b709ea00-e3d5-565b-8c93-66e93a56e027

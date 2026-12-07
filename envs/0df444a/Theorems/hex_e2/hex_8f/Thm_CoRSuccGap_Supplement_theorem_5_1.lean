@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_8f.Thm_CoRSuccGap_Supplement_theorem_5_1
 -- name    : CoRSuccGap.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:40:42.007694+00:00
 -- url     : https://prove2.me/theorems/e28f9a3b-c481-4bbc-8090-f7f9b8646f7f
 -- title:

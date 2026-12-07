@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_d7.Thm_GlobalTheory_ThK_PlaneEvSB_continuous_first_projection
 -- name    : GlobalTheory.ThK.PlaneEvSB.continuous_first_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:18.289966+00:00
 -- url     : https://prove2.me/theorems/55d7be0e-63df-521c-8242-d6bcc66f2109

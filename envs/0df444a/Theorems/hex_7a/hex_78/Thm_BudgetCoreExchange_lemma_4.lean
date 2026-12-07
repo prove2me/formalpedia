@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_78.Thm_BudgetCoreExchange_lemma_4
 -- name    : BudgetCoreExchange.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:28.796025+00:00
 -- url     : https://prove2.me/theorems/7a78cd7a-e8d8-47e3-8546-489e179284b5
 -- title:

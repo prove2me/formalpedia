@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_2f.Thm_GlobalTheory_CompactHowe_LastStep_lastStep_intertwiner
 -- name    : GlobalTheory.CompactHowe.LastStep.lastStep_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:30:09.904254+00:00
 -- url     : https://prove2.me/theorems/da2f65a5-f531-5c15-95df-ae44b0a5f4e3

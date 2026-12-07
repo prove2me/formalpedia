@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_41.Thm_GlobalTheory_NeatOne_sub_mem_smul_top_of_level
 -- name    : GlobalTheory.NeatOne.sub_mem_smul_top_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:29.806477+00:00
 -- url     : https://prove2.me/theorems/b1418615-894d-5c34-aac9-6f1fe16a537f

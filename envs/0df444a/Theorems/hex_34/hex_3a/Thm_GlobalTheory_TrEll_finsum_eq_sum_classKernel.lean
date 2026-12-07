@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_3a.Thm_GlobalTheory_TrEll_finsum_eq_sum_classKernel
 -- name    : GlobalTheory.TrEll.finsum_eq_sum_classKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:16:00.077438+00:00
 -- url     : https://prove2.me/theorems/343a4567-75d2-5747-b117-2d7c1b99a194

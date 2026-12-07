@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_29.Thm_GlobalTheory_PMon_FromMat_toMatrix_map_apply
 -- name    : GlobalTheory.PMon.FromMat.toMatrix_map_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:26.861481+00:00
 -- url     : https://prove2.me/theorems/1429aa92-97d2-51c8-9960-126ec40fffc4

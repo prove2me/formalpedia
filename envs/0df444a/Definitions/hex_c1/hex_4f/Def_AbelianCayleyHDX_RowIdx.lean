@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_4f.Def_AbelianCayleyHDX_RowIdx
 -- name    : AbelianCayleyHDX_RowIdx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:36:18.715576+00:00
 -- url     : https://prove2.me/theorems/c14f9286-b4d8-458c-a3cf-c069c26fcb91
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_df.Def_IntroDelayAMDP_Supplement_linParams__05dfee
 -- name    : IntroDelayAMDP_Supplement_linParams
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:49:44.18906+00:00
 -- url     : https://prove2.me/theorems/05dfeec4-dc89-4c70-85b6-ba410a98294f
 -- title:

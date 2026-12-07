@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_bd.Def_NetBilinear_Supplement_ForestConditions
 -- name    : NetBilinear_Supplement_ForestConditions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:43:37.181804+00:00
 -- url     : https://prove2.me/theorems/40bdd28a-7508-4b26-9fe8-266fd9863eb3
 -- title:

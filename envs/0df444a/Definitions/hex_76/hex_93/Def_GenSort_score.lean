@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_93.Def_GenSort_score
 -- name    : GenSort_score
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:27:03.163249+00:00
 -- url     : https://prove2.me/theorems/7693a457-b5c4-46be-b07a-e71c76245ab0
 -- title:

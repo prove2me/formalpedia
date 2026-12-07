@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_be.Def_RefWPHP_Supplement_IsPKkDerivation
 -- name    : RefWPHP_Supplement_IsPKkDerivation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:20:26.806774+00:00
 -- url     : https://prove2.me/theorems/abbe73e3-a460-48c1-acdf-3e262351377d
 -- title:

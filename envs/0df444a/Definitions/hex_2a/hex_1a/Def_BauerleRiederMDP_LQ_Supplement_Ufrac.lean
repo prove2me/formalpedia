@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_1a.Def_BauerleRiederMDP_LQ_Supplement_Ufrac
 -- name    : BauerleRiederMDP_LQ_Supplement_Ufrac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:10:22.875317+00:00
 -- url     : https://prove2.me/theorems/2a1a136c-a3e5-5870-92fa-88c86df0638a
 -- title:

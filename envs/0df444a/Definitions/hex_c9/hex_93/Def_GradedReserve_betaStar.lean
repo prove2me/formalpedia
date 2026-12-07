@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_93.Def_GradedReserve_betaStar
 -- name    : GradedReserve_betaStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:32:37.720131+00:00
 -- url     : https://prove2.me/theorems/c9939fb6-d66e-40fc-afb1-8cbfd5521a75
 -- title:

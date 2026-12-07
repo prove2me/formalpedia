@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_08.Def_KTSPBounds_tourLength
 -- name    : KTSPBounds_tourLength
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:31.839668+00:00
 -- url     : https://prove2.me/theorems/720844d2-0c21-4f2a-afe2-025dc6ddf01b
 -- title:

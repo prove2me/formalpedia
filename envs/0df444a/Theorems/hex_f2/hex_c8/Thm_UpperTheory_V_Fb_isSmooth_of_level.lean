@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_c8.Thm_UpperTheory_V_Fb_isSmooth_of_level
 -- name    : UpperTheory.V.Fb.isSmooth_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:20.111584+00:00
 -- url     : https://prove2.me/theorems/f2c85334-09be-5fba-8a69-f782b4ff32dd

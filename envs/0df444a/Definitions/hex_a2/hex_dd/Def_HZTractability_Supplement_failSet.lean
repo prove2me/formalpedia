@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_dd.Def_HZTractability_Supplement_failSet
 -- name    : HZTractability_Supplement_failSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:28:48.405901+00:00
 -- url     : https://prove2.me/theorems/a2ddeb77-ac7e-4bca-92da-dc5b4edbcc15
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_3a.Def_AgnosticTNS_Supplement_encRSeqIndex
 -- name    : AgnosticTNS_Supplement_encRSeqIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:30:45.804318+00:00
 -- url     : https://prove2.me/theorems/3a3a9f46-2f3c-4924-9f84-0e13b04bf48f
 -- title:

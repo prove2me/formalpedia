@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_18.Thm_QAlgorithms_Papers_Independent_Intake100_P95_jointZQuantumOrders
 -- name    : QAlgorithms.Papers.Independent.Intake100.P95.jointZQuantumOrders
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T15:51:58.715739+00:00
 -- url     : https://prove2.me/theorems/61183369-c37d-4eb8-a0b7-b6118408ef68

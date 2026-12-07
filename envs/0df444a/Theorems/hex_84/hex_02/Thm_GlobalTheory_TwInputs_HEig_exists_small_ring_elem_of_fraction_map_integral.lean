@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_02.Thm_GlobalTheory_TwInputs_HEig_exists_small_ring_elem_of_fraction_map_integral
 -- name    : GlobalTheory.TwInputs.HEig.exists_small_ring_elem_of_fraction_map_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:12.794086+00:00
 -- url     : https://prove2.me/theorems/8402710a-de06-582c-b5f6-40f0e966f7a4

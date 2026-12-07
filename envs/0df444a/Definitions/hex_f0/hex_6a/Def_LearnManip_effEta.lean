@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_6a.Def_LearnManip_effEta
 -- name    : LearnManip_effEta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:45.587848+00:00
 -- url     : https://prove2.me/theorems/f06ac655-1bf7-4eaf-a755-d28c4ec5efa5
 -- title:

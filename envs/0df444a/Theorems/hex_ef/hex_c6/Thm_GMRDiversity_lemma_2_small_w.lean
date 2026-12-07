@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_c6.Thm_GMRDiversity_lemma_2_small_w
 -- name    : GMRDiversity.lemma_2_small_w
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:44:37.71406+00:00
 -- url     : https://prove2.me/theorems/efc6c322-9b3e-4aab-8f6e-814f508c3d6c
 -- title:

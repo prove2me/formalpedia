@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_47.Thm_SparseSDP_TwoSided_theorem_7_10
 -- name    : SparseSDP.TwoSided.theorem_7_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:28.727585+00:00
 -- url     : https://prove2.me/theorems/554725a2-1702-42b2-ae18-77109b1e9b29
 -- title:

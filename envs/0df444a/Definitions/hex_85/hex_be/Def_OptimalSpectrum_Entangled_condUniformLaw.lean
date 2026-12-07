@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_be.Def_OptimalSpectrum_Entangled_condUniformLaw
 -- name    : OptimalSpectrum_Entangled_condUniformLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:28.987554+00:00
 -- url     : https://prove2.me/theorems/85bebe74-4b22-4940-90b8-600e5fa7f703
 -- title:

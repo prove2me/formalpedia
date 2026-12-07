@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_86.Thm_OnlineMatchFrameworks_probeFreq_constraints
 -- name    : OnlineMatchFrameworks.probeFreq_constraints
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:48.710995+00:00
 -- url     : https://prove2.me/theorems/d18661ca-fe21-494c-b0f3-9a76a1d306c9
 -- title:

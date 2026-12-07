@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_07.Thm_GaussMixHH_lemma_18
 -- name    : GaussMixHH.lemma_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:29.914043+00:00
 -- url     : https://prove2.me/theorems/c907d910-67a1-4174-89d5-ba981cbe26f6
 -- title:

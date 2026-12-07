@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_a1.Thm_SteurerHDX_theorem_1_5
 -- name    : SteurerHDX.theorem_1_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:59.889901+00:00
 -- url     : https://prove2.me/theorems/afa14df6-a8e2-4265-a7bb-6cec6ace48d9
 -- title:

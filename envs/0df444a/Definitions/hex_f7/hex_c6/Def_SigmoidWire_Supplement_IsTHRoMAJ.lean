@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_c6.Def_SigmoidWire_Supplement_IsTHRoMAJ
 -- name    : SigmoidWire_Supplement_IsTHRoMAJ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:41:55.841082+00:00
 -- url     : https://prove2.me/theorems/f7c6fb45-29a7-4c35-992c-2d200678f290
 -- title:

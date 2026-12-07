@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_ec.Def_FlexRigidity_BGhat
 -- name    : FlexRigidity_BGhat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:56.786523+00:00
 -- url     : https://prove2.me/theorems/2fec174c-9a01-4b06-aeee-3518de174f64
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_75.Def_CongestionApproxPNE_playerCost
 -- name    : CongestionApproxPNE_playerCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:50.749181+00:00
 -- url     : https://prove2.me/theorems/1b75bc67-0ba3-44ff-95e2-8c1254d74184
 -- title:

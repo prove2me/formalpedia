@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_48.Def_CombOpt_TJoin_Graph_IsShortestPath
 -- name    : CombOpt_TJoin_Graph_IsShortestPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:38.083602+00:00
 -- url     : https://prove2.me/theorems/39488f1d-c1ef-4007-98ed-7d7761e825ad
 -- title:

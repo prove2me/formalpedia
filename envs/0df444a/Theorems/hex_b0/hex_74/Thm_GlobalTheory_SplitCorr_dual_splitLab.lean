@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_74.Thm_GlobalTheory_SplitCorr_dual_splitLab
 -- name    : GlobalTheory.SplitCorr.dual_splitLab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:49.270077+00:00
 -- url     : https://prove2.me/theorems/b074d8e5-6281-5c4e-8cff-5300d481d935

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_87.Thm_LowAccLTC_lemma_5_4_color_restriction
 -- name    : LowAccLTC.lemma_5_4_color_restriction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:40:41.458038+00:00
 -- url     : https://prove2.me/theorems/5f87ae1e-36d3-4df1-a122-56d20b89d012
 -- title:

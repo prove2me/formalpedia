@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_24.Def_RGMISFast_rankLaw
 -- name    : RGMISFast_rankLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:00.100417+00:00
 -- url     : https://prove2.me/theorems/2724f973-7cf8-4314-9197-ae048b0da2fe
 -- title:

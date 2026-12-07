@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_5f.Thm_GlobalTheory_ThK_UnipDom_PlaneRatC_form_gam
 -- name    : GlobalTheory.ThK.UnipDom.PlaneRatC.form_gam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:33.390953+00:00
 -- url     : https://prove2.me/theorems/755f9b3f-1c7b-5c3a-b967-c27235b006ff

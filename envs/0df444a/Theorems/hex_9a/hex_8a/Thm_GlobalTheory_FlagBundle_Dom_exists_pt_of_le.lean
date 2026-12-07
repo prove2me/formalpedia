@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_8a.Thm_GlobalTheory_FlagBundle_Dom_exists_pt_of_le
 -- name    : GlobalTheory.FlagBundle.Dom.exists_pt_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:53.128587+00:00
 -- url     : https://prove2.me/theorems/9a8a1076-0908-59c3-b5fa-fe2dec9070fa

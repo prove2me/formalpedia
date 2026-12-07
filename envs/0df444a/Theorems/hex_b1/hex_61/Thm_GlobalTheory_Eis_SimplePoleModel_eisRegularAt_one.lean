@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_61.Thm_GlobalTheory_Eis_SimplePoleModel_eisRegularAt_one
 -- name    : GlobalTheory.Eis.SimplePoleModel.eisRegularAt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:58.74447+00:00
 -- url     : https://prove2.me/theorems/b161c864-29df-5a11-b00c-11ebcf4c47ae

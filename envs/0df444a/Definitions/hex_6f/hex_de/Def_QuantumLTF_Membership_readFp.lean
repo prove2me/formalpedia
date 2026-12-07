@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_de.Def_QuantumLTF_Membership_readFp
 -- name    : QuantumLTF_Membership_readFp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:33:27.656005+00:00
 -- url     : https://prove2.me/theorems/6fde932d-4429-41ed-ba7c-fff6304bffc2
 -- title:

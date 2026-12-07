@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_21.Thm_Gp91_GlobalTheory_T_isBes_bessel_integral_of_gap
 -- name    : Gp91.GlobalTheory.T.isBes_bessel_integral_of_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:55:11.580945+00:00
 -- url     : https://prove2.me/theorems/3c21fec4-0cd6-5793-a978-4619d3c847ce

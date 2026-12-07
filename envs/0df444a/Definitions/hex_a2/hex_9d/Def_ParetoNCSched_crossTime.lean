@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_9d.Def_ParetoNCSched_crossTime
 -- name    : ParetoNCSched_crossTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:21:43.974476+00:00
 -- url     : https://prove2.me/theorems/a29d3263-6098-4987-9c88-0bc3abae0061
 -- title:

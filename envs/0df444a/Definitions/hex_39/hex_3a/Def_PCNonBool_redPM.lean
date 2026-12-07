@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_3a.Def_PCNonBool_redPM
 -- name    : PCNonBool_redPM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:02.173872+00:00
 -- url     : https://prove2.me/theorems/393a031a-4c72-49e7-96cc-c0f5887be85e
 -- title:

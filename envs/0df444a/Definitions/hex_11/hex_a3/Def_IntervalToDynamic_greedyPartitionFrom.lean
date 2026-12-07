@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_a3.Def_IntervalToDynamic_greedyPartitionFrom
 -- name    : IntervalToDynamic_greedyPartitionFrom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:02.690693+00:00
 -- url     : https://prove2.me/theorems/11a321ae-c901-47c7-88d4-de69f3351c81
 -- title:

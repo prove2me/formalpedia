@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_ef.Def_SVFAppt_lindley
 -- name    : SVFAppt_lindley
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:59.25741+00:00
 -- url     : https://prove2.me/theorems/1aef1c7c-09dd-4ee3-ad06-c67b18b810a8
 -- title:

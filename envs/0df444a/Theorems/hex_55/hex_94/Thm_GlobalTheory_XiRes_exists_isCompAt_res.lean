@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_94.Thm_GlobalTheory_XiRes_exists_isCompAt_res
 -- name    : GlobalTheory.XiRes.exists_isCompAt_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:16.412725+00:00
 -- url     : https://prove2.me/theorems/5594631a-6b1a-5cef-bcea-6c09a610aa78

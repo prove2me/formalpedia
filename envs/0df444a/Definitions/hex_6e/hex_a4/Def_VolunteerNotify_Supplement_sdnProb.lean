@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_a4.Def_VolunteerNotify_Supplement_sdnProb
 -- name    : VolunteerNotify_Supplement_sdnProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:25:17.066102+00:00
 -- url     : https://prove2.me/theorems/6ea4227e-fbe9-556f-808d-18ab31399bbb
 -- title:

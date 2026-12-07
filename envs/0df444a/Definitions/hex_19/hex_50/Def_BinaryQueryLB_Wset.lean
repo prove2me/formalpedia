@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_50.Def_BinaryQueryLB_Wset
 -- name    : BinaryQueryLB_Wset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:00.618981+00:00
 -- url     : https://prove2.me/theorems/19502e86-e055-423e-929a-edfe54ed6f82
 -- title:

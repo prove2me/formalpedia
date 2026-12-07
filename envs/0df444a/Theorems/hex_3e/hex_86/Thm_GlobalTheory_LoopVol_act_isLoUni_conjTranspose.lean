@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_86.Thm_GlobalTheory_LoopVol_act_isLoUni_conjTranspose
 -- name    : GlobalTheory.LoopVol.act_isLoUni_conjTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:39.854777+00:00
 -- url     : https://prove2.me/theorems/3e867f93-e4e7-51c9-83d1-fa2a42ad3218

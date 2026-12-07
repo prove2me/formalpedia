@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_41.Def_RandLatEnum_IsPrimitiveSub
 -- name    : RandLatEnum_IsPrimitiveSub
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:07.241368+00:00
 -- url     : https://prove2.me/theorems/fc41d284-a576-4edc-993a-44e517db4888
 -- title:

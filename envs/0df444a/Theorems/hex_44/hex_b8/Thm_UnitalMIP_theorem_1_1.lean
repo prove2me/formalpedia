@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_b8.Thm_UnitalMIP_theorem_1_1
 -- name    : UnitalMIP.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:41:18.766626+00:00
 -- url     : https://prove2.me/theorems/44b8b828-9c52-4274-a9e6-28d08378da0f
 -- title:

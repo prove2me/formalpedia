@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_80.Thm_AgnosticTNS_Supplement_theorem_6_8
 -- name    : AgnosticTNS.Supplement.theorem_6_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:47:05.85663+00:00
 -- url     : https://prove2.me/theorems/878046c1-3d9d-44f9-bad3-e80bd23931f9
 -- title:

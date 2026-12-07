@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_6d.Def_NondetConn_maxRect
 -- name    : NondetConn_maxRect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:26:22.105923+00:00
 -- url     : https://prove2.me/theorems/7b6dcbc9-c514-4210-90d4-29abffc877ec
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_ce.Thm_MemoryRegret_lemma_3_3_hybrids
 -- name    : MemoryRegret.lemma_3_3_hybrids
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:41.911815+00:00
 -- url     : https://prove2.me/theorems/42ced841-965e-4f49-8e91-7cd7ada536c3
 -- title:

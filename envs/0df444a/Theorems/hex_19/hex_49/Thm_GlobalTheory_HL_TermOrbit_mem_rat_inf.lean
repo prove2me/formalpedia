@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_49.Thm_GlobalTheory_HL_TermOrbit_mem_rat_inf
 -- name    : GlobalTheory.HL.TermOrbit.mem_rat_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:26.941829+00:00
 -- url     : https://prove2.me/theorems/19492fd3-03f8-59cf-b5fd-c256f3b9788f

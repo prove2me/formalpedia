@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_6e.Def_GenTuranHard_A0
 -- name    : GenTuranHard_A0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:22.427071+00:00
 -- url     : https://prove2.me/theorems/396e1305-f3fa-4d00-9f46-44ae4cbc9bdb
 -- title:

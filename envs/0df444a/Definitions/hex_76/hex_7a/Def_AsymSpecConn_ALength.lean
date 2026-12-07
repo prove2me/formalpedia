@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_7a.Def_AsymSpecConn_ALength
 -- name    : AsymSpecConn_ALength
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:59.637194+00:00
 -- url     : https://prove2.me/theorems/767aba28-0f76-4215-ac2d-ba36a7ee5f39
 -- title:

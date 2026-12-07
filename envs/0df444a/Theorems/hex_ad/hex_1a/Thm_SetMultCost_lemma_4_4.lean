@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_1a.Thm_SetMultCost_lemma_4_4
 -- name    : SetMultCost.lemma_4_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:04.280541+00:00
 -- url     : https://prove2.me/theorems/ad1accec-21f9-4159-ac5f-0e81e57350d9
 -- title:

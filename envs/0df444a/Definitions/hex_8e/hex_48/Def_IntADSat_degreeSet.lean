@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_48.Def_IntADSat_degreeSet
 -- name    : IntADSat_degreeSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:20.251488+00:00
 -- url     : https://prove2.me/theorems/8e48b722-e52e-46cb-83a0-a2a9487ad5c5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_5b.Def_UnivAccel_laPhaseStep
 -- name    : UnivAccel_laPhaseStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:58.520981+00:00
 -- url     : https://prove2.me/theorems/115b685a-7435-4ce3-ac46-b9c29aa5e0c1
 -- title:

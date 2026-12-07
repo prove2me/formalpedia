@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_af.Def_MultiNashRepair_Controls
 -- name    : MultiNashRepair_Controls
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:29:04.029465+00:00
 -- url     : https://prove2.me/theorems/f5afc5f4-e2d2-4372-94cc-17d758d565fd
 -- title:

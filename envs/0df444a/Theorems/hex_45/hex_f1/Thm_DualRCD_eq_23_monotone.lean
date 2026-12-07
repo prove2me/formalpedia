@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_f1.Thm_DualRCD_eq_23_monotone
 -- name    : DualRCD.eq_23_monotone
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:24.153224+00:00
 -- url     : https://prove2.me/theorems/45f1d727-bec6-4331-81d2-a22fd0a3ad2f
 -- title:

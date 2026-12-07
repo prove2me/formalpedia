@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_1f.Def_LiquidWelfareFPA_dcomp
 -- name    : LiquidWelfareFPA_dcomp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:18.378859+00:00
 -- url     : https://prove2.me/theorems/231f16c1-c183-46ee-9958-b681cc996d77
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_b9.Thm_StochCoordProx_display_56_mgf_inequality
 -- name    : StochCoordProx.display_56_mgf_inequality
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:47.38202+00:00
 -- url     : https://prove2.me/theorems/5eb9b87e-65e4-4cd4-8b8e-a726431521c7
 -- title:

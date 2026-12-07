@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_6e.Def_DattaDiscord_condState
 -- name    : DattaDiscord_condState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:48.998871+00:00
 -- url     : https://prove2.me/theorems/5a6e752b-c983-4d02-b134-f22e5bd378e2
 -- title:

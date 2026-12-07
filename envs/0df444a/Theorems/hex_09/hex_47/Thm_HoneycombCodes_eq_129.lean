@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_47.Thm_HoneycombCodes_eq_129
 -- name    : HoneycombCodes.eq_129
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:29:15.605568+00:00
 -- url     : https://prove2.me/theorems/09473984-051e-47c5-91be-9e7b54b93ede
 -- title:

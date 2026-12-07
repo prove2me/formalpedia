@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_91.Def_RotationLadder_Protocol_postOut
 -- name    : RotationLadder_Protocol_postOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:59.079309+00:00
 -- url     : https://prove2.me/theorems/05917528-cc42-4c08-8f50-2b98b4065a2b
 -- title:

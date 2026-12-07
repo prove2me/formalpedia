@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_60.Thm_LegalAssign_theorem_2_1
 -- name    : LegalAssign.theorem_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:27.134634+00:00
 -- url     : https://prove2.me/theorems/db60f5ca-4b0d-4080-814e-03f72f27e164
 -- title:

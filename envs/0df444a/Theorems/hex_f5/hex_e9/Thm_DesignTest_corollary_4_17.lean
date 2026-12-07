@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_e9.Thm_DesignTest_corollary_4_17
 -- name    : DesignTest.corollary_4_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:13:08.901873+00:00
 -- url     : https://prove2.me/theorems/f5e97f18-3829-4e38-a5b9-33da2e03ae5e
 -- title:

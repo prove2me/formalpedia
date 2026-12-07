@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_7a.Def_NetServicePricing_weightedDegree
 -- name    : NetServicePricing_weightedDegree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:13.489344+00:00
 -- url     : https://prove2.me/theorems/787a22f5-4852-4f50-932e-e5b46240aea2
 -- title:

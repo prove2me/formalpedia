@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_61.Def_MeanOnlyProphet_Jn
 -- name    : MeanOnlyProphet_Jn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:25:43.287272+00:00
 -- url     : https://prove2.me/theorems/0e613f27-89d6-48ca-affc-5e8b7a29271d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_f9.Thm_ContractionLemma_Supplement_theorem_4_dnf_minimization
 -- name    : ContractionLemma.Supplement.theorem_4_dnf_minimization
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:23:23.923983+00:00
 -- url     : https://prove2.me/theorems/f4f98814-4d24-4ba8-975d-37fef20cbcd7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_90.Def_JencovaRenyi_lpNorm
 -- name    : JencovaRenyi_lpNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:38.24768+00:00
 -- url     : https://prove2.me/theorems/d3903d80-7f88-465a-bc2d-7304d5e1bd0d
 -- title:

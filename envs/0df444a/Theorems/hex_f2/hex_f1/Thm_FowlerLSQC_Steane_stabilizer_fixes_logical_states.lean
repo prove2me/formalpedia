@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_f1.Thm_FowlerLSQC_Steane_stabilizer_fixes_logical_states
 -- name    : FowlerLSQC.Steane.stabilizer_fixes_logical_states
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:43.704144+00:00
 -- url     : https://prove2.me/theorems/f2f175c3-9b96-41aa-a832-bc83cc922e7c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_f9.Def_ProcNetStab_Supplement_WeightedPairwiseStableStrict
 -- name    : ProcNetStab_Supplement_WeightedPairwiseStableStrict
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:55:29.197384+00:00
 -- url     : https://prove2.me/theorems/c0f92103-b2c2-4429-b53d-254ce6e71860
 -- title:

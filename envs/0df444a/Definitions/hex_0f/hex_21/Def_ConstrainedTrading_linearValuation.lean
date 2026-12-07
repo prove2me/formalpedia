@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_21.Def_ConstrainedTrading_linearValuation
 -- name    : ConstrainedTrading_linearValuation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:51.121985+00:00
 -- url     : https://prove2.me/theorems/0f2161dd-178c-4f8d-b299-fd29ee43d746
 -- title:

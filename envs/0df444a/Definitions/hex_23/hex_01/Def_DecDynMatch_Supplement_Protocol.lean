@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_01.Def_DecDynMatch_Supplement_Protocol
 -- name    : DecDynMatch_Supplement_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:23:44.920224+00:00
 -- url     : https://prove2.me/theorems/23014b1e-4a3e-4f51-93ae-d886bd46dec6
 -- title:

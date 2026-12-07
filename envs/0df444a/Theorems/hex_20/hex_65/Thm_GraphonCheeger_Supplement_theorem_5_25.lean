@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_65.Thm_GraphonCheeger_Supplement_theorem_5_25
 -- name    : GraphonCheeger.Supplement.theorem_5_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:37:32.27279+00:00
 -- url     : https://prove2.me/theorems/2065b87a-3fe4-4dc7-9f53-5970404d7667
 -- title:

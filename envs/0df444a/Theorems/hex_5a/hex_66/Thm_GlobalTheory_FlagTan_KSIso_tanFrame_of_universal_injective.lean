@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_66.Thm_GlobalTheory_FlagTan_KSIso_tanFrame_of_universal_injective
 -- name    : GlobalTheory.FlagTan.KSIso.tanFrame_of_universal_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:46.428804+00:00
 -- url     : https://prove2.me/theorems/5a66a7dd-2ff6-521f-a062-23f72d50fc71

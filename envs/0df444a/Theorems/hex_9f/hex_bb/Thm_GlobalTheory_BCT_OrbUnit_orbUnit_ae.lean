@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_bb.Thm_GlobalTheory_BCT_OrbUnit_orbUnit_ae
 -- name    : GlobalTheory.BCT.OrbUnit.orbUnit_ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:01:34.004476+00:00
 -- url     : https://prove2.me/theorems/9fbb8501-a6ef-55bd-8b10-e62a067dd097

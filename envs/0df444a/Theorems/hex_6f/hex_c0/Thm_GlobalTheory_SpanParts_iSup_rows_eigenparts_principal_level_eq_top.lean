@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_c0.Thm_GlobalTheory_SpanParts_iSup_rows_eigenparts_principal_level_eq_top
 -- name    : GlobalTheory.SpanParts.iSup_rows_eigenparts_principal_level_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:57.999844+00:00
 -- url     : https://prove2.me/theorems/6fc0e5ae-bef5-5f0e-8226-7c9c7ab8b121

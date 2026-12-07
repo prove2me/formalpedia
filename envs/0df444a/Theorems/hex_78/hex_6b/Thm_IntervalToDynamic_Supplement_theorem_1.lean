@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_6b.Thm_IntervalToDynamic_Supplement_theorem_1
 -- name    : IntervalToDynamic.Supplement.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:38:50.377838+00:00
 -- url     : https://prove2.me/theorems/786b9469-ede2-43db-a14e-7487cd81d89e
 -- title:

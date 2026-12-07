@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_9d.Thm_GlobalTheory_SplitCorr_hecke_of_mem_partW
 -- name    : GlobalTheory.SplitCorr.hecke_of_mem_partW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:08.468795+00:00
 -- url     : https://prove2.me/theorems/299dc27a-f5f8-5800-9aa8-cb92554913a9

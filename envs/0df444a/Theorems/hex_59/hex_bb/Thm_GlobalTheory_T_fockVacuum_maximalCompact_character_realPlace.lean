@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_bb.Thm_GlobalTheory_T_fockVacuum_maximalCompact_character_realPlace
 -- name    : GlobalTheory.T.fockVacuum_maximalCompact_character_realPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:01:31.519944+00:00
 -- url     : https://prove2.me/theorems/59bbd4e5-bdc9-563c-a5c6-72afff900aa7

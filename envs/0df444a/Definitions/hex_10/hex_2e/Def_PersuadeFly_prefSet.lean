@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_2e.Def_PersuadeFly_prefSet
 -- name    : PersuadeFly_prefSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:49.395603+00:00
 -- url     : https://prove2.me/theorems/102ea9d6-98b1-42f0-968a-8c8e4c6c959a
 -- title:

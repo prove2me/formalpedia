@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_88.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_CP_PSC_fderiv_sum
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.CP.PSC.fderiv_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:56:45.31878+00:00
 -- url     : https://prove2.me/theorems/d188ca97-371f-57b3-820a-44fdd2620fd5

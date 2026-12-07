@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_44.Thm_FairTeamContracts_lemma_3_3
 -- name    : FairTeamContracts.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:06.73323+00:00
 -- url     : https://prove2.me/theorems/88448969-41ac-4ebc-aadd-92823473fde7
 -- title:

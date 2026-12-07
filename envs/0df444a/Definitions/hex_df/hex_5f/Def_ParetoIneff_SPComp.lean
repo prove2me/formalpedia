@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_5f.Def_ParetoIneff_SPComp
 -- name    : ParetoIneff_SPComp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:35.395092+00:00
 -- url     : https://prove2.me/theorems/df5f0e69-f8a3-4a66-9b88-483f43fcd321
 -- title:

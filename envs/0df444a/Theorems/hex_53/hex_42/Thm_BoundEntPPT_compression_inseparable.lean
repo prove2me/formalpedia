@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_42.Thm_BoundEntPPT_compression_inseparable
 -- name    : BoundEntPPT.compression_inseparable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:25:01.925852+00:00
 -- url     : https://prove2.me/theorems/5342e6a7-a3ac-4b8c-9654-02c52034d412
 -- title:

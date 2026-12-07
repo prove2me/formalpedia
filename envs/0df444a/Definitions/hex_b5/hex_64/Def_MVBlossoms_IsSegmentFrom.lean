@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_64.Def_MVBlossoms_IsSegmentFrom
 -- name    : MVBlossoms_IsSegmentFrom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:07.05066+00:00
 -- url     : https://prove2.me/theorems/b564bd77-2dd1-43c9-8b56-25c18d812924
 -- title:

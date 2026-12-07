@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_de.Thm_GlobalTheory_ConjMark_marking_of_conjugate
 -- name    : GlobalTheory.ConjMark.marking_of_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:07.44675+00:00
 -- url     : https://prove2.me/theorems/49de8f59-a9a0-5125-93c7-85501dd1460e

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_86.Thm_KTSPBounds_upper_bound_corrected
 -- name    : KTSPBounds.upper_bound_corrected
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:18.370324+00:00
 -- url     : https://prove2.me/theorems/3486ed9c-3df9-4d24-844a-af55f7a91ab2
 -- title:

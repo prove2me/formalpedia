@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_83.Thm_GlobalTheory_T_comp_linearAut_locallyConstant_compactSupport_matrix
 -- name    : GlobalTheory.T.comp_linearAut_locallyConstant_compactSupport_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:34.045425+00:00
 -- url     : https://prove2.me/theorems/ed834f97-69b6-5a53-845f-fc27dbcd9675

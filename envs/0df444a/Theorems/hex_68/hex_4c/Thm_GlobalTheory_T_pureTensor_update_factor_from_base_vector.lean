@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_4c.Thm_GlobalTheory_T_pureTensor_update_factor_from_base_vector
 -- name    : GlobalTheory.T.pureTensor_update_factor_from_base_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:22:25.564324+00:00
 -- url     : https://prove2.me/theorems/684caf9d-9331-5978-9bf5-c526ee3678aa

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_48.Thm_NCQuadLB_Supplement_theorem_5_1
 -- name    : NCQuadLB.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:47:19.12953+00:00
 -- url     : https://prove2.me/theorems/c148ce63-7829-45ea-a200-54e0503506bf
 -- title:

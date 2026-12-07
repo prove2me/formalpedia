@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_1f.Thm_TreeCoverLB_theorem_4_3_padding
 -- name    : TreeCoverLB.theorem_4_3_padding
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:10.194044+00:00
 -- url     : https://prove2.me/theorems/521f85cc-fa11-402d-9679-413b20ad87cf
 -- title:

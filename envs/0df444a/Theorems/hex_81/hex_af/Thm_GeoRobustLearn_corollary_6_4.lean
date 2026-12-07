@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_af.Thm_GeoRobustLearn_corollary_6_4
 -- name    : GeoRobustLearn.corollary_6_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:02.758303+00:00
 -- url     : https://prove2.me/theorems/81afbf93-8b21-4b38-a270-95fe935138f4
 -- title:

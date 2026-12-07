@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_1c.Thm_GlobalTheory_ArchUniq_Coord_omega_nondeg
 -- name    : GlobalTheory.ArchUniq.Coord.omega_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:57.515489+00:00
 -- url     : https://prove2.me/theorems/db1c0aa2-e31b-5a85-b2fb-a4bdcbfbc438

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_f4.Thm_CongestionTaxes_program_12_convex
 -- name    : CongestionTaxes.program_12_convex
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:37.724739+00:00
 -- url     : https://prove2.me/theorems/06f43318-4648-4e0b-9d75-78d8acbd80de
 -- title:

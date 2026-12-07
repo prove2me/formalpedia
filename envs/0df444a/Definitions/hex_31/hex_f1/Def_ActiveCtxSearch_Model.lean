@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_f1.Def_ActiveCtxSearch_Model
 -- name    : ActiveCtxSearch_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:39:19.808135+00:00
 -- url     : https://prove2.me/theorems/31f1f848-ff38-482d-89ab-e25ad62d4657
 -- title:

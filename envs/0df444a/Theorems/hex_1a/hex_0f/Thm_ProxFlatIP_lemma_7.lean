@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_0f.Thm_ProxFlatIP_lemma_7
 -- name    : ProxFlatIP.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:37.132096+00:00
 -- url     : https://prove2.me/theorems/1a0f8107-6063-42d6-8ddd-3fac4e1c0271
 -- title:

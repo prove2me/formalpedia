@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_f4.Thm_GlobalTheory_UnipHaar_RadMem_incM_vecMulVec
 -- name    : GlobalTheory.UnipHaar.RadMem.incM_vecMulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:00.204182+00:00
 -- url     : https://prove2.me/theorems/e1f4e052-7397-5ee2-888d-e579034ff652

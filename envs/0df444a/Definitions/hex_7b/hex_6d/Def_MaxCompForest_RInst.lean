@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_6d.Def_MaxCompForest_RInst
 -- name    : MaxCompForest_RInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:30.686194+00:00
 -- url     : https://prove2.me/theorems/7b6d8db2-356e-4113-9121-8945525a9fe2
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_6f.Thm_GlobalTheory_GalLift_ProjLift_exists_isProjOf
 -- name    : GlobalTheory.GalLift.ProjLift.exists_isProjOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:20:18.076232+00:00
 -- url     : https://prove2.me/theorems/1f6f859d-97fb-5041-83d8-876dfd3bc185

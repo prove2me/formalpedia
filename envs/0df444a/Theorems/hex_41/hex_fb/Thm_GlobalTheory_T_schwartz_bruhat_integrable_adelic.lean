@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_fb.Thm_GlobalTheory_T_schwartz_bruhat_integrable_adelic
 -- name    : GlobalTheory.T.schwartz_bruhat_integrable_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:21:48.045278+00:00
 -- url     : https://prove2.me/theorems/41fb8ad9-c506-52c6-8397-ac0dc88a0b01

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_a9.Def_ReserveLB_admissibleRes
 -- name    : ReserveLB_admissibleRes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:05.755212+00:00
 -- url     : https://prove2.me/theorems/bba9a68b-8598-4be8-95a0-10f052f01416
 -- title:

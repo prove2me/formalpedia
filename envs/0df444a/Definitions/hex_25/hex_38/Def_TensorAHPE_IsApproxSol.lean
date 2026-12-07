@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_38.Def_TensorAHPE_IsApproxSol
 -- name    : TensorAHPE_IsApproxSol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:55.696278+00:00
 -- url     : https://prove2.me/theorems/2538b4f4-198c-41d6-a784-a3db8af8be8d
 -- title:

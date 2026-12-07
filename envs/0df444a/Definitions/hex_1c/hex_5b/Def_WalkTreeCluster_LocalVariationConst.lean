@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_5b.Def_WalkTreeCluster_LocalVariationConst
 -- name    : WalkTreeCluster_LocalVariationConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:52:37.90106+00:00
 -- url     : https://prove2.me/theorems/1c5b32a1-df7b-421b-8a49-8bbb85f40d51
 -- title:

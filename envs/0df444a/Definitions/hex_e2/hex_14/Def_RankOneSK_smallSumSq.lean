@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_14.Def_RankOneSK_smallSumSq
 -- name    : RankOneSK_smallSumSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:29.473191+00:00
 -- url     : https://prove2.me/theorems/e214a8fc-0bd3-4380-836f-0284721ec8ea
 -- title:

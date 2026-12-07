@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_ce.Thm_GlobalTheory_ThK_UnipRat_eich_mulVec
 -- name    : GlobalTheory.ThK.UnipRat.eich_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:48:54.885476+00:00
 -- url     : https://prove2.me/theorems/02ce7a26-75aa-5c09-8506-490630837736

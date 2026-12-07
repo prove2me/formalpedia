@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_51.Thm_GlobalTheory_T_local_volume_unramified_almost_all
 -- name    : GlobalTheory.T.local_volume_unramified_almost_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:22:35.711064+00:00
 -- url     : https://prove2.me/theorems/0b513292-9cc7-5755-a314-134a682fa485

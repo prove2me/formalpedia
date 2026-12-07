@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_86.Thm_P2M_GlobalTheory_BSP_poly_____b4504a982c1f
 -- name    : P2M_GlobalTheory_BSP_poly_____b4504a982c1f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:15.401597+00:00
 -- url     : https://prove2.me/theorems/4386876f-2833-52dd-a001-b68cb70618da

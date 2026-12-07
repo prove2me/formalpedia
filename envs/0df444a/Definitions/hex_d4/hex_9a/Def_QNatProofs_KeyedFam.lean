@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_9a.Def_QNatProofs_KeyedFam
 -- name    : QNatProofs_KeyedFam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:00:50.059724+00:00
 -- url     : https://prove2.me/theorems/d49a8944-3346-4452-a290-1668cac52c3a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_dc.Def_AvgWorstGap_nKt
 -- name    : AvgWorstGap_nKt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:47:57.16119+00:00
 -- url     : https://prove2.me/theorems/5cdc1427-909a-4e61-a7e6-9f08a6891993
 -- title:

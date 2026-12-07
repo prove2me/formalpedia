@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_06.Def_RobersonCx_TwLE
 -- name    : RobersonCx_TwLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:57.827163+00:00
 -- url     : https://prove2.me/theorems/2306639b-acd4-4abb-bc80-97c6ffb8a857
 -- title:

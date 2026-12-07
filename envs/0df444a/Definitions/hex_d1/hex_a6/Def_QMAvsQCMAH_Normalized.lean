@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_a6.Def_QMAvsQCMAH_Normalized
 -- name    : QMAvsQCMAH_Normalized
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:30.107614+00:00
 -- url     : https://prove2.me/theorems/d1a6ec5e-1d2a-47fc-a910-ef3a714640c9
 -- title:

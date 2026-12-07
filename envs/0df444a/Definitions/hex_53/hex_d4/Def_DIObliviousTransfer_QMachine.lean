@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_d4.Def_DIObliviousTransfer_QMachine
 -- name    : DIObliviousTransfer_QMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:04:07.8607+00:00
 -- url     : https://prove2.me/theorems/53d4864f-9d7e-4c8b-bb90-116c23176022
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_3f.Thm_GlobalTheory_RawLiftTrans_transLaws_of
 -- name    : GlobalTheory.RawLiftTrans.transLaws_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:54:32.833391+00:00
 -- url     : https://prove2.me/theorems/5d3fe8d1-be8f-5270-aa5f-c091a537d0ee

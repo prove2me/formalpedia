@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_71.Thm_GlobalTheory_T_local_factor_finite_place_heisenberg_sum_base_vector
 -- name    : GlobalTheory.T.local_factor_finite_place_heisenberg_sum_base_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:10.889168+00:00
 -- url     : https://prove2.me/theorems/a3710a22-2fae-54e4-9a5b-475c2439bbaa

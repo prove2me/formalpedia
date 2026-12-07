@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_b7.Def_LPResolvingRM_Instance
 -- name    : LPResolvingRM_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:39:19.423379+00:00
 -- url     : https://prove2.me/theorems/a6b78770-a2f2-4e12-93dc-efe50259db43
 -- title:

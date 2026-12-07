@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_31.Def_AltRegret_thetaObjective
 -- name    : AltRegret_thetaObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:53.045089+00:00
 -- url     : https://prove2.me/theorems/bc311203-c686-4d18-a5ce-571c0f19a4f2
 -- title:

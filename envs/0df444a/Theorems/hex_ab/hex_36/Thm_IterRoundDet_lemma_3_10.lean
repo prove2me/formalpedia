@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_36.Thm_IterRoundDet_lemma_3_10
 -- name    : IterRoundDet.lemma_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:55:22.330012+00:00
 -- url     : https://prove2.me/theorems/ab360caf-4e58-442f-8695-4331294c94d4
 -- title:

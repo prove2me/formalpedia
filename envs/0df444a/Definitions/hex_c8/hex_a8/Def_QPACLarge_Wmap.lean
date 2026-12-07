@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_a8.Def_QPACLarge_Wmap
 -- name    : QPACLarge_Wmap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:07:21.540073+00:00
 -- url     : https://prove2.me/theorems/c8a8e5a4-af84-456d-8ad6-aba84eaeeb9e
 -- title:

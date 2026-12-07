@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_9c.Def_PolySampIso_BackwardsMRW
 -- name    : PolySampIso_BackwardsMRW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:33.163878+00:00
 -- url     : https://prove2.me/theorems/079c7ba4-d688-4ee8-8106-bfc10bbf52b7
 -- title:

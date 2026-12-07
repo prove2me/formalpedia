@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ea.Thm_GlobalTheory_DoubledPlaneEmb_herm_map_transpose
 -- name    : GlobalTheory.DoubledPlaneEmb.herm_map_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:45.276039+00:00
 -- url     : https://prove2.me/theorems/0aea104c-54c6-532c-bb9a-22517090ef2e

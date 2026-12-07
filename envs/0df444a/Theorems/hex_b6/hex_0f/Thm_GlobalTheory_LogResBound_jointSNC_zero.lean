@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_0f.Thm_GlobalTheory_LogResBound_jointSNC_zero
 -- name    : GlobalTheory.LogResBound.jointSNC_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:12:06.815216+00:00
 -- url     : https://prove2.me/theorems/b60fc70e-f432-501e-88a9-fe03c37a2289

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_54.Thm_RandOrderSort_theorem_1_1
 -- name    : RandOrderSort.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:04:57.018768+00:00
 -- url     : https://prove2.me/theorems/cd54ed9c-592a-44be-9ca5-4bed15f8fda4
 -- title:

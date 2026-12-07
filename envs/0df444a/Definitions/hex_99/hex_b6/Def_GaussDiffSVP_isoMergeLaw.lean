@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_b6.Def_GaussDiffSVP_isoMergeLaw
 -- name    : GaussDiffSVP_isoMergeLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:38.63021+00:00
 -- url     : https://prove2.me/theorems/99b69528-cc8e-4f1f-a102-095d1b14cd0d
 -- title:

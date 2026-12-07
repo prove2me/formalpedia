@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_2e.Thm_P2M_GlobalTheory_SympRight_hTens_eq_trace__798449fa8f75
 -- name    : P2M_GlobalTheory_SympRight_hTens_eq_trace__798449fa8f75
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:05.119976+00:00
 -- url     : https://prove2.me/theorems/b52e84f8-7e83-5a8b-be18-628ebe4564bd

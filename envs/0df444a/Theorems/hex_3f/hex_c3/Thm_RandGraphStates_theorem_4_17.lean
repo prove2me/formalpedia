@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_c3.Thm_RandGraphStates_theorem_4_17
 -- name    : RandGraphStates.theorem_4_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:24.307559+00:00
 -- url     : https://prove2.me/theorems/3fc3776d-29b9-4c3f-85d0-32faffed968e
 -- title:

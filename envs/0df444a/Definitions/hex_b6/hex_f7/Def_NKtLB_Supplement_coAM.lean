@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_f7.Def_NKtLB_Supplement_coAM
 -- name    : NKtLB_Supplement_coAM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:28:45.060748+00:00
 -- url     : https://prove2.me/theorems/b6f7fb60-4e72-4368-815b-e7e78fc468c4
 -- title:

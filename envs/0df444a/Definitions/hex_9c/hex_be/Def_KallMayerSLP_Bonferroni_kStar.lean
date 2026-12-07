@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_be.Def_KallMayerSLP_Bonferroni_kStar
 -- name    : KallMayerSLP_Bonferroni_kStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:01.941824+00:00
 -- url     : https://prove2.me/theorems/9cbef4e3-673d-4357-ac0a-c7a3bd9b3bdf
 -- title:

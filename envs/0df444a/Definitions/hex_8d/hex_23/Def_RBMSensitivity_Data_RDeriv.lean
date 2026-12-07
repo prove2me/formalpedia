@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_23.Def_RBMSensitivity_Data_RDeriv
 -- name    : RBMSensitivity_Data_RDeriv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:31:28.311768+00:00
 -- url     : https://prove2.me/theorems/8d239210-3c9c-4008-a19c-02f09ab30b99
 -- title:

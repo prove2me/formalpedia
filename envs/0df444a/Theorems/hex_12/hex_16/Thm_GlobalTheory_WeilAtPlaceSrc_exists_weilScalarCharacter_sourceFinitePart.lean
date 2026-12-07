@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_16.Thm_GlobalTheory_WeilAtPlaceSrc_exists_weilScalarCharacter_sourceFinitePart
 -- name    : GlobalTheory.WeilAtPlaceSrc.exists_weilScalarCharacter_sourceFinitePart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:25:03.313161+00:00
 -- url     : https://prove2.me/theorems/12166835-0ac9-51a1-a007-297480705579

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_fc.Def_OnlineColoringKYY_Supplement_threeLevel
 -- name    : OnlineColoringKYY_Supplement_threeLevel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:08:04.362203+00:00
 -- url     : https://prove2.me/theorems/dbfc45d0-41ce-4b99-9365-04343c72a7a4
 -- title:

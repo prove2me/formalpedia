@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_ac.Def_StaticProphetSec_accepted
 -- name    : StaticProphetSec_accepted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:08:55.37211+00:00
 -- url     : https://prove2.me/theorems/7eacd7cc-c2c8-453f-8031-e95ceb6e8e24
 -- title:

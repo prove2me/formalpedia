@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_8f.Thm_HeisenbergRep_Knill_knill_theorem
 -- name    : HeisenbergRep.Knill.knill_theorem
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:03:12.037745+00:00
 -- url     : https://prove2.me/theorems/f08f2b04-e9e2-424e-8fb2-56e8c29be68f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_df.Def_L22EigEst_subMat
 -- name    : L22EigEst_subMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:16:13.985192+00:00
 -- url     : https://prove2.me/theorems/10dffd7c-b063-4047-8d74-ee5c0d4aa27c
 -- title:

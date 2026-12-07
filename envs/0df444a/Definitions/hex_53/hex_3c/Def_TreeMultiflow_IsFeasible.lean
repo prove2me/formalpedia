@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_3c.Def_TreeMultiflow_IsFeasible
 -- name    : TreeMultiflow_IsFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:38.585662+00:00
 -- url     : https://prove2.me/theorems/533cc279-9e69-4674-a55b-576cbb6f23c3
 -- title:

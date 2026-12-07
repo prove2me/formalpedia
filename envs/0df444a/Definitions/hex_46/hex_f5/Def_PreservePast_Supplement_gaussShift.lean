@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_f5.Def_PreservePast_Supplement_gaussShift
 -- name    : PreservePast_Supplement_gaussShift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:29:52.147818+00:00
 -- url     : https://prove2.me/theorems/46f5f96f-092d-4b0a-b0e9-472cb5ba1dd6
 -- title:

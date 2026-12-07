@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_c8.Thm_UpperTheory_V_Ws_Gys_splitPrimes
 -- name    : UpperTheory.V.Ws.Gys.splitPrimes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:17.686477+00:00
 -- url     : https://prove2.me/theorems/b0c8a78e-9b34-556d-a93a-c2435fb20184

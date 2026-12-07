@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_6e.Thm_GlobalTheory_MovedSplitEq_conj_int
 -- name    : GlobalTheory.MovedSplitEq.conj_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:23.835802+00:00
 -- url     : https://prove2.me/theorems/566e339a-502f-58ed-9219-c0d11784963c

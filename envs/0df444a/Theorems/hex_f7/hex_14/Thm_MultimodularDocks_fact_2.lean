@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_14.Thm_MultimodularDocks_fact_2
 -- name    : MultimodularDocks.fact_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:45.707991+00:00
 -- url     : https://prove2.me/theorems/f714caa9-50f4-4d79-a0ae-88ccf8e1c02b
 -- title:

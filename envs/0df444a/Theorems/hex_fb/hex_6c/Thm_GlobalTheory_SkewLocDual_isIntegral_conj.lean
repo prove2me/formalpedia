@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_6c.Thm_GlobalTheory_SkewLocDual_isIntegral_conj
 -- name    : GlobalTheory.SkewLocDual.isIntegral_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:06.561535+00:00
 -- url     : https://prove2.me/theorems/fb6cfdf2-4ef1-5d82-85fd-2c541860b5c0

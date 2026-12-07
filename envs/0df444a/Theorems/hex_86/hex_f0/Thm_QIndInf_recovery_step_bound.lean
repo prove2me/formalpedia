@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_f0.Thm_QIndInf_recovery_step_bound
 -- name    : QIndInf.recovery_step_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:26:16.437904+00:00
 -- url     : https://prove2.me/theorems/86f0fc90-d0f5-4b7b-aaba-4c26ac40062e
 -- title:

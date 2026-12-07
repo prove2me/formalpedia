@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_46.Thm_QPVEntanglement_theorem_6
 -- name    : QPVEntanglement.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:33:18.691358+00:00
 -- url     : https://prove2.me/theorems/bc4617d3-edfd-4df1-801f-6c7490f4a4b7
 -- title:

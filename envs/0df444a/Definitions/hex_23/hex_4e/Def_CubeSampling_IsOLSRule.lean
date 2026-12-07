@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_4e.Def_CubeSampling_IsOLSRule
 -- name    : CubeSampling_IsOLSRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:17:15.221405+00:00
 -- url     : https://prove2.me/theorems/234e68ac-d414-4e69-a048-5ce87e7ea66d
 -- title:

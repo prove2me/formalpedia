@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_3c.Def_PersuadeFly_pers
 -- name    : PersuadeFly_pers
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:29:09.706535+00:00
 -- url     : https://prove2.me/theorems/ef3cc1b2-32c8-4970-89db-ef3067bb2939
 -- title:

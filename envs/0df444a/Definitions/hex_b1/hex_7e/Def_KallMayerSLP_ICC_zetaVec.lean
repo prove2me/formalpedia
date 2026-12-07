@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_7e.Def_KallMayerSLP_ICC_zetaVec
 -- name    : KallMayerSLP_ICC_zetaVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:10:00.131218+00:00
 -- url     : https://prove2.me/theorems/b17ebd6d-4f91-4e44-ae7b-f25ccbab8dec
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_a9.Thm_GlobalTheory_HalfAverage_res_smul_twisted_operators
 -- name    : GlobalTheory.HalfAverage.res_smul_twisted_operators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:03.910484+00:00
 -- url     : https://prove2.me/theorems/2da91714-0037-57d8-8e50-53751d4c846c

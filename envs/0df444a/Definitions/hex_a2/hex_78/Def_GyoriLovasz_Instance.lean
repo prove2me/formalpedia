@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_78.Def_GyoriLovasz_Instance
 -- name    : GyoriLovasz_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:25.516201+00:00
 -- url     : https://prove2.me/theorems/a278449e-97ca-4640-97dd-cd283cbc6f29
 -- title:

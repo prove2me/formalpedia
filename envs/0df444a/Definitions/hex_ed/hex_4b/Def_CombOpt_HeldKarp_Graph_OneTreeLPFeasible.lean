@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_4b.Def_CombOpt_HeldKarp_Graph_OneTreeLPFeasible
 -- name    : CombOpt_HeldKarp_Graph_OneTreeLPFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:42.550045+00:00
 -- url     : https://prove2.me/theorems/ed4b454e-50fa-48f2-8869-a94be8c1f444
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_f6.Thm_OnlineUBSR_sr_is_root
 -- name    : OnlineUBSR.sr_is_root
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:55.184989+00:00
 -- url     : https://prove2.me/theorems/ebf61550-e7ed-4aa3-85b8-761bd782def4
 -- title:

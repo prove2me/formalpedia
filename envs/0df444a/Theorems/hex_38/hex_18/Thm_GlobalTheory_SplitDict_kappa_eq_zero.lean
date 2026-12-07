@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_18.Thm_GlobalTheory_SplitDict_kappa_eq_zero
 -- name    : GlobalTheory.SplitDict.kappa_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:07:35.409758+00:00
 -- url     : https://prove2.me/theorems/3818b9c9-8e19-559c-984d-1691d081d260

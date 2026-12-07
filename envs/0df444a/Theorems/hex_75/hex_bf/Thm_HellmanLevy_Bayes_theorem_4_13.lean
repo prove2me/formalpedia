@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_bf.Thm_HellmanLevy_Bayes_theorem_4_13
 -- name    : HellmanLevy.Bayes.theorem_4_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:50.741975+00:00
 -- url     : https://prove2.me/theorems/75bfca02-87cf-41d7-8f1e-c1c2d9ed97aa
 -- title:

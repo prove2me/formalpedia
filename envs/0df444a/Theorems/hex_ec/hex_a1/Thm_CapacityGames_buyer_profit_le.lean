@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_a1.Thm_CapacityGames_buyer_profit_le
 -- name    : CapacityGames.buyer_profit_le
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:37.770547+00:00
 -- url     : https://prove2.me/theorems/eca16049-bce4-40a3-a8f4-3d23fe6bfe1c
 -- title:

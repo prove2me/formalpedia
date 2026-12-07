@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_8d.Def_MaxWeightInstab_IsInitial
 -- name    : MaxWeightInstab_IsInitial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:34.696902+00:00
 -- url     : https://prove2.me/theorems/aa8d2663-8f6d-4293-a11e-8559db07a407
 -- title:

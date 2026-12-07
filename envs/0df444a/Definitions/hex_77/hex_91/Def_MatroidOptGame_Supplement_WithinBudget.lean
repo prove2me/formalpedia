@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_91.Def_MatroidOptGame_Supplement_WithinBudget
 -- name    : MatroidOptGame_Supplement_WithinBudget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:51:44.879809+00:00
 -- url     : https://prove2.me/theorems/7791d1e2-ac99-477d-82f8-2abf166bf948
 -- title:

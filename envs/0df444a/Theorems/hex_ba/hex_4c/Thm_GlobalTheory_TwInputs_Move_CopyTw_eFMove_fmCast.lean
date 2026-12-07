@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_4c.Thm_GlobalTheory_TwInputs_Move_CopyTw_eFMove_fmCast
 -- name    : GlobalTheory.TwInputs.Move.CopyTw.eFMove_fmCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:44.601483+00:00
 -- url     : https://prove2.me/theorems/ba4ca682-d0ae-5df8-91df-1b6d37c159a8

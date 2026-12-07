@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_a3.Thm_GlobalTheory_IdeleLogHom_exists_log_of_ideleGroup
 -- name    : GlobalTheory.IdeleLogHom.exists_log_of_ideleGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:27.017483+00:00
 -- url     : https://prove2.me/theorems/37a3c10c-3710-50e9-9ba1-1f25fab450df

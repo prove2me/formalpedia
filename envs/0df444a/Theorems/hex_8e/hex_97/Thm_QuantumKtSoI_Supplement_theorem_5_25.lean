@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_97.Thm_QuantumKtSoI_Supplement_theorem_5_25
 -- name    : QuantumKtSoI.Supplement.theorem_5_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:43:05.225541+00:00
 -- url     : https://prove2.me/theorems/8e9784ea-369a-45d2-b24d-060540733290
 -- title:

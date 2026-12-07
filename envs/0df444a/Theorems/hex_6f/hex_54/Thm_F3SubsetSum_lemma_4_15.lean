@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_54.Thm_F3SubsetSum_lemma_4_15
 -- name    : F3SubsetSum.lemma_4_15
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:30:46.868951+00:00
 -- url     : https://prove2.me/theorems/6f54a561-240e-49b7-9cb0-fa4fca1da14e
 -- title:

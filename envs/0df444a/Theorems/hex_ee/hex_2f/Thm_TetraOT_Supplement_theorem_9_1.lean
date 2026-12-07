@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_2f.Thm_TetraOT_Supplement_theorem_9_1
 -- name    : TetraOT.Supplement.theorem_9_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:43:17.52519+00:00
 -- url     : https://prove2.me/theorems/ee2fa8a0-57eb-4fe4-bfb7-1db7621fd3b7
 -- title:

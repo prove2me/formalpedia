@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_04.Thm_WildeQIT_EADamping_channelMutualInfo_additive
 -- name    : WildeQIT.EADamping.channelMutualInfo_additive
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:38:25.254364+00:00
 -- url     : https://prove2.me/theorems/5f045ee6-c8e7-4078-9088-ec19ec6c996f
 -- title:

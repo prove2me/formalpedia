@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_95.Thm_GlobalTheory_KerCommon_split_of_adm
 -- name    : GlobalTheory.KerCommon.split_of_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:40.219621+00:00
 -- url     : https://prove2.me/theorems/ca95f8bd-097d-5227-a0aa-b132d7b678fa

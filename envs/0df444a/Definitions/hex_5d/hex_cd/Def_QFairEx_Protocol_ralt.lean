@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_cd.Def_QFairEx_Protocol_ralt
 -- name    : QFairEx_Protocol_ralt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:25:53.436569+00:00
 -- url     : https://prove2.me/theorems/5dcdfe9b-23bf-4ff5-bb37-779f82cfaf9b
 -- title:

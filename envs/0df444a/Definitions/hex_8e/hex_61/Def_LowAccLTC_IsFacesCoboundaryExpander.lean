@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_61.Def_LowAccLTC_IsFacesCoboundaryExpander
 -- name    : LowAccLTC_IsFacesCoboundaryExpander
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:39:24.5843+00:00
 -- url     : https://prove2.me/theorems/8e61bdf7-9fbd-47ef-a6d3-e8426adde6cb
 -- title:

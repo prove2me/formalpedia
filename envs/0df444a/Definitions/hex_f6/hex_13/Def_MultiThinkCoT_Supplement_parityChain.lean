@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_13.Def_MultiThinkCoT_Supplement_parityChain
 -- name    : MultiThinkCoT_Supplement_parityChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:57:39.465078+00:00
 -- url     : https://prove2.me/theorems/f6136fe3-c169-4bf1-9a0b-7ac17cbf2957
 -- title:

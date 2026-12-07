@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_bd.Thm_QubitPhaseEst_eq_15
 -- name    : QubitPhaseEst.eq_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:49.910982+00:00
 -- url     : https://prove2.me/theorems/e2bdacfb-a68f-416d-8315-a682f6f96c6c
 -- title:

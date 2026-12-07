@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_ee.Def_PConeEB_pCone
 -- name    : PConeEB_pCone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:35.127935+00:00
 -- url     : https://prove2.me/theorems/95eeaef2-f868-407a-93d6-45ae070452ec
 -- title:

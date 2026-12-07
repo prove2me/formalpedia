@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_10.Def_StabTestMem_charDist
 -- name    : StabTestMem_charDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:10:58.822862+00:00
 -- url     : https://prove2.me/theorems/8a109a32-a60a-490f-8ad9-778dc3c463d5
 -- title:

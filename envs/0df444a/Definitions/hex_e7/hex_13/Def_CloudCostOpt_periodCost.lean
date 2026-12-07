@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_13.Def_CloudCostOpt_periodCost
 -- name    : CloudCostOpt_periodCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:07:12.903476+00:00
 -- url     : https://prove2.me/theorems/e713a888-24e4-4c7f-9834-52c1ce7612bb
 -- title:

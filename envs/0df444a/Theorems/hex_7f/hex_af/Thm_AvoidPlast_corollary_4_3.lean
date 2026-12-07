@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_af.Thm_AvoidPlast_corollary_4_3
 -- name    : AvoidPlast.corollary_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:49:36.339786+00:00
 -- url     : https://prove2.me/theorems/7faf9bd1-c2c5-4094-aef7-e30b7307ab5c
 -- title:

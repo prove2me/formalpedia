@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_59.Thm_VertexSampleCSP_Supplement_theorem_D_5
 -- name    : VertexSampleCSP.Supplement.theorem_D_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:59:42.785121+00:00
 -- url     : https://prove2.me/theorems/b859196a-0624-45e3-ae7b-0419513d3e28
 -- title:

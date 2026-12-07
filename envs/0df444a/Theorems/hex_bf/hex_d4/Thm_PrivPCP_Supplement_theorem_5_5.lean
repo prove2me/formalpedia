@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_d4.Thm_PrivPCP_Supplement_theorem_5_5
 -- name    : PrivPCP.Supplement.theorem_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:58:29.681686+00:00
 -- url     : https://prove2.me/theorems/bfd42ab9-1073-47a2-8391-799d1b2fedf5
 -- title:

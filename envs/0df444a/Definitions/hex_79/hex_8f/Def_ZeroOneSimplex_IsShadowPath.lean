@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_8f.Def_ZeroOneSimplex_IsShadowPath
 -- name    : ZeroOneSimplex_IsShadowPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:56.574585+00:00
 -- url     : https://prove2.me/theorems/798f5a29-a036-4dcf-8d7b-5673d5922791
 -- title:

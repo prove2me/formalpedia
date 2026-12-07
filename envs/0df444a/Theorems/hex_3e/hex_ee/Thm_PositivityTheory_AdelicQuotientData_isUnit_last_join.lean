@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ee.Thm_PositivityTheory_AdelicQuotientData_isUnit_last_join
 -- name    : PositivityTheory.AdelicQuotientData.isUnit_last_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:04.098766+00:00
 -- url     : https://prove2.me/theorems/3eee3468-d84c-5eee-b5d5-192d0f9e7905

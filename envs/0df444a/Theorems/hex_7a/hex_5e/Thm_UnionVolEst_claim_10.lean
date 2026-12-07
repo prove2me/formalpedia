@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_5e.Thm_UnionVolEst_claim_10
 -- name    : UnionVolEst.claim_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:06:27.349715+00:00
 -- url     : https://prove2.me/theorems/7a5eeccc-b154-4b6d-a962-e270b9b6d068
 -- title:

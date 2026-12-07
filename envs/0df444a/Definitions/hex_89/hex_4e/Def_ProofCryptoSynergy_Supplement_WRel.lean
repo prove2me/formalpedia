@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_4e.Def_ProofCryptoSynergy_Supplement_WRel
 -- name    : ProofCryptoSynergy_Supplement_WRel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:44:46.324251+00:00
 -- url     : https://prove2.me/theorems/894e0ad5-0dd1-464a-9d7e-a4d5a8af253a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_8b.Def_CircTrichotomy_IsModDisjointMonomial
 -- name    : CircTrichotomy_IsModDisjointMonomial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:07.645134+00:00
 -- url     : https://prove2.me/theorems/b48b3590-485a-471d-8492-1bacef6c0c8c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_4d.Def_OfflineToOnline_l2InfDist
 -- name    : OfflineToOnline_l2InfDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:15.518407+00:00
 -- url     : https://prove2.me/theorems/fd4d4bca-59fe-4c2b-9e66-d01b21940ff4
 -- title:

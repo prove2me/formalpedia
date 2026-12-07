@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_e9.Def_TightClock_Supplement_initializedWFCA
 -- name    : TightClock_Supplement_initializedWFCA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:10:29.105741+00:00
 -- url     : https://prove2.me/theorems/0ce929a4-bb94-40ba-a13b-91dada76c3ed
 -- title:

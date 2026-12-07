@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_76.Def_OnlineCAP_cycleInstance
 -- name    : OnlineCAP_cycleInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:28:05.155251+00:00
 -- url     : https://prove2.me/theorems/e6761ff4-7cd4-4475-b33b-feea21008960
 -- title:

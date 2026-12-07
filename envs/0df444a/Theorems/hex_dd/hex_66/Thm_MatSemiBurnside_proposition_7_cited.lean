@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_66.Thm_MatSemiBurnside_proposition_7_cited
 -- name    : MatSemiBurnside.proposition_7_cited
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:14.340633+00:00
 -- url     : https://prove2.me/theorems/dd6620b9-c992-4e28-ac13-ee601a2b08c4
 -- title:

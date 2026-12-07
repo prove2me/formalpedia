@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_ab.Thm_RandomQueryXOR_observation_4_3
 -- name    : RandomQueryXOR.observation_4_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:05:21.504368+00:00
 -- url     : https://prove2.me/theorems/47ab128f-8c1a-4551-bc98-cf06c88ec27f
 -- title:

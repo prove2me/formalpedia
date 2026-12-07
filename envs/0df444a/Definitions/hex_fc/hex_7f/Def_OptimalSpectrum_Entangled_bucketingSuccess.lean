@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_7f.Def_OptimalSpectrum_Entangled_bucketingSuccess
 -- name    : OptimalSpectrum_Entangled_bucketingSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:32.216871+00:00
 -- url     : https://prove2.me/theorems/fc7f83f3-7707-4c8a-9ac2-69b4ea729f31
 -- title:

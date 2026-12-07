@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_65.Thm_GlobalTheory_RankCoinv_OffDiagAssemble_bf_eq_zero_of_local
 -- name    : GlobalTheory.RankCoinv.OffDiagAssemble.bf_eq_zero_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:55:56.703487+00:00
 -- url     : https://prove2.me/theorems/cc65cbe6-3b5e-5806-aab1-ddf8503e5240

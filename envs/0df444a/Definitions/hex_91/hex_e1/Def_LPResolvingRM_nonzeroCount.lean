@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_e1.Def_LPResolvingRM_nonzeroCount
 -- name    : LPResolvingRM_nonzeroCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:39:17.861344+00:00
 -- url     : https://prove2.me/theorems/91e14b3c-b631-4f0d-acf5-5cdba543e2fb
 -- title:

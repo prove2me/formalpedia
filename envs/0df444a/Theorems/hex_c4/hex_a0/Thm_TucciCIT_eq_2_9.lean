@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_a0.Thm_TucciCIT_eq_2_9
 -- name    : TucciCIT.eq_2_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:29:54.37853+00:00
 -- url     : https://prove2.me/theorems/c4a0e908-1820-4e98-9d7f-ec532d740883
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_61.Thm_GlobalTheory_T_jacquetModule_maximalParabolic_principalSeriesTypeEigen
 -- name    : GlobalTheory.T.jacquetModule_maximalParabolic_principalSeriesTypeEigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:12.241483+00:00
 -- url     : https://prove2.me/theorems/876118e3-3ac5-5b8d-baa0-251c65a3e6f0

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_4d.Def_QVolTransducer_speedyStat
 -- name    : QVolTransducer_speedyStat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:42.809046+00:00
 -- url     : https://prove2.me/theorems/cc4d1d28-3abf-4909-92aa-1ec8683bba09
 -- title:

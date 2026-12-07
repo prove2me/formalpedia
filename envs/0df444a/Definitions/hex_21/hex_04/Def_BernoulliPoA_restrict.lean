@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_04.Def_BernoulliPoA_restrict
 -- name    : BernoulliPoA_restrict
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:10.738083+00:00
 -- url     : https://prove2.me/theorems/210420bc-730f-49b7-8588-a3e97af1c43e
 -- title:

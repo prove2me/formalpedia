@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_d2.Thm_RobustFcstAgg_Supplement_theorem_3
 -- name    : RobustFcstAgg.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:42:00.495112+00:00
 -- url     : https://prove2.me/theorems/57d229b2-3c79-44b4-95da-fa400fffd3d8
 -- title:

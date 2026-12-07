@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_6f.Thm_LosslessQLTC_lemma_2_10
 -- name    : LosslessQLTC.lemma_2_10
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:12:00.454778+00:00
 -- url     : https://prove2.me/theorems/146f6a1d-a432-418b-bef4-68a129b07300
 -- title:

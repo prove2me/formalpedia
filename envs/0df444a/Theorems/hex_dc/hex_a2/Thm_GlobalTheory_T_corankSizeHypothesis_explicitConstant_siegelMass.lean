@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a2.Thm_GlobalTheory_T_corankSizeHypothesis_explicitConstant_siegelMass
 -- name    : GlobalTheory.T.corankSizeHypothesis_explicitConstant_siegelMass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:34.998111+00:00
 -- url     : https://prove2.me/theorems/dca24dbe-e5fe-52f3-8b47-1c2f506ce721

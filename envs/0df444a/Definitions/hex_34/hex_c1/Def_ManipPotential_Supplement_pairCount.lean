@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_c1.Def_ManipPotential_Supplement_pairCount
 -- name    : ManipPotential_Supplement_pairCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:01:46.757031+00:00
 -- url     : https://prove2.me/theorems/34c12c2a-2cb6-41c5-9bc6-45792e7cecbb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_35.Thm_TwoSidedPI_lemma_8
 -- name    : TwoSidedPI.lemma_8
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:22.952451+00:00
 -- url     : https://prove2.me/theorems/d835cc87-4c2b-41a0-ab1e-4b6bf9bc994b
 -- title:

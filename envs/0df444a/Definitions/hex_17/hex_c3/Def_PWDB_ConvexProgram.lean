@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_c3.Def_PWDB_ConvexProgram
 -- name    : PWDB_ConvexProgram
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:37:51.598775+00:00
 -- url     : https://prove2.me/theorems/17c34884-2e3f-4d94-a2df-4b6391105ecf
 -- title:

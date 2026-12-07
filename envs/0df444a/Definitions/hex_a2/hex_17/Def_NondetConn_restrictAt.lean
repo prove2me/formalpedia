@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_17.Def_NondetConn_restrictAt
 -- name    : NondetConn_restrictAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:20:11.583262+00:00
 -- url     : https://prove2.me/theorems/a217e125-bcc4-4938-8ac2-dd10716e84b6
 -- title:

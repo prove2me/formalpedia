@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_7b.Thm_PopRAM_Supplement_theorem_4
 -- name    : PopRAM.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:33:03.261103+00:00
 -- url     : https://prove2.me/theorems/627b6c33-f6fd-44bf-8833-f98dab3c654e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_43.Def_FuchsThesis_Holevo_lyapInv
 -- name    : FuchsThesis_Holevo_lyapInv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:29.008719+00:00
 -- url     : https://prove2.me/theorems/e44335e3-c2b0-4290-a2fc-712d2b0e09f8
 -- title:

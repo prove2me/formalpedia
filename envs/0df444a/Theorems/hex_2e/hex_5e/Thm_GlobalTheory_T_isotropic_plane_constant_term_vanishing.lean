@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_5e.Thm_GlobalTheory_T_isotropic_plane_constant_term_vanishing
 -- name    : GlobalTheory.T.isotropic_plane_constant_term_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:25:35.057271+00:00
 -- url     : https://prove2.me/theorems/2e5e3fa0-12be-581f-a70f-30dac40ec3a5

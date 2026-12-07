@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_6d.Thm_GlobalTheory_DepthOverLevel_wtA_antitone
 -- name    : GlobalTheory.DepthOverLevel.wtA_antitone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:49.290524+00:00
 -- url     : https://prove2.me/theorems/096d1f81-de65-53d8-badb-dfc1917bb41e

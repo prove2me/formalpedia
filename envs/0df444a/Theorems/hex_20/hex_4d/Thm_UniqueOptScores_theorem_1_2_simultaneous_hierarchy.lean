@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_4d.Thm_UniqueOptScores_theorem_1_2_simultaneous_hierarchy
 -- name    : UniqueOptScores.theorem_1_2_simultaneous_hierarchy
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:31:45.977773+00:00
 -- url     : https://prove2.me/theorems/204d47fa-add3-4eb3-82e7-6db2318a4a13
 -- title:

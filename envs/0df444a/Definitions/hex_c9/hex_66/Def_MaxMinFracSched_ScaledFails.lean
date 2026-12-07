@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_66.Def_MaxMinFracSched_ScaledFails
 -- name    : MaxMinFracSched_ScaledFails
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:21:26.460696+00:00
 -- url     : https://prove2.me/theorems/c9669fac-269d-49c1-86df-12025c81aa4a
 -- title:

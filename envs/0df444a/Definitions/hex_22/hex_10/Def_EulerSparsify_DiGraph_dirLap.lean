@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_10.Def_EulerSparsify_DiGraph_dirLap
 -- name    : EulerSparsify_DiGraph_dirLap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:02.043465+00:00
 -- url     : https://prove2.me/theorems/22104084-feed-4b12-97f5-86a9985f25ca
 -- title:

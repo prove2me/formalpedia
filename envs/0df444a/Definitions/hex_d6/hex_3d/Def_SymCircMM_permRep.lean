@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_3d.Def_SymCircMM_permRep
 -- name    : SymCircMM_permRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:29:41.896193+00:00
 -- url     : https://prove2.me/theorems/d63dee9c-f4db-407b-aa48-adfc1bb1df93
 -- title:

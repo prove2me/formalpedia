@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_9c.Def_PriceDelegation_Valuation
 -- name    : PriceDelegation_Valuation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:01.074981+00:00
 -- url     : https://prove2.me/theorems/e09c3795-fce9-4d1b-8a6a-88024a6f7f71
 -- title:

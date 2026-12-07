@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_f6.Thm_GlobalTheory_T_doubledDarbouxCoords_rational_of_rational
 -- name    : GlobalTheory.T.doubledDarbouxCoords_rational_of_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:28.082657+00:00
 -- url     : https://prove2.me/theorems/94f6c054-ea5b-52f5-8c12-bb8e80ac2351

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_af.Def_LocalDOvS_SUS_nLook
 -- name    : LocalDOvS_SUS_nLook
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:21.928897+00:00
 -- url     : https://prove2.me/theorems/faaf5d0d-5eda-4165-a068-f9893149f687
 -- title:

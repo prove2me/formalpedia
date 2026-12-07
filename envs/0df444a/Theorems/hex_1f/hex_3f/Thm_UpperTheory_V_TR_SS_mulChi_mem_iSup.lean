@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_3f.Thm_UpperTheory_V_TR_SS_mulChi_mem_iSup
 -- name    : UpperTheory.V.TR.SS.mulChi_mem_iSup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:08.090483+00:00
 -- url     : https://prove2.me/theorems/1f3f4ce7-3bc1-5019-ba60-4c4999647998

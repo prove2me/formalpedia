@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_ae.Def_SeqExpDiffusion_genH
 -- name    : SeqExpDiffusion_genH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:08:54.28572+00:00
 -- url     : https://prove2.me/theorems/53ae1352-0709-4cda-954a-218f29499271
 -- title:

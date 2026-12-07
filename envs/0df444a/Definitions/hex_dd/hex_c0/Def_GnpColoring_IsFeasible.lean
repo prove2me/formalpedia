@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_c0.Def_GnpColoring_IsFeasible
 -- name    : GnpColoring_IsFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:52.88618+00:00
 -- url     : https://prove2.me/theorems/ddc06984-8135-444a-96a8-fdf82a1791bb
 -- title:

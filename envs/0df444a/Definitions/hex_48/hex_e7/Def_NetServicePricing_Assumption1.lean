@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_e7.Def_NetServicePricing_Assumption1
 -- name    : NetServicePricing_Assumption1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:09.731531+00:00
 -- url     : https://prove2.me/theorems/48e7e4f0-23cb-482d-9e77-2d6ef7d09d20
 -- title:

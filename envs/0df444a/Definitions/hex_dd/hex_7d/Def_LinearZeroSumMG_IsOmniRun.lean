@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_7d.Def_LinearZeroSumMG_IsOmniRun
 -- name    : LinearZeroSumMG_IsOmniRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:53:56.927247+00:00
 -- url     : https://prove2.me/theorems/dd7d3c94-e595-41a1-91d4-d6c6925a91e9
 -- title:

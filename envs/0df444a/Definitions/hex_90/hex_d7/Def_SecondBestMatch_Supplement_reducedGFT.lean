@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_d7.Def_SecondBestMatch_Supplement_reducedGFT
 -- name    : SecondBestMatch_Supplement_reducedGFT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:42:40.397195+00:00
 -- url     : https://prove2.me/theorems/90d7e17a-a843-4bca-b7f1-00534ea5d6be
 -- title:

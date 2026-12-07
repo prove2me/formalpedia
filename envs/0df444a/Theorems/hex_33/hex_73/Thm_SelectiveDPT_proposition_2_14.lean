@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_73.Thm_SelectiveDPT_proposition_2_14
 -- name    : SelectiveDPT.proposition_2_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:53:26.905472+00:00
 -- url     : https://prove2.me/theorems/3373c431-0526-4a0b-a4d2-9e4c04dbba3a
 -- title:

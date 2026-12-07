@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_00.Def_FairFacilityLoc_ratio
 -- name    : FairFacilityLoc_ratio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:13:15.744657+00:00
 -- url     : https://prove2.me/theorems/8a00d32a-92d9-481e-b7f5-421fddcfc660
 -- title:

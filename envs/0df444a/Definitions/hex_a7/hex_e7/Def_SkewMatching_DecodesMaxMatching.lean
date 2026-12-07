@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_e7.Def_SkewMatching_DecodesMaxMatching
 -- name    : SkewMatching_DecodesMaxMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:29.607618+00:00
 -- url     : https://prove2.me/theorems/a7e7da0b-84fb-424f-ab46-b23ebd7c6f4d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_4c.Thm_GlobalTheory_T_integral_finite_sum_topForms
 -- name    : GlobalTheory.T.integral_finite_sum_topForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:08.212087+00:00
 -- url     : https://prove2.me/theorems/db4cc4f6-43c3-562c-8605-141ed8c830f9

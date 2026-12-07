@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_45.Def_TolProdTest_blockMarginal
 -- name    : TolProdTest_blockMarginal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:25:31.300144+00:00
 -- url     : https://prove2.me/theorems/dd453d9e-c407-4c7c-94f1-6f4d406dc6a1
 -- title:

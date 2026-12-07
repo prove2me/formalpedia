@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_f6.Def_CompNonlocal_Supplement_gammaStat
 -- name    : CompNonlocal_Supplement_gammaStat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:11:42.560193+00:00
 -- url     : https://prove2.me/theorems/32f6191e-9324-442c-88e7-3b50f4b50ddd
 -- title:

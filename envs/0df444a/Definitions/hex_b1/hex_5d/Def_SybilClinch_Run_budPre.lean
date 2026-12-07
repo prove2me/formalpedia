@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_5d.Def_SybilClinch_Run_budPre
 -- name    : SybilClinch_Run_budPre
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:39:17.758748+00:00
 -- url     : https://prove2.me/theorems/b15dc33b-33f8-42ad-a314-0e7c483dcfa2
 -- title:

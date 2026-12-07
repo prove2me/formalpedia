@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b8.Thm_PositivityTheory_AdelicQuotientData_WeightInverseContinuity_chart_sub_lieD
 -- name    : PositivityTheory.AdelicQuotientData.WeightInverseContinuity.chart_sub_lieD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:27.24295+00:00
 -- url     : https://prove2.me/theorems/efb8d246-1b87-5a1e-899e-f4a1ab93b16a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_59.Def_IntroDelayAMDP_alg1Unfinished
 -- name    : IntroDelayAMDP_alg1Unfinished
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:50:56.2082+00:00
 -- url     : https://prove2.me/theorems/75590085-cf9c-45d5-bfb6-906288511929
 -- title:

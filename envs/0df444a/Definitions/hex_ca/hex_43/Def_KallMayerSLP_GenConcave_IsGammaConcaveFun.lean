@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_43.Def_KallMayerSLP_GenConcave_IsGammaConcaveFun
 -- name    : KallMayerSLP_GenConcave_IsGammaConcaveFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:10:42.531123+00:00
 -- url     : https://prove2.me/theorems/ca43ad75-8be0-4457-86fc-805f9b732530
 -- title:

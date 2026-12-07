@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_3b.Thm_GraphTensorCP_Supplement_theorem_B_5
 -- name    : GraphTensorCP.Supplement.theorem_B_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:28:06.811845+00:00
 -- url     : https://prove2.me/theorems/2e3be5a7-c5b0-4a66-920a-24eb5d38c2b8
 -- title:

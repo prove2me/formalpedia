@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_cb.Def_FirstOrderFG_psi
 -- name    : FirstOrderFG_psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:27.729196+00:00
 -- url     : https://prove2.me/theorems/fbcbc448-f8fe-435e-b2d1-544233329448
 -- title:

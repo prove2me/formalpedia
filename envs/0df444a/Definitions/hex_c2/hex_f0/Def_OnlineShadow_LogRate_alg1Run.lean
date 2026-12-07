@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_f0.Def_OnlineShadow_LogRate_alg1Run
 -- name    : OnlineShadow_LogRate_alg1Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:11:11.944835+00:00
 -- url     : https://prove2.me/theorems/c2f01bda-2261-4f8f-b102-260eef4a08bd
 -- title:

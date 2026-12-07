@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_3f.Def_PhaseEncodedQGE_Outcome
 -- name    : PhaseEncodedQGE_Outcome
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:45:33.411725+00:00
 -- url     : https://prove2.me/theorems/013f766f-3c7e-4076-bb6f-1dd56e793145
 -- title:

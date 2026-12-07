@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_bf.Def_TradeAgentNV_expProfit
 -- name    : TradeAgentNV_expProfit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:30:19.477989+00:00
 -- url     : https://prove2.me/theorems/ecbff7d0-0ba6-4cc8-9e2e-041b6af9c5b1
 -- title:

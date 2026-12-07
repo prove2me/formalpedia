@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_41.Def_StreamRot_Supplement_detRun
 -- name    : StreamRot_Supplement_detRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:23:40.367399+00:00
 -- url     : https://prove2.me/theorems/a141acfc-19eb-4488-b659-f4253689ff70
 -- title:

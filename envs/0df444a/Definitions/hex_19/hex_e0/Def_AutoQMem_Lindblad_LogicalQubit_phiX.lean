@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_e0.Def_AutoQMem_Lindblad_LogicalQubit_phiX
 -- name    : AutoQMem_Lindblad_LogicalQubit_phiX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:50.4932+00:00
 -- url     : https://prove2.me/theorems/19e09b14-0baf-4aad-8f4a-2567973ef162
 -- title:

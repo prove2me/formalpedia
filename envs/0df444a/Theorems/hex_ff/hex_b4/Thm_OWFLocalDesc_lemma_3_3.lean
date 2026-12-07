@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_b4.Thm_OWFLocalDesc_lemma_3_3
 -- name    : OWFLocalDesc.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:48:18.70677+00:00
 -- url     : https://prove2.me/theorems/ffb486d2-d0b9-4f98-a3f4-cc514ae13e38
 -- title:

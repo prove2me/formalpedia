@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_68.Def_MatrixLewis_Assumption31
 -- name    : MatrixLewis_Assumption31
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:29.274463+00:00
 -- url     : https://prove2.me/theorems/c4681513-8d3a-4f05-a946-6ea0817b5d6f
 -- title:

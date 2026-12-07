@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_d2.Thm_GlobalTheory_Slice_unslice_slice_X
 -- name    : GlobalTheory.Slice.unslice_slice_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:59:23.148364+00:00
 -- url     : https://prove2.me/theorems/54d29510-6ba5-5b6f-a323-b0765ffe6500

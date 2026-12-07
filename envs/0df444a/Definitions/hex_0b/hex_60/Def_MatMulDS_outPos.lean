@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_60.Def_MatMulDS_outPos
 -- name    : MatMulDS_outPos
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:05:13.507283+00:00
 -- url     : https://prove2.me/theorems/0b60d339-f42f-4c1d-8ba9-b1c04505f8f2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_3f.Thm_DecrNbhdCover_theorem_3_23
 -- name    : DecrNbhdCover.theorem_3_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:05:52.187955+00:00
 -- url     : https://prove2.me/theorems/3c3f4e67-eb22-4bea-91c7-6dbf10b7f69f
 -- title:

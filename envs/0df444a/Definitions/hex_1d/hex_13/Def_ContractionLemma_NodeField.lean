@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_13.Def_ContractionLemma_NodeField
 -- name    : ContractionLemma_NodeField
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:56:24.470742+00:00
 -- url     : https://prove2.me/theorems/1d1353ff-7000-4522-b527-23fdff062f02
 -- title:

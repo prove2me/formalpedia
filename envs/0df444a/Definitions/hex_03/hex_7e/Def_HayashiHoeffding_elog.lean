@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_7e.Def_HayashiHoeffding_elog
 -- name    : HayashiHoeffding_elog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:16.659992+00:00
 -- url     : https://prove2.me/theorems/037e225a-1ea0-43ea-9b93-37e6cc518229
 -- title:

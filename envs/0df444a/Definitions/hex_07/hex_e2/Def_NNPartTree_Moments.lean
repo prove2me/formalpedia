@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_e2.Def_NNPartTree_Moments
 -- name    : NNPartTree_Moments
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:17.44744+00:00
 -- url     : https://prove2.me/theorems/07e2b80d-df2f-47ea-9eaa-e246d2f7c831
 -- title:

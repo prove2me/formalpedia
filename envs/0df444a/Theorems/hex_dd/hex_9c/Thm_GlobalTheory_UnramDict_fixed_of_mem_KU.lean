@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_9c.Thm_GlobalTheory_UnramDict_fixed_of_mem_KU
 -- name    : GlobalTheory.UnramDict.fixed_of_mem_KU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:58.819633+00:00
 -- url     : https://prove2.me/theorems/dd9c42ac-b3b8-5040-ae2e-61c9b01086ae

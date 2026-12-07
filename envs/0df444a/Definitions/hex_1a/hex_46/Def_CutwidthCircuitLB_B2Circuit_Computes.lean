@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_46.Def_CutwidthCircuitLB_B2Circuit_Computes
 -- name    : CutwidthCircuitLB_B2Circuit_Computes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:27:19.679893+00:00
 -- url     : https://prove2.me/theorems/1a46e876-8f9a-4899-a665-cf710bf500a1
 -- title:

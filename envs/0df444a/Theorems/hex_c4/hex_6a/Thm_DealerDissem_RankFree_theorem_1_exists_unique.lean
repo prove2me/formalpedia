@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_6a.Thm_DealerDissem_RankFree_theorem_1_exists_unique
 -- name    : DealerDissem.RankFree.theorem_1_exists_unique
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:02:22.379382+00:00
 -- url     : https://prove2.me/theorems/c46a588e-2497-4dea-a8d1-17c63676cb0d

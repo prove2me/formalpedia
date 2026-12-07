@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ec.Thm_GlobalTheory_SplitDblNab_blkN_mulVec_inr
 -- name    : GlobalTheory.SplitDblNab.blkN_mulVec_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:12.287714+00:00
 -- url     : https://prove2.me/theorems/c2ec692f-5bbb-530d-a4dc-310f7b81a746

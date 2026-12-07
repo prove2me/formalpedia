@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_34.Def_CubicProductLB_AffineForm
 -- name    : CubicProductLB_AffineForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:12:55.8432+00:00
 -- url     : https://prove2.me/theorems/2c342b92-1ba8-4ad2-9421-31695937ece0
 -- title:

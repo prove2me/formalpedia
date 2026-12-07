@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_a4.Thm_DynChoiceJEO_theorem_1_jensen_bound
 -- name    : DynChoiceJEO.theorem_1_jensen_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:40:41.557124+00:00
 -- url     : https://prove2.me/theorems/92a48058-2f5e-4583-b1bc-a963b191a62f
 -- title:

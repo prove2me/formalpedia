@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_2d.Thm_PositivityTheory_AdelicQuotientData_HeightBoundSetup_Setup_main
 -- name    : PositivityTheory.AdelicQuotientData.HeightBoundSetup.Setup.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:58:25.214899+00:00
 -- url     : https://prove2.me/theorems/922dd29c-55fb-5c75-ae97-a946365d5b6c

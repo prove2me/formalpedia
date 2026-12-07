@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_75.Thm_GlobalTheory_FockLieQuad_cplx_single
 -- name    : GlobalTheory.FockLieQuad.cplx_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:23.203853+00:00
 -- url     : https://prove2.me/theorems/03754549-7097-5006-ab3d-ca0438f3299f

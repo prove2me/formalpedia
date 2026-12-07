@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_b3.Def_ChurnServiceMode_candidateValue
 -- name    : ChurnServiceMode_candidateValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:52:42.314734+00:00
 -- url     : https://prove2.me/theorems/98b3205e-8aa3-4a4d-b97e-031448a9b6d5
 -- title:

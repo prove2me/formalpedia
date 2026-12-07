@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_7f.Def_BrownianEnergyRep_wienerIntegral
 -- name    : BrownianEnergyRep_wienerIntegral
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:45.025218+00:00
 -- url     : https://prove2.me/theorems/cf7fe710-7e1b-4da0-8563-15da09daf9c8
 -- title:

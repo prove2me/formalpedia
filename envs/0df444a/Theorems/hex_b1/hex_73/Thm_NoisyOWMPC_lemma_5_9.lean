@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_73.Thm_NoisyOWMPC_lemma_5_9
 -- name    : NoisyOWMPC.lemma_5_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:04:17.939026+00:00
 -- url     : https://prove2.me/theorems/b1734ccd-6fc3-42d2-b900-4ce487f80eb1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_84.Def_LocalDOvS_SUS_ptVals
 -- name    : LocalDOvS_SUS_ptVals
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:11.033626+00:00
 -- url     : https://prove2.me/theorems/5c84226e-5c8a-4d39-9bd7-dc995a3e05df
 -- title:

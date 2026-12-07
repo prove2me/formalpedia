@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_0a.Thm_GlobalTheory_LoopVol_act_isUpUni_map
 -- name    : GlobalTheory.LoopVol.act_isUpUni_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:06.910646+00:00
 -- url     : https://prove2.me/theorems/eb0a46d7-ad32-5812-b6c1-9d266740cd22

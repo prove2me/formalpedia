@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_0a.Thm_KTUnitary_Synth_theorem_6_17
 -- name    : KTUnitary.Synth.theorem_6_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:37:40.784696+00:00
 -- url     : https://prove2.me/theorems/960a9f15-7e1d-485f-8eab-ed9c5a762a5e
 -- title:

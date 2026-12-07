@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_78.Def_ParetoNCSched_stepLength
 -- name    : ParetoNCSched_stepLength
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:13:42.425494+00:00
 -- url     : https://prove2.me/theorems/ce781336-dceb-46e8-a1f1-3d3c6308f0a3
 -- title:

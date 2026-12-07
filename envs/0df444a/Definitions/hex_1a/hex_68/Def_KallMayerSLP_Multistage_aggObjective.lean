@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_68.Def_KallMayerSLP_Multistage_aggObjective
 -- name    : KallMayerSLP_Multistage_aggObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:18:11.218025+00:00
 -- url     : https://prove2.me/theorems/1a6810fc-47d1-4952-b81f-46f0ea6f513f
 -- title:

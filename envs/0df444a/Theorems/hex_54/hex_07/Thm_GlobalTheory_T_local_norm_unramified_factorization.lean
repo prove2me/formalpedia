@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_07.Thm_GlobalTheory_T_local_norm_unramified_factorization
 -- name    : GlobalTheory.T.local_norm_unramified_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:22:54.128193+00:00
 -- url     : https://prove2.me/theorems/5407295a-e5e9-54a6-9b08-e841d70c1405

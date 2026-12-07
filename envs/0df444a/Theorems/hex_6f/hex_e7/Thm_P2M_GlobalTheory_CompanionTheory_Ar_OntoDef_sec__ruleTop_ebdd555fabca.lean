@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_e7.Thm_P2M_GlobalTheory_CompanionTheory_Ar_OntoDef_sec__ruleTop_ebdd555fabca
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_OntoDef_sec__ruleTop_ebdd555fabca
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:07.144577+00:00
 -- url     : https://prove2.me/theorems/6fe778c1-96f7-5f39-94a0-e633bc19a64c

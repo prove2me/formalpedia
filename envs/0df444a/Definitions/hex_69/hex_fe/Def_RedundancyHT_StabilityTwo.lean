@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_fe.Def_RedundancyHT_StabilityTwo
 -- name    : RedundancyHT_StabilityTwo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:27.765822+00:00
 -- url     : https://prove2.me/theorems/69fe5dfa-32a1-45fc-9ada-7356a449557f
 -- title:

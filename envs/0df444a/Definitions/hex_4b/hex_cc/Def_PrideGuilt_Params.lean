@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_cc.Def_PrideGuilt_Params
 -- name    : PrideGuilt_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:03.79815+00:00
 -- url     : https://prove2.me/theorems/4bcccaeb-c258-4b94-bdbe-611389857d42
 -- title:

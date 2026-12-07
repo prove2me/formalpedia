@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_47.Def_NSWBetter_IsSTScheme
 -- name    : NSWBetter_IsSTScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:52:36.955428+00:00
 -- url     : https://prove2.me/theorems/8447aefd-3289-47e0-b3ac-7c05902624ec
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_a7.Thm_VolunteerNotify_lemma_1
 -- name    : VolunteerNotify.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:38:21.949205+00:00
 -- url     : https://prove2.me/theorems/b8a75f73-4f8e-4f12-962e-58b170bf7e3b
 -- title:

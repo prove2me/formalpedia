@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_c6.Def_CompDesignBFM_Supplement_IsPNEOf
 -- name    : CompDesignBFM_Supplement_IsPNEOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:03:06.866712+00:00
 -- url     : https://prove2.me/theorems/45c6c071-f616-49d3-8198-a27ee805ffb3
 -- title:

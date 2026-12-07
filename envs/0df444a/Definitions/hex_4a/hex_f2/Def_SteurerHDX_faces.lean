@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_f2.Def_SteurerHDX_faces
 -- name    : SteurerHDX_faces
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:42.344427+00:00
 -- url     : https://prove2.me/theorems/4af23f9b-7f03-4699-a563-17ee0a224f26
 -- title:

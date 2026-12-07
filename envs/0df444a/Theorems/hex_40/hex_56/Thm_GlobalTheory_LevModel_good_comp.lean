@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_56.Thm_GlobalTheory_LevModel_good_comp
 -- name    : GlobalTheory.LevModel.good_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:46:56.521099+00:00
 -- url     : https://prove2.me/theorems/40567960-34ff-5c6c-8442-ab8876d15036

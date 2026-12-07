@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_61.Thm_GlobalTheory_HyperbolicDecomp_exists_decomp
 -- name    : GlobalTheory.HyperbolicDecomp.exists_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:10:05.97719+00:00
 -- url     : https://prove2.me/theorems/b6616760-997c-5b7c-a4ea-3858e0e50a40

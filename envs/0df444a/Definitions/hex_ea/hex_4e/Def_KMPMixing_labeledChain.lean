@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_4e.Def_KMPMixing_labeledChain
 -- name    : KMPMixing_labeledChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:10.04476+00:00
 -- url     : https://prove2.me/theorems/ea4e9456-2bda-48cf-b3e4-a17201b31e7c
 -- title:

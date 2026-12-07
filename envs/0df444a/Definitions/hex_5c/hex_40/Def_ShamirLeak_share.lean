@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_40.Def_ShamirLeak_share
 -- name    : ShamirLeak_share
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:11:51.375597+00:00
 -- url     : https://prove2.me/theorems/5c40b19d-af0e-4b34-b3d0-76f98d1f261d
 -- title:

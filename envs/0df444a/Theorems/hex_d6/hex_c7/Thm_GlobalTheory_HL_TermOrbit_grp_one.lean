@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_c7.Thm_GlobalTheory_HL_TermOrbit_grp_one
 -- name    : GlobalTheory.HL.TermOrbit.grp_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:25.379925+00:00
 -- url     : https://prove2.me/theorems/d6c7a561-d33f-5877-a0cc-e804e638fd1f

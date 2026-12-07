@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_a0.Def_AutobidSPPE_IsBayesianSPPE
 -- name    : AutobidSPPE_IsBayesianSPPE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:01:32.12164+00:00
 -- url     : https://prove2.me/theorems/eba01ea4-a7a8-44d4-9689-d03e244bad99
 -- title:

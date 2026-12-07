@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_a0.Thm_GlobalTheory_SupFull_isotropicLPart_shortSeries_bound_mul
 -- name    : GlobalTheory.SupFull.isotropicLPart_shortSeries_bound_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:42:56.793639+00:00
 -- url     : https://prove2.me/theorems/cda0a878-cd5c-5769-8664-9500f4a63f0d

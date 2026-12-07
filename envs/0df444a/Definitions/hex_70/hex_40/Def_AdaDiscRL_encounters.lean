@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_40.Def_AdaDiscRL_encounters
 -- name    : AdaDiscRL_encounters
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:54.023622+00:00
 -- url     : https://prove2.me/theorems/70404c6f-2dd8-4871-af01-bbee786459ce
 -- title:

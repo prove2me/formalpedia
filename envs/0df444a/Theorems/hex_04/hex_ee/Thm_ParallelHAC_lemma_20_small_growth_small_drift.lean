@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_ee.Thm_ParallelHAC_lemma_20_small_growth_small_drift
 -- name    : ParallelHAC.lemma_20_small_growth_small_drift
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:19.970309+00:00
 -- url     : https://prove2.me/theorems/04eeac97-975b-43a7-91fe-270b81e96ae5
 -- title:

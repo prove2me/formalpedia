@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_89.Def_GPHigherGauge_Flatness_curvature
 -- name    : GPHigherGauge_Flatness_curvature
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:28.265266+00:00
 -- url     : https://prove2.me/theorems/a58913af-73db-4c8b-811a-593894c194d7
 -- title:

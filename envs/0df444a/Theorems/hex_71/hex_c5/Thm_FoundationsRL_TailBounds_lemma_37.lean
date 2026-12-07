@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_c5.Thm_FoundationsRL_TailBounds_lemma_37
 -- name    : FoundationsRL.TailBounds.lemma_37
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:23:40.996217+00:00
 -- url     : https://prove2.me/theorems/71c55522-176d-4505-aec0-4ea38bd5849e
 -- title:

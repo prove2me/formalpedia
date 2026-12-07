@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_e4.Def_GraphonLabelGame_Model
 -- name    : GraphonLabelGame_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:22:35.296984+00:00
 -- url     : https://prove2.me/theorems/28e4537a-1855-4897-8611-4bcfee8ff051
 -- title:

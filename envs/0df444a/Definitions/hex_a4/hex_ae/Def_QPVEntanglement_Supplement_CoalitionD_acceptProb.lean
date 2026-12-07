@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_ae.Def_QPVEntanglement_Supplement_CoalitionD_acceptProb
 -- name    : QPVEntanglement_Supplement_CoalitionD_acceptProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:18:52.84037+00:00
 -- url     : https://prove2.me/theorems/a4ae96a3-6369-451d-901d-adb9b51df60c
 -- title:

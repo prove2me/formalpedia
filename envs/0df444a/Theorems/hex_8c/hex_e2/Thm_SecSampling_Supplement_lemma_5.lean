@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_e2.Thm_SecSampling_Supplement_lemma_5
 -- name    : SecSampling.Supplement.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:01:14.467449+00:00
 -- url     : https://prove2.me/theorems/8ce21c2e-09df-5591-843a-e23a09b980dd
 -- title:

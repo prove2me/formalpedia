@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_31.Def_CombOpt_ShortestPath_FordPred
 -- name    : CombOpt_ShortestPath_FordPred
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:23.394848+00:00
 -- url     : https://prove2.me/theorems/66311a36-439e-445b-96a3-e9c22275ca3a
 -- title:

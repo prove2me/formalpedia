@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_fb.Thm_SmallBiasPRF_Supplement_theorem_4
 -- name    : SmallBiasPRF.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:06:59.523196+00:00
 -- url     : https://prove2.me/theorems/e9fb3b51-81f6-4a0c-9189-cf3a6da76c46
 -- title:

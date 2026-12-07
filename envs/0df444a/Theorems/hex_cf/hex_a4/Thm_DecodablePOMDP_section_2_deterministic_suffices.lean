@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_a4.Thm_DecodablePOMDP_section_2_deterministic_suffices
 -- name    : DecodablePOMDP.section_2_deterministic_suffices
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:56.18559+00:00
 -- url     : https://prove2.me/theorems/cfa45232-290a-432c-aa8f-7b3cc5f78571
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_b7.Def_FlexRigidity_Supplement_Basics
 -- name    : FlexRigidity_Supplement_Basics
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:06:12.716994+00:00
 -- url     : https://prove2.me/theorems/52b7646c-9750-4766-a258-1045b3f82d10
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_a6.Def_PsdPermanent_phi
 -- name    : PsdPermanent_phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:44.166252+00:00
 -- url     : https://prove2.me/theorems/32a6e3e4-bc3c-4799-a62b-f516c33f5cc6
 -- title:

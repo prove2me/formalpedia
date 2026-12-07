@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_cb.Def_RankOneBTF_Prop10Cond1
 -- name    : RankOneBTF_Prop10Cond1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:11.110484+00:00
 -- url     : https://prove2.me/theorems/eccb7db7-7170-4936-897f-cd4681762995
 -- title:

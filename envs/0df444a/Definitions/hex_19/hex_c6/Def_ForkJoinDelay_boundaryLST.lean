@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_c6.Def_ForkJoinDelay_boundaryLST
 -- name    : ForkJoinDelay_boundaryLST
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:42.602986+00:00
 -- url     : https://prove2.me/theorems/19c6250a-5195-4502-9df0-1b7e877c115c
 -- title:

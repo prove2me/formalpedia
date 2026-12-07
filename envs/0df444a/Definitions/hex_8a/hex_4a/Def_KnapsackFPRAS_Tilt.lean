@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_4a.Def_KnapsackFPRAS_Tilt
 -- name    : KnapsackFPRAS_Tilt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:29:52.536094+00:00
 -- url     : https://prove2.me/theorems/8a4a498a-f790-4c65-bad8-6253ec727181
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_27.Thm_GlobalTheory_FinLatHeis_symplOF_real_fin
 -- name    : GlobalTheory.FinLatHeis.symplOF_real_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:23:10.168472+00:00
 -- url     : https://prove2.me/theorems/88275df9-0b4d-5103-9474-39dc4137f361

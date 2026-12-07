@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_8a.Def_LCPlanarSteiner_LPFeasible
 -- name    : LCPlanarSteiner_LPFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:06:05.48184+00:00
 -- url     : https://prove2.me/theorems/658a8892-373b-41b0-8da5-10561b72ce72
 -- title:

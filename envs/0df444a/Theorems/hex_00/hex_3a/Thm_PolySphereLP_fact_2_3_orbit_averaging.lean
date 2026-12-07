@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_3a.Thm_PolySphereLP_fact_2_3_orbit_averaging
 -- name    : PolySphereLP.fact_2_3_orbit_averaging
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:56.80699+00:00
 -- url     : https://prove2.me/theorems/003acaf7-cfd7-46a8-b112-8999e68a9b78
 -- title:

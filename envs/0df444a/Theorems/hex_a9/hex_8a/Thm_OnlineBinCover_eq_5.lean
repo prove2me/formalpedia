@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_8a.Thm_OnlineBinCover_eq_5
 -- name    : OnlineBinCover.eq_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:48:57.750662+00:00
 -- url     : https://prove2.me/theorems/a98abd94-3481-4c0f-b4ef-10f467567191
 -- title:

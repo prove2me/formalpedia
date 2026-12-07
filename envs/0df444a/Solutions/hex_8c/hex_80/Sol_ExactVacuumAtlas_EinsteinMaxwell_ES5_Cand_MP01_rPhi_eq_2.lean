@@ -1,0 +1,29 @@
+-- Prove2me | solution 2 for ExactVacuumAtlas.EinsteinMaxwell.ES5.Cand.MP01.rPhi_eq
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-07T14:27:07.209551+00:00
+-- url     : https://prove2.me/submissions/d9229c64-abbc-4ed1-bba9-c4f29a19b296
+
+import Mathlib
+import Definitions.hex_f5.hex_b6.Def_Atlas_Core_Basic
+import Definitions.hex_ed.hex_34.Def_Atlas_Core_Certificate
+import Definitions.hex_de.hex_0e.Def_Atlas_EinsteinMaxwell_Basic
+import Definitions.hex_81.hex_92.Def_Atlas_EinsteinMaxwell_D_Basic
+import Definitions.hex_0c.hex_69.Def_Atlas_EinsteinMaxwell_ES5_Cand_MP01_Defs
+import Definitions.hex_9e.hex_b2.Def_Atlas_EinsteinMaxwell_ES5_Defs
+open scoped ContDiff
+open ExactVacuumAtlas ExactVacuumAtlas.EinsteinMaxwell ExactVacuumAtlas.EinsteinMaxwell.D
+open ExactVacuumAtlas.EinsteinMaxwell.ES5
+open ExactVacuumAtlas
+open ExactVacuumAtlas.EinsteinMaxwell
+open ExactVacuumAtlas.EinsteinMaxwell.ES5
+open ExactVacuumAtlas.EinsteinMaxwell.ES5.Cand
+open ExactVacuumAtlas.EinsteinMaxwell.ES5.Cand.MP01
+set_option maxHeartbeats 8000000
+set_option maxRecDepth 100000
+set_option linter.unusedVariables false
+set_option linter.unusedSimpArgs false
+set_option linter.unusedTactic false
+set_option linter.unreachableTactic false
+theorem solution (r : ℝ) (hr : r ∈ radR) : rPhi r = (0:ℝ) := by 
+  first | rfl | exact Iff.rfl | (ext; rfl) | simp

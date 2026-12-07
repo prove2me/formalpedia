@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_ff.Def_KallMayerSLP_Multistage_ex31Support
 -- name    : KallMayerSLP_Multistage_ex31Support
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:16:07.092119+00:00
 -- url     : https://prove2.me/theorems/ecff43ec-7377-4e00-a3e7-867e16551487
 -- title:

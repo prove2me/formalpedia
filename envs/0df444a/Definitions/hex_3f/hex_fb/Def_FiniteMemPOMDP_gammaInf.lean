@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_fb.Def_FiniteMemPOMDP_gammaInf
 -- name    : FiniteMemPOMDP_gammaInf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:50.183291+00:00
 -- url     : https://prove2.me/theorems/3ffb36a6-9d6d-48bb-afd7-54c058c8e691
 -- title:

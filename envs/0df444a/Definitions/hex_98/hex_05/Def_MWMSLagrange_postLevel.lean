@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_05.Def_MWMSLagrange_postLevel
 -- name    : MWMSLagrange_postLevel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:45.12381+00:00
 -- url     : https://prove2.me/theorems/980578e4-b984-4ab9-bd5c-b7bc2a50e41b
 -- title:

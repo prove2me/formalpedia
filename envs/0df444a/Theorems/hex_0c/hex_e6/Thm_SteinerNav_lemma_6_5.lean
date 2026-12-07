@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_e6.Thm_SteinerNav_lemma_6_5
 -- name    : SteinerNav.lemma_6_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:54.891414+00:00
 -- url     : https://prove2.me/theorems/0ce648f3-e713-4450-9349-864d6d4f6127
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_ac.Thm_QubitFreqSensing_lemma_A_1
 -- name    : QubitFreqSensing.lemma_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:00.323264+00:00
 -- url     : https://prove2.me/theorems/20ace477-a6b1-48e4-8fee-309a9e9ef47c
 -- title:

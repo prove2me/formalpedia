@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_01.Def_BauerleRiederMDP_AmericanPut_CreditModel_J
 -- name    : BauerleRiederMDP_AmericanPut_CreditModel_J
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:30:46.472904+00:00
 -- url     : https://prove2.me/theorems/ea011a2d-be5f-498d-b69a-91251b292af7
 -- title:

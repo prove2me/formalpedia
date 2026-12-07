@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_79.Def_LocalSweepFT_sweepCycleKraus
 -- name    : LocalSweepFT_sweepCycleKraus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:43:17.252669+00:00
 -- url     : https://prove2.me/theorems/a3797994-6fd3-42c0-81f7-cd841def246f
 -- title:

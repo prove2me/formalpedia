@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_a1.Def_MayersBC_bobPOVM
 -- name    : MayersBC_bobPOVM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:58:02.881656+00:00
 -- url     : https://prove2.me/theorems/0da15a0b-5e8c-4b28-ab2c-6af39d5c35c0
 -- title:

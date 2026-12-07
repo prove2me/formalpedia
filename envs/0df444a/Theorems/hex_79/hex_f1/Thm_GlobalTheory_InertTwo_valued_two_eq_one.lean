@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f1.Thm_GlobalTheory_InertTwo_valued_two_eq_one
 -- name    : GlobalTheory.InertTwo.valued_two_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:22.558726+00:00
 -- url     : https://prove2.me/theorems/79f18964-890a-5eba-b1d7-a0a6db6c62f4

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_d1.Def_DeltaSLearning_theta
 -- name    : DeltaSLearning_theta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:09:24.667992+00:00
 -- url     : https://prove2.me/theorems/c5d13bb8-bf61-4b3e-b37d-6eed42966d9d
 -- title:

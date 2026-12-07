@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_b4.Def_FuchsThesis_Chernoff_bayesError
 -- name    : FuchsThesis_Chernoff_bayesError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:16.338496+00:00
 -- url     : https://prove2.me/theorems/c0b44ca6-1111-4572-8e12-e86fbfa8817e
 -- title:

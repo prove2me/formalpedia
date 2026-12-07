@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_ea.Thm_ScalableMARL_lemma_16_e3_bound
 -- name    : ScalableMARL.lemma_16_e3_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:46.868475+00:00
 -- url     : https://prove2.me/theorems/d3ea0506-a24d-4b36-bc12-bf2724731d3c
 -- title:

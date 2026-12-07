@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_41.Thm_GlobalTheory_Mem_Col2_TC_StepZero_bwA
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.bwA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:20.822865+00:00
 -- url     : https://prove2.me/theorems/8b41310b-8413-59b1-a8a5-b43b444cb1b4

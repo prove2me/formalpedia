@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_74.Thm_GlobalTheory_T_heisenbergOp_archimedean_vector_acts_by_schrodinger_trace
 -- name    : GlobalTheory.T.heisenbergOp_archimedean_vector_acts_by_schrodinger_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:12:15.066486+00:00
 -- url     : https://prove2.me/theorems/3d7495a8-47a8-5812-b6d0-118f47f778b1

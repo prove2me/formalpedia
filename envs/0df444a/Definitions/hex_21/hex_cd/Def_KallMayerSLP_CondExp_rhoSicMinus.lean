@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_cd.Def_KallMayerSLP_CondExp_rhoSicMinus
 -- name    : KallMayerSLP_CondExp_rhoSicMinus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:10:21.808266+00:00
 -- url     : https://prove2.me/theorems/21cdb9f3-3616-4872-bbfd-9c3f876997eb
 -- title:

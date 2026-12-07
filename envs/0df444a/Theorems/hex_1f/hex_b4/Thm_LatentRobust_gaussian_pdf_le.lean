@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_b4.Thm_LatentRobust_gaussian_pdf_le
 -- name    : LatentRobust.gaussian_pdf_le
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:33.676981+00:00
 -- url     : https://prove2.me/theorems/1fb4cb9e-7930-4123-a2b5-d30ac594b6b1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_55.Thm_GlobalTheory_CompanionTheory_Relay_line_fn_reads_local_height_sum
 -- name    : GlobalTheory.CompanionTheory.Relay.line_fn_reads_local_height_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:02:02.639516+00:00
 -- url     : https://prove2.me/theorems/725594b6-b116-5738-91be-f3537dd57df5

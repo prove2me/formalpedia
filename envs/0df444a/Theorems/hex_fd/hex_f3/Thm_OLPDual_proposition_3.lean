@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_f3.Thm_OLPDual_proposition_3
 -- name    : OLPDual.proposition_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:11.795322+00:00
 -- url     : https://prove2.me/theorems/fdf368c1-791c-434f-b814-1b808759ac6b
 -- title:

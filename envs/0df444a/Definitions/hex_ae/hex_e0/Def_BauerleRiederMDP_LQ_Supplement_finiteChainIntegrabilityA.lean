@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_e0.Def_BauerleRiederMDP_LQ_Supplement_finiteChainIntegrabilityA
 -- name    : BauerleRiederMDP_LQ_Supplement_finiteChainIntegrabilityA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:44:08.898162+00:00
 -- url     : https://prove2.me/theorems/aee0b94a-12d0-4b4d-850b-05d250132a99
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_e4.Def_MatchVec3_ResidueStructure
 -- name    : MatchVec3_ResidueStructure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:40:50.499805+00:00
 -- url     : https://prove2.me/theorems/3ce4965c-2ec4-4e8d-94d4-74a7b8c742aa
 -- title:

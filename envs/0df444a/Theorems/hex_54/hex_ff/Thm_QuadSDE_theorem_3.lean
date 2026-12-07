@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_ff.Thm_QuadSDE_theorem_3
 -- name    : QuadSDE.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:18:06.029209+00:00
 -- url     : https://prove2.me/theorems/54ff43e4-4f4d-4bf2-9b96-3a61b28ea984
 -- title:

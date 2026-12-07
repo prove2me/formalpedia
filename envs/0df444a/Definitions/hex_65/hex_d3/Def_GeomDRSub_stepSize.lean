@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_d3.Def_GeomDRSub_stepSize
 -- name    : GeomDRSub_stepSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:12.248287+00:00
 -- url     : https://prove2.me/theorems/65d30304-b54a-4433-8f6e-7379f0cac27f
 -- title:

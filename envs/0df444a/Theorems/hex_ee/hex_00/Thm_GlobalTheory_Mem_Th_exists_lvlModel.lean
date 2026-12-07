@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_00.Thm_GlobalTheory_Mem_Th_exists_lvlModel
 -- name    : GlobalTheory.Mem.Th.exists_lvlModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:34.132874+00:00
 -- url     : https://prove2.me/theorems/ee009611-292d-562d-977f-b7a5ce22374b

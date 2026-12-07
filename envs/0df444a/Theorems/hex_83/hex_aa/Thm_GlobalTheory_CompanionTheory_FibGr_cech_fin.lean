@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_aa.Thm_GlobalTheory_CompanionTheory_FibGr_cech_fin
 -- name    : GlobalTheory.CompanionTheory.FibGr.cech_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:02:18.465873+00:00
 -- url     : https://prove2.me/theorems/83aa1f13-f2c6-597d-8662-0015f9f6bfe0

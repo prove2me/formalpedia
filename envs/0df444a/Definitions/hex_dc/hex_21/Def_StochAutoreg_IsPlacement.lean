@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_21.Def_StochAutoreg_IsPlacement
 -- name    : StochAutoreg_IsPlacement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:12:34.171216+00:00
 -- url     : https://prove2.me/theorems/dc21fcd7-a904-408d-9b2c-c9790e92a4ec
 -- title:

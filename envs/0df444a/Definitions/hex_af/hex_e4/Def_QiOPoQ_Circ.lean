@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_e4.Def_QiOPoQ_Circ
 -- name    : QiOPoQ_Circ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:00:24.978203+00:00
 -- url     : https://prove2.me/theorems/afe4f578-30e2-4423-9b32-93b1d3f2555d
 -- title:

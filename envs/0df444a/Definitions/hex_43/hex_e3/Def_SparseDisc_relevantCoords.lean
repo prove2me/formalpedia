@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_e3.Def_SparseDisc_relevantCoords
 -- name    : SparseDisc_relevantCoords
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:52:34.812109+00:00
 -- url     : https://prove2.me/theorems/43e3124e-9cb4-4536-94bb-3d44708f6e71
 -- title:

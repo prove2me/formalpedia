@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_c3.Def_ContractionLemma_zoom
 -- name    : ContractionLemma_zoom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:57:20.782999+00:00
 -- url     : https://prove2.me/theorems/91c374ed-d79f-46ad-a926-f9b0c4ec1748
 -- title:

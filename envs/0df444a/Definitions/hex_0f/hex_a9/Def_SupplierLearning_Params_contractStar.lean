@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_a9.Def_SupplierLearning_Params_contractStar
 -- name    : SupplierLearning_Params_contractStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:53.496513+00:00
 -- url     : https://prove2.me/theorems/0fa9cee2-69f9-40bc-b708-b8e4a6c095cd
 -- title:

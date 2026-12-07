@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_ed.Def_DynSetCover_Protocol
 -- name    : DynSetCover_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:43:34.372973+00:00
 -- url     : https://prove2.me/theorems/2ced8e95-5007-4fc0-b6dd-69a024f29e60
 -- title:

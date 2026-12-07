@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_e3.Thm_UpperTheory_GalS_goodR_fold
 -- name    : UpperTheory.GalS.goodR_fold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:13:05.362746+00:00
 -- url     : https://prove2.me/theorems/9ee3074a-83d5-5665-93ea-76b05d0ab37a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_30.Def_LPAllocRM_IsArrivalPath
 -- name    : LPAllocRM_IsArrivalPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:04.91805+00:00
 -- url     : https://prove2.me/theorems/393026a1-de86-42d6-9f41-8bba559d0e68
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_4d.Def_DualTwoStageRO_primalValue
 -- name    : DualTwoStageRO_primalValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:56.598133+00:00
 -- url     : https://prove2.me/theorems/6e4dfe8e-8e0a-47ed-9f32-5bc70df4fdf8
 -- title:

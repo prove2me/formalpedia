@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_d8.Thm_GlobalTheory_ExportSeries_DualType_om_vec_move
 -- name    : GlobalTheory.ExportSeries.DualType.om_vec_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:43:19.611228+00:00
 -- url     : https://prove2.me/theorems/ddd86476-c7e7-5129-b999-486b239ad706

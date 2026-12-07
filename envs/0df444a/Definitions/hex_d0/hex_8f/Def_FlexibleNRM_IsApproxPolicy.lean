@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_8f.Def_FlexibleNRM_IsApproxPolicy
 -- name    : FlexibleNRM_IsApproxPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:26:58.853872+00:00
 -- url     : https://prove2.me/theorems/d08fe732-8ac7-43a9-a11f-e95652ffc701
 -- title:

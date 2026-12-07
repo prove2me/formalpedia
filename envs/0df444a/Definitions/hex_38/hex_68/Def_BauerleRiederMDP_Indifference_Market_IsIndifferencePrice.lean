@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_68.Def_BauerleRiederMDP_Indifference_Market_IsIndifferencePrice
 -- name    : BauerleRiederMDP_Indifference_Market_IsIndifferencePrice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:29:50.372267+00:00
 -- url     : https://prove2.me/theorems/3868389d-c5d4-4c59-8ddc-f255b08da079
 -- title:

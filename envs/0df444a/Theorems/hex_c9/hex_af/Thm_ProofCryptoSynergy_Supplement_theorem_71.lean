@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_af.Thm_ProofCryptoSynergy_Supplement_theorem_71
 -- name    : ProofCryptoSynergy.Supplement.theorem_71
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:56:26.435399+00:00
 -- url     : https://prove2.me/theorems/c9af63b1-c2f7-43f1-b2fd-7b2acdefcff3
 -- title:

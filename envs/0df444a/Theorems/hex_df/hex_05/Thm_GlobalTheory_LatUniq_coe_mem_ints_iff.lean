@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_05.Thm_GlobalTheory_LatUniq_coe_mem_ints_iff
 -- name    : GlobalTheory.LatUniq.coe_mem_ints_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:57.543209+00:00
 -- url     : https://prove2.me/theorems/df0598c3-14de-5b4d-a2b4-7b2e106c9361

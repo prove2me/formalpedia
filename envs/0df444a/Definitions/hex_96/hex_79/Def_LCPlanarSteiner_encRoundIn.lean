@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_79.Def_LCPlanarSteiner_encRoundIn
 -- name    : LCPlanarSteiner_encRoundIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:08:01.631193+00:00
 -- url     : https://prove2.me/theorems/9679170b-4f5d-43b6-8fad-22db76430860
 -- title:

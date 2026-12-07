@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_c1.Def_DotySW_Deranged_pureGl
 -- name    : DotySW_Deranged_pureGl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:28.890237+00:00
 -- url     : https://prove2.me/theorems/88c1047d-6142-45e8-8ddf-c985e8a20d71
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_37.Def_ProcNetStab_KWARPSAlt
 -- name    : ProcNetStab_KWARPSAlt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:38.944744+00:00
 -- url     : https://prove2.me/theorems/12371559-f3a0-46fa-9019-da2bd4654cb1
 -- title:

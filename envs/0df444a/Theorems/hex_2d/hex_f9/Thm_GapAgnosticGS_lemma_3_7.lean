@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_f9.Thm_GapAgnosticGS_lemma_3_7
 -- name    : GapAgnosticGS.lemma_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:36:53.887574+00:00
 -- url     : https://prove2.me/theorems/2df9485d-f478-4c54-b4d4-8e50880fe9e3
 -- title:

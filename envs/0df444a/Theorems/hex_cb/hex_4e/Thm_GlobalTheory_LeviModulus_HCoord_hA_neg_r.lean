@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_4e.Thm_GlobalTheory_LeviModulus_HCoord_hA_neg_r
 -- name    : GlobalTheory.LeviModulus.HCoord.hA_neg_r
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:31.827265+00:00
 -- url     : https://prove2.me/theorems/cb4eac9b-290c-58a4-997a-0ca26e95edc7

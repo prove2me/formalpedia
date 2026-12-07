@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_99.Thm_CanadaCTP_theorem_3
 -- name    : CanadaCTP.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:22:37.850058+00:00
 -- url     : https://prove2.me/theorems/3399569e-ff04-40fd-bf1c-530be715cbb6
 -- title:

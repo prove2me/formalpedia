@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_eb.Thm_GlobalTheory_MtRead_IdFrameStd_exists_idFrame_of
 -- name    : GlobalTheory.MtRead.IdFrameStd.exists_idFrame_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:48:10.4784+00:00
 -- url     : https://prove2.me/theorems/d0ebb8e3-e935-577f-849a-460a95cd0e0c

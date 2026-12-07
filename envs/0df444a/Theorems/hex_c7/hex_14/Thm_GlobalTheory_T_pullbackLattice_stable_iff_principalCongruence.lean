@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_14.Thm_GlobalTheory_T_pullbackLattice_stable_iff_principalCongruence
 -- name    : GlobalTheory.T.pullbackLattice_stable_iff_principalCongruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:26.516719+00:00
 -- url     : https://prove2.me/theorems/c7149cda-8fbf-519c-8703-92e509876b31

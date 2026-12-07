@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_fc.Thm_RobustSPUA_theorem_2_rank_probability
 -- name    : RobustSPUA.theorem_2_rank_probability
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:44:12.346633+00:00
 -- url     : https://prove2.me/theorems/50fc9dc0-3404-42c3-afce-38608867bce6
 -- title:

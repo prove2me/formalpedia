@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_9f.Def_SingleInteraction_Supplement_Pinned
 -- name    : SingleInteraction_Supplement_Pinned
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:02:59.868034+00:00
 -- url     : https://prove2.me/theorems/0a9f0d42-b8e1-4747-b123-090143e6f573
 -- title:

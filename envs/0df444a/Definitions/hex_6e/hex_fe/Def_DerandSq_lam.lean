@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_fe.Def_DerandSq_lam
 -- name    : DerandSq_lam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:53:20.793468+00:00
 -- url     : https://prove2.me/theorems/6efe5d2c-b788-479a-8b98-240f545b2131
 -- title:

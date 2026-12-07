@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_f0.Thm_GlobalTheory_BigTop_Fun_FieldProbe_degree_of_fit
 -- name    : GlobalTheory.BigTop.Fun.FieldProbe.degree_of_fit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:40.530118+00:00
 -- url     : https://prove2.me/theorems/e1f096fb-3bd1-57ae-ad52-dc61da0333d4

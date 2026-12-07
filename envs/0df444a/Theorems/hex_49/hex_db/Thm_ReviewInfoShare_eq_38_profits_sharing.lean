@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_db.Thm_ReviewInfoShare_eq_38_profits_sharing
 -- name    : ReviewInfoShare.eq_38_profits_sharing
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:40:52.177505+00:00
 -- url     : https://prove2.me/theorems/49db1722-19cf-4a59-a9df-b3c21c915181
 -- title:

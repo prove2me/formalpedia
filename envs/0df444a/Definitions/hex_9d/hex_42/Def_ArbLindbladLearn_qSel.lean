@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_42.Def_ArbLindbladLearn_qSel
 -- name    : ArbLindbladLearn_qSel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:20:59.426437+00:00
 -- url     : https://prove2.me/theorems/9d429ec7-917e-4fd3-8ac7-76496287d135
 -- title:

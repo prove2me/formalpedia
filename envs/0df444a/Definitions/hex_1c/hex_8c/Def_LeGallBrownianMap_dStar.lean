@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_8c.Def_LeGallBrownianMap_dStar
 -- name    : LeGallBrownianMap_dStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:55.419877+00:00
 -- url     : https://prove2.me/theorems/1c8c8fd1-db2b-4742-ba4f-0281a9d9f666
 -- title:

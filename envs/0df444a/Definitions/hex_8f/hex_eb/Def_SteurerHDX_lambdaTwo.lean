@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_eb.Def_SteurerHDX_lambdaTwo
 -- name    : SteurerHDX_lambdaTwo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:32:11.420642+00:00
 -- url     : https://prove2.me/theorems/8febb9cf-1ba0-4180-9707-2056bb9e2af0
 -- title:

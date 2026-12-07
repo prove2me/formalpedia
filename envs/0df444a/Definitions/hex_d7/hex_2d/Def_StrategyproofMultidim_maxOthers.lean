@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_2d.Def_StrategyproofMultidim_maxOthers
 -- name    : StrategyproofMultidim_maxOthers
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:42.611953+00:00
 -- url     : https://prove2.me/theorems/d72d10c0-68ac-440b-b256-20193efc92f1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_52.Thm_PDSEquiv_lemma_5_2
 -- name    : PDSEquiv.lemma_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:53.042675+00:00
 -- url     : https://prove2.me/theorems/25526a83-150c-47b5-a5f1-cc5461135355
 -- title:

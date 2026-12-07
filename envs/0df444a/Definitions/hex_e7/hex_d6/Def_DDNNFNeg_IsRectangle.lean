@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_d6.Def_DDNNFNeg_IsRectangle
 -- name    : DDNNFNeg_IsRectangle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:05.329738+00:00
 -- url     : https://prove2.me/theorems/e7d631b4-e770-4544-aa2d-0b775d9814e1
 -- title:

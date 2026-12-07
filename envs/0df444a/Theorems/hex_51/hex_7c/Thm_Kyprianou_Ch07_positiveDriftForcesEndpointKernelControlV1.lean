@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_7c.Thm_Kyprianou_Ch07_positiveDriftForcesEndpointKernelControlV1
 -- name    : Kyprianou.Ch07.positiveDriftForcesEndpointKernelControlV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T17:58:10.083898+00:00
 -- url     : https://prove2.me/theorems/517c8641-9e1d-52d6-a6db-5c784f3cf359

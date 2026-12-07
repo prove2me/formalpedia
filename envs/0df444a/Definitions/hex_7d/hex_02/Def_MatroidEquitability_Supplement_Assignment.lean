@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_02.Def_MatroidEquitability_Supplement_Assignment
 -- name    : MatroidEquitability_Supplement_Assignment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:25:53.409539+00:00
 -- url     : https://prove2.me/theorems/7d028120-efb6-490f-b66e-18126476f162
 -- title:

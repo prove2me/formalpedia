@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_ad.Def_ConstrSOSP_CurvCrit
 -- name    : ConstrSOSP_CurvCrit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:05.379405+00:00
 -- url     : https://prove2.me/theorems/4dad4121-d982-489e-8293-0448d51a4246
 -- title:

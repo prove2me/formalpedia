@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_4a.Thm_LRTempElim_influence_cubic_in_a
 -- name    : LRTempElim.influence_cubic_in_a
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:27:06.988781+00:00
 -- url     : https://prove2.me/theorems/9a4a6428-0f34-4a97-b387-adc8603877f7
 -- title:

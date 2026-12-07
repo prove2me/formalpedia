@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_f5.Def_FourierRankQLB_signObj
 -- name    : FourierRankQLB_signObj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:21.654986+00:00
 -- url     : https://prove2.me/theorems/78f5bd25-c377-406b-b5db-85c81e7176d0
 -- title:

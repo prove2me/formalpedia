@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_2b.Def_LinfContractionFP_lowerMedian
 -- name    : LinfContractionFP_lowerMedian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:19.350202+00:00
 -- url     : https://prove2.me/theorems/6d2b0bab-acc4-49a9-bd79-501e02308dd7
 -- title:

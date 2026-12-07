@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_c7.Def_GraphonCheeger_Supplement_colCutDist
 -- name    : GraphonCheeger_Supplement_colCutDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:19:44.016067+00:00
 -- url     : https://prove2.me/theorems/b0c74d1a-fc5e-4975-9f46-0cecde2d880e
 -- title:

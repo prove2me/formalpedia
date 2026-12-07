@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_15.Def_CompNonlocal_Certificate_prepProb
 -- name    : CompNonlocal_Certificate_prepProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:15.512274+00:00
 -- url     : https://prove2.me/theorems/a715a135-eb11-4160-bf3c-906269b93c02
 -- title:

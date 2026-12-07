@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_75.Def_RecoveringBandits_PPP
 -- name    : RecoveringBandits_PPP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:21.257024+00:00
 -- url     : https://prove2.me/theorems/b7757f4f-a4d3-4d52-83e0-3a2beb56eda3
 -- title:

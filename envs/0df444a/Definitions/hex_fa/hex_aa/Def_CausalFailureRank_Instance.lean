@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_aa.Def_CausalFailureRank_Instance
 -- name    : CausalFailureRank_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:31.682085+00:00
 -- url     : https://prove2.me/theorems/faaa5c77-8d2b-43f7-bb92-6a7331d7680e
 -- title:

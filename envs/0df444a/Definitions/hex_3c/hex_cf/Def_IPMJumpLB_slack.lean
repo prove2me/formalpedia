@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_cf.Def_IPMJumpLB_slack
 -- name    : IPMJumpLB_slack
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:14.865826+00:00
 -- url     : https://prove2.me/theorems/3ccfb961-6ffb-4f78-94c0-ae367772a150
 -- title:

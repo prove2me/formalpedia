@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_39.Def_UnitaryQIPPSPACE_PSPACEComputableFam
 -- name    : UnitaryQIPPSPACE_PSPACEComputableFam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:30.156228+00:00
 -- url     : https://prove2.me/theorems/7f394416-c37d-4465-80e4-4c9e53108852
 -- title:

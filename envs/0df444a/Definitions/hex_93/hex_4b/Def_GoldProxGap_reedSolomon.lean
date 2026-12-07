@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_4b.Def_GoldProxGap_reedSolomon
 -- name    : GoldProxGap_reedSolomon
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:46.904387+00:00
 -- url     : https://prove2.me/theorems/934b0ca1-3a40-4b7d-86dd-49d8e04e5bdf
 -- title:

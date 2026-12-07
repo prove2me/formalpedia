@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_84.Def_CondBasedProd_IsHJBSolution
 -- name    : CondBasedProd_IsHJBSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:32.83856+00:00
 -- url     : https://prove2.me/theorems/fb8458cc-8669-40b4-934b-6f64004d8ca7
 -- title:

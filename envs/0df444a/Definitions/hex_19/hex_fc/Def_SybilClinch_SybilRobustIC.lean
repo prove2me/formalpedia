@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_fc.Def_SybilClinch_SybilRobustIC
 -- name    : SybilClinch_SybilRobustIC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:40:58.950128+00:00
 -- url     : https://prove2.me/theorems/19fc88fa-d59f-45c1-bbc4-1aa7d767e511
 -- title:

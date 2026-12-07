@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d6.Thm_GlobalTheory_ConeDeg_growth_hilb_eq
 -- name    : GlobalTheory.ConeDeg.growth_hilb_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:24:19.138598+00:00
 -- url     : https://prove2.me/theorems/19d62bec-fc1b-550d-be98-3face27801ea

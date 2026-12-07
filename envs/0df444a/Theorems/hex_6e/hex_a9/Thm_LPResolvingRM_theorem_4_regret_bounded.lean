@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_a9.Thm_LPResolvingRM_theorem_4_regret_bounded
 -- name    : LPResolvingRM.theorem_4_regret_bounded
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:42:20.122029+00:00
 -- url     : https://prove2.me/theorems/6ea9a373-87c5-45dd-a0be-764e48f95c46
 -- title:

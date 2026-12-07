@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_63.Thm_FiniteEnergyPlane_exists_subseq_tendsto_linearization_kernel
 -- name    : FiniteEnergyPlane.exists_subseq_tendsto_linearization_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-05T17:50:05.10562+00:00
 -- url     : https://prove2.me/theorems/19634dd2-0a07-5a47-a918-d19fc85b5174

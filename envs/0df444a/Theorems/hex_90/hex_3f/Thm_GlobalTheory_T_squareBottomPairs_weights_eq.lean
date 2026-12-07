@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_3f.Thm_GlobalTheory_T_squareBottomPairs_weights_eq
 -- name    : GlobalTheory.T.squareBottomPairs_weights_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:12.88835+00:00
 -- url     : https://prove2.me/theorems/903f7604-915e-561a-9c6f-03a7445f9b12

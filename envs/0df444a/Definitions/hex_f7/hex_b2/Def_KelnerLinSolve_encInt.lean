@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_b2.Def_KelnerLinSolve_encInt
 -- name    : KelnerLinSolve_encInt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:46.261373+00:00
 -- url     : https://prove2.me/theorems/f7b2faaa-d2ab-4836-994a-503df0673355
 -- title:

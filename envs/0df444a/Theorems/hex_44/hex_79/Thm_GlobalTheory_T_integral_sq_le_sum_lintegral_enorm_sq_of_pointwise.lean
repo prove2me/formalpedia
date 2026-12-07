@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_79.Thm_GlobalTheory_T_integral_sq_le_sum_lintegral_enorm_sq_of_pointwise
 -- name    : GlobalTheory.T.integral_sq_le_sum_lintegral_enorm_sq_of_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:50.226685+00:00
 -- url     : https://prove2.me/theorems/4479d19d-8a49-5e8d-b0b9-bcd61305c153

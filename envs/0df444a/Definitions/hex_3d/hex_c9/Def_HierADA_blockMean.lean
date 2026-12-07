@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_c9.Def_HierADA_blockMean
 -- name    : HierADA_blockMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:01:39.503161+00:00
 -- url     : https://prove2.me/theorems/3dc9395d-1689-4d75-b302-4669fad35d1a
 -- title:

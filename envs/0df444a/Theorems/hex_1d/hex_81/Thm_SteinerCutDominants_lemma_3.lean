@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_81.Thm_SteinerCutDominants_lemma_3
 -- name    : SteinerCutDominants.lemma_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:28.052324+00:00
 -- url     : https://prove2.me/theorems/1d81a1c7-8efe-45a1-a1ce-5610b4779b2f
 -- title:

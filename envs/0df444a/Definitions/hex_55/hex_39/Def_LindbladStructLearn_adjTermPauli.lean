@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_39.Def_LindbladStructLearn_adjTermPauli
 -- name    : LindbladStructLearn_adjTermPauli
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:57:31.225308+00:00
 -- url     : https://prove2.me/theorems/5539ea28-4b3a-4331-be95-c91b21f3889e
 -- title:

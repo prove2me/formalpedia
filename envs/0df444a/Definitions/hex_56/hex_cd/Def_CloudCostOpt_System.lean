@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_cd.Def_CloudCostOpt_System
 -- name    : CloudCostOpt_System
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:00:27.295359+00:00
 -- url     : https://prove2.me/theorems/56cd5227-3bd3-4fd0-be25-0cd9ac9c9a7f
 -- title:

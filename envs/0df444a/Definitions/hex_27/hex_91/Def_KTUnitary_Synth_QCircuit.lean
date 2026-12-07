@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_91.Def_KTUnitary_Synth_QCircuit
 -- name    : KTUnitary_Synth_QCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:31:23.086635+00:00
 -- url     : https://prove2.me/theorems/27917e47-2c7a-4838-afbe-b029ff702e78
 -- title:

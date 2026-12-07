@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_a5.Thm_DynTradeFinance_proposition_2
 -- name    : DynTradeFinance.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:03.679691+00:00
 -- url     : https://prove2.me/theorems/b9a5f418-34d3-4f62-abe5-4e0c586e7288
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_8b.Def_MSetBandit_phi
 -- name    : MSetBandit_phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:39.885651+00:00
 -- url     : https://prove2.me/theorems/db8b164e-3d54-4e14-8133-95402541561c
 -- title:

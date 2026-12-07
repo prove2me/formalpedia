@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_54.Thm_ForgetAlt_theorem_3_18
 -- name    : ForgetAlt.theorem_3_18
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:25:28.39224+00:00
 -- url     : https://prove2.me/theorems/d7542126-4e21-41bd-ab7f-0dcfe2c40d1f
 -- title:

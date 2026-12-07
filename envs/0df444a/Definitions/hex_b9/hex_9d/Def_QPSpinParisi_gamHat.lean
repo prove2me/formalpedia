@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_9d.Def_QPSpinParisi_gamHat
 -- name    : QPSpinParisi_gamHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:35.848359+00:00
 -- url     : https://prove2.me/theorems/b99dd056-9cd7-481a-9b77-3483758fe6ff
 -- title:

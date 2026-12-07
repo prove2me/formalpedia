@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_94.Thm_GlobalTheory_PairLift_cuspAll_of_lowAll
 -- name    : GlobalTheory.PairLift.cuspAll_of_lowAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:04:19.519056+00:00
 -- url     : https://prove2.me/theorems/d39463b0-8e17-5987-b369-4591dcf94e14

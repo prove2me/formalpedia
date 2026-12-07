@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_dd.Def_OptimalSpectrum_Entangled_derivOp
 -- name    : OptimalSpectrum_Entangled_derivOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:26.378983+00:00
 -- url     : https://prove2.me/theorems/d9ddb426-6fa6-4cf0-a3ab-ba071b2cf446
 -- title:

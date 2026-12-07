@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_6b.Def_QPACLarge_majBias
 -- name    : QPACLarge_majBias
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:18.425225+00:00
 -- url     : https://prove2.me/theorems/e06b09f0-7fff-47ff-ae20-5879c7881ff2
 -- title:

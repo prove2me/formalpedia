@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_3c.Thm_ResetInventory_proposition_5_four_stage_policy
 -- name    : ResetInventory.proposition_5_four_stage_policy
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:33.016205+00:00
 -- url     : https://prove2.me/theorems/7a3ca589-11da-4694-91af-15b986784cb6
 -- title:

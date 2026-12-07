@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_54.Def_PacingComplexity_GBuyer
 -- name    : PacingComplexity_GBuyer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:24.157384+00:00
 -- url     : https://prove2.me/theorems/9454b681-f53c-496a-a980-af3a7a70509a
 -- title:

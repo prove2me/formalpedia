@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_f3.Def_CosDensity_Supplement_realMoment
 -- name    : CosDensity_Supplement_realMoment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:17:20.969561+00:00
 -- url     : https://prove2.me/theorems/94f397a5-7212-4355-9ef4-43a869468b91
 -- title:

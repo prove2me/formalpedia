@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_93.Def_FracTruthSched_symmetrize
 -- name    : FracTruthSched_symmetrize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:55.037641+00:00
 -- url     : https://prove2.me/theorems/da93363a-7d1f-418f-8310-d7e7be7a8bf2
 -- title:

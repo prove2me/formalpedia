@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_98.Def_JRCurvedQFT_Symmetries_monomial
 -- name    : JRCurvedQFT_Symmetries_monomial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:41.897583+00:00
 -- url     : https://prove2.me/theorems/c098e4dc-5efd-4e73-ac35-7cb2c9dd2e94
 -- title:

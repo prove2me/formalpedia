@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_04.Def_GaussDiffSVP_nomIntensity
 -- name    : GaussDiffSVP_nomIntensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:10.190326+00:00
 -- url     : https://prove2.me/theorems/9d041d29-2336-4293-934b-68671e771308
 -- title:

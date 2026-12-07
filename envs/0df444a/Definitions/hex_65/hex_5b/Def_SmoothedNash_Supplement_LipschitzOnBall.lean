@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_5b.Def_SmoothedNash_Supplement_LipschitzOnBall
 -- name    : SmoothedNash_Supplement_LipschitzOnBall
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:58:14.598761+00:00
 -- url     : https://prove2.me/theorems/655bca01-caec-4bf1-84c3-b5d216781485
 -- title:

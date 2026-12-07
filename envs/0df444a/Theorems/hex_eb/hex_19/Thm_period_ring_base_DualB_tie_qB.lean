@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_19.Thm_period_ring_base_DualB_tie_qB
 -- name    : period_ring_base.DualB.tie_qB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:17:03.027421+00:00
 -- url     : https://prove2.me/theorems/eb19e418-f7bf-544a-9cb4-510f25c0e44f

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_3b.Def_SilverRateSC_aBeta
 -- name    : SilverRateSC_aBeta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:44:57.003726+00:00
 -- url     : https://prove2.me/theorems/463b8ab6-541a-4958-996f-ccbf2a4781d7
 -- title:

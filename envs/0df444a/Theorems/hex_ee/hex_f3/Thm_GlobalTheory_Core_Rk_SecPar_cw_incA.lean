@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_f3.Thm_GlobalTheory_Core_Rk_SecPar_cw_incA
 -- name    : GlobalTheory.Core.Rk.SecPar.cw_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:51.470265+00:00
 -- url     : https://prove2.me/theorems/eef3b2f4-70c2-5530-92f0-a2a596f52df0

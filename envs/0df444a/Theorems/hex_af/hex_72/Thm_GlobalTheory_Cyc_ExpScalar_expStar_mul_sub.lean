@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_72.Thm_GlobalTheory_Cyc_ExpScalar_expStar_mul_sub
 -- name    : GlobalTheory.Cyc.ExpScalar.expStar_mul_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:28:02.044065+00:00
 -- url     : https://prove2.me/theorems/af72541e-e60e-501e-9a9e-7f24e11bb576

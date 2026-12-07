@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_4b.Thm_GlobalTheory_LeviTorusH_exists_levi
 -- name    : GlobalTheory.LeviTorusH.exists_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:05:46.924604+00:00
 -- url     : https://prove2.me/theorems/af4b4322-c6a6-5551-a028-e5c4301b0244

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_cb.Def_NKtLB_Supplement_Kt
 -- name    : NKtLB_Supplement_Kt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:17:40.320755+00:00
 -- url     : https://prove2.me/theorems/d6cb314b-08fc-4063-a421-7a3cb3fc5a95
 -- title:

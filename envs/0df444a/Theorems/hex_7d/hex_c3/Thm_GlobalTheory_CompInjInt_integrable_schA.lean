@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c3.Thm_GlobalTheory_CompInjInt_integrable_schA
 -- name    : GlobalTheory.CompInjInt.integrable_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:02.968801+00:00
 -- url     : https://prove2.me/theorems/7dc300bb-9e1e-5629-b169-aab025fb9c53

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_c1.Thm_SpectralFeedback_Supplement_theorem_7_1_mixed_deviation
 -- name    : SpectralFeedback.Supplement.theorem_7_1_mixed_deviation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:56:03.703979+00:00
 -- url     : https://prove2.me/theorems/75c15872-5e6c-4302-9450-8c21fb654964
 -- title:

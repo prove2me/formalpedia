@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_77.Def_HypRecov_cutW
 -- name    : HypRecov_cutW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:31.889206+00:00
 -- url     : https://prove2.me/theorems/dc772883-cd3f-4576-8310-a0183acee054
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_b8.Def_OnlineBudgetAlloc_deltaMid
 -- name    : OnlineBudgetAlloc_deltaMid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:11.678078+00:00
 -- url     : https://prove2.me/theorems/58b811a1-bd86-4283-9c3b-063f0b6f9c6b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ae.Thm_GlobalTheory_T_skew_hermitian_twist_to_hermitian
 -- name    : GlobalTheory.T.skew_hermitian_twist_to_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:08.801019+00:00
 -- url     : https://prove2.me/theorems/5cae5c1d-833e-53e4-ae96-ba50ada1b443

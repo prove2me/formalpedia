@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_5a.Thm_NearestDSM_lemma_3_2
 -- name    : NearestDSM.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:08.830524+00:00
 -- url     : https://prove2.me/theorems/5d5a9e10-b166-442d-8daf-0b4f933ad993
 -- title:

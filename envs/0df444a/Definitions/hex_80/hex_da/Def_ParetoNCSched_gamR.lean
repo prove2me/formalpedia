@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_da.Def_ParetoNCSched_gamR
 -- name    : ParetoNCSched_gamR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:29.460147+00:00
 -- url     : https://prove2.me/theorems/80da493e-4cc8-4818-bc19-31e92e6a049c
 -- title:

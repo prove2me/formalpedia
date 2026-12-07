@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_e9.Def_KarpLiptonOM_prMA
 -- name    : KarpLiptonOM_prMA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:49.574023+00:00
 -- url     : https://prove2.me/theorems/5ce95f32-bd88-467d-b0aa-ff6434f72412
 -- title:

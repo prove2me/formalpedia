@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_c5.Def_UnitaryQIPPSPACE_IsCP
 -- name    : UnitaryQIPPSPACE_IsCP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:27:22.967743+00:00
 -- url     : https://prove2.me/theorems/edc5d23f-b217-4ad3-b8e1-a0eed85b3818
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_74.Thm_P2M_GlobalTheory_T_exists_trait_nonlocal_torusExtension__5dd70bfa1c09
 -- name    : P2M_GlobalTheory_T_exists_trait_nonlocal_torusExtension__5dd70bfa1c09
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:30:12.682475+00:00
 -- url     : https://prove2.me/theorems/c4741076-e26d-531e-ad7d-e5fddc2089fc

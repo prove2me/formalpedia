@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_40.Def_LevyExtrema_SBA_IsCPPWithDrift
 -- name    : LevyExtrema_SBA_IsCPPWithDrift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:39:19.985985+00:00
 -- url     : https://prove2.me/theorems/f14082d3-6527-4202-98c3-fd3ad0034e8d
 -- title:

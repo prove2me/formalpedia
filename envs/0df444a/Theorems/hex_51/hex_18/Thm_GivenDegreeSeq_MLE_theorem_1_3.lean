@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_18.Thm_GivenDegreeSeq_MLE_theorem_1_3
 -- name    : GivenDegreeSeq.MLE.theorem_1_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T05:45:01.211832+00:00
 -- url     : https://prove2.me/theorems/5118d519-9b3e-4eb0-b2f5-9e289842f8b6

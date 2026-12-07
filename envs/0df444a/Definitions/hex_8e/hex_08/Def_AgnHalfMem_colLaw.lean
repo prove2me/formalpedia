@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_08.Def_AgnHalfMem_colLaw
 -- name    : AgnHalfMem_colLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:11:59.49008+00:00
 -- url     : https://prove2.me/theorems/8e087d88-e03e-4e7d-82f3-18e62dd585e1
 -- title:

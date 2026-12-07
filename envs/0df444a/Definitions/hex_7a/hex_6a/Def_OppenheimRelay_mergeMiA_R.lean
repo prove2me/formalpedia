@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_6a.Def_OppenheimRelay_mergeMiA_R
 -- name    : OppenheimRelay_mergeMiA_R
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:27:37.199889+00:00
 -- url     : https://prove2.me/theorems/7a6a0ea9-a66a-4dd5-b6a0-aa45c9d56462
 -- title:

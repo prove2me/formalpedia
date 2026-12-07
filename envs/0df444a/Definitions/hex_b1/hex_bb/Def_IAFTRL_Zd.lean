@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_bb.Def_IAFTRL_Zd
 -- name    : IAFTRL_Zd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:35.394263+00:00
 -- url     : https://prove2.me/theorems/b1bb9c3a-50b5-4b5d-96ba-8cf26dbaebb8
 -- title:

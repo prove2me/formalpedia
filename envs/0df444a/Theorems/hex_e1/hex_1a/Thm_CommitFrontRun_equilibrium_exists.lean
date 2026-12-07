@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_1a.Thm_CommitFrontRun_equilibrium_exists
 -- name    : CommitFrontRun.equilibrium_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:09.985459+00:00
 -- url     : https://prove2.me/theorems/e11a6a51-d467-4c9a-a4d4-3320357dc0e5
 -- title:

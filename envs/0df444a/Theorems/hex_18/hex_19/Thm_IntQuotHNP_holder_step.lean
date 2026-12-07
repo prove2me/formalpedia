@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_19.Thm_IntQuotHNP_holder_step
 -- name    : IntQuotHNP.holder_step
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:26.269181+00:00
 -- url     : https://prove2.me/theorems/1819d756-be83-42e1-850d-f9e968a5320c
 -- title:

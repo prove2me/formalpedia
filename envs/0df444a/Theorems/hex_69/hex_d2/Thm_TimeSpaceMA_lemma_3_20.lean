@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_d2.Thm_TimeSpaceMA_lemma_3_20
 -- name    : TimeSpaceMA.lemma_3_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:14.343941+00:00
 -- url     : https://prove2.me/theorems/69d2d826-2f14-45af-ba0c-a88e1d0d75c8
 -- title:

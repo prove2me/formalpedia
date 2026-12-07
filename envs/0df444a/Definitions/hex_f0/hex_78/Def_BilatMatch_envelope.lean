@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_78.Def_BilatMatch_envelope
 -- name    : BilatMatch_envelope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:57.30289+00:00
 -- url     : https://prove2.me/theorems/f078cbcf-3b92-43d9-b700-357d3a1d2146
 -- title:

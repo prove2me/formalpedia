@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_e3.Thm_PhysReaudit_increment_mean
 -- name    : PhysReaudit.increment_mean
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:44:17.006032+00:00
 -- url     : https://prove2.me/theorems/d5e3abc9-3692-44ec-8df2-a0079bef43da
 -- title:

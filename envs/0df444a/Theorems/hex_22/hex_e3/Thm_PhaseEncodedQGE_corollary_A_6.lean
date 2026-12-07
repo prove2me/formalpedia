@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_e3.Thm_PhaseEncodedQGE_corollary_A_6
 -- name    : PhaseEncodedQGE.corollary_A_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:50:44.896668+00:00
 -- url     : https://prove2.me/theorems/22e34f4c-f9a2-4b6e-94a8-3b9b38436eca
 -- title:

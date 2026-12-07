@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_71.Def_GraphNNSphere_greedyLoop
 -- name    : GraphNNSphere_greedyLoop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:41:02.999207+00:00
 -- url     : https://prove2.me/theorems/3b71a7a5-4b4d-4439-a1b7-f2fe16ef98d1
 -- title:

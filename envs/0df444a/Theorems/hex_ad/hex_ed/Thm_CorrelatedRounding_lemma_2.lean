@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_ed.Thm_CorrelatedRounding_lemma_2
 -- name    : CorrelatedRounding.lemma_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:48.400198+00:00
 -- url     : https://prove2.me/theorems/aded552c-ef1f-41cc-a070-8a84f7a128b6
 -- title:

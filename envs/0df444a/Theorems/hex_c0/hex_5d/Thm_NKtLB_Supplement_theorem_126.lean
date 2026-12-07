@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_5d.Thm_NKtLB_Supplement_theorem_126
 -- name    : NKtLB.Supplement.theorem_126
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:48:06.895888+00:00
 -- url     : https://prove2.me/theorems/c05d539c-01e0-4c66-882c-c64b7fd00389
 -- title:

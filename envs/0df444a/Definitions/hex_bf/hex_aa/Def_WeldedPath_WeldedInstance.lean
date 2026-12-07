@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_aa.Def_WeldedPath_WeldedInstance
 -- name    : WeldedPath_WeldedInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:56:35.115069+00:00
 -- url     : https://prove2.me/theorems/bfaa2bb7-6420-4cb2-b2f9-1c93b2f70bee
 -- title:

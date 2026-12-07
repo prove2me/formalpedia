@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_d9.Def_QLocalCert_Ttr
 -- name    : QLocalCert_Ttr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:55.551052+00:00
 -- url     : https://prove2.me/theorems/07d92726-64c6-494c-b5a9-10f19224bf6d
 -- title:

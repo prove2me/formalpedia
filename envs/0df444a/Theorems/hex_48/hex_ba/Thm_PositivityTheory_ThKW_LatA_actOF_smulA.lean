@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ba.Thm_PositivityTheory_ThKW_LatA_actOF_smulA
 -- name    : PositivityTheory.ThKW.LatA.actOF_smulA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:45:06.61097+00:00
 -- url     : https://prove2.me/theorems/48ba745b-b0ba-5e89-9eb5-2543f256e37f

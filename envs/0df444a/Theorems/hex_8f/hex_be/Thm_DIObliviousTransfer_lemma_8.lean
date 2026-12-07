@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_be.Thm_DIObliviousTransfer_lemma_8
 -- name    : DIObliviousTransfer.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:08:27.768709+00:00
 -- url     : https://prove2.me/theorems/8fbed85a-21ec-4b2c-9a1e-511fbc6a13c9
 -- title:

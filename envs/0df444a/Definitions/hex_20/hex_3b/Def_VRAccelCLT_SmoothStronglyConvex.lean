@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_3b.Def_VRAccelCLT_SmoothStronglyConvex
 -- name    : VRAccelCLT_SmoothStronglyConvex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:05.17774+00:00
 -- url     : https://prove2.me/theorems/203b9605-ab2b-4809-8827-bcef8198c54d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_2b.Thm_GlobalTheory_TwLat_IntCpt_entries_le_one
 -- name    : GlobalTheory.TwLat.IntCpt.entries_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:18.049831+00:00
 -- url     : https://prove2.me/theorems/b72bfe66-df58-5f83-b32b-2ebd065f19f1

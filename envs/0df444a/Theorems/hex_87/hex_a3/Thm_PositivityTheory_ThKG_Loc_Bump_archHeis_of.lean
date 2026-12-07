@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_a3.Thm_PositivityTheory_ThKG_Loc_Bump_archHeis_of
 -- name    : PositivityTheory.ThKG.Loc.Bump.archHeis_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:37:32.453792+00:00
 -- url     : https://prove2.me/theorems/87a39db8-4f70-52ac-8c86-d28d9c4c2216

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_3c.Def_KallMayerSLP_ICC_Supplement_colCov
 -- name    : KallMayerSLP_ICC_Supplement_colCov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:39:04.259973+00:00
 -- url     : https://prove2.me/theorems/6b3cb072-155e-5206-a9a6-f63d387a098e
 -- title:

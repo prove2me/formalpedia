@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_c7.Def_MemoryRegret_bayesMistakes
 -- name    : MemoryRegret_bayesMistakes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:18.019192+00:00
 -- url     : https://prove2.me/theorems/87c7427e-0265-4aaa-b4db-c35d93c20079
 -- title:

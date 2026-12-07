@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_36.Def_BlockBochner_L20
 -- name    : BlockBochner_L20
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:00.11833+00:00
 -- url     : https://prove2.me/theorems/ae368449-f3e6-4481-869c-268d8a631dc3
 -- title:

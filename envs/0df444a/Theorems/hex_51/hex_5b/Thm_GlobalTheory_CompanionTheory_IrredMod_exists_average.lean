@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_5b.Thm_GlobalTheory_CompanionTheory_IrredMod_exists_average
 -- name    : GlobalTheory.CompanionTheory.IrredMod.exists_average
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:06:33.494557+00:00
 -- url     : https://prove2.me/theorems/515bcd98-cefd-531a-8126-a45fcbff0b5c

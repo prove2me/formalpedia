@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_93.Thm_CNFLearnMQ_lemma_4_8
 -- name    : CNFLearnMQ.lemma_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:34.428108+00:00
 -- url     : https://prove2.me/theorems/3093f767-553c-4e0d-a80b-a8034810e421
 -- title:

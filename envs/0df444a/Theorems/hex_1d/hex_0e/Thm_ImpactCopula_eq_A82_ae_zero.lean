@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_0e.Thm_ImpactCopula_eq_A82_ae_zero
 -- name    : ImpactCopula.eq_A82_ae_zero
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:54:49.563264+00:00
 -- url     : https://prove2.me/theorems/1d0e504f-86eb-4d38-8750-eecd1ca98a5a
 -- title:

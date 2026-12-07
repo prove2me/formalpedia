@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_3b.Thm_EffHorizonProphet_lemma_15
 -- name    : EffHorizonProphet.lemma_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:56.908165+00:00
 -- url     : https://prove2.me/theorems/c43b3233-49fe-4956-b956-868bf72eb518
 -- title:

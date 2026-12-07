@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_5b.Def_GaussDiffSVP_isoOut
 -- name    : GaussDiffSVP_isoOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:59.434211+00:00
 -- url     : https://prove2.me/theorems/6c5b448b-c10b-470a-be09-b7153959072d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_dd.Thm_GlobalTheory_SpreadRestrict_spread_restrict
 -- name    : GlobalTheory.SpreadRestrict.spread_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:46.331411+00:00
 -- url     : https://prove2.me/theorems/d1dd2180-b0eb-5f5e-b729-302d4a682371

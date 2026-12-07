@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_82.Thm_GlobalTheory_FockJetBound_jet_hom
 -- name    : GlobalTheory.FockJetBound.jet_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:26.145056+00:00
 -- url     : https://prove2.me/theorems/a482105d-77b7-5626-9ca9-bb0c756cd6e9

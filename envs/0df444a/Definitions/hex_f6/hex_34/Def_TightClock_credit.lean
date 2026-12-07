@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_34.Def_TightClock_credit
 -- name    : TightClock_credit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:55:50.914011+00:00
 -- url     : https://prove2.me/theorems/f634b7dc-6d20-4e6f-aadf-535044526298
 -- title:

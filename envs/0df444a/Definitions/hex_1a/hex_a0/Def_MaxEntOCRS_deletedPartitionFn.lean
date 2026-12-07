@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_a0.Def_MaxEntOCRS_deletedPartitionFn
 -- name    : MaxEntOCRS_deletedPartitionFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:42.537482+00:00
 -- url     : https://prove2.me/theorems/1aa0c4e3-b7a1-4a5c-8cf4-15a53c4427da
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_a7.Def_DSICHardRev_KSSHD
 -- name    : DSICHardRev_KSSHD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:34:43.876143+00:00
 -- url     : https://prove2.me/theorems/35a71d8c-aec2-4422-891b-265c3f33fdfb
 -- title:

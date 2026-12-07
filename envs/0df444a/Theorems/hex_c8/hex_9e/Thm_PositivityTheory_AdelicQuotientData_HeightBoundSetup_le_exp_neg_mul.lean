@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_9e.Thm_PositivityTheory_AdelicQuotientData_HeightBoundSetup_le_exp_neg_mul
 -- name    : PositivityTheory.AdelicQuotientData.HeightBoundSetup.le_exp_neg_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:00.77229+00:00
 -- url     : https://prove2.me/theorems/c89ec0a8-c474-53d1-b905-856f9a15ac3a

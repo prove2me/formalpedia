@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_4f.Def_RollingProbeQN_Convex_iterAt
 -- name    : RollingProbeQN_Convex_iterAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:26:28.229104+00:00
 -- url     : https://prove2.me/theorems/e74fa599-00ff-4353-8a76-8134fb78c0ef
 -- title:

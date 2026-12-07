@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_9a.Thm_ActiveCtxSearch_lemma_8
 -- name    : ActiveCtxSearch.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:39:56.202023+00:00
 -- url     : https://prove2.me/theorems/f79a5cce-0f26-484d-8b8f-38b510334296
 -- title:

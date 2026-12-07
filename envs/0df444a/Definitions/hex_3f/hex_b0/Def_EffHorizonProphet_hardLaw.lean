@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_b0.Def_EffHorizonProphet_hardLaw
 -- name    : EffHorizonProphet_hardLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:12.085035+00:00
 -- url     : https://prove2.me/theorems/3fb002e8-6959-4515-81bc-8a52ceb73bf7
 -- title:

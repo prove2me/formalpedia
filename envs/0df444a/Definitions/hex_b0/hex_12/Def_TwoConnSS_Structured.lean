@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_12.Def_TwoConnSS_Structured
 -- name    : TwoConnSS_Structured
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:56.869105+00:00
 -- url     : https://prove2.me/theorems/b012127e-8d89-4c0a-a46e-55a3927e8c88
 -- title:

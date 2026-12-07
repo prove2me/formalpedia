@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_85.Thm_GlobalTheory_CompanionTheory_GunrInert_sig_moves
 -- name    : GlobalTheory.CompanionTheory.GunrInert.sig_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:19.035412+00:00
 -- url     : https://prove2.me/theorems/4c85543b-3f08-507a-b2ee-563a97e7eb37

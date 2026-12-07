@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_e8.Thm_CritContracts_lemma_B_4
 -- name    : CritContracts.lemma_B_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:20.8153+00:00
 -- url     : https://prove2.me/theorems/53e8244b-ba16-48c8-93ca-b72cf0ae1387
 -- title:

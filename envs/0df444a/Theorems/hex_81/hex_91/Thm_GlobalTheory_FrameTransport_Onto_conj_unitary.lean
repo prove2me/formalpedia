@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_91.Thm_GlobalTheory_FrameTransport_Onto_conj_unitary
 -- name    : GlobalTheory.FrameTransport.Onto.conj_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:15.708325+00:00
 -- url     : https://prove2.me/theorems/8191f8e2-cf80-535a-9f97-3ad88a5a90cc

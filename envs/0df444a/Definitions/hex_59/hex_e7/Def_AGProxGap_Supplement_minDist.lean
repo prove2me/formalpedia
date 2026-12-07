@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_e7.Def_AGProxGap_Supplement_minDist
 -- name    : AGProxGap_Supplement_minDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:14:16.340757+00:00
 -- url     : https://prove2.me/theorems/59e71afa-4f0f-4aa2-9bee-66202e69ea79
 -- title:

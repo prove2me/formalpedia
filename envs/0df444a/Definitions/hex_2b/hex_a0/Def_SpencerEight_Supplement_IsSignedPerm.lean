@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_a0.Def_SpencerEight_Supplement_IsSignedPerm
 -- name    : SpencerEight_Supplement_IsSignedPerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:48:59.7912+00:00
 -- url     : https://prove2.me/theorems/2ba09b25-cea7-4d32-a9d0-74653b7f7748
 -- title:

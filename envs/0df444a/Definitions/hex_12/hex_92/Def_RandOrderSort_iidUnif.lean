@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_92.Def_RandOrderSort_iidUnif
 -- name    : RandOrderSort_iidUnif
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:03:53.860265+00:00
 -- url     : https://prove2.me/theorems/12922a84-4478-4742-a7fd-28b915c641cf
 -- title:

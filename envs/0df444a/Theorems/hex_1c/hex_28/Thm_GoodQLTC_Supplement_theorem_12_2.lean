@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_28.Thm_GoodQLTC_Supplement_theorem_12_2
 -- name    : GoodQLTC.Supplement.theorem_12_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:01:37.336662+00:00
 -- url     : https://prove2.me/theorems/1c28e9e6-5f20-4e82-9b68-d946739ebb57
 -- title:

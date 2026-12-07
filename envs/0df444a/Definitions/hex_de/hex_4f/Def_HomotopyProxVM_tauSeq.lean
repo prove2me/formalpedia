@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_4f.Def_HomotopyProxVM_tauSeq
 -- name    : HomotopyProxVM_tauSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:08.390175+00:00
 -- url     : https://prove2.me/theorems/de4ff1cf-3a2d-410b-9ea7-aafc38a34aa7
 -- title:

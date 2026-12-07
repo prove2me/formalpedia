@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_95.Thm_ShirokovPM_states_closed_convex_polish
 -- name    : ShirokovPM.states_closed_convex_polish
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:46.364319+00:00
 -- url     : https://prove2.me/theorems/bb956b17-74e5-4228-8c36-6dcf25d9a831
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_e2.Def_PsdPermanent_realGaussianDensity
 -- name    : PsdPermanent_realGaussianDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:49.300314+00:00
 -- url     : https://prove2.me/theorems/c1e26fe9-1f0d-4237-85d3-4d48d14025ed
 -- title:

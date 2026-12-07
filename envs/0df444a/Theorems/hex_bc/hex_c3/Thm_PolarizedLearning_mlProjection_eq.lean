@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_c3.Thm_PolarizedLearning_mlProjection_eq
 -- name    : PolarizedLearning.mlProjection_eq
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:18:53.010781+00:00
 -- url     : https://prove2.me/theorems/bcc38e97-281a-4707-a454-91dbcc06632d
 -- title:

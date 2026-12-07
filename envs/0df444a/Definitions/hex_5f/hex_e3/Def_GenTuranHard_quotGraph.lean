@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_e3.Def_GenTuranHard_quotGraph
 -- name    : GenTuranHard_quotGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:22.98508+00:00
 -- url     : https://prove2.me/theorems/5fe39964-b320-449d-96a4-d765ea7829b4
 -- title:

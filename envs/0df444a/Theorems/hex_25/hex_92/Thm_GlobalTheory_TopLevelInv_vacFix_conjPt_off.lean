@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_92.Thm_GlobalTheory_TopLevelInv_vacFix_conjPt_off
 -- name    : GlobalTheory.TopLevelInv.vacFix_conjPt_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:23.1485+00:00
 -- url     : https://prove2.me/theorems/2592fa65-4c2d-539c-a4eb-083ac53292ce

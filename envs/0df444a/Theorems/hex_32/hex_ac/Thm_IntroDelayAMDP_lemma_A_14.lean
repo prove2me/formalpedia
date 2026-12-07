@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_ac.Thm_IntroDelayAMDP_lemma_A_14
 -- name    : IntroDelayAMDP.lemma_A_14
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:54:23.610385+00:00
 -- url     : https://prove2.me/theorems/32ac4e7c-7dd9-4edb-ae1d-e41acc27ca0f
 -- title:

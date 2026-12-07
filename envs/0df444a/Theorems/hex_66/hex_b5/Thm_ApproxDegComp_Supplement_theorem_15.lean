@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_b5.Thm_ApproxDegComp_Supplement_theorem_15
 -- name    : ApproxDegComp.Supplement.theorem_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:00:42.38596+00:00
 -- url     : https://prove2.me/theorems/66b5dc13-8126-478b-b89a-daf26f15a8aa
 -- title:

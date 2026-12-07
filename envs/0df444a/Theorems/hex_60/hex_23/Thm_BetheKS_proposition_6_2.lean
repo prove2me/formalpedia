@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_23.Thm_BetheKS_proposition_6_2
 -- name    : BetheKS.proposition_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:39.265199+00:00
 -- url     : https://prove2.me/theorems/6023191d-b0a5-4b62-ac87-f849f469788d
 -- title:

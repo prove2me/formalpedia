@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_93.Def_ApproxDegComp_sqfreeFun
 -- name    : ApproxDegComp_sqfreeFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:30:48.423196+00:00
 -- url     : https://prove2.me/theorems/269317d0-8a18-48b1-99a4-855a330d7296
 -- title:

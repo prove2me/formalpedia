@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_b3.Def_MonDepMW_PartitionSelector
 -- name    : MonDepMW_PartitionSelector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:29.585363+00:00
 -- url     : https://prove2.me/theorems/7eb397be-c966-43ed-95d7-fc16b6821600
 -- title:

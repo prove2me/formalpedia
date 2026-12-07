@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_91.Thm_CodedSorting_proposition_7_1_correctness
 -- name    : CodedSorting.proposition_7_1_correctness
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:09:39.743923+00:00
 -- url     : https://prove2.me/theorems/c491d576-bca3-4ed9-b3c2-2941e5593983
 -- title:

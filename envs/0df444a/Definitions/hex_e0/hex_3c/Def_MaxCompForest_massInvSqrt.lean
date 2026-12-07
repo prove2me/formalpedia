@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_3c.Def_MaxCompForest_massInvSqrt
 -- name    : MaxCompForest_massInvSqrt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:03.869764+00:00
 -- url     : https://prove2.me/theorems/e03cf593-cb2a-4b21-8d7f-79a81842fc87
 -- title:

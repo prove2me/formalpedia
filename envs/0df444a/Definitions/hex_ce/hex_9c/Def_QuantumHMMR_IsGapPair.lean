@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_9c.Def_QuantumHMMR_IsGapPair
 -- name    : QuantumHMMR_IsGapPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:32.614249+00:00
 -- url     : https://prove2.me/theorems/ce9c97bb-7582-4bb3-9f13-ae8e41e37e36
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_75.Thm_BipDijoin_claim_3_1
 -- name    : BipDijoin.claim_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:48:38.158754+00:00
 -- url     : https://prove2.me/theorems/24750d7e-ce7f-48c7-b84b-57b3669c59e6
 -- title:

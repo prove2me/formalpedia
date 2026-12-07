@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_6b.Thm_DepthOptQC_Synth_Supplement_theorem_9
 -- name    : DepthOptQC.Synth.Supplement.theorem_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:47:46.71068+00:00
 -- url     : https://prove2.me/theorems/d96b6156-98fd-469f-8b9f-8a6e241c3078
 -- title:

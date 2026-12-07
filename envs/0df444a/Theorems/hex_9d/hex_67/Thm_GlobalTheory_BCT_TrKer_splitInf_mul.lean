@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_67.Thm_GlobalTheory_BCT_TrKer_splitInf_mul
 -- name    : GlobalTheory.BCT.TrKer.splitInf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:55.719411+00:00
 -- url     : https://prove2.me/theorems/9d67a905-c9a1-5ddb-a78c-df68f9622f04

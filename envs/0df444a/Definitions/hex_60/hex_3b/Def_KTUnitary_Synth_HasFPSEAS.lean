@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_3b.Def_KTUnitary_Synth_HasFPSEAS
 -- name    : KTUnitary_Synth_HasFPSEAS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:26:37.836499+00:00
 -- url     : https://prove2.me/theorems/603bc11c-43bc-4494-b616-26a8a6ba2542
 -- title:

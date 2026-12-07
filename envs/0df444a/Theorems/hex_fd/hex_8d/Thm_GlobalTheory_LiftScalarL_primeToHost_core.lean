@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_8d.Thm_GlobalTheory_LiftScalarL_primeToHost_core
 -- name    : GlobalTheory.LiftScalarL.primeToHost_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:03.59438+00:00
 -- url     : https://prove2.me/theorems/fd8ddf0f-ae12-503e-a0bd-f694e2332275

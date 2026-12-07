@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_89.Thm_GlobalTheory_DefLift_ioExists_definite
 -- name    : GlobalTheory.DefLift.ioExists_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:50:02.972618+00:00
 -- url     : https://prove2.me/theorems/8b898761-4f14-5b5e-8628-4e118572c356

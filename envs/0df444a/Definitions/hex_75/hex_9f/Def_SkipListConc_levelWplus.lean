@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_9f.Def_SkipListConc_levelWplus
 -- name    : SkipListConc_levelWplus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:53:15.837424+00:00
 -- url     : https://prove2.me/theorems/759fd36e-b138-4957-85fe-c2016833f7a3
 -- title:

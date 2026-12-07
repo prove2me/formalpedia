@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_2c.Def_DecDynMatch_Fg
 -- name    : DecDynMatch_Fg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:22.75337+00:00
 -- url     : https://prove2.me/theorems/2a2c74a5-7cc3-4a15-845c-c3686d823a59
 -- title:

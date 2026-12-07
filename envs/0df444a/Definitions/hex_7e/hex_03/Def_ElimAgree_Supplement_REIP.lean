@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_03.Def_ElimAgree_Supplement_REIP
 -- name    : ElimAgree_Supplement_REIP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:35:37.255198+00:00
 -- url     : https://prove2.me/theorems/7e031360-c076-4dbf-8508-c655b4af29e8
 -- title:

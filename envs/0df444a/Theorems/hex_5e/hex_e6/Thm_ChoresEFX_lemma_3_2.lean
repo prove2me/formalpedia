@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_e6.Thm_ChoresEFX_lemma_3_2
 -- name    : ChoresEFX.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:08:03.817623+00:00
 -- url     : https://prove2.me/theorems/5ee68752-6d70-4133-9de4-37c045824770
 -- title:

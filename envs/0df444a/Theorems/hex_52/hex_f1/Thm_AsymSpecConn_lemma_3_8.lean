@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_f1.Thm_AsymSpecConn_lemma_3_8
 -- name    : AsymSpecConn.lemma_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:41:23.799576+00:00
 -- url     : https://prove2.me/theorems/52f174c7-200a-4565-807e-4a68dcc6e522
 -- title:

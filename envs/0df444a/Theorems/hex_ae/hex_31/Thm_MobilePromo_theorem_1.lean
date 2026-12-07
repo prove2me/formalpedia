@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_31.Thm_MobilePromo_theorem_1
 -- name    : MobilePromo.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:03.196514+00:00
 -- url     : https://prove2.me/theorems/ae317898-cdea-4f91-a6f4-4096c91f7bc4
 -- title:

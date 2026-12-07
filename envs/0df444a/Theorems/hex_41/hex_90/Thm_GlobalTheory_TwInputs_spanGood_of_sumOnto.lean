@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_90.Thm_GlobalTheory_TwInputs_spanGood_of_sumOnto
 -- name    : GlobalTheory.TwInputs.spanGood_of_sumOnto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:13:47.46335+00:00
 -- url     : https://prove2.me/theorems/4190376f-1923-5c92-9a0b-91e7555ab063

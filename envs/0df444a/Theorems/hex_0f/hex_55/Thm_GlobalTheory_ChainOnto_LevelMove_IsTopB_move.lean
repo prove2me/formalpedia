@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_55.Thm_GlobalTheory_ChainOnto_LevelMove_IsTopB_move
 -- name    : GlobalTheory.ChainOnto.LevelMove.IsTopB.move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:58.583489+00:00
 -- url     : https://prove2.me/theorems/0f55a47b-10b2-5315-ae84-ede9323716d7

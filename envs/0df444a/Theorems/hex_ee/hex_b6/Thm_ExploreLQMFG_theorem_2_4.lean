@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_b6.Thm_ExploreLQMFG_theorem_2_4
 -- name    : ExploreLQMFG.theorem_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:43.38738+00:00
 -- url     : https://prove2.me/theorems/eeb6f8f9-2927-4cc4-b7ab-2552f770f6d1
 -- title:

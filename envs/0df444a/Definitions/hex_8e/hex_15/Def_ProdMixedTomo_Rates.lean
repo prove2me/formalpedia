@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_15.Def_ProdMixedTomo_Rates
 -- name    : ProdMixedTomo_Rates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:13:45.086819+00:00
 -- url     : https://prove2.me/theorems/8e15d1bc-f06c-43e3-aecf-d0d73d6730fd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_5e.Def_RiemSmoothSD_Subdifferentials
 -- name    : RiemSmoothSD_Subdifferentials
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:40.527745+00:00
 -- url     : https://prove2.me/theorems/345e6717-3f0f-4149-bc7e-c4a9cb19ba73
 -- title:

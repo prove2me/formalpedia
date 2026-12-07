@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_cf.Def_AdvMultiplayer_Execution
 -- name    : AdvMultiplayer_Execution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:09:45.270649+00:00
 -- url     : https://prove2.me/theorems/cccf5811-46e2-4959-a2e1-af1f0169c807
 -- title:

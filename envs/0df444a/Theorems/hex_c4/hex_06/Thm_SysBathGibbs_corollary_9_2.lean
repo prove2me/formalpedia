@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_06.Thm_SysBathGibbs_corollary_9_2
 -- name    : SysBathGibbs.corollary_9_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:43.74647+00:00
 -- url     : https://prove2.me/theorems/c40661ab-a2c7-4975-81a2-d5eb244c928f
 -- title:

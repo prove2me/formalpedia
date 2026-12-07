@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_6c.Def_AvgValueAlloc_famLaw
 -- name    : AvgValueAlloc_famLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:54.796063+00:00
 -- url     : https://prove2.me/theorems/926c6b1a-9f7a-4f52-aec9-63b6827a0114
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_92.Thm_OnlineBudgetAlloc_theorem_1
 -- name    : OnlineBudgetAlloc.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:17.791311+00:00
 -- url     : https://prove2.me/theorems/6e92ce0f-9ed8-46d0-82bb-444efe92d92d
 -- title:

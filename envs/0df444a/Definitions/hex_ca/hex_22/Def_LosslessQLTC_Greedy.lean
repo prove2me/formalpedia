@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_22.Def_LosslessQLTC_Greedy
 -- name    : LosslessQLTC_Greedy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:19:47.900821+00:00
 -- url     : https://prove2.me/theorems/ca229aa5-cb9b-4029-9668-0f1a3dc9595d
 -- title:

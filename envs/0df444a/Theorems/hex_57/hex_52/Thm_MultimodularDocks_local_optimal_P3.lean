@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_52.Thm_MultimodularDocks_local_optimal_P3
 -- name    : MultimodularDocks.local_optimal_P3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:45.803931+00:00
 -- url     : https://prove2.me/theorems/57527993-5ec0-43f5-81ff-64ec88f5fb9b
 -- title:

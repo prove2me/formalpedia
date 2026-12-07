@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_c0.Def_WeightedCongestionBR_PoASet
 -- name    : WeightedCongestionBR_PoASet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:15.579369+00:00
 -- url     : https://prove2.me/theorems/0fc0f227-6c92-4d2c-a110-bbbc921a3b30
 -- title:

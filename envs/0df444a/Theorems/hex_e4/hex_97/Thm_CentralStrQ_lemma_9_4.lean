@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_97.Thm_CentralStrQ_lemma_9_4
 -- name    : CentralStrQ.lemma_9_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:22:22.973197+00:00
 -- url     : https://prove2.me/theorems/e4978007-67ad-4bfa-9b17-ce7d7e4b3bb0
 -- title:

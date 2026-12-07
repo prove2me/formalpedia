@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_87.Def_AKNMixed_FQP_IsLemma4Dilation
 -- name    : AKNMixed_FQP_IsLemma4Dilation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:54.83659+00:00
 -- url     : https://prove2.me/theorems/8c87b33d-623f-4857-af61-a337a4bc8c46
 -- title:

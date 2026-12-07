@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_d0.Thm_GlobalTheory_GlueDat_glued_data
 -- name    : GlobalTheory.GlueDat.glued_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:15:42.680292+00:00
 -- url     : https://prove2.me/theorems/fcd03f01-89c5-5bce-b7be-49cf3185d6c2

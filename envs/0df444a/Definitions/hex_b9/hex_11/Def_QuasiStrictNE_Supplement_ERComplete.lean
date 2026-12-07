@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_11.Def_QuasiStrictNE_Supplement_ERComplete
 -- name    : QuasiStrictNE_Supplement_ERComplete
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:44:07.430166+00:00
 -- url     : https://prove2.me/theorems/b91192f9-f1e3-4611-9c0a-4a98d43fba56
 -- title:

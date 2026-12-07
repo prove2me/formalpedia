@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_8d.Def_HWMaskLeak_Lp
 -- name    : HWMaskLeak_Lp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:29:51.105277+00:00
 -- url     : https://prove2.me/theorems/e38d9a73-ca2a-4320-a5c8-b99592e68239
 -- title:

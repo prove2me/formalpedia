@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_9f.Thm_PositivityTheory_ThKOwn_KPol_hl_line_deriv
 -- name    : PositivityTheory.ThKOwn.KPol.hl_line_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:12:37.930006+00:00
 -- url     : https://prove2.me/theorems/389fd0f3-b23f-572b-8a4d-c6188ccfa516

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_f6.Thm_LocalBreadth_lemma_5_18
 -- name    : LocalBreadth.lemma_5_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:11.970549+00:00
 -- url     : https://prove2.me/theorems/22f61e4f-108a-4399-a352-72e596f40013
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_5e.Thm_GlobalTheory_T_exists_nonzero_fockVacuum_of_nonzero_thetaFunction
 -- name    : GlobalTheory.T.exists_nonzero_fockVacuum_of_nonzero_thetaFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:43.303239+00:00
 -- url     : https://prove2.me/theorems/ed5eb684-9c03-53b2-b29d-10c560914ec3

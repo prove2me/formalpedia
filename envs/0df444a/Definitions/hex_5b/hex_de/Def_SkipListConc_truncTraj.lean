@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_de.Def_SkipListConc_truncTraj
 -- name    : SkipListConc_truncTraj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:53.802605+00:00
 -- url     : https://prove2.me/theorems/5bdea724-6def-499f-a777-6c5f4f88d0f8
 -- title:

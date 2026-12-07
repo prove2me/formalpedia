@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_40.Def_GeomDRSub_diagPt
 -- name    : GeomDRSub_diagPt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:06.158198+00:00
 -- url     : https://prove2.me/theorems/1f40ba36-e7b2-42d8-84e2-4e4f597166c7
 -- title:

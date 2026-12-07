@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_bd.Def_CloudCostOpt_Selection_jStar
 -- name    : CloudCostOpt_Selection_jStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:06:07.720492+00:00
 -- url     : https://prove2.me/theorems/6abdf00a-25ba-4cf7-b4ac-76bd98027357
 -- title:

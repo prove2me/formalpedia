@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_87.Def_RegevRecon_ConfigurationModel
 -- name    : RegevRecon_ConfigurationModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:01:57.344554+00:00
 -- url     : https://prove2.me/theorems/8387aad4-c419-4ade-b8c5-5e58910061b0
 -- title:

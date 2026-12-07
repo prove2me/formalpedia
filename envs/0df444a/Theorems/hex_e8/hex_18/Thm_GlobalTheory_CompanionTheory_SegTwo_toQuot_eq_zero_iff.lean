@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_18.Thm_GlobalTheory_CompanionTheory_SegTwo_toQuot_eq_zero_iff
 -- name    : GlobalTheory.CompanionTheory.SegTwo.toQuot_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:04.052566+00:00
 -- url     : https://prove2.me/theorems/e818cedf-1912-591d-a8fe-8f7d2a30f366

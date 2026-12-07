@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_cf.Def_MatrixSpencer_Good
 -- name    : MatrixSpencer_Good
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:02.428499+00:00
 -- url     : https://prove2.me/theorems/45cf9fff-8b76-4473-91fd-e75194913203
 -- title:

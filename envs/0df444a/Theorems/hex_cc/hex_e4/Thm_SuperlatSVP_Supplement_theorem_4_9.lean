@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_e4.Thm_SuperlatSVP_Supplement_theorem_4_9
 -- name    : SuperlatSVP.Supplement.theorem_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:37:55.335719+00:00
 -- url     : https://prove2.me/theorems/cce42f98-9b55-473e-9164-7416f363d857
 -- title:

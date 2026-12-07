@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_66.Thm_DynHaussler_theorem_5
 -- name    : DynHaussler.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:49.109619+00:00
 -- url     : https://prove2.me/theorems/80666774-38e6-4997-a05e-e73c24b2ec99
 -- title:

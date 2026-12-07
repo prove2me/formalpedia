@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_ed.Def_NKtLB_PRGFamily
 -- name    : NKtLB_PRGFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:56:31.166358+00:00
 -- url     : https://prove2.me/theorems/e5edaa8f-399c-4add-952f-152a8563abf9
 -- title:

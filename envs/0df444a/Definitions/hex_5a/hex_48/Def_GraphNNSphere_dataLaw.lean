@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_48.Def_GraphNNSphere_dataLaw
 -- name    : GraphNNSphere_dataLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:41.984871+00:00
 -- url     : https://prove2.me/theorems/5a489b97-a0d9-4a16-8d06-d054e00b179c
 -- title:

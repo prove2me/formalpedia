@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_dc.Def_MatrixSpencer_vPrimeMat
 -- name    : MatrixSpencer_vPrimeMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:03.001582+00:00
 -- url     : https://prove2.me/theorems/6bdc4529-1602-4d5f-806c-6c24324544ca
 -- title:

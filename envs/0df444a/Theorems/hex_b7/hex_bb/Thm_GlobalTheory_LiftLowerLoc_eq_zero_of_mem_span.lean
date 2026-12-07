@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_bb.Thm_GlobalTheory_LiftLowerLoc_eq_zero_of_mem_span
 -- name    : GlobalTheory.LiftLowerLoc.eq_zero_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:23.013908+00:00
 -- url     : https://prove2.me/theorems/b7bbc885-40c7-543e-b23e-bce6dfe80bb6

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_90.Def_ConstrSOSP_IsApproxKKT
 -- name    : ConstrSOSP_IsApproxKKT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:48.428296+00:00
 -- url     : https://prove2.me/theorems/4c90aa9e-8606-4fc2-b166-5cb68b28695d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_12.Thm_GlobalTheory_FirstTermIsoCst_linearIndependent_siegelCols
 -- name    : GlobalTheory.FirstTermIsoCst.linearIndependent_siegelCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:01.958814+00:00
 -- url     : https://prove2.me/theorems/a71277df-556d-5b90-b027-ffd1f8a96ac5

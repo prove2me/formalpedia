@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_c1.Def_FlexRigidity_depol
 -- name    : FlexRigidity_depol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:16:44.580555+00:00
 -- url     : https://prove2.me/theorems/46c12ff9-51d2-474d-aa90-7ff2da8a2731
 -- title:

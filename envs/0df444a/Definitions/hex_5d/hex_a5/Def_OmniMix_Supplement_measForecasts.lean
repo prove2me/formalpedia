@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_a5.Def_OmniMix_Supplement_measForecasts
 -- name    : OmniMix_Supplement_measForecasts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:32:51.722292+00:00
 -- url     : https://prove2.me/theorems/5da5dd92-91da-45b0-856c-3763d308957c
 -- title:

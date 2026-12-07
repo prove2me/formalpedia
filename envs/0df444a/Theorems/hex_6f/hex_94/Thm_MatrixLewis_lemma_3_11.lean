@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_94.Thm_MatrixLewis_lemma_3_11
 -- name    : MatrixLewis.lemma_3_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:13:54.2532+00:00
 -- url     : https://prove2.me/theorems/6f94650c-6c1f-40b0-bdac-31080107bef2
 -- title:

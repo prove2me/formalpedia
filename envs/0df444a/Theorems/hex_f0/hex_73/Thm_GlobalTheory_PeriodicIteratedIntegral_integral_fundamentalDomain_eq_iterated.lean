@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_73.Thm_GlobalTheory_PeriodicIteratedIntegral_integral_fundamentalDomain_eq_iterated
 -- name    : GlobalTheory.PeriodicIteratedIntegral.integral_fundamentalDomain_eq_iterated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:08:19.660587+00:00
 -- url     : https://prove2.me/theorems/f073b00c-5d60-50e3-9153-7c5aa42bd2a6

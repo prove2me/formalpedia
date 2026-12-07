@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_8e.Thm_QuerySampleRev_parameter_facts
 -- name    : QuerySampleRev.parameter_facts
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:14.119198+00:00
 -- url     : https://prove2.me/theorems/4d8e518a-7a3a-4ba8-9482-12567d8a0284
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_6b.Thm_WeightedCoordGames_theorem_15
 -- name    : WeightedCoordGames.theorem_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:01.442795+00:00
 -- url     : https://prove2.me/theorems/9f6b4d06-8e60-4e28-bf3d-07f935b89f6e
 -- title:

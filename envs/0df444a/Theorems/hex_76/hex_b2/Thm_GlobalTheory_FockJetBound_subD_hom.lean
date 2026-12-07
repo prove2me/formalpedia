@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_b2.Thm_GlobalTheory_FockJetBound_subD_hom
 -- name    : GlobalTheory.FockJetBound.subD_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:00.162606+00:00
 -- url     : https://prove2.me/theorems/76b2f1db-87e3-5de5-b703-9eb6ceb7b45f

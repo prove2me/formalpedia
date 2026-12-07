@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_59.Def_DerandSq_closedWalks
 -- name    : DerandSq_closedWalks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:53:33.658072+00:00
 -- url     : https://prove2.me/theorems/6b59c920-0dcc-4310-b4d2-2402d33e6139
 -- title:

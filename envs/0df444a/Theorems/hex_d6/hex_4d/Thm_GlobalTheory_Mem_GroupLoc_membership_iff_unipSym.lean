@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_4d.Thm_GlobalTheory_Mem_GroupLoc_membership_iff_unipSym
 -- name    : GlobalTheory.Mem.GroupLoc.membership_iff_unipSym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:47:22.541747+00:00
 -- url     : https://prove2.me/theorems/d64d1cf4-55c7-5a8b-8e80-edcd3e26dc10

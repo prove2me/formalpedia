@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_7d.Thm_MNLStability_dp_regime
 -- name    : MNLStability.dp_regime
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:58.581785+00:00
 -- url     : https://prove2.me/theorems/507d47a8-7117-42d1-9ecc-e9dac248d2a0
 -- title:

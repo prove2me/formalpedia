@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_9a.Thm_Formalism_FourierDecayAlt_P_CutSE_thmPActualCpt_of_R
 -- name    : Formalism.FourierDecayAlt.P.CutSE.thmPActualCpt_of_R
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:18:58.005131+00:00
 -- url     : https://prove2.me/theorems/6a9a26cb-6577-502f-bb3e-1cdfacf5ce4f

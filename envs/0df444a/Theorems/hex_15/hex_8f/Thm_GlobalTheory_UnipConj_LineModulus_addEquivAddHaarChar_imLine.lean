@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_8f.Thm_GlobalTheory_UnipConj_LineModulus_addEquivAddHaarChar_imLine
 -- name    : GlobalTheory.UnipConj.LineModulus.addEquivAddHaarChar_imLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:36.716712+00:00
 -- url     : https://prove2.me/theorems/158f9407-a716-5f12-adb8-66aad1190a93

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_33.Def_ArgmaxDeFinetti_IsSymWitness
 -- name    : ArgmaxDeFinetti_IsSymWitness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:18.280198+00:00
 -- url     : https://prove2.me/theorems/29338459-7fbe-46b2-a558-33f5b17c04cf
 -- title:

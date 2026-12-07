@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_7d.Def_WiretapFeedback_finDistPMF
 -- name    : WiretapFeedback_finDistPMF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:53.303554+00:00
 -- url     : https://prove2.me/theorems/9e7d49db-69f1-4b28-b5ea-135ecbde0f24
 -- title:

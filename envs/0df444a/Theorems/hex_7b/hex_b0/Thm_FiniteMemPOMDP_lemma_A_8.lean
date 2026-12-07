@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_b0.Thm_FiniteMemPOMDP_lemma_A_8
 -- name    : FiniteMemPOMDP.lemma_A_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:18.000661+00:00
 -- url     : https://prove2.me/theorems/7bb0b437-4221-4239-8935-ce3475c7f930
 -- title:

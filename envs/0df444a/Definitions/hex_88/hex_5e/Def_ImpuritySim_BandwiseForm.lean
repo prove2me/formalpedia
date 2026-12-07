@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_5e.Def_ImpuritySim_BandwiseForm
 -- name    : ImpuritySim_BandwiseForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:31:35.709128+00:00
 -- url     : https://prove2.me/theorems/885ebaaf-af02-4aa3-abfe-e9bb87e953dc
 -- title:

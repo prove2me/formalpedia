@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_90.Thm_RennerKoenig_lemma_4_6
 -- name    : RennerKoenig.lemma_4_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:48:36.066392+00:00
 -- url     : https://prove2.me/theorems/62906f27-c514-4ce6-9168-f925ec1a4f9e
 -- title:

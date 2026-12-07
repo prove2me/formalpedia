@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_0b.Def_SingleOrSample_Supplement_OnlineAlg
 -- name    : SingleOrSample_Supplement_OnlineAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:31:35.234261+00:00
 -- url     : https://prove2.me/theorems/9e0ba90f-b468-476a-a2d7-2aa47c7a98c0
 -- title:

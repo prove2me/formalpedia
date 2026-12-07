@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_4a.Def_GeoRobustLearn_DangerInterval
 -- name    : GeoRobustLearn_DangerInterval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:18.130436+00:00
 -- url     : https://prove2.me/theorems/984a51df-a6e9-4e0e-9436-3acb674a75ea
 -- title:

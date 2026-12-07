@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_50.Def_HomotopyProxVM_IsClosedFn
 -- name    : HomotopyProxVM_IsClosedFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:51.694393+00:00
 -- url     : https://prove2.me/theorems/44509c22-4d24-445d-8e5a-679054406a0b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_df.Thm_FixedMachinePrec_Supplement_theorem_6_3
 -- name    : FixedMachinePrec.Supplement.theorem_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:58:42.120845+00:00
 -- url     : https://prove2.me/theorems/6bdf0624-3ee7-45a6-9492-2f75f64e97d9
 -- title:

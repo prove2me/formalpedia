@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_8e.Thm_SpacePropTest_theorem_41
 -- name    : SpacePropTest.theorem_41
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:10.423864+00:00
 -- url     : https://prove2.me/theorems/138ede47-af13-4495-85a9-2678a611c65e
 -- title:

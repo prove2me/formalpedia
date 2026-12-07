@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_b0.Thm_GlobalTheory_JacSubst_integral_mulVec
 -- name    : GlobalTheory.JacSubst.integral_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:14.755486+00:00
 -- url     : https://prove2.me/theorems/e1b01bcf-62bd-5a80-9e9b-2bb1e754f904

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_6b.Thm_CompetitionComplexity_proposition_5
 -- name    : CompetitionComplexity.proposition_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:32.53824+00:00
 -- url     : https://prove2.me/theorems/456b0ae7-0fb9-41cd-8ccb-37dcedbe6e69
 -- title:

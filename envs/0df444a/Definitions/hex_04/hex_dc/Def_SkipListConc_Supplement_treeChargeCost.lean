@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_dc.Def_SkipListConc_Supplement_treeChargeCost
 -- name    : SkipListConc_Supplement_treeChargeCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:58:21.948209+00:00
 -- url     : https://prove2.me/theorems/04dc22e5-a55e-4d6e-805d-6bf2865021a4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c3.Thm_GlobalTheory_SchADecomp_pureA_eq_sum
 -- name    : GlobalTheory.SchADecomp.pureA_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:56:32.840482+00:00
 -- url     : https://prove2.me/theorems/a3c3e8d9-76c8-5e6d-91ce-727fdd91de42

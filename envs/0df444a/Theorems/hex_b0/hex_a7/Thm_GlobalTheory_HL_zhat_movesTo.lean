@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a7.Thm_GlobalTheory_HL_zhat_movesTo
 -- name    : GlobalTheory.HL.zhat_movesTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:11.848471+00:00
 -- url     : https://prove2.me/theorems/b0a7e38e-8223-5c70-8e37-1e74b10d3125

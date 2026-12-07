@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_90.Def_GeoSemialgCSP_IsPartitionOf
 -- name    : GeoSemialgCSP_IsPartitionOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:46:58.695102+00:00
 -- url     : https://prove2.me/theorems/6590b4ad-0060-4dfa-ac8a-9fce8dceba7b
 -- title:

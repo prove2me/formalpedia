@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_15.Def_AnchoredEP_IsAEPRun
 -- name    : AnchoredEP_IsAEPRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:06.376909+00:00
 -- url     : https://prove2.me/theorems/5d157a47-9920-4acb-990d-bd29d50be2ab
 -- title:

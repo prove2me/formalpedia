@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_2c.Thm_MFHeisGibbs_theorem_1
 -- name    : MFHeisGibbs.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:57:50.47819+00:00
 -- url     : https://prove2.me/theorems/5a2c99b6-e9d4-42ef-9fb2-2e44405160a8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_11.Def_PerspEpi_extEnv
 -- name    : PerspEpi_extEnv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:45.421033+00:00
 -- url     : https://prove2.me/theorems/de115b71-b6c0-4692-b432-52f29b642fe6
 -- title:

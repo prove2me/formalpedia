@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_58.Def_DelayedGamesMAO_Assumption1
 -- name    : DelayedGamesMAO_Assumption1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:02.728232+00:00
 -- url     : https://prove2.me/theorems/9158da75-bc7f-4190-921c-b0cc20f05a76
 -- title:

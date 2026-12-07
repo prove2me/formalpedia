@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_3e.Thm_GlobalTheory_T_constant_term_smooth_parabolic
 -- name    : GlobalTheory.T.constant_term_smooth_parabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:08:19.869949+00:00
 -- url     : https://prove2.me/theorems/f93ece1d-946d-5d8d-ba5e-b7cb3e9995ad

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_f3.Def_MSetBandit_cov
 -- name    : MSetBandit_cov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:39.99431+00:00
 -- url     : https://prove2.me/theorems/a5f31e6c-87bb-4579-b2d1-5c7fd80e8787
 -- title:

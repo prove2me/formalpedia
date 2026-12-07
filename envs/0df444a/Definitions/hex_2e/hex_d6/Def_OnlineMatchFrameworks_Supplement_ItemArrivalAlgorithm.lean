@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_d6.Def_OnlineMatchFrameworks_Supplement_ItemArrivalAlgorithm
 -- name    : OnlineMatchFrameworks_Supplement_ItemArrivalAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:22:35.989478+00:00
 -- url     : https://prove2.me/theorems/2ed684bf-4de4-5352-b346-171882a394ca
 -- title:

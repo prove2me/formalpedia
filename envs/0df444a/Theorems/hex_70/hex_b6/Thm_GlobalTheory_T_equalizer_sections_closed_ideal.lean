@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_b6.Thm_GlobalTheory_T_equalizer_sections_closed_ideal
 -- name    : GlobalTheory.T.equalizer_sections_closed_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:13.709913+00:00
 -- url     : https://prove2.me/theorems/70b6ef50-3bc1-5ce7-b8ec-01467c57c7f7

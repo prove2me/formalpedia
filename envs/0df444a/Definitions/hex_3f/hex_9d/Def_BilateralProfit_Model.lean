@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_9d.Def_BilateralProfit_Model
 -- name    : BilateralProfit_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:27.947984+00:00
 -- url     : https://prove2.me/theorems/3f9d321e-cf68-400a-a341-f652a5c6030e
 -- title:

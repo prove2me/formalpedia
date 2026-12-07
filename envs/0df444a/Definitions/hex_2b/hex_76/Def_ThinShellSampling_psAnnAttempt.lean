@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_76.Def_ThinShellSampling_psAnnAttempt
 -- name    : ThinShellSampling_psAnnAttempt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:48:11.479868+00:00
 -- url     : https://prove2.me/theorems/2b762582-ca4b-434d-b411-884edb3c70a8
 -- title:

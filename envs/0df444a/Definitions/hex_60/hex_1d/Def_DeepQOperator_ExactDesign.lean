@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_1d.Def_DeepQOperator_ExactDesign
 -- name    : DeepQOperator_ExactDesign
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:00:02.256464+00:00
 -- url     : https://prove2.me/theorems/601d2d42-6592-475d-b9b7-cb69f28ee81c
 -- title:

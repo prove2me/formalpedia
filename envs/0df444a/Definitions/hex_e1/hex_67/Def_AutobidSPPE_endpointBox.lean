@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_67.Def_AutobidSPPE_endpointBox
 -- name    : AutobidSPPE_endpointBox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:58:19.226929+00:00
 -- url     : https://prove2.me/theorems/e16792cd-b028-42b5-b36f-a8ad3812cded
 -- title:

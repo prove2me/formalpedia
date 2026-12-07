@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_de.Thm_GaussDiffSVP_lemma_3_4
 -- name    : GaussDiffSVP.lemma_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:01.014565+00:00
 -- url     : https://prove2.me/theorems/38dec57f-8629-4ff4-84c8-71bcdf213a75
 -- title:

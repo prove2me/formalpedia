@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_b8.Def_LowErrExt_Supplement_IsAffineExtractor
 -- name    : LowErrExt_Supplement_IsAffineExtractor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:33:36.71735+00:00
 -- url     : https://prove2.me/theorems/16b8aa57-a558-46a0-8744-cefa495d2883
 -- title:

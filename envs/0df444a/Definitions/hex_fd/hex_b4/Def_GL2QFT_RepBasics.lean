@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_b4.Def_GL2QFT_RepBasics
 -- name    : GL2QFT_RepBasics
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:18.661608+00:00
 -- url     : https://prove2.me/theorems/fdb4d77a-d84f-4ff3-8ac0-96b0f83f5da8
 -- title:

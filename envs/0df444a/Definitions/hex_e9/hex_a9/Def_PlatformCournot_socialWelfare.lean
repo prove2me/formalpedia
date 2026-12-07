@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_a9.Def_PlatformCournot_socialWelfare
 -- name    : PlatformCournot_socialWelfare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:57.778669+00:00
 -- url     : https://prove2.me/theorems/e9a950ff-1d7c-4a4f-b278-3ece94e35fa9
 -- title:

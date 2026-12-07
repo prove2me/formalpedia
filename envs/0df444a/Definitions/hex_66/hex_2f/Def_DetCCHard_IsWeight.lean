@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_2f.Def_DetCCHard_IsWeight
 -- name    : DetCCHard_IsWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:07.871209+00:00
 -- url     : https://prove2.me/theorems/662f73a3-684f-4a21-b15b-4bf8204ece2b
 -- title:

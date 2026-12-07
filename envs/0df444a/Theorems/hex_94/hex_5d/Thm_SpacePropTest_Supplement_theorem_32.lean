@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_5d.Thm_SpacePropTest_Supplement_theorem_32
 -- name    : SpacePropTest.Supplement.theorem_32
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:44:13.259887+00:00
 -- url     : https://prove2.me/theorems/945df01a-cb96-49ef-8b87-6fe21eceddbf
 -- title:

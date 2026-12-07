@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_25.Thm_GlobalTheory_CompanionTheory_Shuffle2_exists_common
 -- name    : GlobalTheory.CompanionTheory.Shuffle2.exists_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:46.400385+00:00
 -- url     : https://prove2.me/theorems/58250267-32b2-5dd1-859c-cfb8c02b32c7

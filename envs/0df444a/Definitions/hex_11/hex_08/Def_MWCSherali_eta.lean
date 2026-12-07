@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_08.Def_MWCSherali_eta
 -- name    : MWCSherali_eta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:10:51.425226+00:00
 -- url     : https://prove2.me/theorems/1108de97-8bee-4033-b9f8-2a82b3cea775
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_3e.Def_BipDijoin_ofInput
 -- name    : BipDijoin_ofInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:49:14.66342+00:00
 -- url     : https://prove2.me/theorems/9c3e0e54-cf28-4824-a06b-2a42dd1cd56c
 -- title:

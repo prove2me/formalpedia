@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_d9.Def_MaskedLinx_feasibleSet
 -- name    : MaskedLinx_feasibleSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:39:21.3889+00:00
 -- url     : https://prove2.me/theorems/2fd96e1d-ad89-4854-acf7-d7137dbbb895
 -- title:

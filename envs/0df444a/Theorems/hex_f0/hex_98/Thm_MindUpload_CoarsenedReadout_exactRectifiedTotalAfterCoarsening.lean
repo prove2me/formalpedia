@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_98.Thm_MindUpload_CoarsenedReadout_exactRectifiedTotalAfterCoarsening
 -- name    : MindUpload.CoarsenedReadout.exactRectifiedTotalAfterCoarsening
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-06T01:03:43.260326+00:00
 -- url     : https://prove2.me/theorems/f098bc11-28c4-51d8-85a6-a629ac5fa26f

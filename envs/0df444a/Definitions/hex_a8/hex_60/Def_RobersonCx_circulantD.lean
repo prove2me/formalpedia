@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_60.Def_RobersonCx_circulantD
 -- name    : RobersonCx_circulantD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:40.706443+00:00
 -- url     : https://prove2.me/theorems/a860587d-aecd-4795-8f51-b52df3908243
 -- title:

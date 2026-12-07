@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_b6.Thm_NoRegretLastIterate_eq_3_26
 -- name    : NoRegretLastIterate.eq_3_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:33:54.252893+00:00
 -- url     : https://prove2.me/theorems/3cb67f2a-65b1-4704-ab16-4cd07102364c
 -- title:

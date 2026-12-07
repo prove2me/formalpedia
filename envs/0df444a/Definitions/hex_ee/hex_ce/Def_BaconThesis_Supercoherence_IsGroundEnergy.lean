@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_ce.Def_BaconThesis_Supercoherence_IsGroundEnergy
 -- name    : BaconThesis_Supercoherence_IsGroundEnergy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:43.677406+00:00
 -- url     : https://prove2.me/theorems/eece3029-44bb-43aa-982d-3c6042b7d79f
 -- title:

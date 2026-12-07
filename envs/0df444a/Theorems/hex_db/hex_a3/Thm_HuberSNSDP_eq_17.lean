@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_a3.Thm_HuberSNSDP_eq_17
 -- name    : HuberSNSDP.eq_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:22.664338+00:00
 -- url     : https://prove2.me/theorems/dba31362-9af8-48c3-a21e-8058ac2744ce
 -- title:

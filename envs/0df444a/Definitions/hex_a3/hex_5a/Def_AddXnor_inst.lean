@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_5a.Def_AddXnor_inst
 -- name    : AddXnor_inst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:57.169771+00:00
 -- url     : https://prove2.me/theorems/a35a55fc-d359-4e24-a5da-58340650c65a
 -- title:

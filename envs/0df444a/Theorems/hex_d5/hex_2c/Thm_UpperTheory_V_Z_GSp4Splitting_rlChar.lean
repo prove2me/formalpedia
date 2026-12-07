@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_2c.Thm_UpperTheory_V_Z_GSp4Splitting_rlChar
 -- name    : UpperTheory.V.Z.GSp4Splitting.rlChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:42:29.322491+00:00
 -- url     : https://prove2.me/theorems/d52c0651-fcf4-5177-9bda-a5e0c505a2a4

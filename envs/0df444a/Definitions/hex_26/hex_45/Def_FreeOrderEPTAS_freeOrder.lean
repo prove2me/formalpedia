@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_45.Def_FreeOrderEPTAS_freeOrder
 -- name    : FreeOrderEPTAS_freeOrder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:17.105008+00:00
 -- url     : https://prove2.me/theorems/2645ca67-c49f-4ea7-97ad-f23fabfab972
 -- title:

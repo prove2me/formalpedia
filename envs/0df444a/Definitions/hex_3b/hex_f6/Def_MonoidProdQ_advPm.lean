@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_f6.Def_MonoidProdQ_advPm
 -- name    : MonoidProdQ_advPm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:49:22.502034+00:00
 -- url     : https://prove2.me/theorems/3bf60228-bac4-48da-b302-e7dd1403f7fb
 -- title:

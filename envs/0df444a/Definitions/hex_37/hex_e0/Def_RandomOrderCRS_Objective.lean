@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_e0.Def_RandomOrderCRS_Objective
 -- name    : RandomOrderCRS_Objective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:57.829808+00:00
 -- url     : https://prove2.me/theorems/37e0e3ea-8d0b-4f3a-af13-5e9b5bd4ebc1
 -- title:

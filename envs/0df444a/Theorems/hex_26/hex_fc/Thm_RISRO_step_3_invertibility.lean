@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_fc.Thm_RISRO_step_3_invertibility
 -- name    : RISRO.step_3_invertibility
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:32:48.835516+00:00
 -- url     : https://prove2.me/theorems/26fcdca6-e2a6-43dc-b360-0204d3549d5e
 -- title:

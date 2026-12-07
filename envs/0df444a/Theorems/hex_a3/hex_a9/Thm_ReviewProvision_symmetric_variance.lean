@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_a9.Thm_ReviewProvision_symmetric_variance
 -- name    : ReviewProvision.symmetric_variance
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:57:52.270018+00:00
 -- url     : https://prove2.me/theorems/a3a9b480-769b-43be-88da-4dba7613a397
 -- title:

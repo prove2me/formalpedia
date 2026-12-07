@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_0b.Thm_MonoInclCLC_eq_3_8
 -- name    : MonoInclCLC.eq_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:03.256877+00:00
 -- url     : https://prove2.me/theorems/b60b0018-db4a-477a-a8db-e7524d311e51
 -- title:

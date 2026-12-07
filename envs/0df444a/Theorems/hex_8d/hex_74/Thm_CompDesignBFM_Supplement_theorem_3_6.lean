@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_74.Thm_CompDesignBFM_Supplement_theorem_3_6
 -- name    : CompDesignBFM.Supplement.theorem_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:06:49.838969+00:00
 -- url     : https://prove2.me/theorems/8d74db0c-c08e-4ed3-a8de-baf6a58c96b5
 -- title:

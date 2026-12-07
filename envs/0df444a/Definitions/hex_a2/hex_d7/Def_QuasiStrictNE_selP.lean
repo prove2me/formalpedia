@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_d7.Def_QuasiStrictNE_selP
 -- name    : QuasiStrictNE_selP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:10:00.365965+00:00
 -- url     : https://prove2.me/theorems/a2d7ec57-5c4e-4010-b137-a35b9144dca4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_64.Def_GoodQLTC_Supplement_endpointDims
 -- name    : GoodQLTC_Supplement_endpointDims
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:00:23.187977+00:00
 -- url     : https://prove2.me/theorems/a064441a-aaaa-437e-8aad-5da4ed150dee
 -- title:

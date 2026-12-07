@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_be.Thm_GlobalTheory_charpoly_mulLeft_eq_map_symm
 -- name    : GlobalTheory.charpoly_mulLeft_eq_map_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:12:57.488531+00:00
 -- url     : https://prove2.me/theorems/c2bee4e7-e13d-557f-8968-fb4bbd2db410

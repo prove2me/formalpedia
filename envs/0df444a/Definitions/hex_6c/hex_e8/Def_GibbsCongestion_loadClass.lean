@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_e8.Def_GibbsCongestion_loadClass
 -- name    : GibbsCongestion_loadClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:01:27.708193+00:00
 -- url     : https://prove2.me/theorems/6ce88e89-b46a-4d1c-9aed-227af3f68cd8
 -- title:

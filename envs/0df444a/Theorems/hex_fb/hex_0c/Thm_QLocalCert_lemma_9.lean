@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_0c.Thm_QLocalCert_lemma_9
 -- name    : QLocalCert.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:41:43.688202+00:00
 -- url     : https://prove2.me/theorems/fb0c8747-3ad5-407d-a318-fcd9e1b3d171
 -- title:

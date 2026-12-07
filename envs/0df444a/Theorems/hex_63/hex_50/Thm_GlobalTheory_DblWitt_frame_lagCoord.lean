@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_50.Thm_GlobalTheory_DblWitt_frame_lagCoord
 -- name    : GlobalTheory.DblWitt.frame_lagCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:33:39.283377+00:00
 -- url     : https://prove2.me/theorems/63507db1-4c39-5432-a3e7-c6685b14e5e0

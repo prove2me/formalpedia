@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_58.Def_KallMayerSLP_CondExp_wC
 -- name    : KallMayerSLP_CondExp_wC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:11:02.408464+00:00
 -- url     : https://prove2.me/theorems/0258bce0-6586-4369-909c-fb6be05d3975
 -- title:

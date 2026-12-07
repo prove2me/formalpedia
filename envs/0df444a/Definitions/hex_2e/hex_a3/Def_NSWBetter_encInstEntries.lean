@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_a3.Def_NSWBetter_encInstEntries
 -- name    : NSWBetter_encInstEntries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:53:59.576303+00:00
 -- url     : https://prove2.me/theorems/2ea37b8b-0563-4252-a2b6-10ab66bf533b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_4a.Def_ReplicableDecisions_weakGraph
 -- name    : ReplicableDecisions_weakGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:04:26.942371+00:00
 -- url     : https://prove2.me/theorems/d44a4f37-0281-4738-a446-361f471811ac
 -- title:

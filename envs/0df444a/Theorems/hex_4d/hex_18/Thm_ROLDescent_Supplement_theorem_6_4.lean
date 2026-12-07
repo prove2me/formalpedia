@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_18.Thm_ROLDescent_Supplement_theorem_6_4
 -- name    : ROLDescent.Supplement.theorem_6_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:57:36.432769+00:00
 -- url     : https://prove2.me/theorems/4d185842-838a-4dd9-bdcc-c683fed6e303
 -- title:

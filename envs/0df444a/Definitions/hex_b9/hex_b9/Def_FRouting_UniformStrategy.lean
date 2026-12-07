@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_b9.Def_FRouting_UniformStrategy
 -- name    : FRouting_UniformStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:03.526618+00:00
 -- url     : https://prove2.me/theorems/b9b96196-d0a0-4112-9727-64ba1e8d45ea
 -- title:

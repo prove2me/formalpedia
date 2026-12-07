@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_5d.Thm_PositivityTheory_Rg_BcB_F_Tail_B_blk_entries
 -- name    : PositivityTheory.Rg.BcB.F.Tail.B.blk_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:25.497233+00:00
 -- url     : https://prove2.me/theorems/885d3628-85dd-560c-9e79-10facc153338

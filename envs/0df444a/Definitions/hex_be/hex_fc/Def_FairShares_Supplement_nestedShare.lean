@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_fc.Def_FairShares_Supplement_nestedShare
 -- name    : FairShares_Supplement_nestedShare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:28:06.694018+00:00
 -- url     : https://prove2.me/theorems/befcc424-11be-4003-be19-c014b48df670
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_d4.Thm_GlobalTheory_SourceTrans_om_src_move
 -- name    : GlobalTheory.SourceTrans.om_src_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:50:02.756525+00:00
 -- url     : https://prove2.me/theorems/65d4523d-15c4-54e4-8646-679df3957941

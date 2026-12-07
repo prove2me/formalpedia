@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_44.Thm_GlobalTheory_DiagWSB_isLocallyConstant_indicator
 -- name    : GlobalTheory.DiagWSB.isLocallyConstant_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:43.636116+00:00
 -- url     : https://prove2.me/theorems/e544ba4e-fc9b-585e-9df7-87884df0e2fe

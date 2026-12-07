@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_a6.Def_UCalibDirichlet_LF
 -- name    : UCalibDirichlet_LF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:56.63808+00:00
 -- url     : https://prove2.me/theorems/61a60f75-0251-4936-a1d5-ef86460d5864
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_77.Def_ConvBoundsQA_Delta
 -- name    : ConvBoundsQA_Delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:18.002753+00:00
 -- url     : https://prove2.me/theorems/6d7770ec-5b41-4560-bc8c-d63ae0f4d0cf
 -- title:

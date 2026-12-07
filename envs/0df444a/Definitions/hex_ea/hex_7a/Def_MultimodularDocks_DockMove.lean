@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_7a.Def_MultimodularDocks_DockMove
 -- name    : MultimodularDocks_DockMove
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:35:41.382556+00:00
 -- url     : https://prove2.me/theorems/ea7a0e94-0f07-4642-b051-a383ba3776ce
 -- title:

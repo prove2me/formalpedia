@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_07.Thm_GaussTesting_proposition_5_5
 -- name    : GaussTesting.proposition_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:28.648227+00:00
 -- url     : https://prove2.me/theorems/9b07ebf6-c04b-4b29-97bd-d9d0125cbee2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_41.Def_PRUPermLayer_plusOp
 -- name    : PRUPermLayer_plusOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:22.202226+00:00
 -- url     : https://prove2.me/theorems/ba416deb-9a81-477e-a59a-c68c72acb2fb
 -- title:

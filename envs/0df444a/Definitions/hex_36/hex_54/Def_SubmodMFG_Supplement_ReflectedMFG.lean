@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_54.Def_SubmodMFG_Supplement_ReflectedMFG
 -- name    : SubmodMFG_Supplement_ReflectedMFG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:22:38.448954+00:00
 -- url     : https://prove2.me/theorems/3654c8cf-40e0-5a0e-b3dc-e5988e573090
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_90.Thm_GlobalTheory_KBridge_infT_tmul
 -- name    : GlobalTheory.KBridge.infT_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:09:56.847541+00:00
 -- url     : https://prove2.me/theorems/699084c7-a1f6-5aa6-b1a0-64de391bd83a

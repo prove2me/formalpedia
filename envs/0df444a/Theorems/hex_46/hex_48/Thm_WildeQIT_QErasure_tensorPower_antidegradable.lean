@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_48.Thm_WildeQIT_QErasure_tensorPower_antidegradable
 -- name    : WildeQIT.QErasure.tensorPower_antidegradable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:38:22.835895+00:00
 -- url     : https://prove2.me/theorems/464887fa-6d58-4d60-8364-59a3366cf6c5
 -- title:

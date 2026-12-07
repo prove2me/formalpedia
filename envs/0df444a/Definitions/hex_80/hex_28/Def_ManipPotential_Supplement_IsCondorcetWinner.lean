@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_28.Def_ManipPotential_Supplement_IsCondorcetWinner
 -- name    : ManipPotential_Supplement_IsCondorcetWinner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:05:24.700396+00:00
 -- url     : https://prove2.me/theorems/80281bda-47c0-4ab3-b165-f5c8a60251d7
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_c4.Thm_UpperTheory_V_TR_SS_exists_twist_zero
 -- name    : UpperTheory.V.TR.SS.exists_twist_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:19.956482+00:00
 -- url     : https://prove2.me/theorems/b9c47c19-1d86-5b90-a970-35de70aa5b99

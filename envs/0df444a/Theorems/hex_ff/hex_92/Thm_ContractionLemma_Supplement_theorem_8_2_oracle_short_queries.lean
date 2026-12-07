@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_92.Thm_ContractionLemma_Supplement_theorem_8_2_oracle_short_queries
 -- name    : ContractionLemma.Supplement.theorem_8_2_oracle_short_queries
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:27:11.728037+00:00
 -- url     : https://prove2.me/theorems/ff9260e2-fe56-4544-8845-03aefd575fbb
 -- title:

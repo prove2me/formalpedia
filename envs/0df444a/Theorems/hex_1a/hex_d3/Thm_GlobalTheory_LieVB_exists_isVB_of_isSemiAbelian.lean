@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_d3.Thm_GlobalTheory_LieVB_exists_isVB_of_isSemiAbelian
 -- name    : GlobalTheory.LieVB.exists_isVB_of_isSemiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:48:52.104679+00:00
 -- url     : https://prove2.me/theorems/1ad3b0d9-fc08-5fa8-bd40-d4f640ed5569

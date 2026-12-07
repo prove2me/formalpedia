@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_a3.Def_PWDB_PartialConj
 -- name    : PWDB_PartialConj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:15.16137+00:00
 -- url     : https://prove2.me/theorems/b2a319b4-292c-4ee8-ac42-1d1954c6bebb
 -- title:

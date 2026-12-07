@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_06.Def_TransitoryQueue_En
 -- name    : TransitoryQueue_En
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:14.460849+00:00
 -- url     : https://prove2.me/theorems/dd06b004-ef5c-4c9e-8b66-6c4d823e7df0
 -- title:

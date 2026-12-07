@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_05.Thm_RBMSensitivity_proposition_6_1
 -- name    : RBMSensitivity.proposition_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:35:32.978849+00:00
 -- url     : https://prove2.me/theorems/e505e3b3-31d1-4f63-a395-41d5b0206eb7
 -- title:

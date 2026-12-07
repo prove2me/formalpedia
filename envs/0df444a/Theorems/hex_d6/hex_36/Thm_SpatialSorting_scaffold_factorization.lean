@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_36.Thm_SpatialSorting_scaffold_factorization
 -- name    : SpatialSorting.scaffold_factorization
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:48:56.24747+00:00
 -- url     : https://prove2.me/theorems/d636bbe9-bc36-4484-aee3-d33b5af27ffa
 -- title:

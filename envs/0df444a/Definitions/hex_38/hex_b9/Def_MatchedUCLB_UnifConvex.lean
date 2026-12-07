@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_b9.Def_MatchedUCLB_UnifConvex
 -- name    : MatchedUCLB_UnifConvex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:23.029639+00:00
 -- url     : https://prove2.me/theorems/38b9894c-2545-4d09-b0c6-2eec13825d3d
 -- title:

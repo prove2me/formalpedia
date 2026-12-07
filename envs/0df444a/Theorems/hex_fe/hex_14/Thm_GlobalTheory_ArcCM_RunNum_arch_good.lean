@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_14.Thm_GlobalTheory_ArcCM_RunNum_arch_good
 -- name    : GlobalTheory.ArcCM.RunNum.arch_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:28:50.885229+00:00
 -- url     : https://prove2.me/theorems/fe14d091-9eb0-5f95-9ca0-4a4338ca9335

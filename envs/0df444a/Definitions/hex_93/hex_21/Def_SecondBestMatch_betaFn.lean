@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_21.Def_SecondBestMatch_betaFn
 -- name    : SecondBestMatch_betaFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:39.795399+00:00
 -- url     : https://prove2.me/theorems/93217ae9-2730-4b45-8a73-549a6643f1f9
 -- title:

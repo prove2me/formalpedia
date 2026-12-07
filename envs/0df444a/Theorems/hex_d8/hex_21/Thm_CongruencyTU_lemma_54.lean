@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_21.Thm_CongruencyTU_lemma_54
 -- name    : CongruencyTU.lemma_54
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:12.759935+00:00
 -- url     : https://prove2.me/theorems/d8213188-4cb0-400c-96c5-317aa5ba82ed
 -- title:

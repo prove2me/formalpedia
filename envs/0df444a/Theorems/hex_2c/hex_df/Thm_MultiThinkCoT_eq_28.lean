@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_df.Thm_MultiThinkCoT_eq_28
 -- name    : MultiThinkCoT.eq_28
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:44:11.552209+00:00
 -- url     : https://prove2.me/theorems/2cdf8550-380c-4ffe-a9d7-d240e50f6dcb
 -- title:

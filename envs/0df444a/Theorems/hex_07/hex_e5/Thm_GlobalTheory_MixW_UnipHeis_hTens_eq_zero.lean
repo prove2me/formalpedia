@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_e5.Thm_GlobalTheory_MixW_UnipHeis_hTens_eq_zero
 -- name    : GlobalTheory.MixW.UnipHeis.hTens_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:49:30.996943+00:00
 -- url     : https://prove2.me/theorems/07e5ef42-ce9f-5e33-9a64-c0708e19458c

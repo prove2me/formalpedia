@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_2b.Thm_ShamirLLR_Supplement_theorem_3
 -- name    : ShamirLLR.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:25:16.042227+00:00
 -- url     : https://prove2.me/theorems/c02b6596-f448-45d7-8134-e846c62abd7d
 -- title:

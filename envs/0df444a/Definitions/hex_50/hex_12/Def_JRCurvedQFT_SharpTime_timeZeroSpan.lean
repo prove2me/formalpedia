@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_12.Def_JRCurvedQFT_SharpTime_timeZeroSpan
 -- name    : JRCurvedQFT_SharpTime_timeZeroSpan
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:38:38.368269+00:00
 -- url     : https://prove2.me/theorems/5012b800-0223-4695-a100-d5ae40031d3f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_fd.Thm_GlobalTheory_TieStd_flag_mat
 -- name    : GlobalTheory.TieStd.flag_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:14:10.876998+00:00
 -- url     : https://prove2.me/theorems/02fdcca6-bd8c-5296-bb74-28c6750fa42b

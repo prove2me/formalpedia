@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_67.Def_SponsoredAssort_partitionMech
 -- name    : SponsoredAssort_partitionMech
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:51.168788+00:00
 -- url     : https://prove2.me/theorems/3a67416c-5578-4885-ac6d-4a22332a5e96
 -- title:

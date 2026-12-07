@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_a1.Def_ImplicitParityWL_Supplement_MatrixGraph
 -- name    : ImplicitParityWL_Supplement_MatrixGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:27:31.564663+00:00
 -- url     : https://prove2.me/theorems/4ea1a090-cadc-41f7-a1a1-ce034bf4bfec
 -- title:

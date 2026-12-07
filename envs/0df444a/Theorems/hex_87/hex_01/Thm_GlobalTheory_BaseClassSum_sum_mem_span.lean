@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_01.Thm_GlobalTheory_BaseClassSum_sum_mem_span
 -- name    : GlobalTheory.BaseClassSum.sum_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:14:22.643356+00:00
 -- url     : https://prove2.me/theorems/8701980f-db96-5103-a1a4-92c25e0c3308

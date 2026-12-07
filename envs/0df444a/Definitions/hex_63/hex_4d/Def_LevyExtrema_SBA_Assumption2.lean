@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_4d.Def_LevyExtrema_SBA_Assumption2
 -- name    : LevyExtrema_SBA_Assumption2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:54.107048+00:00
 -- url     : https://prove2.me/theorems/634d367f-602f-4eac-9106-7279bf3a48d6
 -- title:

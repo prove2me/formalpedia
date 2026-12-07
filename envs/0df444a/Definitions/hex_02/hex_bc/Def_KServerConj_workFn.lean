@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_bc.Def_KServerConj_workFn
 -- name    : KServerConj_workFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:51.6952+00:00
 -- url     : https://prove2.me/theorems/02bcd2fc-df37-4782-99c5-223990d16773
 -- title:

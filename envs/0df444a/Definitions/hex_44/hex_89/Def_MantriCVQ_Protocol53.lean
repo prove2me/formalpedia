@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_89.Def_MantriCVQ_Protocol53
 -- name    : MantriCVQ_Protocol53
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:27.728428+00:00
 -- url     : https://prove2.me/theorems/44895c32-3aba-463f-9009-0c4cb503cf37
 -- title:

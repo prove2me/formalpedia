@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_6d.Thm_GlobalTheory_Cyc_ExpKernel_kernel_line
 -- name    : GlobalTheory.Cyc.ExpKernel.kernel_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:03.767757+00:00
 -- url     : https://prove2.me/theorems/a46daa43-a678-56f0-8f9c-d6ed6a23e52c

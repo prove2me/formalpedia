@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_7d.Def_RecoveringBandits_schedReward
 -- name    : RecoveringBandits_schedReward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:29.671895+00:00
 -- url     : https://prove2.me/theorems/467dcf2d-3580-42ad-843f-19c907309211
 -- title:

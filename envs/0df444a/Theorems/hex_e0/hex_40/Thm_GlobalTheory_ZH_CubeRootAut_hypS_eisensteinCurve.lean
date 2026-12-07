@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_40.Thm_GlobalTheory_ZH_CubeRootAut_hypS_eisensteinCurve
 -- name    : GlobalTheory.ZH.CubeRootAut.hypS_eisensteinCurve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:24.967002+00:00
 -- url     : https://prove2.me/theorems/e04037f6-781c-5245-9a4a-a35e5f24dfa1

@@ -1,0 +1,43 @@
+-- Prove2me | solution 2 for GlobalTheory.BranchFormula.statement_of_branching
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T17:15:10.529722+00:00
+-- url     : https://prove2.me/submissions/08a14018-eb5c-42de-8e41-59136707e738
+
+import Mathlib
+import Definitions.hex_ad.hex_cb.Def_Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_InterlacingEquivariance
+import Definitions.hex_7f.hex_64.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_TensorMapDescent
+import Definitions.hex_b4.hex_65.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SplitLastBlockActX
+import Definitions.hex_fa.hex_74.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_WeightedLeadingTermSplitZMinor
+import Definitions.hex_79.hex_fc.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_EquivariantMapEqSmul
+import Definitions.hex_cb.hex_1c.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_IsBasisAtBlock
+import Definitions.hex_24.hex_eb.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_NonnegSubOfLt
+import Definitions.hex_f4.hex_71.Def_Development_AbelianVarietyTheory_PublishedTheorems_PublishedFoundations_FiniteIntertwining
+import Definitions.hex_c5.hex_1e.Def_Formalism_LocalToGlobal_Columns_PolyFnLemmas
+import Definitions.hex_c3.hex_5a.Def_Formalism_GradedWeylDivisibility_DualWeylDominanceOf
+import Definitions.hex_4b.hex_e3.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_LClosedeqLemmas
+import Definitions.hex_b5.hex_6c.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_StatementWithTransposeOfBranching
+import Theorems.hex_2d.hex_e5.Thm_GlobalTheory_BranchFormula_equivariance
+import Theorems.hex_05.hex_15.Thm_GlobalTheory_BranchFormula_homogeneity
+import Theorems.hex_2b.hex_bc.Thm_GlobalTheory_BranchFormula_onePlace
+import Theorems.hex_b3.hex_3a.Thm_GlobalTheory_BranchFormula_integrality
+import Theorems.hex_b2.hex_57.Thm_GlobalTheory_BranchMembers_members
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MvPolynomial NumberField IsDedekindDomain
+noncomputable section
+open GlobalTheory GlobalTheory.BranchFormula
+open Formalism.BasicNotions Formalism.L2.DIV Formalism.L2.Col Formalism.L2.Col.Br GlobalTheory.IndefiniteRowSideFullHecke.InterlacingEquivariance
+open Formalism.MainNotions.PrimeDegreeVariant (embGL lastGL)
+namespace GlobalTheory.BranchFormula
+theorem _root_.solution (h6 : Formalism.MainNotions.PrimeDegreeVariant.Conclusion6) : Statement :=
+  ⟨onePlace h6, equivariance, integrality h6, homogeneity, GlobalTheory.BranchMembers.members⟩
+end GlobalTheory.BranchFormula

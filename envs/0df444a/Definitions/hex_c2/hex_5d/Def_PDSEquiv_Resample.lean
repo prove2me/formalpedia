@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_5d.Def_PDSEquiv_Resample
 -- name    : PDSEquiv_Resample
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:01:36.581449+00:00
 -- url     : https://prove2.me/theorems/c25db5e7-6840-4524-bca2-2cb3dcf8a8ce
 -- title:

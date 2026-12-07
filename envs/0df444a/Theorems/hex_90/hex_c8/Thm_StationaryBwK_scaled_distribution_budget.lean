@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_c8.Thm_StationaryBwK_scaled_distribution_budget
 -- name    : StationaryBwK.scaled_distribution_budget
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:34.171436+00:00
 -- url     : https://prove2.me/theorems/90c8dab8-8b9e-4761-a567-23e77290e502
 -- title:

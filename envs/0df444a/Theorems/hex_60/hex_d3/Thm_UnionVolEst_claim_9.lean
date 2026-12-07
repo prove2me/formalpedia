@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_d3.Thm_UnionVolEst_claim_9
 -- name    : UnionVolEst.claim_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:05:41.886191+00:00
 -- url     : https://prove2.me/theorems/60d33165-443b-492d-bda3-bdb79b955f4d
 -- title:

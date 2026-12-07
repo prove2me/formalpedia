@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_95.Thm_MFCLiquidation_mTilde_posSemidef
 -- name    : MFCLiquidation.mTilde_posSemidef
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:32.549753+00:00
 -- url     : https://prove2.me/theorems/7295f748-18c9-432e-9bbb-5ddb9c28d3bc
 -- title:

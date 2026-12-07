@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_4e.Def_PPSLattice_dmax
 -- name    : PPSLattice_dmax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:35:00.355081+00:00
 -- url     : https://prove2.me/theorems/304e7dbe-7eaa-4c70-abdf-727d0f6cee7c
 -- title:

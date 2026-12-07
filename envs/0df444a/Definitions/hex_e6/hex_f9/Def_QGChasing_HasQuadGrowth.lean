@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_f9.Def_QGChasing_HasQuadGrowth
 -- name    : QGChasing_HasQuadGrowth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:54.760317+00:00
 -- url     : https://prove2.me/theorems/e6f9ec05-e879-49dd-a1ff-2cdbde5015b3
 -- title:

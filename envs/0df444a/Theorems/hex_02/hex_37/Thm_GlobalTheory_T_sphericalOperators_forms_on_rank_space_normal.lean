@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_37.Thm_GlobalTheory_T_sphericalOperators_forms_on_rank_space_normal
 -- name    : GlobalTheory.T.sphericalOperators_forms_on_rank_space_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:32:49.071389+00:00
 -- url     : https://prove2.me/theorems/02374409-86fc-5aae-a0ea-a7fd98ff5c4f

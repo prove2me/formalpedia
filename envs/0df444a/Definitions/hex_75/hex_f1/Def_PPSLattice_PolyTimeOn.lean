@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_f1.Def_PPSLattice_PolyTimeOn
 -- name    : PPSLattice_PolyTimeOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:18.852765+00:00
 -- url     : https://prove2.me/theorems/75f126b9-9ea1-4cfc-89e5-e4e45f9675f8
 -- title:

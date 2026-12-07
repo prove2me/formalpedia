@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_78.Thm_GlobalTheory_Published_SemiAbelianLieSeminegative_line
 -- name    : GlobalTheory.Published.SemiAbelianLieSeminegative.line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:12:04.759584+00:00
 -- url     : https://prove2.me/theorems/f378dd4d-7e8c-58f9-96aa-8dd92074dca2

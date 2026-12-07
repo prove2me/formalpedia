@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_31.Def_GaussDiffSVP_fullErr
 -- name    : GaussDiffSVP_fullErr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:36.431374+00:00
 -- url     : https://prove2.me/theorems/73315ea7-de65-42ab-8862-42eb7dbe3d7f
 -- title:

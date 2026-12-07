@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_58.Def_SubmodPerfect_StarSeparations
 -- name    : SubmodPerfect_StarSeparations
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:48.295998+00:00
 -- url     : https://prove2.me/theorems/49583c12-3d50-454a-9c79-5d3701988eab
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_29.Thm_RankRobustAssort_Supplement_theorem_2
 -- name    : RankRobustAssort.Supplement.theorem_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:37:55.061607+00:00
 -- url     : https://prove2.me/theorems/f2293409-0786-44ca-b3a9-45da7adffb6a
 -- title:

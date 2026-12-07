@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_c5.Thm_AdvMultiplayer_proposition_22
 -- name    : AdvMultiplayer.proposition_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:16:07.671196+00:00
 -- url     : https://prove2.me/theorems/fac5ee6c-547d-488c-a0a3-f2cb6f1d1cdb
 -- title:

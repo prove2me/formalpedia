@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_97.Def_OnlineSaddlePoint_IsConvexConcaveOn
 -- name    : OnlineSaddlePoint_IsConvexConcaveOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:14.86823+00:00
 -- url     : https://prove2.me/theorems/ef976169-878d-41f9-9d2e-bfd48ef8f9b5
 -- title:

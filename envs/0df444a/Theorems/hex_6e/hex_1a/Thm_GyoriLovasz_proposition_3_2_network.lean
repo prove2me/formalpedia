@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_1a.Thm_GyoriLovasz_proposition_3_2_network
 -- name    : GyoriLovasz.proposition_3_2_network
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:22.865252+00:00
 -- url     : https://prove2.me/theorems/6e1aadc4-eabc-4a07-9c6d-1dd38bd78cc2
 -- title:

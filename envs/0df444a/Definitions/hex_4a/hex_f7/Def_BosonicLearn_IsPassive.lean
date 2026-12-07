@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_f7.Def_BosonicLearn_IsPassive
 -- name    : BosonicLearn_IsPassive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:20:31.317631+00:00
 -- url     : https://prove2.me/theorems/4af7d42f-166d-47e2-bcf3-8a60a19e294c
 -- title:

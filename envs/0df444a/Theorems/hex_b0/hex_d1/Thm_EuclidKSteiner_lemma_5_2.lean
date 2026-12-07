@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_d1.Thm_EuclidKSteiner_lemma_5_2
 -- name    : EuclidKSteiner.lemma_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:18:15.362202+00:00
 -- url     : https://prove2.me/theorems/b0d1d266-e3fe-4be6-8363-1644af07f90e
 -- title:

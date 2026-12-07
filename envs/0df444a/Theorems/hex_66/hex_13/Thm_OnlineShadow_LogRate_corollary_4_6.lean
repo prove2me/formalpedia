@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_13.Thm_OnlineShadow_LogRate_corollary_4_6
 -- name    : OnlineShadow.LogRate.corollary_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:11:01.754189+00:00
 -- url     : https://prove2.me/theorems/661301a2-c361-4b62-9ece-fe15da765709
 -- title:

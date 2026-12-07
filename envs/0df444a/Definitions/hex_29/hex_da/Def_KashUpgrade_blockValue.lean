@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_da.Def_KashUpgrade_blockValue
 -- name    : KashUpgrade_blockValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:49.043439+00:00
 -- url     : https://prove2.me/theorems/29da883d-5d91-405e-904d-1f1bae3568f4
 -- title:

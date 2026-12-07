@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_08.Thm_PositivityTheory_Rg_Sw_Glob_RhoH_cT_one
 -- name    : PositivityTheory.Rg.Sw.Glob.RhoH.cT_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:03.716385+00:00
 -- url     : https://prove2.me/theorems/3c08e246-f762-516f-9a52-23fa95e756ba

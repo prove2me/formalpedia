@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_a5.Thm_GlobalTheory_IdTorusCent_centre_levi
 -- name    : GlobalTheory.IdTorusCent.centre_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:05:45.852165+00:00
 -- url     : https://prove2.me/theorems/01a5dc4f-8201-590f-9e83-636ad62707f2

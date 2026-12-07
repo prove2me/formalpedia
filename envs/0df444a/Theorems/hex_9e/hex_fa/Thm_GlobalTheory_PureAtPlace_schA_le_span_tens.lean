@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_fa.Thm_GlobalTheory_PureAtPlace_schA_le_span_tens
 -- name    : GlobalTheory.PureAtPlace.schA_le_span_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:52:11.905193+00:00
 -- url     : https://prove2.me/theorems/9efa7845-d6d9-509b-b73e-f50ee7c77f52

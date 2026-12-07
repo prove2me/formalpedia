@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_49.Def_TimeScaleAvg_xi
 -- name    : TimeScaleAvg_xi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:08:54.668488+00:00
 -- url     : https://prove2.me/theorems/694992ae-e23a-4620-bee7-bb422452fd3b
 -- title:

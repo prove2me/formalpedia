@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_fb.Thm_GlobalTheory_ArchFactorFin_dot_finA
 -- name    : GlobalTheory.ArchFactorFin.dot_finA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:14.248486+00:00
 -- url     : https://prove2.me/theorems/b0fbd503-82f0-5ca2-8b5c-1fb58eeb1764

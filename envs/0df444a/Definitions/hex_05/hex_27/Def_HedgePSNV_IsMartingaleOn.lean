@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_27.Def_HedgePSNV_IsMartingaleOn
 -- name    : HedgePSNV_IsMartingaleOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:00:24.408182+00:00
 -- url     : https://prove2.me/theorems/05273f94-5d39-43ad-ba53-7028d2f9a434
 -- title:

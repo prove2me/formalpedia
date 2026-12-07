@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_88.Thm_FermiHubbardMix_lemma_12_20
 -- name    : FermiHubbardMix.lemma_12_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:34:47.259282+00:00
 -- url     : https://prove2.me/theorems/cb8826a1-a6d4-442a-be5b-eaecda8aecdf
 -- title:

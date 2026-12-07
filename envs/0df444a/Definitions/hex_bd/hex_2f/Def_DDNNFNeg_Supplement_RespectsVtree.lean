@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_2f.Def_DDNNFNeg_Supplement_RespectsVtree
 -- name    : DDNNFNeg_Supplement_RespectsVtree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:42:10.456517+00:00
 -- url     : https://prove2.me/theorems/bd2f2956-c63d-43bb-9d28-38ab726eab4a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_94.Thm_GlobalTheory_WeilContF_pair_fst_eInf_mul
 -- name    : GlobalTheory.WeilContF.pair_fst_eInf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:08.355162+00:00
 -- url     : https://prove2.me/theorems/7c948ec6-c812-5f3c-9ca6-a2e9b1466180

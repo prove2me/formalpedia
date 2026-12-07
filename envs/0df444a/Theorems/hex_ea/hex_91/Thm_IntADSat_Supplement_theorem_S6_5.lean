@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_91.Thm_IntADSat_Supplement_theorem_S6_5
 -- name    : IntADSat.Supplement.theorem_S6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:59:59.236108+00:00
 -- url     : https://prove2.me/theorems/ea918be4-6fc0-4661-bdb2-ddaa961ddfbd
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_1a.Thm_GlobalTheory_AdjRange_upVec_mem_range
 -- name    : GlobalTheory.AdjRange.upVec_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:04:03.046576+00:00
 -- url     : https://prove2.me/theorems/aa1a8239-88b6-57fa-93ac-500c6dcf5621

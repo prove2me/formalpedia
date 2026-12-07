@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_1a.Def_MultiwayCut_Transformation
 -- name    : MultiwayCut_Transformation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:08.426578+00:00
 -- url     : https://prove2.me/theorems/541a6bed-086e-41c2-a771-238aa9878a0f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_58.Def_TightClock_Supplement_CState
 -- name    : TightClock_Supplement_CState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:04:27.591812+00:00
 -- url     : https://prove2.me/theorems/5458555c-07d9-4fda-94d0-5d33e13028ac
 -- title:

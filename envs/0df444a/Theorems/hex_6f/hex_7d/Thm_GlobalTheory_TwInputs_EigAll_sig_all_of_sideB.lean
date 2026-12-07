@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_7d.Thm_GlobalTheory_TwInputs_EigAll_sig_all_of_sideB
 -- name    : GlobalTheory.TwInputs.EigAll.sig_all_of_sideB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:13.717903+00:00
 -- url     : https://prove2.me/theorems/6f7d3d6f-271b-5315-85cc-8cddddac70ef

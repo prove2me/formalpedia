@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_60.Def_RecursiveStopping_Finite_wnorm
 -- name    : RecursiveStopping_Finite_wnorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:41:23.713024+00:00
 -- url     : https://prove2.me/theorems/3d60f680-7c8f-4708-ac23-713677f9f50f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_7e.Def_CloudCostOpt_fDPToGo
 -- name    : CloudCostOpt_fDPToGo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:02:54.991992+00:00
 -- url     : https://prove2.me/theorems/ca7e9c36-78ba-4625-b38d-53f114584c1f
 -- title:

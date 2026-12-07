@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_c1.Def_MaxMinFracSched_hw
 -- name    : MaxMinFracSched_hw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:50.364043+00:00
 -- url     : https://prove2.me/theorems/e2c113cb-6d37-4ed0-ae26-926e291d26e4
 -- title:

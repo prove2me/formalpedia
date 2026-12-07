@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e5.Thm_GlobalTheory_LieVB_lieMap_one
 -- name    : GlobalTheory.LieVB.lieMap_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:55.629484+00:00
 -- url     : https://prove2.me/theorems/ffe53ef3-563c-5dc5-b66b-c9c5440f358e

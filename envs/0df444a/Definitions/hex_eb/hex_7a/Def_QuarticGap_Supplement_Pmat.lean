@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_7a.Def_QuarticGap_Supplement_Pmat
 -- name    : QuarticGap_Supplement_Pmat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:51:18.95901+00:00
 -- url     : https://prove2.me/theorems/eb7a0ca8-e834-41db-8afb-9bf3763f4bcf
 -- title:

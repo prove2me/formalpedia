@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_b8.Def_BaconThesis_Collective_spinRep
 -- name    : BaconThesis_Collective_spinRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:22.523851+00:00
 -- url     : https://prove2.me/theorems/5eb85c62-1760-4dab-ba1c-ae623b050123
 -- title:

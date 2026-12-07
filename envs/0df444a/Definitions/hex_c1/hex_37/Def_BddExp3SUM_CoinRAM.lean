@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_37.Def_BddExp3SUM_CoinRAM
 -- name    : BddExp3SUM_CoinRAM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:36.835596+00:00
 -- url     : https://prove2.me/theorems/c1371b67-8c1e-4c92-8c74-572ecb67a6bc
 -- title:

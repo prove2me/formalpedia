@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_f6.Def_JencovaRenyi_IsPetzDual
 -- name    : JencovaRenyi_IsPetzDual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:52.059447+00:00
 -- url     : https://prove2.me/theorems/13f62f19-df79-4717-b3a8-8dce993af8a9
 -- title:

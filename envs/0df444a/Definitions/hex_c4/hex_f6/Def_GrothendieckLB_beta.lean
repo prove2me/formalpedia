@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_f6.Def_GrothendieckLB_beta
 -- name    : GrothendieckLB_beta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:42.908948+00:00
 -- url     : https://prove2.me/theorems/c4f64f44-6034-4a8f-9d0d-db19979d8401
 -- title:

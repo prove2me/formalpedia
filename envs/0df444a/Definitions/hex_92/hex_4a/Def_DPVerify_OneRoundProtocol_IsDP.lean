@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_4a.Def_DPVerify_OneRoundProtocol_IsDP
 -- name    : DPVerify_OneRoundProtocol_IsDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:11.028302+00:00
 -- url     : https://prove2.me/theorems/924a8462-412f-477a-85ed-b875bcdd619b
 -- title:

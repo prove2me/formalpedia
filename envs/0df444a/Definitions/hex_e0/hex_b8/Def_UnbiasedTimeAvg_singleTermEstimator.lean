@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_b8.Def_UnbiasedTimeAvg_singleTermEstimator
 -- name    : UnbiasedTimeAvg_singleTermEstimator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:31.984006+00:00
 -- url     : https://prove2.me/theorems/e0b88e66-c8f2-48ee-bcff-f57f7fedf683
 -- title:

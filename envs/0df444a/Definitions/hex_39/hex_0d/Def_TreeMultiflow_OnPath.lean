@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_0d.Def_TreeMultiflow_OnPath
 -- name    : TreeMultiflow_OnPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:06.10421+00:00
 -- url     : https://prove2.me/theorems/390d859d-7e40-444c-8957-d7c22f342b9c
 -- title:

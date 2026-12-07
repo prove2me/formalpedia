@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_80.Def_FewInnerTSP_MixedInstance
 -- name    : FewInnerTSP_MixedInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:27:03.276231+00:00
 -- url     : https://prove2.me/theorems/4b805ca6-7d61-416a-a166-44d3fa690547
 -- title:

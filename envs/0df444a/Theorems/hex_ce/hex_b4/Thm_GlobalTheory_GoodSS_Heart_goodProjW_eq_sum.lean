@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_b4.Thm_GlobalTheory_GoodSS_Heart_goodProjW_eq_sum
 -- name    : GlobalTheory.GoodSS.Heart.goodProjW_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:20.626013+00:00
 -- url     : https://prove2.me/theorems/ceb455d1-0110-5d45-a4be-0aa950d276b7

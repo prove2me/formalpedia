@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_23.Def_MVBlossoms_IsPred
 -- name    : MVBlossoms_IsPred
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:41:16.622376+00:00
 -- url     : https://prove2.me/theorems/ad23ecba-627a-4a83-be79-c78f34754905
 -- title:

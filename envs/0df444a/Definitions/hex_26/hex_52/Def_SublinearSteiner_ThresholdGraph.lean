@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_52.Def_SublinearSteiner_ThresholdGraph
 -- name    : SublinearSteiner_ThresholdGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:40:47.154433+00:00
 -- url     : https://prove2.me/theorems/265292cc-9a99-4ef1-a451-46365bcc8204
 -- title:

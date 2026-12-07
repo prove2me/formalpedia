@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_32.Thm_TorchFire_TF_lemma_8_3
 -- name    : TorchFire.TF.lemma_8_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:48:14.236123+00:00
 -- url     : https://prove2.me/theorems/cd323170-bb8c-44de-9b7c-a9961d434010
 -- title:

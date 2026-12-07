@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_a5.Thm_GlobalTheory_KHwExist_exists_common_eigenvector
 -- name    : GlobalTheory.KHwExist.exists_common_eigenvector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:39.259917+00:00
 -- url     : https://prove2.me/theorems/57a58761-e376-5e42-b4a3-c14b6418f853

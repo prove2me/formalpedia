@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_7d.Def_AuctionMatroidInt_Alg3Step
 -- name    : AuctionMatroidInt_Alg3Step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:27:29.222278+00:00
 -- url     : https://prove2.me/theorems/c87d5a58-406b-4ba8-b85d-2349f81b7dd8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_81.Def_ContractionLemma_BipNet_Phi
 -- name    : ContractionLemma_BipNet_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:49.565943+00:00
 -- url     : https://prove2.me/theorems/3b81150e-08e4-476a-9e4b-902a4fb561ee
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_b4.Def_TemporalAgg_IsLoadFunction
 -- name    : TemporalAgg_IsLoadFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:02.999419+00:00
 -- url     : https://prove2.me/theorems/57b4bdb7-b251-4264-9abb-e5ee9b65167b
 -- title:

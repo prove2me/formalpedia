@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_2a.Thm_SDEConvexOpt_theorem_3_1
 -- name    : SDEConvexOpt.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:41.468983+00:00
 -- url     : https://prove2.me/theorems/0c2ac3d1-7219-4dd7-bc04-c47f360bf1ba
 -- title:

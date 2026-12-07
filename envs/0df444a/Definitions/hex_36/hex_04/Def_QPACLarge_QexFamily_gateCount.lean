@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_04.Def_QPACLarge_QexFamily_gateCount
 -- name    : QPACLarge_QexFamily_gateCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:59.855126+00:00
 -- url     : https://prove2.me/theorems/36041380-1b04-45e2-9bb7-e52f36173a32
 -- title:

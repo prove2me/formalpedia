@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_a6.Thm_KnodelPrimeCordial_lemma_2_1
 -- name    : KnodelPrimeCordial.lemma_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:04:10.571327+00:00
 -- url     : https://prove2.me/theorems/2ca607db-fb22-40a0-9812-c6037365c324
 -- title:

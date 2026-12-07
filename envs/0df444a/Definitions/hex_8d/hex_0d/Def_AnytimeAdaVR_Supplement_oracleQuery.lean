@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_0d.Def_AnytimeAdaVR_Supplement_oracleQuery
 -- name    : AnytimeAdaVR_Supplement_oracleQuery
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:28:46.743904+00:00
 -- url     : https://prove2.me/theorems/8d0d62a5-45ac-4821-9122-5d456c916500
 -- title:

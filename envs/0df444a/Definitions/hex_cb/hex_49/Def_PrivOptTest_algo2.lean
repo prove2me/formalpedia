@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_49.Def_PrivOptTest_algo2
 -- name    : PrivOptTest_algo2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:09.757668+00:00
 -- url     : https://prove2.me/theorems/cb49369a-7bb3-41b9-a98f-c5e7d83d6c08
 -- title:

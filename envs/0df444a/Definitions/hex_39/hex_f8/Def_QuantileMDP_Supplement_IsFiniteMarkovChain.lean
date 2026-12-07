@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_f8.Def_QuantileMDP_Supplement_IsFiniteMarkovChain
 -- name    : QuantileMDP_Supplement_IsFiniteMarkovChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:53:19.737691+00:00
 -- url     : https://prove2.me/theorems/39f8e122-5303-56b1-b2f6-08c93fa28ec1
 -- title:

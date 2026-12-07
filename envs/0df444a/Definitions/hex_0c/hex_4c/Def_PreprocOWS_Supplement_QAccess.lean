@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_4c.Def_PreprocOWS_Supplement_QAccess
 -- name    : PreprocOWS_Supplement_QAccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:08:48.408236+00:00
 -- url     : https://prove2.me/theorems/0c4c736a-6845-43b1-bb26-735b4f622f12
 -- title:

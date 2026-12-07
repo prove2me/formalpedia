@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_a2.Def_TIEMaximin_Deficient
 -- name    : TIEMaximin_Deficient
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:40:43.350197+00:00
 -- url     : https://prove2.me/theorems/eba2bb7e-912a-4b6e-a6e7-a6525b8b9161
 -- title:

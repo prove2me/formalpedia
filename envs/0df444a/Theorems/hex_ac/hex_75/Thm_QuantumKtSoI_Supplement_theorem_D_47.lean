@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_75.Thm_QuantumKtSoI_Supplement_theorem_D_47
 -- name    : QuantumKtSoI.Supplement.theorem_D_47
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:56:27.028813+00:00
 -- url     : https://prove2.me/theorems/ac755d98-fa31-4697-8db6-4e6e74f67570
 -- title:

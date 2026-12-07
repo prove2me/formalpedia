@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_75.Thm_GlobalTheory_CompanionTheory_Ar_Flat_DegZ_GermFam_integral_at
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.DegZ.GermFam.integral_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:27:53.57374+00:00
 -- url     : https://prove2.me/theorems/9075b68c-65ef-559c-8058-e4a2c26a2145

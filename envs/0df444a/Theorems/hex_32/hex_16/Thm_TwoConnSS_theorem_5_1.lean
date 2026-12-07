@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_16.Thm_TwoConnSS_theorem_5_1
 -- name    : TwoConnSS.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:04.9802+00:00
 -- url     : https://prove2.me/theorems/3216c469-c82d-4153-9516-b5921450298b
 -- title:

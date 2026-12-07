@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_af.Thm_LRTempElim_eq_10
 -- name    : LRTempElim.eq_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:26:30.272329+00:00
 -- url     : https://prove2.me/theorems/74afea7d-f001-49ef-9f13-2127e22457d6
 -- title:

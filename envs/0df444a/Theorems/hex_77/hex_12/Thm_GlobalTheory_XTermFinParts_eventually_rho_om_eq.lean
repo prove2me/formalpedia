@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_12.Thm_GlobalTheory_XTermFinParts_eventually_rho_om_eq
 -- name    : GlobalTheory.XTermFinParts.eventually_rho_om_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:49:04.434976+00:00
 -- url     : https://prove2.me/theorems/77126e34-6550-5222-ba97-9bd5d141c677

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_2b.Def_CompNonlocal_Uniform
 -- name    : CompNonlocal_Uniform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:44.728089+00:00
 -- url     : https://prove2.me/theorems/e02bcc08-92eb-4bd5-8868-83572e4e01d4
 -- title:

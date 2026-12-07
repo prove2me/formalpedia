@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_97.Thm_GlobalTheory_T_genericMass_le_heightPow_mul_gluedCount
 -- name    : GlobalTheory.T.genericMass_le_heightPow_mul_gluedCount
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:59:49.244259+00:00
 -- url     : https://prove2.me/theorems/be97807e-56c3-594d-b829-e78730806b75

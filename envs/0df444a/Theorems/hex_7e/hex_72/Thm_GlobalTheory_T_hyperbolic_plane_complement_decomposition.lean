@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_72.Thm_GlobalTheory_T_hyperbolic_plane_complement_decomposition
 -- name    : GlobalTheory.T.hyperbolic_plane_complement_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:45:57.686774+00:00
 -- url     : https://prove2.me/theorems/7e72d383-fd89-507f-96f8-0d2e71a542f6

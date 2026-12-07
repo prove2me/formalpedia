@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_c1.Def_RevRedSAT_lam
 -- name    : RevRedSAT_lam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:32.697469+00:00
 -- url     : https://prove2.me/theorems/57c19e0b-df9f-4a11-b6a6-7360f82fd978
 -- title:

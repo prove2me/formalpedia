@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_bb.Def_SelectiveDPT_H2
 -- name    : SelectiveDPT_H2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:48:53.712689+00:00
 -- url     : https://prove2.me/theorems/d5bbf923-0786-451b-984b-565fa9ae1a94
 -- title:

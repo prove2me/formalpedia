@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_ca.Thm_SampleMechDesign_Supplement_theorem_A_13
 -- name    : SampleMechDesign.Supplement.theorem_A_13
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:51:10.253859+00:00
 -- url     : https://prove2.me/theorems/b9ca8576-74d3-59df-b346-9ae7733cccba
 -- title:

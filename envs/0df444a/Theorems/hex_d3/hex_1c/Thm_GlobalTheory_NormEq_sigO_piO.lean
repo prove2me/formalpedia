@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_1c.Thm_GlobalTheory_NormEq_sigO_piO
 -- name    : GlobalTheory.NormEq.sigO_piO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:54:01.465293+00:00
 -- url     : https://prove2.me/theorems/d31c3253-70f3-59db-8c81-29a2ff335d09

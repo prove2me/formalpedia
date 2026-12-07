@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_11.Thm_CritWinSpin_theorem_5_1
 -- name    : CritWinSpin.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:42:15.569489+00:00
 -- url     : https://prove2.me/theorems/571141a0-e49a-440c-9c08-e38d113424da
 -- title:

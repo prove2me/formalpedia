@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_5a.Def_PopRAM_PhaseClock
 -- name    : PopRAM_PhaseClock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:11.599721+00:00
 -- url     : https://prove2.me/theorems/c75a0759-f970-4550-83e8-8c61b39fa01a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_21.Def_RealAPSP_Supplement_BSG
 -- name    : RealAPSP_Supplement_BSG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:03:20.790696+00:00
 -- url     : https://prove2.me/theorems/57216d5a-2d6e-41e7-bf8f-e7acc8002fd2
 -- title:

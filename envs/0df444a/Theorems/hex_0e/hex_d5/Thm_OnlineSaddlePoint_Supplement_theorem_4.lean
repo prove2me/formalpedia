@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_d5.Thm_OnlineSaddlePoint_Supplement_theorem_4
 -- name    : OnlineSaddlePoint.Supplement.theorem_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:57:09.419011+00:00
 -- url     : https://prove2.me/theorems/0ed5015a-e65e-4bdb-8324-150ea0d67083
 -- title:

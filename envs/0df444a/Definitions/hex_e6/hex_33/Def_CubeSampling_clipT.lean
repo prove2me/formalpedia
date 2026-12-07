@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_33.Def_CubeSampling_clipT
 -- name    : CubeSampling_clipT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:18:18.519207+00:00
 -- url     : https://prove2.me/theorems/e633ed06-ef3a-479d-976f-14d59c180687
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_bb.Thm_ThreshRankBIS_theorem_1
 -- name    : ThreshRankBIS.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:07:48.523327+00:00
 -- url     : https://prove2.me/theorems/4abb4bcf-5279-4506-a1de-23743d7de8e4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_08.Thm_BenignDegen_display_E_2_E_3
 -- name    : BenignDegen.display_E_2_E_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:05.128701+00:00
 -- url     : https://prove2.me/theorems/85082fca-9b72-448e-a074-a488c0a799f7
 -- title:

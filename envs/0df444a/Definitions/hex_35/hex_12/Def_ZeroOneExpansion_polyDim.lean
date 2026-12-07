@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_12.Def_ZeroOneExpansion_polyDim
 -- name    : ZeroOneExpansion_polyDim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:56.571958+00:00
 -- url     : https://prove2.me/theorems/351262b6-46e1-48f6-b2c1-3223b0d64530
 -- title:

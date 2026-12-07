@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_a7.Thm_GlobalTheory_StdUnn_Model_exists_isHeight
 -- name    : GlobalTheory.StdUnn.Model.exists_isHeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:35.475524+00:00
 -- url     : https://prove2.me/theorems/5fa78dbc-50c7-5d21-a243-76abf1ca22e7

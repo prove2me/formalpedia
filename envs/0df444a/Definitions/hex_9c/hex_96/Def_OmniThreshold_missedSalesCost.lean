@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_96.Def_OmniThreshold_missedSalesCost
 -- name    : OmniThreshold_missedSalesCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:59.568283+00:00
 -- url     : https://prove2.me/theorems/9c96261c-ab93-49bc-b166-18b4028311a0
 -- title:

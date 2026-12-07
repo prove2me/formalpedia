@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_67.Thm_P2M_GlobalTheory_ThK_PlaneCo_incM_mulVec___inr_de42cfeb42eb
 -- name    : P2M_GlobalTheory_ThK_PlaneCo_incM_mulVec___inr_de42cfeb42eb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:10.340982+00:00
 -- url     : https://prove2.me/theorems/0967fa3c-4832-5afd-a8f3-2cd720e489f3

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_56.Thm_LiftSAParity_theorem_4_1_lifting
 -- name    : LiftSAParity.theorem_4_1_lifting
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:11:30.142909+00:00
 -- url     : https://prove2.me/theorems/4f56fd08-42af-4331-a081-660c0d601301
 -- title:

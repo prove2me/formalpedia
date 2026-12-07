@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_f2.Def_MWCSherali_qFlow
 -- name    : MWCSherali_qFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:50.761279+00:00
 -- url     : https://prove2.me/theorems/8af290d6-a6d1-4c13-876f-7cd2bb379724
 -- title:

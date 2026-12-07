@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_52.Def_ExitSpirals_IsMutuallyStable
 -- name    : ExitSpirals_IsMutuallyStable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:21.919597+00:00
 -- url     : https://prove2.me/theorems/1452d5cd-cbfa-41ba-8b8a-81afb7806eee
 -- title:

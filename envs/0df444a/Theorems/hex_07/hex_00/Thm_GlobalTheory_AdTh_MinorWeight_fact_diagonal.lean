@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_00.Thm_GlobalTheory_AdTh_MinorWeight_fact_diagonal
 -- name    : GlobalTheory.AdTh.MinorWeight.fact_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:20.838174+00:00
 -- url     : https://prove2.me/theorems/0700f40d-c981-5f6c-b2ec-dce300e8240d

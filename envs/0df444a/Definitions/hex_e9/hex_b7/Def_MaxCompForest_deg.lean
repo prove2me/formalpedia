@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_b7.Def_MaxCompForest_deg
 -- name    : MaxCompForest_deg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:17.9594+00:00
 -- url     : https://prove2.me/theorems/e9b7e962-393b-474b-83d8-eb338f3bee84
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_7a.Def_FuchsThesis_Holevo_vnEntropy
 -- name    : FuchsThesis_Holevo_vnEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:56.811626+00:00
 -- url     : https://prove2.me/theorems/3d7adbe5-91ea-4594-b776-04eb6791ff49
 -- title:

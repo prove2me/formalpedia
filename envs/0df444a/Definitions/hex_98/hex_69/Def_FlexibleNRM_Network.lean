@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_69.Def_FlexibleNRM_Network
 -- name    : FlexibleNRM_Network
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:23:57.708736+00:00
 -- url     : https://prove2.me/theorems/98694760-5a13-4f69-8f27-6e90670e3059
 -- title:

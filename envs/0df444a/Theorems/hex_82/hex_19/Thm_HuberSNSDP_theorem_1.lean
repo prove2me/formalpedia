@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_19.Thm_HuberSNSDP_theorem_1
 -- name    : HuberSNSDP.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:33.028623+00:00
 -- url     : https://prove2.me/theorems/82192a7b-b51d-45b6-b4a9-4224593d6679
 -- title:

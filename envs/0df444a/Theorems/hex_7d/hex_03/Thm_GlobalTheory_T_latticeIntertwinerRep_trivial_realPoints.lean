@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_03.Thm_GlobalTheory_T_latticeIntertwinerRep_trivial_realPoints
 -- name    : GlobalTheory.T.latticeIntertwinerRep_trivial_realPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:43:13.251731+00:00
 -- url     : https://prove2.me/theorems/7d032af4-0f00-5b32-89af-412e52172c17

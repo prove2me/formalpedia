@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_a2.Def_CondGeoVerif_hiddenErr
 -- name    : CondGeoVerif_hiddenErr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:28:18.554788+00:00
 -- url     : https://prove2.me/theorems/1ca2461f-9b1b-4c26-a966-51d4f802c6d4
 -- title:

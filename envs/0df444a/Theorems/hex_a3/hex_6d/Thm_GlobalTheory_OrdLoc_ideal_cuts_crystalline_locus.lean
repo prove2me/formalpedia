@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_6d.Thm_GlobalTheory_OrdLoc_ideal_cuts_crystalline_locus
 -- name    : GlobalTheory.OrdLoc.ideal_cuts_crystalline_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:42.459357+00:00
 -- url     : https://prove2.me/theorems/a36d2814-ba48-5a63-92f6-e1afebbb8730

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_7d.Def_GaussDiffSVP_Supplement_BDD
 -- name    : GaussDiffSVP_Supplement_BDD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:46:57.652354+00:00
 -- url     : https://prove2.me/theorems/df7d3954-1f21-4d70-b9c2-ef258443518c
 -- title:

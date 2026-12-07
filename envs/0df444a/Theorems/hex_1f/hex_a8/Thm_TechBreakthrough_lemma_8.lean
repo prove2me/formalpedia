@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_a8.Thm_TechBreakthrough_lemma_8
 -- name    : TechBreakthrough.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:07.206754+00:00
 -- url     : https://prove2.me/theorems/1fa84bf6-b7a5-4566-9e62-6cb95f3ec4e8
 -- title:

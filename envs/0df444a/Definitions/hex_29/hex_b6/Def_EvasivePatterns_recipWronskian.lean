@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_b6.Def_EvasivePatterns_recipWronskian
 -- name    : EvasivePatterns_recipWronskian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:15.65948+00:00
 -- url     : https://prove2.me/theorems/29b6e9e2-2dec-4a6e-8c13-e3f00123d904
 -- title:

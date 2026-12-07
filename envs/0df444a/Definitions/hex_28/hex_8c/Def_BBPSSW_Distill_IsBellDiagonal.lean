@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_8c.Def_BBPSSW_Distill_IsBellDiagonal
 -- name    : BBPSSW_Distill_IsBellDiagonal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:14.5192+00:00
 -- url     : https://prove2.me/theorems/288c6b93-ded1-4c3c-a5d4-47cd7c6c6505
 -- title:

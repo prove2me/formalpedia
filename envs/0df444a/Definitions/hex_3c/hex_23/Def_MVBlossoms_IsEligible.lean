@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_23.Def_MVBlossoms_IsEligible
 -- name    : MVBlossoms_IsEligible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:41:15.430474+00:00
 -- url     : https://prove2.me/theorems/3c23bd84-7333-48d7-a4c1-8fefa5b75159
 -- title:

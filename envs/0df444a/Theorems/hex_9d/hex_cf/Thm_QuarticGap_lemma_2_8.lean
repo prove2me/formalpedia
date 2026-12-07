@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_cf.Thm_QuarticGap_lemma_2_8
 -- name    : QuarticGap.lemma_2_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:00.982203+00:00
 -- url     : https://prove2.me/theorems/9dcf6da0-178b-49c0-9896-98c041448271
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_81.Thm_LiftSAParity_item_3_clause
 -- name    : LiftSAParity.item_3_clause
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:10:57.317342+00:00
 -- url     : https://prove2.me/theorems/e481083d-aded-40b0-a158-37598f7fd9af
 -- title:

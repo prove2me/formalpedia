@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_7a.Thm_EuclidKSteiner_lemma_3_1
 -- name    : EuclidKSteiner.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:17:28.533208+00:00
 -- url     : https://prove2.me/theorems/2f7a1184-0b72-4d29-9938-1d9d6f8c0355
 -- title:

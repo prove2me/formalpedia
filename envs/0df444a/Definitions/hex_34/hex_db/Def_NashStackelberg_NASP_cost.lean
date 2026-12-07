@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_db.Def_NashStackelberg_NASP_cost
 -- name    : NashStackelberg_NASP_cost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:16:55.632358+00:00
 -- url     : https://prove2.me/theorems/34dbc62a-48a4-4b10-b668-63e8aee1ab97
 -- title:

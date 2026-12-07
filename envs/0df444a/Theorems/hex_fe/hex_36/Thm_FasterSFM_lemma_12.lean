@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_36.Thm_FasterSFM_lemma_12
 -- name    : FasterSFM.lemma_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:41.570277+00:00
 -- url     : https://prove2.me/theorems/fe36ba2d-8c02-401b-8922-f568cd39ab0e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_27.Def_TightQLearning_Policy
 -- name    : TightQLearning_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:22.81114+00:00
 -- url     : https://prove2.me/theorems/29277da7-f0da-4745-a211-92cf3504326f
 -- title:

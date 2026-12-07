@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_98.Thm_AgnosticTNS_theorem_3_6
 -- name    : AgnosticTNS.theorem_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:41:50.720655+00:00
 -- url     : https://prove2.me/theorems/a79841ff-5e97-4a54-862d-4fe455373665
 -- title:

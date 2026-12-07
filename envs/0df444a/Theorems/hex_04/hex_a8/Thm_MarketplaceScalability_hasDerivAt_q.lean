@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_a8.Thm_MarketplaceScalability_hasDerivAt_q
 -- name    : MarketplaceScalability.hasDerivAt_q
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:50:46.726184+00:00
 -- url     : https://prove2.me/theorems/04a88157-c028-43b9-b0b5-2793b1b3852c
 -- title:

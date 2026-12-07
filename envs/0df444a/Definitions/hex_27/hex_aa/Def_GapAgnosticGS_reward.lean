@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_aa.Def_GapAgnosticGS_reward
 -- name    : GapAgnosticGS_reward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:30:22.944121+00:00
 -- url     : https://prove2.me/theorems/27aa4023-3e7a-43fe-b250-47d9cdb5b3fb
 -- title:

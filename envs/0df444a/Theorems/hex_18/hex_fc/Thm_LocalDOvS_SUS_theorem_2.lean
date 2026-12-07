@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_fc.Thm_LocalDOvS_SUS_theorem_2
 -- name    : LocalDOvS.SUS.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:31:22.840984+00:00
 -- url     : https://prove2.me/theorems/18fc1b56-0a64-4eca-8350-b4619b212727
 -- title:

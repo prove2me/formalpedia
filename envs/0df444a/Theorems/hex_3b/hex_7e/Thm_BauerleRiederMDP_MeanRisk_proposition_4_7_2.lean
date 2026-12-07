@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_7e.Thm_BauerleRiederMDP_MeanRisk_proposition_4_7_2
 -- name    : BauerleRiederMDP.MeanRisk.proposition_4_7_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:30:15.019209+00:00
 -- url     : https://prove2.me/theorems/3b7e6765-96cf-40cd-becd-e593fa09940a
 -- title:

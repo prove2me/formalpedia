@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_71.Thm_GlobalTheory_LocFin_nrmL_twConj
 -- name    : GlobalTheory.LocFin.nrmL_twConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:49:23.183835+00:00
 -- url     : https://prove2.me/theorems/e971546e-24eb-554b-8a16-138a6b741337

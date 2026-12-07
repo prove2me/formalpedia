@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_c8.Def_WeightedEdgeColor_WGraph_IsProperColoring
 -- name    : WeightedEdgeColor_WGraph_IsProperColoring
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:46:42.941303+00:00
 -- url     : https://prove2.me/theorems/74c8e82a-deeb-4d9e-ba29-964e2188fee4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_67.Def_ParallelHAC_Supplement_PackableAll
 -- name    : ParallelHAC_Supplement_PackableAll
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:31:18.610604+00:00
 -- url     : https://prove2.me/theorems/b467037d-2e7e-48f2-9b2f-713fb5571050
 -- title:

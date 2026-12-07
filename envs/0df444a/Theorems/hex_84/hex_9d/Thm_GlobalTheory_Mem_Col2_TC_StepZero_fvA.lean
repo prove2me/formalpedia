@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_9d.Thm_GlobalTheory_Mem_Col2_TC_StepZero_fvA
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.fvA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:06:55.146241+00:00
 -- url     : https://prove2.me/theorems/849da31b-94bf-5dae-895f-8bac19b5f80e

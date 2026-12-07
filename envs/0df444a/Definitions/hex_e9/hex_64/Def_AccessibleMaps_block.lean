@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_64.Def_AccessibleMaps_block
 -- name    : AccessibleMaps_block
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:59:36.506821+00:00
 -- url     : https://prove2.me/theorems/e964b332-eff7-4070-bc43-01a5e9112122
 -- title:

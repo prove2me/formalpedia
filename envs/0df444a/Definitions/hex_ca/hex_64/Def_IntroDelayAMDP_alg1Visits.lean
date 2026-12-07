@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_64.Def_IntroDelayAMDP_alg1Visits
 -- name    : IntroDelayAMDP_alg1Visits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:51:05.130208+00:00
 -- url     : https://prove2.me/theorems/ca64daf4-b2f1-4c5d-ace0-31d87b75b5eb
 -- title:

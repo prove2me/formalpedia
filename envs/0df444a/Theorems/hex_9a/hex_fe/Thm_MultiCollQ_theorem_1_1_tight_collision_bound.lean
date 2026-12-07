@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_fe.Thm_MultiCollQ_theorem_1_1_tight_collision_bound
 -- name    : MultiCollQ.theorem_1_1_tight_collision_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:16:05.558201+00:00
 -- url     : https://prove2.me/theorems/9afe4203-b05d-45c4-9031-ca6f6f1c2b27
 -- title:

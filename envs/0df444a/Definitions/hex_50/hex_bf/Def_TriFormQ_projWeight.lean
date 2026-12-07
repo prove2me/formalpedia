@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_bf.Def_TriFormQ_projWeight
 -- name    : TriFormQ_projWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:48:18.489195+00:00
 -- url     : https://prove2.me/theorems/50bfa331-52a7-4bdc-9a76-247df0493f98
 -- title:

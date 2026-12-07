@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_52.Def_EulerSparsify_gaussOn
 -- name    : EulerSparsify_gaussOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:25.12185+00:00
 -- url     : https://prove2.me/theorems/96525209-ff16-44ce-9872-da9268647888
 -- title:

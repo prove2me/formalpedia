@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_cc.Thm_GlobalTheory_T_holomorphicType_at_extremal_of_kEquivariant_loweringKilled
 -- name    : GlobalTheory.T.holomorphicType_at_extremal_of_kEquivariant_loweringKilled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:10:08.674547+00:00
 -- url     : https://prove2.me/theorems/50cc9848-7f9c-5bee-a505-3feabf4dd2e8

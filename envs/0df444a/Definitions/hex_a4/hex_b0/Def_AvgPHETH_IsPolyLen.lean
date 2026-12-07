@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_b0.Def_AvgPHETH_IsPolyLen
 -- name    : AvgPHETH_IsPolyLen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:28:06.8972+00:00
 -- url     : https://prove2.me/theorems/a4b06aa4-f0a6-4dae-a4f3-f7203b6b1739
 -- title:

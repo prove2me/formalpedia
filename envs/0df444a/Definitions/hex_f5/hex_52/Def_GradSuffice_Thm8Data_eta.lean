@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_52.Def_GradSuffice_Thm8Data_eta
 -- name    : GradSuffice_Thm8Data_eta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:21:08.141471+00:00
 -- url     : https://prove2.me/theorems/f552e75d-7bd4-49cf-b88b-afec1e484ebf
 -- title:

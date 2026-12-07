@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e1.Thm_GlobalTheory_CtLeviCont_isIsoCols_plane
 -- name    : GlobalTheory.CtLeviCont.isIsoCols_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:46:50.127488+00:00
 -- url     : https://prove2.me/theorems/1ce104b2-b38f-5137-b341-1d5bf9e80870

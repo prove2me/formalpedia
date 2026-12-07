@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_5e.Thm_GlobalTheory_selfDual_exists_snd_of_orth
 -- name    : GlobalTheory.selfDual_exists_snd_of_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:17.458763+00:00
 -- url     : https://prove2.me/theorems/0d5e7bf2-2042-5471-be89-b52f8b865813

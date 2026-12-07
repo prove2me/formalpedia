@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_78.Def_BorderDiffEq_epsCoeff
 -- name    : BorderDiffEq_epsCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:25:23.177735+00:00
 -- url     : https://prove2.me/theorems/a2780763-3ea7-423c-b611-e12215954c8d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_99.Def_BauerleRiederMDP_FiniteHorizon_histRule
 -- name    : BauerleRiederMDP_FiniteHorizon_histRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:18.81852+00:00
 -- url     : https://prove2.me/theorems/bb99ab2b-b454-439e-9652-d71614a8ac80
 -- title:

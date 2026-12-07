@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_1c.Thm_PositivityTheory_ThKF_desc
 -- name    : PositivityTheory.ThKF.desc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:20.486791+00:00
 -- url     : https://prove2.me/theorems/851c02ea-a25a-57d1-808f-3a229dff0d3e

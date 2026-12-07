@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_cb.Def_NCQuadLB_pal
 -- name    : NCQuadLB_pal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:27:22.993837+00:00
 -- url     : https://prove2.me/theorems/7bcbdd01-62a6-4b6b-bfb8-110122521748
 -- title:

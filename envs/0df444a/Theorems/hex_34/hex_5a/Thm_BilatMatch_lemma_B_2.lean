@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_5a.Thm_BilatMatch_lemma_B_2
 -- name    : BilatMatch.lemma_B_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:13:09.649402+00:00
 -- url     : https://prove2.me/theorems/345adc92-ece6-41d1-9c51-15ab7139cf4a
 -- title:

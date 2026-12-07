@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_99.Thm_F3SubsetSum_Supplement_theorem_1_10
 -- name    : F3SubsetSum.Supplement.theorem_1_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:30:32.14467+00:00
 -- url     : https://prove2.me/theorems/7399d0b5-31fd-44ee-bb8c-2f2ae0df50ea
 -- title:

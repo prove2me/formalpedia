@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_ce.Def_BeyondDS_Protocol
 -- name    : BeyondDS_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:41.657179+00:00
 -- url     : https://prove2.me/theorems/dcce59b6-4767-4a38-a63a-b60c93fa4f3c
 -- title:

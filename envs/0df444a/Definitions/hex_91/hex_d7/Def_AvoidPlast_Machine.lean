@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_d7.Def_AvoidPlast_Machine
 -- name    : AvoidPlast_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:55.567961+00:00
 -- url     : https://prove2.me/theorems/91d7e2d5-ae7d-4c71-9880-2eb82cc6f131
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_70.Def_ElimAgree_ComLabel
 -- name    : ElimAgree_ComLabel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:22:17.946599+00:00
 -- url     : https://prove2.me/theorems/e1702b17-e8dc-4736-9539-57478af18416
 -- title:

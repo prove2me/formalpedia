@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_1e.Def_SponsoredAssort_gammaPI
 -- name    : SponsoredAssort_gammaPI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:54:31.690918+00:00
 -- url     : https://prove2.me/theorems/a41e1089-66ea-49d1-9342-b1b27b8f4ba5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_93.Thm_CEPolytopeHard_eq_9_variance_bound
 -- name    : CEPolytopeHard.eq_9_variance_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:49.451795+00:00
 -- url     : https://prove2.me/theorems/fa93f4a6-c634-4b2e-a08d-f33e25894eb5
 -- title:

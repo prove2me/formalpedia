@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_c3.Def_SmoothedNash_Supplement_BoundedNorm
 -- name    : SmoothedNash_Supplement_BoundedNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:57:55.779487+00:00
 -- url     : https://prove2.me/theorems/f4c3a122-7b68-4585-a5d6-ec0348b979a2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_e2.Def_MarkovSA_T31
 -- name    : MarkovSA_T31
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:33.476649+00:00
 -- url     : https://prove2.me/theorems/96e24fbb-20da-4633-a33f-c01a6f43acf2
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_8a.Thm_GlobalTheory_QuantumMinorCharts_commute_Eop
 -- name    : GlobalTheory.QuantumMinorCharts.commute_Eop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:46:12.799154+00:00
 -- url     : https://prove2.me/theorems/cb8ad196-4879-5158-aae4-01ed32968faa

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_40.Def_CliffordHierTest_QueryCircuit
 -- name    : CliffordHierTest_QueryCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:21:59.503764+00:00
 -- url     : https://prove2.me/theorems/a7407743-3f47-48f5-9ac2-ea5ebb52c9e8
 -- title:

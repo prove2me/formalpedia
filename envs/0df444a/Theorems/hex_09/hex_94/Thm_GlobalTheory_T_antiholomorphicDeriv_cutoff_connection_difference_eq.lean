@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_94.Thm_GlobalTheory_T_antiholomorphicDeriv_cutoff_connection_difference_eq
 -- name    : GlobalTheory.T.antiholomorphicDeriv_cutoff_connection_difference_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:51.020488+00:00
 -- url     : https://prove2.me/theorems/099494f3-bd50-5972-9715-9bb88512f6a6

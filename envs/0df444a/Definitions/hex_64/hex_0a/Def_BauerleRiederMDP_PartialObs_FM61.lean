@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_0a.Def_BauerleRiederMDP_PartialObs_FM61
 -- name    : BauerleRiederMDP_PartialObs_FM61
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:15.243658+00:00
 -- url     : https://prove2.me/theorems/640a3d0c-95d7-4a0e-ab79-e8f15548ecac
 -- title:

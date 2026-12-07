@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_8a.Thm_FrechetPrefs_equation_7
 -- name    : FrechetPrefs.equation_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:07.238995+00:00
 -- url     : https://prove2.me/theorems/6d8a62de-2583-4c9e-9760-5a7ba8281826
 -- title:

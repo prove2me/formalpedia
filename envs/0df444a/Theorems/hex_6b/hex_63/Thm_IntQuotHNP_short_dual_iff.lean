@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_63.Thm_IntQuotHNP_short_dual_iff
 -- name    : IntQuotHNP.short_dual_iff
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:11.950487+00:00
 -- url     : https://prove2.me/theorems/6b63cc58-fe92-48ff-9326-0733ff9f7e3b
 -- title:

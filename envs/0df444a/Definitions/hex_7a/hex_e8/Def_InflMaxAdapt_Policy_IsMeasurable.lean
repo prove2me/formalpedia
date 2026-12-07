@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_e8.Def_InflMaxAdapt_Policy_IsMeasurable
 -- name    : InflMaxAdapt_Policy_IsMeasurable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:22.491199+00:00
 -- url     : https://prove2.me/theorems/7ae87da8-ab5a-4e8a-a95c-dd12083eaee9
 -- title:

@@ -1,0 +1,27 @@
+-- Prove2me | solution 2 for GlobalTheory.TypeSum.SmoothFrechet.act_apply
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-07T08:38:53.914103+00:00
+-- url     : https://prove2.me/submissions/9e06fca9-9002-4de2-aa3a-5eb409e0067c
+
+import Mathlib
+import Definitions.hex_63.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NormDwLeSobNorm
+import Definitions.hex_58.hex_07.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsLocalLog
+import Definitions.hex_02.hex_4d.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsClosedDerivativeFamiliesModerateGrowthStatement
+import Definitions.hex_ca.hex_91.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SmoothVectorsModerateGrowthSmoothFrechetRep
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open MeasureTheory Matrix Filter Formalism.REAL Formalism.MainNotions.S Formalism.L2.Theta GlobalTheory.SmoothGlob GlobalTheory.LowTypeDetermined GlobalTheory.TypeSum
+open scoped InnerProductSpace Topology
+open GlobalTheory GlobalTheory.TypeSum GlobalTheory.TypeSum.SmoothFrechet
+variable {n : ℕ} {ε : Fin n → Bool} {E : Type} [NormedAddCommGroup E] [NormedSpace ℂ E] {ρ : Mx n → (E →L[ℂ] E)}
+theorem solution (h : ModRep ε ρ) {g : Mx n} (hg : g ∈ UJset ε) (v : Fam ε ρ) (l : List (lie (Jm ε))) :
+    (act h hg v).1 l = ρ g (v.1 (l.map (adInv hg))) := by 
+  first | rfl | (ext; rfl) | (ext _; rfl) | (ext _ _; rfl) | simp | simp_all

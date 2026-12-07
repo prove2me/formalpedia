@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_f6.Def_MosonyiPetz_dimensionProjection
 -- name    : MosonyiPetz_dimensionProjection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:45:21.517916+00:00
 -- url     : https://prove2.me/theorems/19f67124-91be-44d2-9862-9eec90017edd
 -- title:

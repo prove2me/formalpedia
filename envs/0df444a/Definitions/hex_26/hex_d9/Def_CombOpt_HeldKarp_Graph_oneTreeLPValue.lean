@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_d9.Def_CombOpt_HeldKarp_Graph_oneTreeLPValue
 -- name    : CombOpt_HeldKarp_Graph_oneTreeLPValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:41.855952+00:00
 -- url     : https://prove2.me/theorems/26d94b81-c917-4c4f-baef-6272c776418d
 -- title:

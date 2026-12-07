@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_9e.Thm_GlobalTheory_HTW_RecS_fam_jointBCD
 -- name    : GlobalTheory.HTW.RecS.fam_jointBCD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:01:36.704524+00:00
 -- url     : https://prove2.me/theorems/b19eef5a-ee7f-513e-822b-b64e98252513

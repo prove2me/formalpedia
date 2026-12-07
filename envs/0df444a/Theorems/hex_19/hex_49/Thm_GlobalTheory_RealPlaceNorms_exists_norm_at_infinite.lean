@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_49.Thm_GlobalTheory_RealPlaceNorms_exists_norm_at_infinite
 -- name    : GlobalTheory.RealPlaceNorms.exists_norm_at_infinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:48:24.949651+00:00
 -- url     : https://prove2.me/theorems/1949ddce-ecc7-5c6e-a66a-b0907a08c1d6

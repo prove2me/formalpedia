@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_c9.Thm_DelaunayStretch_theorem_2_4_reduction
 -- name    : DelaunayStretch.theorem_2_4_reduction
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:53:52.735254+00:00
 -- url     : https://prove2.me/theorems/bdc9876a-ff34-4472-b241-3ec6628a077f
 -- title:

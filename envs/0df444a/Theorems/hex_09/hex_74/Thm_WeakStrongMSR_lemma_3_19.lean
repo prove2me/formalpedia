@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_74.Thm_WeakStrongMSR_lemma_3_19
 -- name    : WeakStrongMSR.lemma_3_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:25:43.892702+00:00
 -- url     : https://prove2.me/theorems/0974be44-1fe0-415d-9f89-9d92fdb014b3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_f2.Thm_GlobalTheory_ThetaSchrCont_exists_clm_hasSum
 -- name    : GlobalTheory.ThetaSchrCont.exists_clm_hasSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:58:53.627855+00:00
 -- url     : https://prove2.me/theorems/70f2d93b-74c8-552e-a73c-cfef45fa4a95

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_22.Thm_GlobalTheory_T_hasSum_diagonalIntegral_rationalHeisenberg
 -- name    : GlobalTheory.T.hasSum_diagonalIntegral_rationalHeisenberg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:13:15.891471+00:00
 -- url     : https://prove2.me/theorems/ca22a71e-67d8-53f3-ba04-05456b63336b

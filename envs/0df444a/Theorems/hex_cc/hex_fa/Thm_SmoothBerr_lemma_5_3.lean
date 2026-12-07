@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_fa.Thm_SmoothBerr_lemma_5_3
 -- name    : SmoothBerr.lemma_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:01.319884+00:00
 -- url     : https://prove2.me/theorems/ccfa6241-dac1-4146-ae75-4df46837ef92
 -- title:

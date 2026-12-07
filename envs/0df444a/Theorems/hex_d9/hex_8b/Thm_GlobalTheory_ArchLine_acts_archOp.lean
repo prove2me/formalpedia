@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_8b.Thm_GlobalTheory_ArchLine_acts_archOp
 -- name    : GlobalTheory.ArchLine.acts_archOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:49:26.396501+00:00
 -- url     : https://prove2.me/theorems/d98bc720-747e-56bf-bc6a-9a9dba12f387

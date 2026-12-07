@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_4b.Thm_ABHS2004V2_theorem_4_7
 -- name    : ABHS2004V2.theorem_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @kmehltretter82
 -- created : 2026-11-21T05:21:42.948753+00:00
 -- url     : https://prove2.me/theorems/284b9079-4d70-48cd-b4a0-1ed2d27244d7

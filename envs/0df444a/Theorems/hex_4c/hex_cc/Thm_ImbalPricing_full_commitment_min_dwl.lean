@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_cc.Thm_ImbalPricing_full_commitment_min_dwl
 -- name    : ImbalPricing.full_commitment_min_dwl
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:17.994382+00:00
 -- url     : https://prove2.me/theorems/4ccceae2-624a-448c-82ca-2d730e6ba60d
 -- title:

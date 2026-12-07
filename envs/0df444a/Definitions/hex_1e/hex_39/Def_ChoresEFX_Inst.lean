@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_39.Def_ChoresEFX_Inst
 -- name    : ChoresEFX_Inst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:05:37.199447+00:00
 -- url     : https://prove2.me/theorems/1e39fcec-1e02-4b08-9d81-36b011e5071b
 -- title:

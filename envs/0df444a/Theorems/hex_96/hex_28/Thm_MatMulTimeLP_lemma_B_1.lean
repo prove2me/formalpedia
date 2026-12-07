@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_28.Thm_MatMulTimeLP_lemma_B_1
 -- name    : MatMulTimeLP.lemma_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:48:49.510738+00:00
 -- url     : https://prove2.me/theorems/9628bf5c-b550-491e-a6b9-333126cdbab2
 -- title:

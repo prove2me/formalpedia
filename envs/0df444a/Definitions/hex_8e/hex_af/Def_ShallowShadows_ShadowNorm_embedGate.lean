@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_af.Def_ShallowShadows_ShadowNorm_embedGate
 -- name    : ShallowShadows_ShadowNorm_embedGate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:11.789465+00:00
 -- url     : https://prove2.me/theorems/8eaf146c-4217-4ffc-bd38-bf438775b9f7
 -- title:

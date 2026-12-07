@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_78.Thm_RandOrderCSP_lemma_5_13
 -- name    : RandOrderCSP.lemma_5_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:08:42.23569+00:00
 -- url     : https://prove2.me/theorems/8778512b-97e7-4c79-b085-c4032cbbf323
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_a2.Def_FoundationsRL_OnlineLearning_Losses
 -- name    : FoundationsRL_OnlineLearning_Losses
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:47.698372+00:00
 -- url     : https://prove2.me/theorems/dda25071-506a-48ed-9b44-2999bb84d098
 -- title:

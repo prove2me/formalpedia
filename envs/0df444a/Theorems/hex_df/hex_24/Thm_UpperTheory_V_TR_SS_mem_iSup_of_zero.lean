@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_24.Thm_UpperTheory_V_TR_SS_mem_iSup_of_zero
 -- name    : UpperTheory.V.TR.SS.mem_iSup_of_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:30.094589+00:00
 -- url     : https://prove2.me/theorems/df24838e-d7aa-588c-93ee-0bae0e26fcf5

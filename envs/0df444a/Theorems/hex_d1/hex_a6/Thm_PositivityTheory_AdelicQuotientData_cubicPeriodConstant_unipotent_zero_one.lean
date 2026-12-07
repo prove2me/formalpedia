@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_a6.Thm_PositivityTheory_AdelicQuotientData_cubicPeriodConstant_unipotent_zero_one
 -- name    : PositivityTheory.AdelicQuotientData.cubicPeriodConstant.unipotent_zero_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:13.027238+00:00
 -- url     : https://prove2.me/theorems/d1a68f69-7d33-5549-9d2e-7c4612fd9ec0

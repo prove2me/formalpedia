@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_af.Thm_BayesOrbit_lemma_3_8
 -- name    : BayesOrbit.lemma_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:26.099839+00:00
 -- url     : https://prove2.me/theorems/fcaf24c3-c52d-42e3-ba76-aea3110fcb09
 -- title:

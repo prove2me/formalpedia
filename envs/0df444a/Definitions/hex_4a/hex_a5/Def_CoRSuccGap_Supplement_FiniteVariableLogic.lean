@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_a5.Def_CoRSuccGap_Supplement_FiniteVariableLogic
 -- name    : CoRSuccGap_Supplement_FiniteVariableLogic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:37:27.536226+00:00
 -- url     : https://prove2.me/theorems/4aa52fdd-fe7d-4519-9b59-1c9aa9734528
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_71.Def_SharedControl_Utilde
 -- name    : SharedControl_Utilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:43.902245+00:00
 -- url     : https://prove2.me/theorems/4a716229-35d5-4f40-908d-954d69c77961
 -- title:

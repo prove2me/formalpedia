@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_b7.Thm_CanadaCTP_eq_8
 -- name    : CanadaCTP.eq_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:23:52.155955+00:00
 -- url     : https://prove2.me/theorems/b4b7c6e5-0373-48ae-8233-51a99e370b6b
 -- title:

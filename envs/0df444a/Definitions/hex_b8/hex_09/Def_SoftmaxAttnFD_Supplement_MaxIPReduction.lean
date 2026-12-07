@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_09.Def_SoftmaxAttnFD_Supplement_MaxIPReduction
 -- name    : SoftmaxAttnFD_Supplement_MaxIPReduction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:41:54.430193+00:00
 -- url     : https://prove2.me/theorems/b80904d8-3fa6-45e5-82ee-422d6bea2107
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_f3.Def_OmniMix_alg2Reward
 -- name    : OmniMix_alg2Reward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:45.671743+00:00
 -- url     : https://prove2.me/theorems/92f39538-876e-4afb-a4f2-6938aa95d79e
 -- title:

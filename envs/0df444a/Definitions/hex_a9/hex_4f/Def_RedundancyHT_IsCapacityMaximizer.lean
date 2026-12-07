@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_4f.Def_RedundancyHT_IsCapacityMaximizer
 -- name    : RedundancyHT_IsCapacityMaximizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:18.237332+00:00
 -- url     : https://prove2.me/theorems/a94fa4ac-1dfa-44f3-9454-6761d909db47
 -- title:

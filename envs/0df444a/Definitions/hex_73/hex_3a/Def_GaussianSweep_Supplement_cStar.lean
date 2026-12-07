@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_3a.Def_GaussianSweep_Supplement_cStar
 -- name    : GaussianSweep_Supplement_cStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:34:20.443049+00:00
 -- url     : https://prove2.me/theorems/733afbb0-97a1-44f8-abba-56ce876b3336
 -- title:

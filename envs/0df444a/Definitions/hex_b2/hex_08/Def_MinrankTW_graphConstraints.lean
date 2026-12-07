@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_08.Def_MinrankTW_graphConstraints
 -- name    : MinrankTW_graphConstraints
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:46.345683+00:00
 -- url     : https://prove2.me/theorems/b208f694-6027-4d4a-83f9-e922ebc0d596
 -- title:

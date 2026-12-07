@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_64.Thm_GlobalTheory_LieVB_isEquivariant_lieMap
 -- name    : GlobalTheory.LieVB.isEquivariant_lieMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:27.514408+00:00
 -- url     : https://prove2.me/theorems/5e643fc8-3041-5680-9a72-671210b48a4f

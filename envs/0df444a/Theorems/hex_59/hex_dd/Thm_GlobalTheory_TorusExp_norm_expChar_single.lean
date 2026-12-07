@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_dd.Thm_GlobalTheory_TorusExp_norm_expChar_single
 -- name    : GlobalTheory.TorusExp.norm_expChar_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:12:15.697647+00:00
 -- url     : https://prove2.me/theorems/59dd12c1-d6f3-590d-ad69-51177de150af

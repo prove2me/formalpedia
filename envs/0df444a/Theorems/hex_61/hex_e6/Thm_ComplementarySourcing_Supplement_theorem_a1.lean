@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_e6.Thm_ComplementarySourcing_Supplement_theorem_a1
 -- name    : ComplementarySourcing.Supplement.theorem_a1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:50:09.840779+00:00
 -- url     : https://prove2.me/theorems/61e688f1-af9d-5d6f-b448-1dcd1266b3d5
 -- title:

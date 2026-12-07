@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_94.Thm_GlobalTheory_AdjRange_coVec_level
 -- name    : GlobalTheory.AdjRange.coVec_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:03:51.347983+00:00
 -- url     : https://prove2.me/theorems/20940a15-af36-57ee-ab71-93928010ebc9

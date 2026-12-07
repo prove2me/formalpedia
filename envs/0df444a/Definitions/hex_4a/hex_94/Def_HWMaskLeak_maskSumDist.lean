@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_94.Def_HWMaskLeak_maskSumDist
 -- name    : HWMaskLeak_maskSumDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:45.785199+00:00
 -- url     : https://prove2.me/theorems/4a94dcf3-c2b5-4047-9e70-1784e246598d
 -- title:

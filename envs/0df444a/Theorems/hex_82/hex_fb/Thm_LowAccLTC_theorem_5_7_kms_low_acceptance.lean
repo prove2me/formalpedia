@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_fb.Thm_LowAccLTC_theorem_5_7_kms_low_acceptance
 -- name    : LowAccLTC.theorem_5_7_kms_low_acceptance
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:39:53.884326+00:00
 -- url     : https://prove2.me/theorems/82fbf0a8-4428-45dd-8987-7996e83e81a0
 -- title:

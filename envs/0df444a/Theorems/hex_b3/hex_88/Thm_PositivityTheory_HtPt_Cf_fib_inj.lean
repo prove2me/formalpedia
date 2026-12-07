@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_88.Thm_PositivityTheory_HtPt_Cf_fib_inj
 -- name    : PositivityTheory.HtPt.Cf.fib_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:13:37.157285+00:00
 -- url     : https://prove2.me/theorems/b388d286-cac4-5e4e-9036-1323b368c969

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_19.Def_FoundationsRL_DECExamples_dec
 -- name    : FoundationsRL_DECExamples_dec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:22:34.059985+00:00
 -- url     : https://prove2.me/theorems/8419611e-893b-4556-8650-4d0d844fed91
 -- title:

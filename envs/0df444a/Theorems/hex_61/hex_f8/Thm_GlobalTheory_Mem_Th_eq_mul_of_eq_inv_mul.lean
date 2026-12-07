@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_f8.Thm_GlobalTheory_Mem_Th_eq_mul_of_eq_inv_mul
 -- name    : GlobalTheory.Mem.Th.eq_mul_of_eq_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:01.305144+00:00
 -- url     : https://prove2.me/theorems/61f85057-a601-5c5c-bae8-7d571c8a7650

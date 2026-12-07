@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_1b.Def_EulerianLE_chunkCode
 -- name    : EulerianLE_chunkCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:36.625031+00:00
 -- url     : https://prove2.me/theorems/a61ba5bb-df10-41dd-9326-9751a459a597
 -- title:

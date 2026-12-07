@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_1c.Def_ScalableMARL_NetworkedMDP
 -- name    : ScalableMARL_NetworkedMDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:29.639288+00:00
 -- url     : https://prove2.me/theorems/731c6dbd-d012-4df1-91b1-ab5cf647bbb3
 -- title:

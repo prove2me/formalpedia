@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_2f.Thm_Kyprianou_Ch09_stageC_result_9_10_whBernsteinMoments_rep_potentialLaplace_bernsteinRepresentation_changeOfVariables
 -- name    : Kyprianou.Ch09.stageC_result_9_10_whBernsteinMoments_rep_potentialLaplace_bernsteinRepresentation_changeOfVariables
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-04T08:19:52.697486+00:00
 -- url     : https://prove2.me/theorems/1a2fc50a-0c27-51a4-a3f3-dd7a18cd23f9

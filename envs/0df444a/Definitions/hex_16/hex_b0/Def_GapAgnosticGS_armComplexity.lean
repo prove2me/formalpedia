@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_b0.Def_GapAgnosticGS_armComplexity
 -- name    : GapAgnosticGS_armComplexity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:32:46.941725+00:00
 -- url     : https://prove2.me/theorems/16b09f12-ff51-4502-b92c-1119cf5d1160
 -- title:

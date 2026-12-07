@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_91.Def_MaxEntOCRS_deletedMD
 -- name    : MaxEntOCRS_deletedMD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:32.176451+00:00
 -- url     : https://prove2.me/theorems/de91f04b-11df-4c79-8bd7-1c2fb49561b3
 -- title:

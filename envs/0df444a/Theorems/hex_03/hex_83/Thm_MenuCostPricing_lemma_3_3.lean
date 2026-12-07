@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_83.Thm_MenuCostPricing_lemma_3_3
 -- name    : MenuCostPricing.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:18.741243+00:00
 -- url     : https://prove2.me/theorems/03836822-92b0-4e4c-b396-66c1a275efd2
 -- title:

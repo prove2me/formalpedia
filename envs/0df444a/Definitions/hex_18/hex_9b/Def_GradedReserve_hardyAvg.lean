@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_9b.Def_GradedReserve_hardyAvg
 -- name    : GradedReserve_hardyAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:00.404611+00:00
 -- url     : https://prove2.me/theorems/189b5324-1943-4ad5-a381-628fa98283c6
 -- title:

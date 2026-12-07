@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_91.Def_DoublyOptBandit_Smoothing
 -- name    : DoublyOptBandit_Smoothing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:47.716486+00:00
 -- url     : https://prove2.me/theorems/9991635c-b08f-44fc-a375-2d750dc4a8b3
 -- title:

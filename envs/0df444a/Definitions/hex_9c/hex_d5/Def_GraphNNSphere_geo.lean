@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_d5.Def_GraphNNSphere_geo
 -- name    : GraphNNSphere_geo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:08.325605+00:00
 -- url     : https://prove2.me/theorems/9cd560a6-f2ee-4e69-9ec3-2bfd34d5880a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_97.Def_LongShortSI_ClosedForms
 -- name    : LongShortSI_ClosedForms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:10.063018+00:00
 -- url     : https://prove2.me/theorems/ec97b26b-5945-464b-b2dd-0fb63de99ed2
 -- title:

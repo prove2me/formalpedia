@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_54.Thm_GlobalTheory_CompanionTheory_HeckeAct_ind_blk
 -- name    : GlobalTheory.CompanionTheory.HeckeAct.ind_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:23:22.113046+00:00
 -- url     : https://prove2.me/theorems/a754b4c3-4d0b-5151-bdf6-a59aa175d10d

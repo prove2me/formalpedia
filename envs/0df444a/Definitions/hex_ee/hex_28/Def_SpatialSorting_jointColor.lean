@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_28.Def_SpatialSorting_jointColor
 -- name    : SpatialSorting_jointColor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:41:00.45256+00:00
 -- url     : https://prove2.me/theorems/ee28ef3d-1097-4d09-a427-c4aab126aec4
 -- title:

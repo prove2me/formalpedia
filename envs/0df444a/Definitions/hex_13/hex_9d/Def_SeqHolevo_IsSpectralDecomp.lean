@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_9d.Def_SeqHolevo_IsSpectralDecomp
 -- name    : SeqHolevo_IsSpectralDecomp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:22.057795+00:00
 -- url     : https://prove2.me/theorems/139d2a9f-e43c-471e-8222-908f0b130e6e
 -- title:

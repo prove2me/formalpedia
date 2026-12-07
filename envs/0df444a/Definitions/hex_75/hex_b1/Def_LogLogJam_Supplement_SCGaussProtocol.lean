@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_b1.Def_LogLogJam_Supplement_SCGaussProtocol
 -- name    : LogLogJam_Supplement_SCGaussProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:51:54.143284+00:00
 -- url     : https://prove2.me/theorems/75b15bff-92d0-4b91-8d1a-f449badf1a9a
 -- title:

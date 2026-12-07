@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_6d.Def_SingleInteraction_Gadget_Hhat
 -- name    : SingleInteraction_Gadget_Hhat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:17.621206+00:00
 -- url     : https://prove2.me/theorems/bc6db46c-b7ae-4e77-89d1-6b32886519c5
 -- title:

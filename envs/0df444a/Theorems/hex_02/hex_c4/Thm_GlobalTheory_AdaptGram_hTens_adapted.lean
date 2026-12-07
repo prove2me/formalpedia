@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_c4.Thm_GlobalTheory_AdaptGram_hTens_adapted
 -- name    : GlobalTheory.AdaptGram.hTens_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:09:24.487499+00:00
 -- url     : https://prove2.me/theorems/02c48c55-e62c-5076-9d81-61b2ac5c3945

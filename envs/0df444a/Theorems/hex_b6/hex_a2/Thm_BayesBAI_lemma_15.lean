@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_a2.Thm_BayesBAI_lemma_15
 -- name    : BayesBAI.lemma_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:56:32.148289+00:00
 -- url     : https://prove2.me/theorems/b6a27572-3052-4dcd-92c3-52cd87c0d849
 -- title:

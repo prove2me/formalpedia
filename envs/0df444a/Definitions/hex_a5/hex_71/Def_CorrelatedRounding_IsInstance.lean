@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_71.Def_CorrelatedRounding_IsInstance
 -- name    : CorrelatedRounding_IsInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:37.466916+00:00
 -- url     : https://prove2.me/theorems/a5710cc7-fac1-4705-b48d-121c7b748ec2
 -- title:

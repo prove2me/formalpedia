@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_fa.Def_RiskBargaining_PAR
 -- name    : RiskBargaining_PAR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:29:54.514416+00:00
 -- url     : https://prove2.me/theorems/87fa6835-c901-4701-a20f-1d83cd8ed681
 -- title:

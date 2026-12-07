@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_15.Def_AggCG_Supplement_stopCost
 -- name    : AggCG_Supplement_stopCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:25:30.53658+00:00
 -- url     : https://prove2.me/theorems/f315aead-e81e-48f9-b10d-2c7b17e84705
 -- title:

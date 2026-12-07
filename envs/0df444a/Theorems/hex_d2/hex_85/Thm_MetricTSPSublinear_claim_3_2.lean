@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_85.Thm_MetricTSPSublinear_claim_3_2
 -- name    : MetricTSPSublinear.claim_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:28:47.884141+00:00
 -- url     : https://prove2.me/theorems/d285eb1c-d0ad-4cf4-8d0f-d62a5f5690e0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_e3.Thm_SampleMechDesign_Supplement_theorem_A_14
 -- name    : SampleMechDesign.Supplement.theorem_A_14
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:52:43.543127+00:00
 -- url     : https://prove2.me/theorems/f6e3a160-7eb9-4041-99a1-4d8fe6663a14
 -- title:

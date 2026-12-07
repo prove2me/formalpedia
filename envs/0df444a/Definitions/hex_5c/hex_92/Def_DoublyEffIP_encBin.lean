@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_92.Def_DoublyEffIP_encBin
 -- name    : DoublyEffIP_encBin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:02.468138+00:00
 -- url     : https://prove2.me/theorems/5c92c1a0-c3e7-46f1-8249-00c2a90f0067
 -- title:

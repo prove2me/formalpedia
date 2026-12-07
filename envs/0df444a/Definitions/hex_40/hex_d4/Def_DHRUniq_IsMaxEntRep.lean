@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_d4.Def_DHRUniq_IsMaxEntRep
 -- name    : DHRUniq_IsMaxEntRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:32.761895+00:00
 -- url     : https://prove2.me/theorems/40d41f9e-b9ca-450e-8cc8-283a94a038df
 -- title:

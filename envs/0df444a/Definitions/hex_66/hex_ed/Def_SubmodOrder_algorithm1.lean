@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_ed.Def_SubmodOrder_algorithm1
 -- name    : SubmodOrder_algorithm1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:44.587442+00:00
 -- url     : https://prove2.me/theorems/66ed6726-137f-4c2a-adc0-be68894e48f1
 -- title:

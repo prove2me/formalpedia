@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_fc.Thm_ConvexRMDP_Supplement_theorem_4_2
 -- name    : ConvexRMDP.Supplement.theorem_4_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:56:36.213482+00:00
 -- url     : https://prove2.me/theorems/9efc439a-237f-5132-aacb-a877640861df
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_71.Thm_PetzFisher_lemma_1_1_diagonal_form_and_order
 -- name    : PetzFisher.lemma_1_1_diagonal_form_and_order
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:09.290412+00:00
 -- url     : https://prove2.me/theorems/ba71074b-b232-44b6-848a-d68a4327dfdd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_bf.Def_PADMPriv_proxImage
 -- name    : PADMPriv_proxImage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:04.887221+00:00
 -- url     : https://prove2.me/theorems/f3bf988b-a63e-4a1b-ad66-8ba53d58b4f2
 -- title:

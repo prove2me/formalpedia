@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_15.Def_DRSub4633_FqInt
 -- name    : DRSub4633_FqInt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:03:41.519233+00:00
 -- url     : https://prove2.me/theorems/9515ed01-a54e-4003-9208-fe67976140b7
 -- title:

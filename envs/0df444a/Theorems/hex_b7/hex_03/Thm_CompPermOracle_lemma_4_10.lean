@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_03.Thm_CompPermOracle_lemma_4_10
 -- name    : CompPermOracle.lemma_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:53:50.626225+00:00
 -- url     : https://prove2.me/theorems/b7033877-dc21-40b4-88b3-958238fb5255
 -- title:

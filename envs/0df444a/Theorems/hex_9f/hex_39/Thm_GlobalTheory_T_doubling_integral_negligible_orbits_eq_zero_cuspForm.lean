@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_39.Thm_GlobalTheory_T_doubling_integral_negligible_orbits_eq_zero_cuspForm
 -- name    : GlobalTheory.T.doubling_integral_negligible_orbits_eq_zero_cuspForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:18:54.484402+00:00
 -- url     : https://prove2.me/theorems/9f398b5f-20ac-5db4-b418-54254ffc3fd1

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_6a.Thm_ResAllocGaps_eq_EC_15
 -- name    : ResAllocGaps.eq_EC_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:17.6092+00:00
 -- url     : https://prove2.me/theorems/a76ae313-7905-4146-8ae7-c394f1699073
 -- title:

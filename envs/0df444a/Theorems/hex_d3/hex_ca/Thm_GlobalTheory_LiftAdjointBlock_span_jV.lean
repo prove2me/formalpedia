@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_ca.Thm_GlobalTheory_LiftAdjointBlock_span_jV
 -- name    : GlobalTheory.LiftAdjointBlock.span_jV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:09.392584+00:00
 -- url     : https://prove2.me/theorems/d3ca0200-cf81-50b2-9986-846f89cf476b

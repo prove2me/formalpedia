@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_c5.Def_NAMatchEst_RandAlg_par
 -- name    : NAMatchEst_RandAlg_par
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:52:13.762642+00:00
 -- url     : https://prove2.me/theorems/fdc55264-2399-43a6-8e3d-368b87fe956c
 -- title:

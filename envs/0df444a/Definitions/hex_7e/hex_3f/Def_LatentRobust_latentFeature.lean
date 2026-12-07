@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_3f.Def_LatentRobust_latentFeature
 -- name    : LatentRobust_latentFeature
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:34.047028+00:00
 -- url     : https://prove2.me/theorems/7e3f2819-2421-486c-9f8a-6f072c1b641f
 -- title:

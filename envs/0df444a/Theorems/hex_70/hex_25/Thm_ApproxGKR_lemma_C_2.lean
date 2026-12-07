@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_25.Thm_ApproxGKR_lemma_C_2
 -- name    : ApproxGKR.lemma_C_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:57.169147+00:00
 -- url     : https://prove2.me/theorems/70255457-3e85-4c5a-bd6f-9df82309d958
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_72.Def_InflMaxAdapt_edgeProb
 -- name    : InflMaxAdapt_edgeProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:21.675623+00:00
 -- url     : https://prove2.me/theorems/227282ef-0a34-43bd-a41d-84bd3535679b
 -- title:

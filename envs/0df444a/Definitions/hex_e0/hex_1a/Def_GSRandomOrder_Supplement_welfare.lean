@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_1a.Def_GSRandomOrder_Supplement_welfare
 -- name    : GSRandomOrder_Supplement_welfare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:06:07.003118+00:00
 -- url     : https://prove2.me/theorems/e01af511-7c8e-4d4e-9db2-d14213bf4b44
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_ae.Def_MultiSelectPandora_encA3Out
 -- name    : MultiSelectPandora_encA3Out
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:14:31.34452+00:00
 -- url     : https://prove2.me/theorems/9eaeb5ab-196d-4d9b-bfd3-78c49a568ea6
 -- title:

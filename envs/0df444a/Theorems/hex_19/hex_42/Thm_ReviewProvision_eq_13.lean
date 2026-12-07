@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_42.Thm_ReviewProvision_eq_13
 -- name    : ReviewProvision.eq_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:57:52.034996+00:00
 -- url     : https://prove2.me/theorems/1942c5e9-aeb2-4afb-8c9b-94f9fc36235e
 -- title:

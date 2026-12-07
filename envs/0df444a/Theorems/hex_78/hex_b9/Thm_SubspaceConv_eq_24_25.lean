@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_b9.Thm_SubspaceConv_eq_24_25
 -- name    : SubspaceConv.eq_24_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:34.333203+00:00
 -- url     : https://prove2.me/theorems/78b9e389-7839-4b24-bea9-b0d2712c2f49
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_0f.Def_QuarticGap_Phi
 -- name    : QuarticGap_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:05.130833+00:00
 -- url     : https://prove2.me/theorems/f10fdc1b-6627-47de-b6ed-aebd72482061
 -- title:

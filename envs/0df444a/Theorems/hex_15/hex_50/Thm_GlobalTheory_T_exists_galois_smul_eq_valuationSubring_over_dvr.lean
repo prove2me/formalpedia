@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_50.Thm_GlobalTheory_T_exists_galois_smul_eq_valuationSubring_over_dvr
 -- name    : GlobalTheory.T.exists_galois_smul_eq_valuationSubring_over_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:33.279359+00:00
 -- url     : https://prove2.me/theorems/15508e91-5342-5a0c-a7b4-bed84d9f2653

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_7c.Thm_ResultantVNP_theorem_1_4
 -- name    : ResultantVNP.theorem_1_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:37:14.989366+00:00
 -- url     : https://prove2.me/theorems/5c7c7594-6248-409b-a757-48e52a6a9fe7
 -- title:

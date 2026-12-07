@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_3b.Thm_KarpLiptonOM_lemma_A_3_9
 -- name    : KarpLiptonOM.lemma_A_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:23.053449+00:00
 -- url     : https://prove2.me/theorems/c53b7ff5-602e-45c7-bfe9-cc877b1271ea
 -- title:

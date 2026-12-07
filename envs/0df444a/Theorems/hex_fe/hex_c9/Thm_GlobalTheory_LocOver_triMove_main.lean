@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_c9.Thm_GlobalTheory_LocOver_triMove_main
 -- name    : GlobalTheory.LocOver.triMove_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:10.609928+00:00
 -- url     : https://prove2.me/theorems/fec91c9d-70e2-5498-a732-262c871f2d90

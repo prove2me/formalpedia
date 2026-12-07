@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_61.Thm_BlockchainNV_traditional_optimal_profit
 -- name    : BlockchainNV.traditional_optimal_profit
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:18.603618+00:00
 -- url     : https://prove2.me/theorems/21617a9c-789c-4f5a-9bb6-7a92130d5501
 -- title:

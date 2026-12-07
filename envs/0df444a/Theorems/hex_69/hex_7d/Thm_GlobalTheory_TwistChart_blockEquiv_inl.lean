@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_7d.Thm_GlobalTheory_TwistChart_blockEquiv_inl
 -- name    : GlobalTheory.TwistChart.blockEquiv_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:19:45.75267+00:00
 -- url     : https://prove2.me/theorems/697d6dfe-2259-5ee4-81d0-ac083bc55090

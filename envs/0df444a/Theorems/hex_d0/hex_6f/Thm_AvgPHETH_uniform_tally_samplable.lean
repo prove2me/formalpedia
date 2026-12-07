@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_6f.Thm_AvgPHETH_uniform_tally_samplable
 -- name    : AvgPHETH.uniform_tally_samplable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:31:41.76134+00:00
 -- url     : https://prove2.me/theorems/d06fa2ce-aca8-4acc-9848-f1d68bfe2a2a
 -- title:

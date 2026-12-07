@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_de.Def_HardcoreSlices_Supplement_indepSlice
 -- name    : HardcoreSlices_Supplement_indepSlice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:28:22.274749+00:00
 -- url     : https://prove2.me/theorems/92de16c7-f943-43de-b266-4460572aa81b
 -- title:

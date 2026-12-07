@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_7e.Thm_P2M_GlobalTheory_CoefLatIso_map_smul_int__9a123538f34c
 -- name    : P2M_GlobalTheory_CoefLatIso_map_smul_int__9a123538f34c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:16.364574+00:00
 -- url     : https://prove2.me/theorems/627e734a-02d5-5604-a400-8031e876d5d7

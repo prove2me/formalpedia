@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_09.Thm_UpperTheory_V_Ws_Bl_gwIneq
 -- name    : UpperTheory.V.Ws.Bl.gwIneq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:34.435123+00:00
 -- url     : https://prove2.me/theorems/85098930-ece1-578d-96ea-571739cfe0e7

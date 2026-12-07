@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_9b.Thm_EffHorizonProphet_lemma_13
 -- name    : EffHorizonProphet.lemma_13
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:50.588651+00:00
 -- url     : https://prove2.me/theorems/b19b82b9-ce32-4950-981a-e238dfa24be4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_40.Thm_GlobalTheory_TorusHeight_norm_ofReal_inv_sub_one
 -- name    : GlobalTheory.TorusHeight.norm_ofReal_inv_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:59.462978+00:00
 -- url     : https://prove2.me/theorems/fe4018e0-78d9-5319-bfa2-a9ab3eb21a44

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d7.Thm_GlobalTheory_PlaneProj_proj_core
 -- name    : GlobalTheory.PlaneProj.proj_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:53:43.673706+00:00
 -- url     : https://prove2.me/theorems/ead77582-1a96-589c-84b1-02c7a047bf82

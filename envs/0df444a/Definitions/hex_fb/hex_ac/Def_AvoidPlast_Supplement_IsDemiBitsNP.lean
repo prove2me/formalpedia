@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_ac.Def_AvoidPlast_Supplement_IsDemiBitsNP
 -- name    : AvoidPlast_Supplement_IsDemiBitsNP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:07:49.639688+00:00
 -- url     : https://prove2.me/theorems/fbac6f66-3aa2-424e-915b-0edaeefb858a
 -- title:

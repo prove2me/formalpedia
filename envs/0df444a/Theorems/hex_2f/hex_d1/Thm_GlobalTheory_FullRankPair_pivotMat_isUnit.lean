@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_d1.Thm_GlobalTheory_FullRankPair_pivotMat_isUnit
 -- name    : GlobalTheory.FullRankPair.pivotMat_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:26.322661+00:00
 -- url     : https://prove2.me/theorems/2fd11411-ab94-5241-a7e9-c92e56bed030

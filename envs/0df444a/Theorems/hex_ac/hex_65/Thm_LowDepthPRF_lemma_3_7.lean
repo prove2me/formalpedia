@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_65.Thm_LowDepthPRF_lemma_3_7
 -- name    : LowDepthPRF.lemma_3_7
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:44.937188+00:00
 -- url     : https://prove2.me/theorems/ac650e7a-f8cb-44e9-8d26-8ed8e853caa4
 -- title:

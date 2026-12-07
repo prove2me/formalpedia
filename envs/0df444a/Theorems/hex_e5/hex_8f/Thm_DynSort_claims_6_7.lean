@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_8f.Thm_DynSort_claims_6_7
 -- name    : DynSort.claims_6_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:26.006661+00:00
 -- url     : https://prove2.me/theorems/e58f0d72-bae5-4508-85d9-0979eed7066b
 -- title:

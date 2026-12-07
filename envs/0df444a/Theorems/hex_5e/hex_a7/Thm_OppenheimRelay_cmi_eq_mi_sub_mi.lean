@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_a7.Thm_OppenheimRelay_cmi_eq_mi_sub_mi
 -- name    : OppenheimRelay.cmi_eq_mi_sub_mi
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:29:08.405759+00:00
 -- url     : https://prove2.me/theorems/5ea707bb-9ef7-48ff-b37c-ed41e749f7b4
 -- title:

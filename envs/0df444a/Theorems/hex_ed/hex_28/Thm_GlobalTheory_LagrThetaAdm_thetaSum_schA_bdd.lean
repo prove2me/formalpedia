@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_28.Thm_GlobalTheory_LagrThetaAdm_thetaSum_schA_bdd
 -- name    : GlobalTheory.LagrThetaAdm.thetaSum_schA_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:23:43.893378+00:00
 -- url     : https://prove2.me/theorems/ed2896a4-ef8d-562c-8f13-a34c630c00cd

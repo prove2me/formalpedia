@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_e5.Def_L22EigEst_sampMat
 -- name    : L22EigEst_sampMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:12:24.57026+00:00
 -- url     : https://prove2.me/theorems/a4e57182-6835-4acc-8359-fee1e8da14be
 -- title:

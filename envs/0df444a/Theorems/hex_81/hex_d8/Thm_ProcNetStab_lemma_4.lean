@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_d8.Thm_ProcNetStab_lemma_4
 -- name    : ProcNetStab.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:44:41.044495+00:00
 -- url     : https://prove2.me/theorems/81d89480-404b-40c1-ac66-282853cb7fda
 -- title:

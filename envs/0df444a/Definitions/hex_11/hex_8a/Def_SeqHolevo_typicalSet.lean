@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_8a.Def_SeqHolevo_typicalSet
 -- name    : SeqHolevo_typicalSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:26.909988+00:00
 -- url     : https://prove2.me/theorems/118a63a5-5a2e-4288-aeb7-38eae7a8caca
 -- title:

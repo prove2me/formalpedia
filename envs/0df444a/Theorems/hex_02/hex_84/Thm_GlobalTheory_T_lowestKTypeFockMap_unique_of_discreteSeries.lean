@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_84.Thm_GlobalTheory_T_lowestKTypeFockMap_unique_of_discreteSeries
 -- name    : GlobalTheory.T.lowestKTypeFockMap_unique_of_discreteSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:24.141643+00:00
 -- url     : https://prove2.me/theorems/02843809-b673-5cbe-8bed-31497a1c560f

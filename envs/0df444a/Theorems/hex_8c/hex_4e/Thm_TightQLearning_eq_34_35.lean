@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_4e.Thm_TightQLearning_eq_34_35
 -- name    : TightQLearning.eq_34_35
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:53.806993+00:00
 -- url     : https://prove2.me/theorems/8c4e3213-9309-414d-8990-7c7ad2f90362
 -- title:

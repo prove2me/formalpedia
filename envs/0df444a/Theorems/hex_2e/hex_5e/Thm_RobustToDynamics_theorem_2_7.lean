@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_5e.Thm_RobustToDynamics_theorem_2_7
 -- name    : RobustToDynamics.theorem_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:41:32.368028+00:00
 -- url     : https://prove2.me/theorems/2e5e276b-e233-416b-94ad-15f0506b663b
 -- title:

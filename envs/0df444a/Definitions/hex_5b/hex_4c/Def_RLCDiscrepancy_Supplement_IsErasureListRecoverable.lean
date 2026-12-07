@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_4c.Def_RLCDiscrepancy_Supplement_IsErasureListRecoverable
 -- name    : RLCDiscrepancy_Supplement_IsErasureListRecoverable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:48:12.815813+00:00
 -- url     : https://prove2.me/theorems/5b4c498c-f286-4e11-b342-187d6b680496
 -- title:

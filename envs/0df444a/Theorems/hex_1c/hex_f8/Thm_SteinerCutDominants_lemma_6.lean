@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_f8.Thm_SteinerCutDominants_lemma_6
 -- name    : SteinerCutDominants.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:45.045745+00:00
 -- url     : https://prove2.me/theorems/1cf8a889-ad2f-4cdd-a082-d5714c1677f4
 -- title:

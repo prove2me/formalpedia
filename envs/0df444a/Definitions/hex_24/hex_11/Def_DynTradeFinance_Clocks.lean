@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_11.Def_DynTradeFinance_Clocks
 -- name    : DynTradeFinance_Clocks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:23.269139+00:00
 -- url     : https://prove2.me/theorems/2411caf6-dc04-454f-95e3-dc87a3eb1cb5
 -- title:

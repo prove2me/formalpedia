@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_37.Thm_GlobalTheory_ArchFactorFin_heisFin_irreducible
 -- name    : GlobalTheory.ArchFactorFin.heisFin_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:56.974133+00:00
 -- url     : https://prove2.me/theorems/ed372939-3f71-52da-b683-6a602ad18748

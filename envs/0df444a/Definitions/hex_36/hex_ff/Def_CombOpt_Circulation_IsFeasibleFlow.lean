@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_ff.Def_CombOpt_Circulation_IsFeasibleFlow
 -- name    : CombOpt_Circulation_IsFeasibleFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:03:05.529693+00:00
 -- url     : https://prove2.me/theorems/36ff5655-9cf2-4a3d-90b8-2e67e194f319
 -- title:

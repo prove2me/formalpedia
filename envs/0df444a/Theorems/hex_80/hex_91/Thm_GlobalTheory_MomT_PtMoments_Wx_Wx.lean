@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_91.Thm_GlobalTheory_MomT_PtMoments_Wx_Wx
 -- name    : GlobalTheory.MomT.PtMoments.Wx_Wx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:49:27.492691+00:00
 -- url     : https://prove2.me/theorems/8091d6d8-b212-58d9-9bee-1fb5afdfcfa0

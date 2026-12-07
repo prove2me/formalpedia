@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_43.Def_RankOneSK_resX
 -- name    : RankOneSK_resX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:31.185785+00:00
 -- url     : https://prove2.me/theorems/ac43477b-22f0-4d05-a55c-2780834664bb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_cf.Def_DRBatchBandit_EntropyIntegral
 -- name    : DRBatchBandit_EntropyIntegral
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:09.314079+00:00
 -- url     : https://prove2.me/theorems/02cf4d81-b1a2-471f-bf18-762715e40312
 -- title:

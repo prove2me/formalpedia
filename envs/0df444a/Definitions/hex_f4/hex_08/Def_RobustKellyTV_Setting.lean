@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_08.Def_RobustKellyTV_Setting
 -- name    : RobustKellyTV_Setting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:36.082386+00:00
 -- url     : https://prove2.me/theorems/f4088eac-6c8f-4551-9bdc-e1bbf6a8e980
 -- title:

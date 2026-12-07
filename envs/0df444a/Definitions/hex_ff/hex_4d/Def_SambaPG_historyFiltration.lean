@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_4d.Def_SambaPG_historyFiltration
 -- name    : SambaPG_historyFiltration
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:36.735815+00:00
 -- url     : https://prove2.me/theorems/ff4dc160-f823-431c-8016-c9b1d1950f16
 -- title:

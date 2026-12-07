@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c3.Thm_GlobalTheory_EvAdm_comp_mem_adm
 -- name    : GlobalTheory.EvAdm.comp_mem_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:20:58.155496+00:00
 -- url     : https://prove2.me/theorems/86c34833-f0b5-5691-9063-e88cd886baff

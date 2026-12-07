@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_5b.Def_MetricMinTest_Cna
 -- name    : MetricMinTest_Cna
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:11:02.832897+00:00
 -- url     : https://prove2.me/theorems/915bd1ec-9729-4adc-b4b8-a2f74cdc63d1
 -- title:

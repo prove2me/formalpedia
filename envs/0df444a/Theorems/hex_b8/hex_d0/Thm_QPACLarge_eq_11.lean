@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_d0.Thm_QPACLarge_eq_11
 -- name    : QPACLarge.eq_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:38.398761+00:00
 -- url     : https://prove2.me/theorems/b8d0f809-46de-42aa-89c6-fe0c62a2b3fb
 -- title:

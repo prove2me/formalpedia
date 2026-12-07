@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_0a.Thm_UCalibDirichlet_theorem_1_8
 -- name    : UCalibDirichlet.theorem_1_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:50.962111+00:00
 -- url     : https://prove2.me/theorems/430a212a-1541-4c52-9bfe-9c671ae09419
 -- title:

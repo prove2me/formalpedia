@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_2b.Def_SimpleMenus_pay
 -- name    : SimpleMenus_pay
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:55.040281+00:00
 -- url     : https://prove2.me/theorems/f22b0991-790c-4670-b96b-31f9a970794e
 -- title:

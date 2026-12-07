@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_c6.Def_GuhaBroadcast_mixture
 -- name    : GuhaBroadcast_mixture
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:34.000993+00:00
 -- url     : https://prove2.me/theorems/83c6e790-ee5b-4c63-ad7f-37647351d4d8
 -- title:

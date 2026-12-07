@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_9a.Def_TwoStageMatch_Supplement_Algorithm2
 -- name    : TwoStageMatch_Supplement_Algorithm2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:08:07.186948+00:00
 -- url     : https://prove2.me/theorems/ca9aee67-4136-50b3-918c-067c737691c0
 -- title:

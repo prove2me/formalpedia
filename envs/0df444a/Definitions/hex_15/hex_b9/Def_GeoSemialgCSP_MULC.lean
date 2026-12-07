@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_b9.Def_GeoSemialgCSP_MULC
 -- name    : GeoSemialgCSP_MULC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:03.478386+00:00
 -- url     : https://prove2.me/theorems/15b931fa-c6ee-4bd3-971e-9c5d660f7c12
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_cc.Def_ExpConMinimax_IsRun
 -- name    : ExpConMinimax_IsRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:27.955818+00:00
 -- url     : https://prove2.me/theorems/e3ccd9a1-2867-47c0-adeb-e70a3ab59dbd
 -- title:

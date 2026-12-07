@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_00.Def_KnownFidelity_Rank_Tj
 -- name    : KnownFidelity_Rank_Tj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:50.104341+00:00
 -- url     : https://prove2.me/theorems/8800e99b-233c-4d11-9c93-b02ba42bf953
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ea.Thm_GlobalTheory_T_unitaryPair_of_transposedGram_inverseGram
 -- name    : GlobalTheory.T.unitaryPair_of_transposedGram_inverseGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:20.92777+00:00
 -- url     : https://prove2.me/theorems/25eaac55-e8ad-5d4d-96d2-34b892b576e2

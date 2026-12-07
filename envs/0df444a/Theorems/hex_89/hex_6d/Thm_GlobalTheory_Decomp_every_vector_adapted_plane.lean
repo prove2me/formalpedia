@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_6d.Thm_GlobalTheory_Decomp_every_vector_adapted_plane
 -- name    : GlobalTheory.Decomp.every_vector_adapted_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:58.985047+00:00
 -- url     : https://prove2.me/theorems/896dd142-43a6-5efc-a9ed-4d43e607984d

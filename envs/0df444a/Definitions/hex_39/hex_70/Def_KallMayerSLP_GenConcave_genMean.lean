@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_70.Def_KallMayerSLP_GenConcave_genMean
 -- name    : KallMayerSLP_GenConcave_genMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:52.645667+00:00
 -- url     : https://prove2.me/theorems/39701b0a-8202-40cf-b71e-25207be0dc8a
 -- title:

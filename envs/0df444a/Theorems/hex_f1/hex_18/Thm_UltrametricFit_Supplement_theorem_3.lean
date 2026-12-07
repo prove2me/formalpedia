@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_18.Thm_UltrametricFit_Supplement_theorem_3
 -- name    : UltrametricFit.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:21:57.539918+00:00
 -- url     : https://prove2.me/theorems/f11897a2-6f26-4624-b6b7-3d105736dc10
 -- title:

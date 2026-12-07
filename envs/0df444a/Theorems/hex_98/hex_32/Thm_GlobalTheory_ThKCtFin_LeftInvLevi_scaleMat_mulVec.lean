@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_32.Thm_GlobalTheory_ThKCtFin_LeftInvLevi_scaleMat_mulVec
 -- name    : GlobalTheory.ThKCtFin.LeftInvLevi.scaleMat_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:50:46.589131+00:00
 -- url     : https://prove2.me/theorems/9832c617-47c6-5e77-86a4-4a510fad4b66

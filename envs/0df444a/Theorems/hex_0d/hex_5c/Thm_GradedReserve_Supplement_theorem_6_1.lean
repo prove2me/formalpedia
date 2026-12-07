@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_5c.Thm_GradedReserve_Supplement_theorem_6_1
 -- name    : GradedReserve.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:55:40.875776+00:00
 -- url     : https://prove2.me/theorems/0d5c16f8-4f7f-4790-944c-5174172877fc
 -- title:

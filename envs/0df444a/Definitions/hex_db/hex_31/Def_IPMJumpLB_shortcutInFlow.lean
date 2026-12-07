@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_31.Def_IPMJumpLB_shortcutInFlow
 -- name    : IPMJumpLB_shortcutInFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:02.738802+00:00
 -- url     : https://prove2.me/theorems/db313a76-2cff-45e3-a52f-e5075810726c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_02.Def_MatchedUCLB_OracleAlg_candPt
 -- name    : MatchedUCLB_OracleAlg_candPt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:43.153955+00:00
 -- url     : https://prove2.me/theorems/e5025edc-3378-484d-8908-c07d45ab510e
 -- title:

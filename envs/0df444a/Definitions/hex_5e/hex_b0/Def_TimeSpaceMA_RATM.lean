@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_b0.Def_TimeSpaceMA_RATM
 -- name    : TimeSpaceMA_RATM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:07.205487+00:00
 -- url     : https://prove2.me/theorems/5eb038e7-8c4d-4892-9c9e-5260d76a9be8
 -- title:

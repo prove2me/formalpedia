@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ac.Thm_PositivityTheory_SiegelWeilFormula_Act_C5_Meas_one_em
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C5.Meas.one_em
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:44:51.218914+00:00
 -- url     : https://prove2.me/theorems/e4ac2138-a571-5a7f-b0b9-45fdb2816a28

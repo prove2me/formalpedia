@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_9f.Thm_UCalibDirichlet_lemma_B_1
 -- name    : UCalibDirichlet.lemma_B_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:54.017112+00:00
 -- url     : https://prove2.me/theorems/c99f4f13-83f2-4843-82e8-ec937e0c59ea
 -- title:

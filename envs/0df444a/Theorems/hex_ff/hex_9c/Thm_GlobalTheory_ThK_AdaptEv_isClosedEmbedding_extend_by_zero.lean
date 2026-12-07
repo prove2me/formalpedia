@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_9c.Thm_GlobalTheory_ThK_AdaptEv_isClosedEmbedding_extend_by_zero
 -- name    : GlobalTheory.ThK.AdaptEv.isClosedEmbedding_extend_by_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:17:42.147117+00:00
 -- url     : https://prove2.me/theorems/ff9c6d8a-d6f7-5202-bee3-972c60d75d0e

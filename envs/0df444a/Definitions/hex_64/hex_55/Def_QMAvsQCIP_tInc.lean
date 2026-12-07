@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_55.Def_QMAvsQCIP_tInc
 -- name    : QMAvsQCIP_tInc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:46:14.893776+00:00
 -- url     : https://prove2.me/theorems/64556559-c1bd-47d4-a1c4-ff09aa0f88c1
 -- title:

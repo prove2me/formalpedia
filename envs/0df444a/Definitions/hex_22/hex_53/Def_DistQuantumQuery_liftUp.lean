@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_53.Def_DistQuantumQuery_liftUp
 -- name    : DistQuantumQuery_liftUp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:21.40083+00:00
 -- url     : https://prove2.me/theorems/2253c233-d5ea-4eb0-9de9-7946807366bd
 -- title:

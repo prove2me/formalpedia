@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_b7.Def_TightClock_ssWelfare
 -- name    : TightClock_ssWelfare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:10:51.130329+00:00
 -- url     : https://prove2.me/theorems/80b77118-4582-466e-9891-697eba513fc1
 -- title:

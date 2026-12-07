@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_70.Thm_QuadBogolyubov_proposition_D_10
 -- name    : QuadBogolyubov.proposition_D_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:20.387207+00:00
 -- url     : https://prove2.me/theorems/987037f9-a66c-40a9-939a-f2196ce1a3bb
 -- title:

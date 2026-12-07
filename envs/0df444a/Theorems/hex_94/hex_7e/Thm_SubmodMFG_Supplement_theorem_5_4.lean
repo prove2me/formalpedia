@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_7e.Thm_SubmodMFG_Supplement_theorem_5_4
 -- name    : SubmodMFG.Supplement.theorem_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:24:56.192707+00:00
 -- url     : https://prove2.me/theorems/947e9375-fc5e-4221-a35e-4041e2e16434
 -- title:

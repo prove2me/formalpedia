@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_f9.Thm_GlobalTheory_TowerRestrict_sympl_iso
 -- name    : GlobalTheory.TowerRestrict.sympl_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:09.147208+00:00
 -- url     : https://prove2.me/theorems/bdf9d90e-aa1c-5935-8eff-10021919ec3d

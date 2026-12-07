@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_58.Def_CardinalMatching_IsEnvyFree
 -- name    : CardinalMatching_IsEnvyFree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:30.961983+00:00
 -- url     : https://prove2.me/theorems/4858f82d-3da3-4d0d-a9a9-64717ca9709b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_6c.Def_SpectrumLB_Supplement_projAvg
 -- name    : SpectrumLB_Supplement_projAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:58:01.641209+00:00
 -- url     : https://prove2.me/theorems/0f6cf421-a110-4ba9-be85-ea1e7c2edbef
 -- title:

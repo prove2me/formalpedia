@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_b7.Thm_StochAutoreg_classG_sample_complexity
 -- name    : StochAutoreg.classG_sample_complexity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:25:16.470192+00:00
 -- url     : https://prove2.me/theorems/5db701eb-b424-47b0-9a1d-520f6742f94b
 -- title:

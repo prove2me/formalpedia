@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_4e.Def_PolytopeSchedPF_Schedule
 -- name    : PolytopeSchedPF_Schedule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:18:39.412974+00:00
 -- url     : https://prove2.me/theorems/1f4e5096-399a-46b5-aa9e-803254b79841
 -- title:

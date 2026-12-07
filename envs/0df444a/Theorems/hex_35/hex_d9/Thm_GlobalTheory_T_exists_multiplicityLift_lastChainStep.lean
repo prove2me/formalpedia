@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_d9.Thm_GlobalTheory_T_exists_multiplicityLift_lastChainStep
 -- name    : GlobalTheory.T.exists_multiplicityLift_lastChainStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:59:23.170787+00:00
 -- url     : https://prove2.me/theorems/35d9bec8-9100-52d1-9ba8-7a06e5708b22

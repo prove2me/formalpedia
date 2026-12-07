@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_6d.Thm_GlobalTheory_DiagUnip_incV_zero
 -- name    : GlobalTheory.DiagUnip.incV_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:05:32.607178+00:00
 -- url     : https://prove2.me/theorems/536d0ae8-b6f7-53d2-9ef1-7923ac97552a

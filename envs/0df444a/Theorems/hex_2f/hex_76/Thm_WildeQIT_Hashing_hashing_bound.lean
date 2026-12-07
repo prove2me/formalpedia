@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_76.Thm_WildeQIT_Hashing_hashing_bound
 -- name    : WildeQIT.Hashing.hashing_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:23:11.342044+00:00
 -- url     : https://prove2.me/theorems/2f7633d1-0b7b-467e-a063-9cf0d1e0fdfa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_b0.Def_ExploreLQMFG_Tilt
 -- name    : ExploreLQMFG_Tilt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:37.433366+00:00
 -- url     : https://prove2.me/theorems/7bb0c4a0-b992-428d-8644-f37985a860f7
 -- title:

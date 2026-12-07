@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_ae.Def_CleveDiVincenzo_Schumacher_trunc
 -- name    : CleveDiVincenzo_Schumacher_trunc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:20:37.872351+00:00
 -- url     : https://prove2.me/theorems/d0aea860-ea3e-46af-89e0-e8882441bf64
 -- title:

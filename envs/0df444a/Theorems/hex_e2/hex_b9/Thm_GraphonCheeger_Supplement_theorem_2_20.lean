@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_b9.Thm_GraphonCheeger_Supplement_theorem_2_20
 -- name    : GraphonCheeger.Supplement.theorem_2_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:25:14.424205+00:00
 -- url     : https://prove2.me/theorems/e2b9f96b-4a10-4edc-98b7-1cc3a3a6824b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_d4.Def_PrettyGoodShadow_failureProb
 -- name    : PrettyGoodShadow_failureProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:29:05.96943+00:00
 -- url     : https://prove2.me/theorems/7cd4ecf4-1b61-40a1-b513-3e7aa3515f8d
 -- title:

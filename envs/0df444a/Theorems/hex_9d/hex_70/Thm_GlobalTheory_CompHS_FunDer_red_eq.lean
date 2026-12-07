@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_70.Thm_GlobalTheory_CompHS_FunDer_red_eq
 -- name    : GlobalTheory.CompHS.FunDer.red_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:54.998696+00:00
 -- url     : https://prove2.me/theorems/9d707d38-e8ac-52c1-bcdb-61d5052cb43a

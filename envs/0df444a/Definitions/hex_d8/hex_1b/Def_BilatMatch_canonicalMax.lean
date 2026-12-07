@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_1b.Def_BilatMatch_canonicalMax
 -- name    : BilatMatch_canonicalMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:07.00421+00:00
 -- url     : https://prove2.me/theorems/d81b8a98-cb26-4d06-a6f4-d7309ba8743a
 -- title:

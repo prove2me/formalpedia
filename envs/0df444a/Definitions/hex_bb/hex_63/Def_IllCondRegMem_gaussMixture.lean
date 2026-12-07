@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_63.Def_IllCondRegMem_gaussMixture
 -- name    : IllCondRegMem_gaussMixture
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:33.100752+00:00
 -- url     : https://prove2.me/theorems/bb637732-9210-4b23-b362-872d2691849a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_f7.Thm_SubsetConvFPRAS_theorem_1_6
 -- name    : SubsetConvFPRAS.theorem_1_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:26.601477+00:00
 -- url     : https://prove2.me/theorems/c1f7ec03-8fed-44c2-b731-14474ab3fdc1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_b9.Def_BayesClock_LowHighTerms
 -- name    : BayesClock_LowHighTerms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:11.443625+00:00
 -- url     : https://prove2.me/theorems/76b90801-3b69-455c-ac74-4065aad41c6c
 -- title:

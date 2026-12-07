@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_63.Thm_QThermalClassical_theorem_35_long_range
 -- name    : QThermalClassical.theorem_35_long_range
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:28.925114+00:00
 -- url     : https://prove2.me/theorems/6f639007-1541-4f84-9a1a-e4304269a327
 -- title:

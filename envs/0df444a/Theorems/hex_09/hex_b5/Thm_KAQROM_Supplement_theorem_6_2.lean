@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_b5.Thm_KAQROM_Supplement_theorem_6_2
 -- name    : KAQROM.Supplement.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:54:14.213608+00:00
 -- url     : https://prove2.me/theorems/09b56e0c-235b-4a21-abbb-7090d5e7daa9
 -- title:

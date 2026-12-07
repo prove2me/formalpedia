@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_af.Def_ShapleyNV_FirstMoment
 -- name    : ShapleyNV_FirstMoment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:08.721982+00:00
 -- url     : https://prove2.me/theorems/2faf6211-9686-4a61-8f75-705fc1c94ba8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_e0.Thm_GlobalTheory_CompanionTheory_RmModel_fix_of_killed
 -- name    : GlobalTheory.CompanionTheory.RmModel.fix_of_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:10:58.119402+00:00
 -- url     : https://prove2.me/theorems/66e0d534-c772-5d79-9df5-bda70c9e1556

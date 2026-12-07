@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_54.Thm_GlobalTheory_LineDerSum_exists_lines_of_infPts
 -- name    : GlobalTheory.LineDerSum.exists_lines_of_infPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:12:30.403478+00:00
 -- url     : https://prove2.me/theorems/c454bd95-03a6-5803-843f-2fa4a6fbce19

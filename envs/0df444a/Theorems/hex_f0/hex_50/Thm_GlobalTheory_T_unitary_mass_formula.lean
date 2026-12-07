@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_50.Thm_GlobalTheory_T_unitary_mass_formula
 -- name    : GlobalTheory.T.unitary_mass_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:16.127987+00:00
 -- url     : https://prove2.me/theorems/f050cc69-3834-51ef-80ce-aee737be4ef3

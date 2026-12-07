@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_7f.Def_PCLAssort_ip1Value
 -- name    : PCLAssort_ip1Value
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:52.431366+00:00
 -- url     : https://prove2.me/theorems/0a7f75c7-37c1-4652-b990-9bb326b2bc5d
 -- title:

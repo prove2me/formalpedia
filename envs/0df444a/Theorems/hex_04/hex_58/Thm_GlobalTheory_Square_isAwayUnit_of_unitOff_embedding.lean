@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_58.Thm_GlobalTheory_Square_isAwayUnit_of_unitOff_embedding
 -- name    : GlobalTheory.Square.isAwayUnit_of_unitOff_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:35.351503+00:00
 -- url     : https://prove2.me/theorems/0458e372-2123-51ce-9e09-042cd9293e89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_24.Thm_GlobalTheory_T_kernelLift_gelfandInvariantFinite_of_finite
 -- name    : GlobalTheory.T.kernelLift_gelfandInvariantFinite_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:36.313363+00:00
 -- url     : https://prove2.me/theorems/86241b8a-9c11-5276-b76f-02afa6ad5075

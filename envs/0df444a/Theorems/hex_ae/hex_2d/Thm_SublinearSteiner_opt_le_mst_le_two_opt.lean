@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_2d.Thm_SublinearSteiner_opt_le_mst_le_two_opt
 -- name    : SublinearSteiner.opt_le_mst_le_two_opt
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:43:48.437881+00:00
 -- url     : https://prove2.me/theorems/ae2d560b-1572-4e9c-b9f9-9d05a7d5ae39
 -- title:

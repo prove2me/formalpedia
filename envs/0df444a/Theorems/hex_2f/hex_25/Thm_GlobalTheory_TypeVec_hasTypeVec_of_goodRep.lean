@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_25.Thm_GlobalTheory_TypeVec_hasTypeVec_of_goodRep
 -- name    : GlobalTheory.TypeVec.hasTypeVec_of_goodRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:20:20.104312+00:00
 -- url     : https://prove2.me/theorems/2f25a009-c950-529f-9a73-2cff63fd8196

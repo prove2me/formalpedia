@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_d3.Def_RandGraphStates_pMinus
 -- name    : RandGraphStates_pMinus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:00:37.299439+00:00
 -- url     : https://prove2.me/theorems/dbd3794c-ab44-44c8-a7eb-85c715520988
 -- title:

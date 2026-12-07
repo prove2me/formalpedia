@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_56.Thm_GlobalTheory_CompanionTheory_EllLoc_csr_global
 -- name    : GlobalTheory.CompanionTheory.EllLoc.csr_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:59:18.403512+00:00
 -- url     : https://prove2.me/theorems/be56700e-9aae-59a3-8c89-70aea32a427a

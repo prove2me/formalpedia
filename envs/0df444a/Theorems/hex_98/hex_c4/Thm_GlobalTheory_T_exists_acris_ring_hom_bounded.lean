@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c4.Thm_GlobalTheory_T_exists_acris_ring_hom_bounded
 -- name    : GlobalTheory.T.exists_acris_ring_hom_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:06:53.659482+00:00
 -- url     : https://prove2.me/theorems/98c4b0c5-6ed0-55fb-8b39-fa4654878172

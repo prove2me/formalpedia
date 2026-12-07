@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_04.Thm_GlobalTheory_HatIntSmul_single_mem_stdLat
 -- name    : GlobalTheory.HatIntSmul.single_mem_stdLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:00.272854+00:00
 -- url     : https://prove2.me/theorems/61044326-0371-519c-8816-107e4af65f5c

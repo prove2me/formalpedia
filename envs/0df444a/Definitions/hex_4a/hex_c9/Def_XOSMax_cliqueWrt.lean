@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_c9.Def_XOSMax_cliqueWrt
 -- name    : XOSMax_cliqueWrt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:42.012628+00:00
 -- url     : https://prove2.me/theorems/4ac93e02-8c39-4772-895b-b07b4af4fe80
 -- title:

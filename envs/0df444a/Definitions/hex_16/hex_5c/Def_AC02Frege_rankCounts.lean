@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_5c.Def_AC02Frege_rankCounts
 -- name    : AC02Frege_rankCounts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:50:26.886909+00:00
 -- url     : https://prove2.me/theorems/165cfac1-6325-440d-a096-6df909e3bab8
 -- title:

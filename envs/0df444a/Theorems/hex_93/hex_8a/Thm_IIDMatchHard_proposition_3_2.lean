@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_8a.Thm_IIDMatchHard_proposition_3_2
 -- name    : IIDMatchHard.proposition_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:06:18.192578+00:00
 -- url     : https://prove2.me/theorems/938a5bd0-3fc3-4943-bb25-dcd3330cdfe4
 -- title:

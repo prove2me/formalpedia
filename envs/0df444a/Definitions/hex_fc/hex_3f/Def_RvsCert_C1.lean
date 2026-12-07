@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_3f.Def_RvsCert_C1
 -- name    : RvsCert_C1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:40:59.382583+00:00
 -- url     : https://prove2.me/theorems/fc3ff174-7ed5-4279-93d2-091fd360965d
 -- title:

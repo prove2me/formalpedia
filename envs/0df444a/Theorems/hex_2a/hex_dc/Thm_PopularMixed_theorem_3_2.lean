@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_dc.Thm_PopularMixed_theorem_3_2
 -- name    : PopularMixed.theorem_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:40.685233+00:00
 -- url     : https://prove2.me/theorems/2adc1b17-e3d3-43de-9723-d13b13018bdb
 -- title:

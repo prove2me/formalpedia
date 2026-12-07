@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_3b.Def_HZTractability_Supplement_TwoSlopeInst
 -- name    : HZTractability_Supplement_TwoSlopeInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:29:40.627055+00:00
 -- url     : https://prove2.me/theorems/dd3b5d3f-b280-40b8-82f4-9bad02532026
 -- title:

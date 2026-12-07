@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_8a.Def_RandomOrderCRS_Regularize
 -- name    : RandomOrderCRS_Regularize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:04.717534+00:00
 -- url     : https://prove2.me/theorems/fa8aac42-8498-4916-a5bb-a946b8c404c4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_6b.Thm_SampleMechDesign_Supplement_theorem_4_6
 -- name    : SampleMechDesign.Supplement.theorem_4_6
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:49:06.055439+00:00
 -- url     : https://prove2.me/theorems/656b1b7f-e3fc-46d7-b19f-251fa458e7f8
 -- title:

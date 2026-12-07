@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_7c.Def_MinrankTW_SLP
 -- name    : MinrankTW_SLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:08.512586+00:00
 -- url     : https://prove2.me/theorems/1b7c84f2-7612-4eca-87df-b51e0625cc35
 -- title:

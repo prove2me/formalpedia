@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_2f.Thm_GlobalTheory_T_translatedStdLattice_lattice_comparison_rational
 -- name    : GlobalTheory.T.translatedStdLattice_lattice_comparison_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:52.736524+00:00
 -- url     : https://prove2.me/theorems/6f2fc4f3-3f30-561f-9343-6e4e338e2380

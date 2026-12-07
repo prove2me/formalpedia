@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_52.Def_StaticCalendar_pathRev
 -- name    : StaticCalendar_pathRev
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:04.198375+00:00
 -- url     : https://prove2.me/theorems/e6522df2-3da2-4efe-9d40-d062adf39afc
 -- title:

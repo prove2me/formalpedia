@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_06.Thm_GlobalTheory_sections_eqLocus_ideal
 -- name    : GlobalTheory.sections_eqLocus_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:07.492288+00:00
 -- url     : https://prove2.me/theorems/0b06071c-0739-50b0-bd7a-1ea610040b77

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_d4.Def_SpatialSorting_Hstar
 -- name    : SpatialSorting_Hstar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:57.28994+00:00
 -- url     : https://prove2.me/theorems/24d47012-61eb-4ceb-8719-684f663ee5f4
 -- title:

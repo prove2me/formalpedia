@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_47.Thm_PositivityTheory_Member_ZakTransform_off_add
 -- name    : PositivityTheory.Member.ZakTransform.off_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:30.369692+00:00
 -- url     : https://prove2.me/theorems/6247dca1-0a25-597f-876b-e8c03384b687

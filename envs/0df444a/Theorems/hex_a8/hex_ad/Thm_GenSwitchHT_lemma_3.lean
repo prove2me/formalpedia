@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_ad.Thm_GenSwitchHT_lemma_3
 -- name    : GenSwitchHT.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:39.402457+00:00
 -- url     : https://prove2.me/theorems/a8adf4d5-9ddc-41db-a352-425544052881
 -- title:

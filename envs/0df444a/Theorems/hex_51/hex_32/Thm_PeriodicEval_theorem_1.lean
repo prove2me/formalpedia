@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_32.Thm_PeriodicEval_theorem_1
 -- name    : PeriodicEval.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:10:09.585359+00:00
 -- url     : https://prove2.me/theorems/513291c0-0b85-4581-b50d-0f6192ea952f
 -- title:

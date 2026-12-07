@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_c5.Def_RandomLPIPM_Algo1Phase
 -- name    : RandomLPIPM_Algo1Phase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:46.245639+00:00
 -- url     : https://prove2.me/theorems/8fc5bca9-ceac-4327-9208-8657538c063f
 -- title:

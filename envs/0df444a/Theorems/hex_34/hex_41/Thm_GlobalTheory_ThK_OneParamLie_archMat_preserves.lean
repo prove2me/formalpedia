@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_41.Thm_GlobalTheory_ThK_OneParamLie_archMat_preserves
 -- name    : GlobalTheory.ThK.OneParamLie.archMat_preserves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:32.660544+00:00
 -- url     : https://prove2.me/theorems/34415176-e8f2-5edb-b9ea-62f46ef86478

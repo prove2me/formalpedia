@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_d3.Thm_SubexpPrimes_identity_3
 -- name    : SubexpPrimes.identity_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:43.282589+00:00
 -- url     : https://prove2.me/theorems/8fd32bdc-8772-49b6-9ede-6c590042fb82
 -- title:

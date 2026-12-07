@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_2d.Thm_GlobalTheory_GoodSS_Heart_inWL_tmul
 -- name    : GlobalTheory.GoodSS.Heart.inWL_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:50.468965+00:00
 -- url     : https://prove2.me/theorems/842d761a-d1b6-518e-a397-3f66b8777d8e

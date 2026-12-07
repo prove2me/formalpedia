@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ce.Thm_GlobalTheory_Cyc_ClassBound_scalar_step
 -- name    : GlobalTheory.Cyc.ClassBound.scalar_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:06:52.775594+00:00
 -- url     : https://prove2.me/theorems/d5ced219-70db-5d17-b3f3-a6acce68f777

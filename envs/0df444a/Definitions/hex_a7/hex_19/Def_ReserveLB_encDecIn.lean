@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_19.Def_ReserveLB_encDecIn
 -- name    : ReserveLB_encDecIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:24.89191+00:00
 -- url     : https://prove2.me/theorems/a7197a15-b03b-45d1-a051-aa067d9f5db2
 -- title:

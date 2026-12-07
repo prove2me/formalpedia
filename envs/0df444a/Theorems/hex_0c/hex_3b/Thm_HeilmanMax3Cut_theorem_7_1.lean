@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_3b.Thm_HeilmanMax3Cut_theorem_7_1
 -- name    : HeilmanMax3Cut.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:11.931046+00:00
 -- url     : https://prove2.me/theorems/0c3b807f-bc41-4f1b-889e-d3a27b437928
 -- title:

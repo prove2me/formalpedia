@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_13.Thm_NonlinearPriority_lemma_A1_c
 -- name    : NonlinearPriority.lemma_A1_c
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:27.654979+00:00
 -- url     : https://prove2.me/theorems/5c13602d-a273-4172-88ff-0c71b65b0f21
 -- title:

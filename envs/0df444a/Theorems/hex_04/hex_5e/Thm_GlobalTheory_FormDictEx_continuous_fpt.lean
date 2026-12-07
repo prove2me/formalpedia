@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_5e.Thm_GlobalTheory_FormDictEx_continuous_fpt
 -- name    : GlobalTheory.FormDictEx.continuous_fpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:11.08246+00:00
 -- url     : https://prove2.me/theorems/045e9a42-4314-5feb-9223-fac7f7111bd7

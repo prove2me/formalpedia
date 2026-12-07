@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_a3.Thm_GlobalTheory_MixedLagrX_le_finrank_lagrX
 -- name    : GlobalTheory.MixedLagrX.le_finrank_lagrX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:16:57.560769+00:00
 -- url     : https://prove2.me/theorems/19a322c1-e37a-5fe3-aa82-9783fc67dfb8

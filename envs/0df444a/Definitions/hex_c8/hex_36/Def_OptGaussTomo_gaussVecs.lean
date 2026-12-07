@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_36.Def_OptGaussTomo_gaussVecs
 -- name    : OptGaussTomo_gaussVecs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:05:56.870339+00:00
 -- url     : https://prove2.me/theorems/c836edc8-498c-4909-a0c1-fb3ef5378fac
 -- title:

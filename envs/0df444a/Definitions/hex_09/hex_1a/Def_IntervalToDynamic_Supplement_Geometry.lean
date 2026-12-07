@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_1a.Def_IntervalToDynamic_Supplement_Geometry
 -- name    : IntervalToDynamic_Supplement_Geometry
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:35:43.250943+00:00
 -- url     : https://prove2.me/theorems/091ad397-14d7-4a0b-8eed-9a83dacf759c
 -- title:

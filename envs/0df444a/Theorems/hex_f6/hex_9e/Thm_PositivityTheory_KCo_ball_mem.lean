@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_9e.Thm_PositivityTheory_KCo_ball_mem
 -- name    : PositivityTheory.KCo.ball_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:32.75537+00:00
 -- url     : https://prove2.me/theorems/f69ebc53-355f-581c-9054-e224d3bac69c

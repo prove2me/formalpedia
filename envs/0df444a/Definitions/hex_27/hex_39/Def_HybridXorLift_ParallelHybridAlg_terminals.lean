@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_39.Def_HybridXorLift_ParallelHybridAlg_terminals
 -- name    : HybridXorLift_ParallelHybridAlg_terminals
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:56.027433+00:00
 -- url     : https://prove2.me/theorems/27395788-2dd4-4968-bcca-094470c46bcf
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_1c.Thm_PositivityTheory_Rg_Sw_Glob_DBoundH_famPQ_holo
 -- name    : PositivityTheory.Rg.Sw.Glob.DBoundH.famPQ_holo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:51.865003+00:00
 -- url     : https://prove2.me/theorems/c81c62d5-7e44-5c00-af95-aee266ba57ba

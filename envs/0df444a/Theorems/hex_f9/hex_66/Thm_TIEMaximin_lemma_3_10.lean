@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_66.Thm_TIEMaximin_lemma_3_10
 -- name    : TIEMaximin.lemma_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:42:40.181304+00:00
 -- url     : https://prove2.me/theorems/f966b303-e8d2-40b5-ba09-9c763da9c316
 -- title:

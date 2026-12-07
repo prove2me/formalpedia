@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_22.Thm_FastMinority_theorem_1_1
 -- name    : FastMinority.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:58.800897+00:00
 -- url     : https://prove2.me/theorems/ef22e262-c04a-46b8-b6ae-040fd9e2008f
 -- title:

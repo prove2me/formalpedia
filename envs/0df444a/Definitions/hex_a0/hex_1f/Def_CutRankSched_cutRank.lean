@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_1f.Def_CutRankSched_cutRank
 -- name    : CutRankSched_cutRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:34:00.940827+00:00
 -- url     : https://prove2.me/theorems/a01f11d7-737d-4967-9857-ef8c438fbdb6
 -- title:

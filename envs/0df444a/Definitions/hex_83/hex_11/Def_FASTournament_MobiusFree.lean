@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_11.Def_FASTournament_MobiusFree
 -- name    : FASTournament_MobiusFree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:24.423121+00:00
 -- url     : https://prove2.me/theorems/831192d9-b929-4a74-b123-beac8a3d79f4
 -- title:

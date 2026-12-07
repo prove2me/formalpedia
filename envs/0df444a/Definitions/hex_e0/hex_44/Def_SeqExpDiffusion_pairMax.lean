@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_44.Def_SeqExpDiffusion_pairMax
 -- name    : SeqExpDiffusion_pairMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:01.981921+00:00
 -- url     : https://prove2.me/theorems/e0448ba9-a629-45ec-a331-ee6e10530fa3
 -- title:

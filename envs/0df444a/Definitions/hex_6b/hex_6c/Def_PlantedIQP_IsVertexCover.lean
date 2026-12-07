@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_6c.Def_PlantedIQP_IsVertexCover
 -- name    : PlantedIQP_IsVertexCover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:32.50469+00:00
 -- url     : https://prove2.me/theorems/6b6c4bbd-25c8-4f21-b2a0-9a0e55ed2955
 -- title:

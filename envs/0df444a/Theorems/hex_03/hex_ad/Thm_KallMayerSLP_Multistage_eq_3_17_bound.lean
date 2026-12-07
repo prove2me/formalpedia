@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_ad.Thm_KallMayerSLP_Multistage_eq_3_17_bound
 -- name    : KallMayerSLP.Multistage.eq_3_17_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:22:43.69293+00:00
 -- url     : https://prove2.me/theorems/03ad65a5-249e-4083-9185-8ba03c2624e6
 -- title:

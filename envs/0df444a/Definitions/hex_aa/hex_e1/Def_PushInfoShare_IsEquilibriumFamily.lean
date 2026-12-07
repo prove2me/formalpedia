@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_e1.Def_PushInfoShare_IsEquilibriumFamily
 -- name    : PushInfoShare_IsEquilibriumFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:48:53.835822+00:00
 -- url     : https://prove2.me/theorems/aae19085-a30b-419f-bd4c-19b380554227
 -- title:

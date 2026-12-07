@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_1a.Thm_KallMayerSLP_ValueOfInfo_proposition_2_2
 -- name    : KallMayerSLP.ValueOfInfo.proposition_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:16:12.354423+00:00
 -- url     : https://prove2.me/theorems/961ab8df-e5cb-46f3-9c85-f46094b7d58e
 -- title:

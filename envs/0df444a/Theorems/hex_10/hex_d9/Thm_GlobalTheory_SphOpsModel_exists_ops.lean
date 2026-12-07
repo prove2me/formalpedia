@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_d9.Thm_GlobalTheory_SphOpsModel_exists_ops
 -- name    : GlobalTheory.SphOpsModel.exists_ops
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:06.40249+00:00
 -- url     : https://prove2.me/theorems/10d92751-7194-53f7-af54-6f6acc8d3b7a

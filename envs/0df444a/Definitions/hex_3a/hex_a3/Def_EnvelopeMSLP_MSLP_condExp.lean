@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_a3.Def_EnvelopeMSLP_MSLP_condExp
 -- name    : EnvelopeMSLP_MSLP_condExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:32.485327+00:00
 -- url     : https://prove2.me/theorems/3aa3c2fe-41c7-49b6-b098-1d8d5943acbd
 -- title:

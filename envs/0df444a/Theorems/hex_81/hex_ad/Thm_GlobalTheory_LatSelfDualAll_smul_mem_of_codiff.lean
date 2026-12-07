@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ad.Thm_GlobalTheory_LatSelfDualAll_smul_mem_of_codiff
 -- name    : GlobalTheory.LatSelfDualAll.smul_mem_of_codiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:23.795568+00:00
 -- url     : https://prove2.me/theorems/81ad71a9-a115-5228-8571-eaf277322edc

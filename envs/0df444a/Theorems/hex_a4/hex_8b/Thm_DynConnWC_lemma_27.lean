@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_8b.Thm_DynConnWC_lemma_27
 -- name    : DynConnWC.lemma_27
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:30:41.819253+00:00
 -- url     : https://prove2.me/theorems/a48be45e-fd2e-4ec2-9672-332c50a6dd17
 -- title:

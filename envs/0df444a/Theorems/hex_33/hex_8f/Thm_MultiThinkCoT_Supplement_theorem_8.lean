@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_8f.Thm_MultiThinkCoT_Supplement_theorem_8
 -- name    : MultiThinkCoT.Supplement.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:59:50.100239+00:00
 -- url     : https://prove2.me/theorems/338f0a38-a48c-48ea-8543-8bba5d314159
 -- title:

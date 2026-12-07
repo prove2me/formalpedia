@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_72.Def_SpatialSorting_Supplement_Integrated
 -- name    : SpatialSorting_Supplement_Integrated
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:35:56.478342+00:00
 -- url     : https://prove2.me/theorems/2172e64d-6274-4e03-be85-cf2812d4b082
 -- title:

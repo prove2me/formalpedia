@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_2a.Def_OptimalSpectrum_Entangled_Fobs
 -- name    : OptimalSpectrum_Entangled_Fobs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:21:54.714973+00:00
 -- url     : https://prove2.me/theorems/522a225b-d622-403b-b087-986e26fcd852
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_3e.Thm_PositivityTheory_Member_ZakTransform_Z_int_fderiv_eq_zero
 -- name    : PositivityTheory.Member.ZakTransform.Z.int_fderiv_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:44.510488+00:00
 -- url     : https://prove2.me/theorems/943eea96-7c1c-517c-943f-019b280428e8

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_b4.Thm_PolytopeSchedPF_Supplement_theorem_6_6
 -- name    : PolytopeSchedPF.Supplement.theorem_6_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:24:18.267831+00:00
 -- url     : https://prove2.me/theorems/02b46b21-6b4e-4423-aece-7e577262b0eb
 -- title:

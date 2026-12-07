@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_82.Def_LevyExtrema_SBA_SBAErrors
 -- name    : LevyExtrema_SBA_SBAErrors
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:41:01.306276+00:00
 -- url     : https://prove2.me/theorems/69821a32-d142-4b97-9763-c34d0f619968
 -- title:

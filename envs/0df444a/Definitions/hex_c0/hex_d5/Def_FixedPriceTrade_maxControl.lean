@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_d5.Def_FixedPriceTrade_maxControl
 -- name    : FixedPriceTrade_maxControl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:32.863197+00:00
 -- url     : https://prove2.me/theorems/c0d5b055-e494-4093-bd15-032546e06f10
 -- title:

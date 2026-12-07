@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_c6.Def_FirstOrderFG_Vterm
 -- name    : FirstOrderFG_Vterm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:22.004169+00:00
 -- url     : https://prove2.me/theorems/fec6bce5-38ba-448f-acd3-282783870a18
 -- title:

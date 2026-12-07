@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_4a.Thm_GlobalTheory_LowForm_projH_idem
 -- name    : GlobalTheory.LowForm.projH_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:26:16.670593+00:00
 -- url     : https://prove2.me/theorems/0d4abeac-86dc-5681-92c0-be279c525fc4

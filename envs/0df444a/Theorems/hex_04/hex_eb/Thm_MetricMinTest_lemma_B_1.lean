@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_eb.Thm_MetricMinTest_lemma_B_1
 -- name    : MetricMinTest.lemma_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:25.404993+00:00
 -- url     : https://prove2.me/theorems/04eb193d-1c5b-4d87-930f-32fe6f6eed29
 -- title:

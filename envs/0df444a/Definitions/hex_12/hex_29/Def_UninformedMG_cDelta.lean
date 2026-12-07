@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_29.Def_UninformedMG_cDelta
 -- name    : UninformedMG_cDelta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:22.522248+00:00
 -- url     : https://prove2.me/theorems/1229c266-554e-41ab-be93-a19847540e8b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_e1.Def_MultiSelectPandora_IsWeitzmanRule
 -- name    : MultiSelectPandora_IsWeitzmanRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:08:39.9972+00:00
 -- url     : https://prove2.me/theorems/6ae1d5ac-4b44-484e-bbc3-a0400ecfcc0c
 -- title:

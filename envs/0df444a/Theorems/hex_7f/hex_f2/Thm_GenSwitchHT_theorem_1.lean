@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_f2.Thm_GenSwitchHT_theorem_1
 -- name    : GenSwitchHT.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:47.758474+00:00
 -- url     : https://prove2.me/theorems/7ff264f3-f148-46b3-b9fc-8e0fcb963867
 -- title:

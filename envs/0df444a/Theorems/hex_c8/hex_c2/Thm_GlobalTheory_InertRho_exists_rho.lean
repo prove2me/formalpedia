@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_c2.Thm_GlobalTheory_InertRho_exists_rho
 -- name    : GlobalTheory.InertRho.exists_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:13.982402+00:00
 -- url     : https://prove2.me/theorems/c8c2843f-5d6b-5b88-a9aa-e7cc313bec3a

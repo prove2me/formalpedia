@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_56.Def_FourMsgQMA_LWEHyp
 -- name    : FourMsgQMA_LWEHyp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:29:03.992612+00:00
 -- url     : https://prove2.me/theorems/3c56998f-ce17-4226-8c06-ec48c7cabc0c
 -- title:

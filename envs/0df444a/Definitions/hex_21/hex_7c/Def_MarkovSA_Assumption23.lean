@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_7c.Def_MarkovSA_Assumption23
 -- name    : MarkovSA_Assumption23
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:20.167494+00:00
 -- url     : https://prove2.me/theorems/217c3d90-3995-400f-8c0a-bd12b34e1893
 -- title:

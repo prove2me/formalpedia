@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_84.Def_KallMayerSLP_KKT_primalFunction
 -- name    : KallMayerSLP_KKT_primalFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:29.502396+00:00
 -- url     : https://prove2.me/theorems/ad848be0-7d77-4aea-975b-01aaff782615
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_01.Thm_LowErrExt_Supplement_theorem_1_3
 -- name    : LowErrExt.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:34:11.550143+00:00
 -- url     : https://prove2.me/theorems/2c01fc72-1d78-452b-826e-72ef8d1c5717
 -- title:

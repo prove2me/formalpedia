@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_83.Def_SpacePropTest_Tester
 -- name    : SpacePropTest_Tester
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:35.883449+00:00
 -- url     : https://prove2.me/theorems/20834d3e-b2d4-4a79-a265-92a0c3321b93
 -- title:

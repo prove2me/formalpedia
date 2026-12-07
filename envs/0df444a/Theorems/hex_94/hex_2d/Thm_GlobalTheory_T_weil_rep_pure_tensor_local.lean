@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_2d.Thm_GlobalTheory_T_weil_rep_pure_tensor_local
 -- name    : GlobalTheory.T.weil_rep_pure_tensor_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:03:26.461538+00:00
 -- url     : https://prove2.me/theorems/942d3bf7-b496-5eb7-b22f-588eefc16794

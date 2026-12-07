@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_dc.Thm_GlobalTheory_T_pure_tensor_mem_schwartz_adelic
 -- name    : GlobalTheory.T.pure_tensor_mem_schwartz_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:51:37.531342+00:00
 -- url     : https://prove2.me/theorems/14dc87a1-8302-531b-8f58-c2e7e6cae5bf

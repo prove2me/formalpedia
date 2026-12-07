@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_3c.Thm_GlobalTheory_ThetaFibMax_derivOp_eq
 -- name    : GlobalTheory.ThetaFibMax.derivOp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:38:25.668575+00:00
 -- url     : https://prove2.me/theorems/6d3cf651-b312-5f95-83c6-f282d70754ef

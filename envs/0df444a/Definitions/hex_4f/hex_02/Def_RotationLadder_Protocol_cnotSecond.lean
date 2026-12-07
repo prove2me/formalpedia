@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_02.Def_RotationLadder_Protocol_cnotSecond
 -- name    : RotationLadder_Protocol_cnotSecond
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:53.455093+00:00
 -- url     : https://prove2.me/theorems/4f028f0b-63fa-4aad-b942-cc46b25be79a
 -- title:

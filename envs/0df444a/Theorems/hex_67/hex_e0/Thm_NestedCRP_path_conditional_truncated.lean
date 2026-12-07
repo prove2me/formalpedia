@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_e0.Thm_NestedCRP_path_conditional_truncated
 -- name    : NestedCRP.path_conditional_truncated
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:45.381892+00:00
 -- url     : https://prove2.me/theorems/67e06190-c64a-46de-8691-485b04b82127
 -- title:

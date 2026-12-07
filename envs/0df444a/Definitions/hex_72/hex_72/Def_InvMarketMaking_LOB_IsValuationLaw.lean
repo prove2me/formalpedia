@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_72.Def_InvMarketMaking_LOB_IsValuationLaw
 -- name    : InvMarketMaking_LOB_IsValuationLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:18:42.877227+00:00
 -- url     : https://prove2.me/theorems/7272b060-2801-48db-8284-b00dde341d33
 -- title:

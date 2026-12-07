@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_f0.Def_MetricMinTest_Supplement_InBlockClass
 -- name    : MetricMinTest_Supplement_InBlockClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:34:26.948807+00:00
 -- url     : https://prove2.me/theorems/d8f0b39c-9540-4079-a9cb-71de2378fb60
 -- title:

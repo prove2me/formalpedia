@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_6b.Def_BewleyGE_interiorPrices
 -- name    : BewleyGE_interiorPrices
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:14.729688+00:00
 -- url     : https://prove2.me/theorems/4c6bbf16-b503-4c0d-9d51-e1c2e76d6404
 -- title:

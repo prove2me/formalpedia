@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_97.Thm_QuadSDE_lemma_8
 -- name    : QuadSDE.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:44.143407+00:00
 -- url     : https://prove2.me/theorems/c597ea3d-20e5-4e84-88b9-8f245bba836a
 -- title:

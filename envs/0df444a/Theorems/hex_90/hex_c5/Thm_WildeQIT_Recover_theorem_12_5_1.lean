@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_c5.Thm_WildeQIT_Recover_theorem_12_5_1
 -- name    : WildeQIT.Recover.theorem_12_5_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:22:35.675135+00:00
 -- url     : https://prove2.me/theorems/90c5fb4a-20ae-48f5-bedc-7b9dbce2e052
 -- title:

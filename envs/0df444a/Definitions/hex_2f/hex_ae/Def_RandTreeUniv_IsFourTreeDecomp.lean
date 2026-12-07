@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_ae.Def_RandTreeUniv_IsFourTreeDecomp
 -- name    : RandTreeUniv_IsFourTreeDecomp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:21.070489+00:00
 -- url     : https://prove2.me/theorems/2faef39c-53f3-4806-b2b8-7f66cd862059
 -- title:

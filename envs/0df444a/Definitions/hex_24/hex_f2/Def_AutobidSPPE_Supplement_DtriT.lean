@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_f2.Def_AutobidSPPE_Supplement_DtriT
 -- name    : AutobidSPPE_Supplement_DtriT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:52:03.98739+00:00
 -- url     : https://prove2.me/theorems/24f24f9e-39e6-45ea-83da-c47936749805
 -- title:

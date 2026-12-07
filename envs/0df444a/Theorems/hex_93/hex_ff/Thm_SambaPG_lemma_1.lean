@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_ff.Thm_SambaPG_lemma_1
 -- name    : SambaPG.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:03.667363+00:00
 -- url     : https://prove2.me/theorems/93ff368e-f1bb-4821-886b-1fc927606ecf
 -- title:

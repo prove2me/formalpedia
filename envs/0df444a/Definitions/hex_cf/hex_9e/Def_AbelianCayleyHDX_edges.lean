@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_9e.Def_AbelianCayleyHDX_edges
 -- name    : AbelianCayleyHDX_edges
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:25:33.645762+00:00
 -- url     : https://prove2.me/theorems/cf9ef3a9-c5b4-4dd2-b096-4a303a534e37
 -- title:

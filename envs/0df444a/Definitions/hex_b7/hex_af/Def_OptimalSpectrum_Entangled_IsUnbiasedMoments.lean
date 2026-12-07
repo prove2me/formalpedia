@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_af.Def_OptimalSpectrum_Entangled_IsUnbiasedMoments
 -- name    : OptimalSpectrum_Entangled_IsUnbiasedMoments
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:37.627931+00:00
 -- url     : https://prove2.me/theorems/b7af56eb-adab-4be8-98e8-6615e7117881
 -- title:

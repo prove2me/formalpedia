@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_28.Def_FreeOrderEPTAS_thresholdRule
 -- name    : FreeOrderEPTAS_thresholdRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:02.126902+00:00
 -- url     : https://prove2.me/theorems/05283d91-c6fe-4eef-897a-5517e5a885cc
 -- title:

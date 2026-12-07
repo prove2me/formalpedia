@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_21.Def_AcceptSubcube_ratio11
 -- name    : AcceptSubcube_ratio11
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:38.193224+00:00
 -- url     : https://prove2.me/theorems/a5211c94-fc81-44cb-afc2-9efea77ca4b8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_b8.Thm_BoundedParamMDP_IntervalEval_theorem11_fixed_points
 -- name    : BoundedParamMDP.IntervalEval.theorem11_fixed_points
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T01:09:06.847602+00:00
 -- url     : https://prove2.me/theorems/e5b8acfd-aa2f-444b-832a-2d995b4592b4

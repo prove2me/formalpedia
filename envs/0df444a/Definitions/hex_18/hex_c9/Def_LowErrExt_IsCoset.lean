@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_c9.Def_LowErrExt_IsCoset
 -- name    : LowErrExt_IsCoset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:30.21662+00:00
 -- url     : https://prove2.me/theorems/18c9ff2c-3136-48d4-acd3-f3f738091518
 -- title:

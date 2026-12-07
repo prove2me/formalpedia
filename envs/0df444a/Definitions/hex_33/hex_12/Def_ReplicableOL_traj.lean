@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_12.Def_ReplicableOL_traj
 -- name    : ReplicableOL_traj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:16.798746+00:00
 -- url     : https://prove2.me/theorems/33121b2c-c56d-44a2-bd63-6bd8c5237d60
 -- title:

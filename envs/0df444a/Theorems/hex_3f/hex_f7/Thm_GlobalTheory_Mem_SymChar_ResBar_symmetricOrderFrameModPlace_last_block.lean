@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_f7.Thm_GlobalTheory_Mem_SymChar_ResBar_symmetricOrderFrameModPlace_last_block
 -- name    : GlobalTheory.Mem.SymChar.ResBar.symmetricOrderFrameModPlace_last_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:24.484486+00:00
 -- url     : https://prove2.me/theorems/3ff747a3-429a-53eb-b812-acfcc66d1402

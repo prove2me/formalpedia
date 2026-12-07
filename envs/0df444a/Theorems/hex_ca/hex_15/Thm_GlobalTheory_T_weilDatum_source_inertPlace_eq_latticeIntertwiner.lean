@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_15.Thm_GlobalTheory_T_weilDatum_source_inertPlace_eq_latticeIntertwiner
 -- name    : GlobalTheory.T.weilDatum_source_inertPlace_eq_latticeIntertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:41.153855+00:00
 -- url     : https://prove2.me/theorems/ca152fd6-96b6-57ed-8065-d16922009076

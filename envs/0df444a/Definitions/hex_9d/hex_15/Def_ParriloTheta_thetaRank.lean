@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_15.Def_ParriloTheta_thetaRank
 -- name    : ParriloTheta_thetaRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:01.098261+00:00
 -- url     : https://prove2.me/theorems/9d1565b6-398d-4f75-bf47-9682add807f5
 -- title:

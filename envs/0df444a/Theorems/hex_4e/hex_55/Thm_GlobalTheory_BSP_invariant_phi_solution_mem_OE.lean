@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_55.Thm_GlobalTheory_BSP_invariant_phi_solution_mem_OE
 -- name    : GlobalTheory.BSP.invariant_phi_solution_mem_OE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:14:06.545353+00:00
 -- url     : https://prove2.me/theorems/4e557680-cc43-57a2-bf43-9e8b091e71c4

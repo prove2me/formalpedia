@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_7f.Def_SamplingAC0_Supplement_ACSampler
 -- name    : SamplingAC0_Supplement_ACSampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:39:49.193234+00:00
 -- url     : https://prove2.me/theorems/447f18d2-7e3e-4adc-bc2a-422cd5b50518
 -- title:

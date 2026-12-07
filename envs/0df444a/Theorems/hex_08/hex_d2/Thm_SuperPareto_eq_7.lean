@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_d2.Thm_SuperPareto_eq_7
 -- name    : SuperPareto.eq_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:21.514356+00:00
 -- url     : https://prove2.me/theorems/08d2e646-d5ef-4f79-ae43-40c686a2fa20
 -- title:

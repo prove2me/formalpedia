@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_11.Thm_MemQueryFeas_lemma_13
 -- name    : MemQueryFeas.lemma_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:39:26.455456+00:00
 -- url     : https://prove2.me/theorems/6d114d4f-3a92-4182-9989-cad02a5cbcf4
 -- title:

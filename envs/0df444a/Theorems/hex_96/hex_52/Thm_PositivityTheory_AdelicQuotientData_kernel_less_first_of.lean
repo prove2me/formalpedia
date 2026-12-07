@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_52.Thm_PositivityTheory_AdelicQuotientData_kernel_less_first_of
 -- name    : PositivityTheory.AdelicQuotientData.kernel_less_first_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:22.262485+00:00
 -- url     : https://prove2.me/theorems/965292a2-65f2-5c50-b7be-9c3e840cf8d1

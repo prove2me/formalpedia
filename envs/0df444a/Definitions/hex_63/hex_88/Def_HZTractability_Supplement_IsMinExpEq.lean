@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_88.Def_HZTractability_Supplement_IsMinExpEq
 -- name    : HZTractability_Supplement_IsMinExpEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:29:09.882728+00:00
 -- url     : https://prove2.me/theorems/638833ae-8c60-4953-8c00-78ca339c8fee
 -- title:

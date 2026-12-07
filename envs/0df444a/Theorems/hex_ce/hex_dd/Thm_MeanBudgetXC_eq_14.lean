@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_dd.Thm_MeanBudgetXC_eq_14
 -- name    : MeanBudgetXC.eq_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:47.792079+00:00
 -- url     : https://prove2.me/theorems/cedde1d9-05da-4ce6-a004-784c6bec7416
 -- title:

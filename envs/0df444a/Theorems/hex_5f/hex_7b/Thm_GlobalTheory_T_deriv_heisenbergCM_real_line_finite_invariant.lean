@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_7b.Thm_GlobalTheory_T_deriv_heisenbergCM_real_line_finite_invariant
 -- name    : GlobalTheory.T.deriv_heisenbergCM_real_line_finite_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:06.167049+00:00
 -- url     : https://prove2.me/theorems/5f7b6e80-441a-515f-9b80-bc9a3b74612c

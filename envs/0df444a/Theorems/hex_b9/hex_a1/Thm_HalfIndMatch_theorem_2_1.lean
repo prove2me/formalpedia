@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_a1.Thm_HalfIndMatch_theorem_2_1
 -- name    : HalfIndMatch.theorem_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:14:09.416735+00:00
 -- url     : https://prove2.me/theorems/b9a133bb-4937-47f6-b9d7-444c9dcb1193
 -- title:

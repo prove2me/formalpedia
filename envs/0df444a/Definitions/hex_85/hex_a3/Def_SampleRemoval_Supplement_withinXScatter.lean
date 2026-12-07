@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_a3.Def_SampleRemoval_Supplement_withinXScatter
 -- name    : SampleRemoval_Supplement_withinXScatter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:13:44.680575+00:00
 -- url     : https://prove2.me/theorems/85a3782b-d38e-4b61-91f5-e0672c3628f1
 -- title:

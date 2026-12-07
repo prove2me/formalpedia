@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_ab.Def_BipColorHard_Connector
 -- name    : BipColorHard_Connector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:38.167515+00:00
 -- url     : https://prove2.me/theorems/97abdb17-2609-4293-88bb-debcf13565ac
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_2e.Def_DepthOneQExp_U
 -- name    : DepthOneQExp_U
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:47:32.998579+00:00
 -- url     : https://prove2.me/theorems/6b2efce8-a1ff-4b7e-83d7-3f52d8b32620
 -- title:

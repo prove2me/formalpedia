@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_33.Thm_MultiPurchaseMNL_eq_6_knapsack
 -- name    : MultiPurchaseMNL.eq_6_knapsack
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:57.642642+00:00
 -- url     : https://prove2.me/theorems/98338a2a-b803-4a2d-990f-68d77b0f915a
 -- title:

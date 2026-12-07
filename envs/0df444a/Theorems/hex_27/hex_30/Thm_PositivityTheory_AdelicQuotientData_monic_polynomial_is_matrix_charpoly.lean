@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_30.Thm_PositivityTheory_AdelicQuotientData_monic_polynomial_is_matrix_charpoly
 -- name    : PositivityTheory.AdelicQuotientData.monic_polynomial_is_matrix_charpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:30.866999+00:00
 -- url     : https://prove2.me/theorems/27307626-533e-5227-b839-2ad203d493d3

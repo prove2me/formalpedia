@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_96.Def_ReplicableOL_Supplement_prefixGap
 -- name    : ReplicableOL_Supplement_prefixGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:17:11.032199+00:00
 -- url     : https://prove2.me/theorems/db96f69a-365a-4986-bc64-719027076497
 -- title:

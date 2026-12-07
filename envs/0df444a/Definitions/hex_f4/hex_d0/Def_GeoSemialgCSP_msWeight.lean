@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_d0.Def_GeoSemialgCSP_msWeight
 -- name    : GeoSemialgCSP_msWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:46:56.750783+00:00
 -- url     : https://prove2.me/theorems/f4d015e9-f844-45b7-bfa5-40d00061de3c
 -- title:

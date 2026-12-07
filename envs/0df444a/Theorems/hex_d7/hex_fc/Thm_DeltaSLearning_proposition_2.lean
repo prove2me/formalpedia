@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_fc.Thm_DeltaSLearning_proposition_2
 -- name    : DeltaSLearning.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:11:39.145344+00:00
 -- url     : https://prove2.me/theorems/d7fc57b6-e6b2-40bb-a63d-c01fa2b0f427
 -- title:

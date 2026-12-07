@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_b3.Thm_SilverRateSC_eq_11_29_constants
 -- name    : SilverRateSC.eq_11_29_constants
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:46:07.894384+00:00
 -- url     : https://prove2.me/theorems/d5b3b06f-f477-4789-ae4d-cb6babacd0a4
 -- title:

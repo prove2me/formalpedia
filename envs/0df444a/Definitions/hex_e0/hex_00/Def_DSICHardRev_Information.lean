@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_00.Def_DSICHardRev_Information
 -- name    : DSICHardRev_Information
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:50.625416+00:00
 -- url     : https://prove2.me/theorems/e0007f48-2fe0-41f5-a801-319fe19af037
 -- title:

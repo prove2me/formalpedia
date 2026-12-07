@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_d9.Thm_GlobalTheory_InertiaTate_exists_exponent_inertia_galTate
 -- name    : GlobalTheory.InertiaTate.exists_exponent_inertia_galTate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:13.930369+00:00
 -- url     : https://prove2.me/theorems/62d98c14-2ffc-5ed4-9dd9-f0781b950efa

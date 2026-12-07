@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_de.Thm_GlobalTheory_KerT_UK_ukTerm_of_moveStep
 -- name    : GlobalTheory.KerT.UK.ukTerm_of_moveStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:19:25.713459+00:00
 -- url     : https://prove2.me/theorems/14de4bde-94da-595b-b4a3-af43572a52ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_60.Thm_GlobalTheory_T_scaled_lattice_translation_invariant
 -- name    : GlobalTheory.T.scaled_lattice_translation_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:00:20.746733+00:00
 -- url     : https://prove2.me/theorems/5460ff5b-bb43-5d19-b697-771785d6ce4b

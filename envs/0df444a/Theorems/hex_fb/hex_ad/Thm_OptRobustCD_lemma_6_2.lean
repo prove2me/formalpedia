@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_ad.Thm_OptRobustCD_lemma_6_2
 -- name    : OptRobustCD.lemma_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:52:15.501304+00:00
 -- url     : https://prove2.me/theorems/fbad7089-7b0a-472b-a23a-27690f296763
 -- title:

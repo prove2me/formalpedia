@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_c0.Thm_MetricMinTest_theorem_4_2
 -- name    : MetricMinTest.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:46.737648+00:00
 -- url     : https://prove2.me/theorems/5bc00dbb-9a19-4f64-9456-be893642d19b
 -- title:

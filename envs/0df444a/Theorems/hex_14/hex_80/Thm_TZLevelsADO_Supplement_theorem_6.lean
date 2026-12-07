@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_80.Thm_TZLevelsADO_Supplement_theorem_6
 -- name    : TZLevelsADO.Supplement.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:21:42.095299+00:00
 -- url     : https://prove2.me/theorems/1480fee5-5072-48c9-9848-3801b57a331a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_f4.Thm_PCLAssort_lemma_11_active_half
 -- name    : PCLAssort.lemma_11_active_half
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:02.738361+00:00
 -- url     : https://prove2.me/theorems/2af4f0e9-bfcb-4541-a50a-f052d09aad4e
 -- title:

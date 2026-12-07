@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_39.Thm_HWMaskLeak_lemma_3_1
 -- name    : HWMaskLeak.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:33:40.656165+00:00
 -- url     : https://prove2.me/theorems/a13970ac-cb50-4190-9daa-0a18b7f0c44c
 -- title:

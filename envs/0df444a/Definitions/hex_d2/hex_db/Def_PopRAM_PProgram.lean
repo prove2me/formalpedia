@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_db.Def_PopRAM_PProgram
 -- name    : PopRAM_PProgram
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:36.180206+00:00
 -- url     : https://prove2.me/theorems/d2db799c-3810-49b9-a18b-617b67f59de6
 -- title:

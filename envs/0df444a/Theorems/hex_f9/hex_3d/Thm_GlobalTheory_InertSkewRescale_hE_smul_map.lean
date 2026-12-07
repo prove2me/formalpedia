@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_3d.Thm_GlobalTheory_InertSkewRescale_hE_smul_map
 -- name    : GlobalTheory.InertSkewRescale.hE_smul_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:04.888138+00:00
 -- url     : https://prove2.me/theorems/f93df4da-918f-5e32-976b-6feb67ae5d33

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_bd.Def_AuditAdapt_Supplement_trajLaw
 -- name    : AuditAdapt_Supplement_trajLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:36:26.34713+00:00
 -- url     : https://prove2.me/theorems/b3bdd522-f6ec-4779-a9d6-5f097ef03822
 -- title:

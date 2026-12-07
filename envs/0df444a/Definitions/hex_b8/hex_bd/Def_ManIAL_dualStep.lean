@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_bd.Def_ManIAL_dualStep
 -- name    : ManIAL_dualStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:01.402346+00:00
 -- url     : https://prove2.me/theorems/b8bd44c1-6f27-4cf1-bb34-34034c422639
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_d6.Def_SmoothedMIS_coinLaw
 -- name    : SmoothedMIS_coinLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:41.720231+00:00
 -- url     : https://prove2.me/theorems/cad6ed82-62b4-4a4b-8133-b3ce786810ce
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_08.Thm_CombOpt_TutteBerge_eq_5_1
 -- name    : CombOpt.TutteBerge.eq_5_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:53.102991+00:00
 -- url     : https://prove2.me/theorems/9b084e0c-bea8-4c58-bdf9-d31ef345a51c
 -- title:

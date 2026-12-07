@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_c5.Thm_DelayedGLCB_sum_regret_confidence
 -- name    : DelayedGLCB.sum_regret_confidence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:26:55.028063+00:00
 -- url     : https://prove2.me/theorems/d7c5b82f-d46f-45b7-8467-52d65d357eb4
 -- title:

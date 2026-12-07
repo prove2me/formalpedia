@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_54.Thm_HardyCausaloid_fiducial_spanning_states
 -- name    : HardyCausaloid.fiducial_spanning_states
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:44.261053+00:00
 -- url     : https://prove2.me/theorems/3b54c688-1ca9-421f-a776-9e80955bf67a
 -- title:

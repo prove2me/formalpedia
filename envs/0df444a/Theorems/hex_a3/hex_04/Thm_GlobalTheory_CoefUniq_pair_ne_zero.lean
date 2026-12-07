@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_04.Thm_GlobalTheory_CoefUniq_pair_ne_zero
 -- name    : GlobalTheory.CoefUniq.pair_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:03:14.077449+00:00
 -- url     : https://prove2.me/theorems/a3049ae7-ea27-572e-8bfb-c20c290f6be0

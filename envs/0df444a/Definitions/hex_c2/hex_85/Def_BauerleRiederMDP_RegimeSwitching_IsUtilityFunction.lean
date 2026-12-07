@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_85.Def_BauerleRiederMDP_RegimeSwitching_IsUtilityFunction
 -- name    : BauerleRiederMDP_RegimeSwitching_IsUtilityFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:54.437211+00:00
 -- url     : https://prove2.me/theorems/c285ddde-f4fc-4b58-9d95-5c36c1d5e113
 -- title:

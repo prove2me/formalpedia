@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_aa.Thm_GlobalTheory_CoverSec_ruleUp_pull
 -- name    : GlobalTheory.CoverSec.ruleUp_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:52.223198+00:00
 -- url     : https://prove2.me/theorems/71aa9caa-bc7c-5e57-bb24-43b6f9d0c040

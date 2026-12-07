@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_da.Thm_BauerleRiederMDP_RegimeSwitching_theorem_4_3_1
 -- name    : BauerleRiederMDP.RegimeSwitching.theorem_4_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:26.206312+00:00
 -- url     : https://prove2.me/theorems/ebda14c1-127d-49c7-8b44-6bc162d5f304
 -- title:

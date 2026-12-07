@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_f6.Thm_ProphetBipartite_eq_12_opt
 -- name    : ProphetBipartite.eq_12_opt
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:43.393027+00:00
 -- url     : https://prove2.me/theorems/adf6f579-a864-4fc2-9f72-dbe595898ea9
 -- title:

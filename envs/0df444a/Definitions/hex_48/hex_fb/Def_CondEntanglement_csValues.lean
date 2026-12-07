@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_fb.Def_CondEntanglement_csValues
 -- name    : CondEntanglement_csValues
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:04:31.579817+00:00
 -- url     : https://prove2.me/theorems/48fb8ee5-df72-4580-b860-f879b6798634
 -- title:

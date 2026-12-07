@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_8a.Def_JencovaRenyi_renyiDiv
 -- name    : JencovaRenyi_renyiDiv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:33.722831+00:00
 -- url     : https://prove2.me/theorems/ce8a914c-36ee-4a62-9cec-82948feb9032
 -- title:

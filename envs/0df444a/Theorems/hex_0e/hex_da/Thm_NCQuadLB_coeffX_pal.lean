@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_da.Thm_NCQuadLB_coeffX_pal
 -- name    : NCQuadLB.coeffX_pal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:29:03.237207+00:00
 -- url     : https://prove2.me/theorems/0eda4d7c-34fe-4cee-9dce-c03db339fec6
 -- title:

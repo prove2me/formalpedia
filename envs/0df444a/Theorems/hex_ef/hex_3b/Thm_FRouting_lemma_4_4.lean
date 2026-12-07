@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_3b.Thm_FRouting_lemma_4_4
 -- name    : FRouting.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:21.605339+00:00
 -- url     : https://prove2.me/theorems/ef3b3e7d-c512-4d9b-8cda-4705770a9a9b
 -- title:

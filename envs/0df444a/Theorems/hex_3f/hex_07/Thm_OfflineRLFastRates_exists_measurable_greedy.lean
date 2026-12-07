@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_07.Thm_OfflineRLFastRates_exists_measurable_greedy
 -- name    : OfflineRLFastRates.exists_measurable_greedy
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:30.331055+00:00
 -- url     : https://prove2.me/theorems/3f07717b-18df-4e13-ab72-199bbda570dc
 -- title:

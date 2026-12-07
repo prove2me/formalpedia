@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c9.Thm_P2M_GlobalTheory_FinLatF_heisOF_zero__64f5e6c65542
 -- name    : P2M_GlobalTheory_FinLatF_heisOF_zero__64f5e6c65542
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:40.038502+00:00
 -- url     : https://prove2.me/theorems/cfc9fad1-a8de-5343-bfa3-fc3f3761302f

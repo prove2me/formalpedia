@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_b0.Def_RBMSensitivity_Data_spanAlong
 -- name    : RBMSensitivity_Data_spanAlong
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:31:46.064303+00:00
 -- url     : https://prove2.me/theorems/c2b026f8-ce34-485a-9aa1-a85404640cec
 -- title:

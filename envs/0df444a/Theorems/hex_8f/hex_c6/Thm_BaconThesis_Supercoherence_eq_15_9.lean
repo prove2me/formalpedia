@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_c6.Thm_BaconThesis_Supercoherence_eq_15_9
 -- name    : BaconThesis.Supercoherence.eq_15_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:13.967761+00:00
 -- url     : https://prove2.me/theorems/8fc608e2-5b19-4acf-81d2-d65685b48eaa
 -- title:

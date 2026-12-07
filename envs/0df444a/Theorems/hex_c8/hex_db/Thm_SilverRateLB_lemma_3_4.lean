@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_db.Thm_SilverRateLB_lemma_3_4
 -- name    : SilverRateLB.lemma_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:23:02.667753+00:00
 -- url     : https://prove2.me/theorems/c8dba4ea-b67c-4200-a2de-abeeb3aa5fc6
 -- title:

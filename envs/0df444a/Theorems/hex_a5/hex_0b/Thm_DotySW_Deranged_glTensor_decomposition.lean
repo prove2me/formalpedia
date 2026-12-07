@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_0b.Thm_DotySW_Deranged_glTensor_decomposition
 -- name    : DotySW.Deranged.glTensor_decomposition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:52.520284+00:00
 -- url     : https://prove2.me/theorems/a50b09a5-8560-4ff4-9987-2f6783ff23e4
 -- title:

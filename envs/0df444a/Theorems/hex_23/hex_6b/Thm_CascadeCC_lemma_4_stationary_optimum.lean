@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_6b.Thm_CascadeCC_lemma_4_stationary_optimum
 -- name    : CascadeCC.lemma_4_stationary_optimum
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:46.176629+00:00
 -- url     : https://prove2.me/theorems/236bcd82-2d4a-454e-ad52-b38fb2b7d9c6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_8e.Def_OnlineShadow_LogRate_successProb
 -- name    : OnlineShadow_LogRate_successProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:21.867232+00:00
 -- url     : https://prove2.me/theorems/1c8ef433-3836-4197-bea9-98e7a856706e
 -- title:

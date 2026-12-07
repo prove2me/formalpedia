@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_41.Def_KawasakiSOS_Threshold_IsTeleportRun
 -- name    : KawasakiSOS_Threshold_IsTeleportRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:59.058752+00:00
 -- url     : https://prove2.me/theorems/91417c0a-dbe7-4e8b-ac21-7ac44c7538a4
 -- title:

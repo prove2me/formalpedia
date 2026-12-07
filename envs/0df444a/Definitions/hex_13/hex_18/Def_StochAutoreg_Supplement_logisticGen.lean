@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_18.Def_StochAutoreg_Supplement_logisticGen
 -- name    : StochAutoreg_Supplement_logisticGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:18:12.877568+00:00
 -- url     : https://prove2.me/theorems/13189128-0a7f-4266-9b96-14bbfce38154
 -- title:

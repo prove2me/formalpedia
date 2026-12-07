@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_45.Def_PolymatroidCover_collapseColoring
 -- name    : PolymatroidCover_collapseColoring
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:24.980623+00:00
 -- url     : https://prove2.me/theorems/3845f2dd-38eb-468f-9d75-9e2f722b6787
 -- title:

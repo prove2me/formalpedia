@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_94.Def_RandGraphStates_Cunif
 -- name    : RandGraphStates_Cunif
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:00:40.912371+00:00
 -- url     : https://prove2.me/theorems/169435a5-6a66-4bef-8bde-9a7f9f8826f1
 -- title:

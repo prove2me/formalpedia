@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_3b.Thm_GlobalTheory_TorusTranslate_isTorusU_of_isTorusElt
 -- name    : GlobalTheory.TorusTranslate.isTorusU_of_isTorusElt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:09.19304+00:00
 -- url     : https://prove2.me/theorems/143bfc8e-86df-5772-9017-cef82b00ea08

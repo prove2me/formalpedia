@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_89.Def_HypRecov_SketchGuarantee
 -- name    : HypRecov_SketchGuarantee
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:38:06.641348+00:00
 -- url     : https://prove2.me/theorems/6489f777-04ce-41e3-a9f3-e12b797d81c8
 -- title:

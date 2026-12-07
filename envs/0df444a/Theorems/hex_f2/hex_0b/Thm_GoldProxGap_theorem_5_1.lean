@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_0b.Thm_GoldProxGap_theorem_5_1
 -- name    : GoldProxGap.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:47.365964+00:00
 -- url     : https://prove2.me/theorems/f20bc7f2-26e0-4420-a854-8cf588b7832e
 -- title:

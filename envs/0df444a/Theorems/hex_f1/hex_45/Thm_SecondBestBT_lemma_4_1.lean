@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_45.Thm_SecondBestBT_lemma_4_1
 -- name    : SecondBestBT.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:49:40.912957+00:00
 -- url     : https://prove2.me/theorems/f1459788-caa8-4789-92eb-1265b80d307d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_3a.Def_QPSpinParisi_IsParisiPath
 -- name    : QPSpinParisi_IsParisiPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:18:52.249637+00:00
 -- url     : https://prove2.me/theorems/ea3a2b3c-7092-45e4-9d3c-3fbd18e4ba44
 -- title:

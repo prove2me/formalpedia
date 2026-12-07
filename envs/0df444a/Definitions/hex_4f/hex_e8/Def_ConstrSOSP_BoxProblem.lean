@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_e8.Def_ConstrSOSP_BoxProblem
 -- name    : ConstrSOSP_BoxProblem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:04:37.815399+00:00
 -- url     : https://prove2.me/theorems/4fe8c1cb-2d41-483c-a7fd-114e9213d103
 -- title:

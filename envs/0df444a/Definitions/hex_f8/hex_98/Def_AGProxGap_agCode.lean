@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_98.Def_AGProxGap_agCode
 -- name    : AGProxGap_agCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:35:20.027181+00:00
 -- url     : https://prove2.me/theorems/f8984806-ec4f-446d-ba4d-66395fda4ddf
 -- title:

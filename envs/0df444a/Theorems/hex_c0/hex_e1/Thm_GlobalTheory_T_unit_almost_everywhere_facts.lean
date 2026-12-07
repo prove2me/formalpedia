@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_e1.Thm_GlobalTheory_T_unit_almost_everywhere_facts
 -- name    : GlobalTheory.T.unit_almost_everywhere_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:35.973043+00:00
 -- url     : https://prove2.me/theorems/c0e1d560-f1e4-5430-967b-468b304d17df

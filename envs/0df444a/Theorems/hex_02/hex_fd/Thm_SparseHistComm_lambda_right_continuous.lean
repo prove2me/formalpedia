@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_fd.Thm_SparseHistComm_lambda_right_continuous
 -- name    : SparseHistComm.lambda_right_continuous
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:39:04.64522+00:00
 -- url     : https://prove2.me/theorems/02fdb507-4509-42c5-9606-79da8d1a37fc
 -- title:

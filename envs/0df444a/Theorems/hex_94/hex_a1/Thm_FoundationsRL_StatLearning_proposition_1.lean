@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_a1.Thm_FoundationsRL_StatLearning_proposition_1
 -- name    : FoundationsRL.StatLearning.proposition_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:37.795093+00:00
 -- url     : https://prove2.me/theorems/94a1e857-4519-46a6-86a6-3b8adfac7056
 -- title:

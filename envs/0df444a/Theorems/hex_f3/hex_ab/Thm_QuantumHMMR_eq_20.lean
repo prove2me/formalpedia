@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_ab.Thm_QuantumHMMR_eq_20
 -- name    : QuantumHMMR.eq_20
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:52.796951+00:00
 -- url     : https://prove2.me/theorems/f3abb50f-5dd9-415b-9a47-4165df7e82eb
 -- title:

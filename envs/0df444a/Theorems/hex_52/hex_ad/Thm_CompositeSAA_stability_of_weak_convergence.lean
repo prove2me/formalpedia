@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_ad.Thm_CompositeSAA_stability_of_weak_convergence
 -- name    : CompositeSAA.stability_of_weak_convergence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:36.464001+00:00
 -- url     : https://prove2.me/theorems/52ad0aed-15b7-4373-a3dc-25d02e310f7c
 -- title:

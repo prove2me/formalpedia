@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_9c.Def_DoublyEffIP_Accepts
 -- name    : DoublyEffIP_Accepts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:08.100939+00:00
 -- url     : https://prove2.me/theorems/6f9c8232-5b50-44d2-bee2-5b340915e8be
 -- title:

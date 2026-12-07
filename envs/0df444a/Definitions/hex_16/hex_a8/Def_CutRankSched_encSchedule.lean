@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_a8.Def_CutRankSched_encSchedule
 -- name    : CutRankSched_encSchedule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:29:40.018461+00:00
 -- url     : https://prove2.me/theorems/16a8a579-5e04-4568-b0dd-dfc944066295
 -- title:

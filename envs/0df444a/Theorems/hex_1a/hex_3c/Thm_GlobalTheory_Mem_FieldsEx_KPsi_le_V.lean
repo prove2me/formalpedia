@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_3c.Thm_GlobalTheory_Mem_FieldsEx_KPsi_le_V
 -- name    : GlobalTheory.Mem.FieldsEx.KPsi_le_V
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:02.656576+00:00
 -- url     : https://prove2.me/theorems/1a3c8e66-8fe7-5d2b-83ec-ce4fe6ad3bb9

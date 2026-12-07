@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_6b.Thm_AgnosticTNS_Supplement_theorem_4_9
 -- name    : AgnosticTNS.Supplement.theorem_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:45:50.388779+00:00
 -- url     : https://prove2.me/theorems/ca6b6c29-ba27-4fc9-8ebd-981dd1693910
 -- title:

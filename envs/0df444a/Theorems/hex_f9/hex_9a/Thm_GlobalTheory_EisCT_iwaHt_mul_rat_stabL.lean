@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_9a.Thm_GlobalTheory_EisCT_iwaHt_mul_rat_stabL
 -- name    : GlobalTheory.EisCT.iwaHt_mul_rat_stabL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:19:11.308871+00:00
 -- url     : https://prove2.me/theorems/f99a79ed-6c9a-5b3c-b50b-cb676be7b199

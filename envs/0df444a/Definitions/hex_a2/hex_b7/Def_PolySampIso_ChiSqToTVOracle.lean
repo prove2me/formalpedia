@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_b7.Def_PolySampIso_ChiSqToTVOracle
 -- name    : PolySampIso_ChiSqToTVOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:12.166551+00:00
 -- url     : https://prove2.me/theorems/a2b71d6a-1a71-4ee4-96a8-1fe60ef7c09f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_14.Def_PrivRobustStat_MeanEst
 -- name    : PrivRobustStat_MeanEst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:56.399368+00:00
 -- url     : https://prove2.me/theorems/9414f3ed-baa5-47e5-95b0-7c9b8ed1a917
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_1e.Def_GenSort_TieRules
 -- name    : GenSort_TieRules
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:27:45.315514+00:00
 -- url     : https://prove2.me/theorems/841e5234-ad3a-4aaa-9a1e-b3a19372e3c5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_8c.Def_AKSZigZag_NetworkOps
 -- name    : AKSZigZag_NetworkOps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:19.402002+00:00
 -- url     : https://prove2.me/theorems/608c8b67-b6b9-40ca-a004-78d8a6c7dbc0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_9c.Thm_GlobalTheory_UpInj_LocalSum_mul_mem_dc
 -- name    : GlobalTheory.UpInj.LocalSum.mul_mem_dc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:53.492903+00:00
 -- url     : https://prove2.me/theorems/609c75ab-b30d-54e3-b325-02db59eecc07

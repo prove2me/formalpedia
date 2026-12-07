@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_10.Thm_KelnerLinSolve_output_sizes_4_4
 -- name    : KelnerLinSolve.output_sizes_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:48.972823+00:00
 -- url     : https://prove2.me/theorems/78101ca4-f4b0-4fbd-b317-4c62db82944a
 -- title:

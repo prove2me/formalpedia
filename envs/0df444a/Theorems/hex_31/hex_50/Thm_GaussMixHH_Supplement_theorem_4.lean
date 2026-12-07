@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_50.Thm_GaussMixHH_Supplement_theorem_4
 -- name    : GaussMixHH.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:38:11.812244+00:00
 -- url     : https://prove2.me/theorems/31507fa1-d010-4ecb-b590-ba05753b755a
 -- title:

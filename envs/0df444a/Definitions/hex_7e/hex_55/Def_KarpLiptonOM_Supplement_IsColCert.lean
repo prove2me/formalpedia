@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_55.Def_KarpLiptonOM_Supplement_IsColCert
 -- name    : KarpLiptonOM_Supplement_IsColCert
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:41:31.437192+00:00
 -- url     : https://prove2.me/theorems/7e55e0d0-4c8c-45f1-b910-92899f6e63db
 -- title:

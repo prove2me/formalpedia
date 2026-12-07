@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_cc.Thm_CodeSW_lemma_22
 -- name    : CodeSW.lemma_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:29:30.088463+00:00
 -- url     : https://prove2.me/theorems/c8cc377e-46b1-415d-ba85-508f8769b388
 -- title:

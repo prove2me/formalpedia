@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_d1.Thm_GaussPart_lemma_3_11
 -- name    : GaussPart.lemma_3_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:27.262141+00:00
 -- url     : https://prove2.me/theorems/f2d18edf-bf3b-491c-bc68-f32d8ec9b7c0
 -- title:

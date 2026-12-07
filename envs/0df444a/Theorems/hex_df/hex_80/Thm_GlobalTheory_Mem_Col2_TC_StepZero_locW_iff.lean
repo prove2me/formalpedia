@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_80.Thm_GlobalTheory_Mem_Col2_TC_StepZero_locW_iff
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.locW_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:01.284295+00:00
 -- url     : https://prove2.me/theorems/df80bca1-e7e1-5665-8010-5630f2a28a37

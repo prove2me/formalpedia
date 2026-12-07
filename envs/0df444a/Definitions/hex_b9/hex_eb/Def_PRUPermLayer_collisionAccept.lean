@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_eb.Def_PRUPermLayer_collisionAccept
 -- name    : PRUPermLayer_collisionAccept
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:27:32.012212+00:00
 -- url     : https://prove2.me/theorems/b9eba3c6-1856-44ee-8d49-481bf5bce530
 -- title:

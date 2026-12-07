@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_9f.Thm_GlobalTheory_T_doublingNegligibleOrbit_unfoldedIntegral_eq_zero
 -- name    : GlobalTheory.T.doublingNegligibleOrbit_unfoldedIntegral_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:37.480481+00:00
 -- url     : https://prove2.me/theorems/969ff6d0-cf8e-53e5-aad2-4805541d4805

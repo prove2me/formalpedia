@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_13.Def_OverlapRouting_vrpOpt
 -- name    : OverlapRouting_vrpOpt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:20.352197+00:00
 -- url     : https://prove2.me/theorems/741387bd-3e83-4373-91ff-a36e673ff617
 -- title:

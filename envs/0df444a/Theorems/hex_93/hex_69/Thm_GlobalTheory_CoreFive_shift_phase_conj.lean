@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_69.Thm_GlobalTheory_CoreFive_shift_phase_conj
 -- name    : GlobalTheory.CoreFive.shift_phase_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:17.133531+00:00
 -- url     : https://prove2.me/theorems/93698a51-5283-5710-ade1-59f4a0ec7d79

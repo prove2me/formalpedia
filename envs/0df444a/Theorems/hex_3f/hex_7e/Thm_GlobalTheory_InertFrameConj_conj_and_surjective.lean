@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_7e.Thm_GlobalTheory_InertFrameConj_conj_and_surjective
 -- name    : GlobalTheory.InertFrameConj.conj_and_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:12.860167+00:00
 -- url     : https://prove2.me/theorems/3f7e18d6-6688-5b44-938a-a5cfe998b74b

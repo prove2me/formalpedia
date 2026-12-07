@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_d7.Def_WildeQIT_HSW_IsAchievableRate
 -- name    : WildeQIT_HSW_IsAchievableRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T19:13:38.20649+00:00
 -- url     : https://prove2.me/theorems/5fd7fc64-3131-4721-96c6-a65f7fc2ab05
 -- title:

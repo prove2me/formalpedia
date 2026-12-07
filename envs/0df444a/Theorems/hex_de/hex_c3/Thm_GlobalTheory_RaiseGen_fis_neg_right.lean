@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_c3.Thm_GlobalTheory_RaiseGen_fis_neg_right
 -- name    : GlobalTheory.RaiseGen.fis_neg_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:27.233705+00:00
 -- url     : https://prove2.me/theorems/dec31d64-9d32-56b9-83b7-d7eaec7a7efd

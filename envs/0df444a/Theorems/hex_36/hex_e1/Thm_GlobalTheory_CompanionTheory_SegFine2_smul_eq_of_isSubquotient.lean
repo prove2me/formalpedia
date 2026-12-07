@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_e1.Thm_GlobalTheory_CompanionTheory_SegFine2_smul_eq_of_isSubquotient
 -- name    : GlobalTheory.CompanionTheory.SegFine2.smul_eq_of_isSubquotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:59.06519+00:00
 -- url     : https://prove2.me/theorems/36e1642d-7bdc-58f4-b132-0d4d3eabc59d

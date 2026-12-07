@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_26.Thm_GlobalTheory_T_norm_le_sup_wider_band_genCentralEigenforms
 -- name    : GlobalTheory.T.norm_le_sup_wider_band_genCentralEigenforms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:15:43.85085+00:00
 -- url     : https://prove2.me/theorems/87269557-629f-5744-a7d2-427b6534fd9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_2c.Thm_UpperTheory_G3_FixRing_fixed_ring_data
 -- name    : UpperTheory.G3.FixRing.fixed_ring_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:02.739335+00:00
 -- url     : https://prove2.me/theorems/c62ce116-dbb0-5deb-9fb2-043096e24e0e

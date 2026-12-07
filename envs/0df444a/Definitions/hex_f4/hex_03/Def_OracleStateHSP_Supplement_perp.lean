@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_03.Def_OracleStateHSP_Supplement_perp
 -- name    : OracleStateHSP_Supplement_perp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:06:41.749954+00:00
 -- url     : https://prove2.me/theorems/f403e7bf-d943-42b8-8d08-98524a605aad
 -- title:

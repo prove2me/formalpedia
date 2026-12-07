@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_09.Thm_GlobalTheory_InertLagParam_card_eq_of_inv
 -- name    : GlobalTheory.InertLagParam.card_eq_of_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:36.630122+00:00
 -- url     : https://prove2.me/theorems/8b09eac1-94eb-515a-a95a-7b0ab4b3ad50

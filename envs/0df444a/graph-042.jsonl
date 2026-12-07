@@ -7285,10 +7285,10 @@
 {"parent": "QKPSDP.kkt_solution_29", "child": "QKPSDP_IsFeasible29", "via": ["statement"]}
 {"parent": "QKPSDP.kkt_solution_29", "child": "QKPSDP_N", "via": ["statement"]}
 {"parent": "QKPSDP.kkt_solution_29", "child": "QKPSDP_obj29", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_4_10_eq50", "child": "QKPSDP_Assumption1", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_4_10_eq50", "child": "QKPSDP_IsRegular", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_4_10_eq50", "child": "QKPSDP_K", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_4_10_eq50", "child": "QKPSDP_KKT1", "via": ["statement"]}
+{"parent": "QKPSDP.lemma_4_10_eq50", "child": "QKPSDP_Assumption1", "via": ["solution", "statement"]}
+{"parent": "QKPSDP.lemma_4_10_eq50", "child": "QKPSDP_IsRegular", "via": ["solution", "statement"]}
+{"parent": "QKPSDP.lemma_4_10_eq50", "child": "QKPSDP_K", "via": ["solution", "statement"]}
+{"parent": "QKPSDP.lemma_4_10_eq50", "child": "QKPSDP_KKT1", "via": ["solution", "statement"]}
 {"parent": "QKPSDP.lemma_4_10_i", "child": "QKPSDP_Assumption1", "via": ["statement"]}
 {"parent": "QKPSDP.lemma_4_10_i", "child": "QKPSDP_IsRegularFOSP", "via": ["statement"]}
 {"parent": "QKPSDP.lemma_4_10_i", "child": "QKPSDP_symOf", "via": ["statement"]}
@@ -7302,16 +7302,16 @@
 {"parent": "QKPSDP.lemma_4_8", "child": "QKPSDP_IsGlobalOptSQKE", "via": ["statement"]}
 {"parent": "QKPSDP.lemma_4_8", "child": "QKPSDP_IsGlobalOptSQKELR", "via": ["statement"]}
 {"parent": "QKPSDP.lemma_4_8", "child": "QKPSDP_IsSOSP", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_4_8_case2_multipliers", "child": "QKPSDP_Assumption1", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_4_8_case2_multipliers", "child": "QKPSDP_KKT1", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_4_8_case2_multipliers", "child": "QKPSDP_N", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_4_8_case2_multipliers", "child": "QKPSDP_con29", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_4_8_case2_multipliers", "child": "QKPSDP_obj29", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_4_8_eq35", "child": "QKPSDP_Assumption1", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_4_8_eq35", "child": "QKPSDP_IsRegular", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_4_8_eq35", "child": "QKPSDP_K", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_4_8_eq35", "child": "QKPSDP_KKT1", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_4_8_eq35", "child": "QKPSDP_KKT2", "via": ["statement"]}
+{"parent": "QKPSDP.lemma_4_8_case2_multipliers", "child": "QKPSDP_Assumption1", "via": ["solution", "statement"]}
+{"parent": "QKPSDP.lemma_4_8_case2_multipliers", "child": "QKPSDP_KKT1", "via": ["solution", "statement"]}
+{"parent": "QKPSDP.lemma_4_8_case2_multipliers", "child": "QKPSDP_N", "via": ["solution", "statement"]}
+{"parent": "QKPSDP.lemma_4_8_case2_multipliers", "child": "QKPSDP_con29", "via": ["solution", "statement"]}
+{"parent": "QKPSDP.lemma_4_8_case2_multipliers", "child": "QKPSDP_obj29", "via": ["solution", "statement"]}
+{"parent": "QKPSDP.lemma_4_8_eq35", "child": "QKPSDP_Assumption1", "via": ["solution", "statement"]}
+{"parent": "QKPSDP.lemma_4_8_eq35", "child": "QKPSDP_IsRegular", "via": ["solution", "statement"]}
+{"parent": "QKPSDP.lemma_4_8_eq35", "child": "QKPSDP_K", "via": ["solution", "statement"]}
+{"parent": "QKPSDP.lemma_4_8_eq35", "child": "QKPSDP_KKT1", "via": ["solution", "statement"]}
+{"parent": "QKPSDP.lemma_4_8_eq35", "child": "QKPSDP_KKT2", "via": ["solution", "statement"]}
 {"parent": "QKPSDP.lemma_4_8_kkt_certificate", "child": "QKPSDP_Assumption1", "via": ["statement"]}
 {"parent": "QKPSDP.lemma_4_8_kkt_certificate", "child": "QKPSDP_IsGlobalOptSQKE", "via": ["statement"]}
 {"parent": "QKPSDP.lemma_4_8_kkt_certificate", "child": "QKPSDP_K", "via": ["statement"]}
@@ -7320,9 +7320,9 @@
 {"parent": "QKPSDP.lemma_A_2", "child": "QKPSDP_N", "via": ["statement"]}
 {"parent": "QKPSDP.lemma_A_2", "child": "QKPSDP_con29", "via": ["statement"]}
 {"parent": "QKPSDP.lemma_A_2", "child": "QKPSDP_obj29", "via": ["statement"]}
-{"parent": "QKPSDP.nonregular_rank_le_one", "child": "QKPSDP_Assumption1", "via": ["statement"]}
-{"parent": "QKPSDP.nonregular_rank_le_one", "child": "QKPSDP_IsRegular", "via": ["statement"]}
-{"parent": "QKPSDP.nonregular_rank_le_one", "child": "QKPSDP_K", "via": ["statement"]}
+{"parent": "QKPSDP.nonregular_rank_le_one", "child": "QKPSDP_Assumption1", "via": ["solution", "statement"]}
+{"parent": "QKPSDP.nonregular_rank_le_one", "child": "QKPSDP_IsRegular", "via": ["solution", "statement"]}
+{"parent": "QKPSDP.nonregular_rank_le_one", "child": "QKPSDP_K", "via": ["solution", "statement"]}
 {"parent": "QKPSDP.proposition_3_1", "child": "QKPSDP_Assumption1", "via": ["solution", "statement"]}
 {"parent": "QKPSDP.proposition_3_1", "child": "QKPSDP_IsRegular", "via": ["solution", "statement"]}
 {"parent": "QKPSDP.proposition_3_1", "child": "QKPSDP_K", "via": ["solution", "statement"]}
@@ -14851,7 +14851,7 @@
 {"parent": "QMatVecLB_ConvexOpt_Optimization", "child": "QMatVecLB_ConvexOpt_GridOracle", "via": ["statement"]}
 {"parent": "QMatVecLB_ConvexOpt_Supplement_Witness", "child": "QMatVecLB_ConvexOpt_Calculus", "via": ["statement"]}
 {"parent": "QMaxCutBeyond.TwoQubit.eq_10", "child": "QMaxCutBeyond_TwoQubit_Setting", "via": ["solution", "statement"]}
-{"parent": "QMaxCutBeyond.TwoQubit.eq_24", "child": "QMaxCutBeyond_TwoQubit_Setting", "via": ["statement"]}
+{"parent": "QMaxCutBeyond.TwoQubit.eq_24", "child": "QMaxCutBeyond_TwoQubit_Setting", "via": ["solution", "statement"]}
 {"parent": "QMaxCutBeyond.TwoQubit.eq_25", "child": "QMaxCutBeyond_TwoQubit_Setting", "via": ["statement"]}
 {"parent": "QMaxCutBeyond.TwoQubit.eq_26", "child": "QMaxCutBeyond_TwoQubit_Setting", "via": ["solution", "statement"]}
 {"parent": "QMaxCutBeyond.TwoQubit.eq_27", "child": "QMaxCutBeyond_TwoQubit_Setting", "via": ["statement"]}
@@ -19994,9 +19994,9 @@
 {"parent": "QPurityAmp.Choi.eq_S25", "child": "QPurityAmp_Choi_OptimalChoi", "via": ["statement"]}
 {"parent": "QPurityAmp.Choi.eq_S26", "child": "QPurityAmp_Choi_OptimalChoi", "via": ["statement"]}
 {"parent": "QPurityAmp.Choi.eq_S28", "child": "QPurityAmp_Choi_OptimalChoi", "via": ["statement"]}
-{"parent": "QPurityAmp.Choi.feasible_rows_ordered", "child": "QPurityAmp_Choi_OptimalChoi", "via": ["statement"]}
-{"parent": "QPurityAmp.Choi.lemma_S2_3", "child": "QPurityAmp_Choi_OptimalChoi", "via": ["statement"]}
-{"parent": "QPurityAmp.Choi.lemma_S2_4", "child": "QPurityAmp_Choi_OptimalChoi", "via": ["statement"]}
+{"parent": "QPurityAmp.Choi.feasible_rows_ordered", "child": "QPurityAmp_Choi_OptimalChoi", "via": ["solution", "statement"]}
+{"parent": "QPurityAmp.Choi.lemma_S2_3", "child": "QPurityAmp_Choi_OptimalChoi", "via": ["solution", "statement"]}
+{"parent": "QPurityAmp.Choi.lemma_S2_4", "child": "QPurityAmp_Choi_OptimalChoi", "via": ["solution", "statement"]}
 {"parent": "QPurityAmp.Choi.prop_S2_1", "child": "QPurityAmp_Choi_OptimalChoi", "via": ["statement"]}
 {"parent": "QPurityAmp.Choi.theorem_II_1", "child": "QPurityAmp_Choi_OptimalChoi", "via": ["statement"]}
 {"parent": "QPurityAmp_Choi_Model", "child": "QAlgorithms_Defs_Channel", "via": ["statement"]}
@@ -22554,7 +22554,7 @@
 {"parent": "QseriesFormalization.PartIV.Ch19.section_kr_X_pow_mul_expand", "child": "QseriesFormalization.PartIV.Ch19.coeff_section_kr", "via": ["solution"]}
 {"parent": "QseriesFormalization.PartIV.Ch19.section_kr_X_pow_mul_expand", "child": "QseriesFormalization_Chapter19_Section5", "via": ["statement"]}
 {"parent": "QseriesFormalization.PartIV.Ch19.section_kr_add", "child": "QseriesFormalization.PartIV.Ch19.coeff_section_kr", "via": ["solution"]}
-{"parent": "QseriesFormalization.PartIV.Ch19.section_kr_add", "child": "QseriesFormalization_Chapter19_Section5", "via": ["statement"]}
+{"parent": "QseriesFormalization.PartIV.Ch19.section_kr_add", "child": "QseriesFormalization_Chapter19_Section5", "via": ["solution", "statement"]}
 {"parent": "QseriesFormalization.PartIV.Ch19.section_kr_expand_eq_zero", "child": "QseriesFormalization.PartIV.Ch19.coeff_section_kr", "via": ["solution"]}
 {"parent": "QseriesFormalization.PartIV.Ch19.section_kr_expand_eq_zero", "child": "QseriesFormalization_Chapter19_Section5", "via": ["statement"]}
 {"parent": "QseriesFormalization.PartIV.Ch19.summable_jacobiTripleSign_mul_pow", "child": "QseriesFormalization.PartIV.Ch19.jacobiTripleSign_triangular", "via": ["solution"]}
@@ -24631,21 +24631,21 @@
 {"parent": "QualityEncroach.Uniform.wholesale_and_profits_given_u", "child": "QualityEncroach_Uniform_Game", "via": ["solution", "statement"]}
 {"parent": "QualityEncroach_FixedCost_Game", "child": "QualityEncroach_Differ_Game", "via": ["statement"]}
 {"parent": "QualityEncroach_FixedCost_Reduced", "child": "QualityEncroach_FixedCost_Game", "via": ["statement"]}
-{"parent": "QuantileMDP.Supplement.theorem_3", "child": "QuantileMDP_Model", "via": ["statement"]}
-{"parent": "QuantileMDP.Supplement.theorem_3", "child": "QuantileMDP_augmentedPolicy", "via": ["statement"]}
-{"parent": "QuantileMDP.Supplement.theorem_3", "child": "QuantileMDP_dpValue", "via": ["statement"]}
-{"parent": "QuantileMDP.Supplement.theorem_3", "child": "QuantileMDP_opt", "via": ["statement"]}
-{"parent": "QuantileMDP.Supplement.theorem_3", "child": "QuantileMDP_optValue", "via": ["statement"]}
-{"parent": "QuantileMDP.Supplement.theorem_3", "child": "QuantileMDP_quantile", "via": ["statement"]}
-{"parent": "QuantileMDP.Supplement.theorem_5", "child": "QuantileMDP_Supplement_IsFiniteMarkovChain", "via": ["statement"]}
-{"parent": "QuantileMDP.Supplement.theorem_5", "child": "QuantileMDP_quantile", "via": ["statement"]}
-{"parent": "QuantileMDP.Supplement.theorem_7", "child": "QuantileMDP_Model", "via": ["statement"]}
-{"parent": "QuantileMDP.Supplement.theorem_7", "child": "QuantileMDP_Supplement_infiniteValue", "via": ["statement"]}
-{"parent": "QuantileMDP.Supplement.theorem_7", "child": "QuantileMDP_augmentedPolicy", "via": ["statement"]}
-{"parent": "QuantileMDP.Supplement.theorem_7", "child": "QuantileMDP_discountedPath", "via": ["statement"]}
-{"parent": "QuantileMDP.Supplement.theorem_7", "child": "QuantileMDP_opt", "via": ["statement"]}
-{"parent": "QuantileMDP.Supplement.theorem_7", "child": "QuantileMDP_quantile", "via": ["statement"]}
-{"parent": "QuantileMDP.Supplement.theorem_7", "child": "QuantileMDP_trajectory", "via": ["statement"]}
+{"parent": "QuantileMDP.Supplement.theorem_3", "child": "QuantileMDP_Model", "via": ["solution", "statement"]}
+{"parent": "QuantileMDP.Supplement.theorem_3", "child": "QuantileMDP_augmentedPolicy", "via": ["solution", "statement"]}
+{"parent": "QuantileMDP.Supplement.theorem_3", "child": "QuantileMDP_dpValue", "via": ["solution", "statement"]}
+{"parent": "QuantileMDP.Supplement.theorem_3", "child": "QuantileMDP_opt", "via": ["solution", "statement"]}
+{"parent": "QuantileMDP.Supplement.theorem_3", "child": "QuantileMDP_optValue", "via": ["solution", "statement"]}
+{"parent": "QuantileMDP.Supplement.theorem_3", "child": "QuantileMDP_quantile", "via": ["solution", "statement"]}
+{"parent": "QuantileMDP.Supplement.theorem_5", "child": "QuantileMDP_Supplement_IsFiniteMarkovChain", "via": ["solution", "statement"]}
+{"parent": "QuantileMDP.Supplement.theorem_5", "child": "QuantileMDP_quantile", "via": ["solution", "statement"]}
+{"parent": "QuantileMDP.Supplement.theorem_7", "child": "QuantileMDP_Model", "via": ["solution", "statement"]}
+{"parent": "QuantileMDP.Supplement.theorem_7", "child": "QuantileMDP_Supplement_infiniteValue", "via": ["solution", "statement"]}
+{"parent": "QuantileMDP.Supplement.theorem_7", "child": "QuantileMDP_augmentedPolicy", "via": ["solution", "statement"]}
+{"parent": "QuantileMDP.Supplement.theorem_7", "child": "QuantileMDP_discountedPath", "via": ["solution", "statement"]}
+{"parent": "QuantileMDP.Supplement.theorem_7", "child": "QuantileMDP_opt", "via": ["solution", "statement"]}
+{"parent": "QuantileMDP.Supplement.theorem_7", "child": "QuantileMDP_quantile", "via": ["solution", "statement"]}
+{"parent": "QuantileMDP.Supplement.theorem_7", "child": "QuantileMDP_trajectory", "via": ["solution", "statement"]}
 {"parent": "QuantileMDP.cvar_value_achieved", "child": "QuantileMDP.eq_7", "via": ["solution"]}
 {"parent": "QuantileMDP.cvar_value_achieved", "child": "QuantileMDP_Model", "via": ["solution"]}
 {"parent": "QuantileMDP.cvar_value_achieved", "child": "QuantileMDP_achievableLaws", "via": ["solution", "statement"]}
@@ -29491,11 +29491,11 @@
 {"parent": "QuantumXoP.Security.lemma_3_3", "child": "QuantumXoP_Security_Fourier", "via": ["solution", "statement"]}
 {"parent": "QuantumXoP.Security.lemma_5_1", "child": "QuantumXoP_Security_Advantage", "via": ["statement"]}
 {"parent": "QuantumXoP.Security.lemma_5_2", "child": "QuantumXoP_Security_Fourier", "via": ["statement"]}
-{"parent": "QuantumXoP.Security.lemma_5_3", "child": "QuantumXoP_Security_Fourier", "via": ["statement"]}
+{"parent": "QuantumXoP.Security.lemma_5_3", "child": "QuantumXoP_Security_Fourier", "via": ["solution", "statement"]}
 {"parent": "QuantumXoP.Security.lemma_5_4", "child": "QuantumXoP_Security_Fourier", "via": ["statement"]}
 {"parent": "QuantumXoP.Security.lemma_5_5", "child": "QuantumXoP_Security_Fourier", "via": ["statement"]}
 {"parent": "QuantumXoP.Security.lemma_5_6", "child": "QuantumXoP_Security_Fourier", "via": ["statement"]}
-{"parent": "QuantumXoP.Security.lemma_5_7", "child": "QuantumXoP_Security_Fourier", "via": ["statement"]}
+{"parent": "QuantumXoP.Security.lemma_5_7", "child": "QuantumXoP_Security_Fourier", "via": ["solution", "statement"]}
 {"parent": "QuantumXoP.Security.lemma_6_1", "child": "QuantumXoP_Security_Advantage", "via": ["statement"]}
 {"parent": "QuantumXoP.Security.lemma_6_10", "child": "QuantumXoP_Security_Advantage", "via": ["statement"]}
 {"parent": "QuantumXoP.Security.lemma_6_10", "child": "QuantumXoP_Security_Planted", "via": ["statement"]}
@@ -36607,7 +36607,7 @@
 {"parent": "QueryMachines.QueryMachine.sum_map_range", "child": "Groundwork.Host.withIO_some", "via": ["solution"]}
 {"parent": "QueryMachines.QueryMachine.sum_map_range", "child": "Groundwork.PolyT.map", "via": ["solution", "statement"]}
 {"parent": "QueryMachines.QueryMachine.sum_map_range", "child": "Groundwork.PolyT.sum", "via": ["solution", "statement"]}
-{"parent": "QueryMachines.QueryMachine.sum_map_range", "child": "Groundwork.Stepped.sum_map_range", "via": ["statement"]}
+{"parent": "QueryMachines.QueryMachine.sum_map_range", "child": "Groundwork.Stepped.sum_map_range", "via": ["solution", "statement"]}
 {"parent": "QueryMachines.QueryMachine.sum_map_range", "child": "Groundwork.TM.beq_LR", "via": ["solution"]}
 {"parent": "QueryMachines.QueryMachine.sum_map_range", "child": "Groundwork.TM.beq_RL", "via": ["solution"]}
 {"parent": "QueryMachines.QueryMachine.sum_map_range", "child": "Groundwork.TM.beq_bL", "via": ["solution"]}
@@ -40845,7 +40845,7 @@
 {"parent": "RH.Transport.TunedEndpoint.countDenominator_pos", "child": "RH.Transport.Endpoint.countDenominator_pos", "via": ["solution", "statement"]}
 {"parent": "RH.Transport.TunedEndpoint.countDenominator_pos", "child": "Transport_Endpoint", "via": ["solution", "statement"]}
 {"parent": "RH.Transport.TunedEndpoint.countDenominator_pos", "child": "Transport_TunedEndpoint", "via": ["solution", "statement"]}
-{"parent": "RH.Transport.TunedEndpoint.generalEndpoint_fixed", "child": "RH.Transport.Endpoint.generalEndpoint_fixed", "via": ["statement"]}
+{"parent": "RH.Transport.TunedEndpoint.generalEndpoint_fixed", "child": "RH.Transport.Endpoint.generalEndpoint_fixed", "via": ["solution", "statement"]}
 {"parent": "RH.Transport.TunedEndpoint.generalEndpoint_fixed", "child": "Transport_Endpoint", "via": ["solution", "statement"]}
 {"parent": "RH.Transport.TunedEndpoint.generalEndpoint_fixed", "child": "Transport_TunedEndpoint", "via": ["solution", "statement"]}
 {"parent": "RH.Transport.TunedEndpoint.generalEndpoint_variation", "child": "RH.Transport.Endpoint.generalEndpoint_variation", "via": ["statement"]}

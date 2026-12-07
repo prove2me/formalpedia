@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_bd.Def_FlexRigidity_Postulate51
 -- name    : FlexRigidity_Postulate51
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:19:44.624719+00:00
 -- url     : https://prove2.me/theorems/c2bd0c18-4b4b-48a6-b00f-3eb28668ef06
 -- title:

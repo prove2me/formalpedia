@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_5b.Def_BauerleRiederMDP_PDMDP_Model_ConvexLinearConcave
 -- name    : BauerleRiederMDP_PDMDP_Model_ConvexLinearConcave
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:19.556611+00:00
 -- url     : https://prove2.me/theorems/0f5b90fc-17dd-413b-9e72-0d82fc5c8345
 -- title:

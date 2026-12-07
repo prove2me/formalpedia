@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_7c.Thm_GlobalTheory_TwInputs_Move_RealMove_cG_eG
 -- name    : GlobalTheory.TwInputs.Move.RealMove.cG_eG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:50.269107+00:00
 -- url     : https://prove2.me/theorems/e27cf5d3-efa3-5351-a8e8-01c59e0104b4

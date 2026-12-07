@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_ca.Def_SplitPMSGame_IsCoreAlloc
 -- name    : SplitPMSGame_IsCoreAlloc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:32.373841+00:00
 -- url     : https://prove2.me/theorems/7dcada62-ff4c-4325-ba16-be0f895d91c7
 -- title:

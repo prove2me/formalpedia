@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_10.Thm_TermCycDich_Supplement_theorem_3_8
 -- name    : TermCycDich.Supplement.theorem_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:51:01.797295+00:00
 -- url     : https://prove2.me/theorems/e910f3fa-5bf4-4291-9b8a-a38892b2b4fd
 -- title:

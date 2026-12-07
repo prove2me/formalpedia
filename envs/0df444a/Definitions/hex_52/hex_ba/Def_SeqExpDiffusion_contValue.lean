@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_ba.Def_SeqExpDiffusion_contValue
 -- name    : SeqExpDiffusion_contValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:08:59.654982+00:00
 -- url     : https://prove2.me/theorems/52ba7ade-8247-4906-8ee7-4eab0701d051
 -- title:

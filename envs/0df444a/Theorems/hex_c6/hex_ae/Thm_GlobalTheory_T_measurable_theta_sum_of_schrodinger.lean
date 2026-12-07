@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ae.Thm_GlobalTheory_T_measurable_theta_sum_of_schrodinger
 -- name    : GlobalTheory.T.measurable_theta_sum_of_schrodinger
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:12:31.313438+00:00
 -- url     : https://prove2.me/theorems/c6ae60d2-a5ec-5703-9ffb-e48c50aa49a1

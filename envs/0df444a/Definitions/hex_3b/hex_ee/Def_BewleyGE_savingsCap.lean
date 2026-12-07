@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_ee.Def_BewleyGE_savingsCap
 -- name    : BewleyGE_savingsCap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:17.266733+00:00
 -- url     : https://prove2.me/theorems/3bee053d-8cb5-452b-ae72-e10a4433d047
 -- title:

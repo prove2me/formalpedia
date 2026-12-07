@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_df.Thm_MultiPurchaseMNL_claim_1
 -- name    : MultiPurchaseMNL.claim_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:58.775985+00:00
 -- url     : https://prove2.me/theorems/a8df8dfd-821e-4038-ac42-7c8429b5f7c4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_ca.Thm_HoneycombCodes_eq_128
 -- name    : HoneycombCodes.eq_128
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:29:37.759342+00:00
 -- url     : https://prove2.me/theorems/1eca2aa1-95ae-4ac6-8ff6-e47b91183041
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_a0.Def_SelectiveDPT_IsDistOn
 -- name    : SelectiveDPT_IsDistOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:48:53.166218+00:00
 -- url     : https://prove2.me/theorems/2aa07582-50bf-4d36-9983-ffa7629beda1
 -- title:

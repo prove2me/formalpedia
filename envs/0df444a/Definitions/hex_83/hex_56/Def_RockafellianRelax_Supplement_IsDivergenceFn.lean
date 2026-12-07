@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_56.Def_RockafellianRelax_Supplement_IsDivergenceFn
 -- name    : RockafellianRelax_Supplement_IsDivergenceFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:13:07.543877+00:00
 -- url     : https://prove2.me/theorems/83566525-ffff-42d4-84a2-51ad3b5c5099
 -- title:

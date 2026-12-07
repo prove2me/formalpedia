@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_0e.Thm_BauerleRiederMDP_ConvexModels_theorem_2_4_22
 -- name    : BauerleRiederMDP.ConvexModels.theorem_2_4_22
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:48.603234+00:00
 -- url     : https://prove2.me/theorems/340e77dd-407e-4597-b12c-0f79cdc1448e
 -- title:

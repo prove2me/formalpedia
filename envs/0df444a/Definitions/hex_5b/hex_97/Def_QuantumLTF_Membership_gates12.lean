@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_97.Def_QuantumLTF_Membership_gates12
 -- name    : QuantumLTF_Membership_gates12
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:32:10.422022+00:00
 -- url     : https://prove2.me/theorems/5b97d8ca-3f58-44db-8f2d-e3431f73778c
 -- title:

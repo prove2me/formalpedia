@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_6d.Def_DepthOneQExp_sigma
 -- name    : DepthOneQExp_sigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:45:34.024998+00:00
 -- url     : https://prove2.me/theorems/726d5725-0f9a-4f2d-aa2f-e9c493a0ce80
 -- title:

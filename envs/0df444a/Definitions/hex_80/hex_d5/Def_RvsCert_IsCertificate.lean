@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_d5.Def_RvsCert_IsCertificate
 -- name    : RvsCert_IsCertificate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:38:03.469858+00:00
 -- url     : https://prove2.me/theorems/80d5753d-73e3-444e-a863-97048db7e395
 -- title:

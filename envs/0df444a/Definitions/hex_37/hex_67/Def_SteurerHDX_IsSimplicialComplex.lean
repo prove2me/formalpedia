@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_67.Def_SteurerHDX_IsSimplicialComplex
 -- name    : SteurerHDX_IsSimplicialComplex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:43.070889+00:00
 -- url     : https://prove2.me/theorems/37674869-d566-48c8-9e6a-95bb65c65aa6
 -- title:

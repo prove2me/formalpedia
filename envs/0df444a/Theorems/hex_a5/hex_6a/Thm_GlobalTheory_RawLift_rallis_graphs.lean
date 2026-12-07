@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_6a.Thm_GlobalTheory_RawLift_rallis_graphs
 -- name    : GlobalTheory.RawLift.rallis_graphs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:52:33.885619+00:00
 -- url     : https://prove2.me/theorems/a56aeb29-3391-5b15-9408-db9348b364ff

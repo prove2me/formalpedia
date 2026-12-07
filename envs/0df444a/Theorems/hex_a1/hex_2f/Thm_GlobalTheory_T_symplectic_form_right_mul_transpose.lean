@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_2f.Thm_GlobalTheory_T_symplectic_form_right_mul_transpose
 -- name    : GlobalTheory.T.symplectic_form_right_mul_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:20:20.451703+00:00
 -- url     : https://prove2.me/theorems/a12f0b9a-3e6b-5fa4-9c7f-18b5b73efe35

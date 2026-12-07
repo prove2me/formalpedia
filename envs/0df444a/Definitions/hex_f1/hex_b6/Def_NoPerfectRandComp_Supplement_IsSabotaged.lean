@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_b6.Def_NoPerfectRandComp_Supplement_IsSabotaged
 -- name    : NoPerfectRandComp_Supplement_IsSabotaged
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:12:46.912231+00:00
 -- url     : https://prove2.me/theorems/f1b6b825-1b52-4b7d-9215-363fb2f09456
 -- title:

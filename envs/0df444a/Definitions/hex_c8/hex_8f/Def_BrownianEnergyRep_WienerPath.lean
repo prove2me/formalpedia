@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_8f.Def_BrownianEnergyRep_WienerPath
 -- name    : BrownianEnergyRep_WienerPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:00:36.953654+00:00
 -- url     : https://prove2.me/theorems/c88fc15d-1462-4e3c-a293-5fb2f52c9cd5
 -- title:

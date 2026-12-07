@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_ea.Thm_ChoresEFX_theorem_4_1
 -- name    : ChoresEFX.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:39.65056+00:00
 -- url     : https://prove2.me/theorems/4deab86a-1e0b-4fe0-a4fd-62c53c827e6a
 -- title:

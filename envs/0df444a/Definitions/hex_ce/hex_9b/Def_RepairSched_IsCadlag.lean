@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_9b.Def_RepairSched_IsCadlag
 -- name    : RepairSched_IsCadlag
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:08.997988+00:00
 -- url     : https://prove2.me/theorems/ce9b53d6-8adb-4435-8b15-a090969dc060
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_da.Def_AccelSGDGrowth_GrowthCondition
 -- name    : AccelSGDGrowth_GrowthCondition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:30.371126+00:00
 -- url     : https://prove2.me/theorems/b1da2d15-9e7e-40e1-81b5-d1edb9d1c063
 -- title:

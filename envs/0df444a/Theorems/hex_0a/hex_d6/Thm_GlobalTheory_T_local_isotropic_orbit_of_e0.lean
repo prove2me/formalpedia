@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_d6.Thm_GlobalTheory_T_local_isotropic_orbit_of_e0
 -- name    : GlobalTheory.T.local_isotropic_orbit_of_e0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:51:47.317221+00:00
 -- url     : https://prove2.me/theorems/0ad6ff3f-6d2b-5c91-ad62-726db974c26a

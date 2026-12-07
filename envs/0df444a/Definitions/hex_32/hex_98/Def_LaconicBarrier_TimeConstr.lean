@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_98.Def_LaconicBarrier_TimeConstr
 -- name    : LaconicBarrier_TimeConstr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:35.079637+00:00
 -- url     : https://prove2.me/theorems/3298b611-9c88-441c-bbb0-191a35d99f38
 -- title:

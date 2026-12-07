@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_d1.Thm_GlobalTheory_EisRes_CentralEig_dop_eigen_near_rho
 -- name    : GlobalTheory.EisRes.CentralEig.dop_eigen_near_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:38:45.732369+00:00
 -- url     : https://prove2.me/theorems/36d15241-bfe1-51eb-a8e5-93a190403f1a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_98.Def_ForgetAlt_PathConstruction
 -- name    : ForgetAlt_PathConstruction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:00.651781+00:00
 -- url     : https://prove2.me/theorems/1898abe8-9146-4b2b-b481-fe3207089eec
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_57.Thm_ReverseLogisticsNEBS_theorem_4
 -- name    : ReverseLogisticsNEBS.theorem_4
 -- status  : Disproved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:26.531076+00:00
 -- url     : https://prove2.me/theorems/b457e658-f2c0-4d7b-9b72-838037751b35
 -- title:

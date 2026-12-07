@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_23.Def_SelfCorrect3D_Memory_HasDensity
 -- name    : SelfCorrect3D_Memory_HasDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:46.011336+00:00
 -- url     : https://prove2.me/theorems/9923519b-748f-4d58-91c4-265681c6d9b0
 -- title:

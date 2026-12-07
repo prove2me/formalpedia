@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_57.Thm_GlobalTheory_T_doubled_space_darboux_character
 -- name    : GlobalTheory.T.doubled_space_darboux_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:30.861808+00:00
 -- url     : https://prove2.me/theorems/ef5738ae-9e4f-5488-9b25-3f1d4e34b941

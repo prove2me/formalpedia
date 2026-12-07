@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_67.Thm_RouzeFranca_LearnGibbs_hasGradientAt_maxEntObjective
 -- name    : RouzeFranca.LearnGibbs.hasGradientAt_maxEntObjective
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:33.293379+00:00
 -- url     : https://prove2.me/theorems/1967f93c-6487-4f9e-9269-5dc871f0d42f
 -- title:

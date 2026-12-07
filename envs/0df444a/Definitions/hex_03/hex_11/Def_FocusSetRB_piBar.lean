@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_11.Def_FocusSetRB_piBar
 -- name    : FocusSetRB_piBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:15.172148+00:00
 -- url     : https://prove2.me/theorems/03115e30-bab8-428d-a997-d852f8a55a47
 -- title:

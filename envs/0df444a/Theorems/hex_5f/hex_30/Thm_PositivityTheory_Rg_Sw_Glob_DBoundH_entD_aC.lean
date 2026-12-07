@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_30.Thm_PositivityTheory_Rg_Sw_Glob_DBoundH_entD_aC
 -- name    : PositivityTheory.Rg.Sw.Glob.DBoundH.entD_aC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:50.898292+00:00
 -- url     : https://prove2.me/theorems/5f306860-0576-5bff-a888-6a0aa3c6b6b0

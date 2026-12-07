@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_0d.Thm_CondBasedProd_hjb_well_posed
 -- name    : CondBasedProd.hjb_well_posed
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:33.74172+00:00
 -- url     : https://prove2.me/theorems/a60de9e3-8ff2-4f33-806d-0073ce5890ea
 -- title:

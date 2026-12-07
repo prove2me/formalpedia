@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_61.Def_ErrAmpOV_ZPDecides
 -- name    : ErrAmpOV_ZPDecides
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:30.810314+00:00
 -- url     : https://prove2.me/theorems/ce615eae-30f3-44e0-8ba7-d1d3b35a716f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_1a.Thm_GlobalTheory_T_exists_inertia_fixed_roots_perturbed_polynomial
 -- name    : GlobalTheory.T.exists_inertia_fixed_roots_perturbed_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:37.249473+00:00
 -- url     : https://prove2.me/theorems/401aa97a-7cc9-5ffd-82ff-7ed77141ffa2

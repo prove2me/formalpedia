@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_65.Def_GamblersFallacy_Supplement_RenewalLaw
 -- name    : GamblersFallacy_Supplement_RenewalLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:11:35.969918+00:00
 -- url     : https://prove2.me/theorems/3665bf50-98f8-4a3d-a159-6f6649321c42
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_76.Thm_GlobalTheory_LeviDesc_CptLevi_mem_compactPart_parabolic_iff
 -- name    : GlobalTheory.LeviDesc.CptLevi.mem_compactPart_parabolic_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:03:14.876947+00:00
 -- url     : https://prove2.me/theorems/3e764695-ca36-58a6-abfe-7780403da79e

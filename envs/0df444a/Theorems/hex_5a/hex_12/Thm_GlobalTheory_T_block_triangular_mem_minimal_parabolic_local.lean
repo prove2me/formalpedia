@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_12.Thm_GlobalTheory_T_block_triangular_mem_minimal_parabolic_local
 -- name    : GlobalTheory.T.block_triangular_mem_minimal_parabolic_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:12.371277+00:00
 -- url     : https://prove2.me/theorems/5a122c0b-7155-5bad-bd95-8bbefd2fd80f

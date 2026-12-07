@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_9f.Thm_FowlerLSQC_Canonical_so4_eq_magic_su2_tensor_su2
 -- name    : FowlerLSQC.Canonical.so4_eq_magic_su2_tensor_su2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:34.181241+00:00
 -- url     : https://prove2.me/theorems/2c9f47f0-1c93-4e17-9dbb-0af1dfb5a78a
 -- title:

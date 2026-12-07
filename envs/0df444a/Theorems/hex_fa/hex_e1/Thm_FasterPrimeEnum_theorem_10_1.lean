@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_e1.Thm_FasterPrimeEnum_theorem_10_1
 -- name    : FasterPrimeEnum.theorem_10_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:38:53.32678+00:00
 -- url     : https://prove2.me/theorems/fae1d909-d333-41fd-9133-f4809e5f7c4a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_3b.Thm_FairReplay_theorem_10_4_i_lower
 -- name    : FairReplay.theorem_10_4_i_lower
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:49:40.790999+00:00
 -- url     : https://prove2.me/theorems/383b07ef-0b94-4133-b018-2f252e3c0ff3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_9e.Thm_GaussPart_lemma_3_8
 -- name    : GaussPart.lemma_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:25.246985+00:00
 -- url     : https://prove2.me/theorems/a99e7859-3674-4287-b79b-b1bd9fda22a9
 -- title:

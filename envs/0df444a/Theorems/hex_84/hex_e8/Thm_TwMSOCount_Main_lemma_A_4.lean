@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e8.Thm_TwMSOCount_Main_lemma_A_4
 -- name    : TwMSOCount.Main.lemma_A_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T19:45:39.643827+00:00
 -- url     : https://prove2.me/theorems/84e8f308-2fe7-410c-a3ad-2f831938ce42

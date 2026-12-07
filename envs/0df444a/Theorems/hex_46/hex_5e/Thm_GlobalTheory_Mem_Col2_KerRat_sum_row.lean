@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_5e.Thm_GlobalTheory_Mem_Col2_KerRat_sum_row
 -- name    : GlobalTheory.Mem.Col2.KerRat.sum_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:55.40874+00:00
 -- url     : https://prove2.me/theorems/465ec044-36e7-5965-8cb9-03614e977ed6

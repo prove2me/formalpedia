@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_c3.Def_ManipPotential_Supplement_tieBreak
 -- name    : ManipPotential_Supplement_tieBreak
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:54:32.051198+00:00
 -- url     : https://prove2.me/theorems/7cc30fec-7045-44f4-bc3f-5d270eab2792
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_3b.Def_OmniMix_Supplement_alg1Phi
 -- name    : OmniMix_Supplement_alg1Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:35:04.402945+00:00
 -- url     : https://prove2.me/theorems/043b63ae-34e9-42f0-a8da-511a19b2b5a0
 -- title:

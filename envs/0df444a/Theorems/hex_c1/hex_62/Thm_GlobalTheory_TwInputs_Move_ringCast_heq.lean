@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_62.Thm_GlobalTheory_TwInputs_Move_ringCast_heq
 -- name    : GlobalTheory.TwInputs.Move.ringCast_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:04.883577+00:00
 -- url     : https://prove2.me/theorems/c1624e5e-c68d-59bc-9cc0-9d03dd51d093

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_13.Def_WeakSignalBandit_BanditKernel
 -- name    : WeakSignalBandit_BanditKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:33.731985+00:00
 -- url     : https://prove2.me/theorems/57133ea5-1fe4-4869-93ae-b8e4b51e2ade
 -- title:

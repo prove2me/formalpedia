@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c4.Thm_GlobalTheory_EvAdm_CosetSum_scaledInt_mul_le
 -- name    : GlobalTheory.EvAdm.CosetSum.scaledInt_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:52.445844+00:00
 -- url     : https://prove2.me/theorems/a3c4b0d1-737a-57d5-9984-a9360a2ee156

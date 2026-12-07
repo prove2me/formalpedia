@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_3d.Thm_PositivityTheory_SiegelWeilFormula_AStep_holA
 -- name    : PositivityTheory.SiegelWeilFormula.AStep.holA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:17.899468+00:00
 -- url     : https://prove2.me/theorems/c73d45f3-b7ba-53dd-ad91-35171f57f293

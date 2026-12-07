@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_17.Thm_GlobalTheory_RowTransport_single_idem
 -- name    : GlobalTheory.RowTransport.single_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:47.827824+00:00
 -- url     : https://prove2.me/theorems/f6171dd4-7def-5675-9376-c50eb12f5204

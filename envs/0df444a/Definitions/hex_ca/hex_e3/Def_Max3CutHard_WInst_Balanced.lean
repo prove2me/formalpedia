@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_e3.Def_Max3CutHard_WInst_Balanced
 -- name    : Max3CutHard_WInst_Balanced
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:52.273539+00:00
 -- url     : https://prove2.me/theorems/cae31813-019b-4388-a97b-97d4ca87b04a
 -- title:

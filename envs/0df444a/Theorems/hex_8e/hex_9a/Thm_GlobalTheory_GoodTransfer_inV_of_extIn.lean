@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_9a.Thm_GlobalTheory_GoodTransfer_inV_of_extIn
 -- name    : GlobalTheory.GoodTransfer.inV_of_extIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:38.925617+00:00
 -- url     : https://prove2.me/theorems/8e9ac68b-3e6f-5165-8fef-bdefc6cfc644

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_f2.Thm_CoRSuccGap_Supplement_theorem_6_3
 -- name    : CoRSuccGap.Supplement.theorem_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:41:59.146662+00:00
 -- url     : https://prove2.me/theorems/6ef20ee9-62eb-43fc-aafc-a8b050654f5d
 -- title:

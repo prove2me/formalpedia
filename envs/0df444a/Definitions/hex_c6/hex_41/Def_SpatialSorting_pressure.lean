@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_41.Def_SpatialSorting_pressure
 -- name    : SpatialSorting_pressure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:51:22.027438+00:00
 -- url     : https://prove2.me/theorems/c641e27b-c5ea-41ad-b20a-8a94381f2136
 -- title:

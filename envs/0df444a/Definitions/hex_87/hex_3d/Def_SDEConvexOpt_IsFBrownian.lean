@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_3d.Def_SDEConvexOpt_IsFBrownian
 -- name    : SDEConvexOpt_IsFBrownian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:05.899494+00:00
 -- url     : https://prove2.me/theorems/873d4a86-7049-4c23-8a1b-cd9b1c3e8325
 -- title:

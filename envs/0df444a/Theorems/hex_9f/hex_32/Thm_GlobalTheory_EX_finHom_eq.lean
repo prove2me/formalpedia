@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_32.Thm_GlobalTheory_EX_finHom_eq
 -- name    : GlobalTheory.EX.finHom_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:49.657097+00:00
 -- url     : https://prove2.me/theorems/9f324375-9114-52dc-b591-be6e0eff2261

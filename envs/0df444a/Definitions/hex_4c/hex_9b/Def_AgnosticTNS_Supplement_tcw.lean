@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_9b.Def_AgnosticTNS_Supplement_tcw
 -- name    : AgnosticTNS_Supplement_tcw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:38:43.82419+00:00
 -- url     : https://prove2.me/theorems/4c9bd2b8-6a70-4672-846d-47e49f762840
 -- title:

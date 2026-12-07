@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_9d.Def_DSICCompComp_IsRegular
 -- name    : DSICCompComp_IsRegular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:29:04.123056+00:00
 -- url     : https://prove2.me/theorems/f59d7e78-abd1-4e94-81ef-ce27448d80aa
 -- title:

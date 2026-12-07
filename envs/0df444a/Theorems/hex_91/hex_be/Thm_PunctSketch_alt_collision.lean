@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_be.Thm_PunctSketch_alt_collision
 -- name    : PunctSketch.alt_collision
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:11.18994+00:00
 -- url     : https://prove2.me/theorems/91beb29d-1975-491c-aa69-341179755d0c
 -- title:

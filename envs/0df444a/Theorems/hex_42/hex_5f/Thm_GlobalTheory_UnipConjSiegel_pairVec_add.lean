@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_5f.Thm_GlobalTheory_UnipConjSiegel_pairVec_add
 -- name    : GlobalTheory.UnipConjSiegel.pairVec_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:46.677239+00:00
 -- url     : https://prove2.me/theorems/425f1311-25ba-57c3-8f7f-7c0b3f5af5d5

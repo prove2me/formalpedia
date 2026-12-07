@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_51.Thm_PreservePast_Supplement_theorem_8
 -- name    : PreservePast.Supplement.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:35:47.499462+00:00
 -- url     : https://prove2.me/theorems/ae515655-bcaa-466f-aa61-051f0954d844
 -- title:

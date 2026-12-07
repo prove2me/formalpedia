@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_89.Def_MaxEntSampling_zLD
 -- name    : MaxEntSampling_zLD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:32.761397+00:00
 -- url     : https://prove2.me/theorems/438922aa-f048-4347-bef7-06b0b2518e2e
 -- title:

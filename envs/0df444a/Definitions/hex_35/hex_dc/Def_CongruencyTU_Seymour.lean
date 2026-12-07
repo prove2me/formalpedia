@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_dc.Def_CongruencyTU_Seymour
 -- name    : CongruencyTU_Seymour
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:39.279616+00:00
 -- url     : https://prove2.me/theorems/35dc66a1-70f0-434a-8b4c-91f259fbaab2
 -- title:

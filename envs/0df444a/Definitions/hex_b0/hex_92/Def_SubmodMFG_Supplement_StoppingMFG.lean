@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_92.Def_SubmodMFG_Supplement_StoppingMFG
 -- name    : SubmodMFG_Supplement_StoppingMFG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:21:00.019016+00:00
 -- url     : https://prove2.me/theorems/b0927e57-dc88-5088-81fa-dc174b3c907a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_20.Def_CubeSampling_Npar
 -- name    : CubeSampling_Npar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:21:45.06352+00:00
 -- url     : https://prove2.me/theorems/5520314e-1025-4cd5-8c25-a910acaa75cf
 -- title:

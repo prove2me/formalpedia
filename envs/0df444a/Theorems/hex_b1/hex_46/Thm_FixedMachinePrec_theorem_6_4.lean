@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_46.Thm_FixedMachinePrec_theorem_6_4
 -- name    : FixedMachinePrec.theorem_6_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:51.077438+00:00
 -- url     : https://prove2.me/theorems/b14685a0-15ee-4c8c-bce2-cb66e1c77cec
 -- title:

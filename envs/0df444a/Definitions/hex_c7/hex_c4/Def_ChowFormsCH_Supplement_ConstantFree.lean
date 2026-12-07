@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_c4.Def_ChowFormsCH_Supplement_ConstantFree
 -- name    : ChowFormsCH_Supplement_ConstantFree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:18:56.882443+00:00
 -- url     : https://prove2.me/theorems/c7c45096-662f-4fe3-9238-4f6f4e87cbed
 -- title:

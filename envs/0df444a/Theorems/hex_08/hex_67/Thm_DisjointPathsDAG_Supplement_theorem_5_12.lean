@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_67.Thm_DisjointPathsDAG_Supplement_theorem_5_12
 -- name    : DisjointPathsDAG.Supplement.theorem_5_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:01:22.019579+00:00
 -- url     : https://prove2.me/theorems/08672a63-91d3-43b1-80e2-1774ee483fbe
 -- title:

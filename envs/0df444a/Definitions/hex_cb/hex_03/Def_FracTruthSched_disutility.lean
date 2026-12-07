@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_03.Def_FracTruthSched_disutility
 -- name    : FracTruthSched_disutility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:50.190023+00:00
 -- url     : https://prove2.me/theorems/cb03d642-c028-42e3-a1dd-66f4a6e5be7f
 -- title:

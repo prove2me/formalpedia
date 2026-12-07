@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_9c.Thm_P2M_GlobalTheory_BSP_LSq___mem_of_mem_sq_957832d95804
 -- name    : P2M_GlobalTheory_BSP_LSq___mem_of_mem_sq_957832d95804
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:28:03.745246+00:00
 -- url     : https://prove2.me/theorems/0e9cba76-812b-5d1e-b05d-311abade8f95

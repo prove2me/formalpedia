@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_97.Def_MaxCompForest_inclProb
 -- name    : MaxCompForest_inclProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:41.299338+00:00
 -- url     : https://prove2.me/theorems/b397389e-39aa-42b0-ad36-46593bac89d9
 -- title:

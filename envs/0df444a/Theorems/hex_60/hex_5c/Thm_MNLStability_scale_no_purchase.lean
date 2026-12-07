@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_5c.Thm_MNLStability_scale_no_purchase
 -- name    : MNLStability.scale_no_purchase
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:29:55.802062+00:00
 -- url     : https://prove2.me/theorems/605cf3d9-f581-42db-b4cd-ae18698d0706
 -- title:

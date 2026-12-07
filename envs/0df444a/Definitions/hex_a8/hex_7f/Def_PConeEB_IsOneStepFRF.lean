@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_7f.Def_PConeEB_IsOneStepFRF
 -- name    : PConeEB_IsOneStepFRF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:54.504988+00:00
 -- url     : https://prove2.me/theorems/a87fd6b1-cc71-472b-9bcb-8b4cd6cd4aa2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_fc.Def_SmoothedNash_IsFrontierEnum
 -- name    : SmoothedNash_IsFrontierEnum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:10.461972+00:00
 -- url     : https://prove2.me/theorems/91fc090e-e382-450e-9336-08830b20ec0e
 -- title:

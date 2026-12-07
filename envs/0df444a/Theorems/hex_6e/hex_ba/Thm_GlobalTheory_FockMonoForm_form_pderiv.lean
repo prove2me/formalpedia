@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_ba.Thm_GlobalTheory_FockMonoForm_form_pderiv
 -- name    : GlobalTheory.FockMonoForm.form_pderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:36.377478+00:00
 -- url     : https://prove2.me/theorems/6eba7be4-e8b9-5ac7-abc0-30ed7350803e

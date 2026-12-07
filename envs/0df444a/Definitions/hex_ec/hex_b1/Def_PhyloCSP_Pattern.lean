@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_b1.Def_PhyloCSP_Pattern
 -- name    : PhyloCSP_Pattern
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:22:54.242543+00:00
 -- url     : https://prove2.me/theorems/ecb1fbd9-4dc7-4925-ae82-c6e3d5f30a01
 -- title:

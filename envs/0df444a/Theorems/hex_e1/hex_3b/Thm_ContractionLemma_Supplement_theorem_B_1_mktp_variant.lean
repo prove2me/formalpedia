@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_3b.Thm_ContractionLemma_Supplement_theorem_B_1_mktp_variant
 -- name    : ContractionLemma.Supplement.theorem_B_1_mktp_variant
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:31:28.32854+00:00
 -- url     : https://prove2.me/theorems/e13bddca-7b3f-4757-bc52-d0ab566174ac
 -- title:

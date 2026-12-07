@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_41.Thm_GevreyGibbsSep_lemma_A_2
 -- name    : GevreyGibbsSep.lemma_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:36:46.265524+00:00
 -- url     : https://prove2.me/theorems/3d41d3a0-8479-43ab-91bf-2a537ff68f75
 -- title:

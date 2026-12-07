@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_87.Def_FairTeamContracts_IsAdditive
 -- name    : FairTeamContracts_IsAdditive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:29:54.351943+00:00
 -- url     : https://prove2.me/theorems/78871a4a-f5c8-4783-ac64-83b325347536
 -- title:

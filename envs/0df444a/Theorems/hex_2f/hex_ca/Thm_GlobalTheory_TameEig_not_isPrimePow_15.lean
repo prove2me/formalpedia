@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ca.Thm_GlobalTheory_TameEig_not_isPrimePow_15
 -- name    : GlobalTheory.TameEig.not_isPrimePow_15
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:49.76903+00:00
 -- url     : https://prove2.me/theorems/2fcad62b-6ad6-55ec-9c89-1b0654c5f015

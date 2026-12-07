@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_7f.Def_HierADA_blockWeights
 -- name    : HierADA_blockWeights
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:00:40.918583+00:00
 -- url     : https://prove2.me/theorems/377f5e4d-d72b-4dc9-a7a9-96ab0264265d
 -- title:

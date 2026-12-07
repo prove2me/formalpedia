@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_0b.Def_RestrictedDec_Correct
 -- name    : RestrictedDec_Correct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:53:06.988917+00:00
 -- url     : https://prove2.me/theorems/b50b5262-a67d-4707-9398-2864ab14f979
 -- title:

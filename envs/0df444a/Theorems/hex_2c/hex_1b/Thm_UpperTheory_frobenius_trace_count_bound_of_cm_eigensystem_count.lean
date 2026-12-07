@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_1b.Thm_UpperTheory_frobenius_trace_count_bound_of_cm_eigensystem_count
 -- name    : UpperTheory.frobenius_trace_count_bound_of_cm_eigensystem_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:21:00.731903+00:00
 -- url     : https://prove2.me/theorems/2c1b82ac-4adb-559a-98eb-cbea657e8294

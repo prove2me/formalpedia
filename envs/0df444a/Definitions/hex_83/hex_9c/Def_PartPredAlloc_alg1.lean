@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_9c.Def_PartPredAlloc_alg1
 -- name    : PartPredAlloc_alg1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:40.488984+00:00
 -- url     : https://prove2.me/theorems/839cfdac-6d59-4ebf-8fe5-027f404cae99
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_15.Def_GapAgnosticGS_energy
 -- name    : GapAgnosticGS_energy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:28:08.621642+00:00
 -- url     : https://prove2.me/theorems/4d15fc5d-726e-4150-90dd-0acc624b992d
 -- title:

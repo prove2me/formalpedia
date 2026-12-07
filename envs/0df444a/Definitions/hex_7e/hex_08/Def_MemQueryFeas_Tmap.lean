@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_08.Def_MemQueryFeas_Tmap
 -- name    : MemQueryFeas_Tmap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:35:18.742964+00:00
 -- url     : https://prove2.me/theorems/7e08f8df-1c7b-497f-b202-f682736760d4
 -- title:

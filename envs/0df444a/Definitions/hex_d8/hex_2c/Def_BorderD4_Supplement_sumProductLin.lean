@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_2c.Def_BorderD4_Supplement_sumProductLin
 -- name    : BorderD4_Supplement_sumProductLin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:01:03.726711+00:00
 -- url     : https://prove2.me/theorems/d82c558a-8c84-402f-b60a-9f3d00b1a52a
 -- title:

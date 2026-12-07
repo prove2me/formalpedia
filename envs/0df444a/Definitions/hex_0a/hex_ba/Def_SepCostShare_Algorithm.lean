@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_ba.Def_SepCostShare_Algorithm
 -- name    : SepCostShare_Algorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:33.082819+00:00
 -- url     : https://prove2.me/theorems/0aba3059-6b83-4d6c-aef2-4ca8e46ac2e4
 -- title:

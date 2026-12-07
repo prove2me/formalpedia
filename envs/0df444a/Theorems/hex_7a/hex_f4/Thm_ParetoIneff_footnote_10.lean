@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_f4.Thm_ParetoIneff_footnote_10
 -- name    : ParetoIneff.footnote_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:51.062168+00:00
 -- url     : https://prove2.me/theorems/7af49ee5-d537-481b-af1c-f3e74aa6af4e
 -- title:

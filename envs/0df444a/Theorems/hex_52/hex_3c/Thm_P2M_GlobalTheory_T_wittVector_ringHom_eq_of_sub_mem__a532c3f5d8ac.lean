@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_3c.Thm_P2M_GlobalTheory_T_wittVector_ringHom_eq_of_sub_mem__a532c3f5d8ac
 -- name    : P2M_GlobalTheory_T_wittVector_ringHom_eq_of_sub_mem__a532c3f5d8ac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:10.905368+00:00
 -- url     : https://prove2.me/theorems/523c3029-487d-5e45-b9ba-120840753fbe

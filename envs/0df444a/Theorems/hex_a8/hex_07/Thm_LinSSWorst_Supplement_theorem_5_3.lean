@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_07.Thm_LinSSWorst_Supplement_theorem_5_3
 -- name    : LinSSWorst.Supplement.theorem_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:49:05.835208+00:00
 -- url     : https://prove2.me/theorems/a807b279-4016-429d-a7c3-5cc110b08be5
 -- title:

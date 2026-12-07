@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_bc.Thm_GlobalTheory_ConvRDeriv_leftDeriv
 -- name    : GlobalTheory.ConvRDeriv.leftDeriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T18:54:33.259985+00:00
 -- url     : https://prove2.me/theorems/24bcd99b-9fbe-5314-8620-a518e86bf107

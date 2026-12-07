@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_a4.Thm_GlobalTheory_T_doubledVacuum_eigenvalue_eq_one_inertPlace
 -- name    : GlobalTheory.T.doubledVacuum_eigenvalue_eq_one_inertPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:59:53.586854+00:00
 -- url     : https://prove2.me/theorems/f6a4856d-32c2-5629-ae2b-626ac3ed8c58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_0c.Thm_GlobalTheory_ThK_UnipDom_PlaneMat_gram_apply
 -- name    : GlobalTheory.ThK.UnipDom.PlaneMat.gram_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:57.682302+00:00
 -- url     : https://prove2.me/theorems/0f0ccbd9-ee1f-561e-8d3f-545785b1f058

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_29.Def_PushInfoShare_retailerObjective
 -- name    : PushInfoShare_retailerObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:02.721001+00:00
 -- url     : https://prove2.me/theorems/542934d0-c65c-4861-b7e8-dc6275ef03a8
 -- title:

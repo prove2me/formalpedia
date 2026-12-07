@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_69.Def_FourMsgQMA_Supplement_StatComplete
 -- name    : FourMsgQMA_Supplement_StatComplete
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:25:39.488229+00:00
 -- url     : https://prove2.me/theorems/5d6966f5-f712-4065-b243-e373d2ce1c9a
 -- title:

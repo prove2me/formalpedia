@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_4c.Def_IDEPoA_FlowOverTime
 -- name    : IDEPoA_FlowOverTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:31.53167+00:00
 -- url     : https://prove2.me/theorems/2c4cb64e-d79b-4145-b6d4-a435c595cc72
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_c2.Thm_FirstOrderFG_Supplement_theorem_A_2
 -- name    : FirstOrderFG.Supplement.theorem_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:03:46.766201+00:00
 -- url     : https://prove2.me/theorems/68c2c6fa-4cae-4b05-b297-64128924f346
 -- title:

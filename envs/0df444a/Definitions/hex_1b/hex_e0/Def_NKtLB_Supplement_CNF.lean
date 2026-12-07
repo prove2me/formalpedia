@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_e0.Def_NKtLB_Supplement_CNF
 -- name    : NKtLB_Supplement_CNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:34:30.219944+00:00
 -- url     : https://prove2.me/theorems/1be0806e-e434-4fcf-b5b0-04e81260a9d1
 -- title:

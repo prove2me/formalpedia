@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_ce.Thm_EuclidKSteiner_Supplement_theorem_1_2
 -- name    : EuclidKSteiner.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:58:08.178047+00:00
 -- url     : https://prove2.me/theorems/caceb5bb-f3cc-4b16-9c4c-8651dfe027a1
 -- title:

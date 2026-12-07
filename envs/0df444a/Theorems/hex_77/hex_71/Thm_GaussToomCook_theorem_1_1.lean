@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_71.Thm_GaussToomCook_theorem_1_1
 -- name    : GaussToomCook.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:47:09.592221+00:00
 -- url     : https://prove2.me/theorems/77717ad9-0fc6-43ad-80cb-68cc9be34ddf
 -- title:

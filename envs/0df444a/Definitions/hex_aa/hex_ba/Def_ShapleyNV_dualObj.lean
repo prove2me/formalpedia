@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_ba.Def_ShapleyNV_dualObj
 -- name    : ShapleyNV_dualObj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:04.865555+00:00
 -- url     : https://prove2.me/theorems/aabad24e-8de2-4716-9c83-5ead1a50a587
 -- title:

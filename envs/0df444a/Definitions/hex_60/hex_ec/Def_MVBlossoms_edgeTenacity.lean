@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_ec.Def_MVBlossoms_edgeTenacity
 -- name    : MVBlossoms_edgeTenacity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:14.969889+00:00
 -- url     : https://prove2.me/theorems/60eccfcd-c568-41dc-86d7-e914a735878f
 -- title:

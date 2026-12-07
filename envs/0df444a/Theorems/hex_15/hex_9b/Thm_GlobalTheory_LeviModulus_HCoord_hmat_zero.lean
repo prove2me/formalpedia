@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_9b.Thm_GlobalTheory_LeviModulus_HCoord_hmat_zero
 -- name    : GlobalTheory.LeviModulus.HCoord.hmat_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:08.651101+00:00
 -- url     : https://prove2.me/theorems/159b97d9-e125-5aa7-8d62-e53c97d8a98a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_56.Def_BauerleRiederMDP_TransactionCosts_Market_IsPolicy
 -- name    : BauerleRiederMDP_TransactionCosts_Market_IsPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:26:34.986344+00:00
 -- url     : https://prove2.me/theorems/555693d9-3659-42a2-94c2-54d9c292f7c5
 -- title:

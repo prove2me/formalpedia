@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_53.Def_LinSSWorst_Supplement_exponentOf
 -- name    : LinSSWorst_Supplement_exponentOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:44:26.875706+00:00
 -- url     : https://prove2.me/theorems/7f53f23f-f4d5-4ed1-a1a6-f77ab999b2b8
 -- title:

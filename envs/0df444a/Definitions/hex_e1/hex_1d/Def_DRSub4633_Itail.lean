@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_1d.Def_DRSub4633_Itail
 -- name    : DRSub4633_Itail
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:45.587213+00:00
 -- url     : https://prove2.me/theorems/e11de010-4a30-4578-839c-911a6286db78
 -- title:

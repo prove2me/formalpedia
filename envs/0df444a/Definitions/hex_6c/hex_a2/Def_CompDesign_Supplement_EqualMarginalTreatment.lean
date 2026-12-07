@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_a2.Def_CompDesign_Supplement_EqualMarginalTreatment
 -- name    : CompDesign_Supplement_EqualMarginalTreatment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:52:25.21133+00:00
 -- url     : https://prove2.me/theorems/6ca24590-a97c-46c8-a756-6ef8ec4b0a82
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_5b.Def_OverbookBL_IsIndexSol
 -- name    : OverbookBL_IsIndexSol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:50:40.854765+00:00
 -- url     : https://prove2.me/theorems/645bf43f-a0b2-4516-8c27-dfdeb6c3894b
 -- title:

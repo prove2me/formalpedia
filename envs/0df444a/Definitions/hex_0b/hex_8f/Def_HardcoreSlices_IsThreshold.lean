@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_8f.Def_HardcoreSlices_IsThreshold
 -- name    : HardcoreSlices_IsThreshold
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:58.458577+00:00
 -- url     : https://prove2.me/theorems/0b8fef93-8591-4a91-83fd-465154232248
 -- title:

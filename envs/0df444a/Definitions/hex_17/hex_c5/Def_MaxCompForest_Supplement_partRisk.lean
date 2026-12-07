@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_c5.Def_MaxCompForest_Supplement_partRisk
 -- name    : MaxCompForest_Supplement_partRisk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:12:16.667356+00:00
 -- url     : https://prove2.me/theorems/17c57ac3-5b8e-4a95-b503-e7dab1b4ce38
 -- title:

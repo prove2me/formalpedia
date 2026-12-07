@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_89.Def_KTUnitary_Synth_IsExtension
 -- name    : KTUnitary_Synth_IsExtension
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:30:29.122205+00:00
 -- url     : https://prove2.me/theorems/f9895a86-0b39-4b04-8c69-5e429075f747
 -- title:

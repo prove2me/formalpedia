@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_69.Thm_CompDesignBFM_Supplement_theorem_B_1
 -- name    : CompDesignBFM.Supplement.theorem_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:07:22.131125+00:00
 -- url     : https://prove2.me/theorems/50698e8b-6a01-4aba-838a-aaf4cfe31655
 -- title:

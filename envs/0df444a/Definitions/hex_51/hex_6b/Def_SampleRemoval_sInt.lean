@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_6b.Def_SampleRemoval_sInt
 -- name    : SampleRemoval_sInt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:13:44.755646+00:00
 -- url     : https://prove2.me/theorems/516bbb1c-07d7-4b42-b884-a8087cfffd49
 -- title:

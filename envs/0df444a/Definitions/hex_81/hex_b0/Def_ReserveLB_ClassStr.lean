@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_b0.Def_ReserveLB_ClassStr
 -- name    : ReserveLB_ClassStr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:07.657172+00:00
 -- url     : https://prove2.me/theorems/81b0d790-a5b2-4b4a-89c2-23911b9f9ed7
 -- title:

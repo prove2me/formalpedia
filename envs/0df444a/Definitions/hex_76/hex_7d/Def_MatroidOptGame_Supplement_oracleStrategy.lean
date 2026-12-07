@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_7d.Def_MatroidOptGame_Supplement_oracleStrategy
 -- name    : MatroidOptGame_Supplement_oracleStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:54:01.257968+00:00
 -- url     : https://prove2.me/theorems/767d895f-e98b-4354-8803-7a4c8682f44b
 -- title:

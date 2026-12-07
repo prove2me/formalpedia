@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_4d.Thm_GlobalTheory_T_weil_datum_fixes_lattice_vacua_at_inert_places
 -- name    : GlobalTheory.T.weil_datum_fixes_lattice_vacua_at_inert_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:30.880902+00:00
 -- url     : https://prove2.me/theorems/9a4db0c4-ff32-5fb4-b059-9cc36d256053

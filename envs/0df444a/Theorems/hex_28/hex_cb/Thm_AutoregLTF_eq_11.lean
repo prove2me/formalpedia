@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_cb.Thm_AutoregLTF_eq_11
 -- name    : AutoregLTF.eq_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:19.984202+00:00
 -- url     : https://prove2.me/theorems/28cb55c7-a6d7-4721-ab17-32ef1710e5ab
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_b1.Def_RvsCert_certAt
 -- name    : RvsCert_certAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:39:35.250199+00:00
 -- url     : https://prove2.me/theorems/afb18bdb-a959-4daa-8bd4-43c62af24e2e
 -- title:

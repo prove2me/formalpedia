@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_b4.Thm_GlobalTheory_T_weil_line_one_parameter
 -- name    : GlobalTheory.T.weil_line_one_parameter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:25:07.334299+00:00
 -- url     : https://prove2.me/theorems/0eb42454-709c-52af-85a4-e81c2ce7ad65

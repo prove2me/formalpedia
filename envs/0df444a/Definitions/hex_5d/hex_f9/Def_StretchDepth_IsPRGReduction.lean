@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_f9.Def_StretchDepth_IsPRGReduction
 -- name    : StretchDepth_IsPRGReduction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:04:42.796197+00:00
 -- url     : https://prove2.me/theorems/5df9ba0e-e297-49c8-933d-59bb596229a1
 -- title:

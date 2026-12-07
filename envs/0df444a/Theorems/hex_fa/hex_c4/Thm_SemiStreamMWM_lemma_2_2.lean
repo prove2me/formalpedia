@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_c4.Thm_SemiStreamMWM_lemma_2_2
 -- name    : SemiStreamMWM.lemma_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:24:05.316199+00:00
 -- url     : https://prove2.me/theorems/fac4f4c2-89dc-41b1-8325-5bd9fa432980
 -- title:

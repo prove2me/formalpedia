@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_10.Def_DSICHardRev_ValuationClasses
 -- name    : DSICHardRev_ValuationClasses
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:52.836309+00:00
 -- url     : https://prove2.me/theorems/f21021e1-9963-478c-a18b-a1149473d8cf
 -- title:

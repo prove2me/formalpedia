@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_f7.Def_MSetBandit_Action
 -- name    : MSetBandit_Action
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:37:58.088116+00:00
 -- url     : https://prove2.me/theorems/d0f7f3c7-0f96-4631-acce-e9407d6c714f
 -- title:

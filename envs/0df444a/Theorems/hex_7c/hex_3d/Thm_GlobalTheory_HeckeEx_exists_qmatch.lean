@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_3d.Thm_GlobalTheory_HeckeEx_exists_qmatch
 -- name    : GlobalTheory.HeckeEx.exists_qmatch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:08:54.446478+00:00
 -- url     : https://prove2.me/theorems/7c3d0721-57ce-5da8-ab43-0f3d3f29f0fe

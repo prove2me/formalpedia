@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_23.Def_HybridXorLift_pathProb
 -- name    : HybridXorLift_pathProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:16:23.230843+00:00
 -- url     : https://prove2.me/theorems/b7230e00-8aff-4ec1-b88c-8cbc86ef95f6
 -- title:

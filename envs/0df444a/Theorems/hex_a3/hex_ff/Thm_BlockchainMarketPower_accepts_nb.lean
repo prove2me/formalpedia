@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_ff.Thm_BlockchainMarketPower_accepts_nb
 -- name    : BlockchainMarketPower.accepts_nb
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:38.697249+00:00
 -- url     : https://prove2.me/theorems/a3ff6cb5-a7db-4aac-babd-fda6d1662ea1
 -- title:

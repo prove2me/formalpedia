@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_4b.Def_EThetaPoula_Risk_semimetric
 -- name    : EThetaPoula_Risk_semimetric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:24.040593+00:00
 -- url     : https://prove2.me/theorems/7a4b7620-5f87-4082-97de-c47fe607ce7b
 -- title:

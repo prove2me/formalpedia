@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_68.Thm_RoughSurfaceScattering_layer_jump_relations
 -- name    : RoughSurfaceScattering.layer_jump_relations
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T13:58:46.573161+00:00
 -- url     : https://prove2.me/theorems/29682201-c884-55e0-8865-1a0e650adeea

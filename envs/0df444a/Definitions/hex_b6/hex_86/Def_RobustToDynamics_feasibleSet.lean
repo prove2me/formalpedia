@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_86.Def_RobustToDynamics_feasibleSet
 -- name    : RobustToDynamics_feasibleSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:18.350433+00:00
 -- url     : https://prove2.me/theorems/b686a803-0054-4ebf-94b2-8589008759c8
 -- title:

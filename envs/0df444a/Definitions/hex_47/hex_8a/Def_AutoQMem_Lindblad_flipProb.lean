@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_8a.Def_AutoQMem_Lindblad_flipProb
 -- name    : AutoQMem_Lindblad_flipProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:25.845282+00:00
 -- url     : https://prove2.me/theorems/478a3e53-e016-4ed6-a448-5475720ece6e
 -- title:

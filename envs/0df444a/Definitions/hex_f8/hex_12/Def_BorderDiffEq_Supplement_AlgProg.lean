@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_12.Def_BorderDiffEq_Supplement_AlgProg
 -- name    : BorderDiffEq_Supplement_AlgProg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:53:44.582023+00:00
 -- url     : https://prove2.me/theorems/f812422f-0f47-4c27-80e7-9f7d853cc6a5
 -- title:

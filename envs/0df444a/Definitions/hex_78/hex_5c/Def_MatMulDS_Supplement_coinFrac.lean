@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_5c.Def_MatMulDS_Supplement_coinFrac
 -- name    : MatMulDS_Supplement_coinFrac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:11:43.281196+00:00
 -- url     : https://prove2.me/theorems/785c4c82-9348-4757-a9d9-e9d320a8537d
 -- title:

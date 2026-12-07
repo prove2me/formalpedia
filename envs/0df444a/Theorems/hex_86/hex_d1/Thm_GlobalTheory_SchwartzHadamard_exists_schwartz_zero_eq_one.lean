@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_d1.Thm_GlobalTheory_SchwartzHadamard_exists_schwartz_zero_eq_one
 -- name    : GlobalTheory.SchwartzHadamard.exists_schwartz_zero_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:55:49.125471+00:00
 -- url     : https://prove2.me/theorems/86d1ccca-18fe-5021-b5da-caccc6db437b

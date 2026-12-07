@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_fd.Def_QBennettGill_Negligible
 -- name    : QBennettGill_Negligible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:08:40.801001+00:00
 -- url     : https://prove2.me/theorems/bbfd6b45-5bce-4b76-9c67-293ddf52e28b
 -- title:

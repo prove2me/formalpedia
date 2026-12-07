@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_c8.Thm_GenSwitchHT_lemma_4
 -- name    : GenSwitchHT.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:38.755405+00:00
 -- url     : https://prove2.me/theorems/0cc8701c-b027-4376-b7d8-5fb5c6134483
 -- title:

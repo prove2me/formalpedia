@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_1f.Thm_DynHaussler_theorem_1
 -- name    : DynHaussler.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:52.714313+00:00
 -- url     : https://prove2.me/theorems/ee1fc486-6b37-4c18-8326-f306be497232
 -- title:

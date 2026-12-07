@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_4c.Thm_EulerSparsify_lemma_5_10
 -- name    : EulerSparsify.lemma_5_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:40:03.333554+00:00
 -- url     : https://prove2.me/theorems/1f4c3a29-e103-4ca7-825d-16e6f8faa9a9
 -- title:

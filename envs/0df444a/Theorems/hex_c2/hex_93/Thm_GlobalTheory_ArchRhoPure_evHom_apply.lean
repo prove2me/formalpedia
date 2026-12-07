@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_93.Thm_GlobalTheory_ArchRhoPure_evHom_apply
 -- name    : GlobalTheory.ArchRhoPure.evHom_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:22:04.389119+00:00
 -- url     : https://prove2.me/theorems/c293d985-fc21-563e-b0a9-784a4d899586

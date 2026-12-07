@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_30.Thm_MonoIncExtrap_theorem_1
 -- name    : MonoIncExtrap.theorem_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:28.778596+00:00
 -- url     : https://prove2.me/theorems/5a3057fc-8a71-4837-869a-ac6728c2fa44
 -- title:

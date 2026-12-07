@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_bd.Thm_GlobalTheory_Amp_schurSt_of_big_tie_uniform
 -- name    : GlobalTheory.Amp.schurSt_of_big_tie_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:09:33.398293+00:00
 -- url     : https://prove2.me/theorems/68bd76ef-e9e6-5e0c-abb8-852ee08a37b8

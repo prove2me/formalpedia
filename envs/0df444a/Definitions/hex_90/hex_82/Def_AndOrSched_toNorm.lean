@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_82.Def_AndOrSched_toNorm
 -- name    : AndOrSched_toNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:54.234743+00:00
 -- url     : https://prove2.me/theorems/9082a32c-c791-4993-8cdb-245f869cabc5
 -- title:

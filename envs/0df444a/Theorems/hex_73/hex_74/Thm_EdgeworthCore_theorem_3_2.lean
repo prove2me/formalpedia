@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_74.Thm_EdgeworthCore_theorem_3_2
 -- name    : EdgeworthCore.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:35.836759+00:00
 -- url     : https://prove2.me/theorems/737433d5-0d64-4192-814c-c0decde9fb6f
 -- title:

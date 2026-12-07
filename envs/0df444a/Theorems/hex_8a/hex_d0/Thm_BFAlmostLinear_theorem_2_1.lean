@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_d0.Thm_BFAlmostLinear_theorem_2_1
 -- name    : BFAlmostLinear.theorem_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:26.582377+00:00
 -- url     : https://prove2.me/theorems/8ad0e3d4-1774-4d95-8b35-a09c02c8ec35
 -- title:

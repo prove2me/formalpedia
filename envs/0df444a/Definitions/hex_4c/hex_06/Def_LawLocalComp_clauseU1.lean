@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_06.Def_LawLocalComp_clauseU1
 -- name    : LawLocalComp_clauseU1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:14:23.41926+00:00
 -- url     : https://prove2.me/theorems/4c06b303-fc47-434f-b9f7-87c55dd81009
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_ff.Thm_KnownFidelity_Rank_lemma_5_14
 -- name    : KnownFidelity.Rank.lemma_5_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:49:50.057885+00:00
 -- url     : https://prove2.me/theorems/ffffd4d9-38b4-4bbb-a16f-05a70b69f896
 -- title:

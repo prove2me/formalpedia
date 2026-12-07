@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_29.Def_SemAC02_bernProb
 -- name    : SemAC02_bernProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:26:50.325697+00:00
 -- url     : https://prove2.me/theorems/4e2996ed-66f3-4ae4-a3d7-781b04ee0959
 -- title:

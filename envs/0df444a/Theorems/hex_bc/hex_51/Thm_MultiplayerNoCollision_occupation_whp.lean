@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_51.Thm_MultiplayerNoCollision_occupation_whp
 -- name    : MultiplayerNoCollision.occupation_whp
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:49.611086+00:00
 -- url     : https://prove2.me/theorems/bc51c1f3-3e16-41fb-9c88-74b801840865
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_1e.Def_StreamSubmod_Supplement_Basic
 -- name    : StreamSubmod_Supplement_Basic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:42:15.356398+00:00
 -- url     : https://prove2.me/theorems/d31e2789-1a3e-5112-9d89-c578e5838e97
 -- title:

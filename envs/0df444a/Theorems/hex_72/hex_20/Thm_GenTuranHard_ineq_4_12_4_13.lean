@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_20.Thm_GenTuranHard_ineq_4_12_4_13
 -- name    : GenTuranHard.ineq_4_12_4_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:57.59646+00:00
 -- url     : https://prove2.me/theorems/7220b676-aefb-4f78-9209-bb47477a21db
 -- title:

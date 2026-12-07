@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_8a.Thm_GlobalTheory_T_residue_conjugatePlace_hermitianForm_adjoint
 -- name    : GlobalTheory.T.residue_conjugatePlace_hermitianForm_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:11:20.849605+00:00
 -- url     : https://prove2.me/theorems/0f8a28a7-e670-5512-a89e-1e97e32d7e7e

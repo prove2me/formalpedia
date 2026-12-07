@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_df.Thm_GlobalTheory_SplitDictHerm_tensAt_compFin
 -- name    : GlobalTheory.SplitDictHerm.tensAt_compFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:54.705316+00:00
 -- url     : https://prove2.me/theorems/57dfc1e9-c7b3-5b35-9e90-83f11a85b277

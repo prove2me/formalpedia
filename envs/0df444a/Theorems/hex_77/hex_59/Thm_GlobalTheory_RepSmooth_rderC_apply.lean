@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_59.Thm_GlobalTheory_RepSmooth_rderC_apply
 -- name    : GlobalTheory.RepSmooth.rderC_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:55:11.146003+00:00
 -- url     : https://prove2.me/theorems/775980cf-3426-5f91-9798-cdb87635f4bc

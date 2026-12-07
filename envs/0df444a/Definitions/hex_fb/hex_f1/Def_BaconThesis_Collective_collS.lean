@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_f1.Def_BaconThesis_Collective_collS
 -- name    : BaconThesis_Collective_collS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:02.881201+00:00
 -- url     : https://prove2.me/theorems/fbf1485c-a19b-4520-b397-49a0350a0f6c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_f8.Thm_GlobalTheory_T_orthogonal_projection_integral_adic
 -- name    : GlobalTheory.T.orthogonal_projection_integral_adic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:22.728881+00:00
 -- url     : https://prove2.me/theorems/e7f86dcd-ef64-54de-aabe-da2d3625e8e9

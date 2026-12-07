@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_19.Thm_ShadowBootstrap_lemma_6_3
 -- name    : ShadowBootstrap.lemma_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:38.100065+00:00
 -- url     : https://prove2.me/theorems/de198542-2a69-466a-80d9-a7cdafd91e46
 -- title:

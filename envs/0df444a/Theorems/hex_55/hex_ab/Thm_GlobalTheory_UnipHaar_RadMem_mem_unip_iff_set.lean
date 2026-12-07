@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_ab.Thm_GlobalTheory_UnipHaar_RadMem_mem_unip_iff_set
 -- name    : GlobalTheory.UnipHaar.RadMem.mem_unip_iff_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:51.345074+00:00
 -- url     : https://prove2.me/theorems/55ab2cc9-e93f-546e-b576-53df6fbf1c30

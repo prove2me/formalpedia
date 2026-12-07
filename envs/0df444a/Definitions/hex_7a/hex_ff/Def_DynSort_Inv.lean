@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_ff.Def_DynSort_Inv
 -- name    : DynSort_Inv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:33:51.222715+00:00
 -- url     : https://prove2.me/theorems/7aff49e4-c872-4e9e-9d4d-b18f69337758
 -- title:

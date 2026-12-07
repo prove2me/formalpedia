@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_d8.Thm_FeedbackSwitching_proposition_3
 -- name    : FeedbackSwitching.proposition_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:43:17.226283+00:00
 -- url     : https://prove2.me/theorems/61d8dfbe-9bf8-4e52-b3fe-f606e562adc7
 -- title:

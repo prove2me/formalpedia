@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_05.Thm_BlindNRMLS_lemma_EC_3
 -- name    : BlindNRMLS.lemma_EC_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:58.810347+00:00
 -- url     : https://prove2.me/theorems/54050903-95c0-4165-b3d3-d384e5980453
 -- title:

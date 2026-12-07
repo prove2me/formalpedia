@@ -1,0 +1,40 @@
+-- Prove2me | Theorems.hex_01.hex_04.Thm_PositivityTheory_Rg_BcB_F_F0_haarG_ex
+-- name    : PositivityTheory.Rg.BcB.F.F0.haarG_ex
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-12-06T16:01:05.493406+00:00
+-- url     : https://prove2.me/theorems/0104d80a-87d8-5205-9a6f-e3851995ae1f
+-- title:
+--   F0: haar G ex
+-- statement:
+--   The F0 construction uses the haar G ex property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/SatakeExponents/UniformizerValuations/HyperbolicEntryBounds/InfinitesimalWeightZero.lean#L27-L34
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/SatakeExponents/UniformizerValuations/HyperbolicEntryBounds/InfinitesimalWeightZero.lean#L27-L34
+
+import Definitions.hex_93.hex_0e.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameA
+import Definitions.hex_04.hex_34.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaNormCommutation_GlobalComplexCoefficients
+import Definitions.hex_0f.hex_cc.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_T2SpaceAdelicGeneralLinearGroupNumberField
+import Definitions.hex_f8.hex_b9.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_HyperbolicEntryBounds_InfinitesimalWeightZero
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Matrix MeasureTheory Filter
+open GlobalTheory.CuspRep GlobalTheory.PRep Formalism.UG Formalism.BasicNotions GlobalTheory.UnitaryBC Formalism.L2.Host GlobalTheory.BCT
+open PositivityTheory.Rg.BcB.E PositivityTheory.RgBcC PositivityTheory.Rg.BcB.CG PositivityTheory.Rg.BcB.G8
+open PositivityTheory.RgTw (Mat G)
+open PositivityTheory.Rg.BcB.SpectralAccumulation (Hf)
+open scoped Classical
+set_option synthInstance.maxHeartbeats 200000
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.F PositivityTheory.Rg.BcB.F.F0
+open PositivityTheory.Rg.BcB.F
+attribute [local instance] borelG borelF borelA
+
+theorem PositivityTheory.Rg.BcB.F.F0.haarG_ex (a : ℕ) : ∃ ν : Measure (G a), ν.IsHaarMeasure := by sorry

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_0f.Def_FWIterates_IsFWRun
 -- name    : FWIterates_IsFWRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:25.269986+00:00
 -- url     : https://prove2.me/theorems/c40f28e6-2a84-45f0-a8d2-b132e94e0810
 -- title:

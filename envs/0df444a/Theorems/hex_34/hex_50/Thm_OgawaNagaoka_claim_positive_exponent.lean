@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_50.Thm_OgawaNagaoka_claim_positive_exponent
 -- name    : OgawaNagaoka.claim_positive_exponent
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:25:29.993652+00:00
 -- url     : https://prove2.me/theorems/3450a4d5-cefc-4ef7-8162-635ca1b0882f
 -- title:

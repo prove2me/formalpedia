@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_32.Def_NAMatchEst_Delta
 -- name    : NAMatchEst_Delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:50:29.767714+00:00
 -- url     : https://prove2.me/theorems/7232b4a2-6b4f-4a9d-9af5-681f27735d8f
 -- title:

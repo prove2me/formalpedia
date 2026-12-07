@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_b1.Thm_GlobalTheory_HeisLatVac_exists_vac_of_lattice
 -- name    : GlobalTheory.HeisLatVac.exists_vac_of_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:11.684721+00:00
 -- url     : https://prove2.me/theorems/9ab104a6-752d-5dfc-a622-0e9f5b0ea479

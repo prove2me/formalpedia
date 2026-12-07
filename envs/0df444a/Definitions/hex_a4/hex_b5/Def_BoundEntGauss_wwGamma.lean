@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_b5.Def_BoundEntGauss_wwGamma
 -- name    : BoundEntGauss_wwGamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:48:26.15866+00:00
 -- url     : https://prove2.me/theorems/a4b55255-521f-4496-ad71-4ea7c6ed43fd
 -- title:

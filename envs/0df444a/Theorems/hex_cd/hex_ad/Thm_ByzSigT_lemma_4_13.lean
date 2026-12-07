@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_ad.Thm_ByzSigT_lemma_4_13
 -- name    : ByzSigT.lemma_4_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:00:50.235817+00:00
 -- url     : https://prove2.me/theorems/cdad448a-ecfe-4b69-997a-8b329030b23c
 -- title:

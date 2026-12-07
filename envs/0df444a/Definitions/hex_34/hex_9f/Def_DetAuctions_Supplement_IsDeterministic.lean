@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_9f.Def_DetAuctions_Supplement_IsDeterministic
 -- name    : DetAuctions_Supplement_IsDeterministic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:41:51.364349+00:00
 -- url     : https://prove2.me/theorems/349fc34e-cbb7-4a3f-8a19-ccded6d97b9a
 -- title:

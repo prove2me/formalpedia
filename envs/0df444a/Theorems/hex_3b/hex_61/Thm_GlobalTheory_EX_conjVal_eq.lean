@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_61.Thm_GlobalTheory_EX_conjVal_eq
 -- name    : GlobalTheory.EX.conjVal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:36.741987+00:00
 -- url     : https://prove2.me/theorems/3b61246e-2a6c-5334-84d5-7ac9c60b06ce

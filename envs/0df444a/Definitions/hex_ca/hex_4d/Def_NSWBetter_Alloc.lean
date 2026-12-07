@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_4d.Def_NSWBetter_Alloc
 -- name    : NSWBetter_Alloc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:16.163194+00:00
 -- url     : https://prove2.me/theorems/ca4dd91a-5e98-478e-bb7b-23107f167b98
 -- title:

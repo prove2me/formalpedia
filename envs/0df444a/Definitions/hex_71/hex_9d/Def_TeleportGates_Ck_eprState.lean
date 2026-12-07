@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_9d.Def_TeleportGates_Ck_eprState
 -- name    : TeleportGates_Ck_eprState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:23.546993+00:00
 -- url     : https://prove2.me/theorems/719d8537-afc9-40e1-9349-a9236032d81d
 -- title:

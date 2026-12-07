@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_5a.Thm_ZeroExtensionGap_lemma_4_ext_sparse
 -- name    : ZeroExtensionGap.lemma_4_ext_sparse
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:35.846538+00:00
 -- url     : https://prove2.me/theorems/055aaeac-3b9e-4bbb-bc77-bd77ca7bf475
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_8d.Def_PWDB_RobustProgram
 -- name    : PWDB_RobustProgram
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:38:12.389639+00:00
 -- url     : https://prove2.me/theorems/598d4754-50c6-464a-b9de-ef2faf62bca8
 -- title:

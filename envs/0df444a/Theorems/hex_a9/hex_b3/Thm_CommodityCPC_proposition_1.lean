@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_b3.Thm_CommodityCPC_proposition_1
 -- name    : CommodityCPC.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:52:04.301409+00:00
 -- url     : https://prove2.me/theorems/a9b3eb32-b458-42c9-bdff-0fa06a9895d6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_2c.Thm_OfflineToOnline_eq_4_linf_dist_cone
 -- name    : OfflineToOnline.eq_4_linf_dist_cone
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:09.725985+00:00
 -- url     : https://prove2.me/theorems/412c1dc0-8160-40d9-bcaa-fd83de115528
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_5b.Def_MeanBudgetXC_Supplement_simplexBody
 -- name    : MeanBudgetXC_Supplement_simplexBody
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:08:32.876413+00:00
 -- url     : https://prove2.me/theorems/3a5bd7d5-3411-4b34-a7f5-a1094a9740bb
 -- title:

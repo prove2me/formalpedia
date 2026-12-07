@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_ef.Def_RiskBargaining_Rule
 -- name    : RiskBargaining_Rule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:25:59.396726+00:00
 -- url     : https://prove2.me/theorems/acefcc7a-60ca-430b-a60d-50b4dca89970
 -- title:

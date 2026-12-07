@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_3f.Thm_GlobalTheory_LeviDesc_OrbFin_fin_doubleCosets
 -- name    : GlobalTheory.LeviDesc.OrbFin.fin_doubleCosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:46:28.005577+00:00
 -- url     : https://prove2.me/theorems/253f3dce-4181-5c9d-a3d7-c2fbe051a4c5

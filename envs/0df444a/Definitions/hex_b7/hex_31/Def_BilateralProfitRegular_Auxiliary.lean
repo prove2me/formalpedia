@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_31.Def_BilateralProfitRegular_Auxiliary
 -- name    : BilateralProfitRegular_Auxiliary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-13T19:18:35.113249+00:00
 -- url     : https://prove2.me/theorems/b7311e5c-6bb9-4d98-a940-b5f378a9c554
 -- title:

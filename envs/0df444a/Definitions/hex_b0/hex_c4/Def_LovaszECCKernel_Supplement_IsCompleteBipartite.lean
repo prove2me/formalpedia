@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_c4.Def_LovaszECCKernel_Supplement_IsCompleteBipartite
 -- name    : LovaszECCKernel_Supplement_IsCompleteBipartite
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:09:35.88221+00:00
 -- url     : https://prove2.me/theorems/b0c45597-d066-42a5-bdf9-1dd7eefc42e2
 -- title:

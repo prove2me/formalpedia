@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_d2.Thm_HypRecov_Supplement_theorem_A_3
 -- name    : HypRecov.Supplement.theorem_A_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:29:22.872551+00:00
 -- url     : https://prove2.me/theorems/19d25dc0-50d1-47ab-842c-791eb9be0ff9
 -- title:

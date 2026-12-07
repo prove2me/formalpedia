@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_57.Thm_GlobalTheory_T_heckeOperator_keeps_rational_integral_levelForms
 -- name    : GlobalTheory.T.heckeOperator_keeps_rational_integral_levelForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:48:14.776806+00:00
 -- url     : https://prove2.me/theorems/7e579e5b-a816-5b30-9275-e2b1a0253ba5

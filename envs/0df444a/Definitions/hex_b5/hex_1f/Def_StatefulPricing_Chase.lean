@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_1f.Def_StatefulPricing_Chase
 -- name    : StatefulPricing_Chase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:25:21.625698+00:00
 -- url     : https://prove2.me/theorems/b51f4020-3626-4804-a761-7d29ffb7c42f
 -- title:

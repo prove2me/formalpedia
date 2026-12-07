@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_8b.Thm_EdgeTransBiCayley_BiDihedrant_semisymmetric_R_L_empty
 -- name    : EdgeTransBiCayley.BiDihedrant.semisymmetric_R_L_empty
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T12:37:00.563997+00:00
 -- url     : https://prove2.me/theorems/068b70e4-2ec7-4453-bd73-46d720daa1d1

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_33.Thm_SparseSDP_TwoSided_lemma_A_1
 -- name    : SparseSDP.TwoSided.lemma_A_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:52.03036+00:00
 -- url     : https://prove2.me/theorems/94338189-620b-427f-9ec7-eb3e75966096
 -- title:

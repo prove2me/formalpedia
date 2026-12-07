@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_c9.Def_MonoTestDAG_yesDist
 -- name    : MonoTestDAG_yesDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:46.293508+00:00
 -- url     : https://prove2.me/theorems/57c9a488-7aac-481b-9d08-f32378ce1e9f
 -- title:

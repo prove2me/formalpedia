@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_72.Def_DivideChooseBayes_qOfP
 -- name    : DivideChooseBayes_qOfP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:21.487541+00:00
 -- url     : https://prove2.me/theorems/9a728b53-5dde-45d5-a16d-3a2bda2f2a8f
 -- title:

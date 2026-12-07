@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_04.Def_EulerSparsify_encHalfStepIn
 -- name    : EulerSparsify_encHalfStepIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:01.115967+00:00
 -- url     : https://prove2.me/theorems/4d04d410-ebd6-4a84-96e5-7e50e15a328f
 -- title:

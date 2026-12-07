@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_0a.Def_RotationLadder_Protocol_applied
 -- name    : RotationLadder_Protocol_applied
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:45.028861+00:00
 -- url     : https://prove2.me/theorems/d90a7b58-299b-4520-8d02-ff4a0cce113f
 -- title:

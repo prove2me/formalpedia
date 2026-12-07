@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_9c.Def_NSWBetter_decodeCLP
 -- name    : NSWBetter_decodeCLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:52:31.053337+00:00
 -- url     : https://prove2.me/theorems/189ccb9a-bb73-4c29-9406-36fc804ed243
 -- title:

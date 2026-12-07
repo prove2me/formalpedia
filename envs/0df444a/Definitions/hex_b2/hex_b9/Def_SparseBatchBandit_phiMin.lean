@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_b9.Def_SparseBatchBandit_phiMin
 -- name    : SparseBatchBandit_phiMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:36.592586+00:00
 -- url     : https://prove2.me/theorems/b2b9ba8f-f16b-4d36-b336-84beab7012f0
 -- title:

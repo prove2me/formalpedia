@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_65.Def_SubmodSparsify_bernProb
 -- name    : SubmodSparsify_bernProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:21:40.699645+00:00
 -- url     : https://prove2.me/theorems/6465af01-e3eb-41f5-9983-4bf0f5a0df63
 -- title:

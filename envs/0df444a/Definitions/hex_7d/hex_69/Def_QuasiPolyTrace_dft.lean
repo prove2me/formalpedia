@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_69.Def_QuasiPolyTrace_dft
 -- name    : QuasiPolyTrace_dft
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:06.359686+00:00
 -- url     : https://prove2.me/theorems/7d69be5c-c558-400b-bb4e-2b34fd9cdcef
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_fa.Def_GradedReserve_Supplement_lpM
 -- name    : GradedReserve_Supplement_lpM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:42:29.14719+00:00
 -- url     : https://prove2.me/theorems/b1fa3aa1-ef4b-4c91-902c-eed95dfbd7b3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_c2.Thm_UpperTheory_cohomology_of_finite_representation
 -- name    : UpperTheory.cohomology_of_finite_representation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:18.288872+00:00
 -- url     : https://prove2.me/theorems/58c222b3-6c15-5758-9c4a-54aee9cc558b

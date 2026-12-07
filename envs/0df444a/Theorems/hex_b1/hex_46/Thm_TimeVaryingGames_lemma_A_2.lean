@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_46.Thm_TimeVaryingGames_lemma_A_2
 -- name    : TimeVaryingGames.lemma_A_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:18.877295+00:00
 -- url     : https://prove2.me/theorems/b14620ad-c1ce-4f41-885f-faf8b3cbe1a6
 -- title:

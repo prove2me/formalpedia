@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ed.Thm_PositivityTheory_LocInh_frob_qB_coe
 -- name    : PositivityTheory.LocInh.frob_qB_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:51:21.373785+00:00
 -- url     : https://prove2.me/theorems/a7edd628-40ce-5337-828d-096468f477cc

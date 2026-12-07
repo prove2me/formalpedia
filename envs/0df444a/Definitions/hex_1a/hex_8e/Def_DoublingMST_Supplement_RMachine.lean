@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_8e.Def_DoublingMST_Supplement_RMachine
 -- name    : DoublingMST_Supplement_RMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:16:04.936806+00:00
 -- url     : https://prove2.me/theorems/1a8e77f8-f576-4085-b0f2-498a7052370c
 -- title:

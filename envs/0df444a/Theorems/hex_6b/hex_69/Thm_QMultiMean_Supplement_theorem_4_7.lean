@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_69.Thm_QMultiMean_Supplement_theorem_4_7
 -- name    : QMultiMean.Supplement.theorem_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:17:59.712194+00:00
 -- url     : https://prove2.me/theorems/6b69ff2e-cc20-4b5b-8720-c51cde35482b
 -- title:

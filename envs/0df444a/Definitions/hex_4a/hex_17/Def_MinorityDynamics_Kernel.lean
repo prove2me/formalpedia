@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_17.Def_MinorityDynamics_Kernel
 -- name    : MinorityDynamics_Kernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:45.000576+00:00
 -- url     : https://prove2.me/theorems/4a17e7f5-f212-4181-a5c1-243465aa5dbd
 -- title:

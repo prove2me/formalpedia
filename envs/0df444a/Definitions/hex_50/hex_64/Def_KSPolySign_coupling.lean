@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_64.Def_KSPolySign_coupling
 -- name    : KSPolySign_coupling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:31:02.840537+00:00
 -- url     : https://prove2.me/theorems/506406a4-4c74-4350-a98a-538d088eabe4
 -- title:

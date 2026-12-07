@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_e6.Thm_GlobalTheory_NullOverS_null_of_mul_null
 -- name    : GlobalTheory.NullOverS.null_of_mul_null
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:45:13.147509+00:00
 -- url     : https://prove2.me/theorems/98e6c1b9-d31a-5a46-a69b-e94f0f7eafcd

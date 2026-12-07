@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_87.Thm_MixScale_theorem_1_1
 -- name    : MixScale.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:12:50.208536+00:00
 -- url     : https://prove2.me/theorems/af87fc9f-d2d4-4651-861d-5adf299629cd
 -- title:

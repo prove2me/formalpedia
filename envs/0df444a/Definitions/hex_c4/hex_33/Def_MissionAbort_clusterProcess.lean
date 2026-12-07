@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_33.Def_MissionAbort_clusterProcess
 -- name    : MissionAbort_clusterProcess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:58.913443+00:00
 -- url     : https://prove2.me/theorems/c43331e7-7c5d-45e7-a650-65297a447324
 -- title:

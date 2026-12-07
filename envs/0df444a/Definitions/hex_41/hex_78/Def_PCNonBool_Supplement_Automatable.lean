@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_78.Def_PCNonBool_Supplement_Automatable
 -- name    : PCNonBool_Supplement_Automatable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:27:46.406475+00:00
 -- url     : https://prove2.me/theorems/41782044-456c-47e7-a823-65a0de170f9a
 -- title:

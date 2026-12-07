@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_96.Thm_DraftPoA_path_welfare
 -- name    : DraftPoA.path_welfare
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:30.275084+00:00
 -- url     : https://prove2.me/theorems/7c96961d-ba0f-4a16-909f-5f045cb28dba
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ca.Thm_GlobalTheory_GoodFactor_coeff_conj
 -- name    : GlobalTheory.GoodFactor.coeff_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:49.30122+00:00
 -- url     : https://prove2.me/theorems/c6cac8bd-c731-5512-902e-edae831dbc68

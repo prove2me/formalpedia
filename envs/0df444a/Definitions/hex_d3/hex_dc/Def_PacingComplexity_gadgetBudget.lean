@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_dc.Def_PacingComplexity_gadgetBudget
 -- name    : PacingComplexity_gadgetBudget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:11.016891+00:00
 -- url     : https://prove2.me/theorems/d3dc07b6-fa7b-4480-bbc1-e0d27ad61bf1
 -- title:

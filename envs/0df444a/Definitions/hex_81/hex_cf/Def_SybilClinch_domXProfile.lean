@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_cf.Def_SybilClinch_domXProfile
 -- name    : SybilClinch_domXProfile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:41:48.558103+00:00
 -- url     : https://prove2.me/theorems/81cfbb66-04d6-40d6-a9a0-52afb2865ecf
 -- title:

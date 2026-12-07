@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_3f.Thm_GlobalTheory_RealCharF_theta_hOF
 -- name    : GlobalTheory.RealCharF.theta_hOF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:14:27.296019+00:00
 -- url     : https://prove2.me/theorems/473f7e74-00fe-5722-8c10-5f36884569a7

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_d1.Def_RelaxedIndexability_policyValue
 -- name    : RelaxedIndexability_policyValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:25.234598+00:00
 -- url     : https://prove2.me/theorems/84d161a1-b1a3-4c90-9afd-106636cd3392
 -- title:

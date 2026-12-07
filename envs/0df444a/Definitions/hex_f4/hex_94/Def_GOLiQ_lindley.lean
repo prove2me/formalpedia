@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_94.Def_GOLiQ_lindley
 -- name    : GOLiQ_lindley
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:50:16.938201+00:00
 -- url     : https://prove2.me/theorems/f494251c-d8ca-4026-a123-923c21c5bfb9
 -- title:

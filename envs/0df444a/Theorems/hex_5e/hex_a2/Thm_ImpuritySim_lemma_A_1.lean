@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_a2.Thm_ImpuritySim_lemma_A_1
 -- name    : ImpuritySim.lemma_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:31:29.421652+00:00
 -- url     : https://prove2.me/theorems/5ea25667-ec3b-42e4-89ba-20b7e3b3e0c5
 -- title:

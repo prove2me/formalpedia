@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_33.Def_CoRSuccGap_TwoWitness
 -- name    : CoRSuccGap_TwoWitness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:47:38.117008+00:00
 -- url     : https://prove2.me/theorems/1933334c-f01b-4d1e-ad39-4936e982f49b
 -- title:

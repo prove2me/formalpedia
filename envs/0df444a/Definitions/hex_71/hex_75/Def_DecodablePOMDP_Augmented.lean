@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_75.Def_DecodablePOMDP_Augmented
 -- name    : DecodablePOMDP_Augmented
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:23:59.889609+00:00
 -- url     : https://prove2.me/theorems/7175cb9d-82a8-45df-b6eb-76338ab94e08
 -- title:

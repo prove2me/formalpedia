@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_4a.Def_OneOfManyCC_rectFn
 -- name    : OneOfManyCC_rectFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:34.662705+00:00
 -- url     : https://prove2.me/theorems/cb4a218d-6f89-4301-bac7-a0fd5ac94790
 -- title:

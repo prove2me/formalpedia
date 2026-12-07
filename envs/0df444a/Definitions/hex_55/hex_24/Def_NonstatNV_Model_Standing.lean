@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_24.Def_NonstatNV_Model_Standing
 -- name    : NonstatNV_Model_Standing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:33.93298+00:00
 -- url     : https://prove2.me/theorems/552443e2-490e-4b21-854e-f4483406e243
 -- title:

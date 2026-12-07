@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_5b.Def_MultiSelectPandora_W
 -- name    : MultiSelectPandora_W
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:07:26.616692+00:00
 -- url     : https://prove2.me/theorems/265bcbfe-60b1-4ab2-bbe6-d2c974068342
 -- title:

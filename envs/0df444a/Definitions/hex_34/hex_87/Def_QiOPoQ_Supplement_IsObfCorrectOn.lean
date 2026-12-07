@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_87.Def_QiOPoQ_Supplement_IsObfCorrectOn
 -- name    : QiOPoQ_Supplement_IsObfCorrectOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:44:27.651399+00:00
 -- url     : https://prove2.me/theorems/3487acd5-87e7-4faa-affc-283389733b00
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_07.Def_RandomQueryXOR_DetBP
 -- name    : RandomQueryXOR_DetBP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:54:26.264385+00:00
 -- url     : https://prove2.me/theorems/7f075210-ff01-4683-9cc3-592362bc86c1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_a5.Thm_GlobalTheory_UnipCompact_cT_incM
 -- name    : GlobalTheory.UnipCompact.cT_incM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:39.216332+00:00
 -- url     : https://prove2.me/theorems/3fa5dbe2-3401-551f-bc72-e42c09211500

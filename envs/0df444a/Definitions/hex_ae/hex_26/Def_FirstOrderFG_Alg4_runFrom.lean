@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_26.Def_FirstOrderFG_Alg4_runFrom
 -- name    : FirstOrderFG_Alg4_runFrom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:55:07.038663+00:00
 -- url     : https://prove2.me/theorems/ae267f89-679b-464e-b337-d7af0b0a44a2
 -- title:

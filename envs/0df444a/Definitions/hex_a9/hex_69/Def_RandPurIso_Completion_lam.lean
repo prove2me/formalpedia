@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_69.Def_RandPurIso_Completion_lam
 -- name    : RandPurIso_Completion_lam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:29:02.284924+00:00
 -- url     : https://prove2.me/theorems/a96909f5-b03e-404c-9f14-fa7fced33821
 -- title:

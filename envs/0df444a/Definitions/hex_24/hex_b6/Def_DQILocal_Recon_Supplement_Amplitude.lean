@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_b6.Def_DQILocal_Recon_Supplement_Amplitude
 -- name    : DQILocal_Recon_Supplement_Amplitude
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:24:57.930818+00:00
 -- url     : https://prove2.me/theorems/24b62ebc-799c-4385-b964-5d50cdbb18f1
 -- title:

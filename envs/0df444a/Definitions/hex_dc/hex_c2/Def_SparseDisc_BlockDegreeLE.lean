@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_c2.Def_SparseDisc_BlockDegreeLE
 -- name    : SparseDisc_BlockDegreeLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:52:10.512394+00:00
 -- url     : https://prove2.me/theorems/dcc243aa-af6d-4175-89b0-91f6dfaddbc5
 -- title:

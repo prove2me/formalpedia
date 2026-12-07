@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_d8.Thm_FTPLLinBandit_theorem_10
 -- name    : FTPLLinBandit.theorem_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:03:57.325058+00:00
 -- url     : https://prove2.me/theorems/7cd829fb-9d6f-4a23-85e6-b450594d1125
 -- title:

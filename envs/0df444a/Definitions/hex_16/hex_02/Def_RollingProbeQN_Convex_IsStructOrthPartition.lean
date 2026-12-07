@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_02.Def_RollingProbeQN_Convex_IsStructOrthPartition
 -- name    : RollingProbeQN_Convex_IsStructOrthPartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:18:55.533244+00:00
 -- url     : https://prove2.me/theorems/1602cbc6-076d-4564-93ee-98d0f1201a15
 -- title:

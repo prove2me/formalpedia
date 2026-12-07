@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_28.Thm_MainStatements_WeightKernel_archGroup
 -- name    : MainStatements.WeightKernel.archGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:50.606123+00:00
 -- url     : https://prove2.me/theorems/6b28be11-21a0-51e3-8212-b218ad50d29a

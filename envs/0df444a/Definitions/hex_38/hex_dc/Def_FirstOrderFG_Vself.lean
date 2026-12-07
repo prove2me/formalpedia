@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_dc.Def_FirstOrderFG_Vself
 -- name    : FirstOrderFG_Vself
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:25.83286+00:00
 -- url     : https://prove2.me/theorems/38dc9cca-7a17-46ed-a4c8-fad4e0b6c9dd
 -- title:

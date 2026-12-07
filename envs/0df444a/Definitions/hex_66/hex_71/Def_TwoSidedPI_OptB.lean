@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_71.Def_TwoSidedPI_OptB
 -- name    : TwoSidedPI_OptB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:11:45.870775+00:00
 -- url     : https://prove2.me/theorems/6671faf6-b468-435c-b8d4-fea374406cb1
 -- title:

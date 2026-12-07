@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_59.Def_GraphTensorCP_Supplement_uSDPDelta
 -- name    : GraphTensorCP_Supplement_uSDPDelta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:22:36.608647+00:00
 -- url     : https://prove2.me/theorems/e3590cfd-8d73-4f4c-b98a-5c23355186f4
 -- title:

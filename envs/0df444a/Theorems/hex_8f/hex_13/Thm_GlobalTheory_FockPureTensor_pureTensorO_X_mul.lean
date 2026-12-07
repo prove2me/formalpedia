@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_13.Thm_GlobalTheory_FockPureTensor_pureTensorO_X_mul
 -- name    : GlobalTheory.FockPureTensor.pureTensorO_X_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:09:14.32137+00:00
 -- url     : https://prove2.me/theorems/8f134d8d-ad4f-5f78-aefd-0f4cd588f4a6

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_36.Thm_ParetoNCSched_lemma_D_2
 -- name    : ParetoNCSched.lemma_D_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:28:38.820047+00:00
 -- url     : https://prove2.me/theorems/c836b2a2-d6a5-4b28-89ce-a9c2b50cfc8b
 -- title:

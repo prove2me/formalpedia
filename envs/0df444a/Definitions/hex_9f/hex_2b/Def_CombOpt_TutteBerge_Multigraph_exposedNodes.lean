@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_2b.Def_CombOpt_TutteBerge_Multigraph_exposedNodes
 -- name    : CombOpt_TutteBerge_Multigraph_exposedNodes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:52.289999+00:00
 -- url     : https://prove2.me/theorems/9f2b15e3-2c11-477e-b624-6ac3e38dae42
 -- title:

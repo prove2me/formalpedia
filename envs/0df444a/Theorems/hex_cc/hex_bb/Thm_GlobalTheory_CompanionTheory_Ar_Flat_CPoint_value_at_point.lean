@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_bb.Thm_GlobalTheory_CompanionTheory_Ar_Flat_CPoint_value_at_point
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.CPoint.value_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:52:59.090008+00:00
 -- url     : https://prove2.me/theorems/ccbbce2a-62d7-512e-acfa-374dd739aca1

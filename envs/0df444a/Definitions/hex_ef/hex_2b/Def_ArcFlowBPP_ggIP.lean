@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_2b.Def_ArcFlowBPP_ggIP
 -- name    : ArcFlowBPP_ggIP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:06:50.755335+00:00
 -- url     : https://prove2.me/theorems/ef2bd2ba-01cc-4df3-8880-ba957f7c84c7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_4e.Def_DynStrings_Strings
 -- name    : DynStrings_Strings
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:02.281886+00:00
 -- url     : https://prove2.me/theorems/fc4ec8a6-bc54-4e7f-83a7-28d148713eba
 -- title:

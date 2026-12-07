@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_2f.Def_DynTargetMV_Market_Feasible
 -- name    : DynTargetMV_Market_Feasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:41:41.025216+00:00
 -- url     : https://prove2.me/theorems/e12feb1c-baf2-4c7a-aff8-3da166eff373
 -- title:

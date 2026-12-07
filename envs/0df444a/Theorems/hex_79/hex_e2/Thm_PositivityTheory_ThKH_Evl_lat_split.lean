@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_e2.Thm_PositivityTheory_ThKH_Evl_lat_split
 -- name    : PositivityTheory.ThKH.Evl.lat_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:07:39.555072+00:00
 -- url     : https://prove2.me/theorems/79e24541-92d4-541a-b6c1-998895bfd1b0

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_cf.Thm_GaussianSweep_lemma_8_11
 -- name    : GaussianSweep.lemma_8_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:59.444099+00:00
 -- url     : https://prove2.me/theorems/24cf8ca3-fc10-4a04-8f43-5c4bc91fb269
 -- title:

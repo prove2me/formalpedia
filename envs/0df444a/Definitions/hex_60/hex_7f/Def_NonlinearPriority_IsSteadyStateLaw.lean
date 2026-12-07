@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_7f.Def_NonlinearPriority_IsSteadyStateLaw
 -- name    : NonlinearPriority_IsSteadyStateLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:36.676824+00:00
 -- url     : https://prove2.me/theorems/607fcc06-278b-4991-bc74-0e8d07a44595
 -- title:

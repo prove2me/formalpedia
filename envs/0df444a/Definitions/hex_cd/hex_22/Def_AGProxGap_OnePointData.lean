@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_22.Def_AGProxGap_OnePointData
 -- name    : AGProxGap_OnePointData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:33:42.617087+00:00
 -- url     : https://prove2.me/theorems/cd22b72b-7ad7-400e-9742-014763136472
 -- title:

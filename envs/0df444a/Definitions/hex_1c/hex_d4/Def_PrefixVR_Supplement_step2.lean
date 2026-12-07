@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_d4.Def_PrefixVR_Supplement_step2
 -- name    : PrefixVR_Supplement_step2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:49:54.064949+00:00
 -- url     : https://prove2.me/theorems/1cd42bd6-496f-43ae-9434-f7e960593099
 -- title:

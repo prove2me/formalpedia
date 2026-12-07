@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_9f.Thm_RankingCertGap_Supplement_theorem_3
 -- name    : RankingCertGap.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:57:08.164208+00:00
 -- url     : https://prove2.me/theorems/519f1460-3005-4aac-98c4-09a06ca040de
 -- title:

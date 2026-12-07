@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_69.Def_FoundationsRL_LinUCB_IsCondLaw
 -- name    : FoundationsRL_LinUCB_IsCondLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:16.651984+00:00
 -- url     : https://prove2.me/theorems/b0696be4-15c3-4d07-9c83-853da837f3a2
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_db.Thm_GlobalTheory_SymSemistable_exists_polarised_pull
 -- name    : GlobalTheory.SymSemistable.exists_polarised_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:11.896709+00:00
 -- url     : https://prove2.me/theorems/2cdba28e-1c00-5e26-9726-a6053e9fea89

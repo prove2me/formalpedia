@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_4b.Def_GradedReserve_piStar
 -- name    : GradedReserve_piStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:11.568228+00:00
 -- url     : https://prove2.me/theorems/c24bb47a-5970-4ece-a23c-ef767f35b562
 -- title:

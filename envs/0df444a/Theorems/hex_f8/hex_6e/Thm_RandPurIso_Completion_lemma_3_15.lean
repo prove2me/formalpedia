@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_6e.Thm_RandPurIso_Completion_lemma_3_15
 -- name    : RandPurIso.Completion.lemma_3_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:33:07.093917+00:00
 -- url     : https://prove2.me/theorems/f86eaefa-66a4-4238-ae65-bffe7950f18f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_8f.Def_SelectiveDPT_matSqrt
 -- name    : SelectiveDPT_matSqrt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:48:53.173641+00:00
 -- url     : https://prove2.me/theorems/978fc148-ff2e-4a9a-bbad-9c43b2624af0
 -- title:

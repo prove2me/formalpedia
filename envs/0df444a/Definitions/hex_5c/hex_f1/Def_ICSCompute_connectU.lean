@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_f1.Def_ICSCompute_connectU
 -- name    : ICSCompute_connectU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:46:08.482781+00:00
 -- url     : https://prove2.me/theorems/5cf1e70f-3f9e-4cde-aaf7-1c7caaa4ab77
 -- title:

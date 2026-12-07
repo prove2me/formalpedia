@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_fd.Thm_PositivityTheory_Member_ZakTransform_L_move
 -- name    : PositivityTheory.Member.ZakTransform.L_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:21.937394+00:00
 -- url     : https://prove2.me/theorems/57fdc6cf-43ee-54b6-91b3-e32cba38e52e

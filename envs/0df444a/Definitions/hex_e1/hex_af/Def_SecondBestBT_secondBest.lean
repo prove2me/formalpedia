@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_af.Def_SecondBestBT_secondBest
 -- name    : SecondBestBT_secondBest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:23.257276+00:00
 -- url     : https://prove2.me/theorems/e1afb576-2ba1-4e91-b04b-caef0101196d
 -- title:

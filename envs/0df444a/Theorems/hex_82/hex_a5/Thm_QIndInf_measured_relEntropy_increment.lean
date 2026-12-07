@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_a5.Thm_QIndInf_measured_relEntropy_increment
 -- name    : QIndInf.measured_relEntropy_increment
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:30:07.748894+00:00
 -- url     : https://prove2.me/theorems/82a52985-dced-42c1-8695-68d3b3035df1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_f5.Def_ExactModKL_dist0
 -- name    : ExactModKL_dist0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:55:17.715687+00:00
 -- url     : https://prove2.me/theorems/c3f5a292-de06-43a5-8ddf-5b26beb5ab82
 -- title:

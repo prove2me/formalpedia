@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_a9.Thm_GlobalTheory_TwLat_ClSurj_PhiU_sq_central
 -- name    : GlobalTheory.TwLat.ClSurj.PhiU_sq_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:57.888774+00:00
 -- url     : https://prove2.me/theorems/a0a9359b-a746-56ee-bfab-35ec0c587544

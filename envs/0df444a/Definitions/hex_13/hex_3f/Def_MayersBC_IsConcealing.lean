@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_3f.Def_MayersBC_IsConcealing
 -- name    : MayersBC_IsConcealing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:57:12.010393+00:00
 -- url     : https://prove2.me/theorems/133f1c78-22da-44db-858f-419ef41e3dbe
 -- title:

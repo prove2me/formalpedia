@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_35.Def_ThreshRankBIS_mWeight
 -- name    : ThreshRankBIS_mWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:01:52.753262+00:00
 -- url     : https://prove2.me/theorems/0435e54d-b2eb-4196-8561-a8cbba0f1f0d
 -- title:

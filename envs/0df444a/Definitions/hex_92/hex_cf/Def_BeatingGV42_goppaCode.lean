@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_cf.Def_BeatingGV42_goppaCode
 -- name    : BeatingGV42_goppaCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:43.569498+00:00
 -- url     : https://prove2.me/theorems/92cff4d6-ec3f-43c0-8f3b-7819f300bbf0
 -- title:

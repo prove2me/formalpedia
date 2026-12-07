@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_5c.Thm_MatMulDS_Supplement_theorem_8_8
 -- name    : MatMulDS.Supplement.theorem_8_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:19:35.871798+00:00
 -- url     : https://prove2.me/theorems/b35cf2b7-5ba8-45b3-ba13-eaed6324c51a
 -- title:

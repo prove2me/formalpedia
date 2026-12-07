@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_bd.Def_GSRandomOrder_onlineLaw
 -- name    : GSRandomOrder_onlineLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:01.213924+00:00
 -- url     : https://prove2.me/theorems/9bbd6a91-a919-4e56-a888-b5b834f7a78e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_e2.Thm_DualRCD_eq_17_block_descent
 -- name    : DualRCD.eq_17_block_descent
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:21.221853+00:00
 -- url     : https://prove2.me/theorems/cae293b2-d1d1-47ba-9ffd-68dd38b0d835
 -- title:

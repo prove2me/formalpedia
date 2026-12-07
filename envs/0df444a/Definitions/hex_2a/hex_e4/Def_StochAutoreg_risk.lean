@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_e4.Def_StochAutoreg_risk
 -- name    : StochAutoreg_risk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:14:06.711866+00:00
 -- url     : https://prove2.me/theorems/2ae4bbc6-d664-470a-b3d3-4121530f3134
 -- title:

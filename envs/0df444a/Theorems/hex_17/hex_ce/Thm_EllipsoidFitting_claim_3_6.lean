@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_ce.Thm_EllipsoidFitting_claim_3_6
 -- name    : EllipsoidFitting.claim_3_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:14.313164+00:00
 -- url     : https://prove2.me/theorems/17cefa45-af63-43ef-a2c1-568ffc793ddb
 -- title:

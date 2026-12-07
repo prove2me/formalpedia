@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_d0.Def_GrothendieckLB_IsLimitingMixed
 -- name    : GrothendieckLB_IsLimitingMixed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:52:34.28819+00:00
 -- url     : https://prove2.me/theorems/45d05624-d903-4725-9677-9cef360fda87
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_66.Thm_SubexpPrimes_prime_mass_combination
 -- name    : SubexpPrimes.prime_mass_combination
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:02:21.73143+00:00
 -- url     : https://prove2.me/theorems/39665dd6-8344-4406-a8b4-e195c6479f63
 -- title:

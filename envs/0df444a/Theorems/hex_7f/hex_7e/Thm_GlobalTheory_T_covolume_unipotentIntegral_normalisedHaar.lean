@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_7e.Thm_GlobalTheory_T_covolume_unipotentIntegral_normalisedHaar
 -- name    : GlobalTheory.T.covolume_unipotentIntegral_normalisedHaar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:59:53.557235+00:00
 -- url     : https://prove2.me/theorems/7f7eee77-b942-53d9-aa42-95a61c4f3c8c

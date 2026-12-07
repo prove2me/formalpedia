@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_b3.Def_PolymatroidCover_IsMinimalMinimizer
 -- name    : PolymatroidCover_IsMinimalMinimizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:26.305698+00:00
 -- url     : https://prove2.me/theorems/48b3787f-6b90-4e89-82de-a9735860f0f8
 -- title:

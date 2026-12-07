@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_a1.Def_MemQueryFeas_game1Message
 -- name    : MemQueryFeas_game1Message
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:35:32.377133+00:00
 -- url     : https://prove2.me/theorems/5ca1ab30-eabe-4121-b5cd-ccd22764f9ad
 -- title:

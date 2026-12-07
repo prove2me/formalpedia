@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_9a.Thm_GlobalTheory_LatHatClosed_isClosed_latHat
 -- name    : GlobalTheory.LatHatClosed.isClosed_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:34:46.695904+00:00
 -- url     : https://prove2.me/theorems/7b9a080c-5743-555c-812a-c6748276ccdf

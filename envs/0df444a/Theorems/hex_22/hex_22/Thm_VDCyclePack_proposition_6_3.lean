@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_22.Thm_VDCyclePack_proposition_6_3
 -- name    : VDCyclePack.proposition_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:11:52.857379+00:00
 -- url     : https://prove2.me/theorems/2222e245-99e4-4f6b-83e4-a403d2c6dd1c
 -- title:

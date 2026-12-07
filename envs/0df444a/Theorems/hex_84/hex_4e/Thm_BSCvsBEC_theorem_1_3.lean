@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_4e.Thm_BSCvsBEC_theorem_1_3
 -- name    : BSCvsBEC.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:41:18.978776+00:00
 -- url     : https://prove2.me/theorems/844ebec9-5def-4a3d-b42f-76adaa5539ed
 -- title:

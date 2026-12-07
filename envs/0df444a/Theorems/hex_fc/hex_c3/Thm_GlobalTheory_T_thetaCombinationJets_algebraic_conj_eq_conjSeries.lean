@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_c3.Thm_GlobalTheory_T_thetaCombinationJets_algebraic_conj_eq_conjSeries
 -- name    : GlobalTheory.T.thetaCombinationJets_algebraic_conj_eq_conjSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:09:34.412488+00:00
 -- url     : https://prove2.me/theorems/fcc3ffb2-4114-5116-b725-2bbee2fb3b55

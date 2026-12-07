@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_50.Thm_IncentiveFinNet_Supplement_theorem_2
 -- name    : IncentiveFinNet.Supplement.theorem_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:31:54.170545+00:00
 -- url     : https://prove2.me/theorems/5b50712a-bb23-5c60-ab14-3d63072fbcc4
 -- title:

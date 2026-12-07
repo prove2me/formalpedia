@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_9a.Def_CNFEncComplexity_NRAMEvaluates
 -- name    : CNFEncComplexity_NRAMEvaluates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:31:59.147655+00:00
 -- url     : https://prove2.me/theorems/d69ac718-71a7-4bc0-95e5-c0c696918e28
 -- title:

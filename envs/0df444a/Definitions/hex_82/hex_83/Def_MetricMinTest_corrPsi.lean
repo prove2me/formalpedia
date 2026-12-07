@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_83.Def_MetricMinTest_corrPsi
 -- name    : MetricMinTest_corrPsi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:38.710128+00:00
 -- url     : https://prove2.me/theorems/828388b9-cb13-4f47-b1c0-dbb20bdfcb7a
 -- title:

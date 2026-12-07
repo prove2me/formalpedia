@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_62.Thm_GlobalTheory_LogPair_sncChart_baseChange
 -- name    : GlobalTheory.LogPair.sncChart_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:45:29.175634+00:00
 -- url     : https://prove2.me/theorems/44625968-9825-5c37-a9cc-eccc236f3df5

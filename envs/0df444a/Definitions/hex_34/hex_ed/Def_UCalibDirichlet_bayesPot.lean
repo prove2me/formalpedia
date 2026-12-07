@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_ed.Def_UCalibDirichlet_bayesPot
 -- name    : UCalibDirichlet_bayesPot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:06.752566+00:00
 -- url     : https://prove2.me/theorems/34ede3a0-ee7c-4b12-99a7-ab4ed892f323
 -- title:

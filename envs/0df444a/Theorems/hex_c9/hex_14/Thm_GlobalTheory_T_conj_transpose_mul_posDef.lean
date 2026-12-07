@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_14.Thm_GlobalTheory_T_conj_transpose_mul_posDef
 -- name    : GlobalTheory.T.conj_transpose_mul_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:27.864176+00:00
 -- url     : https://prove2.me/theorems/c91485bb-8403-5135-a8d7-659c489c41b9

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_ac.Thm_TZLevelsADO_sec_5_5_stretch
 -- name    : TZLevelsADO.sec_5_5_stretch
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:05.005222+00:00
 -- url     : https://prove2.me/theorems/00ac4aa5-f401-4fb8-81ce-545f590a1b2e
 -- title:

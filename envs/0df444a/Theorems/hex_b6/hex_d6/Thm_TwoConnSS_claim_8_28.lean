@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_d6.Thm_TwoConnSS_claim_8_28
 -- name    : TwoConnSS.claim_8_28
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:49:19.352371+00:00
 -- url     : https://prove2.me/theorems/b6d6cabe-3303-4bbb-abc6-d18007d96ba5
 -- title:

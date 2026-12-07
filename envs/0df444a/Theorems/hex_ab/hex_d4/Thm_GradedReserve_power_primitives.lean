@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_d4.Thm_GradedReserve_power_primitives
 -- name    : GradedReserve.power_primitives
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:33:32.405439+00:00
 -- url     : https://prove2.me/theorems/abd4f8b0-91ae-48be-915a-439fd17d42bb
 -- title:

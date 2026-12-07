@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_4d.Thm_SeqHolevo_smoothing_identity
 -- name    : SeqHolevo.smoothing_identity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:59:52.93057+00:00
 -- url     : https://prove2.me/theorems/864d3316-fa70-49d6-97c6-6940ab67c9c1
 -- title:

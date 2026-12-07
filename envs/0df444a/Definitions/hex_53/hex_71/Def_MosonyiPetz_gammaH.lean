@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_71.Def_MosonyiPetz_gammaH
 -- name    : MosonyiPetz_gammaH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:36.285491+00:00
 -- url     : https://prove2.me/theorems/53715e34-8363-41a3-bbf3-d9687de086a4
 -- title:

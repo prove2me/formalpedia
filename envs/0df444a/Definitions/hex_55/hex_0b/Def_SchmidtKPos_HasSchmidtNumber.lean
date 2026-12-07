@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_0b.Def_SchmidtKPos_HasSchmidtNumber
 -- name    : SchmidtKPos_HasSchmidtNumber
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:48:49.924612+00:00
 -- url     : https://prove2.me/theorems/550b4bef-e17f-4e37-af5b-27452d33c6dd
 -- title:

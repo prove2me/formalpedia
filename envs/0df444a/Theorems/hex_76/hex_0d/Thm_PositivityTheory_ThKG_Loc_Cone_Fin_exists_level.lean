@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_0d.Thm_PositivityTheory_ThKG_Loc_Cone_Fin_exists_level
 -- name    : PositivityTheory.ThKG.Loc.Cone.Fin.exists_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:30:46.156193+00:00
 -- url     : https://prove2.me/theorems/760dcf1b-5ed0-58df-b645-f35356d20dc7

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_83.Def_WildeQIT_Schumacher_IsSpectralDecomposition
 -- name    : WildeQIT_Schumacher_IsSpectralDecomposition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:54.570989+00:00
 -- url     : https://prove2.me/theorems/90835b8e-b379-439a-93e0-3c20a58c158e
 -- title:

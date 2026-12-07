@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_44.Def_SampleRemoval_Supplement_IsLGP
 -- name    : SampleRemoval_Supplement_IsLGP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:19:14.254077+00:00
 -- url     : https://prove2.me/theorems/d44484a3-36ef-47dc-8632-4b5e94ed0464
 -- title:

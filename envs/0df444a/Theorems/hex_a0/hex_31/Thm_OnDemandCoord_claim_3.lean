@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_31.Thm_OnDemandCoord_claim_3
 -- name    : OnDemandCoord.claim_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:15.150205+00:00
 -- url     : https://prove2.me/theorems/a0318802-95ba-4a77-bb8b-cdc5bdc1311a
 -- title:

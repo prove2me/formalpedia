@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_9b.Def_AvoidPlast_Supplement_paddedDist
 -- name    : AvoidPlast_Supplement_paddedDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:56:33.818076+00:00
 -- url     : https://prove2.me/theorems/699b2438-eebd-493b-ae2a-afc2c6099b1b
 -- title:

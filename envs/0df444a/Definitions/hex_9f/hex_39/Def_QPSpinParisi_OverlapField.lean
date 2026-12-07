@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_39.Def_QPSpinParisi_OverlapField
 -- name    : QPSpinParisi_OverlapField
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:02:46.391705+00:00
 -- url     : https://prove2.me/theorems/9f399435-9a3b-468d-822b-4eb9384fe70e
 -- title:

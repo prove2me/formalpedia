@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_d0.Thm_PositivityTheory_AdelicQuotientData_LogBallEstimates_bddBelow_support_primePowerComponent_coeff
 -- name    : PositivityTheory.AdelicQuotientData.LogBallEstimates.bddBelow_support_primePowerComponent_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:30.530396+00:00
 -- url     : https://prove2.me/theorems/94d07fbd-c611-5b80-b079-730d5975c251

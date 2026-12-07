@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_0b.Def_ApproxDegComp_cubePt
 -- name    : ApproxDegComp_cubePt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:30:46.664359+00:00
 -- url     : https://prove2.me/theorems/dd0b94b4-4f8a-4fa2-9e96-c5db70daeb42
 -- title:

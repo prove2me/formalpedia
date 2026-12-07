@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_42.Thm_QVolKLS_corollary_5_3
 -- name    : QVolKLS.corollary_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:41:32.077281+00:00
 -- url     : https://prove2.me/theorems/254270cd-fc5f-480d-8011-e22f8ce6f717
 -- title:

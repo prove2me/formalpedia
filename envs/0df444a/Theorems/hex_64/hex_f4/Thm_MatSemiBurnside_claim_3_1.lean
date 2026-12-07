@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_f4.Thm_MatSemiBurnside_claim_3_1
 -- name    : MatSemiBurnside.claim_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:08.80839+00:00
 -- url     : https://prove2.me/theorems/64f4d275-53b4-4d50-b457-d1ea96d31061
 -- title:

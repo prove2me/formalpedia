@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_a4.Def_KnownFidelity_Rank_avgPower
 -- name    : KnownFidelity_Rank_avgPower
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:43.629199+00:00
 -- url     : https://prove2.me/theorems/0ea4c98c-8e65-4704-93bf-36ec7294d8de
 -- title:

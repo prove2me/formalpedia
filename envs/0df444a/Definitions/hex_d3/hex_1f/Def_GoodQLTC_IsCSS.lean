@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_1f.Def_GoodQLTC_IsCSS
 -- name    : GoodQLTC_IsCSS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:36:52.774476+00:00
 -- url     : https://prove2.me/theorems/d31f32ac-0ba7-426f-ac17-065ffff8309e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_82.Def_CloudCostOpt_Policy
 -- name    : CloudCostOpt_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:02:05.346877+00:00
 -- url     : https://prove2.me/theorems/dd82bf79-f9f3-43e0-9c47-9c556b21ffbb
 -- title:

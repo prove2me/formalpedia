@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_3d.Def_LocalDOvS_SUS_interp
 -- name    : LocalDOvS_SUS_interp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:13.61841+00:00
 -- url     : https://prove2.me/theorems/163deaf3-06a2-4b07-bb3c-130781210996
 -- title:

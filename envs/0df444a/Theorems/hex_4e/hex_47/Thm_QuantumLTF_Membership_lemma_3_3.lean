@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_47.Thm_QuantumLTF_Membership_lemma_3_3
 -- name    : QuantumLTF.Membership.lemma_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:35:52.142576+00:00
 -- url     : https://prove2.me/theorems/4e47f15e-286b-4dc8-9449-fc1d34ff9822
 -- title:

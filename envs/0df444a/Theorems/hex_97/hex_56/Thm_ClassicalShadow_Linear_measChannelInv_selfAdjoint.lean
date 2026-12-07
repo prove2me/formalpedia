@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_56.Thm_ClassicalShadow_Linear_measChannelInv_selfAdjoint
 -- name    : ClassicalShadow.Linear.measChannelInv_selfAdjoint
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T20:11:42.813491+00:00
 -- url     : https://prove2.me/theorems/97569f0c-5164-4f34-94d9-27d10f8dc2ce

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_cc.Def_ExpConMinimax_Rconst
 -- name    : ExpConMinimax_Rconst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:24.315012+00:00
 -- url     : https://prove2.me/theorems/90cc96b0-b10e-454c-8ded-260fd3288f9b
 -- title:

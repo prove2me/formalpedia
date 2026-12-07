@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_eb.Def_WildeQIT_Degradable_cqState
 -- name    : WildeQIT_Degradable_cqState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:10.360875+00:00
 -- url     : https://prove2.me/theorems/0ceb24b9-77d4-49e5-b748-6f2bc324e21f
 -- title:

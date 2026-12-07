@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_58.Thm_PositivityTheory_Rg_BcB_CG_Slice_Rv_update
 -- name    : PositivityTheory.Rg.BcB.CG.Slice.Rv_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:01.194286+00:00
 -- url     : https://prove2.me/theorems/c058390a-7091-55be-b5a6-6902585f2963

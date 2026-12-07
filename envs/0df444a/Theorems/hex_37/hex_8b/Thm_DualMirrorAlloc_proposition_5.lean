@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_8b.Thm_DualMirrorAlloc_proposition_5
 -- name    : DualMirrorAlloc.proposition_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:40.582776+00:00
 -- url     : https://prove2.me/theorems/378b00b7-2f3e-4189-9260-9ea4fec194d2
 -- title:

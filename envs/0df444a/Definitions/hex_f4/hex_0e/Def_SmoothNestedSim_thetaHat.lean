@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_0e.Def_SmoothNestedSim_thetaHat
 -- name    : SmoothNestedSim_thetaHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:09.904654+00:00
 -- url     : https://prove2.me/theorems/f40e8ecc-01bf-4103-b4f2-49a707d3ea63
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_49.Thm_BlockSSM_coverDim_le_hiddenDim
 -- name    : BlockSSM.coverDim_le_hiddenDim
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:23:48.712331+00:00
 -- url     : https://prove2.me/theorems/c149eec8-8796-4e65-98eb-32e1f0341290
 -- title:

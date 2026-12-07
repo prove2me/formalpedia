@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_2a.Def_FourierRankQLB_thresholdOracle
 -- name    : FourierRankQLB_thresholdOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:41:26.680989+00:00
 -- url     : https://prove2.me/theorems/3a2ac91b-64e6-492e-87ba-6c50c30de0dd
 -- title:

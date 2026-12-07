@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_2d.Thm_SYKEdge_eq_27_28
 -- name    : SYKEdge.eq_27_28
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:34.972655+00:00
 -- url     : https://prove2.me/theorems/1a2d3ab2-7dde-4574-b34c-5ba2b85b68e7
 -- title:

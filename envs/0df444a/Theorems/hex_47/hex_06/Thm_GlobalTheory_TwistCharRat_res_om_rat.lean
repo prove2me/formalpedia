@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_06.Thm_GlobalTheory_TwistCharRat_res_om_rat
 -- name    : GlobalTheory.TwistCharRat.res_om_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:19:47.898145+00:00
 -- url     : https://prove2.me/theorems/47061a6f-5749-57b4-b374-33c19a77cee7

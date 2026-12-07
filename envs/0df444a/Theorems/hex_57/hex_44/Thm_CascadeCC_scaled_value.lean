@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_44.Thm_CascadeCC_scaled_value
 -- name    : CascadeCC.scaled_value
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:36.319701+00:00
 -- url     : https://prove2.me/theorems/574478ea-6e8f-43f9-af13-d621a1746ea0
 -- title:

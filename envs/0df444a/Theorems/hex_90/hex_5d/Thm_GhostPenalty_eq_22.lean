@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_5d.Thm_GhostPenalty_eq_22
 -- name    : GhostPenalty.eq_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:02.428459+00:00
 -- url     : https://prove2.me/theorems/905dc5b0-678f-49ea-908b-859afb0cc7ea
 -- title:

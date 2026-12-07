@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_77.Def_AvoidPlast_result
 -- name    : AvoidPlast_result
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:47:28.695193+00:00
 -- url     : https://prove2.me/theorems/3a7772ea-3561-4223-9901-56ce099f473d
 -- title:

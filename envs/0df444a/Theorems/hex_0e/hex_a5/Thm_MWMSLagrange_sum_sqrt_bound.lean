@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_a5.Thm_MWMSLagrange_sum_sqrt_bound
 -- name    : MWMSLagrange.sum_sqrt_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:45.697146+00:00
 -- url     : https://prove2.me/theorems/0ea5ea31-dd50-45d0-a1fa-4c91e54f1e3d
 -- title:

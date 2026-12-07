@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_ac.Def_VDCyclePack_IsCubic
 -- name    : VDCyclePack_IsCubic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:48.066135+00:00
 -- url     : https://prove2.me/theorems/4fac8625-da9f-4a78-aa99-6355729c57e2
 -- title:

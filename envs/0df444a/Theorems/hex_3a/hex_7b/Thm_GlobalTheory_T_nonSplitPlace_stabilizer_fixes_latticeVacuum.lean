@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_7b.Thm_GlobalTheory_T_nonSplitPlace_stabilizer_fixes_latticeVacuum
 -- name    : GlobalTheory.T.nonSplitPlace_stabilizer_fixes_latticeVacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:45.842151+00:00
 -- url     : https://prove2.me/theorems/3a7b1751-56e8-55dd-8ce7-706c3d077aa7

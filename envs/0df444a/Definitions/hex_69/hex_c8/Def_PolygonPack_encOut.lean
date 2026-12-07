@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_c8.Def_PolygonPack_encOut
 -- name    : PolygonPack_encOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:09.754379+00:00
 -- url     : https://prove2.me/theorems/69c8563c-5113-4f65-a8ff-1e9b035ced58
 -- title:

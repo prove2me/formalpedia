@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_46.Thm_SupplyRevenue_closing_tightness
 -- name    : SupplyRevenue.closing_tightness
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:54.040286+00:00
 -- url     : https://prove2.me/theorems/9746cc62-3408-49da-a7e8-cdf9598869bf
 -- title:

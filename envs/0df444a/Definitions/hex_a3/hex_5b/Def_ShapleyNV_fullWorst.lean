@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_5b.Def_ShapleyNV_fullWorst
 -- name    : ShapleyNV_fullWorst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:53:26.889404+00:00
 -- url     : https://prove2.me/theorems/a35b852a-2655-437a-923f-488dede06707
 -- title:

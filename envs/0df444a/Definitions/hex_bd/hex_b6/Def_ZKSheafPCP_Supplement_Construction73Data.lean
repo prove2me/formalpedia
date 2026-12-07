@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_b6.Def_ZKSheafPCP_Supplement_Construction73Data
 -- name    : ZKSheafPCP_Supplement_Construction73Data
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:55:57.815204+00:00
 -- url     : https://prove2.me/theorems/bdb62f13-5744-4a23-9889-ac246b9e9532
 -- title:

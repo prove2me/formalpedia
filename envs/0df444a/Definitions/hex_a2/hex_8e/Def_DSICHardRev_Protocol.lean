@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_8e.Def_DSICHardRev_Protocol
 -- name    : DSICHardRev_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:51.061335+00:00
 -- url     : https://prove2.me/theorems/a28e61ac-1899-415a-b304-61ffb0b80f4f
 -- title:

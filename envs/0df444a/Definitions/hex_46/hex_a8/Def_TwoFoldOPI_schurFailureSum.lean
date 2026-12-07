@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_a8.Def_TwoFoldOPI_schurFailureSum
 -- name    : TwoFoldOPI_schurFailureSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:41.323197+00:00
 -- url     : https://prove2.me/theorems/46a8ebb6-ac08-4d00-bb57-6b1b98d6d069
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_84.Def_NadlerCLS_PNAnswer
 -- name    : NadlerCLS_PNAnswer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:01:37.137742+00:00
 -- url     : https://prove2.me/theorems/7e844f0c-3416-4b78-9516-752f906dd9eb
 -- title:

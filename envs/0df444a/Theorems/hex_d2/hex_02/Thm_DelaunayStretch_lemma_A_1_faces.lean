@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_02.Thm_DelaunayStretch_lemma_A_1_faces
 -- name    : DelaunayStretch.lemma_A_1_faces
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:52:33.448762+00:00
 -- url     : https://prove2.me/theorems/d2023286-fce0-4d6f-9f8b-58dc79792eba
 -- title:

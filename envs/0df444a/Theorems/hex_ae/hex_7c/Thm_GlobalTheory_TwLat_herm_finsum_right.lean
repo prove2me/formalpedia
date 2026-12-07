@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_7c.Thm_GlobalTheory_TwLat_herm_finsum_right
 -- name    : GlobalTheory.TwLat.herm_finsum_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:52.174098+00:00
 -- url     : https://prove2.me/theorems/ae7c2c23-2046-5d14-96d4-85062b844709

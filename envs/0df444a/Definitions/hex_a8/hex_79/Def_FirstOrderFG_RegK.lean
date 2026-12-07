@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_79.Def_FirstOrderFG_RegK
 -- name    : FirstOrderFG_RegK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:02:44.066567+00:00
 -- url     : https://prove2.me/theorems/a8790da0-8058-44ea-add4-6575d41bfa37
 -- title:

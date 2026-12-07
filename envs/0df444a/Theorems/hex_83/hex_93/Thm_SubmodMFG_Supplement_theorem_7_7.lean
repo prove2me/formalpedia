@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_93.Thm_SubmodMFG_Supplement_theorem_7_7
 -- name    : SubmodMFG.Supplement.theorem_7_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:29:10.708268+00:00
 -- url     : https://prove2.me/theorems/8393af08-e1be-540a-96e7-5a4225480575
 -- title:

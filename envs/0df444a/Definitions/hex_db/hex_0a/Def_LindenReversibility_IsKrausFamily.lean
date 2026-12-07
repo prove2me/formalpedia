@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_0a.Def_LindenReversibility_IsKrausFamily
 -- name    : LindenReversibility_IsKrausFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:36.508153+00:00
 -- url     : https://prove2.me/theorems/db0a8f11-fe05-45b4-a44c-cc30760977e3
 -- title:

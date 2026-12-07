@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_c8.Def_IntADSat_Supplement_Determined
 -- name    : IntADSat_Supplement_Determined
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:44:59.201164+00:00
 -- url     : https://prove2.me/theorems/8bc8e8f5-37bb-4f98-bbae-96383eb7f159
 -- title:

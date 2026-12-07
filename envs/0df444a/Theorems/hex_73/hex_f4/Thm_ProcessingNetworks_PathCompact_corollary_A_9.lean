@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_f4.Thm_ProcessingNetworks_PathCompact_corollary_A_9
 -- name    : ProcessingNetworks.PathCompact.corollary_A_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:09.457806+00:00
 -- url     : https://prove2.me/theorems/73f45e5f-a74b-423a-8964-5fc19c523ec9
 -- title:

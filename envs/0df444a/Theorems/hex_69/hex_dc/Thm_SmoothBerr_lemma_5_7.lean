@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_dc.Thm_SmoothBerr_lemma_5_7
 -- name    : SmoothBerr.lemma_5_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:12.595734+00:00
 -- url     : https://prove2.me/theorems/69dc020a-4793-45c7-a2a9-5e92902eae84
 -- title:

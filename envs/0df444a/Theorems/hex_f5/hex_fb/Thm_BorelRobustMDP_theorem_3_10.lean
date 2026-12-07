@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_fb.Thm_BorelRobustMDP_theorem_3_10
 -- name    : BorelRobustMDP.theorem_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:17:31.888212+00:00
 -- url     : https://prove2.me/theorems/f5fbc1fb-78f5-46c1-9076-d93c1db5b041
 -- title:

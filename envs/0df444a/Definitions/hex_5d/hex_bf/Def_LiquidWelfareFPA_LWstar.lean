@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_bf.Def_LiquidWelfareFPA_LWstar
 -- name    : LiquidWelfareFPA_LWstar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:07.775905+00:00
 -- url     : https://prove2.me/theorems/5dbfb241-cbad-4d69-8b0c-d86624821087
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_e8.Def_PertComp_Psi
 -- name    : PertComp_Psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:19.194798+00:00
 -- url     : https://prove2.me/theorems/50e863ca-9055-48ea-8960-d883c57ba950
 -- title:

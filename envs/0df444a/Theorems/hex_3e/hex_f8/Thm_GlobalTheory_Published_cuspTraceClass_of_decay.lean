@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_f8.Thm_GlobalTheory_Published_cuspTraceClass_of_decay
 -- name    : GlobalTheory.Published.cuspTraceClass_of_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:58.905898+00:00
 -- url     : https://prove2.me/theorems/3ef87de1-90eb-518a-912e-003587b4e6fd

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_b8.Def_LinfContractionFP_IsAccurate
 -- name    : LinfContractionFP_IsAccurate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:03.237214+00:00
 -- url     : https://prove2.me/theorems/87b88546-30eb-439d-8ef9-a3787032c18f
 -- title:

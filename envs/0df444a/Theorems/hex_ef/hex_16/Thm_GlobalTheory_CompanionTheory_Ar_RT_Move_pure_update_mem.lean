@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_16.Thm_GlobalTheory_CompanionTheory_Ar_RT_Move_pure_update_mem
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Move.pure_update_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:44:30.858632+00:00
 -- url     : https://prove2.me/theorems/ef16a501-7017-5ea4-a028-dec8de92b7a9

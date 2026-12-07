@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_d8.Def_QuasiStrictNE_PLFPData
 -- name    : QuasiStrictNE_PLFPData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:07.054646+00:00
 -- url     : https://prove2.me/theorems/f2d855bd-b8e3-46b4-bd24-269d9651d64d
 -- title:

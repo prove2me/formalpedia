@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_5e.Def_StreamSubmod_IsStream
 -- name    : StreamSubmod_IsStream
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:15.401284+00:00
 -- url     : https://prove2.me/theorems/4c5e6809-7bcf-40fb-8b45-1c403b7892d7
 -- title:

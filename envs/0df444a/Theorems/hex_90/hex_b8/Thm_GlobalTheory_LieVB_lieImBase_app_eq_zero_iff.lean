@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_b8.Thm_GlobalTheory_LieVB_lieImBase_app_eq_zero_iff
 -- name    : GlobalTheory.LieVB.lieImBase_app_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:01.703573+00:00
 -- url     : https://prove2.me/theorems/90b8fdd4-7c9f-574d-bf41-55eff52099c5

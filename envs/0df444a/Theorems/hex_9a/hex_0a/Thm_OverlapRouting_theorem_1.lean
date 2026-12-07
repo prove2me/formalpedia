@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_0a.Thm_OverlapRouting_theorem_1
 -- name    : OverlapRouting.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:37:18.939221+00:00
 -- url     : https://prove2.me/theorems/9a0ae74e-0637-42ca-a5aa-7fc5b9ba5d26
 -- title:

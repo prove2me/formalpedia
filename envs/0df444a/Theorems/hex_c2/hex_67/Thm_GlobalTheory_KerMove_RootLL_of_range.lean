@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_67.Thm_GlobalTheory_KerMove_RootLL_of_range
 -- name    : GlobalTheory.KerMove.RootLL.of_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:31.837276+00:00
 -- url     : https://prove2.me/theorems/c2679e90-dd0f-547e-a2c0-06479ba7eab3

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_c2.Def_SelfGuidedALP_IsUniversal
 -- name    : SelfGuidedALP_IsUniversal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:35.793999+00:00
 -- url     : https://prove2.me/theorems/c0c25a8c-0ac8-4abf-a51a-062f501aee3d
 -- title:

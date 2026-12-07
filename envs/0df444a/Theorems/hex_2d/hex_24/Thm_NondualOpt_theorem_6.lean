@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_24.Thm_NondualOpt_theorem_6
 -- name    : NondualOpt.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:03:35.329427+00:00
 -- url     : https://prove2.me/theorems/2d242829-0919-49fd-a7b8-56da18043a8c
 -- title:

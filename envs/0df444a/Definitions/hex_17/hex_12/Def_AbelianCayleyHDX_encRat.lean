@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_12.Def_AbelianCayleyHDX_encRat
 -- name    : AbelianCayleyHDX_encRat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:26:26.764304+00:00
 -- url     : https://prove2.me/theorems/1712f949-6385-4718-a763-4210f4775e92
 -- title:

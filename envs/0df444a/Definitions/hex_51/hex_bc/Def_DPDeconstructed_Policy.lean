@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_bc.Def_DPDeconstructed_Policy
 -- name    : DPDeconstructed_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:17.280495+00:00
 -- url     : https://prove2.me/theorems/51bcff7d-c844-4c46-81a2-789b0631b750
 -- title:

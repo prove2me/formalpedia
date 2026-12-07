@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_ab.Def_GevreyGibbsSep_G14
 -- name    : GevreyGibbsSep_G14
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:49.309606+00:00
 -- url     : https://prove2.me/theorems/65ab2971-3adf-4116-a6ee-d10657525b9a
 -- title:

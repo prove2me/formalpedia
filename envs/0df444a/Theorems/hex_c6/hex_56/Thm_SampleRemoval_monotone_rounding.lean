@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_56.Thm_SampleRemoval_monotone_rounding
 -- name    : SampleRemoval.monotone_rounding
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:19:30.722498+00:00
 -- url     : https://prove2.me/theorems/c6569394-a6ee-45ea-a37d-65b596c7ad63
 -- title:

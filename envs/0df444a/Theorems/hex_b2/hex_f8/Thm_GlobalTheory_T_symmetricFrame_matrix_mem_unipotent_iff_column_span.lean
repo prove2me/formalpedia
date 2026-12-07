@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_f8.Thm_GlobalTheory_T_symmetricFrame_matrix_mem_unipotent_iff_column_span
 -- name    : GlobalTheory.T.symmetricFrame_matrix_mem_unipotent_iff_column_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:35.913319+00:00
 -- url     : https://prove2.me/theorems/b2f8eff1-f1ee-5227-838f-08129a51020b

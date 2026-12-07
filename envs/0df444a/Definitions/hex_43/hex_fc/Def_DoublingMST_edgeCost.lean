@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_fc.Def_DoublingMST_edgeCost
 -- name    : DoublingMST_edgeCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:26:30.197911+00:00
 -- url     : https://prove2.me/theorems/43fc5e41-8722-445a-94be-1b6dbebbae74
 -- title:

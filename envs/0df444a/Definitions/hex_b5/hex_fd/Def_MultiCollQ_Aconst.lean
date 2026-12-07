@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_fd.Def_MultiCollQ_Aconst
 -- name    : MultiCollQ_Aconst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:35.710459+00:00
 -- url     : https://prove2.me/theorems/b5fd4a38-fab7-4e64-9bcf-bad11273d4aa
 -- title:

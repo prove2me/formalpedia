@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_d5.Def_QMAvsQCMAH_DTree
 -- name    : QMAvsQCMAH_DTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:18:06.964342+00:00
 -- url     : https://prove2.me/theorems/21d575b3-8efa-400a-9fb4-39b453d01894
 -- title:

@@ -1,0 +1,26 @@
+-- Prove2me | solution 2 for Formalism.L2.Col.brpDiag_coe
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-07T06:05:57.671205+00:00
+-- url     : https://prove2.me/submissions/4af5d525-272b-4dc9-aba1-80c20db51127
+
+import Mathlib
+import Definitions.hex_92.hex_93.Def_Formalism_LocalToGlobal_Columns_BrpStarLatLattice
+import Definitions.hex_45.hex_92.Def_Formalism_LocalToGlobal_Columns_BrpAevalScaleMonomial
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MvPolynomial NumberField
+open scoped Matrix
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.Col
+open Formalism.BasicNotions Formalism.L2.DIV
+variable (K : Type) [Field K] [CharZero K] {n : ℕ}
+theorem solution (d : Fin n → Kˣ) :
+    ((brpDiag K d : GL (Fin n) K) : Matrix (Fin n) (Fin n) K) = Matrix.diagonal fun a => (d a : K) := by 
+  rfl

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_7f.Thm_NKtLB_theorem_8_moreover
 -- name    : NKtLB.theorem_8_moreover
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:17:04.361207+00:00
 -- url     : https://prove2.me/theorems/f87f38dc-c5e3-4380-930f-a4d7127eeeb6
 -- title:

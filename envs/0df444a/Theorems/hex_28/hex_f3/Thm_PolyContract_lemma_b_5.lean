@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_f3.Thm_PolyContract_lemma_b_5
 -- name    : PolyContract.lemma_b_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:52:25.897827+00:00
 -- url     : https://prove2.me/theorems/28f3030b-5d71-4e51-9c6c-228cdf020c78
 -- title:

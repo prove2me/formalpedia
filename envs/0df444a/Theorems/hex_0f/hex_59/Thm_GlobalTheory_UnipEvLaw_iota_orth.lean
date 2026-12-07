@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_59.Thm_GlobalTheory_UnipEvLaw_iota_orth
 -- name    : GlobalTheory.UnipEvLaw.iota_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:02.889086+00:00
 -- url     : https://prove2.me/theorems/0f5939ef-1a92-5072-a892-30e1f16a0ffc

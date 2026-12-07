@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_d6.Thm_UpperTheory_GalS_trace_of_charpoly
 -- name    : UpperTheory.GalS.trace_of_charpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:06.663111+00:00
 -- url     : https://prove2.me/theorems/d3d611ca-724a-5398-bb73-2b88a9c92f4d

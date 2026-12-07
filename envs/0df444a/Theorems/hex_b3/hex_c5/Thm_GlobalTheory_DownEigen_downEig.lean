@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_c5.Thm_GlobalTheory_DownEigen_downEig
 -- name    : GlobalTheory.DownEigen.downEig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:26:16.449419+00:00
 -- url     : https://prove2.me/theorems/b3c548cf-f80e-504d-8339-791f64764be1

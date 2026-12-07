@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_66.Def_SingleInteraction_tupleTerm
 -- name    : SingleInteraction_tupleTerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:27.878954+00:00
 -- url     : https://prove2.me/theorems/6e66fe3c-cb2d-415b-b78b-813740f99193
 -- title:

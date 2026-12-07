@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_a9.Def_DHRUniq_BipartiteFunctional
 -- name    : DHRUniq_BipartiteFunctional
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:46.137827+00:00
 -- url     : https://prove2.me/theorems/0ba9c8e2-915a-4e02-b8a8-5f932c81a7b2
 -- title:

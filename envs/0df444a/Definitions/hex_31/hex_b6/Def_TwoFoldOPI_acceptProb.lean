@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_b6.Def_TwoFoldOPI_acceptProb
 -- name    : TwoFoldOPI_acceptProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:27.060532+00:00
 -- url     : https://prove2.me/theorems/31b68402-2024-4769-84ce-3a73d596b9f0
 -- title:

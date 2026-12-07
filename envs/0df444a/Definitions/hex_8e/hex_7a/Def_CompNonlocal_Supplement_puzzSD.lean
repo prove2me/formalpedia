@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_7a.Def_CompNonlocal_Supplement_puzzSD
 -- name    : CompNonlocal_Supplement_puzzSD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:04:00.904699+00:00
 -- url     : https://prove2.me/theorems/8e7a99cb-cc4d-460f-af64-69e294e4d788
 -- title:

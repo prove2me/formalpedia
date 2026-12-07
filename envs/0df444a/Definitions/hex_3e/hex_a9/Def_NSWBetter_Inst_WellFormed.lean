@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_a9.Def_NSWBetter_Inst_WellFormed
 -- name    : NSWBetter_Inst_WellFormed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:13.994834+00:00
 -- url     : https://prove2.me/theorems/3ea9e36d-b9da-48c1-8a66-08629384a0f1
 -- title:

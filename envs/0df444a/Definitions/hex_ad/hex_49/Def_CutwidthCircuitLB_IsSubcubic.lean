@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_49.Def_CutwidthCircuitLB_IsSubcubic
 -- name    : CutwidthCircuitLB_IsSubcubic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:51.943279+00:00
 -- url     : https://prove2.me/theorems/ad49cb80-db1e-4e0a-934a-d0dc21fae0d9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_91.Def_WildeQIT_Compression_Supplement_privateCapacity
 -- name    : WildeQIT_Compression_Supplement_privateCapacity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:01:34.756787+00:00
 -- url     : https://prove2.me/theorems/5e91a290-3e6b-5b7d-884d-5220a19fad6e
 -- title:

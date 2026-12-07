@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_35.Def_FowlerLSQC_Steane_logicalZero
 -- name    : FowlerLSQC_Steane_logicalZero
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:55.509123+00:00
 -- url     : https://prove2.me/theorems/f7357833-da62-4e5f-9c4a-1812a708ff52
 -- title:

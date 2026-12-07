@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_30.Def_GoodQLTC_testHam
 -- name    : GoodQLTC_testHam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:40:41.459779+00:00
 -- url     : https://prove2.me/theorems/3330aee1-3382-451c-8eaf-4b23ec4699e0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_3d.Def_GraphNNSphere_Supplement_GammaCap
 -- name    : GraphNNSphere_Supplement_GammaCap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:45:15.230099+00:00
 -- url     : https://prove2.me/theorems/393d12f4-3dd5-47b8-a0f9-4a906f414915
 -- title:

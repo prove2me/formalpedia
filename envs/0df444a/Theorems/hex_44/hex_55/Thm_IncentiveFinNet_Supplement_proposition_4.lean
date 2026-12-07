@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_55.Thm_IncentiveFinNet_Supplement_proposition_4
 -- name    : IncentiveFinNet.Supplement.proposition_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:35:39.115124+00:00
 -- url     : https://prove2.me/theorems/44550b79-a690-4153-ac02-5c02a613a657
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_e5.Thm_GlobalTheory_HeckeEx_exists_sum
 -- name    : GlobalTheory.HeckeEx.exists_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:09:20.045176+00:00
 -- url     : https://prove2.me/theorems/6fe59674-619f-5978-b6a4-6aa5aeb359c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_d5.Thm_GlobalTheory_MeetsUnit_exists_rightInv_uElt
 -- name    : GlobalTheory.MeetsUnit.exists_rightInv_uElt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:36.782384+00:00
 -- url     : https://prove2.me/theorems/dcd5e7bf-2f73-554d-b20a-63e191959bb8

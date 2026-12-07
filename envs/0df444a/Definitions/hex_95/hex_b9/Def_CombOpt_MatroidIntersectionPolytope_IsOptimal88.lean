@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_b9.Def_CombOpt_MatroidIntersectionPolytope_IsOptimal88
 -- name    : CombOpt_MatroidIntersectionPolytope_IsOptimal88
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:41:44.896666+00:00
 -- url     : https://prove2.me/theorems/95b97455-971d-43d1-a18f-04ec5944e1e3
 -- title:

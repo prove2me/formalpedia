@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_1c.Def_MPBSelect_Problem_ZeroRatio
 -- name    : MPBSelect_Problem_ZeroRatio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:28.399522+00:00
 -- url     : https://prove2.me/theorems/0d1c089e-3576-4f52-b389-834729baa5f2
 -- title:

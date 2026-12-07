@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_fe.Thm_MonoidProdQ_Supplement_theorem_25
 -- name    : MonoidProdQ.Supplement.theorem_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:18:20.129251+00:00
 -- url     : https://prove2.me/theorems/a0fe35a3-f50b-4aba-aede-bd717bb8cb64
 -- title:

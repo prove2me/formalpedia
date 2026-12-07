@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_27.Thm_GlobalTheory_T_pullbackLattice_selfDual_of_unitary
 -- name    : GlobalTheory.T.pullbackLattice_selfDual_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:44.961692+00:00
 -- url     : https://prove2.me/theorems/d5279bab-1e35-5b69-b8e8-cddb1232b09e

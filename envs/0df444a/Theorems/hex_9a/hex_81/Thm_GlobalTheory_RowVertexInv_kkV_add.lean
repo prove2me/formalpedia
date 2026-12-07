@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_81.Thm_GlobalTheory_RowVertexInv_kkV_add
 -- name    : GlobalTheory.RowVertexInv.kkV_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:24.89816+00:00
 -- url     : https://prove2.me/theorems/9a811742-7d4d-5d37-8b5e-952147453b84

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_2b.Def_MatchVec3_maxDegree
 -- name    : MatchVec3_maxDegree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:40:53.087703+00:00
 -- url     : https://prove2.me/theorems/9f2bf872-6d1c-4e15-b739-aa7fdbaa3ae9
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_3b.Thm_PositivityTheory_AdelicQuotientData_crystalline_clause_of_admitted
 -- name    : PositivityTheory.AdelicQuotientData.crystalline_clause_of_admitted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:58.46369+00:00
 -- url     : https://prove2.me/theorems/493b5d13-b3a4-5a21-a8f1-eaf4a5c3607f

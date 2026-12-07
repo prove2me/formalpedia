@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_4f.Def_PermInvCC_J
 -- name    : PermInvCC_J
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:24:03.154825+00:00
 -- url     : https://prove2.me/theorems/264f89d3-229a-4a9a-a136-60e9be595bd9
 -- title:

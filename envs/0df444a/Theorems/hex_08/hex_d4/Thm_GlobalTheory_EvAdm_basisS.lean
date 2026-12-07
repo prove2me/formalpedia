@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_d4.Thm_GlobalTheory_EvAdm_basisS
 -- name    : GlobalTheory.EvAdm.basisS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:18:54.510052+00:00
 -- url     : https://prove2.me/theorems/08d42c26-1f72-5631-aff4-0cd1d4298c25

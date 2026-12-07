@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_ff.Thm_OfflineToOnline_p47_regularizer_strongly_convex_l1
 -- name    : OfflineToOnline.p47_regularizer_strongly_convex_l1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:29.332018+00:00
 -- url     : https://prove2.me/theorems/00ffab35-df9f-4674-b50b-bec9c0075906
 -- title:

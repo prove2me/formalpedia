@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_e9.Thm_CubicProductLB_Supplement_theorem_32
 -- name    : CubicProductLB.Supplement.theorem_32
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:43:12.773434+00:00
 -- url     : https://prove2.me/theorems/12e92985-0306-40a6-b4a3-587c809811cb
 -- title:

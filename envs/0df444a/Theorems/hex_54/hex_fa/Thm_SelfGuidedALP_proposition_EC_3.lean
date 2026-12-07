@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_fa.Thm_SelfGuidedALP_proposition_EC_3
 -- name    : SelfGuidedALP.proposition_EC_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:29:36.144041+00:00
 -- url     : https://prove2.me/theorems/54faaa39-b7c9-40e1-9136-9571c4263573
 -- title:

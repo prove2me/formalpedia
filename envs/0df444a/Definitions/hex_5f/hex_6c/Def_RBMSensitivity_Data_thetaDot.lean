@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_6c.Def_RBMSensitivity_Data_thetaDot
 -- name    : RBMSensitivity_Data_thetaDot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:31:28.649023+00:00
 -- url     : https://prove2.me/theorems/5f6c0a90-749c-432f-87ec-127c210ec008
 -- title:

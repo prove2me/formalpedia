@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_b6.Thm_GlobalTheory_PlaceTensor_PureScalar_finite_mulSupport_ip
 -- name    : GlobalTheory.PlaceTensor.PureScalar.finite_mulSupport_ip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:02:14.587945+00:00
 -- url     : https://prove2.me/theorems/28b6fc85-133b-5917-b37e-bd79dd0f6dda

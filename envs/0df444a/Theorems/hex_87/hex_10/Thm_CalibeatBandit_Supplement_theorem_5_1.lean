@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_10.Thm_CalibeatBandit_Supplement_theorem_5_1
 -- name    : CalibeatBandit.Supplement.theorem_5_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:32:56.153764+00:00
 -- url     : https://prove2.me/theorems/871016fb-0375-4710-8057-6e50f8296f0c
 -- title:

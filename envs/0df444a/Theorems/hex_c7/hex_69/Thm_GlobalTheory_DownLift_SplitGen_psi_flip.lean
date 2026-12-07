@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_69.Thm_GlobalTheory_DownLift_SplitGen_psi_flip
 -- name    : GlobalTheory.DownLift.SplitGen.psi_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:06:57.713077+00:00
 -- url     : https://prove2.me/theorems/c7691764-9479-568b-b93c-b62e53d1f0b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_45.Thm_GlobalTheory_EvTame_hasTameExp_zero
 -- name    : GlobalTheory.EvTame.hasTameExp_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:05.218832+00:00
 -- url     : https://prove2.me/theorems/fb45d3b0-fadc-5de2-96c0-ced2026429a6

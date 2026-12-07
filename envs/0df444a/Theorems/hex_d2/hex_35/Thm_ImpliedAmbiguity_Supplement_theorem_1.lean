@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_35.Thm_ImpliedAmbiguity_Supplement_theorem_1
 -- name    : ImpliedAmbiguity.Supplement.theorem_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:02:49.612907+00:00
 -- url     : https://prove2.me/theorems/d235bd79-0be9-45db-8a0a-da05b99947f4
 -- title:

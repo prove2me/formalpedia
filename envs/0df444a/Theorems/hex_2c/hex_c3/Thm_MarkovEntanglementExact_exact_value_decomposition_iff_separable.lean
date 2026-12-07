@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_c3.Thm_MarkovEntanglementExact_exact_value_decomposition_iff_separable
 -- name    : MarkovEntanglementExact.exact_value_decomposition_iff_separable
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:22.715306+00:00
 -- url     : https://prove2.me/theorems/2cc370d0-5f92-4968-9e1d-c8db4839aa78
 -- title:

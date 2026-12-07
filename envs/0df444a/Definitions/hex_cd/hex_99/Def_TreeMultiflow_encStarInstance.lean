@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_99.Def_TreeMultiflow_encStarInstance
 -- name    : TreeMultiflow_encStarInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:29.52821+00:00
 -- url     : https://prove2.me/theorems/cd992c69-35cd-4f26-a87f-2a9c9c5ea30d
 -- title:

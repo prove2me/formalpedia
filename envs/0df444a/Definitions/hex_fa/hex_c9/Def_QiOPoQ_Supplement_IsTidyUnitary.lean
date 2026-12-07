@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_c9.Def_QiOPoQ_Supplement_IsTidyUnitary
 -- name    : QiOPoQ_Supplement_IsTidyUnitary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:04:34.560838+00:00
 -- url     : https://prove2.me/theorems/fac9faea-3d2c-4db6-9e6f-5e25a4bd8f4c
 -- title:

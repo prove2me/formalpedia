@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_70.Def_LindbladStructLearn_alg2Rounds
 -- name    : LindbladStructLearn_alg2Rounds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:03:58.140173+00:00
 -- url     : https://prove2.me/theorems/1f706a9c-68d2-4bce-bd14-b7ff79fe44a0
 -- title:

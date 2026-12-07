@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_80.Thm_HardCoreBochner_comparison_display
 -- name    : HardCoreBochner.comparison_display
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:32:37.432517+00:00
 -- url     : https://prove2.me/theorems/9780f1cc-bae7-4179-af02-50311072ce4f
 -- title:

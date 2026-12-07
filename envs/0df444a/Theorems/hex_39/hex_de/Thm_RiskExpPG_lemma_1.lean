@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_de.Thm_RiskExpPG_lemma_1
 -- name    : RiskExpPG.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:26:19.240512+00:00
 -- url     : https://prove2.me/theorems/39dea4c8-720e-4eb3-97ac-80f0f6f1b328
 -- title:

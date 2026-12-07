@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_b4.Thm_GlobalTheory_FlatRow_adDeg_mul
 -- name    : GlobalTheory.FlatRow.adDeg_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:56:09.970848+00:00
 -- url     : https://prove2.me/theorems/8ab41c12-06d1-537d-a887-facbb9f9af30

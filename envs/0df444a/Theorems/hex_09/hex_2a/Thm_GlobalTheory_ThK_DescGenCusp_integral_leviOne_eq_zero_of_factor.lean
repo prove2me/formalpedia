@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_2a.Thm_GlobalTheory_ThK_DescGenCusp_integral_leviOne_eq_zero_of_factor
 -- name    : GlobalTheory.ThK.DescGenCusp.integral_leviOne_eq_zero_of_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:46:05.514655+00:00
 -- url     : https://prove2.me/theorems/092ad22c-dcf2-54ee-a600-36b72a561fee

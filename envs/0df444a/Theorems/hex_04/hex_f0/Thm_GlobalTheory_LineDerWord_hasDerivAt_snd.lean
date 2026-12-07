@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_f0.Thm_GlobalTheory_LineDerWord_hasDerivAt_snd
 -- name    : GlobalTheory.LineDerWord.hasDerivAt_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:43.963369+00:00
 -- url     : https://prove2.me/theorems/04f0d80d-9b18-5fae-8383-5684c6a2dfea

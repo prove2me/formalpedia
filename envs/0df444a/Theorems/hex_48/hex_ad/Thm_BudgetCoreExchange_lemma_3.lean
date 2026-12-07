@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_ad.Thm_BudgetCoreExchange_lemma_3
 -- name    : BudgetCoreExchange.lemma_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:03.06758+00:00
 -- url     : https://prove2.me/theorems/48adde18-a0f8-42e1-95af-1ff2215e860b
 -- title:

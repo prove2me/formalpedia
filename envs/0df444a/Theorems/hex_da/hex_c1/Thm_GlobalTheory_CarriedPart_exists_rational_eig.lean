@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_c1.Thm_GlobalTheory_CarriedPart_exists_rational_eig
 -- name    : GlobalTheory.CarriedPart.exists_rational_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:22:41.252419+00:00
 -- url     : https://prove2.me/theorems/dac15edb-3792-5522-bbc8-41e30542ae40

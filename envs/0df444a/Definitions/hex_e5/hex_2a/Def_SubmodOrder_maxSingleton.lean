@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_2a.Def_SubmodOrder_maxSingleton
 -- name    : SubmodOrder_maxSingleton
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:53.816984+00:00
 -- url     : https://prove2.me/theorems/e52ac320-b48f-4360-aaf2-6c82a93fdce3
 -- title:

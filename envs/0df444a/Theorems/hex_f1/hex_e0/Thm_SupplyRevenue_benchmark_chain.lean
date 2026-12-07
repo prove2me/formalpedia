@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_e0.Thm_SupplyRevenue_benchmark_chain
 -- name    : SupplyRevenue.benchmark_chain
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:50.432251+00:00
 -- url     : https://prove2.me/theorems/f1e02145-c5fd-4b7a-ae86-1f8c1d15136b
 -- title:

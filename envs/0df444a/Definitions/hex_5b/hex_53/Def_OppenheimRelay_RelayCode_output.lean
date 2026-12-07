@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_53.Def_OppenheimRelay_RelayCode_output
 -- name    : OppenheimRelay_RelayCode_output
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:29:40.687812+00:00
 -- url     : https://prove2.me/theorems/5b53e5ae-4939-4379-b8b8-20274a96f2bc
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_20.Thm_GlobalTheory_T_integral_degree_of_norm_bound
 -- name    : GlobalTheory.T.integral_degree_of_norm_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:35.56873+00:00
 -- url     : https://prove2.me/theorems/592099b0-cd76-5067-aa75-0551868e4772

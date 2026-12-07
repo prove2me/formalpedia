@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_1a.Thm_GlobalTheory_FinZeta_AbsConv_absConv_localZeta
 -- name    : GlobalTheory.FinZeta.AbsConv.absConv_localZeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:33:05.245747+00:00
 -- url     : https://prove2.me/theorems/dd1af78c-62aa-5cfa-9152-5940e704fadd

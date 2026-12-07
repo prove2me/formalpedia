@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_0c.Thm_GlobalTheory_AdIsom_ungluedSt
 -- name    : GlobalTheory.AdIsom.ungluedSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:15:47.564267+00:00
 -- url     : https://prove2.me/theorems/6e0c02cf-e033-50f3-be9c-d050cc123917

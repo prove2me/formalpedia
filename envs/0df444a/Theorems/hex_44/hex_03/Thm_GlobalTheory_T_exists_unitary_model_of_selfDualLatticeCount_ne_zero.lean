@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_03.Thm_GlobalTheory_T_exists_unitary_model_of_selfDualLatticeCount_ne_zero
 -- name    : GlobalTheory.T.exists_unitary_model_of_selfDualLatticeCount_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:33.430628+00:00
 -- url     : https://prove2.me/theorems/440329eb-c8d3-530e-8d2e-2ed4ab5a5cd8

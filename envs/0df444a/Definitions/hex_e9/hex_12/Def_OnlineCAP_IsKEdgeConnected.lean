@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_12.Def_OnlineCAP_IsKEdgeConnected
 -- name    : OnlineCAP_IsKEdgeConnected
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:39.89312+00:00
 -- url     : https://prove2.me/theorems/e912686f-49a5-41f2-a3bf-168ac1b3ccc5
 -- title:

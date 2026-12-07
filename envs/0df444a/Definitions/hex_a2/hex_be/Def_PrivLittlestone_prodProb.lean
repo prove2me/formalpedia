@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_be.Def_PrivLittlestone_prodProb
 -- name    : PrivLittlestone_prodProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:03.957268+00:00
 -- url     : https://prove2.me/theorems/a2be03c8-ccfb-4d01-a164-8728ee233e75
 -- title:

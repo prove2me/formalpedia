@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_1e.Def_AcceptSubcube_GoodOrient
 -- name    : AcceptSubcube_GoodOrient
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:46.510213+00:00
 -- url     : https://prove2.me/theorems/561e43a0-82d9-4692-ac7b-6856476f5eac
 -- title:

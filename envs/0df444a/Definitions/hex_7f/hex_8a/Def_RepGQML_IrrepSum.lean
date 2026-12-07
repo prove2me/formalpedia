@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_8a.Def_RepGQML_IrrepSum
 -- name    : RepGQML_IrrepSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:29.182383+00:00
 -- url     : https://prove2.me/theorems/7f8afb3d-4732-4e25-9389-9fd65d7d9d87
 -- title:

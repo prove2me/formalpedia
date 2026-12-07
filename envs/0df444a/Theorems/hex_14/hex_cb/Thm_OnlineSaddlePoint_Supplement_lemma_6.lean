@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_cb.Thm_OnlineSaddlePoint_Supplement_lemma_6
 -- name    : OnlineSaddlePoint.Supplement.lemma_6
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:55:46.606695+00:00
 -- url     : https://prove2.me/theorems/14cb28ab-a057-538f-be10-c9fc737a2901
 -- title:

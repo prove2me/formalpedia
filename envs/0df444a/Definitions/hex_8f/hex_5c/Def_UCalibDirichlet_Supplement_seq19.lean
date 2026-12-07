@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_5c.Def_UCalibDirichlet_Supplement_seq19
 -- name    : UCalibDirichlet_Supplement_seq19
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:11:55.727744+00:00
 -- url     : https://prove2.me/theorems/8f5cc4af-4fa3-440f-bd12-eeec7965cfd4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_48.Def_FlexRigidity_chanDiv
 -- name    : FlexRigidity_chanDiv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:45.983269+00:00
 -- url     : https://prove2.me/theorems/5648e6f9-413f-41b1-a4de-4c66bbfac66c
 -- title:

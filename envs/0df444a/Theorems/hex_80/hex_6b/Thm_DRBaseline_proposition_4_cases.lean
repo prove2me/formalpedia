@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_6b.Thm_DRBaseline_proposition_4_cases
 -- name    : DRBaseline.proposition_4_cases
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:43:44.1062+00:00
 -- url     : https://prove2.me/theorems/806bbba6-ea42-4c21-a501-d6bad01adace
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_29.Thm_GlobalTheory_ProjLift_sum_act_idem
 -- name    : GlobalTheory.ProjLift.sum_act_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:09.485764+00:00
 -- url     : https://prove2.me/theorems/3c296e25-308f-5c2d-8c01-3c82dbad3b9b

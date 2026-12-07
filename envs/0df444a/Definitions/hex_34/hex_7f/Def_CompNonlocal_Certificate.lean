@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_7f.Def_CompNonlocal_Certificate
 -- name    : CompNonlocal_Certificate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:28.519476+00:00
 -- url     : https://prove2.me/theorems/347fbd89-26b0-4940-bdd1-47a64513c27e
 -- title:

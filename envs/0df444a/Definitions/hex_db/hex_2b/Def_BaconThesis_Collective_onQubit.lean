@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_2b.Def_BaconThesis_Collective_onQubit
 -- name    : BaconThesis_Collective_onQubit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:11.932257+00:00
 -- url     : https://prove2.me/theorems/db2b29c8-6d25-436d-8ae9-cf014b5de45f
 -- title:

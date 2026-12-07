@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_7f.Def_SamplingAC0_tvDist
 -- name    : SamplingAC0_tvDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:44:42.630605+00:00
 -- url     : https://prove2.me/theorems/a57fdade-492f-4f94-847d-16f8d2fb1950
 -- title:

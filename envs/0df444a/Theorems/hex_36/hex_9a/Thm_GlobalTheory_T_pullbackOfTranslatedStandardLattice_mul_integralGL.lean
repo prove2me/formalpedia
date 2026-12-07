@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_9a.Thm_GlobalTheory_T_pullbackOfTranslatedStandardLattice_mul_integralGL
 -- name    : GlobalTheory.T.pullbackOfTranslatedStandardLattice_mul_integralGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:12.406482+00:00
 -- url     : https://prove2.me/theorems/369aa2cc-6974-572f-835d-2a233bf173ad

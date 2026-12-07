@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_ef.Def_BBPSSW_Distill_distillableEntanglement
 -- name    : BBPSSW_Distill_distillableEntanglement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:47:19.953844+00:00
 -- url     : https://prove2.me/theorems/59efeecf-d677-40de-b512-e48650473b11
 -- title:

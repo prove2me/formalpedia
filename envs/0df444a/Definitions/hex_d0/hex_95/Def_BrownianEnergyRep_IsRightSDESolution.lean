@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_95.Def_BrownianEnergyRep_IsRightSDESolution
 -- name    : BrownianEnergyRep_IsRightSDESolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:37.797021+00:00
 -- url     : https://prove2.me/theorems/d0953946-2a27-4c18-9e47-3456afe3a73d
 -- title:

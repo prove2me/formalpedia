@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_cd.Thm_GlobalTheory_CircleSmooth_realLine_zero
 -- name    : GlobalTheory.CircleSmooth.realLine_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:50:26.542491+00:00
 -- url     : https://prove2.me/theorems/71cda3e9-f4b9-5532-9d58-b1f059647cea

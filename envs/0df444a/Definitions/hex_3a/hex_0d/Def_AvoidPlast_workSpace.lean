@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_0d.Def_AvoidPlast_workSpace
 -- name    : AvoidPlast_workSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:45:13.797212+00:00
 -- url     : https://prove2.me/theorems/3a0d0aae-446a-4b09-a3d4-e8118cf4dfc9
 -- title:

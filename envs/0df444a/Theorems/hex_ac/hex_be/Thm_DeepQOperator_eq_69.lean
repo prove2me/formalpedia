@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_be.Thm_DeepQOperator_eq_69
 -- name    : DeepQOperator.eq_69
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:03:37.549982+00:00
 -- url     : https://prove2.me/theorems/acbe8b22-4595-4434-8dec-5f676792550e
 -- title:

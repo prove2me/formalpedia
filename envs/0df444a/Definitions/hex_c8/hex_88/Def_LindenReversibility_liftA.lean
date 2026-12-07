@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_88.Def_LindenReversibility_liftA
 -- name    : LindenReversibility_liftA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:33.61418+00:00
 -- url     : https://prove2.me/theorems/c8883194-6ddb-4b7f-b88d-b2eef7c193f3
 -- title:

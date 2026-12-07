@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_0e.Def_QAdvFew_PoQOracle_TwoMessage
 -- name    : QAdvFew_PoQOracle_TwoMessage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:18.450934+00:00
 -- url     : https://prove2.me/theorems/cd0e696f-a95b-4c23-90f3-1ebbcf170b16
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_03.Thm_PositivityTheory_ThKCT_Ad_pairFunctional_linear_combination
 -- name    : PositivityTheory.ThKCT.Ad.pairFunctional_linear_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:17.97598+00:00
 -- url     : https://prove2.me/theorems/2803e91e-0357-5d12-8f0d-214bcdffe66c

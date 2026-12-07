@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_62.Thm_PositivityTheory_Rg_BcB_F_EigA_sphOne_uncond
 -- name    : PositivityTheory.Rg.BcB.F.EigA.sphOne_uncond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:44:13.474592+00:00
 -- url     : https://prove2.me/theorems/1462bd38-2f83-5be8-9065-4fbb78c6906a

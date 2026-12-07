@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_9a.Thm_PetzFisher_theorem_1_2_monotonicity
 -- name    : PetzFisher.theorem_1_2_monotonicity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:46.2385+00:00
 -- url     : https://prove2.me/theorems/e09a9481-4fbf-4324-a1ea-e47956aad811
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_2a.Def_FourierEntropyApprox_Supplement_aUCParity
 -- name    : FourierEntropyApprox_Supplement_aUCParity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:04:45.636107+00:00
 -- url     : https://prove2.me/theorems/b12a34ca-8475-44f4-8863-f2cb20e96a6a
 -- title:

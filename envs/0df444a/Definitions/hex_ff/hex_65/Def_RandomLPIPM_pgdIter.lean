@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_65.Def_RandomLPIPM_pgdIter
 -- name    : RandomLPIPM_pgdIter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:52.108133+00:00
 -- url     : https://prove2.me/theorems/ff658606-716c-45b5-8ff9-01ea4b0f7c23
 -- title:

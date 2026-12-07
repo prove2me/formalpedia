@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_20.Thm_FracTruthSched_lemma_10
 -- name    : FracTruthSched.lemma_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:15.029315+00:00
 -- url     : https://prove2.me/theorems/0f2021aa-fb7e-4a0a-bedf-5326195cf06f
 -- title:

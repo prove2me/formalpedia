@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_29.Def_HeilmanMax3Cut_Theta
 -- name    : HeilmanMax3Cut_Theta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:03.121243+00:00
 -- url     : https://prove2.me/theorems/4429355d-23e9-430a-84f4-4f0d565d8e46
 -- title:

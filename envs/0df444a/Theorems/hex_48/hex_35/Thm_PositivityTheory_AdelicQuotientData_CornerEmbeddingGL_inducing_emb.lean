@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_35.Thm_PositivityTheory_AdelicQuotientData_CornerEmbeddingGL_inducing_emb
 -- name    : PositivityTheory.AdelicQuotientData.CornerEmbeddingGL.inducing_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:56.019955+00:00
 -- url     : https://prove2.me/theorems/48358962-ffdd-5f9b-af31-d18ce3b40db1

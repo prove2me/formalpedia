@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_61.Thm_IncrementalER_Supplement_theorem_5_1
 -- name    : IncrementalER.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:54:22.437407+00:00
 -- url     : https://prove2.me/theorems/8261663d-1b44-4a36-82ef-d3f0fad10d3b
 -- title:

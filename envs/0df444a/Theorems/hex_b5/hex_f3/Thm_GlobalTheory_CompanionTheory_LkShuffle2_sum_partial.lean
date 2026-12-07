@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_f3.Thm_GlobalTheory_CompanionTheory_LkShuffle2_sum_partial
 -- name    : GlobalTheory.CompanionTheory.LkShuffle2.sum_partial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:41.658131+00:00
 -- url     : https://prove2.me/theorems/b5f3b06e-9284-554c-ad55-dae59f50a1ac

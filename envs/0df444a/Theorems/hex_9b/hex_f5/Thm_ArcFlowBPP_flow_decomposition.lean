@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_f5.Thm_ArcFlowBPP_flow_decomposition
 -- name    : ArcFlowBPP.flow_decomposition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:08:49.058042+00:00
 -- url     : https://prove2.me/theorems/9bf5c9d8-f8b0-4a1a-a909-f1b2fd567aaf
 -- title:

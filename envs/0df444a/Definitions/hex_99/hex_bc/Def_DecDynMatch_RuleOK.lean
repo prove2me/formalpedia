@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_bc.Def_DecDynMatch_RuleOK
 -- name    : DecDynMatch_RuleOK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:18.829519+00:00
 -- url     : https://prove2.me/theorems/99bc62c6-a788-4685-9391-c66e136df7f4
 -- title:

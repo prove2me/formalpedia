@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_68.Thm_GlobalTheory_BSP_delta_localization
 -- name    : GlobalTheory.BSP.delta_localization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:27:15.827037+00:00
 -- url     : https://prove2.me/theorems/cc6820c6-7ceb-5fd0-9688-0053b2b906ec

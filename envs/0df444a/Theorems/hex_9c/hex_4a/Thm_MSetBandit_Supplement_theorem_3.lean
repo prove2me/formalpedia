@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_4a.Thm_MSetBandit_Supplement_theorem_3
 -- name    : MSetBandit.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:49:06.027681+00:00
 -- url     : https://prove2.me/theorems/9c4a9fc4-7019-4826-9c8a-1144be56a196
 -- title:

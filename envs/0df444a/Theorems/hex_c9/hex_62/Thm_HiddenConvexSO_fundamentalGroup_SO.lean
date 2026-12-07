@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_62.Thm_HiddenConvexSO_fundamentalGroup_SO
 -- name    : HiddenConvexSO.fundamentalGroup_SO
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:32.874203+00:00
 -- url     : https://prove2.me/theorems/c9620e7f-b93c-4f73-be79-cadcaf0db7e7
 -- title:

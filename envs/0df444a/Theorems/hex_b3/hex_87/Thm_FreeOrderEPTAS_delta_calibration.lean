@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_87.Thm_FreeOrderEPTAS_delta_calibration
 -- name    : FreeOrderEPTAS.delta_calibration
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:58.246592+00:00
 -- url     : https://prove2.me/theorems/b387e067-87a5-4baf-a7fd-a9de5aab824f
 -- title:

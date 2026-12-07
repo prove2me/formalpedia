@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_f8.Def_OmniMix_IsProper
 -- name    : OmniMix_IsProper
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:59.548285+00:00
 -- url     : https://prove2.me/theorems/52f82cae-9c0e-48ea-99e5-eac4bce8b81d
 -- title:

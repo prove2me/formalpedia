@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_72.Def_KAQROM_reprogGameProb
 -- name    : KAQROM_reprogGameProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:31:55.673874+00:00
 -- url     : https://prove2.me/theorems/d2724fc8-d951-4b61-925a-fe6164de7717
 -- title:

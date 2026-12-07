@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_3b.Thm_QueryDepthMIS_theorem_3_1
 -- name    : QueryDepthMIS.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:34:52.004566+00:00
 -- url     : https://prove2.me/theorems/7b3b3fa0-7871-402e-892e-6113c7d94d71
 -- title:

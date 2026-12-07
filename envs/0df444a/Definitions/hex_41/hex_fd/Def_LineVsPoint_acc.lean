@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_fd.Def_LineVsPoint_acc
 -- name    : LineVsPoint_acc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:05:02.43723+00:00
 -- url     : https://prove2.me/theorems/41fdfb3c-ec5d-4147-9a20-048b94a7203b
 -- title:

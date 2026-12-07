@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_5a.Thm_GMRDiversity_lemma_1_coset
 -- name    : GMRDiversity.lemma_1_coset
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:38:21.399+00:00
 -- url     : https://prove2.me/theorems/825aea61-2e70-4f67-a213-bf8943bc2422
 -- title:

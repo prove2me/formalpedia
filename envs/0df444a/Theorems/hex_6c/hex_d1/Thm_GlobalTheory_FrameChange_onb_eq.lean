@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_d1.Thm_GlobalTheory_FrameChange_onb_eq
 -- name    : GlobalTheory.FrameChange.onb_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:16.185639+00:00
 -- url     : https://prove2.me/theorems/6cd12a70-062e-5bf4-94e1-61709dc33b40

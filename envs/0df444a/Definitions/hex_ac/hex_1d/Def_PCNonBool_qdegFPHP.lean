@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_1d.Def_PCNonBool_qdegFPHP
 -- name    : PCNonBool_qdegFPHP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:23.353832+00:00
 -- url     : https://prove2.me/theorems/ac1d42c2-d209-416e-9b9a-b9aa28352e0a
 -- title:

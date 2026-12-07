@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_ce.Def_QuantumHMMR_natListCode
 -- name    : QuantumHMMR_natListCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:26.790192+00:00
 -- url     : https://prove2.me/theorems/81ce7f4e-8708-48f6-b4ff-8135d0ae4a71
 -- title:

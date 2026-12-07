@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_36.Thm_GlobalTheory_ConjMark_det_sub_one_mem_of_half
 -- name    : GlobalTheory.ConjMark.det_sub_one_mem_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:40.019312+00:00
 -- url     : https://prove2.me/theorems/873676b4-c213-5bde-ad6f-bd4880c9a5b6

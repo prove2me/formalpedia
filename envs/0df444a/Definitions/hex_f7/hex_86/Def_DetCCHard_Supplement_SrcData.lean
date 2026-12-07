@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_86.Def_DetCCHard_Supplement_SrcData
 -- name    : DetCCHard_Supplement_SrcData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:54:35.15347+00:00
 -- url     : https://prove2.me/theorems/f786e9c4-f31a-4033-a6d3-69dbce9ff2c5
 -- title:

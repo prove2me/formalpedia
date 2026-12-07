@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_19.Def_PermInvCC_jointType
 -- name    : PermInvCC_jointType
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:22:59.837775+00:00
 -- url     : https://prove2.me/theorems/b519af15-d9bd-4e28-b45d-1020c2fb7732
 -- title:

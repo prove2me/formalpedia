@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e0.Thm_UpperTheory_V_Hi_point_rep_unramified_at_auxiliary_place
 -- name    : UpperTheory.V.Hi.point_rep_unramified_at_auxiliary_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:31.233662+00:00
 -- url     : https://prove2.me/theorems/1ce0f53c-7a0c-5e88-ab1c-3219e4b6af78

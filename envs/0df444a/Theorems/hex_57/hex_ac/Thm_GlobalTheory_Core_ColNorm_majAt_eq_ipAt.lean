@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ac.Thm_GlobalTheory_Core_ColNorm_majAt_eq_ipAt
 -- name    : GlobalTheory.Core.ColNorm.majAt_eq_ipAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:05.122922+00:00
 -- url     : https://prove2.me/theorems/57ac0603-ca56-5e20-b305-0294f89664f8

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_c9.Def_HorodeckiBoundKey_localPair
 -- name    : HorodeckiBoundKey_localPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:36.370797+00:00
 -- url     : https://prove2.me/theorems/90c95aef-68a0-4500-8787-b5f8eebdad77
 -- title:

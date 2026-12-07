@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_47.Def_ForgetAlt_ABT
 -- name    : ForgetAlt_ABT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:21:58.006531+00:00
 -- url     : https://prove2.me/theorems/d9476318-911a-400c-94b5-1e1ac7ee8113
 -- title:

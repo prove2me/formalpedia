@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_18.Def_IAFTRL_Run_mixGap
 -- name    : IAFTRL_Run_mixGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:49:48.654328+00:00
 -- url     : https://prove2.me/theorems/23186611-cfd3-46fb-b6aa-74e058d26ced
 -- title:

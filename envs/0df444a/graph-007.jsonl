@@ -28428,9 +28428,9 @@
 {"parent": "ExpanderWalkDecode.Main.claim10_approximate_action", "child": "ExpanderWalkDecode_Main_Decoder", "via": ["statement"]}
 {"parent": "ExpanderWalkDecode.Main.claim11_average_action", "child": "ExpanderWalkDecode_Main_Decoder", "via": ["statement"]}
 {"parent": "ExpanderWalkDecode.Main.claim12_soft_base_decoder", "child": "ExpanderWalkDecode_Main_Encoding", "via": ["statement"]}
-{"parent": "ExpanderWalkDecode.Main.claim13_vector_eml", "child": "ExpanderWalkDecode_Main_Graphs", "via": ["statement"]}
+{"parent": "ExpanderWalkDecode.Main.claim13_vector_eml", "child": "ExpanderWalkDecode_Main_Graphs", "via": ["solution", "statement"]}
 {"parent": "ExpanderWalkDecode.Main.claim14_shifted_walk_uniform", "child": "ExpanderWalkDecode_Main_WideWalk", "via": ["statement"]}
-{"parent": "ExpanderWalkDecode.Main.claim15_inner_matrix_eml", "child": "ExpanderWalkDecode_Main_Graphs", "via": ["statement"]}
+{"parent": "ExpanderWalkDecode.Main.claim15_inner_matrix_eml", "child": "ExpanderWalkDecode_Main_Graphs", "via": ["solution", "statement"]}
 {"parent": "ExpanderWalkDecode.Main.claim16_forward_variance", "child": "ExpanderWalkDecode_Main_WideWalk", "via": ["statement"]}
 {"parent": "ExpanderWalkDecode.Main.claim17_short_block_descent", "child": "ExpanderWalkDecode_Main_WideWalk", "via": ["statement"]}
 {"parent": "ExpanderWalkDecode.Main.claim18_split_walk", "child": "ExpanderWalkDecode_Main_WideWalk", "via": ["statement"]}
@@ -28439,7 +28439,7 @@
 {"parent": "ExpanderWalkDecode.Main.claim21_reverse_descent", "child": "ExpanderWalkDecode_Main_WideWalk", "via": ["statement"]}
 {"parent": "ExpanderWalkDecode.Main.claim22_initial_reverse", "child": "ExpanderWalkDecode_Main_WideWalk", "via": ["statement"]}
 {"parent": "ExpanderWalkDecode.Main.claim5_reflection_hoeffding", "child": "ExpanderWalkDecode_Main_Graphs", "via": ["statement"]}
-{"parent": "ExpanderWalkDecode.Main.claim6_matrix_eml", "child": "ExpanderWalkDecode_Main_Graphs", "via": ["statement"]}
+{"parent": "ExpanderWalkDecode.Main.claim6_matrix_eml", "child": "ExpanderWalkDecode_Main_Graphs", "via": ["solution", "statement"]}
 {"parent": "ExpanderWalkDecode.Main.claim7_gradient_step", "child": "ExpanderWalkDecode_Main_Encoding", "via": ["statement"]}
 {"parent": "ExpanderWalkDecode.Main.claim8_decrement", "child": "ExpanderWalkDecode_Main_Decoder", "via": ["statement"]}
 {"parent": "ExpanderWalkDecode.Main.claim9_exit_condition", "child": "ExpanderWalkDecode_Main_Decoder", "via": ["statement"]}
@@ -50955,7 +50955,7 @@
 {"parent": "ExtraConsensus.Linear.lemma_3_2", "child": "ExtraConsensus_Linear_Model", "via": ["solution", "statement"]}
 {"parent": "ExtraConsensus.Linear.theorem_3_7", "child": "ExtraConsensus_Linear_Model", "via": ["solution", "statement"]}
 {"parent": "ExtraConsensus.Sublinear.eq_3_10", "child": "ExtraConsensus_Sublinear_Model", "via": ["solution", "statement"]}
-{"parent": "ExtraConsensus.Sublinear.eq_3_17", "child": "ExtraConsensus_Sublinear_Model", "via": ["statement"]}
+{"parent": "ExtraConsensus.Sublinear.eq_3_17", "child": "ExtraConsensus_Sublinear_Model", "via": ["solution", "statement"]}
 {"parent": "ExtraConsensus.Sublinear.eq_3_19", "child": "ExtraConsensus_Sublinear_Model", "via": ["statement"]}
 {"parent": "ExtraConsensus.Sublinear.eq_3_20", "child": "ExtraConsensus_Sublinear_Model", "via": ["solution", "statement"]}
 {"parent": "ExtraConsensus.Sublinear.eq_3_5", "child": "ExtraConsensus_Linear_Model", "via": ["solution"]}
@@ -56770,8 +56770,8 @@
 {"parent": "FairKMeans.lemma_15_part_2", "child": "FairKMeans_Model", "via": ["statement"]}
 {"parent": "FairKMeans.lemma_17", "child": "FairKMeans_Model", "via": ["solution", "statement"]}
 {"parent": "FairKMeans.lemma_17", "child": "FairKMeans_RelaxedSolution", "via": ["solution", "statement"]}
-{"parent": "FairKMeans.lemma_18", "child": "FairKMeans_Model", "via": ["statement"]}
-{"parent": "FairKMeans.lemma_18", "child": "FairKMeans_RelaxedSolution", "via": ["statement"]}
+{"parent": "FairKMeans.lemma_18", "child": "FairKMeans_Model", "via": ["solution", "statement"]}
+{"parent": "FairKMeans.lemma_18", "child": "FairKMeans_RelaxedSolution", "via": ["solution", "statement"]}
 {"parent": "FairKMeans.lemma_19", "child": "FairKMeans_Model", "via": ["statement"]}
 {"parent": "FairKMeans.lemma_19", "child": "FairKMeans_RelaxedSolution", "via": ["statement"]}
 {"parent": "FairKMeans.lemma_19", "child": "FairKMeans_WeightedKMeans", "via": ["statement"]}
@@ -58814,7 +58814,7 @@
 {"parent": "FairSelling.PotTPS.QStage.toStage_cash", "child": "RequestProject_TPSSefxConfig", "via": ["solution", "statement"]}
 {"parent": "FairSelling.PotTPS.QStage.toStage_cash", "child": "RequestProject_TPSSefxPot", "via": ["solution", "statement"]}
 {"parent": "FairSelling.PotTPS.QStage.toStage_cash", "child": "RequestProject_TPSSefxStep", "via": ["solution", "statement"]}
-{"parent": "FairSelling.PotTPS.QStage.toStage_pool", "child": "FairSelling.ChargeTPS.CStage.toStage_pool", "via": ["statement"]}
+{"parent": "FairSelling.PotTPS.QStage.toStage_pool", "child": "FairSelling.ChargeTPS.CStage.toStage_pool", "via": ["solution", "statement"]}
 {"parent": "FairSelling.PotTPS.QStage.toStage_pool", "child": "RequestProject_TPSSefxConfig", "via": ["solution", "statement"]}
 {"parent": "FairSelling.PotTPS.QStage.toStage_pool", "child": "RequestProject_TPSSefxPot", "via": ["solution", "statement"]}
 {"parent": "FairSelling.PotTPS.QStage.toStage_pool", "child": "RequestProject_TPSSefxStep", "via": ["solution", "statement"]}
@@ -58825,7 +58825,7 @@
 {"parent": "FairSelling.PotTPS.QStage.toStage_soldSet", "child": "RequestProject_TPSSefxConfig", "via": ["solution", "statement"]}
 {"parent": "FairSelling.PotTPS.QStage.toStage_soldSet", "child": "RequestProject_TPSSefxPot", "via": ["solution", "statement"]}
 {"parent": "FairSelling.PotTPS.QStage.toStage_soldSet", "child": "RequestProject_TPSSefxStep", "via": ["solution", "statement"]}
-{"parent": "FairSelling.PotTPS.QStage.toStage_total", "child": "FairSelling.ChargeTPS.CStage.toStage_total", "via": ["statement"]}
+{"parent": "FairSelling.PotTPS.QStage.toStage_total", "child": "FairSelling.ChargeTPS.CStage.toStage_total", "via": ["solution", "statement"]}
 {"parent": "FairSelling.PotTPS.QStage.toStage_total", "child": "RequestProject_TPSSefxConfig", "via": ["solution", "statement"]}
 {"parent": "FairSelling.PotTPS.QStage.toStage_total", "child": "RequestProject_TPSSefxPot", "via": ["solution", "statement"]}
 {"parent": "FairSelling.PotTPS.QStage.toStage_total", "child": "RequestProject_TPSSefxStep", "via": ["solution", "statement"]}
@@ -65174,7 +65174,7 @@
 {"parent": "FiniteEnergyPlane.exists_eigenEq_solution", "child": "CauchyRiemannIndex.fundamentalSolution_existsUnique", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_eigenEq_solution", "child": "FiniteEnergyPlane_Winding", "via": ["solution", "statement"]}
 {"parent": "FiniteEnergyPlane.exists_embeddedHoloDisk_near_elliptic", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["solution", "statement"]}
-{"parent": "FiniteEnergyPlane.exists_embeddedHoloDisk_near_elliptic_round", "child": "FiniteEnergyPlane_DiskFoliation", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.exists_embeddedHoloDisk_near_elliptic_round", "child": "FiniteEnergyPlane_DiskFoliation", "via": ["solution", "statement"]}
 {"parent": "FiniteEnergyPlane.exists_embedded_fastPlane_of_spanningDisk", "child": "FiniteEnergyPlane.energy_le_diskArea", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_embedded_fastPlane_of_spanningDisk", "child": "FiniteEnergyPlane.exists_embeddedHoloDisk_near_elliptic", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_embedded_fastPlane_of_spanningDisk", "child": "FiniteEnergyPlane.exists_rescaled_limit_of_tendsto_trivialCylinder", "via": ["solution"]}
@@ -80388,16 +80388,16 @@
 {"parent": "FirstPriceLearning_Stochastic_AuctionAlgorithm3", "child": "FirstPriceLearning_Stochastic_Policy", "via": ["statement"]}
 {"parent": "FirstPriceLearning_Stochastic_Policy", "child": "FirstPriceLearning_Stochastic_Auction", "via": ["statement"]}
 {"parent": "FirstPrice_ValueAuction", "child": "ProcurementPoA_DeterministicCap_Auction", "via": ["statement"]}
-{"parent": "FisherInfoIneq.condVar_data_processing", "child": "FisherInfoIneq_IsMarkovChain", "via": ["statement"]}
-{"parent": "FisherInfoIneq.condVar_data_processing", "child": "FisherInfoIneq_mmse", "via": ["statement"]}
-{"parent": "FisherInfoIneq.fii_smoothed", "child": "FisherInfoIneq_fisherInfo", "via": ["statement"]}
-{"parent": "FisherInfoIneq.fisherInfo_gaussian_smoothing_tendsto", "child": "FisherInfoIneq_fisherInfo", "via": ["statement"]}
-{"parent": "FisherInfoIneq.fisher_information_inequality", "child": "FisherInfoIneq_fisherInfo", "via": ["statement"]}
-{"parent": "FisherInfoIneq.lemma_1", "child": "FisherInfoIneq_fisherInfo", "via": ["statement"]}
-{"parent": "FisherInfoIneq.lemma_1", "child": "FisherInfoIneq_mmse", "via": ["statement"]}
-{"parent": "FisherInfoIneq.mmse_split", "child": "FisherInfoIneq_mmse", "via": ["statement"]}
-{"parent": "FisherInfoIneq.score_sum_condExp", "child": "FisherInfoIneq_IsACDensity", "via": ["statement"]}
-{"parent": "FisherInfoIneq.score_sum_condExp", "child": "FisherInfoIneq_score", "via": ["statement"]}
+{"parent": "FisherInfoIneq.condVar_data_processing", "child": "FisherInfoIneq_IsMarkovChain", "via": ["solution", "statement"]}
+{"parent": "FisherInfoIneq.condVar_data_processing", "child": "FisherInfoIneq_mmse", "via": ["solution", "statement"]}
+{"parent": "FisherInfoIneq.fii_smoothed", "child": "FisherInfoIneq_fisherInfo", "via": ["solution", "statement"]}
+{"parent": "FisherInfoIneq.fisherInfo_gaussian_smoothing_tendsto", "child": "FisherInfoIneq_fisherInfo", "via": ["solution", "statement"]}
+{"parent": "FisherInfoIneq.fisher_information_inequality", "child": "FisherInfoIneq_fisherInfo", "via": ["solution", "statement"]}
+{"parent": "FisherInfoIneq.lemma_1", "child": "FisherInfoIneq_fisherInfo", "via": ["solution", "statement"]}
+{"parent": "FisherInfoIneq.lemma_1", "child": "FisherInfoIneq_mmse", "via": ["solution", "statement"]}
+{"parent": "FisherInfoIneq.mmse_split", "child": "FisherInfoIneq_mmse", "via": ["solution", "statement"]}
+{"parent": "FisherInfoIneq.score_sum_condExp", "child": "FisherInfoIneq_IsACDensity", "via": ["solution", "statement"]}
+{"parent": "FisherInfoIneq.score_sum_condExp", "child": "FisherInfoIneq_score", "via": ["solution", "statement"]}
 {"parent": "FisherInfoIneq_fisherInfo", "child": "FisherInfoIneq_IsACDensity", "via": ["statement"]}
 {"parent": "FisherInfoIneq_score", "child": "FisherInfoIneq_IsACDensity", "via": ["statement"]}
 {"parent": "FixedMachinePrec.Supplement.theorem_6_3", "child": "FixedMachinePrec_FullSchedule", "via": ["statement"]}
@@ -82396,25 +82396,25 @@
 {"parent": "FlexRigidity_zetaX", "child": "FlexRigidity_withAnc", "via": ["statement"]}
 {"parent": "FlexRigidity_zetaX", "child": "QAlgorithms_Defs_Channel", "via": ["statement"]}
 {"parent": "FlexRigidity_zetaX", "child": "QAlgorithms_Papers_Independent_Dependency50_P35", "via": ["statement"]}
-{"parent": "FlexibleNRM.drop_nonpositive", "child": "FlexibleNRM_Substitutable", "via": ["statement"]}
+{"parent": "FlexibleNRM.drop_nonpositive", "child": "FlexibleNRM_Substitutable", "via": ["solution", "statement"]}
 {"parent": "FlexibleNRM.eq_10", "child": "FlexibleNRM_dualObjective", "via": ["statement"]}
 {"parent": "FlexibleNRM.eq_10", "child": "FlexibleNRM_zLP", "via": ["statement"]}
-{"parent": "FlexibleNRM.gamma_antitone", "child": "FlexibleNRM_IsCalibration", "via": ["statement"]}
-{"parent": "FlexibleNRM.gamma_antitone", "child": "FlexibleNRM_Substitutable", "via": ["statement"]}
-{"parent": "FlexibleNRM.lemma_5_2", "child": "FlexibleNRM_IsCalibration", "via": ["statement"]}
-{"parent": "FlexibleNRM.lemma_5_2", "child": "FlexibleNRM_Substitutable", "via": ["statement"]}
-{"parent": "FlexibleNRM.lemma_5_2", "child": "FlexibleNRM_vfaResource", "via": ["statement"]}
-{"parent": "FlexibleNRM.lemma_5_3", "child": "FlexibleNRM_Feasible", "via": ["statement"]}
-{"parent": "FlexibleNRM.lemma_5_3", "child": "FlexibleNRM_vfa", "via": ["statement"]}
-{"parent": "FlexibleNRM.lp_feasible_bounded", "child": "FlexibleNRM_zLP", "via": ["statement"]}
+{"parent": "FlexibleNRM.gamma_antitone", "child": "FlexibleNRM_IsCalibration", "via": ["solution", "statement"]}
+{"parent": "FlexibleNRM.gamma_antitone", "child": "FlexibleNRM_Substitutable", "via": ["solution", "statement"]}
+{"parent": "FlexibleNRM.lemma_5_2", "child": "FlexibleNRM_IsCalibration", "via": ["solution", "statement"]}
+{"parent": "FlexibleNRM.lemma_5_2", "child": "FlexibleNRM_Substitutable", "via": ["solution", "statement"]}
+{"parent": "FlexibleNRM.lemma_5_2", "child": "FlexibleNRM_vfaResource", "via": ["solution", "statement"]}
+{"parent": "FlexibleNRM.lemma_5_3", "child": "FlexibleNRM_Feasible", "via": ["solution", "statement"]}
+{"parent": "FlexibleNRM.lemma_5_3", "child": "FlexibleNRM_vfa", "via": ["solution", "statement"]}
+{"parent": "FlexibleNRM.lp_feasible_bounded", "child": "FlexibleNRM_zLP", "via": ["solution", "statement"]}
 {"parent": "FlexibleNRM.proposition_5_1", "child": "FlexibleNRM_IsCalibration", "via": ["statement"]}
 {"parent": "FlexibleNRM.proposition_5_1", "child": "FlexibleNRM_Substitutable", "via": ["statement"]}
 {"parent": "FlexibleNRM.proposition_5_1", "child": "FlexibleNRM_maxResources", "via": ["statement"]}
 {"parent": "FlexibleNRM.proposition_5_1", "child": "FlexibleNRM_zLP", "via": ["statement"]}
-{"parent": "FlexibleNRM.proposition_5_4", "child": "FlexibleNRM_IsApproxPolicy", "via": ["statement"]}
-{"parent": "FlexibleNRM.proposition_5_4", "child": "FlexibleNRM_IsCalibration", "via": ["statement"]}
-{"parent": "FlexibleNRM.proposition_5_4", "child": "FlexibleNRM_Substitutable", "via": ["statement"]}
-{"parent": "FlexibleNRM.proposition_5_4", "child": "FlexibleNRM_policyValue", "via": ["statement"]}
+{"parent": "FlexibleNRM.proposition_5_4", "child": "FlexibleNRM_IsApproxPolicy", "via": ["solution", "statement"]}
+{"parent": "FlexibleNRM.proposition_5_4", "child": "FlexibleNRM_IsCalibration", "via": ["solution", "statement"]}
+{"parent": "FlexibleNRM.proposition_5_4", "child": "FlexibleNRM_Substitutable", "via": ["solution", "statement"]}
+{"parent": "FlexibleNRM.proposition_5_4", "child": "FlexibleNRM_policyValue", "via": ["solution", "statement"]}
 {"parent": "FlexibleNRM.theorem_4_1", "child": "FlexibleNRM_IsApproxPolicy", "via": ["statement"]}
 {"parent": "FlexibleNRM.theorem_4_1", "child": "FlexibleNRM_IsCalibration", "via": ["statement"]}
 {"parent": "FlexibleNRM.theorem_4_1", "child": "FlexibleNRM_Substitutable", "via": ["statement"]}

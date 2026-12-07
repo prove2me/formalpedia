@@ -1,0 +1,36 @@
+-- Prove2me | Definitions.hex_45.hex_c3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalIntegrandIntegrable
+-- name    : Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalIntegrandIntegrable
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-06T16:04:57.798005+00:00
+-- url     : https://prove2.me/theorems/45c324cc-5185-57c5-b2ce-c6afcd526acb
+-- title:
+--   Local Integrand Integrable
+-- statement:
+--   Definitions and structural lemmas for Local Integrand Integrable, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/LocalIntegrandIntegrable.lean
+
+import Mathlib
+import Definitions.hex_5f.hex_9c.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_GaugeTopology_FComb
+import Definitions.hex_10.hex_91.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_GaugeTopology_GTorus
+import Definitions.hex_5a.hex_d8.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalFunctionalSectionTranslation
+import Definitions.hex_27.hex_be.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalDoubleIntegralIdentity
+import Definitions.hex_08.hex_43.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalHolomorphyInParameter
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Matrix GroundTheory.LocalField GroundTheory.Automorphic Filter Topology
+open scoped ValuativeRel
+namespace GlobalTheory.CompanionTheory.LFAbs
+open Ad3 Ad3.LFS GlobalTheory.CompanionTheory.LFHolP
+variable {F : Type} [Field F] [ValuativeRel F] [TopologicalSpace F] [IsNonarchimedeanLocalField F]
+  [MeasurableSpace F] [BorelSpace F]
+end GlobalTheory.CompanionTheory.LFAbs
+
+

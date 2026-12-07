@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_33.Def_PersuasionNetworks_Quantile
 -- name    : PersuasionNetworks_Quantile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:19.226289+00:00
 -- url     : https://prove2.me/theorems/d6336ac9-51f4-4822-8006-2b8d8eda8b6a
 -- title:

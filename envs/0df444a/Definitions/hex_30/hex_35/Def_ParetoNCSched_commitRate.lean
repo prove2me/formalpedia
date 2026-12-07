@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_35.Def_ParetoNCSched_commitRate
 -- name    : ParetoNCSched_commitRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:57.818451+00:00
 -- url     : https://prove2.me/theorems/30350318-29c5-4570-9b84-d9bfa6f27f17
 -- title:

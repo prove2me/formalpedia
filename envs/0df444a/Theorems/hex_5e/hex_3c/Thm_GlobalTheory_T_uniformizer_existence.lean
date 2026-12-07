@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_3c.Thm_GlobalTheory_T_uniformizer_existence
 -- name    : GlobalTheory.T.uniformizer_existence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:19.859717+00:00
 -- url     : https://prove2.me/theorems/5e3c5df0-4f35-5105-87ac-ed8c0acbd69e

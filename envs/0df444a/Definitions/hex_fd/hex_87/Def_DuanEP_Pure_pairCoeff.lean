@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_87.Def_DuanEP_Pure_pairCoeff
 -- name    : DuanEP_Pure_pairCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:20:48.056597+00:00
 -- url     : https://prove2.me/theorems/fd8714da-e527-4ced-adb1-8fef530ad745
 -- title:

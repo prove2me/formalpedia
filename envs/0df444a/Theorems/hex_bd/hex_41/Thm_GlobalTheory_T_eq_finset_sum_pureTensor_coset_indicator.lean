@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_41.Thm_GlobalTheory_T_eq_finset_sum_pureTensor_coset_indicator
 -- name    : GlobalTheory.T.eq_finset_sum_pureTensor_coset_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:33.569718+00:00
 -- url     : https://prove2.me/theorems/bd413700-299b-564b-a0c9-0e34b52c4a7d

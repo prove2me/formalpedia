@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_8f.Thm_QPACLarge_Supplement_theorem_4_3
 -- name    : QPACLarge.Supplement.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:26:41.015691+00:00
 -- url     : https://prove2.me/theorems/da8f7014-a2ce-4f03-8047-7a336f587f3a
 -- title:

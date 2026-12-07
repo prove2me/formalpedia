@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_75.Def_FermionModewise_pairBlock
 -- name    : FermionModewise_pairBlock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:25.92965+00:00
 -- url     : https://prove2.me/theorems/67753f75-1bfe-4b8d-a415-8a172b6f2d82
 -- title:

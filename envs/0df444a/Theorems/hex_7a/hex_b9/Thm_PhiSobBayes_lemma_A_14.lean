@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_b9.Thm_PhiSobBayes_lemma_A_14
 -- name    : PhiSobBayes.lemma_A_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:05:18.809201+00:00
 -- url     : https://prove2.me/theorems/7ab92e3b-20d0-4896-96f2-4bd5674b229b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_41.Thm_MatMulDS_proposition_7_1
 -- name    : MatMulDS.proposition_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:07:04.280451+00:00
 -- url     : https://prove2.me/theorems/16415f41-51d7-41ac-9fc7-1d96080649f7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_6f.Def_FixpReciprocal_toBasicData
 -- name    : FixpReciprocal_toBasicData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:50:47.375211+00:00
 -- url     : https://prove2.me/theorems/2c6fabc7-daf6-4da8-97f4-42bfc735e20f
 -- title:

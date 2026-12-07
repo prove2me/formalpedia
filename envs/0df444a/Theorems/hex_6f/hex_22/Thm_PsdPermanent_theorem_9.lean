@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_22.Thm_PsdPermanent_theorem_9
 -- name    : PsdPermanent.theorem_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:49.298411+00:00
 -- url     : https://prove2.me/theorems/6f2281fc-1198-43bf-a2fa-600bc358daf1
 -- title:

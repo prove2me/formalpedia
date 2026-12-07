@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_f8.Def_AvgPHETH_Supplement_IsEfficientlyComputable
 -- name    : AvgPHETH_Supplement_IsEfficientlyComputable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:26:35.256851+00:00
 -- url     : https://prove2.me/theorems/f3f84189-1386-4372-8481-dde62a13e61e
 -- title:

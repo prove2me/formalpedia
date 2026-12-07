@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_33.Def_ParamSDPTraj_UniformBound
 -- name    : ParamSDPTraj_UniformBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:29.118437+00:00
 -- url     : https://prove2.me/theorems/8533cef0-2601-4d46-8c29-8368d5b89b6e
 -- title:

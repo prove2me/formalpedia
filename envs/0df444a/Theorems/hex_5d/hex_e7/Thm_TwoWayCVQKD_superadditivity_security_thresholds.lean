@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_e7.Thm_TwoWayCVQKD_superadditivity_security_thresholds
 -- name    : TwoWayCVQKD.superadditivity_security_thresholds
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:52:32.292009+00:00
 -- url     : https://prove2.me/theorems/5de7812e-d078-4955-a59f-210655515559
 -- title:

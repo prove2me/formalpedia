@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_37.Def_VDCyclePack_IsCyclePacking
 -- name    : VDCyclePack_IsCyclePacking
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:23.765213+00:00
 -- url     : https://prove2.me/theorems/48378a49-d521-4918-90f7-950678b1e214
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_bb.Def_CorrelatedRounding_y
 -- name    : CorrelatedRounding_y
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:36.53783+00:00
 -- url     : https://prove2.me/theorems/52bb33a1-e26d-4c1e-8724-e6d880e9cd4d
 -- title:

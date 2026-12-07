@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_27.Thm_GlobalTheory_T_exists_sourceHighestWeight_fock_stable_subspace
 -- name    : GlobalTheory.T.exists_sourceHighestWeight_fock_stable_subspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:57.756734+00:00
 -- url     : https://prove2.me/theorems/af27b79a-e269-513e-a576-aabf9596378b

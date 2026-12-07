@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_44.Thm_KhintchineTwoRegime_Supplement_theorem_4
 -- name    : KhintchineTwoRegime.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:26:46.63799+00:00
 -- url     : https://prove2.me/theorems/7a442730-52ed-46e9-8313-04556d09878e
 -- title:

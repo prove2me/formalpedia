@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_9d.Thm_PositivityTheory_SiegelWeilFormula_KFock_int_schM
 -- name    : PositivityTheory.SiegelWeilFormula.KFock.int_schM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:12:58.713946+00:00
 -- url     : https://prove2.me/theorems/849d9b71-0137-5c5d-bcf8-5ad344ad6e74

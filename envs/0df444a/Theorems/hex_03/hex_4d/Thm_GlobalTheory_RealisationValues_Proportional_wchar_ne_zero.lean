@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_4d.Thm_GlobalTheory_RealisationValues_Proportional_wchar_ne_zero
 -- name    : GlobalTheory.RealisationValues.Proportional.wchar_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:57.590521+00:00
 -- url     : https://prove2.me/theorems/034d814e-9d3c-500b-ab60-4a1681a31922

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_71.Def_DRSub4633_PqPrefix
 -- name    : DRSub4633_PqPrefix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:05:06.034443+00:00
 -- url     : https://prove2.me/theorems/ca71ee9e-70ec-449e-8ecc-436c338b0909
 -- title:

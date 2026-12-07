@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_bc.Thm_JRCurvedQFT_Symmetries_plus_identities
 -- name    : JRCurvedQFT.Symmetries.plus_identities
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:06:54.52261+00:00
 -- url     : https://prove2.me/theorems/1fbc5957-766e-4d7d-bd47-3298af0256e8
 -- title:

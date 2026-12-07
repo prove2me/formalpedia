@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_40.Def_StochAutoreg_bernMass
 -- name    : StochAutoreg_bernMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:11:35.596194+00:00
 -- url     : https://prove2.me/theorems/144005dc-c9aa-47d1-80fd-233bc18c0370
 -- title:

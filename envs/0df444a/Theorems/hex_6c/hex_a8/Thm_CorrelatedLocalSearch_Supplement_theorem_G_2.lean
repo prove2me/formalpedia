@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_a8.Thm_CorrelatedLocalSearch_Supplement_theorem_G_2
 -- name    : CorrelatedLocalSearch.Supplement.theorem_G_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:11:14.435196+00:00
 -- url     : https://prove2.me/theorems/6ca83e29-23bf-4969-a874-4e1af8c35f3a
 -- title:

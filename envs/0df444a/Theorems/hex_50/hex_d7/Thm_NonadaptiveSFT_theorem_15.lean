@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_d7.Thm_NonadaptiveSFT_theorem_15
 -- name    : NonadaptiveSFT.theorem_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:40.303811+00:00
 -- url     : https://prove2.me/theorems/50d7cb13-3021-47f8-9f02-b9d461deb194
 -- title:

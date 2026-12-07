@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_5f.Thm_AGProxGap_Supplement_theorem_5_7
 -- name    : AGProxGap.Supplement.theorem_5_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:23:25.585477+00:00
 -- url     : https://prove2.me/theorems/615f2c12-cf44-4104-a5d4-e515bceb240d
 -- title:

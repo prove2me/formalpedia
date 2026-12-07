@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_fd.Thm_GlobalTheory_T_thetaFunction_heisenberg_irreducible_orthogonal
 -- name    : GlobalTheory.T.thetaFunction_heisenberg_irreducible_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:52:08.101714+00:00
 -- url     : https://prove2.me/theorems/1cfd8f1a-05dc-54ed-9849-7c97666e0a29

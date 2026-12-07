@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ee.Thm_GlobalTheory_Mem_Col2_KerRat_ker_top
 -- name    : GlobalTheory.Mem.Col2.KerRat.ker_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:11:34.484629+00:00
 -- url     : https://prove2.me/theorems/1fee769f-638a-5855-a8a3-616cae248dad

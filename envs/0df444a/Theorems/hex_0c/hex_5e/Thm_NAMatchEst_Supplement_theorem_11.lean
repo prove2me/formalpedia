@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_5e.Thm_NAMatchEst_Supplement_theorem_11
 -- name    : NAMatchEst.Supplement.theorem_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:44:35.924196+00:00
 -- url     : https://prove2.me/theorems/0c5e1460-0480-42b5-906a-c857a3ff9795
 -- title:

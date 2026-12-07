@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_1a.Thm_RestrictedDec_probe_scheme_adaptive_secure
 -- name    : RestrictedDec.probe_scheme_adaptive_secure
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:56:37.467126+00:00
 -- url     : https://prove2.me/theorems/ef1a28d8-ff4f-42b5-9a53-0126386206b3
 -- title:

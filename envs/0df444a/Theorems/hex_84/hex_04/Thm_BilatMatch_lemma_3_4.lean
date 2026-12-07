@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_04.Thm_BilatMatch_lemma_3_4
 -- name    : BilatMatch.lemma_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:11:33.696387+00:00
 -- url     : https://prove2.me/theorems/8404431b-f548-4d4c-acdc-601fb4d3224e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_20.Thm_GlobalTheory_PureTensor_sum_zero_of_pure
 -- name    : GlobalTheory.PureTensor.sum_zero_of_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:56.269559+00:00
 -- url     : https://prove2.me/theorems/2c20a7ac-d4b7-55e8-96f2-b647b7d2e183

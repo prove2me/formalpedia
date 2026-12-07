@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_33.Thm_GlobalTheory_DownLift_SplitGen_cleanIn_drop
 -- name    : GlobalTheory.DownLift.SplitGen.cleanIn_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:02.095291+00:00
 -- url     : https://prove2.me/theorems/c433c31b-8cbf-5f48-ae8d-9b596531fb95

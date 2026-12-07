@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_bb.Def_IntroDelayAMDP_sampleCat
 -- name    : IntroDelayAMDP_sampleCat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:01.252197+00:00
 -- url     : https://prove2.me/theorems/2abb0db7-0baf-4746-9645-ec1f9a91cbb9
 -- title:

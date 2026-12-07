@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_93.Def_BauerleRiederMDP_PartialObs_Market_filter
 -- name    : BauerleRiederMDP_PartialObs_Market_filter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:03.17881+00:00
 -- url     : https://prove2.me/theorems/5a9309b2-4542-4321-bb0c-c2f9ee8d66fb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_ab.Def_QAdvFew_PoQOracle_forrOracle
 -- name    : QAdvFew_PoQOracle_forrOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:54.671206+00:00
 -- url     : https://prove2.me/theorems/f8abf0bd-9f1f-472d-b481-1590a491d57d
 -- title:

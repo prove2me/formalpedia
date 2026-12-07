@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_22.Def_UnbiasedTimeAvg_ChainModel
 -- name    : UnbiasedTimeAvg_ChainModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:29.623156+00:00
 -- url     : https://prove2.me/theorems/b42229bf-92d5-42f0-b1d9-65f0249c6fa2
 -- title:

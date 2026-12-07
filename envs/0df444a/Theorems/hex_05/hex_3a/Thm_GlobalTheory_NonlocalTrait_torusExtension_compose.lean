@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_3a.Thm_GlobalTheory_NonlocalTrait_torusExtension_compose
 -- name    : GlobalTheory.NonlocalTrait.torusExtension_compose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:24.097893+00:00
 -- url     : https://prove2.me/theorems/053ad32a-6d44-5f06-be6a-85977eb2cf11

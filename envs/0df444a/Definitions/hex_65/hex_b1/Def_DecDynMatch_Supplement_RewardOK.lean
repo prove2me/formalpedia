@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_b1.Def_DecDynMatch_Supplement_RewardOK
 -- name    : DecDynMatch_Supplement_RewardOK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:31:57.047897+00:00
 -- url     : https://prove2.me/theorems/65b1bc01-626f-4312-a32c-2463602518a3
 -- title:

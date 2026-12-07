@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_8a.Thm_Kyprianou_Ch09_McKean_exponentialHorizonRaceEvents
 -- name    : Kyprianou.Ch09.McKean.exponentialHorizonRaceEvents
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-05T19:15:01.386759+00:00
 -- url     : https://prove2.me/theorems/de8ad0e6-08b4-5a6d-aada-9d4c4bfa4f24

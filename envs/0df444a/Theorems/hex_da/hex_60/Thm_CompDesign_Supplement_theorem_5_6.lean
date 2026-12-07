@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_60.Thm_CompDesign_Supplement_theorem_5_6
 -- name    : CompDesign.Supplement.theorem_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:56:43.697015+00:00
 -- url     : https://prove2.me/theorems/da605764-e7f9-4859-8f9a-4679895c1e6d
 -- title:

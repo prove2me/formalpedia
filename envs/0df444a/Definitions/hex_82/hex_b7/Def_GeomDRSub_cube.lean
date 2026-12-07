@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_b7.Def_GeomDRSub_cube
 -- name    : GeomDRSub_cube
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:08.007052+00:00
 -- url     : https://prove2.me/theorems/82b7fddd-51c5-419e-89d5-60fe73c91057
 -- title:

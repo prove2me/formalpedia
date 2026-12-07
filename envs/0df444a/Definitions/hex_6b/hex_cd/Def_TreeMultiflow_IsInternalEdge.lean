@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_cd.Def_TreeMultiflow_IsInternalEdge
 -- name    : TreeMultiflow_IsInternalEdge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:52.919212+00:00
 -- url     : https://prove2.me/theorems/6bcde8de-54de-49ff-a05c-f568d3d3787d
 -- title:

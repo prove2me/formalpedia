@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_a3.Def_RepGQML_commutant
 -- name    : RepGQML_commutant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:31.153377+00:00
 -- url     : https://prove2.me/theorems/13a359c9-5282-4738-87c6-9661a3802334
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_e1.Def_BrownianEnergyRep_AbstractWienerSpace_pairing
 -- name    : BrownianEnergyRep_AbstractWienerSpace_pairing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:15.001347+00:00
 -- url     : https://prove2.me/theorems/f6e18372-9ced-4073-b592-860ebe8c01db
 -- title:

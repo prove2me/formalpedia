@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_62.Def_UniqueOptScores_Psi
 -- name    : UniqueOptScores_Psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:21.152958+00:00
 -- url     : https://prove2.me/theorems/9c62bf1a-68e7-465d-8144-99ae4d3ba7eb
 -- title:

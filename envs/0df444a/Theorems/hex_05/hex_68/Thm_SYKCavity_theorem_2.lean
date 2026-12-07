@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_68.Thm_SYKCavity_theorem_2
 -- name    : SYKCavity.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:09.328027+00:00
 -- url     : https://prove2.me/theorems/056893b5-c6c8-47ab-8ed2-d1958874e734
 -- title:

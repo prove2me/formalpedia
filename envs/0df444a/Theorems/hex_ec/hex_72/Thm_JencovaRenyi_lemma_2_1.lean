@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_72.Thm_JencovaRenyi_lemma_2_1
 -- name    : JencovaRenyi.lemma_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:48.72991+00:00
 -- url     : https://prove2.me/theorems/ec720f0e-8b38-44be-9992-cb05c699ba08
 -- title:

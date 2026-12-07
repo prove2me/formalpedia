@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_ca.Def_SpectrumLB_Supplement_RankTests
 -- name    : SpectrumLB_Supplement_RankTests
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:57:18.426426+00:00
 -- url     : https://prove2.me/theorems/feca0991-2771-40dd-a744-5b1d9dfb12cf
 -- title:

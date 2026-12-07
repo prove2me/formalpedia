@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_75.Thm_GlobalTheory_ThK_HypSplit_form_skew
 -- name    : GlobalTheory.ThK.HypSplit.form_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:35.767147+00:00
 -- url     : https://prove2.me/theorems/9275142a-89e5-5937-a279-373469836a2e

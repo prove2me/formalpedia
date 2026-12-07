@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_41.Def_GaussDiffSVP_rateJ
 -- name    : GaussDiffSVP_rateJ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:42.875227+00:00
 -- url     : https://prove2.me/theorems/7d41a94d-de47-4acb-93d9-9cd2ecccfbba
 -- title:

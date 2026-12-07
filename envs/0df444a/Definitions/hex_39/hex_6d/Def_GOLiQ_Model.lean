@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_6d.Def_GOLiQ_Model
 -- name    : GOLiQ_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:50:21.946727+00:00
 -- url     : https://prove2.me/theorems/396d8aba-63f4-4c55-939e-b9dc950bf0f4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ef.Thm_GlobalTheory_Cyc_ClassBound_mem_HfD_of_lattice
 -- name    : GlobalTheory.Cyc.ClassBound.mem_HfD_of_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:05:23.195398+00:00
 -- url     : https://prove2.me/theorems/84ef019f-dfcd-5317-babd-3ad15eb60df2

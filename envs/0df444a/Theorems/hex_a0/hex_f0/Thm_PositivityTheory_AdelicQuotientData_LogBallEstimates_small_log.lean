@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_f0.Thm_PositivityTheory_AdelicQuotientData_LogBallEstimates_small_log
 -- name    : PositivityTheory.AdelicQuotientData.LogBallEstimates.small_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:07.631667+00:00
 -- url     : https://prove2.me/theorems/a0f0c272-7075-535d-b788-43629719194d

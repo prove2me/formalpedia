@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_bb.Thm_DesignTest_theorem_4_16
 -- name    : DesignTest.theorem_4_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:12:50.327178+00:00
 -- url     : https://prove2.me/theorems/bbbbc5d4-beba-4f91-b234-5fbbb9a3c02a
 -- title:

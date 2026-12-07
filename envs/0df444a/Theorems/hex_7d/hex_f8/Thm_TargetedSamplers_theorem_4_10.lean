@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_f8.Thm_TargetedSamplers_theorem_4_10
 -- name    : TargetedSamplers.theorem_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:12:18.278351+00:00
 -- url     : https://prove2.me/theorems/7df8f1a2-b414-4ffd-991e-d8ee180ccbd8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_47.Thm_BayesBAI_lemma_13
 -- name    : BayesBAI.lemma_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:38.495224+00:00
 -- url     : https://prove2.me/theorems/c2472d0e-e296-4e91-b278-bfff10f20f35
 -- title:

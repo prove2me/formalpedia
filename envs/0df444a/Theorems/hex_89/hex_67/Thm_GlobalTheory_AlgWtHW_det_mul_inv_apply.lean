@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_67.Thm_GlobalTheory_AlgWtHW_det_mul_inv_apply
 -- name    : GlobalTheory.AlgWtHW.det_mul_inv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:53.577206+00:00
 -- url     : https://prove2.me/theorems/89679f23-cc4f-583c-9049-4f62c5ed60c8

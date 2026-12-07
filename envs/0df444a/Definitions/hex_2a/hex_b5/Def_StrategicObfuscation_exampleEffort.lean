@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_b5.Def_StrategicObfuscation_exampleEffort
 -- name    : StrategicObfuscation_exampleEffort
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:21.955238+00:00
 -- url     : https://prove2.me/theorems/2ab5604d-4330-4fed-9659-04fb00bf8230
 -- title:

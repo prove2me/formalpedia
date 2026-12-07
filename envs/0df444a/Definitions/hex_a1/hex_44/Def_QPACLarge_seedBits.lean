@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_44.Def_QPACLarge_seedBits
 -- name    : QPACLarge_seedBits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:26.486045+00:00
 -- url     : https://prove2.me/theorems/a14439bd-72dc-45af-895e-55d322ac8f72
 -- title:

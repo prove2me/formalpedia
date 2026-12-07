@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_d8.Def_RobustFcstAgg_linRule
 -- name    : RobustFcstAgg_linRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:49:51.817201+00:00
 -- url     : https://prove2.me/theorems/8ad83c17-58b3-4752-a8e8-43f6fe8903ab
 -- title:

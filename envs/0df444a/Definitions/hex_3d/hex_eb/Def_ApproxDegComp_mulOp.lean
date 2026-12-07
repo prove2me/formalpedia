@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_eb.Def_ApproxDegComp_mulOp
 -- name    : ApproxDegComp_mulOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:37.847303+00:00
 -- url     : https://prove2.me/theorems/3deb3ddd-d2ba-43a2-8f63-6ecbcd6e1ef4
 -- title:

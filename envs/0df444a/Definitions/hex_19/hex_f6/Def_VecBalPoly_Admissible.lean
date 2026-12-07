@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_f6.Def_VecBalPoly_Admissible
 -- name    : VecBalPoly_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T23:09:42.70414+00:00
 -- url     : https://prove2.me/theorems/19f69a7a-b392-429f-8a88-08ac6354c660
 -- title:

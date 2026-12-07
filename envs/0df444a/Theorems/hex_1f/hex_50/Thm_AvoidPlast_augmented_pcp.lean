@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_50.Thm_AvoidPlast_augmented_pcp
 -- name    : AvoidPlast.augmented_pcp
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:51:12.832862+00:00
 -- url     : https://prove2.me/theorems/1f5059a0-a3df-4a58-a149-fbc2e0837ece
 -- title:

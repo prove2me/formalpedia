@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c7.Thm_GlobalTheory_SchrCyclic_mem_span_locOp
 -- name    : GlobalTheory.SchrCyclic.mem_span_locOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:11.84189+00:00
 -- url     : https://prove2.me/theorems/75c710c2-7680-5d6b-aa9f-cd1350fadb18

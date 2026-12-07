@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_45.Thm_QubitFreqSensing_fact_5_5
 -- name    : QubitFreqSensing.fact_5_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:40.810729+00:00
 -- url     : https://prove2.me/theorems/d84588f3-7542-4106-b18c-709214988caf
 -- title:

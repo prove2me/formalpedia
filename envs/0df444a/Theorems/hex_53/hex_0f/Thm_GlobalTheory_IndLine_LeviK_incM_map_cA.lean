@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_0f.Thm_GlobalTheory_IndLine_LeviK_incM_map_cA
 -- name    : GlobalTheory.IndLine.LeviK.incM_map_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:14.255196+00:00
 -- url     : https://prove2.me/theorems/530f95ac-8cfd-51bd-8cfa-af42b3070e75

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_f4.Def_MWMSLagrange_IsPolicy
 -- name    : MWMSLagrange_IsPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:45.774995+00:00
 -- url     : https://prove2.me/theorems/abf4bd6e-6588-4334-8c8f-ef48825a9eb1
 -- title:

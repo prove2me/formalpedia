@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_33.Def_VAS5Reach_Supplement_fastGrowing
 -- name    : VAS5Reach_Supplement_fastGrowing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:47:49.799875+00:00
 -- url     : https://prove2.me/theorems/49337807-df21-4f6a-babb-2f67c1ec0462
 -- title:

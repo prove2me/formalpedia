@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_b2.Def_LowErrExt_IsRobStrongRegular
 -- name    : LowErrExt_IsRobStrongRegular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:17.737462+00:00
 -- url     : https://prove2.me/theorems/78b2903a-c015-4423-b71d-5bd4b749ed6c
 -- title:

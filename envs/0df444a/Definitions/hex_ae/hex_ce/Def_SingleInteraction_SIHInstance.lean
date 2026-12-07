@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_ce.Def_SingleInteraction_SIHInstance
 -- name    : SingleInteraction_SIHInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:41.111358+00:00
 -- url     : https://prove2.me/theorems/aece2f86-687c-492b-a854-ecabcb02a3e1
 -- title:

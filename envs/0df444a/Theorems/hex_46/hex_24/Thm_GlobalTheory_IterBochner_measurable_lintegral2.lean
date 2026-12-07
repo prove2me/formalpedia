@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_24.Thm_GlobalTheory_IterBochner_measurable_lintegral2
 -- name    : GlobalTheory.IterBochner.measurable_lintegral2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:06.477957+00:00
 -- url     : https://prove2.me/theorems/46243ff4-7232-594e-af11-477c46ef99a6

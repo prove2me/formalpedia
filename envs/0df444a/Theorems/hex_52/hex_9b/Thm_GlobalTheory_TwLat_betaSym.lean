@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_9b.Thm_GlobalTheory_TwLat_betaSym
 -- name    : GlobalTheory.TwLat.betaSym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:12:56.614537+00:00
 -- url     : https://prove2.me/theorems/529b5b28-5bfe-5d56-ab61-cfbc04f1604b

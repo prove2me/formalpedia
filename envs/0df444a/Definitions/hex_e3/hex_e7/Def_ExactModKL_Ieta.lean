@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_e7.Def_ExactModKL_Ieta
 -- name    : ExactModKL_Ieta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:55:05.236679+00:00
 -- url     : https://prove2.me/theorems/e3e7a3f9-230d-4246-bfcc-f49693806866
 -- title:

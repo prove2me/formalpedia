@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_52.Def_EffHorizonProphet_Supplement_jointFilter
 -- name    : EffHorizonProphet_Supplement_jointFilter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:54:31.005299+00:00
 -- url     : https://prove2.me/theorems/8d52522a-b25e-44a9-87eb-28043f1c91dc
 -- title:

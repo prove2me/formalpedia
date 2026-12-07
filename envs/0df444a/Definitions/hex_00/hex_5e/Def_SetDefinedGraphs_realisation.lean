@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_5e.Def_SetDefinedGraphs_realisation
 -- name    : SetDefinedGraphs_realisation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:25:29.19389+00:00
 -- url     : https://prove2.me/theorems/005e8bca-19ac-4364-a874-4ebcd6c08adc
 -- title:

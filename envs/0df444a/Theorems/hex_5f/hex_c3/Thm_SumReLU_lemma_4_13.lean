@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_c3.Thm_SumReLU_lemma_4_13
 -- name    : SumReLU.lemma_4_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:27:22.26279+00:00
 -- url     : https://prove2.me/theorems/5fc3236e-c606-458d-bbca-5d2853fb68d4
 -- title:

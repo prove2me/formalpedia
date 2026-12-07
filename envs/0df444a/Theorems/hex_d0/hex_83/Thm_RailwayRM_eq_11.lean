@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_83.Thm_RailwayRM_eq_11
 -- name    : RailwayRM.eq_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:10.217097+00:00
 -- url     : https://prove2.me/theorems/d083e29f-0485-40e0-bf1b-a38942eb31ce
 -- title:

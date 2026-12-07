@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_26.Thm_SubmodPerfect_theorem_5_5_twin_wheel
 -- name    : SubmodPerfect.theorem_5_5_twin_wheel
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:47.323124+00:00
 -- url     : https://prove2.me/theorems/cc26d903-cfd7-4ec1-83d5-21981089d0f5
 -- title:

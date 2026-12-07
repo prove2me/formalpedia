@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_d2.Thm_QuantumKtSoI_Supplement_theorem_D_9
 -- name    : QuantumKtSoI.Supplement.theorem_D_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:50:32.94179+00:00
 -- url     : https://prove2.me/theorems/bad2f9ce-103e-4941-8469-dcabe3dc134e
 -- title:

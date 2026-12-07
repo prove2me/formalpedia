@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_67.Thm_RankOneSK_lemma_2_14
 -- name    : RankOneSK.lemma_2_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:38.000418+00:00
 -- url     : https://prove2.me/theorems/c567cce4-f707-4c81-a2cc-ae3ade6ecab9
 -- title:

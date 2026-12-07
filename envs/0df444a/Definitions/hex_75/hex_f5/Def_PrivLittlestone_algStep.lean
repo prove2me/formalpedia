@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_f5.Def_PrivLittlestone_algStep
 -- name    : PrivLittlestone_algStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:38:52.557333+00:00
 -- url     : https://prove2.me/theorems/75f56688-1336-48b2-bc24-42110b86122b
 -- title:

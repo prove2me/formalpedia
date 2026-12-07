@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_08.Thm_GlobalTheory_FlipRun_sand_liftP_fsum
 -- name    : GlobalTheory.FlipRun.sand_liftP_fsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:33:53.10281+00:00
 -- url     : https://prove2.me/theorems/9408727f-aba3-5737-8392-67bad08b81e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_02.Thm_GlobalTheory_CompanionTheory_BZSeg_TwoSeg_exists_nonGeneric_quot
 -- name    : GlobalTheory.CompanionTheory.BZSeg.TwoSeg.exists_nonGeneric_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:33:51.699455+00:00
 -- url     : https://prove2.me/theorems/af0251f9-b5f7-51a3-b738-66b920c8e19c

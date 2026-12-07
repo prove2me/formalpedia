@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f3.Thm_GlobalTheory_FockLieQuad_acts_by_fockP
 -- name    : GlobalTheory.FockLieQuad.acts_by_fockP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:03.323756+00:00
 -- url     : https://prove2.me/theorems/aff346d9-237a-5477-a67d-863a5f3db109

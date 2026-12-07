@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_03.Thm_IntADSat_Supplement_theorem_A_6
 -- name    : IntADSat.Supplement.theorem_A_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:55:56.470201+00:00
 -- url     : https://prove2.me/theorems/4403bdc2-ed16-4a26-85e1-57b8c8f9d640
 -- title:

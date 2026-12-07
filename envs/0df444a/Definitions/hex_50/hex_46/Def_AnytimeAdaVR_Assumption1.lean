@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_46.Def_AnytimeAdaVR_Assumption1
 -- name    : AnytimeAdaVR_Assumption1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:27:36.062485+00:00
 -- url     : https://prove2.me/theorems/504620f1-4441-42e2-b962-f0c2517c4955
 -- title:

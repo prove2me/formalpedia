@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_0a.Def_BauerleRiederMDP_Indifference_Market_model
 -- name    : BauerleRiederMDP_Indifference_Market_model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:27:53.47923+00:00
 -- url     : https://prove2.me/theorems/920a1986-e96b-42fd-b061-737cf6ad730d
 -- title:

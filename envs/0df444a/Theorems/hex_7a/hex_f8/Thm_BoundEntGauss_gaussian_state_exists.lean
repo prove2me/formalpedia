@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_f8.Thm_BoundEntGauss_gaussian_state_exists
 -- name    : BoundEntGauss.gaussian_state_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:48:28.565351+00:00
 -- url     : https://prove2.me/theorems/7af8b31e-8e2b-4dba-b597-44affec01441
 -- title:

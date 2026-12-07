@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_aa.Thm_GraphTensorCP_Supplement_theorem_6_14
 -- name    : GraphTensorCP.Supplement.theorem_6_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:27:34.257106+00:00
 -- url     : https://prove2.me/theorems/3eaa81e7-ed1c-48f8-b371-5a28ddfa6705
 -- title:

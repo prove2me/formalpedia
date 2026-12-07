@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_6b.Thm_PreprocOWS_reformulation_lemma_5_3
 -- name    : PreprocOWS.reformulation_lemma_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:34:46.701574+00:00
 -- url     : https://prove2.me/theorems/a86b757a-3bd9-40f4-a615-85ff65049d14
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_00.Def_BauerleRiederMDP_PartialObs_IsMaximizer
 -- name    : BauerleRiederMDP_PartialObs_IsMaximizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:51.349792+00:00
 -- url     : https://prove2.me/theorems/4400dd0c-5daf-4ad9-b7b6-735115c3dc23
 -- title:

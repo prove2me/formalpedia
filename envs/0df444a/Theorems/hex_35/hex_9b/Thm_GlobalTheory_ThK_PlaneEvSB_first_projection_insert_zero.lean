@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_9b.Thm_GlobalTheory_ThK_PlaneEvSB_first_projection_insert_zero
 -- name    : GlobalTheory.ThK.PlaneEvSB.first_projection_insert_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:11:56.913511+00:00
 -- url     : https://prove2.me/theorems/359b2b77-0b1b-5f5b-ad61-1004983fb224

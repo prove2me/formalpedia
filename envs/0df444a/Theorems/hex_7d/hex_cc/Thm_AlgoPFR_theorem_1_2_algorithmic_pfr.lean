@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_cc.Thm_AlgoPFR_theorem_1_2_algorithmic_pfr
 -- name    : AlgoPFR.theorem_1_2_algorithmic_pfr
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:01.555458+00:00
 -- url     : https://prove2.me/theorems/7dcc39e9-bf71-4568-beb9-6b971cc02366
 -- title:

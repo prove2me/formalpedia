@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_27.Thm_FRouting_theorem_4_1
 -- name    : FRouting.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:15.244123+00:00
 -- url     : https://prove2.me/theorems/0027fe51-fed9-4a9b-9266-4b1505f07157
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_d7.Def_EffHorizonProphet_Supplement_dpRule
 -- name    : EffHorizonProphet_Supplement_dpRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:56:24.357254+00:00
 -- url     : https://prove2.me/theorems/a1d78704-c74a-492a-8058-5882c84c1d23
 -- title:

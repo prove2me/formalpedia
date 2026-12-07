@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_51.Thm_NearestDSM_corollary_3_11
 -- name    : NearestDSM.corollary_3_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:45.173477+00:00
 -- url     : https://prove2.me/theorems/6851628e-d30d-4168-8864-72a68e901c60
 -- title:

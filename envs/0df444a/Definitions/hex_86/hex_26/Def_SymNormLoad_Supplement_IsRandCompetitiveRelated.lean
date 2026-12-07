@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_26.Def_SymNormLoad_Supplement_IsRandCompetitiveRelated
 -- name    : SymNormLoad_Supplement_IsRandCompetitiveRelated
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:56:12.116925+00:00
 -- url     : https://prove2.me/theorems/86268ef8-c6df-421d-a605-4b2708f90613
 -- title:

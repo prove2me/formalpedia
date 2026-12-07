@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_d7.Thm_SingleInteraction_Supplement_theorem_49
 -- name    : SingleInteraction.Supplement.theorem_49
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:07:17.048919+00:00
 -- url     : https://prove2.me/theorems/b6d7aa11-b057-4f1c-9cd4-c6bf89fd1785
 -- title:

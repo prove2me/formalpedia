@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ee.Thm_GlobalTheory_BCT_kapSign_eq_one_of_integral
 -- name    : GlobalTheory.BCT.kapSign_eq_one_of_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:17:25.410462+00:00
 -- url     : https://prove2.me/theorems/10ee89c8-8d6e-56c3-bdf1-d32065238dd3

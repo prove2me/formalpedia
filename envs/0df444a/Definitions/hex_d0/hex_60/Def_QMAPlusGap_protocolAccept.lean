@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_60.Def_QMAPlusGap_protocolAccept
 -- name    : QMAPlusGap_protocolAccept
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:07:39.263205+00:00
 -- url     : https://prove2.me/theorems/d06008f3-d92a-4cd5-a535-efa1cb10ec48
 -- title:

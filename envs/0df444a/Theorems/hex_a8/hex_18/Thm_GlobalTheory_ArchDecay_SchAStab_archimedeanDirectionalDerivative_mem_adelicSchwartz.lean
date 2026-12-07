@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_18.Thm_GlobalTheory_ArchDecay_SchAStab_archimedeanDirectionalDerivative_mem_adelicSchwartz
 -- name    : GlobalTheory.ArchDecay.SchAStab.archimedeanDirectionalDerivative_mem_adelicSchwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:42:10.823433+00:00
 -- url     : https://prove2.me/theorems/a818c6d5-41c4-59f5-836b-17e324d76f45

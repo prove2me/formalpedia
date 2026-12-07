@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_b7.Thm_SetMultCost_observation_3_2
 -- name    : SetMultCost.observation_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:06.6811+00:00
 -- url     : https://prove2.me/theorems/8fb77068-179c-4806-b746-fc90bb7fc591
 -- title:

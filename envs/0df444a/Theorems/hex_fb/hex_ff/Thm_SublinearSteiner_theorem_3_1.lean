@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_ff.Thm_SublinearSteiner_theorem_3_1
 -- name    : SublinearSteiner.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:45:52.050958+00:00
 -- url     : https://prove2.me/theorems/fbff69ca-265c-4d0f-ae42-a5f5f469c983
 -- title:

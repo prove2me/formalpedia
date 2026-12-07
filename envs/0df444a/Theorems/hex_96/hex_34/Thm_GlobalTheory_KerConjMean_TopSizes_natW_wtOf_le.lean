@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_34.Thm_GlobalTheory_KerConjMean_TopSizes_natW_wtOf_le
 -- name    : GlobalTheory.KerConjMean.TopSizes.natW_wtOf_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:53.919652+00:00
 -- url     : https://prove2.me/theorems/9634af08-c92c-50f2-854f-8ef053939c3b

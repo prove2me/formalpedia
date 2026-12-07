@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_48.Thm_TIEMaximin_lemma_2_7
 -- name    : TIEMaximin.lemma_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:40:00.079935+00:00
 -- url     : https://prove2.me/theorems/2148bc9b-5e5e-4439-b5d5-d079c9eae720
 -- title:

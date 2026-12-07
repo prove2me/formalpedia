@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_7d.Def_BeyondDS_Supplement_Sortition
 -- name    : BeyondDS_Supplement_Sortition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:09:07.783821+00:00
 -- url     : https://prove2.me/theorems/1b7d475a-e311-4efa-b076-f9346685dd21
 -- title:

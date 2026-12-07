@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_7c.Def_DRSub4633_chainD
 -- name    : DRSub4633_chainD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:56.201048+00:00
 -- url     : https://prove2.me/theorems/197c579e-c602-4e11-a7e6-bd5b8a9dba42
 -- title:

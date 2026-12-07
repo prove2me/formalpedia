@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_92.Thm_RankOneBTF_binomial_reciprocal_mean
 -- name    : RankOneBTF.binomial_reciprocal_mean
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:40.892346+00:00
 -- url     : https://prove2.me/theorems/ac9226f4-cebd-4912-93f5-e7584ca14e27
 -- title:

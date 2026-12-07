@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_e8.Thm_WildeQIT_ZhangAudenaert_fano_inequality
 -- name    : WildeQIT.ZhangAudenaert.fano_inequality
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:46.74851+00:00
 -- url     : https://prove2.me/theorems/e4e8fb83-f7ea-42ed-be32-0a7463973da3
 -- title:

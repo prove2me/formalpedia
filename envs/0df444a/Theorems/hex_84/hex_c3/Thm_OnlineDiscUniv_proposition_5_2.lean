@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_c3.Thm_OnlineDiscUniv_proposition_5_2
 -- name    : OnlineDiscUniv.proposition_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:00.904121+00:00
 -- url     : https://prove2.me/theorems/84c371a0-ff4b-4951-9fdd-e9969a5bd726
 -- title:

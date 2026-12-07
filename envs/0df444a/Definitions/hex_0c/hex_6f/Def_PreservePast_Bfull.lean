@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_6f.Def_PreservePast_Bfull
 -- name    : PreservePast_Bfull
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:42:34.099314+00:00
 -- url     : https://prove2.me/theorems/0c6f387e-4829-4dc1-8ea0-a4fa67ebaaab
 -- title:

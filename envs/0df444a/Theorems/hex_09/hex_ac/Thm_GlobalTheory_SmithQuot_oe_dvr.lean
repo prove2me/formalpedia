@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ac.Thm_GlobalTheory_SmithQuot_oe_dvr
 -- name    : GlobalTheory.SmithQuot.oe_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:16:18.228042+00:00
 -- url     : https://prove2.me/theorems/09ac15e5-dc23-5d9e-9a22-36a3bc7bc883

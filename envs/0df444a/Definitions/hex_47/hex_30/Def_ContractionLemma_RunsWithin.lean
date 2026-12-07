@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_30.Def_ContractionLemma_RunsWithin
 -- name    : ContractionLemma_RunsWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:56:31.453555+00:00
 -- url     : https://prove2.me/theorems/47307869-45f5-4322-8b55-22210e4a7586
 -- title:

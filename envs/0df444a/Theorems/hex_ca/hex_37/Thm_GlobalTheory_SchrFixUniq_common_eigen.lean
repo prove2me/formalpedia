@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_37.Thm_GlobalTheory_SchrFixUniq_common_eigen
 -- name    : GlobalTheory.SchrFixUniq.common_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:46:56.772427+00:00
 -- url     : https://prove2.me/theorems/ca3702e0-bd97-5cb8-95e0-7a7a6424c38b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_d4.Thm_PositivityTheory_Rg_BcB_F_Inert_frameInert_all
 -- name    : PositivityTheory.Rg.BcB.F.Inert.frameInert_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:27:48.002658+00:00
 -- url     : https://prove2.me/theorems/54d45559-8b3a-5d5f-8328-93fe0a00e8fa

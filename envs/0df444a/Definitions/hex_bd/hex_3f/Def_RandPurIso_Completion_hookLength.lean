@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_3f.Def_RandPurIso_Completion_hookLength
 -- name    : RandPurIso_Completion_hookLength
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:14.001526+00:00
 -- url     : https://prove2.me/theorems/bd3f75d1-3140-4546-94b7-5cbdd34e98c6
 -- title:

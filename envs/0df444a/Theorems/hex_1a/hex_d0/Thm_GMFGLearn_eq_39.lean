@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_d0.Thm_GMFGLearn_eq_39
 -- name    : GMFGLearn.eq_39
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:20.900804+00:00
 -- url     : https://prove2.me/theorems/1ad094ee-f196-4d2f-b783-d4e259864618
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_8e.Def_AvoidPlast_PrBPstarLEqPrL
 -- name    : AvoidPlast_PrBPstarLEqPrL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:48:54.252294+00:00
 -- url     : https://prove2.me/theorems/3c8edb97-18af-4069-80ae-2cc809174ed7
 -- title:

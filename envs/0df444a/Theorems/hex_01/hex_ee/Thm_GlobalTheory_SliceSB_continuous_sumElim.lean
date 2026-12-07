@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ee.Thm_GlobalTheory_SliceSB_continuous_sumElim
 -- name    : GlobalTheory.SliceSB.continuous_sumElim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:10.429378+00:00
 -- url     : https://prove2.me/theorems/01ee624f-ef89-5d5b-973a-d58e27e9e9c3

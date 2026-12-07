@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_5d.Thm_GlobalTheory_IntTerm_RecTerm_algebraMap_GF_eq_gval
 -- name    : GlobalTheory.IntTerm.RecTerm.algebraMap_GF_eq_gval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:41.349+00:00
 -- url     : https://prove2.me/theorems/a25d80fc-f351-59b5-a17e-e73a5d60311e

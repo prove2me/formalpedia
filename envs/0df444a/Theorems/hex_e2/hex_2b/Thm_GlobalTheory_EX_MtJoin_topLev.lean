@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_2b.Thm_GlobalTheory_EX_MtJoin_topLev
 -- name    : GlobalTheory.EX.MtJoin.topLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:28.066391+00:00
 -- url     : https://prove2.me/theorems/e22b7627-36e0-5110-b653-b46d0e05b669

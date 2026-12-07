@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_ba.Def_LosslessQLTC_Link
 -- name    : LosslessQLTC_Link
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:17:11.664829+00:00
 -- url     : https://prove2.me/theorems/2fba481d-05e3-4566-9cdf-7cc48297e498
 -- title:

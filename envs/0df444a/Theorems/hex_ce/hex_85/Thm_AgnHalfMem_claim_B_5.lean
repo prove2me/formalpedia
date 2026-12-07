@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_85.Thm_AgnHalfMem_claim_B_5
 -- name    : AgnHalfMem.claim_B_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:14:24.957015+00:00
 -- url     : https://prove2.me/theorems/ce8512b0-49a7-48af-befe-989a63ba5516
 -- title:

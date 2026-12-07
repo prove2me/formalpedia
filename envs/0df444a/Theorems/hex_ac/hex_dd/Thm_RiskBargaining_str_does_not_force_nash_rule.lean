@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_dd.Thm_RiskBargaining_str_does_not_force_nash_rule
 -- name    : RiskBargaining.str_does_not_force_nash_rule
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:32:05.95875+00:00
 -- url     : https://prove2.me/theorems/acdd7841-976d-48ca-9abe-40785a6f2686
 -- title:

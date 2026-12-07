@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_aa.Thm_MinSumClust_lemma_5
 -- name    : MinSumClust.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:42.323415+00:00
 -- url     : https://prove2.me/theorems/43aab922-e44c-4697-95af-a7d5b292fdc2
 -- title:

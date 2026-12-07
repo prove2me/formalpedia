@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_f0.Thm_MultiUnitProphet_lemma_4
 -- name    : MultiUnitProphet.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:00.606013+00:00
 -- url     : https://prove2.me/theorems/97f0bae9-5f59-47ca-918a-849d846ecefd
 -- title:

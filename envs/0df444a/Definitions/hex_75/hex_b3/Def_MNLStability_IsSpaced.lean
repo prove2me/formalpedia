@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_b3.Def_MNLStability_IsSpaced
 -- name    : MNLStability_IsSpaced
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:24.351644+00:00
 -- url     : https://prove2.me/theorems/75b399d2-90d8-467f-aa4f-6d7fffcf09a0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_56.Thm_QuasiStrictNE_lemma_1
 -- name    : QuasiStrictNE.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:54.433197+00:00
 -- url     : https://prove2.me/theorems/375619aa-3da9-40c1-8dc6-2f2793ccf4c7
 -- title:

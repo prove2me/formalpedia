@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_28.Thm_GlobalTheory_WeilDeligne_InertiaSplit_split_away
 -- name    : GlobalTheory.WeilDeligne.InertiaSplit.split_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:37:31.755752+00:00
 -- url     : https://prove2.me/theorems/f728ef1d-66e4-5754-a8af-f0aff9ce20ae

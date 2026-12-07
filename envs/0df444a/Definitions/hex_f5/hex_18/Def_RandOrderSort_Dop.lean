@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_18.Def_RandOrderSort_Dop
 -- name    : RandOrderSort_Dop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:05:29.941149+00:00
 -- url     : https://prove2.me/theorems/f5189b5f-2139-4f6c-8082-7e452b970eb4
 -- title:

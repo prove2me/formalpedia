@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_9a.Thm_CoDecompFO_Supplement_theorem_5_70
 -- name    : CoDecompFO.Supplement.theorem_5_70
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:53:26.062216+00:00
 -- url     : https://prove2.me/theorems/979a79af-885b-4dbc-83a5-99f5b3516298
 -- title:

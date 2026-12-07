@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_32.Thm_RandomOrderCRS_definition_4_order
 -- name    : RandomOrderCRS.definition_4_order
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:01.446455+00:00
 -- url     : https://prove2.me/theorems/f932d899-50df-4800-a1f0-4778f22f6b1d
 -- title:

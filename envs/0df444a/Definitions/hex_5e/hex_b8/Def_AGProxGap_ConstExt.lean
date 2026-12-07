@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_b8.Def_AGProxGap_ConstExt
 -- name    : AGProxGap_ConstExt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:36:42.622293+00:00
 -- url     : https://prove2.me/theorems/5eb8afe2-c6bb-4a7b-ae6d-980d1ce92c1d
 -- title:

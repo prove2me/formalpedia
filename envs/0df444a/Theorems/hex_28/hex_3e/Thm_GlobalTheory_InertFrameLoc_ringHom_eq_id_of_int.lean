@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_3e.Thm_GlobalTheory_InertFrameLoc_ringHom_eq_id_of_int
 -- name    : GlobalTheory.InertFrameLoc.ringHom_eq_id_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:48:10.207227+00:00
 -- url     : https://prove2.me/theorems/283e71d6-5436-55c5-9a1c-eec524d86b9f

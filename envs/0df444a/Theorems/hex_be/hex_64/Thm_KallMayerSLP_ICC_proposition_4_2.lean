@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_64.Thm_KallMayerSLP_ICC_proposition_4_2
 -- name    : KallMayerSLP.ICC.proposition_4_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:11:28.144749+00:00
 -- url     : https://prove2.me/theorems/be64ed79-be7c-46fa-8353-7880ef67af5f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_0b.Thm_LindbladShallow_Supplement_theorem_5_1
 -- name    : LindbladShallow.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:24:52.085655+00:00
 -- url     : https://prove2.me/theorems/510bbdc2-3e90-4714-9642-ea546d6bc212
 -- title:

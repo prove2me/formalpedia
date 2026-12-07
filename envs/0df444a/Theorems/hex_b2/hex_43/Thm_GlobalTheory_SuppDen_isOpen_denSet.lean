@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_43.Thm_GlobalTheory_SuppDen_isOpen_denSet
 -- name    : GlobalTheory.SuppDen.isOpen_denSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:40.50091+00:00
 -- url     : https://prove2.me/theorems/b2437467-d3a4-52b8-abab-766f13bf8d64

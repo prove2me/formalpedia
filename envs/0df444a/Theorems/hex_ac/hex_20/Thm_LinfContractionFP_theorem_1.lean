@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_20.Thm_LinfContractionFP_theorem_1
 -- name    : LinfContractionFP.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:15:16.959199+00:00
 -- url     : https://prove2.me/theorems/ac20846e-3420-4898-817e-37b455941b1e
 -- title:

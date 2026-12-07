@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_61.Thm_ImpatientMatching_padding
 -- name    : ImpatientMatching.padding
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:48:25.720242+00:00
 -- url     : https://prove2.me/theorems/846152b1-2b95-4dd4-a1ed-e2769632b26c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_7e.Def_ForestBackdoorFPT_IsK22Free
 -- name    : ForestBackdoorFPT_IsK22Free
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:22.796749+00:00
 -- url     : https://prove2.me/theorems/da7e068a-df44-4ca8-8ecd-bcb687da18b3
 -- title:

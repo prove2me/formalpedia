@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_c9.Thm_KawasakiSOS_Threshold_exponential_upper_bound
 -- name    : KawasakiSOS.Threshold.exponential_upper_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:06:27.389572+00:00
 -- url     : https://prove2.me/theorems/3ec970e0-8c10-456e-b1ad-5da09ffdd4ee
 -- title:

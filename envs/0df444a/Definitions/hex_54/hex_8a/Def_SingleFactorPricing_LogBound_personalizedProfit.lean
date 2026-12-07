@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_8a.Def_SingleFactorPricing_LogBound_personalizedProfit
 -- name    : SingleFactorPricing_LogBound_personalizedProfit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:18.617156+00:00
 -- url     : https://prove2.me/theorems/548a0043-e73f-44e4-abca-5c93bef192c7
 -- title:

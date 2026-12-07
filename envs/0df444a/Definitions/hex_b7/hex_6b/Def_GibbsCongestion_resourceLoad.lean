@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_6b.Def_GibbsCongestion_resourceLoad
 -- name    : GibbsCongestion_resourceLoad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:00:19.580894+00:00
 -- url     : https://prove2.me/theorems/b76b5a7d-02c2-4545-bb05-a16d90f03641
 -- title:

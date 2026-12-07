@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_ab.Thm_InvMarketMaking_LOB_Supplement_theorem_7_1
 -- name    : InvMarketMaking.LOB.Supplement.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:35:57.04299+00:00
 -- url     : https://prove2.me/theorems/dbab173e-85f2-4038-95b7-25c4a296d44d
 -- title:

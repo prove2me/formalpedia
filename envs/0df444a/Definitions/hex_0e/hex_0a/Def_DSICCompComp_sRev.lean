@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_0a.Def_DSICCompComp_sRev
 -- name    : DSICCompComp_sRev
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:29:13.477282+00:00
 -- url     : https://prove2.me/theorems/0e0a7483-8742-4d2a-95f0-618c8b6c4752
 -- title:

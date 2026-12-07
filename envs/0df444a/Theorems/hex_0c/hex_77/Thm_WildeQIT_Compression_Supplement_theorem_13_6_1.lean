@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_77.Thm_WildeQIT_Compression_Supplement_theorem_13_6_1
 -- name    : WildeQIT.Compression.Supplement.theorem_13_6_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:15:53.927506+00:00
 -- url     : https://prove2.me/theorems/0c777b4c-5123-511c-850d-017b420decc8
 -- title:

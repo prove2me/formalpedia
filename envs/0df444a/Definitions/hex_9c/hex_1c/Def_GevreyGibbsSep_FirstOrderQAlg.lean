@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_1c.Def_GevreyGibbsSep_FirstOrderQAlg
 -- name    : GevreyGibbsSep_FirstOrderQAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:42:32.699424+00:00
 -- url     : https://prove2.me/theorems/9c1c9f2a-a6bd-495a-b55f-57d9649d66cf
 -- title:

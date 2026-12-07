@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_05.Thm_PickAnObject_corollary_1
 -- name    : PickAnObject.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:36.267955+00:00
 -- url     : https://prove2.me/theorems/f50586da-8f02-435f-8b4e-2764835064e2
 -- title:

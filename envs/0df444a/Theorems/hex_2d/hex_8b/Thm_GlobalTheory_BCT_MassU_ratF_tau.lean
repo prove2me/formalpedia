@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_8b.Thm_GlobalTheory_BCT_MassU_ratF_tau
 -- name    : GlobalTheory.BCT.MassU.ratF_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:47:26.557961+00:00
 -- url     : https://prove2.me/theorems/2d8bd1c6-7572-5967-a632-d2e77cdf2df6

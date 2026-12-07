@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_27.Def_ICSCompute_IsProcessMatrix
 -- name    : ICSCompute_IsProcessMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:48:08.349199+00:00
 -- url     : https://prove2.me/theorems/d0278838-0b71-485e-b570-4e26e9577716
 -- title:

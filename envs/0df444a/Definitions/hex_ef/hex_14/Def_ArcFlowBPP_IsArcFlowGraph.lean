@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_14.Def_ArcFlowBPP_IsArcFlowGraph
 -- name    : ArcFlowBPP_IsArcFlowGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:07:36.969985+00:00
 -- url     : https://prove2.me/theorems/ef148970-f04f-4665-b1a8-c7069916a88d
 -- title:

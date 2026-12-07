@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_fd.Thm_MetricMSO_Supplement_theorem_6_5
 -- name    : MetricMSO.Supplement.theorem_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:05:22.589132+00:00
 -- url     : https://prove2.me/theorems/eefd49f7-3e82-4849-8b17-3f049118e48c
 -- title:

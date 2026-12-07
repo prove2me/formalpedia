@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_78.Thm_P2M_GlobalTheory_DoubledPlaneEmb_incM_neg__66042f8ceed7
 -- name    : P2M_GlobalTheory_DoubledPlaneEmb_incM_neg__66042f8ceed7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:10.487961+00:00
 -- url     : https://prove2.me/theorems/d4787b59-7b7d-5cb7-9965-86091a682921

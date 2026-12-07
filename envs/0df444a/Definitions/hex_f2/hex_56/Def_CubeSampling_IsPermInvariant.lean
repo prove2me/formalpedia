@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_56.Def_CubeSampling_IsPermInvariant
 -- name    : CubeSampling_IsPermInvariant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:15:44.928696+00:00
 -- url     : https://prove2.me/theorems/f25691ef-6ad9-402c-bf92-3bc5e1de0060
 -- title:

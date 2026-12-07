@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_ea.Def_LocalPush_ResidueSystem
 -- name    : LocalPush_ResidueSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:04:28.622226+00:00
 -- url     : https://prove2.me/theorems/fbea0a0f-d4a9-4ff7-a528-174d452dc998
 -- title:

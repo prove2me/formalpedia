@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_ba.Thm_AvgWorstGap_lemma_2_17_sat_oracle_simulation
 -- name    : AvgWorstGap.lemma_2_17_sat_oracle_simulation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:50:12.837029+00:00
 -- url     : https://prove2.me/theorems/8eba511c-66bf-4077-81b9-c16917a83197
 -- title:

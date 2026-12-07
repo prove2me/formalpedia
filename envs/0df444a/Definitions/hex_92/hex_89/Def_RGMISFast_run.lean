@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_89.Def_RGMISFast_run
 -- name    : RGMISFast_run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:03.226178+00:00
 -- url     : https://prove2.me/theorems/92897d94-22a5-4b05-9743-5e87ff57fbf7
 -- title:

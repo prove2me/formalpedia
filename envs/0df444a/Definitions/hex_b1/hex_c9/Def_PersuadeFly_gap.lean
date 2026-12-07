@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_c9.Def_PersuadeFly_gap
 -- name    : PersuadeFly_gap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:30:58.950627+00:00
 -- url     : https://prove2.me/theorems/b1c9da05-5cef-40b9-a722-ce64da46778c
 -- title:

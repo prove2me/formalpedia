@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_1a.Def_GnpColoring_KernelOnlyConstants
 -- name    : GnpColoring_KernelOnlyConstants
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:39.859863+00:00
 -- url     : https://prove2.me/theorems/831a5e54-23de-4131-b53d-9ea56bc606f6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_65.Def_SetDefinedGraphs_Supplement_PathClauseClass
 -- name    : SetDefinedGraphs_Supplement_PathClauseClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:42:38.725894+00:00
 -- url     : https://prove2.me/theorems/3665c1ee-eb9f-4517-b24e-4327f71756a9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_90.Def_OnlineCAP_candFamily
 -- name    : OnlineCAP_candFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:36.853816+00:00
 -- url     : https://prove2.me/theorems/ee90e032-e17b-4a04-bdc4-be0a92ea2a83
 -- title:

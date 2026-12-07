@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_0e.Def_LearnManip_geomSum
 -- name    : LearnManip_geomSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:05.59982+00:00
 -- url     : https://prove2.me/theorems/540e91a5-b8c2-4079-b650-a13fa0a319dd
 -- title:

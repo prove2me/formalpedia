@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_e6.Def_QIndInf_measAll
 -- name    : QIndInf_measAll
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:27:57.286024+00:00
 -- url     : https://prove2.me/theorems/6fe6789a-2e1a-4ceb-b110-8a18f2504e97
 -- title:

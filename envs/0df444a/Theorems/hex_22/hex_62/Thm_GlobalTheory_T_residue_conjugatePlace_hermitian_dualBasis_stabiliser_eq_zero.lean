@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_62.Thm_GlobalTheory_T_residue_conjugatePlace_hermitian_dualBasis_stabiliser_eq_zero
 -- name    : GlobalTheory.T.residue_conjugatePlace_hermitian_dualBasis_stabiliser_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:20.944291+00:00
 -- url     : https://prove2.me/theorems/22629eef-a491-583a-91ce-46325094c5df

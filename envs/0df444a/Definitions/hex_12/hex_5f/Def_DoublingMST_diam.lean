@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_5f.Def_DoublingMST_diam
 -- name    : DoublingMST_diam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:25:53.851328+00:00
 -- url     : https://prove2.me/theorems/125fe482-0124-4cab-941e-e0c11076c751
 -- title:

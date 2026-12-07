@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_ec.Def_StabTestMem_goodPrefixes
 -- name    : StabTestMem_goodPrefixes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:11:22.043711+00:00
 -- url     : https://prove2.me/theorems/52ec941c-0ca9-4e7e-8f32-c43b8ceb95c0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c1.Thm_GlobalTheory_ThetaLinePure_at_realAd_smul
 -- name    : GlobalTheory.ThetaLinePure.at_realAd_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:09.559484+00:00
 -- url     : https://prove2.me/theorems/98c17c64-63b1-5b7e-bb7b-d05e6ba83f3e

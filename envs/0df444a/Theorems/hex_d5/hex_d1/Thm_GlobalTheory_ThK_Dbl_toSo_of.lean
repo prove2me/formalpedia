@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_d1.Thm_GlobalTheory_ThK_Dbl_toSo_of
 -- name    : GlobalTheory.ThK.Dbl.toSo_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:16:31.608395+00:00
 -- url     : https://prove2.me/theorems/d5d13485-eba1-570b-be1f-af61d4b3bc01

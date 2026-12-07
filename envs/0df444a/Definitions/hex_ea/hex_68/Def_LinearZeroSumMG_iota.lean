@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_68.Def_LinearZeroSumMG_iota
 -- name    : LinearZeroSumMG_iota
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:15.204048+00:00
 -- url     : https://prove2.me/theorems/ea68f9ac-a0b1-4b29-8cb2-f378d4b4ee23
 -- title:

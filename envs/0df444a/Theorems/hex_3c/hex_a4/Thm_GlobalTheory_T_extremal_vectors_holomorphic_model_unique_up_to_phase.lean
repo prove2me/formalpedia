@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_a4.Thm_GlobalTheory_T_extremal_vectors_holomorphic_model_unique_up_to_phase
 -- name    : GlobalTheory.T.extremal_vectors_holomorphic_model_unique_up_to_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:06.111802+00:00
 -- url     : https://prove2.me/theorems/3ca43798-ab9d-58f8-b927-d4f9aaadf08a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_c8.Thm_GlobalTheory_SplitConjPar_symmetricScalarBlockMatrix_mulVec_mem_doubledLattice
 -- name    : GlobalTheory.SplitConjPar.symmetricScalarBlockMatrix_mulVec_mem_doubledLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:55.318263+00:00
 -- url     : https://prove2.me/theorems/03c85a05-cc19-5bbe-8aed-7b955cc976a3

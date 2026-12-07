@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_bc.Thm_ParallelLotteries_cost_le_one
 -- name    : ParallelLotteries.cost_le_one
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:50.734072+00:00
 -- url     : https://prove2.me/theorems/68bca09e-0372-4a9b-8e5f-2c837127638e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ea.Thm_GlobalTheory_SchwartzHadamard_hasFDerivAt_slice
 -- name    : GlobalTheory.SchwartzHadamard.hasFDerivAt_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:14:57.097684+00:00
 -- url     : https://prove2.me/theorems/6ceacffe-c939-5824-be67-eb637e23ce33

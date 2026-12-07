@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_ea.Thm_FisherInfoIneq_fisher_information_inequality
 -- name    : FisherInfoIneq.fisher_information_inequality
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:31.420154+00:00
 -- url     : https://prove2.me/theorems/1bea5f43-aafa-40f2-b7a7-97e64ba3ac72
 -- title:

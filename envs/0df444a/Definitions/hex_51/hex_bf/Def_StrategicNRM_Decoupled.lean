@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_bf.Def_StrategicNRM_Decoupled
 -- name    : StrategicNRM_Decoupled
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:25.550453+00:00
 -- url     : https://prove2.me/theorems/51bfce40-e6b2-4698-81e2-0f36781d4ed5
 -- title:

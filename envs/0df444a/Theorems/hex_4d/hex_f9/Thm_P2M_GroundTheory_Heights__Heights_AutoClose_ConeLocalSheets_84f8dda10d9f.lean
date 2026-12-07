@@ -1,0 +1,49 @@
+-- Prove2me | Theorems.hex_4d.hex_f9.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalSheets_84f8dda10d9f
+-- name    : P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalSheets_84f8dda10d9f
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-07T01:31:38.905676+00:00
+-- url     : https://prove2.me/theorems/4df99af1-06c8-5caa-8968-9cfeab3f02ac
+-- title:
+--   P2 M Ground Theory Heights  Heights Auto Close Cone Local Sheets 84f8dda10d9f: P2 M Ground Theory Heights  Heights Auto Close Cone Local Sheets 84f8dda10d9f
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Auto Close Cone Local Sheets 84f8dda10d9f construction uses the P2 M Ground Theory Heights  Heights Auto Close Cone Local Sheets 84f8dda10d9f property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/LocalFiniteness/TargetsCurveVertPointLength.lean#L53-L54
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/LocalFiniteness/TargetsCurveVertPointLength.lean#L53-L54
+
+import Definitions.hex_a2.hex_0a.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_InhabitedChartFracSeparable
+import Definitions.hex_27.hex_7b.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PChartNormAlgClosed
+import Definitions.hex_0f.hex_ba.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeLocalSheets
+import Definitions.hex_84.hex_d5.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeMapArea
+import Definitions.hex_61.hex_fd.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PCycleAverage
+import Definitions.hex_90.hex_50.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_UniformIntegrabilityProportionalityHolds
+import Definitions.hex_40.hex_c9.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_ObjectsChowIntChowFormExists
+import Definitions.hex_9d.hex_28.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_TargetsProjFullRankMeetsRegular
+import Definitions.hex_5b.hex_60.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_Assembly
+import Definitions.hex_d8.hex_fc.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartEnergySymm
+import Definitions.hex_89.hex_d0.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutCaseSharp
+import Definitions.hex_b6.hex_1c.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutPrimeEq
+import Definitions.hex_a0.hex_b3.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PVertPointInj
+import Definitions.hex_96.hex_fa.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PVertPointNagata
+import Definitions.hex_fb.hex_33.Def_GroundTheory_HeightsAndTheta_Heights_RemainderTerms_Imports
+import Definitions.hex_7f.hex_3c.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCurveSectionQuotLocal
+import Definitions.hex_fc.hex_d3.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCurveVertPointLength
+import Definitions.hex_66.hex_3e.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PProjFullRankDense
+import Definitions.hex_b5.hex_2a.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PProjRegularClosureOpen
+import Definitions.hex_00.hex_5c.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PPtsSheetSimpleNull
+import Definitions.hex_11.hex_e3.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_TargetsCurveVertPointLength
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+
+theorem P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalSheets_84f8dda10d9f : GroundTheory.Heights₂.Heights.ConeLocalSheets.Statement := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«AutoClose».«ConeLocalSheets» := P2M_GroundTheory_Heights__Heights_AutoClose_ConeLocalSheets_84f8dda10d9f

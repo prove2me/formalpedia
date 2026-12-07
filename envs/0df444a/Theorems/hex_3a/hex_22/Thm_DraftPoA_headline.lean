@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_22.Thm_DraftPoA_headline
 -- name    : DraftPoA.headline
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:32.072007+00:00
 -- url     : https://prove2.me/theorems/3a229f14-9f20-445e-9443-6db54262fcfa
 -- title:

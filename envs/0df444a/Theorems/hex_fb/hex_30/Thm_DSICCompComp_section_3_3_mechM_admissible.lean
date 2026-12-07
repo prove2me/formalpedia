@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_30.Thm_DSICCompComp_section_3_3_mechM_admissible
 -- name    : DSICCompComp.section_3_3_mechM_admissible
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:33:20.764809+00:00
 -- url     : https://prove2.me/theorems/fb30d974-c459-4a68-b25d-8e2f3fa60abe
 -- title:

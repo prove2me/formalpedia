@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_68.Thm_GlobalTheory_SchADecomp_locInd_std
 -- name    : GlobalTheory.SchADecomp.locInd_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:08.278579+00:00
 -- url     : https://prove2.me/theorems/5368f2c0-ce78-5050-bafa-a5635341af20

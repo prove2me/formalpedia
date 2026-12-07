@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_9c.Thm_GlobalTheory_T_conjugate_symplectic_character_exists
 -- name    : GlobalTheory.T.conjugate_symplectic_character_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:34.841572+00:00
 -- url     : https://prove2.me/theorems/549ca1b6-c125-5c57-8ba2-843c15ffc3fa

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_f7.Def_PacketFlowConv_Discretization
 -- name    : PacketFlowConv_Discretization
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:35.247408+00:00
 -- url     : https://prove2.me/theorems/67f73ad0-54b0-4d58-8099-072e65402403
 -- title:

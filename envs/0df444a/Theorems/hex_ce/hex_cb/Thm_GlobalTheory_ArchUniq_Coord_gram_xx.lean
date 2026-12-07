@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_cb.Thm_GlobalTheory_ArchUniq_Coord_gram_xx
 -- name    : GlobalTheory.ArchUniq.Coord.gram_xx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:00:58.091559+00:00
 -- url     : https://prove2.me/theorems/cecb905f-f9bf-5ab7-b0c7-700ff6534584

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_16.Thm_FiniteMemPOMDP_theorem_2_9
 -- name    : FiniteMemPOMDP.theorem_2_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:54.101232+00:00
 -- url     : https://prove2.me/theorems/a4168c60-0f9b-4f20-8373-060a1289e405
 -- title:

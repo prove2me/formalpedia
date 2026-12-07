@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_43.Def_FreeOrderEPTAS_orderOf
 -- name    : FreeOrderEPTAS_orderOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:19.294626+00:00
 -- url     : https://prove2.me/theorems/8e433ae6-d2c2-49cb-a9db-d8cc2739be63
 -- title:

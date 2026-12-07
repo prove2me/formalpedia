@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_70.Def_AgnGaussTomo_energy
 -- name    : AgnGaussTomo_energy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:52.056897+00:00
 -- url     : https://prove2.me/theorems/4a7094bb-28a2-4670-8837-820543b6fc04
 -- title:

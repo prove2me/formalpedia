@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_be.Thm_JRCurvedQFT_SharpTime_exp_distance
 -- name    : JRCurvedQFT.SharpTime.exp_distance
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:40:09.905805+00:00
 -- url     : https://prove2.me/theorems/c9be6d52-71c3-46c5-a16e-c08bf7dff960
 -- title:

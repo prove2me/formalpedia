@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_dd.Def_FullHolant_Supplement_AritySix
 -- name    : FullHolant_Supplement_AritySix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:58:50.13593+00:00
 -- url     : https://prove2.me/theorems/0fddfb44-3e21-4d90-96a4-4d04535fc222
 -- title:

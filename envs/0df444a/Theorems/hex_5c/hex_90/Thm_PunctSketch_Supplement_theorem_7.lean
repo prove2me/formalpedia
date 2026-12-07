@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_90.Thm_PunctSketch_Supplement_theorem_7
 -- name    : PunctSketch.Supplement.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:51:52.568596+00:00
 -- url     : https://prove2.me/theorems/5c90286f-898e-4e2d-b8a8-8a9709e84960
 -- title:

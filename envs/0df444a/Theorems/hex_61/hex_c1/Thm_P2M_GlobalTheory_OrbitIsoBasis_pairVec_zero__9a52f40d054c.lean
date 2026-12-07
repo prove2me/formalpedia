@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_c1.Thm_P2M_GlobalTheory_OrbitIsoBasis_pairVec_zero__9a52f40d054c
 -- name    : P2M_GlobalTheory_OrbitIsoBasis_pairVec_zero__9a52f40d054c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:15.21071+00:00
 -- url     : https://prove2.me/theorems/61c1c0a0-77ae-503e-ac89-de66cd4dd903

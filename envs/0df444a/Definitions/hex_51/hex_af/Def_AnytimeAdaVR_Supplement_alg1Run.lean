@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_af.Def_AnytimeAdaVR_Supplement_alg1Run
 -- name    : AnytimeAdaVR_Supplement_alg1Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:29:59.131692+00:00
 -- url     : https://prove2.me/theorems/51af0994-5413-4b40-b650-783542c8b7b2
 -- title:

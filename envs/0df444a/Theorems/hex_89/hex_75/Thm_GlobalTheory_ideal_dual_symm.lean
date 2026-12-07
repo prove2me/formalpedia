@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_75.Thm_GlobalTheory_ideal_dual_symm
 -- name    : GlobalTheory.ideal_dual_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:31.667199+00:00
 -- url     : https://prove2.me/theorems/8975987c-d78c-52fd-b4ac-429b49b102f1

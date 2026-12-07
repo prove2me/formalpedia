@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_b1.Def_SmoothedMIS_testSet
 -- name    : SmoothedMIS_testSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:39.67293+00:00
 -- url     : https://prove2.me/theorems/98b14952-5b3b-4e51-9ec5-546a2dcafa97
 -- title:

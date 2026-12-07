@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_df.Def_ExpConMinimax_Assumption22
 -- name    : ExpConMinimax_Assumption22
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:50.10075+00:00
 -- url     : https://prove2.me/theorems/c2dfa714-a016-4e92-b287-e3a7e845d8b5
 -- title:

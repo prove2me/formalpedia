@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_96.Def_WildeQIT_Packing_seqDecodeSuccess
 -- name    : WildeQIT_Packing_seqDecodeSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:07.394591+00:00
 -- url     : https://prove2.me/theorems/b69624b0-034f-44ff-a57f-57afb0a9815e
 -- title:

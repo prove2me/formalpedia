@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_9b.Thm_PolyContract_lemma_c_7
 -- name    : PolyContract.lemma_c_7
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:54:44.97922+00:00
 -- url     : https://prove2.me/theorems/049b9e7d-589c-4ecb-bc9b-26e16aa19bfd
 -- title:

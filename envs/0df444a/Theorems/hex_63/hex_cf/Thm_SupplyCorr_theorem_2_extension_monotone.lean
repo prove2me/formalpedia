@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_cf.Thm_SupplyCorr_theorem_2_extension_monotone
 -- name    : SupplyCorr.theorem_2_extension_monotone
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:49.598667+00:00
 -- url     : https://prove2.me/theorems/63cf1706-58cc-4aa1-b928-ca73ec2129d5
 -- title:

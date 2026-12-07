@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_8f.Def_AnchoredEP_Supplement_newtonAbar
 -- name    : AnchoredEP_Supplement_newtonAbar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:05:20.50018+00:00
 -- url     : https://prove2.me/theorems/948f42c3-9c69-4e21-8d66-040a2a66eb84
 -- title:

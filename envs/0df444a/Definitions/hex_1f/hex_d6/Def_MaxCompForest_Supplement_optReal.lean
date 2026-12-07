@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_d6.Def_MaxCompForest_Supplement_optReal
 -- name    : MaxCompForest_Supplement_optReal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:07:58.825503+00:00
 -- url     : https://prove2.me/theorems/1fd61e1d-4fe7-4655-942d-307a8fa236b4
 -- title:

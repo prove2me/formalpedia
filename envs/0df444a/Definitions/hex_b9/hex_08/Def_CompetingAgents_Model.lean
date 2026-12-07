@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_08.Def_CompetingAgents_Model
 -- name    : CompetingAgents_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:52.502049+00:00
 -- url     : https://prove2.me/theorems/b908fc55-f79e-49d4-aa25-6ba263c4847b
 -- title:

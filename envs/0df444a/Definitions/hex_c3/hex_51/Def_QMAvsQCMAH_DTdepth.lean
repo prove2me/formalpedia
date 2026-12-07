@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_51.Def_QMAvsQCMAH_DTdepth
 -- name    : QMAvsQCMAH_DTdepth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:19:18.107695+00:00
 -- url     : https://prove2.me/theorems/c35195bf-cde2-4be1-9d74-c94088e4e010
 -- title:

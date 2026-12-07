@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_1e.Def_ScholtesStab_MPCC_IsCStationary
 -- name    : ScholtesStab_MPCC_IsCStationary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:10.692181+00:00
 -- url     : https://prove2.me/theorems/041e4988-e5ec-4ba3-9d7f-085005dbabfc
 -- title:

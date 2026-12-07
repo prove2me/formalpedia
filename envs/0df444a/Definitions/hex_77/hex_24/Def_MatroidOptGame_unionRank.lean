@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_24.Def_MatroidOptGame_unionRank
 -- name    : MatroidOptGame_unionRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:31.493076+00:00
 -- url     : https://prove2.me/theorems/7724149b-2e41-4890-83b8-7beef69a5e1f
 -- title:

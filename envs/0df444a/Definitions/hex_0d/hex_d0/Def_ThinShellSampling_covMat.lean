@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_d0.Def_ThinShellSampling_covMat
 -- name    : ThinShellSampling_covMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:28.525122+00:00
 -- url     : https://prove2.me/theorems/0dd09b76-4d8f-464a-b848-e8f413ab1f14
 -- title:

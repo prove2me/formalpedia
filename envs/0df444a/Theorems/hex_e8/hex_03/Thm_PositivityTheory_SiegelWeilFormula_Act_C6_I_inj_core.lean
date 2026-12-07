@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_03.Thm_PositivityTheory_SiegelWeilFormula_Act_C6_I_inj_core
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C6.I.inj_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:19:47.638057+00:00
 -- url     : https://prove2.me/theorems/e803ec52-1ece-587a-9a72-9607511eeea2

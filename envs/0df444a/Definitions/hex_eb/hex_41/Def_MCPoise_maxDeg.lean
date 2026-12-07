@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_41.Def_MCPoise_maxDeg
 -- name    : MCPoise_maxDeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:25:47.389205+00:00
 -- url     : https://prove2.me/theorems/eb41c04d-70f8-46a9-b3a9-5c18d0979fe2
 -- title:

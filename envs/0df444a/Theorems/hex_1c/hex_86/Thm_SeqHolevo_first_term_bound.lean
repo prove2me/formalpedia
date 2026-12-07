@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_86.Thm_SeqHolevo_first_term_bound
 -- name    : SeqHolevo.first_term_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:59:54.021671+00:00
 -- url     : https://prove2.me/theorems/1c862b04-ec81-4daa-8bd8-a977bd868a57
 -- title:

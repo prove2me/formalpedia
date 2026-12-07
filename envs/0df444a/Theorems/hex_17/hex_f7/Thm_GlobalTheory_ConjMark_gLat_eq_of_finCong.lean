@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f7.Thm_GlobalTheory_ConjMark_gLat_eq_of_finCong
 -- name    : GlobalTheory.ConjMark.gLat_eq_of_finCong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:46.649961+00:00
 -- url     : https://prove2.me/theorems/17f7dcb6-9162-5dd2-a638-7ba41bef252c

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_a8.Def_BorelRobustMDP_DecisionModel
 -- name    : BorelRobustMDP_DecisionModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:16.395949+00:00
 -- url     : https://prove2.me/theorems/5da8a995-5b0d-470e-9550-61ddb29b5826
 -- title:

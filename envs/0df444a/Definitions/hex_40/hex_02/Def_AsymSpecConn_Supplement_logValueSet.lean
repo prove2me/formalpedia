@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_02.Def_AsymSpecConn_Supplement_logValueSet
 -- name    : AsymSpecConn_Supplement_logValueSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:20:10.135609+00:00
 -- url     : https://prove2.me/theorems/4002c3c7-bdda-4e57-b109-80628e54886d
 -- title:

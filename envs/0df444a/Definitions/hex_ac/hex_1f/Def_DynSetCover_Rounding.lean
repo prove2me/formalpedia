@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_1f.Def_DynSetCover_Rounding
 -- name    : DynSetCover_Rounding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:43:34.766446+00:00
 -- url     : https://prove2.me/theorems/ac1fabea-4242-42d6-aed9-1ff471ac2386
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_a1.Def_TwoFoldOPI_Supplement_pmfMean
 -- name    : TwoFoldOPI_Supplement_pmfMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:53:34.841923+00:00
 -- url     : https://prove2.me/theorems/3ca1e837-84ad-4e42-900f-d931e0562bcd
 -- title:

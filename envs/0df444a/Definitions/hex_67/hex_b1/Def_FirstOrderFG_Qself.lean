@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_b1.Def_FirstOrderFG_Qself
 -- name    : FirstOrderFG_Qself
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:36.578726+00:00
 -- url     : https://prove2.me/theorems/67b19f37-3615-4e41-a546-03cead6d1e40
 -- title:

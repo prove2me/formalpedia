@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_fe.Thm_HoneycombCodes_Supplement_theorem_10_2
 -- name    : HoneycombCodes.Supplement.theorem_10_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:40:28.454961+00:00
 -- url     : https://prove2.me/theorems/16fec6bf-1c4e-46f8-9a23-dde9bd0f44ce
 -- title:

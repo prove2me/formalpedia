@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_a5.Def_FourierRankQLB_Supplement_gammaStar
 -- name    : FourierRankQLB_Supplement_gammaStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:17:40.328267+00:00
 -- url     : https://prove2.me/theorems/c9a5b0ee-ff9c-4e22-9a44-8374fd565203
 -- title:

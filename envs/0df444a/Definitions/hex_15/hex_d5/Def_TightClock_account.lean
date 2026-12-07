@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_d5.Def_TightClock_account
 -- name    : TightClock_account
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:12:47.67197+00:00
 -- url     : https://prove2.me/theorems/15d5b775-fda8-4707-9a46-cfbd91dd0067
 -- title:

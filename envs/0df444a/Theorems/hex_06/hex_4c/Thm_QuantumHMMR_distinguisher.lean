@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_4c.Thm_QuantumHMMR_distinguisher
 -- name    : QuantumHMMR.distinguisher
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:52.157206+00:00
 -- url     : https://prove2.me/theorems/064c6c69-2423-40aa-9c54-725eb7020208
 -- title:

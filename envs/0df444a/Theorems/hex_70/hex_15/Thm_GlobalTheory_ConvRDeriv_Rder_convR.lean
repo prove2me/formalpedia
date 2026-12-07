@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_15.Thm_GlobalTheory_ConvRDeriv_Rder_convR
 -- name    : GlobalTheory.ConvRDeriv.Rder_convR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T18:54:25.971939+00:00
 -- url     : https://prove2.me/theorems/70155922-2c04-5fe3-a17b-87c19ee81853

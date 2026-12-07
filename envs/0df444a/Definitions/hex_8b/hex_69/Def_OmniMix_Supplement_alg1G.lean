@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_69.Def_OmniMix_Supplement_alg1G
 -- name    : OmniMix_Supplement_alg1G
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:35:58.524684+00:00
 -- url     : https://prove2.me/theorems/8b69ae99-1da5-42f7-a6e7-3633458e95c5
 -- title:

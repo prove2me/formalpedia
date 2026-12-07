@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_98.Thm_GlobalTheory_IntTerm_coMat_lflagOf
 -- name    : GlobalTheory.IntTerm.coMat_lflagOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:07:56.334482+00:00
 -- url     : https://prove2.me/theorems/1c985a85-8dbd-5f9a-9a7c-f0246671b6ab

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_c8.Thm_SingleOrSample_Supplement_theorem_2_2
 -- name    : SingleOrSample.Supplement.theorem_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:34:32.530817+00:00
 -- url     : https://prove2.me/theorems/90c82202-9886-402f-84b8-9d0e55dd51c6
 -- title:

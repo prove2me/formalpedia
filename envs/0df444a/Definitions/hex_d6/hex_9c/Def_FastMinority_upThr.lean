@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_9c.Def_FastMinority_upThr
 -- name    : FastMinority_upThr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:17.804256+00:00
 -- url     : https://prove2.me/theorems/d69c49b6-493f-44de-a980-e433fd41ffaa
 -- title:

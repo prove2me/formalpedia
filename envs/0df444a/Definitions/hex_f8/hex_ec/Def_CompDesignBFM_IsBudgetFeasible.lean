@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_ec.Def_CompDesignBFM_IsBudgetFeasible
 -- name    : CompDesignBFM_IsBudgetFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:11.404196+00:00
 -- url     : https://prove2.me/theorems/f8ec2f59-bfab-4947-849e-df0a18f5d380
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_e9.Thm_LSAPR_proposition_6
 -- name    : LSAPR.proposition_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:05.760887+00:00
 -- url     : https://prove2.me/theorems/74e979fe-79da-4d64-9e98-7264a38a967f
 -- title:

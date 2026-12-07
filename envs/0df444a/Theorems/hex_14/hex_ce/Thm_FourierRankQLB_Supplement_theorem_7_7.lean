@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_ce.Thm_FourierRankQLB_Supplement_theorem_7_7
 -- name    : FourierRankQLB.Supplement.theorem_7_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:22:28.930991+00:00
 -- url     : https://prove2.me/theorems/14cedcb7-68ab-4a70-918e-79bdd32a412d
 -- title:

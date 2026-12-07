@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_66.Def_CircTrichotomy_InSizeDepth
 -- name    : CircTrichotomy_InSizeDepth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:41.503662+00:00
 -- url     : https://prove2.me/theorems/3f668d79-ab4b-42aa-919c-348ad8edae42
 -- title:

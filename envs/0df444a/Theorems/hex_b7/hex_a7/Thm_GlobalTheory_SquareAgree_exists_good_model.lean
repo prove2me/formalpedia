@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a7.Thm_GlobalTheory_SquareAgree_exists_good_model
 -- name    : GlobalTheory.SquareAgree.exists_good_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:32:05.448848+00:00
 -- url     : https://prove2.me/theorems/b7a79d17-a088-5331-a7c9-ab6eec9f1b14

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_36.Thm_GlobalTheory_AdIsom_adelicIsometries
 -- name    : GlobalTheory.AdIsom.adelicIsometries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:05:53.753854+00:00
 -- url     : https://prove2.me/theorems/b9365424-44eb-5bf9-812b-8e87b9ee6383

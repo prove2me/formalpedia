@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_3f.Def_DualRCD_histAvg
 -- name    : DualRCD_histAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:39.736337+00:00
 -- url     : https://prove2.me/theorems/8a3f9f9a-511f-4f31-a96d-67ce367d3e91
 -- title:

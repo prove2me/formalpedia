@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_9e.Def_RQCMoments_Supplement_IsLocallyInvariant
 -- name    : RQCMoments_Supplement_IsLocallyInvariant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:47:25.479448+00:00
 -- url     : https://prove2.me/theorems/999e54a1-ee5f-430d-94e2-6062be8be0dc
 -- title:

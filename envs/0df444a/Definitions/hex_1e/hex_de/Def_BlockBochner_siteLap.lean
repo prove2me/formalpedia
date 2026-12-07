@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_de.Def_BlockBochner_siteLap
 -- name    : BlockBochner_siteLap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:24.659941+00:00
 -- url     : https://prove2.me/theorems/1ededf0c-4e02-4c69-85fb-4afa7f0cc833
 -- title:

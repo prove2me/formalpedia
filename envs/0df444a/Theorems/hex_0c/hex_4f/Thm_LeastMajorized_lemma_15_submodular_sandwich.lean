@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_4f.Thm_LeastMajorized_lemma_15_submodular_sandwich
 -- name    : LeastMajorized.lemma_15_submodular_sandwich
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:48.222511+00:00
 -- url     : https://prove2.me/theorems/0c4f9581-78c8-43cc-bd41-fcb2b110ddba
 -- title:

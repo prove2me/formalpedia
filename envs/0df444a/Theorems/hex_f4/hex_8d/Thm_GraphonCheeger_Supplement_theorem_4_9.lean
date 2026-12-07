@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_8d.Thm_GraphonCheeger_Supplement_theorem_4_9
 -- name    : GraphonCheeger.Supplement.theorem_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:30:16.169187+00:00
 -- url     : https://prove2.me/theorems/f48d698c-a21e-452e-9844-4331db4a149d
 -- title:

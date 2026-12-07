@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_94.Def_TwoFoldOPI_Supplement_rmSuppSolves
 -- name    : TwoFoldOPI_Supplement_rmSuppSolves
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:55:12.762616+00:00
 -- url     : https://prove2.me/theorems/a794c3a5-ac5f-4634-b5a3-6105a5427e8c
 -- title:

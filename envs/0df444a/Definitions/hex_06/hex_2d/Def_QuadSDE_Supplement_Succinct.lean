@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_2d.Def_QuadSDE_Supplement_Succinct
 -- name    : QuadSDE_Supplement_Succinct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:12:48.525571+00:00
 -- url     : https://prove2.me/theorems/062da594-3f61-4428-9733-4091c7800b93
 -- title:

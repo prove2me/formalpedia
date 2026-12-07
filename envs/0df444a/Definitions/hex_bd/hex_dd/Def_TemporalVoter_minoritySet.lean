@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_dd.Def_TemporalVoter_minoritySet
 -- name    : TemporalVoter_minoritySet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:57.876526+00:00
 -- url     : https://prove2.me/theorems/bddde512-0f79-402c-a5d2-a5ffa3d7af29
 -- title:

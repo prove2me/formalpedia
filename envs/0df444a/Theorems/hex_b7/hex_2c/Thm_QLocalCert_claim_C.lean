@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_2c.Thm_QLocalCert_claim_C
 -- name    : QLocalCert.claim_C
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:21.444343+00:00
 -- url     : https://prove2.me/theorems/b72ccd28-532c-49f8-90c6-1f3e7fd637e1
 -- title:

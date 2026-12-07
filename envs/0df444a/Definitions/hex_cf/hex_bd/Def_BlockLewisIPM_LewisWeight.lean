@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_bd.Def_BlockLewisIPM_LewisWeight
 -- name    : BlockLewisIPM_LewisWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:48:19.227586+00:00
 -- url     : https://prove2.me/theorems/cfbd5ddb-75c0-4ae2-ac16-455f25710954
 -- title:

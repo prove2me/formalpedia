@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_df.Def_RestrictedDec_Supplement_interact
 -- name    : RestrictedDec_Supplement_interact
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:24:46.264947+00:00
 -- url     : https://prove2.me/theorems/74df368b-f60c-430f-af0a-8e08bc4fd2de
 -- title:

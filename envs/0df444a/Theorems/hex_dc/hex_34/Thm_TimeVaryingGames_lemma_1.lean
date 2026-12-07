@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_34.Thm_TimeVaryingGames_lemma_1
 -- name    : TimeVaryingGames.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:07.470384+00:00
 -- url     : https://prove2.me/theorems/dc34549a-b521-4003-b5e5-41ff3a99ca43
 -- title:

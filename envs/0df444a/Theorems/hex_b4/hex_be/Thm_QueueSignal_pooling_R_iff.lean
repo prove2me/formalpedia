@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_be.Thm_QueueSignal_pooling_R_iff
 -- name    : QueueSignal.pooling_R_iff
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:06:39.871775+00:00
 -- url     : https://prove2.me/theorems/b4bedc52-572f-4642-987d-3962f341fc10
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_87.Def_MultiSelectPandora_DPData_openGain
 -- name    : MultiSelectPandora_DPData_openGain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:10:09.259389+00:00
 -- url     : https://prove2.me/theorems/2e873d99-0e00-4699-a8de-4ec3e636fb4d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_1c.Def_QuantumPRC_ChScheme
 -- name    : QuantumPRC_ChScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:06.46731+00:00
 -- url     : https://prove2.me/theorems/6a1ca551-821f-4d31-b1b7-0a1c97e44dcf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_94.Def_RSSubspaceDesign_ratFuncAlgebra
 -- name    : RSSubspaceDesign_ratFuncAlgebra
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:23:18.656121+00:00
 -- url     : https://prove2.me/theorems/7c94f219-219b-4476-8724-5afc218d88d4
 -- title:

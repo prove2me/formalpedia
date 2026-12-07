@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_95.Def_ResultantVNP_Supplement_CountingClasses
 -- name    : ResultantVNP_Supplement_CountingClasses
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:53:50.625332+00:00
 -- url     : https://prove2.me/theorems/b5951f49-a553-4967-889a-0e868712edc1
 -- title:

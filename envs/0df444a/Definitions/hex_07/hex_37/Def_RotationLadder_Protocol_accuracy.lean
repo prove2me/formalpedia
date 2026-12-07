@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_37.Def_RotationLadder_Protocol_accuracy
 -- name    : RotationLadder_Protocol_accuracy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:18.145106+00:00
 -- url     : https://prove2.me/theorems/0737f798-d74a-47fd-91bf-74717e9c4620
 -- title:

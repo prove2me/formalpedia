@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_f2.Thm_GlobalTheory_CompanionTheory_FibGr_level_one_gr_finite
 -- name    : GlobalTheory.CompanionTheory.FibGr.level_one_gr_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:04:08.591683+00:00
 -- url     : https://prove2.me/theorems/9bf22934-fd42-5e2d-8089-b0182f60fdc3

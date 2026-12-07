@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_e6.Thm_RiskExpPG_theorem_1
 -- name    : RiskExpPG.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:27:19.57599+00:00
 -- url     : https://prove2.me/theorems/00e651f5-9f36-45f6-9b65-097a0bdfbafd
 -- title:

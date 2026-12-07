@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_ac.Def_KarpLiptonOM_OUGTD
 -- name    : KarpLiptonOM_OUGTD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:25.670549+00:00
 -- url     : https://prove2.me/theorems/e8ac02d1-79e9-4a32-a49c-83a3b5d9358e
 -- title:

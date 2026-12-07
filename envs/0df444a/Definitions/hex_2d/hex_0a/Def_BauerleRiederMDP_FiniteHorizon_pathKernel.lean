@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_0a.Def_BauerleRiederMDP_FiniteHorizon_pathKernel
 -- name    : BauerleRiederMDP_FiniteHorizon_pathKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:05.158793+00:00
 -- url     : https://prove2.me/theorems/2d0a6a28-139b-4881-bd26-20d37f172f77
 -- title:

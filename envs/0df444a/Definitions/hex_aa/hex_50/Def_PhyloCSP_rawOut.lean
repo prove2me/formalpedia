@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_50.Def_PhyloCSP_rawOut
 -- name    : PhyloCSP_rawOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:22:57.304387+00:00
 -- url     : https://prove2.me/theorems/aa503ee9-227e-4f64-94c5-8b2b19aae21a
 -- title:

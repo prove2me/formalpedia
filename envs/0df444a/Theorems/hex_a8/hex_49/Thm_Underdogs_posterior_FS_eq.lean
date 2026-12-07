@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_49.Thm_Underdogs_posterior_FS_eq
 -- name    : Underdogs.posterior_FS_eq
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:25.037319+00:00
 -- url     : https://prove2.me/theorems/a849927e-89e2-4624-8e10-c1c62ef75984
 -- title:

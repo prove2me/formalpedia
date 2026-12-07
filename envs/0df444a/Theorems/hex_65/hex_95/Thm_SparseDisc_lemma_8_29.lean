@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_95.Thm_SparseDisc_lemma_8_29
 -- name    : SparseDisc.lemma_8_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:56:03.858553+00:00
 -- url     : https://prove2.me/theorems/65951818-ad99-451e-bd03-48cb3fc530e5
 -- title:

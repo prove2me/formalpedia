@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_ad.Def_BauerleRiederMDP_LQ_Supplement_finiteChainEmbJinf
 -- name    : BauerleRiederMDP_LQ_Supplement_finiteChainEmbJinf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:43:19.659049+00:00
 -- url     : https://prove2.me/theorems/daadc90d-02a0-5d80-82b9-ab9d01240d8b
 -- title:

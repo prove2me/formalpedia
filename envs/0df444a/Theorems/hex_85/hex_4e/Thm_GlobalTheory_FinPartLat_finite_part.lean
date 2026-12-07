@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_4e.Thm_GlobalTheory_FinPartLat_finite_part
 -- name    : GlobalTheory.FinPartLat.finite_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:09:16.636378+00:00
 -- url     : https://prove2.me/theorems/854ef8c6-be5c-506a-9bd9-9637dd7ae117

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_6b.Def_PPSLattice_seprfGame
 -- name    : PPSLattice_seprfGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:33:42.605245+00:00
 -- url     : https://prove2.me/theorems/c06be24a-f077-498c-a70a-6e998aeaf9ca
 -- title:

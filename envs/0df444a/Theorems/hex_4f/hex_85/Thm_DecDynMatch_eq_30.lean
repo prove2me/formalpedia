@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_85.Thm_DecDynMatch_eq_30
 -- name    : DecDynMatch.eq_30
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:01:15.06135+00:00
 -- url     : https://prove2.me/theorems/4f857ea1-8094-4f82-8f25-c323b92aaa2b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_9b.Def_RiskAverseConsistency_EpiConvergesOn
 -- name    : RiskAverseConsistency_EpiConvergesOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:13.031555+00:00
 -- url     : https://prove2.me/theorems/7b9b935a-9d31-4a9b-a65e-ac64077d76b9
 -- title:

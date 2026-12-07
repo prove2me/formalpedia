@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_4f.Thm_MemQueryFeas_lemma_3
 -- name    : MemQueryFeas.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:35:38.720244+00:00
 -- url     : https://prove2.me/theorems/bb4fb256-ec79-4e42-8f1b-f65e2798a8d1
 -- title:

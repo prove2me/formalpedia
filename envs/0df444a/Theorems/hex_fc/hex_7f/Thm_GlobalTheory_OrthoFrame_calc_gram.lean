@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_7f.Thm_GlobalTheory_OrthoFrame_calc_gram
 -- name    : GlobalTheory.OrthoFrame.calc_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:49.686949+00:00
 -- url     : https://prove2.me/theorems/fc7f02d1-487b-5453-a1e5-6fccad16d113

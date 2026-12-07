@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_0c.Def_InfHorizonVP_Admissible
 -- name    : InfHorizonVP_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:10.848395+00:00
 -- url     : https://prove2.me/theorems/cb0cfefc-2002-499a-b02a-34aabfe7bbf2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_de.Thm_TTTSampling_Supplement_theorem_4_12
 -- name    : TTTSampling.Supplement.theorem_4_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:00:56.254393+00:00
 -- url     : https://prove2.me/theorems/fcde5fad-a8d0-4e32-9853-4c8692b1f2f6
 -- title:

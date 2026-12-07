@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_5b.Def_SATotalCoeffLB_CubeFn
 -- name    : SATotalCoeffLB_CubeFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:54.968779+00:00
 -- url     : https://prove2.me/theorems/4a5bbed5-bff3-403a-971c-e49f4fb8ca3b
 -- title:

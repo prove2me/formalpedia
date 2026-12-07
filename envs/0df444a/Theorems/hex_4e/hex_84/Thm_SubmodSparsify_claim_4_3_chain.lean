@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_84.Thm_SubmodSparsify_claim_4_3_chain
 -- name    : SubmodSparsify.claim_4_3_chain
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:19.351586+00:00
 -- url     : https://prove2.me/theorems/4e84439b-b28a-4587-bae7-4b705397970e
 -- title:

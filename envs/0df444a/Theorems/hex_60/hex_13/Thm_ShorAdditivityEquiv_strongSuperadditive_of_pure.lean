@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_13.Thm_ShorAdditivityEquiv_strongSuperadditive_of_pure
 -- name    : ShorAdditivityEquiv.strongSuperadditive_of_pure
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:29:15.751745+00:00
 -- url     : https://prove2.me/theorems/60136d3f-16d0-4ef9-b860-8d90a74506c0
 -- title:

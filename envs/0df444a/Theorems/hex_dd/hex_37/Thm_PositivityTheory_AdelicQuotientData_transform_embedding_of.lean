@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_37.Thm_PositivityTheory_AdelicQuotientData_transform_embedding_of
 -- name    : PositivityTheory.AdelicQuotientData.transform_embedding_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:35.548484+00:00
 -- url     : https://prove2.me/theorems/dd37327c-c513-5c95-bdd8-1ac7356f5397

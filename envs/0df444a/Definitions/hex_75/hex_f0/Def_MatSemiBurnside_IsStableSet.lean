@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_f0.Def_MatSemiBurnside_IsStableSet
 -- name    : MatSemiBurnside_IsStableSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:38:02.069704+00:00
 -- url     : https://prove2.me/theorems/75f0388c-99c1-467c-a833-31965c16308d
 -- title:

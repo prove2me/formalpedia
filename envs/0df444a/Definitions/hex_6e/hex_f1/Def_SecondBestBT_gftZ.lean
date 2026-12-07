@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_f1.Def_SecondBestBT_gftZ
 -- name    : SecondBestBT_gftZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:59.95461+00:00
 -- url     : https://prove2.me/theorems/6ef1291a-af2b-42ce-9e97-1b4299c9fb2d
 -- title:

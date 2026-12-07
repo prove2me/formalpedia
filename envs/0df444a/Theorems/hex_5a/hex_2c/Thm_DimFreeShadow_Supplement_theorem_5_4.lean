@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_2c.Thm_DimFreeShadow_Supplement_theorem_5_4
 -- name    : DimFreeShadow.Supplement.theorem_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:02:50.833581+00:00
 -- url     : https://prove2.me/theorems/5a2c9149-679e-4b4f-91b2-710da5334372
 -- title:

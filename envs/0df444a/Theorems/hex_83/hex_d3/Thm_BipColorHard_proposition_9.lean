@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_d3.Thm_BipColorHard_proposition_9
 -- name    : BipColorHard.proposition_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:05.053779+00:00
 -- url     : https://prove2.me/theorems/83d34723-b5b2-4d39-b684-2f05abe1372e
 -- title:

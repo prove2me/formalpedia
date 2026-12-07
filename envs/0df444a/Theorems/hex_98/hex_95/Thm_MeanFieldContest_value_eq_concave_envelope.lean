@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_95.Thm_MeanFieldContest_value_eq_concave_envelope
 -- name    : MeanFieldContest.value_eq_concave_envelope
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:59.930474+00:00
 -- url     : https://prove2.me/theorems/98958b9d-09db-4602-873b-43ac7824a831
 -- title:

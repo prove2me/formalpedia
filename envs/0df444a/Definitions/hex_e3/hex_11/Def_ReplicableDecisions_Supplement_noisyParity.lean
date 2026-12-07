@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_11.Def_ReplicableDecisions_Supplement_noisyParity
 -- name    : ReplicableDecisions_Supplement_noisyParity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:02:20.162214+00:00
 -- url     : https://prove2.me/theorems/e31105c3-cab8-4107-93cf-ac2b731d47f6
 -- title:

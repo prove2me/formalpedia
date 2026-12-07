@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_85.Def_BauerleRiederMDP_FiniteHorizon_TWellDefined
 -- name    : BauerleRiederMDP_FiniteHorizon_TWellDefined
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:35.934687+00:00
 -- url     : https://prove2.me/theorems/b285f852-7bc2-4ae2-88b8-24c87f7ff59b
 -- title:

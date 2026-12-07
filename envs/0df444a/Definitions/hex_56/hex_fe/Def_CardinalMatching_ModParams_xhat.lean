@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_fe.Def_CardinalMatching_ModParams_xhat
 -- name    : CardinalMatching_ModParams_xhat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:29:05.4154+00:00
 -- url     : https://prove2.me/theorems/56febbd6-f213-4e5a-84e5-97e53eac83c8
 -- title:

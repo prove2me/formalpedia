@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_f8.Thm_QIndInf_universal_quantum_inductive_inference
 -- name    : QIndInf.universal_quantum_inductive_inference
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:30:18.635094+00:00
 -- url     : https://prove2.me/theorems/dcf8c78a-c7a0-4c5c-b080-5e284a9cd525
 -- title:

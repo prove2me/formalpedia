@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_d9.Thm_GlobalTheory_DefU_CoefSp_mem_Y
 -- name    : GlobalTheory.DefU.CoefSp.mem_Y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:04:50.903556+00:00
 -- url     : https://prove2.me/theorems/cfd997c0-9818-5238-afc0-344dde3e705a

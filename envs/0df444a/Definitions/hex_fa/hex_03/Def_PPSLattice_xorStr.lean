@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_03.Def_PPSLattice_xorStr
 -- name    : PPSLattice_xorStr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:17.871473+00:00
 -- url     : https://prove2.me/theorems/fa03116f-15c3-486c-8fd7-fe669076144d
 -- title:

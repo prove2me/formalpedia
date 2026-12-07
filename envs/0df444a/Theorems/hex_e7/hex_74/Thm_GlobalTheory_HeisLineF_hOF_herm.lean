@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_74.Thm_GlobalTheory_HeisLineF_hOF_herm
 -- name    : GlobalTheory.HeisLineF.hOF_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:11.260503+00:00
 -- url     : https://prove2.me/theorems/e774d27a-a398-5e1f-b280-a9a7b780a0a4

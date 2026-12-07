@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_29.Thm_GlobalTheory_T_schwartz_family_finite_dim_span
 -- name    : GlobalTheory.T.schwartz_family_finite_dim_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:56:41.563167+00:00
 -- url     : https://prove2.me/theorems/3b29fe78-df03-5954-80ba-a46602a3e609

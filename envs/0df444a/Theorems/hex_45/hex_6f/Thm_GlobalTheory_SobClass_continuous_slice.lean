@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_6f.Thm_GlobalTheory_SobClass_continuous_slice
 -- name    : GlobalTheory.SobClass.continuous_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:38.725524+00:00
 -- url     : https://prove2.me/theorems/456ffa66-1d63-5f5f-b64a-6ac1eb193929

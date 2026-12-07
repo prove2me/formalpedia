@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_43.Thm_GlobalTheory_TwInputs_EigAll_exists_smul_mem_of_mem_span
 -- name    : GlobalTheory.TwInputs.EigAll.exists_smul_mem_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:55.446641+00:00
 -- url     : https://prove2.me/theorems/8843b1d6-c8e4-5623-adf1-57f8804253e8

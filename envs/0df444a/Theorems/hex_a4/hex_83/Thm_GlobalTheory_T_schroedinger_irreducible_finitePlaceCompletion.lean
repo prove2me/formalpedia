@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_83.Thm_GlobalTheory_T_schroedinger_irreducible_finitePlaceCompletion
 -- name    : GlobalTheory.T.schroedinger_irreducible_finitePlaceCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:26.975654+00:00
 -- url     : https://prove2.me/theorems/a4830c9d-6b6f-4f2d-a489-5297eb3cc9a1

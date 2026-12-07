@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_1b.Def_ProxFlatIP_Spindle
 -- name    : ProxFlatIP_Spindle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:38.973352+00:00
 -- url     : https://prove2.me/theorems/6d1bfaac-2182-4753-a26c-8aec6f360206
 -- title:

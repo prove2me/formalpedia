@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_a3.Def_DisjointPathsDAG_MMHyp
 -- name    : DisjointPathsDAG_MMHyp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:45.8422+00:00
 -- url     : https://prove2.me/theorems/75a347c3-2f00-4909-9998-6a7edf222c82
 -- title:

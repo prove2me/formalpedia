@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_46.Def_TeleportGates_Ck_epr1
 -- name    : TeleportGates_Ck_epr1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:13.500671+00:00
 -- url     : https://prove2.me/theorems/3346bfc2-d383-4d09-beca-b334e079cc12
 -- title:

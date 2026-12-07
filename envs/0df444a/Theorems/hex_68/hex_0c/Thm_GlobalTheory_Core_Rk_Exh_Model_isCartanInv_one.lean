@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_0c.Thm_GlobalTheory_Core_Rk_Exh_Model_isCartanInv_one
 -- name    : GlobalTheory.Core.Rk.Exh.Model.isCartanInv_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:38:42.224681+00:00
 -- url     : https://prove2.me/theorems/680c3cc0-8f31-52b5-9dd8-91158086343d

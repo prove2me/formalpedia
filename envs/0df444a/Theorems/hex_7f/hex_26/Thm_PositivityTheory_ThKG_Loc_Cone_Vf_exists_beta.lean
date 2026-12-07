@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_26.Thm_PositivityTheory_ThKG_Loc_Cone_Vf_exists_beta
 -- name    : PositivityTheory.ThKG.Loc.Cone.Vf.exists_beta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:58:02.855601+00:00
 -- url     : https://prove2.me/theorems/7f26a641-1251-583b-bc3f-0b61bdbe79ad

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_e7.Def_FixpReciprocal_basicFIXP
 -- name    : FixpReciprocal_basicFIXP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:48:43.526202+00:00
 -- url     : https://prove2.me/theorems/24e77195-80cd-4ffa-802d-c6930d65a7aa
 -- title:

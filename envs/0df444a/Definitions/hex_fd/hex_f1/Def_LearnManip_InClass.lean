@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_f1.Def_LearnManip_InClass
 -- name    : LearnManip_InClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:51.668128+00:00
 -- url     : https://prove2.me/theorems/fdf103dc-f986-4f92-b4ee-92a2e731b890
 -- title:

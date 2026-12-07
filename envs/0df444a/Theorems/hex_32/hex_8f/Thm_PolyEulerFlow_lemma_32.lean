@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_8f.Thm_PolyEulerFlow_lemma_32
 -- name    : PolyEulerFlow.lemma_32
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:21:46.30359+00:00
 -- url     : https://prove2.me/theorems/328f0342-0faa-4ae2-b47b-fd56c54e1f04
 -- title:

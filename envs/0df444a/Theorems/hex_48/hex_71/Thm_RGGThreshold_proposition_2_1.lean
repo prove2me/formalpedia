@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_71.Thm_RGGThreshold_proposition_2_1
 -- name    : RGGThreshold.proposition_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:00:39.78921+00:00
 -- url     : https://prove2.me/theorems/4871473b-2cdf-4cc1-bb7d-8a4566879f58
 -- title:

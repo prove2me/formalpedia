@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_e6.Def_MatrixLeeSidford_ellipsoid
 -- name    : MatrixLeeSidford_ellipsoid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:08.003289+00:00
 -- url     : https://prove2.me/theorems/9ce692d9-c1b0-473b-80ec-29d90ebbd8c2
 -- title:

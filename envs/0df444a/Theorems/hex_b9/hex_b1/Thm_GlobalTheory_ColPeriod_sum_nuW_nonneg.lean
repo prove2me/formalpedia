@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_b1.Thm_GlobalTheory_ColPeriod_sum_nuW_nonneg
 -- name    : GlobalTheory.ColPeriod.sum_nuW_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:05:27.06004+00:00
 -- url     : https://prove2.me/theorems/b9b14dc5-cfc7-5c84-b29f-5c3434cc7beb

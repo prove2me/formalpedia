@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_18.Thm_GlobalTheory_ArchRec_PairVanish_exists_universal
 -- name    : GlobalTheory.ArchRec.PairVanish.exists_universal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:20:59.242804+00:00
 -- url     : https://prove2.me/theorems/fc18bf9f-f4c0-5e6f-b129-174101f93e78

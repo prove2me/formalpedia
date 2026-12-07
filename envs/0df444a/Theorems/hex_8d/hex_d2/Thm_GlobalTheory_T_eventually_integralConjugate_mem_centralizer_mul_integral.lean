@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_d2.Thm_GlobalTheory_T_eventually_integralConjugate_mem_centralizer_mul_integral
 -- name    : GlobalTheory.T.eventually_integralConjugate_mem_centralizer_mul_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:19.6066+00:00
 -- url     : https://prove2.me/theorems/8dd2155f-5c7a-5deb-8dec-7ff8cce08dda

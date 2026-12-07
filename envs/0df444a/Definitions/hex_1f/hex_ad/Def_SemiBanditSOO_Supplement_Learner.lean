@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_ad.Def_SemiBanditSOO_Supplement_Learner
 -- name    : SemiBanditSOO_Supplement_Learner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:16:32.348411+00:00
 -- url     : https://prove2.me/theorems/1fadeb79-44c3-46b2-a472-b68545e9c677
 -- title:

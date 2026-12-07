@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_df.Thm_P2M_GlobalTheory_SchrFixUniq_schr_zero__a46fb9eb1da5
 -- name    : P2M_GlobalTheory_SchrFixUniq_schr_zero__a46fb9eb1da5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:56.978723+00:00
 -- url     : https://prove2.me/theorems/39dfdeed-13ac-5a44-bd67-524cedf3b6f2

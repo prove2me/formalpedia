@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_df.Thm_GuoZhaoADRC_observer_error_3_25
 -- name    : GuoZhaoADRC.observer_error_3_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:42:50.759738+00:00
 -- url     : https://prove2.me/theorems/24dfca67-3a7d-4291-9388-9dda3d60e020
 -- title:

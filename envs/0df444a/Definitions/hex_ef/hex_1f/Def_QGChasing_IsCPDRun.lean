@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_1f.Def_QGChasing_IsCPDRun
 -- name    : QGChasing_IsCPDRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:14.164307+00:00
 -- url     : https://prove2.me/theorems/ef1fd8c9-02de-4071-a73e-3f1ef3d361da
 -- title:

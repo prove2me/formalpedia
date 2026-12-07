@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_0f.Thm_GlobalTheory_SingleDatum_BasePair_unramAt_inv
 -- name    : GlobalTheory.SingleDatum.BasePair.unramAt_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:00.732612+00:00
 -- url     : https://prove2.me/theorems/e90f66d1-218c-5f21-b206-4946d7ff77e7

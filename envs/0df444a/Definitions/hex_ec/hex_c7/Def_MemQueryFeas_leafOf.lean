@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_c7.Def_MemQueryFeas_leafOf
 -- name    : MemQueryFeas_leafOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:40.787671+00:00
 -- url     : https://prove2.me/theorems/ecc78882-ebdd-4e5d-a792-70e77aea9ed9
 -- title:

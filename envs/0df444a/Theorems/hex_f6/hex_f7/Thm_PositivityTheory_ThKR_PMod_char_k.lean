@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f7.Thm_PositivityTheory_ThKR_PMod_char_k
 -- name    : PositivityTheory.ThKR.PMod.char_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:02.096364+00:00
 -- url     : https://prove2.me/theorems/f6f72e18-f642-545d-9fa1-bb4b8d35e69e

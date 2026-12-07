@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_80.Def_StrategyproofMultidim_AN
 -- name    : StrategyproofMultidim_AN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:13:16.484878+00:00
 -- url     : https://prove2.me/theorems/fc804a8f-818e-43fe-a174-b9738595f661
 -- title:

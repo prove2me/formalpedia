@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_43.Def_SybilClinch_Run_alloc
 -- name    : SybilClinch_Run_alloc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:38:06.950957+00:00
 -- url     : https://prove2.me/theorems/b543d5a2-48c4-46dd-87ef-bfd1669b6fa1
 -- title:

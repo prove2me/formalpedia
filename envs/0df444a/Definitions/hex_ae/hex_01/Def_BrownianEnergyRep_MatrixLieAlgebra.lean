@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_01.Def_BrownianEnergyRep_MatrixLieAlgebra
 -- name    : BrownianEnergyRep_MatrixLieAlgebra
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:00:34.535603+00:00
 -- url     : https://prove2.me/theorems/ae018671-6026-4c6d-9587-cfcbc98a3b7d
 -- title:

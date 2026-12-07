@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_d2.Def_SharpConsist_fref
 -- name    : SharpConsist_fref
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:52.630199+00:00
 -- url     : https://prove2.me/theorems/32d27e63-d2bb-484c-933f-2495cf144450
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_0f.Thm_WildeQIT_Degradable_theorem_13_3_3
 -- name    : WildeQIT.Degradable.theorem_13_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:06.296472+00:00
 -- url     : https://prove2.me/theorems/610ff136-b721-4637-9373-97db1d8d6bf4
 -- title:

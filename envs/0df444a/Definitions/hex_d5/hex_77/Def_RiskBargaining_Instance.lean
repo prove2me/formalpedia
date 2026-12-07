@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_77.Def_RiskBargaining_Instance
 -- name    : RiskBargaining_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:25:00.187669+00:00
 -- url     : https://prove2.me/theorems/d577db65-9fdb-4feb-9e85-daea09f06421
 -- title:

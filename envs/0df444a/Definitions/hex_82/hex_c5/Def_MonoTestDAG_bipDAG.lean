@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_c5.Def_MonoTestDAG_bipDAG
 -- name    : MonoTestDAG_bipDAG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:41.731204+00:00
 -- url     : https://prove2.me/theorems/82c56bc5-7d6c-4803-b6e5-e062380f0831
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_c5.Thm_GlobalTheory_MovedSplitEq_eqAt_latAt_mul
 -- name    : GlobalTheory.MovedSplitEq.eqAt_latAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:58:11.288236+00:00
 -- url     : https://prove2.me/theorems/81c5f6e8-953f-50a7-bcd7-792b1930456d

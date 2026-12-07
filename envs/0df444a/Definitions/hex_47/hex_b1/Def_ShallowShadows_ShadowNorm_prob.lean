@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_b1.Def_ShallowShadows_ShadowNorm_prob
 -- name    : ShallowShadows_ShadowNorm_prob
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:11.955512+00:00
 -- url     : https://prove2.me/theorems/47b1cb07-5b6f-4222-89ac-1d54be6c86d0
 -- title:

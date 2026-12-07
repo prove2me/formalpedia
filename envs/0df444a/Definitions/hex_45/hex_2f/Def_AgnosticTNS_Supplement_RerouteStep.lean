@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_2f.Def_AgnosticTNS_Supplement_RerouteStep
 -- name    : AgnosticTNS_Supplement_RerouteStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:34:56.746708+00:00
 -- url     : https://prove2.me/theorems/452faa6c-4dde-43bf-88e2-b34f78aed9c8
 -- title:

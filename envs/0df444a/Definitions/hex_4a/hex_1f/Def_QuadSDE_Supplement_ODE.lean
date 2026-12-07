@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_1f.Def_QuadSDE_Supplement_ODE
 -- name    : QuadSDE_Supplement_ODE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:13:05.030495+00:00
 -- url     : https://prove2.me/theorems/4a1f0953-437c-4f8d-80c1-c6f461c1e945
 -- title:

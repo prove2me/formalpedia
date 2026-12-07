@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_d7.Def_EffHorizonProphet_IsAdmissible
 -- name    : EffHorizonProphet_IsAdmissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:37.607168+00:00
 -- url     : https://prove2.me/theorems/d6d746f9-f576-41fc-aa65-20ebf8c5d00b
 -- title:

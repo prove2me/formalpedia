@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_ab.Def_LDPSelect_Fa
 -- name    : LDPSelect_Fa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:05.067892+00:00
 -- url     : https://prove2.me/theorems/6cab2cff-d3b2-4a8c-8c76-a5fed5fbc298
 -- title:

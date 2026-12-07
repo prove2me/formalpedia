@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_00.Thm_GlobalTheory_CompanionTheory_GE_LocTors_adjKer_pow_smul_mem_secs
 -- name    : GlobalTheory.CompanionTheory.GE.LocTors.adjKer_pow_smul_mem_secs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T18:52:58.069814+00:00
 -- url     : https://prove2.me/theorems/3b00db60-2899-5cc9-a847-e314cc115234

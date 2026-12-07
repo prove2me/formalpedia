@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_c1.Def_NashOrTriangle_Supplement_F2RankLE
 -- name    : NashOrTriangle_Supplement_F2RankLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:46:32.136116+00:00
 -- url     : https://prove2.me/theorems/22c1a073-cc1e-4a59-a276-64de050b1e37
 -- title:

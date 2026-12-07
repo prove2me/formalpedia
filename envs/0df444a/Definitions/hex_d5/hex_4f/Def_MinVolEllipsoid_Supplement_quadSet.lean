@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_4f.Def_MinVolEllipsoid_Supplement_quadSet
 -- name    : MinVolEllipsoid_Supplement_quadSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:32:10.723817+00:00
 -- url     : https://prove2.me/theorems/d54f61b2-cfe5-48b4-9d0d-c0eff1b11f75
 -- title:

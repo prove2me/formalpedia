@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_e9.Def_SumReLU_IsTopEigenvector
 -- name    : SumReLU_IsTopEigenvector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:25:26.989929+00:00
 -- url     : https://prove2.me/theorems/6de9e2d9-69bb-4a16-a8ea-3a8d2c140431
 -- title:

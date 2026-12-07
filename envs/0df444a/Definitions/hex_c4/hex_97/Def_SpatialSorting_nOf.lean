@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_97.Def_SpatialSorting_nOf
 -- name    : SpatialSorting_nOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:41:25.901291+00:00
 -- url     : https://prove2.me/theorems/c497450b-b400-4b54-9490-1a9742ede340
 -- title:

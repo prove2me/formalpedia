@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_15.Def_FRouting_Supplement_encRat
 -- name    : FRouting_Supplement_encRat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:19:09.639836+00:00
 -- url     : https://prove2.me/theorems/30152637-3286-4be9-9063-94f977797b31
 -- title:

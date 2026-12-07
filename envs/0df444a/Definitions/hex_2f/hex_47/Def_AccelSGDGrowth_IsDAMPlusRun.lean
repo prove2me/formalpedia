@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_47.Def_AccelSGDGrowth_IsDAMPlusRun
 -- name    : AccelSGDGrowth_IsDAMPlusRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:26.908541+00:00
 -- url     : https://prove2.me/theorems/2f47b60b-df7e-4a1a-92f0-b8515bdb75ea
 -- title:

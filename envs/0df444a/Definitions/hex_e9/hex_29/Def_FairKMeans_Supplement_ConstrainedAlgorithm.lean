@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_29.Def_FairKMeans_Supplement_ConstrainedAlgorithm
 -- name    : FairKMeans_Supplement_ConstrainedAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:00:21.55121+00:00
 -- url     : https://prove2.me/theorems/e929d0df-bc16-4404-b786-416f809ab735
 -- title:

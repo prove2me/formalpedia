@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_60.Thm_GlobalTheory_FullRankCoinv_LeftScale_left_scale
 -- name    : GlobalTheory.FullRankCoinv.LeftScale.left_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:50:53.993162+00:00
 -- url     : https://prove2.me/theorems/8b60cdc0-1d46-57c5-b7b7-70ecd3137782

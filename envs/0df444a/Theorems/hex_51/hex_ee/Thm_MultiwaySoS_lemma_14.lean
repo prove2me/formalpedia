@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_ee.Thm_MultiwaySoS_lemma_14
 -- name    : MultiwaySoS.lemma_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:55.191098+00:00
 -- url     : https://prove2.me/theorems/51ee500e-96fa-40d0-a8ae-de08724c1e26
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_c9.Thm_LineVsPoint_lemma_2_6
 -- name    : LineVsPoint.lemma_2_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:03:03.628269+00:00
 -- url     : https://prove2.me/theorems/42c95c9c-6e66-4abd-902a-13932336b9a9
 -- title:

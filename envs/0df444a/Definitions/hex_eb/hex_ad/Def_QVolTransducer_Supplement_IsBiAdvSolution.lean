@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_ad.Def_QVolTransducer_Supplement_IsBiAdvSolution
 -- name    : QVolTransducer_Supplement_IsBiAdvSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:31:39.143483+00:00
 -- url     : https://prove2.me/theorems/ebadbeab-43c6-4505-9a11-466b3ac2df68
 -- title:

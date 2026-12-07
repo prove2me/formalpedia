@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_6e.Thm_EventTimeMeasure_unit_mean_step
 -- name    : EventTimeMeasure.unit_mean_step
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:25:39.11252+00:00
 -- url     : https://prove2.me/theorems/706e0059-3c78-425b-929b-f57eddba46d1
 -- title:

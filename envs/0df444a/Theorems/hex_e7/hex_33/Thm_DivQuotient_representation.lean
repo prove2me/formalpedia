@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_33.Thm_DivQuotient_representation
 -- name    : DivQuotient.representation
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:06.670513+00:00
 -- url     : https://prove2.me/theorems/e73397ff-0fbc-4e45-9071-c6fd4b8186fa
 -- title:

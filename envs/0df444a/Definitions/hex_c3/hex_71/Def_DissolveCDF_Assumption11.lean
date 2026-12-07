@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_71.Def_DissolveCDF_Assumption11
 -- name    : DissolveCDF_Assumption11
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:46.164479+00:00
 -- url     : https://prove2.me/theorems/c3717567-1e39-4771-92f4-7c847612981a
 -- title:

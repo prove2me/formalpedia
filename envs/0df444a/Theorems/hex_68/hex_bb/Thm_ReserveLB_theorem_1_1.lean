@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_bb.Thm_ReserveLB_theorem_1_1
 -- name    : ReserveLB.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:54.008988+00:00
 -- url     : https://prove2.me/theorems/68bb710f-04a3-4c1f-bbc2-f7aaefa7e6b8
 -- title:

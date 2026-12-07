@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_fe.Thm_GlobalTheory_T_adelicMatrix_exists_prime_pow_clears_denominators_over
 -- name    : GlobalTheory.T.adelicMatrix_exists_prime_pow_clears_denominators_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:34.936361+00:00
 -- url     : https://prove2.me/theorems/34fe558b-0ee2-5183-be46-5456dec6217e

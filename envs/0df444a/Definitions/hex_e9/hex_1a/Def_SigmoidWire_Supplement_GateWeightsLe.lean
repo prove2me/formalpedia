@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_1a.Def_SigmoidWire_Supplement_GateWeightsLe
 -- name    : SigmoidWire_Supplement_GateWeightsLe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:39:04.263146+00:00
 -- url     : https://prove2.me/theorems/e91a9c6f-f018-46b6-85b5-73d45acc2f1f
 -- title:

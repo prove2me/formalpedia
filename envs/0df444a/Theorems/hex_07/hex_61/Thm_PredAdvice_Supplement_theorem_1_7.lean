@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_61.Thm_PredAdvice_Supplement_theorem_1_7
 -- name    : PredAdvice.Supplement.theorem_1_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:32:15.546247+00:00
 -- url     : https://prove2.me/theorems/07617639-951b-48b4-92f3-8114aade6ea5
 -- title:

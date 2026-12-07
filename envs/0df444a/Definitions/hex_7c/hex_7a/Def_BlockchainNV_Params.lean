@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_7a.Def_BlockchainNV_Params
 -- name    : BlockchainNV_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:40:40.078376+00:00
 -- url     : https://prove2.me/theorems/7c7a0cae-469a-4ce6-8247-92455eee7ec1
 -- title:

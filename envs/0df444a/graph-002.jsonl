@@ -12977,13 +12977,13 @@
 {"parent": "BilateralProfit_SellerTree", "child": "BilateralProfit_Analysis", "via": ["statement"]}
 {"parent": "BilateralRegret.eq_9_first", "child": "BilateralRegret_sbPrice", "via": ["statement"]}
 {"parent": "BilateralRegret.lemma_1_eq1", "child": "BilateralRegret_GFT", "via": ["solution", "statement"]}
-{"parent": "BilateralRegret.lemma_1_eq2", "child": "BilateralRegret_GFT", "via": ["statement"]}
-{"parent": "BilateralRegret.lemma_1_eq3", "child": "BilateralRegret_GFT", "via": ["statement"]}
-{"parent": "BilateralRegret.lemma_1_eq4", "child": "BilateralRegret_GFT", "via": ["statement"]}
-{"parent": "BilateralRegret.lemma_2", "child": "BilateralRegret_GFT", "via": ["statement"]}
-{"parent": "BilateralRegret.lipschitz_corollary", "child": "BilateralRegret_regret", "via": ["statement"]}
-{"parent": "BilateralRegret.term_I", "child": "BilateralRegret_sbPrice", "via": ["statement"]}
-{"parent": "BilateralRegret.term_II", "child": "BilateralRegret_sbPrice", "via": ["statement"]}
+{"parent": "BilateralRegret.lemma_1_eq2", "child": "BilateralRegret_GFT", "via": ["solution", "statement"]}
+{"parent": "BilateralRegret.lemma_1_eq3", "child": "BilateralRegret_GFT", "via": ["solution", "statement"]}
+{"parent": "BilateralRegret.lemma_1_eq4", "child": "BilateralRegret_GFT", "via": ["solution", "statement"]}
+{"parent": "BilateralRegret.lemma_2", "child": "BilateralRegret_GFT", "via": ["solution", "statement"]}
+{"parent": "BilateralRegret.lipschitz_corollary", "child": "BilateralRegret_regret", "via": ["solution", "statement"]}
+{"parent": "BilateralRegret.term_I", "child": "BilateralRegret_sbPrice", "via": ["solution", "statement"]}
+{"parent": "BilateralRegret.term_II", "child": "BilateralRegret_sbPrice", "via": ["solution", "statement"]}
 {"parent": "BilateralRegret.term_III", "child": "BilateralRegret_sbPrice", "via": ["statement"]}
 {"parent": "BilateralRegret.term_IV_per_round", "child": "BilateralRegret_sbPrice", "via": ["statement"]}
 {"parent": "BilateralRegret.term_V_VI_IV", "child": "BilateralRegret_sbPrice", "via": ["statement"]}
@@ -13641,21 +13641,21 @@
 {"parent": "BipHamCount_Deterministic_Arithmetic", "child": "CapacitatedAssort_General_Work", "via": ["statement"]}
 {"parent": "BipHamCount_Deterministic_Programs", "child": "BipHamCount_Deterministic_Arithmetic", "via": ["statement"]}
 {"parent": "BipHamCount_Deterministic_Programs", "child": "BipHamCount_Deterministic_Core", "via": ["statement"]}
-{"parent": "BipMatchNC.Weighted.claim_3_10", "child": "BipMatchNC_Weighted_Bipartite", "via": ["statement"]}
-{"parent": "BipMatchNC.Weighted.claim_3_10", "child": "BipMatchNC_Weighted_BlowUp", "via": ["statement"]}
-{"parent": "BipMatchNC.Weighted.claim_3_10", "child": "BipMatchNC_Weighted_Graph", "via": ["statement"]}
-{"parent": "BipMatchNC.Weighted.claim_3_12", "child": "BipMatchNC_Weighted_Bipartite", "via": ["statement"]}
-{"parent": "BipMatchNC.Weighted.claim_3_12", "child": "BipMatchNC_Weighted_BlowUp", "via": ["statement"]}
-{"parent": "BipMatchNC.Weighted.claim_3_12", "child": "BipMatchNC_Weighted_Folded", "via": ["statement"]}
-{"parent": "BipMatchNC.Weighted.claim_3_12", "child": "BipMatchNC_Weighted_Graph", "via": ["statement"]}
-{"parent": "BipMatchNC.Weighted.claim_3_12", "child": "BipMatchNC_Weighted_MatchingMatrix", "via": ["statement"]}
-{"parent": "BipMatchNC.Weighted.claim_3_2", "child": "BipMatchNC_Weighted_Folded", "via": ["statement"]}
-{"parent": "BipMatchNC.Weighted.claim_3_2", "child": "BipMatchNC_Weighted_Graph", "via": ["statement"]}
-{"parent": "BipMatchNC.Weighted.claim_3_2", "child": "BipMatchNC_Weighted_MatchingMatrix", "via": ["statement"]}
+{"parent": "BipMatchNC.Weighted.claim_3_10", "child": "BipMatchNC_Weighted_Bipartite", "via": ["solution", "statement"]}
+{"parent": "BipMatchNC.Weighted.claim_3_10", "child": "BipMatchNC_Weighted_BlowUp", "via": ["solution", "statement"]}
+{"parent": "BipMatchNC.Weighted.claim_3_10", "child": "BipMatchNC_Weighted_Graph", "via": ["solution", "statement"]}
+{"parent": "BipMatchNC.Weighted.claim_3_12", "child": "BipMatchNC_Weighted_Bipartite", "via": ["solution", "statement"]}
+{"parent": "BipMatchNC.Weighted.claim_3_12", "child": "BipMatchNC_Weighted_BlowUp", "via": ["solution", "statement"]}
+{"parent": "BipMatchNC.Weighted.claim_3_12", "child": "BipMatchNC_Weighted_Folded", "via": ["solution", "statement"]}
+{"parent": "BipMatchNC.Weighted.claim_3_12", "child": "BipMatchNC_Weighted_Graph", "via": ["solution", "statement"]}
+{"parent": "BipMatchNC.Weighted.claim_3_12", "child": "BipMatchNC_Weighted_MatchingMatrix", "via": ["solution", "statement"]}
+{"parent": "BipMatchNC.Weighted.claim_3_2", "child": "BipMatchNC_Weighted_Folded", "via": ["solution", "statement"]}
+{"parent": "BipMatchNC.Weighted.claim_3_2", "child": "BipMatchNC_Weighted_Graph", "via": ["solution", "statement"]}
+{"parent": "BipMatchNC.Weighted.claim_3_2", "child": "BipMatchNC_Weighted_MatchingMatrix", "via": ["solution", "statement"]}
 {"parent": "BipMatchNC.Weighted.corollary_3_3", "child": "BipMatchNC_Weighted_NC", "via": ["statement"]}
 {"parent": "BipMatchNC.Weighted.corollary_3_3", "child": "BipMatchNC_Weighted_Problems", "via": ["statement"]}
-{"parent": "BipMatchNC.Weighted.lemma_2_4", "child": "BipMatchNC_Weighted_Folded", "via": ["statement"]}
-{"parent": "BipMatchNC.Weighted.lemma_2_6", "child": "BipMatchNC_Weighted_Folded", "via": ["statement"]}
+{"parent": "BipMatchNC.Weighted.lemma_2_4", "child": "BipMatchNC_Weighted_Folded", "via": ["solution", "statement"]}
+{"parent": "BipMatchNC.Weighted.lemma_2_6", "child": "BipMatchNC_Weighted_Folded", "via": ["solution", "statement"]}
 {"parent": "BipMatchNC.Weighted.lemma_3_7", "child": "AssignmentGame.CoreCorners.optimal_matching_has_dual_potentials", "via": ["solution"]}
 {"parent": "BipMatchNC.Weighted.lemma_3_7", "child": "AssignmentGame.CoreCorners.worth_le_permutation_bound", "via": ["solution"]}
 {"parent": "BipMatchNC.Weighted.lemma_3_7", "child": "BipMatchNC_Weighted_Bipartite", "via": ["solution", "statement"]}
@@ -13664,17 +13664,17 @@
 {"parent": "BipMatchNC.Weighted.lemma_3_9", "child": "BipMatchNC_Weighted_Folded", "via": ["statement"]}
 {"parent": "BipMatchNC.Weighted.lemma_3_9", "child": "BipMatchNC_Weighted_Graph", "via": ["statement"]}
 {"parent": "BipMatchNC.Weighted.lemma_3_9", "child": "BipMatchNC_Weighted_MatchingMatrix", "via": ["statement"]}
-{"parent": "BipMatchNC.Weighted.observation_3_11", "child": "BipMatchNC_Weighted_Bipartite", "via": ["statement"]}
-{"parent": "BipMatchNC.Weighted.observation_3_11", "child": "BipMatchNC_Weighted_BlowUp", "via": ["statement"]}
-{"parent": "BipMatchNC.Weighted.observation_3_11", "child": "BipMatchNC_Weighted_Folded", "via": ["statement"]}
-{"parent": "BipMatchNC.Weighted.observation_3_11", "child": "BipMatchNC_Weighted_Graph", "via": ["statement"]}
-{"parent": "BipMatchNC.Weighted.observation_3_11", "child": "BipMatchNC_Weighted_MatchingMatrix", "via": ["statement"]}
+{"parent": "BipMatchNC.Weighted.observation_3_11", "child": "BipMatchNC_Weighted_Bipartite", "via": ["solution", "statement"]}
+{"parent": "BipMatchNC.Weighted.observation_3_11", "child": "BipMatchNC_Weighted_BlowUp", "via": ["solution", "statement"]}
+{"parent": "BipMatchNC.Weighted.observation_3_11", "child": "BipMatchNC_Weighted_Folded", "via": ["solution", "statement"]}
+{"parent": "BipMatchNC.Weighted.observation_3_11", "child": "BipMatchNC_Weighted_Graph", "via": ["solution", "statement"]}
+{"parent": "BipMatchNC.Weighted.observation_3_11", "child": "BipMatchNC_Weighted_MatchingMatrix", "via": ["solution", "statement"]}
 {"parent": "BipMatchNC.Weighted.theorem_1_1", "child": "BipMatchNC.Weighted.theorem_3_13", "via": ["solution"]}
 {"parent": "BipMatchNC.Weighted.theorem_1_1", "child": "BipMatchNC_Weighted_NC", "via": ["solution", "statement"]}
 {"parent": "BipMatchNC.Weighted.theorem_1_1", "child": "BipMatchNC_Weighted_Problems", "via": ["solution", "statement"]}
-{"parent": "BipMatchNC.Weighted.theorem_3_1", "child": "BipMatchNC_Weighted_Folded", "via": ["statement"]}
-{"parent": "BipMatchNC.Weighted.theorem_3_1", "child": "BipMatchNC_Weighted_Graph", "via": ["statement"]}
-{"parent": "BipMatchNC.Weighted.theorem_3_1", "child": "BipMatchNC_Weighted_MatchingMatrix", "via": ["statement"]}
+{"parent": "BipMatchNC.Weighted.theorem_3_1", "child": "BipMatchNC_Weighted_Folded", "via": ["solution", "statement"]}
+{"parent": "BipMatchNC.Weighted.theorem_3_1", "child": "BipMatchNC_Weighted_Graph", "via": ["solution", "statement"]}
+{"parent": "BipMatchNC.Weighted.theorem_3_1", "child": "BipMatchNC_Weighted_MatchingMatrix", "via": ["solution", "statement"]}
 {"parent": "BipMatchNC.Weighted.theorem_3_13", "child": "BipMatchNC_Weighted_NC", "via": ["statement"]}
 {"parent": "BipMatchNC.Weighted.theorem_3_13", "child": "BipMatchNC_Weighted_Problems", "via": ["statement"]}
 {"parent": "BipMatchNC.Weighted.theorem_3_5", "child": "BipMatchNC_Weighted_NC", "via": ["statement"]}
@@ -15022,7 +15022,7 @@
 {"parent": "BirkhoffGlobalSection.positive_clock_reparametrized_derivative", "child": "BirkhoffGlobalSection.convex_model_boundary_contact_positive", "via": ["statement"]}
 {"parent": "BirkhoffGlobalSection.positive_clock_reparametrized_derivative", "child": "BirkhoffGlobalSection.hamiltonian_radial_characteristic_normalization", "via": ["statement"]}
 {"parent": "BirkhoffGlobalSection.positive_clock_reparametrized_derivative", "child": "BirkhoffGlobalSection.positive_clock_inverse_derivative", "via": ["statement"]}
-{"parent": "BirkhoffGlobalSection.positive_elliptic_rational_disks_contact_equivalent", "child": "BirkhoffGlobalSection_EllipticRationalDisk", "via": ["statement"]}
+{"parent": "BirkhoffGlobalSection.positive_elliptic_rational_disks_contact_equivalent", "child": "BirkhoffGlobalSection_EllipticRationalDisk", "via": ["solution", "statement"]}
 {"parent": "BirkhoffGlobalSection.positive_moving_frame_winding", "child": "BirkhoffGlobalSection.moving_frame_graph_angle_transport", "via": ["solution"]}
 {"parent": "BirkhoffGlobalSection.positive_moving_frame_winding", "child": "BirkhoffGlobalSection.polar_endpoint_winding_bound", "via": ["solution"]}
 {"parent": "BirkhoffGlobalSection.positive_moving_frame_winding", "child": "BirkhoffGlobalSection_MovingFrameAlgebra", "via": ["statement"]}
@@ -16682,7 +16682,7 @@
 {"parent": "BitcoinBackboneProb.typicalTrunc_failure_le", "child": "BitcoinBackboneProb.integral_roundY", "via": ["solution"]}
 {"parent": "BitcoinBackboneProb.typicalTrunc_failure_le", "child": "BitcoinBackboneProb.sets_hoeffding", "via": ["solution"]}
 {"parent": "BitcoinBackboneProb.typicalTrunc_failure_le", "child": "BitcoinBackboneProb.typicalOn_failure_le", "via": ["solution"]}
-{"parent": "BitcoinBackboneProb.typical_toExecution_iff", "child": "BitcoinBackbone", "via": ["statement"]}
+{"parent": "BitcoinBackboneProb.typical_toExecution_iff", "child": "BitcoinBackbone", "via": ["solution", "statement"]}
 {"parent": "BitcoinBackboneProb.typical_toExecution_iff", "child": "BitcoinBackboneProb", "via": ["solution", "statement"]}
 {"parent": "BitcoinBackboneProb.typical_toExecution_iff", "child": "BitcoinBackboneProb.integral_advCount", "via": ["solution"]}
 {"parent": "BitcoinBackboneProb.typical_toExecution_iff", "child": "BitcoinBackboneProb.integral_roundY", "via": ["solution"]}
@@ -18639,10 +18639,10 @@
 {"parent": "BitcoinTapSoundnessV2.tagged_collision", "child": "BitcoinTapSoundnessV2", "via": ["solution", "statement"]}
 {"parent": "BitcoinTapSoundnessV2.tagged_collision", "child": "BitcoinTapSoundnessV2.tagged_pre", "via": ["solution"]}
 {"parent": "BitcoinTapSoundnessV2.tagged_collision", "child": "BitcoinTaproot", "via": ["statement"]}
-{"parent": "BitcoinTapSoundnessV2.tagged_pre", "child": "BitcoinSer", "via": ["statement"]}
+{"parent": "BitcoinTapSoundnessV2.tagged_pre", "child": "BitcoinSer", "via": ["solution", "statement"]}
 {"parent": "BitcoinTapSoundnessV2.tagged_pre", "child": "BitcoinSer.sha256_length", "via": ["solution"]}
 {"parent": "BitcoinTapSoundnessV2.tagged_pre", "child": "BitcoinTapSoundnessV2", "via": ["solution", "statement"]}
-{"parent": "BitcoinTapSoundnessV2.tagged_pre", "child": "BitcoinTaproot", "via": ["statement"]}
+{"parent": "BitcoinTapSoundnessV2.tagged_pre", "child": "BitcoinTaproot", "via": ["solution", "statement"]}
 {"parent": "BitcoinTapSoundnessV2.tapleaf_ne_tapbranch", "child": "BitcoinSer", "via": ["statement"]}
 {"parent": "BitcoinTapSoundnessV2.tapleaf_ne_tapbranch", "child": "BitcoinSer.sha256_length", "via": ["solution"]}
 {"parent": "BitcoinTapSoundnessV2.tapleaf_ne_tapbranch", "child": "BitcoinSig", "via": ["statement"]}
@@ -21922,9 +21922,9 @@
 {"parent": "BookProof.BddBelowWallEsa.wallHam_essentiallySelfAdjoint_of_bddBelow_prime", "child": "ChapterScalaronWallEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.BddBelowWallEsa.wallHam_essentiallySelfAdjoint_of_bddBelow_prime", "child": "ChapterWallDeficiencyObstruction", "via": ["solution", "statement"]}
 {"parent": "BookProof.BddBelowWallEsa.wallHam_essentiallySelfAdjoint_of_bddBelow_prime", "child": "ChapterWeakSecondDerivative", "via": ["solution", "statement"]}
-{"parent": "BookProof.BookBrstYangMills.AfieldPoly_apply", "child": "ChapterBRSTNilpotent", "via": ["statement"]}
+{"parent": "BookProof.BookBrstYangMills.AfieldPoly_apply", "child": "ChapterBRSTNilpotent", "via": ["solution", "statement"]}
 {"parent": "BookProof.BookBrstYangMills.AfieldPoly_apply", "child": "ChapterBookBrstYangMills", "via": ["solution", "statement"]}
-{"parent": "BookProof.BookBrstYangMills.AfieldPoly_apply", "child": "ChapterQuantumGravityBrstCharge", "via": ["statement"]}
+{"parent": "BookProof.BookBrstYangMills.AfieldPoly_apply", "child": "ChapterQuantumGravityBrstCharge", "via": ["solution", "statement"]}
 {"parent": "BookProof.BookBrstYangMills.Afield_comm_chi", "child": "ChapterBRSTNilpotent", "via": ["solution", "statement"]}
 {"parent": "BookProof.BookBrstYangMills.Afield_comm_chi", "child": "ChapterBookBrstYangMills", "via": ["solution", "statement"]}
 {"parent": "BookProof.BookBrstYangMills.Afield_comm_chi", "child": "ChapterQuantumGravityBrstCharge", "via": ["solution", "statement"]}
@@ -22103,10 +22103,10 @@
 {"parent": "BookProof.BookBrstYangMills.ghostOpN_zero", "child": "ChapterBookBrstYangMills", "via": ["solution", "statement"]}
 {"parent": "BookProof.BookBrstYangMills.ghostOpN_zero", "child": "ChapterQuantumGravityBrstCharge", "via": ["statement"]}
 {"parent": "BookProof.BookBrstYangMills.ghostOpN_zero", "child": "ChapterYangMillsGhostSector", "via": ["statement"]}
-{"parent": "BookProof.BookBrstYangMills.momPoly_apply", "child": "ChapterBRSTNilpotent", "via": ["statement"]}
+{"parent": "BookProof.BookBrstYangMills.momPoly_apply", "child": "ChapterBRSTNilpotent", "via": ["solution", "statement"]}
 {"parent": "BookProof.BookBrstYangMills.momPoly_apply", "child": "ChapterBookBrstYangMills", "via": ["solution", "statement"]}
-{"parent": "BookProof.BookBrstYangMills.momPoly_apply", "child": "ChapterNavierStokesDifferentialL2", "via": ["statement"]}
-{"parent": "BookProof.BookBrstYangMills.momPoly_apply", "child": "ChapterQuantumGravityBrstCharge", "via": ["statement"]}
+{"parent": "BookProof.BookBrstYangMills.momPoly_apply", "child": "ChapterNavierStokesDifferentialL2", "via": ["solution", "statement"]}
+{"parent": "BookProof.BookBrstYangMills.momPoly_apply", "child": "ChapterQuantumGravityBrstCharge", "via": ["solution", "statement"]}
 {"parent": "BookProof.BookBrstYangMills.mom_comm_chi", "child": "ChapterBRSTNilpotent", "via": ["solution", "statement"]}
 {"parent": "BookProof.BookBrstYangMills.mom_comm_chi", "child": "ChapterBookBrstYangMills", "via": ["solution", "statement"]}
 {"parent": "BookProof.BookBrstYangMills.mom_comm_chi", "child": "ChapterNavierStokesCanonicalVector", "via": ["solution", "statement"]}
@@ -22116,10 +22116,10 @@
 {"parent": "BookProof.BookBrstYangMills.pderiv_X_mul", "child": "ChapterBRSTNilpotent", "via": ["statement"]}
 {"parent": "BookProof.BookBrstYangMills.pderiv_X_mul", "child": "ChapterBookBrstYangMills", "via": ["solution", "statement"]}
 {"parent": "BookProof.BookBrstYangMills.pderiv_X_mul", "child": "ChapterQuantumGravityBrstCharge", "via": ["statement"]}
-{"parent": "BookProof.BookBrstYangMills.rsmul_eq_csmul", "child": "ChapterBRSTNilpotent", "via": ["statement"]}
+{"parent": "BookProof.BookBrstYangMills.rsmul_eq_csmul", "child": "ChapterBRSTNilpotent", "via": ["solution", "statement"]}
 {"parent": "BookProof.BookBrstYangMills.rsmul_eq_csmul", "child": "ChapterBookBrstYangMills", "via": ["solution", "statement"]}
-{"parent": "BookProof.BookBrstYangMills.rsmul_eq_csmul", "child": "ChapterQuantumGravityBrstCharge", "via": ["statement"]}
-{"parent": "BookProof.BookBrstYangMills.rsmul_eq_csmul", "child": "ChapterYangMillsGhostSector", "via": ["statement"]}
+{"parent": "BookProof.BookBrstYangMills.rsmul_eq_csmul", "child": "ChapterQuantumGravityBrstCharge", "via": ["solution", "statement"]}
+{"parent": "BookProof.BookBrstYangMills.rsmul_eq_csmul", "child": "ChapterYangMillsGhostSector", "via": ["solution", "statement"]}
 {"parent": "BookProof.BookBrstYangMills.strProd_jacobi", "child": "ChapterBRSTNilpotent", "via": ["statement"]}
 {"parent": "BookProof.BookBrstYangMills.strProd_jacobi", "child": "ChapterBookBrstYangMills", "via": ["solution", "statement"]}
 {"parent": "BookProof.BookBrstYangMills.strProd_jacobi", "child": "ChapterQuantumGravityBrstCharge", "via": ["statement"]}
@@ -22231,7 +22231,7 @@
 {"parent": "BookProof.BrstReducedTransfer.infDist_exactStates_stoneU_eq_of_comm_explicit", "child": "ChapterStoneResolvent", "via": ["solution", "statement"]}
 {"parent": "BookProof.BrstReducedTransfer.infDist_exactStates_stoneU_eq_of_comm_explicit", "child": "ChapterStoneUnitary", "via": ["solution", "statement"]}
 {"parent": "BookProof.BrstReducedTransfer.mem_physicalStates", "child": "ChapterBrstReducedTransfer", "via": ["solution", "statement"]}
-{"parent": "BookProof.BrstReducedTransfer.mem_physicalStates", "child": "ChapterSirkTrotterKato", "via": ["statement"]}
+{"parent": "BookProof.BrstReducedTransfer.mem_physicalStates", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
 {"parent": "BookProof.BrstReducedTransfer.stoneTransfer_bijective", "child": "ChapterBrstReducedTransfer", "via": ["solution", "statement"]}
 {"parent": "BookProof.BrstReducedTransfer.stoneTransfer_bijective", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
 {"parent": "BookProof.BrstReducedTransfer.stoneTransfer_bijective", "child": "ChapterStoneResolvent", "via": ["solution", "statement"]}
@@ -22378,10 +22378,10 @@
 {"parent": "BookProof.BrstUnboundedLeakage.norm_restartIter", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
 {"parent": "BookProof.BrstUnboundedLeakage.norm_restartIter", "child": "ChapterStoneResolvent", "via": ["solution", "statement"]}
 {"parent": "BookProof.BrstUnboundedLeakage.opProj_apply", "child": "BookProof.BrstUnboundedLeakage.projOp_apply_mem", "via": ["solution", "statement"]}
-{"parent": "BookProof.BrstUnboundedLeakage.opProj_apply", "child": "ChapterBrstTruncationLeakage", "via": ["statement"]}
+{"parent": "BookProof.BrstUnboundedLeakage.opProj_apply", "child": "ChapterBrstTruncationLeakage", "via": ["solution", "statement"]}
 {"parent": "BookProof.BrstUnboundedLeakage.opProj_apply", "child": "ChapterBrstUnboundedLeakage", "via": ["solution", "statement"]}
-{"parent": "BookProof.BrstUnboundedLeakage.opProj_apply", "child": "ChapterSirkTrotterKato", "via": ["statement"]}
-{"parent": "BookProof.BrstUnboundedLeakage.opProj_apply", "child": "ChapterStoneResolvent", "via": ["statement"]}
+{"parent": "BookProof.BrstUnboundedLeakage.opProj_apply", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
+{"parent": "BookProof.BrstUnboundedLeakage.opProj_apply", "child": "ChapterStoneResolvent", "via": ["solution", "statement"]}
 {"parent": "BookProof.BrstUnboundedLeakage.opProj_apply_of_mem", "child": "BookProof.BrstUnboundedLeakage.opProj_apply", "via": ["solution"]}
 {"parent": "BookProof.BrstUnboundedLeakage.opProj_apply_of_mem", "child": "BookProof.BrstUnboundedLeakage.projOp_apply_mem", "via": ["solution"]}
 {"parent": "BookProof.BrstUnboundedLeakage.opProj_apply_of_mem", "child": "BookProof.BrstUnboundedLeakage.projOp_eq_self_of_mem", "via": ["solution"]}
@@ -22815,10 +22815,10 @@
 {"parent": "BookProof.CarlemanTwoStep.not_summable_inv_natCast_succ", "child": "ChapterGaussCoreQuadBounds", "via": ["statement"]}
 {"parent": "BookProof.CarlemanTwoStep.not_summable_inv_natCast_succ", "child": "ChapterHermiteCarlemanEsaPromoted", "via": ["solution", "statement"]}
 {"parent": "BookProof.CarlemanTwoStep.rc1_nonneg", "child": "ChapterCarlemanTwoStepPromoted", "via": ["solution", "statement"]}
-{"parent": "BookProof.CarlemanTwoStep.rc1_nonneg", "child": "ChapterGaussCoreQuadBounds", "via": ["statement"]}
+{"parent": "BookProof.CarlemanTwoStep.rc1_nonneg", "child": "ChapterGaussCoreQuadBounds", "via": ["solution", "statement"]}
 {"parent": "BookProof.CarlemanTwoStep.rc1_nonneg", "child": "ChapterHermiteCarlemanEsaPromoted", "via": ["solution", "statement"]}
 {"parent": "BookProof.CarlemanTwoStep.rc2_nonneg", "child": "ChapterCarlemanTwoStepPromoted", "via": ["solution", "statement"]}
-{"parent": "BookProof.CarlemanTwoStep.rc2_nonneg", "child": "ChapterGaussCoreQuadBounds", "via": ["statement"]}
+{"parent": "BookProof.CarlemanTwoStep.rc2_nonneg", "child": "ChapterGaussCoreQuadBounds", "via": ["solution", "statement"]}
 {"parent": "BookProof.CarlemanTwoStep.rc2_nonneg", "child": "ChapterHermiteCarlemanEsaPromoted", "via": ["solution", "statement"]}
 {"parent": "BookProof.CarlemanTwoStep.shiftedK_multiplicity", "child": "BookProof.CarlemanTwoStep.mem_faceK", "via": ["solution"]}
 {"parent": "BookProof.CarlemanTwoStep.shiftedK_multiplicity", "child": "ChapterCarlemanTwoStepPromoted", "via": ["solution", "statement"]}
@@ -23311,9 +23311,9 @@
 {"parent": "BookProof.ChapterA3.bilC_minkowski", "child": "ChapterA3", "via": ["statement"]}
 {"parent": "BookProof.ChapterA3.bilC_minkowski", "child": "ChapterA3b", "via": ["statement"]}
 {"parent": "BookProof.ChapterA3.bilC_minkowski", "child": "ChapterA3h", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterA3.castMat_minkowskiMatZ", "child": "ChapterA3", "via": ["statement"]}
-{"parent": "BookProof.ChapterA3.castMat_minkowskiMatZ", "child": "ChapterA3b", "via": ["statement"]}
-{"parent": "BookProof.ChapterA3.castMat_minkowskiMatZ", "child": "ChapterA3d", "via": ["statement"]}
+{"parent": "BookProof.ChapterA3.castMat_minkowskiMatZ", "child": "ChapterA3", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterA3.castMat_minkowskiMatZ", "child": "ChapterA3b", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterA3.castMat_minkowskiMatZ", "child": "ChapterA3d", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterA3.castMat_minkowskiMatZ", "child": "ChapterA3e", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterA3.castMat_neg_one", "child": "ChapterA3", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterA3.castMat_neg_one", "child": "ChapterA3d", "via": ["solution", "statement"]}
@@ -23669,9 +23669,9 @@
 {"parent": "BookProof.ChapterA3.toC_injective", "child": "ChapterA3b", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterA3.toC_inv", "child": "ChapterA3", "via": ["statement"]}
 {"parent": "BookProof.ChapterA3.toC_inv", "child": "ChapterA3b", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterA3.toC_mgammaR", "child": "ChapterA3", "via": ["statement"]}
-{"parent": "BookProof.ChapterA3.toC_mgammaR", "child": "ChapterA3b", "via": ["statement"]}
-{"parent": "BookProof.ChapterA3.toC_mgammaR", "child": "ChapterA3c", "via": ["statement"]}
+{"parent": "BookProof.ChapterA3.toC_mgammaR", "child": "ChapterA3", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterA3.toC_mgammaR", "child": "ChapterA3b", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterA3.toC_mgammaR", "child": "ChapterA3c", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterA3.toC_mgammaR", "child": "ChapterA3d", "via": ["solution"]}
 {"parent": "BookProof.ChapterA3.toC_minkowski_symm", "child": "ChapterA3", "via": ["statement"]}
 {"parent": "BookProof.ChapterA3.toC_minkowski_symm", "child": "ChapterA3b", "via": ["statement"]}
@@ -24880,8 +24880,8 @@
 {"parent": "BookProof.ChapterAttentionCollision.collisionProb_le_one", "child": "ChapterSoftmaxOrder", "via": ["statement"]}
 {"parent": "BookProof.ChapterAttentionCollision.collisionProb_le_one", "child": "ChapterSoftmaxSharpness", "via": ["statement"]}
 {"parent": "BookProof.ChapterAttentionCollision.collisionProb_nonneg", "child": "ChapterAttentionCollision", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterAttentionCollision.collisionProb_nonneg", "child": "ChapterSoftmaxOrder", "via": ["statement"]}
-{"parent": "BookProof.ChapterAttentionCollision.collisionProb_nonneg", "child": "ChapterSoftmaxSharpness", "via": ["statement"]}
+{"parent": "BookProof.ChapterAttentionCollision.collisionProb_nonneg", "child": "ChapterSoftmaxOrder", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterAttentionCollision.collisionProb_nonneg", "child": "ChapterSoftmaxSharpness", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAttentionCollision.collisionProb_pos", "child": "BookProof.ChapterAttentionCollision.inv_card_le_collisionProb", "via": ["solution"]}
 {"parent": "BookProof.ChapterAttentionCollision.collisionProb_pos", "child": "ChapterAttentionCollision", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAttentionCollision.collisionProb_pos", "child": "ChapterSoftmaxOrder", "via": ["statement"]}
@@ -25041,8 +25041,8 @@
 {"parent": "BookProof.ChapterAttentionMarkov.compose_isStochastic", "child": "ChapterSoftmaxOrder", "via": ["statement"]}
 {"parent": "BookProof.ChapterAttentionMarkov.compose_isStochastic", "child": "ChapterSoftmaxSharpness", "via": ["statement"]}
 {"parent": "BookProof.ChapterAttentionMarkov.l1dist_nonneg", "child": "ChapterAttentionMarkov", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterAttentionMarkov.l1dist_nonneg", "child": "ChapterSoftmaxOrder", "via": ["statement"]}
-{"parent": "BookProof.ChapterAttentionMarkov.l1dist_nonneg", "child": "ChapterSoftmaxSharpness", "via": ["statement"]}
+{"parent": "BookProof.ChapterAttentionMarkov.l1dist_nonneg", "child": "ChapterSoftmaxOrder", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterAttentionMarkov.l1dist_nonneg", "child": "ChapterSoftmaxSharpness", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAttentionMarkov.l1dist_push_attentionMatrix_le", "child": "BookProof.ChapterAttentionMarkov.attentionMatrix_isStochastic", "via": ["solution"]}
 {"parent": "BookProof.ChapterAttentionMarkov.l1dist_push_attentionMatrix_le", "child": "BookProof.ChapterAttentionMarkov.l1dist_push_le_of_min", "via": ["solution"]}
 {"parent": "BookProof.ChapterAttentionMarkov.l1dist_push_attentionMatrix_le", "child": "BookProof.ChapterAttentionRetrieval.scoreSoftmax_ge_of_spread", "via": ["solution"]}
@@ -25175,8 +25175,8 @@
 {"parent": "BookProof.ChapterAttentionMixing.pushIter_succ", "child": "ChapterSoftmaxOrder", "via": ["statement"]}
 {"parent": "BookProof.ChapterAttentionMixing.pushIter_succ", "child": "ChapterSoftmaxSharpness", "via": ["statement"]}
 {"parent": "BookProof.ChapterAttentionMixing.pushIter_zero", "child": "ChapterAttentionMixing", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterAttentionMixing.pushIter_zero", "child": "ChapterSoftmaxOrder", "via": ["statement"]}
-{"parent": "BookProof.ChapterAttentionMixing.pushIter_zero", "child": "ChapterSoftmaxSharpness", "via": ["statement"]}
+{"parent": "BookProof.ChapterAttentionMixing.pushIter_zero", "child": "ChapterSoftmaxOrder", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterAttentionMixing.pushIter_zero", "child": "ChapterSoftmaxSharpness", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAttentionMixing.tendsto_l1dist_pushIter", "child": "BookProof.ChapterAttentionMarkov.l1dist_nonneg", "via": ["solution"]}
 {"parent": "BookProof.ChapterAttentionMixing.tendsto_l1dist_pushIter", "child": "BookProof.ChapterAttentionMixing.l1dist_pushIter_le", "via": ["solution"]}
 {"parent": "BookProof.ChapterAttentionMixing.tendsto_l1dist_pushIter", "child": "BookProof.ChapterAttentionMixing.mul_min_le_one", "via": ["solution"]}
@@ -25280,8 +25280,8 @@
 {"parent": "BookProof.ChapterAttentionOutput.headOutput_const", "child": "ChapterSoftmaxOrder", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAttentionOutput.headOutput_const", "child": "ChapterSoftmaxSharpness", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAttentionOutput.headOutput_eq_sum", "child": "ChapterAttentionOutput", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterAttentionOutput.headOutput_eq_sum", "child": "ChapterSoftmaxOrder", "via": ["statement"]}
-{"parent": "BookProof.ChapterAttentionOutput.headOutput_eq_sum", "child": "ChapterSoftmaxSharpness", "via": ["statement"]}
+{"parent": "BookProof.ChapterAttentionOutput.headOutput_eq_sum", "child": "ChapterSoftmaxOrder", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterAttentionOutput.headOutput_eq_sum", "child": "ChapterSoftmaxSharpness", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAttentionOutput.headOutput_mem_convexHull", "child": "ChapterAttentionOutput", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAttentionOutput.headOutput_mem_convexHull", "child": "ChapterSoftmaxOrder", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAttentionOutput.headOutput_mem_convexHull", "child": "ChapterSoftmaxSharpness", "via": ["solution", "statement"]}
@@ -26327,9 +26327,9 @@
 {"parent": "BookProof.ChapterCoherentPositionSpace.packetNorm_sq", "child": "ChapterCoherentOverlap", "via": ["statement"]}
 {"parent": "BookProof.ChapterCoherentPositionSpace.packetNorm_sq", "child": "ChapterCoherentPositionSpace", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterCoherentPositionSpace.packetNorm_sq", "child": "ChapterSoftmaxSharpness", "via": ["statement"]}
-{"parent": "BookProof.ChapterCoherentPositionSpace.sqrt_pi_pos", "child": "ChapterCoherentOverlap", "via": ["statement"]}
+{"parent": "BookProof.ChapterCoherentPositionSpace.sqrt_pi_pos", "child": "ChapterCoherentOverlap", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterCoherentPositionSpace.sqrt_pi_pos", "child": "ChapterCoherentPositionSpace", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterCoherentPositionSpace.sqrt_pi_pos", "child": "ChapterSoftmaxSharpness", "via": ["statement"]}
+{"parent": "BookProof.ChapterCoherentPositionSpace.sqrt_pi_pos", "child": "ChapterSoftmaxSharpness", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterCoherentTemperature.half_lt_thermalTemperature", "child": "ChapterCoherentTemperature", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterCoherentTemperature.nbar_add_one_pos", "child": "ChapterCoherentTemperature", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterCoherentTemperature.norm_thermalRatio_lt_one", "child": "BookProof.ChapterCoherentTemperature.thermalRatio_lt_one", "via": ["solution"]}
@@ -26423,11 +26423,11 @@
 {"parent": "BookProof.ChapterCoherentThermalFidelity.dtOverlap_vacuum_width", "child": "ChapterCoherentTemperature", "via": ["statement"]}
 {"parent": "BookProof.ChapterCoherentThermalFidelity.dtOverlap_vacuum_width", "child": "ChapterCoherentThermalFidelity", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterCoherentThermalFidelity.dtOverlap_vacuum_width", "child": "ChapterDisplacedThermalOverlap", "via": ["statement"]}
-{"parent": "BookProof.ChapterCoherentThermalFidelity.dtOverlap_width_eq_two_tau", "child": "ChapterCoherentFidelity", "via": ["statement"]}
-{"parent": "BookProof.ChapterCoherentThermalFidelity.dtOverlap_width_eq_two_tau", "child": "ChapterCoherentOccupation", "via": ["statement"]}
-{"parent": "BookProof.ChapterCoherentThermalFidelity.dtOverlap_width_eq_two_tau", "child": "ChapterCoherentTemperature", "via": ["statement"]}
+{"parent": "BookProof.ChapterCoherentThermalFidelity.dtOverlap_width_eq_two_tau", "child": "ChapterCoherentFidelity", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterCoherentThermalFidelity.dtOverlap_width_eq_two_tau", "child": "ChapterCoherentOccupation", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterCoherentThermalFidelity.dtOverlap_width_eq_two_tau", "child": "ChapterCoherentTemperature", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterCoherentThermalFidelity.dtOverlap_width_eq_two_tau", "child": "ChapterCoherentThermalFidelity", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterCoherentThermalFidelity.dtOverlap_width_eq_two_tau", "child": "ChapterDisplacedThermalOverlap", "via": ["statement"]}
+{"parent": "BookProof.ChapterCoherentThermalFidelity.dtOverlap_width_eq_two_tau", "child": "ChapterDisplacedThermalOverlap", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterCoherentThermalFidelity.fidelityC_width", "child": "BookProof.ChapterCoherentFidelity.fidelityC_eq_exp_neg_dist_sq", "via": ["solution"]}
 {"parent": "BookProof.ChapterCoherentThermalFidelity.fidelityC_width", "child": "ChapterCoherentFidelity", "via": ["statement"]}
 {"parent": "BookProof.ChapterCoherentThermalFidelity.fidelityC_width", "child": "ChapterCoherentOccupation", "via": ["statement"]}
@@ -26440,11 +26440,11 @@
 {"parent": "BookProof.ChapterCoherentThermalFidelity.thermalTemperature_eq_fidelity_width_sub_coherent_half", "child": "ChapterCoherentTemperature", "via": ["statement"]}
 {"parent": "BookProof.ChapterCoherentThermalFidelity.thermalTemperature_eq_fidelity_width_sub_coherent_half", "child": "ChapterCoherentThermalFidelity", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterCoherentThermalFidelity.thermalTemperature_eq_fidelity_width_sub_coherent_half", "child": "ChapterDisplacedThermalOverlap", "via": ["statement"]}
-{"parent": "BookProof.ChapterCoherentThermalFidelity.thermalTemperature_eq_mean_add_coherentWidth", "child": "ChapterCoherentFidelity", "via": ["statement"]}
-{"parent": "BookProof.ChapterCoherentThermalFidelity.thermalTemperature_eq_mean_add_coherentWidth", "child": "ChapterCoherentOccupation", "via": ["statement"]}
-{"parent": "BookProof.ChapterCoherentThermalFidelity.thermalTemperature_eq_mean_add_coherentWidth", "child": "ChapterCoherentTemperature", "via": ["statement"]}
+{"parent": "BookProof.ChapterCoherentThermalFidelity.thermalTemperature_eq_mean_add_coherentWidth", "child": "ChapterCoherentFidelity", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterCoherentThermalFidelity.thermalTemperature_eq_mean_add_coherentWidth", "child": "ChapterCoherentOccupation", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterCoherentThermalFidelity.thermalTemperature_eq_mean_add_coherentWidth", "child": "ChapterCoherentTemperature", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterCoherentThermalFidelity.thermalTemperature_eq_mean_add_coherentWidth", "child": "ChapterCoherentThermalFidelity", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterCoherentThermalFidelity.thermalTemperature_eq_mean_add_coherentWidth", "child": "ChapterDisplacedThermalOverlap", "via": ["statement"]}
+{"parent": "BookProof.ChapterCoherentThermalFidelity.thermalTemperature_eq_mean_add_coherentWidth", "child": "ChapterDisplacedThermalOverlap", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterCoherentThermalFidelity.width_unique", "child": "BookProof.ChapterCoherentThermalFidelity.coherentThermalFidelity_eq", "via": ["solution"]}
 {"parent": "BookProof.ChapterCoherentThermalFidelity.width_unique", "child": "ChapterCoherentFidelity", "via": ["statement"]}
 {"parent": "BookProof.ChapterCoherentThermalFidelity.width_unique", "child": "ChapterCoherentOccupation", "via": ["statement"]}
@@ -26666,9 +26666,9 @@
 {"parent": "BookProof.ChapterDiffuseCdfModel.measure_cdf_le", "child": "BookProof.ChapterDiffuseCdfModel.exists_cdf_eq", "via": ["solution"]}
 {"parent": "BookProof.ChapterDiffuseCdfModel.measure_cdf_le", "child": "ChapterDiffuseCdfModel", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterDiffuseCdfModel.volume_Icc_inter_Iic", "child": "ChapterDiffuseCdfModel", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterDiffuseUnitaryModel.cdfUnitary_apply", "child": "ChapterDiffuseCdfModel", "via": ["statement"]}
+{"parent": "BookProof.ChapterDiffuseUnitaryModel.cdfUnitary_apply", "child": "ChapterDiffuseCdfModel", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterDiffuseUnitaryModel.cdfUnitary_apply", "child": "ChapterDiffuseUnitaryModel", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterDiffuseUnitaryModel.cdfUnitary_apply", "child": "ChapterLinftyMultiplication", "via": ["statement"]}
+{"parent": "BookProof.ChapterDiffuseUnitaryModel.cdfUnitary_apply", "child": "ChapterLinftyMultiplication", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterDiffuseUnitaryModel.cdfUnitary_intertwines", "child": "BookProof.ChapterDiffuseUnitaryModel.cdfUnitary_apply", "via": ["solution"]}
 {"parent": "BookProof.ChapterDiffuseUnitaryModel.cdfUnitary_intertwines", "child": "BookProof.ChapterDiffuseUnitaryModel.memLp_top_comp_cdf", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterDiffuseUnitaryModel.cdfUnitary_intertwines", "child": "BookProof.ChapterLinftyMultiplication.multOp_coeFn", "via": ["solution"]}
@@ -27092,10 +27092,10 @@
 {"parent": "BookProof.ChapterF2.deformedHamiltonian_monomial", "child": "ChapterF1", "via": ["statement"]}
 {"parent": "BookProof.ChapterF2.deformedHamiltonian_monomial", "child": "ChapterF2", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterF2.deformedHamiltonian_monomial", "child": "ChapterGhostField", "via": ["statement"]}
-{"parent": "BookProof.ChapterF2.hamiltonian_commutes_numberOp", "child": "ChapterF1", "via": ["statement"]}
+{"parent": "BookProof.ChapterF2.hamiltonian_commutes_numberOp", "child": "ChapterF1", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterF2.hamiltonian_commutes_numberOp", "child": "ChapterF2", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterF2.hamiltonian_commutes_numberOp", "child": "ChapterGhostField", "via": ["statement"]}
-{"parent": "BookProof.ChapterF2.hamiltonian_commutes_numberOp", "child": "ChapterNavierStokesFullEsa", "via": ["statement"]}
+{"parent": "BookProof.ChapterF2.hamiltonian_commutes_numberOp", "child": "ChapterGhostField", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterF2.hamiltonian_commutes_numberOp", "child": "ChapterNavierStokesFullEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterF2.hamiltonian_expectation_nonneg", "child": "BookProof.ChapterF2.bargmann_numberOp_re", "via": ["solution"]}
 {"parent": "BookProof.ChapterF2.hamiltonian_expectation_nonneg", "child": "ChapterF1", "via": ["statement"]}
 {"parent": "BookProof.ChapterF2.hamiltonian_expectation_nonneg", "child": "ChapterF2", "via": ["solution", "statement"]}
@@ -27629,9 +27629,9 @@
 {"parent": "BookProof.ChapterFreeFieldBornSignGauge.signFlip_neg_one", "child": "ChapterFreeFieldBornSignGauge", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterFreeFieldBornSignGauge.signFlip_norm", "child": "ChapterFreeFieldBorn", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterFreeFieldBornSignGauge.signFlip_norm", "child": "ChapterFreeFieldBornSignGauge", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterFreeFieldBornSignHom.flipVec_false", "child": "ChapterFreeFieldBorn", "via": ["statement"]}
-{"parent": "BookProof.ChapterFreeFieldBornSignHom.flipVec_false", "child": "ChapterFreeFieldBornSignAction", "via": ["statement"]}
-{"parent": "BookProof.ChapterFreeFieldBornSignHom.flipVec_false", "child": "ChapterFreeFieldBornSignGauge", "via": ["statement"]}
+{"parent": "BookProof.ChapterFreeFieldBornSignHom.flipVec_false", "child": "ChapterFreeFieldBorn", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterFreeFieldBornSignHom.flipVec_false", "child": "ChapterFreeFieldBornSignAction", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterFreeFieldBornSignHom.flipVec_false", "child": "ChapterFreeFieldBornSignGauge", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterFreeFieldBornSignHom.flipVec_false", "child": "ChapterFreeFieldBornSignHom", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterFreeFieldBornSignHom.flipVec_injective", "child": "ChapterFreeFieldBorn", "via": ["statement"]}
 {"parent": "BookProof.ChapterFreeFieldBornSignHom.flipVec_injective", "child": "ChapterFreeFieldBornSignAction", "via": ["statement"]}
@@ -27654,8 +27654,8 @@
 {"parent": "BookProof.ChapterFreeFieldBornSignMatrix.det_flipMatrix", "child": "ChapterFreeFieldBornSignHom", "via": ["statement"]}
 {"parent": "BookProof.ChapterFreeFieldBornSignMatrix.det_flipMatrix", "child": "ChapterFreeFieldBornSignMatrix", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterFreeFieldBornSignMatrix.flipMatrix_false", "child": "BookProof.ChapterFreeFieldBornSignHom.flipVec_false", "via": ["solution"]}
-{"parent": "BookProof.ChapterFreeFieldBornSignMatrix.flipMatrix_false", "child": "ChapterFreeFieldBornSignAction", "via": ["statement"]}
-{"parent": "BookProof.ChapterFreeFieldBornSignMatrix.flipMatrix_false", "child": "ChapterFreeFieldBornSignHom", "via": ["statement"]}
+{"parent": "BookProof.ChapterFreeFieldBornSignMatrix.flipMatrix_false", "child": "ChapterFreeFieldBornSignAction", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterFreeFieldBornSignMatrix.flipMatrix_false", "child": "ChapterFreeFieldBornSignHom", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterFreeFieldBornSignMatrix.flipMatrix_false", "child": "ChapterFreeFieldBornSignMatrix", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterFreeFieldBornSignMatrix.flipMatrix_mulVec", "child": "ChapterFreeFieldBornSignAction", "via": ["statement"]}
 {"parent": "BookProof.ChapterFreeFieldBornSignMatrix.flipMatrix_mulVec", "child": "ChapterFreeFieldBornSignHom", "via": ["statement"]}
@@ -27997,7 +27997,7 @@
 {"parent": "BookProof.ChapterGaugeComprehensiveFixing.shift_no_clopen_complete_gaugeFixing", "child": "ChapterGaugeComprehensiveFixing", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterGaugeComprehensiveFixing.shift_no_clopen_complete_gaugeFixing", "child": "ChapterGaugeIncompleteFixing", "via": ["statement"]}
 {"parent": "BookProof.ChapterGaugeComprehensiveFixing.shift_smul_def", "child": "ChapterGaugeComprehensiveFixing", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterGaugeComprehensiveFixing.shift_smul_def", "child": "ChapterGaugeIncompleteFixing", "via": ["statement"]}
+{"parent": "BookProof.ChapterGaugeComprehensiveFixing.shift_smul_def", "child": "ChapterGaugeIncompleteFixing", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterGaugeComprehensiveFixing.shift_smul_ne_half", "child": "BookProof.ChapterGaugeComprehensiveFixing.shift_smul_def", "via": ["solution"]}
 {"parent": "BookProof.ChapterGaugeComprehensiveFixing.shift_smul_ne_half", "child": "ChapterGaugeComprehensiveFixing", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterGaugeComprehensiveFixing.shift_smul_ne_half", "child": "ChapterGaugeIncompleteFixing", "via": ["statement"]}
@@ -28389,7 +28389,7 @@
 {"parent": "BookProof.ChapterGravityPolymomentum.spatialMetric_transpose", "child": "ChapterGravityPolymomentum", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterGravityPolymomentum.spatialMetric_transpose", "child": "ChapterGravityProjector", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterGravityPolymomentum.spatialProj_eq", "child": "ChapterGravityPolymomentum", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterGravityPolymomentum.spatialProj_eq", "child": "ChapterGravityProjector", "via": ["statement"]}
+{"parent": "BookProof.ChapterGravityPolymomentum.spatialProj_eq", "child": "ChapterGravityProjector", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterGravityPolymomentum.spatialProj_mul", "child": "BookProof.ChapterGravityPolymomentum.spatialProj_eq", "via": ["solution"]}
 {"parent": "BookProof.ChapterGravityPolymomentum.spatialProj_mul", "child": "BookProof.ChapterGravityPolymomentum.vecMulVec_mul", "via": ["solution"]}
 {"parent": "BookProof.ChapterGravityPolymomentum.spatialProj_mul", "child": "ChapterGravityPolymomentum", "via": ["solution", "statement"]}
@@ -28405,7 +28405,7 @@
 {"parent": "BookProof.ChapterGravityPolymomentum.trace_metric_mul_spatialMetric", "child": "ChapterGravityPolymomentum", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterGravityPolymomentum.trace_metric_mul_spatialMetric", "child": "ChapterGravityProjector", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterGravityPolymomentum.trace_vecMulVec", "child": "ChapterGravityPolymomentum", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterGravityPolymomentum.trace_vecMulVec", "child": "ChapterGravityProjector", "via": ["statement"]}
+{"parent": "BookProof.ChapterGravityPolymomentum.trace_vecMulVec", "child": "ChapterGravityProjector", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterGravityPolymomentum.vecMulVec_mul", "child": "ChapterGravityPolymomentum", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterGravityPolymomentum.vecMulVec_mul", "child": "ChapterGravityProjector", "via": ["statement"]}
 {"parent": "BookProof.ChapterGravityPolymomentum.vecMulVec_self_transpose", "child": "ChapterGravityPolymomentum", "via": ["solution", "statement"]}
@@ -28544,7 +28544,7 @@
 {"parent": "BookProof.ChapterH6.krylov_rayleigh_transfer", "child": "ChapterH6", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterH6.reduceGenerator_eq_compress_entry", "child": "ChapterH4", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterH6.reduceGenerator_eq_compress_entry", "child": "ChapterH6", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterH6.reduce_generator_mul_m", "child": "ChapterH6", "via": ["statement"]}
+{"parent": "BookProof.ChapterH6.reduce_generator_mul_m", "child": "ChapterH6", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterH6.sirk_error_bound_antitone", "child": "ChapterH6", "via": ["statement"]}
 {"parent": "BookProof.ChapterH6.sirk_error_decay_exponential", "child": "ChapterH6", "via": ["statement"]}
 {"parent": "BookProof.ChapterH6.sirk_error_tendsto_zero", "child": "ChapterH6", "via": ["statement"]}
@@ -28664,12 +28664,12 @@
 {"parent": "BookProof.ChapterH8.krylovEmbedding_range", "child": "ChapterH8", "via": ["statement"]}
 {"parent": "BookProof.ChapterH8.krylovEmbedding_range", "child": "ChapterH8Bases", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterH8.krylovEmbedding_range", "child": "ChapterShiftedQuadraticEsa", "via": ["statement"]}
-{"parent": "BookProof.ChapterH8.krylovOrthonormal_nested", "child": "ChapterH4", "via": ["statement"]}
-{"parent": "BookProof.ChapterH8.krylovOrthonormal_nested", "child": "ChapterH5", "via": ["statement"]}
-{"parent": "BookProof.ChapterH8.krylovOrthonormal_nested", "child": "ChapterH6", "via": ["statement"]}
-{"parent": "BookProof.ChapterH8.krylovOrthonormal_nested", "child": "ChapterH8", "via": ["statement"]}
+{"parent": "BookProof.ChapterH8.krylovOrthonormal_nested", "child": "ChapterH4", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterH8.krylovOrthonormal_nested", "child": "ChapterH5", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterH8.krylovOrthonormal_nested", "child": "ChapterH6", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterH8.krylovOrthonormal_nested", "child": "ChapterH8", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterH8.krylovOrthonormal_nested", "child": "ChapterH8Bases", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterH8.krylovOrthonormal_nested", "child": "ChapterShiftedQuadraticEsa", "via": ["statement"]}
+{"parent": "BookProof.ChapterH8.krylovOrthonormal_nested", "child": "ChapterShiftedQuadraticEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterH8.krylovOrthonormal_span", "child": "ChapterH4", "via": ["statement"]}
 {"parent": "BookProof.ChapterH8.krylovOrthonormal_span", "child": "ChapterH5", "via": ["statement"]}
 {"parent": "BookProof.ChapterH8.krylovOrthonormal_span", "child": "ChapterH6", "via": ["statement"]}
@@ -29257,15 +29257,15 @@
 {"parent": "BookProof.ChapterLorentzRealRep.bPsR_linearIndependent", "child": "ChapterA3", "via": ["statement"]}
 {"parent": "BookProof.ChapterLorentzRealRep.bPsR_linearIndependent", "child": "ChapterLorentzRealRep", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterLorentzRealRep.bPsR_linearIndependent", "child": "ChapterPinOmega", "via": ["statement"]}
-{"parent": "BookProof.ChapterLorentzRealRep.card_10", "child": "ChapterA3", "via": ["statement"]}
+{"parent": "BookProof.ChapterLorentzRealRep.card_10", "child": "ChapterA3", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterLorentzRealRep.card_10", "child": "ChapterLorentzRealRep", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterLorentzRealRep.card_10", "child": "ChapterPinOmega", "via": ["statement"]}
+{"parent": "BookProof.ChapterLorentzRealRep.card_10", "child": "ChapterPinOmega", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterLorentzRealRep.card_half", "child": "ChapterA3", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterLorentzRealRep.card_half", "child": "ChapterLorentzRealRep", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterLorentzRealRep.card_half", "child": "ChapterPinOmega", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterLorentzRealRep.card_ps", "child": "ChapterA3", "via": ["statement"]}
+{"parent": "BookProof.ChapterLorentzRealRep.card_ps", "child": "ChapterA3", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterLorentzRealRep.card_ps", "child": "ChapterLorentzRealRep", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterLorentzRealRep.card_ps", "child": "ChapterPinOmega", "via": ["statement"]}
+{"parent": "BookProof.ChapterLorentzRealRep.card_ps", "child": "ChapterPinOmega", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterLorentzRealRep.castR_mem_W10", "child": "ChapterA3", "via": ["statement"]}
 {"parent": "BookProof.ChapterLorentzRealRep.castR_mem_W10", "child": "ChapterLorentzRealRep", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterLorentzRealRep.castR_mem_W10", "child": "ChapterPinOmega", "via": ["statement"]}
@@ -29275,15 +29275,15 @@
 {"parent": "BookProof.ChapterLorentzRealRep.castR_mem_WPs", "child": "ChapterA3", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterLorentzRealRep.castR_mem_WPs", "child": "ChapterLorentzRealRep", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterLorentzRealRep.castR_mem_WPs", "child": "ChapterPinOmega", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterLorentzRealRep.castR_mul", "child": "ChapterA3", "via": ["statement"]}
+{"parent": "BookProof.ChapterLorentzRealRep.castR_mul", "child": "ChapterA3", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterLorentzRealRep.castR_mul", "child": "ChapterLorentzRealRep", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterLorentzRealRep.castR_mul", "child": "ChapterPinOmega", "via": ["statement"]}
+{"parent": "BookProof.ChapterLorentzRealRep.castR_mul", "child": "ChapterPinOmega", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterLorentzRealRep.castR_trace", "child": "ChapterA3", "via": ["statement"]}
 {"parent": "BookProof.ChapterLorentzRealRep.castR_trace", "child": "ChapterLorentzRealRep", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterLorentzRealRep.castR_trace", "child": "ChapterPinOmega", "via": ["statement"]}
-{"parent": "BookProof.ChapterLorentzRealRep.castR_transpose", "child": "ChapterA3", "via": ["statement"]}
+{"parent": "BookProof.ChapterLorentzRealRep.castR_transpose", "child": "ChapterA3", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterLorentzRealRep.castR_transpose", "child": "ChapterLorentzRealRep", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterLorentzRealRep.castR_transpose", "child": "ChapterPinOmega", "via": ["statement"]}
+{"parent": "BookProof.ChapterLorentzRealRep.castR_transpose", "child": "ChapterPinOmega", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterLorentzRealRep.cinv_correct", "child": "ChapterA3", "via": ["statement"]}
 {"parent": "BookProof.ChapterLorentzRealRep.cinv_correct", "child": "ChapterLorentzRealRep", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterLorentzRealRep.cinv_correct", "child": "ChapterPinDoubleCover", "via": ["statement"]}
@@ -30095,10 +30095,10 @@
 {"parent": "BookProof.ChapterNoBestPrior.eq_of_expectedUtility_ge_all", "child": "ChapterNoBestPrior", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterNoBestPrior.not_uniformly_better", "child": "BookProof.ChapterNoBestPrior.eq_of_expectedUtility_ge_all", "via": ["solution"]}
 {"parent": "BookProof.ChapterNoBestPrior.not_uniformly_better", "child": "ChapterNoBestPrior", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterNote68AllModes.finrank_euclidean_three", "child": "ChapterBesselHarmonic", "via": ["statement"]}
+{"parent": "BookProof.ChapterNote68AllModes.finrank_euclidean_three", "child": "ChapterBesselHarmonic", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterNote68AllModes.finrank_euclidean_three", "child": "ChapterNote68AllModes", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterNote68AllModes.finrank_euclidean_three", "child": "ChapterSolidHarmonic", "via": ["statement"]}
-{"parent": "BookProof.ChapterNote68AllModes.finrank_euclidean_three", "child": "ChapterSphericalBessel", "via": ["statement"]}
+{"parent": "BookProof.ChapterNote68AllModes.finrank_euclidean_three", "child": "ChapterSolidHarmonic", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterNote68AllModes.finrank_euclidean_three", "child": "ChapterSphericalBessel", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterNote68AllModes.helmholtz_sbessel_solidHarmonic", "child": "BookProof.ChapterBesselHarmonic.helmholtz_sbessel_harmonic", "via": ["solution"]}
 {"parent": "BookProof.ChapterNote68AllModes.helmholtz_sbessel_solidHarmonic", "child": "BookProof.ChapterSolidHarmonic.contDiff_solidHarmonic", "via": ["solution"]}
 {"parent": "BookProof.ChapterNote68AllModes.helmholtz_sbessel_solidHarmonic", "child": "BookProof.ChapterSolidHarmonic.solidHarmonic_euler", "via": ["solution"]}
@@ -34595,7 +34595,7 @@
 {"parent": "BookProof.DirectSumEsa.dsCore_dense", "child": "ChapterDirectSumEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.DirectSumEsa.dsCore_dense", "child": "ChapterFarisLavine", "via": ["statement"]}
 {"parent": "BookProof.DirectSumEsa.dsOpD_coe", "child": "ChapterDirectSumEsa", "via": ["solution", "statement"]}
-{"parent": "BookProof.DirectSumEsa.dsOpD_coe", "child": "ChapterFarisLavine", "via": ["statement"]}
+{"parent": "BookProof.DirectSumEsa.dsOpD_coe", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
 {"parent": "BookProof.DirectSumEsa.dsOpD_isSymmetricDom", "child": "BookProof.DirectSumEsa.dsOp_symmetricOn", "via": ["solution"]}
 {"parent": "BookProof.DirectSumEsa.dsOpD_isSymmetricDom", "child": "ChapterDirectSumEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.DirectSumEsa.dsOpD_isSymmetricDom", "child": "ChapterFarisLavine", "via": ["statement"]}
@@ -34679,11 +34679,11 @@
 {"parent": "BookProof.DirectSumEsa.hasZeroDeficiencyOn_of_essentiallySelfAdjointOn", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["statement"]}
 {"parent": "BookProof.DirectSumEsa.hasZeroDeficiencyOn_of_essentiallySelfAdjointOn", "child": "ChapterNavierStokesFlow", "via": ["statement"]}
 {"parent": "BookProof.DirectSumEsa.mem_dsCore", "child": "ChapterDirectSumEsa", "via": ["solution", "statement"]}
-{"parent": "BookProof.DirectSumEsa.mem_dsCore", "child": "ChapterFarisLavine", "via": ["statement"]}
+{"parent": "BookProof.DirectSumEsa.mem_dsCore", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
 {"parent": "BookProof.DirectSumEsa.single_mem_dsCore", "child": "ChapterDirectSumEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.DirectSumEsa.single_mem_dsCore", "child": "ChapterFarisLavine", "via": ["statement"]}
 {"parent": "BookProof.DirectSumEsa.subtype_comp_dsOpD", "child": "ChapterDirectSumEsa", "via": ["solution", "statement"]}
-{"parent": "BookProof.DirectSumEsa.subtype_comp_dsOpD", "child": "ChapterFarisLavine", "via": ["statement"]}
+{"parent": "BookProof.DirectSumEsa.subtype_comp_dsOpD", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
 {"parent": "BookProof.EnergyBandDecomposition.bandPart_of_mem", "child": "ChapterEnergyBandDecomposition", "via": ["solution", "statement"]}
 {"parent": "BookProof.EnergyBandDecomposition.bandPart_of_not_mem", "child": "ChapterEnergyBandDecomposition", "via": ["solution", "statement"]}
 {"parent": "BookProof.EnergyBandDecomposition.band_pairwise_disjoint", "child": "BookProof.EnergyBandDecomposition.mem_band_iff_floor", "via": ["solution"]}
@@ -34874,7 +34874,7 @@
 {"parent": "BookProof.FarisLavine.mulSymbolOp_coe", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
 {"parent": "BookProof.FarisLavine.mulSymbolOp_coe", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["solution"]}
 {"parent": "BookProof.FarisLavine.mulSymbolOp_coe", "child": "ChapterNavierStokesDeficiency", "via": ["solution"]}
-{"parent": "BookProof.FarisLavine.mulSymbolOp_coe", "child": "ChapterNavierStokesFarisLavineLift", "via": ["statement"]}
+{"parent": "BookProof.FarisLavine.mulSymbolOp_coe", "child": "ChapterNavierStokesFarisLavineLift", "via": ["solution", "statement"]}
 {"parent": "BookProof.FarisLavine.mulSymbolOp_symmetric", "child": "BookProof.FarisLavine.mulSymbolOp_coe", "via": ["solution"]}
 {"parent": "BookProof.FarisLavine.mulSymbolOp_symmetric", "child": "ChapterBandEnclosure", "via": ["solution"]}
 {"parent": "BookProof.FarisLavine.mulSymbolOp_symmetric", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
@@ -35447,8 +35447,8 @@
 {"parent": "BookProof.FockDiagonalGapChain.inner_self_ofReal", "child": "ChapterHermiteFunctions", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockDiagonalGapChain.inner_self_ofReal", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockDiagonalGapChain.inner_self_ofReal", "child": "ChapterScalaronFockGapChain", "via": ["solution", "statement"]}
-{"parent": "BookProof.FockDiagonalGapChain.inner_self_ofReal", "child": "ChapterSirkBandLedger", "via": ["statement"]}
-{"parent": "BookProof.FockDiagonalGapChain.inner_self_ofReal", "child": "ChapterTruncationGapLift", "via": ["statement"]}
+{"parent": "BookProof.FockDiagonalGapChain.inner_self_ofReal", "child": "ChapterSirkBandLedger", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockDiagonalGapChain.inner_self_ofReal", "child": "ChapterTruncationGapLift", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockDiagonalGapChain.inner_self_ofReal", "child": "ChapterYangMillsFriedrichs", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockDiagonalGapChain.norm_sq_eq_sum", "child": "BookProof.FockDiagonalGapChain.coe_eq_linearCombination", "via": ["solution"]}
 {"parent": "BookProof.FockDiagonalGapChain.norm_sq_eq_sum", "child": "BookProof.FockDiagonalGapChain.conj_mul_ofReal", "via": ["solution"]}
@@ -35760,11 +35760,11 @@
 {"parent": "BookProof.FockNumberPreservingGap.isPosCol_shiftCol_diagCol", "child": "ChapterFockOneParticleGap", "via": ["statement"]}
 {"parent": "BookProof.FockNumberPreservingGap.isPosCol_shiftCol_diagCol", "child": "ChapterFockSecondQuantization", "via": ["statement"]}
 {"parent": "BookProof.FockNumberPreservingGap.isPosCol_shiftCol_diagCol", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["statement"]}
-{"parent": "BookProof.FockNumberPreservingGap.numberCol_eq", "child": "ChapterFarisLavine", "via": ["statement"]}
+{"parent": "BookProof.FockNumberPreservingGap.numberCol_eq", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockNumberPreservingGap.numberCol_eq", "child": "ChapterFockNumberPreservingGap", "via": ["solution", "statement"]}
-{"parent": "BookProof.FockNumberPreservingGap.numberCol_eq", "child": "ChapterFockOneParticleGap", "via": ["statement"]}
-{"parent": "BookProof.FockNumberPreservingGap.numberCol_eq", "child": "ChapterFockSecondQuantization", "via": ["statement"]}
-{"parent": "BookProof.FockNumberPreservingGap.numberCol_eq", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["statement"]}
+{"parent": "BookProof.FockNumberPreservingGap.numberCol_eq", "child": "ChapterFockOneParticleGap", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockNumberPreservingGap.numberCol_eq", "child": "ChapterFockSecondQuantization", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockNumberPreservingGap.numberCol_eq", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockNumberPreservingGap.number_quadForm_ge", "child": "BookProof.FockOneParticleGap.fock_gap_quadForm", "via": ["solution"]}
 {"parent": "BookProof.FockNumberPreservingGap.number_quadForm_ge", "child": "ChapterFarisLavine", "via": ["statement"]}
 {"parent": "BookProof.FockNumberPreservingGap.number_quadForm_ge", "child": "ChapterFockNumberPreservingGap", "via": ["solution", "statement"]}
@@ -35779,11 +35779,11 @@
 {"parent": "BookProof.FockNumberPreservingGap.opCol_id", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["statement"]}
 {"parent": "BookProof.FockNumberPreservingGap.opCol_id", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["statement"]}
 {"parent": "BookProof.FockNumberPreservingGap.shiftCol_apply", "child": "BookProof.FockNumberPreservingGap.numberCol_eq", "via": ["solution"]}
-{"parent": "BookProof.FockNumberPreservingGap.shiftCol_apply", "child": "ChapterFarisLavine", "via": ["statement"]}
+{"parent": "BookProof.FockNumberPreservingGap.shiftCol_apply", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockNumberPreservingGap.shiftCol_apply", "child": "ChapterFockNumberPreservingGap", "via": ["solution", "statement"]}
-{"parent": "BookProof.FockNumberPreservingGap.shiftCol_apply", "child": "ChapterFockOneParticleGap", "via": ["statement"]}
-{"parent": "BookProof.FockNumberPreservingGap.shiftCol_apply", "child": "ChapterFockSecondQuantization", "via": ["statement"]}
-{"parent": "BookProof.FockNumberPreservingGap.shiftCol_apply", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["statement"]}
+{"parent": "BookProof.FockNumberPreservingGap.shiftCol_apply", "child": "ChapterFockOneParticleGap", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockNumberPreservingGap.shiftCol_apply", "child": "ChapterFockSecondQuantization", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockNumberPreservingGap.shiftCol_apply", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockNumberPreservingGap.shiftCol_diagCol", "child": "ChapterFarisLavine", "via": ["statement"]}
 {"parent": "BookProof.FockNumberPreservingGap.shiftCol_diagCol", "child": "ChapterFockNumberPreservingGap", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockNumberPreservingGap.shiftCol_diagCol", "child": "ChapterFockOneParticleGap", "via": ["statement"]}
@@ -36150,8 +36150,8 @@
 {"parent": "BookProof.FockSecondQuantization.support_dn", "child": "ChapterFockSecondQuantization", "via": ["statement"]}
 {"parent": "BookProof.FockSecondQuantization.support_subset_modes", "child": "ChapterFockSecondQuantization", "via": ["statement"]}
 {"parent": "BookProof.FockSecondQuantization.support_up", "child": "ChapterFockSecondQuantization", "via": ["statement"]}
-{"parent": "BookProof.FockSecondQuantization.toLpL_apply", "child": "ChapterFockSecondQuantization", "via": ["statement"]}
-{"parent": "BookProof.FockSecondQuantization.toLp_apply", "child": "ChapterFockSecondQuantization", "via": ["statement"]}
+{"parent": "BookProof.FockSecondQuantization.toLpL_apply", "child": "ChapterFockSecondQuantization", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockSecondQuantization.toLp_apply", "child": "ChapterFockSecondQuantization", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockSecondQuantization.toLp_zero", "child": "ChapterFockSecondQuantization", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockSecondQuantization.up_dn", "child": "ChapterFockSecondQuantization", "via": ["statement"]}
 {"parent": "BookProof.FockSecondQuantization.up_dn_comm", "child": "ChapterFockSecondQuantization", "via": ["statement"]}
@@ -36559,7 +36559,7 @@
 {"parent": "BookProof.FockStatistics.mem_cfermionicSector_iff_inc", "child": "ChapterWignerOrbitClassification", "via": ["statement"]}
 {"parent": "BookProof.FockStatistics.sectorEmb_apply_inc", "child": "ChapterFockStatisticsCompletion", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockStatistics.sectorEmb_apply_inc", "child": "ChapterGroupAverageEsa", "via": ["solution", "statement"]}
-{"parent": "BookProof.FockStatistics.sectorEmb_apply_inc", "child": "ChapterPermutationSectorEsa", "via": ["statement"]}
+{"parent": "BookProof.FockStatistics.sectorEmb_apply_inc", "child": "ChapterPermutationSectorEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockStatistics.sectorEmb_apply_inc", "child": "ChapterReducingSubspaceEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockStatistics.sectorEmb_apply_inc", "child": "ChapterSecondQuantizationCoreEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockStatistics.sectorEmb_apply_inc", "child": "ChapterTensorGraphCore", "via": ["solution", "statement"]}
@@ -37160,7 +37160,7 @@
 {"parent": "BookProof.FockWeightedSchur.wdeg_nonneg", "child": "ChapterFockWeightedSchurEsaPromoted", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockWeightedSchur.wdeg_nonneg", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockWeightedSchur.wdeg_nonneg", "child": "ChapterNavierStokesIkebeKato", "via": ["solution", "statement"]}
-{"parent": "BookProof.FockWeightedSchur.wdeg_nonneg", "child": "ChapterSirkBandLedger", "via": ["statement"]}
+{"parent": "BookProof.FockWeightedSchur.wdeg_nonneg", "child": "ChapterSirkBandLedger", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockWeightedSchur.wdeg_nonneg", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockWeightedSchur.wdeg_nonneg", "child": "ChapterStoneBridge", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockWeightedSchur.wdeg_up", "child": "BookProof.FockSchur.up_apply_prime", "via": ["solution"]}
@@ -37185,7 +37185,7 @@
 {"parent": "BookProof.FockWeightedSchur.wgt_apply", "child": "ChapterFockWeightedSchurEsaPromoted", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockWeightedSchur.wgt_apply", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockWeightedSchur.wgt_apply", "child": "ChapterNavierStokesIkebeKato", "via": ["solution", "statement"]}
-{"parent": "BookProof.FockWeightedSchur.wgt_apply", "child": "ChapterSirkBandLedger", "via": ["statement"]}
+{"parent": "BookProof.FockWeightedSchur.wgt_apply", "child": "ChapterSirkBandLedger", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockWeightedSchur.wgt_apply", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockWeightedSchur.wgt_apply", "child": "ChapterStoneBridge", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockWeightedSchur.wrow_le", "child": "BookProof.FockWeightedSchur.sum_le_of_vanishing", "via": ["solution"]}
@@ -38303,7 +38303,7 @@
 {"parent": "BookProof.GaugeFixing.s_gaugeField", "child": "BookProof.GaugeFixing.s_d_phi", "via": ["solution"]}
 {"parent": "BookProof.GaugeFixing.s_gaugeField", "child": "ChapterGaugeFixing", "via": ["solution", "statement"]}
 {"parent": "BookProof.GaussCoordCombo.coordComboSum_nonneg", "child": "ChapterGaussCoordCombo", "via": ["solution", "statement"]}
-{"parent": "BookProof.GaussCoordCombo.coordComboSum_nonneg", "child": "ChapterHermiteProductCore", "via": ["statement"]}
+{"parent": "BookProof.GaussCoordCombo.coordComboSum_nonneg", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.GaussCoordCombo.coordFactor_coordCombo", "child": "BookProof.GaussCoordCombo.gaussInt_coordCombo_sq", "via": ["solution"]}
 {"parent": "BookProof.GaussCoordCombo.coordFactor_coordCombo", "child": "BookProof.GaussCoordCombo.pderiv_coordCombo_of_ne", "via": ["solution"]}
 {"parent": "BookProof.GaussCoordCombo.coordFactor_coordCombo", "child": "ChapterGaussCoordCombo", "via": ["solution", "statement"]}
@@ -38335,7 +38335,7 @@
 {"parent": "BookProof.GaussCoordCombo.pderiv_aeval_of_ne", "child": "ChapterGaussCoordCombo", "via": ["solution", "statement"]}
 {"parent": "BookProof.GaussCoordCombo.pderiv_aeval_of_ne", "child": "ChapterHermiteProductCore", "via": ["statement"]}
 {"parent": "BookProof.GaussCoordCombo.pderiv_aeval_self", "child": "ChapterGaussCoordCombo", "via": ["solution", "statement"]}
-{"parent": "BookProof.GaussCoordCombo.pderiv_aeval_self", "child": "ChapterHermiteProductCore", "via": ["statement"]}
+{"parent": "BookProof.GaussCoordCombo.pderiv_aeval_self", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.GaussCoordCombo.pderiv_coordCombo_of_ne", "child": "BookProof.GaussCoordCombo.pderiv_hermiteFactor_of_ne", "via": ["solution"]}
 {"parent": "BookProof.GaussCoordCombo.pderiv_coordCombo_of_ne", "child": "ChapterGaussCoordCombo", "via": ["solution", "statement"]}
 {"parent": "BookProof.GaussCoordCombo.pderiv_coordCombo_of_ne", "child": "ChapterHermiteProductCore", "via": ["statement"]}
@@ -38812,11 +38812,11 @@
 {"parent": "BookProof.HashimotoShiftInvert.IsShiftInvertC.norm_apply_le", "child": "ChapterHashimotoComplexShifts", "via": ["statement"]}
 {"parent": "BookProof.HashimotoShiftInvert.IsShiftInvertC.opNorm_le", "child": "ChapterHashimotoComplexShifts", "via": ["statement"]}
 {"parent": "BookProof.HashimotoShiftInvert.IsShiftInvertC.shift_apply", "child": "ChapterHashimotoComplexShifts", "via": ["statement"]}
-{"parent": "BookProof.HashimotoShiftInvert.diagCLMC_apply", "child": "ChapterHashimotoComplexShifts", "via": ["statement"]}
+{"parent": "BookProof.HashimotoShiftInvert.diagCLMC_apply", "child": "ChapterHashimotoComplexShifts", "via": ["solution", "statement"]}
 {"parent": "BookProof.HashimotoShiftInvert.diagCLM_isSelfAdjoint", "child": "ChapterHashimotoShiftInvert", "via": ["solution", "statement"]}
 {"parent": "BookProof.HashimotoShiftInvert.diagCLM_norm_apply_le", "child": "ChapterHashimotoShiftInvert", "via": ["statement"]}
 {"parent": "BookProof.HashimotoShiftInvert.diagCLM_symmetric", "child": "ChapterHashimotoShiftInvert", "via": ["statement"]}
-{"parent": "BookProof.HashimotoShiftInvert.diagLinC_apply", "child": "ChapterHashimotoComplexShifts", "via": ["statement"]}
+{"parent": "BookProof.HashimotoShiftInvert.diagLinC_apply", "child": "ChapterHashimotoComplexShifts", "via": ["solution", "statement"]}
 {"parent": "BookProof.HashimotoShiftInvert.ell2ExampleMatrix_unbounded", "child": "ChapterComplexShiftCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.HashimotoShiftInvert.ell2ExampleMatrix_unbounded", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
 {"parent": "BookProof.HashimotoShiftInvert.ell2ExampleMatrix_unbounded", "child": "ChapterHashimotoShiftInvert", "via": ["solution", "statement"]}
@@ -38953,7 +38953,7 @@
 {"parent": "BookProof.HashimotoShiftInvert.norm_shiftMap_ge", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["solution", "statement"]}
 {"parent": "BookProof.HashimotoShiftInvert.norm_shiftMap_ge", "child": "ChapterYangMillsFriedrichs", "via": ["solution", "statement"]}
 {"parent": "BookProof.HashimotoShiftInvert.norm_shiftMap_ge", "child": "ChapterYangMillsFriedrichsLimit", "via": ["solution", "statement"]}
-{"parent": "BookProof.HashimotoShiftInvert.norm_single_one", "child": "ChapterHashimotoShiftInvert", "via": ["statement"]}
+{"parent": "BookProof.HashimotoShiftInvert.norm_single_one", "child": "ChapterHashimotoShiftInvert", "via": ["solution", "statement"]}
 {"parent": "BookProof.HashimotoShiftInvert.preim_eq", "child": "ChapterComplexShiftCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.HashimotoShiftInvert.preim_eq", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
 {"parent": "BookProof.HashimotoShiftInvert.preim_eq", "child": "ChapterHashimotoShiftInvert", "via": ["solution", "statement"]}
@@ -38963,8 +38963,8 @@
 {"parent": "BookProof.HashimotoShiftInvert.rkCompression_tendsto", "child": "ChapterHashimotoComplexShifts", "via": ["statement"]}
 {"parent": "BookProof.HashimotoShiftInvert.rkProj_tendsto", "child": "ChapterHashimotoComplexShifts", "via": ["statement"]}
 {"parent": "BookProof.HashimotoShiftInvert.rkSpan_mono", "child": "ChapterHashimotoComplexShifts", "via": ["statement"]}
-{"parent": "BookProof.HashimotoShiftInvert.rkVec_succ", "child": "ChapterHashimotoComplexShifts", "via": ["statement"]}
-{"parent": "BookProof.HashimotoShiftInvert.rkVec_zero", "child": "ChapterHashimotoComplexShifts", "via": ["statement"]}
+{"parent": "BookProof.HashimotoShiftInvert.rkVec_succ", "child": "ChapterHashimotoComplexShifts", "via": ["solution", "statement"]}
+{"parent": "BookProof.HashimotoShiftInvert.rkVec_zero", "child": "ChapterHashimotoComplexShifts", "via": ["solution", "statement"]}
 {"parent": "BookProof.HashimotoShiftInvert.shiftInvertC_commute", "child": "ChapterHashimotoComplexShifts", "via": ["statement"]}
 {"parent": "BookProof.HashimotoShiftInvert.shiftInvertC_comp_one_sub", "child": "ChapterHashimotoComplexShifts", "via": ["statement"]}
 {"parent": "BookProof.HashimotoShiftInvert.shiftInvertC_determines", "child": "ChapterHashimotoComplexShifts", "via": ["statement"]}
@@ -39016,8 +39016,8 @@
 {"parent": "BookProof.HashimotoShiftInvert.shiftRange_orthogonal_eq_bot", "child": "ChapterYangMillsFriedrichsLimit", "via": ["solution", "statement"]}
 {"parent": "BookProof.HashimotoShiftInvert.sirkDen_commute", "child": "ChapterHashimotoComplexShifts", "via": ["statement"]}
 {"parent": "BookProof.HashimotoShiftInvert.sirkDen_rkVec", "child": "ChapterHashimotoComplexShifts", "via": ["statement"]}
-{"parent": "BookProof.HashimotoShiftInvert.sirkDen_succ", "child": "ChapterHashimotoComplexShifts", "via": ["statement"]}
-{"parent": "BookProof.HashimotoShiftInvert.sirkDen_zero", "child": "ChapterHashimotoComplexShifts", "via": ["statement"]}
+{"parent": "BookProof.HashimotoShiftInvert.sirkDen_succ", "child": "ChapterHashimotoComplexShifts", "via": ["solution", "statement"]}
+{"parent": "BookProof.HashimotoShiftInvert.sirkDen_zero", "child": "ChapterHashimotoComplexShifts", "via": ["solution", "statement"]}
 {"parent": "BookProof.HashimotoShiftInvert.sqrtInvCoeff_abs_le_one", "child": "ChapterHashimotoShiftInvert", "via": ["solution", "statement"]}
 {"parent": "BookProof.HashimotoShiftInvert.sub_natCast_ne_zero", "child": "ChapterHashimotoComplexShifts", "via": ["statement"]}
 {"parent": "BookProof.HermiteBand.Band.add", "child": "ChapterHermiteBandCalculus", "via": ["solution", "statement"]}
@@ -40065,10 +40065,10 @@
 {"parent": "BookProof.HermiteGalerkin.finiteModeDomain_dense", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["statement"]}
 {"parent": "BookProof.HermiteGalerkin.finiteModeDomain_eq_iSup", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["statement"]}
 {"parent": "BookProof.HermiteGalerkin.finiteModeDomain_ne_top", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["statement"]}
-{"parent": "BookProof.HermiteGalerkin.finiteModeRestrict_apply", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["statement"]}
+{"parent": "BookProof.HermiteGalerkin.finiteModeRestrict_apply", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["solution", "statement"]}
 {"parent": "BookProof.HermiteGalerkin.finiteModeRestrict_hypotheses", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["statement"]}
 {"parent": "BookProof.HermiteGalerkin.finiteModeRestrict_selects_operator", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["statement"]}
-{"parent": "BookProof.HermiteGalerkin.galerkinCompression_apply", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["statement"]}
+{"parent": "BookProof.HermiteGalerkin.galerkinCompression_apply", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["solution", "statement"]}
 {"parent": "BookProof.HermiteGalerkin.galerkinCompression_tendsto", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["statement"]}
 {"parent": "BookProof.HermiteGalerkin.galerkinProj_tendsto", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["statement"]}
 {"parent": "BookProof.HermiteGalerkin.galerkinResolvent_tendsto", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["statement"]}
@@ -40139,9 +40139,9 @@
 {"parent": "BookProof.HermiteLadder.gaussInt_sub_prime", "child": "ChapterQgHermiteCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.HermiteLadder.gaussInt_sub_prime", "child": "ChapterQgHermiteFriedrichs", "via": ["solution", "statement"]}
 {"parent": "BookProof.HermiteLadder.hamPolyL_apply", "child": "ChapterDegSchrodingerCore", "via": ["solution", "statement"]}
-{"parent": "BookProof.HermiteLadder.hamPolyL_apply", "child": "ChapterFockWeightedSchurEsa", "via": ["statement"]}
+{"parent": "BookProof.HermiteLadder.hamPolyL_apply", "child": "ChapterFockWeightedSchurEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.HermiteLadder.hamPolyL_apply", "child": "ChapterHermiteLadderOrder", "via": ["solution", "statement"]}
-{"parent": "BookProof.HermiteLadder.hamPolyL_apply", "child": "ChapterHermiteLadderShift", "via": ["statement"]}
+{"parent": "BookProof.HermiteLadder.hamPolyL_apply", "child": "ChapterHermiteLadderShift", "via": ["solution", "statement"]}
 {"parent": "BookProof.HermiteLadder.hamPolyL_apply", "child": "ChapterHermiteProductBasis", "via": ["solution", "statement"]}
 {"parent": "BookProof.HermiteLadder.hamPolyL_apply", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.HermiteLadder.hamPolyL_apply", "child": "ChapterQgHermiteCore", "via": ["solution", "statement"]}
@@ -40200,9 +40200,9 @@
 {"parent": "BookProof.HermiteLadder.pgLp_zero_prime", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.HermiteLadder.pgLp_zero_prime", "child": "ChapterQgHermiteCore", "via": ["statement"]}
 {"parent": "BookProof.HermiteLadder.pgLp_zero_prime", "child": "ChapterQgHermiteFriedrichs", "via": ["statement"]}
-{"parent": "BookProof.HermiteProductBasis.annPoly_apply", "child": "ChapterHermiteProductBasis", "via": ["statement"]}
+{"parent": "BookProof.HermiteProductBasis.annPoly_apply", "child": "ChapterHermiteProductBasis", "via": ["solution", "statement"]}
 {"parent": "BookProof.HermiteProductBasis.annPoly_hermiteMvLp", "child": "ChapterHermiteProductBasis", "via": ["solution", "statement"]}
-{"parent": "BookProof.HermiteProductBasis.crePoly_apply", "child": "ChapterHermiteProductBasis", "via": ["statement"]}
+{"parent": "BookProof.HermiteProductBasis.crePoly_apply", "child": "ChapterHermiteProductBasis", "via": ["solution", "statement"]}
 {"parent": "BookProof.HermiteProductBasis.crePoly_hermiteMv", "child": "BookProof.HermiteProductBasis.crePoly_apply", "via": ["solution"]}
 {"parent": "BookProof.HermiteProductBasis.crePoly_hermiteMv", "child": "BookProof.HermiteProductBasis.pderiv_hermiteMv", "via": ["solution"]}
 {"parent": "BookProof.HermiteProductBasis.crePoly_hermiteMv", "child": "ChapterHermiteFunctions", "via": ["solution"]}
@@ -40224,7 +40224,7 @@
 {"parent": "BookProof.HermiteProductBasis.hermiteMvNorm_sub_single", "child": "ChapterHermiteProductCore", "via": ["solution"]}
 {"parent": "BookProof.HermiteProductBasis.hermiteNorm_succ", "child": "ChapterHermiteProductBasis", "via": ["statement"]}
 {"parent": "BookProof.HermiteProductBasis.pderiv_aeval_other", "child": "ChapterHermiteProductBasis", "via": ["statement"]}
-{"parent": "BookProof.HermiteProductBasis.pderiv_aeval_self", "child": "ChapterHermiteProductBasis", "via": ["statement"]}
+{"parent": "BookProof.HermiteProductBasis.pderiv_aeval_self", "child": "ChapterHermiteProductBasis", "via": ["solution", "statement"]}
 {"parent": "BookProof.HermiteProductBasis.pderiv_hermiteFactor_other", "child": "BookProof.HermiteProductBasis.pderiv_aeval_other", "via": ["solution"]}
 {"parent": "BookProof.HermiteProductBasis.pderiv_hermiteFactor_other", "child": "ChapterHermiteFunctions", "via": ["solution"]}
 {"parent": "BookProof.HermiteProductBasis.pderiv_hermiteFactor_other", "child": "ChapterHermiteProductBasis", "via": ["solution", "statement"]}
@@ -40238,7 +40238,7 @@
 {"parent": "BookProof.HermiteProductBasis.pderiv_hermiteMv", "child": "ChapterHermiteFunctions", "via": ["solution"]}
 {"parent": "BookProof.HermiteProductBasis.pderiv_hermiteMv", "child": "ChapterHermiteProductBasis", "via": ["solution", "statement"]}
 {"parent": "BookProof.HermiteProductBasis.pderiv_hermiteMv", "child": "ChapterHermiteProductCore", "via": ["solution"]}
-{"parent": "BookProof.HermiteProductBasis.pgMap_apply", "child": "ChapterHermiteProductBasis", "via": ["statement"]}
+{"parent": "BookProof.HermiteProductBasis.pgMap_apply", "child": "ChapterHermiteProductBasis", "via": ["solution", "statement"]}
 {"parent": "BookProof.HermiteProductCore.pgFun_zero", "child": "ChapterHermiteProductCore", "via": ["statement"]}
 {"parent": "BookProof.HermiteQuadraticEsa.abs_confW_sub_harmW_le", "child": "ChapterHermiteQuadraticEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.HermiteQuadraticEsa.abs_coord_le_norm", "child": "ChapterHermiteQuadraticEsa", "via": ["solution", "statement"]}
@@ -40617,7 +40617,7 @@
 {"parent": "BookProof.Howland.howland_lintegral_normSq", "child": "ChapterHowlandAutonomization", "via": ["solution", "statement"]}
 {"parent": "BookProof.Howland.howland_neg", "child": "BookProof.Howland.howland_add", "via": ["solution"]}
 {"parent": "BookProof.Howland.howland_neg", "child": "ChapterHowlandAutonomization", "via": ["solution", "statement"]}
-{"parent": "BookProof.HyperbolicQuadratic.dPoly_apply", "child": "ChapterHyperbolicQuadraticEsa", "via": ["statement"]}
+{"parent": "BookProof.HyperbolicQuadratic.dPoly_apply", "child": "ChapterHyperbolicQuadraticEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.HyperbolicQuadratic.deficiencyTrivialAt_of_diagonal", "child": "ChapterFarisLavine", "via": ["statement"]}
 {"parent": "BookProof.HyperbolicQuadratic.deficiencyTrivialAt_of_diagonal", "child": "ChapterFarisLavineCore", "via": ["statement"]}
 {"parent": "BookProof.HyperbolicQuadratic.deficiencyTrivialAt_of_diagonal", "child": "ChapterHermiteProductBasis", "via": ["statement"]}
@@ -41222,7 +41222,7 @@
 {"parent": "BookProof.ModeQuadratic.add_single_apply_self", "child": "ChapterCarlemanTwoStepPromoted", "via": ["solution", "statement"]}
 {"parent": "BookProof.ModeQuadratic.add_single_apply_self", "child": "ChapterEsaClosureCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.ModeQuadratic.add_single_apply_self", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
-{"parent": "BookProof.ModeQuadratic.add_single_apply_self", "child": "ChapterGaussCoreQuadBounds", "via": ["statement"]}
+{"parent": "BookProof.ModeQuadratic.add_single_apply_self", "child": "ChapterGaussCoreQuadBounds", "via": ["solution", "statement"]}
 {"parent": "BookProof.ModeQuadratic.add_single_apply_self", "child": "ChapterHermiteProductBasis", "via": ["solution", "statement"]}
 {"parent": "BookProof.ModeQuadratic.add_single_apply_self", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.ModeQuadratic.add_single_apply_self", "child": "ChapterHermiteRelativeBound", "via": ["solution", "statement"]}
@@ -41544,7 +41544,7 @@
 {"parent": "BookProof.ModeQuadratic.sub_single_apply_self", "child": "ChapterCarlemanTwoStepPromoted", "via": ["solution", "statement"]}
 {"parent": "BookProof.ModeQuadratic.sub_single_apply_self", "child": "ChapterEsaClosureCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.ModeQuadratic.sub_single_apply_self", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
-{"parent": "BookProof.ModeQuadratic.sub_single_apply_self", "child": "ChapterGaussCoreQuadBounds", "via": ["statement"]}
+{"parent": "BookProof.ModeQuadratic.sub_single_apply_self", "child": "ChapterGaussCoreQuadBounds", "via": ["solution", "statement"]}
 {"parent": "BookProof.ModeQuadratic.sub_single_apply_self", "child": "ChapterHermiteProductBasis", "via": ["solution", "statement"]}
 {"parent": "BookProof.ModeQuadratic.sub_single_apply_self", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.ModeQuadratic.sub_single_apply_self", "child": "ChapterHermiteRelativeBound", "via": ["solution", "statement"]}
@@ -42324,16 +42324,16 @@
 {"parent": "BookProof.NavierStokesFlow.DifferentialL2.comm_momPoly_mulXPoly", "child": "ChapterNavierStokesIkebeKato", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.DifferentialL2.comm_momPoly_mulXPoly", "child": "ChapterNavierStokesLagrangianEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.DifferentialL2.comm_momPoly_mulXPoly", "child": "ChapterNavierStokesThreeComponent", "via": ["solution", "statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.coreEquiv_coe", "child": "ChapterFarisLavine", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.coreEquiv_coe", "child": "ChapterHermiteProductBasis", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.coreEquiv_coe", "child": "ChapterHermiteProductCore", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.coreEquiv_coe", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.coreEquiv_coe", "child": "ChapterNavierStokesCanonicalVector", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.coreEquiv_coe", "child": "ChapterNavierStokesDeficiency", "via": ["statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.coreEquiv_coe", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.coreEquiv_coe", "child": "ChapterHermiteProductBasis", "via": ["solution", "statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.coreEquiv_coe", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.coreEquiv_coe", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.coreEquiv_coe", "child": "ChapterNavierStokesCanonicalVector", "via": ["solution", "statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.coreEquiv_coe", "child": "ChapterNavierStokesDeficiency", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.DifferentialL2.coreEquiv_coe", "child": "ChapterNavierStokesDifferentialL2", "via": ["solution", "statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.coreEquiv_coe", "child": "ChapterNavierStokesIkebeKato", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.coreEquiv_coe", "child": "ChapterNavierStokesLagrangianEsa", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.coreEquiv_coe", "child": "ChapterNavierStokesThreeComponent", "via": ["statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.coreEquiv_coe", "child": "ChapterNavierStokesIkebeKato", "via": ["solution", "statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.coreEquiv_coe", "child": "ChapterNavierStokesLagrangianEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.coreEquiv_coe", "child": "ChapterNavierStokesThreeComponent", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.DifferentialL2.coreOp_coe", "child": "BookProof.NavierStokesFlow.DifferentialL2.coreEquiv_coe", "via": ["solution"]}
 {"parent": "BookProof.NavierStokesFlow.DifferentialL2.coreOp_coe", "child": "BookProof.NavierStokesFlow.DifferentialL2.coreOp_coreEquiv", "via": ["solution"]}
 {"parent": "BookProof.NavierStokesFlow.DifferentialL2.coreOp_coe", "child": "ChapterFarisLavine", "via": ["statement"]}
@@ -42486,26 +42486,26 @@
 {"parent": "BookProof.NavierStokesFlow.DifferentialL2.momOp_coe_eq_differential", "child": "ChapterNavierStokesLagrangianEsa", "via": ["statement"]}
 {"parent": "BookProof.NavierStokesFlow.DifferentialL2.momOp_coe_eq_differential", "child": "ChapterNavierStokesThreeComponent", "via": ["statement"]}
 {"parent": "BookProof.NavierStokesFlow.DifferentialL2.momOp_eq_ladder", "child": "ChapterNavierStokesDifferentialL2", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.momPoly_apply", "child": "ChapterFarisLavine", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.momPoly_apply", "child": "ChapterHermiteProductBasis", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.momPoly_apply", "child": "ChapterHermiteProductCore", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.momPoly_apply", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.momPoly_apply", "child": "ChapterNavierStokesCanonicalVector", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.momPoly_apply", "child": "ChapterNavierStokesDeficiency", "via": ["statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.momPoly_apply", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.momPoly_apply", "child": "ChapterHermiteProductBasis", "via": ["solution", "statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.momPoly_apply", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.momPoly_apply", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.momPoly_apply", "child": "ChapterNavierStokesCanonicalVector", "via": ["solution", "statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.momPoly_apply", "child": "ChapterNavierStokesDeficiency", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.DifferentialL2.momPoly_apply", "child": "ChapterNavierStokesDifferentialL2", "via": ["solution", "statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.momPoly_apply", "child": "ChapterNavierStokesIkebeKato", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.momPoly_apply", "child": "ChapterNavierStokesLagrangianEsa", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.momPoly_apply", "child": "ChapterNavierStokesThreeComponent", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.mulXPoly_apply", "child": "ChapterFarisLavine", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.mulXPoly_apply", "child": "ChapterHermiteProductBasis", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.mulXPoly_apply", "child": "ChapterHermiteProductCore", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.mulXPoly_apply", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.mulXPoly_apply", "child": "ChapterNavierStokesCanonicalVector", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.mulXPoly_apply", "child": "ChapterNavierStokesDeficiency", "via": ["statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.momPoly_apply", "child": "ChapterNavierStokesIkebeKato", "via": ["solution", "statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.momPoly_apply", "child": "ChapterNavierStokesLagrangianEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.momPoly_apply", "child": "ChapterNavierStokesThreeComponent", "via": ["solution", "statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.mulXPoly_apply", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.mulXPoly_apply", "child": "ChapterHermiteProductBasis", "via": ["solution", "statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.mulXPoly_apply", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.mulXPoly_apply", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.mulXPoly_apply", "child": "ChapterNavierStokesCanonicalVector", "via": ["solution", "statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.mulXPoly_apply", "child": "ChapterNavierStokesDeficiency", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.DifferentialL2.mulXPoly_apply", "child": "ChapterNavierStokesDifferentialL2", "via": ["solution", "statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.mulXPoly_apply", "child": "ChapterNavierStokesIkebeKato", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.mulXPoly_apply", "child": "ChapterNavierStokesLagrangianEsa", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.DifferentialL2.mulXPoly_apply", "child": "ChapterNavierStokesThreeComponent", "via": ["statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.mulXPoly_apply", "child": "ChapterNavierStokesIkebeKato", "via": ["solution", "statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.mulXPoly_apply", "child": "ChapterNavierStokesLagrangianEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.NavierStokesFlow.DifferentialL2.mulXPoly_apply", "child": "ChapterNavierStokesThreeComponent", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.DifferentialL2.norm_sq_sec", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.DifferentialL2.norm_sq_sec", "child": "ChapterHermiteProductBasis", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.DifferentialL2.norm_sq_sec", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
@@ -42639,7 +42639,7 @@
 {"parent": "BookProof.NavierStokesFlow.FockCanonical.ann_ann_coe", "child": "ChapterNavierStokesEsa", "via": ["statement"]}
 {"parent": "BookProof.NavierStokesFlow.FockCanonical.ann_ann_coe", "child": "ChapterNavierStokesFockCanonical", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.FockCanonical.ann_ann_coe", "child": "ChapterNavierStokesFockManyMode", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.FockCanonical.ann_coe", "child": "ChapterNavierStokesFockCanonical", "via": ["statement"]}
+{"parent": "BookProof.NavierStokesFlow.FockCanonical.ann_coe", "child": "ChapterNavierStokesFockCanonical", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.FockCanonical.ann_cre_coe", "child": "BookProof.NavierStokesFlow.FockCanonical.ann_coe", "via": ["solution"]}
 {"parent": "BookProof.NavierStokesFlow.FockCanonical.ann_cre_coe", "child": "BookProof.NavierStokesFlow.FockCanonical.cre_coe", "via": ["solution"]}
 {"parent": "BookProof.NavierStokesFlow.FockCanonical.ann_cre_coe", "child": "BookProof.NavierStokesFlow.FockCanonical.dn_up", "via": ["solution"]}
@@ -43347,7 +43347,7 @@
 {"parent": "BookProof.NavierStokesFlow.FullEsa.latticeFull_hasZeroDeficiencyOn", "child": "ChapterNavierStokesFullEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.HermiteCanonical.amp_eq_sqrt_mul", "child": "ChapterNavierStokesHermiteCanonical", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.HermiteCanonical.ann_ann_coe", "child": "ChapterNavierStokesHermiteCanonical", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.HermiteCanonical.ann_coe", "child": "ChapterNavierStokesHermiteCanonical", "via": ["statement"]}
+{"parent": "BookProof.NavierStokesFlow.HermiteCanonical.ann_coe", "child": "ChapterNavierStokesHermiteCanonical", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.HermiteCanonical.ann_cre_coe", "child": "ChapterNavierStokesHermiteCanonical", "via": ["statement"]}
 {"parent": "BookProof.NavierStokesFlow.HermiteCanonical.anti_DS", "child": "ChapterNavierStokesHermiteCanonical", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.HermiteCanonical.bracket_DS", "child": "ChapterNavierStokesHermiteCanonical", "via": ["solution", "statement"]}
@@ -43784,7 +43784,7 @@
 {"parent": "BookProof.NavierStokesFlow.LagrangianKatoRellich.diagKR_drive", "child": "ChapterNavierStokesFullEsa", "via": ["solution"]}
 {"parent": "BookProof.NavierStokesFlow.LagrangianKatoRellich.diagKR_drive", "child": "ChapterNavierStokesLagrangianEsa", "via": ["solution"]}
 {"parent": "BookProof.NavierStokesFlow.LagrangianKatoRellich.diagKR_drive", "child": "ChapterNavierStokesLagrangianKatoRellich", "via": ["solution", "statement"]}
-{"parent": "BookProof.NavierStokesFlow.LagrangianKatoRellich.diagKR_drive", "child": "ChapterSirkBandLedger", "via": ["statement"]}
+{"parent": "BookProof.NavierStokesFlow.LagrangianKatoRellich.diagKR_drive", "child": "ChapterSirkBandLedger", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.LagrangianKatoRellich.diagKR_hFull_essentiallySelfAdjointOn", "child": "ChapterNavierStokesLagrangianKatoRellich", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.LagrangianKatoRellich.diagKR_hFull_essentiallySelfAdjointOn", "child": "ChapterRitzCertificate", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.LagrangianKatoRellich.diagKR_hFull_essentiallySelfAdjointOn", "child": "ChapterSirkBandLedger", "via": ["solution", "statement"]}
@@ -44008,7 +44008,7 @@
 {"parent": "BookProof.NavierStokesFlow.LagrangianNS.flowUnitary_group", "child": "ChapterNavierStokesFlow", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.LagrangianNS.kinetic_posSemidef", "child": "ChapterNavierStokesFlow", "via": ["statement"]}
 {"parent": "BookProof.NavierStokesFlow.LagrangianNS.sum_sq_posSemidef", "child": "ChapterNavierStokesFlow", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.LagrangianNS.transformed_hamiltonian_decomposition", "child": "ChapterNavierStokesFlow", "via": ["statement"]}
+{"parent": "BookProof.NavierStokesFlow.LagrangianNS.transformed_hamiltonian_decomposition", "child": "ChapterNavierStokesFlow", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.LagrangianNS.transformed_hamiltonian_hermitian", "child": "BookProof.NavierStokesFlow.LagrangianNS.kinetic_posSemidef", "via": ["solution"]}
 {"parent": "BookProof.NavierStokesFlow.LagrangianNS.transformed_hamiltonian_hermitian", "child": "BookProof.NavierStokesFlow.LagrangianNS.viscous_posSemidef", "via": ["solution"]}
 {"parent": "BookProof.NavierStokesFlow.LagrangianNS.transformed_hamiltonian_hermitian", "child": "ChapterF7", "via": ["statement"]}
@@ -44280,7 +44280,7 @@
 {"parent": "BookProof.NavierStokesFlow.SecondQuant.fockCore_ne_top", "child": "ChapterNavierStokesFockFarisLavine", "via": ["solution"]}
 {"parent": "BookProof.NavierStokesFlow.SecondQuant.fockCore_ne_top", "child": "ChapterNavierStokesSecondQuant", "via": ["statement"]}
 {"parent": "BookProof.NavierStokesFlow.SecondQuant.fockOp_apply", "child": "ChapterNavierStokesFockFarisLavine", "via": ["solution"]}
-{"parent": "BookProof.NavierStokesFlow.SecondQuant.fockOp_apply", "child": "ChapterNavierStokesSecondQuant", "via": ["statement"]}
+{"parent": "BookProof.NavierStokesFlow.SecondQuant.fockOp_apply", "child": "ChapterNavierStokesSecondQuant", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.SecondQuant.fockOp_commDom", "child": "ChapterNavierStokesFockFarisLavine", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.SecondQuant.fockOp_comp", "child": "ChapterNavierStokesFockFarisLavine", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.SecondQuant.fockOp_ge_norm_sq", "child": "ChapterFockSecondQuantization", "via": ["solution"]}
@@ -44830,7 +44830,7 @@
 {"parent": "BookProof.NavierStokesFlow.ns_esa_of_farisLavine", "child": "ChapterNavierStokesFlow", "via": ["statement"]}
 {"parent": "BookProof.NavierStokesFlow.ns_esa_of_farisLavine_dense", "child": "ChapterNavierStokesFlow", "via": ["statement"]}
 {"parent": "BookProof.NavierStokesFlow.ns_outer_degree_le_two", "child": "ChapterNavierStokesFlow", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.restrictToTop_apply", "child": "ChapterNavierStokesFlow", "via": ["statement"]}
+{"parent": "BookProof.NavierStokesFlow.restrictToTop_apply", "child": "ChapterNavierStokesFlow", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.secondDerivativeField_momentum", "child": "BookProof.NavierStokesFlow.ccr_field", "via": ["solution"]}
 {"parent": "BookProof.NavierStokesFlow.secondDerivativeField_momentum", "child": "ChapterNavierStokesFlow", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.single_mem_finiteModes", "child": "ChapterNavierStokesCauchy", "via": ["solution"]}
@@ -46060,10 +46060,10 @@
 {"parent": "BookProof.OperatorSeries.essentiallySelfAdjointOn_finiteModes_of_series", "child": "ChapterNavierStokesEsa", "via": ["statement"]}
 {"parent": "BookProof.OperatorSeries.essentiallySelfAdjointOn_finiteModes_of_series", "child": "ChapterNavierStokesIkebeKato", "via": ["solution", "statement"]}
 {"parent": "BookProof.OperatorSeries.essentiallySelfAdjointOn_finiteModes_of_series", "child": "ChapterOperatorSeriesEsa", "via": ["solution", "statement"]}
-{"parent": "BookProof.OperatorSeries.seriesOp_apply", "child": "ChapterFarisLavine", "via": ["statement"]}
-{"parent": "BookProof.OperatorSeries.seriesOp_apply", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["statement"]}
-{"parent": "BookProof.OperatorSeries.seriesOp_apply", "child": "ChapterNavierStokesDeficiency", "via": ["statement"]}
-{"parent": "BookProof.OperatorSeries.seriesOp_apply", "child": "ChapterNavierStokesIkebeKato", "via": ["statement"]}
+{"parent": "BookProof.OperatorSeries.seriesOp_apply", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
+{"parent": "BookProof.OperatorSeries.seriesOp_apply", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.OperatorSeries.seriesOp_apply", "child": "ChapterNavierStokesDeficiency", "via": ["solution", "statement"]}
+{"parent": "BookProof.OperatorSeries.seriesOp_apply", "child": "ChapterNavierStokesIkebeKato", "via": ["solution", "statement"]}
 {"parent": "BookProof.OperatorSeries.seriesOp_apply", "child": "ChapterOperatorSeriesEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.OperatorSeries.seriesOp_commForm_le", "child": "BookProof.OperatorSeries.commForm_eq_neg_two_im", "via": ["solution"]}
 {"parent": "BookProof.OperatorSeries.seriesOp_commForm_le", "child": "BookProof.OperatorSeries.seriesOp_hasSum", "via": ["solution"]}
@@ -46757,7 +46757,7 @@
 {"parent": "BookProof.Qg3DGaugeEsa.qgSigned_essentiallySelfAdjointOn_core", "child": "ChapterSirkTrotterKato", "via": ["statement"]}
 {"parent": "BookProof.Qg3DGaugeEsa.qgSigned_essentiallySelfAdjointOn_core", "child": "ChapterStoneBridge", "via": ["statement"]}
 {"parent": "BookProof.Qg3DGaugeEsa.qgSigned_essentiallySelfAdjointOn_core", "child": "ChapterYangMillsHermite", "via": ["statement"]}
-{"parent": "BookProof.Qg3DGaugeEsa.sum_single_X", "child": "ChapterQg3DGaugeEsa", "via": ["statement"]}
+{"parent": "BookProof.Qg3DGaugeEsa.sum_single_X", "child": "ChapterQg3DGaugeEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.Qg3DGaugeEsa.sum_torsionVec_X", "child": "BookProof.Qg3DGaugeEsa.sum_single_X", "via": ["solution"]}
 {"parent": "BookProof.Qg3DGaugeEsa.sum_torsionVec_X", "child": "ChapterEsaClosureCore", "via": ["statement"]}
 {"parent": "BookProof.Qg3DGaugeEsa.sum_torsionVec_X", "child": "ChapterFarisLavine", "via": ["statement"]}
@@ -47374,7 +47374,7 @@
 {"parent": "BookProof.QgHermiteFriedrichs.coordLine_apply", "child": "ChapterHermiteProductCore", "via": ["solution"]}
 {"parent": "BookProof.QgHermiteFriedrichs.coordLine_apply", "child": "ChapterQgHermiteCore", "via": ["solution"]}
 {"parent": "BookProof.QgHermiteFriedrichs.coordLine_apply", "child": "ChapterQgHermiteFriedrichs", "via": ["solution", "statement"]}
-{"parent": "BookProof.QgHermiteFriedrichs.coordLine_apply", "child": "ChapterSirkBandLedger", "via": ["statement"]}
+{"parent": "BookProof.QgHermiteFriedrichs.coordLine_apply", "child": "ChapterSirkBandLedger", "via": ["solution", "statement"]}
 {"parent": "BookProof.QgHermiteFriedrichs.coordLine_apply", "child": "ChapterStarobinskyPotential", "via": ["solution"]}
 {"parent": "BookProof.QgHermiteFriedrichs.coordLine_apply", "child": "ChapterYangMillsFriedrichs", "via": ["solution"]}
 {"parent": "BookProof.QgHermiteFriedrichs.coordLine_self", "child": "BookProof.QgHermiteFriedrichs.coordLine_apply", "via": ["solution"]}
@@ -47393,7 +47393,7 @@
 {"parent": "BookProof.QgHermiteFriedrichs.coreEquiv_apply", "child": "ChapterHermiteProductCore", "via": ["solution"]}
 {"parent": "BookProof.QgHermiteFriedrichs.coreEquiv_apply", "child": "ChapterQgHermiteCore", "via": ["solution"]}
 {"parent": "BookProof.QgHermiteFriedrichs.coreEquiv_apply", "child": "ChapterQgHermiteFriedrichs", "via": ["solution", "statement"]}
-{"parent": "BookProof.QgHermiteFriedrichs.coreEquiv_apply", "child": "ChapterSirkBandLedger", "via": ["statement"]}
+{"parent": "BookProof.QgHermiteFriedrichs.coreEquiv_apply", "child": "ChapterSirkBandLedger", "via": ["solution", "statement"]}
 {"parent": "BookProof.QgHermiteFriedrichs.coreEquiv_apply", "child": "ChapterStarobinskyPotential", "via": ["solution"]}
 {"parent": "BookProof.QgHermiteFriedrichs.coreEquiv_apply", "child": "ChapterYangMillsFriedrichs", "via": ["solution"]}
 {"parent": "BookProof.QgHermiteFriedrichs.coreEquiv_symm_pgLp", "child": "ChapterBandEnclosure", "via": ["solution"]}
@@ -47429,7 +47429,7 @@
 {"parent": "BookProof.QgHermiteFriedrichs.cpoly_add", "child": "ChapterHermiteProductCore", "via": ["solution"]}
 {"parent": "BookProof.QgHermiteFriedrichs.cpoly_add", "child": "ChapterQgHermiteCore", "via": ["solution"]}
 {"parent": "BookProof.QgHermiteFriedrichs.cpoly_add", "child": "ChapterQgHermiteFriedrichs", "via": ["solution", "statement"]}
-{"parent": "BookProof.QgHermiteFriedrichs.cpoly_add", "child": "ChapterSirkBandLedger", "via": ["statement"]}
+{"parent": "BookProof.QgHermiteFriedrichs.cpoly_add", "child": "ChapterSirkBandLedger", "via": ["solution", "statement"]}
 {"parent": "BookProof.QgHermiteFriedrichs.cpoly_add", "child": "ChapterStarobinskyPotential", "via": ["solution"]}
 {"parent": "BookProof.QgHermiteFriedrichs.cpoly_add", "child": "ChapterYangMillsFriedrichs", "via": ["solution"]}
 {"parent": "BookProof.QgHermiteFriedrichs.cpoly_coreD", "child": "BookProof.QgHermiteFriedrichs.cpoly_C", "via": ["solution"]}
@@ -47464,7 +47464,7 @@
 {"parent": "BookProof.QgHermiteFriedrichs.cpoly_mul", "child": "ChapterHermiteProductCore", "via": ["solution"]}
 {"parent": "BookProof.QgHermiteFriedrichs.cpoly_mul", "child": "ChapterQgHermiteCore", "via": ["solution"]}
 {"parent": "BookProof.QgHermiteFriedrichs.cpoly_mul", "child": "ChapterQgHermiteFriedrichs", "via": ["solution", "statement"]}
-{"parent": "BookProof.QgHermiteFriedrichs.cpoly_mul", "child": "ChapterSirkBandLedger", "via": ["statement"]}
+{"parent": "BookProof.QgHermiteFriedrichs.cpoly_mul", "child": "ChapterSirkBandLedger", "via": ["solution", "statement"]}
 {"parent": "BookProof.QgHermiteFriedrichs.cpoly_mul", "child": "ChapterStarobinskyPotential", "via": ["solution"]}
 {"parent": "BookProof.QgHermiteFriedrichs.cpoly_mul", "child": "ChapterYangMillsFriedrichs", "via": ["solution"]}
 {"parent": "BookProof.QgHermiteFriedrichs.cpoly_neg", "child": "ChapterBandEnclosure", "via": ["solution"]}
@@ -47473,7 +47473,7 @@
 {"parent": "BookProof.QgHermiteFriedrichs.cpoly_neg", "child": "ChapterHermiteProductCore", "via": ["solution"]}
 {"parent": "BookProof.QgHermiteFriedrichs.cpoly_neg", "child": "ChapterQgHermiteCore", "via": ["solution"]}
 {"parent": "BookProof.QgHermiteFriedrichs.cpoly_neg", "child": "ChapterQgHermiteFriedrichs", "via": ["solution", "statement"]}
-{"parent": "BookProof.QgHermiteFriedrichs.cpoly_neg", "child": "ChapterSirkBandLedger", "via": ["statement"]}
+{"parent": "BookProof.QgHermiteFriedrichs.cpoly_neg", "child": "ChapterSirkBandLedger", "via": ["solution", "statement"]}
 {"parent": "BookProof.QgHermiteFriedrichs.cpoly_neg", "child": "ChapterStarobinskyPotential", "via": ["solution"]}
 {"parent": "BookProof.QgHermiteFriedrichs.cpoly_neg", "child": "ChapterYangMillsFriedrichs", "via": ["solution"]}
 {"parent": "BookProof.QgHermiteFriedrichs.cpoly_pderiv", "child": "ChapterBandEnclosure", "via": ["solution"]}
@@ -47491,7 +47491,7 @@
 {"parent": "BookProof.QgHermiteFriedrichs.cpoly_sub", "child": "ChapterHermiteProductCore", "via": ["solution"]}
 {"parent": "BookProof.QgHermiteFriedrichs.cpoly_sub", "child": "ChapterQgHermiteCore", "via": ["solution"]}
 {"parent": "BookProof.QgHermiteFriedrichs.cpoly_sub", "child": "ChapterQgHermiteFriedrichs", "via": ["solution", "statement"]}
-{"parent": "BookProof.QgHermiteFriedrichs.cpoly_sub", "child": "ChapterSirkBandLedger", "via": ["statement"]}
+{"parent": "BookProof.QgHermiteFriedrichs.cpoly_sub", "child": "ChapterSirkBandLedger", "via": ["solution", "statement"]}
 {"parent": "BookProof.QgHermiteFriedrichs.cpoly_sub", "child": "ChapterStarobinskyPotential", "via": ["solution"]}
 {"parent": "BookProof.QgHermiteFriedrichs.cpoly_sub", "child": "ChapterYangMillsFriedrichs", "via": ["solution"]}
 {"parent": "BookProof.QgHermiteFriedrichs.cpoly_sum", "child": "ChapterBandEnclosure", "via": ["solution"]}
@@ -50074,13 +50074,13 @@
 {"parent": "BookProof.QuadraticRotation.rotHermiteLp_total", "child": "ChapterNavierStokesDifferentialL2", "via": ["statement"]}
 {"parent": "BookProof.QuadraticRotation.rotHermiteLp_total", "child": "ChapterQuadraticRotationEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuadraticRotation.rotHermiteLp_total", "child": "ChapterShiftedQuadraticMatrixEsa", "via": ["statement"]}
-{"parent": "BookProof.QuadraticRotation.rotPoly_C", "child": "ChapterFarisLavine", "via": ["statement"]}
-{"parent": "BookProof.QuadraticRotation.rotPoly_C", "child": "ChapterHermiteProductBasis", "via": ["statement"]}
-{"parent": "BookProof.QuadraticRotation.rotPoly_C", "child": "ChapterHermiteProductCore", "via": ["statement"]}
-{"parent": "BookProof.QuadraticRotation.rotPoly_C", "child": "ChapterHyperbolicQuadraticEsa", "via": ["statement"]}
-{"parent": "BookProof.QuadraticRotation.rotPoly_C", "child": "ChapterNavierStokesDifferentialL2", "via": ["statement"]}
+{"parent": "BookProof.QuadraticRotation.rotPoly_C", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadraticRotation.rotPoly_C", "child": "ChapterHermiteProductBasis", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadraticRotation.rotPoly_C", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadraticRotation.rotPoly_C", "child": "ChapterHyperbolicQuadraticEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadraticRotation.rotPoly_C", "child": "ChapterNavierStokesDifferentialL2", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuadraticRotation.rotPoly_C", "child": "ChapterQuadraticRotationEsa", "via": ["solution", "statement"]}
-{"parent": "BookProof.QuadraticRotation.rotPoly_C", "child": "ChapterShiftedQuadraticMatrixEsa", "via": ["statement"]}
+{"parent": "BookProof.QuadraticRotation.rotPoly_C", "child": "ChapterShiftedQuadraticMatrixEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuadraticRotation.rotPoly_X", "child": "ChapterFarisLavine", "via": ["statement"]}
 {"parent": "BookProof.QuadraticRotation.rotPoly_X", "child": "ChapterHermiteProductBasis", "via": ["statement"]}
 {"parent": "BookProof.QuadraticRotation.rotPoly_X", "child": "ChapterHermiteProductCore", "via": ["statement"]}
@@ -50699,8 +50699,8 @@
 {"parent": "BookProof.QuantumGravityDensitized.densTetrad_recover", "child": "ChapterBddBelowFiberSumEsa", "via": ["statement"]}
 {"parent": "BookProof.QuantumGravityDensitized.densTetrad_recover", "child": "ChapterFarisLavine", "via": ["statement"]}
 {"parent": "BookProof.QuantumGravityDensitized.densTetrad_recover", "child": "ChapterQuantumGravityDensitized", "via": ["solution", "statement"]}
-{"parent": "BookProof.QuantumGravityDensitized.densY_nonneg", "child": "ChapterBddBelowFiberSumEsa", "via": ["statement"]}
-{"parent": "BookProof.QuantumGravityDensitized.densY_nonneg", "child": "ChapterFarisLavine", "via": ["statement"]}
+{"parent": "BookProof.QuantumGravityDensitized.densY_nonneg", "child": "ChapterBddBelowFiberSumEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuantumGravityDensitized.densY_nonneg", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuantumGravityDensitized.densY_nonneg", "child": "ChapterQuantumGravityDensitized", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuantumGravityDensitized.densY_pos", "child": "ChapterBddBelowFiberSumEsa", "via": ["statement"]}
 {"parent": "BookProof.QuantumGravityDensitized.densY_pos", "child": "ChapterFarisLavine", "via": ["statement"]}
@@ -52954,7 +52954,7 @@
 {"parent": "BookProof.ShiftedHermiteCore.coreEquivT_coe", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.ShiftedHermiteCore.coreEquivT_coe", "child": "ChapterHermiteRelativeBound", "via": ["solution"]}
 {"parent": "BookProof.ShiftedHermiteCore.coreEquivT_coe", "child": "ChapterHyperbolicQuadraticEsa", "via": ["solution", "statement"]}
-{"parent": "BookProof.ShiftedHermiteCore.coreEquivT_coe", "child": "ChapterNavierStokesDiffFarisLavine", "via": ["statement"]}
+{"parent": "BookProof.ShiftedHermiteCore.coreEquivT_coe", "child": "ChapterNavierStokesDiffFarisLavine", "via": ["solution", "statement"]}
 {"parent": "BookProof.ShiftedHermiteCore.coreEquivT_coe", "child": "ChapterNavierStokesDifferentialL2", "via": ["solution", "statement"]}
 {"parent": "BookProof.ShiftedHermiteCore.coreEquivT_coe", "child": "ChapterShiftedHermiteCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.ShiftedHermiteCore.coreOpT_coe", "child": "BookProof.ShiftedHermiteCore.coreEquivT_coe", "via": ["solution"]}
@@ -53038,14 +53038,14 @@
 {"parent": "BookProof.ShiftedHermiteCore.momTPoly_apply", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.ShiftedHermiteCore.momTPoly_apply", "child": "ChapterHermiteRelativeBound", "via": ["solution"]}
 {"parent": "BookProof.ShiftedHermiteCore.momTPoly_apply", "child": "ChapterHyperbolicQuadraticEsa", "via": ["solution", "statement"]}
-{"parent": "BookProof.ShiftedHermiteCore.momTPoly_apply", "child": "ChapterNavierStokesDiffFarisLavine", "via": ["statement"]}
+{"parent": "BookProof.ShiftedHermiteCore.momTPoly_apply", "child": "ChapterNavierStokesDiffFarisLavine", "via": ["solution", "statement"]}
 {"parent": "BookProof.ShiftedHermiteCore.momTPoly_apply", "child": "ChapterNavierStokesDifferentialL2", "via": ["solution", "statement"]}
 {"parent": "BookProof.ShiftedHermiteCore.momTPoly_apply", "child": "ChapterShiftedHermiteCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.ShiftedHermiteCore.mulXTPoly_apply", "child": "ChapterHermiteProductBasis", "via": ["solution", "statement"]}
 {"parent": "BookProof.ShiftedHermiteCore.mulXTPoly_apply", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.ShiftedHermiteCore.mulXTPoly_apply", "child": "ChapterHermiteRelativeBound", "via": ["solution"]}
 {"parent": "BookProof.ShiftedHermiteCore.mulXTPoly_apply", "child": "ChapterHyperbolicQuadraticEsa", "via": ["solution", "statement"]}
-{"parent": "BookProof.ShiftedHermiteCore.mulXTPoly_apply", "child": "ChapterNavierStokesDiffFarisLavine", "via": ["statement"]}
+{"parent": "BookProof.ShiftedHermiteCore.mulXTPoly_apply", "child": "ChapterNavierStokesDiffFarisLavine", "via": ["solution", "statement"]}
 {"parent": "BookProof.ShiftedHermiteCore.mulXTPoly_apply", "child": "ChapterNavierStokesDifferentialL2", "via": ["solution", "statement"]}
 {"parent": "BookProof.ShiftedHermiteCore.mulXTPoly_apply", "child": "ChapterShiftedHermiteCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.ShiftedHermiteCore.orthonormal_hermiteTLp", "child": "BookProof.ShiftedHermiteCore.inner_hermiteTLp", "via": ["solution"]}
@@ -54312,11 +54312,11 @@
 {"parent": "BookProof.SmBrstGhost.fermiBilin_comm_creat", "child": "ChapterSmBrstGhost", "via": ["solution", "statement"]}
 {"parent": "BookProof.SmBrstGhost.fermiBilin_comm_creat", "child": "ChapterSmCarAlgebra", "via": ["statement"]}
 {"parent": "BookProof.SmBrstGhost.fermiBilin_comm_creat", "child": "ChapterYangMillsSU3", "via": ["statement"]}
-{"parent": "BookProof.SmBrstGhost.fermiBilin_eq4", "child": "ChapterBRSTNilpotent", "via": ["statement"]}
-{"parent": "BookProof.SmBrstGhost.fermiBilin_eq4", "child": "ChapterNavierStokesFockSpace", "via": ["statement"]}
+{"parent": "BookProof.SmBrstGhost.fermiBilin_eq4", "child": "ChapterBRSTNilpotent", "via": ["solution", "statement"]}
+{"parent": "BookProof.SmBrstGhost.fermiBilin_eq4", "child": "ChapterNavierStokesFockSpace", "via": ["solution", "statement"]}
 {"parent": "BookProof.SmBrstGhost.fermiBilin_eq4", "child": "ChapterSmBrstGhost", "via": ["solution", "statement"]}
-{"parent": "BookProof.SmBrstGhost.fermiBilin_eq4", "child": "ChapterSmCarAlgebra", "via": ["statement"]}
-{"parent": "BookProof.SmBrstGhost.fermiBilin_eq4", "child": "ChapterYangMillsSU3", "via": ["statement"]}
+{"parent": "BookProof.SmBrstGhost.fermiBilin_eq4", "child": "ChapterSmCarAlgebra", "via": ["solution", "statement"]}
+{"parent": "BookProof.SmBrstGhost.fermiBilin_eq4", "child": "ChapterYangMillsSU3", "via": ["solution", "statement"]}
 {"parent": "BookProof.SmBrstGhost.fermiBilin_lie", "child": "BookProof.SmBrstGhost.creat_annih_commutator", "via": ["solution"]}
 {"parent": "BookProof.SmBrstGhost.fermiBilin_lie", "child": "BookProof.SmBrstGhost.fermiBilin_mul4", "via": ["solution"]}
 {"parent": "BookProof.SmBrstGhost.fermiBilin_lie", "child": "BookProof.SmBrstGhost.fermiBilin_sub", "via": ["solution"]}
@@ -55960,7 +55960,7 @@
 {"parent": "BookProof.StoneBridge.unboundedSelfAdjointOf_domain", "child": "ChapterBandEnclosure", "via": ["solution"]}
 {"parent": "BookProof.StoneBridge.unboundedSelfAdjointOf_domain", "child": "ChapterEsaClosureCore", "via": ["solution"]}
 {"parent": "BookProof.StoneBridge.unboundedSelfAdjointOf_domain", "child": "ChapterFarisLavine", "via": ["solution"]}
-{"parent": "BookProof.StoneBridge.unboundedSelfAdjointOf_domain", "child": "ChapterSirkBandLedger", "via": ["statement"]}
+{"parent": "BookProof.StoneBridge.unboundedSelfAdjointOf_domain", "child": "ChapterSirkBandLedger", "via": ["solution", "statement"]}
 {"parent": "BookProof.StoneBridge.unboundedSelfAdjointOf_domain", "child": "ChapterSirkTrotterKato", "via": ["solution"]}
 {"parent": "BookProof.StoneBridge.unboundedSelfAdjointOf_domain", "child": "ChapterStoneBridge", "via": ["solution", "statement"]}
 {"parent": "BookProof.StoneBridge.unboundedSelfAdjointOf_domain", "child": "ChapterUnitaryTransport", "via": ["solution"]}
@@ -55968,7 +55968,7 @@
 {"parent": "BookProof.StoneBridge.unboundedSelfAdjointOf_op", "child": "ChapterBandEnclosure", "via": ["solution"]}
 {"parent": "BookProof.StoneBridge.unboundedSelfAdjointOf_op", "child": "ChapterEsaClosureCore", "via": ["solution"]}
 {"parent": "BookProof.StoneBridge.unboundedSelfAdjointOf_op", "child": "ChapterFarisLavine", "via": ["solution"]}
-{"parent": "BookProof.StoneBridge.unboundedSelfAdjointOf_op", "child": "ChapterSirkBandLedger", "via": ["statement"]}
+{"parent": "BookProof.StoneBridge.unboundedSelfAdjointOf_op", "child": "ChapterSirkBandLedger", "via": ["solution", "statement"]}
 {"parent": "BookProof.StoneBridge.unboundedSelfAdjointOf_op", "child": "ChapterSirkTrotterKato", "via": ["solution"]}
 {"parent": "BookProof.StoneBridge.unboundedSelfAdjointOf_op", "child": "ChapterStoneBridge", "via": ["solution", "statement"]}
 {"parent": "BookProof.StoneBridge.unboundedSelfAdjointOf_op", "child": "ChapterUnitaryTransport", "via": ["solution"]}
@@ -58238,7 +58238,7 @@
 {"parent": "BookProof.YangMillsFriedrichsLimit.sirk_limit_unique", "child": "ChapterYangMillsFriedrichs", "via": ["solution"]}
 {"parent": "BookProof.YangMillsFriedrichsLimit.sirk_limit_unique", "child": "ChapterYangMillsFriedrichsLimit", "via": ["solution", "statement"]}
 {"parent": "BookProof.YangMillsFriedrichsLimit.symmetricOn_top_of_dense", "child": "ChapterYangMillsFriedrichsLimit", "via": ["statement"]}
-{"parent": "BookProof.YangMillsFriedrichsLimit.topRestrict_apply", "child": "ChapterYangMillsFriedrichsLimit", "via": ["statement"]}
+{"parent": "BookProof.YangMillsFriedrichsLimit.topRestrict_apply", "child": "ChapterYangMillsFriedrichsLimit", "via": ["solution", "statement"]}
 {"parent": "BookProof.YangMillsFriedrichsLimit.weyl_friedrichs_bounded", "child": "BookProof.YangMillsFriedrichsLimit.sirk_limit_eq_positive_selfadjoint_extension", "via": ["solution"]}
 {"parent": "BookProof.YangMillsFriedrichsLimit.weyl_friedrichs_bounded", "child": "ChapterFarisLavine", "via": ["solution"]}
 {"parent": "BookProof.YangMillsFriedrichsLimit.weyl_friedrichs_bounded", "child": "ChapterH5", "via": ["solution"]}
@@ -58257,13 +58257,13 @@
 {"parent": "BookProof.YangMillsGhost.fibreHam_abelian_esa", "child": "ChapterYangMillsAbelianEsa", "via": ["statement"]}
 {"parent": "BookProof.YangMillsGhost.fibreHam_abelian_esa", "child": "ChapterYangMillsGhostSector", "via": ["solution", "statement"]}
 {"parent": "BookProof.YangMillsGhost.fibreHam_abelian_esa", "child": "ChapterYangMillsHermite", "via": ["statement"]}
-{"parent": "BookProof.YangMillsGhost.fibreHam_apply", "child": "ChapterDirectSumEsa", "via": ["statement"]}
+{"parent": "BookProof.YangMillsGhost.fibreHam_apply", "child": "ChapterDirectSumEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.YangMillsGhost.fibreHam_apply", "child": "ChapterEsaClosureCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.YangMillsGhost.fibreHam_apply", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
 {"parent": "BookProof.YangMillsGhost.fibreHam_apply", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.YangMillsGhost.fibreHam_apply", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
 {"parent": "BookProof.YangMillsGhost.fibreHam_apply", "child": "ChapterStoneBridge", "via": ["solution", "statement"]}
-{"parent": "BookProof.YangMillsGhost.fibreHam_apply", "child": "ChapterYangMillsAbelianEsa", "via": ["statement"]}
+{"parent": "BookProof.YangMillsGhost.fibreHam_apply", "child": "ChapterYangMillsAbelianEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.YangMillsGhost.fibreHam_apply", "child": "ChapterYangMillsGhostSector", "via": ["solution", "statement"]}
 {"parent": "BookProof.YangMillsGhost.fibreHam_apply", "child": "ChapterYangMillsHermite", "via": ["solution", "statement"]}
 {"parent": "BookProof.YangMillsGhost.fibreHam_symmetricOn", "child": "BookProof.YangMillsGhost.fibreHam_apply", "via": ["solution"]}
@@ -63200,9 +63200,9 @@
 {"parent": "BoundedParamMDP.IntervalEval.theorem10_contraction", "child": "BoundedParamMDP_IntervalEval_IntervalPolicyEvaluation", "via": ["solution", "statement"]}
 {"parent": "BoundedParamMDP.IntervalEval.theorem10_contraction", "child": "BoundedParamMDP_Optimal_BMDP", "via": ["solution", "statement"]}
 {"parent": "BoundedParamMDP.IntervalEval.theorem10_contraction", "child": "BoundedParamMDP_Optimal_MDP", "via": ["solution", "statement"]}
-{"parent": "BoundedParamMDP.IntervalEval.theorem11_fixed_points", "child": "BoundedParamMDP_IntervalEval_IntervalPolicyEvaluation", "via": ["statement"]}
-{"parent": "BoundedParamMDP.IntervalEval.theorem11_fixed_points", "child": "BoundedParamMDP_Optimal_BMDP", "via": ["statement"]}
-{"parent": "BoundedParamMDP.IntervalEval.theorem11_fixed_points", "child": "BoundedParamMDP_Optimal_MDP", "via": ["statement"]}
+{"parent": "BoundedParamMDP.IntervalEval.theorem11_fixed_points", "child": "BoundedParamMDP_IntervalEval_IntervalPolicyEvaluation", "via": ["solution", "statement"]}
+{"parent": "BoundedParamMDP.IntervalEval.theorem11_fixed_points", "child": "BoundedParamMDP_Optimal_BMDP", "via": ["solution", "statement"]}
+{"parent": "BoundedParamMDP.IntervalEval.theorem11_fixed_points", "child": "BoundedParamMDP_Optimal_MDP", "via": ["solution", "statement"]}
 {"parent": "BoundedParamMDP.IntervalEval.theorem13a_contraction", "child": "BoundedParamMDP_IntervalEval_IntervalValueIteration", "via": ["solution", "statement"]}
 {"parent": "BoundedParamMDP.IntervalEval.theorem13a_contraction", "child": "BoundedParamMDP_Optimal_BMDP", "via": ["solution", "statement"]}
 {"parent": "BoundedParamMDP.IntervalEval.theorem13a_contraction", "child": "BoundedParamMDP_Optimal_MDP", "via": ["solution", "statement"]}
@@ -72126,12 +72126,12 @@
 {"parent": "BypassMonster.Falcon.lemma_A_10_expected", "child": "BypassMonster_Falcon_Model", "via": ["statement"]}
 {"parent": "BypassMonster.Falcon.lemma_A_2", "child": "BypassMonster_Falcon_Analysis", "via": ["statement"]}
 {"parent": "BypassMonster.Falcon.lemma_A_2", "child": "BypassMonster_Falcon_Model", "via": ["statement"]}
-{"parent": "BypassMonster.Falcon.lemma_A_3", "child": "BypassMonster_Falcon_Analysis", "via": ["statement"]}
-{"parent": "BypassMonster.Falcon.lemma_A_3", "child": "BypassMonster_Falcon_Model", "via": ["statement"]}
+{"parent": "BypassMonster.Falcon.lemma_A_3", "child": "BypassMonster_Falcon_Analysis", "via": ["solution", "statement"]}
+{"parent": "BypassMonster.Falcon.lemma_A_3", "child": "BypassMonster_Falcon_Model", "via": ["solution", "statement"]}
 {"parent": "BypassMonster.Falcon.lemma_A_4", "child": "BypassMonster_Falcon_Analysis", "via": ["statement"]}
 {"parent": "BypassMonster.Falcon.lemma_A_4", "child": "BypassMonster_Falcon_Model", "via": ["statement"]}
-{"parent": "BypassMonster.Falcon.lemma_A_5", "child": "BypassMonster_Falcon_Analysis", "via": ["statement"]}
-{"parent": "BypassMonster.Falcon.lemma_A_5", "child": "BypassMonster_Falcon_Model", "via": ["statement"]}
+{"parent": "BypassMonster.Falcon.lemma_A_5", "child": "BypassMonster_Falcon_Analysis", "via": ["solution", "statement"]}
+{"parent": "BypassMonster.Falcon.lemma_A_5", "child": "BypassMonster_Falcon_Model", "via": ["solution", "statement"]}
 {"parent": "BypassMonster.Falcon.lemma_A_6", "child": "BypassMonster_Falcon_Analysis", "via": ["solution", "statement"]}
 {"parent": "BypassMonster.Falcon.lemma_A_6", "child": "BypassMonster_Falcon_Model", "via": ["solution", "statement"]}
 {"parent": "BypassMonster.Falcon.lemma_A_7", "child": "BypassMonster_Falcon_Analysis", "via": ["statement"]}

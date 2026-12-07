@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_75.Def_SponsoredAssort_nested
 -- name    : SponsoredAssort_nested
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:02.903493+00:00
 -- url     : https://prove2.me/theorems/29752f53-47cf-4c7d-bc4f-2894363e11fb
 -- title:

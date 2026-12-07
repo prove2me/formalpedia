@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_4f.Thm_GlobalTheory_RhoLowProof_twist_val
 -- name    : GlobalTheory.RhoLowProof.twist_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:30.181723+00:00
 -- url     : https://prove2.me/theorems/3a4ff6da-48aa-55fa-9db6-533936423adf

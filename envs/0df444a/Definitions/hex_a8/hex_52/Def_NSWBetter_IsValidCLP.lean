@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_52.Def_NSWBetter_IsValidCLP
 -- name    : NSWBetter_IsValidCLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:35.131318+00:00
 -- url     : https://prove2.me/theorems/a852ba59-9bba-4cea-8867-5a480887facf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_52.Def_RandomLPIPM_Px
 -- name    : RandomLPIPM_Px
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:44.469761+00:00
 -- url     : https://prove2.me/theorems/ae52fe44-1934-4ac5-80cf-7b722628ede7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_e1.Thm_TreeMultiflow_theorem_2_2_ten
 -- name    : TreeMultiflow.theorem_2_2_ten
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:02:06.695225+00:00
 -- url     : https://prove2.me/theorems/63e14823-b3bd-4182-8f47-d9f5036d1a37
 -- title:

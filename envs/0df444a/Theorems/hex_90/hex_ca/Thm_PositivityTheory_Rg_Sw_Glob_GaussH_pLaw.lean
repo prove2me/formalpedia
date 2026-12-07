@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ca.Thm_PositivityTheory_Rg_Sw_Glob_GaussH_pLaw
 -- name    : PositivityTheory.Rg.Sw.Glob.GaussH.pLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:07:36.634691+00:00
 -- url     : https://prove2.me/theorems/90caea77-686e-5776-a266-9692a4bd8318

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_e8.Thm_ChanTomoNB_proposition_5_2
 -- name    : ChanTomoNB.proposition_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:30:28.782176+00:00
 -- url     : https://prove2.me/theorems/57e8f8d9-b7ea-401b-96b9-fba6fc125edf
 -- title:

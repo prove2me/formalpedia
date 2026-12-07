@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_70.Def_AvgPHETH_Supplement_rawRestr
 -- name    : AvgPHETH_Supplement_rawRestr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:56:00.907955+00:00
 -- url     : https://prove2.me/theorems/20700b1c-c21f-4ab4-9e7c-efe5dba91eb9
 -- title:

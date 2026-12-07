@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_eb.Thm_GlobalTheory_SplitCorr_params_eq
 -- name    : GlobalTheory.SplitCorr.params_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:47.417136+00:00
 -- url     : https://prove2.me/theorems/e9ebe472-c34e-5903-82ca-e8f6809c1c5e

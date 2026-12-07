@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_3b.Thm_GlobalTheory_T_hodge_lattice_dvr_degree
 -- name    : GlobalTheory.T.hodge_lattice_dvr_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:46:38.128166+00:00
 -- url     : https://prove2.me/theorems/c93b75d5-fa7d-500e-9ba0-c6af7452589d

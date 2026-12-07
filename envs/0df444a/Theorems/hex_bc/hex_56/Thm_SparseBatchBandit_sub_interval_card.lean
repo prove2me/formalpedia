@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_56.Thm_SparseBatchBandit_sub_interval_card
 -- name    : SparseBatchBandit.sub_interval_card
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:28:55.281941+00:00
 -- url     : https://prove2.me/theorems/bc567e32-e710-4f98-bf67-765be9e257ad
 -- title:

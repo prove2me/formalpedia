@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_99.Def_RandTreeUniv_numLeaves
 -- name    : RandTreeUniv_numLeaves
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:23.926546+00:00
 -- url     : https://prove2.me/theorems/e699a7bf-0035-4a64-9c19-c2869f8d7d61
 -- title:

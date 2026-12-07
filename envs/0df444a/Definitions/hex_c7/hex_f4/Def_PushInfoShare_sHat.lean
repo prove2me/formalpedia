@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_f4.Def_PushInfoShare_sHat
 -- name    : PushInfoShare_sHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:24.73212+00:00
 -- url     : https://prove2.me/theorems/c7f4011c-e69c-4fa1-93a4-51c1bbe46e3b
 -- title:

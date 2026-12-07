@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_4e.Thm_OverlapRouting_corollary_1
 -- name    : OverlapRouting.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:37:01.919688+00:00
 -- url     : https://prove2.me/theorems/ac4ecd53-e4fc-4eef-967f-3c7f7cbc7251
 -- title:

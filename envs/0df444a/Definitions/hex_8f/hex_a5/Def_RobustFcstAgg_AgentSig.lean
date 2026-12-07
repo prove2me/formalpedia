@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_a5.Def_RobustFcstAgg_AgentSig
 -- name    : RobustFcstAgg_AgentSig
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:43:16.608168+00:00
 -- url     : https://prove2.me/theorems/8fa505a2-a902-421e-9d30-b2ad5e144ca7
 -- title:

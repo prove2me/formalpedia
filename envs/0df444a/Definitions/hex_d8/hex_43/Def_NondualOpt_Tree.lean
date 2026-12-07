@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_43.Def_NondualOpt_Tree
 -- name    : NondualOpt_Tree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:40.80588+00:00
 -- url     : https://prove2.me/theorems/d843acf4-46db-4f31-84ab-a896f3bf6679
 -- title:

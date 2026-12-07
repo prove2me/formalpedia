@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_d3.Thm_GlobalTheory_T_eventually_integralUnitary_conj_of_charpoly_eq
 -- name    : GlobalTheory.T.eventually_integralUnitary_conj_of_charpoly_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:38.561885+00:00
 -- url     : https://prove2.me/theorems/89d305f2-e0e4-5429-921a-72ba212022f6

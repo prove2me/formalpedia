@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_5f.Def_ResetInventory_costG
 -- name    : ResetInventory_costG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:53.470684+00:00
 -- url     : https://prove2.me/theorems/855f457f-6003-434e-879f-46c4851be30c
 -- title:

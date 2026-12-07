@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_29.Thm_GlobalTheory_UnitaryToGl_tor_monomial
 -- name    : GlobalTheory.UnitaryToGl.tor_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:43.045438+00:00
 -- url     : https://prove2.me/theorems/fb294e64-b5e2-582d-8020-9417c9847b4c

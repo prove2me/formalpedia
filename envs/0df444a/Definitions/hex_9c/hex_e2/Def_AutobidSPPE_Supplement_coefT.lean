@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_e2.Def_AutobidSPPE_Supplement_coefT
 -- name    : AutobidSPPE_Supplement_coefT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:42:38.927448+00:00
 -- url     : https://prove2.me/theorems/9ce276a3-6bfd-477e-b7e1-1ad93b4c8c09
 -- title:

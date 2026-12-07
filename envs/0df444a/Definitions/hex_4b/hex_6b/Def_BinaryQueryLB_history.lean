@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_6b.Def_BinaryQueryLB_history
 -- name    : BinaryQueryLB_history
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:18.300928+00:00
 -- url     : https://prove2.me/theorems/4b6b724d-9d51-4e98-a532-3f050a751225
 -- title:

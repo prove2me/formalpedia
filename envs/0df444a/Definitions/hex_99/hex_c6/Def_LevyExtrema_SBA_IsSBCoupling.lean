@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_c6.Def_LevyExtrema_SBA_IsSBCoupling
 -- name    : LevyExtrema_SBA_IsSBCoupling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:53.168745+00:00
 -- url     : https://prove2.me/theorems/99c6c2cd-86ef-4adb-b153-7bc086d3e70c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_4b.Def_RBMSensitivity_Data_bDeriv
 -- name    : RBMSensitivity_Data_bDeriv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:26.424967+00:00
 -- url     : https://prove2.me/theorems/384bd298-9431-4fbd-8109-ef002d4c0c81
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_f5.Thm_DRSub4633_lemma_3_2_ii
 -- name    : DRSub4633.lemma_3_2_ii
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:40.735689+00:00
 -- url     : https://prove2.me/theorems/fef5edd2-cb01-49f3-9fcd-6ebb0476a9b5
 -- title:

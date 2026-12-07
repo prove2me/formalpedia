@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_54.Def_TechBreakthrough_Model_payoff
 -- name    : TechBreakthrough_Model_payoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:29.397016+00:00
 -- url     : https://prove2.me/theorems/2a54646e-0c75-450d-acff-3ce52533490a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_58.Thm_LinfContractionFP_corollary_2
 -- name    : LinfContractionFP.corollary_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:20:48.2018+00:00
 -- url     : https://prove2.me/theorems/5058627c-11a0-4437-86d1-8fe14e8d6c65
 -- title:

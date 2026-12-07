@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_0c.Def_StochCoordProx_ConvexAlongSubspaces
 -- name    : StochCoordProx_ConvexAlongSubspaces
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:20.416512+00:00
 -- url     : https://prove2.me/theorems/6e0c6630-5c8a-4e55-be48-1d5c6e08c6a7
 -- title:

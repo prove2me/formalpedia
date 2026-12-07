@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_56.Thm_GlobalTheory_FullRankCoinv_LeftScale_exists_eq_mul_matInt_orbO
 -- name    : GlobalTheory.FullRankCoinv.LeftScale.exists_eq_mul_matInt_orbO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:49:01.175181+00:00
 -- url     : https://prove2.me/theorems/17564e5b-301f-5046-8f3c-a7f2a7e2b2d8

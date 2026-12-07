@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_9b.Def_RiskExpPG_Model
 -- name    : RiskExpPG_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:25:23.028027+00:00
 -- url     : https://prove2.me/theorems/ff9b4fc3-210a-4b04-99b1-f032c7b8add2
 -- title:

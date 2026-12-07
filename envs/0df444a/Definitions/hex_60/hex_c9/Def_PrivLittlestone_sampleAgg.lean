@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_c9.Def_PrivLittlestone_sampleAgg
 -- name    : PrivLittlestone_sampleAgg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:37:10.770275+00:00
 -- url     : https://prove2.me/theorems/60c96d56-7956-453e-b35b-b0f2a70e11d3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_d7.Def_MissionAbort_hist
 -- name    : MissionAbort_hist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:09.82731+00:00
 -- url     : https://prove2.me/theorems/58d7c4f8-bb9c-4745-85b5-d459c3ca1dae
 -- title:

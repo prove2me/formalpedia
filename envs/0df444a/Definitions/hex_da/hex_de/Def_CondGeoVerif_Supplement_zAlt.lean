@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_de.Def_CondGeoVerif_Supplement_zAlt
 -- name    : CondGeoVerif_Supplement_zAlt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:11:40.49281+00:00
 -- url     : https://prove2.me/theorems/dadecff7-3c3c-4813-bbcf-4b00631aef1f
 -- title:

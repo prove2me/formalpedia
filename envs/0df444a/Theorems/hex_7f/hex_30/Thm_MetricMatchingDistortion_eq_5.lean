@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_30.Thm_MetricMatchingDistortion_eq_5
 -- name    : MetricMatchingDistortion.eq_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:21:17.362445+00:00
 -- url     : https://prove2.me/theorems/7f307521-a325-4476-a9ff-cd4e0d454304
 -- title:

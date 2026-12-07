@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_55.Thm_HopRamsey_Supplement_theorem_2
 -- name    : HopRamsey.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:08:00.022209+00:00
 -- url     : https://prove2.me/theorems/b9551949-be3a-4873-ba42-41fc03ddea89
 -- title:

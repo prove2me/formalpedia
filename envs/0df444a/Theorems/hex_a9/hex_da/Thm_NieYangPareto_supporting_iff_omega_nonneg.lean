@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_da.Thm_NieYangPareto_supporting_iff_omega_nonneg
 -- name    : NieYangPareto.supporting_iff_omega_nonneg
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:24.497763+00:00
 -- url     : https://prove2.me/theorems/a9dae73f-4f23-46a4-adba-9d297b1442f2
 -- title:

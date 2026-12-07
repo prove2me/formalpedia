@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_89.Thm_CondGeoVerif_envelope_order_diag
 -- name    : CondGeoVerif.envelope_order_diag
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:28:53.205452+00:00
 -- url     : https://prove2.me/theorems/97894e25-a64a-4904-9971-6b14c0f3dd61
 -- title:

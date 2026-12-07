@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_5b.Thm_QAdvFew_PoQOracle_lemma_3_10
 -- name    : QAdvFew.PoQOracle.lemma_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:44.635445+00:00
 -- url     : https://prove2.me/theorems/2a5be334-8a7a-4747-ad93-8da6802ff1b2
 -- title:

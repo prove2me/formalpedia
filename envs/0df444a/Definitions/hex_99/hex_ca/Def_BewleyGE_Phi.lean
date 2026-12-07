@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_ca.Def_BewleyGE_Phi
 -- name    : BewleyGE_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:34:12.389137+00:00
 -- url     : https://prove2.me/theorems/99ca865c-3ea7-4f60-8903-f51a785b9e72
 -- title:

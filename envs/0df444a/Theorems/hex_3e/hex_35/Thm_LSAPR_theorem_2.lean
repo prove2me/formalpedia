@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_35.Thm_LSAPR_theorem_2
 -- name    : LSAPR.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:08.572965+00:00
 -- url     : https://prove2.me/theorems/3e35af0f-6be4-41b6-9955-9d16ef8c24b0
 -- title:

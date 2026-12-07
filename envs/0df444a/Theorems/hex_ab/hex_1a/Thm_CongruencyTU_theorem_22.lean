@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_1a.Thm_CongruencyTU_theorem_22
 -- name    : CongruencyTU.theorem_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:55.361083+00:00
 -- url     : https://prove2.me/theorems/ab1a548d-a94d-4ecf-8ceb-2c469da6f09e
 -- title:

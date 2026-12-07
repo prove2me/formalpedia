@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_b6.Def_FowlerLSQC_Canonical_nonlocalGate
 -- name    : FowlerLSQC_Canonical_nonlocalGate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:10.422798+00:00
 -- url     : https://prove2.me/theorems/f4b6f873-8410-4aa3-a912-036d36ccf153
 -- title:

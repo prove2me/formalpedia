@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_7e.Def_LowDimMeanEst_TrimmingMatrix
 -- name    : LowDimMeanEst_TrimmingMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:47:16.355205+00:00
 -- url     : https://prove2.me/theorems/617ef50f-3427-46c5-8506-2f8c1fb7b393
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_0f.Thm_RandLatEnum_eq_7_6
 -- name    : RandLatEnum.eq_7_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:09.64008+00:00
 -- url     : https://prove2.me/theorems/5c0f55b5-4139-4eb5-a68e-868c3478624a
 -- title:

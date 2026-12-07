@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_dd.Def_GraphNNSphere_Supplement_auxTnear
 -- name    : GraphNNSphere_Supplement_auxTnear
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:49:04.030125+00:00
 -- url     : https://prove2.me/theorems/eedd788b-b280-4bab-8d0f-7a7ed3f4088f
 -- title:

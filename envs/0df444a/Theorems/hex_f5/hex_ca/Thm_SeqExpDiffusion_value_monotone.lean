@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_ca.Thm_SeqExpDiffusion_value_monotone
 -- name    : SeqExpDiffusion.value_monotone
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:19.577354+00:00
 -- url     : https://prove2.me/theorems/f5cae78b-6053-43e9-a4ab-1155f9a5bd8c
 -- title:

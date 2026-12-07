@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_4c.Def_QuadSDE_NoisySDE
 -- name    : QuadSDE_NoisySDE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:26.658369+00:00
 -- url     : https://prove2.me/theorems/b84ccc98-9339-4b49-b2d5-6b6827dd9ef0
 -- title:

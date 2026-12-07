@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_86.Def_TractableComposite_facetGen
 -- name    : TractableComposite_facetGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:54:34.82684+00:00
 -- url     : https://prove2.me/theorems/b286b024-06c2-4d58-a425-9c23c6eceee7
 -- title:

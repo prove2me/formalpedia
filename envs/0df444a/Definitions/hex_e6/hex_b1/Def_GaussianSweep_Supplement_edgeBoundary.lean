@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_b1.Def_GaussianSweep_Supplement_edgeBoundary
 -- name    : GaussianSweep_Supplement_edgeBoundary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:33:00.551704+00:00
 -- url     : https://prove2.me/theorems/e6b171f3-bdf3-491d-b150-63bf576c9949
 -- title:

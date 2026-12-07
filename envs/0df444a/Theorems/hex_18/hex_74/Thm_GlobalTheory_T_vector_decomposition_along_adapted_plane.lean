@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_74.Thm_GlobalTheory_T_vector_decomposition_along_adapted_plane
 -- name    : GlobalTheory.T.vector_decomposition_along_adapted_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:49.044512+00:00
 -- url     : https://prove2.me/theorems/187401b2-1f0e-5dbc-869f-2a11f763db20

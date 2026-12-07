@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_c4.Def_GevreyGibbsSep_iterPartial
 -- name    : GevreyGibbsSep_iterPartial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:59.437207+00:00
 -- url     : https://prove2.me/theorems/35c44243-18cf-4bfd-86bc-2d6c997d4de9
 -- title:

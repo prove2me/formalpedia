@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_4b.Def_StochCoordProx_IsSCPGRun
 -- name    : StochCoordProx_IsSCPGRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:08.838004+00:00
 -- url     : https://prove2.me/theorems/194bfdcf-a882-435f-a35d-40b6d934e5e0
 -- title:

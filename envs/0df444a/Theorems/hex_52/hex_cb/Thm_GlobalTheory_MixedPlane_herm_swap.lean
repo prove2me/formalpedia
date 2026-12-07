@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_cb.Thm_GlobalTheory_MixedPlane_herm_swap
 -- name    : GlobalTheory.MixedPlane.herm_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:12:34.091249+00:00
 -- url     : https://prove2.me/theorems/52cbbb3c-30c1-5731-8745-60f8888efab9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_d1.Thm_GlobalTheory_DepthOverLevel_lattice_terms_le
 -- name    : GlobalTheory.DepthOverLevel.lattice_terms_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:48.255017+00:00
 -- url     : https://prove2.me/theorems/82d1ccaa-6b02-5fdb-99a8-61cac0e8ecd0

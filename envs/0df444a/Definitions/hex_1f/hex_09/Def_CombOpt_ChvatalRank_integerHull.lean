@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_09.Def_CombOpt_ChvatalRank_integerHull
 -- name    : CombOpt_ChvatalRank_integerHull
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:17.158024+00:00
 -- url     : https://prove2.me/theorems/1f09ce40-cac4-4d9a-a2a6-fc70c3c4e391
 -- title:

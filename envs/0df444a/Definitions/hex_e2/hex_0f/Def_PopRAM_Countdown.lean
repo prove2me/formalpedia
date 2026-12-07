@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_0f.Def_PopRAM_Countdown
 -- name    : PopRAM_Countdown
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:22.704761+00:00
 -- url     : https://prove2.me/theorems/e20fb433-ef13-4e5c-8dd4-26d05b49eb56
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_a5.Thm_RevisitXor_Supplement_theorem_5
 -- name    : RevisitXor.Supplement.theorem_5
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:54:40.990632+00:00
 -- url     : https://prove2.me/theorems/2ea5d6be-7c85-467b-b0f9-0737b533f892
 -- title:

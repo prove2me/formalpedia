@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_a8.Thm_TRSHolderKL_lemma_3_10
 -- name    : TRSHolderKL.lemma_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:53:34.684593+00:00
 -- url     : https://prove2.me/theorems/e2a82891-dd4c-4285-8bfd-fbe96ca06e08
 -- title:

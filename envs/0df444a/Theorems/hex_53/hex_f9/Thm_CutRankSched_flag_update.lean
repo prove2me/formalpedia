@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_f9.Thm_CutRankSched_flag_update
 -- name    : CutRankSched.flag_update
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:35:23.891928+00:00
 -- url     : https://prove2.me/theorems/53f91e24-af92-45c2-b3d9-9a182ab4ea6c
 -- title:

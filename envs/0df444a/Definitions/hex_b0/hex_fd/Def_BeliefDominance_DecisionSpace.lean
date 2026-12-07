@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_fd.Def_BeliefDominance_DecisionSpace
 -- name    : BeliefDominance_DecisionSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:24:28.131377+00:00
 -- url     : https://prove2.me/theorems/b0fd368a-65ca-4145-be40-d56969305422
 -- title:

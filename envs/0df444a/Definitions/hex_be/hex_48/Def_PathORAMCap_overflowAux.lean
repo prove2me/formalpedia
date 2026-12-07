@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_48.Def_PathORAMCap_overflowAux
 -- name    : PathORAMCap_overflowAux
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:05.580799+00:00
 -- url     : https://prove2.me/theorems/be48cc87-b4e1-40fc-bc73-24fbcdb6f8d5
 -- title:

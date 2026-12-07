@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_a6.Thm_GlobalTheory_LeviNormUnip_levi_normalises_unip
 -- name    : GlobalTheory.LeviNormUnip.levi_normalises_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:07.705056+00:00
 -- url     : https://prove2.me/theorems/55a6e22c-8cf5-5d12-be2e-e788da888ab6

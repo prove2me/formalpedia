@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_1f.Def_AgnHalfMem_halfspace
 -- name    : AgnHalfMem_halfspace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:11:43.496313+00:00
 -- url     : https://prove2.me/theorems/f11f4bc2-b125-4a2f-be58-fbe5c8665af5
 -- title:

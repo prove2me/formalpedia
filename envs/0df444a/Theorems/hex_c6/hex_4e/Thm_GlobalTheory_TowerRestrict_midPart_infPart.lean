@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_4e.Thm_GlobalTheory_TowerRestrict_midPart_infPart
 -- name    : GlobalTheory.TowerRestrict.midPart_infPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:39.402674+00:00
 -- url     : https://prove2.me/theorems/c64e680c-5660-541e-948b-155ccdbf0f8c

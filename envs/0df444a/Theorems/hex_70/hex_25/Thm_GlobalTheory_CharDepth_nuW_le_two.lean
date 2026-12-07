@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_25.Thm_GlobalTheory_CharDepth_nuW_le_two
 -- name    : GlobalTheory.CharDepth.nuW_le_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:49.583808+00:00
 -- url     : https://prove2.me/theorems/7025963e-4028-5506-9fd6-bf30dbba992d

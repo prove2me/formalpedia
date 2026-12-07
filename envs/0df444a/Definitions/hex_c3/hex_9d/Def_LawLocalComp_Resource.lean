@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_9d.Def_LawLocalComp_Resource
 -- name    : LawLocalComp_Resource
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:55.590578+00:00
 -- url     : https://prove2.me/theorems/c39d5a90-22db-4545-9249-13d84e80f331
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_b7.Def_SparseDisc_Supplement_PeelsToAtMost
 -- name    : SparseDisc_Supplement_PeelsToAtMost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:05:47.354207+00:00
 -- url     : https://prove2.me/theorems/a6b7aaaf-40f7-421b-bffc-57673b790085
 -- title:

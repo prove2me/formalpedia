@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_fe.Def_TimeScaleAvg_argminSet
 -- name    : TimeScaleAvg_argminSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:08:55.590413+00:00
 -- url     : https://prove2.me/theorems/6ffe5182-e668-439b-beeb-029f93da0c0a
 -- title:

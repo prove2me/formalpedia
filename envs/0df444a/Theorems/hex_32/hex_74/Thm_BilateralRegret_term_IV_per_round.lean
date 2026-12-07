@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_74.Thm_BilateralRegret_term_IV_per_round
 -- name    : BilateralRegret.term_IV_per_round
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:35.296119+00:00
 -- url     : https://prove2.me/theorems/32740e3c-75e5-4aea-a56c-8d6a56918d25
 -- title:

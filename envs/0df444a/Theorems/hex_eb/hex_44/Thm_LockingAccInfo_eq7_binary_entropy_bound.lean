@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_44.Thm_LockingAccInfo_eq7_binary_entropy_bound
 -- name    : LockingAccInfo.eq7_binary_entropy_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:07.3152+00:00
 -- url     : https://prove2.me/theorems/eb440f51-84c1-486c-964a-f0b2c7d5cbc6
 -- title:

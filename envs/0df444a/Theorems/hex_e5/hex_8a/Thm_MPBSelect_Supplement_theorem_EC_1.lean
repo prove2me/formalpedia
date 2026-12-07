@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_8a.Thm_MPBSelect_Supplement_theorem_EC_1
 -- name    : MPBSelect.Supplement.theorem_EC_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:52:32.488371+00:00
 -- url     : https://prove2.me/theorems/e58a7e18-c92d-5d4e-bca5-26e047b71d29
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_fd.Thm_StochAutoreg_lemma_4_1
 -- name    : StochAutoreg.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:18:03.464279+00:00
 -- url     : https://prove2.me/theorems/26fd70da-f05b-4149-917f-3c23432641bc
 -- title:

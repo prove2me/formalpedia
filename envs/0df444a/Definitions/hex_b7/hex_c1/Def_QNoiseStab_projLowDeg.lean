@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_c1.Def_QNoiseStab_projLowDeg
 -- name    : QNoiseStab_projLowDeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:22:53.227067+00:00
 -- url     : https://prove2.me/theorems/b7c1bcfd-b11f-4d4f-8c79-24cddd5830fa
 -- title:

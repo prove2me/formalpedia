@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_03.Def_MatroidSensOracle_CostMultigraph
 -- name    : MatroidSensOracle_CostMultigraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:44.824199+00:00
 -- url     : https://prove2.me/theorems/e003c14b-5f64-463f-8bf6-a6a8a28a7db3
 -- title:

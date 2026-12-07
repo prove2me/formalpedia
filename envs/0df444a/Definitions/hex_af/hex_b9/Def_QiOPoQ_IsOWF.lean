@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_b9.Def_QiOPoQ_IsOWF
 -- name    : QiOPoQ_IsOWF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:03:50.368091+00:00
 -- url     : https://prove2.me/theorems/afb91f54-9e0d-4cd5-86da-4ee4c4644b68
 -- title:

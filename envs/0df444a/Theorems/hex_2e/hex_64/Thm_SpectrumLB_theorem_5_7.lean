@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_64.Thm_SpectrumLB_theorem_5_7
 -- name    : SpectrumLB.theorem_5_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:22.343277+00:00
 -- url     : https://prove2.me/theorems/2e6410cf-d0c6-4091-bb5c-a4adcc532880
 -- title:

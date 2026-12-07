@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_29.Def_AlgoTransparency_IsOpaqueOutcome
 -- name    : AlgoTransparency_IsOpaqueOutcome
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:53:35.117664+00:00
 -- url     : https://prove2.me/theorems/4c29b9bb-2848-41ae-93ea-90ab67d24f6f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_1f.Thm_GlobalTheory_TorusPart_map_ofTorus
 -- name    : GlobalTheory.TorusPart.map_ofTorus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:33.976734+00:00
 -- url     : https://prove2.me/theorems/c71fba46-7ad0-5eeb-8fd4-9067e117d2b9

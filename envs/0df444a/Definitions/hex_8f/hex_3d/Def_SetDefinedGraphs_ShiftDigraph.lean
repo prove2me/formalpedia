@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_3d.Def_SetDefinedGraphs_ShiftDigraph
 -- name    : SetDefinedGraphs_ShiftDigraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:25:41.36099+00:00
 -- url     : https://prove2.me/theorems/8f3d1247-cb68-495d-ad93-c762aa4658d2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_22.Def_CascadeCC_Model
 -- name    : CascadeCC_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:09.159468+00:00
 -- url     : https://prove2.me/theorems/6622f230-737a-4ece-bf0c-ce982aec60b6
 -- title:

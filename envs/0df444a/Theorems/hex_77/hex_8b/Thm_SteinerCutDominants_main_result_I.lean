@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_8b.Thm_SteinerCutDominants_main_result_I
 -- name    : SteinerCutDominants.main_result_I
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:23.211524+00:00
 -- url     : https://prove2.me/theorems/778b34d9-943a-48d6-b103-7433e1d8e440
 -- title:

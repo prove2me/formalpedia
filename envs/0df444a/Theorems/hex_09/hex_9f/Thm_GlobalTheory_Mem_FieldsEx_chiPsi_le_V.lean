@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_9f.Thm_GlobalTheory_Mem_FieldsEx_chiPsi_le_V
 -- name    : GlobalTheory.Mem.FieldsEx.chiPsi_le_V
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:26.565643+00:00
 -- url     : https://prove2.me/theorems/099fac80-d857-5a87-ab53-b8dff6102d56

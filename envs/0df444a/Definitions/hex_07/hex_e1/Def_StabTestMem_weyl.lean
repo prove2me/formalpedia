@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_e1.Def_StabTestMem_weyl
 -- name    : StabTestMem_weyl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:09:26.157128+00:00
 -- url     : https://prove2.me/theorems/07e1d1ab-e502-4ba8-a3ce-db8ec0352326
 -- title:

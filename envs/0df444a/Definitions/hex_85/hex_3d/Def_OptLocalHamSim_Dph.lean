@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_3d.Def_OptLocalHamSim_Dph
 -- name    : OptLocalHamSim_Dph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:32:40.513089+00:00
 -- url     : https://prove2.me/theorems/853d8c3e-c889-4f6a-895a-10ff036297f9
 -- title:

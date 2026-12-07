@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_41.Def_EulerSparsify_joinW
 -- name    : EulerSparsify_joinW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:33.760804+00:00
 -- url     : https://prove2.me/theorems/ad4195ae-cbcf-4c23-863f-589f9c163f7c
 -- title:

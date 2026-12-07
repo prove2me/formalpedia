@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_0c.Thm_DQILocal_Recon_Supplement_theorem_3_3
 -- name    : DQILocal.Recon.Supplement.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:28:01.259271+00:00
 -- url     : https://prove2.me/theorems/410c4f63-8952-4b73-a933-d1a9ae451cc2
 -- title:

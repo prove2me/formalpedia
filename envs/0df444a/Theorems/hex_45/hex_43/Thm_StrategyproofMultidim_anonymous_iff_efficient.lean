@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_43.Thm_StrategyproofMultidim_anonymous_iff_efficient
 -- name    : StrategyproofMultidim.anonymous_iff_efficient
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:41.957463+00:00
 -- url     : https://prove2.me/theorems/45435c37-35ba-4986-8e42-c29df8d5b7a2
 -- title:

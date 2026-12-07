@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_b1.Def_KAQROM_QueryTree
 -- name    : KAQROM_QueryTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:30:53.106454+00:00
 -- url     : https://prove2.me/theorems/bcb1986e-8037-43d6-925d-9d98b3dd8ec6
 -- title:

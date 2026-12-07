@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_2f.Def_SparseDisc_HasLoop
 -- name    : SparseDisc_HasLoop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:53:20.835885+00:00
 -- url     : https://prove2.me/theorems/872fa9df-dbed-42fe-8c69-63fe129a09e0
 -- title:

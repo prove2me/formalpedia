@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_f0.Def_MantriCVQ_Pr
 -- name    : MantriCVQ_Pr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:12.104344+00:00
 -- url     : https://prove2.me/theorems/98f0d11d-e2d7-4c0c-8735-0eff238083f2
 -- title:

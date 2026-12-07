@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_66.Thm_HMBinPacking_lemma_5
 -- name    : HMBinPacking.lemma_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:46.771519+00:00
 -- url     : https://prove2.me/theorems/5f66cb9c-42fb-40c7-8b0f-0f1d95c08351
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_62.Def_StructBandit_dualFn
 -- name    : StructBandit_dualFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:34.618671+00:00
 -- url     : https://prove2.me/theorems/f962bb9d-649a-4fdc-82dc-c5a18d75f813
 -- title:

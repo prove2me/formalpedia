@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_d2.Thm_SteinerCutDominants_lemma_4
 -- name    : SteinerCutDominants.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:12.739605+00:00
 -- url     : https://prove2.me/theorems/62d227af-649d-4da9-88f0-0fdc2ab74eaf
 -- title:

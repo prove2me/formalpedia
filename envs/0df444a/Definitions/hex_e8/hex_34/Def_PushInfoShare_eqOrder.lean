@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_34.Def_PushInfoShare_eqOrder
 -- name    : PushInfoShare_eqOrder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:47.852272+00:00
 -- url     : https://prove2.me/theorems/e834232f-843b-42a1-abc2-dad6d25b2acf
 -- title:

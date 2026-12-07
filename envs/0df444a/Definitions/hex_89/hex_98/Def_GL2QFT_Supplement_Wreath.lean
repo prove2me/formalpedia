@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_98.Def_GL2QFT_Supplement_Wreath
 -- name    : GL2QFT_Supplement_Wreath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:38:20.750506+00:00
 -- url     : https://prove2.me/theorems/89984f90-82a0-4ef9-800b-8dceb98a35f6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_35.Def_OnlineReviewPricing_fixedValue
 -- name    : OnlineReviewPricing_fixedValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:28:21.835815+00:00
 -- url     : https://prove2.me/theorems/c1358d22-1917-47a6-ac60-74aabea6b9e3
 -- title:

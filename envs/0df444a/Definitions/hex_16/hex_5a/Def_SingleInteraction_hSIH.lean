@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_5a.Def_SingleInteraction_hSIH
 -- name    : SingleInteraction_hSIH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:12.853805+00:00
 -- url     : https://prove2.me/theorems/165aa04b-f2bb-44ff-abf0-5c2db0b7d4ef
 -- title:

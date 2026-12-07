@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_2f.Thm_StabTestMem_hiddenShift_support_affine
 -- name    : StabTestMem.hiddenShift_support_affine
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:14:09.466986+00:00
 -- url     : https://prove2.me/theorems/ee2fdd92-499a-4e44-913c-81b29bb11b4d
 -- title:

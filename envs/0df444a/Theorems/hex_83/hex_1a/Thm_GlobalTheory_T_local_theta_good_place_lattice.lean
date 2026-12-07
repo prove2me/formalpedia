@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_1a.Thm_GlobalTheory_T_local_theta_good_place_lattice
 -- name    : GlobalTheory.T.local_theta_good_place_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:19:22.861848+00:00
 -- url     : https://prove2.me/theorems/831aa1c4-c6bd-581f-b576-830ab5b7d9c5

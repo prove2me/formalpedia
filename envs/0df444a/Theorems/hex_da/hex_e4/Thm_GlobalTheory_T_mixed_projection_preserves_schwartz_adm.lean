@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_e4.Thm_GlobalTheory_T_mixed_projection_preserves_schwartz_adm
 -- name    : GlobalTheory.T.mixed_projection_preserves_schwartz_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:51:31.212669+00:00
 -- url     : https://prove2.me/theorems/dae4cde7-1bea-50e4-8dd2-6ff288955fbe

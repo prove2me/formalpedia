@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_40.Def_MatrixSpencer_resolvent
 -- name    : MatrixSpencer_resolvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:02.200348+00:00
 -- url     : https://prove2.me/theorems/3e40ea61-ec9d-429f-874e-ee7838222841
 -- title:

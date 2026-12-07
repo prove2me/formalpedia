@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_94.Thm_GlobalTheory_CompHS_exists_derivFrame
 -- name    : GlobalTheory.CompHS.exists_derivFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:09.582095+00:00
 -- url     : https://prove2.me/theorems/cf94826a-079e-505a-b3bd-3783c1122cc7

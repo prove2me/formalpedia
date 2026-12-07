@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_99.Def_BeatingGV42_degClasses
 -- name    : BeatingGV42_degClasses
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:34.457107+00:00
 -- url     : https://prove2.me/theorems/4299fc0e-28d3-4a55-99c0-c1286120ebdc
 -- title:

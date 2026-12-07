@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_88.Thm_GlobalTheory_ThetaLawMoved_gen_mem
 -- name    : GlobalTheory.ThetaLawMoved.gen_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:22.945856+00:00
 -- url     : https://prove2.me/theorems/4088516c-200d-5f36-ad97-6fc9978fe414

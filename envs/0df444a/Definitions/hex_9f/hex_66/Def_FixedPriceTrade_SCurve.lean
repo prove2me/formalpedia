@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_66.Def_FixedPriceTrade_SCurve
 -- name    : FixedPriceTrade_SCurve
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:45.330199+00:00
 -- url     : https://prove2.me/theorems/9f66be92-6794-493c-a8ab-2ec708e85dd2
 -- title:

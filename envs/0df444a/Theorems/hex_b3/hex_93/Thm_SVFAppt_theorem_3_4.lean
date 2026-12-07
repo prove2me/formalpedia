@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_93.Thm_SVFAppt_theorem_3_4
 -- name    : SVFAppt.theorem_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:22:46.123098+00:00
 -- url     : https://prove2.me/theorems/b39393ab-4a59-45fa-8a3e-9e27f3210a6f
 -- title:

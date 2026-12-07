@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ea.Thm_GlobalTheory_T_no_invariant_theta_pairing_of_no_tensor_intertwiner
 -- name    : GlobalTheory.T.no_invariant_theta_pairing_of_no_tensor_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:49:08.469779+00:00
 -- url     : https://prove2.me/theorems/b1ea03cc-ec8b-5722-8c13-e30aca3680d7

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_19.Def_NoisyOWMPC_LayeredGraph
 -- name    : NoisyOWMPC_LayeredGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:41:06.653559+00:00
 -- url     : https://prove2.me/theorems/1819eff5-7f25-41ee-8a1a-18da618ab3cc
 -- title:

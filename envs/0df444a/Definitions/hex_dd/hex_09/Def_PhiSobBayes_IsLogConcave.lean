@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_09.Def_PhiSobBayes_IsLogConcave
 -- name    : PhiSobBayes_IsLogConcave
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:05:14.979046+00:00
 -- url     : https://prove2.me/theorems/dd0972cf-2f80-427b-8429-81c967fa10db
 -- title:

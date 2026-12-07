@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_2f.Thm_SoftmaxAttnFD_lemma_4_2
 -- name    : SoftmaxAttnFD.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:04:24.792865+00:00
 -- url     : https://prove2.me/theorems/ee2f9112-216a-42ed-85c9-7db287a594b7
 -- title:

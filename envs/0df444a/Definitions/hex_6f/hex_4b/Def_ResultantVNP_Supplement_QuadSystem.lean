@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_4b.Def_ResultantVNP_Supplement_QuadSystem
 -- name    : ResultantVNP_Supplement_QuadSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:55:10.603353+00:00
 -- url     : https://prove2.me/theorems/6f4b3b61-47a4-44d3-86de-ce9dfeded5d2
 -- title:

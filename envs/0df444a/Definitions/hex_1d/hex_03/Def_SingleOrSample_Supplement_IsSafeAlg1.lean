@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_03.Def_SingleOrSample_Supplement_IsSafeAlg1
 -- name    : SingleOrSample_Supplement_IsSafeAlg1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:32:47.324752+00:00
 -- url     : https://prove2.me/theorems/1d03a801-74a1-4f99-8c98-c8e6de77e4ca
 -- title:

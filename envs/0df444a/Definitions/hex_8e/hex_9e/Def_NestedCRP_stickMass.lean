@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_9e.Def_NestedCRP_stickMass
 -- name    : NestedCRP_stickMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:21.80726+00:00
 -- url     : https://prove2.me/theorems/8e9ecfdd-ef10-40dd-bae7-b96e376a7cf1
 -- title:

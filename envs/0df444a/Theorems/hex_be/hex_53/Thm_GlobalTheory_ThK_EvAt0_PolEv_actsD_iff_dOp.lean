@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_53.Thm_GlobalTheory_ThK_EvAt0_PolEv_actsD_iff_dOp
 -- name    : GlobalTheory.ThK.EvAt0.PolEv.actsD_iff_dOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:24:07.211487+00:00
 -- url     : https://prove2.me/theorems/be53cdd1-4e35-5ced-8000-884f055531fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_30.Thm_GlobalTheory_IterBochner_integral3_weight_eq_four
 -- name    : GlobalTheory.IterBochner.integral3_weight_eq_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:20.518963+00:00
 -- url     : https://prove2.me/theorems/d9304052-f04b-5ef7-9d06-96199bf4c6ad

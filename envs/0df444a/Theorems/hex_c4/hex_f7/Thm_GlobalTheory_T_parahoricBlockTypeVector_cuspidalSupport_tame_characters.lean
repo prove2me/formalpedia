@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_f7.Thm_GlobalTheory_T_parahoricBlockTypeVector_cuspidalSupport_tame_characters
 -- name    : GlobalTheory.T.parahoricBlockTypeVector_cuspidalSupport_tame_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:20:29.370484+00:00
 -- url     : https://prove2.me/theorems/c4f76033-3aba-5f15-95ca-f30d0b36d02d

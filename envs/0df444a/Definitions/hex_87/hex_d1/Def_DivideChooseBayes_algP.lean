@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_d1.Def_DivideChooseBayes_algP
 -- name    : DivideChooseBayes_algP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:59.926979+00:00
 -- url     : https://prove2.me/theorems/87d106bf-e944-4401-9540-4fed63fdb80f
 -- title:

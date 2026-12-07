@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_38.Thm_AlickiFannes_entropy_mixture_le
 -- name    : AlickiFannes.entropy_mixture_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:49.690256+00:00
 -- url     : https://prove2.me/theorems/2538addd-ba4f-4b94-aeaf-104cf86035d4
 -- title:

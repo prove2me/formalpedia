@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_7a.Def_PolarizedLearning_Model
 -- name    : PolarizedLearning_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:18:07.992192+00:00
 -- url     : https://prove2.me/theorems/c07a6110-02c4-4cc3-9dcd-ab279bc2f575
 -- title:

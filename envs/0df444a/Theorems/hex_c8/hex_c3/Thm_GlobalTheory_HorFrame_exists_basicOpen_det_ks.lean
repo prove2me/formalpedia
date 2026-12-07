@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_c3.Thm_GlobalTheory_HorFrame_exists_basicOpen_det_ks
 -- name    : GlobalTheory.HorFrame.exists_basicOpen_det_ks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:21:54.193219+00:00
 -- url     : https://prove2.me/theorems/c8c3e244-9bd9-58f7-8aa3-782243f6ed67

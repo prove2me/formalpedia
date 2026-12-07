@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_61.Thm_HypercliqueFalse_Supplement_theorem_1_2
 -- name    : HypercliqueFalse.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:32:24.306076+00:00
 -- url     : https://prove2.me/theorems/3c61ad8b-195e-4818-9576-6e7f1843878c
 -- title:

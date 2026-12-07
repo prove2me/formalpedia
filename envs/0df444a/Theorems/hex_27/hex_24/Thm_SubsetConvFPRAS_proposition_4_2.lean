@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_24.Thm_SubsetConvFPRAS_proposition_4_2
 -- name    : SubsetConvFPRAS.proposition_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:44.999573+00:00
 -- url     : https://prove2.me/theorems/2724d402-9f06-415a-8b1b-4aca1b287d13
 -- title:

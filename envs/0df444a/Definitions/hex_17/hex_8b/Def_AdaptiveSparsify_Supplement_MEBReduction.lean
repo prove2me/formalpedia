@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_8b.Def_AdaptiveSparsify_Supplement_MEBReduction
 -- name    : AdaptiveSparsify_Supplement_MEBReduction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:52:49.193532+00:00
 -- url     : https://prove2.me/theorems/178b41ee-d483-46bc-88fc-e4ebfad1fafa
 -- title:

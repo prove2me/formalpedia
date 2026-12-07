@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_c3.Thm_GlobalTheory_T_cartier_projection_properties
 -- name    : GlobalTheory.T.cartier_projection_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:15:07.910383+00:00
 -- url     : https://prove2.me/theorems/d0c38394-6cb5-5b73-b5ad-cf9c950ff763

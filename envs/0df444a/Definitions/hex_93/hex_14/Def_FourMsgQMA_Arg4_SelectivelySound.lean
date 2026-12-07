@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_14.Def_FourMsgQMA_Arg4_SelectivelySound
 -- name    : FourMsgQMA_Arg4_SelectivelySound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:37:25.488809+00:00
 -- url     : https://prove2.me/theorems/93144a32-2f1c-4dc4-aa90-c09f83f9b58a
 -- title:

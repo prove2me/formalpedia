@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_c3.Def_SqrtQueries_shiftOp
 -- name    : SqrtQueries_shiftOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:28:47.444664+00:00
 -- url     : https://prove2.me/theorems/e8c3c7b2-c753-444e-adc8-ef86f4c63b39
 -- title:

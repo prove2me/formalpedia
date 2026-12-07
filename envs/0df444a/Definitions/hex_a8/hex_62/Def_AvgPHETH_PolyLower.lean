@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_62.Def_AvgPHETH_PolyLower
 -- name    : AvgPHETH_PolyLower
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:27:33.002997+00:00
 -- url     : https://prove2.me/theorems/a86265dc-9404-4e3e-a1c1-311b9fcb7e0a
 -- title:

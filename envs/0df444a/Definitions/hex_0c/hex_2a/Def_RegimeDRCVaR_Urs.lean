@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_2a.Def_RegimeDRCVaR_Urs
 -- name    : RegimeDRCVaR_Urs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:19.049209+00:00
 -- url     : https://prove2.me/theorems/0c2a5f56-966e-46f9-8e7f-5330a4e63609
 -- title:

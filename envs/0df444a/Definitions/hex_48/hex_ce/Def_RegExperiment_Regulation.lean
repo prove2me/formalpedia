@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_ce.Def_RegExperiment_Regulation
 -- name    : RegExperiment_Regulation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:32.671152+00:00
 -- url     : https://prove2.me/theorems/48ce40d5-994f-49e4-a216-8d7d04a8ea1a
 -- title:

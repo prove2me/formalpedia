@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_86.Thm_P2M_GlobalTheory_LeviRatSkew_unitary_of_map__ab769e8c9f55
 -- name    : P2M_GlobalTheory_LeviRatSkew_unitary_of_map__ab769e8c9f55
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:52.088786+00:00
 -- url     : https://prove2.me/theorems/9c86927a-9015-5cfd-809b-98aac15734e9

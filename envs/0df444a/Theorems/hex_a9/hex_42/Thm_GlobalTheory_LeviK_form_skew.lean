@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_42.Thm_GlobalTheory_LeviK_form_skew
 -- name    : GlobalTheory.LeviK.form_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:45.340657+00:00
 -- url     : https://prove2.me/theorems/a942fc9b-2612-59b9-a3a3-c4140b838695

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_e6.Thm_GlobalTheory_SymSemistable_exists_odd_prime_isUnit
 -- name    : GlobalTheory.SymSemistable.exists_odd_prime_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:05.272294+00:00
 -- url     : https://prove2.me/theorems/25e61bcf-9b1c-577d-88cb-5b9f17286765

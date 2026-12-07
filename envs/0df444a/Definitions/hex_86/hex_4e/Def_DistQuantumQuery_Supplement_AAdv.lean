@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_4e.Def_DistQuantumQuery_Supplement_AAdv
 -- name    : DistQuantumQuery_Supplement_AAdv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:47:03.705209+00:00
 -- url     : https://prove2.me/theorems/864ee780-3907-4d7e-b154-7e672e299f85
 -- title:

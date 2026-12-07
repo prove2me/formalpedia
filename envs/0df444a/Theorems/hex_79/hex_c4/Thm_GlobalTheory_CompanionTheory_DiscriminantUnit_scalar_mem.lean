@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_c4.Thm_GlobalTheory_CompanionTheory_DiscriminantUnit_scalar_mem
 -- name    : GlobalTheory.CompanionTheory.DiscriminantUnit.scalar_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:04:37.42081+00:00
 -- url     : https://prove2.me/theorems/79c48d51-6a28-5e68-bf32-b892cb059bd8

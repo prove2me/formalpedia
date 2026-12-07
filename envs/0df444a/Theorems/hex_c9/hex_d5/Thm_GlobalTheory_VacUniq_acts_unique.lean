@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_d5.Thm_GlobalTheory_VacUniq_acts_unique
 -- name    : GlobalTheory.VacUniq.acts_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:02.605022+00:00
 -- url     : https://prove2.me/theorems/c9d59a96-531c-5283-b09c-7a05b41704c2

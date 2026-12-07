@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_b7.Def_LowErrExt_IsProtocol3
 -- name    : LowErrExt_IsProtocol3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:35.866957+00:00
 -- url     : https://prove2.me/theorems/b8b760f7-5d6d-4f3d-a5e5-96174c37f504
 -- title:

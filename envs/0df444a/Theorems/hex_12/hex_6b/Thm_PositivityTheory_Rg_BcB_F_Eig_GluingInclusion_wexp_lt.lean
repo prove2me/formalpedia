@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_6b.Thm_PositivityTheory_Rg_BcB_F_Eig_GluingInclusion_wexp_lt
 -- name    : PositivityTheory.Rg.BcB.F.Eig.GluingInclusion.wexp_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:33.56306+00:00
 -- url     : https://prove2.me/theorems/126b01ce-e068-5500-9edc-3d39534e9f0a

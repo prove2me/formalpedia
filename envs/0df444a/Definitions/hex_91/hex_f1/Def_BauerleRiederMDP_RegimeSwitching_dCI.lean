@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_f1.Def_BauerleRiederMDP_RegimeSwitching_dCI
 -- name    : BauerleRiederMDP_RegimeSwitching_dCI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:08.261461+00:00
 -- url     : https://prove2.me/theorems/91f178ce-7c90-400d-a2f1-3494088230f7
 -- title:

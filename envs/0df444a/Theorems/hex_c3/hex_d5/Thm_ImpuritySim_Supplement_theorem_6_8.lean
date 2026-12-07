@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_d5.Thm_ImpuritySim_Supplement_theorem_6_8
 -- name    : ImpuritySim.Supplement.theorem_6_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:33:39.314066+00:00
 -- url     : https://prove2.me/theorems/c3d50aaf-97d6-4a16-bb86-613f671ba11c
 -- title:

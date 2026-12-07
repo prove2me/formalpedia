@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_10.Thm_ROGCones_lemma_3
 -- name    : ROGCones.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:49.363978+00:00
 -- url     : https://prove2.me/theorems/3c10d357-e1b7-4022-9ed0-e8110ebf8ac4
 -- title:

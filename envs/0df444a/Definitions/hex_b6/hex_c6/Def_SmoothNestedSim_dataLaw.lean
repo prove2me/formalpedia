@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_c6.Def_SmoothNestedSim_dataLaw
 -- name    : SmoothNestedSim_dataLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:19.90135+00:00
 -- url     : https://prove2.me/theorems/b6c62a7a-e9b0-459b-9746-d31f06c2c47b
 -- title:

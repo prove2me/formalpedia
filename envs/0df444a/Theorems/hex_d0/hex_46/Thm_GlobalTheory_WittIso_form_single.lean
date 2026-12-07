@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_46.Thm_GlobalTheory_WittIso_form_single
 -- name    : GlobalTheory.WittIso.form_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:30.361838+00:00
 -- url     : https://prove2.me/theorems/d0462fef-f6a7-5791-bf05-8ef4149426fa

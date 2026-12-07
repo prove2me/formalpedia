@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_92.Thm_GlobalTheory_Mem_SymChar_CharProd_psiK_ne_one
 -- name    : GlobalTheory.Mem.SymChar.CharProd.psiK_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:45.451965+00:00
 -- url     : https://prove2.me/theorems/e892a816-e994-54c6-8bdd-6c5c0828e970

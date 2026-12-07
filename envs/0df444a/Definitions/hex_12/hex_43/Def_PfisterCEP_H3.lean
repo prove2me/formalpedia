@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_43.Def_PfisterCEP_H3
 -- name    : PfisterCEP_H3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:05.477333+00:00
 -- url     : https://prove2.me/theorems/1243dc1a-64a6-49cb-87f0-8c802dc11da6
 -- title:

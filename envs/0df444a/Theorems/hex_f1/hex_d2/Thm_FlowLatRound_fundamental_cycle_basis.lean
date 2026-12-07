@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_d2.Thm_FlowLatRound_fundamental_cycle_basis
 -- name    : FlowLatRound.fundamental_cycle_basis
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:58:09.264075+00:00
 -- url     : https://prove2.me/theorems/f1d2407f-9671-411b-9254-219da48a864f
 -- title:

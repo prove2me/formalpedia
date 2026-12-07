@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_b6.Def_SponsoredAssort_expFirstBest
 -- name    : SponsoredAssort_expFirstBest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:52:40.357009+00:00
 -- url     : https://prove2.me/theorems/d6b6c643-bb40-40c5-83b3-897a674a8269
 -- title:

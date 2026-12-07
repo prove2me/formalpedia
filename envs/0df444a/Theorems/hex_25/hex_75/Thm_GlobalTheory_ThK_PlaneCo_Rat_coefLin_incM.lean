@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_75.Thm_GlobalTheory_ThK_PlaneCo_Rat_coefLin_incM
 -- name    : GlobalTheory.ThK.PlaneCo.Rat.coefLin_incM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:32.205484+00:00
 -- url     : https://prove2.me/theorems/25754e40-9527-56a6-9fd5-adf76ca98a65

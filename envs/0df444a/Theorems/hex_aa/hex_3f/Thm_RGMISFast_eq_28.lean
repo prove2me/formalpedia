@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_3f.Thm_RGMISFast_eq_28
 -- name    : RGMISFast.eq_28
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:51.585094+00:00
 -- url     : https://prove2.me/theorems/aa3f5acd-3e17-41f0-ae76-55c1de60d7ab
 -- title:

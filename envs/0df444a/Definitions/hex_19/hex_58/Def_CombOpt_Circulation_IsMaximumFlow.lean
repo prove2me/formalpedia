@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_58.Def_CombOpt_Circulation_IsMaximumFlow
 -- name    : CombOpt_Circulation_IsMaximumFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:17.651751+00:00
 -- url     : https://prove2.me/theorems/1958d9ab-1602-4f8a-b4e9-ac5a0425cb56
 -- title:

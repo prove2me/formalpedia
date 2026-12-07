@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_24.Def_IntervalToDynamic_IsSmoothOn
 -- name    : IntervalToDynamic_IsSmoothOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:48.780304+00:00
 -- url     : https://prove2.me/theorems/d7246fb2-49c3-4d9a-8493-d4302a735039
 -- title:

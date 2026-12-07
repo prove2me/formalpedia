@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_54.Thm_NonlinearPriority_eq_A10
 -- name    : NonlinearPriority.eq_A10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:29.499744+00:00
 -- url     : https://prove2.me/theorems/7c54b45e-dcd0-4cc2-9e64-a90114948939
 -- title:

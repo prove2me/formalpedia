@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_ac.Thm_OptRobustCD_lemma_5_9
 -- name    : OptRobustCD.lemma_5_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:51:14.597216+00:00
 -- url     : https://prove2.me/theorems/2face383-ffe1-4202-b1ef-d7cff158bcb3
 -- title:

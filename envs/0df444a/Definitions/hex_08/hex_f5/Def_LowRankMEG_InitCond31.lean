@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_f5.Def_LowRankMEG_InitCond31
 -- name    : LowRankMEG_InitCond31
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:19.341203+00:00
 -- url     : https://prove2.me/theorems/08f57f6f-f506-4976-a376-2d04f5887d3a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_0a.Def_IntConeFPT_Problem
 -- name    : IntConeFPT_Problem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:23.777703+00:00
 -- url     : https://prove2.me/theorems/130ad9c5-a833-446d-984a-40076e4e9776
 -- title:

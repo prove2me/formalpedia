@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_ed.Thm_GlobalTheory_ThetaQuasiRat_cA_apply
 -- name    : GlobalTheory.ThetaQuasiRat.cA_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:16.388383+00:00
 -- url     : https://prove2.me/theorems/ceed9d43-7d31-5386-92d6-df4be509237a

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_c9.Thm_HighVarianceRM_availability_lower_bound
 -- name    : HighVarianceRM.availability_lower_bound
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:40.265795+00:00
 -- url     : https://prove2.me/theorems/a7c945c2-67f7-4f85-9a40-bb3bec8ed34a
 -- title:

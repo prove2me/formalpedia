@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_86.Thm_DynConnWC_lemma_21
 -- name    : DynConnWC.lemma_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:39:26.933879+00:00
 -- url     : https://prove2.me/theorems/d086dd19-a011-461a-8bbe-d8da32dbd7dd
 -- title:

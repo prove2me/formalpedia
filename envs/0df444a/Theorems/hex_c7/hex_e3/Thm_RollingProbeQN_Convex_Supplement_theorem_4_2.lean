@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_e3.Thm_RollingProbeQN_Convex_Supplement_theorem_4_2
 -- name    : RollingProbeQN.Convex.Supplement.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:46:19.548169+00:00
 -- url     : https://prove2.me/theorems/c7e38d6b-50fa-48ad-a77d-0e14946d1573
 -- title:

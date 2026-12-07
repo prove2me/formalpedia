@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_ef.Thm_GlobalTheory_CompactFockAction_compAt_elt
 -- name    : GlobalTheory.CompactFockAction.compAt_elt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:47:44.619483+00:00
 -- url     : https://prove2.me/theorems/3fef8508-0a34-55e4-91ce-673d408ec1d0

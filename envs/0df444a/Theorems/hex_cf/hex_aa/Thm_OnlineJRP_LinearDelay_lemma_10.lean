@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_aa.Thm_OnlineJRP_LinearDelay_lemma_10
 -- name    : OnlineJRP.LinearDelay.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:57:13.043188+00:00
 -- url     : https://prove2.me/theorems/cfaad094-d909-4f2a-b8eb-524d170d6cfd
 -- title:

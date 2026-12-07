@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_b0.Def_PRUPermLayer_Supplement_MixAlg
 -- name    : PRUPermLayer_Supplement_MixAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:37:50.844886+00:00
 -- url     : https://prove2.me/theorems/ddb0fc58-3621-486a-a41f-521163f2d272
 -- title:

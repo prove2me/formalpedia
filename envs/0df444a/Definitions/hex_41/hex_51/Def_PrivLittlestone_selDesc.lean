@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_51.Def_PrivLittlestone_selDesc
 -- name    : PrivLittlestone_selDesc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:35:33.764167+00:00
 -- url     : https://prove2.me/theorems/41517719-01c7-4561-9288-e6c6a9d41525
 -- title:

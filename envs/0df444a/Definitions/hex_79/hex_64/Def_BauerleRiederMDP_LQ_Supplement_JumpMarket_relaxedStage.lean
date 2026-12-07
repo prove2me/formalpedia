@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_64.Def_BauerleRiederMDP_LQ_Supplement_JumpMarket_relaxedStage
 -- name    : BauerleRiederMDP_LQ_Supplement_JumpMarket_relaxedStage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:14:11.416984+00:00
 -- url     : https://prove2.me/theorems/7964c394-78d8-414c-b7e8-333bcfa376ad
 -- title:

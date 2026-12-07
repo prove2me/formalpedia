@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_15.Thm_LocalDOvS_SUS_lemma_EC_8
 -- name    : LocalDOvS.SUS.lemma_EC_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:29:55.531488+00:00
 -- url     : https://prove2.me/theorems/a315d4ed-777c-4f8e-96ed-8e7ab45210c6
 -- title:

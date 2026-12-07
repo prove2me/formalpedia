@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_dc.Def_MultiSelectPandora_RawSSDP_Reach
 -- name    : MultiSelectPandora_RawSSDP_Reach
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:13:37.057147+00:00
 -- url     : https://prove2.me/theorems/90dcdb24-c3c7-455c-a891-bfc46e654969
 -- title:

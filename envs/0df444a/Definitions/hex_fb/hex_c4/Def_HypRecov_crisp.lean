@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_c4.Def_HypRecov_crisp
 -- name    : HypRecov_crisp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:34.245484+00:00
 -- url     : https://prove2.me/theorems/fbc4a091-5c1c-4d2c-9c6c-dfb41256e68f
 -- title:

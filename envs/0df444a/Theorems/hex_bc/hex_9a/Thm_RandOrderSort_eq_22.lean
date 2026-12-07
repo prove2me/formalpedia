@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_9a.Thm_RandOrderSort_eq_22
 -- name    : RandOrderSort.eq_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:03.465424+00:00
 -- url     : https://prove2.me/theorems/bc9a0d4f-518c-4acc-90a0-1e035fd4f787
 -- title:

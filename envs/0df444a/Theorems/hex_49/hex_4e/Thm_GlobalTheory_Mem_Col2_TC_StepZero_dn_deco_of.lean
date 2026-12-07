@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_4e.Thm_GlobalTheory_Mem_Col2_TC_StepZero_dn_deco_of
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.dn_deco_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:53.264822+00:00
 -- url     : https://prove2.me/theorems/494e4cdc-015c-55ee-a212-a1ad563727c1

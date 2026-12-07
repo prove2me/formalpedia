@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_e4.Def_MaxWeightInstab_IsSchedule
 -- name    : MaxWeightInstab_IsSchedule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:28.817372+00:00
 -- url     : https://prove2.me/theorems/3ce4951a-b289-4d68-a340-63897c48cac2
 -- title:

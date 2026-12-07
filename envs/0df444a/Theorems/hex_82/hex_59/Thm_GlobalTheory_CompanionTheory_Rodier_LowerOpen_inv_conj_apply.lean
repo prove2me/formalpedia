@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_59.Thm_GlobalTheory_CompanionTheory_Rodier_LowerOpen_inv_conj_apply
 -- name    : GlobalTheory.CompanionTheory.Rodier.LowerOpen.inv_conj_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:33.809519+00:00
 -- url     : https://prove2.me/theorems/82595ae0-a8e7-5e6b-a9ad-a8a987abe4c9

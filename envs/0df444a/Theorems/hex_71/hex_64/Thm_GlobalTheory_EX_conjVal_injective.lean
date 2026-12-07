@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_64.Thm_GlobalTheory_EX_conjVal_injective
 -- name    : GlobalTheory.EX.conjVal_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:41.317609+00:00
 -- url     : https://prove2.me/theorems/716407ec-90ab-5b49-90b5-8404222c6a8e

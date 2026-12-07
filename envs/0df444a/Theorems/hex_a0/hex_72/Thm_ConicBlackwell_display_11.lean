@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_72.Thm_ConicBlackwell_display_11
 -- name    : ConicBlackwell.display_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:16.995611+00:00
 -- url     : https://prove2.me/theorems/a072ed7d-ed59-4573-a6bd-22433e7dfe94
 -- title:

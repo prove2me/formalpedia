@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_99.Thm_FreeOrderEPTAS_Supplement_claim_6_2
 -- name    : FreeOrderEPTAS.Supplement.claim_6_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:40:38.710546+00:00
 -- url     : https://prove2.me/theorems/8c990a07-a808-554e-854a-611a333444a3
 -- title:

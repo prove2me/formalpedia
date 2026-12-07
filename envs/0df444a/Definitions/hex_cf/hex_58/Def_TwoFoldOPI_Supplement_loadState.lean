@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_58.Def_TwoFoldOPI_Supplement_loadState
 -- name    : TwoFoldOPI_Supplement_loadState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:58:22.986241+00:00
 -- url     : https://prove2.me/theorems/cf587b9a-3ab4-43a8-9396-6d685dd666c4
 -- title:

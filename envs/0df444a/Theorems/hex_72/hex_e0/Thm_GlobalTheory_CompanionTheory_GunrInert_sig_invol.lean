@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_e0.Thm_GlobalTheory_CompanionTheory_GunrInert_sig_invol
 -- name    : GlobalTheory.CompanionTheory.GunrInert.sig_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:22:34.875343+00:00
 -- url     : https://prove2.me/theorems/72e04e98-c96a-5ead-b239-6b824d983245

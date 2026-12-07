@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_1b.Def_AvgCostLP_LinearProgram
 -- name    : AvgCostLP_LinearProgram
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:42.372091+00:00
 -- url     : https://prove2.me/theorems/f01bd486-fc9c-4227-a4a2-543b57db0a96
 -- title:

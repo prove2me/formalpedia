@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_53.Def_GradedReserve_Supplement_roundBid
 -- name    : GradedReserve_Supplement_roundBid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:47:37.982373+00:00
 -- url     : https://prove2.me/theorems/dd53b790-813b-46ab-9c17-cae20d14e77e
 -- title:

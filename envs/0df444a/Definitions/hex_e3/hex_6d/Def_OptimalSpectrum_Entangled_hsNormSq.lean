@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_6d.Def_OptimalSpectrum_Entangled_hsNormSq
 -- name    : OptimalSpectrum_Entangled_hsNormSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:21.775488+00:00
 -- url     : https://prove2.me/theorems/e36d7f8e-76e4-4743-8a95-ff2ca6e25b42
 -- title:

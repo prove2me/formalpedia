@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_76.Thm_P2M_PositivityTheory_Rg_Sw_Glob_DBoundH_entD_toBlocks___e1b317e1e512
 -- name    : P2M_PositivityTheory_Rg_Sw_Glob_DBoundH_entD_toBlocks___e1b317e1e512
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:56.31864+00:00
 -- url     : https://prove2.me/theorems/82762d25-5df1-55e8-b8bb-aadabf367e86

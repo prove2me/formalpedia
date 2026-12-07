@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_67.Thm_CompPermOracle_eq_31
 -- name    : CompPermOracle.eq_31
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:55:27.865805+00:00
 -- url     : https://prove2.me/theorems/8d6723b0-2c88-4dde-987c-c3f03f9aacb2
 -- title:

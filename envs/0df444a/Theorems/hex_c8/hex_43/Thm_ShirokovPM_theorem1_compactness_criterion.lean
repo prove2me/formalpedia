@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_43.Thm_ShirokovPM_theorem1_compactness_criterion
 -- name    : ShirokovPM.theorem1_compactness_criterion
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:54.368242+00:00
 -- url     : https://prove2.me/theorems/c8432a73-b2fd-4858-bde6-c046d27ee0dc
 -- title:

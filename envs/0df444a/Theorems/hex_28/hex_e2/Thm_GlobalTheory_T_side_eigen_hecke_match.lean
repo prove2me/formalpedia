@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_e2.Thm_GlobalTheory_T_side_eigen_hecke_match
 -- name    : GlobalTheory.T.side_eigen_hecke_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:11:33.592929+00:00
 -- url     : https://prove2.me/theorems/28e206cb-e7bc-55f1-898a-764d11c1092a

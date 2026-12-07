@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_df.Thm_PositivityTheory_SiegelWeilFormula_Act_C5_eisenstein_norm_sum_rational_invariant
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C5.eisenstein_norm_sum_rational_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:52:05.503392+00:00
 -- url     : https://prove2.me/theorems/13dfc055-dcf2-5cbc-a1f7-65b6e4f84978

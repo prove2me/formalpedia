@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_3f.Def_GSRandomOrder_inclusionMass
 -- name    : GSRandomOrder_inclusionMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:04.849246+00:00
 -- url     : https://prove2.me/theorems/073f3460-1033-4846-9216-22eaccfe7f25
 -- title:

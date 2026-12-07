@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_33.Def_ApproxDegComp_IsMultilinear
 -- name    : ApproxDegComp_IsMultilinear
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:30:44.459215+00:00
 -- url     : https://prove2.me/theorems/fd33193e-cff4-4b25-bba1-edb164b65fd0
 -- title:

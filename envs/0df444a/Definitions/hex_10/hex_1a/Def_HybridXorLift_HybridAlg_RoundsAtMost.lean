@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_1a.Def_HybridXorLift_HybridAlg_RoundsAtMost
 -- name    : HybridXorLift_HybridAlg_RoundsAtMost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:25.169372+00:00
 -- url     : https://prove2.me/theorems/101a6045-505f-4b01-a2aa-e10f57b62dc6
 -- title:

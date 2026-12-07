@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_fc.Thm_IIDMatchHard_eq_7
 -- name    : IIDMatchHard.eq_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:07:42.8392+00:00
 -- url     : https://prove2.me/theorems/c7fcb4cb-12de-43d4-ae68-cbcfdd4208c7
 -- title:

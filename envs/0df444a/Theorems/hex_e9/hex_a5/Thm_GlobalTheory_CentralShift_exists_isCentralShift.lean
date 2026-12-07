@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_a5.Thm_GlobalTheory_CentralShift_exists_isCentralShift
 -- name    : GlobalTheory.CentralShift.exists_isCentralShift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:37.885369+00:00
 -- url     : https://prove2.me/theorems/e9a501ab-d41d-5a9b-b96e-2e45d32be677

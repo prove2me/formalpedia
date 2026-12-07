@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_c1.Def_PersuadeFly_IsMechanism
 -- name    : PersuadeFly_IsMechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:14.072597+00:00
 -- url     : https://prove2.me/theorems/a5c12995-2bd5-41b6-a2f8-9fa18e16ad6d
 -- title:

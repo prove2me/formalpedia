@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_be.Def_PSDPolyApprox_expect
 -- name    : PSDPolyApprox_expect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:51.114533+00:00
 -- url     : https://prove2.me/theorems/96be1e37-36ba-49b9-a233-9aae9a344fda
 -- title:

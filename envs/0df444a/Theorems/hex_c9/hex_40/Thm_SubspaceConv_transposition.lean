@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_40.Thm_SubspaceConv_transposition
 -- name    : SubspaceConv.transposition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:16:12.132682+00:00
 -- url     : https://prove2.me/theorems/c940300b-d4a8-4dac-8b4d-41e854014549
 -- title:

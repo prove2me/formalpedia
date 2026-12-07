@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_bb.Thm_GlobalTheory_SplitChoose_exists_admissible_unipotent_splitPlace_alt
 -- name    : GlobalTheory.SplitChoose.exists_admissible_unipotent_splitPlace_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:19.404274+00:00
 -- url     : https://prove2.me/theorems/7bbb2f4c-e4d1-5e1e-8279-f8c8dd7f4e79

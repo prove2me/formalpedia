@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_e1.Thm_EntangledPIR_claim_3_8
 -- name    : EntangledPIR.claim_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:40.118205+00:00
 -- url     : https://prove2.me/theorems/38e1286e-8e9d-4b50-a373-7b3973073a70
 -- title:

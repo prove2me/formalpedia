@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_58.Thm_GlobalTheory_FlipRun_exists_classSum_schwartzProducts_pathInduction
 -- name    : GlobalTheory.FlipRun.exists_classSum_schwartzProducts_pathInduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:50.353169+00:00
 -- url     : https://prove2.me/theorems/2b58e2bd-b8fb-5a33-a77c-77aa78f98cfd

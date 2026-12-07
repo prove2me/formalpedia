@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_5c.Def_KallMayerSLP_ProbConstr_feasibleEvent
 -- name    : KallMayerSLP_ProbConstr_feasibleEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:24.152023+00:00
 -- url     : https://prove2.me/theorems/8e5cb125-8441-419b-a060-718224604bb5
 -- title:

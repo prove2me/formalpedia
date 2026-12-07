@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_c4.Def_TractableComposite_P
 -- name    : TractableComposite_P
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:44.747805+00:00
 -- url     : https://prove2.me/theorems/14c40895-6a07-4a6b-a741-327c9801e055
 -- title:

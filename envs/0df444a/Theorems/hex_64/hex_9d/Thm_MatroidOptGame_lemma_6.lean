@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_9d.Thm_MatroidOptGame_lemma_6
 -- name    : MatroidOptGame.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:58:03.215478+00:00
 -- url     : https://prove2.me/theorems/649dd140-b0e8-4404-8d27-3db791bccd92
 -- title:

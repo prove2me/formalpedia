@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_c8.Def_CSPIdealMem_Supplement_Groebner
 -- name    : CSPIdealMem_Supplement_Groebner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:35:35.712624+00:00
 -- url     : https://prove2.me/theorems/08c88064-5aa9-4400-962e-3d68c79dcda3
 -- title:

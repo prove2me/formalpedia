@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_4f.Thm_SeqExpDiffusion_theorem_2
 -- name    : SeqExpDiffusion.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:11.362016+00:00
 -- url     : https://prove2.me/theorems/974fbe3a-eb74-43c3-b89a-6b8406f625e0
 -- title:

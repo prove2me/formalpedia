@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_3d.Def_GevreyGibbsSep_iotaN
 -- name    : GevreyGibbsSep_iotaN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:37:26.563624+00:00
 -- url     : https://prove2.me/theorems/7a3d51a0-c35a-4e90-a94f-8252bd3b0ae1
 -- title:

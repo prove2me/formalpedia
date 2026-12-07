@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_e1.Def_QuasiStrictNE_Tprime
 -- name    : QuasiStrictNE_Tprime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:11:21.465275+00:00
 -- url     : https://prove2.me/theorems/01e1a18b-a899-44f2-86fc-6ad71e0903d8
 -- title:

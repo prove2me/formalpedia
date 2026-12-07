@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_5b.Thm_GlobalTheory_TowerRestrict_res_theta
 -- name    : GlobalTheory.TowerRestrict.res_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:53:58.244111+00:00
 -- url     : https://prove2.me/theorems/be5b0172-b59d-55ae-821d-fce3abcc2075

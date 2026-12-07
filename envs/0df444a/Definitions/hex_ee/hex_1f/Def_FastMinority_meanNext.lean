@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_1f.Def_FastMinority_meanNext
 -- name    : FastMinority_meanNext
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:33.255249+00:00
 -- url     : https://prove2.me/theorems/ee1f3979-2cd0-4167-9657-bb757f900f92
 -- title:

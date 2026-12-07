@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_4e.Def_QuantumKtSoI_Supplement_GSampler
 -- name    : QuantumKtSoI_Supplement_GSampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:27:54.36273+00:00
 -- url     : https://prove2.me/theorems/494e455e-2cef-43a4-8f83-f560e8cce553
 -- title:

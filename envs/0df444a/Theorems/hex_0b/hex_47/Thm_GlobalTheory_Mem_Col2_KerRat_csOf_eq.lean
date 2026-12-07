@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_47.Thm_GlobalTheory_Mem_Col2_KerRat_csOf_eq
 -- name    : GlobalTheory.Mem.Col2.KerRat.csOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:47:59.943311+00:00
 -- url     : https://prove2.me/theorems/0b47694f-aec3-57d4-9e0c-cc0483b36b04

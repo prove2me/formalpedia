@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_cd.Def_Max3CutHard_encLin
 -- name    : Max3CutHard_encLin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:45:19.509572+00:00
 -- url     : https://prove2.me/theorems/e6cd0827-0f6b-40e9-b89d-68ef9f855578
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_6b.Thm_CapacityGames_buyer_value_drop_one
 -- name    : CapacityGames.buyer_value_drop_one
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:53.681667+00:00
 -- url     : https://prove2.me/theorems/306b0100-cc9e-4618-8211-033ded37fdb5
 -- title:

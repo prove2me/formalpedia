@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_fd.Def_FlexRigidity_quantumValue
 -- name    : FlexRigidity_quantumValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:20:58.265993+00:00
 -- url     : https://prove2.me/theorems/98fd050e-b6fc-479c-8c1d-60c475b1acb7
 -- title:

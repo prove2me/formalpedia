@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_b6.Thm_XOSMax_Supplement_claim_6
 -- name    : XOSMax.Supplement.claim_6
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:33:46.491798+00:00
 -- url     : https://prove2.me/theorems/b7b6675a-a4dd-4757-9719-2e10541892bf
 -- title:

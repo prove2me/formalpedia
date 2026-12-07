@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_de.Thm_RandomLPIPM_proposition_9_4
 -- name    : RandomLPIPM.proposition_9_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:20.714245+00:00
 -- url     : https://prove2.me/theorems/b8de2fe7-d2fc-410c-9194-373d0d4da814
 -- title:

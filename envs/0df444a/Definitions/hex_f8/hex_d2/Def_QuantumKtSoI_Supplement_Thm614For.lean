@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_d2.Def_QuantumKtSoI_Supplement_Thm614For
 -- name    : QuantumKtSoI_Supplement_Thm614For
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:40:11.464419+00:00
 -- url     : https://prove2.me/theorems/f8d297a1-4784-4593-b3f3-bcf2643221d4
 -- title:

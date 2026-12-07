@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_5d.Def_AgnHalfMem_Supplement_realizLaw
 -- name    : AgnHalfMem_Supplement_realizLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:56:45.49792+00:00
 -- url     : https://prove2.me/theorems/2d5db2aa-75b7-4a5d-9268-7225005965d6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_38.Def_SpectrumLB_SpectrumEstimates
 -- name    : SpectrumLB_SpectrumEstimates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:37:35.399783+00:00
 -- url     : https://prove2.me/theorems/4a384f64-356f-49a5-a55c-a5659334c683
 -- title:

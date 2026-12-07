@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_91.Def_HybridXorLift_fibreAvg
 -- name    : HybridXorLift_fibreAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:44.132896+00:00
 -- url     : https://prove2.me/theorems/83918fa3-4e3b-421c-a309-ddad32071a77
 -- title:

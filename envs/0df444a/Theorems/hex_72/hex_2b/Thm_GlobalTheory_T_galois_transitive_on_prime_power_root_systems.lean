@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_2b.Thm_GlobalTheory_T_galois_transitive_on_prime_power_root_systems
 -- name    : GlobalTheory.T.galois_transitive_on_prime_power_root_systems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:15.238644+00:00
 -- url     : https://prove2.me/theorems/722b367d-a33b-5f27-af37-35603fa8ec8e

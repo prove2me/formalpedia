@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_56.Def_NadlerCLS_COInstance
 -- name    : NadlerCLS_COInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:57:13.712066+00:00
 -- url     : https://prove2.me/theorems/4b561272-93d2-456a-9a8a-75d316ab3f97
 -- title:

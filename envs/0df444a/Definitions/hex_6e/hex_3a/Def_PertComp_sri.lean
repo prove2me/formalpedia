@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_3a.Def_PertComp_sri
 -- name    : PertComp_sri
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:18.047199+00:00
 -- url     : https://prove2.me/theorems/6e3a6019-6cd4-48e4-9afb-875d0070e8ff
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_0a.Thm_PolyEulerFlow_corollary_50
 -- name    : PolyEulerFlow.corollary_50
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:29.765048+00:00
 -- url     : https://prove2.me/theorems/690a0417-1b34-4324-a0c3-f305e1a240e8
 -- title:

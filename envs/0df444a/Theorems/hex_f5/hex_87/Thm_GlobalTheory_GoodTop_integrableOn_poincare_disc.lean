@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_87.Thm_GlobalTheory_GoodTop_integrableOn_poincare_disc
 -- name    : GlobalTheory.GoodTop.integrableOn_poincare_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:44.932201+00:00
 -- url     : https://prove2.me/theorems/f58777de-6fd7-5642-8910-12aa4b4b3e0b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_33.Thm_GlobalTheory_Fc_memberTop_final_contextParameters
 -- name    : GlobalTheory.Fc.memberTop_final_contextParameters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:25.831436+00:00
 -- url     : https://prove2.me/theorems/5e33d553-b1e8-549e-a61f-d1a15b125ec1

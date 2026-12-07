@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_aa.Thm_GlobalTheory_RowTransport_lieRel_of_skew
 -- name    : GlobalTheory.RowTransport.lieRel_of_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:09.876321+00:00
 -- url     : https://prove2.me/theorems/99aa848a-12d9-543e-b89d-14122d76c7d8

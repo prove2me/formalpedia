@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_40.Thm_LowErrExt_Supplement_theorem_1_4
 -- name    : LowErrExt.Supplement.theorem_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:34:34.89293+00:00
 -- url     : https://prove2.me/theorems/1f4047f1-05ba-420d-b886-a454b44ab5a7
 -- title:

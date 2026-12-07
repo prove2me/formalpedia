@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_78.Def_CNFLearnMQ_Ntot
 -- name    : CNFLearnMQ_Ntot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:35.799494+00:00
 -- url     : https://prove2.me/theorems/96787621-ebd3-4602-a186-6876e462289d
 -- title:

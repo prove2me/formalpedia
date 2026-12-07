@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d5.Thm_GlobalTheory_HodgeOfTrue_exponent_eq_zero
 -- name    : GlobalTheory.HodgeOfTrue.exponent_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:17.876327+00:00
 -- url     : https://prove2.me/theorems/9fd5cbf6-632b-505e-9a58-43d232a0a156

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_d8.Thm_CircTrichotomy_proposition_B_21
 -- name    : CircTrichotomy.proposition_B_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:02:49.912201+00:00
 -- url     : https://prove2.me/theorems/00d8dbc8-1d6e-497a-91d9-7b2300756bd7
 -- title:

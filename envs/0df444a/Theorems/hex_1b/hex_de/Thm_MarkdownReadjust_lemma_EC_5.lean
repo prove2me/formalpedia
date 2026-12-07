@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_de.Thm_MarkdownReadjust_lemma_EC_5
 -- name    : MarkdownReadjust.lemma_EC_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:11:54.731996+00:00
 -- url     : https://prove2.me/theorems/1bde005e-191d-4ead-a17c-8b739cb7500c
 -- title:

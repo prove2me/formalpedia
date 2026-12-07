@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_5d.Thm_GlobalTheory_SplitScalar_splittings_differ_by_character
 -- name    : GlobalTheory.SplitScalar.splittings_differ_by_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:56:33.0697+00:00
 -- url     : https://prove2.me/theorems/445d8cc5-7338-5947-bded-535ba09c41b5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_48.Def_OracleStateHSP_fracOracle
 -- name    : OracleStateHSP_fracOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:30:45.135658+00:00
 -- url     : https://prove2.me/theorems/57480272-4b8c-4580-a639-333b8ab23664
 -- title:

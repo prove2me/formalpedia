@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_31.Def_GeomDRSub_IsUpperLinearizable
 -- name    : GeomDRSub_IsUpperLinearizable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:10.667795+00:00
 -- url     : https://prove2.me/theorems/523173bf-ed8b-4144-a5b0-90bb776c8228
 -- title:

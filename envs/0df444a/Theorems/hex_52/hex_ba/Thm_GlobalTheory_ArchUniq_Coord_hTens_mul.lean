@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_ba.Thm_GlobalTheory_ArchUniq_Coord_hTens_mul
 -- name    : GlobalTheory.ArchUniq.Coord.hTens_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:28:46.401822+00:00
 -- url     : https://prove2.me/theorems/52bad9dd-2159-5b7c-8595-990c8b7b2f3f

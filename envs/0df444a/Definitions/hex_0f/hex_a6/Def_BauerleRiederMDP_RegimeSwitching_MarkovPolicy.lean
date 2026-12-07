@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_a6.Def_BauerleRiederMDP_RegimeSwitching_MarkovPolicy
 -- name    : BauerleRiederMDP_RegimeSwitching_MarkovPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:09.077025+00:00
 -- url     : https://prove2.me/theorems/0fa66a1d-0fba-441d-9f43-91514c86e4e8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_ca.Def_LocalDOvS_SUS_halfWidth
 -- name    : LocalDOvS_SUS_halfWidth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:11.391536+00:00
 -- url     : https://prove2.me/theorems/75ca5b37-034a-4042-8afb-04086046c822
 -- title:

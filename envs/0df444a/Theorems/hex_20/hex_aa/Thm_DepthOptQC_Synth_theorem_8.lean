@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_aa.Thm_DepthOptQC_Synth_theorem_8
 -- name    : DepthOptQC.Synth.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:18:18.407531+00:00
 -- url     : https://prove2.me/theorems/20aa25f5-13b0-4d43-890c-42cefbe91214
 -- title:

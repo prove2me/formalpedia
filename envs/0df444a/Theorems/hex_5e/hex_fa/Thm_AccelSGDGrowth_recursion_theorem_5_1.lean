@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_fa.Thm_AccelSGDGrowth_recursion_theorem_5_1
 -- name    : AccelSGDGrowth.recursion_theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:13.766498+00:00
 -- url     : https://prove2.me/theorems/5efabc84-77d8-40db-a6a7-799097cb10ab
 -- title:

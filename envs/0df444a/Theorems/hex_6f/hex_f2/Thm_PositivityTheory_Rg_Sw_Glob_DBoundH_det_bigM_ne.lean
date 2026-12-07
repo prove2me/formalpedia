@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_f2.Thm_PositivityTheory_Rg_Sw_Glob_DBoundH_det_bigM_ne
 -- name    : PositivityTheory.Rg.Sw.Glob.DBoundH.det_bigM_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:01:15.388025+00:00
 -- url     : https://prove2.me/theorems/6ff2fae0-2a84-5e06-aa87-669a9cb9b9ad

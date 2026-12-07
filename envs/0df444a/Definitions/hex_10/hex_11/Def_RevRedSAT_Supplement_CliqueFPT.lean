@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_11.Def_RevRedSAT_Supplement_CliqueFPT
 -- name    : RevRedSAT_Supplement_CliqueFPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:55:44.204254+00:00
 -- url     : https://prove2.me/theorems/10114153-d5ca-468c-bd17-bb1d4b84a7a4
 -- title:

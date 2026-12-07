@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_e4.Def_OnlineColoringKYY_advColors
 -- name    : OnlineColoringKYY_advColors
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:30:21.411495+00:00
 -- url     : https://prove2.me/theorems/44e43074-cd3e-4970-b1e2-8c6c8b80c783
 -- title:

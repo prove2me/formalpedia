@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_31.Thm_GlobalTheory_T_complex_principal_level_eq_realisation_principal_level
 -- name    : GlobalTheory.T.complex_principal_level_eq_realisation_principal_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:06.776356+00:00
 -- url     : https://prove2.me/theorems/6331a294-9638-59c2-8253-7638592b1a53

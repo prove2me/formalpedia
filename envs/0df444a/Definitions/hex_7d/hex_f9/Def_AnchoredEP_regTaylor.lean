@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_f9.Def_AnchoredEP_regTaylor
 -- name    : AnchoredEP_regTaylor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:42.773802+00:00
 -- url     : https://prove2.me/theorems/7df9a0b7-de90-4bdd-b7c6-d5b4ad196a0c
 -- title:

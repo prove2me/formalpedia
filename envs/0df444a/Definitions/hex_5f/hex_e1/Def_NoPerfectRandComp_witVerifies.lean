@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_e1.Def_NoPerfectRandComp_witVerifies
 -- name    : NoPerfectRandComp_witVerifies
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:52.840626+00:00
 -- url     : https://prove2.me/theorems/5fe1cf59-0bcd-4196-9a60-b957de5412f9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_70.Def_QAdvFew_PoQOracle_Supplement_QCMAU
 -- name    : QAdvFew_PoQOracle_Supplement_QCMAU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:14:39.10021+00:00
 -- url     : https://prove2.me/theorems/4c7073a2-583c-4626-bb6d-5a4c38f4e652
 -- title:

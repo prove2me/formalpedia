@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_bd.Def_EulerSparsify_encNestedList
 -- name    : EulerSparsify_encNestedList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:52.958836+00:00
 -- url     : https://prove2.me/theorems/f9bdf3e7-e9cc-4d6a-afa7-80f7e937ce25
 -- title:

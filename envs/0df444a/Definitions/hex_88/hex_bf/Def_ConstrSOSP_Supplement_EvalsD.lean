@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_bf.Def_ConstrSOSP_Supplement_EvalsD
 -- name    : ConstrSOSP_Supplement_EvalsD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:22:27.233364+00:00
 -- url     : https://prove2.me/theorems/88bf5526-a840-4716-873f-52adbf5bbb6d
 -- title:

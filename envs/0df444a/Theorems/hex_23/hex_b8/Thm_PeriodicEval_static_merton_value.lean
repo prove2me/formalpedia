@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_b8.Thm_PeriodicEval_static_merton_value
 -- name    : PeriodicEval.static_merton_value
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:08:10.244624+00:00
 -- url     : https://prove2.me/theorems/23b86bb3-f829-4737-951d-b31fef5fa2a7
 -- title:

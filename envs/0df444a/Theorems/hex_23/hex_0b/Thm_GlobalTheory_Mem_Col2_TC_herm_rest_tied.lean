@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_0b.Thm_GlobalTheory_Mem_Col2_TC_herm_rest_tied
 -- name    : GlobalTheory.Mem.Col2.TC.herm_rest_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:47.581544+00:00
 -- url     : https://prove2.me/theorems/230b2f96-45ab-53b3-baa4-1a015b493ac5

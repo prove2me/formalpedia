@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_49.Thm_GlobalTheory_T_darbouxCoords_real_family_archimedean_linear
 -- name    : GlobalTheory.T.darbouxCoords_real_family_archimedean_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:29.500526+00:00
 -- url     : https://prove2.me/theorems/96493a2c-bb8e-52e6-8d4b-b926c3b828f6

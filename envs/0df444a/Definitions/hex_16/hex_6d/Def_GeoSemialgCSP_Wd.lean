@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_6d.Def_GeoSemialgCSP_Wd
 -- name    : GeoSemialgCSP_Wd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:03.88684+00:00
 -- url     : https://prove2.me/theorems/166db79b-ac05-40d4-aa19-44a82c998580
 -- title:

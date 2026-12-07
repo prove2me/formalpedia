@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_c5.Def_MatrixSpencer_encMatInst
 -- name    : MatrixSpencer_encMatInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:02.513425+00:00
 -- url     : https://prove2.me/theorems/11c54bb4-4f63-427d-b790-37ff697873ca
 -- title:

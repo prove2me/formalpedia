@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_45.Thm_GlobalTheory_T_conjugateLift_of_characterisationClauses
 -- name    : GlobalTheory.T.conjugateLift_of_characterisationClauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:08:46.261291+00:00
 -- url     : https://prove2.me/theorems/b645a40e-cfbb-56f8-81e2-bc38e1e77430

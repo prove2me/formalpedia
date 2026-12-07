@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_e3.Def_RankOneSK_magShift
 -- name    : RankOneSK_magShift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:39.570117+00:00
 -- url     : https://prove2.me/theorems/3de3b7c8-d731-4a40-a58e-1da5cd39d3e5
 -- title:

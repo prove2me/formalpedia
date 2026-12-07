@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_f8.Thm_HalfIndMatch_spans_maximal_le
 -- name    : HalfIndMatch.spans_maximal_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:14:12.024495+00:00
 -- url     : https://prove2.me/theorems/a4f86a92-4be8-4e66-b69b-bfb49f2e4192
 -- title:

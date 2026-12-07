@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_4b.Thm_BoolCSPDel_lemma_3_10
 -- name    : BoolCSPDel.lemma_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:52.289207+00:00
 -- url     : https://prove2.me/theorems/2e4bffd1-3c10-40c2-bd32-89760ee74f6b
 -- title:

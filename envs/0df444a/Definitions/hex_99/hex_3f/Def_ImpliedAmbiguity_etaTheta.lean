@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_3f.Def_ImpliedAmbiguity_etaTheta
 -- name    : ImpliedAmbiguity_etaTheta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:51.53504+00:00
 -- url     : https://prove2.me/theorems/993fbcc9-be56-45ca-960d-fce3655dde23
 -- title:

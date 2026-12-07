@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_e2.Thm_TwoBoxMemory_lemma_B_1
 -- name    : TwoBoxMemory.lemma_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:35:43.035346+00:00
 -- url     : https://prove2.me/theorems/c9e22c78-d24d-4a55-b37e-a70d6989a72b
 -- title:

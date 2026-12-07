@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_d3.Def_RandomOrderCRS_Attenuation
 -- name    : RandomOrderCRS_Attenuation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:27.364388+00:00
 -- url     : https://prove2.me/theorems/40d32f43-061d-4b35-8273-196faf66c965
 -- title:

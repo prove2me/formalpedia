@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_ec.Def_FermiGaussMix_coeff
 -- name    : FermiGaussMix_coeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:32.913273+00:00
 -- url     : https://prove2.me/theorems/0aec1260-36c8-466f-ac60-c9fbdef241d4
 -- title:

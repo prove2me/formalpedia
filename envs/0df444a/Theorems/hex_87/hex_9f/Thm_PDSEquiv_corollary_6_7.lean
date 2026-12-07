@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_9f.Thm_PDSEquiv_corollary_6_7
 -- name    : PDSEquiv.corollary_6_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:03:51.576347+00:00
 -- url     : https://prove2.me/theorems/879f606d-fd9e-45b4-b5fa-ce726121d369
 -- title:

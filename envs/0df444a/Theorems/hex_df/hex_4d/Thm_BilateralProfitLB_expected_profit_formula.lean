@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_4d.Thm_BilateralProfitLB_expected_profit_formula
 -- name    : BilateralProfitLB.expected_profit_formula
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-13T19:19:13.646728+00:00
 -- url     : https://prove2.me/theorems/df4d37fe-8708-4789-94ed-d7fdd4c2d2c8
 -- title:

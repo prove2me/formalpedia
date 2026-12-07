@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_04.Def_QiOPoQ_IsPadding
 -- name    : QiOPoQ_IsPadding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:04:37.800185+00:00
 -- url     : https://prove2.me/theorems/b004ec46-27dc-4335-9a47-4c87df006fff
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_b4.Def_OmniMix_FinDist
 -- name    : OmniMix_FinDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:21.331192+00:00
 -- url     : https://prove2.me/theorems/1db42a25-0325-4a38-b1d5-49bc98aa1074
 -- title:

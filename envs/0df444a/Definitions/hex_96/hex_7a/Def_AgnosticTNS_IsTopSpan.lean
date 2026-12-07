@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_7a.Def_AgnosticTNS_IsTopSpan
 -- name    : AgnosticTNS_IsTopSpan
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:17.950235+00:00
 -- url     : https://prove2.me/theorems/967aca89-5429-4802-81b6-ccb914a08ffc
 -- title:

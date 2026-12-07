@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_2d.Thm_GlobalTheory_FlipRun_tensE_zero
 -- name    : GlobalTheory.FlipRun.tensE_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:33:16.627122+00:00
 -- url     : https://prove2.me/theorems/182dda0f-f1d4-5b7c-932f-158a8a61d29c

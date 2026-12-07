@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_9e.Thm_GlobalTheory_CompanionTheory_SiegelND_CoefSum_continuous_integrable_tuple
 -- name    : GlobalTheory.CompanionTheory.SiegelND.CoefSum.continuous_integrable_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:49:57.802648+00:00
 -- url     : https://prove2.me/theorems/779e9cd6-9100-529b-8f23-ea32b10c5280

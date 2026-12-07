@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_07.Def_ConstrSOSP_boxB
 -- name    : ConstrSOSP_boxB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:23.419143+00:00
 -- url     : https://prove2.me/theorems/d5073581-6b94-4bfb-a1c2-61674fc7d550
 -- title:

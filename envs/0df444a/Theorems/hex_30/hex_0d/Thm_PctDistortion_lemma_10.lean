@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_0d.Thm_PctDistortion_lemma_10
 -- name    : PctDistortion.lemma_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:06.125198+00:00
 -- url     : https://prove2.me/theorems/300d7edc-3d16-44a8-89e4-b4aa2dfc58aa
 -- title:

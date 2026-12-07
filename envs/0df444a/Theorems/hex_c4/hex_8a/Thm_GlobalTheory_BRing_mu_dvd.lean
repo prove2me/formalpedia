@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_8a.Thm_GlobalTheory_BRing_mu_dvd
 -- name    : GlobalTheory.BRing.mu_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:45:46.918694+00:00
 -- url     : https://prove2.me/theorems/c48a6189-c553-590b-a4f0-065d6a1e4e45

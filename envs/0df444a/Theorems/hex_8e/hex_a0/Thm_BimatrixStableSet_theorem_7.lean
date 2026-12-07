@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_a0.Thm_BimatrixStableSet_theorem_7
 -- name    : BimatrixStableSet.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:16.031571+00:00
 -- url     : https://prove2.me/theorems/8ea071a2-5c3c-439d-a2e6-510c8bc7ef30
 -- title:

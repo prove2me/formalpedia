@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_48.Def_EThetaPoula_Risk_Constants
 -- name    : EThetaPoula_Risk_Constants
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:58.690981+00:00
 -- url     : https://prove2.me/theorems/fe488642-1a0c-4bef-b98b-f4c848eff184
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_f4.Def_QubitTracking_rhoReprog31
 -- name    : QubitTracking_rhoReprog31
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:32:07.640198+00:00
 -- url     : https://prove2.me/theorems/6af455c0-f67a-423e-9a26-70246644c4fc
 -- title:

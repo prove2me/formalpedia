@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_43.Thm_GlobalTheory_CompanionTheory_Ar_RT_Move_pure_repl
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Move.pure_repl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:04:43.489603+00:00
 -- url     : https://prove2.me/theorems/c843a730-1df4-5ddf-ab60-7487fa9087bd

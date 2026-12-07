@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_8d.Def_CombOpt_MatroidIntersectionPolytope_IsRationalPolytope
 -- name    : CombOpt_MatroidIntersectionPolytope_IsRationalPolytope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:40:49.154995+00:00
 -- url     : https://prove2.me/theorems/5f8dfa02-6122-43bb-84f3-cb4a5881aec2
 -- title:

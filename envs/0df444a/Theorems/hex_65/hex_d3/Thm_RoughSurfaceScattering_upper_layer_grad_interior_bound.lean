@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_d3.Thm_RoughSurfaceScattering_upper_layer_grad_interior_bound
 -- name    : RoughSurfaceScattering.upper_layer_grad_interior_bound
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T02:03:07.769615+00:00
 -- url     : https://prove2.me/theorems/65d3c75d-34e0-57c7-b30f-0d126e1075d5

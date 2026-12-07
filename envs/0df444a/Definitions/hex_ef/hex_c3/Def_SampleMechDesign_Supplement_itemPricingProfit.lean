@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_c3.Def_SampleMechDesign_Supplement_itemPricingProfit
 -- name    : SampleMechDesign_Supplement_itemPricingProfit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:44:23.560594+00:00
 -- url     : https://prove2.me/theorems/efc3e7b1-4675-4be4-84a0-e64562f48dea
 -- title:

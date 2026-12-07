@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_52.Def_MatrixLewis_lewisWeight
 -- name    : MatrixLewis_lewisWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:12:36.315775+00:00
 -- url     : https://prove2.me/theorems/f852d0ae-1fe1-414d-bd29-7aeb2a617264
 -- title:

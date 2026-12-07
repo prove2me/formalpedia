@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_1d.Def_DoublingMST_IsCovering
 -- name    : DoublingMST_IsCovering
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:25:34.477982+00:00
 -- url     : https://prove2.me/theorems/3c1d3cb5-fdff-4186-8ba8-2e68ac2efd82
 -- title:

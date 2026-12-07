@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_e9.Thm_BetheKS_theorem_2_3
 -- name    : BetheKS.theorem_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:38:09.636232+00:00
 -- url     : https://prove2.me/theorems/6ce9cde0-3cb2-4a26-9c14-aeb523eb9f46
 -- title:

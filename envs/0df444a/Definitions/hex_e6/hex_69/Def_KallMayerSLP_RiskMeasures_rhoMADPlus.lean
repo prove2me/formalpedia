@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_69.Def_KallMayerSLP_RiskMeasures_rhoMADPlus
 -- name    : KallMayerSLP_RiskMeasures_rhoMADPlus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:40:17.568135+00:00
 -- url     : https://prove2.me/theorems/e6697795-210d-455c-a308-e76bc2d4821c
 -- title:

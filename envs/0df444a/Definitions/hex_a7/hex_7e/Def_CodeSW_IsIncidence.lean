@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_7e.Def_CodeSW_IsIncidence
 -- name    : CodeSW_IsIncidence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:23:28.719576+00:00
 -- url     : https://prove2.me/theorems/a77ec3b0-9068-47bd-9726-ce36be6ef8e3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_3a.Def_NondualOpt_crossDuality
 -- name    : NondualOpt_crossDuality
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:42.189203+00:00
 -- url     : https://prove2.me/theorems/b73a00d7-f1c5-425d-b695-8a551bf2c288
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_1c.Thm_GlobalTheory_FlipRun_tensE_sum
 -- name    : GlobalTheory.FlipRun.tensE_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:35.661537+00:00
 -- url     : https://prove2.me/theorems/2c1ca60d-1101-5041-805f-8173b380de54

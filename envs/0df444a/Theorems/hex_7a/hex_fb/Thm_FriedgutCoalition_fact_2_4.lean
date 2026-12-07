@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_fb.Thm_FriedgutCoalition_fact_2_4
 -- name    : FriedgutCoalition.fact_2_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:25.692587+00:00
 -- url     : https://prove2.me/theorems/7afb915b-04c3-4676-926b-1477a0933551
 -- title:

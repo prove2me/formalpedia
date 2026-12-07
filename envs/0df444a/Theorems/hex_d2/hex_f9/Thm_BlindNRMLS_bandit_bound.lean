@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_f9.Thm_BlindNRMLS_bandit_bound
 -- name    : BlindNRMLS.bandit_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:50:31.427134+00:00
 -- url     : https://prove2.me/theorems/d2f91f20-316f-4368-81b2-e99ebc30f0f0
 -- title:

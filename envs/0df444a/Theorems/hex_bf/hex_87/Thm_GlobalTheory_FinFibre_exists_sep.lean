@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_87.Thm_GlobalTheory_FinFibre_exists_sep
 -- name    : GlobalTheory.FinFibre.exists_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:57.691064+00:00
 -- url     : https://prove2.me/theorems/bf879dfe-7751-5597-ac87-7e2b2876aa6e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_69.Def_ManipPotential_Ranking_Prefers
 -- name    : ManipPotential_Ranking_Prefers
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:43:30.908902+00:00
 -- url     : https://prove2.me/theorems/d8692638-3006-4e07-9cd3-2f3882a63786
 -- title:

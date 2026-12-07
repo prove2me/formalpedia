@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_1a.Def_DepthOptQC_Synth_Supplement_CircuitModel
 -- name    : DepthOptQC_Synth_Supplement_CircuitModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:44:48.257288+00:00
 -- url     : https://prove2.me/theorems/761a7fa8-7e87-4632-9e01-32b7ed009a55
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_9b.Def_LipStableCA_profileDist
 -- name    : LipStableCA_profileDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:47:11.862697+00:00
 -- url     : https://prove2.me/theorems/109ba9ad-7728-473b-86cf-1bc4a37d254c
 -- title:

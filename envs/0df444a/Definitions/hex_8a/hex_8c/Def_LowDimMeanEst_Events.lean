@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_8c.Def_LowDimMeanEst_Events
 -- name    : LowDimMeanEst_Events
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:52:44.40264+00:00
 -- url     : https://prove2.me/theorems/8a8ce601-ec98-45dd-8ebd-acf2d1c09e84
 -- title:

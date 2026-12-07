@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_ba.Def_VertexSampleCSP_bernAvg
 -- name    : VertexSampleCSP_bernAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:27.066428+00:00
 -- url     : https://prove2.me/theorems/01ba8df1-fcac-40f0-bad7-935457c2e0f5
 -- title:

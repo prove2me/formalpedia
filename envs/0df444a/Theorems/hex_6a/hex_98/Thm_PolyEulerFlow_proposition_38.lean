@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_98.Thm_PolyEulerFlow_proposition_38
 -- name    : PolyEulerFlow.proposition_38
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:22:43.987548+00:00
 -- url     : https://prove2.me/theorems/6a98cc7e-1d22-4265-8f6c-d3ffc1d10f0b
 -- title:

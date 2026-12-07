@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_73.Def_StableVotingDistortion_Supplement_gDistortion
 -- name    : StableVotingDistortion_Supplement_gDistortion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:55:25.755309+00:00
 -- url     : https://prove2.me/theorems/4473664e-d1b4-4c67-b002-24694af28442
 -- title:

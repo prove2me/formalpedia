@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_58.Def_QKPSDP_con29
 -- name    : QKPSDP_con29
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:39.090859+00:00
 -- url     : https://prove2.me/theorems/c958fa1f-d555-421a-aa16-eff98eaa6ad4
 -- title:

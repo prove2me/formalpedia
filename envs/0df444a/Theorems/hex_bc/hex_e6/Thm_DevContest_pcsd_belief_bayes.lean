@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_e6.Thm_DevContest_pcsd_belief_bayes
 -- name    : DevContest.pcsd_belief_bayes
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:53:12.992981+00:00
 -- url     : https://prove2.me/theorems/bce6c847-1e9c-4ae8-9c09-0afcf30d2e5b
 -- title:

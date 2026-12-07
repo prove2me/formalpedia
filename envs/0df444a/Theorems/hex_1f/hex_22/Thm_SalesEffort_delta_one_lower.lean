@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_22.Thm_SalesEffort_delta_one_lower
 -- name    : SalesEffort.delta_one_lower
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:36.478775+00:00
 -- url     : https://prove2.me/theorems/1f22879a-9c19-43b8-9b26-24b60fb155ca
 -- title:

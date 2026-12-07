@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_e5.Def_NearOptOWF_mkMCircuit
 -- name    : NearOptOWF_mkMCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:23.96465+00:00
 -- url     : https://prove2.me/theorems/32e57989-cb04-4781-a6af-82cf8b77aaa6
 -- title:

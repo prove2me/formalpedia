@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_43.Thm_PolySphereLP_theorem_1_1_sherali_adams_gap
 -- name    : PolySphereLP.theorem_1_1_sherali_adams_gap
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:00:02.355169+00:00
 -- url     : https://prove2.me/theorems/0b43e230-ab46-4068-8c9a-f6df8b538030
 -- title:

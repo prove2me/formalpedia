@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_50.Def_ApproxVI_wNorm
 -- name    : ApproxVI_wNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:26.447973+00:00
 -- url     : https://prove2.me/theorems/1f50bf96-694b-4a59-b8a6-810170fec056
 -- title:

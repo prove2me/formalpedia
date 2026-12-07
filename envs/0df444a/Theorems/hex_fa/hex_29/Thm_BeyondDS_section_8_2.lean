@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_29.Thm_BeyondDS_section_8_2
 -- name    : BeyondDS.section_8_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:14:07.016935+00:00
 -- url     : https://prove2.me/theorems/fa2902fe-e7fb-4f9f-97e9-6a1842a454ed
 -- title:

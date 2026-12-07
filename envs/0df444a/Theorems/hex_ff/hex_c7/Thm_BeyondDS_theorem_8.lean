@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_c7.Thm_BeyondDS_theorem_8
 -- name    : BeyondDS.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:15:00.739198+00:00
 -- url     : https://prove2.me/theorems/ffc7088a-56bf-4691-a7b1-87333633916e
 -- title:

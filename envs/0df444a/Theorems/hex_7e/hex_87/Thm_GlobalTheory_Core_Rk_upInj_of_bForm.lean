@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_87.Thm_GlobalTheory_Core_Rk_upInj_of_bForm
 -- name    : GlobalTheory.Core.Rk.upInj_of_bForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:51.239529+00:00
 -- url     : https://prove2.me/theorems/7e8758c7-ac96-5faf-a126-28c591dfe40b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_08.Def_UCalibDirichlet_Supplement_FK
 -- name    : UCalibDirichlet_Supplement_FK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:11:38.770423+00:00
 -- url     : https://prove2.me/theorems/1e089bc5-65d5-4f1e-bab3-fc43a206bf97
 -- title:

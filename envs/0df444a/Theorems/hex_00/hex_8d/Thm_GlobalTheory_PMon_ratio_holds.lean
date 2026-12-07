@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_8d.Thm_GlobalTheory_PMon_ratio_holds
 -- name    : GlobalTheory.PMon.ratio_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:10.840026+00:00
 -- url     : https://prove2.me/theorems/008d28db-f415-57b2-8e27-d8055470ff76

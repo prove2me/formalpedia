@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_7e.Thm_DepthOptQC_Synth_gqnc_to_htcx
 -- name    : DepthOptQC.Synth.gqnc_to_htcx
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:18:03.101686+00:00
 -- url     : https://prove2.me/theorems/587e94ca-d2f0-40e1-bf5d-c2d9ac4dbc16
 -- title:

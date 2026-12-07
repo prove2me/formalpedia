@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_83.Thm_FreeReplExchange_proposition_1
 -- name    : FreeReplExchange.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:18:36.192849+00:00
 -- url     : https://prove2.me/theorems/98832772-37db-470f-8420-447fdc211cea
 -- title:

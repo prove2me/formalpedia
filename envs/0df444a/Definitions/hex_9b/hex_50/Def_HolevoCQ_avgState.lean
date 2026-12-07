@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_50.Def_HolevoCQ_avgState
 -- name    : HolevoCQ_avgState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:38.487674+00:00
 -- url     : https://prove2.me/theorems/9b50ec69-17c0-4ae1-b8b2-c5f3046321b8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_c5.Thm_NAMatchEst_Supplement_theorem_9
 -- name    : NAMatchEst.Supplement.theorem_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:43:08.317333+00:00
 -- url     : https://prove2.me/theorems/3fc5bbe1-fa8f-4ba0-b37d-618e5d9e399c
 -- title:

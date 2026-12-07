@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_99.Thm_MinCostMaj_lemma_one_level_conflict
 -- name    : MinCostMaj.lemma_one_level_conflict
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:12:39.890729+00:00
 -- url     : https://prove2.me/theorems/d5990d48-b475-46b5-941a-a45b2684038d
 -- title:

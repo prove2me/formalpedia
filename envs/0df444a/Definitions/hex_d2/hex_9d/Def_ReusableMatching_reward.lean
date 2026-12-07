@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_9d.Def_ReusableMatching_reward
 -- name    : ReusableMatching_reward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:34.125865+00:00
 -- url     : https://prove2.me/theorems/d29d6cda-f44d-4576-83a4-68944671f3a3
 -- title:

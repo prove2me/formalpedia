@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_17.Def_HardyFLocal_Instrument
 -- name    : HardyFLocal_Instrument
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:38:24.946967+00:00
 -- url     : https://prove2.me/theorems/38178dbd-b948-495d-ad2e-f440094a112c
 -- title:

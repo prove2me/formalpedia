@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_80.Thm_GlobalTheory_IdealTorsion_exists_pow_eq_span
 -- name    : GlobalTheory.IdealTorsion.exists_pow_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:06.576483+00:00
 -- url     : https://prove2.me/theorems/1b80ad5c-1544-54db-a965-ed555505e50e

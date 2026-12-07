@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_5a.Thm_GlobalTheory_StdUnn_LeftInvSect_levi_mul_inv
 -- name    : GlobalTheory.StdUnn.LeftInvSect.levi_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:46:20.380109+00:00
 -- url     : https://prove2.me/theorems/ad5a007f-aeef-5dca-a8a3-9a1324c9949f

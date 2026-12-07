@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_3f.Thm_GaussOptCVQKD_property_i_continuity_energy_sublevel
 -- name    : GaussOptCVQKD.property_i_continuity_energy_sublevel
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:02:03.689318+00:00
 -- url     : https://prove2.me/theorems/383ffd0a-6e2b-4710-afd6-ecc495acf666
 -- title:

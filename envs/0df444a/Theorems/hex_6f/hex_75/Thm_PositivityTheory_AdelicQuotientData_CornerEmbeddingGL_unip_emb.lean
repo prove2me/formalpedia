@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_75.Thm_PositivityTheory_AdelicQuotientData_CornerEmbeddingGL_unip_emb
 -- name    : PositivityTheory.AdelicQuotientData.CornerEmbeddingGL.unip_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:57.870731+00:00
 -- url     : https://prove2.me/theorems/6f754465-378b-54f9-82d9-7e321f5ca97f

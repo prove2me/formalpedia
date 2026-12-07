@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_58.Thm_GlobalTheory_T_exists_involutiveAlgebra_adjoinRoot_selfReciprocal
 -- name    : GlobalTheory.T.exists_involutiveAlgebra_adjoinRoot_selfReciprocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:13.246235+00:00
 -- url     : https://prove2.me/theorems/db588595-a7cf-5bbb-a3db-0e54eb6f4f1d

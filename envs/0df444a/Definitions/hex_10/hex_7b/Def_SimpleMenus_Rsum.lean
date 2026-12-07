@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_7b.Def_SimpleMenus_Rsum
 -- name    : SimpleMenus_Rsum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:58.908557+00:00
 -- url     : https://prove2.me/theorems/107bfc45-8ba6-4fa7-86ee-0f6e1654efad
 -- title:

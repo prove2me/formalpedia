@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_97.Thm_CubeSampling_lemma_C_5
 -- name    : CubeSampling.lemma_C_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:15:23.671197+00:00
 -- url     : https://prove2.me/theorems/3c97f9b4-49b1-46fd-a0b9-9fb84c59e562
 -- title:

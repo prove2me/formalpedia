@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_83.Def_KempeCloning_Mode
 -- name    : KempeCloning_Mode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:05.76808+00:00
 -- url     : https://prove2.me/theorems/fb839f57-63c0-444d-b512-a32ce25963d3
 -- title:

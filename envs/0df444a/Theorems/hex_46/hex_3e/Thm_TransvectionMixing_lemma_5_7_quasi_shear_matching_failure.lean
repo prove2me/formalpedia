@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_3e.Thm_TransvectionMixing_lemma_5_7_quasi_shear_matching_failure
 -- name    : TransvectionMixing.lemma_5_7_quasi_shear_matching_failure
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:55.809206+00:00
 -- url     : https://prove2.me/theorems/463e82e5-ea11-4724-90d3-4aefd5db3608
 -- title:

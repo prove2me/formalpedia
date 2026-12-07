@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_7c.Thm_GlobalTheory_SpecFac_coef_add
 -- name    : GlobalTheory.SpecFac.coef_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:04.716269+00:00
 -- url     : https://prove2.me/theorems/847c4616-f33b-54c4-b403-404bc12759bc

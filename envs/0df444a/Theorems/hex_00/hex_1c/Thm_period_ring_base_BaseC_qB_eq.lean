@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_1c.Thm_period_ring_base_BaseC_qB_eq
 -- name    : period_ring_base.BaseC.qB_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:07:00.796967+00:00
 -- url     : https://prove2.me/theorems/001cb431-eedc-53ce-9463-d0b18ada2760

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_81.Thm_GlobalTheory_LieVB_TangentSurj_tangent_surjective
 -- name    : GlobalTheory.LieVB.TangentSurj.tangent_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:43:20.838211+00:00
 -- url     : https://prove2.me/theorems/fd81f279-2939-5f36-86f3-407a8f971783

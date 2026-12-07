@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_f8.Def_CompositeSAA_empiricalEstimator
 -- name    : CompositeSAA_empiricalEstimator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:37.401505+00:00
 -- url     : https://prove2.me/theorems/34f8c806-037a-495f-81fb-84566e5778ed
 -- title:

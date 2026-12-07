@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_1e.Thm_GlobalTheory_DiagLagrMove_dbl_form
 -- name    : GlobalTheory.DiagLagrMove.dbl_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:14.938957+00:00
 -- url     : https://prove2.me/theorems/261e3d7a-bf64-56d0-b2c2-fd1615c3a2c2

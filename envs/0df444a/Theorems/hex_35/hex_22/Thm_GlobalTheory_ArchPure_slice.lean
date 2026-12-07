@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_22.Thm_GlobalTheory_ArchPure_slice
 -- name    : GlobalTheory.ArchPure.slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:03.583794+00:00
 -- url     : https://prove2.me/theorems/3522cd40-4717-5e7e-90c7-1f47b81dc1b0

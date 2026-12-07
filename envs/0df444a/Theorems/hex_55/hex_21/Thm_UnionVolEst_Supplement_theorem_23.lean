@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_21.Thm_UnionVolEst_Supplement_theorem_23
 -- name    : UnionVolEst.Supplement.theorem_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:11:32.286127+00:00
 -- url     : https://prove2.me/theorems/5521c319-cffb-4e40-b07a-aa159f2fccd3
 -- title:

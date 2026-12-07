@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_a7.Thm_DynTradeFinance_eq_71_75
 -- name    : DynTradeFinance.eq_71_75
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:34.925479+00:00
 -- url     : https://prove2.me/theorems/77a77133-77df-4b7d-a81c-57905832792b
 -- title:

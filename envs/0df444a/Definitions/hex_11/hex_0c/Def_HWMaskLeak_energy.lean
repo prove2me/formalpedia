@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_0c.Def_HWMaskLeak_energy
 -- name    : HWMaskLeak_energy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:11.797209+00:00
 -- url     : https://prove2.me/theorems/110c0e2f-037f-45b9-a37a-8a4d65c59bb8
 -- title:

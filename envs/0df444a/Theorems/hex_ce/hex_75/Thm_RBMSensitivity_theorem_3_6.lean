@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_75.Thm_RBMSensitivity_theorem_3_6
 -- name    : RBMSensitivity.theorem_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:37:30.47712+00:00
 -- url     : https://prove2.me/theorems/ce758186-0f09-4441-bd1a-3eaace30f3af
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_6d.Thm_SharpConsist_Supplement_theorem_7_1
 -- name    : SharpConsist.Supplement.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:24:25.486619+00:00
 -- url     : https://prove2.me/theorems/bd6dbf3f-8c26-4e19-8508-936efd549519
 -- title:

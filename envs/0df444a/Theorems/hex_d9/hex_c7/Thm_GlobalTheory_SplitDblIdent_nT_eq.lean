@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_c7.Thm_GlobalTheory_SplitDblIdent_nT_eq
 -- name    : GlobalTheory.SplitDblIdent.nT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:01.246655+00:00
 -- url     : https://prove2.me/theorems/d9c70637-defc-55b7-bfb4-561926319d1d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_99.Def_ParamSDPTraj_LICQ
 -- name    : ParamSDPTraj_LICQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:45.837103+00:00
 -- url     : https://prove2.me/theorems/b899b256-3972-4102-a8b5-3144ae1f8618
 -- title:

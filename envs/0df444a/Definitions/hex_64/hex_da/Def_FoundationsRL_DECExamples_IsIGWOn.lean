@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_da.Def_FoundationsRL_DECExamples_IsIGWOn
 -- name    : FoundationsRL_DECExamples_IsIGWOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:04.856328+00:00
 -- url     : https://prove2.me/theorems/64dadc9e-4e9b-4cb7-b587-b726836cd581
 -- title:

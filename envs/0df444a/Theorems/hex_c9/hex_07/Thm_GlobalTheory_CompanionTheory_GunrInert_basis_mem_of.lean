@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_07.Thm_GlobalTheory_CompanionTheory_GunrInert_basis_mem_of
 -- name    : GlobalTheory.CompanionTheory.GunrInert.basis_mem_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:05:31.273813+00:00
 -- url     : https://prove2.me/theorems/c907dd89-283b-5daa-83c3-104a7d94b509

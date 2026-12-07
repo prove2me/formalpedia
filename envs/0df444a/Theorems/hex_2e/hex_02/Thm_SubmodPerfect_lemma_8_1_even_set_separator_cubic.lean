@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_02.Thm_SubmodPerfect_lemma_8_1_even_set_separator_cubic
 -- name    : SubmodPerfect.lemma_8_1_even_set_separator_cubic
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:24.646993+00:00
 -- url     : https://prove2.me/theorems/2e028ebd-dc23-4cef-839c-9b6fd2bf024c
 -- title:

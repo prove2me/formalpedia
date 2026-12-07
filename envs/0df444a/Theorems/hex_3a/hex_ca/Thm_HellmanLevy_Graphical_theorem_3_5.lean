@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_ca.Thm_HellmanLevy_Graphical_theorem_3_5
 -- name    : HellmanLevy.Graphical.theorem_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:43.743984+00:00
 -- url     : https://prove2.me/theorems/3acaa3d1-011b-413b-9f95-e31c4f3473f2
 -- title:

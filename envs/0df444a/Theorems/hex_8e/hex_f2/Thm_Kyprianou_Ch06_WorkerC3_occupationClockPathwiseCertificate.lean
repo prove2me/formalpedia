@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f2.Thm_Kyprianou_Ch06_WorkerC3_occupationClockPathwiseCertificate
 -- name    : Kyprianou.Ch06.WorkerC3.occupationClockPathwiseCertificate
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-01T07:34:38.733917+00:00
 -- url     : https://prove2.me/theorems/8ef2ebb9-1a98-58fc-9b94-622e2af36144

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_82.Def_LawLocalComp_cellKey
 -- name    : LawLocalComp_cellKey
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:14.133491+00:00
 -- url     : https://prove2.me/theorems/ba82f3cf-0256-4ae4-8f8f-59297138803a
 -- title:

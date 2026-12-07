@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_d7.Thm_GlobalTheory_DownLift_SplitGen_rel_of_finsupp
 -- name    : GlobalTheory.DownLift.SplitGen.rel_of_finsupp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:32.383401+00:00
 -- url     : https://prove2.me/theorems/e4d71d58-a905-5b17-b2ef-def71cdc3146

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_11.Thm_ConstrSOSP_frame_regularity
 -- name    : ConstrSOSP.frame_regularity
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:08:15.111724+00:00
 -- url     : https://prove2.me/theorems/6811b5c8-78a5-48b0-b507-de7cd51ea9e1
 -- title:

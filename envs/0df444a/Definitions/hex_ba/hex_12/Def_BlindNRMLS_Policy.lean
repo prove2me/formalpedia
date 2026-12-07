@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_12.Def_BlindNRMLS_Policy
 -- name    : BlindNRMLS_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:34.010649+00:00
 -- url     : https://prove2.me/theorems/ba123356-8224-47d4-8c5a-2640d11ebb19
 -- title:

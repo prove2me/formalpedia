@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_30.Def_MISInducedMinor_GF
 -- name    : MISInducedMinor_GF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:28.323195+00:00
 -- url     : https://prove2.me/theorems/1b306ee7-ab29-426d-b996-255e05387a70
 -- title:

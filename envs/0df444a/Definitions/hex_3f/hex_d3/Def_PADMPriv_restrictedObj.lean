@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_d3.Def_PADMPriv_restrictedObj
 -- name    : PADMPriv_restrictedObj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:01.728025+00:00
 -- url     : https://prove2.me/theorems/3fd3bd41-675c-416b-8070-13b00e60e7ef
 -- title:

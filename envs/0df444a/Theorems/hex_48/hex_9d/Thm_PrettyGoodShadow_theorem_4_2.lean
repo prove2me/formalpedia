@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_9d.Thm_PrettyGoodShadow_theorem_4_2
 -- name    : PrettyGoodShadow.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:31:32.8682+00:00
 -- url     : https://prove2.me/theorems/489d94df-9990-419a-be2c-85430c808987
 -- title:

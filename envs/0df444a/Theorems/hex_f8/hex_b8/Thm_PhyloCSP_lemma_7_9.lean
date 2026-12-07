@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_b8.Thm_PhyloCSP_lemma_7_9
 -- name    : PhyloCSP.lemma_7_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:46.516531+00:00
 -- url     : https://prove2.me/theorems/f8b8997b-be03-4af1-be0c-dfd189ddde8e
 -- title:

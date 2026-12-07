@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_9d.Def_FoundationsRL_DECExamples_expect
 -- name    : FoundationsRL_DECExamples_expect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:44.595545+00:00
 -- url     : https://prove2.me/theorems/539dfad1-75d9-444f-bf66-427f49d50184
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_22.Thm_GlobalTheory_TowU_FourWeyl_haar_sgn
 -- name    : GlobalTheory.TowU.FourWeyl.haar_sgn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:19:57.903518+00:00
 -- url     : https://prove2.me/theorems/4622b549-f217-51bb-baca-2441c3b792da

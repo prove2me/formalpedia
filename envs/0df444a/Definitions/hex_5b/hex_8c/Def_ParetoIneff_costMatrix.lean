@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_8c.Def_ParetoIneff_costMatrix
 -- name    : ParetoIneff_costMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:57.094773+00:00
 -- url     : https://prove2.me/theorems/5b8cd640-0fc3-4ae1-8e36-9c3ddff19b37
 -- title:

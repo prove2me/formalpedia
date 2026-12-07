@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_c7.Thm_DilatableEntropy_dge_isDGF_l2
 -- name    : DilatableEntropy.dge_isDGF_l2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:54.422818+00:00
 -- url     : https://prove2.me/theorems/bbc70911-083c-447d-a83d-0c9fb93e1d9e
 -- title:

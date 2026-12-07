@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_59.Thm_UpperTheory_Gal_Gen_genTyL_of
 -- name    : UpperTheory.Gal.Gen.genTyL_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:48:49.19037+00:00
 -- url     : https://prove2.me/theorems/4359d3c5-cfbf-55cf-8b13-062b4c906b91

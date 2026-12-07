@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_10.Def_IAFTRL_regretDist
 -- name    : IAFTRL_regretDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:53.218049+00:00
 -- url     : https://prove2.me/theorems/19109dea-a71c-4d45-b1de-b50a8492a752
 -- title:

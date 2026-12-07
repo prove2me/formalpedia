@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_5d.Thm_TensorAHPE_eq_3_14
 -- name    : TensorAHPE.eq_3_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:40.002986+00:00
 -- url     : https://prove2.me/theorems/a75deb5d-a706-4e1e-b719-f36e8f049a05
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_14.Def_FullPathSCC_continuationUtility
 -- name    : FullPathSCC_continuationUtility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:21:34.701821+00:00
 -- url     : https://prove2.me/theorems/37140477-9342-4af6-b58a-1c6396e2a8bc
 -- title:

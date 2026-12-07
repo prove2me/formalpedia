@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_c2.Thm_ModLatSVP_packing_bound
 -- name    : ModLatSVP.packing_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:07.511081+00:00
 -- url     : https://prove2.me/theorems/02c25519-61e3-416e-9bc4-d3d71665df13
 -- title:

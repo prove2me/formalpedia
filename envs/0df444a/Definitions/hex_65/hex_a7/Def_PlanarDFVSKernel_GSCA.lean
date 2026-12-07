@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_a7.Def_PlanarDFVSKernel_GSCA
 -- name    : PlanarDFVSKernel_GSCA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:35:29.646219+00:00
 -- url     : https://prove2.me/theorems/65a779b0-326e-4747-a534-ac5231cdb8c1
 -- title:

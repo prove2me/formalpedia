@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_db.Thm_BalancedKneser_lemma_4_2
 -- name    : BalancedKneser.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:53.385913+00:00
 -- url     : https://prove2.me/theorems/02db8cae-a953-4e6e-9400-faedc9d2f11a
 -- title:

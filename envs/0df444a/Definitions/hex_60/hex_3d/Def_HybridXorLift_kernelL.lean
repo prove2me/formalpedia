@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_3d.Def_HybridXorLift_kernelL
 -- name    : HybridXorLift_kernelL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:03.642303+00:00
 -- url     : https://prove2.me/theorems/603d9ec3-67fa-425b-ba4d-d353f2e40ed6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_a4.Thm_MinCostMaj_lemma_cost_truncated
 -- name    : MinCostMaj.lemma_cost_truncated
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:16:13.581624+00:00
 -- url     : https://prove2.me/theorems/1da4ef20-4b36-46d7-8de1-3a08a74df001
 -- title:

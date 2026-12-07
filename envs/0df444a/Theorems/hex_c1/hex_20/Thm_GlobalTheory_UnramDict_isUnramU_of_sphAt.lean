@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_20.Thm_GlobalTheory_UnramDict_isUnramU_of_sphAt
 -- name    : GlobalTheory.UnramDict.isUnramU_of_sphAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:12:09.519993+00:00
 -- url     : https://prove2.me/theorems/c1204e62-7626-5e29-b1c8-58e79d3fc955

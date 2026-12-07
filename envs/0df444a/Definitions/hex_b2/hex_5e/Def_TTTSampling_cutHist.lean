@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_5e.Def_TTTSampling_cutHist
 -- name    : TTTSampling_cutHist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:38:05.145645+00:00
 -- url     : https://prove2.me/theorems/b25e0be3-9c11-405b-9e36-30ee715d34c4
 -- title:

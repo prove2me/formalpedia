@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_0c.Def_SelectiveDPT_Supplement_approxSelRel
 -- name    : SelectiveDPT_Supplement_approxSelRel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:26:50.51927+00:00
 -- url     : https://prove2.me/theorems/c60c7d17-b4d3-44a0-8d09-c3fe3de3023d
 -- title:

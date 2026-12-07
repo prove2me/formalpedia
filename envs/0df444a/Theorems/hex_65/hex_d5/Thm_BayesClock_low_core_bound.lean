@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_d5.Thm_BayesClock_low_core_bound
 -- name    : BayesClock.low_core_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:17.286988+00:00
 -- url     : https://prove2.me/theorems/65d57afc-c9e8-4976-bcde-b1cbc7fa09dd
 -- title:

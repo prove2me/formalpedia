@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_7f.Def_DelaunayStretch_pencilDisk
 -- name    : DelaunayStretch_pencilDisk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:52:03.973591+00:00
 -- url     : https://prove2.me/theorems/8b7f3c76-dcea-4c77-a9fa-9c438989beaf
 -- title:

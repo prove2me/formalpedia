@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_98.Def_GradedReserve_valueCdf
 -- name    : GradedReserve_valueCdf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:44.20986+00:00
 -- url     : https://prove2.me/theorems/6398aedc-b087-481b-85d9-27a555465244
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_1b.Def_SmallBiasPRF_Lambda
 -- name    : SmallBiasPRF_Lambda
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:09:40.264407+00:00
 -- url     : https://prove2.me/theorems/2f1b03f3-6748-4603-8bf1-07866a1e0d50
 -- title:

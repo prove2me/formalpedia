@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_b2.Def_ProcessingNetworks_MArP_IsDTMC
 -- name    : ProcessingNetworks_MArP_IsDTMC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:38.20609+00:00
 -- url     : https://prove2.me/theorems/83b25491-23a3-4c78-8600-b9c2e94bf536
 -- title:

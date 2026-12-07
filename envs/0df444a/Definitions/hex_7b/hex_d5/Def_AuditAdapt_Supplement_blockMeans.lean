@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_d5.Def_AuditAdapt_Supplement_blockMeans
 -- name    : AuditAdapt_Supplement_blockMeans
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:34:46.752237+00:00
 -- url     : https://prove2.me/theorems/7bd5734e-ebe8-414c-9368-be8cd84e3955
 -- title:

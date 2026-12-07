@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_d9.Thm_DynConnWC_theorem_23
 -- name    : DynConnWC.theorem_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:39:26.87618+00:00
 -- url     : https://prove2.me/theorems/2fd9a279-5212-4293-8ac0-a4d2aa8f8d5f
 -- title:

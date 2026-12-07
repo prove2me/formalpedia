@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_00.Def_BlockSSM_Tracker_corner
 -- name    : BlockSSM_Tracker_corner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:26:41.798419+00:00
 -- url     : https://prove2.me/theorems/8900efc9-10c0-4cc2-a212-42d9b207f4f6
 -- title:

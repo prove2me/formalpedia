@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_75.Def_EuclidKSteiner_Representative
 -- name    : EuclidKSteiner_Representative
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:03.996302+00:00
 -- url     : https://prove2.me/theorems/0575b040-5d0a-48fc-afb2-93813a13a527
 -- title:

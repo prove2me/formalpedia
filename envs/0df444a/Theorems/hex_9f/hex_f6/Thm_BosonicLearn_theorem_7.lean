@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_f6.Thm_BosonicLearn_theorem_7
 -- name    : BosonicLearn.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:30:19.076521+00:00
 -- url     : https://prove2.me/theorems/9ff6dade-1da1-4a11-8338-dbead4711840
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_8a.Def_SupplyRevenue_Families
 -- name    : SupplyRevenue_Families
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:40.068526+00:00
 -- url     : https://prove2.me/theorems/cd8a7965-a1e7-4ea1-b3cc-485f50466e4d
 -- title:

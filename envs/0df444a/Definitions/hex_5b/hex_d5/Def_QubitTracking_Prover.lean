@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_d5.Def_QubitTracking_Prover
 -- name    : QubitTracking_Prover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:29:06.350885+00:00
 -- url     : https://prove2.me/theorems/5bd51d23-ad8f-4ae0-8a02-e3e9bda1dc15
 -- title:

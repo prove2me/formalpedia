@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_87.Def_CSPSubsample_valOn
 -- name    : CSPSubsample_valOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:18:11.615471+00:00
 -- url     : https://prove2.me/theorems/0287cd6b-b096-470b-a32d-c9fced006578
 -- title:

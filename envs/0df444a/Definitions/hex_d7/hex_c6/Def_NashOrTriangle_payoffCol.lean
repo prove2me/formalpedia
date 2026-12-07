@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_c6.Def_NashOrTriangle_payoffCol
 -- name    : NashOrTriangle_payoffCol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:43:30.835824+00:00
 -- url     : https://prove2.me/theorems/d7c61d45-58f2-4a0b-a5db-b0f72ed17d87
 -- title:

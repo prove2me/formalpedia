@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_4f.Def_ErrAmpOV_Supplement_BPSorts
 -- name    : ErrAmpOV_Supplement_BPSorts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:16:29.764699+00:00
 -- url     : https://prove2.me/theorems/934f138a-ffbf-498c-af83-e774475eb288
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_3e.Def_SpatialSorting_extBdry
 -- name    : SpatialSorting_extBdry
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:56.288547+00:00
 -- url     : https://prove2.me/theorems/d03ea9d2-f3e9-4afd-bc22-c6dffb6254a4
 -- title:

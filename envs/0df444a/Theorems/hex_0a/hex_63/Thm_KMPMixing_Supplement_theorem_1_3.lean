@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_63.Thm_KMPMixing_Supplement_theorem_1_3
 -- name    : KMPMixing.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:58:42.126211+00:00
 -- url     : https://prove2.me/theorems/0a63f2b6-3c22-4bbb-a7d1-510b8fe328d0
 -- title:

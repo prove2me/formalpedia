@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_01.Thm_RiskExpPG_lemma_15
 -- name    : RiskExpPG.lemma_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:26:39.277603+00:00
 -- url     : https://prove2.me/theorems/95010c25-56f7-46cd-b4e5-cff31985f253
 -- title:

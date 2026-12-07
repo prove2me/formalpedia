@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_d1.Def_DRSubmodHull_drRHS
 -- name    : DRSubmodHull_drRHS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:09.177539+00:00
 -- url     : https://prove2.me/theorems/bbd1d1de-9cf6-4578-b31b-19a4d5fa316c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_ea.Def_UnbiasedTimeAvg_nuBar
 -- name    : UnbiasedTimeAvg_nuBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:37.299749+00:00
 -- url     : https://prove2.me/theorems/9cea56fb-0736-427b-a7c0-95f558680939
 -- title:

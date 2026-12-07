@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_06.Thm_OnDemandCoord_theorem_2
 -- name    : OnDemandCoord.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:29.350762+00:00
 -- url     : https://prove2.me/theorems/9a061790-e131-4c3d-8cd1-649364781bd3
 -- title:

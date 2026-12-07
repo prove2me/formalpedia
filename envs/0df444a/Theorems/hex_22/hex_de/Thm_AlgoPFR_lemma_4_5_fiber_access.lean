@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_de.Thm_AlgoPFR_lemma_4_5_fiber_access
 -- name    : AlgoPFR.lemma_4_5_fiber_access
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:26.990448+00:00
 -- url     : https://prove2.me/theorems/22de8592-ffda-4cc5-809f-21d779804956
 -- title:

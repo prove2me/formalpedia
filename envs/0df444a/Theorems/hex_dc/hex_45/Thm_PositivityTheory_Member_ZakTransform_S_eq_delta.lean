@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_45.Thm_PositivityTheory_Member_ZakTransform_S_eq_delta
 -- name    : PositivityTheory.Member.ZakTransform.S.eq_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:15.096479+00:00
 -- url     : https://prove2.me/theorems/dc45b739-b186-52e0-be42-f529edfa2fde

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_a8.Thm_AdviceBonus_claim_32
 -- name    : AdviceBonus.claim_32
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:11.855059+00:00
 -- url     : https://prove2.me/theorems/f2a86680-bb62-4f56-9b75-665cf7c07aea
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_20.Thm_DepthOptQC_Synth_lemma_3
 -- name    : DepthOptQC.Synth.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:18:29.136502+00:00
 -- url     : https://prove2.me/theorems/a8208d13-77e0-48dc-aa93-797069a9f24a
 -- title:

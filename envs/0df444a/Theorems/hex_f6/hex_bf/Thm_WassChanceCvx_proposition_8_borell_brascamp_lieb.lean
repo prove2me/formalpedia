@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_bf.Thm_WassChanceCvx_proposition_8_borell_brascamp_lieb
 -- name    : WassChanceCvx.proposition_8_borell_brascamp_lieb
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:25:45.579517+00:00
 -- url     : https://prove2.me/theorems/f6bf2467-c2ab-4237-905f-8bf5d57430ed
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_1c.Def_DecQueueLearning_Auction
 -- name    : DecQueueLearning_Auction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:40:03.780551+00:00
 -- url     : https://prove2.me/theorems/7b1c5e23-e7b1-47c3-acec-09cc8cd73c11
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_3c.Thm_ShorAdditivityEquiv_theorem_1
 -- name    : ShorAdditivityEquiv.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:31:59.407439+00:00
 -- url     : https://prove2.me/theorems/ee3cdf5b-f645-403b-ad82-d00ad2c5bafc
 -- title:

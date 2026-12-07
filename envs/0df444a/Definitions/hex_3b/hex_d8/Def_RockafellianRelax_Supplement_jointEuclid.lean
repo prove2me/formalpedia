@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_d8.Def_RockafellianRelax_Supplement_jointEuclid
 -- name    : RockafellianRelax_Supplement_jointEuclid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:15:20.996635+00:00
 -- url     : https://prove2.me/theorems/3bd82c98-81eb-4335-8ea4-c0def718e193
 -- title:

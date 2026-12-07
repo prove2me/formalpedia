@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_a1.Thm_GlobalTheory_LiftAdjointBlock_cutOp_eigen
 -- name    : GlobalTheory.LiftAdjointBlock.cutOp_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:22.041534+00:00
 -- url     : https://prove2.me/theorems/32a192df-a04e-5ee6-8c69-a3656cf19b86

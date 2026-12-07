@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_5d.Def_MayersQKD_transcript
 -- name    : MayersQKD_transcript
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:42.097979+00:00
 -- url     : https://prove2.me/theorems/285dee3c-2107-49b6-b0ea-28dc951fa290
 -- title:

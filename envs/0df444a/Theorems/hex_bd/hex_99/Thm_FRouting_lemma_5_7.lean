@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_99.Thm_FRouting_lemma_5_7
 -- name    : FRouting.lemma_5_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:13:29.893142+00:00
 -- url     : https://prove2.me/theorems/bd9923f2-5739-49f0-8721-87e3b8b5e709
 -- title:

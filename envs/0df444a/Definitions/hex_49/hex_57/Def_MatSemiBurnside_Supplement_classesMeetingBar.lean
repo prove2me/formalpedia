@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_57.Def_MatSemiBurnside_Supplement_classesMeetingBar
 -- name    : MatSemiBurnside_Supplement_classesMeetingBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:45:29.954564+00:00
 -- url     : https://prove2.me/theorems/495723e2-8cbc-4a7a-9374-781de380dc9a
 -- title:

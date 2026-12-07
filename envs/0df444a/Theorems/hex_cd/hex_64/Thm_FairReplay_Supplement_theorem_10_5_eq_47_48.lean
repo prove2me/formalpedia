@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_64.Thm_FairReplay_Supplement_theorem_10_5_eq_47_48
 -- name    : FairReplay.Supplement.theorem_10_5_eq_47_48
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:54:18.425136+00:00
 -- url     : https://prove2.me/theorems/cd64849d-324f-45eb-936f-c8206e5e6ed6
 -- title:

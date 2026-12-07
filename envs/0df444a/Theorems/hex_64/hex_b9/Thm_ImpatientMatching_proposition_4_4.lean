@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_b9.Thm_ImpatientMatching_proposition_4_4
 -- name    : ImpatientMatching.proposition_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:52:39.708672+00:00
 -- url     : https://prove2.me/theorems/64b9d006-2da4-409c-a73d-fd999acdf2af
 -- title:

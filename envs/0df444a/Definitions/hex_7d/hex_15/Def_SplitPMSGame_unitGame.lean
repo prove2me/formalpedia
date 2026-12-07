@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_15.Def_SplitPMSGame_unitGame
 -- name    : SplitPMSGame_unitGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:59.869698+00:00
 -- url     : https://prove2.me/theorems/7d15d042-4cd0-4118-9ba8-1995356cb494
 -- title:

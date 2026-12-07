@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_85.Thm_ResistantSets_lemma_5_4
 -- name    : ResistantSets.lemma_5_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:54.270141+00:00
 -- url     : https://prove2.me/theorems/4b8579cc-2d13-42c2-9111-39394b8951b7
 -- title:

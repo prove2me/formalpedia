@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_bd.Thm_ImpatientQPTAS_lemma_2_4
 -- name    : ImpatientQPTAS.lemma_2_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:58.473319+00:00
 -- url     : https://prove2.me/theorems/e8bd3899-3d9a-4688-988a-e77da519e9e3
 -- title:

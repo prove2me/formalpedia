@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_42.Def_MatchVec3_fiber
 -- name    : MatchVec3_fiber
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:40:52.675623+00:00
 -- url     : https://prove2.me/theorems/6542a0dd-c5e3-436c-a11b-c94a9a7a98cb
 -- title:

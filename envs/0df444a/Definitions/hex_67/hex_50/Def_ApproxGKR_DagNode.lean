@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_50.Def_ApproxGKR_DagNode
 -- name    : ApproxGKR_DagNode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:05.173013+00:00
 -- url     : https://prove2.me/theorems/6750c258-0718-407f-9771-1fcce1a56944
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f5.Thm_GlobalTheory_GoodDescW_grpSchemeSquareProductMap_comp
 -- name    : GlobalTheory.GoodDescW.grpSchemeSquareProductMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:37.068897+00:00
 -- url     : https://prove2.me/theorems/5cf5c951-bb0a-59c0-948e-364a047e33f5

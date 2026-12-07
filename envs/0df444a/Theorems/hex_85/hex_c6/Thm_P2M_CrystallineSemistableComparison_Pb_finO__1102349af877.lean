@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_c6.Thm_P2M_CrystallineSemistableComparison_Pb_finO__1102349af877
 -- name    : P2M_CrystallineSemistableComparison_Pb_finO__1102349af877
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:32:52.273236+00:00
 -- url     : https://prove2.me/theorems/85c6ae1b-1cb3-5996-b9e8-493a98322641

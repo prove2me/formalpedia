@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_1f.Def_SemiBanditSOO_Supplement_ImmediateRewards
 -- name    : SemiBanditSOO_Supplement_ImmediateRewards
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:17:07.425523+00:00
 -- url     : https://prove2.me/theorems/ea1f1cc7-ffeb-4dab-93ed-ccde65d9a2a2
 -- title:

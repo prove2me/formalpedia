@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_b3.Thm_TwoFoldOPI_Supplement_theorem_11_3
 -- name    : TwoFoldOPI.Supplement.theorem_11_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:11:42.443988+00:00
 -- url     : https://prove2.me/theorems/f9b39f16-ccc7-459a-bb77-3d580b9260dd
 -- title:

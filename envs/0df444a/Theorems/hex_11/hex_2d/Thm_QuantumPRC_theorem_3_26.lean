@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_2d.Thm_QuantumPRC_theorem_3_26
 -- name    : QuantumPRC.theorem_3_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:41.033392+00:00
 -- url     : https://prove2.me/theorems/112d7962-c729-4def-8660-0417298d3c9a
 -- title:

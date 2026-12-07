@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_0c.Def_RandomQueryXOR_uniformOn
 -- name    : RandomQueryXOR_uniformOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:54:05.348776+00:00
 -- url     : https://prove2.me/theorems/850c5833-8332-46c1-b27b-c7c05a629afa
 -- title:

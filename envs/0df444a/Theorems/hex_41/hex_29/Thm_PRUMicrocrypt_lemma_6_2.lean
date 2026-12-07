@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_29.Thm_PRUMicrocrypt_lemma_6_2
 -- name    : PRUMicrocrypt.lemma_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:28:07.035463+00:00
 -- url     : https://prove2.me/theorems/412924ed-e351-4204-8f4c-5d5d06bd71c9
 -- title:

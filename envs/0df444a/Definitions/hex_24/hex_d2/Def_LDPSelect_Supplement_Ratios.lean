@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_d2.Def_LDPSelect_Supplement_Ratios
 -- name    : LDPSelect_Supplement_Ratios
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:02:03.812958+00:00
 -- url     : https://prove2.me/theorems/24d29ddb-a06d-4750-b731-1f201e4f3081
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_50.Thm_PositivityTheory_Rg_BcB_F_Eig_eigInert
 -- name    : PositivityTheory.Rg.BcB.F.Eig.eigInert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:42.899167+00:00
 -- url     : https://prove2.me/theorems/7d50b5d1-916e-5464-ab26-8ebf23abe007

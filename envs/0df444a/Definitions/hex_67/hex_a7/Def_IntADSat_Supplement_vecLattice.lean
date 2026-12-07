@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_a7.Def_IntADSat_Supplement_vecLattice
 -- name    : IntADSat_Supplement_vecLattice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:46:50.180296+00:00
 -- url     : https://prove2.me/theorems/67a73cc1-f542-4a0e-9ecf-a9420d4bfe4d
 -- title:

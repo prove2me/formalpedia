@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_8b.Def_NondualOpt_Supplement_convDistWC
 -- name    : NondualOpt_Supplement_convDistWC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:13:48.585328+00:00
 -- url     : https://prove2.me/theorems/308b9eb3-f5bd-40bd-be1d-44f6d40ed92c
 -- title:

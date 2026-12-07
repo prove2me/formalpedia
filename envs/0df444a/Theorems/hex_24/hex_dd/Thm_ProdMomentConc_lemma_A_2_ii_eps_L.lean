@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_dd.Thm_ProdMomentConc_lemma_A_2_ii_eps_L
 -- name    : ProdMomentConc.lemma_A_2_ii_eps_L
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:13:59.09353+00:00
 -- url     : https://prove2.me/theorems/24dd1ed1-21a4-4313-b3f3-ae194b4e6099
 -- title:

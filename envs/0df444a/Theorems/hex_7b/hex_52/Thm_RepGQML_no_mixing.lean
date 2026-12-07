@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_52.Thm_RepGQML_no_mixing
 -- name    : RepGQML.no_mixing
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:45:32.537126+00:00
 -- url     : https://prove2.me/theorems/7b52f8cc-8c30-4997-b2eb-e3fe7c98a524
 -- title:

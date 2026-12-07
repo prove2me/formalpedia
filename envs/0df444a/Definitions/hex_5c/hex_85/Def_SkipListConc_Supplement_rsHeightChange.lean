@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_85.Def_SkipListConc_Supplement_rsHeightChange
 -- name    : SkipListConc_Supplement_rsHeightChange
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:53:54.329788+00:00
 -- url     : https://prove2.me/theorems/5c853595-b91d-4f5e-a25f-0386c7f79520
 -- title:

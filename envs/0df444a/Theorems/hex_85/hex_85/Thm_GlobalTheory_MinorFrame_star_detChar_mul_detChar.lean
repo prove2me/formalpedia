@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_85.Thm_GlobalTheory_MinorFrame_star_detChar_mul_detChar
 -- name    : GlobalTheory.MinorFrame.star_detChar_mul_detChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:48:34.891299+00:00
 -- url     : https://prove2.me/theorems/8585fb71-11ed-5ca2-a69b-a46d4b3e89b4

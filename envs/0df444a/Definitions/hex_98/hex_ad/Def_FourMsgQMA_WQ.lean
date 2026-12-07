@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_ad.Def_FourMsgQMA_WQ
 -- name    : FourMsgQMA_WQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:28:53.66026+00:00
 -- url     : https://prove2.me/theorems/98ad383c-49a5-4119-ac36-9a7176b6af22
 -- title:

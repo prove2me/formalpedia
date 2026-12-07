@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_b8.Def_FastCore_w
 -- name    : FastCore_w
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:58.880872+00:00
 -- url     : https://prove2.me/theorems/90b8c9e1-f18f-4104-9f0a-2efa292d37d6
 -- title:

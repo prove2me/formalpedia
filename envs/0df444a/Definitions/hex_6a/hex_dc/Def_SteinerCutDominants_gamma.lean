@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_dc.Def_SteinerCutDominants_gamma
 -- name    : SteinerCutDominants_gamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:13.667622+00:00
 -- url     : https://prove2.me/theorems/6adc82a0-519d-4a27-9ccf-ca7614a7b935
 -- title:

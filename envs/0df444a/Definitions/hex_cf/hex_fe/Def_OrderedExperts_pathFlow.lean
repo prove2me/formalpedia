@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_fe.Def_OrderedExperts_pathFlow
 -- name    : OrderedExperts_pathFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:37.063696+00:00
 -- url     : https://prove2.me/theorems/cffe9d2d-466a-49e2-85db-4d93b8cc991d
 -- title:

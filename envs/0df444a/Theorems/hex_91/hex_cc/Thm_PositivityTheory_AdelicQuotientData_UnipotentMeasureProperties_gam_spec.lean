@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_cc.Thm_PositivityTheory_AdelicQuotientData_UnipotentMeasureProperties_gam_spec
 -- name    : PositivityTheory.AdelicQuotientData.UnipotentMeasureProperties.gam_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:56:12.373476+00:00
 -- url     : https://prove2.me/theorems/91cc03a4-f188-5c28-8376-928234f08e44

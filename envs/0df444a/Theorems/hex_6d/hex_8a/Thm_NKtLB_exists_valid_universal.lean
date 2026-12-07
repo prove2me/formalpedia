@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_8a.Thm_NKtLB_exists_valid_universal
 -- name    : NKtLB.exists_valid_universal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:12:29.16722+00:00
 -- url     : https://prove2.me/theorems/6d8ae75c-e933-4c4c-a290-640c3ac88a9c
 -- title:

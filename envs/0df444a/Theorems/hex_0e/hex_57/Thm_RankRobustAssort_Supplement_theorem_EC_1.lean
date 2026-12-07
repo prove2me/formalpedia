@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_57.Thm_RankRobustAssort_Supplement_theorem_EC_1
 -- name    : RankRobustAssort.Supplement.theorem_EC_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:40:44.200815+00:00
 -- url     : https://prove2.me/theorems/0e579a2e-a5af-581c-afb0-d2a4061d88da
 -- title:

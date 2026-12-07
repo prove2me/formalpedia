@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_cd.Def_EulerSparsify_encLevelIn
 -- name    : EulerSparsify_encLevelIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:35.941345+00:00
 -- url     : https://prove2.me/theorems/d8cd3158-f696-4890-8694-382362898e3f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_fb.Thm_PermInvCC_lemma_2_6
 -- name    : PermInvCC.lemma_2_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:25:54.528815+00:00
 -- url     : https://prove2.me/theorems/96fbde85-1359-450b-b854-46f1f4a77672
 -- title:

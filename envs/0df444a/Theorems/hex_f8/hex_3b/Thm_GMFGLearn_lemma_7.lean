@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_3b.Thm_GMFGLearn_lemma_7
 -- name    : GMFGLearn.lemma_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:24.821687+00:00
 -- url     : https://prove2.me/theorems/f83b35cf-41bb-46f6-8856-ddff3c8429d5
 -- title:

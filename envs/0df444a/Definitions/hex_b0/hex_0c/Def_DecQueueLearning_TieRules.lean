@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_0c.Def_DecQueueLearning_TieRules
 -- name    : DecQueueLearning_TieRules
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:39:31.327179+00:00
 -- url     : https://prove2.me/theorems/b00cb9c9-51d5-446c-b851-937240a9dd51
 -- title:

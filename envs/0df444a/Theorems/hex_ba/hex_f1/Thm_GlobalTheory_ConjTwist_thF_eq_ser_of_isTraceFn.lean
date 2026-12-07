@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_f1.Thm_GlobalTheory_ConjTwist_thF_eq_ser_of_isTraceFn
 -- name    : GlobalTheory.ConjTwist.thF_eq_ser_of_isTraceFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:15:25.565868+00:00
 -- url     : https://prove2.me/theorems/baf1e99b-1fe5-58ca-b748-28d4a12d2999

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_b1.Def_UniqueOptScores_Supplement_graphOf
 -- name    : UniqueOptScores_Supplement_graphOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:53:58.8082+00:00
 -- url     : https://prove2.me/theorems/40b183ef-fba9-4919-bcd7-8bc6d3e6155e
 -- title:

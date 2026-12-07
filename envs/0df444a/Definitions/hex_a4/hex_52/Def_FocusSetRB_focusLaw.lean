@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_52.Def_FocusSetRB_focusLaw
 -- name    : FocusSetRB_focusLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:26.505653+00:00
 -- url     : https://prove2.me/theorems/a452cba4-0cf4-4223-9d63-6e1ed82f1495
 -- title:

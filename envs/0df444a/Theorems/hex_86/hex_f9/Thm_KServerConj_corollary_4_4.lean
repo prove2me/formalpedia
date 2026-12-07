@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_f9.Thm_KServerConj_corollary_4_4
 -- name    : KServerConj.corollary_4_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:51:42.75134+00:00
 -- url     : https://prove2.me/theorems/86f9e9af-8727-41d4-b809-7399b1b59731
 -- title:

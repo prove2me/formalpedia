@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_62.Thm_PositivityTheory_Rg_BcB_F_Eig_InertBorelEigenvalueBounds_isBorelU_of_diag
 -- name    : PositivityTheory.Rg.BcB.F.Eig.InertBorelEigenvalueBounds.isBorelU_of_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:36.790709+00:00
 -- url     : https://prove2.me/theorems/4962a8ac-6588-5c9b-b6e9-9d813fee4322

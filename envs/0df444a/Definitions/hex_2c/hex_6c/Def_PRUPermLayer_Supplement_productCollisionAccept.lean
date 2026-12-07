@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_6c.Def_PRUPermLayer_Supplement_productCollisionAccept
 -- name    : PRUPermLayer_Supplement_productCollisionAccept
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:37:22.922767+00:00
 -- url     : https://prove2.me/theorems/2c6cbe60-c222-4b8e-9401-8c6b1dcd73a8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_ff.Def_GnpColoring_blockDiam
 -- name    : GnpColoring_blockDiam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:28.162193+00:00
 -- url     : https://prove2.me/theorems/e1ff6b1e-0272-4722-80e5-6a54ffed24be
 -- title:

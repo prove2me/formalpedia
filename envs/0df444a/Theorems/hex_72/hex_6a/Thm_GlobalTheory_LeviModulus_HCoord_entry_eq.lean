@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_6a.Thm_GlobalTheory_LeviModulus_HCoord_entry_eq
 -- name    : GlobalTheory.LeviModulus.HCoord.entry_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:25.803071+00:00
 -- url     : https://prove2.me/theorems/726a2597-e1b4-5203-a835-2bf748e2be16

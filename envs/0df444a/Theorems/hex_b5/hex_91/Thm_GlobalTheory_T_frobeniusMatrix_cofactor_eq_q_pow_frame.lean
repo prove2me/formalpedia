@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_91.Thm_GlobalTheory_T_frobeniusMatrix_cofactor_eq_q_pow_frame
 -- name    : GlobalTheory.T.frobeniusMatrix_cofactor_eq_q_pow_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:29:27.397234+00:00
 -- url     : https://prove2.me/theorems/b591ae2e-d2c0-53b8-805f-d7d8fb3793c4

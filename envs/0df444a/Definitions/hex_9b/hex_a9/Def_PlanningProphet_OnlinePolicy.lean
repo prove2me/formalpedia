@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_a9.Def_PlanningProphet_OnlinePolicy
 -- name    : PlanningProphet_OnlinePolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:37.495378+00:00
 -- url     : https://prove2.me/theorems/9ba98fe7-e6fd-488b-b1b2-8d49e34efe22
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_30.Def_NashOrTriangle_OracleMachine
 -- name    : NashOrTriangle_OracleMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:57.584805+00:00
 -- url     : https://prove2.me/theorems/8a302d8a-1ea7-4444-aadc-12d75a9fbde6
 -- title:

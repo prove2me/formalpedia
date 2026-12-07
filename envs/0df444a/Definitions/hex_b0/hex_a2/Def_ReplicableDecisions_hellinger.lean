@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_a2.Def_ReplicableDecisions_hellinger
 -- name    : ReplicableDecisions_hellinger
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:02:45.587219+00:00
 -- url     : https://prove2.me/theorems/b0a27f80-a189-4243-b19f-d19d0b8fcec8
 -- title:

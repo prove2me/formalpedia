@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_42.Def_BeatingGV42_IsAsympOptimal
 -- name    : BeatingGV42_IsAsympOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:08.44749+00:00
 -- url     : https://prove2.me/theorems/3a42c468-8342-4995-b514-7a7da5b3dacb
 -- title:

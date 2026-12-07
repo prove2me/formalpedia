@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_dc.Def_IndefPOMFG_Limiting
 -- name    : IndefPOMFG_Limiting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:13:20.927169+00:00
 -- url     : https://prove2.me/theorems/d3dc9a10-6297-43e7-8ce6-07bbaf3116fa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_a3.Def_DynOracleConn_Blocks
 -- name    : DynOracleConn_Blocks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:51:02.44754+00:00
 -- url     : https://prove2.me/theorems/d0a3cdac-da37-481a-bce1-f58ed783c62e
 -- title:

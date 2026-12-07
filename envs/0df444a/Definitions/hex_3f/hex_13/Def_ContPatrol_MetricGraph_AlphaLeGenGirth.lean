@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_13.Def_ContPatrol_MetricGraph_AlphaLeGenGirth
 -- name    : ContPatrol_MetricGraph_AlphaLeGenGirth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:47.316009+00:00
 -- url     : https://prove2.me/theorems/3f136804-bc07-449f-bd01-880bc2ef63b6
 -- title:

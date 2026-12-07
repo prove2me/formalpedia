@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_28.Thm_AdvMultiplayer_theorem_1
 -- name    : AdvMultiplayer.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:11:30.577973+00:00
 -- url     : https://prove2.me/theorems/a528e9d6-6f92-43d4-a7b2-6b521ab4e037
 -- title:

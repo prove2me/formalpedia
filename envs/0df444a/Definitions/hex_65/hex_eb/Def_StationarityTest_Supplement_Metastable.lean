@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_eb.Def_StationarityTest_Supplement_Metastable
 -- name    : StationarityTest_Supplement_Metastable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:46:39.555285+00:00
 -- url     : https://prove2.me/theorems/65eb5925-7395-411c-9a31-1519a8e9f9a2
 -- title:

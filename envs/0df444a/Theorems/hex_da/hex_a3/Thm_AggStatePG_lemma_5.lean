@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_a3.Thm_AggStatePG_lemma_5
 -- name    : AggStatePG.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:44.439976+00:00
 -- url     : https://prove2.me/theorems/daa3a445-383b-40d3-b466-3f9955faa32b
 -- title:

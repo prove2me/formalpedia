@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b3.Thm_GlobalTheory_CompanionTheory_LocPhiUnit_exists_inclPlus_half
 -- name    : GlobalTheory.CompanionTheory.LocPhiUnit.exists_inclPlus_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:51.378427+00:00
 -- url     : https://prove2.me/theorems/f0b39fe4-2a4b-5d77-a159-4e09bebf383c

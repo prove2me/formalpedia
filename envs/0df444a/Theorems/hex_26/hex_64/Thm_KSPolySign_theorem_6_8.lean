@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_64.Thm_KSPolySign_theorem_6_8
 -- name    : KSPolySign.theorem_6_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:37:18.498355+00:00
 -- url     : https://prove2.me/theorems/2664dbfa-b21a-4b7d-9830-ba7873ce3003
 -- title:

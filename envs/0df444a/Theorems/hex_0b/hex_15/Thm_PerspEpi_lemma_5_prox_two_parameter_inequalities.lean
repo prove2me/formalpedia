@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_15.Thm_PerspEpi_lemma_5_prox_two_parameter_inequalities
 -- name    : PerspEpi.lemma_5_prox_two_parameter_inequalities
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:40.251927+00:00
 -- url     : https://prove2.me/theorems/0b150f0d-8ac2-4a36-9958-6eda2c62c345
 -- title:

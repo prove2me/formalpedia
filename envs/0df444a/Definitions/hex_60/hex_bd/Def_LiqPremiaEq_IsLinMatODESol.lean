@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_bd.Def_LiqPremiaEq_IsLinMatODESol
 -- name    : LiqPremiaEq_IsLinMatODESol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:03.860116+00:00
 -- url     : https://prove2.me/theorems/60bda3d2-89ef-4c11-bca7-88aad8a22ede
 -- title:

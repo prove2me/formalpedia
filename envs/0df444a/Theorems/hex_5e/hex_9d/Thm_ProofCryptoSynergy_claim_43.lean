@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_9d.Thm_ProofCryptoSynergy_claim_43
 -- name    : ProofCryptoSynergy.claim_43
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:33.0842+00:00
 -- url     : https://prove2.me/theorems/5e9dae5a-9574-4589-81f0-0da522541f38
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_c6.Def_MultiSelectPandora_RawSSDP_C3
 -- name    : MultiSelectPandora_RawSSDP_C3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:22:46.489611+00:00
 -- url     : https://prove2.me/theorems/30c6c329-b788-4c77-b93e-c6a43b287e5c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_c8.Def_FirstOrderFG_expLoss
 -- name    : FirstOrderFG_expLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:00:30.536619+00:00
 -- url     : https://prove2.me/theorems/9fc8ee86-0f48-42af-842e-a5dfd65479d7
 -- title:

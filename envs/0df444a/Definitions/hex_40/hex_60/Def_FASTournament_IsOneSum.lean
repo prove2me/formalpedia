@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_60.Def_FASTournament_IsOneSum
 -- name    : FASTournament_IsOneSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:29.561436+00:00
 -- url     : https://prove2.me/theorems/4060c4df-cec6-4dcf-a587-f40a830b1b96
 -- title:

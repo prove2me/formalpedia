@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_a1.Thm_GlobalTheory_T_smooth_scheme_decompose_relative_dimension
 -- name    : GlobalTheory.T.smooth_scheme_decompose_relative_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:40.918339+00:00
 -- url     : https://prove2.me/theorems/06a1e540-0dfa-5a2e-b4dd-c60ee7a8ea9b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_fe.Thm_GlobalTheory_CutAtGood_series_fix
 -- name    : GlobalTheory.CutAtGood.series_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:00:24.519281+00:00
 -- url     : https://prove2.me/theorems/75fee127-1892-55f7-8ed9-8103ed874bc8

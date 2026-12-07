@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_1b.Def_StrategyproofMultidim_SellsAll
 -- name    : StrategyproofMultidim_SellsAll
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:25.691839+00:00
 -- url     : https://prove2.me/theorems/031b1981-87c4-46d8-80f8-6eb79c9798eb
 -- title:

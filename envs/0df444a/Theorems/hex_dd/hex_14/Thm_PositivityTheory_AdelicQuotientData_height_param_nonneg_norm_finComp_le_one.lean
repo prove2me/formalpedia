@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_14.Thm_PositivityTheory_AdelicQuotientData_height_param_nonneg_norm_finComp_le_one
 -- name    : PositivityTheory.AdelicQuotientData.height_param_nonneg.norm_finComp_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:15.781659+00:00
 -- url     : https://prove2.me/theorems/dd147288-db26-55dd-9464-38263f13b6d5

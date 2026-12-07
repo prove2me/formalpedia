@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_40.Thm_BinaryQueryLB_lemma_2_11
 -- name    : BinaryQueryLB.lemma_2_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:43:09.39731+00:00
 -- url     : https://prove2.me/theorems/a7400d23-1bc9-4681-91f0-6d87ca1024fc
 -- title:

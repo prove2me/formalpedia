@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_b4.Def_HolevoEntropyGain_gibbsConstant
 -- name    : HolevoEntropyGain_gibbsConstant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:48.632545+00:00
 -- url     : https://prove2.me/theorems/75b48958-6d16-4c9c-a94f-64f1fec5062c
 -- title:

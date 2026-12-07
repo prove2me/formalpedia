@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_25.Thm_PolyContract_theorem_3_3
 -- name    : PolyContract.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:48:20.363719+00:00
 -- url     : https://prove2.me/theorems/d8256b44-a798-4902-a619-8c4079234d9a
 -- title:

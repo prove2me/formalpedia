@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b0.Thm_GlobalTheory_SeriesTie_isRatScalar_iff
 -- name    : GlobalTheory.SeriesTie.isRatScalar_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:39.648964+00:00
 -- url     : https://prove2.me/theorems/3eb077ab-ec67-55ca-b569-4ebf32d2ebc2

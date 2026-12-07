@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_85.Thm_CompPermOracle_lemma_4_6
 -- name    : CompPermOracle.lemma_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:53:49.138086+00:00
 -- url     : https://prove2.me/theorems/8c8557f6-63a9-4132-8015-04660ec96ed8
 -- title:

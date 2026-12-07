@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_af.Thm_GlobalTheory_TwLat_ClSurj_exists_twConj_dlt
 -- name    : GlobalTheory.TwLat.ClSurj.exists_twConj_dlt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:07.202158+00:00
 -- url     : https://prove2.me/theorems/36af62e7-0c7f-52cb-b08d-be54e3bc3632

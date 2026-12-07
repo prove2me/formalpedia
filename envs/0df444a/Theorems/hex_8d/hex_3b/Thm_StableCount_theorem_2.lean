@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_3b.Thm_StableCount_theorem_2
 -- name    : StableCount.theorem_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:51:03.991049+00:00
 -- url     : https://prove2.me/theorems/8d3ba81b-3256-445e-8cec-c9a0651ee684
 -- title:

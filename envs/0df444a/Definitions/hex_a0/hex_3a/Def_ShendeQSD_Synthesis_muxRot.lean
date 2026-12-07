@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_3a.Def_ShendeQSD_Synthesis_muxRot
 -- name    : ShendeQSD_Synthesis_muxRot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:41.830356+00:00
 -- url     : https://prove2.me/theorems/a03ad912-36f7-4d47-91ee-d64fde610aec
 -- title:

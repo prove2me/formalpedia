@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_93.Thm_GlobalTheory_PrimeData_ev_ne_zero_of_nonZeroComp
 -- name    : GlobalTheory.PrimeData.ev_ne_zero_of_nonZeroComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:42.032863+00:00
 -- url     : https://prove2.me/theorems/02933e6d-6351-52a0-b2d2-d07c1819eb6b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_ab.Def_BauerleRiederMDP_Indifference_Market_Q
 -- name    : BauerleRiederMDP_Indifference_Market_Q
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:27:52.077007+00:00
 -- url     : https://prove2.me/theorems/25ab27ff-933a-4ca7-a3fa-70dcc080e329
 -- title:

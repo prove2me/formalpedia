@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_7c.Thm_ConvBoundsQA_upper_me
 -- name    : ConvBoundsQA.upper_me
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:38.790143+00:00
 -- url     : https://prove2.me/theorems/227cb9bd-f586-471c-a1da-c46ecc85a183
 -- title:

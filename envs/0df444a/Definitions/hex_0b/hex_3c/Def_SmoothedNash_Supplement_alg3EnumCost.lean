@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_3c.Def_SmoothedNash_Supplement_alg3EnumCost
 -- name    : SmoothedNash_Supplement_alg3EnumCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:01:20.541577+00:00
 -- url     : https://prove2.me/theorems/0b3c1a16-96ad-4331-a284-7b6ced326842
 -- title:

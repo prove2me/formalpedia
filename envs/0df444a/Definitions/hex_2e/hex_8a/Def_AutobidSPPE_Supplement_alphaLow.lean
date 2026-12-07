@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_8a.Def_AutobidSPPE_Supplement_alphaLow
 -- name    : AutobidSPPE_Supplement_alphaLow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:45:02.305335+00:00
 -- url     : https://prove2.me/theorems/2e8a4f38-2912-4d76-aa8c-da92be75299c
 -- title:

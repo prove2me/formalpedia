@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_59.Thm_GlobalTheory_DoublingEv_PartLTame_isTame_partL
 -- name    : GlobalTheory.DoublingEv.PartLTame.isTame_partL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:40:15.900182+00:00
 -- url     : https://prove2.me/theorems/5e59301b-c523-596a-9088-e21bddcc01d5

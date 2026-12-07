@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_e4.Thm_SpacePropTest_lemma_25
 -- name    : SpacePropTest.lemma_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:37.095113+00:00
 -- url     : https://prove2.me/theorems/5be4bd0a-6bec-42c2-90e1-bcda96be54a4
 -- title:

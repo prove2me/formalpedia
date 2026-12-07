@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_b5.Thm_GlobalTheory_ThKLiftConst_lift_apply
 -- name    : GlobalTheory.ThKLiftConst.lift_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:41.422761+00:00
 -- url     : https://prove2.me/theorems/1cb5c1bb-f812-54e5-8f66-c7b2ce2bb7c8

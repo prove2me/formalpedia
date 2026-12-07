@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_41.Thm_SambaPG_lemma_9
 -- name    : SambaPG.lemma_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:06.026786+00:00
 -- url     : https://prove2.me/theorems/de41cf7a-0382-4c20-b9af-295baae640a3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_4a.Thm_DQILocal_Recon_Supplement_theorem_6_1
 -- name    : DQILocal.Recon.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:28:49.00529+00:00
 -- url     : https://prove2.me/theorems/604a3168-136a-436d-ae09-1d2262ec1f10
 -- title:

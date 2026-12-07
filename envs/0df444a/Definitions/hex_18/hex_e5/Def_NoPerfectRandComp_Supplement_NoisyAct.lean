@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_e5.Def_NoPerfectRandComp_Supplement_NoisyAct
 -- name    : NoPerfectRandComp_Supplement_NoisyAct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:16:00.599851+00:00
 -- url     : https://prove2.me/theorems/18e57cf8-00a7-45db-9576-6bc38164e828
 -- title:

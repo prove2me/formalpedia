@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_79.Def_EffHorizonProphet_sampleLaw
 -- name    : EffHorizonProphet_sampleLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:40.65033+00:00
 -- url     : https://prove2.me/theorems/0179ae1a-12a7-4d33-a184-fb7cb9c61a06
 -- title:

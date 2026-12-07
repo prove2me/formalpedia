@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_bb.Thm_GlobalTheory_LiftAdjointBlock_range_adjoint_le
 -- name    : GlobalTheory.LiftAdjointBlock.range_adjoint_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:19.408356+00:00
 -- url     : https://prove2.me/theorems/65bb3880-1116-5124-9865-5e0726b00f4a

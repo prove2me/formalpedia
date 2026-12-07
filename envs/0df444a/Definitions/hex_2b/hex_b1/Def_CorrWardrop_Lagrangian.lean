@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_b1.Def_CorrWardrop_Lagrangian
 -- name    : CorrWardrop_Lagrangian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:22.314828+00:00
 -- url     : https://prove2.me/theorems/2bb1bb60-bfe5-4406-9c78-9379a47a642c
 -- title:

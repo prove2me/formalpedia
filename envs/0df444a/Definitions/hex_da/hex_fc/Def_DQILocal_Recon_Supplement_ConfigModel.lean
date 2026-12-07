@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_fc.Def_DQILocal_Recon_Supplement_ConfigModel
 -- name    : DQILocal_Recon_Supplement_ConfigModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:26:19.166089+00:00
 -- url     : https://prove2.me/theorems/dafcf0d8-bffc-4a89-8546-7fce62a3064b
 -- title:

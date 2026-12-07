@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_90.Def_SpatialSorting_ZresFix
 -- name    : SpatialSorting_ZresFix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:12.481393+00:00
 -- url     : https://prove2.me/theorems/d590b519-7037-4eb9-aaa8-44135d197025
 -- title:

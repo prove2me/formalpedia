@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_6c.Def_PerfCorrMSQ_FifoAbandon
 -- name    : PerfCorrMSQ_FifoAbandon
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:47.320623+00:00
 -- url     : https://prove2.me/theorems/216c379a-95a7-438d-8b8c-5c1b5a375846
 -- title:

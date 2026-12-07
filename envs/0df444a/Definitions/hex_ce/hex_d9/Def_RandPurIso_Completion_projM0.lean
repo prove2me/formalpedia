@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_d9.Def_RandPurIso_Completion_projM0
 -- name    : RandPurIso_Completion_projM0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:20.782746+00:00
 -- url     : https://prove2.me/theorems/ced9b035-4e3c-4986-8b21-2bc41e753ced
 -- title:

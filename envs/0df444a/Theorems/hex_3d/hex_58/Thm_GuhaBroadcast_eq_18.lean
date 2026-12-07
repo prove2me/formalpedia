@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_58.Thm_GuhaBroadcast_eq_18
 -- name    : GuhaBroadcast.eq_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:27:35.187797+00:00
 -- url     : https://prove2.me/theorems/3d58dd12-05f7-4766-a880-6b2c7b2929be
 -- title:

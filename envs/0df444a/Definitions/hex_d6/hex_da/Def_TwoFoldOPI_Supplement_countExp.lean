@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_da.Def_TwoFoldOPI_Supplement_countExp
 -- name    : TwoFoldOPI_Supplement_countExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:54:36.974485+00:00
 -- url     : https://prove2.me/theorems/d6da2de5-9c9b-4106-bad4-f3494e585ce3
 -- title:

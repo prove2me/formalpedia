@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_14.Thm_GlobalTheory_DblWitt_sd_sdInv
 -- name    : GlobalTheory.DblWitt.sd_sdInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:39.936897+00:00
 -- url     : https://prove2.me/theorems/0d14470a-8c7c-5ae9-899e-96950a2e0725

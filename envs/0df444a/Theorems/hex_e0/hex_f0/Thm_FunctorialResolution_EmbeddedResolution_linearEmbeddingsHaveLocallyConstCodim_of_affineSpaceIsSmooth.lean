@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_f0.Thm_FunctorialResolution_EmbeddedResolution_linearEmbeddingsHaveLocallyConstCodim_of_affineSpaceIsSmooth
 -- name    : FunctorialResolution.EmbeddedResolution.linearEmbeddingsHaveLocallyConstCodim_of_affineSpaceIsSmooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:26.925487+00:00
 -- url     : https://prove2.me/theorems/e0f0d61b-741c-59fd-a828-edc15f801485

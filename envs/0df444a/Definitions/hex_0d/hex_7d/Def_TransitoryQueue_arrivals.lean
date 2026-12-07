@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_7d.Def_TransitoryQueue_arrivals
 -- name    : TransitoryQueue_arrivals
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:20.261072+00:00
 -- url     : https://prove2.me/theorems/0d7d278c-6cb3-4c45-91e9-ef0c61d2ea29
 -- title:

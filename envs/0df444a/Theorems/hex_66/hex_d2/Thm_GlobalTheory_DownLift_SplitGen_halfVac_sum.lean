@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_d2.Thm_GlobalTheory_DownLift_SplitGen_halfVac_sum
 -- name    : GlobalTheory.DownLift.SplitGen.halfVac_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:32:27.654317+00:00
 -- url     : https://prove2.me/theorems/66d253eb-ef99-5127-932f-cc5647a72f75

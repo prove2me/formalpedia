@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_6c.Def_ReplicableOL_lawP
 -- name    : ReplicableOL_lawP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:04.853061+00:00
 -- url     : https://prove2.me/theorems/196c9691-4e8c-4591-8300-bbfe1019a604
 -- title:

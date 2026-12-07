@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_62.Def_ModFormPIR_Weil
 -- name    : ModFormPIR_Weil
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:39.385125+00:00
 -- url     : https://prove2.me/theorems/a8629fc0-e9f2-49c6-8545-4a9d8eefe9a5
 -- title:

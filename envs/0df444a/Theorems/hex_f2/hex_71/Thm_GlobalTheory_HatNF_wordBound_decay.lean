@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_71.Thm_GlobalTheory_HatNF_wordBound_decay
 -- name    : GlobalTheory.HatNF.wordBound_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:17.587395+00:00
 -- url     : https://prove2.me/theorems/f2714690-2a2f-54e4-bf17-fb8fc06f5138

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_31.Thm_GlobalTheory_T_nrm2_twisted_eq_untwisted_mul_prod_zinv
 -- name    : GlobalTheory.T.nrm2_twisted_eq_untwisted_mul_prod_zinv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:16:58.851965+00:00
 -- url     : https://prove2.me/theorems/1e316311-0c5e-5798-b054-15f9947dc226

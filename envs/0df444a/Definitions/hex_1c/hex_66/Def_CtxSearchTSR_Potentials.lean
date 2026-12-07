@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_66.Def_CtxSearchTSR_Potentials
 -- name    : CtxSearchTSR_Potentials
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:33:44.943412+00:00
 -- url     : https://prove2.me/theorems/1c66b6fd-0a25-4120-a453-8cc5413436dd
 -- title:

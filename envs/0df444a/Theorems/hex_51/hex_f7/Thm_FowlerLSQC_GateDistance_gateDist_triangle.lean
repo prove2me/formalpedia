@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_f7.Thm_FowlerLSQC_GateDistance_gateDist_triangle
 -- name    : FowlerLSQC.GateDistance.gateDist_triangle
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:04.725003+00:00
 -- url     : https://prove2.me/theorems/51f75886-c5ff-410e-a546-f8e2bf2568ed
 -- title:

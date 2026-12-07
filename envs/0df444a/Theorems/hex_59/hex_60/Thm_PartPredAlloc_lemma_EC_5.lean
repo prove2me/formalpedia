@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_60.Thm_PartPredAlloc_lemma_EC_5
 -- name    : PartPredAlloc.lemma_EC_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:11.579866+00:00
 -- url     : https://prove2.me/theorems/59603263-efa2-4462-86aa-f87daa94bd6f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_69.Def_PrefixVR_Supplement_Assumption4
 -- name    : PrefixVR_Supplement_Assumption4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:48:50.67327+00:00
 -- url     : https://prove2.me/theorems/c069aa45-9e5d-4955-88a2-868b63866dc9
 -- title:

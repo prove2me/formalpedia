@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_2c.Thm_GlobalTheory_GlueCount_mem_isometriesFixingBothFrames_iff_unitriangular
 -- name    : GlobalTheory.GlueCount.mem_isometriesFixingBothFrames_iff_unitriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:28.546588+00:00
 -- url     : https://prove2.me/theorems/bb2cb1bd-ff1f-5b43-8bd8-d13a9ab6a47a

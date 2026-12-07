@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_14.Thm_DynBrooks_corollary_6_3
 -- name    : DynBrooks.corollary_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:08:32.234043+00:00
 -- url     : https://prove2.me/theorems/87145078-18d4-4b03-8825-ed2513cc7bee
 -- title:

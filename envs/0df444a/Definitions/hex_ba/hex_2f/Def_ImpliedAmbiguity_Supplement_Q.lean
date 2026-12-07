@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_2f.Def_ImpliedAmbiguity_Supplement_Q
 -- name    : ImpliedAmbiguity_Supplement_Q
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:01:40.201283+00:00
 -- url     : https://prove2.me/theorems/ba2f7ae8-2a79-4bf4-a935-b71dbb1917cb
 -- title:

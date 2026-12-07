@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_bd.Thm_ProactiveUpgrade_mnl_valid
 -- name    : ProactiveUpgrade.mnl_valid
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:26.07358+00:00
 -- url     : https://prove2.me/theorems/bebd78c9-a16b-4e05-965f-1e3c3dd08d08
 -- title:

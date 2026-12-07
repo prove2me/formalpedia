@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_e1.Def_SecondBestBT_alphaVirtualS
 -- name    : SecondBestBT_alphaVirtualS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:03.086816+00:00
 -- url     : https://prove2.me/theorems/cfe1feeb-aee0-4a47-9c7d-13736e5e1bb9
 -- title:

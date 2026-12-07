@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_44.Def_HuberSNSDP_Algorithm
 -- name    : HuberSNSDP_Algorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:15.796986+00:00
 -- url     : https://prove2.me/theorems/d544ef23-1e79-4ca0-b9d8-df60bdf3d300
 -- title:

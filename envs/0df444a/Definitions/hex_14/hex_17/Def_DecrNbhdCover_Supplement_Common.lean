@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_17.Def_DecrNbhdCover_Supplement_Common
 -- name    : DecrNbhdCover_Supplement_Common
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:25:00.806236+00:00
 -- url     : https://prove2.me/theorems/1417920f-d344-40fe-a15b-aade0318405c
 -- title:

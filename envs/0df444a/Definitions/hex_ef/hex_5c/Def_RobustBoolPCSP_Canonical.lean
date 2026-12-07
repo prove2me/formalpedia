@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_5c.Def_RobustBoolPCSP_Canonical
 -- name    : RobustBoolPCSP_Canonical
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:46.17821+00:00
 -- url     : https://prove2.me/theorems/ef5cdc70-b96a-4876-aa45-dead9409667d
 -- title:

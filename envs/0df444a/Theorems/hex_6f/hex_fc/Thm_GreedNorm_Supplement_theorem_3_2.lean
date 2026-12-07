@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_fc.Thm_GreedNorm_Supplement_theorem_3_2
 -- name    : GreedNorm.Supplement.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:52:33.350202+00:00
 -- url     : https://prove2.me/theorems/6ffc8d39-c9d3-43f7-9f1b-205f10ee2a22
 -- title:

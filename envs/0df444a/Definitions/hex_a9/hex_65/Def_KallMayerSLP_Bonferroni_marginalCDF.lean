@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_65.Def_KallMayerSLP_Bonferroni_marginalCDF
 -- name    : KallMayerSLP_Bonferroni_marginalCDF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:06.088591+00:00
 -- url     : https://prove2.me/theorems/a9653fa2-38fa-48c5-b384-7833e78536c2
 -- title:

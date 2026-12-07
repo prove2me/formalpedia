@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_d4.Def_DDNNFNeg_Supplement_IsStructured
 -- name    : DDNNFNeg_Supplement_IsStructured
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:43:09.41523+00:00
 -- url     : https://prove2.me/theorems/d1d4fa9a-2c5b-4efc-b916-81b5bb3d23de
 -- title:

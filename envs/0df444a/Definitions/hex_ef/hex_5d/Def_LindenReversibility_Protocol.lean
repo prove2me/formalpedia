@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_5d.Def_LindenReversibility_Protocol
 -- name    : LindenReversibility_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:35.179293+00:00
 -- url     : https://prove2.me/theorems/ef5d0878-9695-42ee-ba3c-d045ee12125f
 -- title:

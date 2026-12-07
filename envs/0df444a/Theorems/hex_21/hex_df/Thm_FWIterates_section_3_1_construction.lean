@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_df.Thm_FWIterates_section_3_1_construction
 -- name    : FWIterates.section_3_1_construction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:00.451893+00:00
 -- url     : https://prove2.me/theorems/21dfd130-28ce-4db6-b81c-64e3b444a895
 -- title:

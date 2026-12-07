@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_a5.Thm_ExitGamePrivate_corollary_2_8
 -- name    : ExitGamePrivate.corollary_2_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:58.572525+00:00
 -- url     : https://prove2.me/theorems/8ba547df-50d7-473a-bd83-7473ccfbb12b
 -- title:

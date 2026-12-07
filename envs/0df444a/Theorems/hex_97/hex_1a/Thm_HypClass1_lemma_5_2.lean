@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_1a.Thm_HypClass1_lemma_5_2
 -- name    : HypClass1.lemma_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:35:21.436271+00:00
 -- url     : https://prove2.me/theorems/971a53a5-6b48-45c5-87c6-fc8dae89a489
 -- title:

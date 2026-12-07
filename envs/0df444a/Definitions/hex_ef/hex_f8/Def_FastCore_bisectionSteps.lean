@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_f8.Def_FastCore_bisectionSteps
 -- name    : FastCore_bisectionSteps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:47.788564+00:00
 -- url     : https://prove2.me/theorems/eff81d23-d19f-49f1-b9ab-81952e25d847
 -- title:

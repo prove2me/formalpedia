@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_00.Def_TightClock_Supplement_IsGridProfile
 -- name    : TightClock_Supplement_IsGridProfile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:59:23.862367+00:00
 -- url     : https://prove2.me/theorems/6100371d-d9c9-4e1b-ab6a-0454fb7e1c8e
 -- title:

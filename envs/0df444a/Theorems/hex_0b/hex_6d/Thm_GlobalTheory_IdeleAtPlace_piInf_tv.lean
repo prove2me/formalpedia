@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_6d.Thm_GlobalTheory_IdeleAtPlace_piInf_tv
 -- name    : GlobalTheory.IdeleAtPlace.piInf_tv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:41.305362+00:00
 -- url     : https://prove2.me/theorems/0b6d1910-7454-57d5-a743-71ac5b22e207

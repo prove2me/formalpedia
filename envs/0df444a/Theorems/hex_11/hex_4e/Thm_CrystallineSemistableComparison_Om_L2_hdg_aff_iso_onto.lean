@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_4e.Thm_CrystallineSemistableComparison_Om_L2_hdg_aff_iso_onto
 -- name    : CrystallineSemistableComparison.Om.L2.hdg_aff_iso_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:35:35.156291+00:00
 -- url     : https://prove2.me/theorems/114e8508-be0b-578e-8efc-b6035a406605

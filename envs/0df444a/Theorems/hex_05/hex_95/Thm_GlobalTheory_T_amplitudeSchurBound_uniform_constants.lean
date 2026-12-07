@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_95.Thm_GlobalTheory_T_amplitudeSchurBound_uniform_constants
 -- name    : GlobalTheory.T.amplitudeSchurBound_uniform_constants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:15:43.465486+00:00
 -- url     : https://prove2.me/theorems/0595b870-e68a-5559-988d-021fbccacaef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_eb.Thm_GlobalTheory_InertScalarUnit_compFin_lift
 -- name    : GlobalTheory.InertScalarUnit.compFin_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:50.116142+00:00
 -- url     : https://prove2.me/theorems/e7eb91ed-b69b-52c7-b1fc-19219fae1860

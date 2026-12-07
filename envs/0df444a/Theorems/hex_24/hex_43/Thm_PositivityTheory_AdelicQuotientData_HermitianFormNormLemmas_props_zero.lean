@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_43.Thm_PositivityTheory_AdelicQuotientData_HermitianFormNormLemmas_props_zero
 -- name    : PositivityTheory.AdelicQuotientData.HermitianFormNormLemmas.props_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:00.366733+00:00
 -- url     : https://prove2.me/theorems/24432eb1-6458-59b8-bab9-41c184b8bad2

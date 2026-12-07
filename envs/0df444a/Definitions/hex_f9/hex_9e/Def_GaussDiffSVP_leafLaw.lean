@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_9e.Def_GaussDiffSVP_leafLaw
 -- name    : GaussDiffSVP_leafLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:10.04757+00:00
 -- url     : https://prove2.me/theorems/f99e5d16-826d-44df-bf2d-22efb31354e9
 -- title:

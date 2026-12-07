@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_c1.Thm_DIObliviousTransfer_theorem_6
 -- name    : DIObliviousTransfer.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:12:43.54225+00:00
 -- url     : https://prove2.me/theorems/46c13e82-2600-401e-8076-e518f676543a
 -- title:

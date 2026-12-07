@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_0e.Thm_GlobalTheory_RawLiftTrans_exists_cosetRep_levG
 -- name    : GlobalTheory.RawLiftTrans.exists_cosetRep_levG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:52:51.534281+00:00
 -- url     : https://prove2.me/theorems/d10e7792-7715-515c-90db-4726a706a364

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_41.Thm_GlobalTheory_LagrInv_toA_dot
 -- name    : GlobalTheory.LagrInv.toA_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:40.719416+00:00
 -- url     : https://prove2.me/theorems/60415190-5480-5ded-8fb6-3691440dbb9f

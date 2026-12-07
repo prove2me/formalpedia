@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_10.Thm_GlobalTheory_HoweOne_polyRep_apply
 -- name    : GlobalTheory.HoweOne.polyRep_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:50:21.405367+00:00
 -- url     : https://prove2.me/theorems/021066ae-dca1-50d0-be40-3ebb897ceb04

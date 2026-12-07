@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_f8.Def_PackingLPAccel_CompositeL1Inf
 -- name    : PackingLPAccel_CompositeL1Inf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:35.504056+00:00
 -- url     : https://prove2.me/theorems/41f8cd6c-9b16-4262-8ead-0c2f4f2e1bcc
 -- title:

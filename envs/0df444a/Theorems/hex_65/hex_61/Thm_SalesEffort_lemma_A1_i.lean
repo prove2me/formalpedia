@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_61.Thm_SalesEffort_lemma_A1_i
 -- name    : SalesEffort.lemma_A1_i
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:34.581808+00:00
 -- url     : https://prove2.me/theorems/65615932-6e2a-48c2-81e2-fc62f52c54d8
 -- title:

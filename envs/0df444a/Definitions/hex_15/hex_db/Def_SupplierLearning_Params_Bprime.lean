@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_db.Def_SupplierLearning_Params_Bprime
 -- name    : SupplierLearning_Params_Bprime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:22.670707+00:00
 -- url     : https://prove2.me/theorems/15dba1dc-d605-4b05-bf51-93d64abdec78
 -- title:

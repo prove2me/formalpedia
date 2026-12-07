@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_d4.Def_LowDimMeanEst_ChernoffF
 -- name    : LowDimMeanEst_ChernoffF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:51:26.27421+00:00
 -- url     : https://prove2.me/theorems/40d4f674-ac71-4957-a783-ce89f353c18f
 -- title:

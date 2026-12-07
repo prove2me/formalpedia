@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_81.Def_ContPatrol_MetricGraph_lengthMeasure
 -- name    : ContPatrol_MetricGraph_lengthMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:46.765629+00:00
 -- url     : https://prove2.me/theorems/e3819abe-7fd8-4c43-bd68-697e7993cdac
 -- title:

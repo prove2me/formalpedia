@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_ac.Thm_AssignToSeatRM_lemma_ec3_shift
 -- name    : AssignToSeatRM.lemma_ec3_shift
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:50.377668+00:00
 -- url     : https://prove2.me/theorems/29ac8984-d2ec-47dc-8d13-9a71a4876c6c
 -- title:

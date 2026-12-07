@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_1a.Thm_GlobalTheory_RawLift_graph_term_of_termMove
 -- name    : GlobalTheory.RawLift.graph_term_of_termMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:52:26.625782+00:00
 -- url     : https://prove2.me/theorems/cd1acc28-dfb8-506f-993e-5d3b0cd64943

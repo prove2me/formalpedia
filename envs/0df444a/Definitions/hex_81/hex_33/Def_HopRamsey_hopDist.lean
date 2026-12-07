@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_33.Def_HopRamsey_hopDist
 -- name    : HopRamsey_hopDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:44:35.007515+00:00
 -- url     : https://prove2.me/theorems/8133bd90-2025-4d31-8dc2-ded52ad3814f
 -- title:

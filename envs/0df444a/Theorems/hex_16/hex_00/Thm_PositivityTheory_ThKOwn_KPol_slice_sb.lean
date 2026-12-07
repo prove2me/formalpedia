@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_00.Thm_PositivityTheory_ThKOwn_KPol_slice_sb
 -- name    : PositivityTheory.ThKOwn.KPol.slice_sb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:49.503178+00:00
 -- url     : https://prove2.me/theorems/1600225f-b3f6-575c-a9d4-63ead43becde

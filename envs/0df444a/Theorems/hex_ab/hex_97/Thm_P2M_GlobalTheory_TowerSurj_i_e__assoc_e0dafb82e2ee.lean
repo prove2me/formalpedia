@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_97.Thm_P2M_GlobalTheory_TowerSurj_i_e__assoc_e0dafb82e2ee
 -- name    : P2M_GlobalTheory_TowerSurj_i_e__assoc_e0dafb82e2ee
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:12.321962+00:00
 -- url     : https://prove2.me/theorems/ab97a3df-ad8f-5138-981e-cfa0eab3c3bf

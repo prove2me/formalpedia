@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_60.Thm_GevreyGibbsSep_lemma_A_9
 -- name    : GevreyGibbsSep.lemma_A_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:53.255441+00:00
 -- url     : https://prove2.me/theorems/27609609-0183-469c-9527-3c1dc44002e7
 -- title:

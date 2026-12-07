@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_95.Def_NashOrTriangle_HasMarginTriangle
 -- name    : NashOrTriangle_HasMarginTriangle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:21.067205+00:00
 -- url     : https://prove2.me/theorems/5a953cf4-57aa-40a5-a2df-0ecfd10b8bb4
 -- title:

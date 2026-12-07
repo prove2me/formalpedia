@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_07.Thm_GlobalTheory_CompanionTheory_Ar_Flat_DegZ_GermFam_exists_residue_germ
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.DegZ.GermFam.exists_residue_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:31:03.262982+00:00
 -- url     : https://prove2.me/theorems/1407cff4-01ea-569d-879c-90e8e8dc21ed

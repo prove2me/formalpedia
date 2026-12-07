@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_db.Thm_SuperPolyak_lemma_A_2
 -- name    : SuperPolyak.lemma_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:48.194997+00:00
 -- url     : https://prove2.me/theorems/27db3c14-7b37-45c8-aa8a-64281b6986f7
 -- title:

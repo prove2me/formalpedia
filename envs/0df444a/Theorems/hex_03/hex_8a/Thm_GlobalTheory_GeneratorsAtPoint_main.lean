@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_8a.Thm_GlobalTheory_GeneratorsAtPoint_main
 -- name    : GlobalTheory.GeneratorsAtPoint.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:03:10.522943+00:00
 -- url     : https://prove2.me/theorems/038a657e-2baa-5b27-87af-86b6c74fbd80

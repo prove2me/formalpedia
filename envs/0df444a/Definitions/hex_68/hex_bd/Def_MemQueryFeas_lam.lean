@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_bd.Def_MemQueryFeas_lam
 -- name    : MemQueryFeas_lam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:41.046192+00:00
 -- url     : https://prove2.me/theorems/68bde78b-b224-4b1e-a0d8-e6e88643b924
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_5f.Thm_ExploreLQMFG_master_equation_1_8
 -- name    : ExploreLQMFG.master_equation_1_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:55.558269+00:00
 -- url     : https://prove2.me/theorems/3f5fce88-ea54-4d14-a54d-754c389e7712
 -- title:

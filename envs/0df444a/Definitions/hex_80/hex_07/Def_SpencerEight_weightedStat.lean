@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_07.Def_SpencerEight_weightedStat
 -- name    : SpencerEight_weightedStat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:39.362715+00:00
 -- url     : https://prove2.me/theorems/8007c801-a8f3-4800-8e18-7bc7a0405ef0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_63.Thm_RBMSensitivity_lemma_4_20
 -- name    : RBMSensitivity.lemma_4_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:35:06.000127+00:00
 -- url     : https://prove2.me/theorems/aa632c42-9c67-43fb-8460-b6ef792499ab
 -- title:

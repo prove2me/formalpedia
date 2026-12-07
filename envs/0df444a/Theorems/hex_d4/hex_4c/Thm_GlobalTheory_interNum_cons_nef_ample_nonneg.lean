@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_4c.Thm_GlobalTheory_interNum_cons_nef_ample_nonneg
 -- name    : GlobalTheory.interNum_cons_nef_ample_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:04.084027+00:00
 -- url     : https://prove2.me/theorems/d44c3c9b-eb43-5bea-a0e9-97e690c6c780

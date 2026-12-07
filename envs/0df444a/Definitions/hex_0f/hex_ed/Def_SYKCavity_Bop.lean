@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_ed.Def_SYKCavity_Bop
 -- name    : SYKCavity_Bop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:34.691306+00:00
 -- url     : https://prove2.me/theorems/0fed4497-0d2e-4547-84e9-25023d5b452c
 -- title:

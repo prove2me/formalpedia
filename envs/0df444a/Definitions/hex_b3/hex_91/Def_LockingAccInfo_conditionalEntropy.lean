@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_91.Def_LockingAccInfo_conditionalEntropy
 -- name    : LockingAccInfo_conditionalEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:02.795465+00:00
 -- url     : https://prove2.me/theorems/b39108ac-3b3e-4ab4-a4cf-83964cecf239
 -- title:

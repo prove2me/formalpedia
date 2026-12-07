@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_40.Thm_AcceptSubcube_Supplement_theorem_1_4
 -- name    : AcceptSubcube.Supplement.theorem_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:51:03.908889+00:00
 -- url     : https://prove2.me/theorems/6b40f18d-6200-499a-b230-4ce797306051
 -- title:

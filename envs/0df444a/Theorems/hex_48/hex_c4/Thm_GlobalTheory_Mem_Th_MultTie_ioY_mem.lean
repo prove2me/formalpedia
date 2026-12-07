@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c4.Thm_GlobalTheory_Mem_Th_MultTie_ioY_mem
 -- name    : GlobalTheory.Mem.Th.MultTie.ioY_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:11:19.839755+00:00
 -- url     : https://prove2.me/theorems/48c4efbe-cd22-58bc-9118-961c264dd342

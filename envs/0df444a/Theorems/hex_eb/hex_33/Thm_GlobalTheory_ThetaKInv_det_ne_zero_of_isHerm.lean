@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_33.Thm_GlobalTheory_ThetaKInv_det_ne_zero_of_isHerm
 -- name    : GlobalTheory.ThetaKInv.det_ne_zero_of_isHerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:38:19.498488+00:00
 -- url     : https://prove2.me/theorems/eb335af8-0105-5873-a346-c660d86ef1db

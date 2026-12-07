@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_08.Thm_GlobalTheory_LineDerSum_exists_lines_hasDerivAt
 -- name    : GlobalTheory.LineDerSum.exists_lines_hasDerivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:04.317091+00:00
 -- url     : https://prove2.me/theorems/7808c77f-cdb0-53d7-a00d-b442e60f2802

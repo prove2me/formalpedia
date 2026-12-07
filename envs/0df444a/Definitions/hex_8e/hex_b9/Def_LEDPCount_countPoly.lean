@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_b9.Def_LEDPCount_countPoly
 -- name    : LEDPCount_countPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:06:10.493802+00:00
 -- url     : https://prove2.me/theorems/8eb9164c-818e-469a-a6bb-70cb56a3bf95
 -- title:

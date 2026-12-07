@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_6d.Def_RandPurIso_Completion_OracleAlg
 -- name    : RandPurIso_Completion_OracleAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:28:15.073458+00:00
 -- url     : https://prove2.me/theorems/506d59c1-2fd6-415a-84de-94cf9428ce0c
 -- title:

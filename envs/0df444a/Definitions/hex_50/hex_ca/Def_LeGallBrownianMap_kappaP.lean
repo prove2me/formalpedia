@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_ca.Def_LeGallBrownianMap_kappaP
 -- name    : LeGallBrownianMap_kappaP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:38.033423+00:00
 -- url     : https://prove2.me/theorems/50cabbd5-84cf-4646-ad0c-8cbae5f6541b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_74.Thm_GlobalTheory_EigPlace_built_finite_and_mem_alt
 -- name    : GlobalTheory.EigPlace.built_finite_and_mem_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:51:01.906869+00:00
 -- url     : https://prove2.me/theorems/80744c8f-5682-56cd-b2ef-6dc57a627729

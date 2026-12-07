@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_c0.Def_CubicProductLB_TriplePartition
 -- name    : CubicProductLB_TriplePartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:15:54.281449+00:00
 -- url     : https://prove2.me/theorems/84c0e3ae-524d-4990-b5d8-839495d0221a
 -- title:

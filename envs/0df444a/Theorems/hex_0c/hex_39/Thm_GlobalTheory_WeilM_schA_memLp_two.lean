@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_39.Thm_GlobalTheory_WeilM_schA_memLp_two
 -- name    : GlobalTheory.WeilM.schA_memLp_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:19:30.534581+00:00
 -- url     : https://prove2.me/theorems/0c39e591-588e-54c0-adf2-fb971b0e21eb

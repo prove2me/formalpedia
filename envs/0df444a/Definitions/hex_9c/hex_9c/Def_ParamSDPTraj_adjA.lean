@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_9c.Def_ParamSDPTraj_adjA
 -- name    : ParamSDPTraj_adjA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:47.312146+00:00
 -- url     : https://prove2.me/theorems/9c9cf0aa-5a36-45fd-9e13-8876bbc9b10d
 -- title:

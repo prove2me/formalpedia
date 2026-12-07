@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_79.Thm_BorelRobustMDP_theorem_3_6
 -- name    : BorelRobustMDP.theorem_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:49.611825+00:00
 -- url     : https://prove2.me/theorems/f979b085-8869-4971-9e81-f1fda8dd5993
 -- title:

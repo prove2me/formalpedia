@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_9c.Thm_BimatrixStableSet_display_8
 -- name    : BimatrixStableSet.display_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:44.528985+00:00
 -- url     : https://prove2.me/theorems/229c0f30-d622-4466-a5ea-c42bb317447a
 -- title:

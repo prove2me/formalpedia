@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_75.Def_DepthOptQC_Synth_precLog
 -- name    : DepthOptQC_Synth_precLog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:13:55.664122+00:00
 -- url     : https://prove2.me/theorems/e575f771-d809-4ab7-8c41-7ab629871814
 -- title:

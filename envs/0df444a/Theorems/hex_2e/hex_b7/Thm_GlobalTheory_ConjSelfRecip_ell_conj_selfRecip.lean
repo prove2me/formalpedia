@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_b7.Thm_GlobalTheory_ConjSelfRecip_ell_conj_selfRecip
 -- name    : GlobalTheory.ConjSelfRecip.ell_conj_selfRecip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:00:35.488403+00:00
 -- url     : https://prove2.me/theorems/2eb71f60-d7c2-571b-9259-e8bbf4b7d89b

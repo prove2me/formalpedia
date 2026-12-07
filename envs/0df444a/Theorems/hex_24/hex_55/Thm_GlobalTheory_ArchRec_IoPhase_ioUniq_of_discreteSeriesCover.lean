@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_55.Thm_GlobalTheory_ArchRec_IoPhase_ioUniq_of_discreteSeriesCover
 -- name    : GlobalTheory.ArchRec.IoPhase.ioUniq_of_discreteSeriesCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:28:55.158094+00:00
 -- url     : https://prove2.me/theorems/2455de6b-8de8-51a1-abf1-11f94f196de3

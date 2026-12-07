@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_d3.Thm_QuantumKtSoI_Supplement_theorem_A_1
 -- name    : QuantumKtSoI.Supplement.theorem_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:49:55.753469+00:00
 -- url     : https://prove2.me/theorems/95d3efce-697a-41bf-b9c1-6c47a273abdf
 -- title:

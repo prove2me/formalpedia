@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_5a.Thm_RadioInitBits_theorem_5_reduced_bit_initialization
 -- name    : RadioInitBits.theorem_5_reduced_bit_initialization
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:50.452212+00:00
 -- url     : https://prove2.me/theorems/cf5ab66a-cf02-4edc-bff9-29790003bf72
 -- title:

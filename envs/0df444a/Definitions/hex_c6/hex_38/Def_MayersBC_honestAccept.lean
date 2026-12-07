@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_38.Def_MayersBC_honestAccept
 -- name    : MayersBC_honestAccept
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:05.374037+00:00
 -- url     : https://prove2.me/theorems/c6385a1e-5dce-473a-a788-420db36db0f5
 -- title:

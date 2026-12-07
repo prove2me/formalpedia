@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e7.Thm_GlobalTheory_SphOpsModel_sphericalOperators_forms_on_rank_space_normal_alt
 -- name    : GlobalTheory.SphOpsModel.sphericalOperators_forms_on_rank_space_normal_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:54:25.884169+00:00
 -- url     : https://prove2.me/theorems/d9e71dbe-b967-501e-b157-7b6fe6ed05ef

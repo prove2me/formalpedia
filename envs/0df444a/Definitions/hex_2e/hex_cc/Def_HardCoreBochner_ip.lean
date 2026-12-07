@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_cc.Def_HardCoreBochner_ip
 -- name    : HardCoreBochner_ip
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:30:11.286983+00:00
 -- url     : https://prove2.me/theorems/2eccff24-b652-440a-b411-99dea00b66b4
 -- title:

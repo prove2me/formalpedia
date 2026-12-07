@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_b7.Def_UnobservedWelfare_expectedRegret
 -- name    : UnobservedWelfare_expectedRegret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:35.503813+00:00
 -- url     : https://prove2.me/theorems/acb7805c-9f76-41ad-8fdc-50479601dd77
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_e2.Def_MFHeisGibbs_KMS
 -- name    : MFHeisGibbs_KMS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:55:19.831344+00:00
 -- url     : https://prove2.me/theorems/f8e275ad-3a49-44cd-9e01-1e29bad2648a
 -- title:

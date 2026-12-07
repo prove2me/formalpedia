@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_71.Def_RvsCert_wY
 -- name    : RvsCert_wY
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:38:17.855202+00:00
 -- url     : https://prove2.me/theorems/1371359f-4767-40ca-b85a-e446be1bf8ba
 -- title:

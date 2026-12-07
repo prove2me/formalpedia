@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_b7.Def_GibbsCongestion_gibbs
 -- name    : GibbsCongestion_gibbs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:02:10.646515+00:00
 -- url     : https://prove2.me/theorems/b4b7f022-8243-4544-b7b2-efffe694b8e8
 -- title:

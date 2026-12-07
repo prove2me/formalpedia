@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_d5.Thm_GlobalTheory_UnipCompact_cA_cA
 -- name    : GlobalTheory.UnipCompact.cA_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:27.40194+00:00
 -- url     : https://prove2.me/theorems/85d5f396-cb05-5ccd-9d78-89cc02657b0a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_a9.Thm_GlobalTheory_RestAnyFactor_singleV_zero
 -- name    : GlobalTheory.RestAnyFactor.singleV_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:59:35.394059+00:00
 -- url     : https://prove2.me/theorems/61a93f0b-da75-542f-b47e-5cd43963c068

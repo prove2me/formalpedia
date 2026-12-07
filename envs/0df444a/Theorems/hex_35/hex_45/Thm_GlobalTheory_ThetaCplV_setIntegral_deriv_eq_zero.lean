@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_45.Thm_GlobalTheory_ThetaCplV_setIntegral_deriv_eq_zero
 -- name    : GlobalTheory.ThetaCplV.setIntegral_deriv_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:52.997716+00:00
 -- url     : https://prove2.me/theorems/354528d9-b3cf-59cf-9f74-267701f55125

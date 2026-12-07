@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_eb.Def_FourierRankQLB_approxSuccess
 -- name    : FourierRankQLB_approxSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:56.740118+00:00
 -- url     : https://prove2.me/theorems/87eb6885-eb31-49ef-9f30-db26a8bb19c7
 -- title:

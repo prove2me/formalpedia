@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_d8.Def_ParamSDPTraj_SymmetricData
 -- name    : ParamSDPTraj_SymmetricData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:42.061565+00:00
 -- url     : https://prove2.me/theorems/dfd8c1a0-faa1-4f55-816a-fbc0f35ff326
 -- title:

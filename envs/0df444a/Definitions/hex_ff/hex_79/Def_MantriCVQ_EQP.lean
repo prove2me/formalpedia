@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_79.Def_MantriCVQ_EQP
 -- name    : MantriCVQ_EQP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:46.317667+00:00
 -- url     : https://prove2.me/theorems/ff796ace-07e0-4ae7-9c11-c0d8ef31e0c0
 -- title:

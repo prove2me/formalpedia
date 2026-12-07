@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_1f.Thm_EllipsoidFitting_proposition_2_3
 -- name    : EllipsoidFitting.proposition_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:13.559946+00:00
 -- url     : https://prove2.me/theorems/391f7f35-9d50-418c-836f-34989d77b7ae
 -- title:

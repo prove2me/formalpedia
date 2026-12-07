@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_86.Thm_WildeQIT_Feedback_theorem_14_10_1
 -- name    : WildeQIT.Feedback.theorem_14_10_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:03.071367+00:00
 -- url     : https://prove2.me/theorems/418608af-0ecd-43f3-a92d-a248b0edf936
 -- title:

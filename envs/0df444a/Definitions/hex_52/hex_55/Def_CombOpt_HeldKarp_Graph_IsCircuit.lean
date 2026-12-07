@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_55.Def_CombOpt_HeldKarp_Graph_IsCircuit
 -- name    : CombOpt_HeldKarp_Graph_IsCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:29.603988+00:00
 -- url     : https://prove2.me/theorems/5255ff3b-2fe8-413e-bd83-eed909f005e8
 -- title:

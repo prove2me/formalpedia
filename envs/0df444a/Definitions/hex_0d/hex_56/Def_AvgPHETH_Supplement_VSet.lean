@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_56.Def_AvgPHETH_Supplement_VSet
 -- name    : AvgPHETH_Supplement_VSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:40:13.171057+00:00
 -- url     : https://prove2.me/theorems/0d562dd0-2c69-4518-832b-871b7036e6ed
 -- title:

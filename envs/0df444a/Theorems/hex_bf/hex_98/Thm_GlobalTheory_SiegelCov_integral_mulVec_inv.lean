@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_98.Thm_GlobalTheory_SiegelCov_integral_mulVec_inv
 -- name    : GlobalTheory.SiegelCov.integral_mulVec_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:58:15.74173+00:00
 -- url     : https://prove2.me/theorems/bf985bbd-ac5b-5d4f-a307-12caac8249c2

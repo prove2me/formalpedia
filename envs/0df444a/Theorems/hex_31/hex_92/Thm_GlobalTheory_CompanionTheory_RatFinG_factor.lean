@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_92.Thm_GlobalTheory_CompanionTheory_RatFinG_factor
 -- name    : GlobalTheory.CompanionTheory.RatFinG.factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:25:01.686616+00:00
 -- url     : https://prove2.me/theorems/3192bb78-e35d-5ecc-87c3-cd24fc291d73

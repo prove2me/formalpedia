@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_91.Thm_OptimalSignalEnsembles_chi_eq_sum_relEntropy
 -- name    : OptimalSignalEnsembles.chi_eq_sum_relEntropy
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:18:41.013003+00:00
 -- url     : https://prove2.me/theorems/f191ccd3-0444-4d22-a69c-7d1081c24bb0
 -- title:

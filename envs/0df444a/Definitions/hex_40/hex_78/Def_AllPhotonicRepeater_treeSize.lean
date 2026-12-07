@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_78.Def_AllPhotonicRepeater_treeSize
 -- name    : AllPhotonicRepeater_treeSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:20:34.198123+00:00
 -- url     : https://prove2.me/theorems/4078d49a-145a-443a-8fca-2aae5f04db9e
 -- title:

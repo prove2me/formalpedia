@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_ff.Def_PNormReg_Supplement_OracleMachine
 -- name    : PNormReg_Supplement_OracleMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:51:50.618529+00:00
 -- url     : https://prove2.me/theorems/f8ff8a63-22b4-4bec-822f-2c7dd8b643a6
 -- title:

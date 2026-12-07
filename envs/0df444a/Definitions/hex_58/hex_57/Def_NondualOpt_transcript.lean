@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_57.Def_NondualOpt_transcript
 -- name    : NondualOpt_transcript
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:51.496775+00:00
 -- url     : https://prove2.me/theorems/5857d9d0-bd9e-444a-b946-d034fe394f6b
 -- title:

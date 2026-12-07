@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_f9.Def_FourierRankQLB_Supplement_delta0N
 -- name    : FourierRankQLB_Supplement_delta0N
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:18:24.088009+00:00
 -- url     : https://prove2.me/theorems/71f9fc40-bdc6-47db-b81f-b0324646bcc1
 -- title:

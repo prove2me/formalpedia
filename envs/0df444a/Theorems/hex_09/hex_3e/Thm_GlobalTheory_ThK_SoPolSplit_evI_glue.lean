@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_3e.Thm_GlobalTheory_ThK_SoPolSplit_evI_glue
 -- name    : GlobalTheory.ThK.SoPolSplit.evI_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:38.200348+00:00
 -- url     : https://prove2.me/theorems/093ef7f1-542e-5c44-8c9d-a69cbf8c0791

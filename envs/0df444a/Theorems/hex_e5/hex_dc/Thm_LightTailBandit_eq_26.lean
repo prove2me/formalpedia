@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_dc.Thm_LightTailBandit_eq_26
 -- name    : LightTailBandit.eq_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:06.642971+00:00
 -- url     : https://prove2.me/theorems/e5dc408b-c2a5-4bab-92ff-031c1685e285
 -- title:

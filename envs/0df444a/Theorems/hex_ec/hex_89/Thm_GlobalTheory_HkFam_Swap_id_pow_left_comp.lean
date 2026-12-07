@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_89.Thm_GlobalTheory_HkFam_Swap_id_pow_left_comp
 -- name    : GlobalTheory.HkFam.Swap.id_pow_left_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:07.60396+00:00
 -- url     : https://prove2.me/theorems/ec896840-0d7d-5e8a-b5d3-9869f9fa08ba

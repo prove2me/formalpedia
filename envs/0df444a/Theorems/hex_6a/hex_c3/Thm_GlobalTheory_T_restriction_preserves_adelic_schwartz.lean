@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_c3.Thm_GlobalTheory_T_restriction_preserves_adelic_schwartz
 -- name    : GlobalTheory.T.restriction_preserves_adelic_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:17:51.596521+00:00
 -- url     : https://prove2.me/theorems/6ac3ef3b-9f8c-5f1a-b81c-54f8e423c566

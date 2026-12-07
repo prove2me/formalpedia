@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_f1.Thm_PositivityTheory_Rg_BcB_G3_splitSq_pf
 -- name    : PositivityTheory.Rg.BcB.G3.splitSq_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:58.086189+00:00
 -- url     : https://prove2.me/theorems/6ff13112-3123-5bb9-8c71-5fc61d49fd73

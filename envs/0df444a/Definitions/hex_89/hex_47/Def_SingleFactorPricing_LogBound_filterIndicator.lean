@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_47.Def_SingleFactorPricing_LogBound_filterIndicator
 -- name    : SingleFactorPricing_LogBound_filterIndicator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:56.896009+00:00
 -- url     : https://prove2.me/theorems/8947ef5e-1927-498e-97d1-59acc9c4946b
 -- title:

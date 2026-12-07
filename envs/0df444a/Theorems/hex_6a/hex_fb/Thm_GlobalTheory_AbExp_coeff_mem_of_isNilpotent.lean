@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_fb.Thm_GlobalTheory_AbExp_coeff_mem_of_isNilpotent
 -- name    : GlobalTheory.AbExp.coeff_mem_of_isNilpotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:59.461829+00:00
 -- url     : https://prove2.me/theorems/6afbf5fa-b466-559c-8506-c775a48bf045

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_c8.Thm_GlobalTheory_T_thetaIndexBound_hypotheses_at_instance
 -- name    : GlobalTheory.T.thetaIndexBound_hypotheses_at_instance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:26.631205+00:00
 -- url     : https://prove2.me/theorems/6cc8c47b-b523-5ceb-bf58-3c8d1916d07b

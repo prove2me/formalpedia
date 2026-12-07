@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_60.Def_OnlineCAP_OnlineHSInstance
 -- name    : OnlineCAP_OnlineHSInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:30.307646+00:00
 -- url     : https://prove2.me/theorems/866021f0-e5ef-408a-bcb1-129b0c427d6f
 -- title:

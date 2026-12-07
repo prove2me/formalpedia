@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_52.Def_GapAgnosticGS_InBranch
 -- name    : GapAgnosticGS_InBranch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:33:15.604173+00:00
 -- url     : https://prove2.me/theorems/dd52d528-463b-487e-843f-a5037a289c24
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_6f.Def_DRSub4633_Supplement_concaveClosure
 -- name    : DRSub4633_Supplement_concaveClosure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:34:21.965404+00:00
 -- url     : https://prove2.me/theorems/176f9db2-fb95-4b5d-8257-a4b83695182c
 -- title:

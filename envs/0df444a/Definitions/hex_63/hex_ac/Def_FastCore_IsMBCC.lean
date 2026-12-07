@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_ac.Def_FastCore_IsMBCC
 -- name    : FastCore_IsMBCC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:53.382984+00:00
 -- url     : https://prove2.me/theorems/63ac1b2c-ab83-4a37-9a2a-cd168883a8c9
 -- title:

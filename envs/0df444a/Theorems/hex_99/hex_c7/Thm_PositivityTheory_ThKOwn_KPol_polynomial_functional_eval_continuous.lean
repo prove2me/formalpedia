@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_c7.Thm_PositivityTheory_ThKOwn_KPol_polynomial_functional_eval_continuous
 -- name    : PositivityTheory.ThKOwn.KPol.polynomial_functional_eval_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:44.195572+00:00
 -- url     : https://prove2.me/theorems/99c714dc-a126-5e6c-99fb-8ee5866fc3cd

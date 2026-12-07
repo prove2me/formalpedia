@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_bf.Thm_CompDesignBFM_theorem_3_5
 -- name    : CompDesignBFM.theorem_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:13.620201+00:00
 -- url     : https://prove2.me/theorems/82bfcbf6-a08f-4bd8-baa1-19e58fc62c98
 -- title:

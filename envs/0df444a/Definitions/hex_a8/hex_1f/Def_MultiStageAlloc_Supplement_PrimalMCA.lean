@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_1f.Def_MultiStageAlloc_Supplement_PrimalMCA
 -- name    : MultiStageAlloc_Supplement_PrimalMCA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:17:00.856168+00:00
 -- url     : https://prove2.me/theorems/a81fc7b9-ac2a-582a-ab5a-74533e1ae88a
 -- title:

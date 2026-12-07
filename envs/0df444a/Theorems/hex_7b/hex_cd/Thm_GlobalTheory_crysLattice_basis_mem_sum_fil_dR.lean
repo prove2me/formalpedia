@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_cd.Thm_GlobalTheory_crysLattice_basis_mem_sum_fil_dR
 -- name    : GlobalTheory.crysLattice_basis_mem_sum_fil_dR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:22.030585+00:00
 -- url     : https://prove2.me/theorems/7bcd121b-1fb5-5e9d-92f8-0ee64b7ca9d5

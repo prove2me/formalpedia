@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_25.Thm_PositivityTheory_AdelicQuotientData_LocalAlgebraPowers_pad_self
 -- name    : PositivityTheory.AdelicQuotientData.LocalAlgebraPowers.pad_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:27.489834+00:00
 -- url     : https://prove2.me/theorems/4125a33d-2f7c-5795-9ccd-4a6ca33b4704

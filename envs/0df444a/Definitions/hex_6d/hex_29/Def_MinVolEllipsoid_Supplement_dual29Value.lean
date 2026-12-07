@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_29.Def_MinVolEllipsoid_Supplement_dual29Value
 -- name    : MinVolEllipsoid_Supplement_dual29Value
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:31:53.801736+00:00
 -- url     : https://prove2.me/theorems/6d293d54-0c17-4e55-a362-58da0c7ae66b
 -- title:

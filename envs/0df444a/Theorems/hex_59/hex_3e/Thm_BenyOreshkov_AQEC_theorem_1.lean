@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_3e.Thm_BenyOreshkov_AQEC_theorem_1
 -- name    : BenyOreshkov.AQEC.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:11.204982+00:00
 -- url     : https://prove2.me/theorems/593e78e1-00b5-4117-b33f-59ec3e42a09b
 -- title:

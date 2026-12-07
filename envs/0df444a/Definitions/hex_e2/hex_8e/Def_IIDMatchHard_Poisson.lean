@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_8e.Def_IIDMatchHard_Poisson
 -- name    : IIDMatchHard_Poisson
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:04:21.450898+00:00
 -- url     : https://prove2.me/theorems/e28efdc3-9f68-4fa1-8124-940e6b571d1c
 -- title:

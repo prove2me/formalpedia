@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_07.Def_DRSub4633_Supplement_Oracles_answer
 -- name    : DRSub4633_Supplement_Oracles_answer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:26:37.845121+00:00
 -- url     : https://prove2.me/theorems/82070350-8253-4863-95e6-45c00a801ccd
 -- title:

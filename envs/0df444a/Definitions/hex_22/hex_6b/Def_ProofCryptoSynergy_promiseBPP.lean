@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_6b.Def_ProofCryptoSynergy_promiseBPP
 -- name    : ProofCryptoSynergy_promiseBPP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:09.972683+00:00
 -- url     : https://prove2.me/theorems/226b1ef5-95b5-4cc0-8ffe-596bde35aa04
 -- title:

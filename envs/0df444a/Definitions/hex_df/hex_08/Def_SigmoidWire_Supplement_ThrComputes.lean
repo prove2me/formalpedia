@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_08.Def_SigmoidWire_Supplement_ThrComputes
 -- name    : SigmoidWire_Supplement_ThrComputes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:41:21.982494+00:00
 -- url     : https://prove2.me/theorems/df082935-89fb-4e0c-a95d-66a5a97de87c
 -- title:

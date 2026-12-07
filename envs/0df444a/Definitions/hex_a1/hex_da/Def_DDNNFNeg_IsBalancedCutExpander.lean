@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_da.Def_DDNNFNeg_IsBalancedCutExpander
 -- name    : DDNNFNeg_IsBalancedCutExpander
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:05.281182+00:00
 -- url     : https://prove2.me/theorems/a1da449f-17ea-4840-9c10-09186df92a7c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_27.Def_MemQueryFeas_IsPhase
 -- name    : MemQueryFeas_IsPhase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:43.663666+00:00
 -- url     : https://prove2.me/theorems/7b274524-249f-47fb-8222-21fb2c2ac015
 -- title:

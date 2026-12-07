@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_a6.Def_ProcessingNetworks_MArP_jumpMatrix
 -- name    : ProcessingNetworks_MArP_jumpMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:29:10.993821+00:00
 -- url     : https://prove2.me/theorems/84a6cb33-d57e-4dee-b9b1-6be0e26b7097
 -- title:

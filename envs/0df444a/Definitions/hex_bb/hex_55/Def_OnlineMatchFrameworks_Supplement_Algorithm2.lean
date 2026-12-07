@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_55.Def_OnlineMatchFrameworks_Supplement_Algorithm2
 -- name    : OnlineMatchFrameworks_Supplement_Algorithm2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:19:21.887797+00:00
 -- url     : https://prove2.me/theorems/bb55d867-634b-567e-8065-e49958b1c238
 -- title:

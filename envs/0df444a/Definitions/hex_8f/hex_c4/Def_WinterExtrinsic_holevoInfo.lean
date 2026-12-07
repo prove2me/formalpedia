@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_c4.Def_WinterExtrinsic_holevoInfo
 -- name    : WinterExtrinsic_holevoInfo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:19:23.820982+00:00
 -- url     : https://prove2.me/theorems/8fc4e210-316b-4e37-953f-2862c53385d8
 -- title:

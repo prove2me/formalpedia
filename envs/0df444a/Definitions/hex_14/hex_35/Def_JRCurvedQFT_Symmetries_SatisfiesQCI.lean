@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_35.Def_JRCurvedQFT_Symmetries_SatisfiesQCI
 -- name    : JRCurvedQFT_Symmetries_SatisfiesQCI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:16.279708+00:00
 -- url     : https://prove2.me/theorems/14357e11-c658-4f0f-832d-1e826e05eed5
 -- title:

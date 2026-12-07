@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_65.Thm_GlobalTheory_T_kernelDatum_thetaSeries_shape_at_d_adaptedBases
 -- name    : GlobalTheory.T.kernelDatum_thetaSeries_shape_at_d_adaptedBases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:50:25.232334+00:00
 -- url     : https://prove2.me/theorems/5365d1e9-20f1-5f5f-87ff-be681bdf632c

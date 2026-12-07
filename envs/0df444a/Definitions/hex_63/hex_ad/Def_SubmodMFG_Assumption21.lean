@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_ad.Def_SubmodMFG_Assumption21
 -- name    : SubmodMFG_Assumption21
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:05.085205+00:00
 -- url     : https://prove2.me/theorems/63adfe3a-1e7c-45ba-9b19-711651966bd8
 -- title:

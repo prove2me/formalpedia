@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_37.Def_SamplingAC0_law
 -- name    : SamplingAC0_law
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:44:39.598584+00:00
 -- url     : https://prove2.me/theorems/0f378311-731a-47c5-b95c-cd6971c06b76
 -- title:

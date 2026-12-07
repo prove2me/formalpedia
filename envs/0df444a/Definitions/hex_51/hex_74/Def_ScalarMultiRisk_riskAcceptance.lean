@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_74.Def_ScalarMultiRisk_riskAcceptance
 -- name    : ScalarMultiRisk_riskAcceptance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:56.786985+00:00
 -- url     : https://prove2.me/theorems/51746c44-486e-4a29-bafc-9f8940a9ea3f
 -- title:

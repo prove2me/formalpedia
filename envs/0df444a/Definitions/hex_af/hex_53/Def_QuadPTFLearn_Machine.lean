@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_53.Def_QuadPTFLearn_Machine
 -- name    : QuadPTFLearn_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:21:51.54648+00:00
 -- url     : https://prove2.me/theorems/af535cc3-927f-4dc5-ae1a-2764f0b81469
 -- title:

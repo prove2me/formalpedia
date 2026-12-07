@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_e5.Def_InvMarketMaking_LOB_Supplement_twoBitMaker
 -- name    : InvMarketMaking_LOB_Supplement_twoBitMaker
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:30:00.61242+00:00
 -- url     : https://prove2.me/theorems/bae5ea33-db0c-4f97-8d1e-5a00e552f57d
 -- title:

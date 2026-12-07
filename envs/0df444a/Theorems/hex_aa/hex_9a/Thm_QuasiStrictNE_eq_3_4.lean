@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_9a.Thm_QuasiStrictNE_eq_3_4
 -- name    : QuasiStrictNE.eq_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:10:18.858704+00:00
 -- url     : https://prove2.me/theorems/aa9a87ab-70ea-4928-9ee8-5e90c91b5c28
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_bb.Thm_GlobalTheory_SplitValueAdelic_not_isOfFinOrder_val
 -- name    : GlobalTheory.SplitValueAdelic.not_isOfFinOrder_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:08.875704+00:00
 -- url     : https://prove2.me/theorems/b9bb1920-0b09-56e0-9268-142be7a98d3d

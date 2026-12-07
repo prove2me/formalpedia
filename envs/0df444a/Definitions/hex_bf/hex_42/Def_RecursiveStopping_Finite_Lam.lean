@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_42.Def_RecursiveStopping_Finite_Lam
 -- name    : RecursiveStopping_Finite_Lam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:25.746189+00:00
 -- url     : https://prove2.me/theorems/bf42c08f-d6ab-4fc4-853d-19643d7585d5
 -- title:

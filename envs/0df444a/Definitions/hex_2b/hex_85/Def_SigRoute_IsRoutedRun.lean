@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_85.Def_SigRoute_IsRoutedRun
 -- name    : SigRoute_IsRoutedRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:39:56.777255+00:00
 -- url     : https://prove2.me/theorems/2b856c26-197c-409c-a1fe-e1842b17f7b3
 -- title:

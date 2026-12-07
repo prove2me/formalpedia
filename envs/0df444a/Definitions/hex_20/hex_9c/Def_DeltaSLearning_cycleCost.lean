@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_9c.Def_DeltaSLearning_cycleCost
 -- name    : DeltaSLearning_cycleCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:06:33.141996+00:00
 -- url     : https://prove2.me/theorems/209c7125-9961-486e-b571-3a8e039d17f7
 -- title:

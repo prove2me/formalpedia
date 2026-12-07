@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_8f.Def_ConvexRMDP_kl
 -- name    : ConvexRMDP_kl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:28.489781+00:00
 -- url     : https://prove2.me/theorems/648fc5c0-a868-4fc8-9c1d-b2c4b4544139
 -- title:

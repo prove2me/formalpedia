@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_59.Thm_QWildMatch_lemma_3_3
 -- name    : QWildMatch.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:16:22.524164+00:00
 -- url     : https://prove2.me/theorems/9e591c23-176c-4705-a42c-b873284042f8
 -- title:

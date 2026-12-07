@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_50.Def_MaxMinFracSched_hardJob
 -- name    : MaxMinFracSched_hardJob
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:21:24.800719+00:00
 -- url     : https://prove2.me/theorems/c650ff49-e2de-4783-aef4-d33b3a0bb54b
 -- title:

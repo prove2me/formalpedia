@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_d0.Thm_NewtonLCP_Supplement_theorem_4_2
 -- name    : NewtonLCP.Supplement.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:19:05.40165+00:00
 -- url     : https://prove2.me/theorems/d9d064d5-ba3c-49c2-9c2e-865bf6cb5dde
 -- title:

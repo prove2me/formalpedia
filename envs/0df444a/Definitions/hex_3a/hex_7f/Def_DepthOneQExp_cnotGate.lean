@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_7f.Def_DepthOneQExp_cnotGate
 -- name    : DepthOneQExp_cnotGate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:47:11.898166+00:00
 -- url     : https://prove2.me/theorems/3a7f3d0a-715c-401b-8be2-e78619c15092
 -- title:

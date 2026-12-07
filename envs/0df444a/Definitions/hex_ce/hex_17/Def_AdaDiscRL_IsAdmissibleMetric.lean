@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_17.Def_AdaDiscRL_IsAdmissibleMetric
 -- name    : AdaDiscRL_IsAdmissibleMetric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:57.541989+00:00
 -- url     : https://prove2.me/theorems/ce17ff99-32a1-47e7-8c59-fd7d95fd46e3
 -- title:

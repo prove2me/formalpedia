@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_45.Def_GibbsCongestion_relaxedLogit
 -- name    : GibbsCongestion_relaxedLogit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:03:27.283912+00:00
 -- url     : https://prove2.me/theorems/1145d6b7-adb6-4579-8413-85b37823436a
 -- title:

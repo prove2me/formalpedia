@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_d7.Thm_GoodQLTC_Supplement_theorem_14_1
 -- name    : GoodQLTC.Supplement.theorem_14_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:02:38.43799+00:00
 -- url     : https://prove2.me/theorems/8dd79423-042b-487e-8cd2-8884f46147a5
 -- title:

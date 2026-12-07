@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_f6.Def_MSetBandit_lossEst
 -- name    : MSetBandit_lossEst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:55.578094+00:00
 -- url     : https://prove2.me/theorems/45f6eeb5-9f5b-4f1c-98ac-227f481d967e
 -- title:

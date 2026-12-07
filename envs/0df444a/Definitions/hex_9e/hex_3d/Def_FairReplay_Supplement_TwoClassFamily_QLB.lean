@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_3d.Def_FairReplay_Supplement_TwoClassFamily_QLB
 -- name    : FairReplay_Supplement_TwoClassFamily_QLB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:49:03.624276+00:00
 -- url     : https://prove2.me/theorems/9e3d8191-e0e5-4cb8-887a-a112923fedad
 -- title:

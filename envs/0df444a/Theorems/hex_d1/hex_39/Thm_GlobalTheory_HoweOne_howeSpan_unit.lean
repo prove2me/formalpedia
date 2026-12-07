@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_39.Thm_GlobalTheory_HoweOne_howeSpan_unit
 -- name    : GlobalTheory.HoweOne.howeSpan_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:35.333973+00:00
 -- url     : https://prove2.me/theorems/d139ca7d-d968-56db-ab46-58f2552174d9

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_b2.Thm_FastCore_epsTight_mono
 -- name    : FastCore.epsTight_mono
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:32:02.237267+00:00
 -- url     : https://prove2.me/theorems/43b20565-888b-4ef9-bfe3-283af13932fd
 -- title:

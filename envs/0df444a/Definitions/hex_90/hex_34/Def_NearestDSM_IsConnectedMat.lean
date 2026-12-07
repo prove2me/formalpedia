@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_34.Def_NearestDSM_IsConnectedMat
 -- name    : NearestDSM_IsConnectedMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:32.925314+00:00
 -- url     : https://prove2.me/theorems/90344b4e-9c87-4cda-8c8c-18d1035b48b8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_30.Thm_GlobalTheory_NeatOne_eq_one_of_finite_order
 -- name    : GlobalTheory.NeatOne.eq_one_of_finite_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:12.419488+00:00
 -- url     : https://prove2.me/theorems/d2303bcd-1538-5389-9786-0491dce0dafb

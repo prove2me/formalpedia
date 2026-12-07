@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_45.Thm_ContinualCounting_Supplement_theorem_2_pure_dp_lower_bound
 -- name    : ContinualCounting.Supplement.theorem_2_pure_dp_lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:00:20.867684+00:00
 -- url     : https://prove2.me/theorems/ff45911e-09e9-4c3c-af9a-a3095a003c80
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_e4.Thm_ExactModKL_lemma_3_8
 -- name    : ExactModKL.lemma_3_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:55:53.831605+00:00
 -- url     : https://prove2.me/theorems/70e4e4fc-3caf-4028-bdec-6414293468c7
 -- title:

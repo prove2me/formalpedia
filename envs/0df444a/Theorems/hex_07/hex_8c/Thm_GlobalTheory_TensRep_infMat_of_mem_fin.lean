@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_8c.Thm_GlobalTheory_TensRep_infMat_of_mem_fin
 -- name    : GlobalTheory.TensRep.infMat_of_mem_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:32.588716+00:00
 -- url     : https://prove2.me/theorems/078c4915-41d7-5bbc-9116-af067fd72fa2

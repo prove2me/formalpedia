@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_8d.Def_GyoriLovasz_IsCut
 -- name    : GyoriLovasz_IsCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:17.959798+00:00
 -- url     : https://prove2.me/theorems/cb8dd6b5-cd3c-4f52-9ee6-c8090e2aa008
 -- title:

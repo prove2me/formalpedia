@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_64.Thm_GlobalTheory_RealFreqSnd_symp_freq_snd
 -- name    : GlobalTheory.RealFreqSnd.symp_freq_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:54:19.004047+00:00
 -- url     : https://prove2.me/theorems/9c64f85b-bb9e-5306-bd90-7c9e4606b133

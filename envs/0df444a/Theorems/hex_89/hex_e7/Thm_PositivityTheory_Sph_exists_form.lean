@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_e7.Thm_PositivityTheory_Sph_exists_form
 -- name    : PositivityTheory.Sph.exists_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:48.012643+00:00
 -- url     : https://prove2.me/theorems/89e7b6e0-fa37-54a2-bd5f-27258abd651f

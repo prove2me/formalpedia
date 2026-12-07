@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_2c.Thm_PairwiseRealize_lemma_C_3
 -- name    : PairwiseRealize.lemma_C_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:55:49.535269+00:00
 -- url     : https://prove2.me/theorems/b92c3b4e-c8cd-47b9-b1cc-a759d94dd2e1
 -- title:

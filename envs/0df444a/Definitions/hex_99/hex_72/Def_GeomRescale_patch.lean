@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_72.Def_GeomRescale_patch
 -- name    : GeomRescale_patch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:50.43385+00:00
 -- url     : https://prove2.me/theorems/99722174-7e21-4b3f-8824-6c4892c087bf
 -- title:

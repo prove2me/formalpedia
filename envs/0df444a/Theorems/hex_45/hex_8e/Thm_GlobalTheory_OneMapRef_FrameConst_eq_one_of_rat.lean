@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_8e.Thm_GlobalTheory_OneMapRef_FrameConst_eq_one_of_rat
 -- name    : GlobalTheory.OneMapRef.FrameConst.eq_one_of_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:09.322873+00:00
 -- url     : https://prove2.me/theorems/458e9f96-8c9b-5eb9-ab12-43817739bcef

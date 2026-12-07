@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_80.Thm_SupermodDRO_scenario_decomposition
 -- name    : SupermodDRO.scenario_decomposition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:04.181238+00:00
 -- url     : https://prove2.me/theorems/6f80ad06-489b-4cd1-bf7e-80afa2ab07f2
 -- title:

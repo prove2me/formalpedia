@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_75.Thm_OnlineShadow_LogRate_mmw_regret
 -- name    : OnlineShadow.LogRate.mmw_regret
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:53.992197+00:00
 -- url     : https://prove2.me/theorems/5975f3d3-54c1-47b6-8420-dcf0b6539bb3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_5d.Def_BetheKS_centeredOverlap
 -- name    : BetheKS_centeredOverlap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:12.24179+00:00
 -- url     : https://prove2.me/theorems/445d3ae8-e9d6-456c-9b2f-7ef3fdea1ae5
 -- title:

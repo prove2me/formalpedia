@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_b0.Thm_GlobalTheory_PMon_RatioTransport_ratio_of_acris
 -- name    : GlobalTheory.PMon.RatioTransport.ratio_of_acris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:46:13.020275+00:00
 -- url     : https://prove2.me/theorems/66b05979-6b0e-5456-8cf7-72f6c956d4a3

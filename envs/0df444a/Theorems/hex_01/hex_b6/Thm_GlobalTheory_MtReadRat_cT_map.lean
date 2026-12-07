@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_b6.Thm_GlobalTheory_MtReadRat_cT_map
 -- name    : GlobalTheory.MtReadRat.cT_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:49.168798+00:00
 -- url     : https://prove2.me/theorems/01b6bd76-c600-58b6-bd38-0336ae56f0fa

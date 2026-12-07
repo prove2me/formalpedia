@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_65.Thm_GlobalTheory_MtContraHw_omegaV_mapVV
 -- name    : GlobalTheory.MtContraHw.omegaV_mapVV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:12:33.577757+00:00
 -- url     : https://prove2.me/theorems/22651dad-45d4-5bb2-9efe-245484df0ce7

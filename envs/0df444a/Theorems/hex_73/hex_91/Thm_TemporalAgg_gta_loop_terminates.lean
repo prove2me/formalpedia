@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_91.Thm_TemporalAgg_gta_loop_terminates
 -- name    : TemporalAgg.gta_loop_terminates
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:57.079775+00:00
 -- url     : https://prove2.me/theorems/73916951-8558-4f69-9ecf-90619b8b118a
 -- title:

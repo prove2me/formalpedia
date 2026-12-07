@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_75.Def_SecondBestMatch_IsCardTieOrder
 -- name    : SecondBestMatch_IsCardTieOrder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:47.922002+00:00
 -- url     : https://prove2.me/theorems/e075d326-21dc-4dfc-afc9-abaed35230eb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_60.Thm_GlobalSinkhorn_Supplement_theorem_4_5
 -- name    : GlobalSinkhorn.Supplement.theorem_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:59:25.77127+00:00
 -- url     : https://prove2.me/theorems/526062ef-572a-4d1f-aba8-dc68d0e7e84d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_db.Thm_FrechetPrefs_quantile_expansion
 -- name    : FrechetPrefs.quantile_expansion
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:44.022381+00:00
 -- url     : https://prove2.me/theorems/28db40d9-41c1-4ad7-a5ad-750edb0831a1
 -- title:

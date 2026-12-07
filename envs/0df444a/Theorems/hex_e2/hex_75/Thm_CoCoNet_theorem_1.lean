@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_75.Thm_CoCoNet_theorem_1
 -- name    : CoCoNet.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:12.680889+00:00
 -- url     : https://prove2.me/theorems/e275b6f6-5239-4caa-b198-d54194358316
 -- title:

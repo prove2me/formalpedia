@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_60.Def_EulerSparsify_DiGraph
 -- name    : EulerSparsify_DiGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:29.61356+00:00
 -- url     : https://prove2.me/theorems/8460f74f-3430-4242-8b5f-c94397ffb1ed
 -- title:

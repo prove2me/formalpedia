@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_30.Thm_AltRegret_eq_2
 -- name    : AltRegret.eq_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:10:51.596696+00:00
 -- url     : https://prove2.me/theorems/ac3084f4-9d60-4cf6-8deb-8e96228fd473
 -- title:

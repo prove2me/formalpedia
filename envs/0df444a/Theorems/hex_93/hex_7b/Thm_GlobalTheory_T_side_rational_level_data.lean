@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_7b.Thm_GlobalTheory_T_side_rational_level_data
 -- name    : GlobalTheory.T.side_rational_level_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:48.961352+00:00
 -- url     : https://prove2.me/theorems/937bd188-6a09-543d-94b2-d64e73a4f52d

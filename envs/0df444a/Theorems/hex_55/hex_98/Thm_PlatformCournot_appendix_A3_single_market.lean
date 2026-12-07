@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_98.Thm_PlatformCournot_appendix_A3_single_market
 -- name    : PlatformCournot.appendix_A3_single_market
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:14.706114+00:00
 -- url     : https://prove2.me/theorems/55987c89-90ff-4a1b-b02a-9d4012f28c14
 -- title:

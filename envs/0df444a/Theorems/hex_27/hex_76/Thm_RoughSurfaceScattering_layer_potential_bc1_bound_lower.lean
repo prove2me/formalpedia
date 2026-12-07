@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_76.Thm_RoughSurfaceScattering_layer_potential_bc1_bound_lower
 -- name    : RoughSurfaceScattering.layer_potential_bc1_bound_lower
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T14:08:39.465492+00:00
 -- url     : https://prove2.me/theorems/2776004f-f1f0-5c4d-b64b-9bbc81379b3c

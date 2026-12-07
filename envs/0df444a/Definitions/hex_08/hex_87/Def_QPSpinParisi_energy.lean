@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_87.Def_QPSpinParisi_energy
 -- name    : QPSpinParisi_energy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:59.356473+00:00
 -- url     : https://prove2.me/theorems/0887f063-2c61-49e7-81b0-c4a8b75f69c8
 -- title:

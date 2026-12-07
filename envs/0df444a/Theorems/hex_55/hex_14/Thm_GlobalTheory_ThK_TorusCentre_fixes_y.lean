@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_14.Thm_GlobalTheory_ThK_TorusCentre_fixes_y
 -- name    : GlobalTheory.ThK.TorusCentre.fixes_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:07.193161+00:00
 -- url     : https://prove2.me/theorems/551410e0-e76c-5c1f-9a87-454b199467b2

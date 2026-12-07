@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_1e.Thm_RoughSurfaceScattering_lower_ansatz_grad_boundary_limit
 -- name    : RoughSurfaceScattering.lower_ansatz_grad_boundary_limit
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T01:33:36.440238+00:00
 -- url     : https://prove2.me/theorems/851e51d1-0da5-538c-9b56-e7d04d2c9b10

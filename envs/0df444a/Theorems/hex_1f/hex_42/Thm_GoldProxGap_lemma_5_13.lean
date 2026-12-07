@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_42.Thm_GoldProxGap_lemma_5_13
 -- name    : GoldProxGap.lemma_5_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:25:05.773362+00:00
 -- url     : https://prove2.me/theorems/1f421d2f-8983-4bd4-b6e6-2b92b8bab5a9
 -- title:

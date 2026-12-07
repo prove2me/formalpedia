@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_4b.Def_FiniteMemPOMDP_vInf
 -- name    : FiniteMemPOMDP_vInf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:57.685278+00:00
 -- url     : https://prove2.me/theorems/914b07e1-ef03-4268-8b17-b81675616b5a
 -- title:

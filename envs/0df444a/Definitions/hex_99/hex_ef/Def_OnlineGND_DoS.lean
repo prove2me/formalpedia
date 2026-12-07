@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_ef.Def_OnlineGND_DoS
 -- name    : OnlineGND_DoS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:59.238988+00:00
 -- url     : https://prove2.me/theorems/99ef6879-e868-4e5f-9481-5962f6d77af1
 -- title:

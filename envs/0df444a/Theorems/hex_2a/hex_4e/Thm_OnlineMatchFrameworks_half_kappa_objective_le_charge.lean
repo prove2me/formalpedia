@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_4e.Thm_OnlineMatchFrameworks_half_kappa_objective_le_charge
 -- name    : OnlineMatchFrameworks.half_kappa_objective_le_charge
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:33:24.786289+00:00
 -- url     : https://prove2.me/theorems/2a4e28c2-514d-4a7d-a75d-89ae9ba226f6
 -- title:

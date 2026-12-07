@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_bf.Thm_ParamSDPTraj_theorem_2_14
 -- name    : ParamSDPTraj.theorem_2_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:15.520989+00:00
 -- url     : https://prove2.me/theorems/c7bfda1a-4334-44f7-b15b-b203982526d0
 -- title:

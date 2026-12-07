@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_f9.Def_MWCSherali_DualVertexWFeasible
 -- name    : MWCSherali_DualVertexWFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:46.960201+00:00
 -- url     : https://prove2.me/theorems/caf9e826-86c4-4365-9aae-c2daa2deaa01
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_df.Thm_ReviewProvision_eq_29
 -- name    : ReviewProvision.eq_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:58:03.812347+00:00
 -- url     : https://prove2.me/theorems/18dfd447-7257-460d-ad2b-cf307ef2920d
 -- title:

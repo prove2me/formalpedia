@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_e4.Def_StationaryBwK_StationarySeq
 -- name    : StationaryBwK_StationarySeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:50:30.616475+00:00
 -- url     : https://prove2.me/theorems/45e4c84a-b58e-40b2-97f0-7a7be6da59cc
 -- title:

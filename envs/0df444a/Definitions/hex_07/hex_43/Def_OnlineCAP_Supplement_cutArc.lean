@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_43.Def_OnlineCAP_Supplement_cutArc
 -- name    : OnlineCAP_Supplement_cutArc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:19:07.792106+00:00
 -- url     : https://prove2.me/theorems/0743d8b3-c299-4eb0-9940-15bb730c1399
 -- title:

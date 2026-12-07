@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_07.Def_CryptoMiningMFG_Admissible
 -- name    : CryptoMiningMFG_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:22.572822+00:00
 -- url     : https://prove2.me/theorems/d007dafc-73a2-4bfa-8f86-6a711ef0097e
 -- title:

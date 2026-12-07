@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_4e.Def_AvoidPlast_Supplement_IsPolyNTime
 -- name    : AvoidPlast_Supplement_IsPolyNTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:57:29.896145+00:00
 -- url     : https://prove2.me/theorems/d44e497a-fccd-42f3-b549-176d34f2cec1
 -- title:

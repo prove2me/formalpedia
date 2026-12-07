@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_b4.Thm_BalancedKneser_theorem_11_1
 -- name    : BalancedKneser.theorem_11_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:36.811951+00:00
 -- url     : https://prove2.me/theorems/40b4f1a2-1f7e-4b94-82bd-0b7abdb07b74
 -- title:

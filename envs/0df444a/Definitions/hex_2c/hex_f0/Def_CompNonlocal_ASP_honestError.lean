@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_f0.Def_CompNonlocal_ASP_honestError
 -- name    : CompNonlocal_ASP_honestError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:27.939573+00:00
 -- url     : https://prove2.me/theorems/2cf04150-b1a0-471a-9b00-6e32ece737f3
 -- title:

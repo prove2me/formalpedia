@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_48.Def_OptQJunta_infl
 -- name    : OptQJunta_infl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:30.479202+00:00
 -- url     : https://prove2.me/theorems/b4483d5e-b39c-4919-830c-5ddbc1a91c32
 -- title:

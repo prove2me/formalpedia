@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_30.Thm_GlobalTheory_TwInputs_Move_ratDatBC_rhoStab_iff
 -- name    : GlobalTheory.TwInputs.Move.ratDatBC_rhoStab_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:16.563484+00:00
 -- url     : https://prove2.me/theorems/7b308ee5-f237-5647-aa3d-bf3c2622cae5

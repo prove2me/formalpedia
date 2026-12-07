@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_77.Def_IAFTRL_Gam
 -- name    : IAFTRL_Gam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:32.833461+00:00
 -- url     : https://prove2.me/theorems/a377f5bf-4b9e-4af7-b554-36886b995c74
 -- title:

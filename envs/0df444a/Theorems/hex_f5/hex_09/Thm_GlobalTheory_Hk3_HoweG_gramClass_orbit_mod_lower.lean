@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_09.Thm_GlobalTheory_Hk3_HoweG_gramClass_orbit_mod_lower
 -- name    : GlobalTheory.Hk3.HoweG.gramClass_orbit_mod_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:16:09.171661+00:00
 -- url     : https://prove2.me/theorems/f509c1db-6f05-54f8-aef7-89c1764bb50f

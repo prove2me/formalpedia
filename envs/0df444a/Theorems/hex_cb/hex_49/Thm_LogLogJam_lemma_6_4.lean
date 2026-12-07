@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_49.Thm_LogLogJam_lemma_6_4
 -- name    : LogLogJam.lemma_6_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:22:08.869777+00:00
 -- url     : https://prove2.me/theorems/cb49fae9-cca1-4a01-966e-677398d7a5bd
 -- title:

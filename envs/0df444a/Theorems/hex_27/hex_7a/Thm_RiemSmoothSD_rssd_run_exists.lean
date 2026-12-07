@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_7a.Thm_RiemSmoothSD_rssd_run_exists
 -- name    : RiemSmoothSD.rssd_run_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:49.929135+00:00
 -- url     : https://prove2.me/theorems/277adcb4-c706-4da3-9c72-32005ebf777d
 -- title:

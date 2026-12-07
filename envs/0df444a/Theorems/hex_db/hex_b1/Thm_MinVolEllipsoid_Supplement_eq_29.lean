@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_b1.Thm_MinVolEllipsoid_Supplement_eq_29
 -- name    : MinVolEllipsoid.Supplement.eq_29
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:34:23.70381+00:00
 -- url     : https://prove2.me/theorems/dbb166b1-ef8a-4381-9a6c-c86a802cce05
 -- title:

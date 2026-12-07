@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_3b.Def_EulerSparsify_DiGraph_lap
 -- name    : EulerSparsify_DiGraph_lap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:10.872448+00:00
 -- url     : https://prove2.me/theorems/b63b2ea2-2a20-4e6e-88ca-15f483868bf0
 -- title:

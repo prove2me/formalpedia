@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_25.Thm_MatSemiBurnside_diameter_le_card
 -- name    : MatSemiBurnside.diameter_le_card
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:38:26.325198+00:00
 -- url     : https://prove2.me/theorems/ae252997-e6cd-488f-8942-c95c669b7cb9
 -- title:

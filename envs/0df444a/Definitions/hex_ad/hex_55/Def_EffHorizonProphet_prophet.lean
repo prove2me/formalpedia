@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_55.Def_EffHorizonProphet_prophet
 -- name    : EffHorizonProphet_prophet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:56.016468+00:00
 -- url     : https://prove2.me/theorems/ad55a66a-50aa-479e-a00d-e1c714bdcc2a
 -- title:

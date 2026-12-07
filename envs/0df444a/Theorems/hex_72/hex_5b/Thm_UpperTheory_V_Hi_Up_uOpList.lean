@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_5b.Thm_UpperTheory_V_Hi_Up_uOpList
 -- name    : UpperTheory.V.Hi.Up.uOpList
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:57.945865+00:00
 -- url     : https://prove2.me/theorems/725b1ed6-65fe-5e66-a094-7c3efdad23b4

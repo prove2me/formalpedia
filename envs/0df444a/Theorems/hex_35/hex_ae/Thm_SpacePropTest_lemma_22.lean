@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_ae.Thm_SpacePropTest_lemma_22
 -- name    : SpacePropTest.lemma_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:33.79469+00:00
 -- url     : https://prove2.me/theorems/35ae1db5-ef14-4847-89fb-b70b55825421
 -- title:

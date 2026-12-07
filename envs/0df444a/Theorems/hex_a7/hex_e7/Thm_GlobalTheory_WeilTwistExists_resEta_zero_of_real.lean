@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e7.Thm_GlobalTheory_WeilTwistExists_resEta_zero_of_real
 -- name    : GlobalTheory.WeilTwistExists.resEta_zero_of_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:11.2246+00:00
 -- url     : https://prove2.me/theorems/a7e78ed6-c2e2-5389-a0dd-073c83122699

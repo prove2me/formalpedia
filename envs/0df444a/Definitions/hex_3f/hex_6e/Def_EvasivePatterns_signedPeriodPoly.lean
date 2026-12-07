@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_6e.Def_EvasivePatterns_signedPeriodPoly
 -- name    : EvasivePatterns_signedPeriodPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:27:14.667269+00:00
 -- url     : https://prove2.me/theorems/3f6e1daa-6b48-4e1e-8da9-e93254dcf4e6
 -- title:

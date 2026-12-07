@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_8c.Thm_GlobalTheory_PlaceTensor_SplitProduct_thetaAt_sum_isPure
 -- name    : GlobalTheory.PlaceTensor.SplitProduct.thetaAt_sum_isPure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:39:05.742652+00:00
 -- url     : https://prove2.me/theorems/9b8cc231-9cc4-5531-8d4a-aa2439e1a6ab

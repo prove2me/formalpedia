@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_00.Thm_ErdosHajnal_bull
 -- name    : ErdosHajnal.bull
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-28T20:53:36.614798+00:00
 -- url     : https://prove2.me/theorems/a8008ab2-eede-51a8-bbdf-a770ed570278

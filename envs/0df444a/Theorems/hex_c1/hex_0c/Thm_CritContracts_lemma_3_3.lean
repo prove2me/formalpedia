@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_0c.Thm_CritContracts_lemma_3_3
 -- name    : CritContracts.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:17.382128+00:00
 -- url     : https://prove2.me/theorems/c10cf9b3-af37-4ee9-897b-4af08db85d03
 -- title:

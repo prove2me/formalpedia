@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_82.Thm_WeaklyCoupledDP_lagrangian_dual_eq_lp7
 -- name    : WeaklyCoupledDP.lagrangian_dual_eq_lp7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:14:47.272624+00:00
 -- url     : https://prove2.me/theorems/598253f6-d16b-4acd-9da4-7fd088cff768
 -- title:

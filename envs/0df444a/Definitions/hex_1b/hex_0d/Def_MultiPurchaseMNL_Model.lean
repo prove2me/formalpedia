@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_0d.Def_MultiPurchaseMNL_Model
 -- name    : MultiPurchaseMNL_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:23.943575+00:00
 -- url     : https://prove2.me/theorems/1b0d375e-1098-4b5c-84a6-89a9c3bbd586
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_8d.Def_LatentMixDRO_empRB
 -- name    : LatentMixDRO_empRB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:45.04057+00:00
 -- url     : https://prove2.me/theorems/4e8dbf73-ccb6-41b0-ab50-11788687e4aa
 -- title:

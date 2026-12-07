@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_b5.Thm_DistortedCondExp_proposition_2_5_i
 -- name    : DistortedCondExp.proposition_2_5_i
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:50.128319+00:00
 -- url     : https://prove2.me/theorems/edb55bf0-dbb1-4a47-8d43-1ded5215057f
 -- title:

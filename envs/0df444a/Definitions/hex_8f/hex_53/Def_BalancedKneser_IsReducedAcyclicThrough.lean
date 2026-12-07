@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_53.Def_BalancedKneser_IsReducedAcyclicThrough
 -- name    : BalancedKneser_IsReducedAcyclicThrough
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:44.016222+00:00
 -- url     : https://prove2.me/theorems/8f5384ea-e20b-49b7-985d-2ecd963a7c56
 -- title:

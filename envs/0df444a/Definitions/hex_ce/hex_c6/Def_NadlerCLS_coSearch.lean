@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_c6.Def_NadlerCLS_coSearch
 -- name    : NadlerCLS_coSearch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:00:53.018824+00:00
 -- url     : https://prove2.me/theorems/cec6b9ef-0891-4585-913b-fd1b68228846
 -- title:

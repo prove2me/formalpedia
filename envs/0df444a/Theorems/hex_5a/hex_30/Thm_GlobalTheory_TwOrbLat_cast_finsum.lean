@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_30.Thm_GlobalTheory_TwOrbLat_cast_finsum
 -- name    : GlobalTheory.TwOrbLat.cast_finsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:06.217613+00:00
 -- url     : https://prove2.me/theorems/5a308328-26dc-54be-bc8e-e9fabc92c446

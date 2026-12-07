@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_bd.Thm_GlobalTheory_HLatStd_smul_mem_hLat_mul
 -- name    : GlobalTheory.HLatStd.smul_mem_hLat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:17:25.91124+00:00
 -- url     : https://prove2.me/theorems/e9bdf522-19fb-5038-bde3-7a2043ba2f45

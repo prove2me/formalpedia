@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_89.Def_AnchoredEP_Supplement_PthOrderMethod
 -- name    : AnchoredEP_Supplement_PthOrderMethod
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:11:54.751801+00:00
 -- url     : https://prove2.me/theorems/2889d574-75d2-40ec-8062-d0cc5a963831
 -- title:

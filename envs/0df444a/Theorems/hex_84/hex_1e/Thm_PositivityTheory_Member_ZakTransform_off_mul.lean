@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_1e.Thm_PositivityTheory_Member_ZakTransform_off_mul
 -- name    : PositivityTheory.Member.ZakTransform.off_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:51.953197+00:00
 -- url     : https://prove2.me/theorems/841ea013-516c-5f26-90e3-d086707982d1

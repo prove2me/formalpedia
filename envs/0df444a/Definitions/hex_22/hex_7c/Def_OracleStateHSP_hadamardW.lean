@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_7c.Def_OracleStateHSP_hadamardW
 -- name    : OracleStateHSP_hadamardW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:31:07.244088+00:00
 -- url     : https://prove2.me/theorems/227ca88f-0ebf-40c8-9982-d07536cb4377
 -- title:

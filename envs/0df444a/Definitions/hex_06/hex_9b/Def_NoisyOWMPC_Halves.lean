@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_9b.Def_NoisyOWMPC_Halves
 -- name    : NoisyOWMPC_Halves
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:45:37.166205+00:00
 -- url     : https://prove2.me/theorems/069b14af-411d-4a14-87af-c70b1216599d
 -- title:

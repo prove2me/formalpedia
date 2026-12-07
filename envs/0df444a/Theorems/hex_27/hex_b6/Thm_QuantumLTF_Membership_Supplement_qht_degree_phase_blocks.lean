@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_b6.Thm_QuantumLTF_Membership_Supplement_qht_degree_phase_blocks
 -- name    : QuantumLTF.Membership.Supplement.qht_degree_phase_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-05T23:19:14.521551+00:00
 -- url     : https://prove2.me/theorems/27b60701-a29e-5ff8-b2c3-4dec0923e8fb

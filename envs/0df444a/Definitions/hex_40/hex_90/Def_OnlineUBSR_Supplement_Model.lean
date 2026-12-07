@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_90.Def_OnlineUBSR_Supplement_Model
 -- name    : OnlineUBSR_Supplement_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:35:36.960419+00:00
 -- url     : https://prove2.me/theorems/4090d2fa-2826-42ed-a507-986c1247220b
 -- title:

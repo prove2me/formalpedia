@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_47.Def_MWMSLagrange_IsSLaBSRun
 -- name    : MWMSLagrange_IsSLaBSRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:37.748986+00:00
 -- url     : https://prove2.me/theorems/64473eb3-9503-4027-a4fb-cf05061fe7be
 -- title:

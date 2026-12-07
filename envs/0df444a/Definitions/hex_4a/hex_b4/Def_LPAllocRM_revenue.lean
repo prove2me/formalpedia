@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_b4.Def_LPAllocRM_revenue
 -- name    : LPAllocRM_revenue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:07:25.409156+00:00
 -- url     : https://prove2.me/theorems/4ab4820a-c06d-4968-a084-42b0525619e7
 -- title:

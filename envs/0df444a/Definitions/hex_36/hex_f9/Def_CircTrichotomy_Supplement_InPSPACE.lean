@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_f9.Def_CircTrichotomy_Supplement_InPSPACE
 -- name    : CircTrichotomy_Supplement_InPSPACE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:12:45.83004+00:00
 -- url     : https://prove2.me/theorems/36f9a2e2-ea39-4378-8c3d-c546fb366217
 -- title:

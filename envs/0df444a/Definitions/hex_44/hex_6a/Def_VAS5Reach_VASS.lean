@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_6a.Def_VAS5Reach_VASS
 -- name    : VAS5Reach_VASS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:31.15621+00:00
 -- url     : https://prove2.me/theorems/446abb8c-14f5-41e2-a4ee-a4da23646435
 -- title:

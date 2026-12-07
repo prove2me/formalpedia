@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_99.Thm_GlobalTheory_ThK_TorusCentre_span_A
 -- name    : GlobalTheory.ThK.TorusCentre.span_A
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:09:09.387486+00:00
 -- url     : https://prove2.me/theorems/be9929c7-c5e2-5d0f-b7b6-559014504450

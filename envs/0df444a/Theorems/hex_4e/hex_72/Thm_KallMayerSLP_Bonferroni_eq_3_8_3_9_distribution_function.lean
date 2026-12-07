@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_72.Thm_KallMayerSLP_Bonferroni_eq_3_8_3_9_distribution_function
 -- name    : KallMayerSLP.Bonferroni.eq_3_8_3_9_distribution_function
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:40.53003+00:00
 -- url     : https://prove2.me/theorems/4e72e6bf-5760-47c9-ab51-9e76468a8983
 -- title:

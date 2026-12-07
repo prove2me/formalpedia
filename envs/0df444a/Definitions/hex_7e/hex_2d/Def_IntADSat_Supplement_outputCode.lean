@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_2d.Def_IntADSat_Supplement_outputCode
 -- name    : IntADSat_Supplement_outputCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:41:19.474165+00:00
 -- url     : https://prove2.me/theorems/7e2de8d4-44fd-4b8f-89f0-a88f768248e1
 -- title:

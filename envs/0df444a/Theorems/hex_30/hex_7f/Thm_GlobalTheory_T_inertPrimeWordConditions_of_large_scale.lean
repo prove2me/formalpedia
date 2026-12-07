@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_7f.Thm_GlobalTheory_T_inertPrimeWordConditions_of_large_scale
 -- name    : GlobalTheory.T.inertPrimeWordConditions_of_large_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:26.89605+00:00
 -- url     : https://prove2.me/theorems/307f1249-4d2e-5867-80bc-51e4609b6f71

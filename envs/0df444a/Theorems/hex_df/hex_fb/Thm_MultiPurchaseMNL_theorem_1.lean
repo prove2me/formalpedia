@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_fb.Thm_MultiPurchaseMNL_theorem_1
 -- name    : MultiPurchaseMNL.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:14:14.885017+00:00
 -- url     : https://prove2.me/theorems/dffb0e62-e06f-42eb-935a-a3a4bf94a096
 -- title:

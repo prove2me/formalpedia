@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_0d.Thm_PreservePast_Supplement_theorem_22
 -- name    : PreservePast.Supplement.theorem_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:44:21.811796+00:00
 -- url     : https://prove2.me/theorems/080d987f-c6cc-4a2c-a00f-e1700f4b1586
 -- title:

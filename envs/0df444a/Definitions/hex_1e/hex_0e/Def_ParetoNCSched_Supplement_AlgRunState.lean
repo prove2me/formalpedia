@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_0e.Def_ParetoNCSched_Supplement_AlgRunState
 -- name    : ParetoNCSched_Supplement_AlgRunState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:26:17.817209+00:00
 -- url     : https://prove2.me/theorems/1e0e2c57-108b-4e2f-be39-de997dbbddaa
 -- title:

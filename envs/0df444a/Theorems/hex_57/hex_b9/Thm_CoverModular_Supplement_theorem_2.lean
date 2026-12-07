@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_b9.Thm_CoverModular_Supplement_theorem_2
 -- name    : CoverModular.Supplement.theorem_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:19:17.406948+00:00
 -- url     : https://prove2.me/theorems/57b98593-f2f9-45be-838f-22586dac2123
 -- title:

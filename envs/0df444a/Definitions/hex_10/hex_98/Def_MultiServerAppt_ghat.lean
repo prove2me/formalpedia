@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_98.Def_MultiServerAppt_ghat
 -- name    : MultiServerAppt_ghat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:24.206754+00:00
 -- url     : https://prove2.me/theorems/1098bc85-2d99-4231-a7f4-1ed4d830bf61
 -- title:

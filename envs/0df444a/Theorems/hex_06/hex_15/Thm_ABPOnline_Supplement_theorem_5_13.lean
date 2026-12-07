@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_15.Thm_ABPOnline_Supplement_theorem_5_13
 -- name    : ABPOnline.Supplement.theorem_5_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:37:25.8182+00:00
 -- url     : https://prove2.me/theorems/0615a483-31d7-4371-bc3a-56156893cc00
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_f3.Def_AFIsingKS_cmZ
 -- name    : AFIsingKS_cmZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:14:57.111301+00:00
 -- url     : https://prove2.me/theorems/abf3e70c-7067-43bf-be2d-885efcc55b05
 -- title:

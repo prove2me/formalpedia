@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_04.Thm_GlobalTheory_T_dual_weight_trace_formula
 -- name    : GlobalTheory.T.dual_weight_trace_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:29:26.972901+00:00
 -- url     : https://prove2.me/theorems/d804df56-82d5-50f5-9623-5b2befa0d990

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_46.Def_OnlineDiscUniv_empPathMeas
 -- name    : OnlineDiscUniv_empPathMeas
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:09.073183+00:00
 -- url     : https://prove2.me/theorems/a54617b2-3672-455e-9622-fa33ca0ca507
 -- title:

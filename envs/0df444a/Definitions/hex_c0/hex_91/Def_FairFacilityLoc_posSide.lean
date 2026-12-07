@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_91.Def_FairFacilityLoc_posSide
 -- name    : FairFacilityLoc_posSide
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:58.907088+00:00
 -- url     : https://prove2.me/theorems/c09180c1-0f00-4f7e-b7a4-f120c1118af3
 -- title:

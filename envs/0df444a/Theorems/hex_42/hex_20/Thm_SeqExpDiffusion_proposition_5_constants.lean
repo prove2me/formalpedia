@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_20.Thm_SeqExpDiffusion_proposition_5_constants
 -- name    : SeqExpDiffusion.proposition_5_constants
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:08.864334+00:00
 -- url     : https://prove2.me/theorems/4220741c-0f43-41dc-bf40-477663ce4e21
 -- title:

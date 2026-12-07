@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_b1.Def_SemAC02_Supplement_ResXor
 -- name    : SemAC02_Supplement_ResXor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:41:37.318848+00:00
 -- url     : https://prove2.me/theorems/4db1e94b-4875-46a5-9914-1600cc9c8457
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_99.Def_UniqueOptScores_WeaklyOneGeneric
 -- name    : UniqueOptScores_WeaklyOneGeneric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:54.246999+00:00
 -- url     : https://prove2.me/theorems/68997a74-0f1d-4e68-afe4-bef645db9662
 -- title:

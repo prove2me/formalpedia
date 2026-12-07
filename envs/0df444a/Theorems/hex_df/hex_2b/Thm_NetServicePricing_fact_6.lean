@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_2b.Thm_NetServicePricing_fact_6
 -- name    : NetServicePricing.fact_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:13.864426+00:00
 -- url     : https://prove2.me/theorems/df2b98c7-855c-41cb-8f50-592d93380f66
 -- title:

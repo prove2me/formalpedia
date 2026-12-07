@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_ad.Thm_BauerleRiederMDP_LQ_theorem_2_6_2
 -- name    : BauerleRiederMDP.LQ.theorem_2_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:21.890925+00:00
 -- url     : https://prove2.me/theorems/05ad0941-a087-4d62-809a-96afb8a59ba5
 -- title:

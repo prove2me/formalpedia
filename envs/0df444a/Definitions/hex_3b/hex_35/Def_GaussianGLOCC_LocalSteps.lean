@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_35.Def_GaussianGLOCC_LocalSteps
 -- name    : GaussianGLOCC_LocalSteps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:53.005992+00:00
 -- url     : https://prove2.me/theorems/3b3564dc-eb32-4831-b791-ea22f910b3d2
 -- title:

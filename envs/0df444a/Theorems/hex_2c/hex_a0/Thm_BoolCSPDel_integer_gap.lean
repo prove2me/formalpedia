@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_a0.Thm_BoolCSPDel_integer_gap
 -- name    : BoolCSPDel.integer_gap
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:57:15.450214+00:00
 -- url     : https://prove2.me/theorems/2ca09277-7f48-4a53-95ce-13bcaed22a23
 -- title:

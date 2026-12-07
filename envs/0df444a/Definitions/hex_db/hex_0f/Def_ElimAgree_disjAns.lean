@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_0f.Def_ElimAgree_disjAns
 -- name    : ElimAgree_disjAns
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:27:11.479201+00:00
 -- url     : https://prove2.me/theorems/db0f1344-55fb-45e1-a401-a5c0ff8f8a4b
 -- title:

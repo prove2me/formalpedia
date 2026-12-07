@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_18.Def_HellmanLevy_Graphical_IsSmoothGraph
 -- name    : HellmanLevy_Graphical_IsSmoothGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:19.072795+00:00
 -- url     : https://prove2.me/theorems/9918a459-1790-460d-8d09-9f557bfabd5e
 -- title:

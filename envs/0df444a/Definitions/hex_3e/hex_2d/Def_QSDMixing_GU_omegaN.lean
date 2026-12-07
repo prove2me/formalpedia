@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_2d.Def_QSDMixing_GU_omegaN
 -- name    : QSDMixing_GU_omegaN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:50:28.287329+00:00
 -- url     : https://prove2.me/theorems/3e2daa55-653d-441e-8b3c-d892b675d27e
 -- title:

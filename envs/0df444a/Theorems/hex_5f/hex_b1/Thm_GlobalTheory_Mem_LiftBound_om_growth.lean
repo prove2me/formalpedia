@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_b1.Thm_GlobalTheory_Mem_LiftBound_om_growth
 -- name    : GlobalTheory.Mem.LiftBound.om_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:10:02.438215+00:00
 -- url     : https://prove2.me/theorems/5fb1547e-a5d6-5585-b484-fcb54357cc15

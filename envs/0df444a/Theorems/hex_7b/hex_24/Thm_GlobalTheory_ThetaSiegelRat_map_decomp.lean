@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_24.Thm_GlobalTheory_ThetaSiegelRat_map_decomp
 -- name    : GlobalTheory.ThetaSiegelRat.map_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:24.804897+00:00
 -- url     : https://prove2.me/theorems/7b246e44-eab0-52e4-bfd8-0656a7beb164

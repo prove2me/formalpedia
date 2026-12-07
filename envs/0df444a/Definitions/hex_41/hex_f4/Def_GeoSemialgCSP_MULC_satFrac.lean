@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_f4.Def_GeoSemialgCSP_MULC_satFrac
 -- name    : GeoSemialgCSP_MULC_satFrac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:53.949195+00:00
 -- url     : https://prove2.me/theorems/41f47824-1bdf-4e2f-a6c1-c9f8c77e10fb
 -- title:

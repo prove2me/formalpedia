@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_54.Def_BaconOQEC_recX
 -- name    : BaconOQEC_recX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:11.682208+00:00
 -- url     : https://prove2.me/theorems/ef5496ca-ba97-4252-862a-98cb746c7229
 -- title:

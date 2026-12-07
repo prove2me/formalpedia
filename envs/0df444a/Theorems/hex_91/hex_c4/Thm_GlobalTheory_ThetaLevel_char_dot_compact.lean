@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_c4.Thm_GlobalTheory_ThetaLevel_char_dot_compact
 -- name    : GlobalTheory.ThetaLevel.char_dot_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:06.826478+00:00
 -- url     : https://prove2.me/theorems/91c4538c-5daa-552e-9449-7a7737a5e2ee

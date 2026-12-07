@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_fe.Thm_PositivityTheory_AdelicQuotientData_height_bound_of_weights
 -- name    : PositivityTheory.AdelicQuotientData.height_bound_of_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:11.771259+00:00
 -- url     : https://prove2.me/theorems/dbfe498e-3ebf-5123-94b4-6c2dd585e0fe

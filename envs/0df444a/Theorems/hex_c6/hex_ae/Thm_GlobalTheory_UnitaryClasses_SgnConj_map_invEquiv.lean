@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ae.Thm_GlobalTheory_UnitaryClasses_SgnConj_map_invEquiv
 -- name    : GlobalTheory.UnitaryClasses.SgnConj.map_invEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:42.357008+00:00
 -- url     : https://prove2.me/theorems/c6ae0a9a-1cf6-5dde-8fc9-ef7e6d4ba83d

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_45.Thm_PopRAM_lemma_6_invariant
 -- name    : PopRAM.lemma_6_invariant
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:41.851201+00:00
 -- url     : https://prove2.me/theorems/7f454b9e-3509-4f0e-a522-aa15666e6569
 -- title:

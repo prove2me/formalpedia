@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_e1.Def_MCPoise_MultirootLP
 -- name    : MCPoise_MultirootLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:28:47.685105+00:00
 -- url     : https://prove2.me/theorems/58e11907-8534-46c7-8b6a-de44eef2e3c8
 -- title:

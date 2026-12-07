@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_04.Def_TestScoreSubmod_utility
 -- name    : TestScoreSubmod_utility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:42.600378+00:00
 -- url     : https://prove2.me/theorems/d0046cf9-68ef-4f8c-b4a0-ca58f41596c0
 -- title:

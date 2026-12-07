@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_b9.Thm_DeepQOperator_cos_sq_density
 -- name    : DeepQOperator.cos_sq_density
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:03:29.33647+00:00
 -- url     : https://prove2.me/theorems/20b9f830-0704-4f4c-a23b-d7036f6adc01
 -- title:

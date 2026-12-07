@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_2d.Thm_GlobalTheory_T_artinPullback_isGoodTwist_of_anticyclotomic_tame
 -- name    : GlobalTheory.T.artinPullback_isGoodTwist_of_anticyclotomic_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:46:30.47201+00:00
 -- url     : https://prove2.me/theorems/d92d835b-3c77-5015-bc87-f828cd7277f4

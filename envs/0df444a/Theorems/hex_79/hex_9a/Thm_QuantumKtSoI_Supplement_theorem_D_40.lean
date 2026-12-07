@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_9a.Thm_QuantumKtSoI_Supplement_theorem_D_40
 -- name    : QuantumKtSoI.Supplement.theorem_D_40
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:54:03.927199+00:00
 -- url     : https://prove2.me/theorems/799a6fa5-8180-4e23-9a53-1e4c584c3fde
 -- title:

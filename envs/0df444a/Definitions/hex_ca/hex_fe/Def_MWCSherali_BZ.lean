@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_fe.Def_MWCSherali_BZ
 -- name    : MWCSherali_BZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:51.520054+00:00
 -- url     : https://prove2.me/theorems/cafeff21-da7e-4ecd-aabd-2025facacf5b
 -- title:

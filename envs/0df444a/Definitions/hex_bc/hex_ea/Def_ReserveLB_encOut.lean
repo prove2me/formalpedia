@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_ea.Def_ReserveLB_encOut
 -- name    : ReserveLB_encOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:27.184913+00:00
 -- url     : https://prove2.me/theorems/bcea0970-0219-466b-8074-d7cb117741bd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_43.Def_HolevoEntropyGain_IsGeneratorValue
 -- name    : HolevoEntropyGain_IsGeneratorValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:55.270109+00:00
 -- url     : https://prove2.me/theorems/62439069-5e85-43be-9e19-a1f4117c62d3
 -- title:

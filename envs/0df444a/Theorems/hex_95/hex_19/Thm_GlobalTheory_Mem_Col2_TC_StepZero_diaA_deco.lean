@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_19.Thm_GlobalTheory_Mem_Col2_TC_StepZero_diaA_deco
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.diaA_deco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:06:12.321758+00:00
 -- url     : https://prove2.me/theorems/9519dfc1-2cc8-5b6b-8b56-a5782e364db1

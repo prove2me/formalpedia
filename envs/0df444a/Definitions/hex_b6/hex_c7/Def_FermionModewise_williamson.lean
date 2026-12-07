@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_c7.Def_FermionModewise_williamson
 -- name    : FermionModewise_williamson
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:10.330869+00:00
 -- url     : https://prove2.me/theorems/b6c730d6-16e2-431f-b164-4af6bd290141
 -- title:

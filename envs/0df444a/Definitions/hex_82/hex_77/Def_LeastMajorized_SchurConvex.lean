@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_77.Def_LeastMajorized_SchurConvex
 -- name    : LeastMajorized_SchurConvex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:51.233336+00:00
 -- url     : https://prove2.me/theorems/82775669-77cd-453e-bbd3-aaf7c4808917
 -- title:

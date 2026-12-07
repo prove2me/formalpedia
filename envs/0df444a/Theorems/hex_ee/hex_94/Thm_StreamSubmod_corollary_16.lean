@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_94.Thm_StreamSubmod_corollary_16
 -- name    : StreamSubmod.corollary_16
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:50.282131+00:00
 -- url     : https://prove2.me/theorems/ee94f98d-7f54-4fb1-bc88-265e59cc42ef
 -- title:

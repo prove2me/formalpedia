@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_49.Thm_GlobalTheory_finrank_dcris_phi_fixed_add_finrank_mon_le
 -- name    : GlobalTheory.finrank_dcris_phi_fixed_add_finrank_mon_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:32.168746+00:00
 -- url     : https://prove2.me/theorems/9249665d-093a-5076-8cee-f3c031df62da

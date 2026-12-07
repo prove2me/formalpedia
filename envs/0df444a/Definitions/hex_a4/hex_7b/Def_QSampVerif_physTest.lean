@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_7b.Def_QSampVerif_physTest
 -- name    : QSampVerif_physTest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:28:32.867573+00:00
 -- url     : https://prove2.me/theorems/a47b04d4-d4ce-4eae-8a5a-a7f4700cd708
 -- title:

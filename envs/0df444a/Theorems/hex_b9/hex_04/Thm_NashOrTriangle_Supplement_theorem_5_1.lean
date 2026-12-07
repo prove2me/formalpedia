@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_04.Thm_NashOrTriangle_Supplement_theorem_5_1
 -- name    : NashOrTriangle.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:50:42.905568+00:00
 -- url     : https://prove2.me/theorems/b904c922-f45c-4743-a33d-ec7358b1a8e7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_1d.Def_MultiServerAppt_p0
 -- name    : MultiServerAppt_p0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:03.098988+00:00
 -- url     : https://prove2.me/theorems/411d29cb-1419-451d-bdf8-4f52c5a1ec8a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_f0.Thm_CongestionTaxes_theorem_3
 -- name    : CongestionTaxes.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:38:08.685236+00:00
 -- url     : https://prove2.me/theorems/aff06aa2-41c7-4875-aefa-d11a4ffdb528
 -- title:

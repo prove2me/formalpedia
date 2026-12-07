@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_b8.Def_OnlineReviewPricing_IsDemandPath
 -- name    : OnlineReviewPricing_IsDemandPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:19.73955+00:00
 -- url     : https://prove2.me/theorems/12b8b276-dc91-41da-8f55-ffb4c139445d
 -- title:

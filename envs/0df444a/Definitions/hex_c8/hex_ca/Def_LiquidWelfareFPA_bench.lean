@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_ca.Def_LiquidWelfareFPA_bench
 -- name    : LiquidWelfareFPA_bench
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:25.244859+00:00
 -- url     : https://prove2.me/theorems/c8ca56ca-9cf9-4b28-bfcc-9e0314778e0d
 -- title:

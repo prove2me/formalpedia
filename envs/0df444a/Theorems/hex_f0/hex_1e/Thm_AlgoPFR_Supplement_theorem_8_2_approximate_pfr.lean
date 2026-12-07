@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_1e.Thm_AlgoPFR_Supplement_theorem_8_2_approximate_pfr
 -- name    : AlgoPFR.Supplement.theorem_8_2_approximate_pfr
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:37:35.845556+00:00
 -- url     : https://prove2.me/theorems/f01ef093-52e0-40a0-843a-b523aba458c6
 -- title:

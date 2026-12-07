@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_4e.Def_AggStatePG_Supplement_IsSoftAPIRun
 -- name    : AggStatePG_Supplement_IsSoftAPIRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:23:55.495423+00:00
 -- url     : https://prove2.me/theorems/7e4e63a0-1eee-4e9a-b060-043939674ff6
 -- title:

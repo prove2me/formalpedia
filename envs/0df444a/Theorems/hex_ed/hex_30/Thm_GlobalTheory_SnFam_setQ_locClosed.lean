@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_30.Thm_GlobalTheory_SnFam_setQ_locClosed
 -- name    : GlobalTheory.SnFam.setQ_locClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:03:42.724759+00:00
 -- url     : https://prove2.me/theorems/ed308b36-efd2-5738-a11e-b78b58df28af

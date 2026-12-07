@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_43.Thm_ImplicitParityWL_theorem_5_2
 -- name    : ImplicitParityWL.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:18:40.340975+00:00
 -- url     : https://prove2.me/theorems/9643f09a-9118-4b6e-a320-3bda80110cf6
 -- title:

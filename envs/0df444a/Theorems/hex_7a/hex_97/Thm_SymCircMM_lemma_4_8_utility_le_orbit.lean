@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_97.Thm_SymCircMM_lemma_4_8_utility_le_orbit
 -- name    : SymCircMM.lemma_4_8_utility_le_orbit
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:31:50.924115+00:00
 -- url     : https://prove2.me/theorems/7a97f9b0-bf7b-4e73-bc73-2e33d44ab770
 -- title:

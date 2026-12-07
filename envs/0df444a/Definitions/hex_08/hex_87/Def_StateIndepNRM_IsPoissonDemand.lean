@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_87.Def_StateIndepNRM_IsPoissonDemand
 -- name    : StateIndepNRM_IsPoissonDemand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:13.722686+00:00
 -- url     : https://prove2.me/theorems/08874028-62b8-4758-905a-983b9ecca2e8
 -- title:

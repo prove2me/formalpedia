@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_e9.Thm_RandTreeUniv_theorem_2_16
 -- name    : RandTreeUniv.theorem_2_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:08.437009+00:00
 -- url     : https://prove2.me/theorems/18e97bd5-99e4-4941-b3dd-4907f4a87e55
 -- title:

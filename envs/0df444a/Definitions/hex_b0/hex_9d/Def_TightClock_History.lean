@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_9d.Def_TightClock_History
 -- name    : TightClock_History
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:42:56.032068+00:00
 -- url     : https://prove2.me/theorems/b09d2a0f-7a76-4716-b735-dec0d4d1ae01
 -- title:

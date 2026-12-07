@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_f5.Def_TightClock_State
 -- name    : TightClock_State
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:47:02.335722+00:00
 -- url     : https://prove2.me/theorems/2ff580a3-df21-4bcd-b73c-5555960000e1
 -- title:

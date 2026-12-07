@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_ed.Thm_CapacityGames_theorem_2
 -- name    : CapacityGames.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:48.981984+00:00
 -- url     : https://prove2.me/theorems/d8edb28f-9289-41a5-8089-aef1830d21e7
 -- title:

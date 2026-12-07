@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_97.Thm_GlobalTheory_HatIdealCarry_transportGen
 -- name    : GlobalTheory.HatIdealCarry.transportGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:21.016917+00:00
 -- url     : https://prove2.me/theorems/1497a6d5-836f-5643-98ca-6f2dcee74632

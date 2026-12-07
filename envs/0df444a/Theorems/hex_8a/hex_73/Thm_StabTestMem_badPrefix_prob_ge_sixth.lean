@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_73.Thm_StabTestMem_badPrefix_prob_ge_sixth
 -- name    : StabTestMem.badPrefix_prob_ge_sixth
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:15:31.9536+00:00
 -- url     : https://prove2.me/theorems/8a739dc9-5584-4766-9d77-0ec3585b57da
 -- title:

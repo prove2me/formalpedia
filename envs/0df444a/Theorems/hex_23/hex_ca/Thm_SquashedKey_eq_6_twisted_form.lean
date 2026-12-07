@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_ca.Thm_SquashedKey_eq_6_twisted_form
 -- name    : SquashedKey.eq_6_twisted_form
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:33:29.870717+00:00
 -- url     : https://prove2.me/theorems/23caaae3-4e59-47fe-87f0-e1ca1c05a9cd
 -- title:

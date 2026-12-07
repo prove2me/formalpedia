@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_ab.Thm_GlobalTheory_TwInputs_Move_fmMove_smul
 -- name    : GlobalTheory.TwInputs.Move.fmMove_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:02.087479+00:00
 -- url     : https://prove2.me/theorems/54abe94f-b1f6-521f-8330-39750a89b087

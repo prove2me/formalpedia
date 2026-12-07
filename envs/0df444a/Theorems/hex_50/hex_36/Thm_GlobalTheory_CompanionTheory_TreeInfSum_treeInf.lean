@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_36.Thm_GlobalTheory_CompanionTheory_TreeInfSum_treeInf
 -- name    : GlobalTheory.CompanionTheory.TreeInfSum.treeInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:26:11.734319+00:00
 -- url     : https://prove2.me/theorems/5036d492-ccac-5f3a-aac8-3b6ff8a5d216

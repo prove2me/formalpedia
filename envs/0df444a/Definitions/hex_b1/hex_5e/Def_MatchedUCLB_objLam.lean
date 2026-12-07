@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_5e.Def_MatchedUCLB_objLam
 -- name    : MatchedUCLB_objLam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:35.089864+00:00
 -- url     : https://prove2.me/theorems/b15e4573-928c-45d7-9d57-1c8cef203a32
 -- title:

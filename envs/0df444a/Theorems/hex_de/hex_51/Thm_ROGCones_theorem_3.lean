@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_51.Thm_ROGCones_theorem_3
 -- name    : ROGCones.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:04.031991+00:00
 -- url     : https://prove2.me/theorems/de519631-2760-4fe4-8f14-14ea8116c31c
 -- title:

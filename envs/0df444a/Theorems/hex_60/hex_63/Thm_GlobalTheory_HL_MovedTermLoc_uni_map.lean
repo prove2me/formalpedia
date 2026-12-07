@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_63.Thm_GlobalTheory_HL_MovedTermLoc_uni_map
 -- name    : GlobalTheory.HL.MovedTermLoc.uni_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:34.805642+00:00
 -- url     : https://prove2.me/theorems/60639838-771a-5606-8d63-f60e82035cac

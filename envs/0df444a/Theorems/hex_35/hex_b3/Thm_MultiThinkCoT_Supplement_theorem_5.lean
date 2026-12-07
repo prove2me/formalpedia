@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_b3.Thm_MultiThinkCoT_Supplement_theorem_5
 -- name    : MultiThinkCoT.Supplement.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:59:25.464834+00:00
 -- url     : https://prove2.me/theorems/35b345d4-7dc6-4f2e-a499-33d80d0a2d8e
 -- title:

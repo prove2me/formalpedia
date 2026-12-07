@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_09.Def_SingleInteraction_Supplement_Embedding
 -- name    : SingleInteraction_Supplement_Embedding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:05:45.027415+00:00
 -- url     : https://prove2.me/theorems/18099f44-205e-4b2d-81f7-822661d4e9d2
 -- title:

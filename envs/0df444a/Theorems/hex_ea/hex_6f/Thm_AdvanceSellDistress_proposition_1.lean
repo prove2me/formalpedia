@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_6f.Thm_AdvanceSellDistress_proposition_1
 -- name    : AdvanceSellDistress.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:13.437717+00:00
 -- url     : https://prove2.me/theorems/ea6f3308-db0f-49fd-b9d0-66d40ee94ac8
 -- title:

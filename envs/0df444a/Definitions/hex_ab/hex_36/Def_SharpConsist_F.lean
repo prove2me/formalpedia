@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_36.Def_SharpConsist_F
 -- name    : SharpConsist_F
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:10:39.326448+00:00
 -- url     : https://prove2.me/theorems/ab36a810-578b-41c1-b1ed-1be31cd43106
 -- title:

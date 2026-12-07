@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_29.Thm_GlobalTheory_UnipConj_MulLaw_fA_gram
 -- name    : GlobalTheory.UnipConj.MulLaw.fA_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:52.325032+00:00
 -- url     : https://prove2.me/theorems/ac293d50-76ea-5981-b391-f5838043f5d5

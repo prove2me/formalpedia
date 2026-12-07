@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_83.Def_AcceptSubcube_RelaxFeasible
 -- name    : AcceptSubcube_RelaxFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:43.044266+00:00
 -- url     : https://prove2.me/theorems/8e83ba97-a176-484d-92b0-922ee8c366cc
 -- title:

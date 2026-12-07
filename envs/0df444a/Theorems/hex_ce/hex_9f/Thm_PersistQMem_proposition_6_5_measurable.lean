@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_9f.Thm_PersistQMem_proposition_6_5_measurable
 -- name    : PersistQMem.proposition_6_5_measurable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:50:53.101108+00:00
 -- url     : https://prove2.me/theorems/ce9f4de3-a64c-4bff-b069-49fc83002e4e
 -- title:

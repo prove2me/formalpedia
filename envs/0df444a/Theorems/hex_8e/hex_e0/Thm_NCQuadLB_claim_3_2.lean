@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_e0.Thm_NCQuadLB_claim_3_2
 -- name    : NCQuadLB.claim_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:30:14.103359+00:00
 -- url     : https://prove2.me/theorems/8ee07ff5-c6e4-48de-97a2-49c7b6166305
 -- title:

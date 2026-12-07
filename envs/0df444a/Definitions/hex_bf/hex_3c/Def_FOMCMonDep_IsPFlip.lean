@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_3c.Def_FOMCMonDep_IsPFlip
 -- name    : FOMCMonDep_IsPFlip
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:22.410586+00:00
 -- url     : https://prove2.me/theorems/bf3cdd92-89fe-4f1a-a57c-78be4955d439
 -- title:

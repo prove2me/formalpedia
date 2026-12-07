@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_ca.Thm_StableVotingDistortion_theorem_1
 -- name    : StableVotingDistortion.theorem_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:07:49.417179+00:00
 -- url     : https://prove2.me/theorems/31ca946f-eb10-413c-9301-fff0c2644bd2
 -- title:

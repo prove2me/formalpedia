@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_78.Def_QThermalClassical_Supplement_HasInteractionRange
 -- name    : QThermalClassical_Supplement_HasInteractionRange
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:35:52.447892+00:00
 -- url     : https://prove2.me/theorems/d578d56f-49d9-4f9c-8b51-6b9af2679dfa
 -- title:

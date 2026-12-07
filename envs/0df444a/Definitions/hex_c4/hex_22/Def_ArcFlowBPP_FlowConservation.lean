@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_22.Def_ArcFlowBPP_FlowConservation
 -- name    : ArcFlowBPP_FlowConservation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:55.993312+00:00
 -- url     : https://prove2.me/theorems/c422d3de-56f4-4e2b-ad18-77ea8975613b
 -- title:

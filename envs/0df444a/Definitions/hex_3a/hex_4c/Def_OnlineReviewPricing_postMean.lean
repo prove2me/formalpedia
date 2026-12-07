@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_4c.Def_OnlineReviewPricing_postMean
 -- name    : OnlineReviewPricing_postMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:38.301129+00:00
 -- url     : https://prove2.me/theorems/3a4c5d38-f79f-45e6-89e6-7f43ededf669
 -- title:

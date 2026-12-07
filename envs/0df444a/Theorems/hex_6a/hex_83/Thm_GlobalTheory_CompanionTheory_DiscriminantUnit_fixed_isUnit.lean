@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_83.Thm_GlobalTheory_CompanionTheory_DiscriminantUnit_fixed_isUnit
 -- name    : GlobalTheory.CompanionTheory.DiscriminantUnit.fixed_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:33.279319+00:00
 -- url     : https://prove2.me/theorems/6a836d39-5952-5230-9f24-80a2af129853

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_a2.Def_LiftSAParity_SAXorRefutation
 -- name    : LiftSAParity_SAXorRefutation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:09:58.23001+00:00
 -- url     : https://prove2.me/theorems/e9a2868c-98bb-407f-8dcf-848b6a81fb5c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_a0.Def_AgnosticTNS_Supplement_RealSuccess
 -- name    : AgnosticTNS_Supplement_RealSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:31:25.589956+00:00
 -- url     : https://prove2.me/theorems/c9a0aa92-d254-4526-855c-d23fae8fc240
 -- title:

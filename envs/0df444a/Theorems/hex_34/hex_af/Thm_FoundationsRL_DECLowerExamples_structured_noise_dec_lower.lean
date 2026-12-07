@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_af.Thm_FoundationsRL_DECLowerExamples_structured_noise_dec_lower
 -- name    : FoundationsRL.DECLowerExamples.structured_noise_dec_lower
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:23:01.837105+00:00
 -- url     : https://prove2.me/theorems/34afbb7f-1628-496e-a2ad-78f0ef83cff9
 -- title:

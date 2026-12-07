@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_38.Thm_GlobalTheory_WeilWordGrowth_sup_words_growth
 -- name    : GlobalTheory.WeilWordGrowth.sup_words_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:59:36.794426+00:00
 -- url     : https://prove2.me/theorems/c8381f92-f275-5458-bd04-82bc8996712d

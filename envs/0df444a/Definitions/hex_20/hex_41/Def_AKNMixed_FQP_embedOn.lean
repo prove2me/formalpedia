@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_41.Def_AKNMixed_FQP_embedOn
 -- name    : AKNMixed_FQP_embedOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:55.171987+00:00
 -- url     : https://prove2.me/theorems/20413c2c-87c9-4f09-a487-5dacf14c4ccd
 -- title:

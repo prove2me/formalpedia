@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_c0.Thm_LiuZhangBRW_Concentration_eq_6_6_iterated_expectation
 -- name    : LiuZhangBRW.Concentration.eq_6_6_iterated_expectation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:37.957916+00:00
 -- url     : https://prove2.me/theorems/a5c0c42c-ce6f-464c-ab23-e2da0d636d70
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_44.Thm_GlobalTheory_StepVecLaw_prod_fiber
 -- name    : GlobalTheory.StepVecLaw.prod_fiber
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:35.5556+00:00
 -- url     : https://prove2.me/theorems/f344ed1a-be6d-597f-9f45-09395a82c9ad

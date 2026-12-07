@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_09.Def_ProofCryptoSynergy_provePsi
 -- name    : ProofCryptoSynergy_provePsi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:32.83649+00:00
 -- url     : https://prove2.me/theorems/4109898d-62e2-4f0a-8f8a-3cbcdb6482f5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_07.Def_BauerleRiederMDP_PDMDP_JumpModel_UncontrolledFlow
 -- name    : BauerleRiederMDP_PDMDP_JumpModel_UncontrolledFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:32.800589+00:00
 -- url     : https://prove2.me/theorems/d307108e-6ed5-4cb9-b34f-48e0b8079fa1
 -- title:

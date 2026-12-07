@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_4c.Thm_LowErrExt_theorem_5_2
 -- name    : LowErrExt.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:55:03.281304+00:00
 -- url     : https://prove2.me/theorems/c64c043d-487f-45c5-81e0-aae313188c0d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_d3.Thm_OgawaNagaoka_theorem1_error_bound
 -- name    : OgawaNagaoka.theorem1_error_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:25:09.538403+00:00
 -- url     : https://prove2.me/theorems/e1d3e617-7d38-4359-9b7a-3b97cd2903e6
 -- title:

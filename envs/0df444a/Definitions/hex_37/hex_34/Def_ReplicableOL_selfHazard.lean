@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_34.Def_ReplicableOL_selfHazard
 -- name    : ReplicableOL_selfHazard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:49:42.547501+00:00
 -- url     : https://prove2.me/theorems/37348a39-eb50-4391-a8f1-c783abe3039a
 -- title:

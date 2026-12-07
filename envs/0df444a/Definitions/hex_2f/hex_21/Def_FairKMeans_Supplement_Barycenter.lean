@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_21.Def_FairKMeans_Supplement_Barycenter
 -- name    : FairKMeans_Supplement_Barycenter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:01:06.544578+00:00
 -- url     : https://prove2.me/theorems/2f218bf8-2e5c-44ae-b072-a3771366366c
 -- title:

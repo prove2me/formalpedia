@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_20.Thm_ParetoIneff_lemma_2
 -- name    : ParetoIneff.lemma_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:07.06356+00:00
 -- url     : https://prove2.me/theorems/24201580-a99b-488c-a0aa-1d5664219d5b
 -- title:

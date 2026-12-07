@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_49.Thm_PositivityTheory_ThKF_inj_smul
 -- name    : PositivityTheory.ThKF.inj_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:36.391504+00:00
 -- url     : https://prove2.me/theorems/0c4996be-9f75-5c06-95cc-ae4248c3b55f

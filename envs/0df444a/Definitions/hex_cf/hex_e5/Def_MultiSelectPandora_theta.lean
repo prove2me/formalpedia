@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_e5.Def_MultiSelectPandora_theta
 -- name    : MultiSelectPandora_theta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:13:40.279271+00:00
 -- url     : https://prove2.me/theorems/cfe55371-14df-4481-9b77-d86d60cfe090
 -- title:

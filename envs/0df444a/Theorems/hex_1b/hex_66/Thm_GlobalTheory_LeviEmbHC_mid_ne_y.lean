@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_66.Thm_GlobalTheory_LeviEmbHC_mid_ne_y
 -- name    : GlobalTheory.LeviEmbHC.mid_ne_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:38:13.671868+00:00
 -- url     : https://prove2.me/theorems/1b660028-72b8-5c37-a9e2-8b16a5ef50e5

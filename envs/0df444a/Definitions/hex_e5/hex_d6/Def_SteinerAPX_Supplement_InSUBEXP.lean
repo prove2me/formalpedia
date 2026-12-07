@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_d6.Def_SteinerAPX_Supplement_InSUBEXP
 -- name    : SteinerAPX_Supplement_InSUBEXP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:10:32.891123+00:00
 -- url     : https://prove2.me/theorems/e5d6cb70-d8f9-42c0-bd46-53c2eae4bac7
 -- title:

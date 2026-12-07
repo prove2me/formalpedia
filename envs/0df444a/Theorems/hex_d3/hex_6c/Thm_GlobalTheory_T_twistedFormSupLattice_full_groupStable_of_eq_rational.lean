@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_6c.Thm_GlobalTheory_T_twistedFormSupLattice_full_groupStable_of_eq_rational
 -- name    : GlobalTheory.T.twistedFormSupLattice_full_groupStable_of_eq_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:22.374486+00:00
 -- url     : https://prove2.me/theorems/d36cae04-95c9-5b85-9c0e-bb08e6fa272d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_a2.Thm_GlobalTheory_T_local_global_compatibility
 -- name    : GlobalTheory.T.local_global_compatibility
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:51.335532+00:00
 -- url     : https://prove2.me/theorems/a4a2f6bb-5b85-5c70-942e-d73ea7f982a4

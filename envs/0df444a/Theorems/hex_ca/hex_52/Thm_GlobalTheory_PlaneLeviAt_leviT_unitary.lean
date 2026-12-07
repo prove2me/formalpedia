@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_52.Thm_GlobalTheory_PlaneLeviAt_leviT_unitary
 -- name    : GlobalTheory.PlaneLeviAt.leviT_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:46.638095+00:00
 -- url     : https://prove2.me/theorems/ca52869a-0157-5927-96f6-60f7fdff6400

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_c6.Def_MMSDelta2_Supplement_NPHard
 -- name    : MMSDelta2_Supplement_NPHard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:04:53.227896+00:00
 -- url     : https://prove2.me/theorems/f0c6fea2-d1b4-4a9b-971b-92fcbc895572
 -- title:

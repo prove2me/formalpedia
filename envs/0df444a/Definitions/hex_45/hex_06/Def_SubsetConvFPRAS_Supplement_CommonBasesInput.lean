@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_06.Def_SubsetConvFPRAS_Supplement_CommonBasesInput
 -- name    : SubsetConvFPRAS_Supplement_CommonBasesInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:47:34.097094+00:00
 -- url     : https://prove2.me/theorems/45066330-a2c7-4cd6-9568-f315e4030e74
 -- title:

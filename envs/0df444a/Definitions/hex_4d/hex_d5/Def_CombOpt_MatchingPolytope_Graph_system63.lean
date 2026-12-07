@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_d5.Def_CombOpt_MatchingPolytope_Graph_system63
 -- name    : CombOpt_MatchingPolytope_Graph_system63
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:40.180914+00:00
 -- url     : https://prove2.me/theorems/4dd52d42-d919-436b-94c9-109619cf2eed
 -- title:

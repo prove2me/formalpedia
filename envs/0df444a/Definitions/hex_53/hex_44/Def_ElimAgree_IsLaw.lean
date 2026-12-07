@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_44.Def_ElimAgree_IsLaw
 -- name    : ElimAgree_IsLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:15:26.675653+00:00
 -- url     : https://prove2.me/theorems/5344b5c5-29dc-486c-aefa-66ec2824d0d4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_76.Def_MaxMinFracSched_maxDensity
 -- name    : MaxMinFracSched_maxDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:53.369446+00:00
 -- url     : https://prove2.me/theorems/3c762a0c-4890-4293-930f-8ad463371572
 -- title:

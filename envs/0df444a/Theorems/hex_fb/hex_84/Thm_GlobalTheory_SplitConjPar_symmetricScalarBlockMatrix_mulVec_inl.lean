@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_84.Thm_GlobalTheory_SplitConjPar_symmetricScalarBlockMatrix_mulVec_inl
 -- name    : GlobalTheory.SplitConjPar.symmetricScalarBlockMatrix_mulVec_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:32.288936+00:00
 -- url     : https://prove2.me/theorems/fb84f02d-b171-5728-89ca-534430f0d30e

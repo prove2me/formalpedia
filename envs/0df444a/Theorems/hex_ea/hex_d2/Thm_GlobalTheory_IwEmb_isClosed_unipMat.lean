@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d2.Thm_GlobalTheory_IwEmb_isClosed_unipMat
 -- name    : GlobalTheory.IwEmb.isClosed_unipMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:03.936999+00:00
 -- url     : https://prove2.me/theorems/ead2fc5a-5fd5-57e5-a64c-d4f2f65f6631

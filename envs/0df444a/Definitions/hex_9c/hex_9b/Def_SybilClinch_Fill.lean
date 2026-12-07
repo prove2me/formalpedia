@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_9b.Def_SybilClinch_Fill
 -- name    : SybilClinch_Fill
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:00.013207+00:00
 -- url     : https://prove2.me/theorems/9c9b84ba-21cd-4a09-a0a0-d3b1d267e82c
 -- title:

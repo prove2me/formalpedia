@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_ed.Thm_LogLogJam_Supplement_theorem_6_2
 -- name    : LogLogJam.Supplement.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:52:18.521356+00:00
 -- url     : https://prove2.me/theorems/cbed8783-09dc-411a-a7c9-eee407d1e5d6
 -- title:

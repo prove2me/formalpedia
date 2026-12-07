@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_f2.Thm_GlobalTheory_PairLift_LowCusp_CtGood_zero
 -- name    : GlobalTheory.PairLift.LowCusp.CtGood.zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:54:27.893723+00:00
 -- url     : https://prove2.me/theorems/aaf2ff96-6810-5d16-bc79-d5a8c2fdebac

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_20.Def_MWCSherali_planeMeasure
 -- name    : MWCSherali_planeMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:23.462795+00:00
 -- url     : https://prove2.me/theorems/6c20db96-fed4-40db-bcd3-c36b21a6ed05
 -- title:

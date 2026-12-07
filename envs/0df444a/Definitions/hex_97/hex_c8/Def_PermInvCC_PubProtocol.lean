@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_c8.Def_PermInvCC_PubProtocol
 -- name    : PermInvCC_PubProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:24:04.121463+00:00
 -- url     : https://prove2.me/theorems/97c86d20-fd1f-42ea-ba31-c1d48fd04efc
 -- title:

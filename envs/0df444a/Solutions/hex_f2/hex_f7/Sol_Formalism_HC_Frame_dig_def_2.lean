@@ -1,0 +1,24 @@
+-- Prove2me | solution 2 for Formalism.HC.Frame.dig_def
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-07T05:52:02.047547+00:00
+-- url     : https://prove2.me/submissions/c9302cde-5935-4a06-899d-63ceb0ed2e0c
+
+import Mathlib
+import Definitions.hex_7d.hex_df.Def_Formalism_FrobeniusOrbits_Statement
+import Definitions.hex_b6.hex_d7.Def_Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_ZsmulGeneratorEqZeroOfProjection
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.HC
+open Formalism.FrobeniusOrbits
+open Formalism.HC.Frame
+variable (φ : Frame)
+theorem solution (s : ℕ) : φ.dig s = s • φ.a0 := by 
+  rfl

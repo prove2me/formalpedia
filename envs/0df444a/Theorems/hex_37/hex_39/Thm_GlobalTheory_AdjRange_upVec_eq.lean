@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_39.Thm_GlobalTheory_AdjRange_upVec_eq
 -- name    : GlobalTheory.AdjRange.upVec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:03:55.602516+00:00
 -- url     : https://prove2.me/theorems/3739ddf8-1753-551a-ae41-bd29525c2568

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_bc.Thm_MatrixLewis_theorem_3_9
 -- name    : MatrixLewis.theorem_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:12:15.921744+00:00
 -- url     : https://prove2.me/theorems/81bc30f3-418d-4112-9422-b0935be74ab5
 -- title:

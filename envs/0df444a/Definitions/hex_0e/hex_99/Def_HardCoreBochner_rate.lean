@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_99.Def_HardCoreBochner_rate
 -- name    : HardCoreBochner_rate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:30:05.010481+00:00
 -- url     : https://prove2.me/theorems/0e99fd85-8134-4a0b-872f-45ee99fddea0
 -- title:

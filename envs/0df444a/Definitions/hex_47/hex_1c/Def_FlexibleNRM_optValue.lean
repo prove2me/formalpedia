@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_1c.Def_FlexibleNRM_optValue
 -- name    : FlexibleNRM_optValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:26:35.079799+00:00
 -- url     : https://prove2.me/theorems/471cf457-f5dc-47f8-b7ec-1d6a5a19a8b8
 -- title:

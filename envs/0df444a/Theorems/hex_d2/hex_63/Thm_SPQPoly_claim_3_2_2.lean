@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_63.Thm_SPQPoly_claim_3_2_2
 -- name    : SPQPoly.claim_3_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:56.815973+00:00
 -- url     : https://prove2.me/theorems/d2639ffe-ccbc-4726-a2c3-5188481e09f4
 -- title:

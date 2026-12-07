@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_e9.Thm_GlobalTheory_T_liftInertEigenvalues_iff_thetaImageEigensystem
 -- name    : GlobalTheory.T.liftInertEigenvalues_iff_thetaImageEigensystem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:06:54.488556+00:00
 -- url     : https://prove2.me/theorems/65e9647a-cf66-5157-97d2-b669ac24efc0

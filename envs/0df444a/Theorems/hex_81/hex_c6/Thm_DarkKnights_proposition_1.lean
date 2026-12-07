@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_c6.Thm_DarkKnights_proposition_1
 -- name    : DarkKnights.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:42.481114+00:00
 -- url     : https://prove2.me/theorems/81c6dbf1-af22-4af5-afc4-7e82ef76f85f
 -- title:

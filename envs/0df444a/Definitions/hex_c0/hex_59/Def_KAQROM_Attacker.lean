@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_59.Def_KAQROM_Attacker
 -- name    : KAQROM_Attacker
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:33:04.878331+00:00
 -- url     : https://prove2.me/theorems/c059c39d-4474-434f-b954-a0e5689c8ccd
 -- title:

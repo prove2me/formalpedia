@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_fc.Def_HellmanLevy_Bayes_IsStrategy
 -- name    : HellmanLevy_Bayes_IsStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:21.057826+00:00
 -- url     : https://prove2.me/theorems/f1fcc237-44ea-441e-9188-5ae2e1e82509
 -- title:

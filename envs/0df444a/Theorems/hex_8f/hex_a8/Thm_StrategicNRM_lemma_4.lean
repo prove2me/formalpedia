@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_a8.Thm_StrategicNRM_lemma_4
 -- name    : StrategicNRM.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:29:14.650991+00:00
 -- url     : https://prove2.me/theorems/8fa8b2ac-9302-4df6-9369-82d1e9af6beb
 -- title:

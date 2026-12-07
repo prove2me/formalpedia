@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_d4.Def_CutRankSched_next
 -- name    : CutRankSched_next
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:35:15.515454+00:00
 -- url     : https://prove2.me/theorems/bfd4197c-90d4-447a-a2be-f05d9b0021c5
 -- title:

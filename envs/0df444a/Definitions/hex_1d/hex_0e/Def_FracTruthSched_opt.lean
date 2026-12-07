@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_0e.Def_FracTruthSched_opt
 -- name    : FracTruthSched_opt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:53.367298+00:00
 -- url     : https://prove2.me/theorems/1d0ef811-305b-4820-b386-8bc1ef2cb29b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_86.Thm_AuctionMatroidInt_lemma_5_3
 -- name    : AuctionMatroidInt.lemma_5_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:10.383194+00:00
 -- url     : https://prove2.me/theorems/398630f7-2c8f-4c70-a2d1-9fe40cab4774
 -- title:

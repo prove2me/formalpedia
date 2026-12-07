@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_2a.Thm_QuasiStrictNE_qsne_of_chains
 -- name    : QuasiStrictNE.qsne_of_chains
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:09:59.11159+00:00
 -- url     : https://prove2.me/theorems/7b2aa9c4-2b33-4164-98e9-badc2b1fce42
 -- title:

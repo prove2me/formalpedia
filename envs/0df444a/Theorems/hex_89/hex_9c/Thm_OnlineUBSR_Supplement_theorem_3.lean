@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_9c.Thm_OnlineUBSR_Supplement_theorem_3
 -- name    : OnlineUBSR.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:41:11.119451+00:00
 -- url     : https://prove2.me/theorems/899c7fa5-9109-41db-a2fb-5d9587627318
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_62.Def_TwoConnSS_IsInitialCover
 -- name    : TwoConnSS_IsInitialCover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:30.563181+00:00
 -- url     : https://prove2.me/theorems/4662eed3-be14-459c-9090-07d2dab6e2d6
 -- title:

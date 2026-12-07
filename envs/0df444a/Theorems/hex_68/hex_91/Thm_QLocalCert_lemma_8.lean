@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_91.Thm_QLocalCert_lemma_8
 -- name    : QLocalCert.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:19.348687+00:00
 -- url     : https://prove2.me/theorems/689107a8-80dd-4a9e-872e-23bca31e8139
 -- title:

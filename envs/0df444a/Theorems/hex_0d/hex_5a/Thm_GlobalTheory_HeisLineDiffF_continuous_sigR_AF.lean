@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_5a.Thm_GlobalTheory_HeisLineDiffF_continuous_sigR_AF
 -- name    : GlobalTheory.HeisLineDiffF.continuous_sigR_AF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:07.530615+00:00
 -- url     : https://prove2.me/theorems/0d5a55e3-9c57-50f3-a4e1-092e70b7c1d1

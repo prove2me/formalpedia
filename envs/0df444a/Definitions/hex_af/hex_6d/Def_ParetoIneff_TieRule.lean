@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_6d.Def_ParetoIneff_TieRule
 -- name    : ParetoIneff_TieRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:56.076739+00:00
 -- url     : https://prove2.me/theorems/af6dc20c-c00b-42ad-81b4-542b25b594e6
 -- title:

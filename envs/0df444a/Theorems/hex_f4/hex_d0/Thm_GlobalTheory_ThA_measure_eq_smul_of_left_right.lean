@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_d0.Thm_GlobalTheory_ThA_measure_eq_smul_of_left_right
 -- name    : GlobalTheory.ThA.measure_eq_smul_of_left_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:43.047053+00:00
 -- url     : https://prove2.me/theorems/f4d077af-9112-5340-85d4-8b34cdcaf878

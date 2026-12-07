@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_c1.Thm_GlobalTheory_MixedPlane_Pm_mulVec
 -- name    : GlobalTheory.MixedPlane.Pm_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:51.001483+00:00
 -- url     : https://prove2.me/theorems/e8c199b1-28ac-5585-915a-6a45cb8a40a8

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_3c.Thm_Chi2QEC_Supplement_sameDim_rate
 -- name    : Chi2QEC.Supplement.sameDim_rate
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:08:53.191965+00:00
 -- url     : https://prove2.me/theorems/a83c7219-22d1-49d6-95a9-a2430d3a8a81
 -- title:

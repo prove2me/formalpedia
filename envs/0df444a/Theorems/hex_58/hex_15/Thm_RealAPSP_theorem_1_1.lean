@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_15.Thm_RealAPSP_theorem_1_1
 -- name    : RealAPSP.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:59:37.839133+00:00
 -- url     : https://prove2.me/theorems/581517ad-4ec1-4fb9-b08b-0292a1d76c7f
 -- title:

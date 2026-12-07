@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_7d.Thm_ImpuritySim_theorem_4_1
 -- name    : ImpuritySim.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:36:41.586442+00:00
 -- url     : https://prove2.me/theorems/947d71ba-5690-44c0-b80b-a5b7b0823f27
 -- title:

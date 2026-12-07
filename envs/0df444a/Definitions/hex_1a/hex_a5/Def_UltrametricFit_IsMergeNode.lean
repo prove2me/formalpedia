@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_a5.Def_UltrametricFit_IsMergeNode
 -- name    : UltrametricFit_IsMergeNode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:51.525435+00:00
 -- url     : https://prove2.me/theorems/1aa508c1-2b2e-471e-b783-f6f67593e7a9
 -- title:

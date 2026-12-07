@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_17.Thm_GlobalTheory_FockCoeffSplit_coeff_split
 -- name    : GlobalTheory.FockCoeffSplit.coeff_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:29:02.331406+00:00
 -- url     : https://prove2.me/theorems/46173ded-5e99-56ee-84c7-02389c9e45cf

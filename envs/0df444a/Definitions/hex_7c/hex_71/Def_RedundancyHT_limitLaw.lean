@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_71.Def_RedundancyHT_limitLaw
 -- name    : RedundancyHT_limitLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:57.529126+00:00
 -- url     : https://prove2.me/theorems/7c713456-c8b5-4bdc-8387-0489eae6e504
 -- title:

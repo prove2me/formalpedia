@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_16.Def_ScalarMultiRisk_pointwiseDual
 -- name    : ScalarMultiRisk_pointwiseDual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:03.041241+00:00
 -- url     : https://prove2.me/theorems/aa160fae-2f18-45cd-90bd-69c76b42d6b3
 -- title:

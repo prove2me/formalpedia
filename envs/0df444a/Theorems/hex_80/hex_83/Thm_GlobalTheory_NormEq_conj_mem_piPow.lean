@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_83.Thm_GlobalTheory_NormEq_conj_mem_piPow
 -- name    : GlobalTheory.NormEq.conj_mem_piPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:10.491094+00:00
 -- url     : https://prove2.me/theorems/808316ce-21db-565e-9d29-aeae04a7b737

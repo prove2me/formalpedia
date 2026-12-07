@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_00.Def_PhiSobBayes_bayesRisk
 -- name    : PhiSobBayes_bayesRisk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:07:03.515218+00:00
 -- url     : https://prove2.me/theorems/2e002b1a-c5c9-4c4c-a389-af427ad2eb10
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_eb.Def_RGMISFast_condLaw
 -- name    : RGMISFast_condLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:02.92538+00:00
 -- url     : https://prove2.me/theorems/28eb3805-7002-47e6-9010-f9bde1c02bb9
 -- title:

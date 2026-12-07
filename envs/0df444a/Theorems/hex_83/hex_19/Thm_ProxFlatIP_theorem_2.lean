@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_19.Thm_ProxFlatIP_theorem_2
 -- name    : ProxFlatIP.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:14:35.867026+00:00
 -- url     : https://prove2.me/theorems/8319adb6-cf25-46f9-be9d-9ffbc3126b13
 -- title:

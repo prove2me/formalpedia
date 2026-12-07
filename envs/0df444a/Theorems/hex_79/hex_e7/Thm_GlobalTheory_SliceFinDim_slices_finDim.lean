@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_e7.Thm_GlobalTheory_SliceFinDim_slices_finDim
 -- name    : GlobalTheory.SliceFinDim.slices_finDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:59:21.144426+00:00
 -- url     : https://prove2.me/theorems/79e711b8-0113-529d-bd15-ba9f608855a8

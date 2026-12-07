@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_a0.Thm_DPVerify_honest_message_exists
 -- name    : DPVerify.honest_message_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:26.986302+00:00
 -- url     : https://prove2.me/theorems/e1a0e6d5-4e09-4729-8c16-7892abd10555
 -- title:

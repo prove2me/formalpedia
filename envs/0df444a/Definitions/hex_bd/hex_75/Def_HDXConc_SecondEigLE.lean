@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_75.Def_HDXConc_SecondEigLE
 -- name    : HDXConc_SecondEigLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:03.319652+00:00
 -- url     : https://prove2.me/theorems/bd751375-edc8-41ae-939e-48e067593439
 -- title:

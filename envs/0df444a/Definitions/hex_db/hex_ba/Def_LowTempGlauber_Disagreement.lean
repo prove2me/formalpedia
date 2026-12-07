@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_ba.Def_LowTempGlauber_Disagreement
 -- name    : LowTempGlauber_Disagreement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:00.590203+00:00
 -- url     : https://prove2.me/theorems/dbba8158-f14e-4147-b266-17ea5a9a44da
 -- title:

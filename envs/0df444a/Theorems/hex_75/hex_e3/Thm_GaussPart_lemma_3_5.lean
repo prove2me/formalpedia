@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_e3.Thm_GaussPart_lemma_3_5
 -- name    : GaussPart.lemma_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:37.141202+00:00
 -- url     : https://prove2.me/theorems/75e3781e-fa8b-48da-a7f6-f09e7b22e63d
 -- title:

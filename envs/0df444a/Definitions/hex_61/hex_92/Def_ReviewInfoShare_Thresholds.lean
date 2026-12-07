@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_92.Def_ReviewInfoShare_Thresholds
 -- name    : ReviewInfoShare_Thresholds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:38:46.203191+00:00
 -- url     : https://prove2.me/theorems/61929746-b7ea-4380-8d35-08d9f961b204
 -- title:

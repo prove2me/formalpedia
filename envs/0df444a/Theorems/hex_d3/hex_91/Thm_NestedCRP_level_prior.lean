@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_91.Thm_NestedCRP_level_prior
 -- name    : NestedCRP.level_prior
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:23.17456+00:00
 -- url     : https://prove2.me/theorems/d3919f39-fa16-4bc4-b7d6-6a1299f472b2
 -- title:

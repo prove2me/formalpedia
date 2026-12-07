@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_5b.Thm_RetailTheft_proposition_1
 -- name    : RetailTheft.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:18.519706+00:00
 -- url     : https://prove2.me/theorems/3c5b3ed8-5973-4bde-ba11-30b6e02f1c01
 -- title:

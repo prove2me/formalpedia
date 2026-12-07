@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_e5.Def_PathCount2k_Supplement_Embedding
 -- name    : PathCount2k_Supplement_Embedding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:19:54.583092+00:00
 -- url     : https://prove2.me/theorems/a2e546b5-f1d7-4502-b8db-8cb309854326
 -- title:

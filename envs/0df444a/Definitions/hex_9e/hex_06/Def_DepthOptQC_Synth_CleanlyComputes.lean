@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_06.Def_DepthOptQC_Synth_CleanlyComputes
 -- name    : DepthOptQC_Synth_CleanlyComputes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:13:57.584764+00:00
 -- url     : https://prove2.me/theorems/9e060173-3251-4483-94c5-3c99d31865db
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_13.Def_CombOpt_TutteBerge_Multigraph_IsInessential
 -- name    : CombOpt_TutteBerge_Multigraph_IsInessential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:24.115171+00:00
 -- url     : https://prove2.me/theorems/b413e05b-df95-478c-9fae-ba8913437faf
 -- title:

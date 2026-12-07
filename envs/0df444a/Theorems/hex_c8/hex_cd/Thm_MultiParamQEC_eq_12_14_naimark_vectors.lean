@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_cd.Thm_MultiParamQEC_eq_12_14_naimark_vectors
 -- name    : MultiParamQEC.eq_12_14_naimark_vectors
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:59.589088+00:00
 -- url     : https://prove2.me/theorems/c8cd358b-2628-47a5-8ad6-bca2326c60f6
 -- title:

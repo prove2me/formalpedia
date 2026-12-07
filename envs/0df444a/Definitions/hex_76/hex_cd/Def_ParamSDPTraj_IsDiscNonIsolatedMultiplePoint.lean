@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_cd.Def_ParamSDPTraj_IsDiscNonIsolatedMultiplePoint
 -- name    : ParamSDPTraj_IsDiscNonIsolatedMultiplePoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:09.835385+00:00
 -- url     : https://prove2.me/theorems/76cd2c58-b6a1-48aa-90df-498bb559fa45
 -- title:

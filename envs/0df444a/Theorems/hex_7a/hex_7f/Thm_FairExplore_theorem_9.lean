@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_7f.Thm_FairExplore_theorem_9
 -- name    : FairExplore.theorem_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:18:34.677287+00:00
 -- url     : https://prove2.me/theorems/7a7fc62c-e9f0-4632-be07-44cc9f94a936
 -- title:

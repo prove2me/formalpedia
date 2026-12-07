@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_45.Thm_GlobalTheory_CuspDec_isSemisimple
 -- name    : GlobalTheory.CuspDec.isSemisimple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:56.021242+00:00
 -- url     : https://prove2.me/theorems/fd4596fd-18da-5f81-833c-e75c363cd652

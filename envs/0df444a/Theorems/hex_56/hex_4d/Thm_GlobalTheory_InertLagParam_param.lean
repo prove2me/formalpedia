@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_4d.Thm_GlobalTheory_InertLagParam_param
 -- name    : GlobalTheory.InertLagParam.param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:35.454996+00:00
 -- url     : https://prove2.me/theorems/564d5821-f231-5f4e-8eab-d5726efee0c5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_a1.Def_LRTempElim_Supplement_Elimination
 -- name    : LRTempElim_Supplement_Elimination
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:36:38.335219+00:00
 -- url     : https://prove2.me/theorems/c5a1f993-9926-4460-907c-6b41ce094fce
 -- title:

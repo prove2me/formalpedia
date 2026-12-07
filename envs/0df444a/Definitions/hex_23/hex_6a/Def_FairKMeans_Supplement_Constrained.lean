@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_6a.Def_FairKMeans_Supplement_Constrained
 -- name    : FairKMeans_Supplement_Constrained
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:59:06.736791+00:00
 -- url     : https://prove2.me/theorems/236aa9bc-c8a1-4d16-9b1b-bc5089211801
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_d9.Def_EntangledPIR_testProj
 -- name    : EntangledPIR_testProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:44.776367+00:00
 -- url     : https://prove2.me/theorems/66d9b693-0d57-4415-8d89-97d463267ba9
 -- title:

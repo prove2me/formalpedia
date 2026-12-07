@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_f6.Thm_GlobalTheory_Hk3_OpsRows_hk_comm
 -- name    : GlobalTheory.Hk3.OpsRows.hk_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:36.005664+00:00
 -- url     : https://prove2.me/theorems/a2f627f7-ba29-5f71-985a-b9303fd82253

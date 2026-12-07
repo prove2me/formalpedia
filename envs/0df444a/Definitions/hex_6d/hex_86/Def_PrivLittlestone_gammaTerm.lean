@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_86.Def_PrivLittlestone_gammaTerm
 -- name    : PrivLittlestone_gammaTerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:04.175521+00:00
 -- url     : https://prove2.me/theorems/6d86bfb7-d82f-46cc-97a8-f67293d9d212
 -- title:

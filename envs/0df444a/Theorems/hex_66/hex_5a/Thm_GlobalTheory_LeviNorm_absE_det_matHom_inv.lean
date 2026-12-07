@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_5a.Thm_GlobalTheory_LeviNorm_absE_det_matHom_inv
 -- name    : GlobalTheory.LeviNorm.absE_det_matHom_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:35.359375+00:00
 -- url     : https://prove2.me/theorems/665a3586-3c30-50d7-9845-5ecb11652d8f

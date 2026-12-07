@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_be.Def_KallMayerSLP_ICC_Supplement_rowCov
 -- name    : KallMayerSLP_ICC_Supplement_rowCov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:39:25.522853+00:00
 -- url     : https://prove2.me/theorems/d2be2e0d-1f27-5718-9919-d17e7a477451
 -- title:

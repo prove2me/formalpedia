@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_e1.Def_SecondBestBT_IsPriorOn
 -- name    : SecondBestBT_IsPriorOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:35.281192+00:00
 -- url     : https://prove2.me/theorems/37e14286-76c5-48bc-bbb0-896975bf1c1a
 -- title:

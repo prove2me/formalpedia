@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_f9.Def_IntADSat_Supplement_IsPointedIntertwiner
 -- name    : IntADSat_Supplement_IsPointedIntertwiner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:44:01.35634+00:00
 -- url     : https://prove2.me/theorems/50f9fa6c-cac3-48c3-8404-0d1318d72ca6
 -- title:

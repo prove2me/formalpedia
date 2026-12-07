@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_03.Def_PancakeHard_Fork
 -- name    : PancakeHard_Fork
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:23.865578+00:00
 -- url     : https://prove2.me/theorems/d4034d0b-9f64-4c44-9e87-5c24baf73fa3
 -- title:

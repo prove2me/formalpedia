@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_b5.Def_ConstrSOSP_InSolutions
 -- name    : ConstrSOSP_InSolutions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:49.089339+00:00
 -- url     : https://prove2.me/theorems/fbb5e72d-e2c7-45c9-8ac9-a41e140710b7
 -- title:

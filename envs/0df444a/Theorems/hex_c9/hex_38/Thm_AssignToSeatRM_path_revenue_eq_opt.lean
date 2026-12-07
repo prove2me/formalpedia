@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_38.Thm_AssignToSeatRM_path_revenue_eq_opt
 -- name    : AssignToSeatRM.path_revenue_eq_opt
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:50.802673+00:00
 -- url     : https://prove2.me/theorems/c9387227-4148-428a-96ab-61abd2127137
 -- title:

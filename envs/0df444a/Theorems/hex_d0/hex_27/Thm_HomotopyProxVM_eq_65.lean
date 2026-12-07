@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_27.Thm_HomotopyProxVM_eq_65
 -- name    : HomotopyProxVM.eq_65
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:31.932496+00:00
 -- url     : https://prove2.me/theorems/d02708b0-612a-4c8f-83aa-dbec8ed32ce2
 -- title:

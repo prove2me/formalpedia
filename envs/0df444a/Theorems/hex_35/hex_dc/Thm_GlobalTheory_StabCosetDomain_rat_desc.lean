@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_dc.Thm_GlobalTheory_StabCosetDomain_rat_desc
 -- name    : GlobalTheory.StabCosetDomain.rat_desc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:41:28.862792+00:00
 -- url     : https://prove2.me/theorems/35dc3f11-d1e4-558e-8e72-6116c34316f9

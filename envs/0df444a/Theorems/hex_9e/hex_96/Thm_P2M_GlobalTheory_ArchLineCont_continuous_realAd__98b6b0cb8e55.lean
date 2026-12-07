@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_96.Thm_P2M_GlobalTheory_ArchLineCont_continuous_realAd__98b6b0cb8e55
 -- name    : P2M_GlobalTheory_ArchLineCont_continuous_realAd__98b6b0cb8e55
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:37.537481+00:00
 -- url     : https://prove2.me/theorems/9e96581d-662a-50a4-b799-2b15787e5af7

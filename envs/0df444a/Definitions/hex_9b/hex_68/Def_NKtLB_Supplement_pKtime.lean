@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_68.Def_NKtLB_Supplement_pKtime
 -- name    : NKtLB_Supplement_pKtime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:19:01.736302+00:00
 -- url     : https://prove2.me/theorems/9b68a7fa-9f28-49dc-b5ab-c106cf7694d1
 -- title:

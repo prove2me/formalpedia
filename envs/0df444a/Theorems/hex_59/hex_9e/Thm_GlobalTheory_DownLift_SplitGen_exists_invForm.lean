@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_9e.Thm_GlobalTheory_DownLift_SplitGen_exists_invForm
 -- name    : GlobalTheory.DownLift.SplitGen.exists_invForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:06:51.932728+00:00
 -- url     : https://prove2.me/theorems/599ecd5b-2654-5666-82ce-845ec9620998

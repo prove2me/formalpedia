@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_fc.Def_PartPredAlloc_alphaL1
 -- name    : PartPredAlloc_alphaL1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:41.168287+00:00
 -- url     : https://prove2.me/theorems/8ffc19a1-eca1-4e34-ac85-cbbd07971fb0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_46.Def_PRUPermLayer_plusProj
 -- name    : PRUPermLayer_plusProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:55.633658+00:00
 -- url     : https://prove2.me/theorems/9a4615c4-22b2-4cb9-a290-b0f1f6a8e3bd
 -- title:

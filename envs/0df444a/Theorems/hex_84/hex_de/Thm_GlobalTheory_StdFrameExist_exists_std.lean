@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_de.Thm_GlobalTheory_StdFrameExist_exists_std
 -- name    : GlobalTheory.StdFrameExist.exists_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T18:47:22.684265+00:00
 -- url     : https://prove2.me/theorems/84de0b67-379d-5753-b51a-826a39d1547a

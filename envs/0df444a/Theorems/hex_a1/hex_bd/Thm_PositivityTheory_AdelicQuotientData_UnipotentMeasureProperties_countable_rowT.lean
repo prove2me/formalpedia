@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_bd.Thm_PositivityTheory_AdelicQuotientData_UnipotentMeasureProperties_countable_rowT
 -- name    : PositivityTheory.AdelicQuotientData.UnipotentMeasureProperties.countable_rowT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:28:49.783529+00:00
 -- url     : https://prove2.me/theorems/a1bd377c-f03e-5a7e-a5f2-0c313f6460c7

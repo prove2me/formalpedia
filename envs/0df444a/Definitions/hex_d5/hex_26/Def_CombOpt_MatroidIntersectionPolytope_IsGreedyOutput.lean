@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_26.Def_CombOpt_MatroidIntersectionPolytope_IsGreedyOutput
 -- name    : CombOpt_MatroidIntersectionPolytope_IsGreedyOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:40:33.519122+00:00
 -- url     : https://prove2.me/theorems/d5261fb7-fcb1-4a6e-8684-571cb24bc109
 -- title:

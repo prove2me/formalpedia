@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ca.Thm_GlobalTheory_T_integral_framed_point_good_reduction_definite_signature
 -- name    : GlobalTheory.T.integral_framed_point_good_reduction_definite_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:18.574334+00:00
 -- url     : https://prove2.me/theorems/48caf268-effa-5308-a340-620b5f783dfa

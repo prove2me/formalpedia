@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_ed.Def_EuclidSPAgg_IsAnonymous
 -- name    : EuclidSPAgg_IsAnonymous
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:36.332246+00:00
 -- url     : https://prove2.me/theorems/d7ed0849-594e-414d-8d12-e8e7702cb7e1
 -- title:

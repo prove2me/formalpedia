@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_cb.Thm_GlobalTheory_Mem_R3_Res_baseW_scal
 -- name    : GlobalTheory.Mem.R3.Res.baseW_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:47:31.945554+00:00
 -- url     : https://prove2.me/theorems/37cb4e2f-a39d-5223-b9fd-4da1742bc520

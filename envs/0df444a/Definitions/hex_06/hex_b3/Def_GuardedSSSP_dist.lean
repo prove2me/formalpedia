@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_b3.Def_GuardedSSSP_dist
 -- name    : GuardedSSSP_dist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:12.805196+00:00
 -- url     : https://prove2.me/theorems/06b32078-8f49-4720-bd78-f10595d34fe1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_0e.Thm_GlobalTheory_StepFacNe_chrW_continuous
 -- name    : GlobalTheory.StepFacNe.chrW_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:15:30.253907+00:00
 -- url     : https://prove2.me/theorems/fa0e08ed-4847-5853-9fb0-54b17d7e2184

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_a7.Def_KTUnitary_Synth_AM
 -- name    : KTUnitary_Synth_AM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:24:34.589347+00:00
 -- url     : https://prove2.me/theorems/7ea71997-18af-4f75-960c-6087b97491b7
 -- title:

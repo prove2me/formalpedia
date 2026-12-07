@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_35.Def_BauerleRiederMDP_LQ_Supplement_CIRandom_objective
 -- name    : BauerleRiederMDP_LQ_Supplement_CIRandom_objective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:06:41.657522+00:00
 -- url     : https://prove2.me/theorems/60358c41-82e0-408b-afa5-09c687159c61
 -- title:

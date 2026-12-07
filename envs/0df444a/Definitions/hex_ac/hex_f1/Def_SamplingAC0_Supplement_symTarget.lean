@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_f1.Def_SamplingAC0_Supplement_symTarget
 -- name    : SamplingAC0_Supplement_symTarget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:39:12.121748+00:00
 -- url     : https://prove2.me/theorems/acf12ac5-eba7-4ed3-8ecc-fd1cb2c8a1a4
 -- title:

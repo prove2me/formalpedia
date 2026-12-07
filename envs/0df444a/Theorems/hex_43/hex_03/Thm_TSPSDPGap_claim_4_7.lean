@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_03.Thm_TSPSDPGap_claim_4_7
 -- name    : TSPSDPGap.claim_4_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:41:41.199329+00:00
 -- url     : https://prove2.me/theorems/43034cc2-2ddb-4c37-b978-fca79eb66730
 -- title:

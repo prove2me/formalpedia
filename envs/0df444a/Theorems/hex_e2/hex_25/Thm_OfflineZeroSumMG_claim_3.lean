@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_25.Thm_OfflineZeroSumMG_claim_3
 -- name    : OfflineZeroSumMG.claim_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:32.90766+00:00
 -- url     : https://prove2.me/theorems/e225fbf3-624a-47d7-8866-f3800169258b
 -- title:

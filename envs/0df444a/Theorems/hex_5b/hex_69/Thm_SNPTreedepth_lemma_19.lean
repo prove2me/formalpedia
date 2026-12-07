@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_69.Thm_SNPTreedepth_lemma_19
 -- name    : SNPTreedepth.lemma_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:49.539212+00:00
 -- url     : https://prove2.me/theorems/5b69af52-f370-4e08-b32b-daa7e25d1bde
 -- title:

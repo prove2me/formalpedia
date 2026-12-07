@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_e7.Thm_GlobalTheory_UnipMass_Unitary_entry_eq
 -- name    : GlobalTheory.UnipMass.Unitary.entry_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:53.491126+00:00
 -- url     : https://prove2.me/theorems/60e7fd6e-c51f-5728-8f62-f1d184a2ddd8

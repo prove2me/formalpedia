@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_69.Def_BundleGerbeStable_IsTensor
 -- name    : BundleGerbeStable_IsTensor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:43.750913+00:00
 -- url     : https://prove2.me/theorems/07698508-c489-4f38-a118-9a2945fcce6c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_cb.Def_FairTeamContracts_IsNonDiscr
 -- name    : FairTeamContracts_IsNonDiscr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:46.427284+00:00
 -- url     : https://prove2.me/theorems/32cb986c-a14a-4829-b082-48e1e4166d40
 -- title:

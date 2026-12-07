@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_be.Def_KnownFidelity_Rank_IsStatePrior
 -- name    : KnownFidelity_Rank_IsStatePrior
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:45.125499+00:00
 -- url     : https://prove2.me/theorems/25bea923-6886-4b91-ba26-23a66507e810
 -- title:

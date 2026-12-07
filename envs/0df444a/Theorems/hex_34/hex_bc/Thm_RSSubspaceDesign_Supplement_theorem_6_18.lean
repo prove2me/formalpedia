@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_bc.Thm_RSSubspaceDesign_Supplement_theorem_6_18
 -- name    : RSSubspaceDesign.Supplement.theorem_6_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:43:30.569224+00:00
 -- url     : https://prove2.me/theorems/34bcd9a2-4e23-4275-8acf-b454dc8e3d96
 -- title:

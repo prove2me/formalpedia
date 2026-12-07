@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_86.Def_ConstrSOSP_Sosp1Box
 -- name    : ConstrSOSP_Sosp1Box
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:05:46.092134+00:00
 -- url     : https://prove2.me/theorems/d7866728-44b5-4219-8600-e6784da35c0a
 -- title:

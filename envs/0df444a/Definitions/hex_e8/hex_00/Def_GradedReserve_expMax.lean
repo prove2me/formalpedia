@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_00.Def_GradedReserve_expMax
 -- name    : GradedReserve_expMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:34.862965+00:00
 -- url     : https://prove2.me/theorems/e8007975-c1a8-4233-927e-c27a5659a131
 -- title:

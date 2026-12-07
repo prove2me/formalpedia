@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_03.Thm_RobustMultiStop_proposition_4_4
 -- name    : RobustMultiStop.proposition_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:23.762879+00:00
 -- url     : https://prove2.me/theorems/7603b198-21d2-48f9-86fc-b0d1a94d10a3
 -- title:

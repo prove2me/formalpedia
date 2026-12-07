@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_ac.Def_GaussPart_Supplement_LabeledLaw
 -- name    : GaussPart_Supplement_LabeledLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:01:57.180832+00:00
 -- url     : https://prove2.me/theorems/f5ac075f-7c45-434e-ad23-3c6576dc9af0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_fc.Thm_BayesClock_claim_13
 -- name    : BayesClock.claim_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:32.861643+00:00
 -- url     : https://prove2.me/theorems/76fcbd51-7b0b-4786-be3d-c4ff546fd50e
 -- title:

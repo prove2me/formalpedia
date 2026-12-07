@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_b5.Def_DesignTest_empFrame
 -- name    : DesignTest_empFrame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:10:03.325205+00:00
 -- url     : https://prove2.me/theorems/46b5280b-db0c-4de5-9a95-35eef54f2c0f
 -- title:

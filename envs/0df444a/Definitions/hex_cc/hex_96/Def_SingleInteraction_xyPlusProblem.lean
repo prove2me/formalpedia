@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_96.Def_SingleInteraction_xyPlusProblem
 -- name    : SingleInteraction_xyPlusProblem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:47.630727+00:00
 -- url     : https://prove2.me/theorems/cc9696e4-34d8-41cd-8171-d72565c783a4
 -- title:

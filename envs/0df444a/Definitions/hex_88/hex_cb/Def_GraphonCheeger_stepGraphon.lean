@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_cb.Def_GraphonCheeger_stepGraphon
 -- name    : GraphonCheeger_stepGraphon
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:39:40.185202+00:00
 -- url     : https://prove2.me/theorems/88cbb714-fffa-4a8d-8a11-0c35f6b3b353
 -- title:

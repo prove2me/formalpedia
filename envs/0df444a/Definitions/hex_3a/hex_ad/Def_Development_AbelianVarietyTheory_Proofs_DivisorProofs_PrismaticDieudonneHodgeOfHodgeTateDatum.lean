@@ -1,0 +1,41 @@
+-- Prove2me | Definitions.hex_3a.hex_ad.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrismaticDieudonneHodgeOfHodgeTateDatum
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrismaticDieudonneHodgeOfHodgeTateDatum
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-06T22:34:42.193808+00:00
+-- url     : https://prove2.me/theorems/3aad740b-2f35-5d20-8779-c9a624b8f24f
+-- title:
+--   Prismatic Dieudonne Hodge Of Hodge Tate Datum
+-- statement:
+--   Definitions and structural lemmas for Prismatic Dieudonne Hodge Of Hodge Tate Datum, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/PrismaticDieudonneHodgeOfHodgeTateDatum.lean
+
+import Mathlib
+import Definitions.hex_fd.hex_45.Def_Development_AbelianVarietyTheory_Definitions_Divisors_GhostFrobenius
+import Definitions.hex_d5.hex_7b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FontaineAinfLocalDomainXiAdicOrder
+import Definitions.hex_55.hex_2f.Def_Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_MemSmulOfTmulEqZero
+import Definitions.hex_1d.hex_bf.Def_Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_SemilinearFactorsThroughReduction
+import Definitions.hex_40.hex_fa.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AinfHodgeTateLatticeConstQpModZpEquivStatement
+import Definitions.hex_3a.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUniqueMuPInfinityHodgeTateLatticeMapStatement
+import Definitions.hex_a7.hex_00.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PDivisibleGroupLatticeFreeRankHeightStatement
+import Definitions.hex_6f.hex_2a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHodgeSequenceFirstMapLatticeStatement
+import Definitions.hex_72.hex_6b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PDivGroupHodgeTateFirstMapNaturalStatement
+import Definitions.hex_10.hex_ba.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HodgeTateSeparatesDualLieGhostComponentStatement
+import Definitions.hex_94.hex_0c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HodgeTateLatticeMuPInfinityFreeRankOneStatement
+import Definitions.hex_55.hex_f7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFrobeniusHodgeTateLatticeAinfStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory Opposite Matrix GlobalTheory GlobalTheory.PDivGroup GlobalTheory.Sandwich GlobalTheory.IndefiniteRowSideFullHecke.EpsilonPairingZeta GlobalTheory.PDivLat
+namespace GlobalTheory.PDivLat
+end GlobalTheory.PDivLat
+
+

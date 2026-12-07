@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_43.Thm_GlobalTheory_UnipHaar_RadMem_det_ne_zero_of_skew
 -- name    : GlobalTheory.UnipHaar.RadMem.det_ne_zero_of_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:46.145744+00:00
 -- url     : https://prove2.me/theorems/2943b817-68f6-50ae-a0bc-41bdc1510173

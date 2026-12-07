@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_76.Def_MinrankTW_joinTableLayout
 -- name    : MinrankTW_joinTableLayout
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:09.930848+00:00
 -- url     : https://prove2.me/theorems/77766fbc-ae7c-4595-b634-55565b1c00d8
 -- title:

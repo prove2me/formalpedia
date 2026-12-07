@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_20.Def_MWCSherali_CPt
 -- name    : MWCSherali_CPt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:11.275676+00:00
 -- url     : https://prove2.me/theorems/a020eee1-d43e-4602-b71c-f9d67548ce7b
 -- title:

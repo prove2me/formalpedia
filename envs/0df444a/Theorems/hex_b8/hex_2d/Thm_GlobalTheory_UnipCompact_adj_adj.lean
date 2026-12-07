@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_2d.Thm_GlobalTheory_UnipCompact_adj_adj
 -- name    : GlobalTheory.UnipCompact.adj_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:11.561256+00:00
 -- url     : https://prove2.me/theorems/b82dead9-81a5-5455-81fa-e141842c5374

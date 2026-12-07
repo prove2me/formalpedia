@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_0f.Def_CondDRO_condRM
 -- name    : CondDRO_condRM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:19.447094+00:00
 -- url     : https://prove2.me/theorems/a50f7e48-e72b-4a32-b68d-b6690e200f39
 -- title:

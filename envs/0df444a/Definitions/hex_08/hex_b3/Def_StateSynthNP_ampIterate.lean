@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_b3.Def_StateSynthNP_ampIterate
 -- name    : StateSynthNP_ampIterate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:47:39.407733+00:00
 -- url     : https://prove2.me/theorems/08b3253f-fadf-4739-b6c6-a05bed1f266d
 -- title:

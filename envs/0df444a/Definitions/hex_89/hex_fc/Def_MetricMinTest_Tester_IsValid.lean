@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_fc.Def_MetricMinTest_Tester_IsValid
 -- name    : MetricMinTest_Tester_IsValid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:16.452341+00:00
 -- url     : https://prove2.me/theorems/89fcd6b2-c963-46a5-9c05-cef047a4ba04
 -- title:

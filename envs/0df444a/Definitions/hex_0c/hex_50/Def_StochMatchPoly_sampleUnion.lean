@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_50.Def_StochMatchPoly_sampleUnion
 -- name    : StochMatchPoly_sampleUnion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:20:45.898208+00:00
 -- url     : https://prove2.me/theorems/0c50f12e-f5a6-4639-be5b-e6c277c1e4dd
 -- title:

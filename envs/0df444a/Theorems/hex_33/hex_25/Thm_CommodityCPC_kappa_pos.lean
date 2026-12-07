@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_25.Thm_CommodityCPC_kappa_pos
 -- name    : CommodityCPC.kappa_pos
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:40.528872+00:00
 -- url     : https://prove2.me/theorems/332513b6-ca03-4142-bc92-64eb64360d95
 -- title:

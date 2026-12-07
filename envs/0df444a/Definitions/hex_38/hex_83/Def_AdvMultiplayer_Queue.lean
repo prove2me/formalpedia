@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_83.Def_AdvMultiplayer_Queue
 -- name    : AdvMultiplayer_Queue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:55.431312+00:00
 -- url     : https://prove2.me/theorems/3883f107-2fa8-4ccd-8af6-f7586ca52284
 -- title:

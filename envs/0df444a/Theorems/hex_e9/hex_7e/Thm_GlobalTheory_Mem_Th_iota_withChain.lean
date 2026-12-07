@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_7e.Thm_GlobalTheory_Mem_Th_iota_withChain
 -- name    : GlobalTheory.Mem.Th.iota_withChain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:47.496792+00:00
 -- url     : https://prove2.me/theorems/e97ef037-d199-54df-8977-ae7b6ffd8537

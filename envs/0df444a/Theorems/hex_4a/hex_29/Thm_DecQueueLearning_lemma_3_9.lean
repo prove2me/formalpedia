@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_29.Thm_DecQueueLearning_lemma_3_9
 -- name    : DecQueueLearning.lemma_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:42:23.616438+00:00
 -- url     : https://prove2.me/theorems/4a294b8e-8f20-4805-b5a5-39f0b6dbc1e0
 -- title:

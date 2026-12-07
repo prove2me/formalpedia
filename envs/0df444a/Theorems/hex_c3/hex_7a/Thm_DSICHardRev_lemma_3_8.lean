@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_7a.Thm_DSICHardRev_lemma_3_8
 -- name    : DSICHardRev.lemma_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:34:41.149503+00:00
 -- url     : https://prove2.me/theorems/c37abb44-310e-46c4-b4c7-3a918114b55c
 -- title:

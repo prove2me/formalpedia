@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c7.Thm_GlobalTheory_TowerEmbRat_om_rat_right
 -- name    : GlobalTheory.TowerEmbRat.om_rat_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:41.561956+00:00
 -- url     : https://prove2.me/theorems/a3c72753-adff-5408-b326-90dc74b9ebe9

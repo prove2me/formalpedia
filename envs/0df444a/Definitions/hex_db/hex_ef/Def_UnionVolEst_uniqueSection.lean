@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_ef.Def_UnionVolEst_uniqueSection
 -- name    : UnionVolEst_uniqueSection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:02:50.591665+00:00
 -- url     : https://prove2.me/theorems/dbefc73f-962a-4865-b358-abf892050bfa
 -- title:

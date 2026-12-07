@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_84.Thm_LEDPCount_lemma_2_9
 -- name    : LEDPCount.lemma_2_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:05:39.430189+00:00
 -- url     : https://prove2.me/theorems/2284c66b-c2f6-44d5-ade9-3f76a2022f94
 -- title:

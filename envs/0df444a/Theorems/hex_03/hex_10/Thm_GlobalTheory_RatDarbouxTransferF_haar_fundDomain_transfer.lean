@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_10.Thm_GlobalTheory_RatDarbouxTransferF_haar_fundDomain_transfer
 -- name    : GlobalTheory.RatDarbouxTransferF.haar_fundDomain_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:45:14.709642+00:00
 -- url     : https://prove2.me/theorems/03108657-f927-5426-a5ef-26fc6e29905d

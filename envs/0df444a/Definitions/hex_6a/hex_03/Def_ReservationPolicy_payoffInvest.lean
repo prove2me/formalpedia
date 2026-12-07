@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_03.Def_ReservationPolicy_payoffInvest
 -- name    : ReservationPolicy_payoffInvest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:21.070691+00:00
 -- url     : https://prove2.me/theorems/6a039852-8030-44e3-a753-944c6bcb9b77
 -- title:

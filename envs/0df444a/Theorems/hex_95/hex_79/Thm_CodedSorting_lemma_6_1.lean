@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_79.Thm_CodedSorting_lemma_6_1
 -- name    : CodedSorting.lemma_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:08:03.225964+00:00
 -- url     : https://prove2.me/theorems/95790ad0-9c0e-4ed5-b197-b087f92754dd
 -- title:

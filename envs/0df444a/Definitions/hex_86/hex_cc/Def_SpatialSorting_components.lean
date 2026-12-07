@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_cc.Def_SpatialSorting_components
 -- name    : SpatialSorting_components
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:41:31.803241+00:00
 -- url     : https://prove2.me/theorems/86ccd251-e4f6-4efa-b1c5-a1d86fd7e004
 -- title:

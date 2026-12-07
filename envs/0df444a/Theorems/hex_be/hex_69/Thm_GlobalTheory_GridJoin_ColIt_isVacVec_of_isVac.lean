@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_69.Thm_GlobalTheory_GridJoin_ColIt_isVacVec_of_isVac
 -- name    : GlobalTheory.GridJoin.ColIt.isVacVec_of_isVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:34.123466+00:00
 -- url     : https://prove2.me/theorems/be6984c1-e562-5e87-87ca-b5951fd4c693

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_33.Thm_DuanCV_Gauss_gaussian_separable_iff_epr_total_variance
 -- name    : DuanCV.Gauss.gaussian_separable_iff_epr_total_variance
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:58:01.275841+00:00
 -- url     : https://prove2.me/theorems/9933505f-5509-4f86-bb16-31e689979759
 -- title:

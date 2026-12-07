@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_66.Def_MarkovSA_moreauM
 -- name    : MarkovSA_moreauM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:23.28172+00:00
 -- url     : https://prove2.me/theorems/86669a5b-634c-4b91-a5bf-66e8bac990c5
 -- title:

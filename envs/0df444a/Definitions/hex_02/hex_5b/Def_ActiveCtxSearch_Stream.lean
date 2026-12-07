@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_5b.Def_ActiveCtxSearch_Stream
 -- name    : ActiveCtxSearch_Stream
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:40:04.554382+00:00
 -- url     : https://prove2.me/theorems/025b70a9-bfb7-4b99-ace0-dbd91198700c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_7a.Thm_MixedManna_algorithm1_terminates_at_competitiveEquilibrium
 -- name    : MixedManna.algorithm1_terminates_at_competitiveEquilibrium
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:09.669995+00:00
 -- url     : https://prove2.me/theorems/e77afe40-3af2-45a7-a14e-e31de66dc757
 -- title:

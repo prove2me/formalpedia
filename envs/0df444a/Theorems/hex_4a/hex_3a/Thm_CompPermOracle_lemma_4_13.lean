@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_3a.Thm_CompPermOracle_lemma_4_13
 -- name    : CompPermOracle.lemma_4_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:56:03.177385+00:00
 -- url     : https://prove2.me/theorems/4a3a0564-b66f-46e3-b14e-c423c519a2f7
 -- title:

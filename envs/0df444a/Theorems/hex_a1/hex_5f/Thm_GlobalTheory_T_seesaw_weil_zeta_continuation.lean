@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_5f.Thm_GlobalTheory_T_seesaw_weil_zeta_continuation
 -- name    : GlobalTheory.T.seesaw_weil_zeta_continuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:27:12.992947+00:00
 -- url     : https://prove2.me/theorems/a15f3953-0673-5d7d-93ff-b5b78784bcfb

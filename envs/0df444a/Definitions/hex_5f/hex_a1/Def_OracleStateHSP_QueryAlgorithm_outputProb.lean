@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_a1.Def_OracleStateHSP_QueryAlgorithm_outputProb
 -- name    : OracleStateHSP_QueryAlgorithm_outputProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:31:41.302854+00:00
 -- url     : https://prove2.me/theorems/5fa11157-d312-449f-aea0-ccfe7e36b402
 -- title:

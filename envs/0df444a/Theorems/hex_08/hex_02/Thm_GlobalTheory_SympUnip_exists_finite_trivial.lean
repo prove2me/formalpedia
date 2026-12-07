@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_02.Thm_GlobalTheory_SympUnip_exists_finite_trivial
 -- name    : GlobalTheory.SympUnip.exists_finite_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:32.991771+00:00
 -- url     : https://prove2.me/theorems/0802acac-bab1-571e-ae87-e5e97b653869

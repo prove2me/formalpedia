@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_81.Thm_P2M_GlobalTheory_SquareAgree_CoinvPass_rho_sub__0db1a6089465
 -- name    : P2M_GlobalTheory_SquareAgree_CoinvPass_rho_sub__0db1a6089465
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:21.231624+00:00
 -- url     : https://prove2.me/theorems/50815726-36ea-53f4-82ab-de7fdb1b7efa

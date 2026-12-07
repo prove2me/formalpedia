@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_0a.Def_DesignTest_Supplement_tvDist
 -- name    : DesignTest_Supplement_tvDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:02:16.615281+00:00
 -- url     : https://prove2.me/theorems/e50a3fcc-5162-479d-997d-0451d90d9634
 -- title:

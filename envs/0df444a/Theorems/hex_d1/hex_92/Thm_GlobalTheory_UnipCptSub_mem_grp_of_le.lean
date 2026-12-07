@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_92.Thm_GlobalTheory_UnipCptSub_mem_grp_of_le
 -- name    : GlobalTheory.UnipCptSub.mem_grp_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:46.540175+00:00
 -- url     : https://prove2.me/theorems/d1923804-65c5-570c-ad66-42fc57742233

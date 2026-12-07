@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_71.Def_RandPurIso_Completion_contractionOracle
 -- name    : RandPurIso_Completion_contractionOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:27:54.575882+00:00
 -- url     : https://prove2.me/theorems/1171ea4e-86a9-4450-ab12-a37d77da36c0
 -- title:

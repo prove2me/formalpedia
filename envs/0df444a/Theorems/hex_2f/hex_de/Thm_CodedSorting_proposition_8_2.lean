@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_de.Thm_CodedSorting_proposition_8_2
 -- name    : CodedSorting.proposition_8_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:07:07.156189+00:00
 -- url     : https://prove2.me/theorems/2fde2211-8b42-4d29-a1e7-3cefe86c7784
 -- title:

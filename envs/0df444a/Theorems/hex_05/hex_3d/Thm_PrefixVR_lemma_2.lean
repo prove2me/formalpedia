@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_3d.Thm_PrefixVR_lemma_2
 -- name    : PrefixVR.lemma_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:36.221008+00:00
 -- url     : https://prove2.me/theorems/053d061c-4ce4-4f0a-a3fc-fdad96075e91
 -- title:

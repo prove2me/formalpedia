@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_a0.Def_RobustQSC_phaseLaw
 -- name    : RobustQSC_phaseLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:52:13.706301+00:00
 -- url     : https://prove2.me/theorems/63a00f6a-1141-4f81-9241-869e430da5e8
 -- title:

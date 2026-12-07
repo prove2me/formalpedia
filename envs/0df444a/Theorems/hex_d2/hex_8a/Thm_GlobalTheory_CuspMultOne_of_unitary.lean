@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_8a.Thm_GlobalTheory_CuspMultOne_of_unitary
 -- name    : GlobalTheory.CuspMultOne.of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:18:44.423488+00:00
 -- url     : https://prove2.me/theorems/d28a38e1-3e96-5e1f-ba67-a931625320b2

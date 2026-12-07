@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_47.Def_QKPSDP_obj29
 -- name    : QKPSDP_obj29
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:33.76976+00:00
 -- url     : https://prove2.me/theorems/33471ea3-d646-4737-83c3-27a036192914
 -- title:

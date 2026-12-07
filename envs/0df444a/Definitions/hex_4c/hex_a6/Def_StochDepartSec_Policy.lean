@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_a6.Def_StochDepartSec_Policy
 -- name    : StochDepartSec_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:02.855442+00:00
 -- url     : https://prove2.me/theorems/4ca67447-556c-4720-bce0-ee2084679a16
 -- title:

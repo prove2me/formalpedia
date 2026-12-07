@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_82.Thm_AubinLipschitz_solutions_iff_inclusions
 -- name    : AubinLipschitz.solutions_iff_inclusions
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:40.479+00:00
 -- url     : https://prove2.me/theorems/6282a486-e063-4858-a9f6-84e0a6aba4c0
 -- title:

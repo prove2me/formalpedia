@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_5b.Def_MultimodularDocks_stationUDF
 -- name    : MultimodularDocks_stationUDF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:35:38.893075+00:00
 -- url     : https://prove2.me/theorems/b25b3cd4-dc6a-41d6-b08b-2b83956b9853
 -- title:

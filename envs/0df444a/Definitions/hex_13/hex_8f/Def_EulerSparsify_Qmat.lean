@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_8f.Def_EulerSparsify_Qmat
 -- name    : EulerSparsify_Qmat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:58.304204+00:00
 -- url     : https://prove2.me/theorems/138f8286-e377-4eb3-9160-fe5cddeba4a1
 -- title:

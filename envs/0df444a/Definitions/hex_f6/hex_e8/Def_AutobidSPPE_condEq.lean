@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_e8.Def_AutobidSPPE_condEq
 -- name    : AutobidSPPE_condEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:03:33.066186+00:00
 -- url     : https://prove2.me/theorems/f6e89aa8-3432-4849-952b-f58bd2799bdf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_d8.Def_ProactiveUpgrade_Dir
 -- name    : ProactiveUpgrade_Dir
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:11.304101+00:00
 -- url     : https://prove2.me/theorems/00d8b59d-41e2-4e53-bb6d-0a0068431ef0
 -- title:

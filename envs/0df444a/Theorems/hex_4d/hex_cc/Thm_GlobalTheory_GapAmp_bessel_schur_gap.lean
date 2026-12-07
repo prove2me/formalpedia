@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_cc.Thm_GlobalTheory_GapAmp_bessel_schur_gap
 -- name    : GlobalTheory.GapAmp.bessel_schur_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:07:36.093174+00:00
 -- url     : https://prove2.me/theorems/4dcce023-5937-56bd-a2d0-3cebd6ca0246

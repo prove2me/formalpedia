@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_d1.Thm_PersuasionNetworks_corollary_1
 -- name    : PersuasionNetworks.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:07.033838+00:00
 -- url     : https://prove2.me/theorems/aad179d4-524a-4d0f-b059-22db51d32187
 -- title:

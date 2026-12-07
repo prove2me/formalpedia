@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_15.Thm_UltrametricFit_output_isUltrametric
 -- name    : UltrametricFit.output_isUltrametric
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:43.825545+00:00
 -- url     : https://prove2.me/theorems/4e15c5e1-f590-4d1e-849b-213e1e604171
 -- title:

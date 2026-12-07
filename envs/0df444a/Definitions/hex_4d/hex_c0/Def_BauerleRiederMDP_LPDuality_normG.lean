@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_c0.Def_BauerleRiederMDP_LPDuality_normG
 -- name    : BauerleRiederMDP_LPDuality_normG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:01.492075+00:00
 -- url     : https://prove2.me/theorems/4dc09510-fb25-415c-a1cc-8052f02cfb88
 -- title:

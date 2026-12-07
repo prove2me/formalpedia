@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_99.Thm_LinearZeroSumMG_proposition_1
 -- name    : LinearZeroSumMG.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:52:51.849047+00:00
 -- url     : https://prove2.me/theorems/d7991c78-fa4b-4883-b6f8-c7ccf0b01c74
 -- title:

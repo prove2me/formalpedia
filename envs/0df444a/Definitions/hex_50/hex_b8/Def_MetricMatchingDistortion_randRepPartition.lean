@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_b8.Def_MetricMatchingDistortion_randRepPartition
 -- name    : MetricMatchingDistortion_randRepPartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:42.300451+00:00
 -- url     : https://prove2.me/theorems/50b8034a-c27d-4f33-9892-2a55fb25d380
 -- title:

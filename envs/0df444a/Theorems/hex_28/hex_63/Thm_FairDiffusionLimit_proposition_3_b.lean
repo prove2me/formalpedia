@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_63.Thm_FairDiffusionLimit_proposition_3_b
 -- name    : FairDiffusionLimit.proposition_3_b
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:29:11.813141+00:00
 -- url     : https://prove2.me/theorems/2863539a-dafa-4a29-aab3-0cbb041a0093
 -- title:

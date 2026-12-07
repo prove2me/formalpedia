@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_12.Def_ReadTwiceCount_stateDesc
 -- name    : ReadTwiceCount_stateDesc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:47.78795+00:00
 -- url     : https://prove2.me/theorems/e6123695-92ac-4613-846a-0591050f1f3c
 -- title:

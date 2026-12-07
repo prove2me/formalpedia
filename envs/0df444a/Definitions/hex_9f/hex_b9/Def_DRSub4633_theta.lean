@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_b9.Def_DRSub4633_theta
 -- name    : DRSub4633_theta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:06:52.86376+00:00
 -- url     : https://prove2.me/theorems/9fb9e877-559a-471d-a06f-0c16ebd60aae
 -- title:

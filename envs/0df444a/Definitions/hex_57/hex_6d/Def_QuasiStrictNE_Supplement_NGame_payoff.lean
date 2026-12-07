@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_6d.Def_QuasiStrictNE_Supplement_NGame_payoff
 -- name    : QuasiStrictNE_Supplement_NGame_payoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:39:09.651665+00:00
 -- url     : https://prove2.me/theorems/576d0c89-a337-4b58-8992-ea43eb06aaa8
 -- title:

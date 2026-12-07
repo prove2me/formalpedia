@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_e6.Def_MetricMatchingDistortion_Supplement_IsAlphaStar
 -- name    : MetricMatchingDistortion_Supplement_IsAlphaStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:02:51.594736+00:00
 -- url     : https://prove2.me/theorems/e2e6bcec-9139-4314-b608-1fc355043e30
 -- title:

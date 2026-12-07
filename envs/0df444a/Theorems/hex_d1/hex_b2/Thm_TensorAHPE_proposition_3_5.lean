@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_b2.Thm_TensorAHPE_proposition_3_5
 -- name    : TensorAHPE.proposition_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:45.059534+00:00
 -- url     : https://prove2.me/theorems/d1b29833-d5e3-4a2c-ac29-ca43c8ca6f9c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_69.Thm_FasterSFM_fact_3
 -- name    : FasterSFM.fact_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:29.528238+00:00
 -- url     : https://prove2.me/theorems/01692750-ab63-4f66-8346-1e6446f30d42
 -- title:

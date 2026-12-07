@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_c9.Thm_RegevRecon_simple_graphs
 -- name    : RegevRecon.simple_graphs
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:02.864027+00:00
 -- url     : https://prove2.me/theorems/ffc9e803-d987-4a52-b61f-9231def5df02
 -- title:

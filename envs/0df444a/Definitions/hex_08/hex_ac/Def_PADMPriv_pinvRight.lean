@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_ac.Def_PADMPriv_pinvRight
 -- name    : PADMPriv_pinvRight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:50.988213+00:00
 -- url     : https://prove2.me/theorems/08ac24d8-93f4-46f2-8c08-b68fc52e3606
 -- title:

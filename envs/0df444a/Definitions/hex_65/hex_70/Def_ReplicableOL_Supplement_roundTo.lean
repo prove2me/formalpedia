@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_70.Def_ReplicableOL_Supplement_roundTo
 -- name    : ReplicableOL_Supplement_roundTo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:14:58.095362+00:00
 -- url     : https://prove2.me/theorems/65709175-5188-4fda-b653-fb9fd9851826
 -- title:

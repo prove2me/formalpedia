@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_68.Thm_GlobalTheory_T_exists_generic_frame_liesOver_of_y_eq_zero
 -- name    : GlobalTheory.T.exists_generic_frame_liesOver_of_y_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:31:16.804864+00:00
 -- url     : https://prove2.me/theorems/1668ad3d-32dd-50da-8773-a394569c08d2

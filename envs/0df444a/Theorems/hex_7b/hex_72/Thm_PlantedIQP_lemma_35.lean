@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_72.Thm_PlantedIQP_lemma_35
 -- name    : PlantedIQP.lemma_35
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:37.877307+00:00
 -- url     : https://prove2.me/theorems/7b72f888-a6ff-4bce-a7c4-1d5707f81b5d
 -- title:

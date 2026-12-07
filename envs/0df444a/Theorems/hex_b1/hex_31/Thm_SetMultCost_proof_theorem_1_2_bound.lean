@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_31.Thm_SetMultCost_proof_theorem_1_2_bound
 -- name    : SetMultCost.proof_theorem_1_2_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:55:01.017293+00:00
 -- url     : https://prove2.me/theorems/b1317991-0802-44ff-b0f6-e2cdfe919f7f
 -- title:

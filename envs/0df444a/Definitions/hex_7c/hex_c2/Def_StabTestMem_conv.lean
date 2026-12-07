@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_c2.Def_StabTestMem_conv
 -- name    : StabTestMem_conv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:09:12.380397+00:00
 -- url     : https://prove2.me/theorems/7cc2f761-9337-419e-b4cd-cb50f56c4c71
 -- title:

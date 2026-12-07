@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_55.Thm_QWildMatch_lemma_6_2
 -- name    : QWildMatch.lemma_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:15:30.900664+00:00
 -- url     : https://prove2.me/theorems/0955d19c-c6f7-41ec-9a55-0ebb690a0de8
 -- title:

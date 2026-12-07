@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_bd.Thm_KallMayerSLP_RecourseBounds_theorem_2_6
 -- name    : KallMayerSLP.RecourseBounds.theorem_2_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:15:29.809393+00:00
 -- url     : https://prove2.me/theorems/50bdb5cc-b5c3-4ddc-b026-8487383dede2
 -- title:

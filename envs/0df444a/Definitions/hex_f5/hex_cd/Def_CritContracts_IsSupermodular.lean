@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_cd.Def_CritContracts_IsSupermodular
 -- name    : CritContracts_IsSupermodular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:43:33.323192+00:00
 -- url     : https://prove2.me/theorems/f5cd8c94-af20-45e5-baf7-0cd19cae02ea
 -- title:

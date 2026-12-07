@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_ca.Thm_OnlineMatchFrameworks_Supplement_theorem_10
 -- name    : OnlineMatchFrameworks.Supplement.theorem_10
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:30:20.923804+00:00
 -- url     : https://prove2.me/theorems/28ca1a4e-cf6f-43f5-9859-171035d67d20
 -- title:

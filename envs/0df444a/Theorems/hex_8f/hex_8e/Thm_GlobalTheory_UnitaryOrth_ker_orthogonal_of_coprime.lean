@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_8e.Thm_GlobalTheory_UnitaryOrth_ker_orthogonal_of_coprime
 -- name    : GlobalTheory.UnitaryOrth.ker_orthogonal_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:11:17.327185+00:00
 -- url     : https://prove2.me/theorems/8f8ec798-adb6-5877-ba75-53053522219e

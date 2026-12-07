@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_17.Thm_GlobalTheory_IntTerm_zhatL_eq
 -- name    : GlobalTheory.IntTerm.zhatL_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:35.967251+00:00
 -- url     : https://prove2.me/theorems/f917941d-0a6d-5ee0-a4cc-eda6b53a0a24

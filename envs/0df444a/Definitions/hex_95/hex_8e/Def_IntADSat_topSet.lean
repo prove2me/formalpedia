@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_8e.Def_IntADSat_topSet
 -- name    : IntADSat_topSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:36.463581+00:00
 -- url     : https://prove2.me/theorems/958e80dc-1e59-41cc-ad7e-b578aef06f54
 -- title:

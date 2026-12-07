@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_29.Def_SPFacilityGraph_Selector_eval
 -- name    : SPFacilityGraph_Selector_eval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:58:25.509211+00:00
 -- url     : https://prove2.me/theorems/ff295e34-3bd8-44c8-a234-c16354b1693a
 -- title:

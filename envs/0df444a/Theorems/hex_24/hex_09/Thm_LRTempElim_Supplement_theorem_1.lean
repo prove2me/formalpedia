@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_09.Thm_LRTempElim_Supplement_theorem_1
 -- name    : LRTempElim.Supplement.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:37:52.417173+00:00
 -- url     : https://prove2.me/theorems/24098d6d-5800-4aab-bb27-6b48191853d5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_7d.Def_SpatialSorting_IsType
 -- name    : SpatialSorting_IsType
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:34.231046+00:00
 -- url     : https://prove2.me/theorems/c77d023b-31e1-4e30-a547-c41ed3566423
 -- title:

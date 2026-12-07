@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_6a.Thm_SubspaceConv_half_entries
 -- name    : SubspaceConv.half_entries
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:17:31.912128+00:00
 -- url     : https://prove2.me/theorems/926a4661-9a25-4c8f-93d2-07c2e633ef89
 -- title:

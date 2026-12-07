@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_d0.Def_AffDisp4n_State_AffineMovable
 -- name    : AffDisp4n_State_AffineMovable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:58.9072+00:00
 -- url     : https://prove2.me/theorems/e7d050c7-4776-469a-97ce-2673529fd644
 -- title:

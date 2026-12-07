@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_14.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_normGrp_sup
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.normGrp_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:56.454855+00:00
 -- url     : https://prove2.me/theorems/e7140c91-de11-5365-a8a2-1a67b67fba31

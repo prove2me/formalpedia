@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_bb.Def_BilatMatch_iron
 -- name    : BilatMatch_iron
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:11:11.938695+00:00
 -- url     : https://prove2.me/theorems/c4bb1c68-4872-4969-86d4-71699ccfa3c0
 -- title:

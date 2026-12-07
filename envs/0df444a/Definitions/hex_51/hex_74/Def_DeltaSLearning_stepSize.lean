@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_74.Def_DeltaSLearning_stepSize
 -- name    : DeltaSLearning_stepSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:09:37.254805+00:00
 -- url     : https://prove2.me/theorems/51743b02-a1c8-4915-bd0c-838e57cf662d
 -- title:

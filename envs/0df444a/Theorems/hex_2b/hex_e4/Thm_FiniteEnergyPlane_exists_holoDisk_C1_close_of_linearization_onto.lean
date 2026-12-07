@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_e4.Thm_FiniteEnergyPlane_exists_holoDisk_C1_close_of_linearization_onto
 -- name    : FiniteEnergyPlane.exists_holoDisk_C1_close_of_linearization_onto
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-05T10:04:17.25176+00:00
 -- url     : https://prove2.me/theorems/2be4ce65-b8ac-575c-b392-3067ed322a30

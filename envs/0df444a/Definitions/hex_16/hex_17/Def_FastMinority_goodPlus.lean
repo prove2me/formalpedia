@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_17.Def_FastMinority_goodPlus
 -- name    : FastMinority_goodPlus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:36.03083+00:00
 -- url     : https://prove2.me/theorems/1617b34a-baa8-4b81-998d-d3a23f6c9fbe
 -- title:

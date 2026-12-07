@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_df.Thm_PrettyGoodCriterion_lemma_31
 -- name    : PrettyGoodCriterion.lemma_31
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:29:17.537298+00:00
 -- url     : https://prove2.me/theorems/7fdfa2ec-d6fd-42b3-8412-7f534f19985b
 -- title:

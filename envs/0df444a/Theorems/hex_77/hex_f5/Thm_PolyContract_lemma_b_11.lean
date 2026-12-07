@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_f5.Thm_PolyContract_lemma_b_11
 -- name    : PolyContract.lemma_b_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:51:59.049569+00:00
 -- url     : https://prove2.me/theorems/77f5c2ea-7753-4721-aaca-4a3d82195ace
 -- title:

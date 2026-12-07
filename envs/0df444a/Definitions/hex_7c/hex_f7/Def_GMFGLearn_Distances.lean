@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_f7.Def_GMFGLearn_Distances
 -- name    : GMFGLearn_Distances
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:22.14143+00:00
 -- url     : https://prove2.me/theorems/7cf72ceb-8b69-4888-ab56-2d87e707f330
 -- title:

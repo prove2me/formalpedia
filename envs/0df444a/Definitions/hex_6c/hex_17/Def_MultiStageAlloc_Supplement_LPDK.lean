@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_17.Def_MultiStageAlloc_Supplement_LPDK
 -- name    : MultiStageAlloc_Supplement_LPDK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:18:39.196936+00:00
 -- url     : https://prove2.me/theorems/6c175efe-579c-4df4-8a31-81aafb9097e4
 -- title:

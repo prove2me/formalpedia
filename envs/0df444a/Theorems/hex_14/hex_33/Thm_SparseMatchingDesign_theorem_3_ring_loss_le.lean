@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_33.Thm_SparseMatchingDesign_theorem_3_ring_loss_le
 -- name    : SparseMatchingDesign.theorem_3_ring_loss_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:18:52.923142+00:00
 -- url     : https://prove2.me/theorems/143336eb-9c4b-41d0-9689-3d789d3d55c2
 -- title:

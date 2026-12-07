@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_9f.Thm_DataValidation_lemma_9
 -- name    : DataValidation.lemma_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:22.931789+00:00
 -- url     : https://prove2.me/theorems/259f1bb5-7673-416c-b3a5-61482d8c70d4
 -- title:

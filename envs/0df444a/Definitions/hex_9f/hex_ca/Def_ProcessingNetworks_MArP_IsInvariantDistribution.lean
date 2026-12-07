@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_ca.Def_ProcessingNetworks_MArP_IsInvariantDistribution
 -- name    : ProcessingNetworks_MArP_IsInvariantDistribution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:24.661816+00:00
 -- url     : https://prove2.me/theorems/9fca3a96-a77a-41ca-af4e-b9f72e36ef5e
 -- title:

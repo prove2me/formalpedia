@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_1c.Thm_ImpactCopula_eq_A73
 -- name    : ImpactCopula.eq_A73
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:57:20.826831+00:00
 -- url     : https://prove2.me/theorems/611c1418-c37f-4b9c-945d-08a37851dde3
 -- title:

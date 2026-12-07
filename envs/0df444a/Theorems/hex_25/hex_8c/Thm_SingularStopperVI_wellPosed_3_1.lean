@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_8c.Thm_SingularStopperVI_wellPosed_3_1
 -- name    : SingularStopperVI.wellPosed_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:44.40962+00:00
 -- url     : https://prove2.me/theorems/258cfddb-24a6-4cf5-980e-21b0d96cbb73
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_fe.Thm_GlobalTheory_IterBochner_continuous_leviMat
 -- name    : GlobalTheory.IterBochner.continuous_leviMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:15.546091+00:00
 -- url     : https://prove2.me/theorems/3bfe92e0-2219-5411-810d-5d08f01c8e95

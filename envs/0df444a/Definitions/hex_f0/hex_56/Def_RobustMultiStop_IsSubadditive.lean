@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_56.Def_RobustMultiStop_IsSubadditive
 -- name    : RobustMultiStop_IsSubadditive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:23.774966+00:00
 -- url     : https://prove2.me/theorems/f056adfe-58a2-4c90-b648-38b14673ef6e
 -- title:

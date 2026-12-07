@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_76.Thm_AsymSpecConn_lemma_3_5
 -- name    : AsymSpecConn.lemma_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:41:29.867301+00:00
 -- url     : https://prove2.me/theorems/2976feae-f6d3-4be7-8eec-8b45fcae19b7
 -- title:

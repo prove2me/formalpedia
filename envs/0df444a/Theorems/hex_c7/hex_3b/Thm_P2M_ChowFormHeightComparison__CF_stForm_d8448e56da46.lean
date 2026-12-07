@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_3b.Thm_P2M_ChowFormHeightComparison__CF_stForm_d8448e56da46
 -- name    : P2M_ChowFormHeightComparison__CF_stForm_d8448e56da46
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:12:40.700782+00:00
 -- url     : https://prove2.me/theorems/c73b4115-f00c-539d-a719-9177000e8c11

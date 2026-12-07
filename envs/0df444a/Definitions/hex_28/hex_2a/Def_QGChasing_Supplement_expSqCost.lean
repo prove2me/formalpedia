@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_2a.Def_QGChasing_Supplement_expSqCost
 -- name    : QGChasing_Supplement_expSqCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:27:19.073126+00:00
 -- url     : https://prove2.me/theorems/282abb41-eda3-4c02-b05e-59d7107d8c23
 -- title:

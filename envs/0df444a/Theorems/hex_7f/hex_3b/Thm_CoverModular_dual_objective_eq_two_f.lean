@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_3b.Thm_CoverModular_dual_objective_eq_two_f
 -- name    : CoverModular.dual_objective_eq_two_f
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:55.852083+00:00
 -- url     : https://prove2.me/theorems/7f3b51a2-7239-4719-a55b-5c5a8832ef97
 -- title:

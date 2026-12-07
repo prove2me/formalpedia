@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_0e.Def_PolygonPack_Kc
 -- name    : PolygonPack_Kc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:50.112359+00:00
 -- url     : https://prove2.me/theorems/830ece83-a57a-421f-bed5-72590e016357
 -- title:

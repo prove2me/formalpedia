@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_b3.Def_UnitaryQIPPSPACE_Verifier
 -- name    : UnitaryQIPPSPACE_Verifier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:32:02.762927+00:00
 -- url     : https://prove2.me/theorems/35b37a80-9f16-424c-bd27-a51e86b02a20
 -- title:

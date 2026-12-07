@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_22.Thm_GlobalTheory_ArchIntertw_schr_pure
 -- name    : GlobalTheory.ArchIntertw.schr_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:39.057431+00:00
 -- url     : https://prove2.me/theorems/8e226bbc-8c81-50ac-bc13-f186edb5556d

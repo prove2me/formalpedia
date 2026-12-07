@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_bb.Thm_GlobalTheory_T_pairRead_of_join_isTrue_unit
 -- name    : GlobalTheory.T.pairRead_of_join_isTrue_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:14:15.565783+00:00
 -- url     : https://prove2.me/theorems/41bb0592-7a46-55d9-b131-92814c344bfe

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_89.Def_CEPolytopeHard_gtilde
 -- name    : CEPolytopeHard_gtilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:58.504731+00:00
 -- url     : https://prove2.me/theorems/528974d3-968f-42f2-afa1-20866f8ae676
 -- title:

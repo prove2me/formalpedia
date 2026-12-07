@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_d9.Def_SepMeasures_W1
 -- name    : SepMeasures_W1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:10:33.216455+00:00
 -- url     : https://prove2.me/theorems/f8d90980-02ae-4345-86ae-990463b25b46
 -- title:

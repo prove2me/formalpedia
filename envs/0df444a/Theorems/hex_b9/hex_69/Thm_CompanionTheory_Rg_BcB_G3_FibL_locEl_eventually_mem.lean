@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_69.Thm_CompanionTheory_Rg_BcB_G3_FibL_locEl_eventually_mem
 -- name    : CompanionTheory.Rg.BcB.G3.FibL.locEl_eventually_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:13:22.898645+00:00
 -- url     : https://prove2.me/theorems/b96998ef-3590-5a64-84b4-db1a445fe47b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_44.Thm_GlobalTheory_Mem_Th_exists_factor
 -- name    : GlobalTheory.Mem.Th.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:11:29.474166+00:00
 -- url     : https://prove2.me/theorems/d444b43c-f691-529d-9d61-650a1baf252c

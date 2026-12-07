@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_04.Thm_OneOfManyCC_theorem_1_2
 -- name    : OneOfManyCC.theorem_1_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:41.543601+00:00
 -- url     : https://prove2.me/theorems/220463f0-0ab5-4e94-a4ed-19bb87a41d19
 -- title:

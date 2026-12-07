@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_84.Thm_GlobalTheory_KerCommon_perO_scale
 -- name    : GlobalTheory.KerCommon.perO_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:46.10451+00:00
 -- url     : https://prove2.me/theorems/ac84cc83-2442-5bf9-bee4-102bd9ecb67a

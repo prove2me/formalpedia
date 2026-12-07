@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_dd.Def_BorelRobustMDP_Policy
 -- name    : BorelRobustMDP_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:01.252203+00:00
 -- url     : https://prove2.me/theorems/f5dd4609-6ef2-4788-b775-ceb1280ee8cc
 -- title:

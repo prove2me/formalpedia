@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_3c.Def_RandPurIso_Completion_simQueryChannel
 -- name    : RandPurIso_Completion_simQueryChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:29:51.498381+00:00
 -- url     : https://prove2.me/theorems/163c9733-b2c6-4c1a-8ae8-699d09ce2fd7
 -- title:

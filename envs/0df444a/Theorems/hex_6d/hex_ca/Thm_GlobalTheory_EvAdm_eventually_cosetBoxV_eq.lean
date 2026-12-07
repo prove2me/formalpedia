@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ca.Thm_GlobalTheory_EvAdm_eventually_cosetBoxV_eq
 -- name    : GlobalTheory.EvAdm.eventually_cosetBoxV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:41.290455+00:00
 -- url     : https://prove2.me/theorems/6dcaac53-bca7-5683-b284-1b7bbe87be37

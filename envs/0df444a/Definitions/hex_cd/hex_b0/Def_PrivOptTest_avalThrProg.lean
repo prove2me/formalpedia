@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_b0.Def_PrivOptTest_avalThrProg
 -- name    : PrivOptTest_avalThrProg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:07.724204+00:00
 -- url     : https://prove2.me/theorems/cdb0c85a-5f5a-4b43-bba9-24e99eee78b9
 -- title:

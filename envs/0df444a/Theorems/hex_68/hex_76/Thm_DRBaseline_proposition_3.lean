@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_76.Thm_DRBaseline_proposition_3
 -- name    : DRBaseline.proposition_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:43:42.092986+00:00
 -- url     : https://prove2.me/theorems/68765171-95d8-4e29-92ad-5a50b790c519
 -- title:

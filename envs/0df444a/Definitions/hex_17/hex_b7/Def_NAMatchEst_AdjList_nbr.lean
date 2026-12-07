@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_b7.Def_NAMatchEst_AdjList_nbr
 -- name    : NAMatchEst_AdjList_nbr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:50:25.910217+00:00
 -- url     : https://prove2.me/theorems/17b7d6d7-6301-4cf4-a01d-9a076ebc1511
 -- title:

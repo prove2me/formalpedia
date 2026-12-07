@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_04.Thm_BeliefDominance_vaccine_fallible
 -- name    : BeliefDominance.vaccine_fallible
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:00.12234+00:00
 -- url     : https://prove2.me/theorems/ee048c2d-92b0-4347-b641-e33145b862c1
 -- title:

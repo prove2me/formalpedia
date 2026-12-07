@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_45.Thm_GlobalTheory_LeviLine_levi_mul
 -- name    : GlobalTheory.LeviLine.levi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:39:38.080826+00:00
 -- url     : https://prove2.me/theorems/6545b551-92cc-52a5-b422-80152ba9e76f

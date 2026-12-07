@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_0c.Thm_CutRankSched_Supplement_theorem_4_8
 -- name    : CutRankSched.Supplement.theorem_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:52:20.732739+00:00
 -- url     : https://prove2.me/theorems/4f0c3498-daf3-4e5a-a2a4-cd829d87dd37
 -- title:

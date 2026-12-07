@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_33.Def_SemAC02_nDivision
 -- name    : SemAC02_nDivision
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:28:23.135358+00:00
 -- url     : https://prove2.me/theorems/0933894a-09f8-4114-b516-cd5338bf2c8a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_fe.Def_TFNPRom_Supplement_sinkDagErr
 -- name    : TFNPRom_Supplement_sinkDagErr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:27:11.703993+00:00
 -- url     : https://prove2.me/theorems/f8fe0dca-f362-4f91-a885-3713adc48983
 -- title:

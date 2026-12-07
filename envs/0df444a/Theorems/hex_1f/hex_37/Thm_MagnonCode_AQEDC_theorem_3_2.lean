@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_37.Thm_MagnonCode_AQEDC_theorem_3_2
 -- name    : MagnonCode.AQEDC.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:38:20.080571+00:00
 -- url     : https://prove2.me/theorems/1f37cefe-7c8a-420c-a168-10dd4ed5c456
 -- title:

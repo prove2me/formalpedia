@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_32.Def_BlockBochner_Dtilde
 -- name    : BlockBochner_Dtilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:08.342824+00:00
 -- url     : https://prove2.me/theorems/8b32fd40-8860-4808-8d71-f07f86c94eba
 -- title:

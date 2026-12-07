@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_a2.Def_VertexSampleCSP_unifAvg
 -- name    : VertexSampleCSP_unifAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:28.863976+00:00
 -- url     : https://prove2.me/theorems/37a2154e-04e1-485a-8167-d580c0b2aaeb
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_01.Thm_GlobalTheory_TowU_siegelRule_of_isOp
 -- name    : GlobalTheory.TowU.siegelRule_of_isOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:20:45.080022+00:00
 -- url     : https://prove2.me/theorems/ac018a26-4746-5e95-b65a-475e21803fe6

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_eb.Thm_OptimalSignalEnsembles_equal_distance
 -- name    : OptimalSignalEnsembles.equal_distance
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:20:37.075+00:00
 -- url     : https://prove2.me/theorems/9beb9749-4a04-48f6-a380-42f7c2b7a3e4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ff.Thm_GlobalTheory_T_sandwichedFlip_routeThroughSmall_eq_inv_const_routeBig
 -- name    : GlobalTheory.T.sandwichedFlip_routeThroughSmall_eq_inv_const_routeBig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:30:28.783132+00:00
 -- url     : https://prove2.me/theorems/f1ff9628-6be7-59f8-9823-64b63f4b4067

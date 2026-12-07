@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_41.Def_NondualOpt_affineZ
 -- name    : NondualOpt_affineZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:35.800241+00:00
 -- url     : https://prove2.me/theorems/6a413a02-6b9d-4651-8c1a-e7c6a118b883
 -- title:

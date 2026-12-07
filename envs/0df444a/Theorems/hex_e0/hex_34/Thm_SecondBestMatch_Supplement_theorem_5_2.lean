@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_34.Thm_SecondBestMatch_Supplement_theorem_5_2
 -- name    : SecondBestMatch.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:43:56.95554+00:00
 -- url     : https://prove2.me/theorems/e0340286-bfd2-44a1-b1fd-e86defbe301d
 -- title:

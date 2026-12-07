@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_19.Thm_GlobalTheory_CompanionTheory_SegTwo_exists_unique_sub
 -- name    : GlobalTheory.CompanionTheory.SegTwo.exists_unique_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:00.771988+00:00
 -- url     : https://prove2.me/theorems/9a19cb54-07e8-5847-8bfb-ba190aa1ce63

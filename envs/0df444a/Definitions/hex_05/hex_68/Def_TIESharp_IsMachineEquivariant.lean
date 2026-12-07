@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_68.Def_TIESharp_IsMachineEquivariant
 -- name    : TIESharp_IsMachineEquivariant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:43.850541+00:00
 -- url     : https://prove2.me/theorems/0568050d-c2ec-405b-bd71-62292de7afe7
 -- title:

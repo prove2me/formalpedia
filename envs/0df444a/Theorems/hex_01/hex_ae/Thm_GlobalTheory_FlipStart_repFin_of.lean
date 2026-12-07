@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ae.Thm_GlobalTheory_FlipStart_repFin_of
 -- name    : GlobalTheory.FlipStart.repFin_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:09:06.283745+00:00
 -- url     : https://prove2.me/theorems/01aea72e-9f58-5821-a729-f621832742f6

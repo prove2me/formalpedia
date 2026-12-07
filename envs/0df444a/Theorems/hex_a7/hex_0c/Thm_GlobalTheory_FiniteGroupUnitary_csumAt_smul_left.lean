@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_0c.Thm_GlobalTheory_FiniteGroupUnitary_csumAt_smul_left
 -- name    : GlobalTheory.FiniteGroupUnitary.csumAt_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:33:50.687355+00:00
 -- url     : https://prove2.me/theorems/a70c9aba-779c-5770-bf5b-9caabe33ce9d

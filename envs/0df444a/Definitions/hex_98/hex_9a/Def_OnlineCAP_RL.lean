@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_9a.Def_OnlineCAP_RL
 -- name    : OnlineCAP_RL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:34.161445+00:00
 -- url     : https://prove2.me/theorems/989ac713-5a00-48ad-a18d-bd2122025d87
 -- title:

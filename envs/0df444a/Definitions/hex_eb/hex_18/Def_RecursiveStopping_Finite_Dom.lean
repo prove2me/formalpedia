@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_18.Def_RecursiveStopping_Finite_Dom
 -- name    : RecursiveStopping_Finite_Dom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:19.613353+00:00
 -- url     : https://prove2.me/theorems/eb18a1fd-377b-47e6-b94c-078d63e1cc10
 -- title:

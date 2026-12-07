@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_fa.Def_CompNonlocal_PKE_cpaWin
 -- name    : CompNonlocal_PKE_cpaWin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:02.564553+00:00
 -- url     : https://prove2.me/theorems/8ffa8b5a-6314-4468-b912-20d63403761f
 -- title:

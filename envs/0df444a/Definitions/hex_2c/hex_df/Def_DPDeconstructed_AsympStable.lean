@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_df.Def_DPDeconstructed_AsympStable
 -- name    : DPDeconstructed_AsympStable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:34.915695+00:00
 -- url     : https://prove2.me/theorems/2cdf7a65-4aac-44cc-b01c-2b17652ae128
 -- title:

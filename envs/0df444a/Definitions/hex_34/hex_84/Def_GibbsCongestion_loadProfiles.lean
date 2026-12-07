@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_84.Def_GibbsCongestion_loadProfiles
 -- name    : GibbsCongestion_loadProfiles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:00:21.573872+00:00
 -- url     : https://prove2.me/theorems/34840dc0-10f9-4480-9947-922b60ef1789
 -- title:

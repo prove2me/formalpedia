@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_93.Thm_GlobalTheory_SubintCoords_trace_inclR_mul
 -- name    : GlobalTheory.SubintCoords.trace_inclR_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:10.880921+00:00
 -- url     : https://prove2.me/theorems/6c93fff2-af29-52c4-8693-4562e388e8f1

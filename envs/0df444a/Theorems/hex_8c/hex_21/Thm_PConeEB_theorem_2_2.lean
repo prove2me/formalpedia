@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_21.Thm_PConeEB_theorem_2_2
 -- name    : PConeEB.theorem_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:40.693652+00:00
 -- url     : https://prove2.me/theorems/8c21dc57-7188-4345-a026-543173c5c6cc
 -- title:

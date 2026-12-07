@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_3d.Thm_GlobalTheory_FinFibre_one_mem
 -- name    : GlobalTheory.FinFibre.one_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:33:18.381269+00:00
 -- url     : https://prove2.me/theorems/773defbe-a455-5ab6-acbb-9776d4f79e09

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_7a.Def_RecruitSmaller_Supplement_IsIR
 -- name    : RecruitSmaller_Supplement_IsIR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:54:51.34401+00:00
 -- url     : https://prove2.me/theorems/107adec4-1e6f-4fb7-b24e-902f854337b5
 -- title:

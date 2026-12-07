@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_7e.Thm_RelaxedIndexability_Supplement_lemma_ec_1
 -- name    : RelaxedIndexability.Supplement.lemma_ec_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:05:31.444429+00:00
 -- url     : https://prove2.me/theorems/c77ebc97-3628-562e-916f-a4bac778c69c
 -- title:

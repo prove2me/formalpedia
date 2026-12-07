@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_f8.Thm_DQIShattered_coupling_markov
 -- name    : DQIShattered.coupling_markov
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:29:43.402195+00:00
 -- url     : https://prove2.me/theorems/bff84c8a-aaab-4d36-9d48-c5ff86f9df8d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_d3.Def_QWildMatch_SparsePromise
 -- name    : QWildMatch_SparsePromise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:16:11.884179+00:00
 -- url     : https://prove2.me/theorems/c7d315e0-3d43-437c-b509-cf5210c94353
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_46.Def_PhyloCSP_Supplement_Quartet
 -- name    : PhyloCSP_Supplement_Quartet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:24:50.84847+00:00
 -- url     : https://prove2.me/theorems/5846971d-96de-4b5e-a056-0bfe3aa0f6a6
 -- title:

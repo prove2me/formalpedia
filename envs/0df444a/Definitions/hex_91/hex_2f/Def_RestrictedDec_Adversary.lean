@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_2f.Def_RestrictedDec_Adversary
 -- name    : RestrictedDec_Adversary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:01.981976+00:00
 -- url     : https://prove2.me/theorems/912f2ba6-0c83-4ee7-8821-78e92020a0c3
 -- title:

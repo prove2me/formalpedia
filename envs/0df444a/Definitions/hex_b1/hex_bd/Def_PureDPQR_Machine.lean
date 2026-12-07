@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_bd.Def_PureDPQR_Machine
 -- name    : PureDPQR_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:48.291209+00:00
 -- url     : https://prove2.me/theorems/b1bd1eb1-6942-4568-8bf3-41b5194e28f7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_62.Def_NearestDSM_jacSet
 -- name    : NearestDSM_jacSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:29.085818+00:00
 -- url     : https://prove2.me/theorems/e162d626-f4f2-41f9-9eb3-7e1fccba34e6
 -- title:

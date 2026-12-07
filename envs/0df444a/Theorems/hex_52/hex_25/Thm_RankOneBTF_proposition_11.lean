@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_25.Thm_RankOneBTF_proposition_11
 -- name    : RankOneBTF.proposition_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:45.183593+00:00
 -- url     : https://prove2.me/theorems/52250347-8468-4e14-afef-f6466b7bb211
 -- title:

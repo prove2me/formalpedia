@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_94.Def_BosonicLearn_Gsupp
 -- name    : BosonicLearn_Gsupp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:19:33.3288+00:00
 -- url     : https://prove2.me/theorems/aa9440de-fad7-4f5e-9332-0e3a7dc9d875
 -- title:

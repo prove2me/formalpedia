@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_da.Def_MinBisectFPT_encodeNodeInput
 -- name    : MinBisectFPT_encodeNodeInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:56:42.609197+00:00
 -- url     : https://prove2.me/theorems/60da8adf-6e47-49c7-bbb6-bcae7bf6042b
 -- title:

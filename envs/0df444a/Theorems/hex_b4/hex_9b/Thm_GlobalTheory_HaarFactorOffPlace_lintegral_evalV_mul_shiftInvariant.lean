@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_9b.Thm_GlobalTheory_HaarFactorOffPlace_lintegral_evalV_mul_shiftInvariant
 -- name    : GlobalTheory.HaarFactorOffPlace.lintegral_evalV_mul_shiftInvariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:42.525096+00:00
 -- url     : https://prove2.me/theorems/b49b5ed7-c49e-5ae9-85b5-2c2ed465d6b5

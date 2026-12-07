@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_05.Def_SymTensorNet_StructuralTensor
 -- name    : SymTensorNet_StructuralTensor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:20:31.153983+00:00
 -- url     : https://prove2.me/theorems/2405813e-d7ad-48e3-bfe7-7d9fc66d2f61
 -- title:

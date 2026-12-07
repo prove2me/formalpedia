@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_3d.Thm_HWMaskLeak_Supplement_theorem_6
 -- name    : HWMaskLeak.Supplement.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:03:04.991095+00:00
 -- url     : https://prove2.me/theorems/bc3dc4e8-396c-427d-8a6a-80ede1f04164
 -- title:

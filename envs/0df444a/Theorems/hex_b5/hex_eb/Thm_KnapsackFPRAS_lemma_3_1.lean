@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_eb.Thm_KnapsackFPRAS_lemma_3_1
 -- name    : KnapsackFPRAS.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:33:55.732662+00:00
 -- url     : https://prove2.me/theorems/b5ebd7e0-054e-4e48-9532-6cde02a815be
 -- title:

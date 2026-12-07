@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_84.Def_ConeL2G_eVec
 -- name    : ConeL2G_eVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:41:36.459954+00:00
 -- url     : https://prove2.me/theorems/de84340a-1553-4229-be95-e25f5ab43b14
 -- title:

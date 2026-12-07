@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_39.Thm_PermInvCC_lemma_3_5
 -- name    : PermInvCC.lemma_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:25:53.284324+00:00
 -- url     : https://prove2.me/theorems/d0393e45-ae09-4188-b778-c05c70c3d249
 -- title:

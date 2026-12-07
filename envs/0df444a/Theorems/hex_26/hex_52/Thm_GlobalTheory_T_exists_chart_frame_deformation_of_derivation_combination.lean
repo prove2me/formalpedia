@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_52.Thm_GlobalTheory_T_exists_chart_frame_deformation_of_derivation_combination
 -- name    : GlobalTheory.T.exists_chart_frame_deformation_of_derivation_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:19:57.941117+00:00
 -- url     : https://prove2.me/theorems/26529e18-794b-5c8d-8f42-523717737ef2

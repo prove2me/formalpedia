@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_54.Thm_StrategyproofMultidim_threshold_eq_maxOthers
 -- name    : StrategyproofMultidim.threshold_eq_maxOthers
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:07.495094+00:00
 -- url     : https://prove2.me/theorems/c054f378-03e8-4f45-a206-dbaae5f6a947
 -- title:

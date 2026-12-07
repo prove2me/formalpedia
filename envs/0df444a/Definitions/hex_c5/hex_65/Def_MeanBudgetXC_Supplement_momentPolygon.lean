@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_65.Def_MeanBudgetXC_Supplement_momentPolygon
 -- name    : MeanBudgetXC_Supplement_momentPolygon
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:08:49.385795+00:00
 -- url     : https://prove2.me/theorems/c56594ef-c915-49a6-807a-a61aa5872c5b
 -- title:

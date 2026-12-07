@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_8a.Thm_ScholtesStab_corollary_1
 -- name    : ScholtesStab.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:04.350868+00:00
 -- url     : https://prove2.me/theorems/a38adbfc-4ba1-409d-96f6-5e59315c87f8
 -- title:

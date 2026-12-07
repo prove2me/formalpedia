@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_00.Thm_DuanEP_Pure_asymptotic_unit_efficiency
 -- name    : DuanEP.Pure.asymptotic_unit_efficiency
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:24:19.813519+00:00
 -- url     : https://prove2.me/theorems/540052ee-668c-4d03-9485-8530505f512f
 -- title:

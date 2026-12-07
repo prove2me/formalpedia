@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_21.Thm_GlobalTheory_LeviAdapted_exists_proj
 -- name    : GlobalTheory.LeviAdapted.exists_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:13:00.388588+00:00
 -- url     : https://prove2.me/theorems/8321dd7c-0ecb-560d-b90d-6d664c8a6b99

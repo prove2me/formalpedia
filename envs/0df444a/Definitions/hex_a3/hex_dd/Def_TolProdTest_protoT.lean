@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_dd.Def_TolProdTest_protoT
 -- name    : TolProdTest_protoT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:25:34.237219+00:00
 -- url     : https://prove2.me/theorems/a3dde11b-0c96-4c00-8ca0-7e9ace22a3bc
 -- title:

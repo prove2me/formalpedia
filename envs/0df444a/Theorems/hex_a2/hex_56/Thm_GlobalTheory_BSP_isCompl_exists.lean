@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_56.Thm_GlobalTheory_BSP_isCompl_exists
 -- name    : GlobalTheory.BSP.isCompl_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:27:56.090702+00:00
 -- url     : https://prove2.me/theorems/a2565092-953f-562e-a599-5a0a013b0bf8

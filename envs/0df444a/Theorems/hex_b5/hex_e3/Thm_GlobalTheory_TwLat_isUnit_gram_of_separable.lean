@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_e3.Thm_GlobalTheory_TwLat_isUnit_gram_of_separable
 -- name    : GlobalTheory.TwLat.isUnit_gram_of_separable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:12:11.040238+00:00
 -- url     : https://prove2.me/theorems/b5e3c839-f704-57a0-ae54-a86ea48b5547

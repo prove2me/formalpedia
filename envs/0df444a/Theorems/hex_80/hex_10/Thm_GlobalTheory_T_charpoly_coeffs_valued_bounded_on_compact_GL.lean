@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_10.Thm_GlobalTheory_T_charpoly_coeffs_valued_bounded_on_compact_GL
 -- name    : GlobalTheory.T.charpoly_coeffs_valued_bounded_on_compact_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:10.599146+00:00
 -- url     : https://prove2.me/theorems/80106a9a-084f-550e-ad25-daffd291fab9

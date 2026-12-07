@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_79.Thm_ExactPatternStream_lemma_8_1
 -- name    : ExactPatternStream.lemma_8_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:12.930203+00:00
 -- url     : https://prove2.me/theorems/bd79c959-82a4-4e4b-831b-b63658dd9d0f
 -- title:

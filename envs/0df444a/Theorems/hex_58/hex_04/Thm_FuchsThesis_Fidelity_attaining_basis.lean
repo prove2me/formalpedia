@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_04.Thm_FuchsThesis_Fidelity_attaining_basis
 -- name    : FuchsThesis.Fidelity.attaining_basis
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:32.366479+00:00
 -- url     : https://prove2.me/theorems/580407ac-a240-4b29-9135-ab4ddbc78b48
 -- title:

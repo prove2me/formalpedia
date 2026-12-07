@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_79.Thm_GlobalTheory_TwistPdeltaPlaces_isIntegral_of_sq_eq_neg
 -- name    : GlobalTheory.TwistPdeltaPlaces.isIntegral_of_sq_eq_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:24.155364+00:00
 -- url     : https://prove2.me/theorems/28794a0c-1033-5fc8-8df4-d81e8f2445ae

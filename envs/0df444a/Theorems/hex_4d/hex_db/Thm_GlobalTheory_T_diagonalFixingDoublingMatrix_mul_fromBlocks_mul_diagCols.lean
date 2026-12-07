@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_db.Thm_GlobalTheory_T_diagonalFixingDoublingMatrix_mul_fromBlocks_mul_diagCols
 -- name    : GlobalTheory.T.diagonalFixingDoublingMatrix_mul_fromBlocks_mul_diagCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:57:32.31749+00:00
 -- url     : https://prove2.me/theorems/4ddb20ff-d83f-5660-8e52-77e6ab9753c1

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_b0.Thm_PRUPermLayer_proposition_4_3
 -- name    : PRUPermLayer.proposition_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:30:34.409204+00:00
 -- url     : https://prove2.me/theorems/39b088d7-2206-47e9-8e7c-044771a9635f
 -- title:

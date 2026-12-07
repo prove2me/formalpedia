@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_14.Thm_OnlineReviewPricing_demand_coordinates
 -- name    : OnlineReviewPricing.demand_coordinates
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:28:38.17835+00:00
 -- url     : https://prove2.me/theorems/07143cd9-640e-4289-93c3-48cb04d8bf88
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_fd.Thm_DRBatchBandit_theorem_2
 -- name    : DRBatchBandit.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:38.673364+00:00
 -- url     : https://prove2.me/theorems/44fd248c-faa0-449b-b127-d3e2587e5051
 -- title:

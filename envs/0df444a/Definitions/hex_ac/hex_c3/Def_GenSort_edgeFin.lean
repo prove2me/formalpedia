@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_c3.Def_GenSort_edgeFin
 -- name    : GenSort_edgeFin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:49.594197+00:00
 -- url     : https://prove2.me/theorems/acc3c4af-161e-4c7f-bc6f-9f907753d875
 -- title:

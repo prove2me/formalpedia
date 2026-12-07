@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.exists_holo_chart_section_of_geometric_residuals
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-05T23:38:34.547606+00:00
 -- url     : https://prove2.me/submissions/79efa505-90aa-41d5-bc85-e599e03539cd
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_0a.hex_dc.Def_FiniteEnergyPlane_SpanningDisk
 import Definitions.hex_7d.hex_77.Def_DbarRegularity_Setting

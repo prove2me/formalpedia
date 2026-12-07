@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_21.Thm_DoubleCorrRME_lemma_4_9
 -- name    : DoubleCorrRME.lemma_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:10.677506+00:00
 -- url     : https://prove2.me/theorems/9121d2b9-066e-49a8-ab29-7f0de0a395df
 -- title:

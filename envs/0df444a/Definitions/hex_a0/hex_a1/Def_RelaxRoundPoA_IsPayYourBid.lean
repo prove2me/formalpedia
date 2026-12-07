@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_a1.Def_RelaxRoundPoA_IsPayYourBid
 -- name    : RelaxRoundPoA_IsPayYourBid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:51.474439+00:00
 -- url     : https://prove2.me/theorems/a0a10a1e-49d6-46e0-923f-61b5be698667
 -- title:

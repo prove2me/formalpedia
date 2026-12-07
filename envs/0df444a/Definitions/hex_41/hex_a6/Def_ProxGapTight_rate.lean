@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_a6.Def_ProxGapTight_rate
 -- name    : ProxGapTight_rate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:44:41.974633+00:00
 -- url     : https://prove2.me/theorems/41a6726e-0bb9-467a-8ab3-56e23f43b519
 -- title:

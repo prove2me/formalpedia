@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_c9.Thm_P2M_GlobalTheory_DoubledPlaneEmb_one_map___d76adfb7ecb4
 -- name    : P2M_GlobalTheory_DoubledPlaneEmb_one_map___d76adfb7ecb4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:25.953494+00:00
 -- url     : https://prove2.me/theorems/2ac9964c-699f-51eb-9be9-e7b0628433ea

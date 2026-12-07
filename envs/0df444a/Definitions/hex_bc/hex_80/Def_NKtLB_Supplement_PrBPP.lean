@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_80.Def_NKtLB_Supplement_PrBPP
 -- name    : NKtLB_Supplement_PrBPP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:33:26.136199+00:00
 -- url     : https://prove2.me/theorems/bc800b0a-6365-4ad0-a9f5-84ca2cfdbbd2
 -- title:

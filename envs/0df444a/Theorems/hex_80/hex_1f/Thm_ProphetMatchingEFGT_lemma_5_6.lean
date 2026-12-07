@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_1f.Thm_ProphetMatchingEFGT_lemma_5_6
 -- name    : ProphetMatchingEFGT.lemma_5_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:03.343002+00:00
 -- url     : https://prove2.me/theorems/801fa978-06ed-4b77-a0c9-53a888d173bd
 -- title:

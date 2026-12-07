@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_35.Thm_QueueSignal_credible_belief_cases
 -- name    : QueueSignal.credible_belief_cases
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:06:49.461495+00:00
 -- url     : https://prove2.me/theorems/1635d338-ad9c-47cd-897b-bb61b71002cc
 -- title:

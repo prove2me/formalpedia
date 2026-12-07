@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_92.Thm_GlobalTheory_UnitaryToGl_isUF_tor
 -- name    : GlobalTheory.UnitaryToGl.isUF_tor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:16.321432+00:00
 -- url     : https://prove2.me/theorems/5192f8fe-a634-5cdf-bdc1-779c7a72c372

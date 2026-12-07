@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_a3.Def_UnionVolEst_threshold
 -- name    : UnionVolEst_threshold
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:02:45.201647+00:00
 -- url     : https://prove2.me/theorems/b1a39489-7b18-4db8-95ae-a78488243ea3
 -- title:

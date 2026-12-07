@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_03.Def_RennerKoenig_hsDistSq
 -- name    : RennerKoenig_hsDistSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:45:59.738374+00:00
 -- url     : https://prove2.me/theorems/740378c6-9a0e-4c72-b972-ed8e61ce9eab
 -- title:

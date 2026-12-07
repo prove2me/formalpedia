@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_db.Def_FriedgutCoalition_pInfl
 -- name    : FriedgutCoalition_pInfl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:32.659625+00:00
 -- url     : https://prove2.me/theorems/c6dba8be-27e6-486a-a238-fb65bcc1b857
 -- title:

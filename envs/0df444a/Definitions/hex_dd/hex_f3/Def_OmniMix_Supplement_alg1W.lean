@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_f3.Def_OmniMix_Supplement_alg1W
 -- name    : OmniMix_Supplement_alg1W
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:34:27.249452+00:00
 -- url     : https://prove2.me/theorems/ddf3bd8b-bbbe-4e55-a815-5963d6078257
 -- title:

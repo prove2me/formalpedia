@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_3b.Thm_PositivityTheory_ThKG_Loc_Bump_genA
 -- name    : PositivityTheory.ThKG.Loc.Bump.genA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:48:03.303261+00:00
 -- url     : https://prove2.me/theorems/603b8eee-6fd2-5fde-8d30-7eb48c89fc85

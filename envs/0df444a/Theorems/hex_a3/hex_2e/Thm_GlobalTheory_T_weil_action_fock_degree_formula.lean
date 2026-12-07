@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_2e.Thm_GlobalTheory_T_weil_action_fock_degree_formula
 -- name    : GlobalTheory.T.weil_action_fock_degree_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:20:49.070815+00:00
 -- url     : https://prove2.me/theorems/a32e69a2-4139-58a3-9db8-541fc21b81ef

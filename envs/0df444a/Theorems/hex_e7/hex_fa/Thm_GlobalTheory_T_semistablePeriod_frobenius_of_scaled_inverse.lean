@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_fa.Thm_GlobalTheory_T_semistablePeriod_frobenius_of_scaled_inverse
 -- name    : GlobalTheory.T.semistablePeriod_frobenius_of_scaled_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:34:02.989321+00:00
 -- url     : https://prove2.me/theorems/e7fa9725-2dde-5268-840a-39421765fa2e

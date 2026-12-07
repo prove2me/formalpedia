@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_3b.Def_MixedManna_primaryStart
 -- name    : MixedManna_primaryStart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:21.431986+00:00
 -- url     : https://prove2.me/theorems/fb3b6481-097a-4b3b-a097-7db7a50b16da
 -- title:

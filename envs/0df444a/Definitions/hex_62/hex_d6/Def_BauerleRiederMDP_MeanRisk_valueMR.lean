@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_d6.Def_BauerleRiederMDP_MeanRisk_valueMR
 -- name    : BauerleRiederMDP_MeanRisk_valueMR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:28:04.138079+00:00
 -- url     : https://prove2.me/theorems/62d65363-7e7e-41ae-954e-3ab7b83386e3
 -- title:

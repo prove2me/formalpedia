@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_a4.Thm_TriFormQ_theorem_4
 -- name    : TriFormQ.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:19.69131+00:00
 -- url     : https://prove2.me/theorems/98a49075-7dff-49de-8ddb-c51f4a356753
 -- title:

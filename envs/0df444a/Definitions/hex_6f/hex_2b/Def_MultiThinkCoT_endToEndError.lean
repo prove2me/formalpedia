@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_2b.Def_MultiThinkCoT_endToEndError
 -- name    : MultiThinkCoT_endToEndError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:40:28.777852+00:00
 -- url     : https://prove2.me/theorems/6f2bfee9-0eaf-42a0-ab7d-b4a9a0615ca0
 -- title:

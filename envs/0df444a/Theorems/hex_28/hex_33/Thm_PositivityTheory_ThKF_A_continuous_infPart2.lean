@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_33.Thm_PositivityTheory_ThKF_A_continuous_infPart2
 -- name    : PositivityTheory.ThKF.A.continuous_infPart2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:02.370461+00:00
 -- url     : https://prove2.me/theorems/2833575c-7d04-5c5b-a974-d743a25a7841

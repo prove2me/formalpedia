@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_e9.Thm_GlobalTheory_HoweLocal_quad_exists
 -- name    : GlobalTheory.HoweLocal.quad_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:12.071585+00:00
 -- url     : https://prove2.me/theorems/06e90ac8-4c45-5ac0-9cc8-0eab1267bcee

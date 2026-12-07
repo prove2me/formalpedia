@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_53.Def_KTUnitary_Synth_reducedState
 -- name    : KTUnitary_Synth_reducedState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:29:52.95831+00:00
 -- url     : https://prove2.me/theorems/e5532483-9772-4ccc-bbce-57c9b4e8f4ca
 -- title:

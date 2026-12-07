@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_8e.Thm_P2M_GlobalTheory_DoubledPlaneEmb_incM_vecMulVec__48e0306cb0aa
 -- name    : P2M_GlobalTheory_DoubledPlaneEmb_incM_vecMulVec__48e0306cb0aa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:25:57.87348+00:00
 -- url     : https://prove2.me/theorems/738ef03f-1850-5ffe-bef1-68e0bbc97d24

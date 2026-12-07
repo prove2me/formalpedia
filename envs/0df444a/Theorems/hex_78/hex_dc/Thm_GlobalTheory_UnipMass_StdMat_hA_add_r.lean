@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_dc.Thm_GlobalTheory_UnipMass_StdMat_hA_add_r
 -- name    : GlobalTheory.UnipMass.StdMat.hA_add_r
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:46.666994+00:00
 -- url     : https://prove2.me/theorems/78dcc606-e527-571a-a731-7fe1dc830e88

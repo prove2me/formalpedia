@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_63.Def_GuoZhaoADRC_scaledErr
 -- name    : GuoZhaoADRC_scaledErr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:41:28.688672+00:00
 -- url     : https://prove2.me/theorems/b263d010-df20-4563-bfe9-fea6d1c5d789
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_5b.Thm_GlobalTheory_LeviHC_PlaceComm_lineDer_comm
 -- name    : GlobalTheory.LeviHC.PlaceComm.lineDer_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:45:58.850486+00:00
 -- url     : https://prove2.me/theorems/9c5b6e09-071a-55c7-8203-610ac38367d9

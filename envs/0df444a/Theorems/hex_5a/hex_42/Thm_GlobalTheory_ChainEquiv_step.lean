@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_42.Thm_GlobalTheory_ChainEquiv_step
 -- name    : GlobalTheory.ChainEquiv.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:20.03097+00:00
 -- url     : https://prove2.me/theorems/5a420256-d13c-5a68-ad69-66a16ab24831

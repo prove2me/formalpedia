@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_06.Def_MultiCollQ_levelCount
 -- name    : MultiCollQ_levelCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:56.639797+00:00
 -- url     : https://prove2.me/theorems/4c0602db-9fea-464b-8370-6696673fcc7e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_0b.Thm_GlobalTheory_HeisLatVac_exists_local_vac
 -- name    : GlobalTheory.HeisLatVac.exists_local_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:35.029889+00:00
 -- url     : https://prove2.me/theorems/460be8e4-ce04-5829-8e77-eb69e42983f8

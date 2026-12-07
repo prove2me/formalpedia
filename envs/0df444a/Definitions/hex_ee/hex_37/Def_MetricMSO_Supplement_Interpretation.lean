@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_37.Def_MetricMSO_Supplement_Interpretation
 -- name    : MetricMSO_Supplement_Interpretation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:56:46.41821+00:00
 -- url     : https://prove2.me/theorems/ee370461-7efd-4dfc-8337-920e524175a3
 -- title:

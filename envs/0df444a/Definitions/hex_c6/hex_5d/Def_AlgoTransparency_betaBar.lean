@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_5d.Def_AlgoTransparency_betaBar
 -- name    : AlgoTransparency_betaBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:58.112915+00:00
 -- url     : https://prove2.me/theorems/c65d2f4b-416e-44a1-9add-1b4c865f132b
 -- title:

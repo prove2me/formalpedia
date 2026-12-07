@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_cf.Thm_ZOGlobalLB_lemma_B_2
 -- name    : ZOGlobalLB.lemma_B_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:48:34.638966+00:00
 -- url     : https://prove2.me/theorems/42cf14aa-0ce1-4d69-8151-fd521cc26855
 -- title:

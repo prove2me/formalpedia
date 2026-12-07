@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_4d.Thm_ShapleyNV_lemma_EC_2
 -- name    : ShapleyNV.lemma_EC_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:53:59.863574+00:00
 -- url     : https://prove2.me/theorems/fe4df300-f3cf-46e8-8125-0f3ac6a08c78
 -- title:

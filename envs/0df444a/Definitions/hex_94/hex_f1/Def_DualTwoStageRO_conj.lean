@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_f1.Def_DualTwoStageRO_conj
 -- name    : DualTwoStageRO_conj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:58.018015+00:00
 -- url     : https://prove2.me/theorems/94f13586-315e-409b-8b33-0aa4abb90f88
 -- title:

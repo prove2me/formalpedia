@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_1c.Thm_GlobalTheory_T_sections_principal_divisor
 -- name    : GlobalTheory.T.sections_principal_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:18.396386+00:00
 -- url     : https://prove2.me/theorems/461c81dd-e9ce-5d43-a5e3-bf51f1931bf8

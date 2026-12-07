@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_82.Def_PreprocOWS_run
 -- name    : PreprocOWS_run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:21:22.685212+00:00
 -- url     : https://prove2.me/theorems/94829406-893b-47ca-9f7b-75770c6917a7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_69.Def_GenSort_mPar
 -- name    : GenSort_mPar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:25:41.437374+00:00
 -- url     : https://prove2.me/theorems/fc692846-fdd3-4eee-b824-653aee916d1f
 -- title:

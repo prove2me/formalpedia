@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_e8.Def_KallMayerSLP_RecourseBounds_IsRefinement
 -- name    : KallMayerSLP_RecourseBounds_IsRefinement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:11:49.496465+00:00
 -- url     : https://prove2.me/theorems/cae838ab-725d-4ef9-adf7-44d4a0f8eca5
 -- title:

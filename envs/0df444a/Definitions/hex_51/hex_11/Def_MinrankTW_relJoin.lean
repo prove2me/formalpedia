@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_11.Def_MinrankTW_relJoin
 -- name    : MinrankTW_relJoin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:51.000203+00:00
 -- url     : https://prove2.me/theorems/51110675-2fc0-457a-b611-e309c1cc0adf
 -- title:

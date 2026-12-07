@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_c2.Def_OLPRegret_innerMeasure
 -- name    : OLPRegret_innerMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:02.836301+00:00
 -- url     : https://prove2.me/theorems/13c292c8-3c3f-4bfd-bb39-7041e5c163d2
 -- title:

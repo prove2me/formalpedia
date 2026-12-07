@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_60.Def_EntangledPIR_CutChoose
 -- name    : EntangledPIR_CutChoose
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:40.473922+00:00
 -- url     : https://prove2.me/theorems/ce60ea4d-567b-4856-abec-36c862849cda
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_6a.Def_TwoConnSS_costB
 -- name    : TwoConnSS_costB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:39.535306+00:00
 -- url     : https://prove2.me/theorems/c36aa643-af33-489c-95ca-4a84dc6f7652
 -- title:

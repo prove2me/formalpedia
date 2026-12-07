@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_53.Thm_BanditExpDesign_variance_proxy_bound
 -- name    : BanditExpDesign.variance_proxy_bound
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:44.847966+00:00
 -- url     : https://prove2.me/theorems/6d5373ad-8744-4dd6-85f5-b756cb3d8b62
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_da.Def_SelectiveDPT_Qrel
 -- name    : SelectiveDPT_Qrel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:35.705959+00:00
 -- url     : https://prove2.me/theorems/9fda9aa4-b767-4c1b-9d3a-8b735db65bdc
 -- title:

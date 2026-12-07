@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_f1.Def_CEPolytopeHard_encodeDist
 -- name    : CEPolytopeHard_encodeDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:39.692364+00:00
 -- url     : https://prove2.me/theorems/7bf1502c-2e3a-4e59-a5da-cedf9e22d6ce
 -- title:

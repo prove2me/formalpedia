@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_77.Thm_PositivityTheory_Rg_BcB_CG_infEx
 -- name    : PositivityTheory.Rg.BcB.CG.infEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:03:31.047641+00:00
 -- url     : https://prove2.me/theorems/f377a85d-c78b-56c9-9e68-081f0282b756

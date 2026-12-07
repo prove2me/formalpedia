@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_34.Thm_ConicBlackwell_Supplement_theorem_3_6
 -- name    : ConicBlackwell.Supplement.theorem_3_6
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:49:51.596677+00:00
 -- url     : https://prove2.me/theorems/fc3487cb-3f5c-5934-a97e-40e27cc41b7c
 -- title:

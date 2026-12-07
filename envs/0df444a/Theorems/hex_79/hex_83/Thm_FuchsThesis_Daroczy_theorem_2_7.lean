@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_83.Thm_FuchsThesis_Daroczy_theorem_2_7
 -- name    : FuchsThesis.Daroczy.theorem_2_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:22:48.653601+00:00
 -- url     : https://prove2.me/theorems/7983bb0c-6dfa-4adc-b30e-13f6dee238f8
 -- title:

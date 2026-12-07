@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_05.Def_LinSSWorst_additiveMap
 -- name    : LinSSWorst_additiveMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:04:56.819107+00:00
 -- url     : https://prove2.me/theorems/af058d58-b38b-4502-9381-e23eba116d24
 -- title:

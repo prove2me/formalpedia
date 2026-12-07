@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_f7.Thm_WolfAreaLaw_entropy_kronecker
 -- name    : WolfAreaLaw.entropy_kronecker
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:50:18.78024+00:00
 -- url     : https://prove2.me/theorems/87f77c2d-0ea6-4d10-bd75-f7b7c0ab2d14
 -- title:

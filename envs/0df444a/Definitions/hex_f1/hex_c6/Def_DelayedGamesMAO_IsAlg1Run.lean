@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_c6.Def_DelayedGamesMAO_IsAlg1Run
 -- name    : DelayedGamesMAO_IsAlg1Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:09.998453+00:00
 -- url     : https://prove2.me/theorems/f1c69fd5-ea41-4e8d-9620-9fe061bf9640
 -- title:

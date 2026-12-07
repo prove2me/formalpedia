@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_3d.Def_MultimodularDocks_dockGap
 -- name    : MultimodularDocks_dockGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:35:36.09981+00:00
 -- url     : https://prove2.me/theorems/af3d2c5c-e5ce-40c7-bdd7-b85261946ffb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_8b.Def_MaskingHardness_Supplement_IsMonotoneMixingFidelity
 -- name    : MaskingHardness_Supplement_IsMonotoneMixingFidelity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:32:26.502609+00:00
 -- url     : https://prove2.me/theorems/9b8b0f1f-c60a-4aa5-824f-b45b94f071a2
 -- title:

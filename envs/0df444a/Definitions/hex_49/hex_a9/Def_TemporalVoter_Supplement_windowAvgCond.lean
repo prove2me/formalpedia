@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_a9.Def_TemporalVoter_Supplement_windowAvgCond
 -- name    : TemporalVoter_Supplement_windowAvgCond
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:32:08.433544+00:00
 -- url     : https://prove2.me/theorems/49a9de15-689a-44f4-8693-ce076a656566
 -- title:

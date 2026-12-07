@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_6f.Thm_MaxEntOCRS_lemma_3
 -- name    : MaxEntOCRS.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:42.342073+00:00
 -- url     : https://prove2.me/theorems/1b6f2c5c-61dd-4d2d-a978-d2c40164c25d
 -- title:

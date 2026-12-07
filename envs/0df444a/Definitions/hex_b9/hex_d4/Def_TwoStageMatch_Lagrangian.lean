@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_d4.Def_TwoStageMatch_Lagrangian
 -- name    : TwoStageMatch_Lagrangian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:55.443834+00:00
 -- url     : https://prove2.me/theorems/b9d48ab1-0c9a-42dd-a129-0b1c3622e3db
 -- title:

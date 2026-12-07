@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_d6.Thm_GlobalTheory_EvZeroInf_finPart_add
 -- name    : GlobalTheory.EvZeroInf.finPart_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:35:27.032092+00:00
 -- url     : https://prove2.me/theorems/efd66395-aa6b-5fa0-a4c3-c1a18752c0a3

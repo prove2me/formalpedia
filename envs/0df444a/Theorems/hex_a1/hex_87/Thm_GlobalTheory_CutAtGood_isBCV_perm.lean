@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_87.Thm_GlobalTheory_CutAtGood_isBCV_perm
 -- name    : GlobalTheory.CutAtGood.isBCV_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:48:52.385121+00:00
 -- url     : https://prove2.me/theorems/a18707d7-5a52-58a9-8402-e335c08820b4

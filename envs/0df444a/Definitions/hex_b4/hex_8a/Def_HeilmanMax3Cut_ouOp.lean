@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_8a.Def_HeilmanMax3Cut_ouOp
 -- name    : HeilmanMax3Cut_ouOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:06.026654+00:00
 -- url     : https://prove2.me/theorems/b48a8f0a-79b0-4f97-831e-b7f28409625a
 -- title:

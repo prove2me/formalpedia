@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_6f.Def_NKtLB_Supplement_SIZEO
 -- name    : NKtLB_Supplement_SIZEO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:34:05.986936+00:00
 -- url     : https://prove2.me/theorems/3e6fd567-8491-4352-9906-f8768b73ee4f
 -- title:

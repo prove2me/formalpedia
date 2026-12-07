@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_fd.Thm_PositivityTheory_AdelicQuotientData_PKEq1_sph_memO
 -- name    : PositivityTheory.AdelicQuotientData.PKEq1.sph_memO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:35.745161+00:00
 -- url     : https://prove2.me/theorems/7bfdaf9b-9a8c-54af-bce8-fd8dcb033713

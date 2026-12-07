@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_82.Def_NearOptOWF_Supplement_oiProb
 -- name    : NearOptOWF_Supplement_oiProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:11:18.606359+00:00
 -- url     : https://prove2.me/theorems/a282e43c-5bce-4a2f-81f4-c69078545ccd
 -- title:

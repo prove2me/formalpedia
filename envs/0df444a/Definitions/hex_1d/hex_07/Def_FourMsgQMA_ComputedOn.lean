@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_07.Def_FourMsgQMA_ComputedOn
 -- name    : FourMsgQMA_ComputedOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:27:35.944181+00:00
 -- url     : https://prove2.me/theorems/1d07aff5-e089-46da-a256-cc0833399d75
 -- title:

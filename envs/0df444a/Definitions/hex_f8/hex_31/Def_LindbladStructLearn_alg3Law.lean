@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_31.Def_LindbladStructLearn_alg3Law
 -- name    : LindbladStructLearn_alg3Law
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:09:50.143596+00:00
 -- url     : https://prove2.me/theorems/f8313b39-910e-4324-b98f-813007ba7d25
 -- title:

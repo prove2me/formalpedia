@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_fe.Def_TreeCoverLB_IsConeTriangulation
 -- name    : TreeCoverLB_IsConeTriangulation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:47.205995+00:00
 -- url     : https://prove2.me/theorems/15fe37d2-ba1b-43aa-acc9-c3e1f6f760cf
 -- title:

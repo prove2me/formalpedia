@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_f5.Thm_PreservePast_lemma_4
 -- name    : PreservePast.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:40:49.634981+00:00
 -- url     : https://prove2.me/theorems/b6f52118-b0cd-43f2-b7ff-81bb56c964eb
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_53.Thm_GlobalTheory_ThetaLineDeriv_continuous_realAd
 -- name    : GlobalTheory.ThetaLineDeriv.continuous_realAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:19:42.21787+00:00
 -- url     : https://prove2.me/theorems/2853246d-df43-5304-a946-a45dbebd4613

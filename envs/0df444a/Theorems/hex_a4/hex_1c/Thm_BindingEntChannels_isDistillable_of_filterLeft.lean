@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_1c.Thm_BindingEntChannels_isDistillable_of_filterLeft
 -- name    : BindingEntChannels.isDistillable_of_filterLeft
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:39.228579+00:00
 -- url     : https://prove2.me/theorems/a41c98ed-1de8-48f7-8c47-4246c2c84b44
 -- title:

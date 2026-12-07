@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_bb.Thm_GlobalTheory_T_heisenberg_fixed_invariant_open_compact_compact_support
 -- name    : GlobalTheory.T.heisenberg_fixed_invariant_open_compact_compact_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:11.11549+00:00
 -- url     : https://prove2.me/theorems/6cbb91ff-0047-5794-86cb-20d28ccfafca

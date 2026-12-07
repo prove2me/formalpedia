@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_8b.Thm_LimitedPersuasion_theorem_1
 -- name    : LimitedPersuasion.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:57.18631+00:00
 -- url     : https://prove2.me/theorems/0f8b2060-507f-44b6-9505-6c437bb2f497
 -- title:

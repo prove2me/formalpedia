@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_cb.Thm_PositivityTheory_ThKEst_coefEq_of
 -- name    : PositivityTheory.ThKEst.coefEq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:49:39.938404+00:00
 -- url     : https://prove2.me/theorems/6acba1c2-f32e-544f-ba78-6feda64119cf

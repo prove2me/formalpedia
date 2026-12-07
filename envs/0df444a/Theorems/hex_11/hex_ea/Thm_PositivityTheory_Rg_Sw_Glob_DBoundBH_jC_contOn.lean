@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ea.Thm_PositivityTheory_Rg_Sw_Glob_DBoundBH_jC_contOn
 -- name    : PositivityTheory.Rg.Sw.Glob.DBoundBH.jC_contOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:46:26.490752+00:00
 -- url     : https://prove2.me/theorems/11eae9c0-a1da-5315-9e54-f6b60eeb5a4a

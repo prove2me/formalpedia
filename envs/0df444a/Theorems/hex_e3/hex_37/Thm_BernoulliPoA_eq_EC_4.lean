@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_37.Thm_BernoulliPoA_eq_EC_4
 -- name    : BernoulliPoA.eq_EC_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:44:13.764214+00:00
 -- url     : https://prove2.me/theorems/e337f8f6-9c3c-44ee-bdc1-4b17a3d914df
 -- title:

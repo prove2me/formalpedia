@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_25.Def_AvgValueAlloc_svcRun
 -- name    : AvgValueAlloc_svcRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:22.406203+00:00
 -- url     : https://prove2.me/theorems/4e258e4e-f7b5-4136-a171-76138b6ba94a
 -- title:

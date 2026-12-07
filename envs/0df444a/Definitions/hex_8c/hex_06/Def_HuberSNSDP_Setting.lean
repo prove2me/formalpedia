@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_06.Def_HuberSNSDP_Setting
 -- name    : HuberSNSDP_Setting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:22:43.641294+00:00
 -- url     : https://prove2.me/theorems/8c068dcb-2391-4430-a835-82041c540970
 -- title:

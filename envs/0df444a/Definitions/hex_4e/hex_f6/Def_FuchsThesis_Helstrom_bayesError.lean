@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_f6.Def_FuchsThesis_Helstrom_bayesError
 -- name    : FuchsThesis_Helstrom_bayesError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:35.293595+00:00
 -- url     : https://prove2.me/theorems/4ef6fca4-95c8-4b8f-9b38-2ef3d3d93ab7
 -- title:

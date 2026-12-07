@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_92.Def_CatalystQLB_Query_forwardSuccess
 -- name    : CatalystQLB_Query_forwardSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:21:47.572822+00:00
 -- url     : https://prove2.me/theorems/99924114-f4aa-44ef-bba0-10b6a0f64008
 -- title:

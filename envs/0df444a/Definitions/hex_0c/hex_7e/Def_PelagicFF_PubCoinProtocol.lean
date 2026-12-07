@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_7e.Def_PelagicFF_PubCoinProtocol
 -- name    : PelagicFF_PubCoinProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:54:45.644769+00:00
 -- url     : https://prove2.me/theorems/0c7e0961-b489-4f82-9cfd-d6b3fab7c61a
 -- title:

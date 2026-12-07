@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_d1.Thm_QuerySampleRev_Supplement_theorem_38
 -- name    : QuerySampleRev.Supplement.theorem_38
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:23:12.900239+00:00
 -- url     : https://prove2.me/theorems/fdd1f596-3f4e-4b3d-b2ea-f51dafbded00
 -- title:

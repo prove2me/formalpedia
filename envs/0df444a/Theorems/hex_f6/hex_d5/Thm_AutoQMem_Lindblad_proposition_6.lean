@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_d5.Thm_AutoQMem_Lindblad_proposition_6
 -- name    : AutoQMem.Lindblad.proposition_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:32.479796+00:00
 -- url     : https://prove2.me/theorems/f6d58794-75fd-439d-b9a7-c62437e8659e
 -- title:

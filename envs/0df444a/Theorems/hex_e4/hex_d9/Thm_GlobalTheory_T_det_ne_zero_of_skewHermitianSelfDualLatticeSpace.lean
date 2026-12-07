@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_d9.Thm_GlobalTheory_T_det_ne_zero_of_skewHermitianSelfDualLatticeSpace
 -- name    : GlobalTheory.T.det_ne_zero_of_skewHermitianSelfDualLatticeSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:37.182921+00:00
 -- url     : https://prove2.me/theorems/e4d93a5c-2c8d-5a2f-a3c9-430aefb7b729

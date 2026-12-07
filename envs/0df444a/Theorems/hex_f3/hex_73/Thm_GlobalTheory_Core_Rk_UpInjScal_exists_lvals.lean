@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_73.Thm_GlobalTheory_Core_Rk_UpInjScal_exists_lvals
 -- name    : GlobalTheory.Core.Rk.UpInjScal.exists_lvals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:31.96756+00:00
 -- url     : https://prove2.me/theorems/f373a53b-62ec-5a2a-9b2c-356789f2b33f

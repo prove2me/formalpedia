@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ce.Thm_GlobalTheory_VacBridge_mkD_smul_real
 -- name    : GlobalTheory.VacBridge.mkD_smul_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:53.72948+00:00
 -- url     : https://prove2.me/theorems/81ce52d7-a3ca-5b3a-a5a0-53c9cf6128af

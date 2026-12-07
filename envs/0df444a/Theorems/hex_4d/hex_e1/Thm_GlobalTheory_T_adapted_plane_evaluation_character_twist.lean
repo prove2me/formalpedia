@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_e1.Thm_GlobalTheory_T_adapted_plane_evaluation_character_twist
 -- name    : GlobalTheory.T.adapted_plane_evaluation_character_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:13:01.294987+00:00
 -- url     : https://prove2.me/theorems/4de18651-6165-58f8-860a-1c93b5909329

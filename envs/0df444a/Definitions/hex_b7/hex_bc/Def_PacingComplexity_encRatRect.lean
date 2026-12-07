@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_bc.Def_PacingComplexity_encRatRect
 -- name    : PacingComplexity_encRatRect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:33.413988+00:00
 -- url     : https://prove2.me/theorems/b7bc4a11-d62b-4140-82ad-612f99a407b3
 -- title:

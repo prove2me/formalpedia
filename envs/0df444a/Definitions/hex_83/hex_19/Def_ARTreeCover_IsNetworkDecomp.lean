@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_19.Def_ARTreeCover_IsNetworkDecomp
 -- name    : ARTreeCover_IsNetworkDecomp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:52:26.342865+00:00
 -- url     : https://prove2.me/theorems/8319eed8-23b1-47cf-878d-94f3426fa5a2
 -- title:

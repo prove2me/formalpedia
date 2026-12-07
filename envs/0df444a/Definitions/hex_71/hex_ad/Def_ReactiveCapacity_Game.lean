@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_ad.Def_ReactiveCapacity_Game
 -- name    : ReactiveCapacity_Game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:18:28.313808+00:00
 -- url     : https://prove2.me/theorems/71adc969-6fcf-4f39-afb8-09dca752ea72
 -- title:

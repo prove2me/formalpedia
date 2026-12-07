@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_84.Def_MemQueryFeas_IsValidResp
 -- name    : MemQueryFeas_IsValidResp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:27.503037+00:00
 -- url     : https://prove2.me/theorems/1184594a-6d16-4e22-a232-d63bcf3ed1f2
 -- title:

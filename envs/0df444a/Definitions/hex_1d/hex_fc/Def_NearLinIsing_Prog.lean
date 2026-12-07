@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_fc.Def_NearLinIsing_Prog
 -- name    : NearLinIsing_Prog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:57.281404+00:00
 -- url     : https://prove2.me/theorems/1dfc7df4-7f7d-49be-a0ac-632c8e547aa3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_5e.Thm_GlobalTheory_T_integral_elements_unit_factorization
 -- name    : GlobalTheory.T.integral_elements_unit_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:06:37.880333+00:00
 -- url     : https://prove2.me/theorems/105e87c3-22ed-5db6-91cf-103ff21d3744

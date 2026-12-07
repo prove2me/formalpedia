@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_0d.Thm_GuhaBroadcast_holevo_bound
 -- name    : GuhaBroadcast.holevo_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:25:48.6626+00:00
 -- url     : https://prove2.me/theorems/a10d2fcb-73eb-43c0-82d8-680fa0885e8b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_b0.Def_PunctSketch_CoordStep
 -- name    : PunctSketch_CoordStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:35.328295+00:00
 -- url     : https://prove2.me/theorems/ecb0b313-8d2d-4dfc-8a4b-f4fc49a19f5b
 -- title:

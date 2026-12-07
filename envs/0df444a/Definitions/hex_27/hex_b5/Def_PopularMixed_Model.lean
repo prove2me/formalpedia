@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_b5.Def_PopularMixed_Model
 -- name    : PopularMixed_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:39.116126+00:00
 -- url     : https://prove2.me/theorems/27b5791d-a9eb-4fc4-adf8-3e037789515a
 -- title:

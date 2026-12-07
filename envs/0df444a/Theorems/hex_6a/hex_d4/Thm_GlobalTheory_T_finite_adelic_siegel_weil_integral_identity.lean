@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_d4.Thm_GlobalTheory_T_finite_adelic_siegel_weil_integral_identity
 -- name    : GlobalTheory.T.finite_adelic_siegel_weil_integral_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:10:04.944486+00:00
 -- url     : https://prove2.me/theorems/6ad4e6c3-2435-537d-852f-ef20d701a18d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_90.Thm_P2M_PositivityTheory_RgBcC_Bridge_chart_zero__874abbbc578f
 -- name    : P2M_PositivityTheory_RgBcC_Bridge_chart_zero__874abbbc578f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:25.582213+00:00
 -- url     : https://prove2.me/theorems/1b90a410-d011-5ddc-9378-42864700eace

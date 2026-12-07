@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_e4.Def_MWCSherali_yab
 -- name    : MWCSherali_yab
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:09.884083+00:00
 -- url     : https://prove2.me/theorems/1de45914-6944-403b-a0b6-262cebf28a45
 -- title:

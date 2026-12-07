@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_6e.Thm_TractableComposite_theorem_2_facet_generation
 -- name    : TractableComposite.theorem_2_facet_generation
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:55:55.744997+00:00
 -- url     : https://prove2.me/theorems/306e956c-8399-4afe-bc72-cc13da67abc7
 -- title:

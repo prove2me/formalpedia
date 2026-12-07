@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_0e.Def_UniqueOptScores_decodeList
 -- name    : UniqueOptScores_decodeList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:53.096511+00:00
 -- url     : https://prove2.me/theorems/790e5610-ec56-4b4d-93a0-242bc553f094
 -- title:

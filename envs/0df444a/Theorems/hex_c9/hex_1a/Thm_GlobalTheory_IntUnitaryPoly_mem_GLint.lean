@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_1a.Thm_GlobalTheory_IntUnitaryPoly_mem_GLint
 -- name    : GlobalTheory.IntUnitaryPoly.mem_GLint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:07.642313+00:00
 -- url     : https://prove2.me/theorems/c91afdf2-c35c-5340-aba6-9a69c19748f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_91.Thm_PositivityTheory_ThKH_Evl_acts_iff
 -- name    : PositivityTheory.ThKH.Evl.acts_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:06:55.494655+00:00
 -- url     : https://prove2.me/theorems/d291a56e-5c54-5428-95ea-7311d1e08239

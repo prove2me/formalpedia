@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_77.Thm_LinSSWorst_theorem_3_2
 -- name    : LinSSWorst.theorem_3_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:06:36.967552+00:00
 -- url     : https://prove2.me/theorems/fb779833-11a3-4b75-ac90-fbb856fbe99a
 -- title:

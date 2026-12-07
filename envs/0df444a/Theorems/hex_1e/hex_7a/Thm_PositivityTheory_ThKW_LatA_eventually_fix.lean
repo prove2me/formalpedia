@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_7a.Thm_PositivityTheory_ThKW_LatA_eventually_fix
 -- name    : PositivityTheory.ThKW.LatA.eventually_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:47:29.487226+00:00
 -- url     : https://prove2.me/theorems/1e7ab7ee-ded8-5932-b92d-0ad6a1a7a375

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_92.Def_TalagrandThinning_Cube
 -- name    : TalagrandThinning_Cube
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:38:53.087003+00:00
 -- url     : https://prove2.me/theorems/23920fd6-9c31-49e4-9a3d-7bb858168343
 -- title:

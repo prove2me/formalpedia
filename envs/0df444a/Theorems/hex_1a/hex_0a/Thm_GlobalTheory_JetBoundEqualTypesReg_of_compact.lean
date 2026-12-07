@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_0a.Thm_GlobalTheory_JetBoundEqualTypesReg_of_compact
 -- name    : GlobalTheory.JetBoundEqualTypesReg.of_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:34.202508+00:00
 -- url     : https://prove2.me/theorems/1a0a1b4d-4b3d-518d-84c5-3ba6e3bb779a

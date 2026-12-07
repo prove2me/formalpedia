@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_31.Thm_AgnosticTNS_Supplement_theorem_6_18
 -- name    : AgnosticTNS.Supplement.theorem_6_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:51:08.934353+00:00
 -- url     : https://prove2.me/theorems/43314749-512d-4ae4-96d9-5761321924aa
 -- title:

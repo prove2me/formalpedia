@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_19.Def_JakulinBratko_C
 -- name    : JakulinBratko_C
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:02:31.084116+00:00
 -- url     : https://prove2.me/theorems/6119f4e2-7d05-46db-95f2-0d95cf4f88f8
 -- title:

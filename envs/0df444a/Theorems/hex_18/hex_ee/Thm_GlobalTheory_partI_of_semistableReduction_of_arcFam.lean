@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ee.Thm_GlobalTheory_partI_of_semistableReduction_of_arcFam
 -- name    : GlobalTheory.partI_of_semistableReduction_of_arcFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:49:42.387115+00:00
 -- url     : https://prove2.me/theorems/18eea9e0-612e-5914-b30c-0c12d63cc041

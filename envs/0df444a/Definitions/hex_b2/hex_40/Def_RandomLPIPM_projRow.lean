@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_40.Def_RandomLPIPM_projRow
 -- name    : RandomLPIPM_projRow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:12.847311+00:00
 -- url     : https://prove2.me/theorems/b2406a6d-3c2b-428d-9cd5-c97fca057ddd
 -- title:

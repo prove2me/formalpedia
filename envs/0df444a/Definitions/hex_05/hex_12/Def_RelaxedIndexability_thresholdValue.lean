@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_12.Def_RelaxedIndexability_thresholdValue
 -- name    : RelaxedIndexability_thresholdValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:08.118537+00:00
 -- url     : https://prove2.me/theorems/051210ca-4517-44fe-b850-56e217d4bfe7
 -- title:

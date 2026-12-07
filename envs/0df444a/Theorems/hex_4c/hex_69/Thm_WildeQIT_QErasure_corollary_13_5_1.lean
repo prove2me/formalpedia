@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_69.Thm_WildeQIT_QErasure_corollary_13_5_1
 -- name    : WildeQIT.QErasure.corollary_13_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:58.606218+00:00
 -- url     : https://prove2.me/theorems/4c69f28e-2673-47ea-a880-28a0390bc860
 -- title:

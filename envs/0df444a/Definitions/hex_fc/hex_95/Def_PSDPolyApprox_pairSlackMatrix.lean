@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_95.Def_PSDPolyApprox_pairSlackMatrix
 -- name    : PSDPolyApprox_pairSlackMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:54.643222+00:00
 -- url     : https://prove2.me/theorems/fc953e9f-116f-41b5-bf94-84272e6a349d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_bc.Thm_GlobalTheory_FockSubstComm_pderiv_fockSubst_X
 -- name    : GlobalTheory.FockSubstComm.pderiv_fockSubst_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:13.318224+00:00
 -- url     : https://prove2.me/theorems/75bcfe41-8cc8-5aa6-8c78-977d760fdc48

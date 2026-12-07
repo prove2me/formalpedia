@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_41.Thm_P2M_PositivityTheory_LocInh__B_comp_4a8b9f7a1504
 -- name    : P2M_PositivityTheory_LocInh__B_comp_4a8b9f7a1504
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:46.296518+00:00
 -- url     : https://prove2.me/theorems/7541bb79-8376-5ed9-8506-a7faa472a3a9

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_b8.Thm_RandPurIso_Completion_claim_1
 -- name    : RandPurIso.Completion.claim_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:32:14.640207+00:00
 -- url     : https://prove2.me/theorems/9cb80b93-b2c9-407e-9ad2-fad68ce3b931
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_ed.Def_UncrowdedColoring_fOne
 -- name    : UncrowdedColoring_fOne
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:10:37.011122+00:00
 -- url     : https://prove2.me/theorems/bfedd5ce-2834-42e6-88c5-77f49ca7c797
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_44.Thm_TrustIPM_lemma_4
 -- name    : TrustIPM.lemma_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:17.864741+00:00
 -- url     : https://prove2.me/theorems/a4447294-0cf0-4bea-ba89-bad7fd93e85c
 -- title:

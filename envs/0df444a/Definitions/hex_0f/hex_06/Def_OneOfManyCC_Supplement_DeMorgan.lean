@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_06.Def_OneOfManyCC_Supplement_DeMorgan
 -- name    : OneOfManyCC_Supplement_DeMorgan
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:20:18.572646+00:00
 -- url     : https://prove2.me/theorems/0f06e805-bb7d-4877-b30f-717baa920f51
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_70.Thm_LocalBreadth_Supplement_theorem_9_1
 -- name    : LocalBreadth.Supplement.theorem_9_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:27:58.505571+00:00
 -- url     : https://prove2.me/theorems/1c708938-788a-44ca-883a-c821a2a169e0
 -- title:

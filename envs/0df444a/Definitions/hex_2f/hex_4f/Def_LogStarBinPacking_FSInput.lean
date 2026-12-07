@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_4f.Def_LogStarBinPacking_FSInput
 -- name    : LogStarBinPacking_FSInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:43.497337+00:00
 -- url     : https://prove2.me/theorems/2f4f556f-7cc0-49ce-b3fd-aea64d775f57
 -- title:

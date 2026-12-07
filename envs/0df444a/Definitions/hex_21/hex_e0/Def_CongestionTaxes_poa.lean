@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_e0.Def_CongestionTaxes_poa
 -- name    : CongestionTaxes_poa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:30.067823+00:00
 -- url     : https://prove2.me/theorems/21e02917-80ee-4ecc-8b24-e6bb11077985
 -- title:

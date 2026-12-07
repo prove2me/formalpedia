@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_0a.Def_RedundancyHT_cosCount
 -- name    : RedundancyHT_cosCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:52.231202+00:00
 -- url     : https://prove2.me/theorems/450acc0a-de30-4568-9125-52ecd6f876cd
 -- title:

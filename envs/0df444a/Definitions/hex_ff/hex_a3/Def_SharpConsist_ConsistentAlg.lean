@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_a3.Def_SharpConsist_ConsistentAlg
 -- name    : SharpConsist_ConsistentAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:10:19.534871+00:00
 -- url     : https://prove2.me/theorems/ffa3d56e-7810-47fe-90d5-0ef6c2f18f6d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_1b.Thm_QThermalClassical_lemma_11
 -- name    : QThermalClassical.lemma_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:47.447984+00:00
 -- url     : https://prove2.me/theorems/ce1bb49f-12bf-46f6-b278-7e63928f018e
 -- title:

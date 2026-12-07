@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_73.Def_DCAExtrap_IsDCAeRun
 -- name    : DCAExtrap_IsDCAeRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:23.686814+00:00
 -- url     : https://prove2.me/theorems/3c73bd69-eb18-462c-8027-03fbe63bfc15
 -- title:

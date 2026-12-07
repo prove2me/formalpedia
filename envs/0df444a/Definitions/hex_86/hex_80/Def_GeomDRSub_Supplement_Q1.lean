@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_80.Def_GeomDRSub_Supplement_Q1
 -- name    : GeomDRSub_Supplement_Q1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:48:59.055198+00:00
 -- url     : https://prove2.me/theorems/868027e8-0556-475e-aae6-c79bea9446b5
 -- title:

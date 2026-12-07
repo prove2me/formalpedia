@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_06.Thm_FewExperts_sec3_1_mixed_to_sampled
 -- name    : FewExperts.sec3_1_mixed_to_sampled
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:13.915557+00:00
 -- url     : https://prove2.me/theorems/8006428c-32bc-4528-ba0c-3f7949722ad3
 -- title:

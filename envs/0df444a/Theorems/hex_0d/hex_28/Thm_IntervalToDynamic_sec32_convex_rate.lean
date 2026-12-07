@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_28.Thm_IntervalToDynamic_sec32_convex_rate
 -- name    : IntervalToDynamic.sec32_convex_rate
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:21:19.440985+00:00
 -- url     : https://prove2.me/theorems/0d28d63e-ce24-4133-aa29-d83c59787637
 -- title:

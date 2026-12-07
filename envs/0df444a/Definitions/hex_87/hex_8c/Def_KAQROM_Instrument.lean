@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_8c.Def_KAQROM_Instrument
 -- name    : KAQROM_Instrument
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:29:27.691458+00:00
 -- url     : https://prove2.me/theorems/878c2e50-b139-4ecc-8bcf-073f1121ca4d
 -- title:

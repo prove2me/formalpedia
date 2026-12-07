@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_0b.Def_LocalBreadth_bTop
 -- name    : LocalBreadth_bTop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:56.939834+00:00
 -- url     : https://prove2.me/theorems/7f0b093e-c9dc-41c9-81b5-0e4f04c723fb
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_cb.Thm_GlobalTheory_RankDescent_thetaSeries_mem_goodTypeForms
 -- name    : GlobalTheory.RankDescent.thetaSeries_mem_goodTypeForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:54:50.417675+00:00
 -- url     : https://prove2.me/theorems/69cb15a7-5231-52b6-927a-74b361f90094

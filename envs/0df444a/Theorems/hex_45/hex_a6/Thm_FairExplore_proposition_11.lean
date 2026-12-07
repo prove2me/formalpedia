@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_a6.Thm_FairExplore_proposition_11
 -- name    : FairExplore.proposition_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:18:18.893187+00:00
 -- url     : https://prove2.me/theorems/45a6ea14-78e9-4f0d-9e48-a200e31b5f53
 -- title:

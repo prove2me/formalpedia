@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_f5.Thm_GlobalTheory_T_semilinear_symm_fixes_unit_section_genericFibre
 -- name    : GlobalTheory.T.semilinear_symm_fixes_unit_section_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:34.485977+00:00
 -- url     : https://prove2.me/theorems/b8f54bf9-a226-50ac-8ee2-89177616b484

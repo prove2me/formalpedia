@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ee.Thm_P2M_PositivityTheory_SiegelWeilFormula_kunf_cells__a3a59cf70ae3
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_kunf_cells__a3a59cf70ae3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:12.419636+00:00
 -- url     : https://prove2.me/theorems/47ee2141-a9e0-5e15-92ae-ef329fd07d19

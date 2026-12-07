@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_33.Thm_QiOPoQ_theorem_4_7_public_poq
 -- name    : QiOPoQ.theorem_4_7_public_poq
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:09:18.627317+00:00
 -- url     : https://prove2.me/theorems/8433dc25-dc6d-45e2-b674-6a6298f6e032
 -- title:

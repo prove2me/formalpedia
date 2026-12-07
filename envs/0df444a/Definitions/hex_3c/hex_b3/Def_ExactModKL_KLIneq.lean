@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_b3.Def_ExactModKL_KLIneq
 -- name    : ExactModKL_KLIneq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:55:52.781769+00:00
 -- url     : https://prove2.me/theorems/3cb338b1-989d-41ea-b635-496dc7fbf3cc
 -- title:

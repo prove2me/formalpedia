@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_f9.Thm_CorrelatedLocalSearch_spectral_estimate
 -- name    : CorrelatedLocalSearch.spectral_estimate
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:06.208572+00:00
 -- url     : https://prove2.me/theorems/b1f98ad4-c877-4c9d-bfe7-c88da6d53817
 -- title:

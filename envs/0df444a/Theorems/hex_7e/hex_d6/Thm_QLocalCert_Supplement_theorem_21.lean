@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_d6.Thm_QLocalCert_Supplement_theorem_21
 -- name    : QLocalCert.Supplement.theorem_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:41:07.969876+00:00
 -- url     : https://prove2.me/theorems/7ed67402-a8ba-41f1-beeb-ebbefe3f33c0
 -- title:

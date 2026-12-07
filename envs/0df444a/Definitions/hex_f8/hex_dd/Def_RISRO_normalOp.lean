@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_dd.Def_RISRO_normalOp
 -- name    : RISRO_normalOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:32:41.609718+00:00
 -- url     : https://prove2.me/theorems/f8dde309-3137-4161-ae44-cb4b419fda30
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_9d.Thm_SelfSelReg_Supplement_theorem_8_1
 -- name    : SelfSelReg.Supplement.theorem_8_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:21:44.119589+00:00
 -- url     : https://prove2.me/theorems/d29d8c30-d973-4a5f-8e9e-b579b380192e
 -- title:

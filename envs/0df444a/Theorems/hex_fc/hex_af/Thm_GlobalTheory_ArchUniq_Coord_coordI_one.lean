@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_af.Thm_GlobalTheory_ArchUniq_Coord_coordI_one
 -- name    : GlobalTheory.ArchUniq.Coord.coordI_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:37:18.578732+00:00
 -- url     : https://prove2.me/theorems/fcaf7742-68d3-51d7-8c1c-d58d1b6166f4

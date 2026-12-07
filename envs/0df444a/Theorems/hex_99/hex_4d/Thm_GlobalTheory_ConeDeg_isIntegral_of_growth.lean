@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_4d.Thm_GlobalTheory_ConeDeg_isIntegral_of_growth
 -- name    : GlobalTheory.ConeDeg.isIntegral_of_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:24:31.516616+00:00
 -- url     : https://prove2.me/theorems/994de867-52b3-51ec-9121-a07da95ccb91

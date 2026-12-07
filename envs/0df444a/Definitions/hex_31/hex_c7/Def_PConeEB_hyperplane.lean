@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_c7.Def_PConeEB_hyperplane
 -- name    : PConeEB_hyperplane
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:12.311478+00:00
 -- url     : https://prove2.me/theorems/31c7b96d-ad8c-458c-b107-7b1a6e8b8ce9
 -- title:

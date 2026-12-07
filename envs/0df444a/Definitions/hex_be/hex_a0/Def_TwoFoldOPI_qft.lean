@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_a0.Def_TwoFoldOPI_qft
 -- name    : TwoFoldOPI_qft
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:44.657975+00:00
 -- url     : https://prove2.me/theorems/bea0e277-c5c7-425f-ba59-1d0711055715
 -- title:

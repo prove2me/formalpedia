@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_3b.Def_NearOptOWF_OracleDist_run
 -- name    : NearOptOWF_OracleDist_run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:05.195996+00:00
 -- url     : https://prove2.me/theorems/8b3b2831-0603-4ce6-83cf-4fed282d30da
 -- title:

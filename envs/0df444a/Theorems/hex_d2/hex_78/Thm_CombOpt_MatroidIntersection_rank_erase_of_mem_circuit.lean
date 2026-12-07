@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_78.Thm_CombOpt_MatroidIntersection_rank_erase_of_mem_circuit
 -- name    : CombOpt.MatroidIntersection.rank_erase_of_mem_circuit
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:24.201028+00:00
 -- url     : https://prove2.me/theorems/d2784b6b-dc13-4d68-a9ce-2d9733e3cc14
 -- title:

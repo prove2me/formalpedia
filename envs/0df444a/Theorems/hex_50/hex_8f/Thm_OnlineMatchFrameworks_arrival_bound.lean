@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_8f.Thm_OnlineMatchFrameworks_arrival_bound
 -- name    : OnlineMatchFrameworks.arrival_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:53.665191+00:00
 -- url     : https://prove2.me/theorems/508f6259-a31a-477f-b7f4-87f78251b2ea
 -- title:

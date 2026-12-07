@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_ea.Def_OracleStateHSP_V
 -- name    : OracleStateHSP_V
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:28:25.699467+00:00
 -- url     : https://prove2.me/theorems/41eabdd7-0d67-478e-9270-5b02f0478dfb
 -- title:

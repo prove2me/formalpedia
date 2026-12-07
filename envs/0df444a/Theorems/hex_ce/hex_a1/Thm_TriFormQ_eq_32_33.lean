@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_a1.Thm_TriFormQ_eq_32_33
 -- name    : TriFormQ.eq_32_33
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:52.079629+00:00
 -- url     : https://prove2.me/theorems/cea1a0d2-b8f0-4183-92d5-eeb4bea57d25
 -- title:

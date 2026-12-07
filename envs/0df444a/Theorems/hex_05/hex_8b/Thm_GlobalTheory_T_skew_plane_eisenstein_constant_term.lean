@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_8b.Thm_GlobalTheory_T_skew_plane_eisenstein_constant_term
 -- name    : GlobalTheory.T.skew_plane_eisenstein_constant_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:31:55.112352+00:00
 -- url     : https://prove2.me/theorems/058b8a3c-2fc6-5f0f-adf4-6492f743a66b

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_ec.Thm_QIndInf_Supplement_theorem_4_4
 -- name    : QIndInf.Supplement.theorem_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:28:54.576753+00:00
 -- url     : https://prove2.me/theorems/f8ec0125-4d75-4009-8773-433a6aa7f5e7
 -- title:

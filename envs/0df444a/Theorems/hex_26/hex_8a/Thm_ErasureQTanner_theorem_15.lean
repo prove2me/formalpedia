@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_8a.Thm_ErasureQTanner_theorem_15
 -- name    : ErasureQTanner.theorem_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:08:10.588766+00:00
 -- url     : https://prove2.me/theorems/268a0b41-db4c-40a5-82d4-5cf39ac9a1c6
 -- title:

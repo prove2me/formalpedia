@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_64.Thm_PolygonPack_lemma_E_4
 -- name    : PolygonPack.lemma_E_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:58:37.045305+00:00
 -- url     : https://prove2.me/theorems/cf6428db-16bc-49ca-b7d7-d8c562399a29
 -- title:

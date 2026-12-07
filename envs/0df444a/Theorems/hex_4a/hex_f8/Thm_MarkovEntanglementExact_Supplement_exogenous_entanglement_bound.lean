@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_f8.Thm_MarkovEntanglementExact_Supplement_exogenous_entanglement_bound
 -- name    : MarkovEntanglementExact.Supplement.exogenous_entanglement_bound
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:54:23.095249+00:00
 -- url     : https://prove2.me/theorems/4af8fc10-03a0-445c-808d-b3698bbb8060
 -- title:

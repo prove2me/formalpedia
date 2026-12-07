@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_a5.Def_MNLStability_Gval
 -- name    : MNLStability_Gval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:05.480111+00:00
 -- url     : https://prove2.me/theorems/20a52fee-e746-4a8a-808a-829afcde1875
 -- title:

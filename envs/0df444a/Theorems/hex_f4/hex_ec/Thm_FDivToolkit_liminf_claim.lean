@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_ec.Thm_FDivToolkit_liminf_claim
 -- name    : FDivToolkit.liminf_claim
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:22:27.65558+00:00
 -- url     : https://prove2.me/theorems/f4ec0dc0-d69e-4bba-8fd8-651dd02b5537
 -- title:

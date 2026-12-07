@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_14.Def_SteinerCutDominants_intersecting
 -- name    : SteinerCutDominants_intersecting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:41.062715+00:00
 -- url     : https://prove2.me/theorems/b114726b-6d91-49cb-8c60-7d2e42d72385
 -- title:

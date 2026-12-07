@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_1e.Def_DynSort_cost
 -- name    : DynSort_cost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:33:18.56596+00:00
 -- url     : https://prove2.me/theorems/ce1e5f0b-a9b5-4344-b486-c812cfd964df
 -- title:

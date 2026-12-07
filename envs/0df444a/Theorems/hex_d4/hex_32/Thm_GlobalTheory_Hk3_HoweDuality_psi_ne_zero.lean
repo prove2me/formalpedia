@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_32.Thm_GlobalTheory_Hk3_HoweDuality_psi_ne_zero
 -- name    : GlobalTheory.Hk3.HoweDuality.psi_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:03.173583+00:00
 -- url     : https://prove2.me/theorems/d4324303-61d8-5719-9f56-8bf95ecd5ff8

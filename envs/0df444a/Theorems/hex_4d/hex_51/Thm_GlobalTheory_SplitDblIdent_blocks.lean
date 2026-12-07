@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_51.Thm_GlobalTheory_SplitDblIdent_blocks
 -- name    : GlobalTheory.SplitDblIdent.blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:50.934676+00:00
 -- url     : https://prove2.me/theorems/4d51207e-c7dc-5ab5-b7ad-4d405221ea86

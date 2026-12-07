@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_89.Thm_SepCostShare_exchange_count
 -- name    : SepCostShare.exchange_count
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:53.041999+00:00
 -- url     : https://prove2.me/theorems/4089afe8-035e-4d61-9fac-9d653d2ee215
 -- title:

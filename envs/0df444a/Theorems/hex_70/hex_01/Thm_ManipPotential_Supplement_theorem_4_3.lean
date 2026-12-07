@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_01.Thm_ManipPotential_Supplement_theorem_4_3
 -- name    : ManipPotential.Supplement.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:10:08.483577+00:00
 -- url     : https://prove2.me/theorems/70018eb8-b69e-4ab7-a51f-f4c8c34f5338
 -- title:

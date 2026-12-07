@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_bc.Def_CubicProductLB_ListedMonomial
 -- name    : CubicProductLB_ListedMonomial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:12:46.285012+00:00
 -- url     : https://prove2.me/theorems/43bcb177-1812-4e2b-b158-d8975453d330
 -- title:

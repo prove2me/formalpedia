@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_6f.Def_AggStatePG_IsFirstOrderStationary
 -- name    : AggStatePG_IsFirstOrderStationary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:51.772094+00:00
 -- url     : https://prove2.me/theorems/a26f3983-aa50-420d-b158-9db357e2c270
 -- title:

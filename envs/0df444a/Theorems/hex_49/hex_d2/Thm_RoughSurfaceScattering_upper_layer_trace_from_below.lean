@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_d2.Thm_RoughSurfaceScattering_upper_layer_trace_from_below
 -- name    : RoughSurfaceScattering.upper_layer_trace_from_below
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T02:09:43.878552+00:00
 -- url     : https://prove2.me/theorems/49d2ea9a-2535-521f-9b9e-cec63c15d401

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_3b.Def_IntroDelayAMDP_AlgParams
 -- name    : IntroDelayAMDP_AlgParams
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:59.76421+00:00
 -- url     : https://prove2.me/theorems/fd3be660-b944-4829-8513-a060a001e268
 -- title:

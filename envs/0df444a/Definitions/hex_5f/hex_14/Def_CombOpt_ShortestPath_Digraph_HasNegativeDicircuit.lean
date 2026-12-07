@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_14.Def_CombOpt_ShortestPath_Digraph_HasNegativeDicircuit
 -- name    : CombOpt_ShortestPath_Digraph_HasNegativeDicircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:03:00.714707+00:00
 -- url     : https://prove2.me/theorems/5f1489cf-90ce-4011-9749-fd72e6905805
 -- title:

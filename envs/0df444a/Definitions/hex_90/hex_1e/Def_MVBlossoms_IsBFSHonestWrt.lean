@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_1e.Def_MVBlossoms_IsBFSHonestWrt
 -- name    : MVBlossoms_IsBFSHonestWrt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:41:00.320788+00:00
 -- url     : https://prove2.me/theorems/901e7273-863c-464a-9e45-8a86b2023e14
 -- title:

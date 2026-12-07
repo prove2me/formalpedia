@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_ed.Def_SerialBatchTardy_Construction
 -- name    : SerialBatchTardy_Construction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:55.940839+00:00
 -- url     : https://prove2.me/theorems/5fed02bb-cac9-47c2-aa39-92eaf311d806
 -- title:

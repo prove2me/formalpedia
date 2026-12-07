@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_39.Thm_PathRecording_epr_isometry
 -- name    : PathRecording.epr_isometry
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:08:22.276201+00:00
 -- url     : https://prove2.me/theorems/e0395186-d55b-4474-947c-fe676675bd08
 -- title:

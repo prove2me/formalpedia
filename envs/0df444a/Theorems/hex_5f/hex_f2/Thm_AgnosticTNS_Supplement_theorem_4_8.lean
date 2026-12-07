@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_f2.Thm_AgnosticTNS_Supplement_theorem_4_8
 -- name    : AgnosticTNS.Supplement.theorem_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:44:55.647301+00:00
 -- url     : https://prove2.me/theorems/5ff2b7aa-3a9c-4af9-bfa3-b001861bda95
 -- title:

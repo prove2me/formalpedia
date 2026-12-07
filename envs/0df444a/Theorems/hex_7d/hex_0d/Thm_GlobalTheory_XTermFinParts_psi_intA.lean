@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_0d.Thm_GlobalTheory_XTermFinParts_psi_intA
 -- name    : GlobalTheory.XTermFinParts.psi_intA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:47:29.933303+00:00
 -- url     : https://prove2.me/theorems/7d0daa34-22f4-5fb7-843e-56fa507c19b9

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_d9.Thm_TradeAgentNV_theorem_1
 -- name    : TradeAgentNV.theorem_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:31:12.766505+00:00
 -- url     : https://prove2.me/theorems/3dd99a19-717b-4f28-b262-5de0e01ecab6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_63.Thm_KarpLiptonOM_Supplement_theorem_A_6_3
 -- name    : KarpLiptonOM.Supplement.theorem_A_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:45:16.346223+00:00
 -- url     : https://prove2.me/theorems/d6639b4d-d06c-48aa-8f2c-6ee6ae515864
 -- title:

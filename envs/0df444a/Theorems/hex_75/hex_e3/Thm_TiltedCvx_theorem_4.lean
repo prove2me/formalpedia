@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_e3.Thm_TiltedCvx_theorem_4
 -- name    : TiltedCvx.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:07.645564+00:00
 -- url     : https://prove2.me/theorems/75e337de-bfc7-4d05-a30f-eae1b530b077
 -- title:

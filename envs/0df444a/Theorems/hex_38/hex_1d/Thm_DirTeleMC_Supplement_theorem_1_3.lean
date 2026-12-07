@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_1d.Thm_DirTeleMC_Supplement_theorem_1_3
 -- name    : DirTeleMC.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:44:38.564322+00:00
 -- url     : https://prove2.me/theorems/381d14f8-1123-42bc-afc3-2c145187d893
 -- title:

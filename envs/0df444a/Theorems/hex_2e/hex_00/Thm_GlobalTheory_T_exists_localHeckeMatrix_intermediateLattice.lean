@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_00.Thm_GlobalTheory_T_exists_localHeckeMatrix_intermediateLattice
 -- name    : GlobalTheory.T.exists_localHeckeMatrix_intermediateLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:54.227365+00:00
 -- url     : https://prove2.me/theorems/2e007b66-f3ce-5171-9fb7-2ab3d58607ad

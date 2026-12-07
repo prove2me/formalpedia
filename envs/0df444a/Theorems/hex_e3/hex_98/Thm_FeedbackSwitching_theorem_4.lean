@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_98.Thm_FeedbackSwitching_theorem_4
 -- name    : FeedbackSwitching.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:42:19.437285+00:00
 -- url     : https://prove2.me/theorems/e3989fc7-d3be-4806-baaf-55bf68cb7e83
 -- title:

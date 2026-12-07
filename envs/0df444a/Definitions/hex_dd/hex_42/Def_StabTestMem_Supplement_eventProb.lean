@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_42.Def_StabTestMem_Supplement_eventProb
 -- name    : StabTestMem_Supplement_eventProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:38:50.072209+00:00
 -- url     : https://prove2.me/theorems/dd421090-e184-4d26-ac1e-481f3e28a2a1
 -- title:

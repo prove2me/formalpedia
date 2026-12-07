@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_4a.Def_ErasureQTanner_inputWords
 -- name    : ErasureQTanner_inputWords
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:41.915213+00:00
 -- url     : https://prove2.me/theorems/ff4a269a-ba76-4291-b0e4-4f9bb034a999
 -- title:

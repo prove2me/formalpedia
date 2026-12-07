@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_fe.Thm_GlobalTheory_T_weakWeilRep_eq_unit_smul_oscillator_real_points
 -- name    : GlobalTheory.T.weakWeilRep_eq_unit_smul_oscillator_real_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:17:09.238856+00:00
 -- url     : https://prove2.me/theorems/47feae6c-ad59-5800-98fc-6a5bbd4d67fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_98.Thm_GlobalTheory_CompanionTheory_RmModel_herm_frame
 -- name    : GlobalTheory.CompanionTheory.RmModel.herm_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:08:03.511148+00:00
 -- url     : https://prove2.me/theorems/46981507-2548-5748-85c8-977737847650

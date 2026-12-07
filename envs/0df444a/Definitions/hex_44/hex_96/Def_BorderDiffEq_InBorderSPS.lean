@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_96.Def_BorderDiffEq_InBorderSPS
 -- name    : BorderDiffEq_InBorderSPS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:27:34.096616+00:00
 -- url     : https://prove2.me/theorems/44961232-7ec4-4a27-91fd-74aca3da7c7e
 -- title:

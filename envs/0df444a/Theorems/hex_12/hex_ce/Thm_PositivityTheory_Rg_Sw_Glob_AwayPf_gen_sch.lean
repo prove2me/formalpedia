@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_ce.Thm_PositivityTheory_Rg_Sw_Glob_AwayPf_gen_sch
 -- name    : PositivityTheory.Rg.Sw.Glob.AwayPf.gen_sch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:22:22.958152+00:00
 -- url     : https://prove2.me/theorems/12ce1b7e-d216-5cf2-9036-ea5df696aa20

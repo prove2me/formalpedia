@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_e7.Def_DHRUniq_LQCCFamily
 -- name    : DHRUniq_LQCCFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:44.58235+00:00
 -- url     : https://prove2.me/theorems/aee73c47-106a-4d28-b70d-d0616fc046ff
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_77.Thm_ZhangCFL_theorem_3_3
 -- name    : ZhangCFL.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:51:02.863019+00:00
 -- url     : https://prove2.me/theorems/8677c34c-d8e4-462d-aae1-64742331d143
 -- title:

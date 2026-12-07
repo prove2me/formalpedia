@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_12.Def_RQCMoments_Supplement_inducedMeasure
 -- name    : RQCMoments_Supplement_inducedMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:46:56.079956+00:00
 -- url     : https://prove2.me/theorems/e412c158-0a4a-452a-9544-7a7dd5f9397b
 -- title:

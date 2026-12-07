@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ba.Thm_GlobalTheory_SepClosedDivisible_divisible_algClosure
 -- name    : GlobalTheory.SepClosedDivisible.divisible_algClosure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:56:08.315459+00:00
 -- url     : https://prove2.me/theorems/97ba379a-29cf-5d50-aebf-fbf8aa828fe6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_4e.Thm_GlobalTheory_ConjFinArch_smul_tmul_AF
 -- name    : GlobalTheory.ConjFinArch.smul_tmul_AF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:10.616999+00:00
 -- url     : https://prove2.me/theorems/c64e8604-146c-5685-922a-93e6b914c338

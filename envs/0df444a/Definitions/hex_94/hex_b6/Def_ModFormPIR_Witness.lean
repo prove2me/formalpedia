@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_b6.Def_ModFormPIR_Witness
 -- name    : ModFormPIR_Witness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:00:03.330288+00:00
 -- url     : https://prove2.me/theorems/94b6eaf6-09fd-4647-aab1-3b498e940f3f
 -- title:

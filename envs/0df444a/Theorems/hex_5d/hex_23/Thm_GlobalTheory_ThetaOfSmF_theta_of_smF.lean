@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_23.Thm_GlobalTheory_ThetaOfSmF_theta_of_smF
 -- name    : GlobalTheory.ThetaOfSmF.theta_of_smF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:19:19.25207+00:00
 -- url     : https://prove2.me/theorems/5d23cc19-bbfc-5607-8ae1-8afbbd9f00b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_d4.Thm_GlobalTheory_T_infinite_tensor_bound
 -- name    : GlobalTheory.T.infinite_tensor_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:51:07.673091+00:00
 -- url     : https://prove2.me/theorems/dfd4720b-f20d-5b1e-a31f-3d45bf1371bf

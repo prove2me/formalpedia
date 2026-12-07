@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_c8.Def_EulerSparsify_HalfStepGood
 -- name    : EulerSparsify_HalfStepGood
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:34.166357+00:00
 -- url     : https://prove2.me/theorems/2ec87dd6-210e-4e45-981d-9a6f370245fa
 -- title:

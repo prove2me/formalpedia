@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_b9.Def_BiasVarianceMinimax_mseWeighted
 -- name    : BiasVarianceMinimax_mseWeighted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:01.007452+00:00
 -- url     : https://prove2.me/theorems/2bb91d83-f576-4bdc-9fd1-91d49017f5fd
 -- title:

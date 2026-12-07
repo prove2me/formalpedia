@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_10.Thm_GlobalTheory_BCT_HopLev2_index_pi_univ
 -- name    : GlobalTheory.BCT.HopLev2.index_pi_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:52.347832+00:00
 -- url     : https://prove2.me/theorems/9810cb10-0f16-5e73-8079-0b4c2aca6e23

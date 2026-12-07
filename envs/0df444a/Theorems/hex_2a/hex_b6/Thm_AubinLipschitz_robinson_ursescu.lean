@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_b6.Thm_AubinLipschitz_robinson_ursescu
 -- name    : AubinLipschitz.robinson_ursescu
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:20.66892+00:00
 -- url     : https://prove2.me/theorems/2ab649e5-3fd3-4c15-bdf0-39521b689ade
 -- title:

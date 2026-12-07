@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_00.Thm_PositivityTheory_Rg_Sw_Glob_RhoH_compAt_cT_mul
 -- name    : PositivityTheory.Rg.Sw.Glob.RhoH.compAt_cT_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:49.8915+00:00
 -- url     : https://prove2.me/theorems/cc0071e5-8c40-58aa-819a-52f8f07e5941

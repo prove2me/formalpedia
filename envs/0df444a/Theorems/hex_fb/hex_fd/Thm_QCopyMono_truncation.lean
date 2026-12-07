@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_fd.Thm_QCopyMono_truncation
 -- name    : QCopyMono.truncation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:48.836804+00:00
 -- url     : https://prove2.me/theorems/fbfd87d0-3016-4c6f-8f6b-f498658f144c
 -- title:

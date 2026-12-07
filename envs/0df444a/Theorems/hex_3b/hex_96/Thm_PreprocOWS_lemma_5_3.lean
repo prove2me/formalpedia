@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_96.Thm_PreprocOWS_lemma_5_3
 -- name    : PreprocOWS.lemma_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:32:42.917766+00:00
 -- url     : https://prove2.me/theorems/3b962d12-0914-4835-9398-86ca7fa856ce
 -- title:

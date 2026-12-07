@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_78.Def_QMCBeyondHK_IsThinningDensity
 -- name    : QMCBeyondHK_IsThinningDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:09.814917+00:00
 -- url     : https://prove2.me/theorems/0d78c1af-3ba6-4ff9-b8e9-1e6834abce24
 -- title:
