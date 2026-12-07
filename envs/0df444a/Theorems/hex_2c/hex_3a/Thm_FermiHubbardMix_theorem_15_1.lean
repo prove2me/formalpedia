@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_3a.Thm_FermiHubbardMix_theorem_15_1
 -- name    : FermiHubbardMix.theorem_15_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:12.341973+00:00
 -- url     : https://prove2.me/theorems/2c3adf56-0c38-466e-9d2d-6db487fe04ad
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_68.Thm_GlobalTheory_CoefInteg_eq_nsmul_of_parts
 -- name    : GlobalTheory.CoefInteg.eq_nsmul_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:23:10.676258+00:00
 -- url     : https://prove2.me/theorems/2a68dbb7-81be-5b0b-8fbd-c5e4f584f9ce

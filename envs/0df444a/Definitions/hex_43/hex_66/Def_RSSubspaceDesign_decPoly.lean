@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_66.Def_RSSubspaceDesign_decPoly
 -- name    : RSSubspaceDesign_decPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:25:33.588363+00:00
 -- url     : https://prove2.me/theorems/43664560-b8c5-44f0-9889-1a268ab4967c
 -- title:

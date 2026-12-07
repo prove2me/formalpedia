@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_fe.Thm_GlobalTheory_T_determinantIdeal_normOne_char_unitary_smul
 -- name    : GlobalTheory.T.determinantIdeal_normOne_char_unitary_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:56.51349+00:00
 -- url     : https://prove2.me/theorems/42feaa66-0c74-565b-8cc6-c7aeed28dfc1

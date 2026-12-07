@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_c9.Thm_MinorityDynamics_theorem_1_1
 -- name    : MinorityDynamics.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:17:48.226132+00:00
 -- url     : https://prove2.me/theorems/60c9d153-5557-4902-a6ff-c2c780f8e6c0
 -- title:

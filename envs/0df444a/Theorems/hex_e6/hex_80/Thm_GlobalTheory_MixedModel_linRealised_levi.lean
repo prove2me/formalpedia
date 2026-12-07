@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_80.Thm_GlobalTheory_MixedModel_linRealised_levi
 -- name    : GlobalTheory.MixedModel.linRealised_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:38.035799+00:00
 -- url     : https://prove2.me/theorems/e680734b-f170-5c07-94e8-dc00efd89e5b

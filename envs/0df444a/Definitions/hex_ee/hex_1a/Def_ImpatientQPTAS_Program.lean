@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_1a.Def_ImpatientQPTAS_Program
 -- name    : ImpatientQPTAS_Program
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:35.936838+00:00
 -- url     : https://prove2.me/theorems/ee1ac4ea-6951-4ada-b96a-6cbe8106f4eb
 -- title:

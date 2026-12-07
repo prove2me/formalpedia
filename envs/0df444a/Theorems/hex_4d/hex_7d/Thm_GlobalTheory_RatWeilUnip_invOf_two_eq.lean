@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_7d.Thm_GlobalTheory_RatWeilUnip_invOf_two_eq
 -- name    : GlobalTheory.RatWeilUnip.invOf_two_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:57:00.567324+00:00
 -- url     : https://prove2.me/theorems/4d7dc587-18c3-5e9c-bc8a-743a33693abd

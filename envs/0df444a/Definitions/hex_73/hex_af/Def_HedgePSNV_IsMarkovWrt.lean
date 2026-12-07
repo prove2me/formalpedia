@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_af.Def_HedgePSNV_IsMarkovWrt
 -- name    : HedgePSNV_IsMarkovWrt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:00:26.246251+00:00
 -- url     : https://prove2.me/theorems/73afb2aa-5600-4e1a-b5a3-1c8556d3bcfd
 -- title:

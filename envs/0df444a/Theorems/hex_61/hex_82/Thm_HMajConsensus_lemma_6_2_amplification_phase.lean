@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_82.Thm_HMajConsensus_lemma_6_2_amplification_phase
 -- name    : HMajConsensus.lemma_6_2_amplification_phase
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:45.801824+00:00
 -- url     : https://prove2.me/theorems/61823c51-48b0-47fc-b70d-e47d7bac5b43
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_83.Thm_MenuCostPricing_eq_9_11
 -- name    : MenuCostPricing.eq_9_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:38:18.457504+00:00
 -- url     : https://prove2.me/theorems/b38314ff-6eb1-4c55-9c78-a14ae6517137
 -- title:

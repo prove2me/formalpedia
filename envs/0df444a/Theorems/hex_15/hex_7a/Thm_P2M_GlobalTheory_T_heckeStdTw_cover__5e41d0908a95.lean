@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_7a.Thm_P2M_GlobalTheory_T_heckeStdTw_cover__5e41d0908a95
 -- name    : P2M_GlobalTheory_T_heckeStdTw_cover__5e41d0908a95
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:18:18.832381+00:00
 -- url     : https://prove2.me/theorems/157a0856-1a26-5bbd-9614-bf21d24804e6

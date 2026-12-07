@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_e7.Thm_ContAssortLogit_theorem_1
 -- name    : ContAssortLogit.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:43.356188+00:00
 -- url     : https://prove2.me/theorems/e3e7e014-823e-45ec-a2b1-7b38520d7583
 -- title:

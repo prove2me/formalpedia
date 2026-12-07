@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_2a.Thm_SmoothBerr_Supplement_theorem_9_2
 -- name    : SmoothBerr.Supplement.theorem_9_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:57:17.429197+00:00
 -- url     : https://prove2.me/theorems/de2a4270-a638-4797-92cb-dd6390c7ce9a
 -- title:

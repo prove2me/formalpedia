@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_43.Thm_QCopyMono_theorem_1
 -- name    : QCopyMono.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:33.852186+00:00
 -- url     : https://prove2.me/theorems/c2434e52-9b7c-4055-8272-fd7fa55132ca
 -- title:

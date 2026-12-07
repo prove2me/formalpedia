@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_0f.Thm_GlobalTheory_T_extremalVector_matrixCoeff_holomorphicType
 -- name    : GlobalTheory.T.extremalVector_matrixCoeff_holomorphicType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:09:08.953426+00:00
 -- url     : https://prove2.me/theorems/dc0f7151-d7e1-5f70-9a8f-7b1b1e8abfb0

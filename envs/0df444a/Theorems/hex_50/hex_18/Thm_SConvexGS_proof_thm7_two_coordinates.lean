@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_18.Thm_SConvexGS_proof_thm7_two_coordinates
 -- name    : SConvexGS.proof_thm7_two_coordinates
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:54.600589+00:00
 -- url     : https://prove2.me/theorems/5018f033-6694-4d8b-a5a3-fc2a25c84ec2
 -- title:

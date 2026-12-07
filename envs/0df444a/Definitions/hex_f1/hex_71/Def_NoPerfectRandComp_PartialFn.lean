@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_71.Def_NoPerfectRandComp_PartialFn
 -- name    : NoPerfectRandComp_PartialFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:15.532205+00:00
 -- url     : https://prove2.me/theorems/f171a950-3363-44dc-a5a0-a33364ad5823
 -- title:

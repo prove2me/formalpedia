@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_b4.Thm_SparseBatchBandit_high_prob_regret
 -- name    : SparseBatchBandit.high_prob_regret
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:35:46.668181+00:00
 -- url     : https://prove2.me/theorems/fdb4b710-23d5-4c66-bd6a-3596b9436a91
 -- title:

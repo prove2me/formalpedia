@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_52.Thm_PositivityTheory_Rg_Rs_SliceClasses_E_G_shift
 -- name    : PositivityTheory.Rg.Rs.SliceClasses.E_G_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:12:13.939379+00:00
 -- url     : https://prove2.me/theorems/db52a1dc-8812-519d-aed5-e0d6c4274a16

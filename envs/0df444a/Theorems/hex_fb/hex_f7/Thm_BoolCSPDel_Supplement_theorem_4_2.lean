@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_f7.Thm_BoolCSPDel_Supplement_theorem_4_2
 -- name    : BoolCSPDel.Supplement.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:07:29.532194+00:00
 -- url     : https://prove2.me/theorems/fbf72e74-9acf-4a2b-ae18-92c6a136906c
 -- title:

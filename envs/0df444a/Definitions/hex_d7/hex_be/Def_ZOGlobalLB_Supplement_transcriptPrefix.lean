@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_be.Def_ZOGlobalLB_Supplement_transcriptPrefix
 -- name    : ZOGlobalLB_Supplement_transcriptPrefix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:49:24.063366+00:00
 -- url     : https://prove2.me/theorems/d7bed11a-512e-4199-b592-ee35a617d921
 -- title:

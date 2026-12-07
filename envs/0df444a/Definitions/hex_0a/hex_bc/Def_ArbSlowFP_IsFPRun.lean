@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_bc.Def_ArbSlowFP_IsFPRun
 -- name    : ArbSlowFP_IsFPRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:45:49.155203+00:00
 -- url     : https://prove2.me/theorems/0abc7a07-c037-4ba0-bd85-d2cb60ac83a7
 -- title:

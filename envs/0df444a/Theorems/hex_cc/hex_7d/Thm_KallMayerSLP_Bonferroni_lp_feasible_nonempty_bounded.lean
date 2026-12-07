@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_7d.Thm_KallMayerSLP_Bonferroni_lp_feasible_nonempty_bounded
 -- name    : KallMayerSLP.Bonferroni.lp_feasible_nonempty_bounded
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:32.319012+00:00
 -- url     : https://prove2.me/theorems/cc7d79d1-50f5-470d-9d06-20bcb0dce402
 -- title:

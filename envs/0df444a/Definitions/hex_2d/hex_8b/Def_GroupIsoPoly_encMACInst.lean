@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_8b.Def_GroupIsoPoly_encMACInst
 -- name    : GroupIsoPoly_encMACInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:53:52.099206+00:00
 -- url     : https://prove2.me/theorems/2d8b6d8b-25e1-4bb5-93ca-8eeae397d5cc
 -- title:

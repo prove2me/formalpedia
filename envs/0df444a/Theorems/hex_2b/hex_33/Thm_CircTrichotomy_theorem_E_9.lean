@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_33.Thm_CircTrichotomy_theorem_E_9
 -- name    : CircTrichotomy.theorem_E_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:00:32.670464+00:00
 -- url     : https://prove2.me/theorems/2b33a770-ef4e-4f15-8390-7c43b5c56515
 -- title:

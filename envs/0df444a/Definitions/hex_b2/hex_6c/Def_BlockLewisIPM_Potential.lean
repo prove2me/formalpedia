@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_6c.Def_BlockLewisIPM_Potential
 -- name    : BlockLewisIPM_Potential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:49:45.206503+00:00
 -- url     : https://prove2.me/theorems/b26cc0d6-0d03-431b-a56b-6dd9d32dca76
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_2a.Thm_GlobalTheory_SympUnip_hasOp_unipM
 -- name    : GlobalTheory.SympUnip.hasOp_unipM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:52.944569+00:00
 -- url     : https://prove2.me/theorems/f62ab357-5a76-5768-94b6-e5980c3bdb3f

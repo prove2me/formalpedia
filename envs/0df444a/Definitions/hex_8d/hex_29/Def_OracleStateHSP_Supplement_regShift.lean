@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_29.Def_OracleStateHSP_Supplement_regShift
 -- name    : OracleStateHSP_Supplement_regShift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:11:03.133618+00:00
 -- url     : https://prove2.me/theorems/8d29f2f5-d147-4ef2-9bc2-759ff1d302ab
 -- title:

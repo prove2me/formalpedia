@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_4a.Thm_GlobalTheory_T_conjugateSplitting_unramified_hyperspecial_fix
 -- name    : GlobalTheory.T.conjugateSplitting_unramified_hyperspecial_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:11.535089+00:00
 -- url     : https://prove2.me/theorems/794ac724-cbb6-56be-8e8e-8ceb49f7f59c

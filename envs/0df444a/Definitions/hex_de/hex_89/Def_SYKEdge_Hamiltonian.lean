@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_89.Def_SYKEdge_Hamiltonian
 -- name    : SYKEdge_Hamiltonian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:05:41.15532+00:00
 -- url     : https://prove2.me/theorems/de893bea-2445-4c8b-abff-9c6c8b2bd431
 -- title:

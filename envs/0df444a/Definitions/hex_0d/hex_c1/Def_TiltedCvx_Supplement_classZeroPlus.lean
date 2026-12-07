@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_c1.Def_TiltedCvx_Supplement_classZeroPlus
 -- name    : TiltedCvx_Supplement_classZeroPlus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:23:01.067621+00:00
 -- url     : https://prove2.me/theorems/0dc1aa48-456e-4e1a-b204-64f6606acff0
 -- title:

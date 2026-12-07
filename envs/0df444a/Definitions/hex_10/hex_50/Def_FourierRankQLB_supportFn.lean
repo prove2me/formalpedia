@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_50.Def_FourierRankQLB_supportFn
 -- name    : FourierRankQLB_supportFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:21.165092+00:00
 -- url     : https://prove2.me/theorems/1050e6e1-2fa1-4e11-91dc-419b85c5380d
 -- title:

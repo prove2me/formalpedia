@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_d6.Thm_HWMaskLeak_claim_C_2
 -- name    : HWMaskLeak.claim_C_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:16.836351+00:00
 -- url     : https://prove2.me/theorems/8ad6c968-671a-4e90-8da7-868c13e65bb4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_eb.Def_LowRankMEG_constA
 -- name    : LowRankMEG_constA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:24.308912+00:00
 -- url     : https://prove2.me/theorems/2beb374c-e0e3-4044-bac3-f68234810694
 -- title:

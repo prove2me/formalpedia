@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_87.Thm_GlobalTheory_T_conclusionG6_of_admissible
 -- name    : GlobalTheory.T.conclusionG6_of_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:50.529378+00:00
 -- url     : https://prove2.me/theorems/5f871dc3-7518-5f61-a27a-158f02788607

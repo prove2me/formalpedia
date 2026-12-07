@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_bd.Thm_StrategicObfuscation_claim_threshold
 -- name    : StrategicObfuscation.claim_threshold
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:34.059124+00:00
 -- url     : https://prove2.me/theorems/8ebdb485-1657-49c7-997d-643431370d58
 -- title:

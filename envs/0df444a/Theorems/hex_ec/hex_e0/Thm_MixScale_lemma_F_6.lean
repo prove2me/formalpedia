@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_e0.Thm_MixScale_lemma_F_6
 -- name    : MixScale.lemma_F_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:11:54.717963+00:00
 -- url     : https://prove2.me/theorems/ece0e819-e47a-4a1c-89f2-6407c60753ab
 -- title:

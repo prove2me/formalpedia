@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_1d.Def_FoundationsRL_E2DStructured_pointMass
 -- name    : FoundationsRL_E2DStructured_pointMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:58.99541+00:00
 -- url     : https://prove2.me/theorems/5b1d779f-158c-495a-b271-a746de6c21f0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_04.Def_MaxEntOCRS_bigC
 -- name    : MaxEntOCRS_bigC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:12.675727+00:00
 -- url     : https://prove2.me/theorems/b104d144-4f58-4de8-be79-2b6bc83626e3
 -- title:

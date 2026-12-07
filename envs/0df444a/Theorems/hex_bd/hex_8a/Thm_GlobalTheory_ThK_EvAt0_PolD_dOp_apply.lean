@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_8a.Thm_GlobalTheory_ThK_EvAt0_PolD_dOp_apply
 -- name    : GlobalTheory.ThK.EvAt0.PolD.dOp_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:32:43.423955+00:00
 -- url     : https://prove2.me/theorems/bd8a6a2a-b5a6-5e84-b274-87facb9baace

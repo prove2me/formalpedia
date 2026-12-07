@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_46.Def_ProjFPOracle_IsObsModel
 -- name    : ProjFPOracle_IsObsModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:42.379119+00:00
 -- url     : https://prove2.me/theorems/e4467b9c-2341-47bf-8a1f-f8694f9f7874
 -- title:

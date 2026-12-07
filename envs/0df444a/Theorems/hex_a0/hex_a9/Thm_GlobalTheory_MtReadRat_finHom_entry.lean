@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_a9.Thm_GlobalTheory_MtReadRat_finHom_entry
 -- name    : GlobalTheory.MtReadRat.finHom_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:12:56.581568+00:00
 -- url     : https://prove2.me/theorems/a0a99538-e8c8-5c58-8d44-8529b8fafcf8

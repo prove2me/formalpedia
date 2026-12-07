@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_f6.Def_FreeSpencer_Admissible
 -- name    : FreeSpencer_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:03:04.614091+00:00
 -- url     : https://prove2.me/theorems/64f664d7-a18e-4f41-a070-088a60457c97
 -- title:

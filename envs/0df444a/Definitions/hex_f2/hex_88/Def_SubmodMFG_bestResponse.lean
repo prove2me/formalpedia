@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_88.Def_SubmodMFG_bestResponse
 -- name    : SubmodMFG_bestResponse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:08.246306+00:00
 -- url     : https://prove2.me/theorems/f288ab7f-e2a6-48db-a052-eef7a81d471e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_cf.Def_TwoFoldOPI_Supplement_leafWorst
 -- name    : TwoFoldOPI_Supplement_leafWorst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:04:44.474729+00:00
 -- url     : https://prove2.me/theorems/22cf5480-7dc9-4266-86aa-58adce79887b
 -- title:

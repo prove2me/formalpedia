@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_b1.Def_AutoQMem_Lindblad_pauliZ
 -- name    : AutoQMem_Lindblad_pauliZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:30.296668+00:00
 -- url     : https://prove2.me/theorems/61b15b7b-54b6-4d59-b78f-400b17427bfe
 -- title:

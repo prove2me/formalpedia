@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_a5.Def_FoundationsRL_LinUCB_linearFunction
 -- name    : FoundationsRL_LinUCB_linearFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:17.076557+00:00
 -- url     : https://prove2.me/theorems/02a5e4a5-c700-4419-80aa-6152bf6fb178
 -- title:

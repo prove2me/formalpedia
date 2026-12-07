@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_fb.Thm_GevreyGibbsSep_lemma_A_8
 -- name    : GevreyGibbsSep.lemma_A_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:48.543793+00:00
 -- url     : https://prove2.me/theorems/9afb03d4-2d2e-4ab5-ae5a-6ddd46847e95
 -- title:

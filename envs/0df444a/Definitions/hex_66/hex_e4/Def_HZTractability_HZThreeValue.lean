@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_e4.Def_HZTractability_HZThreeValue
 -- name    : HZTractability_HZThreeValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:08:34.316373+00:00
 -- url     : https://prove2.me/theorems/66e4d367-439f-46a6-9bcc-6fc2eb9e2f26
 -- title:

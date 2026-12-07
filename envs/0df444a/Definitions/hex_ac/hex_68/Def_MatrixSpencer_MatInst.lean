@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_68.Def_MatrixSpencer_MatInst
 -- name    : MatrixSpencer_MatInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:03.221613+00:00
 -- url     : https://prove2.me/theorems/ac686ae9-8c92-4354-b123-a0e6257b2c57
 -- title:

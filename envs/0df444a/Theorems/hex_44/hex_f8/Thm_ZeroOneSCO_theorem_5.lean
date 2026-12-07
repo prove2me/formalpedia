@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_f8.Thm_ZeroOneSCO_theorem_5
 -- name    : ZeroOneSCO.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:53:57.692732+00:00
 -- url     : https://prove2.me/theorems/44f864e0-007a-47cf-8f44-13c7d2463fc4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_f2.Def_ResAllocGaps_IsClustered
 -- name    : ResAllocGaps_IsClustered
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:09.615816+00:00
 -- url     : https://prove2.me/theorems/5ff2d9f6-f7e0-4f50-ae67-574ec61306f6
 -- title:

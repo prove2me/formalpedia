@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_5e.Def_ArgmaxDeFinetti_marginal2
 -- name    : ArgmaxDeFinetti_marginal2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:15.345293+00:00
 -- url     : https://prove2.me/theorems/d65e85c4-423b-4f33-9538-18f68922827d
 -- title:

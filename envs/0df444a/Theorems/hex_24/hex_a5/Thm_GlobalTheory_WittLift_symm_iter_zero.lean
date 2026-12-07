@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_a5.Thm_GlobalTheory_WittLift_symm_iter_zero
 -- name    : GlobalTheory.WittLift.symm_iter_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:08.092546+00:00
 -- url     : https://prove2.me/theorems/24a54a46-3f2e-5e22-be58-1f38a6983170

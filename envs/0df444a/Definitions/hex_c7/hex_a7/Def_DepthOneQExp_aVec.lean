@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_a7.Def_DepthOneQExp_aVec
 -- name    : DepthOneQExp_aVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:46:08.31993+00:00
 -- url     : https://prove2.me/theorems/c7a7cb40-cdee-4399-8ae6-d113f27ed2b1
 -- title:

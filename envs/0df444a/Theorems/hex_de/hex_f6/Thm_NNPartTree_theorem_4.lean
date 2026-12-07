@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_f6.Thm_NNPartTree_theorem_4
 -- name    : NNPartTree.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:25.614677+00:00
 -- url     : https://prove2.me/theorems/def635c8-9b72-4076-a8ce-13ead17c73cf
 -- title:

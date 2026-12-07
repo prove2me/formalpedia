@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_7c.Def_ParetoNCSched_eventTime
 -- name    : ParetoNCSched_eventTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:17:22.869346+00:00
 -- url     : https://prove2.me/theorems/287c997a-045b-4d19-b143-bbbce3e57d5f
 -- title:

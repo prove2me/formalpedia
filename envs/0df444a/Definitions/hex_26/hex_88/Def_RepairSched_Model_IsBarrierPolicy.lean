@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_88.Def_RepairSched_Model_IsBarrierPolicy
 -- name    : RepairSched_Model_IsBarrierPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:53:13.633374+00:00
 -- url     : https://prove2.me/theorems/2688b791-384d-468f-aa72-dc00b210c369
 -- title:

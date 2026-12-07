@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_8a.Def_MSetBandit_regret
 -- name    : MSetBandit_regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:51.847303+00:00
 -- url     : https://prove2.me/theorems/4d8a3c3e-f066-4297-afb6-052ba55533af
 -- title:

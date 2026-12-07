@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_d5.Thm_DirTeleMC_Supplement_theorem_5_2
 -- name    : DirTeleMC.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:46:23.901333+00:00
 -- url     : https://prove2.me/theorems/cdd5aee9-259e-49e6-b294-8b78e3099bc0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_50.Thm_BoundEntPPT_distillable_partialTranspose_not_posSemidef
 -- name    : BoundEntPPT.distillable_partialTranspose_not_posSemidef
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:02:06.642991+00:00
 -- url     : https://prove2.me/theorems/d25001c3-ebaa-446b-993f-0fcbb3d20e4e
 -- title:

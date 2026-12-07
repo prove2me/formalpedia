@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_ca.Def_MultiSelectPandora_A3Output
 -- name    : MultiSelectPandora_A3Output
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:10:13.527282+00:00
 -- url     : https://prove2.me/theorems/8eca3c97-c6d0-4ac2-af24-1eedf60f3f69
 -- title:

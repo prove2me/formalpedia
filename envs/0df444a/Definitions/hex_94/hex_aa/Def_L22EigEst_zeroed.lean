@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_aa.Def_L22EigEst_zeroed
 -- name    : L22EigEst_zeroed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:15:41.361966+00:00
 -- url     : https://prove2.me/theorems/94aa35e1-f26d-45c7-a499-b43048684116
 -- title:

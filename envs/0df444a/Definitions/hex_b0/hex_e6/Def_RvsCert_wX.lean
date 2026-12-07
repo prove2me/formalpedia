@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_e6.Def_RvsCert_wX
 -- name    : RvsCert_wX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:38:18.400215+00:00
 -- url     : https://prove2.me/theorems/b0e6d32e-faeb-476a-9f4a-c6cac059d638
 -- title:

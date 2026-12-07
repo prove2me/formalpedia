@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_9a.Thm_BlindNRMLS_theorem_3
 -- name    : BlindNRMLS.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:11.27427+00:00
 -- url     : https://prove2.me/theorems/bc9a80f7-f537-4b44-9fee-de0590e0f2c1
 -- title:

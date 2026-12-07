@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_cd.Def_MultitaskContracts_Instance_tStar
 -- name    : MultitaskContracts_Instance_tStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:33:19.273856+00:00
 -- url     : https://prove2.me/theorems/4ccdff8e-8ae7-48bb-af83-77e1c3ed1467
 -- title:

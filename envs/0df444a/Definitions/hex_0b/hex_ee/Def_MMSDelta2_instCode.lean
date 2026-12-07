@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_ee.Def_MMSDelta2_instCode
 -- name    : MMSDelta2_instCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:59.684739+00:00
 -- url     : https://prove2.me/theorems/0bee93f4-4b68-4a78-906f-41a3dc23a0c5
 -- title:

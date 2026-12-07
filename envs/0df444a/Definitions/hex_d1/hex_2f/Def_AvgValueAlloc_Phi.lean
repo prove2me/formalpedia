@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_2f.Def_AvgValueAlloc_Phi
 -- name    : AvgValueAlloc_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:21.708591+00:00
 -- url     : https://prove2.me/theorems/d12fa7e7-0b96-4eec-b898-206bb5bcc1b0
 -- title:

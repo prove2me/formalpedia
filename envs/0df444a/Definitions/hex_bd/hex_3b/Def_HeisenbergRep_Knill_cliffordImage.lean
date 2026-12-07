@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_3b.Def_HeisenbergRep_Knill_cliffordImage
 -- name    : HeisenbergRep_Knill_cliffordImage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:59:26.410061+00:00
 -- url     : https://prove2.me/theorems/bd3ba51d-c975-462e-b3ad-c9974b1838e0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_56.Def_BrionAntiAffine_IsVectorGroup
 -- name    : BrionAntiAffine_IsVectorGroup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:28.148012+00:00
 -- url     : https://prove2.me/theorems/d756f27f-308c-4eeb-a78f-fb54c83a4a03
 -- title:

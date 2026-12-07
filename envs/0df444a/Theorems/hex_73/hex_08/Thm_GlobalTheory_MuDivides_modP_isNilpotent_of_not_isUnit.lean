@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_08.Thm_GlobalTheory_MuDivides_modP_isNilpotent_of_not_isUnit
 -- name    : GlobalTheory.MuDivides.modP_isNilpotent_of_not_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:43.727956+00:00
 -- url     : https://prove2.me/theorems/730847e1-3181-5190-9f0f-7fbc0d16f2d8

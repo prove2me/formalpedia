@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_08.Def_NewtonLCP_Centrality
 -- name    : NewtonLCP_Centrality
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:28:41.355546+00:00
 -- url     : https://prove2.me/theorems/390830e8-256f-4bfa-a9a0-6dcc4d80ed31
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_8b.Thm_DetParamSVP_lemma_3_3
 -- name    : DetParamSVP.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:50:30.107608+00:00
 -- url     : https://prove2.me/theorems/ba8bc7bf-ef9e-49d9-9e07-474777a7cac3
 -- title:

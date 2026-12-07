@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_8c.Def_SpectralFeedback_Supplement_chi
 -- name    : SpectralFeedback_Supplement_chi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:54:20.623532+00:00
 -- url     : https://prove2.me/theorems/348c1f7e-2663-4a94-b787-f37126b96429
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_20.Thm_QCopyMono_amplify
 -- name    : QCopyMono.amplify
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:56.089209+00:00
 -- url     : https://prove2.me/theorems/e6208a7f-66b8-4ca2-bc51-5e800e22ebe5
 -- title:

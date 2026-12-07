@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_64.Thm_P2M_GlobalTheory_DblEvalLaw_fromBlocks_mul_fromRows__78400ac1efc7
 -- name    : P2M_GlobalTheory_DblEvalLaw_fromBlocks_mul_fromRows__78400ac1efc7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:39.567505+00:00
 -- url     : https://prove2.me/theorems/3564d4cd-06ec-5611-aa65-dd2bd63fdd09

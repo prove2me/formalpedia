@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_e7.Def_ShallowShadows_ShadowNorm_coeff
 -- name    : ShallowShadows_ShadowNorm_coeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:06.22001+00:00
 -- url     : https://prove2.me/theorems/bfe72de4-1f3b-4307-bf32-13c338ac0271
 -- title:

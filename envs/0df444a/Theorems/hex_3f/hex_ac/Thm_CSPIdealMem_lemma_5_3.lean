@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_ac.Thm_CSPIdealMem_lemma_5_3
 -- name    : CSPIdealMem.lemma_5_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:28:48.517281+00:00
 -- url     : https://prove2.me/theorems/3fac7bbb-e607-456e-b771-a55b63845128
 -- title:

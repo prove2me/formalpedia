@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_0d.Def_ProdMomentConc_maxInducedDeg
 -- name    : ProdMomentConc_maxInducedDeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:12:11.900445+00:00
 -- url     : https://prove2.me/theorems/700d136f-e1cd-41f4-ab8b-5f4002648029
 -- title:

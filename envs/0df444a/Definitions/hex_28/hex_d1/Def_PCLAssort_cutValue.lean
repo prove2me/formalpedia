@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_d1.Def_PCLAssort_cutValue
 -- name    : PCLAssort_cutValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:53.764479+00:00
 -- url     : https://prove2.me/theorems/28d15a67-7f0c-47b7-a2c8-a69a96d53b1d
 -- title:

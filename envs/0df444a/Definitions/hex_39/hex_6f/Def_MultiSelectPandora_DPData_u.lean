@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_6f.Def_MultiSelectPandora_DPData_u
 -- name    : MultiSelectPandora_DPData_u
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:13:13.504341+00:00
 -- url     : https://prove2.me/theorems/396fe19e-88ed-4080-a2ad-aa21c4b29e02
 -- title:

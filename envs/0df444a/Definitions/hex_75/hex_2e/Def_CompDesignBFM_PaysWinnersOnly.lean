@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_2e.Def_CompDesignBFM_PaysWinnersOnly
 -- name    : CompDesignBFM_PaysWinnersOnly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:16.858725+00:00
 -- url     : https://prove2.me/theorems/752ec418-af23-4503-886d-73606e686cbe
 -- title:

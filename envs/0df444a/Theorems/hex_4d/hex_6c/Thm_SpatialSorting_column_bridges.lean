@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_6c.Thm_SpatialSorting_column_bridges
 -- name    : SpatialSorting.column_bridges
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:53:20.030013+00:00
 -- url     : https://prove2.me/theorems/4d6c8dcb-79b9-476d-b03a-21fe087b5e4d
 -- title:

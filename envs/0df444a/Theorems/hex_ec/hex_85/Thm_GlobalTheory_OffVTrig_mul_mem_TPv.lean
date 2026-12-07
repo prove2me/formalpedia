@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_85.Thm_GlobalTheory_OffVTrig_mul_mem_TPv
 -- name    : GlobalTheory.OffVTrig.mul_mem_TPv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:25.030707+00:00
 -- url     : https://prove2.me/theorems/ec85be0e-79d1-5660-8208-902d84d3fff4

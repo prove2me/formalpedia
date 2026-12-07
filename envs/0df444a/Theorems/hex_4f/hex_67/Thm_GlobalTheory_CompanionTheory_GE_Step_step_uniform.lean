@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_67.Thm_GlobalTheory_CompanionTheory_GE_Step_step_uniform
 -- name    : GlobalTheory.CompanionTheory.GE.Step.step_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:22:11.526393+00:00
 -- url     : https://prove2.me/theorems/4f6771ae-8c5e-51e2-8978-eaabcd5c2567

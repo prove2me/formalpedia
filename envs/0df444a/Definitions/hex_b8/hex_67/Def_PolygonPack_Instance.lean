@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_67.Def_PolygonPack_Instance
 -- name    : PolygonPack_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:24.946455+00:00
 -- url     : https://prove2.me/theorems/b867e2f0-196b-4a3b-8c8a-116fb40fb96a
 -- title:

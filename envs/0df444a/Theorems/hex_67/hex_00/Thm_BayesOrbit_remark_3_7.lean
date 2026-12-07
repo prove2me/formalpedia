@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_00.Thm_BayesOrbit_remark_3_7
 -- name    : BayesOrbit.remark_3_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:33.517453+00:00
 -- url     : https://prove2.me/theorems/67007600-8cba-4ef2-bcc2-19d62f2053c8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_f8.Def_StabTestMem_IsUpperTri
 -- name    : StabTestMem_IsUpperTri
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:09:18.711069+00:00
 -- url     : https://prove2.me/theorems/33f8f52b-cf8f-4c97-999a-885ec78f507e
 -- title:

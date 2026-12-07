@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_fb.Def_ReviewProvision_Params
 -- name    : ReviewProvision_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:50:40.844017+00:00
 -- url     : https://prove2.me/theorems/17fb58f8-2fa4-47c7-aaec-f4529ea7f930
 -- title:

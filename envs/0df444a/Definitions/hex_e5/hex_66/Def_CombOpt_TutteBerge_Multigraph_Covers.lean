@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_66.Def_CombOpt_TutteBerge_Multigraph_Covers
 -- name    : CombOpt_TutteBerge_Multigraph_Covers
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:03.34098+00:00
 -- url     : https://prove2.me/theorems/e5669bbf-dcc2-4b26-93a7-b541b6044cee
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_49.Def_NadlerCLS_pnPromiseSearch
 -- name    : NadlerCLS_pnPromiseSearch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:03:42.351308+00:00
 -- url     : https://prove2.me/theorems/e9499c2d-6c3c-4d28-ad0b-8ec57ca0b77f
 -- title:

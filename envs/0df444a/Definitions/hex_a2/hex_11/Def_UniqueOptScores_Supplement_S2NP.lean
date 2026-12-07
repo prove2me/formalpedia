@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_11.Def_UniqueOptScores_Supplement_S2NP
 -- name    : UniqueOptScores_Supplement_S2NP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:53:22.414643+00:00
 -- url     : https://prove2.me/theorems/a21193e1-8e95-484e-b894-7a7a550215ed
 -- title:

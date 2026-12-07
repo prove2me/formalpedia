@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_a8.Thm_GlobalTheory_T_exists_constant_smul_integral_of_fourth_power
 -- name    : GlobalTheory.T.exists_constant_smul_integral_of_fourth_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:36.91459+00:00
 -- url     : https://prove2.me/theorems/2ca89e57-ca36-535f-950a-3483c546161c

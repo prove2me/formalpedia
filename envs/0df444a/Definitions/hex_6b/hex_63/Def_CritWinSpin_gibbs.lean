@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_63.Def_CritWinSpin_gibbs
 -- name    : CritWinSpin_gibbs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:37:05.323196+00:00
 -- url     : https://prove2.me/theorems/6b63427b-0460-4613-9a18-7efa4565295a
 -- title:

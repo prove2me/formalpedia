@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_c1.Def_GaussianSweep_switchD
 -- name    : GaussianSweep_switchD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:08.127871+00:00
 -- url     : https://prove2.me/theorems/d8c10334-97eb-4f83-994b-ab890da8f2a0
 -- title:

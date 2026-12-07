@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_76.Def_LinearChoresCLS_Remainders
 -- name    : LinearChoresCLS_Remainders
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:56:50.401245+00:00
 -- url     : https://prove2.me/theorems/8e765760-89f5-4223-b08b-a771f5995971
 -- title:

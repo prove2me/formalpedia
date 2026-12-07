@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_f1.Thm_KhintchineTwoRegime_lemma_2
 -- name    : KhintchineTwoRegime.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:38.405206+00:00
 -- url     : https://prove2.me/theorems/9ff13281-f0ba-4282-9626-fcbfacb81e3d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_f7.Thm_NCPComm_corollary_4_8
 -- name    : NCPComm.corollary_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:04:20.724745+00:00
 -- url     : https://prove2.me/theorems/d1f7e98f-478b-48e6-b508-a360ee3e0343
 -- title:

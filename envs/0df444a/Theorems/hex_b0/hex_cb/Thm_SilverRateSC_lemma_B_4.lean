@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_cb.Thm_SilverRateSC_lemma_B_4
 -- name    : SilverRateSC.lemma_B_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:45:48.982814+00:00
 -- url     : https://prove2.me/theorems/b0cbdcfe-c64e-4e8c-9d4b-d311f4fd2736
 -- title:

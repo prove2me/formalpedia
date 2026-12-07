@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_70.Thm_PctDistortion_Supplement_theorem_5
 -- name    : PctDistortion.Supplement.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:30:58.791848+00:00
 -- url     : https://prove2.me/theorems/9070b309-10aa-4aa9-94a5-aeb8e0de6b90
 -- title:

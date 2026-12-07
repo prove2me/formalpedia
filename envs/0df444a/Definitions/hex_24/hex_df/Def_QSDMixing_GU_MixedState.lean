@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_df.Def_QSDMixing_GU_MixedState
 -- name    : QSDMixing_GU_MixedState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:50:22.401807+00:00
 -- url     : https://prove2.me/theorems/24dffcf4-0e92-464b-b05e-463f2c75c7f7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_99.Thm_AggStatePG_eq_8_performance_difference
 -- name    : AggStatePG.eq_8_performance_difference
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:50.317871+00:00
 -- url     : https://prove2.me/theorems/f999bbbc-cd54-43d5-aa75-e2dc8c71c70e
 -- title:

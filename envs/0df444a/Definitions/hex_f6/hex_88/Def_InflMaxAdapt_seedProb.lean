@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_88.Def_InflMaxAdapt_seedProb
 -- name    : InflMaxAdapt_seedProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:04.602271+00:00
 -- url     : https://prove2.me/theorems/f688b386-bdff-4950-bf23-837ed56a2799
 -- title:

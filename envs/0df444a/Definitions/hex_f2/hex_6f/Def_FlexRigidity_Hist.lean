@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_6f.Def_FlexRigidity_Hist
 -- name    : FlexRigidity_Hist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:03.564472+00:00
 -- url     : https://prove2.me/theorems/f26fc20a-d317-4a25-bbf7-8424f893de8b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_87.Thm_MFCLearn_theorem_3_1
 -- name    : MFCLearn.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:43.079989+00:00
 -- url     : https://prove2.me/theorems/3d876b30-86b7-40b4-840d-f7e4ddc50fe4
 -- title:

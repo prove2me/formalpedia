@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_83.Thm_HiddenConvexSO_corollary_1
 -- name    : HiddenConvexSO.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:36.500314+00:00
 -- url     : https://prove2.me/theorems/0d83193d-787b-4f7e-b1f5-60487c6f42a9
 -- title:

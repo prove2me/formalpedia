@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_90.Def_KhintchineTwoRegime_omegaStar
 -- name    : KhintchineTwoRegime_omegaStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:33.938465+00:00
 -- url     : https://prove2.me/theorems/08902fe5-af7a-4066-83c3-a4e936dae553
 -- title:

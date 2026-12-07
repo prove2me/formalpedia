@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_1d.Thm_GlobalTheory_ThK_tens_lin
 -- name    : GlobalTheory.ThK.tens_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:30.69606+00:00
 -- url     : https://prove2.me/theorems/641dcecc-9e62-5ecb-8ed6-432b7394bcd7

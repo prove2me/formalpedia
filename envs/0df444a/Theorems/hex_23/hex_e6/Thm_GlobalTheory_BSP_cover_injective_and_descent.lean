@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e6.Thm_GlobalTheory_BSP_cover_injective_and_descent
 -- name    : GlobalTheory.BSP.cover_injective_and_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:17:36.463703+00:00
 -- url     : https://prove2.me/theorems/23e6bcdc-eaf5-585b-b753-ea20b228d280

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_92.Thm_SchrodingerLinePhase_GlobalTheory_CompanionTheory_SchrLine_phaseForm_apply
 -- name    : SchrodingerLinePhase.GlobalTheory.CompanionTheory.SchrLine.phaseForm_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:34.919486+00:00
 -- url     : https://prove2.me/theorems/0592511d-a027-54cd-af2e-5f961c0bc8de

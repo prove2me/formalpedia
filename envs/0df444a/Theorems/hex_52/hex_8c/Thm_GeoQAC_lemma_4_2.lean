@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_8c.Thm_GeoQAC_lemma_4_2
 -- name    : GeoQAC.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:32:17.55065+00:00
 -- url     : https://prove2.me/theorems/528cfdc7-953b-44a0-ac47-60c850d27d09
 -- title:

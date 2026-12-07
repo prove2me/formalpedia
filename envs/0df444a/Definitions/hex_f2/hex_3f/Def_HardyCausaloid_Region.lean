@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_3f.Def_HardyCausaloid_Region
 -- name    : HardyCausaloid_Region
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:45.770149+00:00
 -- url     : https://prove2.me/theorems/f23f19f3-3495-409a-a0be-eb5d4201b0a0
 -- title:

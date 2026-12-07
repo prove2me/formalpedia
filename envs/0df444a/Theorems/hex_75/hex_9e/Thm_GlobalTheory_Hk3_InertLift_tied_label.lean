@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_9e.Thm_GlobalTheory_Hk3_InertLift_tied_label
 -- name    : GlobalTheory.Hk3.InertLift.tied_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:05:03.207484+00:00
 -- url     : https://prove2.me/theorems/759ee490-0326-506d-993c-4ae0722ad2cc

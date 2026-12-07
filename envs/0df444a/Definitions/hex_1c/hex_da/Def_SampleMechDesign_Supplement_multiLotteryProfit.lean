@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_da.Def_SampleMechDesign_Supplement_multiLotteryProfit
 -- name    : SampleMechDesign_Supplement_multiLotteryProfit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:48:30.643808+00:00
 -- url     : https://prove2.me/theorems/1cdae44c-9cd8-4993-8005-d689fded244a
 -- title:

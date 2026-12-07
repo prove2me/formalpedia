@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_39.Def_QSampVerif_ClassicalVerifier
 -- name    : QSampVerif_ClassicalVerifier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:36:42.250131+00:00
 -- url     : https://prove2.me/theorems/033935db-24cb-4900-9f14-bdc2298d0c21
 -- title:

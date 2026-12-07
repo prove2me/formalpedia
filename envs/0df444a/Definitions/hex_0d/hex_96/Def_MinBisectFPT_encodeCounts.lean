@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_96.Def_MinBisectFPT_encodeCounts
 -- name    : MinBisectFPT_encodeCounts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:17.844136+00:00
 -- url     : https://prove2.me/theorems/0d960a4d-381f-40d9-bd6f-b0cc52bb8e6d
 -- title:

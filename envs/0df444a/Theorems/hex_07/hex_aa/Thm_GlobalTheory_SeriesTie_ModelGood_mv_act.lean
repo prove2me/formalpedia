@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_aa.Thm_GlobalTheory_SeriesTie_ModelGood_mv_act
 -- name    : GlobalTheory.SeriesTie.ModelGood.mv_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:56:57.399473+00:00
 -- url     : https://prove2.me/theorems/07aa5503-7c17-5ce5-b7df-a375a6c7dd09

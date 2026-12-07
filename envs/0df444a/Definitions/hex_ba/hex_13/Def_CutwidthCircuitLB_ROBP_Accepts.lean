@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_13.Def_CutwidthCircuitLB_ROBP_Accepts
 -- name    : CutwidthCircuitLB_ROBP_Accepts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:27:31.226201+00:00
 -- url     : https://prove2.me/theorems/ba13ae2d-82e3-46e1-a64d-134be024268b
 -- title:

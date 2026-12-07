@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_e6.Def_FocusSetRB_W
 -- name    : FocusSetRB_W
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:45.77142+00:00
 -- url     : https://prove2.me/theorems/e1e62521-70a0-472d-9b88-2acff5d2bcbb
 -- title:

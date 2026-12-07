@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_e1.Thm_FairKMeans_Supplement_theorem_32
 -- name    : FairKMeans.Supplement.theorem_32
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:03:36.390202+00:00
 -- url     : https://prove2.me/theorems/25e198b8-faba-43cf-b425-6819332121f6
 -- title:

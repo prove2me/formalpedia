@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_24.Thm_MetricTSPSublinear_theorem_1_decision_rule
 -- name    : MetricTSPSublinear.theorem_1_decision_rule
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:23:57.679266+00:00
 -- url     : https://prove2.me/theorems/032469fd-151a-4215-8269-f3e6f899a42b
 -- title:

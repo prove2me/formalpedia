@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_f9.Thm_NKtLB_corollary_104
 -- name    : NKtLB.corollary_104
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:15:54.095067+00:00
 -- url     : https://prove2.me/theorems/e3f9962d-2557-4485-bf66-011a6257c87a
 -- title:

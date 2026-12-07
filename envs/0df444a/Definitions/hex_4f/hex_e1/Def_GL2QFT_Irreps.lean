@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_e1.Def_GL2QFT_Irreps
 -- name    : GL2QFT_Irreps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:17:44.576229+00:00
 -- url     : https://prove2.me/theorems/4fe18b32-405b-424d-9a24-8cede194d928
 -- title:

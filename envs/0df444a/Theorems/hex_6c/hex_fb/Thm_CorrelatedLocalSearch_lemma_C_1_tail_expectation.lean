@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_fb.Thm_CorrelatedLocalSearch_lemma_C_1_tail_expectation
 -- name    : CorrelatedLocalSearch.lemma_C_1_tail_expectation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:40:01.800044+00:00
 -- url     : https://prove2.me/theorems/6cfb111c-ea88-4b56-b319-657aca70e545
 -- title:

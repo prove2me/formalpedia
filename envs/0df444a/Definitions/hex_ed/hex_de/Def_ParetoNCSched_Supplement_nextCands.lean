@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_de.Def_ParetoNCSched_Supplement_nextCands
 -- name    : ParetoNCSched_Supplement_nextCands
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:27:39.044208+00:00
 -- url     : https://prove2.me/theorems/edde58c5-d33d-47c8-9760-dcc08f5587ac
 -- title:

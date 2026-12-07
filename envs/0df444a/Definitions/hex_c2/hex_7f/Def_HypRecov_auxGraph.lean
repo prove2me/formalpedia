@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_7f.Def_HypRecov_auxGraph
 -- name    : HypRecov_auxGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:38:11.3156+00:00
 -- url     : https://prove2.me/theorems/c27f3ee7-217f-4181-98e2-16a85b88c621
 -- title:

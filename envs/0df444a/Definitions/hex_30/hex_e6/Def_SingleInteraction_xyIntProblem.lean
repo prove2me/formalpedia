@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_e6.Def_SingleInteraction_xyIntProblem
 -- name    : SingleInteraction_xyIntProblem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:39.076051+00:00
 -- url     : https://prove2.me/theorems/30e674c1-5b38-4674-99ad-4a4172a6db17
 -- title:

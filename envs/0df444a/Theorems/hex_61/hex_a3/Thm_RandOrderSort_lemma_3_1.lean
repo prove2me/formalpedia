@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_a3.Thm_RandOrderSort_lemma_3_1
 -- name    : RandOrderSort.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:05:31.085992+00:00
 -- url     : https://prove2.me/theorems/61a3e219-511b-4fad-9d57-a5692c10df71
 -- title:

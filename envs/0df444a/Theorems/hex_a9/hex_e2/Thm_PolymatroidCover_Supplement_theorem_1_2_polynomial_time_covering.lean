@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_e2.Thm_PolymatroidCover_Supplement_theorem_1_2_polynomial_time_covering
 -- name    : PolymatroidCover.Supplement.theorem_1_2_polynomial_time_covering
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:51:45.491729+00:00
 -- url     : https://prove2.me/theorems/a9e28304-62d5-4f0f-9aed-3372cfd4022b
 -- title:

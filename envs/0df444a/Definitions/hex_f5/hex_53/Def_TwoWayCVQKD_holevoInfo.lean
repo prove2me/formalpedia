@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_53.Def_TwoWayCVQKD_holevoInfo
 -- name    : TwoWayCVQKD_holevoInfo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:45:41.629676+00:00
 -- url     : https://prove2.me/theorems/f5538629-a8aa-4130-827e-f35c49d95e06
 -- title:

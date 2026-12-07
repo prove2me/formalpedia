@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ed.Thm_GlobalTheory_T_thetaLatticeDepth_le_at_places_over_level
 -- name    : GlobalTheory.T.thetaLatticeDepth_le_at_places_over_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:55.576408+00:00
 -- url     : https://prove2.me/theorems/e1ed31dc-c67e-5db1-9af1-f13a52edb34a

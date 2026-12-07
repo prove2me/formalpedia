@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_a5.Thm_TwoWayCVQKD_twoWay_output_cms
 -- name    : TwoWayCVQKD.twoWay_output_cms
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:52.220987+00:00
 -- url     : https://prove2.me/theorems/06a54c62-4b90-4104-9047-745ea5e7c9f8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_7d.Thm_Formalism_FourierDecayAlt_P_CutSE_thmPActualCpt_of_spec
 -- name    : Formalism.FourierDecayAlt.P.CutSE.thmPActualCpt_of_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:13:03.905053+00:00
 -- url     : https://prove2.me/theorems/137d2543-d695-5c65-8341-a080f7fdb40c

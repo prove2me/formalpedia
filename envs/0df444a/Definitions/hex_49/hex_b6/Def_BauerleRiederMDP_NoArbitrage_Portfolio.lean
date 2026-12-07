@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_b6.Def_BauerleRiederMDP_NoArbitrage_Portfolio
 -- name    : BauerleRiederMDP_NoArbitrage_Portfolio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:25.995206+00:00
 -- url     : https://prove2.me/theorems/49b68c04-5cab-42e3-a141-9269388c81fa
 -- title:

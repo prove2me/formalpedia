@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_31.Thm_NadlerCLS_theorem_C_2_transfer
 -- name    : NadlerCLS.theorem_C_2_transfer
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:56:15.607955+00:00
 -- url     : https://prove2.me/theorems/a23124d3-ebbb-457d-a075-3bc141897b32
 -- title:

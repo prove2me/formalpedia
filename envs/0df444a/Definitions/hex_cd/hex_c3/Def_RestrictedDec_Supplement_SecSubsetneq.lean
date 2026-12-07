@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_c3.Def_RestrictedDec_Supplement_SecSubsetneq
 -- name    : RestrictedDec_Supplement_SecSubsetneq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:24:23.649773+00:00
 -- url     : https://prove2.me/theorems/cdc325c2-5588-416d-9d56-1d91233f5f8e
 -- title:

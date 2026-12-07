@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_a6.Def_EllipsoidFitting_muSC
 -- name    : EllipsoidFitting_muSC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:18.166971+00:00
 -- url     : https://prove2.me/theorems/0aa69795-5e24-4fe4-83fc-ce03e056ab7f
 -- title:

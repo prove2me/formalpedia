@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_2e.Thm_P2M_PositivityTheory_LocInh_GaloisCommutant__CD__B_aux_1c6ad6462754
 -- name    : P2M_PositivityTheory_LocInh_GaloisCommutant__CD__B_aux_1c6ad6462754
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:26:18.889049+00:00
 -- url     : https://prove2.me/theorems/942ef78b-7750-5b09-b48e-006508ae2e47

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_2c.Def_OnlineShadow_LogRate_energy
 -- name    : OnlineShadow_LogRate_energy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:09:51.523791+00:00
 -- url     : https://prove2.me/theorems/ec2c353e-2fef-4e2f-a761-ea39bad7eb6e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_a5.Thm_PositivityTheory_RgEis_So_sgOne_hd
 -- name    : PositivityTheory.RgEis.So.sgOne_hd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:30.308219+00:00
 -- url     : https://prove2.me/theorems/10a51d69-e7bb-5db2-a67c-fa356e377875

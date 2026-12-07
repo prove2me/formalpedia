@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_e7.Thm_P2M_GlobalTheory_DimFull_star_levChi__d584fc286304
 -- name    : P2M_GlobalTheory_DimFull_star_levChi__d584fc286304
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:25:23.411478+00:00
 -- url     : https://prove2.me/theorems/f2e7efee-813d-53ee-895c-91e92a3ab76f

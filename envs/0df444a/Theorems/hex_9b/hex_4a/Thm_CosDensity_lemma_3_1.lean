@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_4a.Thm_CosDensity_lemma_3_1
 -- name    : CosDensity.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:40:10.569863+00:00
 -- url     : https://prove2.me/theorems/9b4a430a-f95d-4406-8ff4-eb24c89655af
 -- title:

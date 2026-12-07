@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_fb.Def_QuasiPolyTrace_stat
 -- name    : QuasiPolyTrace_stat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:02.712799+00:00
 -- url     : https://prove2.me/theorems/8efbc003-be01-4370-b62a-b78eafa3e6a3
 -- title:

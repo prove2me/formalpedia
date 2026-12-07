@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_b5.Thm_RoughSurfaceScattering_upper_ansatz_strip_value
 -- name    : RoughSurfaceScattering.upper_ansatz_strip_value
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T00:23:52.111729+00:00
 -- url     : https://prove2.me/theorems/61b57b8c-a1e7-560b-8253-bc302b60cb1e

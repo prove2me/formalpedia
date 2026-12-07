@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_4a.Thm_TestScoreSubmod_lemma_4
 -- name    : TestScoreSubmod.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:31.158643+00:00
 -- url     : https://prove2.me/theorems/594ac7b3-5990-4114-95e7-268349a940ba
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_12.Thm_RandOrderSort_lemma_4_12
 -- name    : RandOrderSort.lemma_4_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:56.384009+00:00
 -- url     : https://prove2.me/theorems/ce123016-a2c0-4b35-afad-b0906705b242
 -- title:

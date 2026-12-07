@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_20.Def_MantriCVQ_Supplement_regAddr
 -- name    : MantriCVQ_Supplement_regAddr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:03:56.878673+00:00
 -- url     : https://prove2.me/theorems/6020d941-3a9f-4782-9169-7bba9b5d8a57
 -- title:

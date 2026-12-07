@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_44.Thm_ImbalPricing_eq_4
 -- name    : ImbalPricing.eq_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:31.908225+00:00
 -- url     : https://prove2.me/theorems/5344cb21-a9a0-4c1c-9eeb-0f97eefaa38c
 -- title:

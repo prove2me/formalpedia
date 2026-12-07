@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_cd.Thm_GlobalTheory_Mem_Isom_IsoMat_derEnd_tr
 -- name    : GlobalTheory.Mem.Isom.IsoMat.derEnd_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:46:04.247875+00:00
 -- url     : https://prove2.me/theorems/2acd2afa-a105-5862-bfd0-2e803a5e25fa

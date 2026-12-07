@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_f1.Def_SparseBatchBandit_gridRaw
 -- name    : SparseBatchBandit_gridRaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:55.762192+00:00
 -- url     : https://prove2.me/theorems/6ef13cab-b006-41a0-87ba-1f37edfc20ae
 -- title:

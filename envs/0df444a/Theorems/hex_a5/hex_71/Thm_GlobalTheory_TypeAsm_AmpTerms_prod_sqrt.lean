@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_71.Thm_GlobalTheory_TypeAsm_AmpTerms_prod_sqrt
 -- name    : GlobalTheory.TypeAsm.AmpTerms.prod_sqrt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:47.198482+00:00
 -- url     : https://prove2.me/theorems/a57123cc-1535-5814-91b5-fb4bc0eb86c6

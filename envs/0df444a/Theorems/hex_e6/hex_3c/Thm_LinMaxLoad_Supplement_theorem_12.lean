@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_3c.Thm_LinMaxLoad_Supplement_theorem_12
 -- name    : LinMaxLoad.Supplement.theorem_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:23:56.789173+00:00
 -- url     : https://prove2.me/theorems/e63c158a-669c-445d-90b5-52292962ddd0
 -- title:

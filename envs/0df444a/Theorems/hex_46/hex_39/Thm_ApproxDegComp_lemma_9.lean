@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_39.Thm_ApproxDegComp_lemma_9
 -- name    : ApproxDegComp.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:01.162592+00:00
 -- url     : https://prove2.me/theorems/46394133-8bb1-4105-8fd0-45f1293d1271
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_d9.Def_RestrictedDec_Supplement_IsSchemeM
 -- name    : RestrictedDec_Supplement_IsSchemeM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:20:44.928718+00:00
 -- url     : https://prove2.me/theorems/3ed974f8-0159-45df-800b-acd985b420d3
 -- title:

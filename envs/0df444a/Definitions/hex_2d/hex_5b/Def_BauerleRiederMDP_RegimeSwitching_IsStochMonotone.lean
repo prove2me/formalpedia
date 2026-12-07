@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_5b.Def_BauerleRiederMDP_RegimeSwitching_IsStochMonotone
 -- name    : BauerleRiederMDP_RegimeSwitching_IsStochMonotone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:57.831516+00:00
 -- url     : https://prove2.me/theorems/2d5bdc75-da3e-4c2b-8974-8aa6014c8dd6
 -- title:

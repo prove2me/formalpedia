@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_69.Thm_GlobalTheory_PairAtClass_pair_integral
 -- name    : GlobalTheory.PairAtClass.pair_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:46:02.120817+00:00
 -- url     : https://prove2.me/theorems/8769fee6-9a42-5279-9339-6c3a145da8b9

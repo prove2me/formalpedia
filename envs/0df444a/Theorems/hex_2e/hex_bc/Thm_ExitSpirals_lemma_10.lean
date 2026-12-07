@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_bc.Thm_ExitSpirals_lemma_10
 -- name    : ExitSpirals.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:52.149181+00:00
 -- url     : https://prove2.me/theorems/2ebc909b-4056-4c76-bd5c-3a557576a724
 -- title:

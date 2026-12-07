@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c3.Thm_GlobalTheory_T_exists_pos_classSum_eq_mul_invariantForm
 -- name    : GlobalTheory.T.exists_pos_classSum_eq_mul_invariantForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T18:46:41.367916+00:00
 -- url     : https://prove2.me/theorems/54c350d4-b065-5b48-afec-dca574918a9b

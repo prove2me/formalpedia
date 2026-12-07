@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_61.Def_JRCurvedQFT_SharpTime_IsTestFunction
 -- name    : JRCurvedQFT_SharpTime_IsTestFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:42.678341+00:00
 -- url     : https://prove2.me/theorems/a361364b-1b65-4000-85b9-c591de858dae
 -- title:

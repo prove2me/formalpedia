@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_9c.Def_ReverseLogisticsNEBS_Sched
 -- name    : ReverseLogisticsNEBS_Sched
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:02.746729+00:00
 -- url     : https://prove2.me/theorems/7f9cf2ae-e844-4d4a-bd37-50166c7507b1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_d6.Thm_GlobalTheory_T_principalCongruenceGL_conj_maxCompact_iff
 -- name    : GlobalTheory.T.principalCongruenceGL_conj_maxCompact_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:10:10.533571+00:00
 -- url     : https://prove2.me/theorems/a5d6fa8c-de2a-5f94-9575-22a3aa73768a

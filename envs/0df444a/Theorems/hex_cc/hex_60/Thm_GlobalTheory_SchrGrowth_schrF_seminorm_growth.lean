@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_60.Thm_GlobalTheory_SchrGrowth_schrF_seminorm_growth
 -- name    : GlobalTheory.SchrGrowth.schrF_seminorm_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:44.880483+00:00
 -- url     : https://prove2.me/theorems/cc609671-1d7b-5095-882d-ee188bc471b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_84.Thm_GlobalTheory_SchurQuot_quot_eq_zero_of_weight_ne
 -- name    : GlobalTheory.SchurQuot.quot_eq_zero_of_weight_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:42:49.443712+00:00
 -- url     : https://prove2.me/theorems/3784d707-8ee2-5083-8b6e-01987845212b

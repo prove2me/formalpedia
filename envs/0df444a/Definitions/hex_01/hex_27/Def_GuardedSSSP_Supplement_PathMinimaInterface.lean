@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_27.Def_GuardedSSSP_Supplement_PathMinimaInterface
 -- name    : GuardedSSSP_Supplement_PathMinimaInterface
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:21:29.222421+00:00
 -- url     : https://prove2.me/theorems/0127762b-1b02-4b0b-8fb4-8b5dd32d46d7
 -- title:

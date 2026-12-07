@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_79.Thm_FreeSpencer_corollary_10_2
 -- name    : FreeSpencer.corollary_10_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:10:16.170014+00:00
 -- url     : https://prove2.me/theorems/e5792070-1729-4739-a208-0b00d56dcf38
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_51.Def_KawasakiSOS_Threshold_IsAdmissiblePair
 -- name    : KawasakiSOS_Threshold_IsAdmissiblePair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:03:31.993831+00:00
 -- url     : https://prove2.me/theorems/7e51b915-ee03-4c12-9924-a25da3ad5c96
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_62.Def_ReserveLB_Dsig
 -- name    : ReserveLB_Dsig
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:28:57.1362+00:00
 -- url     : https://prove2.me/theorems/9262ba8f-bedc-41db-bc58-f4302f160f60
 -- title:

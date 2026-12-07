@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_8c.Thm_GlobalTheory_InertiaTwoPlaces_fix_of_fix_integral
 -- name    : GlobalTheory.InertiaTwoPlaces.fix_of_fix_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:27.435274+00:00
 -- url     : https://prove2.me/theorems/fa8c6d9c-3e19-5f65-a004-5ead7ca3d4c5

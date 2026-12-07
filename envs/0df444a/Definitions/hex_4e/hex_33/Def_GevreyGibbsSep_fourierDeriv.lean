@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_33.Def_GevreyGibbsSep_fourierDeriv
 -- name    : GevreyGibbsSep_fourierDeriv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:36:53.600111+00:00
 -- url     : https://prove2.me/theorems/4e33855d-badd-47ef-a9bc-b51510564380
 -- title:

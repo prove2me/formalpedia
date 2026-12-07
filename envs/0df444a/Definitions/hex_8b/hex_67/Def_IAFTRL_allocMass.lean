@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_67.Def_IAFTRL_allocMass
 -- name    : IAFTRL_allocMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:38.913105+00:00
 -- url     : https://prove2.me/theorems/8b67c9e7-0fd9-401a-94a2-f787eab04a8c
 -- title:

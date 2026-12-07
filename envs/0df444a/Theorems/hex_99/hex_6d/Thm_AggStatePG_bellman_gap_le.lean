@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_6d.Thm_AggStatePG_bellman_gap_le
 -- name    : AggStatePG.bellman_gap_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:45:08.965716+00:00
 -- url     : https://prove2.me/theorems/996d0eb7-350b-41b4-a932-c8ace2a9f46d
 -- title:

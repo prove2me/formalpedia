@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_f7.Def_LocalSweepFT_IsSweepRule
 -- name    : LocalSweepFT_IsSweepRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:39:45.283236+00:00
 -- url     : https://prove2.me/theorems/75f72286-09f1-41e0-9571-ead2f41d52ee
 -- title:

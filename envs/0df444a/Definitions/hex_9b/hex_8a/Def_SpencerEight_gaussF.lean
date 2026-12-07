@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_8a.Def_SpencerEight_gaussF
 -- name    : SpencerEight_gaussF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:56.356557+00:00
 -- url     : https://prove2.me/theorems/9b8ade16-2dc0-4da9-a228-6dcbb73de3ba
 -- title:

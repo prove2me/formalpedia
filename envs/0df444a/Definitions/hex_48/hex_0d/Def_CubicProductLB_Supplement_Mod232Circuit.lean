@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_0d.Def_CubicProductLB_Supplement_Mod232Circuit
 -- name    : CubicProductLB_Supplement_Mod232Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:39:24.62114+00:00
 -- url     : https://prove2.me/theorems/480d3e2d-6e68-49f7-8639-950884611952
 -- title:

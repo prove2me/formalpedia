@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_de.Thm_GlobalTheory_PlacePrep_exists_good_chart_allRat
 -- name    : GlobalTheory.PlacePrep.exists_good_chart_allRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:52:40.727477+00:00
 -- url     : https://prove2.me/theorems/1cde6911-9bf4-5f77-a606-733c59c2cee0

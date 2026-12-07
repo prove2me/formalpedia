@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_db.Thm_GlobalTheory_LieVB_tangent_comp
 -- name    : GlobalTheory.LieVB.tangent_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:00.927748+00:00
 -- url     : https://prove2.me/theorems/d2db5574-6812-512b-b24e-fe39b015cce8

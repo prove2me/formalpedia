@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_de.Def_PolygonPack_polyArea
 -- name    : PolygonPack_polyArea
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:33.161174+00:00
 -- url     : https://prove2.me/theorems/dade3495-79f1-40ed-8cf7-0fc40cb39bfc
 -- title:

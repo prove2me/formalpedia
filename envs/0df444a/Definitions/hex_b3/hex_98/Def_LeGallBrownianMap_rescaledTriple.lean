@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_98.Def_LeGallBrownianMap_rescaledTriple
 -- name    : LeGallBrownianMap_rescaledTriple
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:42:53.86975+00:00
 -- url     : https://prove2.me/theorems/b398cbd5-4bdb-4e0e-8bc5-0ba27773172c
 -- title:

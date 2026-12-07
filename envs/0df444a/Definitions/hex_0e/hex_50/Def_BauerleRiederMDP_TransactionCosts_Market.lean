@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_50.Def_BauerleRiederMDP_TransactionCosts_Market
 -- name    : BauerleRiederMDP_TransactionCosts_Market
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:20.86294+00:00
 -- url     : https://prove2.me/theorems/0e50d390-28c2-4ecb-8b95-f4bd79cac052
 -- title:

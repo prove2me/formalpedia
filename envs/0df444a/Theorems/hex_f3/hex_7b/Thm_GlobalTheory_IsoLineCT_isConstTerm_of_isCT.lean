@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_7b.Thm_GlobalTheory_IsoLineCT_isConstTerm_of_isCT
 -- name    : GlobalTheory.IsoLineCT.isConstTerm_of_isCT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:23:27.344124+00:00
 -- url     : https://prove2.me/theorems/f37bf30f-43a8-5813-90ff-32387d0c5bd6

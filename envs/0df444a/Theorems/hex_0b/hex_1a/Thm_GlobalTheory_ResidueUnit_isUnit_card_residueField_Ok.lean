@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_1a.Thm_GlobalTheory_ResidueUnit_isUnit_card_residueField_Ok
 -- name    : GlobalTheory.ResidueUnit.isUnit_card_residueField_Ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:03.969689+00:00
 -- url     : https://prove2.me/theorems/0b1a1586-bdab-5a95-91ca-924f85dde67a

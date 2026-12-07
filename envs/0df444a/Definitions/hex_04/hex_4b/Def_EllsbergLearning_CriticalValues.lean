@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_4b.Def_EllsbergLearning_CriticalValues
 -- name    : EllsbergLearning_CriticalValues
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:49.347856+00:00
 -- url     : https://prove2.me/theorems/044b660d-7d9a-4770-8bd1-90165c69fa5f
 -- title:

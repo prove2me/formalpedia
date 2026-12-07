@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_31.Thm_PositivityTheory_SiegelWeilFormula_Act_C6_N_normalize
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C6.N.normalize
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:17:45.806585+00:00
 -- url     : https://prove2.me/theorems/26311bea-352d-577a-a5c4-e28b56aafa2e

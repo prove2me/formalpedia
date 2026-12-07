@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_2d.Def_FourColorLinear_Config
 -- name    : FourColorLinear_Config
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:46.028235+00:00
 -- url     : https://prove2.me/theorems/cf2d0132-1b59-412d-b21f-a26cb81f369d
 -- title:

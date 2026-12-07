@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_c4.Thm_ArgmaxDeFinetti_Supplement_theorem_3_9
 -- name    : ArgmaxDeFinetti.Supplement.theorem_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:44:12.145375+00:00
 -- url     : https://prove2.me/theorems/21c43a82-5d81-403d-8908-c0132ff028f4
 -- title:

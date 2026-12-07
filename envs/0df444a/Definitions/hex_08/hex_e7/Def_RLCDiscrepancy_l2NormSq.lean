@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_e7.Def_RLCDiscrepancy_l2NormSq
 -- name    : RLCDiscrepancy_l2NormSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:15.706589+00:00
 -- url     : https://prove2.me/theorems/08e72bf7-79ec-4de8-ac10-8a01511043bb
 -- title:

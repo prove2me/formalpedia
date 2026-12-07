@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_95.Thm_GlobalTheory_T_eigen_relation_models_matrix_set
 -- name    : GlobalTheory.T.eigen_relation_models_matrix_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:09:38.741218+00:00
 -- url     : https://prove2.me/theorems/599534af-994e-5896-ba2c-a3748145d51c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_28.Thm_PositivityTheory_BCUSide_HermitianLocalForms_Lem_ratio_poly
 -- name    : PositivityTheory.BCUSide.HermitianLocalForms.Lem.ratio_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:44:05.146796+00:00
 -- url     : https://prove2.me/theorems/9a288f57-994a-587d-b0e7-edcdd75221f2

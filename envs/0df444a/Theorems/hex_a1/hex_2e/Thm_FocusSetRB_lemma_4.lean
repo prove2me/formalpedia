@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_2e.Thm_FocusSetRB_lemma_4
 -- name    : FocusSetRB.lemma_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:34.640597+00:00
 -- url     : https://prove2.me/theorems/a12ef353-b473-4c4d-a167-b3889e4050f9
 -- title:

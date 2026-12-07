@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_88.Thm_FairExplore_proposition_9
 -- name    : FairExplore.proposition_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:49.552456+00:00
 -- url     : https://prove2.me/theorems/0188fce3-7e2c-4c9c-9bc9-851b66e2a123
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_28.Def_GaussTesting_algorithm1
 -- name    : GaussTesting_algorithm1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:00:52.455395+00:00
 -- url     : https://prove2.me/theorems/af28f555-0ff1-4572-9c2d-3f32eb10fc29
 -- title:

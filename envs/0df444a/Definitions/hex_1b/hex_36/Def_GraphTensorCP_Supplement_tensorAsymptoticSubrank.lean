@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_36.Def_GraphTensorCP_Supplement_tensorAsymptoticSubrank
 -- name    : GraphTensorCP_Supplement_tensorAsymptoticSubrank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:23:50.29585+00:00
 -- url     : https://prove2.me/theorems/1b366207-6882-4fc7-903a-433058b9eec7
 -- title:

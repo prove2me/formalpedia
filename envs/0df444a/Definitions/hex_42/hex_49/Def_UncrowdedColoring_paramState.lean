@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_49.Def_UncrowdedColoring_paramState
 -- name    : UncrowdedColoring_paramState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:10:35.78484+00:00
 -- url     : https://prove2.me/theorems/4249fe24-c031-43ef-a683-c3daf9ff1b3b
 -- title:

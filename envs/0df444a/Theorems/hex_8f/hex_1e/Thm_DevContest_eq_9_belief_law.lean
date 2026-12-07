@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_1e.Thm_DevContest_eq_9_belief_law
 -- name    : DevContest.eq_9_belief_law
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:28.810859+00:00
 -- url     : https://prove2.me/theorems/8f1e8364-376a-4ddb-8107-f5b2d3b8ae8b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_36.Thm_SuperlatSVP_Supplement_theorem_3_4
 -- name    : SuperlatSVP.Supplement.theorem_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:36:53.599949+00:00
 -- url     : https://prove2.me/theorems/543673b1-26f7-4db3-9266-65bbceb0adb8
 -- title:

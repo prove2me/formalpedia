@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_68.Def_TRSHolderKL_IsKZeroInf
 -- name    : TRSHolderKL_IsKZeroInf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:47.289981+00:00
 -- url     : https://prove2.me/theorems/1d6894b4-54c4-4056-b806-da174a42f052
 -- title:

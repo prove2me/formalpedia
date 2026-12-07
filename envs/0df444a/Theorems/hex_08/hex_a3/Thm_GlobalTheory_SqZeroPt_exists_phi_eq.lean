@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_a3.Thm_GlobalTheory_SqZeroPt_exists_phi_eq
 -- name    : GlobalTheory.SqZeroPt.exists_phi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:55:34.662177+00:00
 -- url     : https://prove2.me/theorems/08a3f91a-423d-5ec7-8582-655cc4f4e460

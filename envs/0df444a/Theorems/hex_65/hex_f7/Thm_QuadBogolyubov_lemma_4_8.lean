@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_f7.Thm_QuadBogolyubov_lemma_4_8
 -- name    : QuadBogolyubov.lemma_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:06:52.829833+00:00
 -- url     : https://prove2.me/theorems/65f798af-6d77-4a6d-90a5-d08a6d3d14d2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_75.Def_LowRankIndicator_FeasibleSet7
 -- name    : LowRankIndicator_FeasibleSet7
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:52.257273+00:00
 -- url     : https://prove2.me/theorems/6b757cda-5808-487e-a02d-562f9e31b5d4
 -- title:

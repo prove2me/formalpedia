@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_af.Thm_SoftmaxAttnFD_theorem_5_8
 -- name    : SoftmaxAttnFD.theorem_5_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:04:03.261726+00:00
 -- url     : https://prove2.me/theorems/d1af0118-a247-49e0-9f89-ae8163c9229c
 -- title:

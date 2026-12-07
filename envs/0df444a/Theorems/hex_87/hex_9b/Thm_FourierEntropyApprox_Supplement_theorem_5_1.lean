@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_9b.Thm_FourierEntropyApprox_Supplement_theorem_5_1
 -- name    : FourierEntropyApprox.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:09:30.116081+00:00
 -- url     : https://prove2.me/theorems/879b46a4-abab-43e5-b80b-3984ca62b33d
 -- title:

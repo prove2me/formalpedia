@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_39.Thm_GlobalTheory_CircleCont_continuous_circleIntegral_family
 -- name    : GlobalTheory.CircleCont.continuous_circleIntegral_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:19.669476+00:00
 -- url     : https://prove2.me/theorems/e43923a1-64c4-59ae-91a6-60cd41233c13

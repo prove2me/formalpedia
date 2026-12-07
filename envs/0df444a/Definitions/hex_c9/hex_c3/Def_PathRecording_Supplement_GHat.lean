@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_c3.Def_PathRecording_Supplement_GHat
 -- name    : PathRecording_Supplement_GHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:28:58.858687+00:00
 -- url     : https://prove2.me/theorems/c9c36f11-2241-4bcf-940f-c21b18eb6291
 -- title:

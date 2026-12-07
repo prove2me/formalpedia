@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_5c.Def_ConstrSOSP_cornerGrad
 -- name    : ConstrSOSP_cornerGrad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:04:17.799467+00:00
 -- url     : https://prove2.me/theorems/405ca107-3bfc-4e8e-9623-bfbd2f746234
 -- title:

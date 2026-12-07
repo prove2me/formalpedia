@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_7c.Thm_GlobalTheory_DictMove_carries_one
 -- name    : GlobalTheory.DictMove.carries_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:47.485416+00:00
 -- url     : https://prove2.me/theorems/5a7c8f13-bf02-586b-ac21-0c50a16d4aa6

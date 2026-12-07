@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_f0.Def_TangleStructTree_Supplement_ContractsTo
 -- name    : TangleStructTree_Supplement_ContractsTo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:07:15.284768+00:00
 -- url     : https://prove2.me/theorems/29f0c295-9b8e-420f-a49d-3a934ff20b29
 -- title:

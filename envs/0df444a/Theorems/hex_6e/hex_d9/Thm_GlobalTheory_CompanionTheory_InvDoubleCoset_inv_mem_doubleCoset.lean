@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_d9.Thm_GlobalTheory_CompanionTheory_InvDoubleCoset_inv_mem_doubleCoset
 -- name    : GlobalTheory.CompanionTheory.InvDoubleCoset.inv_mem_doubleCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:23:39.934962+00:00
 -- url     : https://prove2.me/theorems/6ed9a777-3e1b-54d1-b7af-415ff27bcd36

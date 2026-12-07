@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_8b.Thm_InfHorizonVP_lemma_B_2
 -- name    : InfHorizonVP.lemma_B_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:24.489704+00:00
 -- url     : https://prove2.me/theorems/cb8bbf93-9874-4c54-a816-b29a24ac9eea
 -- title:

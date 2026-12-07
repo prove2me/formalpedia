@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_35.Thm_GaussDiffSVP_theorem_9_1
 -- name    : GaussDiffSVP.theorem_9_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:03:09.534311+00:00
 -- url     : https://prove2.me/theorems/1d3553b3-951d-4dd6-a598-b638d35dac0e
 -- title:

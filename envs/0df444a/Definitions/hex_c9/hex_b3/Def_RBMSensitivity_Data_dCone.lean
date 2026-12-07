@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_b3.Def_RBMSensitivity_Data_dCone
 -- name    : RBMSensitivity_Data_dCone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:41.154993+00:00
 -- url     : https://prove2.me/theorems/c9b30759-e135-490e-a4a9-ad201fc1905b
 -- title:

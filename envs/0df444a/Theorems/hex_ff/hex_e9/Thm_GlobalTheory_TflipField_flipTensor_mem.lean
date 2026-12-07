@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e9.Thm_GlobalTheory_TflipField_flipTensor_mem
 -- name    : GlobalTheory.TflipField.flipTensor_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:52.583368+00:00
 -- url     : https://prove2.me/theorems/ffe96501-a5fc-56ce-ba82-02acc67baced

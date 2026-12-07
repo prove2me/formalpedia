@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_b9.Def_AsymSpecConn_flatRank
 -- name    : AsymSpecConn_flatRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:04.173061+00:00
 -- url     : https://prove2.me/theorems/93b91265-8daf-4132-9099-903aa61ebb5f
 -- title:

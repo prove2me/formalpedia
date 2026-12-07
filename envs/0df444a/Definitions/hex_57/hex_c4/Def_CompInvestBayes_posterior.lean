@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_c4.Def_CompInvestBayes_posterior
 -- name    : CompInvestBayes_posterior
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:05:25.672976+00:00
 -- url     : https://prove2.me/theorems/57c4225e-22f9-4792-8414-83b526bee612
 -- title:

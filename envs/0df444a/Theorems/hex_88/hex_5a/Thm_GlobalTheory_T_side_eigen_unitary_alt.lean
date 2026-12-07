@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_5a.Thm_GlobalTheory_T_side_eigen_unitary_alt
 -- name    : GlobalTheory.T.side_eigen_unitary_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:54:53.402486+00:00
 -- url     : https://prove2.me/theorems/885a3a6c-a702-58ee-a0ac-ab413f8b7d4d

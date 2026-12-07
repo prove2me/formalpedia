@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_fc.Thm_GraphonLabelGame_remark_4_6
 -- name    : GraphonLabelGame.remark_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:23.459244+00:00
 -- url     : https://prove2.me/theorems/77fcfd12-4fe1-41da-9067-86446fce6f51
 -- title:

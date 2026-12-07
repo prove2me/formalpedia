@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_05.Def_HybridXorLift_ParallelHybridAlg
 -- name    : HybridXorLift_ParallelHybridAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:38.2292+00:00
 -- url     : https://prove2.me/theorems/7b05b164-2191-4e32-a426-2138aeb1ea21
 -- title:

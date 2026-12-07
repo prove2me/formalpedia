@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_f5.Def_Max3CutHard_J
 -- name    : Max3CutHard_J
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:48:20.504409+00:00
 -- url     : https://prove2.me/theorems/daf59126-71d9-440e-a79b-dbeeb0e1958e
 -- title:

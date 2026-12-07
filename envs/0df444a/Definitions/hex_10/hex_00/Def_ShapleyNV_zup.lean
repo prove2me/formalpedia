@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_00.Def_ShapleyNV_zup
 -- name    : ShapleyNV_zup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:59.729832+00:00
 -- url     : https://prove2.me/theorems/10007054-8433-4862-92ce-b86fe86ac6c6
 -- title:

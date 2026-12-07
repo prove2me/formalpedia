@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_07.Thm_GlobalTheory_exists_symplecticGroup_of_sympl
 -- name    : GlobalTheory.exists_symplecticGroup_of_sympl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:33:56.95886+00:00
 -- url     : https://prove2.me/theorems/9b07b824-07ae-50a8-a29e-8a32f763eb5b

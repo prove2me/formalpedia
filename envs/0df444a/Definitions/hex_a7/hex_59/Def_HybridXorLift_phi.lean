@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_59.Def_HybridXorLift_phi
 -- name    : HybridXorLift_phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:17:42.576115+00:00
 -- url     : https://prove2.me/theorems/a759dbd2-babc-434c-8756-ac56e62497f0
 -- title:

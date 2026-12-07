@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_80.Def_BauerleRiederMDP_Indifference_FinancialMarket_IsEMM
 -- name    : BauerleRiederMDP_Indifference_FinancialMarket_IsEMM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:27:56.508304+00:00
 -- url     : https://prove2.me/theorems/f280320a-34ac-4876-a957-b210c9fcf056
 -- title:

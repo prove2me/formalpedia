@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_13.Def_RandomLPIPM_orthProj
 -- name    : RandomLPIPM_orthProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:20.898485+00:00
 -- url     : https://prove2.me/theorems/fd13f640-1c68-4ef2-816e-dfb16d671ec2
 -- title:

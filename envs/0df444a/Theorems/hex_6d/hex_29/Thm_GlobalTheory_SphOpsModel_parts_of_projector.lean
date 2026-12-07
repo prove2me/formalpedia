@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_29.Thm_GlobalTheory_SphOpsModel_parts_of_projector
 -- name    : GlobalTheory.SphOpsModel.parts_of_projector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:41.806502+00:00
 -- url     : https://prove2.me/theorems/6d298815-539b-5333-a6aa-06befcae41ea

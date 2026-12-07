@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_93.Def_BlockBochner_bochnerOp
 -- name    : BlockBochner_bochnerOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:45.596185+00:00
 -- url     : https://prove2.me/theorems/d893d70d-9f77-4596-b19b-971675b2abc6
 -- title:

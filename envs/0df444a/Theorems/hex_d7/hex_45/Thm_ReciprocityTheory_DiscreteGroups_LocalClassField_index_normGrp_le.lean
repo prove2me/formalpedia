@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_45.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_index_normGrp_le
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.index_normGrp_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:14.274641+00:00
 -- url     : https://prove2.me/theorems/d7455587-e339-524a-9462-c717f3a1305c

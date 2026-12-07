@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_7d.Thm_GlobalTheory_LatCoef_intertwiner_eq_sum
 -- name    : GlobalTheory.LatCoef.intertwiner_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:15.209377+00:00
 -- url     : https://prove2.me/theorems/b17da0f0-bfcc-51c7-86d1-71c666e8a5ee

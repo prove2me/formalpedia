@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_09.Def_DelaunayStretch_DiskChain
 -- name    : DelaunayStretch_DiskChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:49:32.33621+00:00
 -- url     : https://prove2.me/theorems/6c09dbb3-bd8f-462b-9ae2-8bc7fd0bad22
 -- title:

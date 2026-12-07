@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_13.Def_CausalFailureRank_J
 -- name    : CausalFailureRank_J
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:13:10.450134+00:00
 -- url     : https://prove2.me/theorems/4e13bd8e-ab31-46f1-8b48-29242d3d99df
 -- title:

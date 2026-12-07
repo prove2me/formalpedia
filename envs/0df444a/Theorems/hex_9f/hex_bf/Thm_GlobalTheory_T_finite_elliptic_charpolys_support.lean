@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_bf.Thm_GlobalTheory_T_finite_elliptic_charpolys_support
 -- name    : GlobalTheory.T.finite_elliptic_charpolys_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:16:20.466547+00:00
 -- url     : https://prove2.me/theorems/9fbf7fde-3d4a-531d-87a0-b993eba7ae33

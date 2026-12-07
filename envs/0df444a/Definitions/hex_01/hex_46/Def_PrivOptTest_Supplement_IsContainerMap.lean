@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_46.Def_PrivOptTest_Supplement_IsContainerMap
 -- name    : PrivOptTest_Supplement_IsContainerMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:33:54.658047+00:00
 -- url     : https://prove2.me/theorems/01465722-bc50-44fc-8526-a07b7cb3ee2a
 -- title:

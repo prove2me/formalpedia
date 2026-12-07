@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_af.Thm_GlobalTheory_AdTh_MinorWeight_pure_one
 -- name    : GlobalTheory.AdTh.MinorWeight.pure_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:21.233347+00:00
 -- url     : https://prove2.me/theorems/ebaf9430-739c-512a-84f9-bb05cdbdb22e

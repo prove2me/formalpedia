@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_b4.Def_LocalDOvS_SUS_initState
 -- name    : LocalDOvS_SUS_initState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:52.274171+00:00
 -- url     : https://prove2.me/theorems/69b436f7-5156-432b-9fe2-fbad475e2746
 -- title:

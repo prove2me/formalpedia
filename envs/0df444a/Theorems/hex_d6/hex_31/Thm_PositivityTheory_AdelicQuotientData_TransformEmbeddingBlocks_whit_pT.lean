@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_31.Thm_PositivityTheory_AdelicQuotientData_TransformEmbeddingBlocks_whit_pT
 -- name    : PositivityTheory.AdelicQuotientData.TransformEmbeddingBlocks.whit_pT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:28:13.563382+00:00
 -- url     : https://prove2.me/theorems/d631c57d-3b6a-517f-8020-81c33d3fc75f

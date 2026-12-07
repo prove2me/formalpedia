@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b5.Thm_GlobalTheory_PlusDetONB_onb_facts
 -- name    : GlobalTheory.PlusDetONB.onb_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:47.51047+00:00
 -- url     : https://prove2.me/theorems/abb52669-9bbe-5d6d-a630-0caac6f09af6

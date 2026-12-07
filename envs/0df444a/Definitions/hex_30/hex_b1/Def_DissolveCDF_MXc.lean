@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_b1.Def_DissolveCDF_MXc
 -- name    : DissolveCDF_MXc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:32:56.056004+00:00
 -- url     : https://prove2.me/theorems/30b1636b-95cd-4d2a-b9c7-565d8cb0a5df
 -- title:

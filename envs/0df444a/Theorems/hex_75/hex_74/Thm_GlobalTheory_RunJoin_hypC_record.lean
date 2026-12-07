@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_74.Thm_GlobalTheory_RunJoin_hypC_record
 -- name    : GlobalTheory.RunJoin.hypC_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:07:33.773581+00:00
 -- url     : https://prove2.me/theorems/7574607f-407e-5a0f-9eb0-d19bd36a32e3

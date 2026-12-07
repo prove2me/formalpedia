@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_47.Thm_PositivityTheory_Rg_BcB_CG_tensH_splitH
 -- name    : PositivityTheory.Rg.BcB.CG.tensH_splitH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:53:03.468285+00:00
 -- url     : https://prove2.me/theorems/4e471340-037e-5139-a083-948578e7eb04

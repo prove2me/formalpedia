@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_10.Def_SparseDisc_Supplement_IsBundleStructure
 -- name    : SparseDisc_Supplement_IsBundleStructure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:03:46.817214+00:00
 -- url     : https://prove2.me/theorems/85106b3f-78a6-4356-bc39-0a5533d2b14d
 -- title:

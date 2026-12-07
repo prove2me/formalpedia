@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_90.Thm_RelPerfMFG_theorem_3_1_a
 -- name    : RelPerfMFG.theorem_3_1_a
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:45.674588+00:00
 -- url     : https://prove2.me/theorems/799001bc-3479-4d15-bc7a-811da5089d7d
 -- title:

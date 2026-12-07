@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_d1.Thm_GlobalTheory_T_chernIntegral_top_independent_of_smooth_weight
 -- name    : GlobalTheory.T.chernIntegral_top_independent_of_smooth_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:40.586438+00:00
 -- url     : https://prove2.me/theorems/9dd15e9b-b7d4-5ba4-a5cc-3407f55acc32

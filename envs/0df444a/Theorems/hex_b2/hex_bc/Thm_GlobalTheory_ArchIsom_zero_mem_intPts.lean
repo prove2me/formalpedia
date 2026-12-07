@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_bc.Thm_GlobalTheory_ArchIsom_zero_mem_intPts
 -- name    : GlobalTheory.ArchIsom.zero_mem_intPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:47:34.330994+00:00
 -- url     : https://prove2.me/theorems/b2bcb861-0aa7-5b1e-8667-064df7d2012b

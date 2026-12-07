@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_05.Thm_GlobalTheory_ThK_PlaneCo_Std_evFin_adAt
 -- name    : GlobalTheory.ThK.PlaneCo.Std.evFin_adAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:16:12.088824+00:00
 -- url     : https://prove2.me/theorems/7e057c5e-9df5-5e27-a624-b5b859155b44

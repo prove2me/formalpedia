@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_39.Def_AccessibleMaps_accessibleMap
 -- name    : AccessibleMaps_accessibleMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:04:27.563544+00:00
 -- url     : https://prove2.me/theorems/2c39d49d-efb0-416d-a64c-7382c0f33571
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_d6.Thm_SatisficingTS_sRegret_le_tsum_discounted_gap
 -- name    : SatisficingTS.sRegret_le_tsum_discounted_gap
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:51.551525+00:00
 -- url     : https://prove2.me/theorems/c0d67184-f2a3-4c03-a57b-2c4ffa8bb392
 -- title:

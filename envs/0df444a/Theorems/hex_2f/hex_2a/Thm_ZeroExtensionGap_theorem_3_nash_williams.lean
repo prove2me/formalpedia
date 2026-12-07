@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_2a.Thm_ZeroExtensionGap_theorem_3_nash_williams
 -- name    : ZeroExtensionGap.theorem_3_nash_williams
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:12.660978+00:00
 -- url     : https://prove2.me/theorems/2f2a14a6-5783-4daa-b449-e13d4c0305b7
 -- title:

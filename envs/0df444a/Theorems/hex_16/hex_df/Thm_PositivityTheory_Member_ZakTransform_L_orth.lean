@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_df.Thm_PositivityTheory_Member_ZakTransform_L_orth
 -- name    : PositivityTheory.Member.ZakTransform.L_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:57.847649+00:00
 -- url     : https://prove2.me/theorems/16df3956-656e-541b-a832-3b9a2242fb7b

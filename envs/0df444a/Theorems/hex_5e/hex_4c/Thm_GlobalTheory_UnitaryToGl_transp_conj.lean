@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_4c.Thm_GlobalTheory_UnitaryToGl_transp_conj
 -- name    : GlobalTheory.UnitaryToGl.transp_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:05.036654+00:00
 -- url     : https://prove2.me/theorems/5e4c4e9a-8afb-561b-a85a-4349d80a589d

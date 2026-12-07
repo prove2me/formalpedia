@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_8b.Def_ProdMomentConc_edgeCount
 -- name    : ProdMomentConc_edgeCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:12:13.570994+00:00
 -- url     : https://prove2.me/theorems/038b4fd4-9328-4875-9153-7ae817eaf1a1
 -- title:

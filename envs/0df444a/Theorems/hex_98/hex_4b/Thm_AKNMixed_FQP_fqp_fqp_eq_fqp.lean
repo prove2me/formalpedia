@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_4b.Thm_AKNMixed_FQP_fqp_fqp_eq_fqp
 -- name    : AKNMixed.FQP.fqp_fqp_eq_fqp
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:23:20.494291+00:00
 -- url     : https://prove2.me/theorems/984b0aed-2464-4c68-89f9-010e1ff7a7e5
 -- title:

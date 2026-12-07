@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_01.Def_StrategicObfuscation_gap
 -- name    : StrategicObfuscation_gap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:07.337546+00:00
 -- url     : https://prove2.me/theorems/d5019a31-d158-4d64-bfb5-87deec5e7e4d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_37.Def_FlexRigidity_IsAcceptSet
 -- name    : FlexRigidity_IsAcceptSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:17:32.232202+00:00
 -- url     : https://prove2.me/theorems/9437497e-fd84-4b7c-b546-0fa32af0ec3a
 -- title:

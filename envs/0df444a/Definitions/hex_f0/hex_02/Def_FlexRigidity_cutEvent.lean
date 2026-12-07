@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_02.Def_FlexRigidity_cutEvent
 -- name    : FlexRigidity_cutEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:39.360218+00:00
 -- url     : https://prove2.me/theorems/f002de4e-435f-4039-b865-dd8699b999d1
 -- title:

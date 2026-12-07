@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_27.Def_CompNonlocal_Supplement_IsDOWPuzz
 -- name    : CompNonlocal_Supplement_IsDOWPuzz
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:04:52.792216+00:00
 -- url     : https://prove2.me/theorems/5a273f62-94cd-4f0a-953f-a31f8551c65c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_02.Thm_GlobalTheory_SchADecomp_exists_nsmul_mem
 -- name    : GlobalTheory.SchADecomp.exists_nsmul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:08.379389+00:00
 -- url     : https://prove2.me/theorems/cc02c02c-03d6-5a4f-aa98-b1e49f7ac174

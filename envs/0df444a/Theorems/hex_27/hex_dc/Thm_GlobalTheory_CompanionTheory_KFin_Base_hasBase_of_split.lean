@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_dc.Thm_GlobalTheory_CompanionTheory_KFin_Base_hasBase_of_split
 -- name    : GlobalTheory.CompanionTheory.KFin.Base.hasBase_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:23:30.928483+00:00
 -- url     : https://prove2.me/theorems/27dca876-a247-5baa-93b4-f734ca65d593

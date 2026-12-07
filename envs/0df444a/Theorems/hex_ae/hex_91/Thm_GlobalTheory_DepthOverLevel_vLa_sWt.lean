@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_91.Thm_GlobalTheory_DepthOverLevel_vLa_sWt
 -- name    : GlobalTheory.DepthOverLevel.vLa_sWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:22.426826+00:00
 -- url     : https://prove2.me/theorems/ae914284-4f36-56d6-b92a-7d2fadd96f7e

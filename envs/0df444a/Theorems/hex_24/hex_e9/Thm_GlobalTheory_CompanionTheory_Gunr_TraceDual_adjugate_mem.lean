@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_e9.Thm_GlobalTheory_CompanionTheory_Gunr_TraceDual_adjugate_mem
 -- name    : GlobalTheory.CompanionTheory.Gunr.TraceDual.adjugate_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:22.038352+00:00
 -- url     : https://prove2.me/theorems/24e9575d-1345-5e29-ab28-288d1729d9c2

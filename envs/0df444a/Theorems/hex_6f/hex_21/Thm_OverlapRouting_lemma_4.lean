@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_21.Thm_OverlapRouting_lemma_4
 -- name    : OverlapRouting.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:50.156682+00:00
 -- url     : https://prove2.me/theorems/6f21d1d5-cce1-4a24-968f-ce80776799cf
 -- title:

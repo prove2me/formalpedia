@@ -5217,7 +5217,7 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.Num.LatChart.mem_sec", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_HeckeSectionsIsotropicCommutatorPairingPower", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Num.LatChart.mem_sec", "child": "GlobalTheory.CompanionTheory.Ar.ChartTie.coord_mem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Num.LatChart.mem_sec", "child": "GlobalTheory.CompanionTheory.Ar.ChartTie.frame_mem", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Num.LatChart.mem_sec", "child": "GlobalTheory.CompanionTheory.Ar.ChartTie.mem_sec", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Num.LatChart.mem_sec", "child": "GlobalTheory.CompanionTheory.Ar.ChartTie.mem_sec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Num.LatChart.mem_sec", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_DedekindConstantsDegreeOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Num.LatChart.mem_sec", "child": "GlobalTheory.CompanionTheory.Ar.ChartTie.smul_mem_lat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Num.LatChart.mem_sec", "child": "GlobalTheory.CompanionTheory.Ar.ChartTie.unitAt_of_mul", "via": ["solution", "statement"]}
@@ -5526,14 +5526,14 @@
 {"parent": "Formalism.MainNotions.N.Pv.LocalLengthBound.LB.root_Zp", "child": "Formalism_SharpRestriction_LevelLetterCocycles_QuotientImageDivisibility_LevBasics", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.prod_comm_isomorphic", "child": "Scott1980_Neighborhood_Product", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.prod_comm_isomorphic", "child": "Scott1980_Neighborhood_Exercise315", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HatNF.WordL.io_add", "child": "Formalism.FourierDecayAlt.P.Fr3.io_add", "via": ["statement"]}
-{"parent": "GlobalTheory.HatNF.WordL.io_add", "child": "Formalism.FourierDecayAlt.P.Fr9.io_add", "via": ["statement"]}
-{"parent": "GlobalTheory.HatNF.WordL.io_add", "child": "Formalism.FourierDecayAlt.P.Fr6.io_add", "via": ["statement"]}
+{"parent": "GlobalTheory.HatNF.WordL.io_add", "child": "Formalism.FourierDecayAlt.P.Fr3.io_add", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HatNF.WordL.io_add", "child": "Formalism.FourierDecayAlt.P.Fr9.io_add", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HatNF.WordL.io_add", "child": "Formalism.FourierDecayAlt.P.Fr6.io_add", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HatNF.WordL.io_add", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_MinusId", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HatNF.WordL.io_add", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_WordLDecompositionNfSpan", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HatNF.WordL.io_add", "child": "Development_AbelianVarietyTheory_Definitions_Jets_SameFns", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HatNF.WordL.io_add", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_FrameStartConstantsNormalFormEmptyWordStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HatNF.WordL.io_add", "child": "Formalism.FourierDecayAlt.P.Wd8.io_add", "via": ["statement"]}
+{"parent": "GlobalTheory.HatNF.WordL.io_add", "child": "Formalism.FourierDecayAlt.P.Wd8.io_add", "via": ["solution", "statement"]}
 {"parent": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsBlockComplexGramMetricChange", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_BlockResolutionMetricObjects", "via": ["statement"]}
 {"parent": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsBlockComplexGramMetricChange", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsBlockDefectMetricChange", "via": ["statement"]}
 {"parent": "Formalism.MainNotions.KappaEndpoints.pf_conj_conj", "child": "Formalism_FlagUnipotentLattices_LiftFixesBaseVector", "via": ["solution", "statement"]}
@@ -28114,7 +28114,7 @@
 {"parent": "Formalism.L2.SG.LocVolKap.kset_mul", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_LocVol", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SW.TransUC.sigR_inclR", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicUnitaryOrbits_StLamOf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SW.TransUC.sigR_inclR", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicUnitaryOrbits_InclRAlgebraMap", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.TransUC.sigR_inclR", "child": "PIW.AdelicOrbitU.sigR_inclR", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.TransUC.sigR_inclR", "child": "PIW.AdelicOrbitU.sigR_inclR", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SW.TransUC.sigR_inclR", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_WittExtensionDiagonalGramTuplesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SW.TransUC.sigR_inclR", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_GramRightMulActionLawsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SW.TransUC.sigR_inclR", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_HermitianFormDiagonalizesOverField", "via": ["solution", "statement"]}

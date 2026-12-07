@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_d9.Thm_GlobalTheory_T_antiholomorphic_extremal_negative_first
 -- name    : GlobalTheory.T.antiholomorphic_extremal_negative_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:08.482291+00:00
 -- url     : https://prove2.me/theorems/4ed94f0d-611a-5f2f-92f0-70ebac38661d

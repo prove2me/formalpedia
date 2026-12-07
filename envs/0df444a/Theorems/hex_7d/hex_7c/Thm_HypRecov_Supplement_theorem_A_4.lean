@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_7c.Thm_HypRecov_Supplement_theorem_A_4
 -- name    : HypRecov.Supplement.theorem_A_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:30:14.133207+00:00
 -- url     : https://prove2.me/theorems/7d7c5884-9bec-4bff-94ef-db3c2a6c6c00
 -- title:

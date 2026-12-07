@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_c0.Def_CentralStrQ_SyncSet
 -- name    : CentralStrQ_SyncSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:21:30.278619+00:00
 -- url     : https://prove2.me/theorems/a5c0c9b9-faa7-4909-a6b9-ce224b8138e5
 -- title:

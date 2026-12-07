@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_c4.Def_MWCSherali_tetVerts
 -- name    : MWCSherali_tetVerts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:10:33.944429+00:00
 -- url     : https://prove2.me/theorems/44c468eb-6698-4da3-818a-e89300c18a29
 -- title:

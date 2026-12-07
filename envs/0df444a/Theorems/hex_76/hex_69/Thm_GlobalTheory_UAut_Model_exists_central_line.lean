@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_69.Thm_GlobalTheory_UAut_Model_exists_central_line
 -- name    : GlobalTheory.UAut.Model.exists_central_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:42:46.030562+00:00
 -- url     : https://prove2.me/theorems/76696708-2cab-57d7-ac12-45fd07ebcda6

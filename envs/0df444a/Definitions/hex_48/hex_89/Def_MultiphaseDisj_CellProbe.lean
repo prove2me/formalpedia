@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_89.Def_MultiphaseDisj_CellProbe
 -- name    : MultiphaseDisj_CellProbe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:45.656944+00:00
 -- url     : https://prove2.me/theorems/4889124f-a6ae-4b3a-a989-e549c5e7e432
 -- title:

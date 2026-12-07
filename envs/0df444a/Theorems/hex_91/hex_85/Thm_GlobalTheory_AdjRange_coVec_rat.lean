@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_85.Thm_GlobalTheory_AdjRange_coVec_rat
 -- name    : GlobalTheory.AdjRange.coVec_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:04:01.744111+00:00
 -- url     : https://prove2.me/theorems/91851713-06b1-5440-8d68-05b16987d88a

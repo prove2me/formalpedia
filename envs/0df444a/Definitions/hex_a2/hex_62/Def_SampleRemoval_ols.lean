@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_62.Def_SampleRemoval_ols
 -- name    : SampleRemoval_ols
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:06:58.646124+00:00
 -- url     : https://prove2.me/theorems/a2627a31-d17e-46c6-9ff8-a731dedd08c9
 -- title:

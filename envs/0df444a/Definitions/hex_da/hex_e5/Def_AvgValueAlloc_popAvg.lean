@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_e5.Def_AvgValueAlloc_popAvg
 -- name    : AvgValueAlloc_popAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:14.502457+00:00
 -- url     : https://prove2.me/theorems/dae55809-c4e7-4602-8134-f9feb164090d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ee.Thm_GlobalTheory_UnipComm_char_trivial_unip
 -- name    : GlobalTheory.UnipComm.char_trivial_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:32:46.863492+00:00
 -- url     : https://prove2.me/theorems/16ee979e-760c-5109-8b15-b55e4095041c

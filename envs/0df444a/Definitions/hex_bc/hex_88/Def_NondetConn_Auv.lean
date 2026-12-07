@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_88.Def_NondetConn_Auv
 -- name    : NondetConn_Auv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:21:25.051007+00:00
 -- url     : https://prove2.me/theorems/bc88aaef-fb98-4c82-9ad0-92f6afa75499
 -- title:

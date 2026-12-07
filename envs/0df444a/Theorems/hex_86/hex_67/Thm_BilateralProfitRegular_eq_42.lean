@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_67.Thm_BilateralProfitRegular_eq_42
 -- name    : BilateralProfitRegular.eq_42
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-13T19:19:42.610667+00:00
 -- url     : https://prove2.me/theorems/86672f4c-586b-4332-b254-b0a96714ae19
 -- title:

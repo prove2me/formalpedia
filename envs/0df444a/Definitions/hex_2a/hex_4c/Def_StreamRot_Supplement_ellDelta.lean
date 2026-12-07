@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_4c.Def_StreamRot_Supplement_ellDelta
 -- name    : StreamRot_Supplement_ellDelta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:23:24.695194+00:00
 -- url     : https://prove2.me/theorems/2a4c3783-ebf1-4756-9b91-4e4638e73489
 -- title:

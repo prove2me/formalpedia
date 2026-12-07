@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_2a.Def_ReadTwiceCount_SolveRun
 -- name    : ReadTwiceCount_SolveRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:56.994604+00:00
 -- url     : https://prove2.me/theorems/682a57a0-dc8b-4122-8cfc-c2d0e1dfdd5f
 -- title:

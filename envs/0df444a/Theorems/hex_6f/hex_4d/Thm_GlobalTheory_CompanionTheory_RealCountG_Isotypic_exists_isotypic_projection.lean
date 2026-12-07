@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_4d.Thm_GlobalTheory_CompanionTheory_RealCountG_Isotypic_exists_isotypic_projection
 -- name    : GlobalTheory.CompanionTheory.RealCountG.Isotypic.exists_isotypic_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:21:10.268487+00:00
 -- url     : https://prove2.me/theorems/6f4d5c9c-f2ab-5ad2-9687-06103bfdb30c

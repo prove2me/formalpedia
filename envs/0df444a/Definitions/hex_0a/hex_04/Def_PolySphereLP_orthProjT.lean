@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_04.Def_PolySphereLP_orthProjT
 -- name    : PolySphereLP_orthProjT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:39.29934+00:00
 -- url     : https://prove2.me/theorems/0a04a7a8-d2ef-4638-89bb-a49236d5bc72
 -- title:

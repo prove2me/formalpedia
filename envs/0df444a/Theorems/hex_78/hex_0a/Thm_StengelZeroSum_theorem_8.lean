@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_0a.Thm_StengelZeroSum_theorem_8
 -- name    : StengelZeroSum.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:52.422552+00:00
 -- url     : https://prove2.me/theorems/780ac1cb-4c1d-4dd8-ba1a-7617de93530e
 -- title:

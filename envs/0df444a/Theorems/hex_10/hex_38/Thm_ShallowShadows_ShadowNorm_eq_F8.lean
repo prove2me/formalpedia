@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_38.Thm_ShallowShadows_ShadowNorm_eq_F8
 -- name    : ShallowShadows.ShadowNorm.eq_F8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:41.915357+00:00
 -- url     : https://prove2.me/theorems/103885ff-46a1-46b9-b459-4ddb8e5ac907
 -- title:

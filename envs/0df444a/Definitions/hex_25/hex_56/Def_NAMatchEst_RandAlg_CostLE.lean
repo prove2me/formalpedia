@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_56.Def_NAMatchEst_RandAlg_CostLE
 -- name    : NAMatchEst_RandAlg_CostLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:52:12.906334+00:00
 -- url     : https://prove2.me/theorems/255654f6-5584-4456-8640-8b7361c65c72
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_ec.Def_PhyloCSP_IsTreeRel
 -- name    : PhyloCSP_IsTreeRel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:22:09.17584+00:00
 -- url     : https://prove2.me/theorems/80ec2bad-13c5-4a15-980b-08b0e8fb2281
 -- title:

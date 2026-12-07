@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_8c.Thm_RoughSurfaceScattering_upper_layer_normal_derivative_limits
 -- name    : RoughSurfaceScattering.upper_layer_normal_derivative_limits
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T03:49:54.609809+00:00
 -- url     : https://prove2.me/theorems/5a8cf313-8afd-503e-bf2f-e23680f50695

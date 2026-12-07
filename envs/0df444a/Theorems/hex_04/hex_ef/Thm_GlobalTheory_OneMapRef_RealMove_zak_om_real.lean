@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ef.Thm_GlobalTheory_OneMapRef_RealMove_zak_om_real
 -- name    : GlobalTheory.OneMapRef.RealMove.zak_om_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:48:35.538846+00:00
 -- url     : https://prove2.me/theorems/04ef15e8-015a-5d6b-9d9e-eb6316266fda

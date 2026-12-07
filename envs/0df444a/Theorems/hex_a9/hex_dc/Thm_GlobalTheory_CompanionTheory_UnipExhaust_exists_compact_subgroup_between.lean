@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_dc.Thm_GlobalTheory_CompanionTheory_UnipExhaust_exists_compact_subgroup_between
 -- name    : GlobalTheory.CompanionTheory.UnipExhaust.exists_compact_subgroup_between
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:03.050078+00:00
 -- url     : https://prove2.me/theorems/a9dc2494-2648-5875-8133-c4773bc5f50c

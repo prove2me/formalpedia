@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_70.Def_PottsRapidMixing_Cycles
 -- name    : PottsRapidMixing_Cycles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:24.115384+00:00
 -- url     : https://prove2.me/theorems/8a70f8dd-7854-4a35-a221-cd2b581ecd87
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_ca.Def_PCLAssort_revenue
 -- name    : PCLAssort_revenue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:49.710005+00:00
 -- url     : https://prove2.me/theorems/72ca181f-c346-47c0-a63e-45800c0b1b05
 -- title:

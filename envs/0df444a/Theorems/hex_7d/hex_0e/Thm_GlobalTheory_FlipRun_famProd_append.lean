@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_0e.Thm_GlobalTheory_FlipRun_famProd_append
 -- name    : GlobalTheory.FlipRun.famProd_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:23.607359+00:00
 -- url     : https://prove2.me/theorems/7d0e47b0-c34b-53ce-8e9b-9d8b4531008b

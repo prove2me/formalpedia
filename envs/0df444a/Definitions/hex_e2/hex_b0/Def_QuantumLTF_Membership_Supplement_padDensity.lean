@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_b0.Def_QuantumLTF_Membership_Supplement_padDensity
 -- name    : QuantumLTF_Membership_Supplement_padDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:41:04.063532+00:00
 -- url     : https://prove2.me/theorems/e2b0ff36-bc5d-47aa-875d-15287a8053b8
 -- title:

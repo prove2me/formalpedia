@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_26.Def_RobustFcstAgg_Supplement_HasDiffQueries
 -- name    : RobustFcstAgg_Supplement_HasDiffQueries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:37:17.31742+00:00
 -- url     : https://prove2.me/theorems/cb26369f-0337-40df-a8ea-6f663662b120
 -- title:

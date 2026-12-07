@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_22.Thm_GlobalTheory_T_doubled_unitary_block_conjugate
 -- name    : GlobalTheory.T.doubled_unitary_block_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:20:47.525826+00:00
 -- url     : https://prove2.me/theorems/372278f9-3d51-5a39-b177-713b8a5cd2b0

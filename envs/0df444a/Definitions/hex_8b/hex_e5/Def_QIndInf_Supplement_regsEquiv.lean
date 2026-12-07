@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_e5.Def_QIndInf_Supplement_regsEquiv
 -- name    : QIndInf_Supplement_regsEquiv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:20:18.739332+00:00
 -- url     : https://prove2.me/theorems/8be566a6-28ad-4297-b4f0-49da4acd739b
 -- title:

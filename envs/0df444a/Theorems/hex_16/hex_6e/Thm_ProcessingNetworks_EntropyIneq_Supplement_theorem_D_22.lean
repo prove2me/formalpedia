@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_6e.Thm_ProcessingNetworks_EntropyIneq_Supplement_theorem_D_22
 -- name    : ProcessingNetworks.EntropyIneq.Supplement.theorem_D_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:09:51.335218+00:00
 -- url     : https://prove2.me/theorems/166ef5ee-a27a-59c8-b59b-0a39a5ba6add
 -- title:

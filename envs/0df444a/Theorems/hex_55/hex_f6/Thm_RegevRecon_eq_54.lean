@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_f6.Thm_RegevRecon_eq_54
 -- name    : RegevRecon.eq_54
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:04:50.528964+00:00
 -- url     : https://prove2.me/theorems/55f62848-a1cd-4360-99ad-3de859d90d8c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_d7.Thm_GradSuffice_theorem_1
 -- name    : GradSuffice.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:04.982696+00:00
 -- url     : https://prove2.me/theorems/5fd76f62-2086-4eeb-a990-24c1c85b713c
 -- title:

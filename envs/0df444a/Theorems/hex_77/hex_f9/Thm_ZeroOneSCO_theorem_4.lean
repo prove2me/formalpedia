@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_f9.Thm_ZeroOneSCO_theorem_4
 -- name    : ZeroOneSCO.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:53:15.867386+00:00
 -- url     : https://prove2.me/theorems/77f99ef8-5bf4-44ed-bba7-7d5df179df8a
 -- title:

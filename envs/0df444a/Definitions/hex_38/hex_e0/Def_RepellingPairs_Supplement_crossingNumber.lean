@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_e0.Def_RepellingPairs_Supplement_crossingNumber
 -- name    : RepellingPairs_Supplement_crossingNumber
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:58:18.719806+00:00
 -- url     : https://prove2.me/theorems/38e0ad57-d7a4-4bd7-bcd4-eadc0e06f3cf
 -- title:

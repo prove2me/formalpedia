@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_85.Thm_TSPSDPGap_lemma_3_3
 -- name    : TSPSDPGap.lemma_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:28.50373+00:00
 -- url     : https://prove2.me/theorems/60850c3a-3b37-47d0-9d02-ba488f20b318
 -- title:

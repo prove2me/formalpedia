@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_d1.Thm_GlobalTheory_T_realPairingSpace_result_of_schrodingerCoordinates
 -- name    : GlobalTheory.T.realPairingSpace_result_of_schrodingerCoordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:41:08.699615+00:00
 -- url     : https://prove2.me/theorems/bcd13def-86a6-5600-adcd-8913fdd78ecd

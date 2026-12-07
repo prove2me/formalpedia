@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_fc.Thm_BlockLewisIPM_lemma_42_display
 -- name    : BlockLewisIPM.lemma_42_display
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:52:21.212504+00:00
 -- url     : https://prove2.me/theorems/79fc4100-b196-446b-9595-5824b4090df2
 -- title:

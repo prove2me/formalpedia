@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_d5.Thm_GlobalTheory_T_hasSum_localEulerFactor_heckeOperators
 -- name    : GlobalTheory.T.hasSum_localEulerFactor_heckeOperators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:08.71778+00:00
 -- url     : https://prove2.me/theorems/52d5f0eb-be5b-5a74-8d42-0b8a99e3eb9d

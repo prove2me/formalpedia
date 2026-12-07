@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_dd.Thm_InsiderDonations_eq_A4
 -- name    : InsiderDonations.eq_A4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:44.591863+00:00
 -- url     : https://prove2.me/theorems/9edd22f1-8400-40f9-affb-eda093f6b5ef
 -- title:

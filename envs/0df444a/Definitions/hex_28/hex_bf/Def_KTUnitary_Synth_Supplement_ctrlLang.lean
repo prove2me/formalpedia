@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_bf.Def_KTUnitary_Synth_Supplement_ctrlLang
 -- name    : KTUnitary_Synth_Supplement_ctrlLang
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:15:03.949411+00:00
 -- url     : https://prove2.me/theorems/28bf3cea-29ba-4e64-80a3-23904da5f0bb
 -- title:

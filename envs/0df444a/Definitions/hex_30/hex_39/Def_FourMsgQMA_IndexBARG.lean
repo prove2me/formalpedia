@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_39.Def_FourMsgQMA_IndexBARG
 -- name    : FourMsgQMA_IndexBARG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:33:07.752958+00:00
 -- url     : https://prove2.me/theorems/3039b697-66a7-4c86-806a-be3b01fd1125
 -- title:

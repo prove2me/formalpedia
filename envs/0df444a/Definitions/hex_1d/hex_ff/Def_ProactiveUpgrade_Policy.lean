@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_ff.Def_ProactiveUpgrade_Policy
 -- name    : ProactiveUpgrade_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:51.042073+00:00
 -- url     : https://prove2.me/theorems/1dff7481-f5ed-4c45-ba44-b2c079ef1e38
 -- title:

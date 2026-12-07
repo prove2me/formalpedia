@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_f2.Thm_GlobalTheory_VacBridge_at_of_matrix
 -- name    : GlobalTheory.VacBridge.at_of_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:14.693484+00:00
 -- url     : https://prove2.me/theorems/e4f25399-6b81-4b8e-9fb2-3bc60effe41d

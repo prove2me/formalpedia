@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_33.Def_GrothendieckLB_Supplement_cqG
 -- name    : GrothendieckLB_Supplement_cqG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:39:20.738603+00:00
 -- url     : https://prove2.me/theorems/0a336dc0-4b35-43c2-b4f4-6fb05b58f8db
 -- title:

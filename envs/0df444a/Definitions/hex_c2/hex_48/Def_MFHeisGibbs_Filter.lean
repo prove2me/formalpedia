@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_48.Def_MFHeisGibbs_Filter
 -- name    : MFHeisGibbs_Filter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:33.040036+00:00
 -- url     : https://prove2.me/theorems/c248eee2-a94c-4ef1-98de-09b46051cf34
 -- title:

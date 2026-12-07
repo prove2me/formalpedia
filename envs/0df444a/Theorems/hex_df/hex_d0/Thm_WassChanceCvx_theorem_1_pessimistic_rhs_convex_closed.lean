@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_d0.Thm_WassChanceCvx_theorem_1_pessimistic_rhs_convex_closed
 -- name    : WassChanceCvx.theorem_1_pessimistic_rhs_convex_closed
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:28:12.276474+00:00
 -- url     : https://prove2.me/theorems/dfd06832-2781-4e78-99b2-d0b7a2401831
 -- title:

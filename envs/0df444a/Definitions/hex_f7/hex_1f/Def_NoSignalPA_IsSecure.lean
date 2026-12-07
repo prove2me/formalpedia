@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_1f.Def_NoSignalPA_IsSecure
 -- name    : NoSignalPA_IsSecure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:04:51.730992+00:00
 -- url     : https://prove2.me/theorems/f71f8ec3-6393-45af-a72e-2a2eadd05946
 -- title:

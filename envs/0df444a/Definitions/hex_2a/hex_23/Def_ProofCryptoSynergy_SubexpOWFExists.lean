@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_23.Def_ProofCryptoSynergy_SubexpOWFExists
 -- name    : ProofCryptoSynergy_SubexpOWFExists
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:10.273982+00:00
 -- url     : https://prove2.me/theorems/2a23fdc2-e740-4e82-bab4-6ef346848d69
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_be.Thm_MultiParamQEC_eq_21_fixed_code
 -- name    : MultiParamQEC.eq_21_fixed_code
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:38:38.275001+00:00
 -- url     : https://prove2.me/theorems/2cbe5bf9-2a3c-41f1-aa42-4da61236bcf7
 -- title:

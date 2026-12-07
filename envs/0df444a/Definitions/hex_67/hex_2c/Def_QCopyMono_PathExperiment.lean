@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_2c.Def_QCopyMono_PathExperiment
 -- name    : QCopyMono_PathExperiment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:04.794219+00:00
 -- url     : https://prove2.me/theorems/672cd131-a13f-43c6-bfdf-85519891c59a
 -- title:

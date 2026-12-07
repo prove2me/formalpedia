@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_9b.Def_SemAC02_arith
 -- name    : SemAC02_arith
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:29:04.865466+00:00
 -- url     : https://prove2.me/theorems/489b8ad3-b92a-41aa-ba52-28e9383a045e
 -- title:

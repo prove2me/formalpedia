@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_22.Thm_GlobalTheory_MtRead_Red_frGL_one_val
 -- name    : GlobalTheory.MtRead.Red.frGL_one_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:12:01.067905+00:00
 -- url     : https://prove2.me/theorems/c6228884-75ca-52ed-9a3c-3ddacdf3013d

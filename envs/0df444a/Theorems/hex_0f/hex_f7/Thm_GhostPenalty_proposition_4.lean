@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_f7.Thm_GhostPenalty_proposition_4
 -- name    : GhostPenalty.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:40:01.277875+00:00
 -- url     : https://prove2.me/theorems/0ff7a5f8-4da3-4155-afdc-34885703c533
 -- title:

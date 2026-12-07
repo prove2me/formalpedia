@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_59.Def_QFairEx_Protocol_honestState
 -- name    : QFairEx_Protocol_honestState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:16.63754+00:00
 -- url     : https://prove2.me/theorems/8f59630a-9a8a-460d-a157-e667760aee47
 -- title:

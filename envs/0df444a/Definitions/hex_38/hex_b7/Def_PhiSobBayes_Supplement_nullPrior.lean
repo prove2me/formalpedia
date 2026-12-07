@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_b7.Def_PhiSobBayes_Supplement_nullPrior
 -- name    : PhiSobBayes_Supplement_nullPrior
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:44:33.014204+00:00
 -- url     : https://prove2.me/theorems/38b77049-2268-4a8e-93d9-88229999ed7b
 -- title:

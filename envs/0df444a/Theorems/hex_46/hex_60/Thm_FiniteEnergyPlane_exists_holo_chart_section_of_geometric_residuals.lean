@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_60.Thm_FiniteEnergyPlane_exists_holo_chart_section_of_geometric_residuals
 -- name    : FiniteEnergyPlane.exists_holo_chart_section_of_geometric_residuals
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-05T10:55:35.389161+00:00
 -- url     : https://prove2.me/theorems/46605ae6-6e04-5a7b-bc1f-5ba3276252ba

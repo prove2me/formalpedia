@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_51.Def_TightClock_initialState
 -- name    : TightClock_initialState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:53:16.025001+00:00
 -- url     : https://prove2.me/theorems/40512958-a87b-4139-b088-b7b4796b18a4
 -- title:

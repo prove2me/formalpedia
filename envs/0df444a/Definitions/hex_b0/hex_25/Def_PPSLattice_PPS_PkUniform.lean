@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_25.Def_PPSLattice_PPS_PkUniform
 -- name    : PPSLattice_PPS_PkUniform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:33:54.141827+00:00
 -- url     : https://prove2.me/theorems/b0251487-8f38-4871-b7b4-70d8867186f4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_4b.Thm_HypercliqueFalse_standard_reduction
 -- name    : HypercliqueFalse.standard_reduction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:32:08.007196+00:00
 -- url     : https://prove2.me/theorems/e14ba9ce-a40c-4564-8406-c8a3de413318
 -- title:

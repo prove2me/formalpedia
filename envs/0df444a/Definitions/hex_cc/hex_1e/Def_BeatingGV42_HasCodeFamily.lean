@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_1e.Def_BeatingGV42_HasCodeFamily
 -- name    : BeatingGV42_HasCodeFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:10.621219+00:00
 -- url     : https://prove2.me/theorems/cc1e0b40-af1c-4aad-a756-98059b9bb546
 -- title:

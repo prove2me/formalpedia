@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_aa.Def_ManipPotential_Anonymous
 -- name    : ManipPotential_Anonymous
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:43:30.687583+00:00
 -- url     : https://prove2.me/theorems/b5aa40d7-1e96-424c-896a-2155a9869883
 -- title:

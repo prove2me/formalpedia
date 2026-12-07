@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_05.Thm_GlobalTheory_ThK_IsoCoset_mem_closure_iff
 -- name    : GlobalTheory.ThK.IsoCoset.mem_closure_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:19.538695+00:00
 -- url     : https://prove2.me/theorems/9705599e-3d7b-547d-bf87-9ab72f40059c

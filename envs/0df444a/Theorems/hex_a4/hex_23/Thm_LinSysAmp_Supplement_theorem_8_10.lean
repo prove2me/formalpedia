@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_23.Thm_LinSysAmp_Supplement_theorem_8_10
 -- name    : LinSysAmp.Supplement.theorem_8_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:54:42.14521+00:00
 -- url     : https://prove2.me/theorems/a42305ee-7efe-4741-af6b-34a801b28a5a
 -- title:

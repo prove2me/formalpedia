@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_2a.Def_NeebLieExt_IsFactorSystem
 -- name    : NeebLieExt_IsFactorSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:05.177703+00:00
 -- url     : https://prove2.me/theorems/f72a8d58-f881-4a69-b234-9046568974a5
 -- title:

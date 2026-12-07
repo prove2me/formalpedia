@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_25.Def_AuctionMatroidInt_Supplement_StreamAlg_IsLegal
 -- name    : AuctionMatroidInt_Supplement_StreamAlg_IsLegal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:22:09.060538+00:00
 -- url     : https://prove2.me/theorems/37256c00-1c5b-43b2-bd06-78ffa0de5cf0
 -- title:

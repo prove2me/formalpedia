@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_69.Thm_DebtDoubleMarg_firm_optimal_size
 -- name    : DebtDoubleMarg.firm_optimal_size
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:40:55.788009+00:00
 -- url     : https://prove2.me/theorems/e369c48b-9b9c-42df-8a72-3d232fd716e3
 -- title:

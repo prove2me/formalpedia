@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_b7.Def_NonstatNV_Model
 -- name    : NonstatNV_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:01:56.910969+00:00
 -- url     : https://prove2.me/theorems/34b7a9bc-4a61-4028-ace5-d04178b752ac
 -- title:

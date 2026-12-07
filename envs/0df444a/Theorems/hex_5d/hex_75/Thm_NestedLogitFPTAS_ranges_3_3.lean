@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_75.Thm_NestedLogitFPTAS_ranges_3_3
 -- name    : NestedLogitFPTAS.ranges_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:26.60792+00:00
 -- url     : https://prove2.me/theorems/5d750a7e-3e88-4531-95ca-c842a492b803
 -- title:

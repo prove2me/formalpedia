@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_75.Def_MatMulDS_IsEnlargement
 -- name    : MatMulDS_IsEnlargement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:03:10.145938+00:00
 -- url     : https://prove2.me/theorems/1f75eed5-0c6c-41a1-8ff7-13dee0bf1f82
 -- title:

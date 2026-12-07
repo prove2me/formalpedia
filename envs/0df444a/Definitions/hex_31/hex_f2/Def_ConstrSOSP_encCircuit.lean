@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_f2.Def_ConstrSOSP_encCircuit
 -- name    : ConstrSOSP_encCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:45.252895+00:00
 -- url     : https://prove2.me/theorems/31f2de2f-25f7-4150-80fe-175e3781bad8
 -- title:

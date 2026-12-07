@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_e7.Def_AnchoredEP_RunState
 -- name    : AnchoredEP_RunState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:59.92737+00:00
 -- url     : https://prove2.me/theorems/2fe7f519-9065-47e1-aa25-aedb12009fec
 -- title:

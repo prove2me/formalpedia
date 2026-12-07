@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_33.Thm_AcceptSubcube_theorem_5_1
 -- name    : AcceptSubcube.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:01:16.112743+00:00
 -- url     : https://prove2.me/theorems/ef3322c8-6871-4e29-ab6c-1da6d216db32
 -- title:

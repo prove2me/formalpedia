@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_37.Thm_GlobalTheory_KLeviReal_one_eq_decomp
 -- name    : GlobalTheory.KLeviReal.one_eq_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:07:22.379957+00:00
 -- url     : https://prove2.me/theorems/3b37121b-3f1b-5017-bcf6-6aedf3ada1cf

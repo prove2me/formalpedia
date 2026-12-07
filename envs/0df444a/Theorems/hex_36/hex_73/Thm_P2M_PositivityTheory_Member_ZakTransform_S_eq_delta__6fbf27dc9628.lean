@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_73.Thm_P2M_PositivityTheory_Member_ZakTransform_S_eq_delta__6fbf27dc9628
 -- name    : P2M_PositivityTheory_Member_ZakTransform_S_eq_delta__6fbf27dc9628
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:32.174778+00:00
 -- url     : https://prove2.me/theorems/3673c508-10d0-5aa1-a067-9b8adb622771

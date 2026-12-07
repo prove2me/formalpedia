@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_c7.Def_NoisyOWMPC_releaseHalf
 -- name    : NoisyOWMPC_releaseHalf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:51:43.335162+00:00
 -- url     : https://prove2.me/theorems/35c74790-7401-49c8-8e1a-f1f8aa965c86
 -- title:

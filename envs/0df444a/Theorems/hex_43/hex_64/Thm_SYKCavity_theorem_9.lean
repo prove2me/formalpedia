@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_64.Thm_SYKCavity_theorem_9
 -- name    : SYKCavity.theorem_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:59.301271+00:00
 -- url     : https://prove2.me/theorems/43645cdb-1eff-4ed0-a7d6-0bb4c35a3958
 -- title:

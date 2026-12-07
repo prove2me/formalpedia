@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_d5.Def_GeoSemialgCSP_valDord
 -- name    : GeoSemialgCSP_valDord
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:51:14.565437+00:00
 -- url     : https://prove2.me/theorems/bed5c0cd-4aba-45ee-9050-fc2f6690f78d
 -- title:

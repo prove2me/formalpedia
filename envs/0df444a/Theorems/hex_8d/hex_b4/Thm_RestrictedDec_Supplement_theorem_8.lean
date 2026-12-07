@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_b4.Thm_RestrictedDec_Supplement_theorem_8
 -- name    : RestrictedDec.Supplement.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:41:36.9046+00:00
 -- url     : https://prove2.me/theorems/8db49ee5-8205-4e51-8ff2-4cafa95f9281
 -- title:

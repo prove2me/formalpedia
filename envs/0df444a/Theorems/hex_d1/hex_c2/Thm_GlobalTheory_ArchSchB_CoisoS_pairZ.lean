@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c2.Thm_GlobalTheory_ArchSchB_CoisoS_pairZ
 -- name    : GlobalTheory.ArchSchB.CoisoS.pairZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:59:50.675546+00:00
 -- url     : https://prove2.me/theorems/d1c2fb4a-8d2a-547a-b0c8-6434ca34ffed

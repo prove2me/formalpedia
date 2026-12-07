@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_01.Thm_GlobalTheory_PureTensor_tensor_eq_zero
 -- name    : GlobalTheory.PureTensor.tensor_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:24.900988+00:00
 -- url     : https://prove2.me/theorems/1501aac3-e2e0-53aa-8686-564f4a76cac6

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_14.Def_SelfAdaptingFNR_FNR
 -- name    : SelfAdaptingFNR_FNR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:38:33.384671+00:00
 -- url     : https://prove2.me/theorems/23141910-fcd1-447e-90fd-e3858f46383e
 -- title:

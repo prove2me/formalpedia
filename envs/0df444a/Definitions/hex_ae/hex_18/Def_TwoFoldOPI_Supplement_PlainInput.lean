@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_18.Def_TwoFoldOPI_Supplement_PlainInput
 -- name    : TwoFoldOPI_Supplement_PlainInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:00:16.066896+00:00
 -- url     : https://prove2.me/theorems/ae18f437-f090-4b89-8ffb-29788460c8ea
 -- title:

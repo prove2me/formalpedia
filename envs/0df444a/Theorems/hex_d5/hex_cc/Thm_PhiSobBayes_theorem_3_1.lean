@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_cc.Thm_PhiSobBayes_theorem_3_1
 -- name    : PhiSobBayes.theorem_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:08:40.809079+00:00
 -- url     : https://prove2.me/theorems/d5ccb16a-cea5-4000-adba-200cfbd2fe8c
 -- title:

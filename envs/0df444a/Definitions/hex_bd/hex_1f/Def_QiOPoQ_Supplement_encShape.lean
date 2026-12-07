@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_1f.Def_QiOPoQ_Supplement_encShape
 -- name    : QiOPoQ_Supplement_encShape
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:47:08.274998+00:00
 -- url     : https://prove2.me/theorems/bd1feafd-afe4-433d-80c7-77f4bba2cdbc
 -- title:

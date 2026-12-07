@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_bf.Def_InvMarketMaking_LOB_IsGridOpt
 -- name    : InvMarketMaking_LOB_IsGridOpt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:28.01389+00:00
 -- url     : https://prove2.me/theorems/96bfe561-1cd8-4316-86ea-21561801daba
 -- title:

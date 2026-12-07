@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_c1.Def_KashUpgrade_ThresholdFeasible
 -- name    : KashUpgrade_ThresholdFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:58.792083+00:00
 -- url     : https://prove2.me/theorems/0dc18680-c5bb-43cc-b51a-0031e2d1b76c
 -- title:

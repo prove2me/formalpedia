@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_dd.Thm_GlobalTheory_T_intersectionNumber_sheaf_eq_sum_length_mul_cycle
 -- name    : GlobalTheory.T.intersectionNumber_sheaf_eq_sum_length_mul_cycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:28.216674+00:00
 -- url     : https://prove2.me/theorems/17dd222e-8cac-5ec2-8433-e4676965aa2e

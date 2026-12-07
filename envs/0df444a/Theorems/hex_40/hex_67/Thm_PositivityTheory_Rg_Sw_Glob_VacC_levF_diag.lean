@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_67.Thm_PositivityTheory_Rg_Sw_Glob_VacC_levF_diag
 -- name    : PositivityTheory.Rg.Sw.Glob.VacC.levF_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:31.242806+00:00
 -- url     : https://prove2.me/theorems/4067ebe2-7320-5887-8754-4b93bdc9e2e5

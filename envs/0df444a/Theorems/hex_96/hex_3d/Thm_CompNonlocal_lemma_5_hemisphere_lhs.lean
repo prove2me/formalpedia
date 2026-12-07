@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_3d.Thm_CompNonlocal_lemma_5_hemisphere_lhs
 -- name    : CompNonlocal.lemma_5_hemisphere_lhs
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:58.136204+00:00
 -- url     : https://prove2.me/theorems/963d58d3-5546-4d6b-bd31-dc60824ae270
 -- title:

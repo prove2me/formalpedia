@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_1b.Def_BauerleRiederMDP_Stopping_IsOptimalUpTo
 -- name    : BauerleRiederMDP_Stopping_IsOptimalUpTo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:29:44.754357+00:00
 -- url     : https://prove2.me/theorems/0c1ba738-1719-40a8-a23b-4404f4081ea1
 -- title:

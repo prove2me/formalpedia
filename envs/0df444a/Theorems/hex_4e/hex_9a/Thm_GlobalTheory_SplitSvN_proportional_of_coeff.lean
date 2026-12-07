@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_9a.Thm_GlobalTheory_SplitSvN_proportional_of_coeff
 -- name    : GlobalTheory.SplitSvN.proportional_of_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:41:40.546732+00:00
 -- url     : https://prove2.me/theorems/4e9afc41-cc98-55ac-b5bc-71761dd3c6df

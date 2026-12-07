@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_44.Def_SparseSDP_TwoSided_gameAccess
 -- name    : SparseSDP_TwoSided_gameAccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:56:38.667044+00:00
 -- url     : https://prove2.me/theorems/a6442327-2f1c-4c74-a627-8fe5f19c3d9c
 -- title:

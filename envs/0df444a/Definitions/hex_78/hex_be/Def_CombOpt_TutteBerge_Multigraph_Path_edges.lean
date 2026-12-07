@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_be.Def_CombOpt_TutteBerge_Multigraph_Path_edges
 -- name    : CombOpt_TutteBerge_Multigraph_Path_edges
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:06.729746+00:00
 -- url     : https://prove2.me/theorems/78be4d42-89be-4d42-8b7c-d156eeab5275
 -- title:

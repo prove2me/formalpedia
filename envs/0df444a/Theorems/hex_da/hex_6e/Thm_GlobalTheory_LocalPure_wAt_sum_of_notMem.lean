@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_6e.Thm_GlobalTheory_LocalPure_wAt_sum_of_notMem
 -- name    : GlobalTheory.LocalPure.wAt_sum_of_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:11:43.646073+00:00
 -- url     : https://prove2.me/theorems/da6ed1fb-b201-5654-9b67-f9a38991b889

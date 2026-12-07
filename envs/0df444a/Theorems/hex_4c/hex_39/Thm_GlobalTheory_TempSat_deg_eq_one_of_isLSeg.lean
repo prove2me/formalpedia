@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_39.Thm_GlobalTheory_TempSat_deg_eq_one_of_isLSeg
 -- name    : GlobalTheory.TempSat.deg_eq_one_of_isLSeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:26:08.829461+00:00
 -- url     : https://prove2.me/theorems/4c394b58-6496-571e-95b8-d9d9c7e3f4d2

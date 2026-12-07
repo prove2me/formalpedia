@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_25.Thm_SPQPoly_theorem_3_1
 -- name    : SPQPoly.theorem_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:59.239989+00:00
 -- url     : https://prove2.me/theorems/dc2569d1-dd78-4d22-af6e-c75c6f3cc8e6
 -- title:

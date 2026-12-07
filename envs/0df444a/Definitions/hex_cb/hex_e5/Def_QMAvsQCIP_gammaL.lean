@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_e5.Def_QMAvsQCIP_gammaL
 -- name    : QMAvsQCIP_gammaL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:44:30.232265+00:00
 -- url     : https://prove2.me/theorems/cbe503db-47ec-413b-b559-db3db4c8b4fa
 -- title:

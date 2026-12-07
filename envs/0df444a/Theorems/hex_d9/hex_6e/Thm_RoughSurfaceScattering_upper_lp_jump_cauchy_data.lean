@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_6e.Thm_RoughSurfaceScattering_upper_lp_jump_cauchy_data
 -- name    : RoughSurfaceScattering.upper_lp_jump_cauchy_data
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T08:09:17.694864+00:00
 -- url     : https://prove2.me/theorems/d96e627a-74ac-5bf5-985b-6ccf8e9c5e9d

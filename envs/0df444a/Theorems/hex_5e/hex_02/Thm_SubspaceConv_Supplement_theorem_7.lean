@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_02.Thm_SubspaceConv_Supplement_theorem_7
 -- name    : SubspaceConv.Supplement.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:51:42.380552+00:00
 -- url     : https://prove2.me/theorems/5e02dd19-471d-4a08-8754-263ec123af7e
 -- title:

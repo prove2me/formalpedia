@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_12.Def_PolyVoting_dirichletMeasure
 -- name    : PolyVoting_dirichletMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:26.674734+00:00
 -- url     : https://prove2.me/theorems/ca12ca09-e610-483b-b45f-8f1b087ed6fd
 -- title:

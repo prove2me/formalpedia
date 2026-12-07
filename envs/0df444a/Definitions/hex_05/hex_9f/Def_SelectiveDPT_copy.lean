@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_9f.Def_SelectiveDPT_copy
 -- name    : SelectiveDPT_copy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:48:51.786198+00:00
 -- url     : https://prove2.me/theorems/059fb7c2-4a0a-4d97-83a8-2b294a643a7a
 -- title:

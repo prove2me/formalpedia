@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_ae.Def_SparseMatchingDesign_subCluster
 -- name    : SparseMatchingDesign_subCluster
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:35.617862+00:00
 -- url     : https://prove2.me/theorems/cbaeb8de-de28-4618-89c8-60438389f39b
 -- title:

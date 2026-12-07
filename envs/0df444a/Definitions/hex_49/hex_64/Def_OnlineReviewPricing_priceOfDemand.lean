@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_64.Def_OnlineReviewPricing_priceOfDemand
 -- name    : OnlineReviewPricing_priceOfDemand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:49.754764+00:00
 -- url     : https://prove2.me/theorems/4964f126-d41d-49c7-ad06-085b45630048
 -- title:

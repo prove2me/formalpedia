@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_65.Thm_LCAntiConc_theorem_4_2
 -- name    : LCAntiConc.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:00.477674+00:00
 -- url     : https://prove2.me/theorems/cb656f24-a0f4-419e-a725-d3b672d0827c
 -- title:

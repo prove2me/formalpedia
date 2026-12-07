@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_67.Def_QuadBogolyubov_QuadVariety
 -- name    : QuadBogolyubov_QuadVariety
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:01:30.195934+00:00
 -- url     : https://prove2.me/theorems/6c67771f-a241-43af-aec3-54588d22e019
 -- title:

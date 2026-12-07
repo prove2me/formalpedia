@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_aa.Def_MantriCVQ_Supplement_cleanOracle
 -- name    : MantriCVQ_Supplement_cleanOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:04:36.934118+00:00
 -- url     : https://prove2.me/theorems/62aa2fe5-7a78-4b06-9949-0e743a40f900
 -- title:

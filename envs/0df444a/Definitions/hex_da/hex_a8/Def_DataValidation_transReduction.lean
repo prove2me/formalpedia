@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_a8.Def_DataValidation_transReduction
 -- name    : DataValidation_transReduction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:34.193901+00:00
 -- url     : https://prove2.me/theorems/daa87863-5b8c-4120-a9fd-601de4e1c4b1
 -- title:

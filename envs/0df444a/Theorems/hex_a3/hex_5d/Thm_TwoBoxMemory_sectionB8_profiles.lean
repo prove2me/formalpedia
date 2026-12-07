@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_5d.Thm_TwoBoxMemory_sectionB8_profiles
 -- name    : TwoBoxMemory.sectionB8_profiles
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:45.123011+00:00
 -- url     : https://prove2.me/theorems/a35dda9c-b96a-4c70-b303-eb45417c84a6
 -- title:

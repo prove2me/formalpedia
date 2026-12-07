@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_5c.Thm_GlobalTheory_CompanionTheory_FixedPointsCM_fixedK
 -- name    : GlobalTheory.CompanionTheory.FixedPointsCM.fixedK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:40.139214+00:00
 -- url     : https://prove2.me/theorems/bc5cca3c-47ee-52f9-9ba4-507e44a55c56

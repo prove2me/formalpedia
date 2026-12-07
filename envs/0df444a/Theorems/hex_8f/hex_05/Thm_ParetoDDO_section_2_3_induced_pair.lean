@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_05.Thm_ParetoDDO_section_2_3_induced_pair
 -- name    : ParetoDDO.section_2_3_induced_pair
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:02.745878+00:00
 -- url     : https://prove2.me/theorems/8f05ce9b-5242-40ac-b277-a320e291d7ab
 -- title:

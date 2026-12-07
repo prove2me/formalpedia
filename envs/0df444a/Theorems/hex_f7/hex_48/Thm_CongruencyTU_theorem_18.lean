@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_48.Thm_CongruencyTU_theorem_18
 -- name    : CongruencyTU.theorem_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:05.478285+00:00
 -- url     : https://prove2.me/theorems/f748f077-aa0c-4a82-81ba-e7da04301868
 -- title:

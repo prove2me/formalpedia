@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_6e.Thm_GlobalTheory_GalOne_PhaseAt_up_smul
 -- name    : GlobalTheory.GalOne.PhaseAt.up_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:14.538779+00:00
 -- url     : https://prove2.me/theorems/f66e17be-ebd5-5aa2-b7be-b3ee1c16a368

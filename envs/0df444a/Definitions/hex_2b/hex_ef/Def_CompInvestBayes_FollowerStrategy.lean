@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_ef.Def_CompInvestBayes_FollowerStrategy
 -- name    : CompInvestBayes_FollowerStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:05:54.607995+00:00
 -- url     : https://prove2.me/theorems/2bef5294-660b-4cb6-ac50-355ed70227db
 -- title:

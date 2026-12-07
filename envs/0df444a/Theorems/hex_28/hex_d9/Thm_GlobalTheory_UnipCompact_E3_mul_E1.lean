@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_d9.Thm_GlobalTheory_UnipCompact_E3_mul_E1
 -- name    : GlobalTheory.UnipCompact.E3_mul_E1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:56.101403+00:00
 -- url     : https://prove2.me/theorems/28d9740e-6f7c-5f34-a427-39711f207a38

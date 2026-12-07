@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_0c.Thm_PositivityTheory_Pf1_CLGD_K_kKW
 -- name    : PositivityTheory.Pf1.CLGD.K.kKW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:13.224629+00:00
 -- url     : https://prove2.me/theorems/df0c3658-000e-55f5-ac59-d4db91ffff8e

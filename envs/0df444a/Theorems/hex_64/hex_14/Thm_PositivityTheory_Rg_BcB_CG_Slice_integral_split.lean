@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_14.Thm_PositivityTheory_Rg_BcB_CG_Slice_integral_split
 -- name    : PositivityTheory.Rg.BcB.CG.Slice.integral_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:01.799163+00:00
 -- url     : https://prove2.me/theorems/64144d7f-17e1-5a23-ac36-51683187dcab

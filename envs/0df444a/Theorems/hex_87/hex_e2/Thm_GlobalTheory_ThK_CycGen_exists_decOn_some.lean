@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e2.Thm_GlobalTheory_ThK_CycGen_exists_decOn_some
 -- name    : GlobalTheory.ThK.CycGen.exists_decOn_some
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:31.639204+00:00
 -- url     : https://prove2.me/theorems/87e23c37-e65f-5d42-b92a-9050ec4652b3

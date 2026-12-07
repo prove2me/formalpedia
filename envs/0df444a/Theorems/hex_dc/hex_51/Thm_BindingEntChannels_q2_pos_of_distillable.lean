@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_51.Thm_BindingEntChannels_q2_pos_of_distillable
 -- name    : BindingEntChannels.q2_pos_of_distillable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:54.053928+00:00
 -- url     : https://prove2.me/theorems/dc51ccbc-e97f-4606-9c76-717d9d2ec797
 -- title:

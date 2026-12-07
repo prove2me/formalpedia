@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_79.Def_TightQLB_Supplement_Entropy
 -- name    : TightQLB_Supplement_Entropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:23:07.60743+00:00
 -- url     : https://prove2.me/theorems/b6799313-a79c-4bc8-b31c-60d6137a818d
 -- title:

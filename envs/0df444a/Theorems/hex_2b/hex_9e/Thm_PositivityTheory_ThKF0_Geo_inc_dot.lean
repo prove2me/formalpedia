@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_9e.Thm_PositivityTheory_ThKF0_Geo_inc_dot
 -- name    : PositivityTheory.ThKF0.Geo.inc_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:20.531422+00:00
 -- url     : https://prove2.me/theorems/2b9e367d-6e19-5f84-9f86-45d5dbe72a0f

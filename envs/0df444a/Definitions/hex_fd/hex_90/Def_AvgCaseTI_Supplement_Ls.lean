@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_90.Def_AvgCaseTI_Supplement_Ls
 -- name    : AvgCaseTI_Supplement_Ls
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:33:13.691409+00:00
 -- url     : https://prove2.me/theorems/fd903c46-f10e-40b8-8e4a-be8b395da096
 -- title:

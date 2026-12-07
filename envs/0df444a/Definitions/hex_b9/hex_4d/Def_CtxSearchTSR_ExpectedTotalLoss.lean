@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_4d.Def_CtxSearchTSR_ExpectedTotalLoss
 -- name    : CtxSearchTSR_ExpectedTotalLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:03.575125+00:00
 -- url     : https://prove2.me/theorems/b94d1157-6dca-4e1b-ad74-c787617b8e1b
 -- title:

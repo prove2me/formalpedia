@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_7f.Thm_MonoidProdQ_proposition_19
 -- name    : MonoidProdQ.proposition_19
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:50:46.019458+00:00
 -- url     : https://prove2.me/theorems/ba7f20d5-a4ff-492c-923c-e7897a5eb7be
 -- title:

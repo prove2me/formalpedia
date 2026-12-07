@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_b1.Thm_GradedReserve_eq_27_28_adjoint
 -- name    : GradedReserve.eq_27_28_adjoint
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:46.548865+00:00
 -- url     : https://prove2.me/theorems/61b16456-6a93-4ab7-9325-8ababa48674f
 -- title:

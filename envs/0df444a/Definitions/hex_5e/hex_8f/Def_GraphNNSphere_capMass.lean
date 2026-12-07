@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_8f.Def_GraphNNSphere_capMass
 -- name    : GraphNNSphere_capMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:40:16.675449+00:00
 -- url     : https://prove2.me/theorems/5e8fe38c-4702-4bb3-854b-88a41c3844e0
 -- title:

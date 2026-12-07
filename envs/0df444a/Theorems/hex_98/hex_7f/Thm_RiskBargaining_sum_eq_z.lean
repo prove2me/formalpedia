@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_7f.Thm_RiskBargaining_sum_eq_z
 -- name    : RiskBargaining.sum_eq_z
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:31:08.790015+00:00
 -- url     : https://prove2.me/theorems/987f1751-16e0-47fe-ad73-9246907367c2
 -- title:

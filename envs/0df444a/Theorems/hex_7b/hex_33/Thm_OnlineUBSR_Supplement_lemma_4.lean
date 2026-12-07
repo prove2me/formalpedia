@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_33.Thm_OnlineUBSR_Supplement_lemma_4
 -- name    : OnlineUBSR.Supplement.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:37:18.082251+00:00
 -- url     : https://prove2.me/theorems/7b33fcd5-3989-42fe-8873-c6a8c2f04ac8
 -- title:

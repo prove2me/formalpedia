@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_66.Thm_GlobalTheory_FinPartLat_prF_incF
 -- name    : GlobalTheory.FinPartLat.prF_incF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:41.688494+00:00
 -- url     : https://prove2.me/theorems/aa660e12-f9f3-533f-bed8-eafd17340d2f

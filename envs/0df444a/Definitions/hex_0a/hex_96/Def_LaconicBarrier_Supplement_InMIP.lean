@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_96.Def_LaconicBarrier_Supplement_InMIP
 -- name    : LaconicBarrier_Supplement_InMIP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:32:24.015755+00:00
 -- url     : https://prove2.me/theorems/0a965440-26f6-441a-8409-5562c50cc05b
 -- title:

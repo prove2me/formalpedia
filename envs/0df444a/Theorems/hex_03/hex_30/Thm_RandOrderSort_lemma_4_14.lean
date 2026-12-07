@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_30.Thm_RandOrderSort_lemma_4_14
 -- name    : RandOrderSort.lemma_4_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:10:57.766672+00:00
 -- url     : https://prove2.me/theorems/03302000-f84c-4bd4-b00c-a33071e34be6
 -- title:

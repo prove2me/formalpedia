@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_bb.Def_DegenNRM_kappa1
 -- name    : DegenNRM_kappa1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:39.637142+00:00
 -- url     : https://prove2.me/theorems/a0bb3942-ef70-4942-8496-799070b50b37
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_20.Def_MagnonCode_AQEDC_IsMixtureChannel
 -- name    : MagnonCode_AQEDC_IsMixtureChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:05.550214+00:00
 -- url     : https://prove2.me/theorems/b82027ef-da38-4809-9d46-d77179f65022
 -- title:

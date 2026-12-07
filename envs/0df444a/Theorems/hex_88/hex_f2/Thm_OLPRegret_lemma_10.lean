@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_f2.Thm_OLPRegret_lemma_10
 -- name    : OLPRegret.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:04:28.319865+00:00
 -- url     : https://prove2.me/theorems/88f25730-a3cc-4705-9dbc-7814779ce683
 -- title:

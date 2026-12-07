@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_b2.Thm_SteinerNav_corollary_4_2
 -- name    : SteinerNav.corollary_4_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:54.560999+00:00
 -- url     : https://prove2.me/theorems/aeb25e19-028f-4bbe-9da3-97aa646b57bd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_9e.Def_AsymSpecConn_IsStrassenSemiring
 -- name    : AsymSpecConn_IsStrassenSemiring
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:00.082449+00:00
 -- url     : https://prove2.me/theorems/ca9e957f-61ec-4f9d-ab26-5bdbc879c297
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_1b.Thm_GlobalTheory_SchurQuot_quot_minor_eq_const_smul_compl
 -- name    : GlobalTheory.SchurQuot.quot_minor_eq_const_smul_compl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:41:06.776644+00:00
 -- url     : https://prove2.me/theorems/431b1f9c-cd8d-5e79-ac6a-e2780d5cdbf8

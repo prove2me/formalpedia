@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_27.Def_BayesBAI_dropOne
 -- name    : BayesBAI_dropOne
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:55.618989+00:00
 -- url     : https://prove2.me/theorems/f72797bb-935a-41fd-a3f7-1c48bb21409d
 -- title:

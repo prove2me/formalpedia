@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_27.Thm_GlobalTheory_GaussMean_volumeStep_of_siegelWeil
 -- name    : GlobalTheory.GaussMean.volumeStep_of_siegelWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:16:43.166532+00:00
 -- url     : https://prove2.me/theorems/6d27b9dd-8299-5ed1-b746-f7f7104a62f2

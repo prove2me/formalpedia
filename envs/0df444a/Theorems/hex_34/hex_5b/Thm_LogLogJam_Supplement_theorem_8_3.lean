@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_5b.Thm_LogLogJam_Supplement_theorem_8_3
 -- name    : LogLogJam.Supplement.theorem_8_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:54:20.485229+00:00
 -- url     : https://prove2.me/theorems/345be49a-343f-4ddd-880a-fe4cd9dc65a3
 -- title:

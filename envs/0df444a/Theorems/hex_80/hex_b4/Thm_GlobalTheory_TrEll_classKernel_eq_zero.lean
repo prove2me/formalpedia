@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_b4.Thm_GlobalTheory_TrEll_classKernel_eq_zero
 -- name    : GlobalTheory.TrEll.classKernel_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:17:06.681001+00:00
 -- url     : https://prove2.me/theorems/80b4a582-ac88-5691-b55f-31ac0e07e855

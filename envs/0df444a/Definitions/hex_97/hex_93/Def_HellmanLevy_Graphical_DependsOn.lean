@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_93.Def_HellmanLevy_Graphical_DependsOn
 -- name    : HellmanLevy_Graphical_DependsOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:37.277582+00:00
 -- url     : https://prove2.me/theorems/9793f8e5-faa0-4826-9a06-57f1711602c1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_a3.Def_VAS5Reach_IsVASRun
 -- name    : VAS5Reach_IsVASRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:25:42.229209+00:00
 -- url     : https://prove2.me/theorems/f5a3dc39-541d-408a-8743-601f9fd1750a
 -- title:

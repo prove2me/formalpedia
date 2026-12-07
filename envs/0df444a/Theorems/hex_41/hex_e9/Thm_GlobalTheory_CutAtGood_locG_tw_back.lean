@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_e9.Thm_GlobalTheory_CutAtGood_locG_tw_back
 -- name    : GlobalTheory.CutAtGood.locG_tw_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:23.723841+00:00
 -- url     : https://prove2.me/theorems/41e950e5-c6b7-5e08-a58a-0f57ddad0d0d

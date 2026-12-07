@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_ca.Thm_RobustKellyTV_corollary_2_8
 -- name    : RobustKellyTV.corollary_2_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:17.281177+00:00
 -- url     : https://prove2.me/theorems/54cacb6f-c6b9-4f8e-98a2-eaa9bcc25252
 -- title:

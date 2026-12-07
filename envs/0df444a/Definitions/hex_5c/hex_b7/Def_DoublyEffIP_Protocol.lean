@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_b7.Def_DoublyEffIP_Protocol
 -- name    : DoublyEffIP_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:59.205018+00:00
 -- url     : https://prove2.me/theorems/5cb7fbd7-054b-4dd3-afa7-70e012141f29
 -- title:

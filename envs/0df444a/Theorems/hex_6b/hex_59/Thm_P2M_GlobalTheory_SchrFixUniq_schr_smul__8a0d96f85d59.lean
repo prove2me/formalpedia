@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_59.Thm_P2M_GlobalTheory_SchrFixUniq_schr_smul__8a0d96f85d59
 -- name    : P2M_GlobalTheory_SchrFixUniq_schr_smul__8a0d96f85d59
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:56.185084+00:00
 -- url     : https://prove2.me/theorems/6b59d62b-149f-58f0-9f37-e5ced69f9628

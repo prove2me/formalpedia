@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_75.Thm_BlockBochner_Supplement_theorem_26
 -- name    : BlockBochner.Supplement.theorem_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:34:09.695302+00:00
 -- url     : https://prove2.me/theorems/2d75632c-e202-4ad1-953e-42b17314321f
 -- title:

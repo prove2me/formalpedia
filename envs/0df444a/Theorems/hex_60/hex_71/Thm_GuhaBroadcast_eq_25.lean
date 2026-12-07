@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_71.Thm_GuhaBroadcast_eq_25
 -- name    : GuhaBroadcast.eq_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:38.975839+00:00
 -- url     : https://prove2.me/theorems/6071df68-2088-42a6-ab36-2351604b5a86
 -- title:

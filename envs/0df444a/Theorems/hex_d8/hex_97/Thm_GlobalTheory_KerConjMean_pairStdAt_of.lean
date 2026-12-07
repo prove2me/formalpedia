@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_97.Thm_GlobalTheory_KerConjMean_pairStdAt_of
 -- name    : GlobalTheory.KerConjMean.pairStdAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:10:57.312131+00:00
 -- url     : https://prove2.me/theorems/d897e977-0919-5114-819f-2930329d63d4

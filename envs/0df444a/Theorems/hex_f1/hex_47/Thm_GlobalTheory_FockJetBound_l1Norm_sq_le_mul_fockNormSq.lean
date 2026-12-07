@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_47.Thm_GlobalTheory_FockJetBound_l1Norm_sq_le_mul_fockNormSq
 -- name    : GlobalTheory.FockJetBound.l1Norm_sq_le_mul_fockNormSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:03.215128+00:00
 -- url     : https://prove2.me/theorems/f147ca9a-887b-5020-877d-e1cf85676075

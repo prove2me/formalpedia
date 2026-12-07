@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_78.Thm_SambaPG_lemma_10
 -- name    : SambaPG.lemma_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:47.865474+00:00
 -- url     : https://prove2.me/theorems/3578abf2-c954-4317-a208-0fcbbf9ed06d
 -- title:

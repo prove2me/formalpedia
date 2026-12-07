@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_20.Thm_ImpliedAmbiguity_proof_thm4_identity
 -- name    : ImpliedAmbiguity.proof_thm4_identity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:54.205797+00:00
 -- url     : https://prove2.me/theorems/ae209725-58b4-47e8-bf85-5efcbe9d5815
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_b4.Def_SmolenskyAC_Operations
 -- name    : SmolenskyAC_Operations
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:30.772282+00:00
 -- url     : https://prove2.me/theorems/4cb4661e-add6-4a28-abd2-16e061ce4bfd
 -- title:

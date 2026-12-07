@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_15.Def_JointNonManip_Supplement_Codebook
 -- name    : JointNonManip_Supplement_Codebook
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:28:43.877583+00:00
 -- url     : https://prove2.me/theorems/2a15f5fa-4987-407f-9d65-37ca39c8fc33
 -- title:

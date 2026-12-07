@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_18.Thm_RQCMoments_theorem_4_4
 -- name    : RQCMoments.theorem_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:10:33.215844+00:00
 -- url     : https://prove2.me/theorems/23182d8b-e4a2-4cbe-8fd8-7860eb95b98f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_83.Def_GaussPart_MatchesMoments
 -- name    : GaussPart_MatchesMoments
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:06.49489+00:00
 -- url     : https://prove2.me/theorems/e683c9ca-bc69-46bc-93df-075c82079b13
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_d6.Thm_ZeroExtensionGap_lemma_11_partition
 -- name    : ZeroExtensionGap.lemma_11_partition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:05:45.97904+00:00
 -- url     : https://prove2.me/theorems/2ed65f2e-9a71-4c50-9e77-e361b0357d83
 -- title:

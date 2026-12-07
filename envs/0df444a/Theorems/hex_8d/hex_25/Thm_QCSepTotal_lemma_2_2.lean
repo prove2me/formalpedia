@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_25.Thm_QCSepTotal_lemma_2_2
 -- name    : QCSepTotal.lemma_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:33:30.477406+00:00
 -- url     : https://prove2.me/theorems/8d25fd28-e93e-45fd-bd54-84372eb9222b
 -- title:

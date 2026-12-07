@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_98.Thm_ApproxGKR_lemma_D_6
 -- name    : ApproxGKR.lemma_D_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:48.141008+00:00
 -- url     : https://prove2.me/theorems/4a98aee4-d262-490d-9d47-83da7371c922
 -- title:

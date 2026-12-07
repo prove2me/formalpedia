@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_9b.Def_MenuPricing_segTree
 -- name    : MenuPricing_segTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:22:01.722339+00:00
 -- url     : https://prove2.me/theorems/769bb7c3-8f57-4a65-874c-76c8c4bee759
 -- title:

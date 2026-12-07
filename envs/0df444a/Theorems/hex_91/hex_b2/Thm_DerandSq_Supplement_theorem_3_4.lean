@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_b2.Thm_DerandSq_Supplement_theorem_3_4
 -- name    : DerandSq.Supplement.theorem_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:07:26.159208+00:00
 -- url     : https://prove2.me/theorems/91b2b5c6-ed7a-4144-8011-0fcb46c2f5e7
 -- title:

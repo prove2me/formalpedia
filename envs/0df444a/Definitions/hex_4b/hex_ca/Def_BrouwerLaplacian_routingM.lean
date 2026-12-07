@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_ca.Def_BrouwerLaplacian_routingM
 -- name    : BrouwerLaplacian_routingM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:07.668199+00:00
 -- url     : https://prove2.me/theorems/4bca837b-4594-42e5-9cea-9d995cdda7b2
 -- title:

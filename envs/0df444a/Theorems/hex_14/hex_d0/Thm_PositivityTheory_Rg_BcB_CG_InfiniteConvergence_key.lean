@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_d0.Thm_PositivityTheory_Rg_BcB_CG_InfiniteConvergence_key
 -- name    : PositivityTheory.Rg.BcB.CG.InfiniteConvergence.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:50:29.664254+00:00
 -- url     : https://prove2.me/theorems/14d03497-8380-5bde-a489-48d3cab7adfe

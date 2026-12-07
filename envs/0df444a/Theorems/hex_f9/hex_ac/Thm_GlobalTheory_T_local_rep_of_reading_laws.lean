@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ac.Thm_GlobalTheory_T_local_rep_of_reading_laws
 -- name    : GlobalTheory.T.local_rep_of_reading_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:07.532576+00:00
 -- url     : https://prove2.me/theorems/f9ac5ccb-2789-530a-9c92-dba1d89c9ae7

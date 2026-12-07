@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_9f.Def_CalendarDependentRM_Instance_IsFeasible12
 -- name    : CalendarDependentRM_Instance_IsFeasible12
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:35:53.862852+00:00
 -- url     : https://prove2.me/theorems/e39fc85f-a17c-4856-ac75-2220b7cf108f
 -- title:

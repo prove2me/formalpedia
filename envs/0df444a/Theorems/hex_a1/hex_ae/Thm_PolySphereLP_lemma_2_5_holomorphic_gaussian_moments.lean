@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_ae.Thm_PolySphereLP_lemma_2_5_holomorphic_gaussian_moments
 -- name    : PolySphereLP.lemma_2_5_holomorphic_gaussian_moments
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:39.160839+00:00
 -- url     : https://prove2.me/theorems/a1ae1ce4-b0f0-41b7-a2d3-e9a849a21e26
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_a8.Thm_SweepingDesing_proposition_18_b
 -- name    : SweepingDesing.proposition_18_b
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:56.794086+00:00
 -- url     : https://prove2.me/theorems/86a8cc82-60ab-49d7-8bc0-07ae62122fc6
 -- title:

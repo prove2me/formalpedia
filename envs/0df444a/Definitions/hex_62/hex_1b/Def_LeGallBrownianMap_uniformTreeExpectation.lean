@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_1b.Def_LeGallBrownianMap_uniformTreeExpectation
 -- name    : LeGallBrownianMap_uniformTreeExpectation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:58.929192+00:00
 -- url     : https://prove2.me/theorems/621ba487-cc1b-41bc-9a27-92f0feb4c2a5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_9d.Def_OmniMix_Idelta
 -- name    : OmniMix_Idelta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:19.99598+00:00
 -- url     : https://prove2.me/theorems/839dc4f5-ea68-4b98-9f23-8bd4a9d54e56
 -- title:

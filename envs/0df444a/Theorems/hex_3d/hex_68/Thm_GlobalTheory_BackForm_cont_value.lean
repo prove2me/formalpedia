@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_68.Thm_GlobalTheory_BackForm_cont_value
 -- name    : GlobalTheory.BackForm.cont_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:57:34.775747+00:00
 -- url     : https://prove2.me/theorems/3d68ef67-9ec9-5329-bb5e-74a863a64f0d

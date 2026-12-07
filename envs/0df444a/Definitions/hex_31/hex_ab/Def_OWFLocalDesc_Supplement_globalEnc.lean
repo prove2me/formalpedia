@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_ab.Def_OWFLocalDesc_Supplement_globalEnc
 -- name    : OWFLocalDesc_Supplement_globalEnc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:40:05.669348+00:00
 -- url     : https://prove2.me/theorems/31ab8f8a-9288-421a-89bf-4721171af304
 -- title:

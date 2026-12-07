@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_e2.Def_ICSCompute_ptraceR
 -- name    : ICSCompute_ptraceR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:44:59.832788+00:00
 -- url     : https://prove2.me/theorems/99e2f5bb-bb2f-4d07-895c-7dc67270c58b
 -- title:

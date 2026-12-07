@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a0.Thm_QuantumLTF_Membership_Supplement_probMixed_embedOp_coordinate_trace
 -- name    : QuantumLTF.Membership.Supplement.probMixed_embedOp_coordinate_trace
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-06T01:13:29.365238+00:00
 -- url     : https://prove2.me/theorems/18a07183-65b1-5446-87ed-fef36afa0c80

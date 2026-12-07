@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_b1.Thm_LegalAssign_lemma_4_3
 -- name    : LegalAssign.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:08.64872+00:00
 -- url     : https://prove2.me/theorems/1bb1b21c-9185-44c2-b2b8-bb70d99d0d1b
 -- title:

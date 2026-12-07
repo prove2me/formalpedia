@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_fc.Thm_CorrWardrop_kkt_iff
 -- name    : CorrWardrop.kkt_iff
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:59.243575+00:00
 -- url     : https://prove2.me/theorems/4ffc0ef0-8a5b-437b-922e-31696acdc435
 -- title:

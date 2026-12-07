@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_02.Thm_GlobalTheory_ThetaSep_evI_eq
 -- name    : GlobalTheory.ThetaSep.evI_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:59.855102+00:00
 -- url     : https://prove2.me/theorems/93021ea0-3061-5836-ba44-e923f818fb3b

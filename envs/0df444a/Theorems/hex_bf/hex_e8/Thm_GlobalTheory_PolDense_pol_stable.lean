@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_e8.Thm_GlobalTheory_PolDense_pol_stable
 -- name    : GlobalTheory.PolDense.pol_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:00:09.045487+00:00
 -- url     : https://prove2.me/theorems/bfe8383d-ea20-5da6-8fb7-726d6e142a9d

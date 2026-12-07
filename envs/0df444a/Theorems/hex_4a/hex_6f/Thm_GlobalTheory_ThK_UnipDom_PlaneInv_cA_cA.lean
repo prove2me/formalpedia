@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_6f.Thm_GlobalTheory_ThK_UnipDom_PlaneInv_cA_cA
 -- name    : GlobalTheory.ThK.UnipDom.PlaneInv.cA_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:11:56.669703+00:00
 -- url     : https://prove2.me/theorems/4a6f04c7-505e-5faa-b63a-bfb158561636

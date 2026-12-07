@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_1f.Def_LowErrExt_IsTwoSourceRankExt
 -- name    : LowErrExt_IsTwoSourceRankExt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:34.812243+00:00
 -- url     : https://prove2.me/theorems/731f98e5-41bb-49c3-9ece-51d3fc9ab0fc
 -- title:

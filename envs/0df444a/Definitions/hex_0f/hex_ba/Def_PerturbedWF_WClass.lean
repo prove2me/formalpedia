@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_ba.Def_PerturbedWF_WClass
 -- name    : PerturbedWF_WClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:34:11.220278+00:00
 -- url     : https://prove2.me/theorems/0fba3c21-d3a2-4c12-81ce-568f5ec3ce1c
 -- title:

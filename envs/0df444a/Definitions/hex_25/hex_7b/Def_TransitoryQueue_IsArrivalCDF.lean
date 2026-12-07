@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_7b.Def_TransitoryQueue_IsArrivalCDF
 -- name    : TransitoryQueue_IsArrivalCDF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:27.61438+00:00
 -- url     : https://prove2.me/theorems/257b15f1-8241-4f0b-ad34-38c2184a830c
 -- title:

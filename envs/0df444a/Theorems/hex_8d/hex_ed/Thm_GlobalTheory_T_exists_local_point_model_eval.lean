@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ed.Thm_GlobalTheory_T_exists_local_point_model_eval
 -- name    : GlobalTheory.T.exists_local_point_model_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:21:30.75156+00:00
 -- url     : https://prove2.me/theorems/8ded628b-e8f8-5341-bb34-1302de0b995f

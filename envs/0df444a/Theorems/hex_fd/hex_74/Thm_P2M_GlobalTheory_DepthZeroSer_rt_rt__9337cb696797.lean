@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_74.Thm_P2M_GlobalTheory_DepthZeroSer_rt_rt__9337cb696797
 -- name    : P2M_GlobalTheory_DepthZeroSer_rt_rt__9337cb696797
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:22.06577+00:00
 -- url     : https://prove2.me/theorems/fd74d5b5-d616-5eb6-997a-8fffa7e1659f

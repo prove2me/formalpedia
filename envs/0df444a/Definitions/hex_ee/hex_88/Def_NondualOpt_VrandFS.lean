@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_88.Def_NondualOpt_VrandFS
 -- name    : NondualOpt_VrandFS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:27.438706+00:00
 -- url     : https://prove2.me/theorems/ee885518-acca-4c36-8eed-625bd7282531
 -- title:

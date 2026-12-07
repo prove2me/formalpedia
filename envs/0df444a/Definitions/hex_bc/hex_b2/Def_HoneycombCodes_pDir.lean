@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_b2.Def_HoneycombCodes_pDir
 -- name    : HoneycombCodes_pDir
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:39.369075+00:00
 -- url     : https://prove2.me/theorems/bcb2042a-aeb4-4987-8ebb-c1dffed24478
 -- title:

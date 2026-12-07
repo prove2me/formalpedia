@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_66.Thm_BewleyGE_lemma_5
 -- name    : BewleyGE.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:36:02.945595+00:00
 -- url     : https://prove2.me/theorems/86665abd-05ce-43a0-9333-b98b358ee683
 -- title:

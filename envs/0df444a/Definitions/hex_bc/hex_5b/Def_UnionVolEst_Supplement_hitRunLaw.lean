@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_5b.Def_UnionVolEst_Supplement_hitRunLaw
 -- name    : UnionVolEst_Supplement_hitRunLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:08:39.365197+00:00
 -- url     : https://prove2.me/theorems/bc5b0a2e-68b1-41ca-a387-38879b1363c7
 -- title:

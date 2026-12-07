@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_f8.Def_AgnHalfMem_Supplement_AgnMarginLearns
 -- name    : AgnHalfMem_Supplement_AgnMarginLearns
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:55:26.360962+00:00
 -- url     : https://prove2.me/theorems/d9f86469-b3c9-410a-9196-7c67e365ca45
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_16.Def_SteinerNav_constructionEdges
 -- name    : SteinerNav_constructionEdges
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:53.483436+00:00
 -- url     : https://prove2.me/theorems/a5161a2d-a492-4929-ad84-ec820d7c9521
 -- title:

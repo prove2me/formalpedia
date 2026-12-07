@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_69.Thm_GlobalTheory_T_twCent_comm_of_charpoly_separable
 -- name    : GlobalTheory.T.twCent_comm_of_charpoly_separable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:08.708359+00:00
 -- url     : https://prove2.me/theorems/e469f1a6-de44-5499-889d-51ed3c5e1bfe

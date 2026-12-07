@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_ce.Thm_GeomDRSub_corollary_5_3
 -- name    : GeomDRSub.corollary_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:18:44.772625+00:00
 -- url     : https://prove2.me/theorems/b4ce0270-1021-42bc-ab1c-4d5583216eaa
 -- title:

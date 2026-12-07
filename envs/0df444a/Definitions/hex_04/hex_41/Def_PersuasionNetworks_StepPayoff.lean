@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_41.Def_PersuasionNetworks_StepPayoff
 -- name    : PersuasionNetworks_StepPayoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:18.229991+00:00
 -- url     : https://prove2.me/theorems/04416593-cb61-4c5e-86e5-c46d43f7fe06
 -- title:

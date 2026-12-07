@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_72.Thm_NonadaptiveSFT_Supplement_theorem_36
 -- name    : NonadaptiveSFT.Supplement.theorem_36
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:03:53.459322+00:00
 -- url     : https://prove2.me/theorems/66720fa2-8ef3-4532-a244-3bed3eb4f05f
 -- title:

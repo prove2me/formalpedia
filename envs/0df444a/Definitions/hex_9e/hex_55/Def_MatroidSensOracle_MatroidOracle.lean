@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_55.Def_MatroidSensOracle_MatroidOracle
 -- name    : MatroidSensOracle_MatroidOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:25.077889+00:00
 -- url     : https://prove2.me/theorems/9e55c4a1-ae80-46ca-82b2-50c298c959e5
 -- title:

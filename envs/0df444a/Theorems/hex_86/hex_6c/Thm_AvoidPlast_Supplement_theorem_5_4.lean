@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_6c.Thm_AvoidPlast_Supplement_theorem_5_4
 -- name    : AvoidPlast.Supplement.theorem_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T16:46:05.649211+00:00
 -- url     : https://prove2.me/theorems/866c542a-34ad-46d9-86e4-d9c74143470b
 -- title:

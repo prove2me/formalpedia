@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_13.Thm_ParriloTheta_corollary_6_14
 -- name    : ParriloTheta.corollary_6_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:31:05.020411+00:00
 -- url     : https://prove2.me/theorems/0f135410-54bd-452a-94af-3f3a4ef5c401
 -- title:

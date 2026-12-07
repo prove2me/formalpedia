@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_45.Thm_GlobalTheory_VacEig_vac_eig
 -- name    : GlobalTheory.VacEig.vac_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:11:07.009478+00:00
 -- url     : https://prove2.me/theorems/ed45b82f-431b-5f4e-9a50-4f43bb9369a6

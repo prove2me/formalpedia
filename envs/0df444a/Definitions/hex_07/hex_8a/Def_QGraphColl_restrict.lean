@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_8a.Def_QGraphColl_restrict
 -- name    : QGraphColl_restrict
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:19.120805+00:00
 -- url     : https://prove2.me/theorems/078a20fa-28ce-4031-b780-ca0aebe747b2
 -- title:

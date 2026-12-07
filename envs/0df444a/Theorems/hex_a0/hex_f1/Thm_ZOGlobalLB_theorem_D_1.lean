@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_f1.Thm_ZOGlobalLB_theorem_D_1
 -- name    : ZOGlobalLB.theorem_D_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:50:26.80089+00:00
 -- url     : https://prove2.me/theorems/a0f11eab-1744-4cf8-bace-ac46a853f978
 -- title:

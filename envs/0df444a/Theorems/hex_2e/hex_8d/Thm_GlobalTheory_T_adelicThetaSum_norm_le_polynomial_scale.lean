@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_8d.Thm_GlobalTheory_T_adelicThetaSum_norm_le_polynomial_scale
 -- name    : GlobalTheory.T.adelicThetaSum_norm_le_polynomial_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:56:09.608218+00:00
 -- url     : https://prove2.me/theorems/2e8dc29d-af8f-59b3-b3b8-1b2d166197d9

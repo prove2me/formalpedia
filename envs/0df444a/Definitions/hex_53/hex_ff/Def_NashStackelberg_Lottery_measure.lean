@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_ff.Def_NashStackelberg_Lottery_measure
 -- name    : NashStackelberg_Lottery_measure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:52.018833+00:00
 -- url     : https://prove2.me/theorems/53fffca9-b6de-44cf-b6be-0ad5d0874b00
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_96.Def_MinVolEllipsoid_Supplement_calS
 -- name    : MinVolEllipsoid_Supplement_calS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:29:59.719263+00:00
 -- url     : https://prove2.me/theorems/9a967951-2a14-52be-9913-d8ca4835b90d
 -- title:

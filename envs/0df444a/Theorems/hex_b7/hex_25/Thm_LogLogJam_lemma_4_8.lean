@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_25.Thm_LogLogJam_lemma_4_8
 -- name    : LogLogJam.lemma_4_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:23:42.660254+00:00
 -- url     : https://prove2.me/theorems/b725aa83-bd8e-4bf7-aae4-0d0e10c9da25
 -- title:

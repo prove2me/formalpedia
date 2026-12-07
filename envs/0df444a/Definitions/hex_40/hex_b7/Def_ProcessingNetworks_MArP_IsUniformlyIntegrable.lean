@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_b7.Def_ProcessingNetworks_MArP_IsUniformlyIntegrable
 -- name    : ProcessingNetworks_MArP_IsUniformlyIntegrable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:23.283771+00:00
 -- url     : https://prove2.me/theorems/40b7b3a5-31a6-40d5-b328-5d5d60e840be
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_d1.Thm_GlobalTheory_SplitDblNab_half_smul_mem
 -- name    : GlobalTheory.SplitDblNab.half_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:22.581488+00:00
 -- url     : https://prove2.me/theorems/0dd192a3-efc8-5909-ad79-b094588fe329

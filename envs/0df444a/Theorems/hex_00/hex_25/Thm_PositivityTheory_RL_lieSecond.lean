@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_25.Thm_PositivityTheory_RL_lieSecond
 -- name    : PositivityTheory.RL.lieSecond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:18:37.013342+00:00
 -- url     : https://prove2.me/theorems/0025b0d1-a7ea-508b-acde-d14368d232d7

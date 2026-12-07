@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_12.Thm_ParriloTheta_theorem_6_6
 -- name    : ParriloTheta.theorem_6_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:56.756984+00:00
 -- url     : https://prove2.me/theorems/ee12c9d8-f1f3-495e-b90e-5a12328292be
 -- title:

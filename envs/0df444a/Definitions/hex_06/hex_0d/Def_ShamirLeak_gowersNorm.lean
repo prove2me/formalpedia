@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_0d.Def_ShamirLeak_gowersNorm
 -- name    : ShamirLeak_gowersNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:12:00.73065+00:00
 -- url     : https://prove2.me/theorems/060dd1b6-7dc1-4277-b145-00cc7f15d352
 -- title:

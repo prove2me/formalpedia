@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_02.Def_StochMatchPoly_perturbedCover
 -- name    : StochMatchPoly_perturbedCover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:25:59.44662+00:00
 -- url     : https://prove2.me/theorems/2202f848-e197-4218-9d47-dfaa556bc2a0
 -- title:

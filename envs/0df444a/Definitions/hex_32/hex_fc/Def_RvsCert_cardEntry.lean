@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_fc.Def_RvsCert_cardEntry
 -- name    : RvsCert_cardEntry
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:41:27.315204+00:00
 -- url     : https://prove2.me/theorems/32fc0477-8db8-4777-95ce-2fd469c6734e
 -- title:

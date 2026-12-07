@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_1f.Def_LearnManip_IsBDPSolution
 -- name    : LearnManip_IsBDPSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:01.042754+00:00
 -- url     : https://prove2.me/theorems/4b1f38d7-1966-4024-b21b-4aa0350365e6
 -- title:

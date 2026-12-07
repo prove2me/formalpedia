@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_d8.Thm_GlobalTheory_CoefLatIso_mem_localization_comap_iff
 -- name    : GlobalTheory.CoefLatIso.mem_localization_comap_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:02:52.708676+00:00
 -- url     : https://prove2.me/theorems/1ed883a2-c53d-5b2c-8dee-7a4cecf6f423

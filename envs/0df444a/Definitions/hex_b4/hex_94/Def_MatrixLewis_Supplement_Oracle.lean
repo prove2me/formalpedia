@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_94.Def_MatrixLewis_Supplement_Oracle
 -- name    : MatrixLewis_Supplement_Oracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:06:00.136162+00:00
 -- url     : https://prove2.me/theorems/b49412b8-7248-4f6e-ae2a-63288833113d
 -- title:

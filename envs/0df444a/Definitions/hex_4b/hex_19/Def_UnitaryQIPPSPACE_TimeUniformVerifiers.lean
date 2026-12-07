@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_19.Def_UnitaryQIPPSPACE_TimeUniformVerifiers
 -- name    : UnitaryQIPPSPACE_TimeUniformVerifiers
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:33:48.550192+00:00
 -- url     : https://prove2.me/theorems/4b19a6fb-b8d2-497a-bd79-08592a2b6b19
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_8d.Thm_FourierRankQLB_theorem_3_3
 -- name    : FourierRankQLB.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:44:46.737517+00:00
 -- url     : https://prove2.me/theorems/138d8d9a-9f01-4879-93fc-8dd7a53f4d84
 -- title:

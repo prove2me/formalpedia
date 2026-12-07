@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_5c.Def_EuclidDiamStream_spaceComplexity
 -- name    : EuclidDiamStream_spaceComplexity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:57:12.790202+00:00
 -- url     : https://prove2.me/theorems/8f5ce00a-8226-48ee-8b0d-a7d2b3687a40
 -- title:

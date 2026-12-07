@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_fb.Def_HardyFLocal_ClumpCausaloid
 -- name    : HardyFLocal_ClumpCausaloid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:40:15.441991+00:00
 -- url     : https://prove2.me/theorems/0efb7cb0-2b92-4e80-bfff-1e45f3511ba2
 -- title:

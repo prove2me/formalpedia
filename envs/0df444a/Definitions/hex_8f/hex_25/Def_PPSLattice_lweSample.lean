@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_25.Def_PPSLattice_lweSample
 -- name    : PPSLattice_lweSample
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:35:25.689865+00:00
 -- url     : https://prove2.me/theorems/8f253628-5a70-4413-aa54-fbdf361be0b7
 -- title:

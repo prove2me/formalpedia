@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_c4.Thm_GlobalTheory_TriBasis_revLex_lt
 -- name    : GlobalTheory.TriBasis.revLex_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:34.581478+00:00
 -- url     : https://prove2.me/theorems/6dc43f38-ee5a-57a3-bdb8-72395fffa67e

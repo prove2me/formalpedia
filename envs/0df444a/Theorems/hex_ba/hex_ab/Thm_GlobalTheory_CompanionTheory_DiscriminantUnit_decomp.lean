@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ab.Thm_GlobalTheory_CompanionTheory_DiscriminantUnit_decomp
 -- name    : GlobalTheory.CompanionTheory.DiscriminantUnit.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:59.087576+00:00
 -- url     : https://prove2.me/theorems/baab715e-cc2e-56e4-bf0a-072e86281e14

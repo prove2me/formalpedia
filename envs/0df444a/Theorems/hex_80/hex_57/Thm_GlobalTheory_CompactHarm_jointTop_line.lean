@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_57.Thm_GlobalTheory_CompactHarm_jointTop_line
 -- name    : GlobalTheory.CompactHarm.jointTop_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:59:31.623464+00:00
 -- url     : https://prove2.me/theorems/8057560d-8354-5402-9bcb-fabfc6b308f5

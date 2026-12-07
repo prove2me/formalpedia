@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_05.Def_PerfCorrMSQ_Scaled
 -- name    : PerfCorrMSQ_Scaled
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:50.257921+00:00
 -- url     : https://prove2.me/theorems/b40589c1-b3df-4b7d-9bfd-cb5a9b8f59b0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_30.Def_LocalBreadth_bComb
 -- name    : LocalBreadth_bComb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:14.620088+00:00
 -- url     : https://prove2.me/theorems/4230f246-91be-418b-8349-746d88916464
 -- title:

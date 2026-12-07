@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_4a.Def_GraphNNSphere_successor
 -- name    : GraphNNSphere_successor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:29.462471+00:00
 -- url     : https://prove2.me/theorems/c54a885d-4195-459e-ba1d-3011c9589eb5
 -- title:

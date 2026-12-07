@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_4a.Def_FuchsThesis_Broadcast_ancillaProcess
 -- name    : FuchsThesis_Broadcast_ancillaProcess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:21.367241+00:00
 -- url     : https://prove2.me/theorems/6c4ae7bd-d713-47ca-a6bd-8bc01bc5986b
 -- title:

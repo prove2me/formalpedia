@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_11.Thm_EuclidSPAgg_Supplement_theorem_B_4
 -- name    : EuclidSPAgg.Supplement.theorem_B_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:48:32.574569+00:00
 -- url     : https://prove2.me/theorems/25111538-3ce8-4172-984f-6550f12a1f8f
 -- title:

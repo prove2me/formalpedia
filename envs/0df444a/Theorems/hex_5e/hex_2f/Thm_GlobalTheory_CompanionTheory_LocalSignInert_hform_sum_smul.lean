@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_2f.Thm_GlobalTheory_CompanionTheory_LocalSignInert_hform_sum_smul
 -- name    : GlobalTheory.CompanionTheory.LocalSignInert.hform_sum_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:00.382485+00:00
 -- url     : https://prove2.me/theorems/5e2f0694-5739-5faf-92ec-02104ac0733a

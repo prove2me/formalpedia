@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_26.Def_FRouting_Supplement_UniformCTStrategy
 -- name    : FRouting_Supplement_UniformCTStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:20:01.079404+00:00
 -- url     : https://prove2.me/theorems/d426e7c1-a77f-40a3-8da9-6eb6b7846b99
 -- title:

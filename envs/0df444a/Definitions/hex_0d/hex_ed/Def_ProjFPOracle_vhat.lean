@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_ed.Def_ProjFPOracle_vhat
 -- name    : ProjFPOracle_vhat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:22.190474+00:00
 -- url     : https://prove2.me/theorems/0ded033e-ab6b-4e8e-b3a7-3ebb59426f41
 -- title:

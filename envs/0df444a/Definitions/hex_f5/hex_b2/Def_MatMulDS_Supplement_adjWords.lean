@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_b2.Def_MatMulDS_Supplement_adjWords
 -- name    : MatMulDS_Supplement_adjWords
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:13:44.240227+00:00
 -- url     : https://prove2.me/theorems/f5b2528d-4f1d-4d80-8eed-80c76926fba6
 -- title:

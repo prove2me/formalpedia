@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_1c.Thm_DistortedCondExp_eq_3_18
 -- name    : DistortedCondExp.eq_3_18
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:32.850776+00:00
 -- url     : https://prove2.me/theorems/891c7a63-7da1-4a74-a350-6f768e8f16eb
 -- title:

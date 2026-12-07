@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_78.Def_ManipPotential_IsKASPAt
 -- name    : ManipPotential_IsKASPAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:44:43.46021+00:00
 -- url     : https://prove2.me/theorems/1278fc2a-428a-447e-bd9f-2ed810823ba5
 -- title:

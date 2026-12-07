@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_f7.Def_PathRecording_tensorPow
 -- name    : PathRecording_tensorPow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:03:54.066601+00:00
 -- url     : https://prove2.me/theorems/9bf74a9f-63c9-4676-8e17-0167636bb055
 -- title:

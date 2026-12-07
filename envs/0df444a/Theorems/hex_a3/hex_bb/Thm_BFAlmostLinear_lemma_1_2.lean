@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_bb.Thm_BFAlmostLinear_lemma_1_2
 -- name    : BFAlmostLinear.lemma_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:42.714796+00:00
 -- url     : https://prove2.me/theorems/a3bb3af0-3cd4-4d6a-93ee-0fc475040b12
 -- title:

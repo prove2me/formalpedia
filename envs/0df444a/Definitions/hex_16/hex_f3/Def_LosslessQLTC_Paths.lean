@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_f3.Def_LosslessQLTC_Paths
 -- name    : LosslessQLTC_Paths
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:19:48.772476+00:00
 -- url     : https://prove2.me/theorems/16f37812-4f46-41fc-bb6e-a80ac3a2625a
 -- title:

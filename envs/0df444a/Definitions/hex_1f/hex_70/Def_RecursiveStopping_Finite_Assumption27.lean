@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_70.Def_RecursiveStopping_Finite_Assumption27
 -- name    : RecursiveStopping_Finite_Assumption27
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:56.394827+00:00
 -- url     : https://prove2.me/theorems/1f70c6a4-9568-4618-9145-5495016e2266
 -- title:

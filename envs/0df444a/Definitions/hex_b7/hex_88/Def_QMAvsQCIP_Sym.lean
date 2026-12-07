@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_88.Def_QMAvsQCIP_Sym
 -- name    : QMAvsQCIP_Sym
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:44:25.755257+00:00
 -- url     : https://prove2.me/theorems/b788515b-6458-4d54-b522-6da9002731f2
 -- title:

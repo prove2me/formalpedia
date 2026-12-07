@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_fb.Def_NKtLB_alg1Out
 -- name    : NKtLB_alg1Out
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:07:34.800239+00:00
 -- url     : https://prove2.me/theorems/88fb6628-c11c-4c02-b59e-6008fa4cbbfa
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_01.Thm_GivenDegreeSeq_MeanPolytope_closure_R_subset_convexHull
 -- name    : GivenDegreeSeq.MeanPolytope.closure_R_subset_convexHull
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T05:43:25.181139+00:00
 -- url     : https://prove2.me/theorems/d201fbda-102a-4286-b7ae-addea5f563e7

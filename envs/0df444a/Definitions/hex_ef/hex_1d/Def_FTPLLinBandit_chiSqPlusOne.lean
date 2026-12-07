@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_1d.Def_FTPLLinBandit_chiSqPlusOne
 -- name    : FTPLLinBandit_chiSqPlusOne
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:56.962075+00:00
 -- url     : https://prove2.me/theorems/ef1dbc4b-dafa-4f0c-88de-75909c21cd8f
 -- title:

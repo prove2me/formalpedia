@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_ef.Def_SepCostShare_Deviation
 -- name    : SepCostShare_Deviation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:44.528236+00:00
 -- url     : https://prove2.me/theorems/3bef6de0-ea4c-45f1-8fb7-a085b21b7c48
 -- title:

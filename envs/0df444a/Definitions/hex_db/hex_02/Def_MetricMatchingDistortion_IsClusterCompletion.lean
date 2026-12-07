@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_02.Def_MetricMatchingDistortion_IsClusterCompletion
 -- name    : MetricMatchingDistortion_IsClusterCompletion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:40.618303+00:00
 -- url     : https://prove2.me/theorems/db02a6ed-fde7-43dd-a4c1-51820b402492
 -- title:

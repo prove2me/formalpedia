@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_66.Def_GnpColoring_availCount
 -- name    : GnpColoring_availCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:19.753197+00:00
 -- url     : https://prove2.me/theorems/cf66d355-869e-42e2-99e2-6ae830cf5582
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_2f.Thm_DepthOptQC_Synth_Supplement_theorem_12
 -- name    : DepthOptQC.Synth.Supplement.theorem_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:50:17.210638+00:00
 -- url     : https://prove2.me/theorems/762f080a-96fa-46cc-b257-658bda8c177b
 -- title:

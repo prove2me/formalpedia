@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_d7.Thm_OneOfManyCC_formula_psi
 -- name    : OneOfManyCC.formula_psi
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:34.211277+00:00
 -- url     : https://prove2.me/theorems/dfd7f559-3480-4a24-a0d6-18fa2f26bee0
 -- title:

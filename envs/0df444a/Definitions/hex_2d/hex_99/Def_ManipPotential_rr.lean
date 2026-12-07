@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_99.Def_ManipPotential_rr
 -- name    : ManipPotential_rr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:44:10.134999+00:00
 -- url     : https://prove2.me/theorems/2d996c51-c6fe-406b-aab8-5f427e1a7e90
 -- title:

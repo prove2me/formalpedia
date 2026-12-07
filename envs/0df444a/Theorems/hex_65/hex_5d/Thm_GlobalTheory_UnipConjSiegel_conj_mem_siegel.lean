@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_5d.Thm_GlobalTheory_UnipConjSiegel_conj_mem_siegel
 -- name    : GlobalTheory.UnipConjSiegel.conj_mem_siegel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:39.937093+00:00
 -- url     : https://prove2.me/theorems/655dbf66-7be0-538e-abb2-081d98d25f17

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_5d.Def_SpatialSorting_bad
 -- name    : SpatialSorting_bad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:44.748329+00:00
 -- url     : https://prove2.me/theorems/995d54a7-e681-412a-8183-183c32c27d83
 -- title:

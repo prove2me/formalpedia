@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_ba.Thm_WildeQIT_ZhangAudenaert_zhang_audenaert
 -- name    : WildeQIT.ZhangAudenaert.zhang_audenaert
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:16.706605+00:00
 -- url     : https://prove2.me/theorems/8ebaaeca-126d-492e-b97e-76ceef503c6e
 -- title:

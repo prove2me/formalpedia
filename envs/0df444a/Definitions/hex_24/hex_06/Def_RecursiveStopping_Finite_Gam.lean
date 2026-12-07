@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_06.Def_RecursiveStopping_Finite_Gam
 -- name    : RecursiveStopping_Finite_Gam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:41:25.120466+00:00
 -- url     : https://prove2.me/theorems/24067001-966c-4e9b-a2ed-f2f46be9a5b6
 -- title:

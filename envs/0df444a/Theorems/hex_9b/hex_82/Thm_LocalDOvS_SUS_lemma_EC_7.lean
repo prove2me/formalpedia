@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_82.Thm_LocalDOvS_SUS_lemma_EC_7
 -- name    : LocalDOvS.SUS.lemma_EC_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:50.761359+00:00
 -- url     : https://prove2.me/theorems/9b8288ce-88d8-44a9-b382-07a3f164204c
 -- title:

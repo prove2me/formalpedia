@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_a8.Def_PolygonPack_Supplement_Bins
 -- name    : PolygonPack_Supplement_Bins
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:12:25.239382+00:00
 -- url     : https://prove2.me/theorems/12a85f2b-c765-4ca6-b312-b031d369c0a7
 -- title:

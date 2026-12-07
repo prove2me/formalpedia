@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_c4.Thm_GlobalTheory_InertUnitOrb_orb_eq_N
 -- name    : GlobalTheory.InertUnitOrb.orb_eq_N
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:59.403494+00:00
 -- url     : https://prove2.me/theorems/47c4e44f-2859-55c2-ba5c-fc668d77262d

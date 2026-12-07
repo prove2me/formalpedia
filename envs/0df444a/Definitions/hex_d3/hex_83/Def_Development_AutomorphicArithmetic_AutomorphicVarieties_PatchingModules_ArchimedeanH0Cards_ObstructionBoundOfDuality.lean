@@ -1,0 +1,45 @@
+-- Prove2me | Definitions.hex_d3.hex_83.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_ObstructionBoundOfDuality
+-- name    : Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_ObstructionBoundOfDuality
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-06T12:14:02.267727+00:00
+-- url     : https://prove2.me/theorems/d3839a43-e44a-597e-9dd4-a1dd79259749
+-- title:
+--   Obstruction Bound Of Duality
+-- statement:
+--   Definitions and structural lemmas for Obstruction Bound Of Duality, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/ObstructionBoundOfDuality.lean
+
+import Definitions.hex_a1.hex_04.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_ExactMid
+import Definitions.hex_b1.hex_d4.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_CokerBound
+import Definitions.hex_a6.hex_9a.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_GenTrick
+import Mathlib
+import Definitions.hex_12.hex_cd.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_ContOfKer
+import Definitions.hex_8f.hex_67.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_OdKill
+import Definitions.hex_b4.hex_68.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_MapConj
+import Definitions.hex_66.hex_2c.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_OdSESInv
+import Definitions.hex_32.hex_57.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_OdLam
+import Definitions.hex_3e.hex_15.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_AmMaps
+import Definitions.hex_0e.hex_f3.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_OdCount
+import Definitions.hex_62.hex_8d.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_H0LocalCardBoundedOfClsKerLeKer
+import Definitions.hex_92.hex_2d.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_DualBound
+import Definitions.hex_4d.hex_30.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_ImgCard
+import Definitions.hex_7d.hex_c2.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_ExistsCore
+import Definitions.hex_49.hex_fe.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_Transl
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Matrix Filter ReciprocityTheory.Gal UpperTheory.V.W IsLocalRing
+namespace UpperTheory.V.Pa.B2
+section
+variable {l : ℕ} [Fact l.Prime] {L : Loc} {G G0 : Glob l L} {h : G.Hom G0} {n : ℕ} {x : NP G0.frame n}
+end
+end UpperTheory.V.Pa.B2
+
+

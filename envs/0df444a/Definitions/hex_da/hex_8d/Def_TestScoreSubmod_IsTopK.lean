@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_8d.Def_TestScoreSubmod_IsTopK
 -- name    : TestScoreSubmod_IsTopK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:11.112954+00:00
 -- url     : https://prove2.me/theorems/da8d84b5-8fed-4973-b599-f4e607a09b5b
 -- title:

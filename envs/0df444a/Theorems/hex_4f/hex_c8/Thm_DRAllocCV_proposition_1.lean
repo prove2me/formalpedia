@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_c8.Thm_DRAllocCV_proposition_1
 -- name    : DRAllocCV.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:24.186195+00:00
 -- url     : https://prove2.me/theorems/4fc88b8c-68f7-4331-942c-fb9c7b23720d
 -- title:

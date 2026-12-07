@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_69.Thm_GlobalTheory_Core_Rk_IP_localZetaOn_split
 -- name    : GlobalTheory.Core.Rk.IP.localZetaOn_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:03:57.461705+00:00
 -- url     : https://prove2.me/theorems/2c69df17-e856-5a8e-b97b-00db772a95c7

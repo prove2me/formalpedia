@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_8b.Def_MaxCompForest_contract
 -- name    : MaxCompForest_contract
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:36.08503+00:00
 -- url     : https://prove2.me/theorems/b18b7702-e806-4d7e-82e9-b0dbfae6ecb7
 -- title:

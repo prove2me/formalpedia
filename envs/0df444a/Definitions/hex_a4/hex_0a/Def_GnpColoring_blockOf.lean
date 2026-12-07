@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_0a.Def_GnpColoring_blockOf
 -- name    : GnpColoring_blockOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:28.112194+00:00
 -- url     : https://prove2.me/theorems/a40abd87-be3f-4084-8db5-3f8d7f57a6b7
 -- title:

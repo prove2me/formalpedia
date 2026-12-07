@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_52.Thm_LCAntiConc_theorem_B_2
 -- name    : LCAntiConc.theorem_B_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:48:15.805484+00:00
 -- url     : https://prove2.me/theorems/e652450b-0719-41c0-9f3e-247ce2d4e923
 -- title:

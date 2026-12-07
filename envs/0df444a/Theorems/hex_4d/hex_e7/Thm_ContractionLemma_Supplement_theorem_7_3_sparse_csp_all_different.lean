@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_e7.Thm_ContractionLemma_Supplement_theorem_7_3_sparse_csp_all_different
 -- name    : ContractionLemma.Supplement.theorem_7_3_sparse_csp_all_different
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:25:57.969196+00:00
 -- url     : https://prove2.me/theorems/4de76acb-271d-472b-b780-3fffce8777a4
 -- title:

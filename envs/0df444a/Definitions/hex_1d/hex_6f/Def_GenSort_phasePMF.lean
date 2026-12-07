@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_6f.Def_GenSort_phasePMF
 -- name    : GenSort_phasePMF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:35:17.531652+00:00
 -- url     : https://prove2.me/theorems/1d6f503e-250c-4c2e-85a1-c3ea3599c145
 -- title:

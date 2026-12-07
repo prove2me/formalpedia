@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_67.Def_FairFacilityLoc_canonicalWeightSet
 -- name    : FairFacilityLoc_canonicalWeightSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:17.476202+00:00
 -- url     : https://prove2.me/theorems/58674e2a-1137-480d-8179-623cb22c568d
 -- title:

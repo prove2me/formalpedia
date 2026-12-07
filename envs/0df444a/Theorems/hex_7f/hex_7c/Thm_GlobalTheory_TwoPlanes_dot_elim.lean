@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_7c.Thm_GlobalTheory_TwoPlanes_dot_elim
 -- name    : GlobalTheory.TwoPlanes.dot_elim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:30.433162+00:00
 -- url     : https://prove2.me/theorems/7f7c223a-e76b-58f4-b2e6-da231bf02912

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_22.Def_MonoTestDAG_copyEdge
 -- name    : MonoTestDAG_copyEdge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:58.813382+00:00
 -- url     : https://prove2.me/theorems/6c22f3e9-fae0-457a-bb2a-8aebee6db429
 -- title:

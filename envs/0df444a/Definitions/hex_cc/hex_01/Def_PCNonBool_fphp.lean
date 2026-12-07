@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_01.Def_PCNonBool_fphp
 -- name    : PCNonBool_fphp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:40.780213+00:00
 -- url     : https://prove2.me/theorems/cc01bdab-e701-48c0-b7e2-a4efcd7dd81d
 -- title:

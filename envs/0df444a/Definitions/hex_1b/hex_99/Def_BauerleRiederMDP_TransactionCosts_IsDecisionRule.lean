@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_99.Def_BauerleRiederMDP_TransactionCosts_IsDecisionRule
 -- name    : BauerleRiederMDP_TransactionCosts_IsDecisionRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:31.895622+00:00
 -- url     : https://prove2.me/theorems/1b99038c-ce0f-4b36-90fe-458dd4a621c4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_58.Thm_PottsRapidMixing_Supplement_theorem_1_3
 -- name    : PottsRapidMixing.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:29:19.196197+00:00
 -- url     : https://prove2.me/theorems/a95885d2-1dcc-414f-888f-7b3e1f6ffef3
 -- title:

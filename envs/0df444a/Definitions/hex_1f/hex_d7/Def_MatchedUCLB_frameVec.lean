@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_d7.Def_MatchedUCLB_frameVec
 -- name    : MatchedUCLB_frameVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:31.4795+00:00
 -- url     : https://prove2.me/theorems/1fd7add2-f198-4b72-a467-ae5c4c060ff2
 -- title:

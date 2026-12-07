@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_44.Def_ContractionLemma_Et
 -- name    : ContractionLemma_Et
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:50.750394+00:00
 -- url     : https://prove2.me/theorems/d3441767-5086-4d21-94e7-f92e9b16034d
 -- title:

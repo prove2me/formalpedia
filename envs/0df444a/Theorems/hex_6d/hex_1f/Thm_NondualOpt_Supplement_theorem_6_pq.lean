@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_1f.Thm_NondualOpt_Supplement_theorem_6_pq
 -- name    : NondualOpt.Supplement.theorem_6_pq
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:14:38.561306+00:00
 -- url     : https://prove2.me/theorems/6d1f195c-2d50-4285-9a64-54ad09e177cf
 -- title:

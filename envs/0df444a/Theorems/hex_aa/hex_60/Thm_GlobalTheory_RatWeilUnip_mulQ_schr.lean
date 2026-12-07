@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_60.Thm_GlobalTheory_RatWeilUnip_mulQ_schr
 -- name    : GlobalTheory.RatWeilUnip.mulQ_schr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:56:46.04181+00:00
 -- url     : https://prove2.me/theorems/aa60fda3-3303-555b-bd9c-539254983dd5

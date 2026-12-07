@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_f5.Def_ComplementarySourcing_ModelM_game
 -- name    : ComplementarySourcing_ModelM_game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:07:42.340607+00:00
 -- url     : https://prove2.me/theorems/67f5db41-b0ed-4db2-b86b-bd9a36763c73
 -- title:

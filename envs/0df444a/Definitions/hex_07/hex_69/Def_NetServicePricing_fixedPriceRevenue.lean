@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_69.Def_NetServicePricing_fixedPriceRevenue
 -- name    : NetServicePricing_fixedPriceRevenue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:30.091872+00:00
 -- url     : https://prove2.me/theorems/07698a12-8fec-4620-9487-6f15b1726dfe
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_70.Def_NestedLogitFPTAS_Rational
 -- name    : NestedLogitFPTAS_Rational
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:24.72793+00:00
 -- url     : https://prove2.me/theorems/2770284b-38d4-41ee-992f-de4afa7d98d6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_78.Def_TreeMultiflow_IsLPFeasible
 -- name    : TreeMultiflow_IsLPFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:56.339753+00:00
 -- url     : https://prove2.me/theorems/10789c27-7e2c-4eae-a6c6-1be53c41e735
 -- title:

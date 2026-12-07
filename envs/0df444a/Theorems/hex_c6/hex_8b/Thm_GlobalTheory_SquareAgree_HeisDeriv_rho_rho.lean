@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_8b.Thm_GlobalTheory_SquareAgree_HeisDeriv_rho_rho
 -- name    : GlobalTheory.SquareAgree.HeisDeriv.rho_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:28.504787+00:00
 -- url     : https://prove2.me/theorems/c68b265f-51b2-5cb8-a4af-f18546647a0b

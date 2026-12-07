@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_fe.Def_TensorAHPE_IsProperClosedConvex
 -- name    : TensorAHPE_IsProperClosedConvex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:18.016989+00:00
 -- url     : https://prove2.me/theorems/96fe639e-ad45-4fbf-8bfd-abc584acac99
 -- title:

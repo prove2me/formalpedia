@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_39.Def_GradedReserve_Supplement_gridGain
 -- name    : GradedReserve_Supplement_gridGain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:48:22.983686+00:00
 -- url     : https://prove2.me/theorems/033977bd-f0f6-4222-8aca-37e5b2b87e1d
 -- title:

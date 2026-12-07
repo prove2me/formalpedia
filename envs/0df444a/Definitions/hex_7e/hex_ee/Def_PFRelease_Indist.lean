@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_ee.Def_PFRelease_Indist
 -- name    : PFRelease_Indist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:39.727406+00:00
 -- url     : https://prove2.me/theorems/7eee7ad5-3c5b-467c-b5e2-b9615d50ca68
 -- title:

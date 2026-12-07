@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_d5.Def_FastMinority_coreRegion
 -- name    : FastMinority_coreRegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:51.651226+00:00
 -- url     : https://prove2.me/theorems/ecd5ebd2-4375-4462-8327-580f116b1259
 -- title:

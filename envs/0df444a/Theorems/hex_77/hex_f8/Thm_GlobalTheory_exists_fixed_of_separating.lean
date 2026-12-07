@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f8.Thm_GlobalTheory_exists_fixed_of_separating
 -- name    : GlobalTheory.exists_fixed_of_separating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:06.469878+00:00
 -- url     : https://prove2.me/theorems/77f8d253-d0bf-58a7-b0ad-42201e4062c8

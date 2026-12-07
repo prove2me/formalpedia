@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_e8.Thm_MinSumFPT_lemma_13
 -- name    : MinSumFPT.lemma_13
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:20:09.38337+00:00
 -- url     : https://prove2.me/theorems/6be8045a-ce0a-4f5d-ab22-981065cdd813
 -- title:

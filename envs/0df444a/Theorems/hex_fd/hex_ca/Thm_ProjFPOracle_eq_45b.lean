@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_ca.Thm_ProjFPOracle_eq_45b
 -- name    : ProjFPOracle.eq_45b
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:19.929225+00:00
 -- url     : https://prove2.me/theorems/fdca3ee3-29e5-40b4-85ad-666ed82c9147
 -- title:

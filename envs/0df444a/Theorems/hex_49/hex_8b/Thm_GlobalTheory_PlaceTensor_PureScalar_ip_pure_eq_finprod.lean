@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_8b.Thm_GlobalTheory_PlaceTensor_PureScalar_ip_pure_eq_finprod
 -- name    : GlobalTheory.PlaceTensor.PureScalar.ip_pure_eq_finprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:00:31.915303+00:00
 -- url     : https://prove2.me/theorems/498b874a-a5b2-5b72-9f5c-74bb88ba2c91

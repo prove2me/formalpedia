@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_3f.Def_PWDB_IsConvexFn
 -- name    : PWDB_IsConvexFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:13.788293+00:00
 -- url     : https://prove2.me/theorems/203f00b5-3ea8-45e7-bf72-b7a3026073be
 -- title:

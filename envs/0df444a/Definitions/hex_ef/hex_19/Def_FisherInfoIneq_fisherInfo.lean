@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_19.Def_FisherInfoIneq_fisherInfo
 -- name    : FisherInfoIneq_fisherInfo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:31.161428+00:00
 -- url     : https://prove2.me/theorems/ef19091b-4c03-4bfe-ad38-dc01d8a2caa6
 -- title:

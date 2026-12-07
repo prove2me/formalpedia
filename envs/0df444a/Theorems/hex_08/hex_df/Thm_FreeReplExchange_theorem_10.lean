@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_df.Thm_FreeReplExchange_theorem_10
 -- name    : FreeReplExchange.theorem_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:19:30.764456+00:00
 -- url     : https://prove2.me/theorems/08df009b-2d9d-42e9-930c-f502e7b670c6
 -- title:

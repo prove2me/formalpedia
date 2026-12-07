@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_06.Thm_GlobalTheory_T_coeff_composedPartialDerivList_of_nodup
 -- name    : GlobalTheory.T.coeff_composedPartialDerivList_of_nodup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:20.98244+00:00
 -- url     : https://prove2.me/theorems/c80616d4-c831-5e91-91eb-22b4c71dce1b

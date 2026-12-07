@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_d9.Thm_AgnHalfMem_Supplement_theorem_4_3
 -- name    : AgnHalfMem.Supplement.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:57:25.921204+00:00
 -- url     : https://prove2.me/theorems/8fd9204a-a220-45c4-b363-a67901fd2254
 -- title:

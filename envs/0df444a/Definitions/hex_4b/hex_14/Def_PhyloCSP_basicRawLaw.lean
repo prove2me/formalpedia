@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_14.Def_PhyloCSP_basicRawLaw
 -- name    : PhyloCSP_basicRawLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:50.808228+00:00
 -- url     : https://prove2.me/theorems/4b142786-da23-464a-9f57-92e966f48265
 -- title:

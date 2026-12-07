@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_29.Thm_MinSumFPT_core_bound
 -- name    : MinSumFPT.core_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:17.826812+00:00
 -- url     : https://prove2.me/theorems/502900ab-4bfc-4a87-ab06-d6cae8ea6c44
 -- title:

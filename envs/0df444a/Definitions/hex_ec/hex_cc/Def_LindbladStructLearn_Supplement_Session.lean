@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_cc.Def_LindbladStructLearn_Supplement_Session
 -- name    : LindbladStructLearn_Supplement_Session
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:41:32.293483+00:00
 -- url     : https://prove2.me/theorems/eccc6eaf-d91a-4289-8e10-b3726e57bcba
 -- title:

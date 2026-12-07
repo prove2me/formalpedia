@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_6c.Def_FuchsThesis_Holevo_shannonNat
 -- name    : FuchsThesis_Holevo_shannonNat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:17.204086+00:00
 -- url     : https://prove2.me/theorems/246cf75b-1967-4b61-a90f-d4a98ba0093d
 -- title:

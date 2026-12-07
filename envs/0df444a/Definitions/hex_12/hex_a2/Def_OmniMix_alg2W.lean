@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_a2.Def_OmniMix_alg2W
 -- name    : OmniMix_alg2W
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:41:01.237709+00:00
 -- url     : https://prove2.me/theorems/12a29cf3-ee40-4a54-90e2-d801efeec713
 -- title:

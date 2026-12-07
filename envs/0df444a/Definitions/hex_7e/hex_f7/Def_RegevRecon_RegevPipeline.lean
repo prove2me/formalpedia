@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_f7.Def_RegevRecon_RegevPipeline
 -- name    : RegevRecon_RegevPipeline
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:36.30063+00:00
 -- url     : https://prove2.me/theorems/7ef73bce-3948-4042-b257-28c397fa6274
 -- title:

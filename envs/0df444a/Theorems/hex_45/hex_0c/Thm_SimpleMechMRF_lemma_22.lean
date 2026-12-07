@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_0c.Thm_SimpleMechMRF_lemma_22
 -- name    : SimpleMechMRF.lemma_22
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:02.568597+00:00
 -- url     : https://prove2.me/theorems/450c6129-5029-47ea-89a5-ed0377d67527
 -- title:

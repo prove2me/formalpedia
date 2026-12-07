@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_d9.Thm_GaussMixHH_thm20_kernel_bounds
 -- name    : GaussMixHH.thm20_kernel_bounds
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:17.251194+00:00
 -- url     : https://prove2.me/theorems/6ad9143e-89a9-4f9d-a3c1-d66e0e39c197
 -- title:

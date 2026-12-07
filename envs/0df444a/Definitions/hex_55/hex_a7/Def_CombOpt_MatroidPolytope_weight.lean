@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_a7.Def_CombOpt_MatroidPolytope_weight
 -- name    : CombOpt_MatroidPolytope_weight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:44.927917+00:00
 -- url     : https://prove2.me/theorems/55a7f5d5-89ad-4b00-83e5-1a4b83be6dea
 -- title:

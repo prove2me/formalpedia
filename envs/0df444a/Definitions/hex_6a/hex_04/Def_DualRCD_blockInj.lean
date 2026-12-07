@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_04.Def_DualRCD_blockInj
 -- name    : DualRCD_blockInj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:26.556987+00:00
 -- url     : https://prove2.me/theorems/6a042176-b15c-4380-a86e-7d7a30ef16c3
 -- title:

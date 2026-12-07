@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_60.Def_SkipListConc_Supplement_IsPiecewiseStationarySource
 -- name    : SkipListConc_Supplement_IsPiecewiseStationarySource
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:57:35.858742+00:00
 -- url     : https://prove2.me/theorems/1260bb8e-5dc9-4f3e-8dd1-53c016b1bf0d
 -- title:

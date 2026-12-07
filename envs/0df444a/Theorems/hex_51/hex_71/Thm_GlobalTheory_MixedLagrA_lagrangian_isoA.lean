@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_71.Thm_GlobalTheory_MixedLagrA_lagrangian_isoA
 -- name    : GlobalTheory.MixedLagrA.lagrangian_isoA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:23:34.333437+00:00
 -- url     : https://prove2.me/theorems/5171c558-a994-5bf0-8018-52cc8a8dd1dc

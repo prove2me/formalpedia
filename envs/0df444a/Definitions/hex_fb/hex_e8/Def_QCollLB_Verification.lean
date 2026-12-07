@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_e8.Def_QCollLB_Verification
 -- name    : QCollLB_Verification
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:16:24.41126+00:00
 -- url     : https://prove2.me/theorems/fbe829c7-d9ac-407a-ab15-f0d5e1159c61
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_5a.Thm_RandOrderSort_proposition_4_15
 -- name    : RandOrderSort.proposition_4_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:05:51.885167+00:00
 -- url     : https://prove2.me/theorems/815a637c-f452-4bb7-a825-820328163fba
 -- title:

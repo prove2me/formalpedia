@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c4.Thm_GlobalTheory_T_coreDictionary_good_at_good_embedding
 -- name    : GlobalTheory.T.coreDictionary_good_at_good_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:18:11.199482+00:00
 -- url     : https://prove2.me/theorems/4fc4eb74-d231-53c2-adfb-5729d97b4894

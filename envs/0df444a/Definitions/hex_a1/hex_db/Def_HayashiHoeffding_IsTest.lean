@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_db.Def_HayashiHoeffding_IsTest
 -- name    : HayashiHoeffding_IsTest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:15.636818+00:00
 -- url     : https://prove2.me/theorems/a1dbd1f1-a951-46f2-b36c-6237e1354a2b
 -- title:

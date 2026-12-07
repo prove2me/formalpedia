@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_3d.Thm_MantriCVQ_Supplement_theorem_7_4
 -- name    : MantriCVQ.Supplement.theorem_7_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:09:32.973715+00:00
 -- url     : https://prove2.me/theorems/6f3dd129-3789-407d-b3c6-a6f57fd72083
 -- title:

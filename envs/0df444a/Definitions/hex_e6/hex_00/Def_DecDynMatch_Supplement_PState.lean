@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_00.Def_DecDynMatch_Supplement_PState
 -- name    : DecDynMatch_Supplement_PState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:25:48.499369+00:00
 -- url     : https://prove2.me/theorems/e600f9d4-05e1-425f-ab33-39bf3e8fad19
 -- title:

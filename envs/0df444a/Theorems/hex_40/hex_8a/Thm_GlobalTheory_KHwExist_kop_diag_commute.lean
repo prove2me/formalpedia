@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_8a.Thm_GlobalTheory_KHwExist_kop_diag_commute
 -- name    : GlobalTheory.KHwExist.kop_diag_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:14.377406+00:00
 -- url     : https://prove2.me/theorems/408abdee-1d96-5052-8541-532cccf1f9ec

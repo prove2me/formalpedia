@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_ce.Thm_LowErrExt_theorem_7_14
 -- name    : LowErrExt.theorem_7_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:53.525936+00:00
 -- url     : https://prove2.me/theorems/36ce146b-409c-4430-ae16-7c1843df4b78
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_93.Def_WeightedCongestionBR_PhasePrefix
 -- name    : WeightedCongestionBR_PhasePrefix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:26.155448+00:00
 -- url     : https://prove2.me/theorems/85931909-9d79-4463-b749-f8ea93616837
 -- title:

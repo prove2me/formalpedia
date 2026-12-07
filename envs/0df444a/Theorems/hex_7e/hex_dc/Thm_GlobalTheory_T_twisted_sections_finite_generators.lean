@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_dc.Thm_GlobalTheory_T_twisted_sections_finite_generators
 -- name    : GlobalTheory.T.twisted_sections_finite_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:10:34.719617+00:00
 -- url     : https://prove2.me/theorems/7edc7b04-c406-5654-b5ce-2ef785b46d43

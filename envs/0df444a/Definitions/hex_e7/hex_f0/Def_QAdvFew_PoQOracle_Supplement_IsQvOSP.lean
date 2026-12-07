@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_f0.Def_QAdvFew_PoQOracle_Supplement_IsQvOSP
 -- name    : QAdvFew_PoQOracle_Supplement_IsQvOSP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:18:27.087015+00:00
 -- url     : https://prove2.me/theorems/e7f00c57-6ccf-40fb-a186-70ec5901e016
 -- title:

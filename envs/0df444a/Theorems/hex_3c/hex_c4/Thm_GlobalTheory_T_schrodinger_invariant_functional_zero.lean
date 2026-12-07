@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_c4.Thm_GlobalTheory_T_schrodinger_invariant_functional_zero
 -- name    : GlobalTheory.T.schrodinger_invariant_functional_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:12:18.528644+00:00
 -- url     : https://prove2.me/theorems/3cc41dd5-7bcc-577c-9a84-dcfd81f4a890

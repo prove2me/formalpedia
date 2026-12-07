@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_04.Def_QThermalClassical_ham
 -- name    : QThermalClassical_ham
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:28.658212+00:00
 -- url     : https://prove2.me/theorems/7504f832-6752-4372-83e9-a5dd59729c87
 -- title:

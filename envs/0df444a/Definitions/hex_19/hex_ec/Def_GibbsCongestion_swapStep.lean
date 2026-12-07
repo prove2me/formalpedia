@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_ec.Def_GibbsCongestion_swapStep
 -- name    : GibbsCongestion_swapStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:00:21.477419+00:00
 -- url     : https://prove2.me/theorems/19ec20c0-28c0-4927-b0cb-6b35eaaa712c
 -- title:

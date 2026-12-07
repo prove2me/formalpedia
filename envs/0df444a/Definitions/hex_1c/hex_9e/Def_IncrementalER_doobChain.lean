@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_9e.Def_IncrementalER_doobChain
 -- name    : IncrementalER_doobChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:07:55.267192+00:00
 -- url     : https://prove2.me/theorems/1c9ee817-28e7-4c2c-be16-048dd48da2d3
 -- title:

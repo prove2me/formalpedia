@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_74.Thm_GlobalTheory_WeilAdm_infE_smul
 -- name    : GlobalTheory.WeilAdm.infE_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:02.464483+00:00
 -- url     : https://prove2.me/theorems/8e7445ce-a964-5da0-a800-03e6bb62780a

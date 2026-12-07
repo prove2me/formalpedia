@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_a6.Def_NontruthfulPA_GSPImage
 -- name    : NontruthfulPA_GSPImage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:19.514981+00:00
 -- url     : https://prove2.me/theorems/84a6aacc-79e6-4f47-aaf0-ad071b9b1cb2
 -- title:

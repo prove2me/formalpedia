@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_af.Def_QuantumKtSoI_PSPACEHard
 -- name    : QuantumKtSoI_PSPACEHard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:38:13.741371+00:00
 -- url     : https://prove2.me/theorems/d4af6739-dfea-4c66-abf9-5f0530427d01
 -- title:

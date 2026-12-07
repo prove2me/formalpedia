@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_9c.Thm_GlobalTheory_UnitaryClasses_gramOn_one_det_totallyPositive
 -- name    : GlobalTheory.UnitaryClasses.gramOn_one_det_totallyPositive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:36.855179+00:00
 -- url     : https://prove2.me/theorems/d49c3a08-ccf1-5b14-80a8-d9276cd20979

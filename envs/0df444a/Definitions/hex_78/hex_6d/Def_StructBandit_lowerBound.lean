@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_6d.Def_StructBandit_lowerBound
 -- name    : StructBandit_lowerBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:36.094173+00:00
 -- url     : https://prove2.me/theorems/786d9740-e487-451f-85d3-8deae9a73194
 -- title:

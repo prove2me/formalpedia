@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_d5.Def_CFLOutliers_QuotaOut
 -- name    : CFLOutliers_QuotaOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:45.494939+00:00
 -- url     : https://prove2.me/theorems/a9d52c14-6568-4438-81c7-172f9c120c30
 -- title:

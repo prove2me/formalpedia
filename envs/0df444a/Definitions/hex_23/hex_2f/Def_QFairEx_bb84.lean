@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_2f.Def_QFairEx_bb84
 -- name    : QFairEx_bb84
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:26.040782+00:00
 -- url     : https://prove2.me/theorems/232f1269-79dd-4c06-8f72-d7c81f5573e6
 -- title:

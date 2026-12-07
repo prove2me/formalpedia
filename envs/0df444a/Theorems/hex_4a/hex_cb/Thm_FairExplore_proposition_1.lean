@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_cb.Thm_FairExplore_proposition_1
 -- name    : FairExplore.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:06.535815+00:00
 -- url     : https://prove2.me/theorems/4acb7ad9-c7a4-4e07-a10f-4e355654f3e6
 -- title:

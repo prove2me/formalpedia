@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_af.Thm_MonoidProdQ_Supplement_theorem_58
 -- name    : MonoidProdQ.Supplement.theorem_58
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:24:39.649733+00:00
 -- url     : https://prove2.me/theorems/fbaffe5f-3427-4545-b688-1cdec6cf455c
 -- title:

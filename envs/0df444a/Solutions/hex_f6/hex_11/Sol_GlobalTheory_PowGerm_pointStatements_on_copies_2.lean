@@ -1,0 +1,109 @@
+-- Prove2me | solution 2 for GlobalTheory.PowGerm.pointStatements_on_copies
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T18:04:13.033397+00:00
+-- url     : https://prove2.me/submissions/2c440e69-3166-4dbf-9e70-8b16223dbe36
+
+import Mathlib
+import Definitions.hex_29.hex_ad.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_TwistBaseChangeAndValuationStatements
+import Definitions.hex_6b.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllUniformizationLawsHold
+import Definitions.hex_8c.hex_18.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_JetsOnCopiesOfCompatibleFrames
+import Definitions.hex_11.hex_83.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_IsUnitOfPrimeNe
+import Definitions.hex_33.hex_f4.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_GermOfFamHolds
+import Definitions.hex_fd.hex_b0.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_PowPELOfLaws
+import Definitions.hex_21.hex_b5.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_ExistsTermLe
+import Definitions.hex_8f.hex_26.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_ImportsTer
+import Definitions.hex_fc.hex_2e.Def_Development_AbelianVarietyTheory_Definitions_Jets_JetsOnCopiesCompatibleFrames
+import Definitions.hex_ba.hex_ca.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt
+import Definitions.hex_5e.hex_7d.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TwistBCPf
+import Definitions.hex_69.hex_24.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_PointStatementsOnCopiesHold
+import Theorems.hex_82.hex_00.Thm_GlobalTheory_Balanced_main
+import Theorems.hex_fe.hex_46.Thm_GlobalTheory_BaseExpansionExists_main
+import Theorems.hex_c5.hex_02.Thm_GlobalTheory_BoxExpansion_main
+import Theorems.hex_7e.hex_48.Thm_GlobalTheory_CharacterSumInverse_main
+import Theorems.hex_3a.hex_ea.Thm_GlobalTheory_ClosedFibreTerm_main
+import Theorems.hex_12.hex_e3.Thm_GlobalTheory_CompleteBaseExpansion_main
+import Theorems.hex_9d.hex_cf.Thm_GlobalTheory_ConvOfProd_main
+import Theorems.hex_e4.hex_58.Thm_GlobalTheory_CubeTop_main
+import Theorems.hex_16.hex_ae.Thm_GlobalTheory_ExactTerm_main
+import Theorems.hex_52.hex_bf.Thm_GlobalTheory_ExtDiv_main
+import Theorems.hex_89.hex_6c.Thm_GlobalTheory_FamBaseChange_main
+import Theorems.hex_05.hex_4f.Thm_GlobalTheory_FamDimension_main
+import Theorems.hex_06.hex_6d.Thm_GlobalTheory_FiniteFlatKilled_main
+import Theorems.hex_03.hex_8a.Thm_GlobalTheory_GeneratorsAtPoint_main
+import Theorems.hex_74.hex_6e.Thm_GlobalTheory_GermBasic_main
+import Theorems.hex_7a.hex_d9.Thm_GlobalTheory_GermDiv_main
+import Theorems.hex_f8.hex_74.Thm_GlobalTheory_IntegralCombination_main
+import Theorems.hex_6d.hex_18.Thm_GlobalTheory_IntegralCoord_main
+import Theorems.hex_9e.hex_30.Thm_GlobalTheory_IntegralExpansionLocal_main
+import Theorems.hex_1f.hex_37.Thm_GlobalTheory_IntegralExpansion_main
+import Theorems.hex_1b.hex_d7.Thm_GlobalTheory_IntegralGerm_main
+import Theorems.hex_67.hex_0d.Thm_GlobalTheory_IotaInj_main
+import Theorems.hex_0a.hex_bc.Thm_GlobalTheory_IrreducibleGeneralizations_main
+import Theorems.hex_04.hex_91.Thm_GlobalTheory_IsoLimit_main
+import Theorems.hex_45.hex_16.Thm_GlobalTheory_KeyIota_main
+import Theorems.hex_a1.hex_0c.Thm_GlobalTheory_LevelOneIdeal_main
+import Theorems.hex_fa.hex_a2.Thm_GlobalTheory_LiftTest_main
+import Theorems.hex_c1.hex_3d.Thm_GlobalTheory_NotLeSqSup_main
+import Theorems.hex_a6.hex_32.Thm_GlobalTheory_PairingLinear_main
+import Theorems.hex_7a.hex_06.Thm_GlobalTheory_PhiValue_main
+import Theorems.hex_53.hex_62.Thm_GlobalTheory_PowGerm_germOfFam_holds
+import Theorems.hex_3a.hex_93.Thm_GlobalTheory_PowGerm_powPEL_of_laws
+import Theorems.hex_5b.hex_58.Thm_GlobalTheory_PowJets_jets_on_copies
+import Theorems.hex_b7.hex_7c.Thm_GlobalTheory_PowKernel_main
+import Theorems.hex_97.hex_53.Thm_GlobalTheory_PowMap_main
+import Theorems.hex_c6.hex_fa.Thm_GlobalTheory_PowThetaFrame_main
+import Theorems.hex_28.hex_7d.Thm_GlobalTheory_PsiWZeroProd_main
+import Theorems.hex_94.hex_82.Thm_GlobalTheory_PullIntegral_main
+import Theorems.hex_ee.hex_d8.Thm_GlobalTheory_PullbackValuation_main
+import Theorems.hex_2d.hex_ea.Thm_GlobalTheory_QBox_main
+import Theorems.hex_66.hex_0a.Thm_GlobalTheory_RatioVal_main
+import Theorems.hex_93.hex_d8.Thm_GlobalTheory_SatLin_main
+import Theorems.hex_a9.hex_d3.Thm_GlobalTheory_SmallTranslate_main
+import Theorems.hex_31.hex_39.Thm_GlobalTheory_ThetaLin_main
+import Theorems.hex_d1.hex_e7.Thm_GlobalTheory_ThickDiv_main
+import Theorems.hex_17.hex_5c.Thm_GlobalTheory_TwistBC_main
+import Theorems.hex_1a.hex_89.Thm_GlobalTheory_UT_AdicValSum_main
+import Theorems.hex_d8.hex_ea.Thm_GlobalTheory_UT_CoefVal_main
+import Theorems.hex_4d.hex_d6.Thm_GlobalTheory_UT_EndBaseChange_main
+import Theorems.hex_49.hex_5a.Thm_GlobalTheory_UT_EndTors_main
+import Theorems.hex_c4.hex_95.Thm_GlobalTheory_UT_OLinEnd_main
+import Theorems.hex_b9.hex_51.Thm_GlobalTheory_UT_OLinTors_main
+import Theorems.hex_1b.hex_db.Thm_GlobalTheory_UT_ProdConv_main
+import Theorems.hex_b5.hex_e8.Thm_GlobalTheory_UT_SmallPoint_main
+import Theorems.hex_f3.hex_7e.Thm_GlobalTheory_UT_SmallZero_main
+import Theorems.hex_4f.hex_35.Thm_GlobalTheory_UnitBallFree_main
+import Theorems.hex_30.hex_ec.Thm_GlobalTheory_ValuedPrincipal_main
+import Theorems.hex_9e.hex_8e.Thm_GlobalTheory_firstFiveLaws
+import Theorems.hex_68.hex_59.Thm_GlobalTheory_twistBaseChange_and_valuation_statements
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField IsLocalRing
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor Formalism.L2.Pj
+open ReciprocityTheory.ChartRestriction.G.DVR ReciprocityTheory.ChartRestriction.G.DVR.QForm Formalism.MainNotions.ModuliIntegralCharts.H1 Formalism.MainNotions.ModuliIntegralCharts.H1.ExpBijectiveUniformisation Formalism.MainNotions.ModuliIntegralCharts.H1.GSt
+open ReciprocityTheory.ChartRestriction.G.Geo.Tor.Germ
+attribute [local instance] Over.cartesianMonoidalCategory
+open Formalism.MainNotions.ModuliIntegralCharts.H1.BoxTuple Formalism.MainNotions.ModuliIntegralCharts.H1.BidegreeTwoJet GlobalTheory GlobalTheory.PowGerm
+open ReciprocityTheory.ChartRestriction.G.TB (colM dAct)
+open IsDedekindDomain
+open GlobalTheory GlobalTheory.PowGerm
+namespace GlobalTheory.PowGerm
+theorem _root_.solution :
+    RPointT ∧ GenPointT ∧ JetsOnCopiesCompatibleFrames ∧ GermOfFamT ∧ ThetaFrameF ∧ PowPELF := by
+  obtain ⟨h1, h2, h3, h4, h5⟩ := GlobalTheory.firstFiveLaws
+  have ht := GlobalTheory.twistBaseChange_and_valuation_statements.1
+  exact ⟨GlobalTheory.SmallTranslate.main h1 h2 h3 h4 h5 ht,
+    GlobalTheory.GeneratorsAtPoint.main h1 h2 h3 h4 h5 ht,
+    GlobalTheory.PowJets.jets_on_copies h1 h2 h4 ht,
+    GlobalTheory.PowGerm.germOfFam_holds h1 h2 h4 ht,
+    GlobalTheory.PowThetaFrame.main h1 h2 h4 ht,
+    GlobalTheory.PowGerm.powPEL_of_laws h1 h2 h3 h4 h5 ht⟩
+end GlobalTheory.PowGerm

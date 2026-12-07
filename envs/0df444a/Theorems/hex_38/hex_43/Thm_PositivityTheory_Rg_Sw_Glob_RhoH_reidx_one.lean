@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_43.Thm_PositivityTheory_Rg_Sw_Glob_RhoH_reidx_one
 -- name    : PositivityTheory.Rg.Sw.Glob.RhoH.reidx_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:43:16.628344+00:00
 -- url     : https://prove2.me/theorems/384380bd-9e09-575c-b54b-dc1bd64d7cba

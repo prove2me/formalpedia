@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_e1.Def_AggStatePG_Jext
 -- name    : AggStatePG_Jext
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:59.153981+00:00
 -- url     : https://prove2.me/theorems/cae1df36-fc57-4b1b-8e52-b73f2178154a
 -- title:

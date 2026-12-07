@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_96.Def_NearLinIsing_HardCore
 -- name    : NearLinIsing_HardCore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:10.537542+00:00
 -- url     : https://prove2.me/theorems/6f9656ab-a25f-4d63-bd3e-4d62be3b29c7
 -- title:

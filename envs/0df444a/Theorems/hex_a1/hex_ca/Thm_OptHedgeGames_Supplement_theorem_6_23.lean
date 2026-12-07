@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_ca.Thm_OptHedgeGames_Supplement_theorem_6_23
 -- name    : OptHedgeGames.Supplement.theorem_6_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:23:20.984906+00:00
 -- url     : https://prove2.me/theorems/a1ca86d3-5f43-44f8-9101-a2f817ba1534
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_a4.Thm_GlobalTheory_DiagNonvan_exists_invForm_rho_ne_zero
 -- name    : GlobalTheory.DiagNonvan.exists_invForm_rho_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:05:16.688336+00:00
 -- url     : https://prove2.me/theorems/e9a4a0be-c68c-510c-986d-6fb646dc228a

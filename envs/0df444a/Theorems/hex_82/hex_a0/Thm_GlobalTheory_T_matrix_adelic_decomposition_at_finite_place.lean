@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_a0.Thm_GlobalTheory_T_matrix_adelic_decomposition_at_finite_place
 -- name    : GlobalTheory.T.matrix_adelic_decomposition_at_finite_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:24.502559+00:00
 -- url     : https://prove2.me/theorems/82a07bd9-a931-5676-a7f7-c3dc73d59281

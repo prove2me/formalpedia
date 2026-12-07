@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_de.Def_EulerSparsify_encSparsifyIn
 -- name    : EulerSparsify_encSparsifyIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:23.786856+00:00
 -- url     : https://prove2.me/theorems/57de5273-668b-4af7-bfba-17d4a5e327ff
 -- title:

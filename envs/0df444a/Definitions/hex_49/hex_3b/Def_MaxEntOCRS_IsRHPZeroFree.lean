@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_3b.Def_MaxEntOCRS_IsRHPZeroFree
 -- name    : MaxEntOCRS_IsRHPZeroFree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:14.415645+00:00
 -- url     : https://prove2.me/theorems/493b801f-9bdb-4504-8757-3fe536a01b81
 -- title:

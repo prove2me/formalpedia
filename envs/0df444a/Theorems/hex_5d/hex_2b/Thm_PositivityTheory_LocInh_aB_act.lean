@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_2b.Thm_PositivityTheory_LocInh_aB_act
 -- name    : PositivityTheory.LocInh.aB_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:58:18.344696+00:00
 -- url     : https://prove2.me/theorems/5d2b2a64-a5c8-543d-802b-d5db031dd4c4

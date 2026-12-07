@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_3a.Thm_PersistQMem_Supplement_theorem_2_5
 -- name    : PersistQMem.Supplement.theorem_2_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:16:17.077287+00:00
 -- url     : https://prove2.me/theorems/583a0a35-f1e1-456c-bec0-8c12f4e6615d
 -- title:

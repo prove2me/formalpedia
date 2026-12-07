@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_ab.Def_TIESharp_IsConsistentFamily
 -- name    : TIESharp_IsConsistentFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:08.34987+00:00
 -- url     : https://prove2.me/theorems/5eabbf12-5829-447f-a6c5-4f7c1b999b38
 -- title:

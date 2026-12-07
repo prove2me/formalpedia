@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_56.Def_DecDynMatch_IsMatureEntry
 -- name    : DecDynMatch_IsMatureEntry
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:59:06.998864+00:00
 -- url     : https://prove2.me/theorems/7c560770-ded5-4e6c-ae44-bf656bca98fc
 -- title:

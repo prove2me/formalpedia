@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_58.Thm_PositivityTheory_ThKG_Loc_unip_conj
 -- name    : PositivityTheory.ThKG.Loc.unip_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:13.546062+00:00
 -- url     : https://prove2.me/theorems/b0580e5c-2652-5949-b39d-1a6409bf1829

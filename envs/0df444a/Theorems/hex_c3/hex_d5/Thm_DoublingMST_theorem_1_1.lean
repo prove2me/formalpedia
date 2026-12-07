@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_d5.Thm_DoublingMST_theorem_1_1
 -- name    : DoublingMST.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:35:46.001627+00:00
 -- url     : https://prove2.me/theorems/c3d5d2e4-75b9-436c-a738-4ca6d593fa06
 -- title:

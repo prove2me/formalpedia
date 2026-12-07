@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_39.Def_MissionAbort_IsSurrogateSystem
 -- name    : MissionAbort_IsSurrogateSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:58.657994+00:00
 -- url     : https://prove2.me/theorems/b2394092-3639-44a1-b0bf-fd5c225113dc
 -- title:

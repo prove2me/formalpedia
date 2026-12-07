@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_71.Def_ImplicitParityWL_Supplement_RegisterProgram
 -- name    : ImplicitParityWL_Supplement_RegisterProgram
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:27:06.578842+00:00
 -- url     : https://prove2.me/theorems/06712005-e434-4202-ab79-1e8401f0acf5
 -- title:

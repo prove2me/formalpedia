@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_2f.Def_FullHolant_Supplement_MatchingFamily
 -- name    : FullHolant_Supplement_MatchingFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:58:34.498676+00:00
 -- url     : https://prove2.me/theorems/d32f86b9-5fdc-469a-beb6-d05d738f7b5c
 -- title:

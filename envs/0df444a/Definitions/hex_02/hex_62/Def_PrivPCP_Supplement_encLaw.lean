@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_62.Def_PrivPCP_Supplement_encLaw
 -- name    : PrivPCP_Supplement_encLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:56:53.333714+00:00
 -- url     : https://prove2.me/theorems/0262f94e-c933-4fa0-a48a-4f43c839d87b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_57.Thm_GlobalTheory_T_generic_point_preimage_generic
 -- name    : GlobalTheory.T.generic_point_preimage_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:19.56764+00:00
 -- url     : https://prove2.me/theorems/8f57ccc2-6602-57d4-9bb8-cacfd58500b2

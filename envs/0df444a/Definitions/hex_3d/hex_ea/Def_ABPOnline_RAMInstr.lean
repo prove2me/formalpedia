@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_ea.Def_ABPOnline_RAMInstr
 -- name    : ABPOnline_RAMInstr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:41.780652+00:00
 -- url     : https://prove2.me/theorems/3deaf3fa-cde8-4591-b650-1af97ad4fd91
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_3d.Thm_GlobalTheory_T_skew_space_real_embedding
 -- name    : GlobalTheory.T.skew_space_real_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:41:53.484376+00:00
 -- url     : https://prove2.me/theorems/e13d7630-5d3d-5e60-b68f-21842b149f25

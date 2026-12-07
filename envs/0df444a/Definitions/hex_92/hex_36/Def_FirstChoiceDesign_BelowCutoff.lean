@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_36.Def_FirstChoiceDesign_BelowCutoff
 -- name    : FirstChoiceDesign_BelowCutoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:25:15.163508+00:00
 -- url     : https://prove2.me/theorems/9236776c-7082-4377-b2f3-0a84de047c0a
 -- title:

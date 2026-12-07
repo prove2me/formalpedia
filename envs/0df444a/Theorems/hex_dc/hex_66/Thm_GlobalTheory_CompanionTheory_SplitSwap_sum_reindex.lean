@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_66.Thm_GlobalTheory_CompanionTheory_SplitSwap_sum_reindex
 -- name    : GlobalTheory.CompanionTheory.SplitSwap.sum_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:23.629317+00:00
 -- url     : https://prove2.me/theorems/dc660417-a252-56c0-af62-38d7a3eb398b

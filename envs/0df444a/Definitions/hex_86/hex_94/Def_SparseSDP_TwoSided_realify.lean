@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_94.Def_SparseSDP_TwoSided_realify
 -- name    : SparseSDP_TwoSided_realify
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:00.747198+00:00
 -- url     : https://prove2.me/theorems/86944645-454c-4813-afab-e0bfeea92405
 -- title:

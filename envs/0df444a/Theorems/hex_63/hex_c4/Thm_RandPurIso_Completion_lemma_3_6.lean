@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_c4.Thm_RandPurIso_Completion_lemma_3_6
 -- name    : RandPurIso.Completion.lemma_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:30:06.181617+00:00
 -- url     : https://prove2.me/theorems/63c415a6-aaff-41db-9c38-db91ecd96b6a
 -- title:

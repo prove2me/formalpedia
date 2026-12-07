@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_39.Def_NashStackelberg_NASP_Ftilde
 -- name    : NashStackelberg_NASP_Ftilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:29.228786+00:00
 -- url     : https://prove2.me/theorems/df39441c-3699-4f7e-9d59-b4cb10204c63
 -- title:

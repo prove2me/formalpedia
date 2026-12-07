@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_1b.Def_MetricMinTest_RoundTester_naCost
 -- name    : MetricMinTest_RoundTester_naCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:13.862973+00:00
 -- url     : https://prove2.me/theorems/da1b9655-b23e-45a8-941a-49960d296684
 -- title:

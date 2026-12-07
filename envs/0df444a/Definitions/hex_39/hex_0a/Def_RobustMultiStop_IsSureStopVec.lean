@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_0a.Def_RobustMultiStop_IsSureStopVec
 -- name    : RobustMultiStop_IsSureStopVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:37.021898+00:00
 -- url     : https://prove2.me/theorems/390a7c23-ee99-444f-a49c-61365788b024
 -- title:

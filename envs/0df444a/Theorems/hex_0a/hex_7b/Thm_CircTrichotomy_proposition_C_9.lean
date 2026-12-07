@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_7b.Thm_CircTrichotomy_proposition_C_9
 -- name    : CircTrichotomy.proposition_C_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:01:56.204147+00:00
 -- url     : https://prove2.me/theorems/0a7b97f4-0a55-4ba6-8f37-3201af4aea58
 -- title:

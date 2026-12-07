@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_08.Thm_UpperTheory_exists_finite_place_set_factoring_through_GS
 -- name    : UpperTheory.exists_finite_place_set_factoring_through_GS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:55.987085+00:00
 -- url     : https://prove2.me/theorems/9208f12a-3550-5574-8c9c-5c2560b35fa0

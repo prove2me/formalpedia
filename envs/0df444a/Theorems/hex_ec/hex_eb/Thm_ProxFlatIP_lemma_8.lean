@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_eb.Thm_ProxFlatIP_lemma_8
 -- name    : ProxFlatIP.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:33.94578+00:00
 -- url     : https://prove2.me/theorems/eceb8e4a-327b-4c02-bca7-b197e83dddc8
 -- title:

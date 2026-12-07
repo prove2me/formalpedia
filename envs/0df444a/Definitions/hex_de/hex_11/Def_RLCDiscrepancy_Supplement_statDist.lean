@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_11.Def_RLCDiscrepancy_Supplement_statDist
 -- name    : RLCDiscrepancy_Supplement_statDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:48:36.90946+00:00
 -- url     : https://prove2.me/theorems/de118469-6bbd-4c03-be69-444f452badc3
 -- title:

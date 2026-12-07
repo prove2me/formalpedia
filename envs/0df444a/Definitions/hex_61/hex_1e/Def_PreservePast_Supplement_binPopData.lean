@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_1e.Def_PreservePast_Supplement_binPopData
 -- name    : PreservePast_Supplement_binPopData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:31:35.074456+00:00
 -- url     : https://prove2.me/theorems/611eb9da-723b-49e0-abf6-63354a1cda5f
 -- title:

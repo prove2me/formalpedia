@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_14.Thm_PositivityTheory_Rg_BcB_G3_Unit2P_isCompact_fst
 -- name    : PositivityTheory.Rg.BcB.G3.Unit2P.isCompact_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:39.325438+00:00
 -- url     : https://prove2.me/theorems/d514d903-6fc4-5e79-be8c-310bb7da8573

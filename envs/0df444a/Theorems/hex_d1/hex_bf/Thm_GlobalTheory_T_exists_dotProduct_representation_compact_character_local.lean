@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_bf.Thm_GlobalTheory_T_exists_dotProduct_representation_compact_character_local
 -- name    : GlobalTheory.T.exists_dotProduct_representation_compact_character_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:55.04663+00:00
 -- url     : https://prove2.me/theorems/d1bfb4d4-337d-5ca2-9726-52180950bb04

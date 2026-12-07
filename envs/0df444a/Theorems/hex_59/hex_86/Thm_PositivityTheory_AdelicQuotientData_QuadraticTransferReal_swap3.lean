@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_86.Thm_PositivityTheory_AdelicQuotientData_QuadraticTransferReal_swap3
 -- name    : PositivityTheory.AdelicQuotientData.QuadraticTransferReal.swap3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:52.092488+00:00
 -- url     : https://prove2.me/theorems/59861ac5-b041-5e4f-9d7b-8f3234abd583

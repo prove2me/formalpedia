@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_09.Thm_HousingImprove_distinct_improvers
 -- name    : HousingImprove.distinct_improvers
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:27:47.166364+00:00
 -- url     : https://prove2.me/theorems/af0959a8-0ac6-4efa-b8ab-af0fc80c2030
 -- title:

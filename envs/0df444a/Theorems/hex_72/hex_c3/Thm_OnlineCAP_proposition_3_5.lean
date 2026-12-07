@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_c3.Thm_OnlineCAP_proposition_3_5
 -- name    : OnlineCAP.proposition_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:29:30.2497+00:00
 -- url     : https://prove2.me/theorems/72c36355-8631-43b1-8d3d-f14fe1f81259
 -- title:

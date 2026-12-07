@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_93.Def_RandTreeUniv_IsPathSystemIn
 -- name    : RandTreeUniv_IsPathSystemIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:13.262462+00:00
 -- url     : https://prove2.me/theorems/739323e5-2909-4632-bc4a-ec8db7c81c52
 -- title:

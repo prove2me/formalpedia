@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_6f.Thm_HZTractability_lemma_B_2
 -- name    : HZTractability.lemma_B_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:18:57.572029+00:00
 -- url     : https://prove2.me/theorems/996f8a19-3bc7-4ee2-b453-263af472d385
 -- title:

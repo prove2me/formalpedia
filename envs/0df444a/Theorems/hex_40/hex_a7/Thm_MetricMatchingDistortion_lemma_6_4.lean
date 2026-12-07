@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_a7.Thm_MetricMatchingDistortion_lemma_6_4
 -- name    : MetricMatchingDistortion.lemma_6_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:20:51.043456+00:00
 -- url     : https://prove2.me/theorems/40a75c8b-9211-4a54-bb0d-4ff77327548e
 -- title:

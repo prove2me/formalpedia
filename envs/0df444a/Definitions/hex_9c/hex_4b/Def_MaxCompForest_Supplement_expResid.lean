@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_4b.Def_MaxCompForest_Supplement_expResid
 -- name    : MaxCompForest_Supplement_expResid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:09:44.925331+00:00
 -- url     : https://prove2.me/theorems/9c4bd12e-2c75-4162-88e7-50f4fd2db996
 -- title:

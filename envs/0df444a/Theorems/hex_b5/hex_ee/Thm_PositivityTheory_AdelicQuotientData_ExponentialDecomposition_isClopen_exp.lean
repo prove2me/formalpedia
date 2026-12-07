@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ee.Thm_PositivityTheory_AdelicQuotientData_ExponentialDecomposition_isClopen_exp
 -- name    : PositivityTheory.AdelicQuotientData.ExponentialDecomposition.isClopen_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:45.802049+00:00
 -- url     : https://prove2.me/theorems/b5eea9f0-4481-5e52-8767-ac017fce13f5

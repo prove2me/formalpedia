@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_ef.Def_SkewMatching_matchingGraph
 -- name    : SkewMatching_matchingGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:41.825885+00:00
 -- url     : https://prove2.me/theorems/c2ef6ec0-e060-42e9-8180-ef2a464db5e8
 -- title:

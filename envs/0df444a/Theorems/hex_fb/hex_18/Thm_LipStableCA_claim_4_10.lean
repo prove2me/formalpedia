@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_18.Thm_LipStableCA_claim_4_10
 -- name    : LipStableCA.claim_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:53:35.376332+00:00
 -- url     : https://prove2.me/theorems/fb18e293-fa21-429b-be35-976cabb1d8a1
 -- title:

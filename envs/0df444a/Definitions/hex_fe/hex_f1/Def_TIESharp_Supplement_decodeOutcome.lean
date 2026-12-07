@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_f1.Def_TIESharp_Supplement_decodeOutcome
 -- name    : TIESharp_Supplement_decodeOutcome
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:55:38.152984+00:00
 -- url     : https://prove2.me/theorems/fef12504-62fe-4ff4-a19f-362dfaaa386c
 -- title:

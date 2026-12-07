@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_18.Def_TorchFire_CGS_tag
 -- name    : TorchFire_CGS_tag
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:39:46.029804+00:00
 -- url     : https://prove2.me/theorems/0f1899d0-27a7-40a0-8e17-43713fbe2fd0
 -- title:

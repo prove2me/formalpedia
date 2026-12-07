@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_c3.Def_MemQueryFeas_leafIdx
 -- name    : MemQueryFeas_leafIdx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:35:22.028955+00:00
 -- url     : https://prove2.me/theorems/3ac3d2da-3e28-4c45-b8a5-5db4a63bab76
 -- title:

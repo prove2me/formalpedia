@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_aa.Def_QAdvFew_PoQOracle_codePair
 -- name    : QAdvFew_PoQOracle_codePair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:51:04.868442+00:00
 -- url     : https://prove2.me/theorems/40aa156d-c5a7-4086-8132-0c8874eff539
 -- title:

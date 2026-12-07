@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_b0.Def_SubspaceConv_Supplement_Gr
 -- name    : SubspaceConv_Supplement_Gr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:44:47.280566+00:00
 -- url     : https://prove2.me/theorems/d5b0801f-0734-42e4-8b7f-070255bef557
 -- title:

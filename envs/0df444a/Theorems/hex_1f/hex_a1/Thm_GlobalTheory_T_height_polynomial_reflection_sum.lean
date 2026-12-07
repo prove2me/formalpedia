@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a1.Thm_GlobalTheory_T_height_polynomial_reflection_sum
 -- name    : GlobalTheory.T.height_polynomial_reflection_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:10:54.445759+00:00
 -- url     : https://prove2.me/theorems/1fa10454-45a0-541e-a821-9e064ed0ce97

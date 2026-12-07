@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_29.Def_NSWBetter_bundleOf
 -- name    : NSWBetter_bundleOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:28.6493+00:00
 -- url     : https://prove2.me/theorems/a5296fa9-195c-4c40-9a2d-38793c5f1e6e
 -- title:

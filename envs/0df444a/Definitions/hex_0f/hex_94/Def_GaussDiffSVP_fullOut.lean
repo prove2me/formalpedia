@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_94.Def_GaussDiffSVP_fullOut
 -- name    : GaussDiffSVP_fullOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:50.822354+00:00
 -- url     : https://prove2.me/theorems/0f94f4c7-77bf-4c61-9f01-74e03e86a83e
 -- title:

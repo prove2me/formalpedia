@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_f4.Thm_ZeroOneSimplex_orderedShadowPivotRule_nonDegeneratePivots_le_dim
 -- name    : ZeroOneSimplex.orderedShadowPivotRule_nonDegeneratePivots_le_dim
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:52:53.090998+00:00
 -- url     : https://prove2.me/theorems/0af42ee5-a32e-42af-87fa-9f032e94f5ba
 -- title:

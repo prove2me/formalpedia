@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_af.Def_CollectiveDFS_spinSector
 -- name    : CollectiveDFS_spinSector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:04:50.691997+00:00
 -- url     : https://prove2.me/theorems/f2aff2cb-493c-4f5d-8651-5964430d328a
 -- title:

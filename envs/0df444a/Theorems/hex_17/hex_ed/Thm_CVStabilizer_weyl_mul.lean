@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_ed.Thm_CVStabilizer_weyl_mul
 -- name    : CVStabilizer.weyl_mul
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:20:59.81071+00:00
 -- url     : https://prove2.me/theorems/17ed17ef-c3d9-42ca-b8fb-12910ed6a654
 -- title:

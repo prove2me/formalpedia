@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_dc.Thm_GlobalTheory_BCT_hop_indicator_level
 -- name    : GlobalTheory.BCT.hop_indicator_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:35.174763+00:00
 -- url     : https://prove2.me/theorems/50dc7269-f809-5062-bb6f-68b76ec64b8b

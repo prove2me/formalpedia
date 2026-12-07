@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_23.Def_SigmoidWire_Supplement_GA
 -- name    : SigmoidWire_Supplement_GA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:40:16.511498+00:00
 -- url     : https://prove2.me/theorems/4423a464-5c0b-4cc7-a9ce-21cd0d4c40a7
 -- title:

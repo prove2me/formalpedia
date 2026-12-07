@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_71.Thm_GaussianSweep_Supplement_theorem_7_1
 -- name    : GaussianSweep.Supplement.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:40:45.609641+00:00
 -- url     : https://prove2.me/theorems/4671beca-bf48-4125-b639-abd51ba380c0
 -- title:

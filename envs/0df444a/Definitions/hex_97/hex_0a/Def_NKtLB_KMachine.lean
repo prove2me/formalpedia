@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_0a.Def_NKtLB_KMachine
 -- name    : NKtLB_KMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:59:37.649674+00:00
 -- url     : https://prove2.me/theorems/970a2447-458c-4a15-b931-c2ea9ff20ed1
 -- title:

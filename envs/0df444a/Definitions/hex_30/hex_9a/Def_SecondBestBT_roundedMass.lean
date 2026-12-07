@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_9a.Def_SecondBestBT_roundedMass
 -- name    : SecondBestBT_roundedMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:59.166672+00:00
 -- url     : https://prove2.me/theorems/309a44e5-d0d4-48c7-b9b2-52b3e9e4c72d
 -- title:

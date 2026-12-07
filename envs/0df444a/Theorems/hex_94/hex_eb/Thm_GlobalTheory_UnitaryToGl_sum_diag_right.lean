@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_eb.Thm_GlobalTheory_UnitaryToGl_sum_diag_right
 -- name    : GlobalTheory.UnitaryToGl.sum_diag_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:39.590508+00:00
 -- url     : https://prove2.me/theorems/94eb301d-d436-52ad-ac82-d70512a33795

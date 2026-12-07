@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_6a.Thm_GlobalTheory_T_highestWeight_basePar_eq_neg_lowestKType
 -- name    : GlobalTheory.T.highestWeight_basePar_eq_neg_lowestKType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:46:36.214869+00:00
 -- url     : https://prove2.me/theorems/a96a5f66-c440-507d-ab9d-167ec53c11b8

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_ab.Def_KAQROM_Protocol
 -- name    : KAQROM_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:32:00.226193+00:00
 -- url     : https://prove2.me/theorems/f1ab8446-f2de-4fc1-82f6-22c2927ff787
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_e0.Def_SuperlatSVP_Supplement_Admissible
 -- name    : SuperlatSVP_Supplement_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:36:21.562823+00:00
 -- url     : https://prove2.me/theorems/62e066cf-3432-42d6-8fd4-e6946b5a93a8
 -- title:

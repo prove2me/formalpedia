@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_29.Def_AndOrSched_LP5Obj
 -- name    : AndOrSched_LP5Obj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:12.201622+00:00
 -- url     : https://prove2.me/theorems/ec2911e3-6c73-4359-9344-5cda7faefb7e
 -- title:

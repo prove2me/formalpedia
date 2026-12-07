@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_11.Def_MinBisectFPT_IsImportant
 -- name    : MinBisectFPT_IsImportant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:42.407544+00:00
 -- url     : https://prove2.me/theorems/1911d53d-e4b3-40c1-8a82-c45d0f778e71
 -- title:

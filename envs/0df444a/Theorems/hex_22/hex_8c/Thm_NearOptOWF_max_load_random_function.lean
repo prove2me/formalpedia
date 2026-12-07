@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_8c.Thm_NearOptOWF_max_load_random_function
 -- name    : NearOptOWF.max_load_random_function
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:26.710343+00:00
 -- url     : https://prove2.me/theorems/228ca47d-c959-49af-b4b8-94e442b83c77
 -- title:

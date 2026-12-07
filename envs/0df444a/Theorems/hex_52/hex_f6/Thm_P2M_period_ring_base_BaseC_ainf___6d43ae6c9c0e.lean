@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_f6.Thm_P2M_period_ring_base_BaseC_ainf___6d43ae6c9c0e
 -- name    : P2M_period_ring_base_BaseC_ainf___6d43ae6c9c0e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:12:56.816322+00:00
 -- url     : https://prove2.me/theorems/52f63a3e-2d93-5205-9efa-cd05dd73c236

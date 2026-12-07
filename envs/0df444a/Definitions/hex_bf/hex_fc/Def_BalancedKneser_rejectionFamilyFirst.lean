@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_fc.Def_BalancedKneser_rejectionFamilyFirst
 -- name    : BalancedKneser_rejectionFamilyFirst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:54.209381+00:00
 -- url     : https://prove2.me/theorems/bffc8115-9cde-4754-b055-4e8415b99129
 -- title:

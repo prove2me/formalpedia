@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_b3.Thm_GlobalTheory_CompanionTheory_Ar_RT_Lie_piInf_cA
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Lie.piInf_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:03:27.304555+00:00
 -- url     : https://prove2.me/theorems/7fb3c792-e7df-5581-9586-b1b41a5de173

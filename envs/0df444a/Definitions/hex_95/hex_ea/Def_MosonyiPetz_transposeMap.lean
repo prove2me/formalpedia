@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_ea.Def_MosonyiPetz_transposeMap
 -- name    : MosonyiPetz_transposeMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:55.682195+00:00
 -- url     : https://prove2.me/theorems/95eacb6d-2f0d-4515-bab7-c2cc155a631b
 -- title:

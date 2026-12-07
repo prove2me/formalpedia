@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_9c.Def_BipDijoin_IsVinfIrreducible
 -- name    : BipDijoin_IsVinfIrreducible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:48:05.297315+00:00
 -- url     : https://prove2.me/theorems/dd9cb909-3926-4709-9781-bde9ec549eb1
 -- title:

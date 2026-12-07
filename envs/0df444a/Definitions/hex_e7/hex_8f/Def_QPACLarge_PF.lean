@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_8f.Def_QPACLarge_PF
 -- name    : QPACLarge_PF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:09:42.818143+00:00
 -- url     : https://prove2.me/theorems/e78f26b6-2ffe-49ec-81fb-a539b2c30cd8
 -- title:

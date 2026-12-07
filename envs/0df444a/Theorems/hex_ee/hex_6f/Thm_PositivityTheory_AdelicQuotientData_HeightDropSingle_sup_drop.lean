@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_6f.Thm_PositivityTheory_AdelicQuotientData_HeightDropSingle_sup_drop
 -- name    : PositivityTheory.AdelicQuotientData.HeightDropSingle.sup_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:25.551184+00:00
 -- url     : https://prove2.me/theorems/ee6f5199-9e6b-5980-8587-b5abef2838c6

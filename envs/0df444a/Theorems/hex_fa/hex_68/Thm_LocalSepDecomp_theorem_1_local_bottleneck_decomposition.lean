@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_68.Thm_LocalSepDecomp_theorem_1_local_bottleneck_decomposition
 -- name    : LocalSepDecomp.theorem_1_local_bottleneck_decomposition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:45:42.66581+00:00
 -- url     : https://prove2.me/theorems/fa68ac65-99b9-4e31-9a28-b5e5c633595b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_f0.Thm_MayersQKD_rhoPrefix_entry
 -- name    : MayersQKD.rhoPrefix_entry
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:30.916392+00:00
 -- url     : https://prove2.me/theorems/6cf0a9b0-f8df-480c-882e-3dc93e1814ef
 -- title:

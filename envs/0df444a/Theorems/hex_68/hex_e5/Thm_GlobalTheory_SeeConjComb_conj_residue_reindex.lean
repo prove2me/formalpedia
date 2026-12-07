@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e5.Thm_GlobalTheory_SeeConjComb_conj_residue_reindex
 -- name    : GlobalTheory.SeeConjComb.conj_residue_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:59.185614+00:00
 -- url     : https://prove2.me/theorems/68e58bbf-12e0-52ed-a3da-d25356704c80

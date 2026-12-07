@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_46.Def_FourierRankQLB_eigenangles
 -- name    : FourierRankQLB_eigenangles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:42:54.12914+00:00
 -- url     : https://prove2.me/theorems/4046ea61-1f18-4b23-93ef-c1d803d3f89e
 -- title:

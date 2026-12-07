@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_00.Def_PrivLittlestone_bigLam
 -- name    : PrivLittlestone_bigLam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:53.559338+00:00
 -- url     : https://prove2.me/theorems/0b00bd5f-8e77-4224-b016-8d82415831c6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_b9.Def_AlgoPFR_Supplement_Quad
 -- name    : AlgoPFR_Supplement_Quad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:34:39.639604+00:00
 -- url     : https://prove2.me/theorems/c8b9d905-cfc0-4252-80ab-5ab1e533105a
 -- title:

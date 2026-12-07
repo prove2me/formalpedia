@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_9f.Thm_GlobalTheory_BCT_TrKer_continuous_splitFin
 -- name    : GlobalTheory.BCT.TrKer.continuous_splitFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:39.699801+00:00
 -- url     : https://prove2.me/theorems/c09f3326-ed4b-5941-be6b-9380ccee6560

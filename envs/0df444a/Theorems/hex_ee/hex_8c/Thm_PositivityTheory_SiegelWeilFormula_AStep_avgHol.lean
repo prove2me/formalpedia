@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_8c.Thm_PositivityTheory_SiegelWeilFormula_AStep_avgHol
 -- name    : PositivityTheory.SiegelWeilFormula.AStep.avgHol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:43.123361+00:00
 -- url     : https://prove2.me/theorems/ee8caf8b-216b-54f4-bef5-e4c4abd95147

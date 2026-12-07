@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_e9.Def_ArbLindbladLearn_Supplement_initStateCand
 -- name    : ArbLindbladLearn_Supplement_initStateCand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:14:54.739069+00:00
 -- url     : https://prove2.me/theorems/41e9ac22-2337-4d5f-9ab3-7fbcacbc6fc5
 -- title:

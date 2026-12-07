@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_d0.Thm_SambaPG_corollary_1
 -- name    : SambaPG.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:40.009412+00:00
 -- url     : https://prove2.me/theorems/05d06335-64bc-487e-a369-54547e4ceb50
 -- title:

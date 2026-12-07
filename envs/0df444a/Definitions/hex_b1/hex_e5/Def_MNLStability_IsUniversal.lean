@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_e5.Def_MNLStability_IsUniversal
 -- name    : MNLStability_IsUniversal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:58.223609+00:00
 -- url     : https://prove2.me/theorems/b1e506e9-2a4d-4128-a070-f94b5a77dffa
 -- title:

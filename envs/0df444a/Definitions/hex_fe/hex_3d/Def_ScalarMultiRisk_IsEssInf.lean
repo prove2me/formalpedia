@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_3d.Def_ScalarMultiRisk_IsEssInf
 -- name    : ScalarMultiRisk_IsEssInf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:29.308433+00:00
 -- url     : https://prove2.me/theorems/fe3d61bd-c7ab-4e4f-84cc-8e84150f73bd
 -- title:

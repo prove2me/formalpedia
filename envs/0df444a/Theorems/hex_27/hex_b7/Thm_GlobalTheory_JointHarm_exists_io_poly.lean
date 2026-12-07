@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_b7.Thm_GlobalTheory_JointHarm_exists_io_poly
 -- name    : GlobalTheory.JointHarm.exists_io_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:46:24.268976+00:00
 -- url     : https://prove2.me/theorems/27b75ec6-82b0-5bc9-b579-2431807a45a9

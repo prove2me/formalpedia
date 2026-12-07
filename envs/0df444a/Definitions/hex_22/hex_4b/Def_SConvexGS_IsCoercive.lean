@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_4b.Def_SConvexGS_IsCoercive
 -- name    : SConvexGS_IsCoercive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:23.571034+00:00
 -- url     : https://prove2.me/theorems/224beff9-3566-454c-a570-ce00b4211207
 -- title:

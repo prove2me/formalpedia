@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_e0.Thm_ImplicitParityWL_Supplement_theorem_1_1
 -- name    : ImplicitParityWL.Supplement.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:28:14.477062+00:00
 -- url     : https://prove2.me/theorems/5ae061b6-4f9a-456d-af7d-c06e6dd3f62b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_e5.Def_RLCDiscrepancy_Supplement_RampScheme
 -- name    : RLCDiscrepancy_Supplement_RampScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:48:59.061569+00:00
 -- url     : https://prove2.me/theorems/c5e5f7ca-7894-4eca-9f30-12553869ec49
 -- title:

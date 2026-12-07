@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_7c.Thm_NoisyOWMPC_theorem_5_22
 -- name    : NoisyOWMPC.theorem_5_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:05:27.870854+00:00
 -- url     : https://prove2.me/theorems/5c7c372e-5261-4b73-a14a-675432a2d3a1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_64.Def_DiffCtrlRobust_discCost
 -- name    : DiffCtrlRobust_discCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:10.562011+00:00
 -- url     : https://prove2.me/theorems/16648278-5c54-48b2-b9eb-8b847b93c08f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_6f.Def_RankRobustAssort_Reach
 -- name    : RankRobustAssort_Reach
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:42.633097+00:00
 -- url     : https://prove2.me/theorems/056f484a-5ddb-4156-bfdf-d99837485735
 -- title:

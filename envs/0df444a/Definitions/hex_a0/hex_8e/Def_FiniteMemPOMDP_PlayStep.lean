@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_8e.Def_FiniteMemPOMDP_PlayStep
 -- name    : FiniteMemPOMDP_PlayStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:11.555172+00:00
 -- url     : https://prove2.me/theorems/a08e67c6-4688-4390-8cb1-b96ac3f26af1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_77.Thm_GlobalTheory_T_hyperbolic_plane_parabolic_decomposition
 -- name    : GlobalTheory.T.hyperbolic_plane_parabolic_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:59:50.761417+00:00
 -- url     : https://prove2.me/theorems/ea77e476-471d-529d-8f2f-a3db0c70a792

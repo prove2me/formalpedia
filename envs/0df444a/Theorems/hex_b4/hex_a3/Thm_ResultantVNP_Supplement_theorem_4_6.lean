@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_a3.Thm_ResultantVNP_Supplement_theorem_4_6
 -- name    : ResultantVNP.Supplement.theorem_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:00:33.504203+00:00
 -- url     : https://prove2.me/theorems/b4a3d064-1039-452a-82e4-c0563b691258
 -- title:

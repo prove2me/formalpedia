@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_8c.Def_CertRandQROM_Supplement_proofBits
 -- name    : CertRandQROM_Supplement_proofBits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:44:01.605819+00:00
 -- url     : https://prove2.me/theorems/4a8c6473-e304-448f-86e3-5fb1178a9c09
 -- title:

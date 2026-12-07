@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_64.Def_DDNNFNeg_Supplement_pairEnc
 -- name    : DDNNFNeg_Supplement_pairEnc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:46:13.8751+00:00
 -- url     : https://prove2.me/theorems/fd64c948-6523-48ec-9531-436a79632e6b
 -- title:

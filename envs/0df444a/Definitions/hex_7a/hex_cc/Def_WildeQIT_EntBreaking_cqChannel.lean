@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_cc.Def_WildeQIT_EntBreaking_cqChannel
 -- name    : WildeQIT_EntBreaking_cqChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:11.707597+00:00
 -- url     : https://prove2.me/theorems/7acc5987-a74c-4f98-891f-620dde3c7b23
 -- title:

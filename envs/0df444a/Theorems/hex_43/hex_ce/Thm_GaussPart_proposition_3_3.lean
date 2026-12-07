@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_ce.Thm_GaussPart_proposition_3_3
 -- name    : GaussPart.proposition_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:14.577307+00:00
 -- url     : https://prove2.me/theorems/43ce846d-24bb-4383-be63-fe559ff16a82
 -- title:

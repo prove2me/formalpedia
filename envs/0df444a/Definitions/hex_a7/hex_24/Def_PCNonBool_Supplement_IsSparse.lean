@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_24.Def_PCNonBool_Supplement_IsSparse
 -- name    : PCNonBool_Supplement_IsSparse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:25:21.899698+00:00
 -- url     : https://prove2.me/theorems/a724afd7-7c7b-4e05-898b-69e6d11fbc6e
 -- title:

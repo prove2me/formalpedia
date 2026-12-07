@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_c3.Def_StrategyproofMultidim_bundleValue
 -- name    : StrategyproofMultidim_bundleValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:39.395711+00:00
 -- url     : https://prove2.me/theorems/bcc35963-42b4-4f2c-8cfd-cd4020dc5beb
 -- title:

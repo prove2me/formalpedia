@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_cc.Def_UnitaryQIPPSPACE_hsAdjoint
 -- name    : UnitaryQIPPSPACE_hsAdjoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:27:22.509787+00:00
 -- url     : https://prove2.me/theorems/bfcc66aa-021a-402b-9095-04fb3c13103a
 -- title:

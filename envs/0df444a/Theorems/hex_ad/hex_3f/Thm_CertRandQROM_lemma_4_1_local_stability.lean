@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_3f.Thm_CertRandQROM_lemma_4_1_local_stability
 -- name    : CertRandQROM.lemma_4_1_local_stability
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:33:47.752183+00:00
 -- url     : https://prove2.me/theorems/ad3f5084-35db-437a-8452-4d05cbd67b60
 -- title:

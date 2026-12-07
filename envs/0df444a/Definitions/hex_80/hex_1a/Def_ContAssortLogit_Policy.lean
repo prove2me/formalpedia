@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_1a.Def_ContAssortLogit_Policy
 -- name    : ContAssortLogit_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:04.609329+00:00
 -- url     : https://prove2.me/theorems/801a517f-adad-4905-aa1a-306dc6c06785
 -- title:

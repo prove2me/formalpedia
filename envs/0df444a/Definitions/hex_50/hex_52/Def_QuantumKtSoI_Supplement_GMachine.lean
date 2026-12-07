@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_52.Def_QuantumKtSoI_Supplement_GMachine
 -- name    : QuantumKtSoI_Supplement_GMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:35:00.260452+00:00
 -- url     : https://prove2.me/theorems/505248ab-d99f-4d0f-9ae8-18918538a315
 -- title:

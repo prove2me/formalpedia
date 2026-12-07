@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_0f.Def_VDCyclePack_cycles
 -- name    : VDCyclePack_cycles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:31.232196+00:00
 -- url     : https://prove2.me/theorems/220ffeae-da5c-457a-b19a-60ce104953fc
 -- title:

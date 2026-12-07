@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_78.Def_ElimAgree_halfSetChannel
 -- name    : ElimAgree_halfSetChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:15:45.819754+00:00
 -- url     : https://prove2.me/theorems/907867d3-4388-4636-96f4-211a54ba2129
 -- title:

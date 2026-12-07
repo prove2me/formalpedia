@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_69.Def_DepthOneQExp_piProj
 -- name    : DepthOneQExp_piProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:52:34.444279+00:00
 -- url     : https://prove2.me/theorems/a0699ca7-4337-409e-9d3c-ae27d03b9217
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_23.Thm_GlobalTheory_FullRankCoinv_JacReduce_jac_reduce
 -- name    : GlobalTheory.FullRankCoinv.JacReduce.jac_reduce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:11.028749+00:00
 -- url     : https://prove2.me/theorems/25238e45-b541-5237-b5aa-ab038144fcc8

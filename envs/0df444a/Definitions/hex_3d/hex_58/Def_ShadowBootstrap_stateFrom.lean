@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_58.Def_ShadowBootstrap_stateFrom
 -- name    : ShadowBootstrap_stateFrom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:35.923229+00:00
 -- url     : https://prove2.me/theorems/3d58f75a-4b97-4d10-840b-16cdd111d5f7
 -- title:

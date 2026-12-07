@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_dc.Def_FiniteMemPOMDP_dKR
 -- name    : FiniteMemPOMDP_dKR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:12.957047+00:00
 -- url     : https://prove2.me/theorems/5bdcaf93-4d9f-4e0a-a832-ed314e142ffa
 -- title:

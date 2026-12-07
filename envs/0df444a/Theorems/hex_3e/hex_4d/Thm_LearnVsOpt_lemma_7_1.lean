@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_4d.Thm_LearnVsOpt_lemma_7_1
 -- name    : LearnVsOpt.lemma_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:56.902203+00:00
 -- url     : https://prove2.me/theorems/3e4db5f4-ae22-47eb-94c6-e45804301865
 -- title:

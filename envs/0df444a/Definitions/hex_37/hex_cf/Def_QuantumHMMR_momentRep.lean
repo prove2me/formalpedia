@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_cf.Def_QuantumHMMR_momentRep
 -- name    : QuantumHMMR_momentRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:02.302691+00:00
 -- url     : https://prove2.me/theorems/37cfd448-4c72-4c63-b35e-24333ff969ed
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_3d.Def_FewExperts_gainRegret
 -- name    : FewExperts_gainRegret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:52:12.944081+00:00
 -- url     : https://prove2.me/theorems/cc3daf3a-aea7-41dd-8474-b5a87959e317
 -- title:

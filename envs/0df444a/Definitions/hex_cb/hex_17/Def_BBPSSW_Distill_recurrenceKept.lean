@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_17.Def_BBPSSW_Distill_recurrenceKept
 -- name    : BBPSSW_Distill_recurrenceKept
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:45:53.559+00:00
 -- url     : https://prove2.me/theorems/cb17d1e8-9871-42e5-b33f-116f55f8669c
 -- title:

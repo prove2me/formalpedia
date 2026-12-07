@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_b6.Def_MinCostMaj_encInst
 -- name    : MinCostMaj_encInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:24:30.800719+00:00
 -- url     : https://prove2.me/theorems/fcb69fbb-c495-4cf2-9bbc-0723a3d81c16
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_69.Thm_GlobalTheory_CompanionTheory_LkSegFine2_jm_eq_zero_of_sub
 -- name    : GlobalTheory.CompanionTheory.LkSegFine2.jm_eq_zero_of_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:41.062978+00:00
 -- url     : https://prove2.me/theorems/7b69891f-67a0-55c2-96a2-2f96dd562316

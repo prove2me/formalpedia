@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_c6.Def_StochAutoreg_classF
 -- name    : StochAutoreg_classF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:22:43.753801+00:00
 -- url     : https://prove2.me/theorems/48c6cef2-bfa6-4d69-9098-81c2089ae3fd
 -- title:

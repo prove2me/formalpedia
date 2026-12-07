@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_17.Def_TiltedCvx_Supplement_IsSupportVector
 -- name    : TiltedCvx_Supplement_IsSupportVector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:24:58.059825+00:00
 -- url     : https://prove2.me/theorems/ea17d081-fe4f-4c4d-8aea-95037b2d299e
 -- title:

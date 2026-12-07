@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_24.Def_DevContest_payoff
 -- name    : DevContest_payoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:52:03.862992+00:00
 -- url     : https://prove2.me/theorems/dc24ee13-1e2e-4ec3-88f4-0459dd59a629
 -- title:

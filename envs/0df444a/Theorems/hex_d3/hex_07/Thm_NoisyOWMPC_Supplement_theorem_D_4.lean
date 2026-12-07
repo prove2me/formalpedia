@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_07.Thm_NoisyOWMPC_Supplement_theorem_D_4
 -- name    : NoisyOWMPC.Supplement.theorem_D_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:07:33.505662+00:00
 -- url     : https://prove2.me/theorems/d307f217-6204-4aae-96ed-ee4083c0d3d3
 -- title:

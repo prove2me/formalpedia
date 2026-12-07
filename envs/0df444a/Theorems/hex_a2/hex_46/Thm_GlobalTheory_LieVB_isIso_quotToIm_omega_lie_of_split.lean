@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_46.Thm_GlobalTheory_LieVB_isIso_quotToIm_omega_lie_of_split
 -- name    : GlobalTheory.LieVB.isIso_quotToIm_omega_lie_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:58.0975+00:00
 -- url     : https://prove2.me/theorems/a2463e6c-31e7-57b4-81d6-432944a20ebf

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_01.Def_EThetaPoula_Risk_IsInterpolation
 -- name    : EThetaPoula_Risk_IsInterpolation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:23.813124+00:00
 -- url     : https://prove2.me/theorems/7d010f2b-d2be-4c19-a628-bd0346aa9f19
 -- title:

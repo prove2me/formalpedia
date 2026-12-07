@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_31.Thm_ShortBroadcastDom_Supplement_theorem_9_1
 -- name    : ShortBroadcastDom.Supplement.theorem_9_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:44:23.422759+00:00
 -- url     : https://prove2.me/theorems/39312e8b-9ed9-41af-b930-23c3bbf9e68f
 -- title:

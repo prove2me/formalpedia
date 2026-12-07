@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_08.Thm_GlobalTheory_RatCoord_incM_add
 -- name    : GlobalTheory.RatCoord.incM_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:03.742475+00:00
 -- url     : https://prove2.me/theorems/ab082a89-5b8b-50f2-826b-99f8345577f0

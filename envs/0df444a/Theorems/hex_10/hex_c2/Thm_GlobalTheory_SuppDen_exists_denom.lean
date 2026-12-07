@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_c2.Thm_GlobalTheory_SuppDen_exists_denom
 -- name    : GlobalTheory.SuppDen.exists_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:41.633648+00:00
 -- url     : https://prove2.me/theorems/10c211be-44d9-5f82-8d14-9814a427552a

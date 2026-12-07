@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_a8.Thm_ParetoIneff_pareto_frontier
 -- name    : ParetoIneff.pareto_frontier
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:23.609286+00:00
 -- url     : https://prove2.me/theorems/08a8ba32-dc3d-4cd2-8044-1544082f9168
 -- title:

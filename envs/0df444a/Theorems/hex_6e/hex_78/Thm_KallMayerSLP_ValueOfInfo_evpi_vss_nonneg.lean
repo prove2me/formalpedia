@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_78.Thm_KallMayerSLP_ValueOfInfo_evpi_vss_nonneg
 -- name    : KallMayerSLP.ValueOfInfo.evpi_vss_nonneg
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:17:12.061993+00:00
 -- url     : https://prove2.me/theorems/6e78b61c-c06d-4f2b-a31d-be2af9dcf9c2
 -- title:

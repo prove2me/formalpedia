@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_19.Thm_LindbladShallow_lemma_5_8
 -- name    : LindbladShallow.lemma_5_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:23:27.138455+00:00
 -- url     : https://prove2.me/theorems/b919b11d-1beb-4b37-8541-9e0c3c987add
 -- title:

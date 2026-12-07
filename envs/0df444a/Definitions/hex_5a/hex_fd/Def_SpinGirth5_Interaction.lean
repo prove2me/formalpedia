@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_fd.Def_SpinGirth5_Interaction
 -- name    : SpinGirth5_Interaction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:31.209752+00:00
 -- url     : https://prove2.me/theorems/5afdead1-11ba-4431-8b16-d303b8b32692
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_91.Thm_CubicPermFPRAS_lemma_31
 -- name    : CubicPermFPRAS.lemma_31
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:46.428643+00:00
 -- url     : https://prove2.me/theorems/d89198ec-6e07-42be-a64f-15246c6f395f
 -- title:

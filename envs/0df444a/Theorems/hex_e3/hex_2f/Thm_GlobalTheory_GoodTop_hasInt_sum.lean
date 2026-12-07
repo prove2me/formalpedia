@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_2f.Thm_GlobalTheory_GoodTop_hasInt_sum
 -- name    : GlobalTheory.GoodTop.hasInt_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:25.703723+00:00
 -- url     : https://prove2.me/theorems/e32fca98-6452-5cd0-acdb-4559c7f8a75a

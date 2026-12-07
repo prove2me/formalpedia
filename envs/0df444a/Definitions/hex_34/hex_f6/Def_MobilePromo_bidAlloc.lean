@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_f6.Def_MobilePromo_bidAlloc
 -- name    : MobilePromo_bidAlloc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:18:51.683427+00:00
 -- url     : https://prove2.me/theorems/34f6f7c6-a6c7-406d-851c-3fb2119b21c8
 -- title:

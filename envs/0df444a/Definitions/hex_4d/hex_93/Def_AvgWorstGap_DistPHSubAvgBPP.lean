@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_93.Def_AvgWorstGap_DistPHSubAvgBPP
 -- name    : AvgWorstGap_DistPHSubAvgBPP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:47:36.834996+00:00
 -- url     : https://prove2.me/theorems/4d93345e-67f4-48d7-8203-d2055807c543
 -- title:

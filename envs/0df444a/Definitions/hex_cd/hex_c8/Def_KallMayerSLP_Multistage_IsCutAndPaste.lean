@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_c8.Def_KallMayerSLP_Multistage_IsCutAndPaste
 -- name    : KallMayerSLP_Multistage_IsCutAndPaste
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:16:55.742995+00:00
 -- url     : https://prove2.me/theorems/cdc8b7cb-329a-4cb7-be13-1f504f8c62d3
 -- title:

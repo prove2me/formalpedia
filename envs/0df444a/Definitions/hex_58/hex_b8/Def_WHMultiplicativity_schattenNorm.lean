@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_b8.Def_WHMultiplicativity_schattenNorm
 -- name    : WHMultiplicativity_schattenNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:22:52.940993+00:00
 -- url     : https://prove2.me/theorems/58b853d0-9923-4b58-a163-1473cb917a8d
 -- title:

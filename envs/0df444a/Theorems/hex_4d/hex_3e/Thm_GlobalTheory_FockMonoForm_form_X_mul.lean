@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_3e.Thm_GlobalTheory_FockMonoForm_form_X_mul
 -- name    : GlobalTheory.FockMonoForm.form_X_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:00:27.650231+00:00
 -- url     : https://prove2.me/theorems/4d3ed39f-8a6a-5400-8a05-e277b92e92eb

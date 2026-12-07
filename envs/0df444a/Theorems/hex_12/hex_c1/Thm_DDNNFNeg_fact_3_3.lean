@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_c1.Thm_DDNNFNeg_fact_3_3
 -- name    : DDNNFNeg.fact_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:44.824135+00:00
 -- url     : https://prove2.me/theorems/12c151ce-17f6-4453-bc40-8167ebd88acc
 -- title:

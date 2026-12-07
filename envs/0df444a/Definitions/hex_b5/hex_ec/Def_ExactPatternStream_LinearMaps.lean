@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_ec.Def_ExactPatternStream_LinearMaps
 -- name    : ExactPatternStream_LinearMaps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:12.221391+00:00
 -- url     : https://prove2.me/theorems/b5ecc828-cc63-4719-ad3d-2f60cb7a7d3b
 -- title:

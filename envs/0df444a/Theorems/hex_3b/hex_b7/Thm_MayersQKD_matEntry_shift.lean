@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_b7.Thm_MayersQKD_matEntry_shift
 -- name    : MayersQKD.matEntry_shift
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:37.472382+00:00
 -- url     : https://prove2.me/theorems/3bb7cd4f-e410-499e-a101-ec3ef6048cb2
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a5.Thm_PositivityTheory_AdelicQuotientData_TransformEmbeddingBlocks_mir_emb
 -- name    : PositivityTheory.AdelicQuotientData.TransformEmbeddingBlocks.mir_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:41.224037+00:00
 -- url     : https://prove2.me/theorems/33a54c85-2010-520e-819f-28a8602264e7

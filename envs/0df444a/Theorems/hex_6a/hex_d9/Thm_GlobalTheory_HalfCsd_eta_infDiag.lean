@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_d9.Thm_GlobalTheory_HalfCsd_eta_infDiag
 -- name    : GlobalTheory.HalfCsd.eta_infDiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:26.508191+00:00
 -- url     : https://prove2.me/theorems/6ad9df48-d909-5d53-90b4-1f55717d345f

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_a2.Thm_SpikyCVP_theorem_1_1
 -- name    : SpikyCVP.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:55:24.528164+00:00
 -- url     : https://prove2.me/theorems/44a2447a-1864-4f2b-b47d-43c15d2f5ff7
 -- title:

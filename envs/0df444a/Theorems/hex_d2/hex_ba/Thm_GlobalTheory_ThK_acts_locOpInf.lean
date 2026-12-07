@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ba.Thm_GlobalTheory_ThK_acts_locOpInf
 -- name    : GlobalTheory.ThK.acts_locOpInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:01.672276+00:00
 -- url     : https://prove2.me/theorems/d2baa9a8-24c7-5949-82da-beebe2757746

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_ac.Def_KnownFidelity_Rank_cycleProb
 -- name    : KnownFidelity_Rank_cycleProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:47:40.542428+00:00
 -- url     : https://prove2.me/theorems/c3acac82-cd08-404d-8f2f-d5079ec0e6d6
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_a7.Thm_GlobalTheory_LiftScalarL_aForm
 -- name    : GlobalTheory.LiftScalarL.aForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:59.735454+00:00
 -- url     : https://prove2.me/theorems/c6a747d2-8918-56fd-87bd-52ab35399ba0

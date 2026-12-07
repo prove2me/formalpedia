@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_bc.Thm_FourierRankQLB_corollary_4_5
 -- name    : FourierRankQLB.corollary_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:45:15.521847+00:00
 -- url     : https://prove2.me/theorems/34bc4922-18e1-49b9-998f-96f17cedf00f
 -- title:

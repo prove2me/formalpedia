@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_68.Def_RobustFcstAgg_AgentLE
 -- name    : RobustFcstAgg_AgentLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:47:13.441801+00:00
 -- url     : https://prove2.me/theorems/ef680a07-2b1d-4eb7-8db6-2a1b42f1d298
 -- title:

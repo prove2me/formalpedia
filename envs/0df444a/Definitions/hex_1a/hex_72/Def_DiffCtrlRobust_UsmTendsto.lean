@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_72.Def_DiffCtrlRobust_UsmTendsto
 -- name    : DiffCtrlRobust_UsmTendsto
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:41.205346+00:00
 -- url     : https://prove2.me/theorems/1a721ff8-25b8-4ccc-ad21-3baccd36a247
 -- title:

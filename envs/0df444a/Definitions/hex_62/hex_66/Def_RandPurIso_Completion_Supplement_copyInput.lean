@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_66.Def_RandPurIso_Completion_Supplement_copyInput
 -- name    : RandPurIso_Completion_Supplement_copyInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:53:30.133574+00:00
 -- url     : https://prove2.me/theorems/6266bc38-265e-47a8-84cf-3a105c3c7ab0
 -- title:

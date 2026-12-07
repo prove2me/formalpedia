@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_39.Def_AvoidPlast_InPrBPstarSpace
 -- name    : AvoidPlast_InPrBPstarSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:47:25.386923+00:00
 -- url     : https://prove2.me/theorems/9939e1ae-7b96-4ef1-8215-7a7a8f04d14c
 -- title:

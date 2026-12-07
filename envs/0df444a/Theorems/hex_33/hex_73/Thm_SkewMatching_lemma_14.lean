@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_73.Thm_SkewMatching_lemma_14
 -- name    : SkewMatching.lemma_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:13:32.310707+00:00
 -- url     : https://prove2.me/theorems/337390b1-b9fd-4a2e-b0a6-a98bdcc66511
 -- title:

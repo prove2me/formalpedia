@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_7d.Def_RandPurIso_Completion_Supplement_chanOracle
 -- name    : RandPurIso_Completion_Supplement_chanOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:49:27.704519+00:00
 -- url     : https://prove2.me/theorems/9f7d7493-7470-4cc0-a465-0c24acaed5ea
 -- title:

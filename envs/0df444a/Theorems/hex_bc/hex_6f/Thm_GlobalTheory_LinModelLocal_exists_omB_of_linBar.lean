@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_6f.Thm_GlobalTheory_LinModelLocal_exists_omB_of_linBar
 -- name    : GlobalTheory.LinModelLocal.exists_omB_of_linBar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:26:02.355838+00:00
 -- url     : https://prove2.me/theorems/bc6fbb31-3e33-5593-b362-3725374ed335

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_e0.Thm_FixpReciprocal_reciprocal_mem_FIXP
 -- name    : FixpReciprocal.reciprocal_mem_FIXP
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:52:44.903614+00:00
 -- url     : https://prove2.me/theorems/4be010de-b09a-4058-bc0c-7f86819e7c20
 -- title:

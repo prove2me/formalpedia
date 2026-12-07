@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_92.Def_SmoothedNash_Supplement_PredOut
 -- name    : SmoothedNash_Supplement_PredOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:03:47.695776+00:00
 -- url     : https://prove2.me/theorems/9592ddd1-d99a-473e-bb7d-60af62c22731
 -- title:

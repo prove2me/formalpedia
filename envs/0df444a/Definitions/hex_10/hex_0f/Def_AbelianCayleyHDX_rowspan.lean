@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_0f.Def_AbelianCayleyHDX_rowspan
 -- name    : AbelianCayleyHDX_rowspan
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:27:36.916868+00:00
 -- url     : https://prove2.me/theorems/100fcf98-27dc-4d47-b55a-6ef1f351591d
 -- title:

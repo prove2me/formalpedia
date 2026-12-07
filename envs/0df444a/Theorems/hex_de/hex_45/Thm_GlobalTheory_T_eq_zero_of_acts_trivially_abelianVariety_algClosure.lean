@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_45.Thm_GlobalTheory_T_eq_zero_of_acts_trivially_abelianVariety_algClosure
 -- name    : GlobalTheory.T.eq_zero_of_acts_trivially_abelianVariety_algClosure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:16.286131+00:00
 -- url     : https://prove2.me/theorems/de453159-a6a8-5ccc-9e3e-80ac9c0eda75

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_00.Def_LevyExtrema_SBA_negTriplet
 -- name    : LevyExtrema_SBA_negTriplet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:39:16.692914+00:00
 -- url     : https://prove2.me/theorems/23005b62-4f48-4007-9f29-12507cfaab68
 -- title:

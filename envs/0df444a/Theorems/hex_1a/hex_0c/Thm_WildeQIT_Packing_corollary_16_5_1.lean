@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_0c.Thm_WildeQIT_Packing_corollary_16_5_1
 -- name    : WildeQIT.Packing.corollary_16_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:23.031441+00:00
 -- url     : https://prove2.me/theorems/1a0c7195-8e69-4073-8e3f-8336efb50ba6
 -- title:

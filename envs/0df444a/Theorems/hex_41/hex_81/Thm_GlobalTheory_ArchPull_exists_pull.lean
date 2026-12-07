@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_81.Thm_GlobalTheory_ArchPull_exists_pull
 -- name    : GlobalTheory.ArchPull.exists_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:19:50.062418+00:00
 -- url     : https://prove2.me/theorems/41812e47-f18a-5611-ab13-f2f806bab38e

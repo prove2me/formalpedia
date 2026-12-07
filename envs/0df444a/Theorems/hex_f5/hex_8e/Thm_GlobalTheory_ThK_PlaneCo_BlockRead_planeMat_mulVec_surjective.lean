@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_8e.Thm_GlobalTheory_ThK_PlaneCo_BlockRead_planeMat_mulVec_surjective
 -- name    : GlobalTheory.ThK.PlaneCo.BlockRead.planeMat_mulVec_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:11:55.631158+00:00
 -- url     : https://prove2.me/theorems/f58e5971-f25e-5e8e-bea5-445573455550

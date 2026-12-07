@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_58.Thm_GlobalTheory_DownLift_GenFinite_Inert_gen_killed
 -- name    : GlobalTheory.DownLift.GenFinite.Inert.gen_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:32:19.046256+00:00
 -- url     : https://prove2.me/theorems/7358457c-e945-5641-bc2b-791bced03246

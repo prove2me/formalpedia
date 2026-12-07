@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_3d.Thm_StengelZeroSum_Supplement_theorem_20_gordan
 -- name    : StengelZeroSum.Supplement.theorem_20_gordan
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:27:38.095283+00:00
 -- url     : https://prove2.me/theorems/583d7f7c-0a47-5dca-84e4-1f3129ec770f
 -- title:

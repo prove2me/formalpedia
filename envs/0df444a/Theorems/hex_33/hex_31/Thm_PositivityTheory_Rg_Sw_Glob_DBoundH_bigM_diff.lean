@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_31.Thm_PositivityTheory_Rg_Sw_Glob_DBoundH_bigM_diff
 -- name    : PositivityTheory.Rg.Sw.Glob.DBoundH.bigM_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:49.045647+00:00
 -- url     : https://prove2.me/theorems/3331573f-9dd2-5437-b10b-5393f2816ca4

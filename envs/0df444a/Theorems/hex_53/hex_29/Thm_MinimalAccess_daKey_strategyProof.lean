@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_29.Thm_MinimalAccess_daKey_strategyProof
 -- name    : MinimalAccess.daKey_strategyProof
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:18.592595+00:00
 -- url     : https://prove2.me/theorems/53299e93-db18-4ca3-81c2-8cf3f433c80a
 -- title:

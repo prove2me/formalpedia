@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_13.Thm_TZLevelsADO_lemma_11
 -- name    : TZLevelsADO.lemma_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:48:58.054933+00:00
 -- url     : https://prove2.me/theorems/c61386d3-21e7-4955-becc-80a0a45b60ff
 -- title:

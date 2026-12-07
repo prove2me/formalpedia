@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_2a.Def_ARTreeCover_Supplement_IsVertexSeparable
 -- name    : ARTreeCover_Supplement_IsVertexSeparable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:00:26.663017+00:00
 -- url     : https://prove2.me/theorems/932a76ab-ec25-4b23-aae9-db42dc89f7bc
 -- title:

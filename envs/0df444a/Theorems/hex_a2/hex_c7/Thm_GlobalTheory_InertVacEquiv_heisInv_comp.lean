@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_c7.Thm_GlobalTheory_InertVacEquiv_heisInv_comp
 -- name    : GlobalTheory.InertVacEquiv.heisInv_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:26.782138+00:00
 -- url     : https://prove2.me/theorems/a2c7aa92-d5c4-5035-b03a-aed80c635034

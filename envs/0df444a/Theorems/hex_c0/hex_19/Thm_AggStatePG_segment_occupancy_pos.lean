@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_19.Thm_AggStatePG_segment_occupancy_pos
 -- name    : AggStatePG.segment_occupancy_pos
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:04.20256+00:00
 -- url     : https://prove2.me/theorems/c0197011-3e22-4e69-8b68-b7092286f720
 -- title:

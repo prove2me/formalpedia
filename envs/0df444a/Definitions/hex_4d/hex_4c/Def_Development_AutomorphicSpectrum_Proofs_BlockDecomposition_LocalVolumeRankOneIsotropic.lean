@@ -1,0 +1,44 @@
+-- Prove2me | Definitions.hex_4d.hex_4c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalVolumeRankOneIsotropic
+-- name    : Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalVolumeRankOneIsotropic
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-06T18:44:37.625951+00:00
+-- url     : https://prove2.me/theorems/4d4c0136-3ef4-51a9-82c6-a48a2f3e8990
+-- title:
+--   Local Volume Rank One Isotropic
+-- statement:
+--   Definitions and structural lemmas for Local Volume Rank One Isotropic, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/LocalVolumeRankOneIsotropic.lean
+
+import Mathlib
+import Definitions.hex_26.hex_e2.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HypOneZeroZero
+import Definitions.hex_2a.hex_d2.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_DictionaryStatement
+import Definitions.hex_4d.hex_d4.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_LocalGramFiberRankOneSetFormula
+import Definitions.hex_3a.hex_66.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FibreVolumeCompactBoundStatement
+import Definitions.hex_af.hex_89.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FibreVolumeCompactLowerBoundStatement
+import Definitions.hex_8b.hex_4d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FibreVolumeCoverCountableStatement
+import Definitions.hex_bd.hex_8f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RankOneFreeFibreLocalStatement
+import Definitions.hex_49.hex_86.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnitScalingRankOneVolumeStatement
+import Definitions.hex_37.hex_d9.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TraceGramUnitScalingStatement
+import Definitions.hex_af.hex_06.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalRankOneVolumeBoundStatement
+import Definitions.hex_68.hex_37.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalDependentSetNullStatement
+import Definitions.hex_f8.hex_9d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnitScalingCompactFreeSetStatement
+import Definitions.hex_b2.hex_35.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalCompactCoverByUnitScalingsStatement
+import Definitions.hex_e0.hex_5f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitLocalCompactCoverByUnitsStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open HeckeCharacterZeroLocus.SiegelWeilU GlobalTheory.CompanionTheory.SW NumberField IsDedekindDomain MeasureTheory Topology
+open scoped TensorProduct ENNReal NNReal Matrix
+open GlobalTheory.CompanionTheory.WeilSiegel.Frame GlobalTheory.CompanionTheory.WeilSiegel.Free
+noncomputable section
+namespace GlobalTheory.CompanionTheory.SW.AvgZero
+end GlobalTheory.CompanionTheory.SW.AvgZero
+
+

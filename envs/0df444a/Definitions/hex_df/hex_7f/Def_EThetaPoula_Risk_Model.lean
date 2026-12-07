@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_7f.Def_EThetaPoula_Risk_Model
 -- name    : EThetaPoula_Risk_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:38.963136+00:00
 -- url     : https://prove2.me/theorems/df7f6829-6f79-414a-8f01-f502ee9f575c
 -- title:

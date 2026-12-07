@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_51.Thm_GlobalTheory_Div_SeeIsoClose_seeIso_of_seeEx
 -- name    : GlobalTheory.Div.SeeIsoClose.seeIso_of_seeEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:14:56.572106+00:00
 -- url     : https://prove2.me/theorems/1c519e7a-068f-5462-86d4-71b81a4a801d

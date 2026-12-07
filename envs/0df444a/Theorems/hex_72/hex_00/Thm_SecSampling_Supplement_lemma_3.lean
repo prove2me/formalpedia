@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_00.Thm_SecSampling_Supplement_lemma_3
 -- name    : SecSampling.Supplement.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:59:59.239526+00:00
 -- url     : https://prove2.me/theorems/720027c0-41fa-54f9-966c-f8b66df739e7
 -- title:

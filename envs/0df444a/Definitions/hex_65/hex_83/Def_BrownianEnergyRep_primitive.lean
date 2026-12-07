@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_83.Def_BrownianEnergyRep_primitive
 -- name    : BrownianEnergyRep_primitive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:27.322197+00:00
 -- url     : https://prove2.me/theorems/658392cd-7564-42e9-b9dc-d88ea869fa86
 -- title:

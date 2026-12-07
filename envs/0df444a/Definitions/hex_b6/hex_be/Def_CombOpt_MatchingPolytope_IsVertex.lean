@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_be.Def_CombOpt_MatchingPolytope_IsVertex
 -- name    : CombOpt_MatchingPolytope_IsVertex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:20.332211+00:00
 -- url     : https://prove2.me/theorems/b6be4cc0-04df-4c4e-8792-9244321113d2
 -- title:

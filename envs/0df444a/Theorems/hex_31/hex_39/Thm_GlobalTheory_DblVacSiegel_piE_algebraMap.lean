@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_39.Thm_GlobalTheory_DblVacSiegel_piE_algebraMap
 -- name    : GlobalTheory.DblVacSiegel.piE_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:51:16.5055+00:00
 -- url     : https://prove2.me/theorems/3139b479-181a-5745-9322-021cc9ad1f03

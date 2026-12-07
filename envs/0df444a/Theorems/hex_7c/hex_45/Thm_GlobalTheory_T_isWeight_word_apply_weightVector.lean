@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_45.Thm_GlobalTheory_T_isWeight_word_apply_weightVector
 -- name    : GlobalTheory.T.isWeight_word_apply_weightVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:56.391353+00:00
 -- url     : https://prove2.me/theorems/7c45f125-a829-5085-9c17-13b16a2e6e9b

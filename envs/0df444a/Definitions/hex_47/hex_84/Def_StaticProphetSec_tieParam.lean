@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_84.Def_StaticProphetSec_tieParam
 -- name    : StaticProphetSec_tieParam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:15.941991+00:00
 -- url     : https://prove2.me/theorems/4784cfc2-3baf-41cd-bac8-cdf06fb448d7
 -- title:

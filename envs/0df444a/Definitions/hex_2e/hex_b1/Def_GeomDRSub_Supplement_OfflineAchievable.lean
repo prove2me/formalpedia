@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_b1.Def_GeomDRSub_Supplement_OfflineAchievable
 -- name    : GeomDRSub_Supplement_OfflineAchievable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:43:09.923934+00:00
 -- url     : https://prove2.me/theorems/2eb1c66b-2ae1-4282-afbf-0cffde414e8b
 -- title:

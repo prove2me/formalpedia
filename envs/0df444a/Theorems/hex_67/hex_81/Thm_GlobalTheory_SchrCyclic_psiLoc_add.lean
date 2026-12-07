@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_81.Thm_GlobalTheory_SchrCyclic_psiLoc_add
 -- name    : GlobalTheory.SchrCyclic.psiLoc_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:14:56.15584+00:00
 -- url     : https://prove2.me/theorems/6781f808-30da-51cc-8514-0f854b2ab8e3

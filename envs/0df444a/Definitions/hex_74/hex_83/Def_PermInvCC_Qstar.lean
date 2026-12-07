@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_83.Def_PermInvCC_Qstar
 -- name    : PermInvCC_Qstar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:23:59.189116+00:00
 -- url     : https://prove2.me/theorems/74836415-51ad-4c56-97ed-5254080b6131
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_d4.Def_FourierRankQLB_eigenvaluesC
 -- name    : FourierRankQLB_eigenvaluesC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:04.913194+00:00
 -- url     : https://prove2.me/theorems/51d472fd-fc9c-46e5-891e-27fbdad1d296
 -- title:

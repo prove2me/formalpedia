@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_c2.Thm_GlobalTheory_PlaceCut_exists_glue
 -- name    : GlobalTheory.PlaceCut.exists_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:52:03.100863+00:00
 -- url     : https://prove2.me/theorems/58c23661-8611-5995-969e-bf485be5f3bd

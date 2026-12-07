@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_08.Def_NearOptOWF_OracleDist_size
 -- name    : NearOptOWF_OracleDist_size
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:40.337902+00:00
 -- url     : https://prove2.me/theorems/c10883b5-fc73-4837-be83-eaa1629ffc24
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_8a.Def_HedgePSNV_Hedging
 -- name    : HedgePSNV_Hedging
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:02:55.7128+00:00
 -- url     : https://prove2.me/theorems/348a00d9-56af-4c54-887a-d055d1e61c6c
 -- title:

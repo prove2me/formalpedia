@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_7a.Def_CombOpt_TJoin_Graph_minPerfectMatchingWeight
 -- name    : CombOpt_TJoin_Graph_minPerfectMatchingWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:33.927617+00:00
 -- url     : https://prove2.me/theorems/bb7a991a-4802-4a95-93b4-39949eb703f7
 -- title:

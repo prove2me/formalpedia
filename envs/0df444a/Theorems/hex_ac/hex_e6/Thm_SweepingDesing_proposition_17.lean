@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_e6.Thm_SweepingDesing_proposition_17
 -- name    : SweepingDesing.proposition_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:52.086439+00:00
 -- url     : https://prove2.me/theorems/ace69627-245c-46ea-8f57-fd6f068a0ec5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_5a.Thm_MinCostMaj_lemma_saturation_cycle_blowups
 -- name    : MinCostMaj.lemma_saturation_cycle_blowups
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:15:22.343242+00:00
 -- url     : https://prove2.me/theorems/fb5a79b9-4e33-42ce-9016-95e0fce9f9ee
 -- title:

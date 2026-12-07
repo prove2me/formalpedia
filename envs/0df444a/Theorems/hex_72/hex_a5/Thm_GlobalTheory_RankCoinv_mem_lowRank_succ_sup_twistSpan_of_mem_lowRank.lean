@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_a5.Thm_GlobalTheory_RankCoinv_mem_lowRank_succ_sup_twistSpan_of_mem_lowRank
 -- name    : GlobalTheory.RankCoinv.mem_lowRank_succ_sup_twistSpan_of_mem_lowRank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:47:00.26651+00:00
 -- url     : https://prove2.me/theorems/72a50431-0dfb-566c-ab12-5f0574e89319

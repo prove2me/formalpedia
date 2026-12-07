@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_80.Def_DHRUniq_E0
 -- name    : DHRUniq_E0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:40.702203+00:00
 -- url     : https://prove2.me/theorems/c88080da-4974-40a1-b444-bcb50f635d65
 -- title:

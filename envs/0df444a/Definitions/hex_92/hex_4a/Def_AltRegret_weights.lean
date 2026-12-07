@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_4a.Def_AltRegret_weights
 -- name    : AltRegret_weights
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:03:26.958768+00:00
 -- url     : https://prove2.me/theorems/924a8bdd-a0f9-4faa-9182-36a336b12854
 -- title:

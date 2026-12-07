@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_b9.Thm_QSDMixing_GU_Supplement_mixed_state_weak_mixing_sandwich
 -- name    : QSDMixing.GU.Supplement.mixed_state_weak_mixing_sandwich
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:42:56.642026+00:00
 -- url     : https://prove2.me/theorems/3eb9c347-d97c-415a-a4f7-49ae8d44e0da
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_3e.Def_FirstOrderFG_epsFix
 -- name    : FirstOrderFG_epsFix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:29.34442+00:00
 -- url     : https://prove2.me/theorems/cf3e48af-8556-4ccf-b909-8f9ce9b956dd
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_da.Thm_GlobalTheory_CtLeviCont_isHermND_smul
 -- name    : GlobalTheory.CtLeviCont.isHermND_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:46:32.204388+00:00
 -- url     : https://prove2.me/theorems/e3dac630-06fe-5c2f-9c56-698821bf34c9

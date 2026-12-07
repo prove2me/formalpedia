@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_56.Thm_QMultiMean_random_experiment_simulation
 -- name    : QMultiMean.random_experiment_simulation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:12:31.106747+00:00
 -- url     : https://prove2.me/theorems/4a56575e-fa9c-4dd0-8c8f-046f3ee0a226
 -- title:

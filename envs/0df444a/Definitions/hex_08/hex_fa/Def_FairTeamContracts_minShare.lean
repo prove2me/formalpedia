@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_fa.Def_FairTeamContracts_minShare
 -- name    : FairTeamContracts_minShare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:59.787909+00:00
 -- url     : https://prove2.me/theorems/08fa15b1-ae95-4496-8e20-a378daa15843
 -- title:

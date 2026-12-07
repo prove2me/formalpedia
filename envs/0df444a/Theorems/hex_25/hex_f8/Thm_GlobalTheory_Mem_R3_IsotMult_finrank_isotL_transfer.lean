@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_f8.Thm_GlobalTheory_Mem_R3_IsotMult_finrank_isotL_transfer
 -- name    : GlobalTheory.Mem.R3.IsotMult.finrank_isotL_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:07:37.617457+00:00
 -- url     : https://prove2.me/theorems/25f80d0c-e89c-58f2-9185-a14f1a880426

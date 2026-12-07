@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_0e.Thm_RecoveringBandits_rs_ratio
 -- name    : RecoveringBandits.rs_ratio
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:57:42.615989+00:00
 -- url     : https://prove2.me/theorems/4e0edcfb-7a5f-4af1-b617-d9ef2ca39812
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_6b.Thm_GlobalTheory_FinLatF_symplOHF_smul
 -- name    : GlobalTheory.FinLatF.symplOHF_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:45:21.905985+00:00
 -- url     : https://prove2.me/theorems/e36b35cd-4215-5d41-af73-61dce6ddd9c6

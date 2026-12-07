@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_34.Thm_NearestDSM_lemma_4_1
 -- name    : NearestDSM.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:58.001051+00:00
 -- url     : https://prove2.me/theorems/c734fc21-0a51-4f0b-9f0a-bd90d864566c
 -- title:

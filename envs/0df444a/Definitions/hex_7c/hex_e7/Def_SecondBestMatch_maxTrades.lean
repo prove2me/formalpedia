@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_e7.Def_SecondBestMatch_maxTrades
 -- name    : SecondBestMatch_maxTrades
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:53.096951+00:00
 -- url     : https://prove2.me/theorems/7ce77fbf-65af-49c4-8288-b2308ffc91b8
 -- title:

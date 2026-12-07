@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_53.Thm_PositivityTheory_ThKW_LatA_symplOF_actOF
 -- name    : PositivityTheory.ThKW.LatA.symplOF_actOF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:47:45.616557+00:00
 -- url     : https://prove2.me/theorems/d553ac42-888c-57b5-ba0f-09b19b30c2a2

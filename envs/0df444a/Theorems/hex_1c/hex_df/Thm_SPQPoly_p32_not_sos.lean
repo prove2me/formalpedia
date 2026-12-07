@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_df.Thm_SPQPoly_p32_not_sos
 -- name    : SPQPoly.p32_not_sos
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:16.808222+00:00
 -- url     : https://prove2.me/theorems/1cdfbe00-9e8d-4f78-942b-44b6fa861086
 -- title:

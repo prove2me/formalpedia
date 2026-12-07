@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_e5.Thm_GlobalTheory_KernelApprox_thetaKO_sub
 -- name    : GlobalTheory.KernelApprox.thetaKO_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:11.569462+00:00
 -- url     : https://prove2.me/theorems/3ce5d29a-d270-5f40-8d0d-aa41c4475a4b

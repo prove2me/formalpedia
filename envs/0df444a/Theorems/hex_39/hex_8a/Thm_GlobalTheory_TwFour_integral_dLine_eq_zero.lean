@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_8a.Thm_GlobalTheory_TwFour_integral_dLine_eq_zero
 -- name    : GlobalTheory.TwFour.integral_dLine_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:18:31.290496+00:00
 -- url     : https://prove2.me/theorems/398ab412-d7a8-5a18-97fe-ac07270d99d6

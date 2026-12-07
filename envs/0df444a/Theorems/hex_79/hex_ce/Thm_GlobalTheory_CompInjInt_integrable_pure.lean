@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ce.Thm_GlobalTheory_CompInjInt_integrable_pure
 -- name    : GlobalTheory.CompInjInt.integrable_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:24.634121+00:00
 -- url     : https://prove2.me/theorems/79ceba92-8091-547d-b127-57274e0b6659

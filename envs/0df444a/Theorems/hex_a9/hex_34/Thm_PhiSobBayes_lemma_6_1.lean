@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_34.Thm_PhiSobBayes_lemma_6_1
 -- name    : PhiSobBayes.lemma_6_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:07:18.369034+00:00
 -- url     : https://prove2.me/theorems/a9347cad-1b48-45b5-aff5-fea0918ac9e1
 -- title:

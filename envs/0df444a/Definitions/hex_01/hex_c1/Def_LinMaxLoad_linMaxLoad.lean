@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_c1.Def_LinMaxLoad_linMaxLoad
 -- name    : LinMaxLoad_linMaxLoad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:56.539845+00:00
 -- url     : https://prove2.me/theorems/01c1f48a-a7d6-422a-9f34-8faf5bb64311
 -- title:

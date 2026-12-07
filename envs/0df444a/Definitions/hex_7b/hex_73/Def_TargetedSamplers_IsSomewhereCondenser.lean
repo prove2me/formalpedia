@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_73.Def_TargetedSamplers_IsSomewhereCondenser
 -- name    : TargetedSamplers_IsSomewhereCondenser
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:07:44.120092+00:00
 -- url     : https://prove2.me/theorems/7b737136-3ccb-4f86-b11f-5e0def97d802
 -- title:

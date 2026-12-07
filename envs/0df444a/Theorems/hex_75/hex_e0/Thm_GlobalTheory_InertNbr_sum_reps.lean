@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_e0.Thm_GlobalTheory_InertNbr_sum_reps
 -- name    : GlobalTheory.InertNbr.sum_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:34:33.036482+00:00
 -- url     : https://prove2.me/theorems/75e02c15-2d6c-517e-bdc7-14473f0c763f

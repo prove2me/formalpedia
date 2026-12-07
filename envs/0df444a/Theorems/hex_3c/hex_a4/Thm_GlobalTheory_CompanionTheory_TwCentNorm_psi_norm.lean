@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_a4.Thm_GlobalTheory_CompanionTheory_TwCentNorm_psi_norm
 -- name    : GlobalTheory.CompanionTheory.TwCentNorm.psi_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:57.28182+00:00
 -- url     : https://prove2.me/theorems/3ca461f3-2255-5586-8da1-1dadb09b5cf2

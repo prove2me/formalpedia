@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_1a.Def_SubmodMFG_Supplement_SubProb
 -- name    : SubmodMFG_Supplement_SubProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:19:34.392206+00:00
 -- url     : https://prove2.me/theorems/f31a9b39-dbec-51e9-af72-a4d7cbcd3bb2
 -- title:

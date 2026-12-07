@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_1c.Def_AnytimeAdaVR_blockOutcome
 -- name    : AnytimeAdaVR_blockOutcome
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:23.5062+00:00
 -- url     : https://prove2.me/theorems/af1c1a67-c464-4702-80c8-60f458991366
 -- title:

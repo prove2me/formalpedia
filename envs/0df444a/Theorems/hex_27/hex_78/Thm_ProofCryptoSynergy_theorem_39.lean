@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_78.Thm_ProofCryptoSynergy_theorem_39
 -- name    : ProofCryptoSynergy.theorem_39
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:37.079481+00:00
 -- url     : https://prove2.me/theorems/277800c1-f78e-4a44-8daf-0c5950f52a00
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d3.Thm_GlobalTheory_LvT_Pts_pair_up
 -- name    : GlobalTheory.LvT.Pts.pair_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:05:55.198636+00:00
 -- url     : https://prove2.me/theorems/a0d3e908-ccbe-5beb-bc01-dd3796fbee18

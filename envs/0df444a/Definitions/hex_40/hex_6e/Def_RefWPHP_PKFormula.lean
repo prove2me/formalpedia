@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_6e.Def_RefWPHP_PKFormula
 -- name    : RefWPHP_PKFormula
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T01:59:30.967996+00:00
 -- url     : https://prove2.me/theorems/406e9d62-2f12-4987-8dc6-05f347c1c2e9
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_6f.Thm_GlobalTheory_T_totally_positive_real_places
 -- name    : GlobalTheory.T.totally_positive_real_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:37.809473+00:00
 -- url     : https://prove2.me/theorems/956fcdf5-b157-5507-b012-a36f0d62493a

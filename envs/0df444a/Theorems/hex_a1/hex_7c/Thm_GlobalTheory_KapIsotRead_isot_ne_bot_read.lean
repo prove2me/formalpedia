@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_7c.Thm_GlobalTheory_KapIsotRead_isot_ne_bot_read
 -- name    : GlobalTheory.KapIsotRead.isot_ne_bot_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:47:08.207486+00:00
 -- url     : https://prove2.me/theorems/a17c85af-2c30-5400-ab9a-2fac646f46da

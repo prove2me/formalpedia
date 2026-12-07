@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_ab.Def_MultiNashRepair_Regret
 -- name    : MultiNashRepair_Regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:27:08.628951+00:00
 -- url     : https://prove2.me/theorems/d6ab87e6-3c01-4392-9852-c6f32213fe8c
 -- title:

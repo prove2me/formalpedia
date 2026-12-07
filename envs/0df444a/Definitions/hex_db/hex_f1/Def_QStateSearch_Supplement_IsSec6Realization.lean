@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_f1.Def_QStateSearch_Supplement_IsSec6Realization
 -- name    : QStateSearch_Supplement_IsSec6Realization
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:24:43.375304+00:00
 -- url     : https://prove2.me/theorems/dbf1bc0d-e23c-4aef-a3b6-081abeab9164
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_93.Thm_SaglamGV_exists_code_sharp
 -- name    : SaglamGV.exists_code_sharp
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:49:29.579617+00:00
 -- url     : https://prove2.me/theorems/df932517-2438-4cc1-b1ee-c4cca582ab00
 -- title:

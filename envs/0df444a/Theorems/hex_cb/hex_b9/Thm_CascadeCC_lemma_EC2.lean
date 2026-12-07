@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_b9.Thm_CascadeCC_lemma_EC2
 -- name    : CascadeCC.lemma_EC2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:31.614749+00:00
 -- url     : https://prove2.me/theorems/cbb9dbed-f461-4176-9138-3de245d04896
 -- title:

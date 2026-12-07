@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_34.Thm_ParallelLotteries_budget_lp_two_support
 -- name    : ParallelLotteries.budget_lp_two_support
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:51.920146+00:00
 -- url     : https://prove2.me/theorems/753425d6-345c-426f-887a-9f69fe38776f
 -- title:

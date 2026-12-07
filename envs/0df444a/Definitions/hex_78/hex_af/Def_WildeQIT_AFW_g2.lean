@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_af.Def_WildeQIT_AFW_g2
 -- name    : WildeQIT_AFW_g2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:58.06104+00:00
 -- url     : https://prove2.me/theorems/78af0f30-7a80-47b2-a846-0c8e0fa77b6b
 -- title:

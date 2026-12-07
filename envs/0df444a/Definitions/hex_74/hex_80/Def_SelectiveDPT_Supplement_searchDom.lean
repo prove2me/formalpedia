@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_80.Def_SelectiveDPT_Supplement_searchDom
 -- name    : SelectiveDPT_Supplement_searchDom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:24:49.444592+00:00
 -- url     : https://prove2.me/theorems/748031b5-05c8-4422-9790-f2becea41292
 -- title:

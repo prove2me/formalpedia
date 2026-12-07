@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_12.Thm_ROLDescent_theorem_5_2
 -- name    : ROLDescent.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:47:39.612132+00:00
 -- url     : https://prove2.me/theorems/781205cd-c1d1-4f36-ba63-7b1d8f1ad2fb
 -- title:

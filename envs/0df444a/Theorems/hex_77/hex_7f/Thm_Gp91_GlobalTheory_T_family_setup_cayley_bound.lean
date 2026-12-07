@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_7f.Thm_Gp91_GlobalTheory_T_family_setup_cayley_bound
 -- name    : Gp91.GlobalTheory.T.family_setup_cayley_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:32:30.929137+00:00
 -- url     : https://prove2.me/theorems/777f231d-c0d3-546e-8528-5913e43fb7c3

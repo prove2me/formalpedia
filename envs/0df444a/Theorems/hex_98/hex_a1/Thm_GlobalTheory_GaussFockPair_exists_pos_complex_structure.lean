@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_a1.Thm_GlobalTheory_GaussFockPair_exists_pos_complex_structure
 -- name    : GlobalTheory.GaussFockPair.exists_pos_complex_structure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:13:38.240946+00:00
 -- url     : https://prove2.me/theorems/98a1d57e-4f1c-59a5-b8e1-38d4a43e0f5e

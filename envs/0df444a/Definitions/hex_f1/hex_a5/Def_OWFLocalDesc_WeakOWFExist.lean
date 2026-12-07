@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_a5.Def_OWFLocalDesc_WeakOWFExist
 -- name    : OWFLocalDesc_WeakOWFExist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:51.000116+00:00
 -- url     : https://prove2.me/theorems/f1a5b1f9-7424-45d9-977b-9959b2ae4e9d
 -- title:

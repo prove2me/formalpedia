@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_cd.Def_ShrinkingUCB_alpha
 -- name    : ShrinkingUCB_alpha
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:37.396811+00:00
 -- url     : https://prove2.me/theorems/16cd70c0-a2d9-4b30-b640-b80d8e88d9a9
 -- title:

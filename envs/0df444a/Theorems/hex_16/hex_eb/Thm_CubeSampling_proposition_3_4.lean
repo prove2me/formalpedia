@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_eb.Thm_CubeSampling_proposition_3_4
 -- name    : CubeSampling.proposition_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:17:14.637382+00:00
 -- url     : https://prove2.me/theorems/16eb6715-c2a3-4db7-9ad4-b4278510dddd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_3b.Def_BorderDiffEq_yToFrac
 -- name    : BorderDiffEq_yToFrac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:25:17.920202+00:00
 -- url     : https://prove2.me/theorems/113b1644-22be-4d61-8403-ddc7bd870c9a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_f5.Thm_MatrixLeeSidford_Supplement_theorem_9_6
 -- name    : MatrixLeeSidford.Supplement.theorem_9_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T15:19:47.621742+00:00
 -- url     : https://prove2.me/theorems/e0f56ecf-52c5-41c7-8cc1-981ce25788a9
 -- title:

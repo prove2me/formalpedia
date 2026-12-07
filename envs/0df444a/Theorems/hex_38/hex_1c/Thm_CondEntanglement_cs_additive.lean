@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_1c.Thm_CondEntanglement_cs_additive
 -- name    : CondEntanglement.cs_additive
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:06:42.479457+00:00
 -- url     : https://prove2.me/theorems/381c49c6-916e-401c-b25b-ef563a93307e
 -- title:

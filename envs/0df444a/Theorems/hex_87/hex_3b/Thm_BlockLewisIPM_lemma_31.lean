@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_3b.Thm_BlockLewisIPM_lemma_31
 -- name    : BlockLewisIPM.lemma_31
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:51:56.527378+00:00
 -- url     : https://prove2.me/theorems/873b0e29-a9aa-4531-b355-55251bc0cf45
 -- title:

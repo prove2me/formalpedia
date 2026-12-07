@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_90.Def_ProcessingNetworks_DTMCFoster_IsStoppingTime
 -- name    : ProcessingNetworks_DTMCFoster_IsStoppingTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:28.885199+00:00
 -- url     : https://prove2.me/theorems/4290a942-810a-4192-a6cc-4dfa0310da76
 -- title:

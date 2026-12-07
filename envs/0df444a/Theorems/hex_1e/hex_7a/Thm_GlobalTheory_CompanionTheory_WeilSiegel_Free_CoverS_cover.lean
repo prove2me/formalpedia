@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_7a.Thm_GlobalTheory_CompanionTheory_WeilSiegel_Free_CoverS_cover
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.Free.CoverS.cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:40:00.604976+00:00
 -- url     : https://prove2.me/theorems/1e7a33a7-a22e-5ae4-9b4e-852e77d2efce

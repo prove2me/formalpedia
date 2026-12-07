@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_9d.Def_FewInnerTSP_State
 -- name    : FewInnerTSP_State
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:30:11.896597+00:00
 -- url     : https://prove2.me/theorems/c69de1b4-c50f-459a-8e93-f2cf9f316ce7
 -- title:

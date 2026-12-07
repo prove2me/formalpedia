@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_db.Thm_TIEMaximin_appendix_A_1
 -- name    : TIEMaximin.appendix_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:43:45.326849+00:00
 -- url     : https://prove2.me/theorems/ffdb9967-0af6-4a82-935c-2e81c411a04a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_b5.Thm_QubitFreqSensing_section_7_outcome
 -- name    : QubitFreqSensing.section_7_outcome
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:51.90488+00:00
 -- url     : https://prove2.me/theorems/21b56976-a946-4cbf-8a00-cc17f1b7b4aa
 -- title:

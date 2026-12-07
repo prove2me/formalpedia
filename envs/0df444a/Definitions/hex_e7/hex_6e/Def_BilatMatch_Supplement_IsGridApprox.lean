@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_6e.Def_BilatMatch_Supplement_IsGridApprox
 -- name    : BilatMatch_Supplement_IsGridApprox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:26:40.069936+00:00
 -- url     : https://prove2.me/theorems/e76e5eb3-97f0-43cb-9bd2-473abdb77fb6
 -- title:

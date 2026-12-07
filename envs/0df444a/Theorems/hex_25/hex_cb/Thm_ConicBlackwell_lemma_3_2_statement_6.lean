@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_cb.Thm_ConicBlackwell_lemma_3_2_statement_6
 -- name    : ConicBlackwell.lemma_3_2_statement_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:35.094054+00:00
 -- url     : https://prove2.me/theorems/25cbda86-c8a7-4ce8-acbb-f40300f2303a
 -- title:

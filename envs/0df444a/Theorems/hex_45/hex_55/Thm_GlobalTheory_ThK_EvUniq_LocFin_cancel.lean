@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_55.Thm_GlobalTheory_ThK_EvUniq_LocFin_cancel
 -- name    : GlobalTheory.ThK.EvUniq.LocFin.cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:43:48.088794+00:00
 -- url     : https://prove2.me/theorems/45555344-5e56-589c-be49-f43991b6c3d3

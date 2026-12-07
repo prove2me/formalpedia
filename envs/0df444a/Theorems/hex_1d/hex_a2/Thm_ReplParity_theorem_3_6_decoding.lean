@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_a2.Thm_ReplParity_theorem_3_6_decoding
 -- name    : ReplParity.theorem_3_6_decoding
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:51.051312+00:00
 -- url     : https://prove2.me/theorems/1da24d60-5ff5-4817-a77b-84d4ff5d00e8
 -- title:

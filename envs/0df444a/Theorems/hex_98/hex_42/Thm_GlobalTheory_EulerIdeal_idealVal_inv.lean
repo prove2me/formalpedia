@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_42.Thm_GlobalTheory_EulerIdeal_idealVal_inv
 -- name    : GlobalTheory.EulerIdeal.idealVal_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:19.999909+00:00
 -- url     : https://prove2.me/theorems/9842514b-3e84-5603-9aa5-bbd9e13b7f5a

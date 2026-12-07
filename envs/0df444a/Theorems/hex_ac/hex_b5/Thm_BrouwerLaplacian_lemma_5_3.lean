@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_b5.Thm_BrouwerLaplacian_lemma_5_3
 -- name    : BrouwerLaplacian.lemma_5_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:00:20.513323+00:00
 -- url     : https://prove2.me/theorems/acb5c935-4f65-4951-a1fe-81b502cf7951
 -- title:

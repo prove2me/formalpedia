@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_ad.Def_OptRobustCD_DirEdges
 -- name    : OptRobustCD_DirEdges
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:49:58.067031+00:00
 -- url     : https://prove2.me/theorems/42adba1b-9378-4f0e-b635-c22b731d1b53
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_40.Thm_ProcessingNetworks_MArP_theorem_D_26
 -- name    : ProcessingNetworks.MArP.theorem_D_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:11.42134+00:00
 -- url     : https://prove2.me/theorems/a740e1d8-4495-4882-ba2a-3252701a4786
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_84.Thm_GlobalTheory_LeviKInf_exists_kInf_isLevi
 -- name    : GlobalTheory.LeviKInf.exists_kInf_isLevi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:08:35.982909+00:00
 -- url     : https://prove2.me/theorems/d1844bd4-41a2-56d7-87e3-c32b7b0d59f8

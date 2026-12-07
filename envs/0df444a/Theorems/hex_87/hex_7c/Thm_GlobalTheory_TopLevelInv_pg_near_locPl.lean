@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7c.Thm_GlobalTheory_TopLevelInv_pg_near_locPl
 -- name    : GlobalTheory.TopLevelInv.pg_near_locPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:35.889067+00:00
 -- url     : https://prove2.me/theorems/877c14d7-dc9a-56fe-8730-3d13f1e43f0c

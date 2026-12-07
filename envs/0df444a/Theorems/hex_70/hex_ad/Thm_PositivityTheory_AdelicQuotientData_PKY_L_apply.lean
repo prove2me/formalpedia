@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ad.Thm_PositivityTheory_AdelicQuotientData_PKY_L_apply
 -- name    : PositivityTheory.AdelicQuotientData.PKY.L_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:09.466915+00:00
 -- url     : https://prove2.me/theorems/70adc914-59aa-593d-a20d-5d3791ef8026

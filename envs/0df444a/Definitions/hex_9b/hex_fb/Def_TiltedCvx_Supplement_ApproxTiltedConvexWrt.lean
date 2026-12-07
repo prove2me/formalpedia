@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_fb.Def_TiltedCvx_Supplement_ApproxTiltedConvexWrt
 -- name    : TiltedCvx_Supplement_ApproxTiltedConvexWrt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:24:36.431175+00:00
 -- url     : https://prove2.me/theorems/9bfb7fdd-2564-402f-841a-781c507e2ce8
 -- title:

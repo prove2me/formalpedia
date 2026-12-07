@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_f9.Thm_GlobalTheory_ThetaSchrCont_finSlice_mem
 -- name    : GlobalTheory.ThetaSchrCont.finSlice_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:19:07.326915+00:00
 -- url     : https://prove2.me/theorems/3af980f0-4ac0-53ba-a14a-6947cccf852b

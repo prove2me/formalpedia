@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ad.Thm_PositivityTheory_ThKF_rank_SB
 -- name    : PositivityTheory.ThKF.rank_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:20:03.949299+00:00
 -- url     : https://prove2.me/theorems/04ad152f-4674-54db-965d-7b5f4e2c5b0e

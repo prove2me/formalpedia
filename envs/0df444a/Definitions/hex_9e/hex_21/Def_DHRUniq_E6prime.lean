@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_21.Def_DHRUniq_E6prime
 -- name    : DHRUniq_E6prime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:58.97636+00:00
 -- url     : https://prove2.me/theorems/9e219656-9c68-41db-a1e6-5b8bd3de2d12
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_21.Thm_QGChasing_theorem_1_1
 -- name    : QGChasing.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:44.14697+00:00
 -- url     : https://prove2.me/theorems/6821b2bb-e55b-41f6-b9d9-8cef9117a35b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_41.Thm_P2M_GlobalTheory_LieVB_mono_lieIm__d12c031b0fb3
 -- name    : P2M_GlobalTheory_LieVB_mono_lieIm__d12c031b0fb3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:22.51037+00:00
 -- url     : https://prove2.me/theorems/2f4148c1-80b9-5a45-9575-d0309a741d98

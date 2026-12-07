@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_7b.Thm_PCNonBool_lemma_5_9
 -- name    : PCNonBool.lemma_5_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:41.423041+00:00
 -- url     : https://prove2.me/theorems/4e7b8454-20e3-404b-b1bf-24d8576974cf
 -- title:

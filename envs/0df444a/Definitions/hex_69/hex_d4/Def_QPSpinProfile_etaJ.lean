@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_d4.Def_QPSpinProfile_etaJ
 -- name    : QPSpinProfile_etaJ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:26:06.957249+00:00
 -- url     : https://prove2.me/theorems/69d473d8-87a2-4f44-a532-cf04847c2643
 -- title:

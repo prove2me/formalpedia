@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_a3.Def_RelaxedIndexability_discPow
 -- name    : RelaxedIndexability_discPow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:27.36964+00:00
 -- url     : https://prove2.me/theorems/a2a31715-adad-4243-8bbe-db47a32269f5
 -- title:

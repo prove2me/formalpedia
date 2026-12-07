@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_30.Thm_PopularMixed_mixed_fractional_bridge
 -- name    : PopularMixed.mixed_fractional_bridge
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:54.283071+00:00
 -- url     : https://prove2.me/theorems/2430ef56-1d9d-4221-9be6-fcfe3e237c1b
 -- title:

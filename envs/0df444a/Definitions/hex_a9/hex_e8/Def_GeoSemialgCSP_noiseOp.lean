@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_e8.Def_GeoSemialgCSP_noiseOp
 -- name    : GeoSemialgCSP_noiseOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:34.358203+00:00
 -- url     : https://prove2.me/theorems/a9e86c61-ef11-41a7-b9f8-c57b96c31ba7
 -- title:

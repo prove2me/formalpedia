@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_42.Thm_GlobalTheory_hasPotentialGoodReduction_of_finite_image_inertia
 -- name    : GlobalTheory.hasPotentialGoodReduction_of_finite_image_inertia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:03.045899+00:00
 -- url     : https://prove2.me/theorems/b0428b87-99f0-5265-9b91-788efb4d8afb

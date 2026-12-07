@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_e8.Thm_LocalSepDecomp_lemma_5_1
 -- name    : LocalSepDecomp.lemma_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:43:37.582201+00:00
 -- url     : https://prove2.me/theorems/d7e84861-4101-4ff2-aadc-1dd026d75422
 -- title:

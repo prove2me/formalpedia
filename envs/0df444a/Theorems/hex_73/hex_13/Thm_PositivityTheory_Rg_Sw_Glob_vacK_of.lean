@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_13.Thm_PositivityTheory_Rg_Sw_Glob_vacK_of
 -- name    : PositivityTheory.Rg.Sw.Glob.vacK_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:20:18.115483+00:00
 -- url     : https://prove2.me/theorems/7313406e-c802-5fb6-93f3-947d9f6d7110

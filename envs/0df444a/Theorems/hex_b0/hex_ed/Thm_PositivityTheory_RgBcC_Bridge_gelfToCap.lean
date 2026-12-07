@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_ed.Thm_PositivityTheory_RgBcC_Bridge_gelfToCap
 -- name    : PositivityTheory.RgBcC.Bridge.gelfToCap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:00.109478+00:00
 -- url     : https://prove2.me/theorems/b0edd646-cf79-500e-b3e9-1ea72e105031

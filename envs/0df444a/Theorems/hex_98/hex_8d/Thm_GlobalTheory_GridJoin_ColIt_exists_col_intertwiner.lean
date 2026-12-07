@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_8d.Thm_GlobalTheory_GridJoin_ColIt_exists_col_intertwiner
 -- name    : GlobalTheory.GridJoin.ColIt.exists_col_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:08.810482+00:00
 -- url     : https://prove2.me/theorems/988d7535-9fc5-5d6e-b34d-bc2c41d4b34f

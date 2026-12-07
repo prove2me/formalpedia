@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_b0.Def_FairFlows_Network
 -- name    : FairFlows_Network
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:18.923829+00:00
 -- url     : https://prove2.me/theorems/27b05677-4797-4e77-8073-9138f19de2d3
 -- title:

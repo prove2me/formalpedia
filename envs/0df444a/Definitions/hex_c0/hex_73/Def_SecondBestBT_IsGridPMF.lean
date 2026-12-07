@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_73.Def_SecondBestBT_IsGridPMF
 -- name    : SecondBestBT_IsGridPMF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:41.606914+00:00
 -- url     : https://prove2.me/theorems/c073f5da-f05c-4036-af95-1e823d1ceba1
 -- title:

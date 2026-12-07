@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_8c.Thm_RandOrderCSP_lemma_10_3
 -- name    : RandOrderCSP.lemma_10_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:09:57.705194+00:00
 -- url     : https://prove2.me/theorems/008cd6ce-834c-4b37-9e5d-dca634717511
 -- title:

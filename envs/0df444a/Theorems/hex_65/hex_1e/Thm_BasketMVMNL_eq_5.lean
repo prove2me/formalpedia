@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_1e.Thm_BasketMVMNL_eq_5
 -- name    : BasketMVMNL.eq_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:31:36.31627+00:00
 -- url     : https://prove2.me/theorems/651e2387-dad4-437f-85a6-c133ee6ffca9
 -- title:

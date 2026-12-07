@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_07.Def_IsotropicSpin_isotropicChannel
 -- name    : IsotropicSpin_isotropicChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:24:18.039369+00:00
 -- url     : https://prove2.me/theorems/d7079a16-3c6d-446e-a6b7-0a4942b82b6d
 -- title:

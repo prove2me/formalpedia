@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_0f.Thm_GSCoord_appendix_II_step_B
 -- name    : GSCoord.appendix_II_step_B
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:52.913033+00:00
 -- url     : https://prove2.me/theorems/b50fff32-ffee-4325-a2d4-e472d1e137cf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_ee.Thm_NondualOpt_seq_cover_le_sfat
 -- name    : NondualOpt.seq_cover_le_sfat
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:24.997619+00:00
 -- url     : https://prove2.me/theorems/0feecfd7-565d-4109-92f6-265125a32bdd
 -- title:

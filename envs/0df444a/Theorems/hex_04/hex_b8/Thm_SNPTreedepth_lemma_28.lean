@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_b8.Thm_SNPTreedepth_lemma_28
 -- name    : SNPTreedepth.lemma_28
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:54.168322+00:00
 -- url     : https://prove2.me/theorems/04b8eba6-6346-4fbc-a7f3-754232cdd768
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_5a.Def_ChenMaxEnt_groundEnergy
 -- name    : ChenMaxEnt_groundEnergy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:20:32.443492+00:00
 -- url     : https://prove2.me/theorems/875a492f-3dba-4405-94db-d694d4a06531
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_32.Def_SYKCavity_Hermite
 -- name    : SYKCavity_Hermite
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:43.832356+00:00
 -- url     : https://prove2.me/theorems/84321e5b-c0d7-4581-ad61-04f9b738154b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_8f.Def_UniqueOptScores_Fpred
 -- name    : UniqueOptScores_Fpred
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:24.619183+00:00
 -- url     : https://prove2.me/theorems/158ff0a1-ca6f-4ae5-87fe-bec559573d5e
 -- title:

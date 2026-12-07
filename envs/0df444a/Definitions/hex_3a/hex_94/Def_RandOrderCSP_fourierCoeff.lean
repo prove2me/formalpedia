@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_94.Def_RandOrderCSP_fourierCoeff
 -- name    : RandOrderCSP_fourierCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:06:21.811124+00:00
 -- url     : https://prove2.me/theorems/3a943a6f-004f-4e54-8445-bb2a0a7c2405
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_a1.Thm_OptHedgeGames_eq_35
 -- name    : OptHedgeGames.eq_35
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:43.040369+00:00
 -- url     : https://prove2.me/theorems/2da1cee3-4ac6-425d-989c-64954b7389dd
 -- title:

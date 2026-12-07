@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_63.Thm_GlobalTheory_CoefPsi_La_eq_hw
 -- name    : GlobalTheory.CoefPsi.La_eq_hw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:47:18.318416+00:00
 -- url     : https://prove2.me/theorems/e363310a-79dd-50b6-bafb-70d4ad1ea378

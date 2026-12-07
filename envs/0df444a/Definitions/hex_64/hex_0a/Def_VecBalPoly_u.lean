@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_0a.Def_VecBalPoly_u
 -- name    : VecBalPoly_u
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T23:11:48.426395+00:00
 -- url     : https://prove2.me/theorems/640a9822-5534-46ad-8671-c7a3b61ee27f
 -- title:

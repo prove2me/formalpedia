@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_7b.Def_SpectrumLB_jmCoeff
 -- name    : SpectrumLB_jmCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:37:08.859485+00:00
 -- url     : https://prove2.me/theorems/f07b2fe2-0626-44d1-87b2-f9d8be3ad81a
 -- title:

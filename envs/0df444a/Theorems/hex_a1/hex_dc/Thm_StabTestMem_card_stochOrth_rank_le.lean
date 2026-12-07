@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_dc.Thm_StabTestMem_card_stochOrth_rank_le
 -- name    : StabTestMem.card_stochOrth_rank_le
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:10:08.193445+00:00
 -- url     : https://prove2.me/theorems/a1dcb788-0b22-4ce3-9850-a7244696c255
 -- title:

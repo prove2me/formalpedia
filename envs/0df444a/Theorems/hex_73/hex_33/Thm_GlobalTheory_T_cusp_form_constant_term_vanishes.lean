@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_33.Thm_GlobalTheory_T_cusp_form_constant_term_vanishes
 -- name    : GlobalTheory.T.cusp_form_constant_term_vanishes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:16:03.911722+00:00
 -- url     : https://prove2.me/theorems/73338eeb-5a95-553c-ae1d-46b63ff24905

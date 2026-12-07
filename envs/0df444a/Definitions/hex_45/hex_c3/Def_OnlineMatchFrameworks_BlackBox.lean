@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_c3.Def_OnlineMatchFrameworks_BlackBox
 -- name    : OnlineMatchFrameworks_BlackBox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:01.269204+00:00
 -- url     : https://prove2.me/theorems/45c3dff8-8c53-4280-bf15-696106f560ac
 -- title:

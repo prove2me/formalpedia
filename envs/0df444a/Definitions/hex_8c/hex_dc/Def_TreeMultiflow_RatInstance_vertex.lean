@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_dc.Def_TreeMultiflow_RatInstance_vertex
 -- name    : TreeMultiflow_RatInstance_vertex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:54.347308+00:00
 -- url     : https://prove2.me/theorems/8cdce6e8-b14e-4e42-9a74-19d290fca737
 -- title:

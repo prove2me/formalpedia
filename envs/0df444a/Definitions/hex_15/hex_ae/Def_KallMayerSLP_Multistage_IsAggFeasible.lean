@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_ae.Def_KallMayerSLP_Multistage_IsAggFeasible
 -- name    : KallMayerSLP_Multistage_IsAggFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:18:49.586538+00:00
 -- url     : https://prove2.me/theorems/15ae8ba1-4fb3-48bf-af0a-f21623d83f1e
 -- title:

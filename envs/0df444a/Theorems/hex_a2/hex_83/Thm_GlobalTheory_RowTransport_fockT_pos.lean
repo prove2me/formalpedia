@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_83.Thm_GlobalTheory_RowTransport_fockT_pos
 -- name    : GlobalTheory.RowTransport.fockT_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:46.006529+00:00
 -- url     : https://prove2.me/theorems/a283a5d0-1e93-5ce0-b50b-1caedcee9cd4

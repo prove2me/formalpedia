@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_90.Def_ZeroExtensionGap_gapInstance
 -- name    : ZeroExtensionGap_gapInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:26.13987+00:00
 -- url     : https://prove2.me/theorems/e8901908-98c6-4ae9-9cd8-b3f4797a927e
 -- title:

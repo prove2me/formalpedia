@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_6a.Def_LearnManip_pathLaw
 -- name    : LearnManip_pathLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:30.786024+00:00
 -- url     : https://prove2.me/theorems/976abc2e-8699-496c-bc6c-a1dcc92989bd
 -- title:

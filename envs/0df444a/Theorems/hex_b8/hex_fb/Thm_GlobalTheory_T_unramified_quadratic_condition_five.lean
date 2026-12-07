@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_fb.Thm_GlobalTheory_T_unramified_quadratic_condition_five
 -- name    : GlobalTheory.T.unramified_quadratic_condition_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:42:28.519437+00:00
 -- url     : https://prove2.me/theorems/b8fb46c5-99d7-5c1f-a6e9-489f005ad257

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_73.Def_CongestionTaxes_rhoSup
 -- name    : CongestionTaxes_rhoSup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:31.309181+00:00
 -- url     : https://prove2.me/theorems/e273627e-9bc7-43de-b30d-4e9460492821
 -- title:

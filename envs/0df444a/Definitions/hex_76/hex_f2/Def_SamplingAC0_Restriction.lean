@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_f2.Def_SamplingAC0_Restriction
 -- name    : SamplingAC0_Restriction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:54.616185+00:00
 -- url     : https://prove2.me/theorems/76f2acd9-72ec-4b84-a8f1-40f8e131d33d
 -- title:

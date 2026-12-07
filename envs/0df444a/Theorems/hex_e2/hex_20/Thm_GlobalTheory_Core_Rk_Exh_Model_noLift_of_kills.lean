@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_20.Thm_GlobalTheory_Core_Rk_Exh_Model_noLift_of_kills
 -- name    : GlobalTheory.Core.Rk.Exh.Model.noLift_of_kills
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:05.75091+00:00
 -- url     : https://prove2.me/theorems/e220470e-ac31-5b9c-9fc4-833ad8322106

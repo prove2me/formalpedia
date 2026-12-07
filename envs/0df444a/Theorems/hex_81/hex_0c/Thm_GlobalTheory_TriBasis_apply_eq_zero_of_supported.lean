@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_0c.Thm_GlobalTheory_TriBasis_apply_eq_zero_of_supported
 -- name    : GlobalTheory.TriBasis.apply_eq_zero_of_supported
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:47.979429+00:00
 -- url     : https://prove2.me/theorems/810cb9ed-0038-561c-b1a6-78c141a779ec

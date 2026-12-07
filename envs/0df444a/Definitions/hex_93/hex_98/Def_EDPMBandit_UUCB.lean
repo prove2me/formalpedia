@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_98.Def_EDPMBandit_UUCB
 -- name    : EDPMBandit_UUCB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:32.28298+00:00
 -- url     : https://prove2.me/theorems/939810c9-cf7d-46f0-b043-7b97f50f012e
 -- title:

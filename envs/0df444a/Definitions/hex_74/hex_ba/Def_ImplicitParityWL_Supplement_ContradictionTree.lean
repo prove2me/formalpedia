@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_ba.Def_ImplicitParityWL_Supplement_ContradictionTree
 -- name    : ImplicitParityWL_Supplement_ContradictionTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:26:12.882089+00:00
 -- url     : https://prove2.me/theorems/74ba4892-713f-4995-984b-d2355e585ae3
 -- title:

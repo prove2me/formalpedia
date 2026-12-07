@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_52.Def_ChoresEFX_IsMfcpOutput
 -- name    : ChoresEFX_IsMfcpOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:18.655819+00:00
 -- url     : https://prove2.me/theorems/a452b29b-6fbd-4241-a961-b28efd17eb2e
 -- title:

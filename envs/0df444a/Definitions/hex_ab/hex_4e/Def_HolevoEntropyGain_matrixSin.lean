@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_4e.Def_HolevoEntropyGain_matrixSin
 -- name    : HolevoEntropyGain_matrixSin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:53.196849+00:00
 -- url     : https://prove2.me/theorems/ab4ee2d1-2ecb-4a14-a428-9dd7b8597224
 -- title:

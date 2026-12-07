@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_6a.Def_DoublyEffIP_Supplement_batchBits
 -- name    : DoublyEffIP_Supplement_batchBits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:40:12.548899+00:00
 -- url     : https://prove2.me/theorems/f66ad70e-5bab-40a8-b4c8-c84db6ac541c
 -- title:

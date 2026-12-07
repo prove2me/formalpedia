@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_8f.Thm_HMajConsensus_lemma_7_2_unique_strong_opinion
 -- name    : HMajConsensus.lemma_7_2_unique_strong_opinion
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:34.782851+00:00
 -- url     : https://prove2.me/theorems/968f3aa9-1ac2-44fd-a614-a0622f41320d
 -- title:

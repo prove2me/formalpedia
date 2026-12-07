@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_f9.Def_FairTeamContracts_optND
 -- name    : FairTeamContracts_optND
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:46.920415+00:00
 -- url     : https://prove2.me/theorems/daf9434f-e852-44f3-a4cd-73e154d910e4
 -- title:

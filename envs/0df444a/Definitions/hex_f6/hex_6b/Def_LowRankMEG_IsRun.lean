@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_6b.Def_LowRankMEG_IsRun
 -- name    : LowRankMEG_IsRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:47.931304+00:00
 -- url     : https://prove2.me/theorems/f66b04d3-31d9-4fb7-bc90-55c871fe0dfe
 -- title:

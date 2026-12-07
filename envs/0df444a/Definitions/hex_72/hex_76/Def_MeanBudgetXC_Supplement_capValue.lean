@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_76.Def_MeanBudgetXC_Supplement_capValue
 -- name    : MeanBudgetXC_Supplement_capValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:07:59.694681+00:00
 -- url     : https://prove2.me/theorems/7276a457-3417-4dd0-a76b-1b7b2020aa2b
 -- title:

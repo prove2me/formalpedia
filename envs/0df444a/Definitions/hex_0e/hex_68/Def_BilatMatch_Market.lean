@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_68.Def_BilatMatch_Market
 -- name    : BilatMatch_Market
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:14.051243+00:00
 -- url     : https://prove2.me/theorems/0e682c1b-0acc-4d51-960f-2206cf4256c2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_c0.Def_WildeQIT_ErasureClassical_errorProb
 -- name    : WildeQIT_ErasureClassical_errorProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:35.183555+00:00
 -- url     : https://prove2.me/theorems/8ec0c6fc-a847-48f0-a27b-8f316b702d1d
 -- title:

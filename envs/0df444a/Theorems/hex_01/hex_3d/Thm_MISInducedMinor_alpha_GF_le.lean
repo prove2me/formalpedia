@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_3d.Thm_MISInducedMinor_alpha_GF_le
 -- name    : MISInducedMinor.alpha_GF_le
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:53.506848+00:00
 -- url     : https://prove2.me/theorems/013d753e-788c-4ffb-a40c-dc83638a34e4
 -- title:

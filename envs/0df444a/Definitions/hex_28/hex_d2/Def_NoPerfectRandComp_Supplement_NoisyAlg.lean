@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_d2.Def_NoPerfectRandComp_Supplement_NoisyAlg
 -- name    : NoPerfectRandComp_Supplement_NoisyAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:16:31.645667+00:00
 -- url     : https://prove2.me/theorems/28d22af6-f990-4b38-a77b-504e92f32aab
 -- title:

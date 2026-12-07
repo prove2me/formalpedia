@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_47.Def_ConstrSOSP_IsSOSP
 -- name    : ConstrSOSP_IsSOSP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:21.055027+00:00
 -- url     : https://prove2.me/theorems/1d476a29-db3b-4fd8-beb8-bf4951ad3401
 -- title:

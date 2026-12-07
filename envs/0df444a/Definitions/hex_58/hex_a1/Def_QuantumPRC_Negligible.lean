@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_a1.Def_QuantumPRC_Negligible
 -- name    : QuantumPRC_Negligible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:04.769526+00:00
 -- url     : https://prove2.me/theorems/58a1d6f6-9b21-4848-b122-4f02e3ee308d
 -- title:

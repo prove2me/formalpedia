@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_eb.Def_FairFacilityLoc_groupScore
 -- name    : FairFacilityLoc_groupScore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:13:51.505226+00:00
 -- url     : https://prove2.me/theorems/0beb54f8-ed2b-4158-9460-3a72d94eb3a3
 -- title:

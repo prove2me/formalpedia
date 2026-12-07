@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_01.Def_LinMaxLoad_Supplement_injProb
 -- name    : LinMaxLoad_Supplement_injProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:21:37.246031+00:00
 -- url     : https://prove2.me/theorems/4e01049a-5384-4a66-ac5d-5637c5c03cb1
 -- title:

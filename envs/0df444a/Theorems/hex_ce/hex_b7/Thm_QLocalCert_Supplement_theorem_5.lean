@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_b7.Thm_QLocalCert_Supplement_theorem_5
 -- name    : QLocalCert.Supplement.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:40:31.605229+00:00
 -- url     : https://prove2.me/theorems/ceb71177-a8cc-4d66-9c80-d56190f9e939
 -- title:

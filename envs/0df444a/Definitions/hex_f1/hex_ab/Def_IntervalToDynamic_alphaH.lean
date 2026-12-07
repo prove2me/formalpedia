@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_ab.Def_IntervalToDynamic_alphaH
 -- name    : IntervalToDynamic_alphaH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:39.65604+00:00
 -- url     : https://prove2.me/theorems/f1ab6866-fc41-4403-bdc7-4749e135b580
 -- title:

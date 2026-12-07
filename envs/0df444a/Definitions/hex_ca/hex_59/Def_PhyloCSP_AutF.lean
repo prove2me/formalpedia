@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_59.Def_PhyloCSP_AutF
 -- name    : PhyloCSP_AutF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:22:53.300246+00:00
 -- url     : https://prove2.me/theorems/ca592175-3c8a-4962-9818-ca7d3380df98
 -- title:

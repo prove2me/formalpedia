@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_6d.Thm_SecondBestBT_Supplement_theorem_5_13
 -- name    : SecondBestBT.Supplement.theorem_5_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:39:30.738632+00:00
 -- url     : https://prove2.me/theorems/a26defb0-bd83-4d6b-9221-f5cfc1c2d5a2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_b5.Def_KashUpgrade_OLStep
 -- name    : KashUpgrade_OLStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:56.834757+00:00
 -- url     : https://prove2.me/theorems/7bb571b5-5b85-46cf-91db-5978be872945
 -- title:

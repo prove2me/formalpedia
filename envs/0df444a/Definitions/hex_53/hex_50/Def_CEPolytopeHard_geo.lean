@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_50.Def_CEPolytopeHard_geo
 -- name    : CEPolytopeHard_geo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:28.18878+00:00
 -- url     : https://prove2.me/theorems/53507947-4470-4671-a24b-dc8d3a85695c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_34.Def_RepairSched_Model_allocSet
 -- name    : RepairSched_Model_allocSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:09.948334+00:00
 -- url     : https://prove2.me/theorems/533464de-3a91-4970-a758-6df570b8f428
 -- title:

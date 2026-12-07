@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_3f.Thm_CatalystQLB_Query_space_bounded_query_lower_bound
 -- name    : CatalystQLB.Query.space_bounded_query_lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:23:14.466594+00:00
 -- url     : https://prove2.me/theorems/383fe1eb-9251-42d2-9c63-2ed64d4f6d15
 -- title:

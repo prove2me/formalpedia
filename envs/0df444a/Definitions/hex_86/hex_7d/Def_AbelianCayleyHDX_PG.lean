@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_7d.Def_AbelianCayleyHDX_PG
 -- name    : AbelianCayleyHDX_PG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:31:08.999458+00:00
 -- url     : https://prove2.me/theorems/867df3e1-62a2-40ee-8ff7-95796dbb2d92
 -- title:

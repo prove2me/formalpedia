@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_7f.Thm_GlobalTheory_JointHarm_exists_ioP
 -- name    : GlobalTheory.JointHarm.exists_ioP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:11:05.971203+00:00
 -- url     : https://prove2.me/theorems/627f896b-829a-597b-9465-c46e882ff3a2

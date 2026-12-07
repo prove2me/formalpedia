@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_fb.Def_QuantumLTF_Membership_Supplement_majOracle
 -- name    : QuantumLTF_Membership_Supplement_majOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:32:25.722192+00:00
 -- url     : https://prove2.me/theorems/15fb5ef1-b86e-43ce-8ddf-27b3ecaeeb61
 -- title:

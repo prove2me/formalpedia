@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_39.Def_SecondBestMatch_lagrangianValue
 -- name    : SecondBestMatch_lagrangianValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:21:18.665062+00:00
 -- url     : https://prove2.me/theorems/c93985ea-d05d-46f1-8817-9be130101ead
 -- title:

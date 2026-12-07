@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_70.Def_QPVEntanglement_bb84TestProb
 -- name    : QPVEntanglement_bb84TestProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:33:52.769682+00:00
 -- url     : https://prove2.me/theorems/c670115f-8262-422c-b5fb-1b591dccf1d1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_a6.Thm_MultiStageAlloc_Supplement_theorem_3
 -- name    : MultiStageAlloc.Supplement.theorem_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:23:05.460773+00:00
 -- url     : https://prove2.me/theorems/30a611c6-3e72-4ea2-b6f5-b900e4add9ea
 -- title:

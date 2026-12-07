@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_4d.Thm_KhintchineTwoRegime_corollary_1
 -- name    : KhintchineTwoRegime.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:10.249415+00:00
 -- url     : https://prove2.me/theorems/a54d3149-3cd3-4e2d-b1b9-380750ba1ea5
 -- title:

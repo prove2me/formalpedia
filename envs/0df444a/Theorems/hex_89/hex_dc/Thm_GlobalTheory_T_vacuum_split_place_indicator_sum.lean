@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_dc.Thm_GlobalTheory_T_vacuum_split_place_indicator_sum
 -- name    : GlobalTheory.T.vacuum_split_place_indicator_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:39:57.857582+00:00
 -- url     : https://prove2.me/theorems/89dc8db5-4bdd-55ff-a57a-1bec6068acea

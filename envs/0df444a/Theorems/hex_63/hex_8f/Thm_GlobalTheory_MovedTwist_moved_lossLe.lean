@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_8f.Thm_GlobalTheory_MovedTwist_moved_lossLe
 -- name    : GlobalTheory.MovedTwist.moved_lossLe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:03.775624+00:00
 -- url     : https://prove2.me/theorems/638f68eb-0e68-5a1a-9631-b815d0931bbd

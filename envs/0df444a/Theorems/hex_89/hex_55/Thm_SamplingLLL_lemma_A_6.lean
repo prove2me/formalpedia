@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_55.Thm_SamplingLLL_lemma_A_6
 -- name    : SamplingLLL.lemma_A_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:56.556193+00:00
 -- url     : https://prove2.me/theorems/89555476-c533-4c26-b7ee-da2c785a542f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_55.Def_FASTournament_M5
 -- name    : FASTournament_M5
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:23.575079+00:00
 -- url     : https://prove2.me/theorems/70550ce9-bd8c-4483-9bd4-4f6064c196d9
 -- title:

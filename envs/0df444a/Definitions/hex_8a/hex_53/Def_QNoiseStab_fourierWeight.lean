@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_53.Def_QNoiseStab_fourierWeight
 -- name    : QNoiseStab_fourierWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:44.403551+00:00
 -- url     : https://prove2.me/theorems/8a538135-6322-41b9-9b19-8086b1faec63
 -- title:

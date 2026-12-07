@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_7e.Def_DIObliviousTransfer_SelData
 -- name    : DIObliviousTransfer_SelData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:08:06.959618+00:00
 -- url     : https://prove2.me/theorems/f67e7151-9bc7-4253-b79f-ecad7ddfeeb6
 -- title:

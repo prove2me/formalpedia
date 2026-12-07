@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_11.Def_QuantumKtSoI_Supplement_StarLanguage
 -- name    : QuantumKtSoI_Supplement_StarLanguage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:32:07.251711+00:00
 -- url     : https://prove2.me/theorems/bf11574f-56fe-40c8-8ca0-cb571b9e5e96
 -- title:

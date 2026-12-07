@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_0d.Def_AbelianCayleyHDX_IsTranslationInvariant
 -- name    : AbelianCayleyHDX_IsTranslationInvariant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:25:54.107402+00:00
 -- url     : https://prove2.me/theorems/700d9d4d-7b3b-47ac-b603-99ed3a7885d3
 -- title:

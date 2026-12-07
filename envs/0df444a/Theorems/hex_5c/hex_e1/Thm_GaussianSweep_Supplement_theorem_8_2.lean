@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_e1.Thm_GaussianSweep_Supplement_theorem_8_2
 -- name    : GaussianSweep.Supplement.theorem_8_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:42:04.576357+00:00
 -- url     : https://prove2.me/theorems/5ce14d3e-c7b9-4f34-8b2f-f1359ea8d644
 -- title:

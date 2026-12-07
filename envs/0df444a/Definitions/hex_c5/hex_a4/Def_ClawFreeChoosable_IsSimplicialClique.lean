@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_a4.Def_ClawFreeChoosable_IsSimplicialClique
 -- name    : ClawFreeChoosable_IsSimplicialClique
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:29.263022+00:00
 -- url     : https://prove2.me/theorems/c5a4d8af-0f26-4fe7-a083-455bfe42bc44
 -- title:

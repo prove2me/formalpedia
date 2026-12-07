@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_79.Def_SmallBiasPRF_GeneratesBiasedSpace
 -- name    : SmallBiasPRF_GeneratesBiasedSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:09:38.598664+00:00
 -- url     : https://prove2.me/theorems/23799724-2503-4b18-a625-39a9bbb865f6
 -- title:

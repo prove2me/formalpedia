@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_2f.Thm_OptGaussTomo_theorem_D_15
 -- name    : OptGaussTomo.theorem_D_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:40.573473+00:00
 -- url     : https://prove2.me/theorems/aa2f565d-601a-4091-b61b-a71b0e4898a0
 -- title:

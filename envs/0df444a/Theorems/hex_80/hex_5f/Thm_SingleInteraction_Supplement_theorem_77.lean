@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_5f.Thm_SingleInteraction_Supplement_theorem_77
 -- name    : SingleInteraction.Supplement.theorem_77
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:15:00.58712+00:00
 -- url     : https://prove2.me/theorems/805fc2c6-696f-41e7-853c-9c3112f6ba1a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_7b.Def_SurrogateOps_UnifBddAt
 -- name    : SurrogateOps_UnifBddAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:49:59.106759+00:00
 -- url     : https://prove2.me/theorems/b27be5c3-45f9-445b-b494-0fe79da83715
 -- title:

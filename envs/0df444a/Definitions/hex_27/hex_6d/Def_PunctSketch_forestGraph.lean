@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_6d.Def_PunctSketch_forestGraph
 -- name    : PunctSketch_forestGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:33.210197+00:00
 -- url     : https://prove2.me/theorems/276d8bec-f7a1-4dba-aaba-08fb26182a91
 -- title:

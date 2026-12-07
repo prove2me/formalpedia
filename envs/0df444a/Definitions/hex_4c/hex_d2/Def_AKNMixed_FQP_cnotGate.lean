@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_d2.Def_AKNMixed_FQP_cnotGate
 -- name    : AKNMixed_FQP_cnotGate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:58.980077+00:00
 -- url     : https://prove2.me/theorems/4cd279c4-3ec2-4949-b10c-53c32851002a
 -- title:

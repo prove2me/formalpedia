@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_78.Def_TreeCoverLB_IsFracMatching
 -- name    : TreeCoverLB_IsFracMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:00.28161+00:00
 -- url     : https://prove2.me/theorems/3a780d4d-f632-482e-9230-88cdb5bf31a7
 -- title:

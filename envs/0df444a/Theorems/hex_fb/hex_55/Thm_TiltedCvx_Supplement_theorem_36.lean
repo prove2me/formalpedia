@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_55.Thm_TiltedCvx_Supplement_theorem_36
 -- name    : TiltedCvx.Supplement.theorem_36
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:37:31.225084+00:00
 -- url     : https://prove2.me/theorems/fb55bdc3-f013-4d16-b0a6-c2c4250880e7
 -- title:

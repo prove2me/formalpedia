@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_f2.Thm_TransvectionMixing_proposition_5_8_mixing_from_four_shears
 -- name    : TransvectionMixing.proposition_5_8_mixing_from_four_shears
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:21:19.52368+00:00
 -- url     : https://prove2.me/theorems/62f29967-ef70-4fe1-a6a3-11fc16395f2f
 -- title:

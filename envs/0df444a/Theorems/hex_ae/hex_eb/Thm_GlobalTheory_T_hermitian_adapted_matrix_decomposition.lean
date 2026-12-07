@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_eb.Thm_GlobalTheory_T_hermitian_adapted_matrix_decomposition
 -- name    : GlobalTheory.T.hermitian_adapted_matrix_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:55:25.785042+00:00
 -- url     : https://prove2.me/theorems/aeeb7834-8e44-5d5f-a6a2-85b51cf6439c

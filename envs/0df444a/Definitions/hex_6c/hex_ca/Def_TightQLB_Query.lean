@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_ca.Def_TightQLB_Query
 -- name    : TightQLB_Query
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T01:59:57.607794+00:00
 -- url     : https://prove2.me/theorems/6ccadc87-3dbe-4961-a953-ab1497a93f8e
 -- title:

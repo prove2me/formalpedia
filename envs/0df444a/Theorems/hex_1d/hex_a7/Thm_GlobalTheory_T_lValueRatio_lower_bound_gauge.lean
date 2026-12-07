@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_a7.Thm_GlobalTheory_T_lValueRatio_lower_bound_gauge
 -- name    : GlobalTheory.T.lValueRatio_lower_bound_gauge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:23:30.611625+00:00
 -- url     : https://prove2.me/theorems/1da724ab-b876-5aad-8125-63b3261c2102

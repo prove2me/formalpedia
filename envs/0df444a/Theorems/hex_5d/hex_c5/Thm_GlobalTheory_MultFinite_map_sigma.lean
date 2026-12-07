@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c5.Thm_GlobalTheory_MultFinite_map_sigma
 -- name    : GlobalTheory.MultFinite.map_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:48:02.213227+00:00
 -- url     : https://prove2.me/theorems/5dc54756-1f66-5d5d-8e6d-df3552926fca

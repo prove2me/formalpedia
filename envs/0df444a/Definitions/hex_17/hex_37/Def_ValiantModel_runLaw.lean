@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_37.Def_ValiantModel_runLaw
 -- name    : ValiantModel_runLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:49.260423+00:00
 -- url     : https://prove2.me/theorems/173790f3-0dda-4102-9d87-2c495ce3617e
 -- title:

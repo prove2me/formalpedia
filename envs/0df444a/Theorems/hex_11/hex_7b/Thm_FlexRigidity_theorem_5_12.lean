@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_7b.Thm_FlexRigidity_theorem_5_12
 -- name    : FlexRigidity.theorem_5_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:56.848274+00:00
 -- url     : https://prove2.me/theorems/117b34dd-8b94-49e0-884e-960f7a6e56c5
 -- title:

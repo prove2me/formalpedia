@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_ec.Def_SalesEffort_Model
 -- name    : SalesEffort_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:14:55.197857+00:00
 -- url     : https://prove2.me/theorems/19ec0fd9-72c8-41fa-9154-c196af820bf5
 -- title:

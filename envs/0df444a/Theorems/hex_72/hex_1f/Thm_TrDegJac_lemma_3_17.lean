@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_1f.Thm_TrDegJac_lemma_3_17
 -- name    : TrDegJac.lemma_3_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:55.473514+00:00
 -- url     : https://prove2.me/theorems/721f6145-9e36-4abc-991d-e55aad060559
 -- title:

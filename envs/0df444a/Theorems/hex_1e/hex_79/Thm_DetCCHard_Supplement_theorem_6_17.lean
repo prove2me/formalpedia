@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_79.Thm_DetCCHard_Supplement_theorem_6_17
 -- name    : DetCCHard.Supplement.theorem_6_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:00:03.453929+00:00
 -- url     : https://prove2.me/theorems/1e79a63b-9373-4800-a4ee-e2765427eab1
 -- title:

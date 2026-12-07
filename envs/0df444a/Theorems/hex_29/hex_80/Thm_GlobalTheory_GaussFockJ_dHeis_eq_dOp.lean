@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_80.Thm_GlobalTheory_GaussFockJ_dHeis_eq_dOp
 -- name    : GlobalTheory.GaussFockJ.dHeis_eq_dOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:50:32.162996+00:00
 -- url     : https://prove2.me/theorems/2980f446-13f4-5c29-99ee-f1e329560053

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b4.Thm_GlobalTheory_WeilAdm_fintrans_cont
 -- name    : GlobalTheory.WeilAdm.fintrans_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:26.275703+00:00
 -- url     : https://prove2.me/theorems/c7b4f308-c7d7-50ab-893b-285a5668a162

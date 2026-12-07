@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_d7.Thm_GlobalTheory_CompanionTheory_PsiCondLoc_finite_bad
 -- name    : GlobalTheory.CompanionTheory.PsiCondLoc.finite_bad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:24:41.84468+00:00
 -- url     : https://prove2.me/theorems/1cd7b4e6-2456-5cda-8948-373a910e7d8d

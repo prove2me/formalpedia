@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_9d.Thm_MalleableSched_pseudoforest_orientation
 -- name    : MalleableSched.pseudoforest_orientation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:53.521924+00:00
 -- url     : https://prove2.me/theorems/649d6163-2337-4955-8a61-b6e7ca93a334
 -- title:

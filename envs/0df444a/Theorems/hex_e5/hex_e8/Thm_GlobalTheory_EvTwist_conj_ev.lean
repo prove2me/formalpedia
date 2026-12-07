@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e8.Thm_GlobalTheory_EvTwist_conj_ev
 -- name    : GlobalTheory.EvTwist.conj_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:18.41735+00:00
 -- url     : https://prove2.me/theorems/e5e89e16-5987-5d65-b05b-8f9e5e5d8abc

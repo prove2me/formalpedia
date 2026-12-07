@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_83.Def_BBPSSW_Distill_recurrenceMap
 -- name    : BBPSSW_Distill_recurrenceMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:41.465989+00:00
 -- url     : https://prove2.me/theorems/2a83e6fc-836a-47c6-95d0-e61e1c655880
 -- title:

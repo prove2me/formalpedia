@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_84.Thm_BauerleRiederMDP_PartialObs_theorem_6_1_1
 -- name    : BauerleRiederMDP.PartialObs.theorem_6_1_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:05:25.8312+00:00
 -- url     : https://prove2.me/theorems/4784dbe2-422d-4b87-80aa-0a898e9809e3
 -- title:

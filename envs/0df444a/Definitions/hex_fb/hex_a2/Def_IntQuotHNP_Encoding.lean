@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_a2.Def_IntQuotHNP_Encoding
 -- name    : IntQuotHNP_Encoding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:11.063901+00:00
 -- url     : https://prove2.me/theorems/fba2a3a9-7d8d-4e69-b707-a5b599cbcaef
 -- title:

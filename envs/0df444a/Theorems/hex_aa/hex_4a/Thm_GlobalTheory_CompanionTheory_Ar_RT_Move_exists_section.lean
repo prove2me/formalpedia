@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_4a.Thm_GlobalTheory_CompanionTheory_Ar_RT_Move_exists_section
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Move.exists_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:37.769379+00:00
 -- url     : https://prove2.me/theorems/aa4aaaad-5a56-5d0d-a407-1da6671f73b7

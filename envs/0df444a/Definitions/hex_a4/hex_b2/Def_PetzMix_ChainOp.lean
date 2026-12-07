@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_b2.Def_PetzMix_ChainOp
 -- name    : PetzMix_ChainOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:08:56.717779+00:00
 -- url     : https://prove2.me/theorems/a4b264e9-a39f-4877-9e1a-4d06ea2c9ccc
 -- title:

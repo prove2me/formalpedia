@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_ca.Def_MaskedLinx_linxMatrix
 -- name    : MaskedLinx_linxMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:39:18.704527+00:00
 -- url     : https://prove2.me/theorems/fecaf36d-e621-44b1-afcb-802f429dc572
 -- title:

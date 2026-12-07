@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_f9.Def_ProxFlatIP_Kappa
 -- name    : ProxFlatIP_Kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:14:25.341004+00:00
 -- url     : https://prove2.me/theorems/07f98d94-250a-433d-b5c6-848c8f3030a4
 -- title:

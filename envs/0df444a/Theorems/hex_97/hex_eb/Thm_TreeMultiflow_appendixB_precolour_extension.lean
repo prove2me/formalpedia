@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_eb.Thm_TreeMultiflow_appendixB_precolour_extension
 -- name    : TreeMultiflow.appendixB_precolour_extension
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:17.753053+00:00
 -- url     : https://prove2.me/theorems/97eb66da-9d5d-4c87-8605-7e99641e351e
 -- title:

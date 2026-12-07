@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_37.Thm_SmoothedMIS_Supplement_theorem_5_8
 -- name    : SmoothedMIS.Supplement.theorem_5_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:39:45.342406+00:00
 -- url     : https://prove2.me/theorems/9e37a3eb-8465-4f31-b547-07f5ca68c1bc
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_80.Thm_LabelSymmetricCollision215_Collision_lemma_3_3
 -- name    : LabelSymmetricCollision215.Collision.lemma_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:57:47.06355+00:00
 -- url     : https://prove2.me/theorems/99802d4b-b4c0-4b0f-a794-709a0f4d3340

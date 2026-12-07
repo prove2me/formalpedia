@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_5e.Def_LaconicBarrier_IOScheme
 -- name    : LaconicBarrier_IOScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:50.448665+00:00
 -- url     : https://prove2.me/theorems/7c5e68eb-639d-44af-bac0-6a264254c3b0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_cc.Thm_RobustFcstAgg_theorem_5
 -- name    : RobustFcstAgg.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:02:32.645748+00:00
 -- url     : https://prove2.me/theorems/b2cc4bee-7a7d-439f-8410-3212fd690c77
 -- title:

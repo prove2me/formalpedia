@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_91.Def_FreeSpencer_transport
 -- name    : FreeSpencer_transport
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:03:52.664118+00:00
 -- url     : https://prove2.me/theorems/29914948-7731-4594-bde5-7aed1fa1d18b
 -- title:

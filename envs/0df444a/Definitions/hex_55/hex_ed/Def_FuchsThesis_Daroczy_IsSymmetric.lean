@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_ed.Def_FuchsThesis_Daroczy_IsSymmetric
 -- name    : FuchsThesis_Daroczy_IsSymmetric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:32.54091+00:00
 -- url     : https://prove2.me/theorems/55ed0243-23fb-46b9-9b86-1a218b6102eb
 -- title:

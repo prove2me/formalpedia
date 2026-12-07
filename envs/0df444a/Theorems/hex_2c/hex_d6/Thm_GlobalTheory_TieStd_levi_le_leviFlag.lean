@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_d6.Thm_GlobalTheory_TieStd_levi_le_leviFlag
 -- name    : GlobalTheory.TieStd.levi_le_leviFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:13:55.510155+00:00
 -- url     : https://prove2.me/theorems/2cd65e6a-37ac-5b43-b7dd-beed8930b512

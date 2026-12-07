@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_16.Thm_GlobalTheory_T_isFlagUnipotentMatrix_pi_iff_forall_eval
 -- name    : GlobalTheory.T.isFlagUnipotentMatrix_pi_iff_forall_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:36.449234+00:00
 -- url     : https://prove2.me/theorems/86169b4c-cf98-5a00-8986-c1edc93d78a8

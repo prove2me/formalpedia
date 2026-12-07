@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_be.Thm_GlobalTheory_AdelicSvNQuad_realised_unip
 -- name    : GlobalTheory.AdelicSvNQuad.realised_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:19:17.196647+00:00
 -- url     : https://prove2.me/theorems/d3be4c84-1487-5ba9-a665-3d899106e6a1

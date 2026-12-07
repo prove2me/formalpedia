@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_bc.Def_AgnGaussTomo_grouped
 -- name    : AgnGaussTomo_grouped
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:55.888525+00:00
 -- url     : https://prove2.me/theorems/14bcf6cf-40b6-4a6b-86e3-7085d46a3f3b
 -- title:

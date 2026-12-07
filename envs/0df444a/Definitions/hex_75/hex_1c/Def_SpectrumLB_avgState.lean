@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_1c.Def_SpectrumLB_avgState
 -- name    : SpectrumLB_avgState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:56.417915+00:00
 -- url     : https://prove2.me/theorems/751c2e5a-2f20-4980-b3ac-c0c4ef5fd7ec
 -- title:

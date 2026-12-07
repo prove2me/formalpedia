@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_2d.Thm_VolunteerNotify_Supplement_lemma_6
 -- name    : VolunteerNotify.Supplement.lemma_6
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:26:50.294397+00:00
 -- url     : https://prove2.me/theorems/bb2d6057-1a03-4e30-8d7d-aad9eff7881b
 -- title:

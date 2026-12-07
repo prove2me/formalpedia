@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_fe.Thm_OnDemandCoord_claim_2
 -- name    : OnDemandCoord.claim_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:04.991251+00:00
 -- url     : https://prove2.me/theorems/44fe85a0-92e2-49c6-a2e5-a9e3d5015266
 -- title:

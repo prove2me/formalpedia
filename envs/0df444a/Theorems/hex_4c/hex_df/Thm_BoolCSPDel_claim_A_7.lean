@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_df.Thm_BoolCSPDel_claim_A_7
 -- name    : BoolCSPDel.claim_A_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:48.958207+00:00
 -- url     : https://prove2.me/theorems/4cdf3540-d212-4ecb-94b7-2ee2916933c2
 -- title:

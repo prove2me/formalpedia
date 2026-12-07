@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_db.Def_LindbladShallow_routing
 -- name    : LindbladShallow_routing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:21:58.204743+00:00
 -- url     : https://prove2.me/theorems/06dbbd87-6571-40e8-a55b-6ce5681e502f
 -- title:

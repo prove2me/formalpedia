@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_d9.Thm_FreeOrderEPTAS_corollary_3_3
 -- name    : FreeOrderEPTAS.corollary_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:34.174953+00:00
 -- url     : https://prove2.me/theorems/61d9bedf-30a6-4628-b461-4a63695329d3
 -- title:

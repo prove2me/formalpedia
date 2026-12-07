@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_69.Def_PrivGaussMS_Statistics
 -- name    : PrivGaussMS_Statistics
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:49.858466+00:00
 -- url     : https://prove2.me/theorems/e269535f-1f26-41c8-b6a5-7fa71ed911db
 -- title:

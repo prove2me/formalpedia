@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_61.Def_HZTractability_Lp
 -- name    : HZTractability_Lp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:51.098193+00:00
 -- url     : https://prove2.me/theorems/6a61a7d2-657a-460f-a0c7-0ccea3daceca
 -- title:

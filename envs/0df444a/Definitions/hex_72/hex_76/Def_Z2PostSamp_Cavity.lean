@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_76.Def_Z2PostSamp_Cavity
 -- name    : Z2PostSamp_Cavity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:02.224215+00:00
 -- url     : https://prove2.me/theorems/727677f4-3aa6-4789-abe1-305a3dadb107
 -- title:

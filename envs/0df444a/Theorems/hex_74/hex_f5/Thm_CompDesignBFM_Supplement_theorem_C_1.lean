@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_f5.Thm_CompDesignBFM_Supplement_theorem_C_1
 -- name    : CompDesignBFM.Supplement.theorem_C_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:07:56.183463+00:00
 -- url     : https://prove2.me/theorems/74f5090d-8961-493b-9b82-bb362ff5ae9a
 -- title:

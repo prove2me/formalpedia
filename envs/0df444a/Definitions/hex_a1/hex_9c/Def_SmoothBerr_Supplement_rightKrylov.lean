@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_9c.Def_SmoothBerr_Supplement_rightKrylov
 -- name    : SmoothBerr_Supplement_rightKrylov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:53:46.770798+00:00
 -- url     : https://prove2.me/theorems/a19c0529-470c-42f4-821a-5cb1280e8c1d
 -- title:

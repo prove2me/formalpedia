@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_93.Def_SurrogateOps_GradAccNear
 -- name    : SurrogateOps_GradAccNear
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:49:58.245267+00:00
 -- url     : https://prove2.me/theorems/6c938bc1-4e22-4d27-8bae-3f1efa67cf11
 -- title:

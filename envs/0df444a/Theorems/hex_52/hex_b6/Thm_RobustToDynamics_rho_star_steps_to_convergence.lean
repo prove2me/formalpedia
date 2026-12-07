@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_b6.Thm_RobustToDynamics_rho_star_steps_to_convergence
 -- name    : RobustToDynamics.rho_star_steps_to_convergence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:45.178502+00:00
 -- url     : https://prove2.me/theorems/52b6bf6b-fa38-4b75-97da-53deff2d0dca
 -- title:

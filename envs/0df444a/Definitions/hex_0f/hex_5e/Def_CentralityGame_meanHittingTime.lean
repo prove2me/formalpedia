@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_5e.Def_CentralityGame_meanHittingTime
 -- name    : CentralityGame_meanHittingTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:42.915998+00:00
 -- url     : https://prove2.me/theorems/0f5ee997-3033-4546-b4d9-1b51167144cf
 -- title:

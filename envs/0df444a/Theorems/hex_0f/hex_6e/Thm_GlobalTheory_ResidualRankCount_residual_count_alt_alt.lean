@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_6e.Thm_GlobalTheory_ResidualRankCount_residual_count_alt_alt
 -- name    : GlobalTheory.ResidualRankCount.residual_count_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:11:12.367919+00:00
 -- url     : https://prove2.me/theorems/0f6e3f23-782f-5211-8101-58fddc7529c7

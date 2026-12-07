@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_77.Thm_GlobalTheory_T_polynomialFock_dense_archimedeanSchwartz
 -- name    : GlobalTheory.T.polynomialFock_dense_archimedeanSchwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:02:33.629023+00:00
 -- url     : https://prove2.me/theorems/ce7717b8-23e2-5043-8c50-78411ed62641

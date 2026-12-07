@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_ec.Def_EffRobustLearn_weightVec
 -- name    : EffRobustLearn_weightVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:38:16.688049+00:00
 -- url     : https://prove2.me/theorems/d0eccfb9-a0ad-42c0-ab03-87067171dd9f
 -- title:

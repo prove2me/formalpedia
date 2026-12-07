@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_79.Thm_TolProdTest_Supplement_theorem_4_1
 -- name    : TolProdTest.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:09:06.803559+00:00
 -- url     : https://prove2.me/theorems/bc799bcd-9ab9-4f27-90bb-9a961a59285c
 -- title:

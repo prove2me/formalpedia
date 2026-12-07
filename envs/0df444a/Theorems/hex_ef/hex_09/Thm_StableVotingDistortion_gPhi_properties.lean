@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_09.Thm_StableVotingDistortion_gPhi_properties
 -- name    : StableVotingDistortion.gPhi_properties
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:06:12.535221+00:00
 -- url     : https://prove2.me/theorems/ef090c05-bc6a-4229-b203-69886f1f4ecb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_a6.Thm_CombOpt_MinCut_theorem_3_36
 -- name    : CombOpt.MinCut.theorem_3_36
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:37.630994+00:00
 -- url     : https://prove2.me/theorems/b8a686e2-9ea8-450a-8d8c-4b35fd26b738
 -- title:

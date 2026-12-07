@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_b8.Thm_NonadaptiveSFT_lemma_14
 -- name    : NonadaptiveSFT.lemma_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:38.22946+00:00
 -- url     : https://prove2.me/theorems/61b8e0a9-25d5-4739-bd7b-7f4b72ac5400
 -- title:

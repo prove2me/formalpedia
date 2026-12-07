@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_8a.Thm_AgnosticTNS_corollary_2_7
 -- name    : AgnosticTNS.corollary_2_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:34.379957+00:00
 -- url     : https://prove2.me/theorems/b78a3a41-9d0e-429d-ba8c-fc6f87f1cd09
 -- title:

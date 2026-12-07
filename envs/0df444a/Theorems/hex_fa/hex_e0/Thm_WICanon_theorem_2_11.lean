@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_e0.Thm_WICanon_theorem_2_11
 -- name    : WICanon.theorem_2_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:06.993908+00:00
 -- url     : https://prove2.me/theorems/fae06ace-124f-4369-a0e2-aa4490e06339
 -- title:

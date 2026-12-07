@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_e6.Thm_GlobalTheory_CentralShift_exists_isCentralShift_five
 -- name    : GlobalTheory.CentralShift.exists_isCentralShift_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:56.61229+00:00
 -- url     : https://prove2.me/theorems/7be6581d-4ac8-50a0-8021-34667dee14d7

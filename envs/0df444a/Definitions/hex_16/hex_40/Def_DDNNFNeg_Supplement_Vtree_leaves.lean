@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_40.Def_DDNNFNeg_Supplement_Vtree_leaves
 -- name    : DDNNFNeg_Supplement_Vtree_leaves
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:39:54.708429+00:00
 -- url     : https://prove2.me/theorems/1640a4e2-5140-44c0-b411-81c89c2e42b9
 -- title:

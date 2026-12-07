@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_5d.Def_GaussianSweep_bCorr
 -- name    : GaussianSweep_bCorr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:03.86646+00:00
 -- url     : https://prove2.me/theorems/5f5d00e5-4b3a-4814-8d93-e3faa27703cc
 -- title:

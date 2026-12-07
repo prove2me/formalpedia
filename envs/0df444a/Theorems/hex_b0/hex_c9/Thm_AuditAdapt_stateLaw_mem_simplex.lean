@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_c9.Thm_AuditAdapt_stateLaw_mem_simplex
 -- name    : AuditAdapt.stateLaw_mem_simplex
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:00:36.146364+00:00
 -- url     : https://prove2.me/theorems/b0c90524-381e-4983-8bbd-28f6bd5dd000
 -- title:

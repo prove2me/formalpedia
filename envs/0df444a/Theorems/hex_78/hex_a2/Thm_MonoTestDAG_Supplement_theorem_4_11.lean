@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_a2.Thm_MonoTestDAG_Supplement_theorem_4_11
 -- name    : MonoTestDAG.Supplement.theorem_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:49:45.4052+00:00
 -- url     : https://prove2.me/theorems/78a21065-57fb-42be-bb8a-28ed1f8e6fb7
 -- title:

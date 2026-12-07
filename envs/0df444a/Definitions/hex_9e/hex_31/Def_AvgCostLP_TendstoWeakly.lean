@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_31.Def_AvgCostLP_TendstoWeakly
 -- name    : AvgCostLP_TendstoWeakly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:42.916838+00:00
 -- url     : https://prove2.me/theorems/9e31813f-1761-4f97-94e3-27e513b2cc70
 -- title:

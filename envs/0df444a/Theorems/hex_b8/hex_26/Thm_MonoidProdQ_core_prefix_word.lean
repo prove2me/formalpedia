@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_26.Thm_MonoidProdQ_core_prefix_word
 -- name    : MonoidProdQ.core_prefix_word
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:51:20.123228+00:00
 -- url     : https://prove2.me/theorems/b826da37-ffcd-4acf-b194-f2bb1616a994
 -- title:

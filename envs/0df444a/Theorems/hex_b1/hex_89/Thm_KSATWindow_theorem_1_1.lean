@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_89.Thm_KSATWindow_theorem_1_1
 -- name    : KSATWindow.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:09.87421+00:00
 -- url     : https://prove2.me/theorems/b189ee1c-ff00-4643-bb10-77dfaa165cba
 -- title:

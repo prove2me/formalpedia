@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_ac.Def_TIESharp_pbar
 -- name    : TIESharp_pbar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:58.428433+00:00
 -- url     : https://prove2.me/theorems/54ac4fc8-4d04-4ecf-be82-47b4b3485490
 -- title:

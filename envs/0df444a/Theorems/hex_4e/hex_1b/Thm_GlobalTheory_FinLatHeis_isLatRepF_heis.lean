@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_1b.Thm_GlobalTheory_FinLatHeis_isLatRepF_heis
 -- name    : GlobalTheory.FinLatHeis.isLatRepF_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:26:12.2139+00:00
 -- url     : https://prove2.me/theorems/4e1ba312-6869-5f13-ad80-0f1c03abb6fd

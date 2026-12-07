@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_c0.Def_CSPIdealMem_Encoding
 -- name    : CSPIdealMem_Encoding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:29:33.404225+00:00
 -- url     : https://prove2.me/theorems/c2c0efa1-deb9-4385-b822-19e6e9701820
 -- title:

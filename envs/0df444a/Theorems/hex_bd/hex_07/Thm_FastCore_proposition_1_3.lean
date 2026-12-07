@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_07.Thm_FastCore_proposition_1_3
 -- name    : FastCore.proposition_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:34:51.565365+00:00
 -- url     : https://prove2.me/theorems/bd075c18-62bc-4167-a845-f5c79376c36c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_dd.Def_WildeQIT_Degradable_privateInfoChannel
 -- name    : WildeQIT_Degradable_privateInfoChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:54.480965+00:00
 -- url     : https://prove2.me/theorems/7edd0b50-e089-4c2a-a9ec-70693515d9ae
 -- title:

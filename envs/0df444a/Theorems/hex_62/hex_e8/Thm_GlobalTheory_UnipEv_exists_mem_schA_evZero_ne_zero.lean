@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_e8.Thm_GlobalTheory_UnipEv_exists_mem_schA_evZero_ne_zero
 -- name    : GlobalTheory.UnipEv.exists_mem_schA_evZero_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:35.113546+00:00
 -- url     : https://prove2.me/theorems/62e8ac5f-6e0e-5c42-b3df-c909779a1b91

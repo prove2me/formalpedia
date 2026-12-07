@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d9.Thm_GlobalTheory_StdPar_exists_isConstAlong
 -- name    : GlobalTheory.StdPar.exists_isConstAlong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:54.708007+00:00
 -- url     : https://prove2.me/theorems/9fd9e547-eaa5-5c91-b622-90f91ab8bed6

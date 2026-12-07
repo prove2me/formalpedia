@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ee.Thm_PositivityTheory_AdelicQuotientData_PKEq1_sq_fC
 -- name    : PositivityTheory.AdelicQuotientData.PKEq1.sq_fC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:08.16547+00:00
 -- url     : https://prove2.me/theorems/94ee30ff-0549-5b83-b842-1e65a5202416

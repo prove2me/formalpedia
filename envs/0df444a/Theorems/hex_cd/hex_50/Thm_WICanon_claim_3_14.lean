@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_50.Thm_WICanon_claim_3_14
 -- name    : WICanon.claim_3_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:06:26.354726+00:00
 -- url     : https://prove2.me/theorems/cd502a70-81a1-4999-b0ec-c8f80d0232e0
 -- title:

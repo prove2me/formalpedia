@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_39.Def_GMFGLearn_GMFG
 -- name    : GMFGLearn_GMFG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:24.082356+00:00
 -- url     : https://prove2.me/theorems/b839d32f-a48c-49d1-933a-09f774c42826
 -- title:

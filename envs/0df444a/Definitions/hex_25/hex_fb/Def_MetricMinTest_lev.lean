@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_fb.Def_MetricMinTest_lev
 -- name    : MetricMinTest_lev
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:55.86186+00:00
 -- url     : https://prove2.me/theorems/25fbbaad-833c-4522-bac8-4fd0959b8681
 -- title:

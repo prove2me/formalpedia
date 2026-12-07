@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_8f.Thm_GlobalTheory_ThK_UnipDomPlaneAlg_exists_haar_fundamentalDomain_one_alg
 -- name    : GlobalTheory.ThK.UnipDomPlaneAlg.exists_haar_fundamentalDomain_one_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:45:18.437129+00:00
 -- url     : https://prove2.me/theorems/d38f46b3-63f1-5a04-bbf5-b9c61ba3b4bd

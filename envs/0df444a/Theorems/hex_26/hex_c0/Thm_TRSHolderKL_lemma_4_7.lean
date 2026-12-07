@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_c0.Thm_TRSHolderKL_lemma_4_7
 -- name    : TRSHolderKL.lemma_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:53:37.050338+00:00
 -- url     : https://prove2.me/theorems/26c058c4-4a03-434d-a1d4-d9776fb32b27
 -- title:

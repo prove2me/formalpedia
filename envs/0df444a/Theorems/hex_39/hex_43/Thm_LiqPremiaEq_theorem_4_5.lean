@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_43.Thm_LiqPremiaEq_theorem_4_5
 -- name    : LiqPremiaEq.theorem_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:05:46.191642+00:00
 -- url     : https://prove2.me/theorems/39439716-1878-4c76-8e5f-c887336ea2f9
 -- title:

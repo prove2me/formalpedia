@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_87.Def_RestrictedDec_Supplement_Sampler
 -- name    : RestrictedDec_Supplement_Sampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:26:50.836317+00:00
 -- url     : https://prove2.me/theorems/a18753d9-5c5f-414e-80af-88922c582e3f
 -- title:

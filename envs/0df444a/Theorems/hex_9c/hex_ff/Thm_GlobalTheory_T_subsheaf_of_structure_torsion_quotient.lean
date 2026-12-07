@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ff.Thm_GlobalTheory_T_subsheaf_of_structure_torsion_quotient
 -- name    : GlobalTheory.T.subsheaf_of_structure_torsion_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:40.083883+00:00
 -- url     : https://prove2.me/theorems/9cff0efb-1e07-5c7c-8b85-5f63fd551a97

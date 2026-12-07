@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_90.Def_MethodFulfillment_Run
 -- name    : MethodFulfillment_Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:07.534208+00:00
 -- url     : https://prove2.me/theorems/d19088da-8cdc-4950-b1fb-86db6c5a7aa2
 -- title:

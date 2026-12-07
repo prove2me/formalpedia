@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_ac.Def_PhyloCSP_fraisseRel
 -- name    : PhyloCSP_fraisseRel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:22:10.24489+00:00
 -- url     : https://prove2.me/theorems/8aac30b0-8519-4b0d-a5e1-d883c3eb0943
 -- title:

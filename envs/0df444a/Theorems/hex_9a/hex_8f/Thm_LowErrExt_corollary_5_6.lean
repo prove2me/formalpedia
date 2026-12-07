@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_8f.Thm_LowErrExt_corollary_5_6
 -- name    : LowErrExt.corollary_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:42.639815+00:00
 -- url     : https://prove2.me/theorems/9a8ff66c-8017-4b83-8ad8-3a91e46634d9
 -- title:

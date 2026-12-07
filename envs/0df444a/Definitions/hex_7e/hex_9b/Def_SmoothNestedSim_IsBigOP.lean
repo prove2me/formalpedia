@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_9b.Def_SmoothNestedSim_IsBigOP
 -- name    : SmoothNestedSim_IsBigOP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:18.729983+00:00
 -- url     : https://prove2.me/theorems/7e9b3e0d-225a-46e5-91a2-dca90b8f8f3c
 -- title:

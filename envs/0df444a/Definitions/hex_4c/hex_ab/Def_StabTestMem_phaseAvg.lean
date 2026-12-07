@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_ab.Def_StabTestMem_phaseAvg
 -- name    : StabTestMem_phaseAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:10:11.943889+00:00
 -- url     : https://prove2.me/theorems/4cab00dd-4cdb-4a36-a5f8-b8ae57813633
 -- title:

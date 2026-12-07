@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_4b.Def_QKPSDP_N
 -- name    : QKPSDP_N
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:11.709046+00:00
 -- url     : https://prove2.me/theorems/ca4b4b51-742f-4ddf-87ce-4f74773cb3e0
 -- title:

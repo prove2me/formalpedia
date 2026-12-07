@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_e4.Def_ProdMixedTomo_TestNorms
 -- name    : ProdMixedTomo_TestNorms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:13:48.491457+00:00
 -- url     : https://prove2.me/theorems/5ee4243c-7cd3-4942-b36e-af7eb49e2b52
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_3f.Thm_BalancedKneser_proposition_B_5
 -- name    : BalancedKneser.proposition_B_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:48.895195+00:00
 -- url     : https://prove2.me/theorems/173fff93-72e3-4f54-adb3-203a545bc428
 -- title:

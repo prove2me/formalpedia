@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_9b.Def_MetricMSO_EqGC
 -- name    : MetricMSO_EqGC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:19.71399+00:00
 -- url     : https://prove2.me/theorems/a69b79bb-3ed8-48dc-bf37-954baa0a7b0b
 -- title:

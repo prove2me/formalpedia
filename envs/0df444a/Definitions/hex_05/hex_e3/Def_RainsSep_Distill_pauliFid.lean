@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_e3.Def_RainsSep_Distill_pauliFid
 -- name    : RainsSep_Distill_pauliFid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:58:10.937876+00:00
 -- url     : https://prove2.me/theorems/05e3318a-7612-4e14-b1e0-2df36a4bb930
 -- title:

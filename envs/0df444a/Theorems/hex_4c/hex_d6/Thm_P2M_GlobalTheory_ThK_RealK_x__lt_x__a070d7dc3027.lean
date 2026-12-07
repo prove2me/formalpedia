@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_d6.Thm_P2M_GlobalTheory_ThK_RealK_x__lt_x__a070d7dc3027
 -- name    : P2M_GlobalTheory_ThK_RealK_x__lt_x__a070d7dc3027
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:34.183761+00:00
 -- url     : https://prove2.me/theorems/4cd607a0-d673-5124-9cbe-4d5850aac9e0

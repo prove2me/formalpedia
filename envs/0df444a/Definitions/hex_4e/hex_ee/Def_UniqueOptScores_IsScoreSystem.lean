@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_ee.Def_UniqueOptScores_IsScoreSystem
 -- name    : UniqueOptScores_IsScoreSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:22.083626+00:00
 -- url     : https://prove2.me/theorems/4eee5078-9234-417a-b7db-036827202b21
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_0f.Thm_GlobalTheory_ArchSch_darbouxLift_evI
 -- name    : GlobalTheory.ArchSch.darbouxLift_evI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:21:25.080772+00:00
 -- url     : https://prove2.me/theorems/700f9c30-ddcb-59f6-80db-a2fcf823aae7

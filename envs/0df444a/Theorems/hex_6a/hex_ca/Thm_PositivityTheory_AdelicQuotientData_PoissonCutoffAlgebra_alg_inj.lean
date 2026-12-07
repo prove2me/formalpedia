@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ca.Thm_PositivityTheory_AdelicQuotientData_PoissonCutoffAlgebra_alg_inj
 -- name    : PositivityTheory.AdelicQuotientData.PoissonCutoffAlgebra.alg_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:15.544979+00:00
 -- url     : https://prove2.me/theorems/6acad5ea-0977-5c80-aba8-b241f5dfe8f8

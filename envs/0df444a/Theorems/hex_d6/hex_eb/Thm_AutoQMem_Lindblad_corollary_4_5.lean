@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_eb.Thm_AutoQMem_Lindblad_corollary_4_5
 -- name    : AutoQMem.Lindblad.corollary_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:42.472616+00:00
 -- url     : https://prove2.me/theorems/d6ebcb11-2389-46cd-b586-e6ab3ba00386
 -- title:

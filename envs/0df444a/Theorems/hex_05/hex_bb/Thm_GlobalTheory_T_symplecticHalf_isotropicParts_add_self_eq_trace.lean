@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_bb.Thm_GlobalTheory_T_symplecticHalf_isotropicParts_add_self_eq_trace
 -- name    : GlobalTheory.T.symplecticHalf_isotropicParts_add_self_eq_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:10.871476+00:00
 -- url     : https://prove2.me/theorems/05bb628b-37d7-50b5-9aef-023ba5bc5a7b

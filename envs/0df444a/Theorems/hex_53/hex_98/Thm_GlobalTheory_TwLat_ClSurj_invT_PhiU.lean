@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_98.Thm_GlobalTheory_TwLat_ClSurj_invT_PhiU
 -- name    : GlobalTheory.TwLat.ClSurj.invT_PhiU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:54.72546+00:00
 -- url     : https://prove2.me/theorems/5398cc99-702b-5aee-8106-5b919483619e

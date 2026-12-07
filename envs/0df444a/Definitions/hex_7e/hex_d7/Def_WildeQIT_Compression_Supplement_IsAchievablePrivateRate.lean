@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_d7.Def_WildeQIT_Compression_Supplement_IsAchievablePrivateRate
 -- name    : WildeQIT_Compression_Supplement_IsAchievablePrivateRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:01:09.310933+00:00
 -- url     : https://prove2.me/theorems/7ed7701c-69c6-55f3-a930-8a2ed34d75bf
 -- title:

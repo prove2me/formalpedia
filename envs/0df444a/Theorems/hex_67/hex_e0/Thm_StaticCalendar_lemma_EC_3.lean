@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_e0.Thm_StaticCalendar_lemma_EC_3
 -- name    : StaticCalendar.lemma_EC_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:06.019305+00:00
 -- url     : https://prove2.me/theorems/67e027aa-96f5-4609-b575-5b8e97254bea
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_59.Thm_GlobalTheory_LeviUniqueCartan_levi_unique
 -- name    : GlobalTheory.LeviUniqueCartan.levi_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:42.559404+00:00
 -- url     : https://prove2.me/theorems/cf595b85-18c4-51b8-bf4d-da03a1b751eb

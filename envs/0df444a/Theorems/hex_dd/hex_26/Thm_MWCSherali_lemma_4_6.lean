@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_26.Thm_MWCSherali_lemma_4_6
 -- name    : MWCSherali.lemma_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:02.642589+00:00
 -- url     : https://prove2.me/theorems/dd2681b4-6693-4b73-88cf-31e06c36e339
 -- title:

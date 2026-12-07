@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_ee.Def_SilverRateSC_etaGap
 -- name    : SilverRateSC_etaGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:45:06.084225+00:00
 -- url     : https://prove2.me/theorems/9cee8512-2238-4c1a-bb0b-c05f891aeee3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_d2.Thm_NetBilinear_theorem_2
 -- name    : NetBilinear.theorem_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:15.920354+00:00
 -- url     : https://prove2.me/theorems/e5d2436f-5609-4070-831e-4bc8a25a6239
 -- title:

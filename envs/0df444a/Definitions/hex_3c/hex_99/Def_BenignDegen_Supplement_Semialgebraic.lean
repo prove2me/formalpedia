@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_99.Def_BenignDegen_Supplement_Semialgebraic
 -- name    : BenignDegen_Supplement_Semialgebraic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:30:11.908574+00:00
 -- url     : https://prove2.me/theorems/3c9926bf-f6b9-4b12-ad2a-517c1223d3b0
 -- title:

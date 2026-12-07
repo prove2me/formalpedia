@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_47.Def_QGraphColl_eventProb
 -- name    : QGraphColl_eventProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:28.775649+00:00
 -- url     : https://prove2.me/theorems/d8470cd2-b2aa-4576-b92b-b5d2624b4343
 -- title:

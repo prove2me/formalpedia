@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_c2.Thm_FirstOrderFG_first_order_regret
 -- name    : FirstOrderFG.first_order_regret
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:04:31.9491+00:00
 -- url     : https://prove2.me/theorems/36c26b3f-99f2-4ace-a845-cf564025c2d0
 -- title:

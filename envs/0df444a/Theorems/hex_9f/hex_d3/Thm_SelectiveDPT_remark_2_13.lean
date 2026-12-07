@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_d3.Thm_SelectiveDPT_remark_2_13
 -- name    : SelectiveDPT.remark_2_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:53:46.796081+00:00
 -- url     : https://prove2.me/theorems/9fd37bf8-65e9-4ea6-a107-e9a09286ba3f
 -- title:

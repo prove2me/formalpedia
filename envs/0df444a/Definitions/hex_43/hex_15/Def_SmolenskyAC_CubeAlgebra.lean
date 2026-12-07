@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_15.Def_SmolenskyAC_CubeAlgebra
 -- name    : SmolenskyAC_CubeAlgebra
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:12.222469+00:00
 -- url     : https://prove2.me/theorems/43158ad8-c2dd-4734-80cc-881ba6fed1ec
 -- title:

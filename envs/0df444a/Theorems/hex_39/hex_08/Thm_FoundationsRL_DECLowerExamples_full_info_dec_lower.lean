@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_08.Thm_FoundationsRL_DECLowerExamples_full_info_dec_lower
 -- name    : FoundationsRL.DECLowerExamples.full_info_dec_lower
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:23:09.438717+00:00
 -- url     : https://prove2.me/theorems/3908cd10-1b1c-482f-b557-60bd72cb8a05
 -- title:

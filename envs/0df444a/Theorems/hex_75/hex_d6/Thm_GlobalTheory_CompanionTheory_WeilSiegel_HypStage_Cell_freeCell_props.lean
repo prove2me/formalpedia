@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_d6.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStage_Cell_freeCell_props
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStage.Cell.freeCell_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:32:23.489314+00:00
 -- url     : https://prove2.me/theorems/75d6c55c-a6fd-561e-955a-9b8e785c107b

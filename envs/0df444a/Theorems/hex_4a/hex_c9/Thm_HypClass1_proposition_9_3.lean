@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_c9.Thm_HypClass1_proposition_9_3
 -- name    : HypClass1.proposition_9_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:33:23.91346+00:00
 -- url     : https://prove2.me/theorems/4ac943e5-b33f-4933-89c0-9627491182a4
 -- title:

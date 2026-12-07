@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_06.Thm_GlobalTheory_ThKLineCusp_formA_incV
 -- name    : GlobalTheory.ThKLineCusp.formA_incV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:58:19.744763+00:00
 -- url     : https://prove2.me/theorems/6606d308-80b1-5372-9025-9cc23973656a

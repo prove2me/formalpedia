@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_66.Def_TangleStructTree_IsOrientation
 -- name    : TangleStructTree_IsOrientation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:07.189887+00:00
 -- url     : https://prove2.me/theorems/81660069-2bc3-49ff-88b1-0fa9505d5f14
 -- title:

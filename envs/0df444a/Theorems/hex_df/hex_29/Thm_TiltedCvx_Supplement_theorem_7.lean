@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_29.Thm_TiltedCvx_Supplement_theorem_7
 -- name    : TiltedCvx.Supplement.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:29:09.125522+00:00
 -- url     : https://prove2.me/theorems/df295e3c-047d-468c-9106-c742044d717e
 -- title:

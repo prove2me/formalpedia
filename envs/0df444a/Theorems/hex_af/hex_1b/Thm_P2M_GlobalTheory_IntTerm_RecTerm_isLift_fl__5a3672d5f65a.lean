@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_1b.Thm_P2M_GlobalTheory_IntTerm_RecTerm_isLift_fl__5a3672d5f65a
 -- name    : P2M_GlobalTheory_IntTerm_RecTerm_isLift_fl__5a3672d5f65a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:12.795491+00:00
 -- url     : https://prove2.me/theorems/af1b6a30-287a-570a-8388-2dd85f813f20

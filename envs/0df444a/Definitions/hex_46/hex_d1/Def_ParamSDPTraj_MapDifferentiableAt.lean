@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_d1.Def_ParamSDPTraj_MapDifferentiableAt
 -- name    : ParamSDPTraj_MapDifferentiableAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:44.667017+00:00
 -- url     : https://prove2.me/theorems/46d10091-0486-40ca-b64a-8ae47fe4256a
 -- title:

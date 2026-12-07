@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_5a.Def_FractionalSpectralGP_dualPair
 -- name    : FractionalSpectralGP_dualPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:53.635177+00:00
 -- url     : https://prove2.me/theorems/d85ae3f4-b0f4-457a-ac92-dbe1a4060fb8
 -- title:

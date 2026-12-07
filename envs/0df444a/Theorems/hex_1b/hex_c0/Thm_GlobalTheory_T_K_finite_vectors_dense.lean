@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_c0.Thm_GlobalTheory_T_K_finite_vectors_dense
 -- name    : GlobalTheory.T.K_finite_vectors_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:08:21.027817+00:00
 -- url     : https://prove2.me/theorems/1bc0099c-fc24-5c3a-a812-10430880ceba

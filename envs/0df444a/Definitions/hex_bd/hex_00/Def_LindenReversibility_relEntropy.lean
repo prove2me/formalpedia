@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_00.Def_LindenReversibility_relEntropy
 -- name    : LindenReversibility_relEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:31.383985+00:00
 -- url     : https://prove2.me/theorems/bd00fa3b-55e7-4a2b-9f47-00984dc5d127
 -- title:

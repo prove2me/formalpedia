@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_fa.Thm_PunctSketch_theorem_6
 -- name    : PunctSketch.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:49.609937+00:00
 -- url     : https://prove2.me/theorems/eafa2c72-90c0-4fd0-a1b7-a97405221eb2
 -- title:

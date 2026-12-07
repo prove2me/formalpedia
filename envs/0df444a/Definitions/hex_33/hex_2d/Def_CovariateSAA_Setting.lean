@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_2d.Def_CovariateSAA_Setting
 -- name    : CovariateSAA_Setting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:12.668293+00:00
 -- url     : https://prove2.me/theorems/332d26d9-8df8-4501-8ef0-52c61979f4a3
 -- title:

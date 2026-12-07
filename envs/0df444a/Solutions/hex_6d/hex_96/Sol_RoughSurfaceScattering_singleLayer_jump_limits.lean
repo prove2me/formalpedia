@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.singleLayer_jump_limits
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-04T01:11:26.431097+00:00
 -- url     : https://prove2.me/submissions/74721f4d-e4b4-430a-9d6f-de6e4705bb86
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

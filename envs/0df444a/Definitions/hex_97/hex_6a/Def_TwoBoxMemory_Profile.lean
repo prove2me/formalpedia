@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_6a.Def_TwoBoxMemory_Profile
 -- name    : TwoBoxMemory_Profile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:50.745772+00:00
 -- url     : https://prove2.me/theorems/976afacf-b760-4cd3-91a6-4b0a8f2861ba
 -- title:

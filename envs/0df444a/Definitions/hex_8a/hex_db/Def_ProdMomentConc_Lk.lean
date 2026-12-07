@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_db.Def_ProdMomentConc_Lk
 -- name    : ProdMomentConc_Lk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:12:12.809571+00:00
 -- url     : https://prove2.me/theorems/8adb462a-d8ed-4015-8251-35f03a5746fe
 -- title:

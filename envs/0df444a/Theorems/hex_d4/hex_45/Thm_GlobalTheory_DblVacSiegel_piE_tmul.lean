@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_45.Thm_GlobalTheory_DblVacSiegel_piE_tmul
 -- name    : GlobalTheory.DblVacSiegel.piE_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:06:49.788163+00:00
 -- url     : https://prove2.me/theorems/d445ca1a-c397-5592-adba-77b68af684eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b1.Thm_GlobalTheory_CompanionTheory_GroupCount_run_lemma
 -- name    : GlobalTheory.CompanionTheory.GroupCount.run_lemma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:23:23.903837+00:00
 -- url     : https://prove2.me/theorems/26b1eb05-4030-5364-9038-67cf250c595f

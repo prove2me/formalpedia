@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_d0.Thm_GlobalTheory_T_config_a_theta_vanishing
 -- name    : GlobalTheory.T.config_a_theta_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:15:08.392198+00:00
 -- url     : https://prove2.me/theorems/87d09bdf-5379-556e-81c3-192666cb123d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_f0.Def_CodedSorting_Columnsort
 -- name    : CodedSorting_Columnsort
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:08:00.654635+00:00
 -- url     : https://prove2.me/theorems/c0f09eff-60cf-4b22-aa11-e051cb9c38bc
 -- title:

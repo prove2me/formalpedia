@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_ef.Def_UninformedMG_Interaction
 -- name    : UninformedMG_Interaction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:01.026871+00:00
 -- url     : https://prove2.me/theorems/ffef8b21-a4df-4be2-a4ed-cb37ba051570
 -- title:

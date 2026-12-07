@@ -1,0 +1,45 @@
+-- Prove2me | Definitions.hex_bc.hex_f9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdaptedPlaneDarbouxEvaluationIdentity
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdaptedPlaneDarbouxEvaluationIdentity
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-06T10:13:04.583483+00:00
+-- url     : https://prove2.me/theorems/bcf9e0b4-1360-561a-937f-59452c5c4bcb
+-- title:
+--   Adapted Plane Darboux Evaluation Identity
+-- statement:
+--   Definitions and structural lemmas for Adapted Plane Darboux Evaluation Identity, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/AdaptedPlaneDarbouxEvaluationIdentity.lean
+
+import Mathlib
+import Definitions.hex_52.hex_3c.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian
+import Definitions.hex_03.hex_e3.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone
+import Definitions.hex_07.hex_f6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PlaneZeroInsertionLinearApply
+import Definitions.hex_b9.hex_bc.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DarbouxCoordinatesInsertZero
+import Definitions.hex_8a.hex_2c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFockMap
+import Definitions.hex_9e.hex_00.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArchActionReadingsCompatibleStatement
+import Definitions.hex_fa.hex_42.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArchHeisenbergDerivativesExistStatement
+import Definitions.hex_0f.hex_c8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DarbouxDerivativeExistenceStatement
+import Definitions.hex_22.hex_80.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeisenbergDerivativeExtensionStatement
+import Definitions.hex_b5.hex_85.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PlaneEvaluationClosureDerivativesStatement
+import Definitions.hex_03.hex_2e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqZeroOfPlaneDerivativeVanishingStatement
+import Definitions.hex_f9.hex_ed.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DarbouxAdaptedPlaneEvaluationStatement
+import Definitions.hex_51.hex_d3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNonzeroGaussianVectorStatement
+import Definitions.hex_22.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GaussianRestrictedAdaptedPlaneStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+namespace GlobalTheory.ThK.PlaneEv
+open scoped TensorProduct Matrix
+open NumberField IsDedekindDomain MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.ThK
+end GlobalTheory.ThK.PlaneEv
+end
+
+

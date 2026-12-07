@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_8f.Thm_GlobalTheory_T_mem_span_singleton_of_bounded_torsion_of_adic_limit
 -- name    : GlobalTheory.T.mem_span_singleton_of_bounded_torsion_of_adic_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:47.66748+00:00
 -- url     : https://prove2.me/theorems/288fca31-1d1a-5710-930d-d9c551ecc8b3

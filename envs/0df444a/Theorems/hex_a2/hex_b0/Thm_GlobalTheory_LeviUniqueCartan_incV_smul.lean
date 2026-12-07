@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_b0.Thm_GlobalTheory_LeviUniqueCartan_incV_smul
 -- name    : GlobalTheory.LeviUniqueCartan.incV_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:47:21.08664+00:00
 -- url     : https://prove2.me/theorems/a2b02fe2-8771-524a-8bfb-7a18d61382d5

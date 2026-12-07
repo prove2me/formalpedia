@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_95.Def_FreeSpencer_covForm
 -- name    : FreeSpencer_covForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:29.26014+00:00
 -- url     : https://prove2.me/theorems/1295c6f4-63d0-4015-8b3d-e6b6517a693a
 -- title:

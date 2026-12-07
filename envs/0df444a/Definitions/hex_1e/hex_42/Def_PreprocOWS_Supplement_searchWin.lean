@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_42.Def_PreprocOWS_Supplement_searchWin
 -- name    : PreprocOWS_Supplement_searchWin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:07:25.555188+00:00
 -- url     : https://prove2.me/theorems/1e426b2a-abf5-410c-bf0b-596b7d4424bc
 -- title:

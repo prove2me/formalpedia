@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_09.Thm_GlobalTheory_WhitHered_revPlace_apply
 -- name    : GlobalTheory.WhitHered.revPlace_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:21.881225+00:00
 -- url     : https://prove2.me/theorems/b809b3d9-d5b5-58f1-845b-b6bface2cbff

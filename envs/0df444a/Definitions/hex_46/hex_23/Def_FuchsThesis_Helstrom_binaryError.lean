@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_23.Def_FuchsThesis_Helstrom_binaryError
 -- name    : FuchsThesis_Helstrom_binaryError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:22.391919+00:00
 -- url     : https://prove2.me/theorems/46239079-1f11-4676-a420-ceaca7a6f6e1
 -- title:

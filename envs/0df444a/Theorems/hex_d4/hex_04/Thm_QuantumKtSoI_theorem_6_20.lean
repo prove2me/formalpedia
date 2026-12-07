@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_04.Thm_QuantumKtSoI_theorem_6_20
 -- name    : QuantumKtSoI.theorem_6_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:41:39.595757+00:00
 -- url     : https://prove2.me/theorems/d4045a94-d844-4fb7-bc0c-239506250665
 -- title:

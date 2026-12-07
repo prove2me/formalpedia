@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_76.Thm_DRSub4633_boundary_33_35
 -- name    : DRSub4633.boundary_33_35
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:08:49.375352+00:00
 -- url     : https://prove2.me/theorems/eb760a1e-605d-46e7-b274-1c497aafe335
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_04.Thm_P2M_GlobalTheory_T_lintegral_fubiniStudy_density_eq_one__a8b682667b72
 -- name    : P2M_GlobalTheory_T_lintegral_fubiniStudy_density_eq_one__a8b682667b72
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:36.306694+00:00
 -- url     : https://prove2.me/theorems/7304bb34-ed63-5026-8b51-643bd48e86e9

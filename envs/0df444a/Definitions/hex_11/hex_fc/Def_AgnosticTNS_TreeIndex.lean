@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_fc.Def_AgnosticTNS_TreeIndex
 -- name    : AgnosticTNS_TreeIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:22.133198+00:00
 -- url     : https://prove2.me/theorems/11fc4f85-3b8d-43f0-adbd-7fc8b94ff168
 -- title:

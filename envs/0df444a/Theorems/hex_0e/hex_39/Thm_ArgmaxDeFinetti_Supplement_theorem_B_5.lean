@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_39.Thm_ArgmaxDeFinetti_Supplement_theorem_B_5
 -- name    : ArgmaxDeFinetti.Supplement.theorem_B_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:48:11.669765+00:00
 -- url     : https://prove2.me/theorems/0e3914c5-a015-4eeb-8d01-6d6e58a25eb8
 -- title:

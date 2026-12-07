@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_42.Def_MarkovEntanglementExact_IsFeasibleKernel
 -- name    : MarkovEntanglementExact_IsFeasibleKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:06.887044+00:00
 -- url     : https://prove2.me/theorems/0f4222ef-3382-43c7-9d49-6a86b3f84b57
 -- title:

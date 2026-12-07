@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_39.Thm_BrionAntiAffine_lemma_1_6
 -- name    : BrionAntiAffine.lemma_1_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:42.085321+00:00
 -- url     : https://prove2.me/theorems/f239157f-bfc8-4ef1-8a39-81a58418f46f
 -- title:

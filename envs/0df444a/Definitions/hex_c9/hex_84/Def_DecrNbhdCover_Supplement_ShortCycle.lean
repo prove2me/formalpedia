@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_84.Def_DecrNbhdCover_Supplement_ShortCycle
 -- name    : DecrNbhdCover_Supplement_ShortCycle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:31:44.222689+00:00
 -- url     : https://prove2.me/theorems/c9849a11-3955-44cd-bf90-bb69b277a9f1
 -- title:

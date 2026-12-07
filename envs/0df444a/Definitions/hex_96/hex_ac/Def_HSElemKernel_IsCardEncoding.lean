@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_ac.Def_HSElemKernel_IsCardEncoding
 -- name    : HSElemKernel_IsCardEncoding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:59.773423+00:00
 -- url     : https://prove2.me/theorems/96acf6e7-e094-40f5-bdfb-c5ab3907412a
 -- title:

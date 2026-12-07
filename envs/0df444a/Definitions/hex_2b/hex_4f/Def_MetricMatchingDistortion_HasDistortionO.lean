@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_4f.Def_MetricMatchingDistortion_HasDistortionO
 -- name    : MetricMatchingDistortion_HasDistortionO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:20:57.353093+00:00
 -- url     : https://prove2.me/theorems/2b4f9386-e24d-4d54-a3f7-b4752bd70fe0
 -- title:

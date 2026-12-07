@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_7a.Thm_BipColorHard_theorem_1
 -- name    : BipColorHard.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:23.354174+00:00
 -- url     : https://prove2.me/theorems/087a45df-4bd1-4b9a-9309-65f6ab1da72a
 -- title:

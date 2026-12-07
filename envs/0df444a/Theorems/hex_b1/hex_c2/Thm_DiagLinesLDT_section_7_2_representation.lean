@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_c2.Thm_DiagLinesLDT_section_7_2_representation
 -- name    : DiagLinesLDT.section_7_2_representation
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:57:12.191345+00:00
 -- url     : https://prove2.me/theorems/b1c20e6a-6b53-42b2-a65f-642ddba4e573
 -- title:

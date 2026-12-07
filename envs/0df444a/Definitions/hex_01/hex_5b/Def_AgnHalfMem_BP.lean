@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_5b.Def_AgnHalfMem_BP
 -- name    : AgnHalfMem_BP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:10:42.137264+00:00
 -- url     : https://prove2.me/theorems/015b95e5-78cf-4a8b-b5ac-7ff36184dc3a
 -- title:

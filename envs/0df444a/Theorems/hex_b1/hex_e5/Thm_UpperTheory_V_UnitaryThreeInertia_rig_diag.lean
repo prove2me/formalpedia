@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_e5.Thm_UpperTheory_V_UnitaryThreeInertia_rig_diag
 -- name    : UpperTheory.V.UnitaryThreeInertia.rig_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:41.294979+00:00
 -- url     : https://prove2.me/theorems/b1e587b2-ee4f-51cb-9e88-c099873a5146

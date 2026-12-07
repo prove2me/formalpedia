@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_68.Thm_GlobalTheory_RaiseGen_fockT_raise
 -- name    : GlobalTheory.RaiseGen.fockT_raise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:15:33.482528+00:00
 -- url     : https://prove2.me/theorems/6c68bbe8-a985-5a9b-a731-d6131f9c6271

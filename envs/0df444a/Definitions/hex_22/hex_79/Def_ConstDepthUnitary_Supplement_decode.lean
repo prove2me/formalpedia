@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_79.Def_ConstDepthUnitary_Supplement_decode
 -- name    : ConstDepthUnitary_Supplement_decode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:23:20.419605+00:00
 -- url     : https://prove2.me/theorems/22793e3f-6fd9-450e-9e7b-ee77d16cd257
 -- title:

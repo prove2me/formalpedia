@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_56.Thm_PolyEulerFlow_lemma_49
 -- name    : PolyEulerFlow.lemma_49
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:20.357666+00:00
 -- url     : https://prove2.me/theorems/8d56b191-9b08-4da2-9f93-9bcd88dc8e57
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_d2.Def_SparseMatchingDesign_runUnion
 -- name    : SparseMatchingDesign_runUnion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:23.840046+00:00
 -- url     : https://prove2.me/theorems/1dd239f4-b8c4-46a3-831c-2b99f27e0948
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_67.Def_SilverRateSC_envSupp
 -- name    : SilverRateSC_envSupp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:44:59.161916+00:00
 -- url     : https://prove2.me/theorems/6f67bc39-2ffd-4d5a-bf8d-2be0f9ba65d4
 -- title:

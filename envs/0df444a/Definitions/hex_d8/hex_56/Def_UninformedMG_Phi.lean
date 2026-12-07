@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_56.Def_UninformedMG_Phi
 -- name    : UninformedMG_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:48.463391+00:00
 -- url     : https://prove2.me/theorems/d856ea1f-0cd6-452b-986a-8a2bd010042d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_1f.Def_QuantumPRC_PRFC
 -- name    : QuantumPRC_PRFC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:48.741245+00:00
 -- url     : https://prove2.me/theorems/db1fd30f-be83-4858-93b0-2b6f138db11c
 -- title:

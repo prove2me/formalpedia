@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_78.Thm_GlobalTheory_T_split_order_fg_ideal_product
 -- name    : GlobalTheory.T.split_order_fg_ideal_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:04.670503+00:00
 -- url     : https://prove2.me/theorems/6e7807c9-be26-575b-8e94-3280827005eb

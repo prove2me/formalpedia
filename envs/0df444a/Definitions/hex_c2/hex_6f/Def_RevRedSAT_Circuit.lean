@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_6f.Def_RevRedSAT_Circuit
 -- name    : RevRedSAT_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:48.011646+00:00
 -- url     : https://prove2.me/theorems/c26f5a17-7f26-45de-bce4-4234971e1932
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_ad.Def_MatMulDS_Supplement_fexec
 -- name    : MatMulDS_Supplement_fexec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:11:24.338183+00:00
 -- url     : https://prove2.me/theorems/5dadb03e-943a-4f94-85d0-42f87c011bca
 -- title:

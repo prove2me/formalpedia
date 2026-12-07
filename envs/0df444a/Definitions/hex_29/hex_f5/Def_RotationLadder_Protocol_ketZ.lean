@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_f5.Def_RotationLadder_Protocol_ketZ
 -- name    : RotationLadder_Protocol_ketZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:40.502801+00:00
 -- url     : https://prove2.me/theorems/29f52896-022a-4671-aff7-3db0c316d78b
 -- title:

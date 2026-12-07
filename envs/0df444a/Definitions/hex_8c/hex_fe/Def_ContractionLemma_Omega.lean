@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_fe.Def_ContractionLemma_Omega
 -- name    : ContractionLemma_Omega
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:00:22.291813+00:00
 -- url     : https://prove2.me/theorems/8cfeab6a-611d-4939-9bcd-81a49042b291
 -- title:

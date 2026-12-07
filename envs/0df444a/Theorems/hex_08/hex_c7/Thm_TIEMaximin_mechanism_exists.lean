@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_c7.Thm_TIEMaximin_mechanism_exists
 -- name    : TIEMaximin.mechanism_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:48:05.800975+00:00
 -- url     : https://prove2.me/theorems/08c7ccec-dbdc-41f8-856a-bdabc8750a33
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_6a.Def_OfflineToOnline_orthant
 -- name    : OfflineToOnline_orthant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:59.014233+00:00
 -- url     : https://prove2.me/theorems/3d6a3f70-518c-4bb3-bf6e-568e032817c9
 -- title:

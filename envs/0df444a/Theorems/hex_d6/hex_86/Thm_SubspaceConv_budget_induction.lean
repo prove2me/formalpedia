@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_86.Thm_SubspaceConv_budget_induction
 -- name    : SubspaceConv.budget_induction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:17:15.10583+00:00
 -- url     : https://prove2.me/theorems/d68633d8-4609-469c-aa73-0c283e8b3f6c
 -- title:

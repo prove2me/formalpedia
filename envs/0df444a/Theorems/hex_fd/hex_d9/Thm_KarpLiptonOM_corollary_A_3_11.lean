@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_d9.Thm_KarpLiptonOM_corollary_A_3_11
 -- name    : KarpLiptonOM.corollary_A_3_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:09.068926+00:00
 -- url     : https://prove2.me/theorems/fdd9d3e1-4483-4785-8449-67ffa4bbd897
 -- title:

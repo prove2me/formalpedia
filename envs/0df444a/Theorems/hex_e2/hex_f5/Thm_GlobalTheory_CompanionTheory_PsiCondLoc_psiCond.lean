@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_f5.Thm_GlobalTheory_CompanionTheory_PsiCondLoc_psiCond
 -- name    : GlobalTheory.CompanionTheory.PsiCondLoc.psiCond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:09:04.240481+00:00
 -- url     : https://prove2.me/theorems/e2f5f4c1-0807-5be5-87cc-ee31b5df6172

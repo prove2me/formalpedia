@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_6e.Thm_QuantumKtSoI_Supplement_theorem_4_13
 -- name    : QuantumKtSoI.Supplement.theorem_4_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:41:07.714773+00:00
 -- url     : https://prove2.me/theorems/106e5dbc-52b0-425a-b90d-981595747c87
 -- title:

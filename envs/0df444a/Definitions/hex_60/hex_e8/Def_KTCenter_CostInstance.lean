@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_e8.Def_KTCenter_CostInstance
 -- name    : KTCenter_CostInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:26:47.66369+00:00
 -- url     : https://prove2.me/theorems/60e8ac07-1d9c-4f6a-971f-14538b256c53
 -- title:

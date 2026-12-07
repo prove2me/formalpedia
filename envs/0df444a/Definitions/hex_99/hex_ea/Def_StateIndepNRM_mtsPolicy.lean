@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_ea.Def_StateIndepNRM_mtsPolicy
 -- name    : StateIndepNRM_mtsPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:37:50.869677+00:00
 -- url     : https://prove2.me/theorems/99eafbeb-9a0f-4efe-b33f-0c6374a7e63f
 -- title:

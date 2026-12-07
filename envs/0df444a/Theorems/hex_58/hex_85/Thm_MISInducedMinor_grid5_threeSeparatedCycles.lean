@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_85.Thm_MISInducedMinor_grid5_threeSeparatedCycles
 -- name    : MISInducedMinor.grid5_threeSeparatedCycles
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:16.079814+00:00
 -- url     : https://prove2.me/theorems/58853210-e9b6-408c-81bf-ecd5702ca8a7
 -- title:

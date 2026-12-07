@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_6d.Def_EnvelopeMSLP_MSLP_SameHistory
 -- name    : EnvelopeMSLP_MSLP_SameHistory
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:19.495407+00:00
 -- url     : https://prove2.me/theorems/556df131-2e55-4314-9bb6-435ac9863bcb
 -- title:

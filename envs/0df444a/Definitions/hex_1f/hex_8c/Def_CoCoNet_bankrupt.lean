@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_8c.Def_CoCoNet_bankrupt
 -- name    : CoCoNet_bankrupt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:17.849994+00:00
 -- url     : https://prove2.me/theorems/1f8c77bf-94c7-4cfc-a7c5-66cc9b01d2c5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_f8.Def_LEDPCount_rr
 -- name    : LEDPCount_rr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:05:30.96927+00:00
 -- url     : https://prove2.me/theorems/01f87a8d-bf7f-45b3-8829-6fd864848422
 -- title:

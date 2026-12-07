@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_15.Def_MNLStability_scaleProd
 -- name    : MNLStability_scaleProd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:05.551482+00:00
 -- url     : https://prove2.me/theorems/5a151915-0c83-4373-b015-8345a7b6851f
 -- title:

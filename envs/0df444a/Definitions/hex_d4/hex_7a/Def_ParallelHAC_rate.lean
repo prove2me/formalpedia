@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_7a.Def_ParallelHAC_rate
 -- name    : ParallelHAC_rate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:26:33.674566+00:00
 -- url     : https://prove2.me/theorems/d47a903d-de89-47eb-a89e-0ce5040947cc
 -- title:

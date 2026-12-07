@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_0d.Def_AKNMixed_FQP_consumeProduce
 -- name    : AKNMixed_FQP_consumeProduce
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:57.80922+00:00
 -- url     : https://prove2.me/theorems/a00df073-fe57-4400-95c6-19a81bf24ba4
 -- title:

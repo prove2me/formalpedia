@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_73.Def_VDCyclePack_candidates
 -- name    : VDCyclePack_candidates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:24.355203+00:00
 -- url     : https://prove2.me/theorems/aa73fc56-66ec-40e2-b0b7-c5b68e11b59a
 -- title:

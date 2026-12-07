@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_ac.Def_ReplicableOL_Supplement_offset
 -- name    : ReplicableOL_Supplement_offset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:16:53.493192+00:00
 -- url     : https://prove2.me/theorems/dfacc01e-24b8-4fe1-b7c3-9ef000c57e52
 -- title:

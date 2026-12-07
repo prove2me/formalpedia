@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_61.Def_AlickiFannes_condEntropy
 -- name    : AlickiFannes_condEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:10.625928+00:00
 -- url     : https://prove2.me/theorems/d8611e1b-f0db-4f6c-83e2-24218b5ad430
 -- title:

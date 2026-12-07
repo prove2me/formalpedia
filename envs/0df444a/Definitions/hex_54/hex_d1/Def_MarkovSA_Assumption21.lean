@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_d1.Def_MarkovSA_Assumption21
 -- name    : MarkovSA_Assumption21
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:16.491577+00:00
 -- url     : https://prove2.me/theorems/54d1cf22-3fce-408b-be6e-918b6b50c2d8
 -- title:

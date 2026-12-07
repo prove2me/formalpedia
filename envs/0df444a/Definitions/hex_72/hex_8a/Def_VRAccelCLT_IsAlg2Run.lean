@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_8a.Def_VRAccelCLT_IsAlg2Run
 -- name    : VRAccelCLT_IsAlg2Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:12.31359+00:00
 -- url     : https://prove2.me/theorems/728a055e-c4c5-4c3f-a8b0-c80bad93e10c
 -- title:

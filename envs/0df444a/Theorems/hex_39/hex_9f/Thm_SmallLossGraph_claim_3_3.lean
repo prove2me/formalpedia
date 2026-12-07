@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_9f.Thm_SmallLossGraph_claim_3_3
 -- name    : SmallLossGraph.claim_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:44.001056+00:00
 -- url     : https://prove2.me/theorems/399fc8ab-7fe4-439a-aec0-9fa6d56ffd98
 -- title:

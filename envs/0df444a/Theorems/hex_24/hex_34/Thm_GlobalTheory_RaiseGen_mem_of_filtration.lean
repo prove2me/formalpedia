@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_34.Thm_GlobalTheory_RaiseGen_mem_of_filtration
 -- name    : GlobalTheory.RaiseGen.mem_of_filtration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:26.032511+00:00
 -- url     : https://prove2.me/theorems/2434a7c7-e9e1-548c-b053-1d017372f45c

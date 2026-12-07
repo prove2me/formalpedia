@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_31.Def_AsymSpecConn_Spectrum
 -- name    : AsymSpecConn_Spectrum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:58.755788+00:00
 -- url     : https://prove2.me/theorems/04313296-eaf4-4d3d-bdbd-b7aa091cc5fb
 -- title:

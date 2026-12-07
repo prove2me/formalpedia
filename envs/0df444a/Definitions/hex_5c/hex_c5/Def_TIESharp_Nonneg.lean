@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_c5.Def_TIESharp_Nonneg
 -- name    : TIESharp_Nonneg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:47.655291+00:00
 -- url     : https://prove2.me/theorems/5cc51387-57fe-49dd-af3f-6687c533b7c3
 -- title:

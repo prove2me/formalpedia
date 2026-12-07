@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_f6.Def_TwoConnSS_IsKappa
 -- name    : TwoConnSS_IsKappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:47:29.814779+00:00
 -- url     : https://prove2.me/theorems/d2f6f567-62d6-4db0-9812-57504bd7b2f7
 -- title:

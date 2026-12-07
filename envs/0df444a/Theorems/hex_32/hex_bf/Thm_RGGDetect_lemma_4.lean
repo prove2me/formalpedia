@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_bf.Thm_RGGDetect_lemma_4
 -- name    : RGGDetect.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:56.963991+00:00
 -- url     : https://prove2.me/theorems/32bfd19c-459b-45b0-806a-4ea42e8b7fc1
 -- title:

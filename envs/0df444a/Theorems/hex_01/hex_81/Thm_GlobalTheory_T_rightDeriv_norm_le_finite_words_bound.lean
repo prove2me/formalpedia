@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_81.Thm_GlobalTheory_T_rightDeriv_norm_le_finite_words_bound
 -- name    : GlobalTheory.T.rightDeriv_norm_le_finite_words_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:14.563318+00:00
 -- url     : https://prove2.me/theorems/01813f17-a8ce-5a77-8cc4-4d6b0279870d

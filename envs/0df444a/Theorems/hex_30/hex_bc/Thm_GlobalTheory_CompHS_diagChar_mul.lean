@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_bc.Thm_GlobalTheory_CompHS_diagChar_mul
 -- name    : GlobalTheory.CompHS.diagChar_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:21.742279+00:00
 -- url     : https://prove2.me/theorems/30bc4e33-c58d-5c7f-8340-a180839e42f4

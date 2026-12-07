@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_33.Thm_GlobalTheory_TowerSurj_hO_split
 -- name    : GlobalTheory.TowerSurj.hO_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:46.552192+00:00
 -- url     : https://prove2.me/theorems/e3336d2b-80e2-597b-9014-7ae3f980f53e

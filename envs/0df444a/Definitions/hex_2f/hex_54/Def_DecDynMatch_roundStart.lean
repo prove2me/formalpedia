@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_54.Def_DecDynMatch_roundStart
 -- name    : DecDynMatch_roundStart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:57.783826+00:00
 -- url     : https://prove2.me/theorems/2f54b1e1-88de-4877-af64-9d9e7966a87b
 -- title:

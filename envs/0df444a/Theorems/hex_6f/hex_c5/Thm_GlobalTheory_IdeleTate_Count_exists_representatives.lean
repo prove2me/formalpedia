@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_c5.Thm_GlobalTheory_IdeleTate_Count_exists_representatives
 -- name    : GlobalTheory.IdeleTate.Count.exists_representatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:57:00.994023+00:00
 -- url     : https://prove2.me/theorems/6fc5b3f1-eb03-5d0a-86fe-b94ce3114619

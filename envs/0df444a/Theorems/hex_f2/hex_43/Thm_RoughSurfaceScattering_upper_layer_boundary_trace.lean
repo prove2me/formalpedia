@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_43.Thm_RoughSurfaceScattering_upper_layer_boundary_trace
 -- name    : RoughSurfaceScattering.upper_layer_boundary_trace
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T01:55:35.283908+00:00
 -- url     : https://prove2.me/theorems/f24312aa-73bb-5bad-b7a0-8c2bf5bcb65e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_bd.Thm_GlobalTheory_Mem_Top_ColOwe_colLay_of_herm
 -- name    : GlobalTheory.Mem.Top.ColOwe.colLay_of_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:17.391547+00:00
 -- url     : https://prove2.me/theorems/20bdbcf3-458e-5102-8d00-a5b2d5e98eed

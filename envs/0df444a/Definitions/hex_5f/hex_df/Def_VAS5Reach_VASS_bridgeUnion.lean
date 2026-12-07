@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_df.Def_VAS5Reach_VASS_bridgeUnion
 -- name    : VAS5Reach_VASS_bridgeUnion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:27:28.400002+00:00
 -- url     : https://prove2.me/theorems/5fdf4246-6584-4e32-beec-75d1e19deb58
 -- title:

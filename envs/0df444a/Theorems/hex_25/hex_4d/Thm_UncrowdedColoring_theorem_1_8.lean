@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_4d.Thm_UncrowdedColoring_theorem_1_8
 -- name    : UncrowdedColoring.theorem_1_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:12:07.966525+00:00
 -- url     : https://prove2.me/theorems/254dc05a-0eed-47f9-96e0-f4d5f73a3be4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_3d.Def_MultiSelectPandora_Inst_mean
 -- name    : MultiSelectPandora_Inst_mean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:01:59.209353+00:00
 -- url     : https://prove2.me/theorems/4e3d5f21-5838-4d7e-a707-36d4d542e99d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_24.Thm_GlobalTheory_RealFockActionP_om_vac_of
 -- name    : GlobalTheory.RealFockActionP.om_vac_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:55:05.226911+00:00
 -- url     : https://prove2.me/theorems/ad24ea35-5af5-5dbe-9825-38b7ea6853c5

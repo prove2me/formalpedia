@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f6.Thm_GlobalTheory_Glob_vol_eq_massI_step
 -- name    : GlobalTheory.Glob.vol_eq_massI_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T18:55:57.338478+00:00
 -- url     : https://prove2.me/theorems/77f6a4d7-f847-53c8-99f9-281d2f123a59

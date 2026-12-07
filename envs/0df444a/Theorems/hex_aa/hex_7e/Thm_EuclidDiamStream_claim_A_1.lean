@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_7e.Thm_EuclidDiamStream_claim_A_1
 -- name    : EuclidDiamStream.claim_A_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:44.209469+00:00
 -- url     : https://prove2.me/theorems/aa7e78dd-b7d9-4cea-8fe3-183c0aa1d772
 -- title:

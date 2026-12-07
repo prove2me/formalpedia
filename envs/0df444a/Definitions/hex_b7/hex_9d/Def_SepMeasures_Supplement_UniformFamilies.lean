@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_9d.Def_SepMeasures_Supplement_UniformFamilies
 -- name    : SepMeasures_Supplement_UniformFamilies
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:15:27.012816+00:00
 -- url     : https://prove2.me/theorems/b79d603f-dfa5-45b9-a5b3-2c5310e3f357
 -- title:

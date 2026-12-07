@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_1e.Def_TractableComposite_alg1Prog
 -- name    : TractableComposite_alg1Prog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:53:19.100992+00:00
 -- url     : https://prove2.me/theorems/001e6130-468a-4661-b4be-b527018e7316
 -- title:

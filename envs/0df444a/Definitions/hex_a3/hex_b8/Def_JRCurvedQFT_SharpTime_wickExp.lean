@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_b8.Def_JRCurvedQFT_SharpTime_wickExp
 -- name    : JRCurvedQFT_SharpTime_wickExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:56.831809+00:00
 -- url     : https://prove2.me/theorems/a3b86f51-843b-401f-8908-884f7c32cc4a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_71.Thm_GlobalTheory_HLatStd_mem_hLat_of
 -- name    : GlobalTheory.HLatStd.mem_hLat_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:59:40.230177+00:00
 -- url     : https://prove2.me/theorems/82711b32-18fb-5209-a00a-ecea0ac95251

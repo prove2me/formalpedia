@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_bd.Def_VDCyclePack_encWRat
 -- name    : VDCyclePack_encWRat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:45.092658+00:00
 -- url     : https://prove2.me/theorems/5cbd691f-2e97-47a2-a949-9cb33bc317e9
 -- title:

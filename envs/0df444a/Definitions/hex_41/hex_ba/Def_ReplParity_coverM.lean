@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_ba.Def_ReplParity_coverM
 -- name    : ReplParity_coverM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:41:54.03311+00:00
 -- url     : https://prove2.me/theorems/41ba3776-1bb0-4eaf-9399-5d8b538d144e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_00.Def_DecDepSO_Assumption7ab
 -- name    : DecDepSO_Assumption7ab
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:53.640994+00:00
 -- url     : https://prove2.me/theorems/5100836b-a057-4909-99ee-828841d4d359
 -- title:

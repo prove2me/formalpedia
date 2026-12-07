@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_85.Def_ROLDescent_rootPaths
 -- name    : ROLDescent_rootPaths
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:46.125646+00:00
 -- url     : https://prove2.me/theorems/f2850475-05f4-4e2a-b4a8-cbafb3710806
 -- title:

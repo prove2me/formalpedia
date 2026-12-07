@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_3b.Def_RobustBoolPCSP_Simulation
 -- name    : RobustBoolPCSP_Simulation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:48.405534+00:00
 -- url     : https://prove2.me/theorems/1a3bd73c-53d5-4de3-93ae-1e3678897b4d
 -- title:

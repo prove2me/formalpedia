@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_ea.Def_LevyExtrema_SBA_StickBreaking
 -- name    : LevyExtrema_SBA_StickBreaking
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:57.127711+00:00
 -- url     : https://prove2.me/theorems/d5eafafc-94f5-4b8d-987f-d72625399257
 -- title:

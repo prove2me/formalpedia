@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_79.Def_NoPerfectRandComp_Supplement_chiPair
 -- name    : NoPerfectRandComp_Supplement_chiPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:14:29.881127+00:00
 -- url     : https://prove2.me/theorems/f77956c5-f5f2-45c1-9cd7-90789c13256e
 -- title:

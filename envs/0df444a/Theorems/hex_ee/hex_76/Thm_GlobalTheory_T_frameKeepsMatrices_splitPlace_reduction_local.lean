@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_76.Thm_GlobalTheory_T_frameKeepsMatrices_splitPlace_reduction_local
 -- name    : GlobalTheory.T.frameKeepsMatrices_splitPlace_reduction_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:35:27.356943+00:00
 -- url     : https://prove2.me/theorems/ee769c4d-3f7f-59a1-bcd1-5c091c8fc67d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_c6.Def_ActiveCtxSearch_Trisection
 -- name    : ActiveCtxSearch_Trisection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:40:49.041253+00:00
 -- url     : https://prove2.me/theorems/cbc61ce0-c9dd-4e21-8297-49a62b7252cf
 -- title:

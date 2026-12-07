@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_3d.Def_TangleStructTree_Supplement_IsOrderedTree
 -- name    : TangleStructTree_Supplement_IsOrderedTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:05:56.176111+00:00
 -- url     : https://prove2.me/theorems/263df64d-8f5b-4729-9b7a-e2856aa07d1d
 -- title:

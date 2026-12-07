@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_5b.Def_BayesBAI_KLSetting
 -- name    : BayesBAI_KLSetting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:54.552648+00:00
 -- url     : https://prove2.me/theorems/345b0ae3-3151-4927-b574-25f96114d2e4
 -- title:

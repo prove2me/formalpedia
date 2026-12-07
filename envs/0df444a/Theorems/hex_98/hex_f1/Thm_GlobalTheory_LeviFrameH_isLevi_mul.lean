@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f1.Thm_GlobalTheory_LeviFrameH_isLevi_mul
 -- name    : GlobalTheory.LeviFrameH.isLevi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:15.68615+00:00
 -- url     : https://prove2.me/theorems/98f10701-ff88-5c1f-9e16-7fcb3571ecc1

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_de.Thm_RollingProbeQN_Convex_lemma_E_1
 -- name    : RollingProbeQN.Convex.lemma_E_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:28:28.21521+00:00
 -- url     : https://prove2.me/theorems/66de6c6b-6ba8-4415-9521-697a3cdac0c2
 -- title:

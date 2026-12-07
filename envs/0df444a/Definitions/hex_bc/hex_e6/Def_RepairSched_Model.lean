@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_e6.Def_RepairSched_Model
 -- name    : RepairSched_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:06.190886+00:00
 -- url     : https://prove2.me/theorems/bce60a7f-4f41-424a-a57a-6cce3ba764df
 -- title:

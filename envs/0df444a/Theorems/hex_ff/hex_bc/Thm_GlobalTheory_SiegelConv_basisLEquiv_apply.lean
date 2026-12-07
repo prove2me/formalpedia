@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_bc.Thm_GlobalTheory_SiegelConv_basisLEquiv_apply
 -- name    : GlobalTheory.SiegelConv.basisLEquiv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:09.831416+00:00
 -- url     : https://prove2.me/theorems/ffbc4b00-a06f-5f4f-92e7-265e89c15786

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_f6.Def_OrderedExperts_IsSepMonoLoss
 -- name    : OrderedExperts_IsSepMonoLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:44.409663+00:00
 -- url     : https://prove2.me/theorems/87f654fc-10d5-4cd5-8798-07cf7407f526
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_67.Def_MWMSLagrange_RelaxedPolicy
 -- name    : MWMSLagrange_RelaxedPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:42.974368+00:00
 -- url     : https://prove2.me/theorems/2e678f38-fd99-4a5a-a7d6-260d4636b4b6
 -- title:

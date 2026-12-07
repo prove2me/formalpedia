@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_61.Def_ModLatSVP_IsChain
 -- name    : ModLatSVP_IsChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:10:37.296922+00:00
 -- url     : https://prove2.me/theorems/7e61715a-878b-41f9-93f1-422d59fe8591
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_1c.Def_StochCompStatics_Model
 -- name    : StochCompStatics_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:00.052741+00:00
 -- url     : https://prove2.me/theorems/2d1cf01e-f5af-4f7b-812d-9cdf923055b4
 -- title:

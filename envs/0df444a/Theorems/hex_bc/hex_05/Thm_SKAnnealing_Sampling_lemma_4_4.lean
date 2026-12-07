@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_05.Thm_SKAnnealing_Sampling_lemma_4_4
 -- name    : SKAnnealing.Sampling.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:37.35091+00:00
 -- url     : https://prove2.me/theorems/bc0564ee-36a6-4344-918c-572dc0c5a622
 -- title:

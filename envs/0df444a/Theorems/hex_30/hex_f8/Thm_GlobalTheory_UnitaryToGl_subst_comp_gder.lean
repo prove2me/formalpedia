@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_f8.Thm_GlobalTheory_UnitaryToGl_subst_comp_gder
 -- name    : GlobalTheory.UnitaryToGl.subst_comp_gder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:52.196307+00:00
 -- url     : https://prove2.me/theorems/30f8b970-e49b-5fcf-89ef-28590aaf912f

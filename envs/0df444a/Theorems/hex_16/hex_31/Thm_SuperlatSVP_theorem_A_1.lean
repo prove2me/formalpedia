@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_31.Thm_SuperlatSVP_theorem_A_1
 -- name    : SuperlatSVP.theorem_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:14.924385+00:00
 -- url     : https://prove2.me/theorems/16312d59-6f1e-4bef-8bcc-18d35d76f9ae
 -- title:

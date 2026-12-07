@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_fe.Thm_GlobalTheory_CoverFrameRead_read_of_over
 -- name    : GlobalTheory.CoverFrameRead.read_of_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:21.297141+00:00
 -- url     : https://prove2.me/theorems/83fef940-19ee-59c9-8a67-899aa8a5b0f4

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_c1.Def_QuasiStrictNE_Cm
 -- name    : QuasiStrictNE_Cm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:21.251436+00:00
 -- url     : https://prove2.me/theorems/22c1f0ab-5ce4-45f2-9af3-e6a5b3a23462
 -- title:

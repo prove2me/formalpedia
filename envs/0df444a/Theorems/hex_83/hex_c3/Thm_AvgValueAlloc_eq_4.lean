@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_c3.Thm_AvgValueAlloc_eq_4
 -- name    : AvgValueAlloc.eq_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:07.511598+00:00
 -- url     : https://prove2.me/theorems/83c306d6-e466-4c43-885d-44cbeff6e982
 -- title:

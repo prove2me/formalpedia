@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_78.Def_LCPlanarSteiner_InK
 -- name    : LCPlanarSteiner_InK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:24.881231+00:00
 -- url     : https://prove2.me/theorems/6b78e76d-863f-45e7-b0bf-2ab8f5213fe1
 -- title:

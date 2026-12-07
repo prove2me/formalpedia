@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_01.Thm_PositivityTheory_AdelicQuotientData_secondCohomologyBound_of_boundaryBound
 -- name    : PositivityTheory.AdelicQuotientData.secondCohomologyBound_of_boundaryBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:49.89288+00:00
 -- url     : https://prove2.me/theorems/d8014ff5-4fc0-53a3-9141-1e19fa757c4f

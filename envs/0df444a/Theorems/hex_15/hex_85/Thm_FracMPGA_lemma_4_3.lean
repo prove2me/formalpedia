@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_85.Thm_FracMPGA_lemma_4_3
 -- name    : FracMPGA.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:41:47.505204+00:00
 -- url     : https://prove2.me/theorems/15854437-417a-4e1d-8d75-47b0f4b7b1ab
 -- title:

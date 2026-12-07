@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_1c.Def_ParetoNCSched_Phi
 -- name    : ParetoNCSched_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:26.022208+00:00
 -- url     : https://prove2.me/theorems/c11cc40b-0c48-4284-8594-26bf28faa870
 -- title:

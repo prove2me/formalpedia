@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_e9.Thm_BayesOrbit_proof_theorem_3_3_band
 -- name    : BayesOrbit.proof_theorem_3_3_band
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:08.562979+00:00
 -- url     : https://prove2.me/theorems/bfe916a7-c0fb-49ac-bd65-ebf2d92ca9aa
 -- title:

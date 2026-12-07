@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_43.Thm_GlobalTheory_FinVac_om_vacuum_finite
 -- name    : GlobalTheory.FinVac.om_vacuum_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:06:58.902968+00:00
 -- url     : https://prove2.me/theorems/6843c056-b52b-5c20-a935-318480e60844

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_8f.Thm_Formalism_L2_SG_Closed_RealBracket_outright
 -- name    : Formalism.L2.SG.Closed.RealBracket_outright
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:15:14.641478+00:00
 -- url     : https://prove2.me/theorems/8c8fdb7e-7a5c-5e56-98f3-66e2941ed2b8

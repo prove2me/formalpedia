@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_b8.Thm_GlobalTheory_T_gelfand_operator_adjoint_decaying
 -- name    : GlobalTheory.T.gelfand_operator_adjoint_decaying
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:10:32.660969+00:00
 -- url     : https://prove2.me/theorems/e5b8d5c8-5684-5aaf-8de9-94b4037065a2

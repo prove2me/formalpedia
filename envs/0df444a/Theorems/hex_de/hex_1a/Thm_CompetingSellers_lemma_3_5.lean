@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_1a.Thm_CompetingSellers_lemma_3_5
 -- name    : CompetingSellers.lemma_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:39.380897+00:00
 -- url     : https://prove2.me/theorems/de1a975a-e33b-42eb-8d38-c60ca340e7ed
 -- title:

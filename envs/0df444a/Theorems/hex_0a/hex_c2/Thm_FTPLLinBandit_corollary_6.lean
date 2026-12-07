@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_c2.Thm_FTPLLinBandit_corollary_6
 -- name    : FTPLLinBandit.corollary_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:04:30.392854+00:00
 -- url     : https://prove2.me/theorems/0ac2d0d9-d033-44d9-a8f2-b865c21c51d4
 -- title:

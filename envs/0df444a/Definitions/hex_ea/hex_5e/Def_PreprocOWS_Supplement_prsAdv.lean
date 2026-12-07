@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_5e.Def_PreprocOWS_Supplement_prsAdv
 -- name    : PreprocOWS_Supplement_prsAdv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:11:42.114214+00:00
 -- url     : https://prove2.me/theorems/ea5e500e-7162-4212-b0bb-be413476b164
 -- title:

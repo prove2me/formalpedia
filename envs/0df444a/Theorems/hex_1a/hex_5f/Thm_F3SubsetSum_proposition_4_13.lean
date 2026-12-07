@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_5f.Thm_F3SubsetSum_proposition_4_13
 -- name    : F3SubsetSum.proposition_4_13
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:30:38.370009+00:00
 -- url     : https://prove2.me/theorems/1a5f6e11-8c75-42c0-8467-d8ba5333bc90
 -- title:

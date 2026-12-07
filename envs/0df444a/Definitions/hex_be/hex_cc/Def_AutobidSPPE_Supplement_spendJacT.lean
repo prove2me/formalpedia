@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_cc.Def_AutobidSPPE_Supplement_spendJacT
 -- name    : AutobidSPPE_Supplement_spendJacT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:44:44.379201+00:00
 -- url     : https://prove2.me/theorems/becc91c0-7401-4441-a9ff-d32c8912fe40
 -- title:

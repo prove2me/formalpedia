@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_84.Thm_GlobalTheory_FinPartLat_prF_mem
 -- name    : GlobalTheory.FinPartLat.prF_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:47.259833+00:00
 -- url     : https://prove2.me/theorems/d78434c0-7f8f-5652-8e3e-906014c73fc6

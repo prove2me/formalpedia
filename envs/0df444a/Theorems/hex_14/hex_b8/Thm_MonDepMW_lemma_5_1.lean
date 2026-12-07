@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_b8.Thm_MonDepMW_lemma_5_1
 -- name    : MonDepMW.lemma_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:55.853339+00:00
 -- url     : https://prove2.me/theorems/14b87102-f462-4c98-a74c-bf008ad07988
 -- title:

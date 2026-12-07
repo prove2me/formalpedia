@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_21.Def_BaconThesis_Control_evol
 -- name    : BaconThesis_Control_evol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:12.393958+00:00
 -- url     : https://prove2.me/theorems/3f21c5df-21f0-4f8b-8e7b-1531a5085723
 -- title:

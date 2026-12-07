@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_ba.Thm_HousingRI_respects_improvement_one_agent
 -- name    : HousingRI.respects_improvement_one_agent
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:14.685328+00:00
 -- url     : https://prove2.me/theorems/3fbaf7e6-72e2-4f73-ac51-bd7f1afa67ec
 -- title:

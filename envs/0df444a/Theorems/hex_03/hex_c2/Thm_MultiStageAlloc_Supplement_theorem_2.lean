@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_c2.Thm_MultiStageAlloc_Supplement_theorem_2
 -- name    : MultiStageAlloc.Supplement.theorem_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:22:29.575028+00:00
 -- url     : https://prove2.me/theorems/03c26de8-0125-483b-b396-fb6fd34765d9
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_2b.Thm_GlobalTheory_ArchIntertw_at_infAd
 -- name    : GlobalTheory.ArchIntertw.at_infAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:47.122205+00:00
 -- url     : https://prove2.me/theorems/322ba038-1155-50a7-a576-1e2486be64b7

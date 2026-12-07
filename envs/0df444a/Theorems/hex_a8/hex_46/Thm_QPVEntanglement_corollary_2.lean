@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_46.Thm_QPVEntanglement_corollary_2
 -- name    : QPVEntanglement.corollary_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:32:54.683002+00:00
 -- url     : https://prove2.me/theorems/a846d6c7-2873-4310-b5ba-c334e3d7bb0b
 -- title:

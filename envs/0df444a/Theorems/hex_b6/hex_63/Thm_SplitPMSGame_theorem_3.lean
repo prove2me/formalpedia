@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_63.Thm_SplitPMSGame_theorem_3
 -- name    : SplitPMSGame.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:13:36.749721+00:00
 -- url     : https://prove2.me/theorems/b6636d74-8bf2-40bc-b45a-450f04ebefaf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_49.Def_StationarityTest_Pauli
 -- name    : StationarityTest_Pauli
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:02.100632+00:00
 -- url     : https://prove2.me/theorems/80491a2c-a566-48ab-928f-7a05bdfb4ae6
 -- title:

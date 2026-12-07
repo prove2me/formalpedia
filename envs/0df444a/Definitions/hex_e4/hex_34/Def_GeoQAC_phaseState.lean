@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_34.Def_GeoQAC_phaseState
 -- name    : GeoQAC_phaseState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:46.888438+00:00
 -- url     : https://prove2.me/theorems/e43418ce-329f-43aa-a904-d2b29722995b
 -- title:

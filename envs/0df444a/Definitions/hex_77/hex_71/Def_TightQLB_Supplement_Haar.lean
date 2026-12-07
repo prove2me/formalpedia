@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_71.Def_TightQLB_Supplement_Haar
 -- name    : TightQLB_Supplement_Haar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:17:55.12838+00:00
 -- url     : https://prove2.me/theorems/7771f514-e3d2-4c4e-85c3-299c636ecdf3
 -- title:

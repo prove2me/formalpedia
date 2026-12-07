@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_7d.Thm_DuanCV_Gauss_theorem_1_separable_epr_variance_bound
 -- name    : DuanCV.Gauss.theorem_1_separable_epr_variance_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:57:31.896001+00:00
 -- url     : https://prove2.me/theorems/367dfa80-9c4e-4428-88e2-4d34438be80f
 -- title:

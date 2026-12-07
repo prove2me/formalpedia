@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_6f.Def_CrowdLastMile_UK
 -- name    : CrowdLastMile_UK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:01.62737+00:00
 -- url     : https://prove2.me/theorems/946f56a7-121e-409f-9525-12138b32f08e
 -- title:

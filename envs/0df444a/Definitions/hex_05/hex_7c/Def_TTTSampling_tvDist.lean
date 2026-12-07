@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_7c.Def_TTTSampling_tvDist
 -- name    : TTTSampling_tvDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:13.706942+00:00
 -- url     : https://prove2.me/theorems/057cffd1-3aa1-495f-9f03-29a309041ea6
 -- title:

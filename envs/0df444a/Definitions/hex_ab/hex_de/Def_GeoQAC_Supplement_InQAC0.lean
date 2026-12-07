@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_de.Def_GeoQAC_Supplement_InQAC0
 -- name    : GeoQAC_Supplement_InQAC0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:20:13.880246+00:00
 -- url     : https://prove2.me/theorems/abde3972-e147-416b-aea3-02def7d4ba61
 -- title:

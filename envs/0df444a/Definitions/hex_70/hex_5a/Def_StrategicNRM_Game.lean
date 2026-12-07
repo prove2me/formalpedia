@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_5a.Def_StrategicNRM_Game
 -- name    : StrategicNRM_Game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:45.965304+00:00
 -- url     : https://prove2.me/theorems/705a7a52-e9af-478f-bba5-5dfe564c6303
 -- title:

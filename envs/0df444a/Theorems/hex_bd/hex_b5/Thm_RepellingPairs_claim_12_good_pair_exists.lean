@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_b5.Thm_RepellingPairs_claim_12_good_pair_exists
 -- name    : RepellingPairs.claim_12_good_pair_exists
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:19.724682+00:00
 -- url     : https://prove2.me/theorems/bdb5bdb8-f9ab-4f9c-9f3e-8b044068ad79
 -- title:

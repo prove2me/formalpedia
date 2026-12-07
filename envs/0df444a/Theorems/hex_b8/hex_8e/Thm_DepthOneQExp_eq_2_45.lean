@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_8e.Thm_DepthOneQExp_eq_2_45
 -- name    : DepthOneQExp.eq_2_45
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:53:47.00271+00:00
 -- url     : https://prove2.me/theorems/b88e986f-c507-46fc-8e3c-abba7d85eac9
 -- title:

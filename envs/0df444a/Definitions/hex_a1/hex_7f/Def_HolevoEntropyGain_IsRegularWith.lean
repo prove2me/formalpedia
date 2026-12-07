@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_7f.Def_HolevoEntropyGain_IsRegularWith
 -- name    : HolevoEntropyGain_IsRegularWith
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:57.724561+00:00
 -- url     : https://prove2.me/theorems/a17fb67e-0cb4-4962-a105-cd3bb37f8d73
 -- title:

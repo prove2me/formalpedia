@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_d6.Thm_PerturbedWF_eq_2_3
 -- name    : PerturbedWF.eq_2_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:41:54.078204+00:00
 -- url     : https://prove2.me/theorems/dbd69f70-c8c7-4b16-b27d-a8ea3d7ac435
 -- title:

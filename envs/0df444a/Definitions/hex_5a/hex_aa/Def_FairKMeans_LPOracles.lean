@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_aa.Def_FairKMeans_LPOracles
 -- name    : FairKMeans_LPOracles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:21.178983+00:00
 -- url     : https://prove2.me/theorems/5aaa13b2-8bb2-4254-b058-ce1fd74b6ca1
 -- title:

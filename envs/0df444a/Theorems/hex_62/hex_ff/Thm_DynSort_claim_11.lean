@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_ff.Thm_DynSort_claim_11
 -- name    : DynSort.claim_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:32.803403+00:00
 -- url     : https://prove2.me/theorems/62ff2219-f7d7-438b-bb88-877e80c3cf01
 -- title:

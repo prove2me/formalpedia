@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_bd.Thm_ReplicableOL_lemma_2_3
 -- name    : ReplicableOL.lemma_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:49:22.655538+00:00
 -- url     : https://prove2.me/theorems/d8bdf682-1161-4568-83c2-16c78087bb28
 -- title:

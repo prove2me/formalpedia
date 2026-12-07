@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_5c.Thm_NonadaptiveSFT_corollary_17
 -- name    : NonadaptiveSFT.corollary_17
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:39.282726+00:00
 -- url     : https://prove2.me/theorems/2b5cfd65-123c-462d-90f5-cc8205f333d7
 -- title:

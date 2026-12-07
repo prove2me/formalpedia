@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_c2.Def_LCPlanarSteiner_ArmsLE
 -- name    : LCPlanarSteiner_ArmsLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:25.200768+00:00
 -- url     : https://prove2.me/theorems/fbc2789c-da79-4da4-98bc-42140a6553dd
 -- title:

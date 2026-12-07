@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_29.Thm_PhaseEncodedQGE_layer_occupancy
 -- name    : PhaseEncodedQGE.layer_occupancy
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:51:43.455351+00:00
 -- url     : https://prove2.me/theorems/6429ee3e-e612-4dfa-a71a-2a54bdee0d6e
 -- title:

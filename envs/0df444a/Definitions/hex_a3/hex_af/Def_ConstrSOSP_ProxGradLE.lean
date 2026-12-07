@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_af.Def_ConstrSOSP_ProxGradLE
 -- name    : ConstrSOSP_ProxGradLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:38.177977+00:00
 -- url     : https://prove2.me/theorems/a3af8c25-5d82-470e-a732-85b16be9989c
 -- title:

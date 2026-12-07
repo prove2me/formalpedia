@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_78.Thm_WeakSignalBandit_transition_kernel_A14
 -- name    : WeakSignalBandit.transition_kernel_A14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:46.002311+00:00
 -- url     : https://prove2.me/theorems/46780823-953f-4caf-8056-a247a7e21d6d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_f5.Def_LiqPremiaEq_colKron
 -- name    : LiqPremiaEq_colKron
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:05.661317+00:00
 -- url     : https://prove2.me/theorems/d1f5db38-3253-4f6b-bfd4-93748a8e872b
 -- title:

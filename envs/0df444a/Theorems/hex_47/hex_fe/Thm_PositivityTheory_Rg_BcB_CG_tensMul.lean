@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_fe.Thm_PositivityTheory_Rg_BcB_CG_tensMul
 -- name    : PositivityTheory.Rg.BcB.CG.tensMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:47:41.70043+00:00
 -- url     : https://prove2.me/theorems/47fe5b16-6715-5a25-a4e8-e206aacebf78

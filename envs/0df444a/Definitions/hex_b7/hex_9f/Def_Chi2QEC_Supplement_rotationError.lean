@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_9f.Def_Chi2QEC_Supplement_rotationError
 -- name    : Chi2QEC_Supplement_rotationError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:07:26.443732+00:00
 -- url     : https://prove2.me/theorems/b79fd46a-9a12-5086-9f42-489887cc16ee
 -- title:

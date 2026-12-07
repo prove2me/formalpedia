@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_39.Thm_GlobalTheory_T_zero_block_coefficient_induction_left
 -- name    : GlobalTheory.T.zero_block_coefficient_induction_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:19:15.276496+00:00
 -- url     : https://prove2.me/theorems/cb391fab-5fd0-55b7-8ea7-91c7f41b1847

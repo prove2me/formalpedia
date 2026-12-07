@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_63.Thm_EvasivePatterns_lemma_4_1
 -- name    : EvasivePatterns.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:31:20.818463+00:00
 -- url     : https://prove2.me/theorems/fd63e6af-00a6-47db-a1b9-42d7dcdd93b6
 -- title:

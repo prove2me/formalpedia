@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_53.Def_WildeQIT_Activation_coherentInfoChannel
 -- name    : WildeQIT_Activation_coherentInfoChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T19:12:42.402136+00:00
 -- url     : https://prove2.me/theorems/22535661-b73e-44e9-88dd-404bbfc83515
 -- title:

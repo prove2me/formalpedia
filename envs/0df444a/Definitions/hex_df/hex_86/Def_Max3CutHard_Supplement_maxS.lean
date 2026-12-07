@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_86.Def_Max3CutHard_Supplement_maxS
 -- name    : Max3CutHard_Supplement_maxS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:45:52.975993+00:00
 -- url     : https://prove2.me/theorems/df864514-ed2a-492a-b028-6ebeb82f4db2
 -- title:

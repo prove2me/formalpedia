@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_8f.Def_KarpLiptonOM_Supplement_IsRowCert
 -- name    : KarpLiptonOM_Supplement_IsRowCert
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:41:07.491001+00:00
 -- url     : https://prove2.me/theorems/c98f8695-45cc-47da-a9b3-e106a1a558f6
 -- title:

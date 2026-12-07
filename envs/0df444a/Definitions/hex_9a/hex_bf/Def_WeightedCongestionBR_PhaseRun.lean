@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_bf.Def_WeightedCongestionBR_PhaseRun
 -- name    : WeightedCongestionBR_PhaseRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:43.932262+00:00
 -- url     : https://prove2.me/theorems/9abff231-f3fe-453b-aafd-cf82c0275dfd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_ae.Def_PCLAssort_ip1Objective
 -- name    : PCLAssort_ip1Objective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:18.517112+00:00
 -- url     : https://prove2.me/theorems/3cae03fc-4528-4fa1-9fc5-d04bb2584a02
 -- title:

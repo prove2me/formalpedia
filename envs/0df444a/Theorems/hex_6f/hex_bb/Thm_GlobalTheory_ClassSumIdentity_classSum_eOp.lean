@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_bb.Thm_GlobalTheory_ClassSumIdentity_classSum_eOp
 -- name    : GlobalTheory.ClassSumIdentity.classSum_eOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:22:23.527871+00:00
 -- url     : https://prove2.me/theorems/6fbbdff4-4945-52d5-9f49-e810d9dd8331

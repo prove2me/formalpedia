@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_ed.Thm_GlobalTheory_T_inertPlace_homLattice_index_eq_localComponent_index
 -- name    : GlobalTheory.T.inertPlace_homLattice_index_eq_localComponent_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:14.560033+00:00
 -- url     : https://prove2.me/theorems/21edf1f8-4f25-57d7-9952-f534391ff71d

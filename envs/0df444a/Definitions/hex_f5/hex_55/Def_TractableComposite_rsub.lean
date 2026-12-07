@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_55.Def_TractableComposite_rsub
 -- name    : TractableComposite_rsub
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:06.43005+00:00
 -- url     : https://prove2.me/theorems/f555fd65-7259-4fe2-91dd-ce2d86c6c054
 -- title:

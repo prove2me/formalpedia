@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_8c.Def_CoDecompFO_Supplement_StarStrat
 -- name    : CoDecompFO_Supplement_StarStrat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:48:03.916652+00:00
 -- url     : https://prove2.me/theorems/ea8c9304-4e37-4597-a80a-633432566554
 -- title:

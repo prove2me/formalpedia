@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_61.Def_WiretapFeedback_tvDist
 -- name    : WiretapFeedback_tvDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:50.679771+00:00
 -- url     : https://prove2.me/theorems/96610aca-a2be-4cd0-aa43-f1b1d2d92e3d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_f5.Thm_KallMayerSLP_KKT_kkt_nonneg_3_5
 -- name    : KallMayerSLP.KKT.kkt_nonneg_3_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:47.487994+00:00
 -- url     : https://prove2.me/theorems/7cf5a2fa-5dbe-4c92-8c0b-d1f8e4d553c9
 -- title:

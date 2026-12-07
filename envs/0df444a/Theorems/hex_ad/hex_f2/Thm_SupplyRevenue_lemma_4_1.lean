@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_f2.Thm_SupplyRevenue_lemma_4_1
 -- name    : SupplyRevenue.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:48:16.161158+00:00
 -- url     : https://prove2.me/theorems/adf22876-96be-4c2b-9d63-31e50c58e1b0
 -- title:

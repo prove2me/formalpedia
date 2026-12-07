@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_76.Thm_GlobalTheory_Hk3_SepLift_evC_splitC
 -- name    : GlobalTheory.Hk3.SepLift.evC_splitC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:20:26.347592+00:00
 -- url     : https://prove2.me/theorems/e2768561-3f22-53b4-97ea-b7a0c0944a80

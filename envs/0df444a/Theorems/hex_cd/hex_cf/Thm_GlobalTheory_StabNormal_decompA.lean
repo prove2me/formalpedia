@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_cf.Thm_GlobalTheory_StabNormal_decompA
 -- name    : GlobalTheory.StabNormal.decompA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:14:53.801196+00:00
 -- url     : https://prove2.me/theorems/cdcf73ec-46b3-5b02-a122-ef632bccac27

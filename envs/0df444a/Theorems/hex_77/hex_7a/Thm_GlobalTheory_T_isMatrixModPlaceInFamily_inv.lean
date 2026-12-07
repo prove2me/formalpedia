@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_7a.Thm_GlobalTheory_T_isMatrixModPlaceInFamily_inv
 -- name    : GlobalTheory.T.isMatrixModPlaceInFamily_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:58.254335+00:00
 -- url     : https://prove2.me/theorems/777a521f-30c4-565b-8fdd-a2e20365c4b7

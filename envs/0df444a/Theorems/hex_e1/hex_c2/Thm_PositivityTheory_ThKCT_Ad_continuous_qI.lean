@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_c2.Thm_PositivityTheory_ThKCT_Ad_continuous_qI
 -- name    : PositivityTheory.ThKCT.Ad.continuous_qI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:11.611032+00:00
 -- url     : https://prove2.me/theorems/e1c243b2-4dfe-5cfa-a1b9-6397e7a920f9

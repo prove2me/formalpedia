@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_b8.Thm_UpperTheory_V_Z_Sym_Sig_fixPt
 -- name    : UpperTheory.V.Z.Sym.Sig.fixPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:46.665323+00:00
 -- url     : https://prove2.me/theorems/64b86506-7508-5d50-b5e6-e67bacf6395b

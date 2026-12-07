@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_9c.Def_SelfCorrect3D_Memory_CSSCode_gibbsState
 -- name    : SelfCorrect3D_Memory_CSSCode_gibbsState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:15.237815+00:00
 -- url     : https://prove2.me/theorems/1a9ce490-917b-41af-aa87-2ce5491ad05c
 -- title:

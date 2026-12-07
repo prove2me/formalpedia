@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_2f.Def_KarpLiptonOM_OracleTM_trace
 -- name    : KarpLiptonOM_OracleTM_trace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:43:02.8631+00:00
 -- url     : https://prove2.me/theorems/072f2979-2000-48cf-8891-9378c30335c4
 -- title:

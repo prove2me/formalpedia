@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_ee.Def_PCLAssort_pipageMove
 -- name    : PCLAssort_pipageMove
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:20.195258+00:00
 -- url     : https://prove2.me/theorems/6deef475-e744-4215-aea1-69ab6eb81da7
 -- title:

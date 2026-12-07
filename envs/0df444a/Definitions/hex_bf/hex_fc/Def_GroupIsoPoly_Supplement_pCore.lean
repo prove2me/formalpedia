@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_fc.Def_GroupIsoPoly_Supplement_pCore
 -- name    : GroupIsoPoly_Supplement_pCore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:24:04.557609+00:00
 -- url     : https://prove2.me/theorems/bffc44da-2eab-47f7-a8b7-c5ec592fcc20
 -- title:

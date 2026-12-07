@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_af.Thm_SaglamGV_card_circuits_le
 -- name    : SaglamGV.card_circuits_le
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:49:05.39429+00:00
 -- url     : https://prove2.me/theorems/c9af06f2-3af8-4c46-8dcd-92667a7fb242
 -- title:

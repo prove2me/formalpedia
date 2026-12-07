@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_6a.Def_MultiServerAppt_W
 -- name    : MultiServerAppt_W
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:23.334841+00:00
 -- url     : https://prove2.me/theorems/c26aa2f1-18b5-4c3b-83cb-8461c504d034
 -- title:

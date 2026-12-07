@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c7.Thm_GlobalTheory_FrameTransport_exists_frConj_eq
 -- name    : GlobalTheory.FrameTransport.exists_frConj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:47.159649+00:00
 -- url     : https://prove2.me/theorems/11c7f822-321e-57e9-b426-2b19d9fbdbe1

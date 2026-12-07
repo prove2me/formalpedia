@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_d2.Def_OnlineMatchFrameworks_Offline
 -- name    : OnlineMatchFrameworks_Offline
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:03.294528+00:00
 -- url     : https://prove2.me/theorems/3fd2419f-d9b5-4043-807f-10c803e87efe
 -- title:

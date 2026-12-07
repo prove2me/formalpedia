@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_cc.Def_IAFTRL_Bc
 -- name    : IAFTRL_Bc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:52.834574+00:00
 -- url     : https://prove2.me/theorems/2cccfd7b-3b1e-40b6-8f68-aa4008b71835
 -- title:

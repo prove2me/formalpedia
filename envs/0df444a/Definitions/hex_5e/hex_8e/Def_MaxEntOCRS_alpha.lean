@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_8e.Def_MaxEntOCRS_alpha
 -- name    : MaxEntOCRS_alpha
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:29:59.025534+00:00
 -- url     : https://prove2.me/theorems/5e8e9d03-acf0-4b04-a51b-295af39168f3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_01.Def_MultiphaseDisj_HardDist
 -- name    : MultiphaseDisj_HardDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:25.894944+00:00
 -- url     : https://prove2.me/theorems/7301b2c8-521a-44c7-832c-280d8198945b
 -- title:

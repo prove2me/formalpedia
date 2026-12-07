@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_97.Def_SaglamGV_Walk
 -- name    : SaglamGV_Walk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:47:44.514413+00:00
 -- url     : https://prove2.me/theorems/cb974b01-89a8-49bb-af13-f6ec682d1aa3
 -- title:

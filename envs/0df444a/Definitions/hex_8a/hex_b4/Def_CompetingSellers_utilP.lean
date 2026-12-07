@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_b4.Def_CompetingSellers_utilP
 -- name    : CompetingSellers_utilP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:48.918261+00:00
 -- url     : https://prove2.me/theorems/8ab4ed11-8cb6-4747-8b53-30dbdd1df773
 -- title:

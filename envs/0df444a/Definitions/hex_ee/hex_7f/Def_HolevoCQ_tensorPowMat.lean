@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_7f.Def_HolevoCQ_tensorPowMat
 -- name    : HolevoCQ_tensorPowMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:25.733214+00:00
 -- url     : https://prove2.me/theorems/ee7f9d68-68da-4f81-bce6-619536434621
 -- title:

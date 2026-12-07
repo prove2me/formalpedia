@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_82.Thm_AutoQMem_Lindblad_lemma_4_12
 -- name    : AutoQMem.Lindblad.lemma_4_12
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:11.056505+00:00
 -- url     : https://prove2.me/theorems/20823228-8ec1-4833-bbac-8e8e74357a90
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d6.Thm_P2M_GlobalTheory_T_rank_gap_bound__473c48c9021c
 -- name    : P2M_GlobalTheory_T_rank_gap_bound__473c48c9021c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:43:06.184258+00:00
 -- url     : https://prove2.me/theorems/fbd66adf-63b3-5527-b37b-e675690b63b6

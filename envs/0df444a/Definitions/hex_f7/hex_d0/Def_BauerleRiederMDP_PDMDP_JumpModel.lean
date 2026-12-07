@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_d0.Def_BauerleRiederMDP_PDMDP_JumpModel
 -- name    : BauerleRiederMDP_PDMDP_JumpModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:30:43.071191+00:00
 -- url     : https://prove2.me/theorems/f7d0a4ef-dbdc-4433-8075-3cb359f00b80
 -- title:

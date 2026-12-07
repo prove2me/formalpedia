@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_5b.Def_GSRandomOrder_acceptProb
 -- name    : GSRandomOrder_acceptProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:01:54.580662+00:00
 -- url     : https://prove2.me/theorems/535b39d1-b0a3-4929-b3ae-67ea93bee9c8
 -- title:

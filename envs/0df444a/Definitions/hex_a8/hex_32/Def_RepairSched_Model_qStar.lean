@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_32.Def_RepairSched_Model_qStar
 -- name    : RepairSched_Model_qStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:36.517923+00:00
 -- url     : https://prove2.me/theorems/a832ddda-6b4a-43c5-8b9c-997c0ff7cc8a
 -- title:

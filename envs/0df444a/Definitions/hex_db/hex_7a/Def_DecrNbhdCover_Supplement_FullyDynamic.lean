@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_7a.Def_DecrNbhdCover_Supplement_FullyDynamic
 -- name    : DecrNbhdCover_Supplement_FullyDynamic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:28:57.406023+00:00
 -- url     : https://prove2.me/theorems/db7a79b2-df99-48ff-89bb-427301caface
 -- title:

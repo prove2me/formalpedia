@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_a2.Thm_GlobalTheory_PlaneRecon_recon_of_pairings
 -- name    : GlobalTheory.PlaneRecon.recon_of_pairings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:51.010644+00:00
 -- url     : https://prove2.me/theorems/cca238d6-26e9-5081-9ce1-a42973d11f39

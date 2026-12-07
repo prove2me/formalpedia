@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_68.Thm_GlobalTheory_T_exists_compact_ge_compactPart_twistedCentralizer
 -- name    : GlobalTheory.T.exists_compact_ge_compactPart_twistedCentralizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:14.4679+00:00
 -- url     : https://prove2.me/theorems/3768c6ac-2329-58a7-b7e1-1f09f2863d16

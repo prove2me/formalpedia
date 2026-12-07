@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_17.Def_LeGallBrownianMap_IsQAngulation
 -- name    : LeGallBrownianMap_IsQAngulation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:05.673599+00:00
 -- url     : https://prove2.me/theorems/fc17860a-88b1-4127-8039-a54a64419c83
 -- title:

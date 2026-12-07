@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_ea.Thm_ProdMixedTomo_theorem_4_5
 -- name    : ProdMixedTomo.theorem_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:19:18.617113+00:00
 -- url     : https://prove2.me/theorems/daea6624-8de8-42f5-9e3e-b5ec330b907a
 -- title:

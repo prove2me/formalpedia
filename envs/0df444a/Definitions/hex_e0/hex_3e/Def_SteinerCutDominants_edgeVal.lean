@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_3e.Def_SteinerCutDominants_edgeVal
 -- name    : SteinerCutDominants_edgeVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:17.666222+00:00
 -- url     : https://prove2.me/theorems/e03ed652-5b4c-4794-a532-9d13b3b9f9f4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_0e.Def_PrettyGoodShadow_pgmEffect
 -- name    : PrettyGoodShadow_pgmEffect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:23:46.780209+00:00
 -- url     : https://prove2.me/theorems/c00edd44-d951-428f-b675-b9fd87e7381c
 -- title:

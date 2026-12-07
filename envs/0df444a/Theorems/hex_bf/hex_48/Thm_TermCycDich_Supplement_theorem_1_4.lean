@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_48.Thm_TermCycDich_Supplement_theorem_1_4
 -- name    : TermCycDich.Supplement.theorem_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:49:50.989732+00:00
 -- url     : https://prove2.me/theorems/bf48917e-94a6-4f75-afa9-83226d308b38
 -- title:

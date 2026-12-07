@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_92.Def_BanditExpDesign_EXP3EG
 -- name    : BanditExpDesign_EXP3EG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:36.771682+00:00
 -- url     : https://prove2.me/theorems/e392c0f6-df58-4db7-a89e-7da0b60a4bf4
 -- title:

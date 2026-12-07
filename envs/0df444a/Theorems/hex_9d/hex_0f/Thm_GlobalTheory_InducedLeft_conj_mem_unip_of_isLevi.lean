@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_0f.Thm_GlobalTheory_InducedLeft_conj_mem_unip_of_isLevi
 -- name    : GlobalTheory.InducedLeft.conj_mem_unip_of_isLevi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:55:38.742249+00:00
 -- url     : https://prove2.me/theorems/9d0f1506-8440-5e3f-ae9e-79065062389d

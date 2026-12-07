@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_98.Def_NoisyOWMPC_selectorHalf
 -- name    : NoisyOWMPC_selectorHalf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:49:51.926008+00:00
 -- url     : https://prove2.me/theorems/f798ae2c-8322-4615-a721-029b18c4759f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_b2.Thm_MVBlossoms_lemma_14
 -- name    : MVBlossoms.lemma_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:43:15.048141+00:00
 -- url     : https://prove2.me/theorems/7cb23007-27d7-47ad-b2c9-33f58b3ea37d
 -- title:

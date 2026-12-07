@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_32.Thm_PositivityTheory_Rg_Sw_Glob_FTP_piF_sIns
 -- name    : PositivityTheory.Rg.Sw.Glob.FTP.piF_sIns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:01:34.552479+00:00
 -- url     : https://prove2.me/theorems/a2323fe5-b248-5fe9-97c9-7adaf9afb740

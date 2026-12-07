@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_f0.Def_DSICCompComp_Supplement_IsBIR
 -- name    : DSICCompComp_Supplement_IsBIR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:21:01.938429+00:00
 -- url     : https://prove2.me/theorems/d2f074ae-951f-41dd-bbe3-ca36da01305b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_09.Thm_OfflineZeroSumMG_eq_B_17_B_21
 -- name    : OfflineZeroSumMG.eq_B_17_B_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:51.467147+00:00
 -- url     : https://prove2.me/theorems/ad09009d-e38e-431d-8abc-391395e8786a
 -- title:

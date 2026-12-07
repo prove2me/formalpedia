@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_f2.Thm_HopRamsey_finite_case_parameters
 -- name    : HopRamsey.finite_case_parameters
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:19.926642+00:00
 -- url     : https://prove2.me/theorems/79f29e63-b314-4dff-b2db-acd54045ef63
 -- title:

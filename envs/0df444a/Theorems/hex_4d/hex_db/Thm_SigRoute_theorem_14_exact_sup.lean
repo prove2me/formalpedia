@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_db.Thm_SigRoute_theorem_14_exact_sup
 -- name    : SigRoute.theorem_14_exact_sup
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:43:28.398616+00:00
 -- url     : https://prove2.me/theorems/4ddb7aa2-4877-4ecb-939f-cce1db69fc30
 -- title:

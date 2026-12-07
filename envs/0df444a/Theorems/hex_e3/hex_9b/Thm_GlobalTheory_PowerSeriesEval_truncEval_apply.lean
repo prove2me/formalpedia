@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_9b.Thm_GlobalTheory_PowerSeriesEval_truncEval_apply
 -- name    : GlobalTheory.PowerSeriesEval.truncEval_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:35.490028+00:00
 -- url     : https://prove2.me/theorems/e39b683c-42c5-5dce-b507-af10303707d0

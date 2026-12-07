@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_75.Def_PConeEB_gammaZ
 -- name    : PConeEB_gammaZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:00.884042+00:00
 -- url     : https://prove2.me/theorems/077540b3-1786-451e-9d13-87409b196e73
 -- title:

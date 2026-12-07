@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_bb.Thm_GlobalTheory_HaarSB_integrable_of_SB
 -- name    : GlobalTheory.HaarSB.integrable_of_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:30.279769+00:00
 -- url     : https://prove2.me/theorems/b1bb49e5-248b-56b2-bfad-74e448f4dd1d

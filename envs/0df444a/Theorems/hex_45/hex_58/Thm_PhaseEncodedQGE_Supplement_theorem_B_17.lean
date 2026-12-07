@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_58.Thm_PhaseEncodedQGE_Supplement_theorem_B_17
 -- name    : PhaseEncodedQGE.Supplement.theorem_B_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:34:12.254918+00:00
 -- url     : https://prove2.me/theorems/45589357-af83-4252-ba62-cc4d7e1f89f5
 -- title:

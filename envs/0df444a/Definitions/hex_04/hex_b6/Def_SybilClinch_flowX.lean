@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_b6.Def_SybilClinch_flowX
 -- name    : SybilClinch_flowX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:38:47.784253+00:00
 -- url     : https://prove2.me/theorems/04b69266-9a13-4f5a-86f7-b09078602cf6
 -- title:

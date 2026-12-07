@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_23.Thm_GlobalTheory_T_continuous_thetaTransform_adelicSchwartz
 -- name    : GlobalTheory.T.continuous_thetaTransform_adelicSchwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:56:35.067558+00:00
 -- url     : https://prove2.me/theorems/0223eb91-e026-5741-b710-47dbfe4220ff

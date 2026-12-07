@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_71.Thm_GlobalTheory_Mem_R3_MjModel_metric_one
 -- name    : GlobalTheory.Mem.R3.MjModel.metric_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:23:06.007504+00:00
 -- url     : https://prove2.me/theorems/037186d1-c620-560b-873e-b650f073aa7c

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_ff.Def_HypercliqueFalse_hEval
 -- name    : HypercliqueFalse_hEval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:30:47.51504+00:00
 -- url     : https://prove2.me/theorems/fbffb6f6-cd77-4647-b93d-7c2b67072048
 -- title:

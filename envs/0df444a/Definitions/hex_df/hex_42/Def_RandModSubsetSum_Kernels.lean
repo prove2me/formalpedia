@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_42.Def_RandModSubsetSum_Kernels
 -- name    : RandModSubsetSum_Kernels
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:01:12.976659+00:00
 -- url     : https://prove2.me/theorems/df4217f7-a540-4248-a073-705b645b41b6
 -- title:

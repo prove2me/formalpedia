@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_8e.Thm_KTCenter_theorem_6_3_families
 -- name    : KTCenter.theorem_6_3_families
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:53.670232+00:00
 -- url     : https://prove2.me/theorems/638e063e-5439-4e6b-a046-2bc3a6a71e1c
 -- title:

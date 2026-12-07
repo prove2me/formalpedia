@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_d5.Thm_FairReplay_eq_45
 -- name    : FairReplay.eq_45
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:46:26.574291+00:00
 -- url     : https://prove2.me/theorems/50d5dfe9-355e-4773-b361-045099edd2fb
 -- title:

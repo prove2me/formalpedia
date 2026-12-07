@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_e3.Def_RealAPSP_Triangles
 -- name    : RealAPSP_Triangles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:57:08.333199+00:00
 -- url     : https://prove2.me/theorems/56e3498a-0851-4868-8d1e-afbfac9c7ea9
 -- title:

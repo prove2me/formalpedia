@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_55.Def_MaxCompForest_lam
 -- name    : MaxCompForest_lam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:50.754756+00:00
 -- url     : https://prove2.me/theorems/9855cbe5-6c46-49b4-8925-e96110553e2f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_06.Thm_PackingLPAccel_lemma_4_2
 -- name    : PackingLPAccel.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:07.613208+00:00
 -- url     : https://prove2.me/theorems/4806bd3c-ea44-4eaf-a89c-90bfbf13fca7
 -- title:

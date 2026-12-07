@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_d3.Def_RedundancyHT_pgfG
 -- name    : RedundancyHT_pgfG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:33.89632+00:00
 -- url     : https://prove2.me/theorems/34d3af88-8925-40b0-b99a-14aa28ed558c
 -- title:

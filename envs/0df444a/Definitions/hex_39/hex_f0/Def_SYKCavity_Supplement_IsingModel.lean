@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_f0.Def_SYKCavity_Supplement_IsingModel
 -- name    : SYKCavity_Supplement_IsingModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:46:22.111196+00:00
 -- url     : https://prove2.me/theorems/39f091cd-cefc-4f32-9863-a7da4918d608
 -- title:

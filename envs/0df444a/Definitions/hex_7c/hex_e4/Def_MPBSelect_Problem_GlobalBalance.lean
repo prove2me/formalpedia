@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_e4.Def_MPBSelect_Problem_GlobalBalance
 -- name    : MPBSelect_Problem_GlobalBalance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:20.641768+00:00
 -- url     : https://prove2.me/theorems/7ce48593-80a9-416c-acb4-30bf6f23b00f
 -- title:

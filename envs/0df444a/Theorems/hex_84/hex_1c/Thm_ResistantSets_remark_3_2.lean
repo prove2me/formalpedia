@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_1c.Thm_ResistantSets_remark_3_2
 -- name    : ResistantSets.remark_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:24.598607+00:00
 -- url     : https://prove2.me/theorems/841c8b9b-d73e-4ad1-9ceb-e85058d243a5
 -- title:

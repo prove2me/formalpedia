@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_3e.Def_ExpConMinimax_Ut
 -- name    : ExpConMinimax_Ut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:52:10.89172+00:00
 -- url     : https://prove2.me/theorems/c63e4436-9d78-4bec-9dcb-094144ee2998
 -- title:

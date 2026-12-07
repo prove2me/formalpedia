@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_8a.Thm_UpperTheory_GalS_compatR
 -- name    : UpperTheory.GalS.compatR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:15.99883+00:00
 -- url     : https://prove2.me/theorems/d38ac183-8f20-54a9-90a2-3edfafc703e3

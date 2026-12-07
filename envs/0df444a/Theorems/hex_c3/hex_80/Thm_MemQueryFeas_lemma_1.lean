@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_80.Thm_MemQueryFeas_lemma_1
 -- name    : MemQueryFeas.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:40:39.533415+00:00
 -- url     : https://prove2.me/theorems/c380517b-26ad-4a84-a624-982aae7777da
 -- title:

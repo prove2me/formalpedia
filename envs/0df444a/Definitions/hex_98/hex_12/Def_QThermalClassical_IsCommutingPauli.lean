@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_12.Def_QThermalClassical_IsCommutingPauli
 -- name    : QThermalClassical_IsCommutingPauli
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:34.750755+00:00
 -- url     : https://prove2.me/theorems/9812387e-6e9d-4ae2-9f9b-4c295a236205
 -- title:

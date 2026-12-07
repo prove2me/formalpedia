@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_30.Def_MarkovSA_stepMix
 -- name    : MarkovSA_stepMix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:18.327986+00:00
 -- url     : https://prove2.me/theorems/8b30af1e-03ae-41a9-aaa0-1fe92c06e304
 -- title:

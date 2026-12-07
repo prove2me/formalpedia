@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a4.Thm_GlobalTheory_T_hermitianColumnChoices_of_formsLevelsClasses
 -- name    : GlobalTheory.T.hermitianColumnChoices_of_formsLevelsClasses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:49.152568+00:00
 -- url     : https://prove2.me/theorems/35a4d200-487d-5c0d-a5d7-dad00fdc3c3a

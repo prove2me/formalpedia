@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_6d.Thm_MultiwaySoS_lemma_12
 -- name    : MultiwaySoS.lemma_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:49.274821+00:00
 -- url     : https://prove2.me/theorems/9e6dfd94-8024-4a12-a822-58693ab4b38d
 -- title:

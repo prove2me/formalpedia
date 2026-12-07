@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_32.Def_ExitSpirals_activity
 -- name    : ExitSpirals_activity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:03.926456+00:00
 -- url     : https://prove2.me/theorems/f832d114-247d-48d8-a69c-45b409373ea0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_44.Def_SamplingAC0_DNF
 -- name    : SamplingAC0_DNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:44:39.783918+00:00
 -- url     : https://prove2.me/theorems/2344baaf-afd8-4397-b579-1cd68685d3c6
 -- title:

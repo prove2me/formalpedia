@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_56.Def_TwoConnSS_partGraph
 -- name    : TwoConnSS_partGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:47:15.98207+00:00
 -- url     : https://prove2.me/theorems/7a561d9b-75c1-47c5-889a-479d224fd9ac
 -- title:

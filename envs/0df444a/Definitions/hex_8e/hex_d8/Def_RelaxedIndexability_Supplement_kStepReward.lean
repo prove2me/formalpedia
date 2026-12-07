@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_d8.Def_RelaxedIndexability_Supplement_kStepReward
 -- name    : RelaxedIndexability_Supplement_kStepReward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:02:45.042657+00:00
 -- url     : https://prove2.me/theorems/8ed8a347-1c05-58c8-9541-38c7f01c0e43
 -- title:

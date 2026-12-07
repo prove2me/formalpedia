@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_36.Thm_P2M_PositivityTheory_ThKG_Loc_Cone_Id_idealId__1d97e18e2d41
 -- name    : P2M_PositivityTheory_ThKG_Loc_Cone_Id_idealId__1d97e18e2d41
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:28:17.502731+00:00
 -- url     : https://prove2.me/theorems/5336a34c-18eb-5624-bf6e-3a8d0a5bc09c

@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for GlobalTheory.Published.arCalc_of_form_mix_projection
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T14:17:51.268858+00:00
+-- url     : https://prove2.me/submissions/40e614d1-8065-4b38-9967-f60104c2a1ca
+
+import Mathlib
+import Definitions.hex_1d.hex_0a.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ResidueDegreeOfIsClosedImmersion_506cfde0f956a738
+import Definitions.hex_ab.hex_a1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NontrivialIsomClassInt
+import Definitions.hex_85.hex_67.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_UnderEqGenericPoint
+import Definitions.hex_ef.hex_66.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ArFormExists_466313de419d7e41
+import Definitions.hex_cb.hex_75.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArithHeightsAndFormsOfIntersectionAndInductiveStatement
+import Definitions.hex_ea.hex_66.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArithSelfInterConstantShiftOfTrivialWeightFormulStatement
+import Definitions.hex_09.hex_6f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArithInterChangeOfMetricOfMixedInductiveStatement
+import Definitions.hex_7c.hex_20.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArithInterProjectionFormulaOfHeightProjectionForStatement
+import Definitions.hex_b3.hex_9d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArithIntersectionCalculusOfFormMixedProjection
+import Theorems.hex_50.hex_bc.Thm_GlobalTheory_Published_arChange_of_arMix
+import Theorems.hex_ce.hex_2f.Thm_GlobalTheory_Published_arIso_holds
+import Theorems.hex_d8.hex_68.Thm_GlobalTheory_T_arithHeightsAndForms_of_intersection_and_inductive
+import Theorems.hex_ee.hex_b3.Thm_GlobalTheory_T_arithInterChangeOfMetric_of_mixedInductive
+import Theorems.hex_c4.hex_5e.Thm_GlobalTheory_T_arithInterProjectionFormula_of_heightProjectionFormula
+import Theorems.hex_1e.hex_78.Thm_GlobalTheory_T_arithSelfInter_constantShift_of_trivialWeightFormula
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.Published
+namespace GlobalTheory.Published
+theorem _root_.solution : ArFormExists → ArMix → HeightProjection → ArCalc := fun hF hM hP =>
+  have hE : ArExists := GlobalTheory.T.arithHeightsAndForms_of_intersection_and_inductive hF hM
+  have hC : ArChange := arChange_of_arMix hE hM
+  ⟨hE, hC, GlobalTheory.T.arithSelfInter_constantShift_of_trivialWeightFormula hE hC, hM, GlobalTheory.T.arithInterProjectionFormula_of_heightProjectionFormula hP, arIso_holds, GlobalTheory.T.arithInterChangeOfMetric_of_mixedInductive hE hM⟩
+end GlobalTheory.Published

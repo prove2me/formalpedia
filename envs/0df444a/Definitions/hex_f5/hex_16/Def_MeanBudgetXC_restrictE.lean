@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_16.Def_MeanBudgetXC_restrictE
 -- name    : MeanBudgetXC_restrictE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:55.37928+00:00
 -- url     : https://prove2.me/theorems/f516a404-4170-4b7a-b4ef-34d82813db78
 -- title:

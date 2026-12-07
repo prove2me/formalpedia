@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ef.Thm_GlobalTheory_FourierIsolation_tendsto_meanExp
 -- name    : GlobalTheory.FourierIsolation.tendsto_meanExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:43.877632+00:00
 -- url     : https://prove2.me/theorems/5feff9e1-91eb-56e1-8357-a8ce2b7ed2c2

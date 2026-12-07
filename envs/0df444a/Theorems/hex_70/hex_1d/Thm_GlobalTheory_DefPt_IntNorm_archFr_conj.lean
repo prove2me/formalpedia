@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_1d.Thm_GlobalTheory_DefPt_IntNorm_archFr_conj
 -- name    : GlobalTheory.DefPt.IntNorm.archFr_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T18:54:29.467548+00:00
 -- url     : https://prove2.me/theorems/701de76b-f433-59d1-a238-c59fd7c3940e

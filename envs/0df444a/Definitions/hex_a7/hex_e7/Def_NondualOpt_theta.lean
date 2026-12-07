@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_e7.Def_NondualOpt_theta
 -- name    : NondualOpt_theta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:37.699823+00:00
 -- url     : https://prove2.me/theorems/a7e791aa-07a2-494a-8ff5-480a34fd9e27
 -- title:

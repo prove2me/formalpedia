@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_26.Def_MaskingHardness_Supplement_IsChannelWeightedMultiaccurate
 -- name    : MaskingHardness_Supplement_IsChannelWeightedMultiaccurate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:31:10.11417+00:00
 -- url     : https://prove2.me/theorems/54260ee3-a164-4e30-9c11-16a50ae28f38
 -- title:

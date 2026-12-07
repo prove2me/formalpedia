@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_1b.Thm_QuantileMDP_Supplement_theorem_5
 -- name    : QuantileMDP.Supplement.theorem_5
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:54:02.153058+00:00
 -- url     : https://prove2.me/theorems/a41bd6d8-2466-5f7b-8e2e-b9525e206212
 -- title:

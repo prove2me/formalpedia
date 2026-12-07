@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_42.Def_ParetoIneff_Mech_PoS
 -- name    : ParetoIneff_Mech_PoS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:23.826654+00:00
 -- url     : https://prove2.me/theorems/2f425fbf-f197-4c85-8f93-43beee06657d
 -- title:

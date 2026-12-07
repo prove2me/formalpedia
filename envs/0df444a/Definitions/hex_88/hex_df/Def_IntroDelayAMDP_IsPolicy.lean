@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_df.Def_IntroDelayAMDP_IsPolicy
 -- name    : IntroDelayAMDP_IsPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:44.115336+00:00
 -- url     : https://prove2.me/theorems/88df3acf-d7bc-47c0-ba1e-8f40e5668275
 -- title:

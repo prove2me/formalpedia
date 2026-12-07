@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_fa.Def_RotationLadder_Protocol_LadderTape
 -- name    : RotationLadder_Protocol_LadderTape
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:00.775455+00:00
 -- url     : https://prove2.me/theorems/fafaae9d-2b85-4205-844d-2e0b86e54dd0
 -- title:

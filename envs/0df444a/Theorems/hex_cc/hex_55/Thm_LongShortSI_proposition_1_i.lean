@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_55.Thm_LongShortSI_proposition_1_i
 -- name    : LongShortSI.proposition_1_i
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:49.39866+00:00
 -- url     : https://prove2.me/theorems/cc55510d-94bd-4edd-9eec-d2d81f9bc71f
 -- title:

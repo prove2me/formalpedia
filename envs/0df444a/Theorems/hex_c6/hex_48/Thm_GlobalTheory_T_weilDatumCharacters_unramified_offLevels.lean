@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_48.Thm_GlobalTheory_T_weilDatumCharacters_unramified_offLevels
 -- name    : GlobalTheory.T.weilDatumCharacters_unramified_offLevels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:53:45.45603+00:00
 -- url     : https://prove2.me/theorems/c648cd66-8747-58f3-8f25-40a736f825eb

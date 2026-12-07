@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_14.Thm_GlobalTheory_OffPartVac_offPart_fixes_vac
 -- name    : GlobalTheory.OffPartVac.offPart_fixes_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:55:47.317959+00:00
 -- url     : https://prove2.me/theorems/7a14faaf-7119-5da6-9478-b701c984b88c

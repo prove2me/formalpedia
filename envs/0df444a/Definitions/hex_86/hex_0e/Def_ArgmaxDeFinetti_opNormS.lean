@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_0e.Def_ArgmaxDeFinetti_opNormS
 -- name    : ArgmaxDeFinetti_opNormS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:16.390426+00:00
 -- url     : https://prove2.me/theorems/860ed131-f4fc-4d6a-aa16-2b4573979cdc
 -- title:

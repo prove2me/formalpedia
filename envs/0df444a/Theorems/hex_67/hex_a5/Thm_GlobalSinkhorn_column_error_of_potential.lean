@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_a5.Thm_GlobalSinkhorn_column_error_of_potential
 -- name    : GlobalSinkhorn.column_error_of_potential
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T04:23:08.733318+00:00
 -- url     : https://prove2.me/theorems/67a53e24-f0c9-4f21-8b85-3c4a8bd0d204
 -- title:

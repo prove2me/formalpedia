@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_56.Def_DesignTest_Supplement_UNAI
 -- name    : DesignTest_Supplement_UNAI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:05:13.133771+00:00
 -- url     : https://prove2.me/theorems/5256af27-f0d6-4845-b7fb-e635ea7ed907
 -- title:

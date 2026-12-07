@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_e3.Def_PhyloCSP_Supplement_Encoding
 -- name    : PhyloCSP_Supplement_Encoding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:23:14.8497+00:00
 -- url     : https://prove2.me/theorems/91e32dd6-b755-42c8-9dd9-dd745e2b708d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_48.Def_BewleyGE_WeakConv
 -- name    : BewleyGE_WeakConv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:34.258604+00:00
 -- url     : https://prove2.me/theorems/d9486e95-f0a1-4ad9-86c8-528c4238558d
 -- title:

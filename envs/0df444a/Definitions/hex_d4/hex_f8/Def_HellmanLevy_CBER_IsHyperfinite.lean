@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_f8.Def_HellmanLevy_CBER_IsHyperfinite
 -- name    : HellmanLevy_CBER_IsHyperfinite
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:17.692125+00:00
 -- url     : https://prove2.me/theorems/d4f8953b-aff7-4f7c-8df0-a07e55542c50
 -- title:

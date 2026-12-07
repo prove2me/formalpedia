@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_39.Def_DepthOneQExp_cnotGroup
 -- name    : DepthOneQExp_cnotGroup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:47:40.431046+00:00
 -- url     : https://prove2.me/theorems/db399365-6b14-4eee-b64f-9364c79d9f1d
 -- title:

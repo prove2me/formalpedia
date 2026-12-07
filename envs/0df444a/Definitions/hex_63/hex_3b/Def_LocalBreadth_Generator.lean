@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_3b.Def_LocalBreadth_Generator
 -- name    : LocalBreadth_Generator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:59.375097+00:00
 -- url     : https://prove2.me/theorems/633be85a-1d17-4c93-be18-0be1f0754ab0
 -- title:

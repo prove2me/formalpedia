@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_5b.Def_QuasiStrictNE_DeltaProd
 -- name    : QuasiStrictNE_DeltaProd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:01.980413+00:00
 -- url     : https://prove2.me/theorems/c65bd059-683a-4b4a-a2ba-8b278d4f1195
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_b0.Def_QVolTransducer_ampState
 -- name    : QVolTransducer_ampState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:00.238066+00:00
 -- url     : https://prove2.me/theorems/63b0dcc0-96df-4687-acdf-b8a8679a89f2
 -- title:

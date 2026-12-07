@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_07.Def_RBMSensitivity_inwardNormals
 -- name    : RBMSensitivity_inwardNormals
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:22.731748+00:00
 -- url     : https://prove2.me/theorems/410772c6-02b5-4468-b8a5-35f749dd6fc4
 -- title:

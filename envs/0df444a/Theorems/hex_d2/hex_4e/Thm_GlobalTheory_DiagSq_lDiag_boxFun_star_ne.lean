@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_4e.Thm_GlobalTheory_DiagSq_lDiag_boxFun_star_ne
 -- name    : GlobalTheory.DiagSq.lDiag_boxFun_star_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:05:15.551943+00:00
 -- url     : https://prove2.me/theorems/d24e67bc-e6fd-5af2-8804-73f9157e3347

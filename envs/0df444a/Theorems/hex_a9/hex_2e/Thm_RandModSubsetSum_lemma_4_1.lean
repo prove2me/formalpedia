@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_2e.Thm_RandModSubsetSum_lemma_4_1
 -- name    : RandModSubsetSum.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:01:29.336229+00:00
 -- url     : https://prove2.me/theorems/a92e172f-e7d4-4178-8de7-569883cf72fb
 -- title:

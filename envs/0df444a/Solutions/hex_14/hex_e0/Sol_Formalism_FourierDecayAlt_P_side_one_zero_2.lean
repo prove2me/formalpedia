@@ -1,0 +1,37 @@
+-- Prove2me | solution 2 for Formalism.FourierDecayAlt.P.side_one_zero
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T17:13:54.199039+00:00
+-- url     : https://prove2.me/submissions/df1e1122-0f4a-4eee-81bf-405364e5a923
+
+import Definitions.hex_ed.hex_12.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SideOnePositive
+import Definitions.hex_c1.hex_d5.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_PointLevelZeroEqEmbedding
+import Definitions.hex_9b.hex_25.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutHBFinal
+import Definitions.hex_a7.hex_85.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_HeadJacquetOfLetterAndHead
+import Definitions.hex_be.hex_48.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutHLFinal
+import Definitions.hex_c8.hex_74.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_HeadGermSmoothExtension
+import Theorems.hex_fa.hex_de.Thm_Formalism_FourierDecayAlt_P_LevelPointCoordinates_side1Zero_of
+import Theorems.hex_91.hex_0c.Thm_Formalism_FourierDecayAlt_P_CutHB_pts
+import Theorems.hex_83.hex_69.Thm_Formalism_FourierDecayAlt_P_SliceIntegralLemmas_side0Zero_of
+import Theorems.hex_4b.hex_8f.Thm_Formalism_FourierDecayAlt_P_letters_pass_partial_bessel
+import Theorems.hex_e7.hex_40.Thm_Formalism_FourierDecayAlt_P_proper_left_variables_domain
+import Theorems.hex_bc.hex_6b.Thm_Formalism_FourierDecayAlt_P_smooth_truncation_exists
+import Theorems.hex_01.hex_c6.Thm_Formalism_FourierDecayAlt_P_smooth_truncation_induction
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Matrix MeasureTheory
+noncomputable section
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+namespace Formalism.FourierDecayAlt.P
+theorem _root_.solution : CutHB.Side1Zero :=
+  LevelPointCoordinates.side1Zero_of smooth_truncation_induction smooth_truncation_exists
+    (SliceIntegralLemmas.side0Zero_of letters_pass_partial_bessel proper_left_variables_domain CutHB.pts) letters_pass_partial_bessel proper_left_variables_domain
+end Formalism.FourierDecayAlt.P

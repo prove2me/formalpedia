@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_1b.Thm_GlobalTheory_KerMove_det_diagU
 -- name    : GlobalTheory.KerMove.det_diagU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:46.703591+00:00
 -- url     : https://prove2.me/theorems/721bd7f9-2bbd-5f25-aaa2-71ad74965f7c

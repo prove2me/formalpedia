@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_9e.Thm_SubexpPrimes_Supplement_theorem_A_19_eth_false
 -- name    : SubexpPrimes.Supplement.theorem_A_19_eth_false
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:49:06.117315+00:00
 -- url     : https://prove2.me/theorems/ce9e98f5-a740-43e2-825e-9027cfe9daf2
 -- title:

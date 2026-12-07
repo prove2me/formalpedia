@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_bf.Thm_ProcessingNetworks_EntropyIneq_Supplement_lemma_D_20
 -- name    : ProcessingNetworks.EntropyIneq.Supplement.lemma_D_20
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:09:22.31378+00:00
 -- url     : https://prove2.me/theorems/ddbfe835-5d7d-563e-bad9-379f388f9157
 -- title:

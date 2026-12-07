@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_3f.Thm_GlobalTheory_TwoPlanes_gram_swap
 -- name    : GlobalTheory.TwoPlanes.gram_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:26.800894+00:00
 -- url     : https://prove2.me/theorems/a43ff7a5-4934-5e08-9c9e-066e2da5e672

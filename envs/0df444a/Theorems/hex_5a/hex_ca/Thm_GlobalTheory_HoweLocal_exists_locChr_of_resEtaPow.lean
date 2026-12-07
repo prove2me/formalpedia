@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_ca.Thm_GlobalTheory_HoweLocal_exists_locChr_of_resEtaPow
 -- name    : GlobalTheory.HoweLocal.exists_locChr_of_resEtaPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:46:10.348285+00:00
 -- url     : https://prove2.me/theorems/5aca4d1a-cd73-5df6-8e75-97c1616ff802

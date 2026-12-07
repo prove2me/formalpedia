@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_b3.Def_OLPDual_IsDualOptimal
 -- name    : OLPDual_IsDualOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:18.808797+00:00
 -- url     : https://prove2.me/theorems/b1b3e99d-5135-4a15-9a28-f978087da683
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_42.Thm_GlobalTheory_LowIrr_stable_of_rowOp
 -- name    : GlobalTheory.LowIrr.stable_of_rowOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:31.819099+00:00
 -- url     : https://prove2.me/theorems/7142d5c4-ac2c-5b15-bf8e-0bcc565835dd

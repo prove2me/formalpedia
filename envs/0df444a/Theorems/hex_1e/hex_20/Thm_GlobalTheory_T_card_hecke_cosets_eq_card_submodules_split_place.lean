@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_20.Thm_GlobalTheory_T_card_hecke_cosets_eq_card_submodules_split_place
 -- name    : GlobalTheory.T.card_hecke_cosets_eq_card_submodules_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:23.124273+00:00
 -- url     : https://prove2.me/theorems/1e2049f8-b292-54b4-89e9-8ceb7daa830c

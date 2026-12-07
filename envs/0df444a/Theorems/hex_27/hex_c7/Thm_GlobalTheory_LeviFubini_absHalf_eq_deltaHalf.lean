@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_c7.Thm_GlobalTheory_LeviFubini_absHalf_eq_deltaHalf
 -- name    : GlobalTheory.LeviFubini.absHalf_eq_deltaHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:56.22666+00:00
 -- url     : https://prove2.me/theorems/27c785ee-7398-5f36-ba31-d9b5edc7e5b0

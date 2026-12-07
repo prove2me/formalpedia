@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_e2.Thm_ALAVI_proposition_4
 -- name    : ALAVI.proposition_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:30.182015+00:00
 -- url     : https://prove2.me/theorems/20e2f722-1cfa-41d2-9241-4d0369737999
 -- title:

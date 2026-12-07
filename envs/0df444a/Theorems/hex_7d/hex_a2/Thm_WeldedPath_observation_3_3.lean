@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_a2.Thm_WeldedPath_observation_3_3
 -- name    : WeldedPath.observation_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:04:14.659105+00:00
 -- url     : https://prove2.me/theorems/7da2f7cc-ab8e-4639-a894-786068e25219
 -- title:

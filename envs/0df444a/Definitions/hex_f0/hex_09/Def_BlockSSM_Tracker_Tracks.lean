@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_09.Def_BlockSSM_Tracker_Tracks
 -- name    : BlockSSM_Tracker_Tracks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:21:07.737903+00:00
 -- url     : https://prove2.me/theorems/f00994d9-917b-46f9-8c9e-4475f749e91a
 -- title:

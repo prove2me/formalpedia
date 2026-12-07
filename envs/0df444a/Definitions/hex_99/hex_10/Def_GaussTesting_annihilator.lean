@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_10.Def_GaussTesting_annihilator
 -- name    : GaussTesting_annihilator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:28.802403+00:00
 -- url     : https://prove2.me/theorems/99108366-687c-4c68-b6d0-db2fcdb557f7
 -- title:

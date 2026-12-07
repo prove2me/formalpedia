@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_96.Def_SybilClinch_AdmissibleAMM_CtilRev
 -- name    : SybilClinch_AdmissibleAMM_CtilRev
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:40:12.968198+00:00
 -- url     : https://prove2.me/theorems/8b9609bb-5663-4263-bedb-04203b7bcaf0
 -- title:

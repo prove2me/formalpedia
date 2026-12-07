@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_37.Def_SybilClinch_Run_eventAlloc
 -- name    : SybilClinch_Run_eventAlloc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:41:46.249636+00:00
 -- url     : https://prove2.me/theorems/2c37c5e7-8ac4-462f-a56b-d2c90effb180
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_4b.Def_ParetoNCSched_Supplement_rtMismatch
 -- name    : ParetoNCSched_Supplement_rtMismatch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:35:11.265492+00:00
 -- url     : https://prove2.me/theorems/714be05b-8ae9-4540-86fd-b3cc98bb543c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_a9.Thm_P2M_Formalism_L2_SG_Pf_ProdEP2Cut_locIdx_at__8509bba94e4e
 -- name    : P2M_Formalism_L2_SG_Pf_ProdEP2Cut_locIdx_at__8509bba94e4e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:34.709583+00:00
 -- url     : https://prove2.me/theorems/74a93bed-b223-5126-8c5d-1693426b6c6b

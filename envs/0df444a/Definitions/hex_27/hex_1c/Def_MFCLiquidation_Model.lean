@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_1c.Def_MFCLiquidation_Model
 -- name    : MFCLiquidation_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:45.395204+00:00
 -- url     : https://prove2.me/theorems/271ce570-20cb-492b-98b1-a83e7e590b82
 -- title:

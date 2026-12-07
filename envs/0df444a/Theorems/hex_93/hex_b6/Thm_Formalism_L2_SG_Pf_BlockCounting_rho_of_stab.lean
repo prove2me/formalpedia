@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_b6.Thm_Formalism_L2_SG_Pf_BlockCounting_rho_of_stab
 -- name    : Formalism.L2.SG.Pf.BlockCounting.rho_of_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:32.349688+00:00
 -- url     : https://prove2.me/theorems/93b6ad3e-cd20-5e7c-9d9a-7b16962de828

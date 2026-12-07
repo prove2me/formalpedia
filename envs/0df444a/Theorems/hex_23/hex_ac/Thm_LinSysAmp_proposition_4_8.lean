@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_ac.Thm_LinSysAmp_proposition_4_8
 -- name    : LinSysAmp.proposition_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:22.019112+00:00
 -- url     : https://prove2.me/theorems/23ac8342-a98f-4c36-a8e9-5e7c76c38d51
 -- title:

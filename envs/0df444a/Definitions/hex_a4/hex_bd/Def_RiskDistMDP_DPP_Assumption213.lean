@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_bd.Def_RiskDistMDP_DPP_Assumption213
 -- name    : RiskDistMDP_DPP_Assumption213
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:55:30.11499+00:00
 -- url     : https://prove2.me/theorems/a4bd8c0f-37a3-4e6e-8d50-6b4a69397111
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_4a.Thm_GlobalTheory_VacBridge_evI_mul
 -- name    : GlobalTheory.VacBridge.evI_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:38.84281+00:00
 -- url     : https://prove2.me/theorems/c04ab11d-ebaf-53b0-a7c1-e4d01d374223

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_ba.Thm_MatroidEquitability_theorem_2
 -- name    : MatroidEquitability.theorem_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:08.056385+00:00
 -- url     : https://prove2.me/theorems/6eba20db-eb13-4444-9c25-22e9a82d0d93
 -- title:

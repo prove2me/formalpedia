@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_17.Def_IncrementalER_Supplement_theorem47Spec
 -- name    : IncrementalER_Supplement_theorem47Spec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:50:06.892191+00:00
 -- url     : https://prove2.me/theorems/d417557e-0dcf-41fb-8ab9-740d789f3651
 -- title:

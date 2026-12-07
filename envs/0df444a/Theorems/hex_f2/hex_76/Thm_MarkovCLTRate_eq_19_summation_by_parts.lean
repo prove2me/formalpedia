@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_76.Thm_MarkovCLTRate_eq_19_summation_by_parts
 -- name    : MarkovCLTRate.eq_19_summation_by_parts
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:55.409268+00:00
 -- url     : https://prove2.me/theorems/f27674ec-3054-49cb-982f-3ea29c560d83
 -- title:

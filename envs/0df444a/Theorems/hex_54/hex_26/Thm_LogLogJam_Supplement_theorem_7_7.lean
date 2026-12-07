@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_26.Thm_LogLogJam_Supplement_theorem_7_7
 -- name    : LogLogJam.Supplement.theorem_7_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:53:34.856377+00:00
 -- url     : https://prove2.me/theorems/54267073-6a6e-4f01-8fd6-26eea6089606
 -- title:

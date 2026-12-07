@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_26.Thm_GlobalTheory_PlusDetONB_isBlock_of_isKMat
 -- name    : GlobalTheory.PlusDetONB.isBlock_of_isKMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:43.25935+00:00
 -- url     : https://prove2.me/theorems/7c26c27a-8955-5482-af61-ef0e4fb8465d

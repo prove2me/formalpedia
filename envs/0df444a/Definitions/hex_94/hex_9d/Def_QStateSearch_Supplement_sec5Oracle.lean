@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_9d.Def_QStateSearch_Supplement_sec5Oracle
 -- name    : QStateSearch_Supplement_sec5Oracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:19:26.683201+00:00
 -- url     : https://prove2.me/theorems/949d06ff-b5ba-4baa-b6da-f5d7433ca2b3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_f7.Thm_GlobalTheory_FinAdeleHaarNorm_isCompact_integral
 -- name    : GlobalTheory.FinAdeleHaarNorm.isCompact_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:33:53.453733+00:00
 -- url     : https://prove2.me/theorems/56f752e0-8918-52fe-87a3-9a6fc6d35eb0

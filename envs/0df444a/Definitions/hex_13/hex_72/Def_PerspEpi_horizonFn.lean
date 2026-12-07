@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_72.Def_PerspEpi_horizonFn
 -- name    : PerspEpi_horizonFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:12.758188+00:00
 -- url     : https://prove2.me/theorems/13729ead-afaa-46b3-96c2-62bb27ed1148
 -- title:

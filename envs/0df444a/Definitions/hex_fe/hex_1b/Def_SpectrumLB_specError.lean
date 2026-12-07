@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_1b.Def_SpectrumLB_specError
 -- name    : SpectrumLB_specError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:32.09828+00:00
 -- url     : https://prove2.me/theorems/fe1b0ae6-c31b-4a90-8d9c-5d68d54ea6db
 -- title:

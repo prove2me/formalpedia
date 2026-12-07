@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_38.Thm_GlobalTheory_TowU_FourWeyl_sgnV_dot
 -- name    : GlobalTheory.TowU.FourWeyl.sgnV_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:43.800663+00:00
 -- url     : https://prove2.me/theorems/81385a49-27da-574e-aaf9-9c97f3f5da17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b3.Thm_GlobalTheory_RowVertexInv_FactorTheta_keepHigh
 -- name    : GlobalTheory.RowVertexInv.FactorTheta.keepHigh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:18:48.859353+00:00
 -- url     : https://prove2.me/theorems/f0b345fd-154e-56e0-b337-90741477828e

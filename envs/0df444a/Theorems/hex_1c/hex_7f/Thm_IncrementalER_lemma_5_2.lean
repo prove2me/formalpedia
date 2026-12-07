@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_7f.Thm_IncrementalER_lemma_5_2
 -- name    : IncrementalER.lemma_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:08:38.94035+00:00
 -- url     : https://prove2.me/theorems/1c7fb9a9-4e23-4adc-9582-a1af42d709c5
 -- title:

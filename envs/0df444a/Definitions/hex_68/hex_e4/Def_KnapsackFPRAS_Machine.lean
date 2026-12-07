@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_e4.Def_KnapsackFPRAS_Machine
 -- name    : KnapsackFPRAS_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:29:47.716268+00:00
 -- url     : https://prove2.me/theorems/68e431fe-a97f-4490-8ddd-8d184b5e4e5b
 -- title:

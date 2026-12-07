@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_c1.Def_SYKCavity_Saddle
 -- name    : SYKCavity_Saddle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:29.930965+00:00
 -- url     : https://prove2.me/theorems/3bc1593d-0074-4de9-982b-e197d0865457
 -- title:

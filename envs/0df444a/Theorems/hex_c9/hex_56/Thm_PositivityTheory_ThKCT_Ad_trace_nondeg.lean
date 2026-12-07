@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_56.Thm_PositivityTheory_ThKCT_Ad_trace_nondeg
 -- name    : PositivityTheory.ThKCT.Ad.trace_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:01.288693+00:00
 -- url     : https://prove2.me/theorems/c95644f2-1f67-5a60-a694-cec98e7a0b0c

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_6a.Def_AutobidSPPE_loss
 -- name    : AutobidSPPE_loss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:59:57.863825+00:00
 -- url     : https://prove2.me/theorems/7a6ac718-5440-4399-b931-584a60ec457f
 -- title:

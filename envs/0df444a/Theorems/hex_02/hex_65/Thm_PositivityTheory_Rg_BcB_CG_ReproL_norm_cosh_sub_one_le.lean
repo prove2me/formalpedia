@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_65.Thm_PositivityTheory_Rg_BcB_CG_ReproL_norm_cosh_sub_one_le
 -- name    : PositivityTheory.Rg.BcB.CG.ReproL.norm_cosh_sub_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:57.132308+00:00
 -- url     : https://prove2.me/theorems/0265fd4a-062e-5da4-94f1-e23a93879a78

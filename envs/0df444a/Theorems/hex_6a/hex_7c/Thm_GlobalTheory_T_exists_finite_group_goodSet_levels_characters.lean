@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_7c.Thm_GlobalTheory_T_exists_finite_group_goodSet_levels_characters
 -- name    : GlobalTheory.T.exists_finite_group_goodSet_levels_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:08:24.172201+00:00
 -- url     : https://prove2.me/theorems/6a7c9a5a-2cd5-5018-982e-4144e7dcb66a

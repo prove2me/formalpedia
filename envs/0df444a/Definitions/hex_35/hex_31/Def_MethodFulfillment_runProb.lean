@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_31.Def_MethodFulfillment_runProb
 -- name    : MethodFulfillment_runProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:40.947349+00:00
 -- url     : https://prove2.me/theorems/3531210b-2a66-47bb-b109-be1894dcb5d2
 -- title:

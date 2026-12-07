@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_20.Thm_LatentMixDRO_eq_9
 -- name    : LatentMixDRO.eq_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:54.748291+00:00
 -- url     : https://prove2.me/theorems/38200cd8-0fed-4f3a-a7aa-5d5fd2a7833f
 -- title:

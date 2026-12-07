@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_88.Thm_SteinerNav_Supplement_theorem_6
 -- name    : SteinerNav.Supplement.theorem_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:14:36.061572+00:00
 -- url     : https://prove2.me/theorems/8f88941e-7196-4784-b1cd-ad4f87ba081e
 -- title:

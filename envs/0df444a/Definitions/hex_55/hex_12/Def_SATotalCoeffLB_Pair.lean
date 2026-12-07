@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_12.Def_SATotalCoeffLB_Pair
 -- name    : SATotalCoeffLB_Pair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:54.052406+00:00
 -- url     : https://prove2.me/theorems/55120108-29af-4dda-8978-4e05ee5897b4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_74.Thm_UnivAccel_step_duration_exists
 -- name    : UnivAccel.step_duration_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:50.150128+00:00
 -- url     : https://prove2.me/theorems/a074aed0-6109-471f-90f2-b3fd94a4462a
 -- title:

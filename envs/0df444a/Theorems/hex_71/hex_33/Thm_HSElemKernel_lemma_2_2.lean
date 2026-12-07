@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_33.Thm_HSElemKernel_lemma_2_2
 -- name    : HSElemKernel.lemma_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:24:43.005538+00:00
 -- url     : https://prove2.me/theorems/7133f91a-3471-44bc-8306-8ce195d0a8be
 -- title:

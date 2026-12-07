@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_52.Thm_GlobalTheory_HwUpper_exists_hw_upper
 -- name    : GlobalTheory.HwUpper.exists_hw_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:44.669643+00:00
 -- url     : https://prove2.me/theorems/6052a225-3a79-58aa-9a13-d2a4e1e85f08

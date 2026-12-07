@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_7e.Thm_GlobalTheory_CTLawRat_exists_rat_isLevi
 -- name    : GlobalTheory.CTLawRat.exists_rat_isLevi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:33:40.850505+00:00
 -- url     : https://prove2.me/theorems/d47e9c4d-c1bb-57e2-a1fd-a81f8c3de4b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_34.Thm_GlobalTheory_LeviIdeleHom_levi_hom
 -- name    : GlobalTheory.LeviIdeleHom.levi_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:45.641452+00:00
 -- url     : https://prove2.me/theorems/e534e2f1-0472-537a-bae3-809441d52866

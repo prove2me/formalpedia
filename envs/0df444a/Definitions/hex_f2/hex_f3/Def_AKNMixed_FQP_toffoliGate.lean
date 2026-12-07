@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_f3.Def_AKNMixed_FQP_toffoliGate
 -- name    : AKNMixed_FQP_toffoliGate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:18:07.199544+00:00
 -- url     : https://prove2.me/theorems/f2f3ad07-ef44-4262-b85d-e3e13a2c4ce9
 -- title:

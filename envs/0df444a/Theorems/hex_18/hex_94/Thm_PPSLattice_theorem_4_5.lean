@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_94.Thm_PPSLattice_theorem_4_5
 -- name    : PPSLattice.theorem_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:37:31.455043+00:00
 -- url     : https://prove2.me/theorems/1894e604-82f8-447b-b200-a19a1f4dfed4
 -- title:

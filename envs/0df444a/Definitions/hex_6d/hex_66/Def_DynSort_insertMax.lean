@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_66.Def_DynSort_insertMax
 -- name    : DynSort_insertMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:37.134703+00:00
 -- url     : https://prove2.me/theorems/6d66071f-2709-4224-8af9-13c56f941d66
 -- title:

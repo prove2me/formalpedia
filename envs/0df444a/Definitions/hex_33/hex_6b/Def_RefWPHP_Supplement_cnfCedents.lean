@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_6b.Def_RefWPHP_Supplement_cnfCedents
 -- name    : RefWPHP_Supplement_cnfCedents
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:23:49.421385+00:00
 -- url     : https://prove2.me/theorems/336b8a94-0e57-47f5-8bba-ea6e854f2d2a
 -- title:

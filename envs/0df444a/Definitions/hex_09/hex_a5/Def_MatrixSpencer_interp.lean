@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_a5.Def_MatrixSpencer_interp
 -- name    : MatrixSpencer_interp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:40.567141+00:00
 -- url     : https://prove2.me/theorems/09a5aa6c-76f4-473a-9503-77a01b79cd82
 -- title:

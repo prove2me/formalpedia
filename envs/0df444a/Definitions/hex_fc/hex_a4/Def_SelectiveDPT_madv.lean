@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_a4.Def_SelectiveDPT_madv
 -- name    : SelectiveDPT_madv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:54.39461+00:00
 -- url     : https://prove2.me/theorems/fca4ac1c-959d-4065-9b92-4d0d2443f495
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_22.Def_MatchVec3_reduceList
 -- name    : MatchVec3_reduceList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:40:53.221295+00:00
 -- url     : https://prove2.me/theorems/c12258a2-23ae-42dc-a4e2-3c096c77a2b5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_fc.Thm_GenExactSched_ges_realizes
 -- name    : GenExactSched.ges_realizes
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:56.341284+00:00
 -- url     : https://prove2.me/theorems/d3fce962-052b-4c0c-991b-be7a7b3b237a
 -- title:

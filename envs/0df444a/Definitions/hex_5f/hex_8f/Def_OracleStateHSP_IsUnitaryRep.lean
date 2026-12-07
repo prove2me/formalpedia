@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_8f.Def_OracleStateHSP_IsUnitaryRep
 -- name    : OracleStateHSP_IsUnitaryRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:28:17.078461+00:00
 -- url     : https://prove2.me/theorems/5f8fe816-595b-44ad-9638-c524fe4b1901
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_02.Thm_GlobalTheory_InertiaTate_exists_field_of_point
 -- name    : GlobalTheory.InertiaTate.exists_field_of_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:03.021483+00:00
 -- url     : https://prove2.me/theorems/4702ab5c-5886-5d2b-a5bc-d63df7e071c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_87.Thm_GlobalTheory_FinLatHeis_phaseF_rhoFF
 -- name    : GlobalTheory.FinLatHeis.phaseF_rhoFF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:25:32.38123+00:00
 -- url     : https://prove2.me/theorems/c0872226-f066-5ef0-a692-d2da26a7b13d

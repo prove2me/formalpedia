@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_2e.Thm_CompanionTheory_WaveGrid_BallW_bigCellDerivativeExpansion_of_isDS_of_coefOf
 -- name    : CompanionTheory.WaveGrid.BallW.bigCellDerivativeExpansion_of_isDS_of_coefOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:48:01.682497+00:00
 -- url     : https://prove2.me/theorems/f42ede7b-1c78-567c-ac67-02c9c731836f

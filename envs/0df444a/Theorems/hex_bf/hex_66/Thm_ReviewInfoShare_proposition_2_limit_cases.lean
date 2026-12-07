@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_66.Thm_ReviewInfoShare_proposition_2_limit_cases
 -- name    : ReviewInfoShare.proposition_2_limit_cases
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:40:14.091564+00:00
 -- url     : https://prove2.me/theorems/bf66b952-f9b9-43ec-9b50-de0861a16a72
 -- title:

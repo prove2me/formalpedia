@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_f1.Def_SeededShannon_balP
 -- name    : SeededShannon_balP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:53.579792+00:00
 -- url     : https://prove2.me/theorems/3ff1ba1b-7261-4b22-ae57-adccc26bbaa0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_2a.Thm_PositivityTheory_RgHe_A_Pf_seedB_of
 -- name    : PositivityTheory.RgHe.A.Pf.seedB_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:10.6434+00:00
 -- url     : https://prove2.me/theorems/0e2adfb7-0c92-502e-bec0-c8fff7412ef2

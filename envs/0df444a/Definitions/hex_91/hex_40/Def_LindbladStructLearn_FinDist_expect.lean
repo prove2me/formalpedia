@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_40.Def_LindbladStructLearn_FinDist_expect
 -- name    : LindbladStructLearn_FinDist_expect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:48:11.029829+00:00
 -- url     : https://prove2.me/theorems/9140d793-413f-4104-a6b5-0c2ea1305336
 -- title:

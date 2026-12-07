@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_b9.Thm_MarketMakerAds_proof_theorem_1_step_2
 -- name    : MarketMakerAds.proof_theorem_1_step_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:02.139067+00:00
 -- url     : https://prove2.me/theorems/dbb9dbe1-b21e-404f-a24a-8017697d5958
 -- title:

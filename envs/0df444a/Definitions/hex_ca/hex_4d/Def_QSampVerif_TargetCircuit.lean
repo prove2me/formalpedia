@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_4d.Def_QSampVerif_TargetCircuit
 -- name    : QSampVerif_TargetCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:29:25.298019+00:00
 -- url     : https://prove2.me/theorems/ca4d171d-0dfe-462d-baed-a486fc7d55d7
 -- title:

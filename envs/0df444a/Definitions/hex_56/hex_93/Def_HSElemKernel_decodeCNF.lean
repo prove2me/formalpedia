@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_93.Def_HSElemKernel_decodeCNF
 -- name    : HSElemKernel_decodeCNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:11.144916+00:00
 -- url     : https://prove2.me/theorems/56938a33-cb3c-44f3-99f4-cee7af7ca8fe
 -- title:

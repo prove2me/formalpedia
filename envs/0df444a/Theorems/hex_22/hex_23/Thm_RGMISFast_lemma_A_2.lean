@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_23.Thm_RGMISFast_lemma_A_2
 -- name    : RGMISFast.lemma_A_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:44.157775+00:00
 -- url     : https://prove2.me/theorems/222332de-4b93-4012-9bd1-8473f738624e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_02.Def_MayersQKD_testEffect
 -- name    : MayersQKD_testEffect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:45:44.116198+00:00
 -- url     : https://prove2.me/theorems/b5029911-ca17-455e-82db-5eb4d7ebf8e0
 -- title:

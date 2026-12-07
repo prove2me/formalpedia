@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_2f.Def_SparseSDP_TwoSided_Supplement_cvec
 -- name    : SparseSDP_TwoSided_Supplement_cvec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:29:43.22072+00:00
 -- url     : https://prove2.me/theorems/a52ff2a9-18fb-4d7a-94b2-289596d22bbe
 -- title:

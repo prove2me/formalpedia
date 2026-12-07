@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_fc.Def_FeedbackSwitching_minimaxRegret
 -- name    : FeedbackSwitching_minimaxRegret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:41:03.487303+00:00
 -- url     : https://prove2.me/theorems/e8fce870-dd3e-4b49-8236-38ebfabfb196
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_d4.Thm_GlobalTheory_CutAtGood_onMt_add
 -- name    : GlobalTheory.CutAtGood.onMt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:28:02.446673+00:00
 -- url     : https://prove2.me/theorems/6dd4bb09-4d8d-59d0-a41e-40c360c29962

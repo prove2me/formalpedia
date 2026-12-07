@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_3d.Thm_JointNonManip_approx_nash_near_ENE
 -- name    : JointNonManip.approx_nash_near_ENE
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:14.292197+00:00
 -- url     : https://prove2.me/theorems/b53dacda-d77d-47fd-9181-afb3efedd9f1
 -- title:

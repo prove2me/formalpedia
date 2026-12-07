@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_02.Def_RandModSubsetSum_CRT
 -- name    : RandModSubsetSum_CRT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:20.31834+00:00
 -- url     : https://prove2.me/theorems/ba02b6d4-094c-4cac-acd2-e70e0b35504f
 -- title:

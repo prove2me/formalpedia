@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_f5.Def_UniqueOptScores_charFn
 -- name    : UniqueOptScores_charFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:12.152421+00:00
 -- url     : https://prove2.me/theorems/bdf5571e-c523-4c94-8344-467efe7574e8
 -- title:

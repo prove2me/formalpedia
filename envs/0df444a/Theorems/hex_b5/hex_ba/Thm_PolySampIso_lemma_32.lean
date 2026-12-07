@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_ba.Thm_PolySampIso_lemma_32
 -- name    : PolySampIso.lemma_32
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:29.509669+00:00
 -- url     : https://prove2.me/theorems/b5ba30f1-318a-44c0-9c0e-4cbec6888e75
 -- title:

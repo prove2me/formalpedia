@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_d6.Thm_GlobalTheory_T_heckeUniversalIsogenyOnFibres_linear_at_ringPoint
 -- name    : GlobalTheory.T.heckeUniversalIsogenyOnFibres_linear_at_ringPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:33:13.467324+00:00
 -- url     : https://prove2.me/theorems/17d6d754-5364-5246-bd73-a79371716381

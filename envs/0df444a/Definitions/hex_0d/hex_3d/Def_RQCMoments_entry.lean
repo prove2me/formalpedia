@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_3d.Def_RQCMoments_entry
 -- name    : RQCMoments_entry
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:08:08.816886+00:00
 -- url     : https://prove2.me/theorems/0d3d5d41-db99-43db-b35f-85fdd98bf8b9
 -- title:

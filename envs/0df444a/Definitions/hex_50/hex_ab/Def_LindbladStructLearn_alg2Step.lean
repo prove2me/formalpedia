@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_ab.Def_LindbladStructLearn_alg2Step
 -- name    : LindbladStructLearn_alg2Step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:02:00.033812+00:00
 -- url     : https://prove2.me/theorems/50abfe42-9a8e-4691-9997-fa3e05ba4d11
 -- title:

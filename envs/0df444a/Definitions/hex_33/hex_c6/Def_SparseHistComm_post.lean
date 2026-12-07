@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_c6.Def_SparseHistComm_post
 -- name    : SparseHistComm_post
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:25.400409+00:00
 -- url     : https://prove2.me/theorems/33c66d1c-6669-4550-ba04-5ccd1203edeb
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_3d.Thm_GlobalTheory_T_eigen_of_local_components_finiteAdelic_pair
 -- name    : GlobalTheory.T.eigen_of_local_components_finiteAdelic_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:31.669583+00:00
 -- url     : https://prove2.me/theorems/633df48b-4c75-5359-ad1f-de1657dc9333

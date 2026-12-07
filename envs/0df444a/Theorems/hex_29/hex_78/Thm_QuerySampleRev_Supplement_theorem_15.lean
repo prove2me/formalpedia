@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_78.Thm_QuerySampleRev_Supplement_theorem_15
 -- name    : QuerySampleRev.Supplement.theorem_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:20:42.259143+00:00
 -- url     : https://prove2.me/theorems/2978df85-e0b2-4b90-9594-34b25557b74f
 -- title:

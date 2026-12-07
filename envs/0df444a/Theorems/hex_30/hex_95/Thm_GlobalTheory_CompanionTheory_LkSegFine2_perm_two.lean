@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_95.Thm_GlobalTheory_CompanionTheory_LkSegFine2_perm_two
 -- name    : GlobalTheory.CompanionTheory.LkSegFine2.perm_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:39.019031+00:00
 -- url     : https://prove2.me/theorems/3095ad28-e9c4-51b7-b1ee-6318434f8c34

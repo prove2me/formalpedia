@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_0a.Thm_MatroidOptGame_proposition_27
 -- name    : MatroidOptGame.proposition_27
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:47.009535+00:00
 -- url     : https://prove2.me/theorems/ac0ad855-b643-484c-bd15-d01652cb5ae5
 -- title:

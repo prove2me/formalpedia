@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_2f.Def_GSRandomOrder_runSurvival
 -- name    : GSRandomOrder_runSurvival
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:52.723445+00:00
 -- url     : https://prove2.me/theorems/162f307b-f21b-449c-963c-a9a09f0d5005
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_f3.Thm_ROGCones_corollary_5
 -- name    : ROGCones.corollary_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:37.640691+00:00
 -- url     : https://prove2.me/theorems/7af32527-d119-4e09-9392-1873ae9d5254
 -- title:

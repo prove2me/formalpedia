@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_61.Thm_SpiderDiameter_remark_3_7
 -- name    : SpiderDiameter.remark_3_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:53.135402+00:00
 -- url     : https://prove2.me/theorems/ea610bd8-5bcb-4aac-a512-806abfa54186
 -- title:

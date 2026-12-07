@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_5d.Thm_PositivityTheory_Rg_BcB_G3_LocDictP_decomp
 -- name    : PositivityTheory.Rg.BcB.G3.LocDictP.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:10.613564+00:00
 -- url     : https://prove2.me/theorems/6e5dec49-f957-5e1a-be13-97455074209c

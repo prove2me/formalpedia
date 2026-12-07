@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_ba.Thm_NewtonLCP_theorem_2_6
 -- name    : NewtonLCP.theorem_2_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:28:42.17376+00:00
 -- url     : https://prove2.me/theorems/40ba7d0b-6ad6-46dc-a454-68b479f58f9f
 -- title:

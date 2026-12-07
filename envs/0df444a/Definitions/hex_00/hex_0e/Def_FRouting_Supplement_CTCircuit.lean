@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_0e.Def_FRouting_Supplement_CTCircuit
 -- name    : FRouting_Supplement_CTCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:18:24.388831+00:00
 -- url     : https://prove2.me/theorems/000eaa93-d375-4034-81a1-caf14ab78314
 -- title:

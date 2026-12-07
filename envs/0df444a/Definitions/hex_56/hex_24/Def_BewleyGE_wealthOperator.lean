@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_24.Def_BewleyGE_wealthOperator
 -- name    : BewleyGE_wealthOperator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:17.719118+00:00
 -- url     : https://prove2.me/theorems/562499a6-b9eb-445e-abd5-806f9f77c1c8
 -- title:

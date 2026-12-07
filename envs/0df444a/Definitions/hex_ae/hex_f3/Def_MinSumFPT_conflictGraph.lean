@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_f3.Def_MinSumFPT_conflictGraph
 -- name    : MinSumFPT_conflictGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:20:05.149442+00:00
 -- url     : https://prove2.me/theorems/aef3785a-9703-4584-93bb-eae1b3c91423
 -- title:

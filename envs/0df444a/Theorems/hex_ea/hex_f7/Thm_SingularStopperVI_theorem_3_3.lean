@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_f7.Thm_SingularStopperVI_theorem_3_3
 -- name    : SingularStopperVI.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:39:06.302037+00:00
 -- url     : https://prove2.me/theorems/eaf76353-a3fa-443b-b7db-b8000b1a7c2b
 -- title:

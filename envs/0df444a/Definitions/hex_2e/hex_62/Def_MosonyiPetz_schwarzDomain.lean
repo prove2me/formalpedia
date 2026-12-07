@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_62.Def_MosonyiPetz_schwarzDomain
 -- name    : MosonyiPetz_schwarzDomain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:14.073111+00:00
 -- url     : https://prove2.me/theorems/2e62f419-81be-4785-b1a8-02b85ccd4d98
 -- title:

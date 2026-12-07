@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_64.Def_NoPerfectRandComp_Supplement_Mq
 -- name    : NoPerfectRandComp_Supplement_Mq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:08:29.969141+00:00
 -- url     : https://prove2.me/theorems/dc648b50-3c48-47e5-9196-ce1640c18647
 -- title:

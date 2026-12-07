@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_0a.Thm_PositivityTheory_AdelicQuotientData_SquareIntegralBound_bnd
 -- name    : PositivityTheory.AdelicQuotientData.SquareIntegralBound.bnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:43:14.121573+00:00
 -- url     : https://prove2.me/theorems/de0a1294-5be2-57d1-9db3-032dbe1c43df

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_51.Def_MultiSelectPandora_RawInst
 -- name    : MultiSelectPandora_RawInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:01:00.404974+00:00
 -- url     : https://prove2.me/theorems/d05131c8-ea51-4941-a1a5-aff9f4a429c2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_c1.Def_PrivBayesTest_bayesRisk
 -- name    : PrivBayesTest_bayesRisk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:50.480761+00:00
 -- url     : https://prove2.me/theorems/18c17df3-8f80-40fe-a272-f27223f5c097
 -- title:

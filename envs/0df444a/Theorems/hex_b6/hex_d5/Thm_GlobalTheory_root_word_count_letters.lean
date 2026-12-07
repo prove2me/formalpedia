@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d5.Thm_GlobalTheory_root_word_count_letters
 -- name    : GlobalTheory.root_word_count_letters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:14:20.681145+00:00
 -- url     : https://prove2.me/theorems/b6d561b8-e5da-534b-91d4-2c84829ba6da

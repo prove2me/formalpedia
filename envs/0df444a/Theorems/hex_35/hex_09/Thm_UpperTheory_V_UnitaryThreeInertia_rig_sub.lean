@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_09.Thm_UpperTheory_V_UnitaryThreeInertia_rig_sub
 -- name    : UpperTheory.V.UnitaryThreeInertia.rig_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:44:26.96332+00:00
 -- url     : https://prove2.me/theorems/3509e9d8-69dd-5ee5-b874-ffc04d74ba5d

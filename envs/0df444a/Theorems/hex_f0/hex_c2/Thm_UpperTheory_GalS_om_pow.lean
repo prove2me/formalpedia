@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_c2.Thm_UpperTheory_GalS_om_pow
 -- name    : UpperTheory.GalS.om_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:07.126707+00:00
 -- url     : https://prove2.me/theorems/f0c2c8e8-c111-58b8-a460-0e0cc5c11007

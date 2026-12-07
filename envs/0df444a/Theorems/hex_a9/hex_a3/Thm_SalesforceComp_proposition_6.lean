@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_a3.Thm_SalesforceComp_proposition_6
 -- name    : SalesforceComp.proposition_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:25:24.346991+00:00
 -- url     : https://prove2.me/theorems/a9a3156e-f375-461e-8815-f5a82adedc70
 -- title:

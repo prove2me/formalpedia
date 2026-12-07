@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_57.Def_SpatialSorting_tri
 -- name    : SpatialSorting_tri
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:35.270468+00:00
 -- url     : https://prove2.me/theorems/44570ff0-f715-44fe-a07c-9149058ba9af
 -- title:

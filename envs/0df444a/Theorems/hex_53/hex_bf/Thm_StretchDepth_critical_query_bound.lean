@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_bf.Thm_StretchDepth_critical_query_bound
 -- name    : StretchDepth.critical_query_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:12.435441+00:00
 -- url     : https://prove2.me/theorems/53bf5ec4-068d-488d-b8eb-ced66f5ddc6e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_d9.Thm_HighVarianceRM_theorem_5_1
 -- name    : HighVarianceRM.theorem_5_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:53.440623+00:00
 -- url     : https://prove2.me/theorems/e9d91d7e-f2ee-41df-a7db-7821f265dadb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_f3.Thm_KSPolySign_lemma_3_1
 -- name    : KSPolySign.lemma_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:33:17.667651+00:00
 -- url     : https://prove2.me/theorems/b5f37007-f571-4d4f-b267-315f0fab9a0d
 -- title:

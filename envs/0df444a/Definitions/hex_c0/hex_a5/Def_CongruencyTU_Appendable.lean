@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_a5.Def_CongruencyTU_Appendable
 -- name    : CongruencyTU_Appendable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:59.706683+00:00
 -- url     : https://prove2.me/theorems/c0a5654d-9aeb-404c-9fa4-3c3065596137
 -- title:

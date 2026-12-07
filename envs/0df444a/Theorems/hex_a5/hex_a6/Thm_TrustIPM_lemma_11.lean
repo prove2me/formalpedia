@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_a6.Thm_TrustIPM_lemma_11
 -- name    : TrustIPM.lemma_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:18:52.968344+00:00
 -- url     : https://prove2.me/theorems/a5a686eb-550d-4796-b1dd-30f041c9291f
 -- title:

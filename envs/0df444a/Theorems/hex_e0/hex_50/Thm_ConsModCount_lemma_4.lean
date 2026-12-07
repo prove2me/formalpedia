@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_50.Thm_ConsModCount_lemma_4
 -- name    : ConsModCount.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:28:52.366723+00:00
 -- url     : https://prove2.me/theorems/e05031c0-970b-48a8-a399-7a2de843b3fb
 -- title:

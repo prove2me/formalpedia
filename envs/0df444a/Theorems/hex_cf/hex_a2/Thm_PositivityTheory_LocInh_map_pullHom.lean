@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_a2.Thm_PositivityTheory_LocInh_map_pullHom
 -- name    : PositivityTheory.LocInh.map_pullHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:55.384076+00:00
 -- url     : https://prove2.me/theorems/cfa2288c-9535-5192-af75-f23887fca633

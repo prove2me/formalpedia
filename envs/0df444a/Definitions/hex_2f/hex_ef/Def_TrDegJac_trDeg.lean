@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_ef.Def_TrDegJac_trDeg
 -- name    : TrDegJac_trDeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:42.904334+00:00
 -- url     : https://prove2.me/theorems/2fef0a3d-8d1d-4ad5-a89f-9783da45a48e
 -- title:

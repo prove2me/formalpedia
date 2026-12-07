@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_f5.Def_MissionAbort_IsAdmissible
 -- name    : MissionAbort_IsAdmissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:24.461018+00:00
 -- url     : https://prove2.me/theorems/f2f50a9b-5c9e-4256-ac0c-62dd7d2cd89f
 -- title:

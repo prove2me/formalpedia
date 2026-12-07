@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_b1.Thm_GlobalTheory_RealDirCoord_darboux_real_coords
 -- name    : GlobalTheory.RealDirCoord.darboux_real_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:55:09.836992+00:00
 -- url     : https://prove2.me/theorems/1db1be21-bc3d-5309-afe8-dcaab18411e2

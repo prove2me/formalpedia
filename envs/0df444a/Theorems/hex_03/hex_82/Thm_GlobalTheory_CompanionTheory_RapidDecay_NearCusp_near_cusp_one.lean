@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_82.Thm_GlobalTheory_CompanionTheory_RapidDecay_NearCusp_near_cusp_one
 -- name    : GlobalTheory.CompanionTheory.RapidDecay.NearCusp.near_cusp_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:25:58.072808+00:00
 -- url     : https://prove2.me/theorems/03821af1-7acf-5fc6-bc32-0efa5e16e0d3

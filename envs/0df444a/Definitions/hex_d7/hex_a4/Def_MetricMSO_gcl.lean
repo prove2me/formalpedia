@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_a4.Def_MetricMSO_gcl
 -- name    : MetricMSO_gcl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:12.030071+00:00
 -- url     : https://prove2.me/theorems/d7a45559-117e-4786-99e5-4daf9717abae
 -- title:

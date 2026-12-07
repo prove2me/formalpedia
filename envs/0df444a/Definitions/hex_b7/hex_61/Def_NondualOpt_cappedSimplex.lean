@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_61.Def_NondualOpt_cappedSimplex
 -- name    : NondualOpt_cappedSimplex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:47.2232+00:00
 -- url     : https://prove2.me/theorems/b761748f-034a-49db-b92c-ee3816314506
 -- title:

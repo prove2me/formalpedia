@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_35.Def_KnownFidelity_Rank_maxMixed
 -- name    : KnownFidelity_Rank_maxMixed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:47.432444+00:00
 -- url     : https://prove2.me/theorems/2b35f7dc-f7b3-45b1-be69-cba96bfb78b0
 -- title:

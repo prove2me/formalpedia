@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_ca.Def_OptimalSpectrum_Entangled_Scheme
 -- name    : OptimalSpectrum_Entangled_Scheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:09.49984+00:00
 -- url     : https://prove2.me/theorems/facaae4f-1369-4894-83b1-ab236b320a43
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_d9.Thm_GlobalTheory_T_exists_lowestKType_fockMap_thetaVectors
 -- name    : GlobalTheory.T.exists_lowestKType_fockMap_thetaVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:12:14.926536+00:00
 -- url     : https://prove2.me/theorems/92d9ca7a-290f-562e-89cf-f962078a3be9

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_29.Def_GapAgnosticGS_envH
 -- name    : GapAgnosticGS_envH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:29:40.890107+00:00
 -- url     : https://prove2.me/theorems/a5295fba-fd48-46d2-8b9b-3752630f4fd1
 -- title:

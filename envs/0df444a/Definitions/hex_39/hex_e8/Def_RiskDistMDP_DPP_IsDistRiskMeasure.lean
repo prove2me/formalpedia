@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_e8.Def_RiskDistMDP_DPP_IsDistRiskMeasure
 -- name    : RiskDistMDP_DPP_IsDistRiskMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:52:36.964647+00:00
 -- url     : https://prove2.me/theorems/39e8e110-0c1e-430a-8e28-0353ec5a37ef
 -- title:

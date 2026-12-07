@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_cd.Thm_GlobalTheory_TowU_UnipOp_star_psi
 -- name    : GlobalTheory.TowU.UnipOp.star_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:18:12.528107+00:00
 -- url     : https://prove2.me/theorems/54cdf3ea-8bc6-5cfd-ad37-c96baf5376fa

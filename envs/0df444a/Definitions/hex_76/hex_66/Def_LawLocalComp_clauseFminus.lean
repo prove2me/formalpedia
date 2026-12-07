@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_66.Def_LawLocalComp_clauseFminus
 -- name    : LawLocalComp_clauseFminus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:13:40.040187+00:00
 -- url     : https://prove2.me/theorems/7666080b-798c-4dd0-a527-fd09597baece
 -- title:

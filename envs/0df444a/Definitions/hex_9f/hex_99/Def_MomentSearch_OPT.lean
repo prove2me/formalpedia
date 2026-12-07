@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_99.Def_MomentSearch_OPT
 -- name    : MomentSearch_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:10:05.130587+00:00
 -- url     : https://prove2.me/theorems/9f9998e3-2e61-4c75-9f7d-5a89f7fce81e
 -- title:

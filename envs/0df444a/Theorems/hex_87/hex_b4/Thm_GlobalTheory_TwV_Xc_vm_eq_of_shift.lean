@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_b4.Thm_GlobalTheory_TwV_Xc_vm_eq_of_shift
 -- name    : GlobalTheory.TwV.Xc.vm_eq_of_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:11:57.986867+00:00
 -- url     : https://prove2.me/theorems/87b45bbe-b17c-55eb-998b-fb34c53acf10

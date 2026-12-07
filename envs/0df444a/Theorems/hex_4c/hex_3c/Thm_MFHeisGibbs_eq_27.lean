@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_3c.Thm_MFHeisGibbs_eq_27
 -- name    : MFHeisGibbs.eq_27
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:57:04.293548+00:00
 -- url     : https://prove2.me/theorems/4c3c72c5-c831-42ec-828d-d8de3f74ffd5
 -- title:

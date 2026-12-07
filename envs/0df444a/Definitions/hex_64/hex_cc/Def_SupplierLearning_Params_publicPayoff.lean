@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_cc.Def_SupplierLearning_Params_publicPayoff
 -- name    : SupplierLearning_Params_publicPayoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:09.404293+00:00
 -- url     : https://prove2.me/theorems/64cc8de6-95bf-4855-912f-57f97e271faa
 -- title:

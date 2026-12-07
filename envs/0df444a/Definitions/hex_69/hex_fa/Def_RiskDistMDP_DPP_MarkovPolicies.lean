@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_fa.Def_RiskDistMDP_DPP_MarkovPolicies
 -- name    : RiskDistMDP_DPP_MarkovPolicies
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:29.484319+00:00
 -- url     : https://prove2.me/theorems/69fa3eb6-e6ca-439e-9fd9-d4dd6835653e
 -- title:

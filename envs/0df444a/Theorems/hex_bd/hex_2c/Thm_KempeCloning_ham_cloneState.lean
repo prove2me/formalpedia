@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_2c.Thm_KempeCloning_ham_cloneState
 -- name    : KempeCloning.ham_cloneState
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:24:57.297979+00:00
 -- url     : https://prove2.me/theorems/bd2c995a-d966-483b-89cb-ab541c9d5a22
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_86.Def_NoisyOWMPC_releaseTest
 -- name    : NoisyOWMPC_releaseTest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:59:31.50913+00:00
 -- url     : https://prove2.me/theorems/9086ca70-c890-45dc-bd47-d983e384f197
 -- title:

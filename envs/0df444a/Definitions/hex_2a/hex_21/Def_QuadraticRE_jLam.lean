@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_21.Def_QuadraticRE_jLam
 -- name    : QuadraticRE_jLam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:11:56.0615+00:00
 -- url     : https://prove2.me/theorems/2a211d64-008b-4368-8cef-f71b7194e6fe
 -- title:

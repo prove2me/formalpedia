@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_7d.Thm_OrderedExperts_lemma_8
 -- name    : OrderedExperts.lemma_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:59.780996+00:00
 -- url     : https://prove2.me/theorems/887d3d11-bb03-4138-be0c-a7de5f9ead2f
 -- title:

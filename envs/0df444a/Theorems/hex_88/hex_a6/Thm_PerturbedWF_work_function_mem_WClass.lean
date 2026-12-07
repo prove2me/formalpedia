@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_a6.Thm_PerturbedWF_work_function_mem_WClass
 -- name    : PerturbedWF.work_function_mem_WClass
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:42:42.112499+00:00
 -- url     : https://prove2.me/theorems/88a64064-60fc-45e9-a88f-6c1f19c30ccf
 -- title:

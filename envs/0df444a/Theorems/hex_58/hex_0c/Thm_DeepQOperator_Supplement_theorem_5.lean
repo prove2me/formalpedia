@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_0c.Thm_DeepQOperator_Supplement_theorem_5
 -- name    : DeepQOperator.Supplement.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:42:59.747204+00:00
 -- url     : https://prove2.me/theorems/580c4d26-f3cc-4c4a-85cc-8310ed4cb41c
 -- title:

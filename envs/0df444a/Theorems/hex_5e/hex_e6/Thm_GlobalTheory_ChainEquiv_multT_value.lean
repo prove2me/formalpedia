@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_e6.Thm_GlobalTheory_ChainEquiv_multT_value
 -- name    : GlobalTheory.ChainEquiv.multT_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:01.333636+00:00
 -- url     : https://prove2.me/theorems/5ee6175e-85f7-5da8-a81f-0f7fb2920932

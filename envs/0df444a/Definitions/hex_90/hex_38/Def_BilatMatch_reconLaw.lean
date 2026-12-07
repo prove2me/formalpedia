@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_38.Def_BilatMatch_reconLaw
 -- name    : BilatMatch_reconLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:12:33.670093+00:00
 -- url     : https://prove2.me/theorems/9038600b-48c0-4798-b042-a0bb33b7e9fe
 -- title:

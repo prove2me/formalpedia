@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_07.Def_OptimalSpectrum_Entangled_momentObs
 -- name    : OptimalSpectrum_Entangled_momentObs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:03.684452+00:00
 -- url     : https://prove2.me/theorems/1907af7a-b526-4c8a-9dcb-08fefff41fab
 -- title:

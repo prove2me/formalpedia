@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_0d.Thm_InfoShareH2_lemma_2
 -- name    : InfoShareH2.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:47.184981+00:00
 -- url     : https://prove2.me/theorems/f70d6642-fea4-4cf7-92ea-995479da6ba6
 -- title:

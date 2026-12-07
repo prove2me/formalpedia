@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_7c.Thm_RecordInaccuracy_theorem_2
 -- name    : RecordInaccuracy.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:51.941682+00:00
 -- url     : https://prove2.me/theorems/f77cfd0e-4846-4235-a316-60d918856083
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_7d.Thm_GlobalTheory_CompanionTheory_KoszulCount_exists_cxPts_pt_eq
 -- name    : GlobalTheory.CompanionTheory.KoszulCount.exists_cxPts_pt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:15:30.390308+00:00
 -- url     : https://prove2.me/theorems/167d54c5-3c5e-5003-adf2-2d5303826d39

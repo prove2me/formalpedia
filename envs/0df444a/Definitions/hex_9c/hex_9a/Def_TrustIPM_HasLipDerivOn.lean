@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_9a.Def_TrustIPM_HasLipDerivOn
 -- name    : TrustIPM_HasLipDerivOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:07.556456+00:00
 -- url     : https://prove2.me/theorems/9c9a09e8-e656-4146-b1be-7fabfb9b6230
 -- title:

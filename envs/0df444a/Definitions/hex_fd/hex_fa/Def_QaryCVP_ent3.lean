@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_fa.Def_QaryCVP_ent3
 -- name    : QaryCVP_ent3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:58:21.899691+00:00
 -- url     : https://prove2.me/theorems/fdfa0d4f-c1dd-410e-944a-4edaecf9ceb2
 -- title:

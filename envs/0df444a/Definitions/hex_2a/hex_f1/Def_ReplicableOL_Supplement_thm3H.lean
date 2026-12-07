@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_f1.Def_ReplicableOL_Supplement_thm3H
 -- name    : ReplicableOL_Supplement_thm3H
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:19:42.545477+00:00
 -- url     : https://prove2.me/theorems/2af19e11-b269-44f3-a572-54282b71a972
 -- title:

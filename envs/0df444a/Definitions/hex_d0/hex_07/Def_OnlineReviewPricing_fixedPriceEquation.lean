@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_07.Def_OnlineReviewPricing_fixedPriceEquation
 -- name    : OnlineReviewPricing_fixedPriceEquation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:40.889442+00:00
 -- url     : https://prove2.me/theorems/d0073e3d-1946-4f70-9c53-7828a8ebcb4d
 -- title:

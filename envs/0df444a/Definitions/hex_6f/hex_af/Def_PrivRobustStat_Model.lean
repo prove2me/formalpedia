@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_af.Def_PrivRobustStat_Model
 -- name    : PrivRobustStat_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:15.67224+00:00
 -- url     : https://prove2.me/theorems/6faf0bad-36c5-4514-a2c6-5115385490a2
 -- title:

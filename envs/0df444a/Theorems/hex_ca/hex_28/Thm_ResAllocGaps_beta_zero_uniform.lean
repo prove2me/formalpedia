@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_28.Thm_ResAllocGaps_beta_zero_uniform
 -- name    : ResAllocGaps.beta_zero_uniform
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:18.771923+00:00
 -- url     : https://prove2.me/theorems/ca28e5f3-2a9c-4ca0-87d3-bd18ad29d3d6
 -- title:

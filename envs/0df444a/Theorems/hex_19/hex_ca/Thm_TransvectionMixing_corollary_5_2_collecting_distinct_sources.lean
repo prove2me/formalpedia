@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_ca.Thm_TransvectionMixing_corollary_5_2_collecting_distinct_sources
 -- name    : TransvectionMixing.corollary_5_2_collecting_distinct_sources
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:05.866395+00:00
 -- url     : https://prove2.me/theorems/19cad660-45a8-435b-8e14-db87a85c2e49
 -- title:

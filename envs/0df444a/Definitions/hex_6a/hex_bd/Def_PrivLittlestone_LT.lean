@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_bd.Def_PrivLittlestone_LT
 -- name    : PrivLittlestone_LT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:07.652953+00:00
 -- url     : https://prove2.me/theorems/6abd3540-1418-4e53-bd48-3d18a800289f
 -- title:

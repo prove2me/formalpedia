@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_a6.Thm_P2M_PositivityTheory_Rg_BcB_CG_Slice_tens____90278ceacea0
 -- name    : P2M_PositivityTheory_Rg_BcB_CG_Slice_tens____90278ceacea0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:03.09907+00:00
 -- url     : https://prove2.me/theorems/15a6586e-d8a0-50f7-83da-eefe2cb3c8cd

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_fa.Thm_OnlineBinCover_theorem_D_1
 -- name    : OnlineBinCover.theorem_D_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:53:54.588329+00:00
 -- url     : https://prove2.me/theorems/87fae71e-6ac5-48e5-96dc-94b76f632b93
 -- title:

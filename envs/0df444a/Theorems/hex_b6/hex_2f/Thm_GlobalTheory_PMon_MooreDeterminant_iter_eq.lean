@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_2f.Thm_GlobalTheory_PMon_MooreDeterminant_iter_eq
 -- name    : GlobalTheory.PMon.MooreDeterminant.iter_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:07.12747+00:00
 -- url     : https://prove2.me/theorems/b62f58f0-28a8-5819-bd27-be60e4ed8cfa

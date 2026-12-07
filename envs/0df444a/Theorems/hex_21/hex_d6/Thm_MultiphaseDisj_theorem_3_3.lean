@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_d6.Thm_MultiphaseDisj_theorem_3_3
 -- name    : MultiphaseDisj.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:41.065484+00:00
 -- url     : https://prove2.me/theorems/21d6c69c-c18e-437d-bd10-5481ad9dc1b0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_d6.Def_L22EigEst_eventE4
 -- name    : L22EigEst_eventE4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:23:21.338878+00:00
 -- url     : https://prove2.me/theorems/39d6ed6c-2007-4016-897e-fb7de110cbc8
 -- title:

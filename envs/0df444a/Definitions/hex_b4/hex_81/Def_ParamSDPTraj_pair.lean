@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_81.Def_ParamSDPTraj_pair
 -- name    : ParamSDPTraj_pair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:42.191368+00:00
 -- url     : https://prove2.me/theorems/b4813dbd-b631-44fd-a19e-d2a66f929c0e
 -- title:

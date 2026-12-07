@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_85.Def_PerspEpi_horizonCone
 -- name    : PerspEpi_horizonCone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:31.977217+00:00
 -- url     : https://prove2.me/theorems/838532f7-a166-4ec8-836d-0c5d67309c06
 -- title:

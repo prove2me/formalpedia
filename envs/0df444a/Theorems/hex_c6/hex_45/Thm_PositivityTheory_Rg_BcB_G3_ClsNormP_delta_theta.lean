@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_45.Thm_PositivityTheory_Rg_BcB_G3_ClsNormP_delta_theta
 -- name    : PositivityTheory.Rg.BcB.G3.ClsNormP.delta_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:52.321225+00:00
 -- url     : https://prove2.me/theorems/c6456a1a-e50e-5a37-a1d9-a27f7e22f761

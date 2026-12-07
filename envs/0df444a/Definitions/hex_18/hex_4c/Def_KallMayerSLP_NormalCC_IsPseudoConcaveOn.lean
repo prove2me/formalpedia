@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_4c.Def_KallMayerSLP_NormalCC_IsPseudoConcaveOn
 -- name    : KallMayerSLP_NormalCC_IsPseudoConcaveOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:56.16799+00:00
 -- url     : https://prove2.me/theorems/184cecf9-a8a9-4146-8342-0645518dceb9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_67.Def_MayersBC_bcjlHonestAccept
 -- name    : MayersBC_bcjlHonestAccept
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:59:10.107982+00:00
 -- url     : https://prove2.me/theorems/006716f5-fd75-4a9f-a43f-cce40a4b364b
 -- title:

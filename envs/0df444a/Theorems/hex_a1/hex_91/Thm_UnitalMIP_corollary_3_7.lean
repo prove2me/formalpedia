@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_91.Thm_UnitalMIP_corollary_3_7
 -- name    : UnitalMIP.corollary_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:41:24.046601+00:00
 -- url     : https://prove2.me/theorems/a19197ed-cef3-48d7-b34f-400fa2a96010
 -- title:

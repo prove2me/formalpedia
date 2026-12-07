@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_04.Def_NoSignalPA_Box
 -- name    : NoSignalPA_Box
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:02:34.580687+00:00
 -- url     : https://prove2.me/theorems/9404e511-fcfc-4348-9de5-24f8d29cb439
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_f4.Def_AcceptSubcube_subcubeDim
 -- name    : AcceptSubcube_subcubeDim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:26.40423+00:00
 -- url     : https://prove2.me/theorems/3ef49bd2-89a1-4728-b063-c1b7ce5523c5
 -- title:

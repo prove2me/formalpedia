@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_6c.Thm_NadlerCLS_theorem_C_3
 -- name    : NadlerCLS.theorem_C_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:02:57.611497+00:00
 -- url     : https://prove2.me/theorems/446cdd49-0a86-49de-bca9-41f43fd3fc60
 -- title:

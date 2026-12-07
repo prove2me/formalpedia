@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_de.Def_PlugInRisk_IsQRegular
 -- name    : PlugInRisk_IsQRegular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:28.116771+00:00
 -- url     : https://prove2.me/theorems/85de0f14-5c18-4b7d-b6fc-ff250a906ff0
 -- title:

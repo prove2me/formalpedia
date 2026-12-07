@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_d2.Def_MixedManna_decodePrice
 -- name    : MixedManna_decodePrice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:19.963216+00:00
 -- url     : https://prove2.me/theorems/b7d2fbce-f92d-4c70-8120-582cd93d3c0f
 -- title:

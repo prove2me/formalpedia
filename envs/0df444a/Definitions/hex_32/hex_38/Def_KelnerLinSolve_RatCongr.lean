@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_38.Def_KelnerLinSolve_RatCongr
 -- name    : KelnerLinSolve_RatCongr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:25.436953+00:00
 -- url     : https://prove2.me/theorems/3238ad50-75ae-48c0-80eb-74af7d02b782
 -- title:

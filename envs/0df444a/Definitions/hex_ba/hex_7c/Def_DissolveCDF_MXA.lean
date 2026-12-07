@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_7c.Def_DissolveCDF_MXA
 -- name    : DissolveCDF_MXA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:33:05.350688+00:00
 -- url     : https://prove2.me/theorems/ba7cac83-a169-4918-8b5f-a0109e0035b4
 -- title:

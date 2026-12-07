@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_d7.Thm_AnytimeAdaVR_theorem_2
 -- name    : AnytimeAdaVR.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:38:34.65905+00:00
 -- url     : https://prove2.me/theorems/71d70788-9812-4b95-99ca-1be843036b85
 -- title:

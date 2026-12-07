@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_22.Def_NewtonLCP_Supplement_Algorithm1
 -- name    : NewtonLCP_Supplement_Algorithm1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:15:17.52602+00:00
 -- url     : https://prove2.me/theorems/0522aa88-a553-43ab-9bda-ed22c1dec35a
 -- title:

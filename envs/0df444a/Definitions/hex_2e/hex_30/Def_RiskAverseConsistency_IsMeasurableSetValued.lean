@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_30.Def_RiskAverseConsistency_IsMeasurableSetValued
 -- name    : RiskAverseConsistency_IsMeasurableSetValued
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:26.047349+00:00
 -- url     : https://prove2.me/theorems/2e30a39e-6148-4b0d-bb5c-fbdef900cd28
 -- title:

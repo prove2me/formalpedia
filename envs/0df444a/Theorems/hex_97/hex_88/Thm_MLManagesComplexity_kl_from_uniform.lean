@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_88.Thm_MLManagesComplexity_kl_from_uniform
 -- name    : MLManagesComplexity.kl_from_uniform
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:40:41.404351+00:00
 -- url     : https://prove2.me/theorems/97882591-c4a6-4b8d-bd25-f0e386e47200
 -- title:

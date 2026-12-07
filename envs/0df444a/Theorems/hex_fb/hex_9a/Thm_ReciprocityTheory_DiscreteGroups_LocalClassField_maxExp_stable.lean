@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_9a.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_maxExp_stable
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.maxExp_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:47:07.728912+00:00
 -- url     : https://prove2.me/theorems/fb9a7e47-1390-5781-8c59-fdf0dd503d8f

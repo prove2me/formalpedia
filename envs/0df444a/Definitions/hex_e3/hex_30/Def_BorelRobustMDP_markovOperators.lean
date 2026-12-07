@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_30.Def_BorelRobustMDP_markovOperators
 -- name    : BorelRobustMDP_markovOperators
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:34.463201+00:00
 -- url     : https://prove2.me/theorems/e330ccf0-fc07-4a12-b7e9-ff9821a01a2d
 -- title:

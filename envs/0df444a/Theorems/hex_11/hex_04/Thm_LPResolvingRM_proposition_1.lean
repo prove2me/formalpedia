@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_04.Thm_LPResolvingRM_proposition_1
 -- name    : LPResolvingRM.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:42:29.893834+00:00
 -- url     : https://prove2.me/theorems/1104a9fd-b4a3-4a3a-b51a-592e9f17c55f
 -- title:

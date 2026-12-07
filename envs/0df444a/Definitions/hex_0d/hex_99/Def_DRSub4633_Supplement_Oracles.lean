@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_99.Def_DRSub4633_Supplement_Oracles
 -- name    : DRSub4633_Supplement_Oracles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:26:01.564932+00:00
 -- url     : https://prove2.me/theorems/0d9986b3-b646-42ea-a990-55f39685447d
 -- title:

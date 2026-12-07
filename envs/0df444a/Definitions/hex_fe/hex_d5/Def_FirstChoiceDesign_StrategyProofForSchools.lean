@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_d5.Def_FirstChoiceDesign_StrategyProofForSchools
 -- name    : FirstChoiceDesign_StrategyProofForSchools
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:39.572298+00:00
 -- url     : https://prove2.me/theorems/fed5bc2b-433a-45af-b1ee-8becbd98ad27
 -- title:

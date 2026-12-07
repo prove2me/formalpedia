@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_c1.Thm_SecSampling_lemma_7
 -- name    : SecSampling.lemma_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:52.609205+00:00
 -- url     : https://prove2.me/theorems/47c13d47-2d38-48e6-aa2e-72d9b95447cd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_77.Thm_OgawaNagaoka_eq18_power_mean
 -- name    : OgawaNagaoka.eq18_power_mean
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:23:18.955439+00:00
 -- url     : https://prove2.me/theorems/b577cf9f-69dc-4f74-99a5-87afe7c2fc77
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b0.Thm_PositivityTheory_ThKG_Loc_Cone_part_shift
 -- name    : PositivityTheory.ThKG.Loc.Cone.part_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:48.160457+00:00
 -- url     : https://prove2.me/theorems/2db063f6-a56e-5daa-9cde-beabce1751d5

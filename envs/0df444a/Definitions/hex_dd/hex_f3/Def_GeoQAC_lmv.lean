@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_f3.Def_GeoQAC_lmv
 -- name    : GeoQAC_lmv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:53.433863+00:00
 -- url     : https://prove2.me/theorems/ddf33c73-f6b8-447a-b97f-ba95f38a8733
 -- title:

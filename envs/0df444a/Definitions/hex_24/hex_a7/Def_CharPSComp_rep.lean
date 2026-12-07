@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_a7.Def_CharPSComp_rep
 -- name    : CharPSComp_rep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:16.825773+00:00
 -- url     : https://prove2.me/theorems/24a71cac-d5ac-40b7-80f2-182163b9fc32
 -- title:

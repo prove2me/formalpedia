@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_fa.Thm_PolySphereLP_theorem_2_2_dai_xu_irreducibility
 -- name    : PolySphereLP.theorem_2_2_dai_xu_irreducibility
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:39.743838+00:00
 -- url     : https://prove2.me/theorems/a7fa59c1-0ef1-4dd3-bccd-4ca21f01ddfb
 -- title:

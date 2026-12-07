@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_d6.Thm_GlobalTheory_HeisFlip_symp_lin
 -- name    : GlobalTheory.HeisFlip.symp_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:05:46.474487+00:00
 -- url     : https://prove2.me/theorems/77d6c0ef-088e-5cc2-9f2e-4fac8fb60cf5

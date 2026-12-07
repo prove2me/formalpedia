@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_dc.Thm_GlobalSinkhorn_lemma_3_2
 -- name    : GlobalSinkhorn.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T04:23:14.952661+00:00
 -- url     : https://prove2.me/theorems/15dc90f9-2f63-4583-b379-f1e2855c7c03
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_c2.Thm_OnlineJRP_LinearDelay_lemma_3
 -- name    : OnlineJRP.LinearDelay.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:57:04.055781+00:00
 -- url     : https://prove2.me/theorems/15c25c57-dd37-4de4-9b7f-db5948f84065
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_a9.Def_RLCDiscrepancy_Supplement_IsLinearScheme
 -- name    : RLCDiscrepancy_Supplement_IsLinearScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:49:28.232438+00:00
 -- url     : https://prove2.me/theorems/42a99df7-f3ae-4ca4-b410-eaa4e6838c64
 -- title:

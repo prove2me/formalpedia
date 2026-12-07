@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_f0.Def_Z2PostSamp_Nishimori
 -- name    : Z2PostSamp_Nishimori
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:05.902204+00:00
 -- url     : https://prove2.me/theorems/d1f0a53f-959c-40bf-8b65-f87d86816e46
 -- title:

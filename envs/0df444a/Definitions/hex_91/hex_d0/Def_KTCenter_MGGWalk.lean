@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_d0.Def_KTCenter_MGGWalk
 -- name    : KTCenter_MGGWalk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:26:50.01189+00:00
 -- url     : https://prove2.me/theorems/91d0d415-be21-4bb4-9f2e-5dde920d0b71
 -- title:

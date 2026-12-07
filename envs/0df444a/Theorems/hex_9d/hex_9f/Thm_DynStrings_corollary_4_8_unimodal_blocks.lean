@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_9f.Thm_DynStrings_corollary_4_8_unimodal_blocks
 -- name    : DynStrings.corollary_4_8_unimodal_blocks
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:29.379658+00:00
 -- url     : https://prove2.me/theorems/9d9febb4-4d52-4e09-8026-c6b22402cc59
 -- title:

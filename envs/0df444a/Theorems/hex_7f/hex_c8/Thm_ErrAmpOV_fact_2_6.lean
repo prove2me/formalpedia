@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_c8.Thm_ErrAmpOV_fact_2_6
 -- name    : ErrAmpOV.fact_2_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:29.130063+00:00
 -- url     : https://prove2.me/theorems/7fc84372-32ab-4ca1-b5be-d01876703e6b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_21.Thm_GlobalTheory_T_twistedOrbitalTerm_eq_finprod_localTerms
 -- name    : GlobalTheory.T.twistedOrbitalTerm_eq_finprod_localTerms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:42.517595+00:00
 -- url     : https://prove2.me/theorems/9221d5dd-0605-5dce-a670-9439712f4676

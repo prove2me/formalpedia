@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_4a.Thm_AuditAdapt_Supplement_theorem_4_2
 -- name    : AuditAdapt.Supplement.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:37:16.441673+00:00
 -- url     : https://prove2.me/theorems/674a4be8-b770-465c-afb3-39cfcf5257ee
 -- title:

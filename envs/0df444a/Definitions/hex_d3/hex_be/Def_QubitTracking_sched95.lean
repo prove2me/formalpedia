@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_be.Def_QubitTracking_sched95
 -- name    : QubitTracking_sched95
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:34:03.383296+00:00
 -- url     : https://prove2.me/theorems/d3bebf8a-2b04-4ab6-beab-a28f8e7794c1
 -- title:

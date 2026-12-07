@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e4.Thm_CrystallineSemistableComparison_Pb_Kap_crystalline_firstChern_level
 -- name    : CrystallineSemistableComparison.Pb.Kap.crystalline_firstChern_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:43:18.549093+00:00
 -- url     : https://prove2.me/theorems/1ce41258-3642-5f28-a6ca-a3e061e6b8a1

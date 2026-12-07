@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_55.Thm_RandOrderCSP_theorem_5_10
 -- name    : RandOrderCSP.theorem_5_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:10:22.58661+00:00
 -- url     : https://prove2.me/theorems/1655bb8c-c3bd-4be1-9575-426dc1ed51de
 -- title:

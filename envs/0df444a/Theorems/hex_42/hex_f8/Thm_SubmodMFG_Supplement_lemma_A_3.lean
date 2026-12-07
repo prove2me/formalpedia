@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_f8.Thm_SubmodMFG_Supplement_lemma_A_3
 -- name    : SubmodMFG.Supplement.lemma_A_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:23:49.812921+00:00
 -- url     : https://prove2.me/theorems/42f8c511-da86-5121-a5c6-4eb70a35a726
 -- title:

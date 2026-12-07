@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_cb.Def_GraphNNSphere_Supplement_essOscLog
 -- name    : GraphNNSphere_Supplement_essOscLog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:43:00.586778+00:00
 -- url     : https://prove2.me/theorems/7fcb261b-7067-4187-bbb2-97be010d19cc
 -- title:

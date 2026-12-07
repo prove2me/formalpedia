@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_62.Thm_PositivityTheory_Rg_BcB_F_Inert_satEx
 -- name    : PositivityTheory.Rg.BcB.F.Inert.satEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:04.356563+00:00
 -- url     : https://prove2.me/theorems/49623599-f2eb-5631-9399-cde14c2ac695

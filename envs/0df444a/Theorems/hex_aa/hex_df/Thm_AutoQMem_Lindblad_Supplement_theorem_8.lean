@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_df.Thm_AutoQMem_Lindblad_Supplement_theorem_8
 -- name    : AutoQMem.Lindblad.Supplement.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:47:23.693321+00:00
 -- url     : https://prove2.me/theorems/aadf26c3-c40d-493e-9eaa-92cd3153b290
 -- title:

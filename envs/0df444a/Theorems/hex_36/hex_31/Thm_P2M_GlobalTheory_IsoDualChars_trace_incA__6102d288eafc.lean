@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_31.Thm_P2M_GlobalTheory_IsoDualChars_trace_incA__6102d288eafc
 -- name    : P2M_GlobalTheory_IsoDualChars_trace_incA__6102d288eafc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:49.555866+00:00
 -- url     : https://prove2.me/theorems/363194f4-5fab-5293-ac23-33f46a6ea50a

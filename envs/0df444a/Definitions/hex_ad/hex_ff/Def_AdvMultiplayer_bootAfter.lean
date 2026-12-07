@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_ff.Def_AdvMultiplayer_bootAfter
 -- name    : AdvMultiplayer_bootAfter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:03:56.231217+00:00
 -- url     : https://prove2.me/theorems/adff3dc2-891b-4f07-a0c6-8250741a8c7b
 -- title:

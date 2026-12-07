@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_4d.Def_BewleyGE_Economy
 -- name    : BewleyGE_Economy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:31.666586+00:00
 -- url     : https://prove2.me/theorems/354dadac-522b-448e-95a3-6dca0720e3b1
 -- title:

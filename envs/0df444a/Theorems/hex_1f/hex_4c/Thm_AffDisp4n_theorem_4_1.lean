@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_4c.Thm_AffDisp4n_theorem_4_1
 -- name    : AffDisp4n.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:01:19.299985+00:00
 -- url     : https://prove2.me/theorems/1f4c6c36-a5ae-4cbc-bfb9-123854ef99d3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_06.Thm_UpperTheory_V_Af_defQuatExists
 -- name    : UpperTheory.V.Af.defQuatExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:35.946715+00:00
 -- url     : https://prove2.me/theorems/98062379-fa59-5bb3-9e98-218eefb7d377

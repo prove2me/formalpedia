@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_a4.Thm_PositivityTheory_ThKF_so_leI
 -- name    : PositivityTheory.ThKF.so_leI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:55.562499+00:00
 -- url     : https://prove2.me/theorems/97a49e79-c176-5b69-8fab-2df66abd8133

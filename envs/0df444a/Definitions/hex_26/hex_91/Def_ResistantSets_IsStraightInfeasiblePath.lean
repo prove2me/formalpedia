@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_91.Def_ResistantSets_IsStraightInfeasiblePath
 -- name    : ResistantSets_IsStraightInfeasiblePath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:16.458868+00:00
 -- url     : https://prove2.me/theorems/2691d569-2771-4e18-844f-cc8cee1d884e
 -- title:

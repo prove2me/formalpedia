@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_86.Def_SpatialSorting_IsScaffold
 -- name    : SpatialSorting_IsScaffold
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:59.630183+00:00
 -- url     : https://prove2.me/theorems/5f86a050-5b64-4c00-8322-7695ffd66f90
 -- title:

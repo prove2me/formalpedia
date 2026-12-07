@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_fa.Thm_GlobalTheory_PureAtPlace_good_compl
 -- name    : GlobalTheory.PureAtPlace.good_compl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:56:51.453434+00:00
 -- url     : https://prove2.me/theorems/60fab0fe-7b00-555b-b2aa-96daf57acadc

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_cb.Def_FlexRigidity_Rterm
 -- name    : FlexRigidity_Rterm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:18:24.539785+00:00
 -- url     : https://prove2.me/theorems/e0cb380a-8d70-419b-8379-101688513801
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_cb.Thm_AcceptSubcube_lemma_4_4
 -- name    : AcceptSubcube.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:02:06.395192+00:00
 -- url     : https://prove2.me/theorems/5bcb7baa-604c-460f-9e3e-b6f993cc5619
 -- title:

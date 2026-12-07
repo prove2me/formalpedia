@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_69.Thm_BaconThesis_Multilevel_preserved_subspace_levels
 -- name    : BaconThesis.Multilevel.preserved_subspace_levels
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:37:18.763868+00:00
 -- url     : https://prove2.me/theorems/5a69968b-59ec-4ab9-a070-5140987ec503
 -- title:

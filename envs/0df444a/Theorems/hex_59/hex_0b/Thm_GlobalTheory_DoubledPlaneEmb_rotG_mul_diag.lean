@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_0b.Thm_GlobalTheory_DoubledPlaneEmb_rotG_mul_diag
 -- name    : GlobalTheory.DoubledPlaneEmb.rotG_mul_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:57.747536+00:00
 -- url     : https://prove2.me/theorems/590bb9ba-ab59-55e2-b794-2e301fe4ee30

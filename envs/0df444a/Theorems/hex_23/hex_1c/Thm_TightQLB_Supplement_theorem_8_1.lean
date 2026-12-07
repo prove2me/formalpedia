@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_1c.Thm_TightQLB_Supplement_theorem_8_1
 -- name    : TightQLB.Supplement.theorem_8_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T16:28:52.333543+00:00
 -- url     : https://prove2.me/theorems/231c0181-df4c-4016-9480-534417980d45
 -- title:

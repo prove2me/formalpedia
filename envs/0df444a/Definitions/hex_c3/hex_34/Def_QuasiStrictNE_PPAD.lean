@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_34.Def_QuasiStrictNE_PPAD
 -- name    : QuasiStrictNE_PPAD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:24.152869+00:00
 -- url     : https://prove2.me/theorems/c3341cc4-a639-45be-8be8-16926bb7965e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_2d.Def_EulerianLE_NodeProg
 -- name    : EulerianLE_NodeProg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:55:29.874056+00:00
 -- url     : https://prove2.me/theorems/a02dafed-9b24-42b4-8992-cae40cdd490d
 -- title:

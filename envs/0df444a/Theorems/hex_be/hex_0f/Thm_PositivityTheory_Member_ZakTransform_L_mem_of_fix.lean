@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_0f.Thm_PositivityTheory_Member_ZakTransform_L_mem_of_fix
 -- name    : PositivityTheory.Member.ZakTransform.L_mem_of_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:11.516919+00:00
 -- url     : https://prove2.me/theorems/be0f4da8-a8fd-5ed7-bc6f-7f3fdd9cde34

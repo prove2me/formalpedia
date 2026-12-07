@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_fd.Def_ModLatSVP_IsShortest
 -- name    : ModLatSVP_IsShortest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:10:49.802715+00:00
 -- url     : https://prove2.me/theorems/affdc1a2-e51c-473e-91b3-f2381eab72c3
 -- title:

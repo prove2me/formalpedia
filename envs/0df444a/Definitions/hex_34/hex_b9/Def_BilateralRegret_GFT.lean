@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_b9.Def_BilateralRegret_GFT
 -- name    : BilateralRegret_GFT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:11:48.514659+00:00
 -- url     : https://prove2.me/theorems/34b931b7-b503-45a1-b23a-6f46deeee4d0
 -- title:

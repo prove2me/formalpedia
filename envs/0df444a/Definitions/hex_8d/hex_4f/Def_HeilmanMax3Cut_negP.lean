@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_4f.Def_HeilmanMax3Cut_negP
 -- name    : HeilmanMax3Cut_negP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:10.59023+00:00
 -- url     : https://prove2.me/theorems/8d4f240f-ccc6-4888-8ac2-e9a831253392
 -- title:

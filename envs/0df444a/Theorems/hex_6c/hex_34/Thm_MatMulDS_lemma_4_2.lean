@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_34.Thm_MatMulDS_lemma_4_2
 -- name    : MatMulDS.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:02:29.195594+00:00
 -- url     : https://prove2.me/theorems/6c346a57-65d1-49ee-90ab-87f1d831935b
 -- title:

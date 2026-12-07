@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_34.Thm_PrivOptTest_Supplement_theorem_4_11
 -- name    : PrivOptTest.Supplement.theorem_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:37:47.235172+00:00
 -- url     : https://prove2.me/theorems/c2343f4a-7eba-4f6d-ac35-33dd882def01
 -- title:

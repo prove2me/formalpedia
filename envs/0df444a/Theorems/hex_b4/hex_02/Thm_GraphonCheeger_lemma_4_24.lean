@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_02.Thm_GraphonCheeger_lemma_4_24
 -- name    : GraphonCheeger.lemma_4_24
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:55:55.995102+00:00
 -- url     : https://prove2.me/theorems/b402ee74-d654-48cf-a8a8-e19df6be7e02
 -- title:

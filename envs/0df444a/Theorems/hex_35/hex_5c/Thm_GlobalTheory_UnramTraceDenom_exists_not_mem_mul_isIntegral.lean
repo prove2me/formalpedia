@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_5c.Thm_GlobalTheory_UnramTraceDenom_exists_not_mem_mul_isIntegral
 -- name    : GlobalTheory.UnramTraceDenom.exists_not_mem_mul_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:06.969276+00:00
 -- url     : https://prove2.me/theorems/355c323a-069e-562e-b8df-3d81cb1e1eca

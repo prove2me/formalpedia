@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_b2.Thm_PositivityTheory_Rg_BcB_G3_locDict_pf
 -- name    : PositivityTheory.Rg.BcB.G3.locDict_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:05.301728+00:00
 -- url     : https://prove2.me/theorems/aeb2b627-ba28-5bef-82b9-39265895b48c

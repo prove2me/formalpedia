@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_ad.Def_CombOpt_HeldKarp_Graph_gamma
 -- name    : CombOpt_HeldKarp_Graph_gamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:39.775559+00:00
 -- url     : https://prove2.me/theorems/02ada746-cdbf-4bef-9e56-b31c4d8c131a
 -- title:

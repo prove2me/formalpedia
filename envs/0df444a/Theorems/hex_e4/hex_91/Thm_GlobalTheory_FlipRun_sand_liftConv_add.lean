@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_91.Thm_GlobalTheory_FlipRun_sand_liftConv_add
 -- name    : GlobalTheory.FlipRun.sand_liftConv_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:54.803175+00:00
 -- url     : https://prove2.me/theorems/e49135c1-4e4b-558d-8e1c-5011f225d4ef

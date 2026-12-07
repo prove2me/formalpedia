@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_45.Def_EuclidDiamStream_IsLinearSketch
 -- name    : EuclidDiamStream_IsLinearSketch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:18.701886+00:00
 -- url     : https://prove2.me/theorems/234553ae-dafd-4b3e-ae5e-7ee9067f0ef7
 -- title:

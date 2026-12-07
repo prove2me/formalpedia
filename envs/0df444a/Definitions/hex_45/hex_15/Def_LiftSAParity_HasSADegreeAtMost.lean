@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_15.Def_LiftSAParity_HasSADegreeAtMost
 -- name    : LiftSAParity_HasSADegreeAtMost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:38.045535+00:00
 -- url     : https://prove2.me/theorems/4515ab1a-32e5-401f-beb1-21d7e57af6db
 -- title:

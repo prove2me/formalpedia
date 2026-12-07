@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_d1.Thm_ABHS2004V2_corollary_4_8
 -- name    : ABHS2004V2.corollary_4_8
--- status  : Open
+-- status  : Proved
 -- author  : @kmehltretter82
 -- created : 2026-11-21T05:21:59.795322+00:00
 -- url     : https://prove2.me/theorems/b8d1e44a-0e4d-4f72-ba2e-b47c5fd701e6

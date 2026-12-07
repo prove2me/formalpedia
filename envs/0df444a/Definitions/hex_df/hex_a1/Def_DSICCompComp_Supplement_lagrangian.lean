@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_a1.Def_DSICCompComp_Supplement_lagrangian
 -- name    : DSICCompComp_Supplement_lagrangian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:30:20.325199+00:00
 -- url     : https://prove2.me/theorems/dfa10e89-de81-4607-bd70-95d48997c95e
 -- title:

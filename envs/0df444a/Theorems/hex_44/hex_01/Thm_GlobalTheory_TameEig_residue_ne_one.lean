@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_01.Thm_GlobalTheory_TameEig_residue_ne_one
 -- name    : GlobalTheory.TameEig.residue_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:19.619754+00:00
 -- url     : https://prove2.me/theorems/4401c7f3-55bb-5b94-89a6-96c5a6540570

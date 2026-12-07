@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_c4.Def_PathORAMCap_QLaw
 -- name    : PathORAMCap_QLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:13.923801+00:00
 -- url     : https://prove2.me/theorems/9ec4049d-5e4d-484f-9c7e-389eaafa2911
 -- title:

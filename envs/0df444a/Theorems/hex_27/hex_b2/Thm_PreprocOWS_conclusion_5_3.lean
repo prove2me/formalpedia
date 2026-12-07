@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_b2.Thm_PreprocOWS_conclusion_5_3
 -- name    : PreprocOWS.conclusion_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:39:14.273426+00:00
 -- url     : https://prove2.me/theorems/27b22960-3b6e-46e2-b7c5-348763b0e7c0
 -- title:

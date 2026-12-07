@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_c8.Def_BaconThesis_WeakUniv_dfsProj
 -- name    : BaconThesis_WeakUniv_dfsProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:36:39.874345+00:00
 -- url     : https://prove2.me/theorems/79c86f4f-773c-4eb7-ab79-092c7c0a68e9
 -- title:

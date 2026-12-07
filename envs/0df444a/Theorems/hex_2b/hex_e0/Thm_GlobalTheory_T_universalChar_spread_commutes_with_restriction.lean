@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_e0.Thm_GlobalTheory_T_universalChar_spread_commutes_with_restriction
 -- name    : GlobalTheory.T.universalChar_spread_commutes_with_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:11:14.053402+00:00
 -- url     : https://prove2.me/theorems/2be0847b-1b75-5427-95df-ae83f90989b8

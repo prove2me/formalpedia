@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_b0.Def_PushInfoShare_Profile
 -- name    : PushInfoShare_Profile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:59.75084+00:00
 -- url     : https://prove2.me/theorems/b2b0c5da-8d97-4b9e-bfdb-39425312058d
 -- title:

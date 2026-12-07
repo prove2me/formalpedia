@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_80.Def_ExitSpirals_pgf
 -- name    : ExitSpirals_pgf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:18.790343+00:00
 -- url     : https://prove2.me/theorems/2c80f92e-eaa3-4c1a-93c1-a92f6b9df211
 -- title:

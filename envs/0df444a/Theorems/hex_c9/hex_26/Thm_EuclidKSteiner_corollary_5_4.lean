@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_26.Thm_EuclidKSteiner_corollary_5_4
 -- name    : EuclidKSteiner.corollary_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:20:33.393847+00:00
 -- url     : https://prove2.me/theorems/c9268463-1c69-4ede-a644-b046c8d81ce0
 -- title:

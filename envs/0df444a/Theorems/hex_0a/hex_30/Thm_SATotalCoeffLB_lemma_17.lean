@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_30.Thm_SATotalCoeffLB_lemma_17
 -- name    : SATotalCoeffLB.lemma_17
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:21:17.702805+00:00
 -- url     : https://prove2.me/theorems/0a30b9f0-5a49-4d7f-8a55-c49f10230924
 -- title:

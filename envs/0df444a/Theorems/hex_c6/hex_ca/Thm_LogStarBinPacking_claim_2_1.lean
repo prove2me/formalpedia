@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_ca.Thm_LogStarBinPacking_claim_2_1
 -- name    : LogStarBinPacking.claim_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:25.263039+00:00
 -- url     : https://prove2.me/theorems/c6ca64b5-1ed3-4373-a4fe-2528c6c064fb
 -- title:

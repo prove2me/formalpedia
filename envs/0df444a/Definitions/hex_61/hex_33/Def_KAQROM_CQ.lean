@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_33.Def_KAQROM_CQ
 -- name    : KAQROM_CQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:29:59.140297+00:00
 -- url     : https://prove2.me/theorems/6133c3cb-78ce-4cbc-b527-9322fd3db793
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_73.Thm_HalfIndMatch_Supplement_theorem_2_7
 -- name    : HalfIndMatch.Supplement.theorem_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:04:32.893657+00:00
 -- url     : https://prove2.me/theorems/ae732f4d-dfde-4125-a77d-4bd4181fedcd
 -- title:

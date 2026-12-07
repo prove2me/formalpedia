@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_2b.Def_SelectiveDPT_rangeProj
 -- name    : SelectiveDPT_rangeProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:48:51.674785+00:00
 -- url     : https://prove2.me/theorems/662b5ada-822d-4dfc-aab2-8257f4f961c8
 -- title:

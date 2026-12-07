@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_56.Def_AgnosticTNS_encTreeIndex
 -- name    : AgnosticTNS_encTreeIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:46.99104+00:00
 -- url     : https://prove2.me/theorems/b2566645-b85b-419e-89c1-8b1f7f9c2bb2
 -- title:

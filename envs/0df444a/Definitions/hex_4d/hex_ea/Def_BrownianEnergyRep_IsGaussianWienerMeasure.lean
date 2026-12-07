@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_ea.Def_BrownianEnergyRep_IsGaussianWienerMeasure
 -- name    : BrownianEnergyRep_IsGaussianWienerMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:36.53266+00:00
 -- url     : https://prove2.me/theorems/4deaf46e-363d-4322-ad97-c07f3e09c972
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_53.Def_ExactModKL_leftDeriv
 -- name    : ExactModKL_leftDeriv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:55:04.197414+00:00
 -- url     : https://prove2.me/theorems/e853b673-710d-4a8b-8358-6803c8f26f4d
 -- title:

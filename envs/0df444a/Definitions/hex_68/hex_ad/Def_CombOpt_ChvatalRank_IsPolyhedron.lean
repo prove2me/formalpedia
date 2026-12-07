@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_ad.Def_CombOpt_ChvatalRank_IsPolyhedron
 -- name    : CombOpt_ChvatalRank_IsPolyhedron
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:43.847015+00:00
 -- url     : https://prove2.me/theorems/68adcf02-196a-4f93-a674-08c08e1d4132
 -- title:

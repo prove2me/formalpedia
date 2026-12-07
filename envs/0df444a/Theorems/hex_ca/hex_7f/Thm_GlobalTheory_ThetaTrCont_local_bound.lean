@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_7f.Thm_GlobalTheory_ThetaTrCont_local_bound
 -- name    : GlobalTheory.ThetaTrCont.local_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:55:15.537142+00:00
 -- url     : https://prove2.me/theorems/ca7f5777-e316-576e-ae34-59102c7cb045

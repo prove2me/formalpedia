@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_15.Def_ResistantSets_IsMinimalPoint
 -- name    : ResistantSets_IsMinimalPoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:20.38999+00:00
 -- url     : https://prove2.me/theorems/a815dfa0-bcbc-4be5-a90c-84ccd034ab67
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_4d.Thm_RelQueryPTime_lfp_Psi_eq_accept
 -- name    : RelQueryPTime.lfp_Psi_eq_accept
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:55.40631+00:00
 -- url     : https://prove2.me/theorems/e54d9670-ed43-446b-869a-f4a9e64f37ad
 -- title:

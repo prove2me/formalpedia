@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_1e.Def_SelfSelReg_peelWeight
 -- name    : SelfSelReg_peelWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:00.466956+00:00
 -- url     : https://prove2.me/theorems/be1e8a8f-fceb-4880-a8c6-ce5d39ad256a
 -- title:

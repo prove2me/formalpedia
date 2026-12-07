@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_ba.Def_LowAccLTC_Supplement_IsLALTCHyperplane
 -- name    : LowAccLTC_Supplement_IsLALTCHyperplane
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:24:37.265629+00:00
 -- url     : https://prove2.me/theorems/78ba839c-e5d8-4d08-85d4-c18bff233c2a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_e3.Def_SweepingDesing_talweg
 -- name    : SweepingDesing_talweg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:14.152396+00:00
 -- url     : https://prove2.me/theorems/66e3c044-a810-461f-b326-f38f96774d52
 -- title:

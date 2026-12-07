@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_00.Thm_MultiphaseDisj_claim_3_6
 -- name    : MultiphaseDisj.claim_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:33.798031+00:00
 -- url     : https://prove2.me/theorems/02004201-ed37-406a-b4cd-9c5587c6a7ae
 -- title:

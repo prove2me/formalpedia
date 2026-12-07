@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_58.Thm_GlobalTheory_LatScaleSum_thetaSum_norm_le_pow
 -- name    : GlobalTheory.LatScaleSum.thetaSum_norm_le_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:44:54.077495+00:00
 -- url     : https://prove2.me/theorems/c3587ee6-f7f4-5fbc-b685-2c5019a05c57

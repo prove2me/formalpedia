@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_b3.Def_QCSepTotal_hellingerSq
 -- name    : QCSepTotal_hellingerSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:31:00.568056+00:00
 -- url     : https://prove2.me/theorems/95b3b737-da4d-4ade-9f17-2abc314e023b
 -- title:

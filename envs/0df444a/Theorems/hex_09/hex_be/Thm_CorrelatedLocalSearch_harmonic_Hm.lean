@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_be.Thm_CorrelatedLocalSearch_harmonic_Hm
 -- name    : CorrelatedLocalSearch.harmonic_Hm
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:06.109666+00:00
 -- url     : https://prove2.me/theorems/09be0f5f-e12e-48aa-9b0b-7a48f5ce9079
 -- title:

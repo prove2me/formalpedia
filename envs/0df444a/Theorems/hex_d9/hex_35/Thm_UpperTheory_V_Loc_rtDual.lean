@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_35.Thm_UpperTheory_V_Loc_rtDual
 -- name    : UpperTheory.V.Loc.rtDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:42:05.995975+00:00
 -- url     : https://prove2.me/theorems/d935f045-d20b-52c6-a424-c955b82126d8

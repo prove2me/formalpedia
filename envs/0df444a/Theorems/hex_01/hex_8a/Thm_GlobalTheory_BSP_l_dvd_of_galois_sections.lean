@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_8a.Thm_GlobalTheory_BSP_l_dvd_of_galois_sections
 -- name    : GlobalTheory.BSP.l_dvd_of_galois_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:00:30.16586+00:00
 -- url     : https://prove2.me/theorems/018aa293-6ab0-5bbf-a2a9-5fad47f79e8c

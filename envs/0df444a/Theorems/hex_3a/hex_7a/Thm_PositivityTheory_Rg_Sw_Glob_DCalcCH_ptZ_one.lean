@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_7a.Thm_PositivityTheory_Rg_Sw_Glob_DCalcCH_ptZ_one
 -- name    : PositivityTheory.Rg.Sw.Glob.DCalcCH.ptZ_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:39.23635+00:00
 -- url     : https://prove2.me/theorems/3a7abacb-7f2b-5bcf-93d1-96ff915ec511

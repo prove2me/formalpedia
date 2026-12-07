@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_5e.Thm_GlobalTheory_CompanionTheory_WeilSiegel_FreeLocal_sigmaFinite_free
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.FreeLocal.sigmaFinite_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:07:01.348354+00:00
 -- url     : https://prove2.me/theorems/bf5e2195-3e20-5f49-87d8-89ea5d1db604

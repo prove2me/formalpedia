@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_62.Def_PacketFlowConv_FlowOverTime
 -- name    : PacketFlowConv_FlowOverTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:44.712969+00:00
 -- url     : https://prove2.me/theorems/9262672b-a395-44bd-9cbe-598ab8f5902e
 -- title:

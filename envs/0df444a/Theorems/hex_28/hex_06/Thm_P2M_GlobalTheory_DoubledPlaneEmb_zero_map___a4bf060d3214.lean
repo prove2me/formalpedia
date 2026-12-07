@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_06.Thm_P2M_GlobalTheory_DoubledPlaneEmb_zero_map___a4bf060d3214
 -- name    : P2M_GlobalTheory_DoubledPlaneEmb_zero_map___a4bf060d3214
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:11.072739+00:00
 -- url     : https://prove2.me/theorems/280679a7-4dbf-5744-9c30-7bdbca99daa3

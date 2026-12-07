@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_f3.Def_MinrankTW_Nq
 -- name    : MinrankTW_Nq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:09.374192+00:00
 -- url     : https://prove2.me/theorems/ecf3dc09-6f24-4d58-9dc4-b689739bc382
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_05.Def_PolySphereLP_Rmom
 -- name    : PolySphereLP_Rmom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:19.240734+00:00
 -- url     : https://prove2.me/theorems/6e05a43b-e736-40f0-a78a-2cb5d60828e3
 -- title:

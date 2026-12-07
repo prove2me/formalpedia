@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_90.Def_LocalBreadth_GameRun
 -- name    : LocalBreadth_GameRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:22.139195+00:00
 -- url     : https://prove2.me/theorems/50905c72-ad9a-4ec0-9ef7-271b640a806c
 -- title:

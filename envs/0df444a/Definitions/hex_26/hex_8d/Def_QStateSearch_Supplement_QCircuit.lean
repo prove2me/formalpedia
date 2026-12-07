@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_8d.Def_QStateSearch_Supplement_QCircuit
 -- name    : QStateSearch_Supplement_QCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:07:05.423196+00:00
 -- url     : https://prove2.me/theorems/268d9b08-ea8c-4ee7-b351-b8a573c418da
 -- title:

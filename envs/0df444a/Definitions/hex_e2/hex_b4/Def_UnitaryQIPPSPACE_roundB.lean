@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_b4.Def_UnitaryQIPPSPACE_roundB
 -- name    : UnitaryQIPPSPACE_roundB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:27:49.763858+00:00
 -- url     : https://prove2.me/theorems/e2b4e457-bd1d-44f4-890f-2ea9a5d60579
 -- title:

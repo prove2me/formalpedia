@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_c1.Def_MonoidProdQ_Supplement_IsAperiodicSg
 -- name    : MonoidProdQ_Supplement_IsAperiodicSg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:06:23.355579+00:00
 -- url     : https://prove2.me/theorems/93c1bae3-69d0-42f6-8201-f84895c38e55
 -- title:

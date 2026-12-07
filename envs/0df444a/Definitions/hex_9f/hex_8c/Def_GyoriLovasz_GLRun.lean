@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_8c.Def_GyoriLovasz_GLRun
 -- name    : GyoriLovasz_GLRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:56.546218+00:00
 -- url     : https://prove2.me/theorems/9f8cb5f2-034a-4f40-bd31-a5b32ca2b572
 -- title:

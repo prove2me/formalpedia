@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_c2.Thm_GlobalTheory_T_exists_basicOpen_geometricallyConnected_fibres_of_generic
 -- name    : GlobalTheory.T.exists_basicOpen_geometricallyConnected_fibres_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:09:38.4225+00:00
 -- url     : https://prove2.me/theorems/9ac2a65b-0013-56c1-8b6b-a26b03571222

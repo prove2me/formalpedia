@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_08.Thm_GlobalTheory_HoweLocal_Fld_isField_of_isEmpty
 -- name    : GlobalTheory.HoweLocal.Fld.isField_of_isEmpty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:41.495179+00:00
 -- url     : https://prove2.me/theorems/02083ece-442b-560a-ac49-0c260d4c6558

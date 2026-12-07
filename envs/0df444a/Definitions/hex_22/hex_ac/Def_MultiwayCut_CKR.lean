@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_ac.Def_MultiwayCut_CKR
 -- name    : MultiwayCut_CKR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:08.304318+00:00
 -- url     : https://prove2.me/theorems/22acf3d9-4742-401c-8c09-f5f7b2a5dd62
 -- title:

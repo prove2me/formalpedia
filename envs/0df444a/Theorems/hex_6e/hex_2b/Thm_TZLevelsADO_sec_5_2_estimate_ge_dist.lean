@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_2b.Thm_TZLevelsADO_sec_5_2_estimate_ge_dist
 -- name    : TZLevelsADO.sec_5_2_estimate_ge_dist
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:26.69553+00:00
 -- url     : https://prove2.me/theorems/6e2b50fe-7c45-4e13-b1d4-c622ae9d0c93
 -- title:

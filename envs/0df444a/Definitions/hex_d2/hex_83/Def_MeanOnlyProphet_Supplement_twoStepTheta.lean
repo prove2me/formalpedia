@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_83.Def_MeanOnlyProphet_Supplement_twoStepTheta
 -- name    : MeanOnlyProphet_Supplement_twoStepTheta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:27:28.346208+00:00
 -- url     : https://prove2.me/theorems/d28348d6-9de6-4a34-afb5-d659df91fb82
 -- title:

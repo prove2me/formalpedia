@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_aa.Def_EulerSparsify_DiGraph_restrict
 -- name    : EulerSparsify_DiGraph_restrict
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:22.94502+00:00
 -- url     : https://prove2.me/theorems/e2aa886d-2773-4244-bd2b-29e00c19ca6a
 -- title:

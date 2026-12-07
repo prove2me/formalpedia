@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_ec.Thm_HolevoCQ_decoder_subPOVM
 -- name    : HolevoCQ.decoder_subPOVM
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:11.392779+00:00
 -- url     : https://prove2.me/theorems/c0eca852-d0df-4ebe-8559-80083b3799eb
 -- title:

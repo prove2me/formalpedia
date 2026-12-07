@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_71.Thm_GlobalTheory_FrameTransport_hatL_colLat_coord_int
 -- name    : GlobalTheory.FrameTransport.hatL_colLat_coord_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:25.554122+00:00
 -- url     : https://prove2.me/theorems/b67188fd-cfe6-53af-a08b-858dddc3e3f7

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_57.Thm_FoundationsRL_PosteriorSampling_sq_mean_gap_le_info_gain
 -- name    : FoundationsRL.PosteriorSampling.sq_mean_gap_le_info_gain
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:22:41.718983+00:00
 -- url     : https://prove2.me/theorems/5f57fa6d-920b-4477-9266-2969374d6fd7
 -- title:

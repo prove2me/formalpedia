@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_c8.Def_SKAnnealing_Sampling_tilt
 -- name    : SKAnnealing_Sampling_tilt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:30.980586+00:00
 -- url     : https://prove2.me/theorems/4cc8f684-6b71-460d-8593-c7f5dcd998ab
 -- title:

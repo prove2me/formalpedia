@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_d3.Thm_DynTargetMV_claim_C_18
 -- name    : DynTargetMV.claim_C_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:49.235178+00:00
 -- url     : https://prove2.me/theorems/53d350db-85d4-4310-a4c1-917869f5af5d
 -- title:

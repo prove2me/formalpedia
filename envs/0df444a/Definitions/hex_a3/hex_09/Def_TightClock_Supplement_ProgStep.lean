@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_09.Def_TightClock_Supplement_ProgStep
 -- name    : TightClock_Supplement_ProgStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:01:38.316255+00:00
 -- url     : https://prove2.me/theorems/a3091e38-52b9-4e22-95ab-7f56742fb4bb
 -- title:

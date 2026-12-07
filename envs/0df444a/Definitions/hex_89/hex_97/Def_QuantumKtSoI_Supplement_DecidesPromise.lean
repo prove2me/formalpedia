@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_97.Def_QuantumKtSoI_Supplement_DecidesPromise
 -- name    : QuantumKtSoI_Supplement_DecidesPromise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:26:21.574099+00:00
 -- url     : https://prove2.me/theorems/89972944-e664-42ac-8fe7-9e88eb1013fc
 -- title:

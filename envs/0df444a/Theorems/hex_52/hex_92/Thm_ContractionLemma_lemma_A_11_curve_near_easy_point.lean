@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_92.Thm_ContractionLemma_lemma_A_11_curve_near_easy_point
 -- name    : ContractionLemma.lemma_A_11_curve_near_easy_point
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:00:23.3923+00:00
 -- url     : https://prove2.me/theorems/52929d8f-b58c-40af-b34a-310a74f0aa36
 -- title:

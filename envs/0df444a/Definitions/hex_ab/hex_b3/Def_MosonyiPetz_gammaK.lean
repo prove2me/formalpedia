@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_b3.Def_MosonyiPetz_gammaK
 -- name    : MosonyiPetz_gammaK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:35.946006+00:00
 -- url     : https://prove2.me/theorems/abb3d172-f522-4556-9698-3cdd09a5e185
 -- title:

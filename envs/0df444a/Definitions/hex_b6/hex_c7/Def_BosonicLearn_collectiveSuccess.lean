@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_c7.Def_BosonicLearn_collectiveSuccess
 -- name    : BosonicLearn_collectiveSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:21:44.224696+00:00
 -- url     : https://prove2.me/theorems/b6c7e9e3-b79e-4cdb-b56b-e912631dd10a
 -- title:

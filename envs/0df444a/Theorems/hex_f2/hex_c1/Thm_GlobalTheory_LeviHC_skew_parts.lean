@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_c1.Thm_GlobalTheory_LeviHC_skew_parts
 -- name    : GlobalTheory.LeviHC.skew_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:20:53.515297+00:00
 -- url     : https://prove2.me/theorems/f2c12deb-9caa-51dd-a5b9-b80398ddeb8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_e0.Thm_GlobalTheory_T_exists_sqZeroPoint_of_cotangent_linearMap
 -- name    : GlobalTheory.T.exists_sqZeroPoint_of_cotangent_linearMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:58:00.239531+00:00
 -- url     : https://prove2.me/theorems/f2e0c193-d767-5b19-9475-f65a47e5d7d2

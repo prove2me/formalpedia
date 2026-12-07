@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_43.Thm_Formalism_L2_SG_RealObj_EnergyConvJ_BM_realObj_inInfinityX_jsz
 -- name    : Formalism.L2.SG.RealObj.EnergyConvJ.BM.realObj_inInfinityX_jsz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:39:18.544536+00:00
 -- url     : https://prove2.me/theorems/6c4331ef-4265-5163-9425-14bf238ecd4d

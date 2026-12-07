@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_3c.Def_NKtLB_Supplement_PromiseIn
 -- name    : NKtLB_Supplement_PromiseIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:25:45.605228+00:00
 -- url     : https://prove2.me/theorems/573c03b7-de2e-4da0-9f9d-6da8cc99b7e8
 -- title:

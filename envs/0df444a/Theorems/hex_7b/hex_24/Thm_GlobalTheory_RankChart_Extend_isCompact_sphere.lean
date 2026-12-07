@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_24.Thm_GlobalTheory_RankChart_Extend_isCompact_sphere
 -- name    : GlobalTheory.RankChart.Extend.isCompact_sphere
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:55:54.105067+00:00
 -- url     : https://prove2.me/theorems/7b248f1a-4cee-552c-a9ee-7799a451a560

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_97.Def_CNFLearnMQ_Supplement_Lemma62Props
 -- name    : CNFLearnMQ_Supplement_Lemma62Props
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:02:20.35054+00:00
 -- url     : https://prove2.me/theorems/4597973c-1a31-434f-807d-d1a35395a793
 -- title:

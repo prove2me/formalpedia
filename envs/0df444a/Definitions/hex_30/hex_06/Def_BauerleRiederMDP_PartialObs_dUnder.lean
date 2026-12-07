@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_06.Def_BauerleRiederMDP_PartialObs_dUnder
 -- name    : BauerleRiederMDP_PartialObs_dUnder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:02.705102+00:00
 -- url     : https://prove2.me/theorems/3006c648-87a1-4e73-94a5-3187a1a9381d
 -- title:

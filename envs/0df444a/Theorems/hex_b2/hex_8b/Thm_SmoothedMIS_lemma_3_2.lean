@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_8b.Thm_SmoothedMIS_lemma_3_2
 -- name    : SmoothedMIS.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:22.826345+00:00
 -- url     : https://prove2.me/theorems/b28bd66c-65f0-438c-a031-7b01a0693386
 -- title:

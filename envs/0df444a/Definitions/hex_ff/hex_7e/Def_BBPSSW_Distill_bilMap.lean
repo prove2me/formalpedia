@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_7e.Def_BBPSSW_Distill_bilMap
 -- name    : BBPSSW_Distill_bilMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:54.544105+00:00
 -- url     : https://prove2.me/theorems/ff7e22e2-31bf-4c3f-9bea-eb17425195b8
 -- title:

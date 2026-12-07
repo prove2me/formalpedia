@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_76.Def_GuoZhaoADRC_Pi3
 -- name    : GuoZhaoADRC_Pi3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:09.985586+00:00
 -- url     : https://prove2.me/theorems/7f76e6f4-ed07-429a-b542-7256687b6fe3
 -- title:

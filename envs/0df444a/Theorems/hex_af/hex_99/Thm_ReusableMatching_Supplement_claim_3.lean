@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_99.Thm_ReusableMatching_Supplement_claim_3
 -- name    : ReusableMatching.Supplement.claim_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:04:41.537395+00:00
 -- url     : https://prove2.me/theorems/af99a426-efad-5e3d-ae76-7829cd802618
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_33.Thm_ContractionLemma_lemma_A_17_precision_invariant
 -- name    : ContractionLemma.lemma_A_17_precision_invariant
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:57:13.759548+00:00
 -- url     : https://prove2.me/theorems/1233da3a-b09c-4077-8ee3-8ab67f52fc6c
 -- title:

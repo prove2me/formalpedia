@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_52.Thm_GlobalTheory_T_dual_lattice_localised_by_different
 -- name    : GlobalTheory.T.dual_lattice_localised_by_different
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:12:29.086867+00:00
 -- url     : https://prove2.me/theorems/98529bb6-9db7-5bed-9dae-a33645af2340

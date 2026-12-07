@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_80.Thm_DegenNRM_lemma_4
 -- name    : DegenNRM.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:43.586233+00:00
 -- url     : https://prove2.me/theorems/5a803937-1bb2-48f4-8656-15987d29ca0f
 -- title:

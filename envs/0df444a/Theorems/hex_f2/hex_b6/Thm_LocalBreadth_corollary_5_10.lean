@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_b6.Thm_LocalBreadth_corollary_5_10
 -- name    : LocalBreadth.corollary_5_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:55:00.575545+00:00
 -- url     : https://prove2.me/theorems/f2b654e8-8f07-48c4-9d70-9e9e9ac634e3
 -- title:

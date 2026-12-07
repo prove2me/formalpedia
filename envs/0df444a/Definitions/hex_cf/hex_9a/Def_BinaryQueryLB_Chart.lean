@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_9a.Def_BinaryQueryLB_Chart
 -- name    : BinaryQueryLB_Chart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:54.440576+00:00
 -- url     : https://prove2.me/theorems/cf9a4b74-fcb2-4102-82f5-abd78a8a958b
 -- title:

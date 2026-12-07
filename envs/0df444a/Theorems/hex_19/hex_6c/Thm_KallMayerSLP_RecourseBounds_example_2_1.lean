@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_6c.Thm_KallMayerSLP_RecourseBounds_example_2_1
 -- name    : KallMayerSLP.RecourseBounds.example_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:11.09867+00:00
 -- url     : https://prove2.me/theorems/196c17f5-b1ae-4a3c-9cba-8a395fa73176
 -- title:

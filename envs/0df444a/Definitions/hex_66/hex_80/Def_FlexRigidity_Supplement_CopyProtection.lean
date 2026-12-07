@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_80.Def_FlexRigidity_Supplement_CopyProtection
 -- name    : FlexRigidity_Supplement_CopyProtection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:11:21.947497+00:00
 -- url     : https://prove2.me/theorems/66801f43-4503-471b-853c-8b9866f77b0e
 -- title:

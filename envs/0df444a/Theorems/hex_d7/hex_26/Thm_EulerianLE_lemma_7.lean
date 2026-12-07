@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_26.Thm_EulerianLE_lemma_7
 -- name    : EulerianLE.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:07.315204+00:00
 -- url     : https://prove2.me/theorems/d7263eab-803f-4bbb-847a-d4b3e5a0e81b
 -- title:

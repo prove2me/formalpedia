@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_18.Def_OptQJunta_Supplement_phaseMasked
 -- name    : OptQJunta_Supplement_phaseMasked
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:14:44.435389+00:00
 -- url     : https://prove2.me/theorems/d018ed60-c41b-4893-abb1-38a95588f612
 -- title:

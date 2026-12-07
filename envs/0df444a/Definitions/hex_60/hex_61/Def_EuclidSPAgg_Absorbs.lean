@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_61.Def_EuclidSPAgg_Absorbs
 -- name    : EuclidSPAgg_Absorbs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:10.909882+00:00
 -- url     : https://prove2.me/theorems/6061e3f0-9c21-410e-89a8-f76deedb3218
 -- title:

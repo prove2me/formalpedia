@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_d0.Def_FoundationsRL_DECLowerExamples_suboptGap
 -- name    : FoundationsRL_DECLowerExamples_suboptGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:35.017993+00:00
 -- url     : https://prove2.me/theorems/93d08f58-ea11-4ce9-a1ff-2acff29b3a2a
 -- title:

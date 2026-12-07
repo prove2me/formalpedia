@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_54.Thm_BimatrixStableSet_display_9
 -- name    : BimatrixStableSet.display_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:50.235488+00:00
 -- url     : https://prove2.me/theorems/e45429aa-8dd9-4297-a3c2-53dea094e51a
 -- title:

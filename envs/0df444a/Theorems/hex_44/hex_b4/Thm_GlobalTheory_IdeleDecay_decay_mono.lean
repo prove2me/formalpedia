@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_b4.Thm_GlobalTheory_IdeleDecay_decay_mono
 -- name    : GlobalTheory.IdeleDecay.decay_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:34.383116+00:00
 -- url     : https://prove2.me/theorems/44b4ca9d-b9bc-511a-b77d-0bc5efe7ac4f

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_8e.Def_FlexRigidity_replacer
 -- name    : FlexRigidity_replacer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:56.232948+00:00
 -- url     : https://prove2.me/theorems/908e190f-ce37-4ec7-b0bf-d88b7085ec7f
 -- title:

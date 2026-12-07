@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_12.Def_FTPLLinBandit_ellipsoid
 -- name    : FTPLLinBandit_ellipsoid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:14.338303+00:00
 -- url     : https://prove2.me/theorems/7d12ea32-7185-4abb-ae58-e6f81da76215
 -- title:

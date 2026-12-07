@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_98.Thm_AssignToSeatRM_lemma_ec5_stability
 -- name    : AssignToSeatRM.lemma_ec5_stability
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:31.363307+00:00
 -- url     : https://prove2.me/theorems/a5989faa-bde3-4bfc-9fa5-0e2b5cea7d1f
 -- title:

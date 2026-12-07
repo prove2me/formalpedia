@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_25.Def_BlockBochner_Supplement_tiltedDensity
 -- name    : BlockBochner_Supplement_tiltedDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:28:57.245396+00:00
 -- url     : https://prove2.me/theorems/7e25d411-4a0b-4355-b748-7a293fd66ecb
 -- title:

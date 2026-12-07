@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_20.Def_ManipPotential_unitVec
 -- name    : ManipPotential_unitVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:43:29.66683+00:00
 -- url     : https://prove2.me/theorems/7620c816-9bed-4014-b427-bb23786ac04c
 -- title:

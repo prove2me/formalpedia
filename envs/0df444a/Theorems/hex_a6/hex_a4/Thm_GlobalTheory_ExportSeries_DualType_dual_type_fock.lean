@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_a4.Thm_GlobalTheory_ExportSeries_DualType_dual_type_fock
 -- name    : GlobalTheory.ExportSeries.DualType.dual_type_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:42:26.107352+00:00
 -- url     : https://prove2.me/theorems/a6a4a281-8994-5dc3-9289-2d9ce2f4f1a2

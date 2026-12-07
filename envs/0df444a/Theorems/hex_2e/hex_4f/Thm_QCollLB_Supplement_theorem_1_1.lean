@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_4f.Thm_QCollLB_Supplement_theorem_1_1
 -- name    : QCollLB.Supplement.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:10:48.649263+00:00
 -- url     : https://prove2.me/theorems/2e4fc61f-c734-47c5-9791-6f817d1cc24b
 -- title:

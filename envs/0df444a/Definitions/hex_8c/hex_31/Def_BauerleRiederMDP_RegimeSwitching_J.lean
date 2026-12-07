@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_31.Def_BauerleRiederMDP_RegimeSwitching_J
 -- name    : BauerleRiederMDP_RegimeSwitching_J
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:27:41.319046+00:00
 -- url     : https://prove2.me/theorems/8c31eb0d-9911-485f-a267-76d3180573ad
 -- title:

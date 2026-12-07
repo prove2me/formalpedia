@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_26.Thm_RelaxRoundPoA_half_value_utility_ge
 -- name    : RelaxRoundPoA.half_value_utility_ge
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:50.740833+00:00
 -- url     : https://prove2.me/theorems/8626b747-780b-4c89-92b8-0e13b5e383d5
 -- title:

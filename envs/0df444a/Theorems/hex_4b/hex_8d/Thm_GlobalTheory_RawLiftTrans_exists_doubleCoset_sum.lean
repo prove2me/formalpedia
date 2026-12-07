@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_8d.Thm_GlobalTheory_RawLiftTrans_exists_doubleCoset_sum
 -- name    : GlobalTheory.RawLiftTrans.exists_doubleCoset_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:52:19.561673+00:00
 -- url     : https://prove2.me/theorems/4b8dbcf9-fa16-548c-8af0-b3540405c0c4

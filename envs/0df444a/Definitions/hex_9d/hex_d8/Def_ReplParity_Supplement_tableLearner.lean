@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_d8.Def_ReplParity_Supplement_tableLearner
 -- name    : ReplParity_Supplement_tableLearner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:58:46.964908+00:00
 -- url     : https://prove2.me/theorems/9dd88895-70fc-4585-a57c-dc0048fc0cd0
 -- title:

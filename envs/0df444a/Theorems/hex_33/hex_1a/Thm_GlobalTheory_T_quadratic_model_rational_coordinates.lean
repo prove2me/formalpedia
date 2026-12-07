@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_1a.Thm_GlobalTheory_T_quadratic_model_rational_coordinates
 -- name    : GlobalTheory.T.quadratic_model_rational_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:46:39.119656+00:00
 -- url     : https://prove2.me/theorems/331a29f1-acb4-5578-990b-35f814775857

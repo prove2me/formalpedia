@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_18.Thm_GlobalTheory_ThetaTransformMeas_continuous_mixed
 -- name    : GlobalTheory.ThetaTransformMeas.continuous_mixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:24.975882+00:00
 -- url     : https://prove2.me/theorems/cd180514-3ccd-5c6f-929f-4cf31d1b3b9d

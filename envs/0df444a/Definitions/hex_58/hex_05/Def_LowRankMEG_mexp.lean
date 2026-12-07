@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_05.Def_LowRankMEG_mexp
 -- name    : LowRankMEG_mexp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:19.035687+00:00
 -- url     : https://prove2.me/theorems/58058d6b-bf60-4263-94b4-d830f36e8f36
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_5b.Thm_PositivityTheory_Rg_BcB_G3_FinCl2P_rel_of_eqvGen
 -- name    : PositivityTheory.Rg.BcB.G3.FinCl2P.rel_of_eqvGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:28.873479+00:00
 -- url     : https://prove2.me/theorems/3d5bfa0a-9f31-525e-b423-5de1851073c7

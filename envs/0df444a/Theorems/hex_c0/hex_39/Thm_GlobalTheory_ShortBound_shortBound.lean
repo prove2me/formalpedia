@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_39.Thm_GlobalTheory_ShortBound_shortBound
 -- name    : GlobalTheory.ShortBound.shortBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:14:08.996623+00:00
 -- url     : https://prove2.me/theorems/c039871d-b4ac-5a38-992b-9c5fd872219d

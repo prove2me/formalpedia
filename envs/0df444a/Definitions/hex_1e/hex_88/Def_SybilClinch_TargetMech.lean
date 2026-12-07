@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_88.Def_SybilClinch_TargetMech
 -- name    : SybilClinch_TargetMech
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:02.532199+00:00
 -- url     : https://prove2.me/theorems/1e88ed93-89bf-4174-93d2-434bfc00a770
 -- title:

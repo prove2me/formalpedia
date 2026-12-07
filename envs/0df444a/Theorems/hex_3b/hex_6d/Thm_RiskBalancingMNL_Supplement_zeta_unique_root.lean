@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_6d.Thm_RiskBalancingMNL_Supplement_zeta_unique_root
 -- name    : RiskBalancingMNL.Supplement.zeta_unique_root
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:59:07.925796+00:00
 -- url     : https://prove2.me/theorems/3b6d3c45-9109-4e19-a5c3-f33aedba33f4
 -- title:

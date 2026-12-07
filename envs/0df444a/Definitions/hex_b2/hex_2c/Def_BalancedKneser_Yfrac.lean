@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_2c.Def_BalancedKneser_Yfrac
 -- name    : BalancedKneser_Yfrac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:51.671199+00:00
 -- url     : https://prove2.me/theorems/b22c9d09-fe82-4f5d-a843-c5a232e4354d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_6a.Thm_TemporalAgg_Supplement_theorem_1_4
 -- name    : TemporalAgg.Supplement.theorem_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:19:44.306216+00:00
 -- url     : https://prove2.me/theorems/386a011c-4124-49db-84db-38758621672c
 -- title:

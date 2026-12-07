@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_bc.Thm_UpperTheory_ConvolutionTheory_R2_C_genLoc
 -- name    : UpperTheory.ConvolutionTheory.R2.C.genLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:52.696564+00:00
 -- url     : https://prove2.me/theorems/dbbcdcda-6f22-5758-9d64-2b69196a6381

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_2a.Thm_DuanCV_Gauss_eq16_implies_eq17
 -- name    : DuanCV.Gauss.eq16_implies_eq17
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:43.409252+00:00
 -- url     : https://prove2.me/theorems/ff2a8e09-0d63-44a8-a97f-8b4a9e1251d3
 -- title:

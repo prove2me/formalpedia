@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_10.Thm_GSCoord_eq_8
 -- name    : GSCoord.eq_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:55.189252+00:00
 -- url     : https://prove2.me/theorems/23107424-7d80-4568-bc9e-f3f5faf5c72e
 -- title:

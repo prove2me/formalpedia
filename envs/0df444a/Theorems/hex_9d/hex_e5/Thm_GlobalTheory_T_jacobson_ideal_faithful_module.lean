@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_e5.Thm_GlobalTheory_T_jacobson_ideal_faithful_module
 -- name    : GlobalTheory.T.jacobson_ideal_faithful_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:09:45.405133+00:00
 -- url     : https://prove2.me/theorems/9de5a069-32d8-5353-a864-a7ea60b28902

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_dd.Def_WinLoseMinimax_Game
 -- name    : WinLoseMinimax_Game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:18.19162+00:00
 -- url     : https://prove2.me/theorems/77dd3d56-2481-48ad-8754-3c5dda973a5f
 -- title:

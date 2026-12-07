@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_ec.Thm_DirectTradeCoffee_shadow_price_benchmarks
 -- name    : DirectTradeCoffee.shadow_price_benchmarks
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:51:35.230532+00:00
 -- url     : https://prove2.me/theorems/09ec62fd-dba6-4abd-a988-e935cc4b3177
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_95.Def_CondGeoVerif_risk
 -- name    : CondGeoVerif_risk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:19:40.02027+00:00
 -- url     : https://prove2.me/theorems/63957f47-2cbe-4070-ba80-d44e9469fc6b
 -- title:

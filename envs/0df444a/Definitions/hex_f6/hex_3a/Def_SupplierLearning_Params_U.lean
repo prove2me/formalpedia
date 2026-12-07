@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_3a.Def_SupplierLearning_Params_U
 -- name    : SupplierLearning_Params_U
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:45.075133+00:00
 -- url     : https://prove2.me/theorems/f63a2187-7e79-430c-aa2b-ed1647220f4a
 -- title:

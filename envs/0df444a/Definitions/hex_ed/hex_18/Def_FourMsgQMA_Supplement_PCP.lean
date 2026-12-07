@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_18.Def_FourMsgQMA_Supplement_PCP
 -- name    : FourMsgQMA_Supplement_PCP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:17:52.617483+00:00
 -- url     : https://prove2.me/theorems/ed18e20b-f1f2-4d95-9cec-1a3001e7e068
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_07.Def_LDPSelect_Supplement_Matroid
 -- name    : LDPSelect_Supplement_Matroid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:00:44.268282+00:00
 -- url     : https://prove2.me/theorems/fa073e8e-b4b2-4a98-b6dc-f1a0f6803516
 -- title:

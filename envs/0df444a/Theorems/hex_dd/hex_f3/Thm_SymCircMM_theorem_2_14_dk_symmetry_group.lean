@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_f3.Thm_SymCircMM_theorem_2_14_dk_symmetry_group
 -- name    : SymCircMM.theorem_2_14_dk_symmetry_group
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:32:41.215462+00:00
 -- url     : https://prove2.me/theorems/ddf318ba-c6b9-4838-93e2-bf35103d4cf0
 -- title:

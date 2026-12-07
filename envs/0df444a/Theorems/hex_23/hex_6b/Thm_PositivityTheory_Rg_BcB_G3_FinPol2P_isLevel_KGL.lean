@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_6b.Thm_PositivityTheory_Rg_BcB_G3_FinPol2P_isLevel_KGL
 -- name    : PositivityTheory.Rg.BcB.G3.FinPol2P.isLevel_KGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:36.555091+00:00
 -- url     : https://prove2.me/theorems/236ba4e2-6955-5a35-a8f1-a310ecb51629

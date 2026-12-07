@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_72.Thm_SparseDisc_Supplement_theorem_5_2
 -- name    : SparseDisc.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:13:12.226703+00:00
 -- url     : https://prove2.me/theorems/b97216ee-14cd-4b8c-bfb9-3127f0307d19
 -- title:

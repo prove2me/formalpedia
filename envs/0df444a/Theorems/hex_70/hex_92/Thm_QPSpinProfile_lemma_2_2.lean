@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_92.Thm_QPSpinProfile_lemma_2_2
 -- name    : QPSpinProfile.lemma_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:27:03.797458+00:00
 -- url     : https://prove2.me/theorems/7092e5cd-c74c-4529-b6eb-b91cb67b1768
 -- title:

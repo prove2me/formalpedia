@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_65.Def_DworczakDACC_Stopped
 -- name    : DworczakDACC_Stopped
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:23.081356+00:00
 -- url     : https://prove2.me/theorems/5f65b005-29a7-4721-ae55-51884a5c9e1b
 -- title:

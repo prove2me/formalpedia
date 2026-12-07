@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_ed.Def_JointNonManip_RepeatedPlay
 -- name    : JointNonManip_RepeatedPlay
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:29.255206+00:00
 -- url     : https://prove2.me/theorems/73eda0c7-4023-4d11-af27-dc7119c8ebc2
 -- title:

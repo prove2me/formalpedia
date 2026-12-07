@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_3e.Def_TRSHolderKL_IsKKT
 -- name    : TRSHolderKL_IsKKT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:53.820999+00:00
 -- url     : https://prove2.me/theorems/d23e118e-ae0a-4d6b-bb94-2ee2ebc48400
 -- title:

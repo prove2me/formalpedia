@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_b2.Def_CentralityGame_utility
 -- name    : CentralityGame_utility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:19.18679+00:00
 -- url     : https://prove2.me/theorems/74b2ac7b-efdc-4fda-9ee4-e33e7322827e
 -- title:

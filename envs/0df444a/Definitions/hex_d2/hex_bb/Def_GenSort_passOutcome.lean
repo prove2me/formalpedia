@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_bb.Def_GenSort_passOutcome
 -- name    : GenSort_passOutcome
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:29:41.677208+00:00
 -- url     : https://prove2.me/theorems/d2bbf853-2878-495b-8168-9c20719596c9
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_b7.Thm_GlobalTheory_UnipCompact_phi_dot_iota
 -- name    : GlobalTheory.UnipCompact.phi_dot_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:47.012473+00:00
 -- url     : https://prove2.me/theorems/bbb79394-6062-5014-a98f-0843c6adc333

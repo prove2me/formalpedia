@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_f5.Def_GradedReserve_acceptW
 -- name    : GradedReserve_acceptW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:33.701757+00:00
 -- url     : https://prove2.me/theorems/eff5ae81-442d-4f23-bd94-9371e90672df
 -- title:

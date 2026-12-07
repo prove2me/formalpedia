@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_a7.Def_BlockchainMarketPower_BernoulliProduct
 -- name    : BlockchainMarketPower_BernoulliProduct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:17.445212+00:00
 -- url     : https://prove2.me/theorems/55a74e52-4df9-4ce4-97d2-9a62aa2f5f8a
 -- title:

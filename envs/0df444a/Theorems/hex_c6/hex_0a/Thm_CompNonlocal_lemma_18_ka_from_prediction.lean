@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_0a.Thm_CompNonlocal_lemma_18_ka_from_prediction
 -- name    : CompNonlocal.lemma_18_ka_from_prediction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:48:22.180046+00:00
 -- url     : https://prove2.me/theorems/c60a3781-0909-489f-b13b-735f69647a16
 -- title:

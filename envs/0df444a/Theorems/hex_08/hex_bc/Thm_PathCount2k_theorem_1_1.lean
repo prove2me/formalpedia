@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_bc.Thm_PathCount2k_theorem_1_1
 -- name    : PathCount2k.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:47.545352+00:00
 -- url     : https://prove2.me/theorems/08bcb438-91e4-45a1-b22d-21de922c24d5
 -- title:

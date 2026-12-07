@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_1a.Thm_GlobalTheory_TwistCharRat_symplOH_isoPart_midPart
 -- name    : GlobalTheory.TwistCharRat.symplOH_isoPart_midPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:40.148399+00:00
 -- url     : https://prove2.me/theorems/0f1a5ac7-cb21-531e-b1ed-026e0c26655c

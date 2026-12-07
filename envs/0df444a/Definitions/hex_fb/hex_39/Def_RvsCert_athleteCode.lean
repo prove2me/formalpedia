@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_39.Def_RvsCert_athleteCode
 -- name    : RvsCert_athleteCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:38:24.145904+00:00
 -- url     : https://prove2.me/theorems/fb396988-b28c-4d6e-b0bd-2c36b6fded1d
 -- title:

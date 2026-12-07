@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c3.Thm_GlobalTheory_ThK_UnipDom_PlaneRatC_entry_eq_form
 -- name    : GlobalTheory.ThK.UnipDom.PlaneRatC.entry_eq_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:30.098485+00:00
 -- url     : https://prove2.me/theorems/33c306a5-d90e-51f2-8820-6b9c3bb71a69

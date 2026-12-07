@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_f4.Thm_SYKCavity_lemma_43
 -- name    : SYKCavity.lemma_43
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:41.1282+00:00
 -- url     : https://prove2.me/theorems/2cf4ebf5-a013-49c6-a7f8-18655a26630d
 -- title:

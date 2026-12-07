@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_0e.Def_CombOpt_TutteBerge_Multigraph_Path_IsOddCircuit
 -- name    : CombOpt_TutteBerge_Multigraph_Path_IsOddCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:41.542604+00:00
 -- url     : https://prove2.me/theorems/6f0ee97f-86e4-4c7b-ba2e-2d95e1bbc2c7
 -- title:

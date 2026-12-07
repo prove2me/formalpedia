@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_8b.Def_MatrixSpencer_vPot
 -- name    : MatrixSpencer_vPot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:52.875706+00:00
 -- url     : https://prove2.me/theorems/248b5acd-c9b6-48cb-acd8-6640f179c0b7
 -- title:

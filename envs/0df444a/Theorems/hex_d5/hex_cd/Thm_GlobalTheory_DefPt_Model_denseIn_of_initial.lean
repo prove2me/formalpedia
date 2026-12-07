@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_cd.Thm_GlobalTheory_DefPt_Model_denseIn_of_initial
 -- name    : GlobalTheory.DefPt.Model.denseIn_of_initial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:56:40.339327+00:00
 -- url     : https://prove2.me/theorems/d5cd83f1-847f-55d6-8346-6d6cf5c73c32

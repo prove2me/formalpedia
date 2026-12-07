@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_2e.Def_EuclidDiamStream_IsBallSubspaceEvading
 -- name    : EuclidDiamStream_IsBallSubspaceEvading
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:57:00.571988+00:00
 -- url     : https://prove2.me/theorems/612e87b1-99f5-444b-bf59-3ec4e6d8c41d
 -- title:

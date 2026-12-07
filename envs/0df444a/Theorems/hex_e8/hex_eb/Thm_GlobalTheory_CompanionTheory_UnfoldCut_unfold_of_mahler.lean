@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_eb.Thm_GlobalTheory_CompanionTheory_UnfoldCut_unfold_of_mahler
 -- name    : GlobalTheory.CompanionTheory.UnfoldCut.unfold_of_mahler
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:36:10.232789+00:00
 -- url     : https://prove2.me/theorems/e8eb74ce-da03-5f6b-b03f-068b4ecf05c1

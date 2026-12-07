@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_c5.Def_MSetBandit_surrogate
 -- name    : MSetBandit_surrogate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:42:00.593205+00:00
 -- url     : https://prove2.me/theorems/2fc5fe65-e992-40e6-9d91-4230688cd2c0
 -- title:

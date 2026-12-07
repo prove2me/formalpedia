@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_90.Def_ParamSDPTraj_pinv
 -- name    : ParamSDPTraj_pinv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:13:40.400724+00:00
 -- url     : https://prove2.me/theorems/a990798c-9a1b-4294-bb53-1ee7207b3220
 -- title:

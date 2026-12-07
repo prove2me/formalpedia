@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_e6.Def_ProxGapTight_exceptionalSet
 -- name    : ProxGapTight_exceptionalSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:48:16.161988+00:00
 -- url     : https://prove2.me/theorems/afe6862c-af92-4cac-8a5f-228ac655a9ee
 -- title:

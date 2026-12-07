@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_08.Def_CompNonlocal_ICirc_recordEffectOn
 -- name    : CompNonlocal_ICirc_recordEffectOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:11.237544+00:00
 -- url     : https://prove2.me/theorems/27088f0d-c01b-4975-87d1-7e4c90564ac4
 -- title:

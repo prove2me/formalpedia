@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_36.Def_BauerleRiederMDP_RegimeSwitching_RegimeMarket
 -- name    : BauerleRiederMDP_RegimeSwitching_RegimeMarket
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:24.149033+00:00
 -- url     : https://prove2.me/theorems/3d36faea-8960-450a-ada7-07f2c1895742
 -- title:

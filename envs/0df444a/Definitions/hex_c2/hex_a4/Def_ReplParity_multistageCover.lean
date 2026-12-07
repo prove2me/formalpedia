@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_a4.Def_ReplParity_multistageCover
 -- name    : ReplParity_multistageCover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:43:00.772901+00:00
 -- url     : https://prove2.me/theorems/c2a4d53e-0f1d-4551-9df2-46e18c4a5936
 -- title:

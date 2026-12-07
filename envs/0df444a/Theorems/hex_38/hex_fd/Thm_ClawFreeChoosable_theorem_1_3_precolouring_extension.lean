@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_fd.Thm_ClawFreeChoosable_theorem_1_3_precolouring_extension
 -- name    : ClawFreeChoosable.theorem_1_3_precolouring_extension
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:48:10.269464+00:00
 -- url     : https://prove2.me/theorems/38fd6c00-26bd-4b0c-a33f-7aab9ba44985
 -- title:

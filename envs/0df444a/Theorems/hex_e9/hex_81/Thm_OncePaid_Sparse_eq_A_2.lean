@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_81.Thm_OncePaid_Sparse_eq_A_2
 -- name    : OncePaid.Sparse.eq_A_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T13:47:51.815123+00:00
 -- url     : https://prove2.me/theorems/e9817d81-e837-4844-b58a-966a94305cdb

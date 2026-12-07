@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_6a.Thm_RandMatDisc_lemma_3_3
 -- name    : RandMatDisc.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:48:30.326921+00:00
 -- url     : https://prove2.me/theorems/876a57fb-29a7-4a09-8b22-a8cddbf54013
 -- title:

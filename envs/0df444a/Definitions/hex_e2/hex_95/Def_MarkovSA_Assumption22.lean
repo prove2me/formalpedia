@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_95.Def_MarkovSA_Assumption22
 -- name    : MarkovSA_Assumption22
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:00.544455+00:00
 -- url     : https://prove2.me/theorems/e295668f-c3f2-4e1d-bc32-54dcace3eb34
 -- title:

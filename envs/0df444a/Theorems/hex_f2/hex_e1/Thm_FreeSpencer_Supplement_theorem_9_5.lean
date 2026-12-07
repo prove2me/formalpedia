@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_e1.Thm_FreeSpencer_Supplement_theorem_9_5
 -- name    : FreeSpencer.Supplement.theorem_9_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:33:50.851025+00:00
 -- url     : https://prove2.me/theorems/f2e14287-21b8-4813-8a17-549ca39042c2
 -- title:

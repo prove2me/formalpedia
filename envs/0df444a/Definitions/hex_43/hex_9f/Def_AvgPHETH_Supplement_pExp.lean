@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_9f.Def_AvgPHETH_Supplement_pExp
 -- name    : AvgPHETH_Supplement_pExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:34:08.347015+00:00
 -- url     : https://prove2.me/theorems/439f04d3-92ca-4fa5-87dd-8a6ea5807d5d
 -- title:

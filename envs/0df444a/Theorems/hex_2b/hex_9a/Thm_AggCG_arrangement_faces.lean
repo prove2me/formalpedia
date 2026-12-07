@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_9a.Thm_AggCG_arrangement_faces
 -- name    : AggCG.arrangement_faces
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:30.358381+00:00
 -- url     : https://prove2.me/theorems/2b9a6ab2-cd4c-472e-aa42-ab87acb55147
 -- title:

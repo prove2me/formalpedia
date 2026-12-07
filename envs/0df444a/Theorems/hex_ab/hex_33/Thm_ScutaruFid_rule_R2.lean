@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_33.Thm_ScutaruFid_rule_R2
 -- name    : ScutaruFid.rule_R2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:58:04.162001+00:00
 -- url     : https://prove2.me/theorems/ab3346b1-9b77-49a7-839c-0835ac005741
 -- title:

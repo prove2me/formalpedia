@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_8a.Def_CombOpt_MinCostFlow_Digraph_Circuit_IsIncrementing
 -- name    : CombOpt_MinCostFlow_Digraph_Circuit_IsIncrementing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:01.873505+00:00
 -- url     : https://prove2.me/theorems/bd8a818f-bc18-476d-923b-cabfd538fb84
 -- title:

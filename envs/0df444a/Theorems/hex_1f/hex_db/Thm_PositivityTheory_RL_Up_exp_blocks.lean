@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_db.Thm_PositivityTheory_RL_Up_exp_blocks
 -- name    : PositivityTheory.RL.Up.exp_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:18:56.554908+00:00
 -- url     : https://prove2.me/theorems/1fdb1fe9-a8f6-56ab-b6e7-66c16b4b242e

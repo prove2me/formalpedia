@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_85.Thm_GlobalTheory_ThK_InducedCons_ParDec_exists_dec
 -- name    : GlobalTheory.ThK.InducedCons.ParDec.exists_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:40:39.872945+00:00
 -- url     : https://prove2.me/theorems/6685677a-7c7f-5736-931f-435f09aa302e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_ee.Def_IntroDelayAMDP_goodEvent
 -- name    : IntroDelayAMDP_goodEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:53:25.817617+00:00
 -- url     : https://prove2.me/theorems/56ee3529-45f2-4f6b-930b-8eacda795786
 -- title:

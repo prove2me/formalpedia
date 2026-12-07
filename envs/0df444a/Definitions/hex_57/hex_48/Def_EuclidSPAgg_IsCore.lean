@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_48.Def_EuclidSPAgg_IsCore
 -- name    : EuclidSPAgg_IsCore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:46.07379+00:00
 -- url     : https://prove2.me/theorems/5748b087-f464-49ce-acd9-fb81a644cb48
 -- title:

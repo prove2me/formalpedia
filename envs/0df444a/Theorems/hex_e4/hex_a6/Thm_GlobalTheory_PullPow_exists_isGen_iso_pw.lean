@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_a6.Thm_GlobalTheory_PullPow_exists_isGen_iso_pw
 -- name    : GlobalTheory.PullPow.exists_isGen_iso_pw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:04:07.256751+00:00
 -- url     : https://prove2.me/theorems/e4a6aca9-3414-5d8e-a06a-dc6a6a642f37

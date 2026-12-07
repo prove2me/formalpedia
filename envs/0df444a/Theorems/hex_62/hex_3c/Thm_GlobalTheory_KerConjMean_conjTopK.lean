@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_3c.Thm_GlobalTheory_KerConjMean_conjTopK
 -- name    : GlobalTheory.KerConjMean.conjTopK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:01:08.460139+00:00
 -- url     : https://prove2.me/theorems/623c0e7e-e700-5033-af40-707ac3ba37d7

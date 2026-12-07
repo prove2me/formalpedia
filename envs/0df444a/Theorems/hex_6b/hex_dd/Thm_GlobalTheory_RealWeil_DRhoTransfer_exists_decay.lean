@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_dd.Thm_GlobalTheory_RealWeil_DRhoTransfer_exists_decay
 -- name    : GlobalTheory.RealWeil.DRhoTransfer.exists_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:54:36.946547+00:00
 -- url     : https://prove2.me/theorems/6bddfa37-c749-540d-ac64-9801d9a5765a

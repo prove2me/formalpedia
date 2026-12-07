@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_3b.Def_TwoWayCVQKD_oneWaySourceCov
 -- name    : TwoWayCVQKD_oneWaySourceCov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:45:37.903239+00:00
 -- url     : https://prove2.me/theorems/073bb216-a221-475e-be41-35d88234ee2f
 -- title:

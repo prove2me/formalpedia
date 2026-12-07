@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_88.Thm_SharpConsist_eq_5_13
 -- name    : SharpConsist.eq_5_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:07.95298+00:00
 -- url     : https://prove2.me/theorems/f688be57-cb27-4b0e-a62b-cab86273ff2c
 -- title:

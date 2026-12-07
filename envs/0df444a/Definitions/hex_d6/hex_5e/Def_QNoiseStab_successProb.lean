@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_5e.Def_QNoiseStab_successProb
 -- name    : QNoiseStab_successProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:21:40.11818+00:00
 -- url     : https://prove2.me/theorems/d65e8585-5813-42ff-a707-a3aabbc49752
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_5d.Thm_TwoFoldOPI_Supplement_theorem_8_5
 -- name    : TwoFoldOPI.Supplement.theorem_8_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:08:53.61766+00:00
 -- url     : https://prove2.me/theorems/db5dc578-df60-4964-b514-c31be9d8e189
 -- title:

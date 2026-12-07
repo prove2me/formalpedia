@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_f7.Def_CSPIdealMem_Supplement_Kappa
 -- name    : CSPIdealMem_Supplement_Kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:36:03.549202+00:00
 -- url     : https://prove2.me/theorems/55f7369c-95b6-4b6a-ba85-b9b557cf9381
 -- title:

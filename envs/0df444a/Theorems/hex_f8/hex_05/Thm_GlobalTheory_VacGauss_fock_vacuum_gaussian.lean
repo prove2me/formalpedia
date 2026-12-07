@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_05.Thm_GlobalTheory_VacGauss_fock_vacuum_gaussian
 -- name    : GlobalTheory.VacGauss.fock_vacuum_gaussian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:36:10.558814+00:00
 -- url     : https://prove2.me/theorems/f805d124-cfba-56ad-9432-6aa8a2db5d38

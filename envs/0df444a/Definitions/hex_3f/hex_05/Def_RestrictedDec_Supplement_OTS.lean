@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_05.Def_RestrictedDec_Supplement_OTS
 -- name    : RestrictedDec_Supplement_OTS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:28:27.883351+00:00
 -- url     : https://prove2.me/theorems/3f0532fe-e1f7-4109-9cae-ebc31bdfd553
 -- title:

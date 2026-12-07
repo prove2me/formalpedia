@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_1c.Def_SamplingAC0_tensorPow
 -- name    : SamplingAC0_tensorPow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:44:40.800692+00:00
 -- url     : https://prove2.me/theorems/381c79e6-1a30-4777-8f8b-294f7268b5c8
 -- title:

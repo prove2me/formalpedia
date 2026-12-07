@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_22.Def_FRouting_Circuit
 -- name    : FRouting_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:53.421195+00:00
 -- url     : https://prove2.me/theorems/13229f31-9872-40f7-8094-975ee5695fd9
 -- title:

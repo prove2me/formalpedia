@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_9a.Thm_GaussToomCook_Supplement_theorem_3_1
 -- name    : GaussToomCook.Supplement.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:55:35.775562+00:00
 -- url     : https://prove2.me/theorems/059af0f5-5d60-4c9c-acf1-e91e53657dad
 -- title:

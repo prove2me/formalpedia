@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_93.Thm_OLPRegret_proposition_6
 -- name    : OLPRegret.proposition_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:04:07.271102+00:00
 -- url     : https://prove2.me/theorems/b093f0b7-3a7e-48e1-ac80-799a3f5c87ac
 -- title:

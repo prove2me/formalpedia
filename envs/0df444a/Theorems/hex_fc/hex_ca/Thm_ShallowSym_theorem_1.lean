@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_ca.Thm_ShallowSym_theorem_1
 -- name    : ShallowSym.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:00:21.602584+00:00
 -- url     : https://prove2.me/theorems/fccae917-82ec-4f5f-b3e5-f8bd34bb76e2
 -- title:

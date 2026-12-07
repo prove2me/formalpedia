@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_b8.Def_ScutaruFid_stateKernel
 -- name    : ScutaruFid_stateKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:06.017897+00:00
 -- url     : https://prove2.me/theorems/a9b82992-bf80-4ebe-afe3-1006e073bab8
 -- title:

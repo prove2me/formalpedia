@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_cf.Thm_GlobalTheory_TypeAsm_frameC_holds
 -- name    : GlobalTheory.TypeAsm.frameC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:00.982824+00:00
 -- url     : https://prove2.me/theorems/81cfb7d0-0e5e-5152-b90f-07e2a458b3a2

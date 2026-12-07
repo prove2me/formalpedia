@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_d5.Def_PFRelease_IsScore
 -- name    : PFRelease_IsScore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:30.044354+00:00
 -- url     : https://prove2.me/theorems/7cd50fd6-7383-44f0-b570-265f750f11d6
 -- title:

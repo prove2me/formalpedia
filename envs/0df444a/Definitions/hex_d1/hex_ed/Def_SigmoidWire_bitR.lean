@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_ed.Def_SigmoidWire_bitR
 -- name    : SigmoidWire_bitR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:04:14.230307+00:00
 -- url     : https://prove2.me/theorems/d1ed7af6-f2cf-491e-aaa8-eee9344aacf7
 -- title:

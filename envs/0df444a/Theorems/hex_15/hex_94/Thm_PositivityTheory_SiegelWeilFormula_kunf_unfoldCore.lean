@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_94.Thm_PositivityTheory_SiegelWeilFormula_kunf_unfoldCore
 -- name    : PositivityTheory.SiegelWeilFormula.kunf.unfoldCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:30.249297+00:00
 -- url     : https://prove2.me/theorems/1594b57e-6114-5b65-960e-976a9be6cc1f

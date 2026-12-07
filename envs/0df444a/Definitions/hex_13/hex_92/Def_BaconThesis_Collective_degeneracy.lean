@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_92.Def_BaconThesis_Collective_degeneracy
 -- name    : BaconThesis_Collective_degeneracy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:10.914098+00:00
 -- url     : https://prove2.me/theorems/1392411e-99b9-4e48-9f5a-fc74c395538b
 -- title:

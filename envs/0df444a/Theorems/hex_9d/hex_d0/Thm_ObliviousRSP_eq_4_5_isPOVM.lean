@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_d0.Thm_ObliviousRSP_eq_4_5_isPOVM
 -- name    : ObliviousRSP.eq_4_5_isPOVM
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:23:35.49986+00:00
 -- url     : https://prove2.me/theorems/9dd01b7c-5004-4135-b6f6-a7fef20fbd60
 -- title:

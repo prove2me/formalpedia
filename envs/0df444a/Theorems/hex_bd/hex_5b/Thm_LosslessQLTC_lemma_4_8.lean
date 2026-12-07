@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_5b.Thm_LosslessQLTC_lemma_4_8
 -- name    : LosslessQLTC.lemma_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:23:40.1866+00:00
 -- url     : https://prove2.me/theorems/bd5b0736-25b3-46f6-8f6a-dc7494be0c3d
 -- title:

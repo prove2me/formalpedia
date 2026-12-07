@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_ad.Def_EnvelopeMSLP_freeValue
 -- name    : EnvelopeMSLP_freeValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:46.714358+00:00
 -- url     : https://prove2.me/theorems/41ad8866-a2a1-47ed-9664-8fffeaefe14a
 -- title:

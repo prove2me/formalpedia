@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_26.Def_HolevoEntropyGain_IsCommutationMatrix
 -- name    : HolevoEntropyGain_IsCommutationMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:13.312083+00:00
 -- url     : https://prove2.me/theorems/542607e3-5d3e-4049-8d28-886d8a61bc55
 -- title:

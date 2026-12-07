@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_95.Def_LevyExtrema_SBA_eta
 -- name    : LevyExtrema_SBA_eta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:17.83098+00:00
 -- url     : https://prove2.me/theorems/4695097e-2333-47f1-b475-cd62d6e7ad29
 -- title:

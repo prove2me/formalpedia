@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_49.Def_EntangledPIR_zetaAE
 -- name    : EntangledPIR_zetaAE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:14:39.546201+00:00
 -- url     : https://prove2.me/theorems/2149a2fb-e9c4-42d0-9787-c8eb8945bf48
 -- title:

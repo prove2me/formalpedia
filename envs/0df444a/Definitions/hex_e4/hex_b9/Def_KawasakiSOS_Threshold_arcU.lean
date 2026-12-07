@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_b9.Def_KawasakiSOS_Threshold_arcU
 -- name    : KawasakiSOS_Threshold_arcU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:00:51.703114+00:00
 -- url     : https://prove2.me/theorems/e4b993b7-a935-4c3e-b71e-56060bc70f10
 -- title:

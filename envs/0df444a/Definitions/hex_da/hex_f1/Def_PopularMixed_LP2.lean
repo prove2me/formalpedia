@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_f1.Def_PopularMixed_LP2
 -- name    : PopularMixed_LP2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:24.751182+00:00
 -- url     : https://prove2.me/theorems/daf14d47-0ed1-4db9-a2a5-41994a4fd6d2
 -- title:

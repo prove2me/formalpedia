@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_a8.Thm_QuerySampleRev_lemma_22
 -- name    : QuerySampleRev.lemma_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:29.359555+00:00
 -- url     : https://prove2.me/theorems/bfa8ee2a-e6fe-4fa6-bf48-2fd0770a8b9e
 -- title:

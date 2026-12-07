@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_af.Thm_GlobalTheory_T_trivOutside_place_mem_definiteUnitaryLocalPoints
 -- name    : GlobalTheory.T.trivOutside_place_mem_definiteUnitaryLocalPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:53.85975+00:00
 -- url     : https://prove2.me/theorems/f4afa348-7395-58ba-9bf5-907b0ccec533

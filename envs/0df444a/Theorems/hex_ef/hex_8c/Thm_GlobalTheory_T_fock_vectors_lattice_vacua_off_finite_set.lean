@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_8c.Thm_GlobalTheory_T_fock_vectors_lattice_vacua_off_finite_set
 -- name    : GlobalTheory.T.fock_vectors_lattice_vacua_off_finite_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:48.060637+00:00
 -- url     : https://prove2.me/theorems/ef8c78f5-fe90-563f-859a-0227a7a8cacf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_dd.Thm_GlobalTheory_NHwExist_coeff_sop_diag
 -- name    : GlobalTheory.NHwExist.coeff_sop_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:06:52.453331+00:00
 -- url     : https://prove2.me/theorems/2fdd0533-0741-575b-b6cf-52b6af0f5474

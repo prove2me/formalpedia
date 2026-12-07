@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_d1.Def_MNLStability_prob
 -- name    : MNLStability_prob
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:46.767103+00:00
 -- url     : https://prove2.me/theorems/d2d1d8e5-0271-44cb-a796-0f4314ca3f20
 -- title:

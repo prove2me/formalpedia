@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_8b.Def_LeGallBrownianMap_uniformMapExpectation
 -- name    : LeGallBrownianMap_uniformMapExpectation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:58.453511+00:00
 -- url     : https://prove2.me/theorems/c28bcd51-c151-4aa6-b2f9-b35b20ad335a
 -- title:

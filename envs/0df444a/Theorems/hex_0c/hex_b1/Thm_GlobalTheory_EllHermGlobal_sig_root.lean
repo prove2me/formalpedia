@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_b1.Thm_GlobalTheory_EllHermGlobal_sig_root
 -- name    : GlobalTheory.EllHermGlobal.sig_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:09:03.112473+00:00
 -- url     : https://prove2.me/theorems/0cb14270-75d4-5bf7-9034-cbb503459b51

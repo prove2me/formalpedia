@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_cd.Thm_SalesforceComp_proposition_5_DS
 -- name    : SalesforceComp.proposition_5_DS
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:25:42.136379+00:00
 -- url     : https://prove2.me/theorems/1bcd54ca-0c20-4962-a021-4fb4f5810063
 -- title:

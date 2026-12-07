@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_3a.Def_QAdvFew_PoQOracle_PublicCoin
 -- name    : QAdvFew_PoQOracle_PublicCoin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:06.67987+00:00
 -- url     : https://prove2.me/theorems/a93ade1c-b138-41cf-bd94-f8742b46d370
 -- title:

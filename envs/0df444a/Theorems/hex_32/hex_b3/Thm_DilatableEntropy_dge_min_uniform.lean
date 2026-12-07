@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_b3.Thm_DilatableEntropy_dge_min_uniform
 -- name    : DilatableEntropy.dge_min_uniform
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:55:13.585187+00:00
 -- url     : https://prove2.me/theorems/32b374e8-6883-4cc1-9a54-1edacbf15b3e
 -- title:

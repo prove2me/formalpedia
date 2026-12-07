@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_cf.Def_IllCondRegMem_IsCondBounded
 -- name    : IllCondRegMem_IsCondBounded
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:54:47.344047+00:00
 -- url     : https://prove2.me/theorems/e1cfd6ec-13b2-4490-8ea7-3cfcfce23351
 -- title:

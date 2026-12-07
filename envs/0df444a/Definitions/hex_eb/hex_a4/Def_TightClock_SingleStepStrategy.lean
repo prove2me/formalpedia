@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_a4.Def_TightClock_SingleStepStrategy
 -- name    : TightClock_SingleStepStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:00:41.208192+00:00
 -- url     : https://prove2.me/theorems/eba45bd0-2f18-415f-b504-2500fa46809b
 -- title:

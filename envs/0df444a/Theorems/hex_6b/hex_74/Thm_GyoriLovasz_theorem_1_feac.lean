@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_74.Thm_GyoriLovasz_theorem_1_feac
 -- name    : GyoriLovasz.theorem_1_feac
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:27.041762+00:00
 -- url     : https://prove2.me/theorems/6b742c23-0681-4e43-9e8e-fb08cb82e4e2
 -- title:

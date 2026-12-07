@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_9f.Thm_GlobalTheory_FrameTransport_IntSwap_swapAE_mem_intAf
 -- name    : GlobalTheory.FrameTransport.IntSwap.swapAE_mem_intAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:25.029839+00:00
 -- url     : https://prove2.me/theorems/709f2000-3128-5b81-bdc5-3e8c0b7df8b2

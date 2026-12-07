@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_1f.Thm_CliffordHierTest_proposition_4
 -- name    : CliffordHierTest.proposition_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:01.416859+00:00
 -- url     : https://prove2.me/theorems/b81fc6a5-e490-4b14-8284-c76042284bb1
 -- title:

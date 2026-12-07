@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_1c.Thm_KMeansTaper_lemma_F_2
 -- name    : KMeansTaper.lemma_F_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:05:43.35484+00:00
 -- url     : https://prove2.me/theorems/bf1ca3d6-4fdf-4056-a351-c48462199347
 -- title:

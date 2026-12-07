@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_e8.Def_SecondBestBT_R2
 -- name    : SecondBestBT_R2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:00.205989+00:00
 -- url     : https://prove2.me/theorems/eae8f05a-dc9b-47a7-9e56-b55f486929b3
 -- title:

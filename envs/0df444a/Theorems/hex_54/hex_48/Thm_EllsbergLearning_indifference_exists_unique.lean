@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_48.Thm_EllsbergLearning_indifference_exists_unique
 -- name    : EllsbergLearning.indifference_exists_unique
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:59.288847+00:00
 -- url     : https://prove2.me/theorems/5448279c-298b-413a-b2d4-a2d2c78bd6f3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_24.Thm_GlobalTheory_FrameTransport_Cong_hatL_colLat_int
 -- name    : GlobalTheory.FrameTransport.Cong.hatL_colLat_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:04:02.303655+00:00
 -- url     : https://prove2.me/theorems/3f24cb2e-3df2-585b-b216-87144c0ce75f

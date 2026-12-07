@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_6c.Def_MultiThinkCoT_prefixClass
 -- name    : MultiThinkCoT_prefixClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:42:01.310843+00:00
 -- url     : https://prove2.me/theorems/a56c2712-3af4-4803-89c1-22abeba44f43
 -- title:

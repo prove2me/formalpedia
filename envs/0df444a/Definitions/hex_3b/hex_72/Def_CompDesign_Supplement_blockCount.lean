@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_72.Def_CompDesign_Supplement_blockCount
 -- name    : CompDesign_Supplement_blockCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:51:06.066107+00:00
 -- url     : https://prove2.me/theorems/3b723141-a418-4a76-aa01-993bc3cb3ff4
 -- title:

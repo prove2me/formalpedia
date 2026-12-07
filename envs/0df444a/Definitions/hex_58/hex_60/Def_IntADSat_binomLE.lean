@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_60.Def_IntADSat_binomLE
 -- name    : IntADSat_binomLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:36.843918+00:00
 -- url     : https://prove2.me/theorems/5860c201-9a6d-46bc-9470-6e31ce4bba9a
 -- title:

@@ -1,0 +1,47 @@
+-- Prove2me | Definitions.hex_41.hex_22.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArchimedeanSchwartzGenuineUnitaryRepSignatures
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArchimedeanSchwartzGenuineUnitaryRepSignatures
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-06T10:32:10.107147+00:00
+-- url     : https://prove2.me/theorems/41223c80-2965-521b-8b8c-eefbcbd15cf4
+-- title:
+--   Archimedean Schwartz Genuine Unitary Rep Signatures
+-- statement:
+--   Definitions and structural lemmas for Archimedean Schwartz Genuine Unitary Rep Signatures, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArchimedeanSchwartzGenuineUnitaryRepSignatures.lean
+
+import Mathlib
+import Definitions.hex_60.hex_16.Def_Development_AbelianVarietyTheory_Definitions_Divisors_FramedDConst
+import Definitions.hex_8a.hex_2c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFockMap
+import Definitions.hex_a4.hex_ae.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaLiftDarbouxAdelicSymplectic
+import Definitions.hex_2f.hex_b1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RealMetaplecticRepresentationHolds
+import Definitions.hex_fa.hex_42.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArchHeisenbergDerivativesExistStatement
+import Definitions.hex_1e.hex_5f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeisenbergOpArchimedeanVectorActsBySchrodingerTrStatement
+import Definitions.hex_a3.hex_88.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUniqueArchimedeanMatrixAdeleExtensionOfComStatement
+import Definitions.hex_79.hex_57.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuousRhoApplyStatement
+import Definitions.hex_c0.hex_29.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DerivContinuousCharacterRealUnitaryOneParameterStatement
+import Definitions.hex_6d.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsArchimedeanPhaseSpaceCoordinatesPlaceSignaStatement
+import Definitions.hex_a6.hex_90.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsContinuousHomUnitaryRealPlacesPlacewiseSigStatement
+import Definitions.hex_a7.hex_87.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsOscillatorActionNormalisingSchrodingerStatement
+import Definitions.hex_fb.hex_76.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSymplecticHomOfUnitaryTransposeActionStatement
+import Definitions.hex_98.hex_16.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSymplecticLieRightActionRealCoordinatesStatement
+import Definitions.hex_87.hex_e7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FockActionQuadraticOperatorsFactorSignaturesStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped TensorProduct GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels Matrix
+open NumberField MeasureTheory Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.BasicNotions.TH GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.FockAlg GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.RealLift
+open scoped Classical
+open GlobalTheory.HoweD GlobalTheory.RealWeil GlobalTheory.ArchUniq GlobalTheory.ArchRep
+namespace GlobalTheory.ArchRepD
+end GlobalTheory.ArchRepD
+end
+
+

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_c7.Thm_PoSUndirected_lemma_A_4_pendant_projection
 -- name    : PoSUndirected.lemma_A_4_pendant_projection
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:00:32.346286+00:00
 -- url     : https://prove2.me/theorems/cac7f2ed-a79d-4e60-a240-566fe849bbda
 -- title:

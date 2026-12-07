@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_09.Thm_GlobalTheory_MarkIso_xi_det_eq_of_marked_isometry
 -- name    : GlobalTheory.MarkIso.xi_det_eq_of_marked_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:59:31.544488+00:00
 -- url     : https://prove2.me/theorems/2a09f658-cdb4-5b71-96c3-1f02321e3b2f

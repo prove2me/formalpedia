@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ac.Thm_GivenDegreeSeq_MeanPolytope_theorem_1_4
 -- name    : GivenDegreeSeq.MeanPolytope.theorem_1_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T05:43:53.23398+00:00
 -- url     : https://prove2.me/theorems/abaca2fa-4853-45db-8b41-d45d880ba965

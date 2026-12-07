@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_f0.Thm_GlobalTheory_GoodMetric_PureVirt_virt_smul
 -- name    : GlobalTheory.GoodMetric.PureVirt.virt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:24.007015+00:00
 -- url     : https://prove2.me/theorems/e1f008dd-741b-53cc-a003-13511e6e5f36

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_69.Def_StabTestMem_cliffordAvg
 -- name    : StabTestMem_cliffordAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:11:14.654459+00:00
 -- url     : https://prove2.me/theorems/f2695276-9adb-4589-b2fc-dda293c25bcf
 -- title:

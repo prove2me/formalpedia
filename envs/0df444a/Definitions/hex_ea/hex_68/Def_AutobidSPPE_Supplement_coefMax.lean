@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_68.Def_AutobidSPPE_Supplement_coefMax
 -- name    : AutobidSPPE_Supplement_coefMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:43:43.566625+00:00
 -- url     : https://prove2.me/theorems/ea689ab3-611d-44b8-851a-48c2ca6aaf84
 -- title:

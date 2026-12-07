@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_c5.Thm_LovaszECCKernel_lemma_1
 -- name    : LovaszECCKernel.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:44.104093+00:00
 -- url     : https://prove2.me/theorems/ddc51032-f23b-44b9-85e6-ebef3a1899a4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_9a.Def_KallMayerSLP_Multistage_zetaHat
 -- name    : KallMayerSLP_Multistage_zetaHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:17:41.192508+00:00
 -- url     : https://prove2.me/theorems/bc9add52-2c36-4350-bba2-454793de8471
 -- title:

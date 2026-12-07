@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_31.Def_CompPermOracle_Supplement_keyedState
 -- name    : CompPermOracle_Supplement_keyedState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:48:07.401142+00:00
 -- url     : https://prove2.me/theorems/3a31c95a-3bfb-40f7-a106-65dba1e70d30
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_87.Def_AnchoredEP_Supplement_newtonRun
 -- name    : AnchoredEP_Supplement_newtonRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:10:44.312983+00:00
 -- url     : https://prove2.me/theorems/7287a218-bf1c-49f5-a4af-b0d7f02338de
 -- title:

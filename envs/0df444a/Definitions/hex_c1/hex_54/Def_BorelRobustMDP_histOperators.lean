@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_54.Def_BorelRobustMDP_histOperators
 -- name    : BorelRobustMDP_histOperators
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:26.345271+00:00
 -- url     : https://prove2.me/theorems/c1540196-2b22-4673-9f8b-8bf18fde58ae
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_11.Def_CoupledLearning_beliefSupport
 -- name    : CoupledLearning_beliefSupport
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:36.319843+00:00
 -- url     : https://prove2.me/theorems/581140c2-b075-4c0f-a5da-bbffd20af26d
 -- title:

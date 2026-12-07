@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_a6.Thm_ArbSlowFP_theorem_1_1
 -- name    : ArbSlowFP.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:46:47.118197+00:00
 -- url     : https://prove2.me/theorems/c0a68908-f620-4431-a993-041f3c22e070
 -- title:

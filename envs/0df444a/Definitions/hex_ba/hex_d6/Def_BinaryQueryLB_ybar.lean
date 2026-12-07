@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_d6.Def_BinaryQueryLB_ybar
 -- name    : BinaryQueryLB_ybar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:10.795604+00:00
 -- url     : https://prove2.me/theorems/bad6c877-0e04-46c1-bca4-07cf2cafea3e
 -- title:

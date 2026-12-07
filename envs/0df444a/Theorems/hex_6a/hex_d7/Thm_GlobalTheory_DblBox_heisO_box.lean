@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_d7.Thm_GlobalTheory_DblBox_heisO_box
 -- name    : GlobalTheory.DblBox.heisO_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:59:54.221983+00:00
 -- url     : https://prove2.me/theorems/6ad7c5d4-5b2b-5262-a00d-e508028bdda4

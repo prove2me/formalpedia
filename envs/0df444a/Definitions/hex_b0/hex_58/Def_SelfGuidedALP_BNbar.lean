@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_58.Def_SelfGuidedALP_BNbar
 -- name    : SelfGuidedALP_BNbar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:58.886546+00:00
 -- url     : https://prove2.me/theorems/b05881fe-504f-4c22-88a8-92a9cb4aa2a0
 -- title:

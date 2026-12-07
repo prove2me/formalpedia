@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_0d.Def_MarkovSA_winSum
 -- name    : MarkovSA_winSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:17.691735+00:00
 -- url     : https://prove2.me/theorems/190d8f6e-8a61-4f5d-82c2-7ab9f021b955
 -- title:

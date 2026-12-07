@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_93.Thm_JRCurvedQFT_SharpTime_theorem_4_3
 -- name    : JRCurvedQFT.SharpTime.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:40:57.101039+00:00
 -- url     : https://prove2.me/theorems/09935060-40ec-44bc-b127-804bb5610309
 -- title:

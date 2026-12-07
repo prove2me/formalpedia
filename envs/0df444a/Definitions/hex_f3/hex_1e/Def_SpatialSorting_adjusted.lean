@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_1e.Def_SpatialSorting_adjusted
 -- name    : SpatialSorting_adjusted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:54:28.140878+00:00
 -- url     : https://prove2.me/theorems/f31ecb8f-5586-4bd2-88e3-87420d519d47
 -- title:

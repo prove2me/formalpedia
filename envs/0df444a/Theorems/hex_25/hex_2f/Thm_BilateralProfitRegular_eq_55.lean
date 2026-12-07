@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_2f.Thm_BilateralProfitRegular_eq_55
 -- name    : BilateralProfitRegular.eq_55
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-13T19:19:34.677409+00:00
 -- url     : https://prove2.me/theorems/252ff286-803f-4352-b67e-04d8e767fd42
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_95.Thm_ShendeQSD_Synthesis_two_qubit_three_cnot
 -- name    : ShendeQSD.Synthesis.two_qubit_three_cnot
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:38.92089+00:00
 -- url     : https://prove2.me/theorems/c495aed4-f0cf-435d-bb19-152386b5a39a
 -- title:

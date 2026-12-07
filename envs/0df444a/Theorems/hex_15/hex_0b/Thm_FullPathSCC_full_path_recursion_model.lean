@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_0b.Thm_FullPathSCC_full_path_recursion_model
 -- name    : FullPathSCC.full_path_recursion_model
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:23:11.033233+00:00
 -- url     : https://prove2.me/theorems/150b447d-d805-45d2-8535-fbcb6c812f40
 -- title:

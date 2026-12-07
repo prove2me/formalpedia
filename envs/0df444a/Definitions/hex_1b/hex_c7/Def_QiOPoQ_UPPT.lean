@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_c7.Def_QiOPoQ_UPPT
 -- name    : QiOPoQ_UPPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:01:00.144257+00:00
 -- url     : https://prove2.me/theorems/1bc7a882-520a-45cc-9d2c-11217375d09b
 -- title:

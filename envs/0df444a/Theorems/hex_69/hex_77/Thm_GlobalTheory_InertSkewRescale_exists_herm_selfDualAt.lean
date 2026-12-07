@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_77.Thm_GlobalTheory_InertSkewRescale_exists_herm_selfDualAt
 -- name    : GlobalTheory.InertSkewRescale.exists_herm_selfDualAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:03.961919+00:00
 -- url     : https://prove2.me/theorems/697766b8-5b09-589c-a66d-df37bcd872a9

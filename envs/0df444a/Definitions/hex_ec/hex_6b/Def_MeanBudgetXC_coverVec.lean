@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_6b.Def_MeanBudgetXC_coverVec
 -- name    : MeanBudgetXC_coverVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:38:38.029472+00:00
 -- url     : https://prove2.me/theorems/ec6be429-6307-49dd-b8b3-ff48e8bf7ed0
 -- title:

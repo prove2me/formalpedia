@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_91.Thm_GlobalTheory_DownLift_SplitGen_smul_mt_of_drop
 -- name    : GlobalTheory.DownLift.SplitGen.smul_mt_of_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:07:10.705852+00:00
 -- url     : https://prove2.me/theorems/9d913403-eda1-5f06-8602-e94b8c85645e

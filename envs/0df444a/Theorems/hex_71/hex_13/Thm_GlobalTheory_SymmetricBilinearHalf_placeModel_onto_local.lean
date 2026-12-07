@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_13.Thm_GlobalTheory_SymmetricBilinearHalf_placeModel_onto_local
 -- name    : GlobalTheory.SymmetricBilinearHalf.placeModel_onto_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:59:17.317724+00:00
 -- url     : https://prove2.me/theorems/711397e6-fde6-5229-b4ac-4f11be66ffe0

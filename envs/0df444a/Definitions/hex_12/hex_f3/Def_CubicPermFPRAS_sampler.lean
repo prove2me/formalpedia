@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_f3.Def_CubicPermFPRAS_sampler
 -- name    : CubicPermFPRAS_sampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:35.029279+00:00
 -- url     : https://prove2.me/theorems/12f31198-83b3-4049-b879-1a6acc9e3c25
 -- title:

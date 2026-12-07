@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_21.Thm_GlobalTheory_ThetaParseval_exists_lintegral_sq_eq_mul_setLIntegral_theta
 -- name    : GlobalTheory.ThetaParseval.exists_lintegral_sq_eq_mul_setLIntegral_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:42:47.406306+00:00
 -- url     : https://prove2.me/theorems/06212e55-9268-5960-a4b3-878604f91e00

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_03.Thm_SDEConvexOpt_theorem_A_8
 -- name    : SDEConvexOpt.theorem_A_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:15.327432+00:00
 -- url     : https://prove2.me/theorems/5c034870-814c-47c7-981c-20dfc8aa19f4
 -- title:

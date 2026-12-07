@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_c1.Def_WildeQIT_Degradable_PureInput
 -- name    : WildeQIT_Degradable_PureInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:13.261016+00:00
 -- url     : https://prove2.me/theorems/31c15cab-789d-476c-a8ea-d4be67059981
 -- title:

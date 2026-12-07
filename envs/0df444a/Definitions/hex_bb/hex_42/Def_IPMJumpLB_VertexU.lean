@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_42.Def_IPMJumpLB_VertexU
 -- name    : IPMJumpLB_VertexU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:10.138703+00:00
 -- url     : https://prove2.me/theorems/bb421a1a-0d31-494c-b72f-00eef6a003b2
 -- title:

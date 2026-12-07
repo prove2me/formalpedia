@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_a1.Thm_CrystallineSemistableComparison_Pb_afgA
 -- name    : CrystallineSemistableComparison.Pb.afgA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:32:51.975582+00:00
 -- url     : https://prove2.me/theorems/56a1d877-8d10-54f2-a83b-08b97a69b527

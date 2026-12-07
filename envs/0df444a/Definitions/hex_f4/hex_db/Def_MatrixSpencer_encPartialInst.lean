@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_db.Def_MatrixSpencer_encPartialInst
 -- name    : MatrixSpencer_encPartialInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:53.473321+00:00
 -- url     : https://prove2.me/theorems/f4db7d27-f910-4734-be40-c1e86a21d3e4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_3b.Thm_RoughSurfaceScattering_upper_single_layer_interior_estimate
 -- name    : RoughSurfaceScattering.upper_single_layer_interior_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T08:28:00.58065+00:00
 -- url     : https://prove2.me/theorems/e23b9bc8-03d3-56e5-b935-57219e318dd8

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_44.Def_DoublyEffIP_Supplement_verifierWord
 -- name    : DoublyEffIP_Supplement_verifierWord
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:34:00.913006+00:00
 -- url     : https://prove2.me/theorems/5844739a-1b04-4b67-ac2f-815a82153c4d
 -- title:

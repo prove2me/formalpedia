@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_53.Def_CombOpt_Circulation_IsAugmentingPath
 -- name    : CombOpt_Circulation_IsAugmentingPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:36.169691+00:00
 -- url     : https://prove2.me/theorems/0e53e7a9-d5f1-4424-81b4-ec2b4f02b3b2
 -- title:

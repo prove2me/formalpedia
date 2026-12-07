@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_af.Def_ScalarMultiRisk_priceSetStar
 -- name    : ScalarMultiRisk_priceSetStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:24:30.012484+00:00
 -- url     : https://prove2.me/theorems/9eafd831-c163-4670-860f-3fa9b8195d91
 -- title:

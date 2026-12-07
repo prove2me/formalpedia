@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_eb.Def_DynChoiceJEO_epsBullet
 -- name    : DynChoiceJEO_epsBullet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:08.650993+00:00
 -- url     : https://prove2.me/theorems/52eb1019-fa30-4070-a298-608c777db6dd
 -- title:

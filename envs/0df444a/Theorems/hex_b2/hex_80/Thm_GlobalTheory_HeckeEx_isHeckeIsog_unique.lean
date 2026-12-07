@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_80.Thm_GlobalTheory_HeckeEx_isHeckeIsog_unique
 -- name    : GlobalTheory.HeckeEx.isHeckeIsog_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:07:19.35249+00:00
 -- url     : https://prove2.me/theorems/b2800d0f-169a-54fe-ab9b-a6e168727c4d

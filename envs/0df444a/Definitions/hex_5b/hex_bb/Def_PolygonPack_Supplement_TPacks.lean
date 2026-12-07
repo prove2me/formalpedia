@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_bb.Def_PolygonPack_Supplement_TPacks
 -- name    : PolygonPack_Supplement_TPacks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:12:49.699488+00:00
 -- url     : https://prove2.me/theorems/5bbb379d-7d9e-4c77-a34c-243eb3ced7fe
 -- title:

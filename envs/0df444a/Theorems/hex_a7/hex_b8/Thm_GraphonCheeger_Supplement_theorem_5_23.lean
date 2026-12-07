@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_b8.Thm_GraphonCheeger_Supplement_theorem_5_23
 -- name    : GraphonCheeger.Supplement.theorem_5_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:37:07.456486+00:00
 -- url     : https://prove2.me/theorems/a7b899c5-79e5-445e-a69c-4e29c8ae67c4
 -- title:

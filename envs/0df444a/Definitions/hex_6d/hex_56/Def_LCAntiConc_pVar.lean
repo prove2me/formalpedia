@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_56.Def_LCAntiConc_pVar
 -- name    : LCAntiConc_pVar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:01.35822+00:00
 -- url     : https://prove2.me/theorems/6d56bc19-7ac5-4111-9968-714254fc7894
 -- title:

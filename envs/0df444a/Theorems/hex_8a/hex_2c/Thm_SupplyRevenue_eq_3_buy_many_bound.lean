@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_2c.Thm_SupplyRevenue_eq_3_buy_many_bound
 -- name    : SupplyRevenue.eq_3_buy_many_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:32.982711+00:00
 -- url     : https://prove2.me/theorems/8a2c950e-b389-4af7-9439-f1abe2cba0b6
 -- title:

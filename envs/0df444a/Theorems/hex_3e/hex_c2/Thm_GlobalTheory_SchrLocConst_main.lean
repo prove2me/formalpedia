@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_c2.Thm_GlobalTheory_SchrLocConst_main
 -- name    : GlobalTheory.SchrLocConst.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:42:25.759902+00:00
 -- url     : https://prove2.me/theorems/3ec2e44c-9a4c-533d-a476-1a92fcf3d1ed

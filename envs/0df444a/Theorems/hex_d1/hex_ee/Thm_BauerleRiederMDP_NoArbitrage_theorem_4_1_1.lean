@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_ee.Thm_BauerleRiederMDP_NoArbitrage_theorem_4_1_1
 -- name    : BauerleRiederMDP.NoArbitrage.theorem_4_1_1
 -- status  : Disproved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:29:01.499211+00:00
 -- url     : https://prove2.me/theorems/d1eec661-3540-40ac-b5fc-4115d55964bd
 -- title:

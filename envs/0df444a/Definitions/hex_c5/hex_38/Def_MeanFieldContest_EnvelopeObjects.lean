@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_38.Def_MeanFieldContest_EnvelopeObjects
 -- name    : MeanFieldContest_EnvelopeObjects
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:48.6165+00:00
 -- url     : https://prove2.me/theorems/c5388d73-802e-4ab3-916d-a35da693cc94
 -- title:

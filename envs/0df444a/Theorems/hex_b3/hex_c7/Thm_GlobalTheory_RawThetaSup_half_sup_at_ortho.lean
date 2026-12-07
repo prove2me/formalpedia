@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_c7.Thm_GlobalTheory_RawThetaSup_half_sup_at_ortho
 -- name    : GlobalTheory.RawThetaSup.half_sup_at_ortho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:03:04.415055+00:00
 -- url     : https://prove2.me/theorems/b3c72236-d5f8-57c8-a973-c836fcfe589b

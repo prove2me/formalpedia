@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_bf.Thm_GlobalTheory_FlipRun_sand_restrictPol_congr
 -- name    : GlobalTheory.FlipRun.sand_restrictPol_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:13.311291+00:00
 -- url     : https://prove2.me/theorems/c8bf3b3a-f102-5f73-bbb7-54b0796c1885

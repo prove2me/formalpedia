@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_a3.Thm_RandomQueryXOR_corollary_4_18
 -- name    : RandomQueryXOR.corollary_4_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:11:58.250394+00:00
 -- url     : https://prove2.me/theorems/74a3ca6d-ed0c-4208-9cc9-b670454411a3
 -- title:

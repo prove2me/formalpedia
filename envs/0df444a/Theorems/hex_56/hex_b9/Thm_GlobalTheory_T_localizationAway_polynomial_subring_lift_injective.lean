@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_b9.Thm_GlobalTheory_T_localizationAway_polynomial_subring_lift_injective
 -- name    : GlobalTheory.T.localizationAway_polynomial_subring_lift_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:58.619359+00:00
 -- url     : https://prove2.me/theorems/56b9a226-6efe-582b-9577-1e9334e62bec

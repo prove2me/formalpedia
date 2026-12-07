@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_05.Def_SmoothedNash_Supplement_lipJK
 -- name    : SmoothedNash_Supplement_lipJK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:02:59.4942+00:00
 -- url     : https://prove2.me/theorems/c7050baf-09a1-4616-84e9-9e8138ecec40
 -- title:

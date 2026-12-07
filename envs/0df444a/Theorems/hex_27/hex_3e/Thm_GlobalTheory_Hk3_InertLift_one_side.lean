@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_3e.Thm_GlobalTheory_Hk3_InertLift_one_side
 -- name    : GlobalTheory.Hk3.InertLift.one_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:07:06.422231+00:00
 -- url     : https://prove2.me/theorems/273e9197-70a4-5845-b26f-4f2459d6813a

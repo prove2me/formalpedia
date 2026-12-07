@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_f2.Thm_GlobalTheory_DblEvalLaw_val_swapU
 -- name    : GlobalTheory.DblEvalLaw.val_swapU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:28.088574+00:00
 -- url     : https://prove2.me/theorems/13f2e6b2-ee05-539e-8b85-0c0b4225d85f

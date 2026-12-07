@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_7d.Def_PrivLittlestone_localUniverse
 -- name    : PrivLittlestone_localUniverse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:30:04.457778+00:00
 -- url     : https://prove2.me/theorems/4a7dd758-8a5f-406d-9554-a52b7eb4a477
 -- title:

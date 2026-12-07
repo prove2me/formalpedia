@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_14.Def_IPMJumpLB_Dmax
 -- name    : IPMJumpLB_Dmax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:18.099456+00:00
 -- url     : https://prove2.me/theorems/77140263-47ae-4e18-91e9-06cae45864ac
 -- title:

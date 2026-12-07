@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_67.Thm_GlobalTheory_FlipStart_tensor_given
 -- name    : GlobalTheory.FlipStart.tensor_given
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:52.171138+00:00
 -- url     : https://prove2.me/theorems/7867eef6-e41a-5d75-8f85-6f35c33f6a67

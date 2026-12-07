@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_3a.Thm_AvgWorstGap_lemma_3_7_mild_gap_lpK
 -- name    : AvgWorstGap.lemma_3_7_mild_gap_lpK
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:52:37.252054+00:00
 -- url     : https://prove2.me/theorems/383a4ad0-a508-4c95-9348-77c50c4cf45d
 -- title:

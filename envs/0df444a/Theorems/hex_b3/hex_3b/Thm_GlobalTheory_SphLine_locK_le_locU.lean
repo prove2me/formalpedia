@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_3b.Thm_GlobalTheory_SphLine_locK_le_locU
 -- name    : GlobalTheory.SphLine.locK_le_locU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:11.613467+00:00
 -- url     : https://prove2.me/theorems/b33b99d6-b8a6-52b4-bd3c-604f54913030

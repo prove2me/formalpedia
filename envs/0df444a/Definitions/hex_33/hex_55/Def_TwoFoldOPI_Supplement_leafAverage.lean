@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_55.Def_TwoFoldOPI_Supplement_leafAverage
 -- name    : TwoFoldOPI_Supplement_leafAverage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:04:05.234826+00:00
 -- url     : https://prove2.me/theorems/335550cb-dd6c-4379-b8bc-c3b816620f16
 -- title:

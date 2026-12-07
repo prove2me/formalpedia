@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_92.Thm_RLCDiscrepancy_Supplement_theorem_2_9
 -- name    : RLCDiscrepancy.Supplement.theorem_2_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:51:34.01641+00:00
 -- url     : https://prove2.me/theorems/e1927067-aa77-445c-8df9-c8f17816e65f
 -- title:

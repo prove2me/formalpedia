@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_7f.Thm_PushInfoShare_proposition_5
 -- name    : PushInfoShare.proposition_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:50:25.392998+00:00
 -- url     : https://prove2.me/theorems/6d7f5e28-dd95-41e3-b462-10fa123eceb2
 -- title:

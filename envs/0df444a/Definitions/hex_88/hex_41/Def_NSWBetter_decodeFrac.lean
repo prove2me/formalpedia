@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_41.Def_NSWBetter_decodeFrac
 -- name    : NSWBetter_decodeFrac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:57.751553+00:00
 -- url     : https://prove2.me/theorems/8841eaaf-9255-4762-99a5-d428d48045da
 -- title:

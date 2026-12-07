@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_07.Thm_PositivityTheory_ThKF_A_exists_vec
 -- name    : PositivityTheory.ThKF.A.exists_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:13.913829+00:00
 -- url     : https://prove2.me/theorems/5b079e3a-5cba-5680-9882-b8ea63c554a4

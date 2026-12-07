@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_88.Thm_BayesBAI_lemma_11
 -- name    : BayesBAI.lemma_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:39.618778+00:00
 -- url     : https://prove2.me/theorems/08881800-2691-4745-a109-4312d8683305
 -- title:

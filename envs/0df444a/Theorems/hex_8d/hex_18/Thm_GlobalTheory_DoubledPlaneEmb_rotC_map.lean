@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_18.Thm_GlobalTheory_DoubledPlaneEmb_rotC_map
 -- name    : GlobalTheory.DoubledPlaneEmb.rotC_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:57.659287+00:00
 -- url     : https://prove2.me/theorems/8d1872e9-4401-5465-a85f-9282a9a5f4f7

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_af.Def_ArbLindbladLearn_Supplement_SameSupport
 -- name    : ArbLindbladLearn_Supplement_SameSupport
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:18:31.53021+00:00
 -- url     : https://prove2.me/theorems/8cafb4c8-1d52-44aa-bb7e-67ee2382dd48
 -- title:

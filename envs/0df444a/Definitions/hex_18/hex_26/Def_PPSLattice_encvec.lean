@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_26.Def_PPSLattice_encvec
 -- name    : PPSLattice_encvec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:17.600844+00:00
 -- url     : https://prove2.me/theorems/18268618-458b-41e7-8959-6ae3ce5d7cba
 -- title:

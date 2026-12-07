@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_04.Thm_GlobalTheory_AdTh_MinorWeight_conj_mem
 -- name    : GlobalTheory.AdTh.MinorWeight.conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:22.612363+00:00
 -- url     : https://prove2.me/theorems/8904554e-0774-51bb-a85d-c5d4dbe796b8

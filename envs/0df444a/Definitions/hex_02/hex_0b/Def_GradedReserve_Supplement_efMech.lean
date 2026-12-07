@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_0b.Def_GradedReserve_Supplement_efMech
 -- name    : GradedReserve_Supplement_efMech
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:39:53.148469+00:00
 -- url     : https://prove2.me/theorems/020bbaef-6367-4d67-9152-04e7bc81a1cc
 -- title:

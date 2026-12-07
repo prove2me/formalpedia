@@ -1,0 +1,35 @@
+-- Prove2me | Theorems.hex_69.hex_ae.Thm_GlobalTheory_CrysEval_approx_zero
+-- name    : GlobalTheory.CrysEval.approx_zero
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-12-06T11:19:51.812873+00:00
+-- url     : https://prove2.me/theorems/69aebb12-d38f-50a0-a6f0-84f2bd54ce70
+-- title:
+--   Crys Eval: approx zero
+-- statement:
+--   The Crys Eval construction uses the approx zero property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/RingHomExtDense.lean#L45-L46
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/RingHomExtDense.lean#L45-L46
+
+import Mathlib
+import Definitions.hex_be.hex_db.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NatCastNeZeroPs
+import Definitions.hex_77.hex_f2.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_PadicValNatFactorialBound
+import Definitions.hex_b4.hex_2f.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RingHomExtDense
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.WeaklyAdmissibleFiltrations TensorProduct PowerSeries GlobalTheory.Prism GlobalTheory.BK GlobalTheory.BKReal GlobalTheory.BKGal GlobalTheory.Per Filter GlobalTheory.CrysPrism
+open scoped Formalism.Per
+open GlobalTheory GlobalTheory.CrysEval
+variable {B P R : Type} [CommRing B] [CommRing P] [CommRing R] (l : ℕ) (ι : B →+* P) (f : B →+* R)
+variable {l ι f}
+
+theorem GlobalTheory.CrysEval.approx_zero (r : ℕ) : Approx l ι f 0 r 0 := by sorry

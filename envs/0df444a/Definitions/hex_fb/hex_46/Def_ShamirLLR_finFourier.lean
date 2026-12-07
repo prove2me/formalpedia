@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_46.Def_ShamirLLR_finFourier
 -- name    : ShamirLLR_finFourier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:26:05.896881+00:00
 -- url     : https://prove2.me/theorems/fb4619ff-7086-46d4-9a34-76a55dc73c22
 -- title:

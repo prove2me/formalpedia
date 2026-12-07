@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_14.Def_PsdPermanent_IsGramFactor
 -- name    : PsdPermanent_IsGramFactor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:41.254844+00:00
 -- url     : https://prove2.me/theorems/9b144ddc-2d2b-4c14-bf88-8f6a89a9d260
 -- title:

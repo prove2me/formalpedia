@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_fb.Def_OptimalSpectrum_Entangled_copyOp
 -- name    : OptimalSpectrum_Entangled_copyOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:54.671178+00:00
 -- url     : https://prove2.me/theorems/a3fb04ac-06a0-4e27-ab37-aa2448c5dd5b
 -- title:

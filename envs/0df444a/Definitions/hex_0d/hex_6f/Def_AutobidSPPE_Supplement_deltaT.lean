@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_6f.Def_AutobidSPPE_Supplement_deltaT
 -- name    : AutobidSPPE_Supplement_deltaT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:54:28.104961+00:00
 -- url     : https://prove2.me/theorems/0d6fab9b-4ef5-490f-ba29-436df37ef6c1
 -- title:

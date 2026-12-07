@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_52.Thm_RankingCertGap_Supplement_theorem_8
 -- name    : RankingCertGap.Supplement.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:00:35.616393+00:00
 -- url     : https://prove2.me/theorems/8252f81b-2cb2-48d9-b6f1-fc2e290428a0
 -- title:

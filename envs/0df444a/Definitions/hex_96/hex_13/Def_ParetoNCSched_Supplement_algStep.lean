@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_13.Def_ParetoNCSched_Supplement_algStep
 -- name    : ParetoNCSched_Supplement_algStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:28:27.357858+00:00
 -- url     : https://prove2.me/theorems/9613ca7e-41b6-4828-9340-e88a90d60dc8
 -- title:

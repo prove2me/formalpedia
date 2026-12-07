@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_a5.Thm_PriceQualityService_Oligopoly_equilibrium_price_le
 -- name    : PriceQualityService.Oligopoly.equilibrium_price_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T19:18:12.920841+00:00
 -- url     : https://prove2.me/theorems/99a56335-4889-41c9-aee7-e54be4fe9d0a

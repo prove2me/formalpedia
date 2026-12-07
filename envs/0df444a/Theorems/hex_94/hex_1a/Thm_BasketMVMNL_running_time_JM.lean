@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_1a.Thm_BasketMVMNL_running_time_JM
 -- name    : BasketMVMNL.running_time_JM
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:32:01.654985+00:00
 -- url     : https://prove2.me/theorems/941ac093-f28c-4e80-ab01-e229879df544
 -- title:

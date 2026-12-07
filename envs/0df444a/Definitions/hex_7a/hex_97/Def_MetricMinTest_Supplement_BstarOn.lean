@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_97.Def_MetricMinTest_Supplement_BstarOn
 -- name    : MetricMinTest_Supplement_BstarOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:27:15.850202+00:00
 -- url     : https://prove2.me/theorems/7a97b602-795a-4d31-b3d9-9c6a9ac533de
 -- title:

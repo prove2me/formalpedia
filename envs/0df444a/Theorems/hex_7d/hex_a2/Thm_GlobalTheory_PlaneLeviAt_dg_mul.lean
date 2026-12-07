@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_a2.Thm_GlobalTheory_PlaneLeviAt_dg_mul
 -- name    : GlobalTheory.PlaneLeviAt.dg_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:17.231252+00:00
 -- url     : https://prove2.me/theorems/7da2e05a-39a8-53eb-a673-d8a497228018

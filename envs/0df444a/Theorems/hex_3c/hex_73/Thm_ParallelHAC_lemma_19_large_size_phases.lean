@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_73.Thm_ParallelHAC_lemma_19_large_size_phases
 -- name    : ParallelHAC.lemma_19_large_size_phases
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:42.720077+00:00
 -- url     : https://prove2.me/theorems/3c730610-88c0-4be2-913c-3b3c046e55fd
 -- title:

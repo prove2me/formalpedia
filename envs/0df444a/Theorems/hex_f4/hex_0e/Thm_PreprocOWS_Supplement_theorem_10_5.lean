@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_0e.Thm_PreprocOWS_Supplement_theorem_10_5
 -- name    : PreprocOWS.Supplement.theorem_10_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:16:37.570223+00:00
 -- url     : https://prove2.me/theorems/f40e6046-e1f0-4033-b2b3-65d9aef7bbff
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_9a.Def_WildeQIT_Wiretap_prodWiretap
 -- name    : WildeQIT_Wiretap_prodWiretap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:37.77441+00:00
 -- url     : https://prove2.me/theorems/299acfbb-63d7-476e-8cff-c8557b540e3d
 -- title:

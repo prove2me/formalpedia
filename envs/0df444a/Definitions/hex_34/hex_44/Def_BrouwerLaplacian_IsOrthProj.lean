@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_44.Def_BrouwerLaplacian_IsOrthProj
 -- name    : BrouwerLaplacian_IsOrthProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:22.430825+00:00
 -- url     : https://prove2.me/theorems/3444d1a5-4ec9-4fa5-8ab9-14a905d815e5
 -- title:

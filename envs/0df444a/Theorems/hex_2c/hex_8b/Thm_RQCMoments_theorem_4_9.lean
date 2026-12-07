@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_8b.Thm_RQCMoments_theorem_4_9
 -- name    : RQCMoments.theorem_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:13:58.298946+00:00
 -- url     : https://prove2.me/theorems/2c8b4511-45e6-46ce-b819-2ea289db422c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_70.Thm_MinSumFPT_lemma_15
 -- name    : MinSumFPT.lemma_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:21:09.581424+00:00
 -- url     : https://prove2.me/theorems/fb7001e0-ce52-446a-9a50-a0dc06801725
 -- title:

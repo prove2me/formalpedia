@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_15.Def_SkipListConc_Supplement_benchSum
 -- name    : SkipListConc_Supplement_benchSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:47:58.332889+00:00
 -- url     : https://prove2.me/theorems/2b15ae14-a2b6-4ab4-9919-e7bb66b37d32
 -- title:

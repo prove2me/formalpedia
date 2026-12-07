@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_09.Def_SecondBestMatch_IsSBFeasible
 -- name    : SecondBestMatch_IsSBFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:21:03.702392+00:00
 -- url     : https://prove2.me/theorems/be09a7a6-35f1-460a-a057-0bd705b03e7f
 -- title:

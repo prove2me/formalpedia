@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_da.Thm_GlobalTheory_BCT_UnitStable_adjt_add
 -- name    : GlobalTheory.BCT.UnitStable.adjt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:41.684487+00:00
 -- url     : https://prove2.me/theorems/7eda9a09-f880-5d88-968c-018b3f36eb45

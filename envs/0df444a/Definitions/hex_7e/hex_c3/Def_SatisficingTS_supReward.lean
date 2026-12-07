@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_c3.Def_SatisficingTS_supReward
 -- name    : SatisficingTS_supReward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:00.012601+00:00
 -- url     : https://prove2.me/theorems/7ec323ee-6e90-4772-b5e5-e8337e86231e
 -- title:

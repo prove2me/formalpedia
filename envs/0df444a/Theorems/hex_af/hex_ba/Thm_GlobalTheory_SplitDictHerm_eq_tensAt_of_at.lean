@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ba.Thm_GlobalTheory_SplitDictHerm_eq_tensAt_of_at
 -- name    : GlobalTheory.SplitDictHerm.eq_tensAt_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:15:34.11087+00:00
 -- url     : https://prove2.me/theorems/afba1948-d1d1-53ec-b993-3a9e812b603f

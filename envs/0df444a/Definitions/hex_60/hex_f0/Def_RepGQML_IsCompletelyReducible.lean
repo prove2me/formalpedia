@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_f0.Def_RepGQML_IsCompletelyReducible
 -- name    : RepGQML_IsCompletelyReducible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:10.747102+00:00
 -- url     : https://prove2.me/theorems/60f0ab56-bf15-4cbe-96e9-14e1b93f3bfd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_a0.Thm_MCPoise_Supplement_theorem_1_2
 -- name    : MCPoise.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:15:49.55385+00:00
 -- url     : https://prove2.me/theorems/35a0666e-a805-4b8b-9e12-8223e8f0fc2b
 -- title:

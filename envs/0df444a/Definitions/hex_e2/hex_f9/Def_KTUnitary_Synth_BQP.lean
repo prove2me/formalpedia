@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_f9.Def_KTUnitary_Synth_BQP
 -- name    : KTUnitary_Synth_BQP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:32:10.323642+00:00
 -- url     : https://prove2.me/theorems/e2f9e876-94a1-4f37-b1f6-118db9bfe870
 -- title:

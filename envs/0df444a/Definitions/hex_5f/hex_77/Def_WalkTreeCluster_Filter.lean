@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_77.Def_WalkTreeCluster_Filter
 -- name    : WalkTreeCluster_Filter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:48:42.711541+00:00
 -- url     : https://prove2.me/theorems/5f774b76-3823-486a-a5fb-58f03d18f261
 -- title:

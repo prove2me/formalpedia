@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_41.Def_FewExperts_Supplement_privHedgeAt
 -- name    : FewExperts_Supplement_privHedgeAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:52:32.53147+00:00
 -- url     : https://prove2.me/theorems/13415f0a-7aca-43e7-a691-d89267dcd793
 -- title:

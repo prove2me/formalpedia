@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ef.Thm_GlobalTheory_ThK_IntV_HypRatPt_exists_unip_rat_coA_hyp
 -- name    : GlobalTheory.ThK.IntV.HypRatPt.exists_unip_rat_coA_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:53:05.905656+00:00
 -- url     : https://prove2.me/theorems/2fef5ef5-e6e9-57fb-9d45-5aea4e64a867

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_cf.Thm_ExitGamePrivate_lemma_4_13
 -- name    : ExitGamePrivate.lemma_4_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:38.571686+00:00
 -- url     : https://prove2.me/theorems/decf0b89-3406-4b18-a650-d66d779f0c76
 -- title:

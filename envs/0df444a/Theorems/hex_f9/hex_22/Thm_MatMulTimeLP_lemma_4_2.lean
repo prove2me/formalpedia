@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_22.Thm_MatMulTimeLP_lemma_4_2
 -- name    : MatMulTimeLP.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:50:27.709207+00:00
 -- url     : https://prove2.me/theorems/f922fd96-015c-4675-9e1b-d9cfffa9544d
 -- title:

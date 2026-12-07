@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_8e.Thm_EulerianLE_Supplement_theorem_38
 -- name    : EulerianLE.Supplement.theorem_38
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:19:23.383569+00:00
 -- url     : https://prove2.me/theorems/0a8ed7a1-c1f7-4de0-abd7-3ac2e7458d8e
 -- title:

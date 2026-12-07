@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_b8.Thm_BiasVarianceMinimax_errors_negligible_81_82
 -- name    : BiasVarianceMinimax.errors_negligible_81_82
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:33.976723+00:00
 -- url     : https://prove2.me/theorems/dab8f473-c2cf-45ab-8e1f-9d62cf801b74
 -- title:

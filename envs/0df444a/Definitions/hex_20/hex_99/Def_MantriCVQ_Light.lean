@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_99.Def_MantriCVQ_Light
 -- name    : MantriCVQ_Light
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:48.174751+00:00
 -- url     : https://prove2.me/theorems/2099e719-87b3-41ea-b338-7de8ae85730b
 -- title:

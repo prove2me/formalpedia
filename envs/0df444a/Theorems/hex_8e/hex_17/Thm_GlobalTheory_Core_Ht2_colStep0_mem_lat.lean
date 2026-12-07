@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_17.Thm_GlobalTheory_Core_Ht2_colStep0_mem_lat
 -- name    : GlobalTheory.Core.Ht2.colStep0_mem_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:23.489971+00:00
 -- url     : https://prove2.me/theorems/8e17d9b7-93b9-5301-a8d0-1bdbca289c67

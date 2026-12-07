@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_54.Def_WeightedCongestionBR_phiPoly
 -- name    : WeightedCongestionBR_phiPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:48.329561+00:00
 -- url     : https://prove2.me/theorems/f6544e99-0722-4fb9-bc44-3071beeb7087
 -- title:

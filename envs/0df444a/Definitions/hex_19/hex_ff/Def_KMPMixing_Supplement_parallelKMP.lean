@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_ff.Def_KMPMixing_Supplement_parallelKMP
 -- name    : KMPMixing_Supplement_parallelKMP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:52:46.004893+00:00
 -- url     : https://prove2.me/theorems/19ff5096-129e-4ad1-8a13-6716717db18f
 -- title:

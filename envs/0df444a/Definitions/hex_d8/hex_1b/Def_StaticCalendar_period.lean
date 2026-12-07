@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_1b.Def_StaticCalendar_period
 -- name    : StaticCalendar_period
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:03.833057+00:00
 -- url     : https://prove2.me/theorems/d81bcd66-478d-4bf8-8324-4dd6e7504d7e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_71.Thm_MatchedUCLB_Supplement_theorem_D_11
 -- name    : MatchedUCLB.Supplement.theorem_D_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:59:35.68079+00:00
 -- url     : https://prove2.me/theorems/e77184fb-309b-48fa-add9-21c9bb36ba60
 -- title:

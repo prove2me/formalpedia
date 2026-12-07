@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_43.Thm_GlobalTheory_CompanionTheory_KFin_Base_hasBase_place
 -- name    : GlobalTheory.CompanionTheory.KFin.Base.hasBase_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:55.634934+00:00
 -- url     : https://prove2.me/theorems/21436fcb-a8b9-543a-9074-36a165bb4e72

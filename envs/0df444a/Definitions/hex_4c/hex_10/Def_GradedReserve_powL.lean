@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_10.Def_GradedReserve_powL
 -- name    : GradedReserve_powL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:53.795839+00:00
 -- url     : https://prove2.me/theorems/4c10fca1-902c-4d22-be74-35786d608b62
 -- title:

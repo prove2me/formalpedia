@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_5a.Thm_DynStrings_fact_4_4_local_sparsity
 -- name    : DynStrings.fact_4_4_local_sparsity
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:40.501542+00:00
 -- url     : https://prove2.me/theorems/ec5a6862-935c-412d-a354-263cc286d75f
 -- title:

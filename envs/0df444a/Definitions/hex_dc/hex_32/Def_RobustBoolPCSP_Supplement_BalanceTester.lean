@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_32.Def_RobustBoolPCSP_Supplement_BalanceTester
 -- name    : RobustBoolPCSP_Supplement_BalanceTester
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:25:47.8996+00:00
 -- url     : https://prove2.me/theorems/dc32b924-658c-4fbf-a9fe-b5cc0078b2e0
 -- title:

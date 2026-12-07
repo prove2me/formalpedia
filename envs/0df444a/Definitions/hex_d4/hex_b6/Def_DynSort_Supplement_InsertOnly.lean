@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_b6.Def_DynSort_Supplement_InsertOnly
 -- name    : DynSort_Supplement_InsertOnly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:38:05.416203+00:00
 -- url     : https://prove2.me/theorems/d4b66b07-2118-427f-a0c2-be59d84c8919
 -- title:

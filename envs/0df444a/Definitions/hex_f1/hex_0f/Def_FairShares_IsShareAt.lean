@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_0f.Def_FairShares_IsShareAt
 -- name    : FairShares_IsShareAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:36.692988+00:00
 -- url     : https://prove2.me/theorems/f10f0096-8f54-4123-a3ca-d654c0a62202
 -- title:

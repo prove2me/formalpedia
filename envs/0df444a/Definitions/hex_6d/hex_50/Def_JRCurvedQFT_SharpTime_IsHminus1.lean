@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_50.Def_JRCurvedQFT_SharpTime_IsHminus1
 -- name    : JRCurvedQFT_SharpTime_IsHminus1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:53.000529+00:00
 -- url     : https://prove2.me/theorems/6d50f3ed-3b65-476f-99f8-53456105b994
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_31.Thm_GlobalTheory_CompanionTheory_SplitSwap_hecke_tensor
 -- name    : GlobalTheory.CompanionTheory.SplitSwap.hecke_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:59.112836+00:00
 -- url     : https://prove2.me/theorems/6831e146-49ab-58a9-ba1e-a2d96a7390aa

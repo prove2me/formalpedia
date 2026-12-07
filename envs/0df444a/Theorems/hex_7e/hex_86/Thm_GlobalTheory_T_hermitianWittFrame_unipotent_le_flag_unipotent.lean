@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_86.Thm_GlobalTheory_T_hermitianWittFrame_unipotent_le_flag_unipotent
 -- name    : GlobalTheory.T.hermitianWittFrame_unipotent_le_flag_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:11:20.548419+00:00
 -- url     : https://prove2.me/theorems/7e8630da-8a71-5735-b6ad-16d5a77f25a4

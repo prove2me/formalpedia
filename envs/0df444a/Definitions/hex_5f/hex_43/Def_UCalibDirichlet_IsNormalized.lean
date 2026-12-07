@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_43.Def_UCalibDirichlet_IsNormalized
 -- name    : UCalibDirichlet_IsNormalized
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:09.608764+00:00
 -- url     : https://prove2.me/theorems/5f43677e-bedd-45d6-9101-336496dd54d2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_e2.Def_GevreyGibbsSep_LjN
 -- name    : GevreyGibbsSep_LjN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:38:53.7682+00:00
 -- url     : https://prove2.me/theorems/98e298be-3b37-4fd3-8527-508a8c810d56
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_87.Thm_GlobalTheory_T_vol_eq_mass_selfDual_rank_ge_two
 -- name    : GlobalTheory.T.vol_eq_mass_selfDual_rank_ge_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:17.828856+00:00
 -- url     : https://prove2.me/theorems/7b875005-77ad-550c-8214-4339ae4917df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_1d.Thm_GlobalTheory_PeriodicIterated_mem_ratPair_iff_ratVec
 -- name    : GlobalTheory.PeriodicIterated.mem_ratPair_iff_ratVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:12:45.356402+00:00
 -- url     : https://prove2.me/theorems/961d3ce1-0950-5777-8e2a-705c92035efb

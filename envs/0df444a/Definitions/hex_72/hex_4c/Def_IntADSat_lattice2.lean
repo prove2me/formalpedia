@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_4c.Def_IntADSat_lattice2
 -- name    : IntADSat_lattice2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:31.580179+00:00
 -- url     : https://prove2.me/theorems/724c0781-c26a-40a1-a8ed-08926671c3b1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_2d.Def_NCPComm_IPProtocol
 -- name    : NCPComm_IPProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:01:43.203368+00:00
 -- url     : https://prove2.me/theorems/5a2d95ae-4c14-4ccf-8052-5862d7b38441
 -- title:

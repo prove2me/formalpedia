@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_16.Def_PreprocOWS_Yhat
 -- name    : PreprocOWS_Yhat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:27:55.345035+00:00
 -- url     : https://prove2.me/theorems/6d1661a1-8e47-4e36-a55c-8146bfecc06b
 -- title:

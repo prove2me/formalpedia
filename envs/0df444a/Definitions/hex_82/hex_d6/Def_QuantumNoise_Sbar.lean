@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_d6.Def_QuantumNoise_Sbar
 -- name    : QuantumNoise_Sbar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:53.393803+00:00
 -- url     : https://prove2.me/theorems/82d697c6-1b05-4eee-b6f7-1d7e505b6508
 -- title:

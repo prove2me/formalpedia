@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_11.Def_BaconThesis_Commutant_lieGen
 -- name    : BaconThesis_Commutant_lieGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:36:40.9523+00:00
 -- url     : https://prove2.me/theorems/3311cfd6-c49e-4a3c-8d38-a3d7b875eb8f
 -- title:

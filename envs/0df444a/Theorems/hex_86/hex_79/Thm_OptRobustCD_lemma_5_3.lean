@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_79.Thm_OptRobustCD_lemma_5_3
 -- name    : OptRobustCD.lemma_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:52:04.171212+00:00
 -- url     : https://prove2.me/theorems/86798e85-368c-48d9-b0cf-2715c0dfa4e4
 -- title:

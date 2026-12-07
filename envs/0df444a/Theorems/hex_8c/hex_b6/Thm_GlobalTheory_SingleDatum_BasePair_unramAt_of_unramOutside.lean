@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_b6.Thm_GlobalTheory_SingleDatum_BasePair_unramAt_of_unramOutside
 -- name    : GlobalTheory.SingleDatum.BasePair.unramAt_of_unramOutside
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:59:53.870561+00:00
 -- url     : https://prove2.me/theorems/8cb6c9d6-3b36-53f3-9eb4-0809994303ff

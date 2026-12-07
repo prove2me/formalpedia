@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_0f.Def_JRCurvedQFT_SharpTime_IsRiemannianVolume
 -- name    : JRCurvedQFT_SharpTime_IsRiemannianVolume
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:34.477932+00:00
 -- url     : https://prove2.me/theorems/550fbff3-bdb9-4c58-93d9-4ebc5d08325c
 -- title:

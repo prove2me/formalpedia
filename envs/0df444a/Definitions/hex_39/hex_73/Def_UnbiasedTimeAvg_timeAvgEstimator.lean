@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_73.Def_UnbiasedTimeAvg_timeAvgEstimator
 -- name    : UnbiasedTimeAvg_timeAvgEstimator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:33.749386+00:00
 -- url     : https://prove2.me/theorems/3973719d-2044-44aa-bf46-8ee6e84ce664
 -- title:

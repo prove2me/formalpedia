@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_22.Thm_PositivityTheory_AdelicQuotientData_ShellSummation_exists_shell
 -- name    : PositivityTheory.AdelicQuotientData.ShellSummation.exists_shell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:56.480267+00:00
 -- url     : https://prove2.me/theorems/7522aa2b-80c0-5d96-97d1-58891ab6f76b

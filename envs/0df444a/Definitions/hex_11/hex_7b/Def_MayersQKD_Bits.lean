@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_7b.Def_MayersQKD_Bits
 -- name    : MayersQKD_Bits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:36.245117+00:00
 -- url     : https://prove2.me/theorems/117b49b5-cdc2-4d67-9b6a-057214ab5512
 -- title:

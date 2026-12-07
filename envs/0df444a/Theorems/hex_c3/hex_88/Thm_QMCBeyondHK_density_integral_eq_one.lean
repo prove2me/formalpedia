@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_88.Thm_QMCBeyondHK_density_integral_eq_one
 -- name    : QMCBeyondHK.density_integral_eq_one
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:13.546314+00:00
 -- url     : https://prove2.me/theorems/c3887da6-397e-4b58-ba8e-2878d3ab19a9
 -- title:

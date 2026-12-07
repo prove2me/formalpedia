@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_15.Def_MayersBC_kolmogorov
 -- name    : MayersBC_kolmogorov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:55.102438+00:00
 -- url     : https://prove2.me/theorems/d815becb-cd7e-418e-9b08-7c51fdb11261
 -- title:

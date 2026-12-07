@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_52.Def_MaxCompForest_slowCount
 -- name    : MaxCompForest_slowCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:08.05872+00:00
 -- url     : https://prove2.me/theorems/d252c034-016d-48e4-b3f1-e1eb9406e012
 -- title:

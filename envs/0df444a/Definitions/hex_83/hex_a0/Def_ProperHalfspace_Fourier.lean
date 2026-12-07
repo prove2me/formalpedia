@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_a0.Def_ProperHalfspace_Fourier
 -- name    : ProperHalfspace_Fourier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:01:44.34443+00:00
 -- url     : https://prove2.me/theorems/83a034b1-a528-4b3c-b25b-cbcab2478dc9
 -- title:

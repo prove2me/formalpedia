@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_74.Def_PLIAG_optSet
 -- name    : PLIAG_optSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:28:28.156291+00:00
 -- url     : https://prove2.me/theorems/2f7404ad-02ff-416e-ac4c-1a6348b43c35
 -- title:

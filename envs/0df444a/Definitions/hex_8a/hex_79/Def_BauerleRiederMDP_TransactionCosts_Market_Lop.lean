@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_79.Def_BauerleRiederMDP_TransactionCosts_Market_Lop
 -- name    : BauerleRiederMDP_TransactionCosts_Market_Lop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:26:01.787251+00:00
 -- url     : https://prove2.me/theorems/8a797885-f218-4508-a2d8-359a6df1c752
 -- title:

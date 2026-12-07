@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_79.Thm_GlobalTheory_TowU_FourWeyl_lintegral_sq_eq
 -- name    : GlobalTheory.TowU.FourWeyl.lintegral_sq_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:46.733427+00:00
 -- url     : https://prove2.me/theorems/8879dd0c-a134-5247-b016-3da51d67381d

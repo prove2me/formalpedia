@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_3d.Thm_ArbLindbladLearn_corollary_4_7
 -- name    : ArbLindbladLearn.corollary_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:30:05.793173+00:00
 -- url     : https://prove2.me/theorems/473d2804-e1c0-43dd-869b-182311b8a21e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_a5.Def_ZKSheafPCP_RSIndex
 -- name    : ZKSheafPCP_RSIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:14:51.574903+00:00
 -- url     : https://prove2.me/theorems/d6a5b1e8-1e26-46de-a4ac-d92688fcafb9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_48.Def_CombOpt_TutteBerge_Multigraph_deficiency
 -- name    : CombOpt_TutteBerge_Multigraph_deficiency
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:54.647919+00:00
 -- url     : https://prove2.me/theorems/4b48ca77-1536-4891-b35b-a91bfe3f9995
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_cb.Thm_RobersonCx_lemma_15
 -- name    : RobersonCx.lemma_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:00.268466+00:00
 -- url     : https://prove2.me/theorems/90cb53c3-0709-4117-9bae-d2c3816e5707
 -- title:

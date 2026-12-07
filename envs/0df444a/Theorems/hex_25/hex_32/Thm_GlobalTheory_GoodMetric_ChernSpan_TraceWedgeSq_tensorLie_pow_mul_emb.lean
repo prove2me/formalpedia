@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_32.Thm_GlobalTheory_GoodMetric_ChernSpan_TraceWedgeSq_tensorLie_pow_mul_emb
 -- name    : GlobalTheory.GoodMetric.ChernSpan.TraceWedgeSq.tensorLie_pow_mul_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:26.925985+00:00
 -- url     : https://prove2.me/theorems/2532ec92-3c0c-5fde-a22c-048db065493f

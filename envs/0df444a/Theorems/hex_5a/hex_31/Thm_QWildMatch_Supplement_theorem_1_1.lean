@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_31.Thm_QWildMatch_Supplement_theorem_1_1
 -- name    : QWildMatch.Supplement.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:21:36.050047+00:00
 -- url     : https://prove2.me/theorems/5a31fa54-3aeb-48c0-b628-fe57260f9d6e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e4.Thm_GlobalTheory_RowTransport_rho_smul
 -- name    : GlobalTheory.RowTransport.rho_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:03.878473+00:00
 -- url     : https://prove2.me/theorems/2de48c1f-94ac-5a33-b519-2e519b035265

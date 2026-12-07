@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_ac.Def_GradedReserve_Supplement_lpMech
 -- name    : GradedReserve_Supplement_lpMech
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:39:20.783479+00:00
 -- url     : https://prove2.me/theorems/5fac971e-85e3-4205-9e96-9251bb57441e
 -- title:

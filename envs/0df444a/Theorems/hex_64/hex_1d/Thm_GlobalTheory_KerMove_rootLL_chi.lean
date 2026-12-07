@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_1d.Thm_GlobalTheory_KerMove_rootLL_chi
 -- name    : GlobalTheory.KerMove.rootLL_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:22.453251+00:00
 -- url     : https://prove2.me/theorems/641d7989-b8bb-5b8e-8489-536a5cbbf327

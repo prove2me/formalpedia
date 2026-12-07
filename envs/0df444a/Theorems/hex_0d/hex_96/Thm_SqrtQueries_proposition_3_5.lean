@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_96.Thm_SqrtQueries_proposition_3_5
 -- name    : SqrtQueries.proposition_3_5
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:31:35.977805+00:00
 -- url     : https://prove2.me/theorems/0d96a59b-63ff-48bf-9577-f89caa500b45
 -- title:

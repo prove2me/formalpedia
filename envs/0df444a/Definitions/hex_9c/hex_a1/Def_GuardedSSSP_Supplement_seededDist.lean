@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_a1.Def_GuardedSSSP_Supplement_seededDist
 -- name    : GuardedSSSP_Supplement_seededDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:18:59.544182+00:00
 -- url     : https://prove2.me/theorems/9ca1128a-a970-4309-8ff2-209ea797a4b2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_16.Def_NondualOpt_histPrefix
 -- name    : NondualOpt_histPrefix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:42.973206+00:00
 -- url     : https://prove2.me/theorems/4b161ad4-3d31-4c13-81bb-f39348ff1370
 -- title:

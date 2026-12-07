@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_06.Thm_GlobalTheory_ThK_coneFinInt_lin
 -- name    : GlobalTheory.ThK.coneFinInt_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:09.061691+00:00
 -- url     : https://prove2.me/theorems/4d06070a-2f41-5233-ac8d-4583ddd8cdc8

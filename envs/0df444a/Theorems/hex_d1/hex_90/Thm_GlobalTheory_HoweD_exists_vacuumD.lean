@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_90.Thm_GlobalTheory_HoweD_exists_vacuumD
 -- name    : GlobalTheory.HoweD.exists_vacuumD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:26:01.315177+00:00
 -- url     : https://prove2.me/theorems/d1906e69-0242-599a-8050-94d60bfbe3f0

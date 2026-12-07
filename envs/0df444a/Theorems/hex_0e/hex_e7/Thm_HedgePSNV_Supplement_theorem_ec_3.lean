@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_e7.Thm_HedgePSNV_Supplement_theorem_ec_3
 -- name    : HedgePSNV.Supplement.theorem_ec_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:59:38.876637+00:00
 -- url     : https://prove2.me/theorems/0ee77398-5f10-445c-bf47-05309a0b2a18
 -- title:

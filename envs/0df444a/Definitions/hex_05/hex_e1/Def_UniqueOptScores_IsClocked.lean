@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_e1.Def_UniqueOptScores_IsClocked
 -- name    : UniqueOptScores_IsClocked
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:53.863171+00:00
 -- url     : https://prove2.me/theorems/05e1c1aa-dfb6-4598-b7ea-f45ae8388658
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_d1.Def_ROLDescent_facetMass
 -- name    : ROLDescent_facetMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:05.476378+00:00
 -- url     : https://prove2.me/theorems/84d115db-0933-43ab-9901-a43c257afe90
 -- title:

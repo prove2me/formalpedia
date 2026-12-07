@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_e8.Def_PCNonBool_ppHighOn
 -- name    : PCNonBool_ppHighOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:32:47.966938+00:00
 -- url     : https://prove2.me/theorems/18e8d888-ae36-4cdf-aad2-4a45fe29a24f
 -- title:

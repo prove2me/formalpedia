@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_f1.Thm_GeoQAC_lemma_3_9
 -- name    : GeoQAC.lemma_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:27.569398+00:00
 -- url     : https://prove2.me/theorems/3cf1921d-9747-4eb2-b859-6c472fa5819c
 -- title:

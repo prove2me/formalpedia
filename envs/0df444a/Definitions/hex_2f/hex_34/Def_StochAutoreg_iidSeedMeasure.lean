@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_34.Def_StochAutoreg_iidSeedMeasure
 -- name    : StochAutoreg_iidSeedMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:11:48.008206+00:00
 -- url     : https://prove2.me/theorems/2f34b33d-1892-463e-958f-926f5f3a3b1b
 -- title:

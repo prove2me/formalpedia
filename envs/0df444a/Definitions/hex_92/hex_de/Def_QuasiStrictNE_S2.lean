@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_de.Def_QuasiStrictNE_S2
 -- name    : QuasiStrictNE_S2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:09:46.850968+00:00
 -- url     : https://prove2.me/theorems/92de053d-08a7-4aba-9fe4-6bd36783a333
 -- title:

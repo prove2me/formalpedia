@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_d5.Thm_GlobalTheory_DefPt_ReadsPt_mem_cusp_of_sec
 -- name    : GlobalTheory.DefPt.ReadsPt.mem_cusp_of_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:44:33.293234+00:00
 -- url     : https://prove2.me/theorems/8ed5b03b-f386-5604-8c8a-5c7ac5aed03e

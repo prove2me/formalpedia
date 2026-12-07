@@ -1,0 +1,59 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.WSupport.wsup
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-07T02:48:22.866534+00:00
+-- url     : https://prove2.me/submissions/824c86e5-4947-4d93-b86d-95cbc9dd9142
+
+import Mathlib
+import Definitions.hex_50.hex_6b.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_KFiniteThetaLifts_PureThetaTransfer_ConstantTermModerateGrowth
+import Definitions.hex_01.hex_ac.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsFinsetFinAtMemIntegralGL
+import Definitions.hex_12.hex_15.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_StandardSphericalNumberField
+import Definitions.hex_cf.hex_8e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FieldSphericalVectorTheta
+import Definitions.hex_91.hex_e1.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitSphericalVectorTheta
+import Definitions.hex_75.hex_bc.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FieldWeilMaxCompactFixedVector
+import Definitions.hex_39.hex_bc.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FieldInducedMaxCompactVector
+import Definitions.hex_b2.hex_11.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NormalizedUnramifiedHypothesis
+import Definitions.hex_77.hex_4a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WeilModulusHypothesis
+import Definitions.hex_22.hex_c3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WeilInducedRepresentationHypothesisStatement
+import Definitions.hex_45.hex_b4.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnramifiedNormalizationLambda
+import Definitions.hex_79.hex_eb.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerSupportProperty
+import Theorems.hex_b0.hex_39.Thm_GlobalTheory_CompanionTheory_WSupport_wsup_of_stdsph
+import Theorems.hex_01.hex_5a.Thm_GlobalTheory_CompanionTheory_LamUnr_lamU
+import Theorems.hex_67.hex_d0.Thm_GlobalTheory_CompanionTheory_NormModulus_wMod
+import Theorems.hex_90.hex_68.Thm_GlobalTheory_CompanionTheory_PiKFUnr_pikf
+import Theorems.hex_a3.hex_b5.Thm_GlobalTheory_CompanionTheory_RwKF_rwkf
+import Theorems.hex_e3.hex_dd.Thm_GlobalTheory_CompanionTheory_SphFUnr_sphf
+import Theorems.hex_8e.hex_db.Thm_GlobalTheory_CompanionTheory_SphTheta_SplitSph_sphs_direct
+import Theorems.hex_ed.hex_83.Thm_GlobalTheory_CompanionTheory_StdSphOf_stdsph
+import Theorems.hex_9f.hex_7c.Thm_GlobalTheory_CompanionTheory_UnitNormUnr_normU
+import Theorems.hex_18.hex_69.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ClassZetaValuationBounds_ToricDenominatorLevel_exact
+import Theorems.hex_34.hex_b6.Thm_GlobalTheory_T_weil_induced_representation_hypothesis
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain MeasureTheory GroundTheory.Global GroundTheory.LocalField GroundTheory.Automorphic Ad3 Ad3.K Ad3.K.QuadraticBaseChangeGL3 Ad3.K.QuadraticBaseChangeGL3.Th
+open GroundTheory.Automorphic.GodementSection (localChar)
+open GroundTheory.Automorphic.Reduction (finAt infAt maxCompact)
+open GroundTheory.Automorphic.GLnLocal (integralGL)
+open GroundTheory.Global.AdicLiesOver
+open Ad3.R (G2 Jd md KA LInv IsLoc2 pt pri dia2)
+open scoped NumberField.AdeleRing ValuativeRel
+noncomputable section
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.WSupport
+variable {K : Type} [Field K] [NumberField K]
+namespace GlobalTheory.CompanionTheory.WSupport
+theorem _root_.solution : ∀ (K : Type) [Field K] [NumberField K], Ad3.K.QuadraticBaseChangeGL3.Th.WSUP K := by
+  intro K _ _
+  have hN := GlobalTheory.CompanionTheory.UnitNormUnr.normU
+  have hF : Ad3.K.QuadraticBaseChangeGL3.Th.SPHF := GlobalTheory.CompanionTheory.SphFUnr.sphf GlobalTheory.T.weil_induced_representation_hypothesis
+    (GlobalTheory.CompanionTheory.PiKFUnr.pikf GlobalTheory.CompanionTheory.RwKF.rwkf GlobalTheory.CompanionTheory.NormModulus.wMod hN) hN
+  exact wsup_of_stdsph (GlobalTheory.CompanionTheory.StdSphOf.stdsph K hF GlobalTheory.CompanionTheory.SphTheta.SplitSph.sphs_direct
+    (GlobalTheory.CompanionTheory.LamUnr.lamU hN) hN)
+end GlobalTheory.CompanionTheory.WSupport

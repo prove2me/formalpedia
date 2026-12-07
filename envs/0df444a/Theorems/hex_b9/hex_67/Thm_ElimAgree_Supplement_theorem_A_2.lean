@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_67.Thm_ElimAgree_Supplement_theorem_A_2
 -- name    : ElimAgree.Supplement.theorem_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:41:00.488803+00:00
 -- url     : https://prove2.me/theorems/b9676801-b4a2-48f2-8527-5cf2a3daf0aa
 -- title:

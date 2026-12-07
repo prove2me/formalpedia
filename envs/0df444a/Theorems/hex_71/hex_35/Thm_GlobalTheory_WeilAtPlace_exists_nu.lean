@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_35.Thm_GlobalTheory_WeilAtPlace_exists_nu
 -- name    : GlobalTheory.WeilAtPlace.exists_nu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:08.440339+00:00
 -- url     : https://prove2.me/theorems/713571fb-8f64-5288-8fed-83497b8150b3

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_6b.Def_RankingCertGap_Supplement_Objects
 -- name    : RankingCertGap_Supplement_Objects
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:56:33.18854+00:00
 -- url     : https://prove2.me/theorems/516bbfa9-0ab5-43ac-a950-9b961d6f809c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_31.Thm_AdaOGD_proposition_3_4
 -- name    : AdaOGD.proposition_3_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:07.830689+00:00
 -- url     : https://prove2.me/theorems/dc31e351-fa7e-4694-948b-63bd7137d878
 -- title:

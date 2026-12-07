@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_f7.Thm_IsotropicSpin_eq_14
 -- name    : IsotropicSpin.eq_14
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:36.140365+00:00
 -- url     : https://prove2.me/theorems/9af76c6f-691c-49fb-9f8d-6f5d2df060e2
 -- title:

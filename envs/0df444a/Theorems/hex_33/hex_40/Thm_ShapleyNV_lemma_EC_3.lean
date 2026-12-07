@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_40.Thm_ShapleyNV_lemma_EC_3
 -- name    : ShapleyNV.lemma_EC_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:52:57.782422+00:00
 -- url     : https://prove2.me/theorems/3340b9ec-f449-4323-a583-fe672beb923f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_3b.Thm_FOMCMonDep_lemma_13_1
 -- name    : FOMCMonDep.lemma_13_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:20.444281+00:00
 -- url     : https://prove2.me/theorems/383b21c8-b447-432b-bd1d-85169e0d2c0e
 -- title:

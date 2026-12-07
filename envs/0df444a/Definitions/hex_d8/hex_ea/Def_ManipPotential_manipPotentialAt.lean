@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_ea.Def_ManipPotential_manipPotentialAt
 -- name    : ManipPotential_manipPotentialAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:29.680463+00:00
 -- url     : https://prove2.me/theorems/d8eab0dd-be0b-48d4-ab15-c6a53297ddba
 -- title:

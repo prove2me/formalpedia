@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f9.Thm_GlobalTheory_MomOneGap_moment_one_gap
 -- name    : GlobalTheory.MomOneGap.moment_one_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:18:53.636984+00:00
 -- url     : https://prove2.me/theorems/eff9d34f-c33a-56ef-ba6e-42d7fb211954

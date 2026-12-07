@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_53.Thm_GlobalTheory_T_crystallinePoints_saturatedOrdinaryIdeal_artinian
 -- name    : GlobalTheory.T.crystallinePoints_saturatedOrdinaryIdeal_artinian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:55.536998+00:00
 -- url     : https://prove2.me/theorems/595373a6-fe6e-5dc8-9b13-62162416708f

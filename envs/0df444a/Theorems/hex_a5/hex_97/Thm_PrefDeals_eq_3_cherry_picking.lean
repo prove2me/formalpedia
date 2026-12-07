@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_97.Thm_PrefDeals_eq_3_cherry_picking
 -- name    : PrefDeals.eq_3_cherry_picking
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:20.225513+00:00
 -- url     : https://prove2.me/theorems/a597200e-9f53-4e2b-979c-680cc4dfff23
 -- title:

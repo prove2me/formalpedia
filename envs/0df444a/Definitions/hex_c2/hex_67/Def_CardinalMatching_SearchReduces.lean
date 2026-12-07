@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_67.Def_CardinalMatching_SearchReduces
 -- name    : CardinalMatching_SearchReduces
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:51.736989+00:00
 -- url     : https://prove2.me/theorems/c2674294-d341-4344-9085-a74f1c3928f4
 -- title:

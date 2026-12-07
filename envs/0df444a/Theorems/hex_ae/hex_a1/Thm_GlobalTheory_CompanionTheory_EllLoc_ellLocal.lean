@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a1.Thm_GlobalTheory_CompanionTheory_EllLoc_ellLocal
 -- name    : GlobalTheory.CompanionTheory.EllLoc.ellLocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:23:13.296003+00:00
 -- url     : https://prove2.me/theorems/aea1bda9-b107-5e44-b747-7bef7da8279e

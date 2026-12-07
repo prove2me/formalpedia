@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_19.Def_AgnosticTNS_encLS
 -- name    : AgnosticTNS_encLS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:20.676199+00:00
 -- url     : https://prove2.me/theorems/5c198f25-ff17-4a05-980c-fc03a2f7a754
 -- title:

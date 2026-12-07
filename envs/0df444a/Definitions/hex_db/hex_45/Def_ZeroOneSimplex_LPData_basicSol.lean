@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_45.Def_ZeroOneSimplex_LPData_basicSol
 -- name    : ZeroOneSimplex_LPData_basicSol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:58.922991+00:00
 -- url     : https://prove2.me/theorems/db450861-0c86-47ab-b7b0-db031678ca7f
 -- title:

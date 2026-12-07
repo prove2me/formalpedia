@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_73.Def_AvoidPlast_Supplement_strOf
 -- name    : AvoidPlast_Supplement_strOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:59:10.293027+00:00
 -- url     : https://prove2.me/theorems/f1739c36-f650-4e69-8b6a-0599377ce748
 -- title:

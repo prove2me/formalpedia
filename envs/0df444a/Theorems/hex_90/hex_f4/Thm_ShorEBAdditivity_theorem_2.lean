@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_f4.Thm_ShorEBAdditivity_theorem_2
 -- name    : ShorEBAdditivity.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:19:56.748653+00:00
 -- url     : https://prove2.me/theorems/90f4bf7a-08e6-430a-851f-89727623bad1
 -- title:

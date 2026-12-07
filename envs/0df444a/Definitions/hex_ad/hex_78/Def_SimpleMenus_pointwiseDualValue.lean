@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_78.Def_SimpleMenus_pointwiseDualValue
 -- name    : SimpleMenus_pointwiseDualValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:44.262637+00:00
 -- url     : https://prove2.me/theorems/ad785670-9ffb-4662-b639-9dabd99e8399
 -- title:

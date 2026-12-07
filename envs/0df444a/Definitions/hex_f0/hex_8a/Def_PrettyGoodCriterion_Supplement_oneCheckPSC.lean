@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_8a.Def_PrettyGoodCriterion_Supplement_oneCheckPSC
 -- name    : PrettyGoodCriterion_Supplement_oneCheckPSC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:31:43.795202+00:00
 -- url     : https://prove2.me/theorems/f08a7fd5-363b-4908-b60d-5ef33aa0f6c9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_0c.Thm_MultiUnitProphet_balancing_price_exists
 -- name    : MultiUnitProphet.balancing_price_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:08.959466+00:00
 -- url     : https://prove2.me/theorems/4f0ca44a-c22a-4553-b2f8-4f0eae0e78d5
 -- title:

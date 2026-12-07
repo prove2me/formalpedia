@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_46.Thm_GlobalTheory_BCT_UnitInert_eventually_separable
 -- name    : GlobalTheory.BCT.UnitInert.eventually_separable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:07:17.980065+00:00
 -- url     : https://prove2.me/theorems/c946f96f-d0c5-5eaa-8997-f4f73df08351

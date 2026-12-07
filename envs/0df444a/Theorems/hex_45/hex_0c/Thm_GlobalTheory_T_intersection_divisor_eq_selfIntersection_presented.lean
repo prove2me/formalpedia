@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_0c.Thm_GlobalTheory_T_intersection_divisor_eq_selfIntersection_presented
 -- name    : GlobalTheory.T.intersection_divisor_eq_selfIntersection_presented
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:34.656958+00:00
 -- url     : https://prove2.me/theorems/450c3a4e-c124-536c-8937-302ef7805fd9

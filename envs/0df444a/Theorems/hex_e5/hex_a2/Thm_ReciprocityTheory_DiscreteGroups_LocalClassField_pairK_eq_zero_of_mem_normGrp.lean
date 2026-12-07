@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_a2.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_pairK_eq_zero_of_mem_normGrp
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_eq_zero_of_mem_normGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:02.380116+00:00
 -- url     : https://prove2.me/theorems/e5a29b6e-7551-539e-865d-88074931ef4c

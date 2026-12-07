@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_77.Def_PolygonPack_placedUV
 -- name    : PolygonPack_placedUV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:25.603855+00:00
 -- url     : https://prove2.me/theorems/3477b307-2264-4261-8b16-e95d0ec9f344
 -- title:

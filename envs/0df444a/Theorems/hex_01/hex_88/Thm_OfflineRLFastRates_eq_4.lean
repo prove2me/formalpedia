@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_88.Thm_OfflineRLFastRates_eq_4
 -- name    : OfflineRLFastRates.eq_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:23.69147+00:00
 -- url     : https://prove2.me/theorems/01888cd7-39e0-4f02-90b4-52d8c8b122f1
 -- title:

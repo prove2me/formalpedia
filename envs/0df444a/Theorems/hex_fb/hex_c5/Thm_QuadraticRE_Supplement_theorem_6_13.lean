@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_c5.Thm_QuadraticRE_Supplement_theorem_6_13
 -- name    : QuadraticRE.Supplement.theorem_6_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:57:21.833207+00:00
 -- url     : https://prove2.me/theorems/fbc5cabe-042b-4cf9-b228-c4180c5548f1
 -- title:

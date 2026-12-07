@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_00.Thm_GlobalTheory_Mem_Col2_TC_StepZero_lvSame_zero
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.lvSame_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:44.533256+00:00
 -- url     : https://prove2.me/theorems/000094da-a59c-5de3-8b84-f20f6f4155b6

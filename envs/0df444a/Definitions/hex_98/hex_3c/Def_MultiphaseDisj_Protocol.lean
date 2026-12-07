@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_3c.Def_MultiphaseDisj_Protocol
 -- name    : MultiphaseDisj_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:27.123045+00:00
 -- url     : https://prove2.me/theorems/983c9ddf-3752-49d1-9081-3938334d0b0d
 -- title:

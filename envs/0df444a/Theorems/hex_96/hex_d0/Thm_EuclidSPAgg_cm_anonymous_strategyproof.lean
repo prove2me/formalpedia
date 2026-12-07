@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_d0.Thm_EuclidSPAgg_cm_anonymous_strategyproof
 -- name    : EuclidSPAgg.cm_anonymous_strategyproof
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:43:25.266203+00:00
 -- url     : https://prove2.me/theorems/96d0b3f8-bf4b-46cb-bc06-520db4a899ea
 -- title:

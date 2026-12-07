@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_34.Def_UltrametricFit_avgDist
 -- name    : UltrametricFit_avgDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:56.084602+00:00
 -- url     : https://prove2.me/theorems/8f34755f-99bd-4513-ad35-222fb66f091a
 -- title:

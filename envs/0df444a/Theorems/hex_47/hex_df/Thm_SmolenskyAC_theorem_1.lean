@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_df.Thm_SmolenskyAC_theorem_1
 -- name    : SmolenskyAC.theorem_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:50:45.358836+00:00
 -- url     : https://prove2.me/theorems/47dfbdec-abd2-47c5-b250-3f7d872fedd6
 -- title:

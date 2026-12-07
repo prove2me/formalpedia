@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_28.Def_DivideChooseBayes_iterationCount
 -- name    : DivideChooseBayes_iterationCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:48.744119+00:00
 -- url     : https://prove2.me/theorems/aa28f6a1-be0f-4865-a0e0-fee18c48d5c5
 -- title:

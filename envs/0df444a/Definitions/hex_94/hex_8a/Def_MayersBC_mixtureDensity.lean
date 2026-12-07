@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_8a.Def_MayersBC_mixtureDensity
 -- name    : MayersBC_mixtureDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:55.376817+00:00
 -- url     : https://prove2.me/theorems/948a2547-a6b2-4c77-ac60-4d3d185641fe
 -- title:

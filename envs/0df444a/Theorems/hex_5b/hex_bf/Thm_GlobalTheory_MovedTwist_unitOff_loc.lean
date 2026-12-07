@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_bf.Thm_GlobalTheory_MovedTwist_unitOff_loc
 -- name    : GlobalTheory.MovedTwist.unitOff_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:56.065478+00:00
 -- url     : https://prove2.me/theorems/5bbfbaae-1414-55d1-a4af-94acfad5fcbf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_f9.Thm_GlobalTheory_FlipMatch_exists_placeIso_chars
 -- name    : GlobalTheory.FlipMatch.exists_placeIso_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:17.587616+00:00
 -- url     : https://prove2.me/theorems/bef936c1-134b-5147-b489-35023b14f4fd

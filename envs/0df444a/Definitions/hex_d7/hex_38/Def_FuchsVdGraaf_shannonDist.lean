@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_38.Def_FuchsVdGraaf_shannonDist
 -- name    : FuchsVdGraaf_shannonDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:14.500624+00:00
 -- url     : https://prove2.me/theorems/d738c4f2-3d98-43d2-be3e-2ce5361a70f7
 -- title:

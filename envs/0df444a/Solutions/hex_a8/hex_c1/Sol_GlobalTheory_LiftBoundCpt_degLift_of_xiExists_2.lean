@@ -1,0 +1,38 @@
+-- Prove2me | solution 2 for GlobalTheory.LiftBoundCpt.degLift_of_xiExists
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T17:59:56.807121+00:00
+-- url     : https://prove2.me/submissions/891beb6e-81de-4e64-88fb-2054f896f3e3
+
+import Mathlib
+import Definitions.hex_2d.hex_77.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ExistsNormBoundThreeFamilies
+import Definitions.hex_1d.hex_1e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_MemLevelZeroOfMemGroup
+import Definitions.hex_bc.hex_16.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_OnePointBasisFundamentalDomainVolume
+import Definitions.hex_95.hex_a9.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_PBGDegLift
+import Definitions.hex_d9.hex_5e.Def_Development_AbelianVarietyTheory_PublishedTheorems_BesselIntegrals_BesselXiIntegrable
+import Definitions.hex_ed.hex_3d.Def_Development_AbelianVarietyTheory_Proofs_CovolumeBounds_XiExistsOfBesselXiIntegrable
+import Definitions.hex_88.hex_36.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_IntegrableWeightNormSq
+import Definitions.hex_a0.hex_eb.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_LiftBoundOfCompactPositivity
+import Theorems.hex_48.hex_4c.Thm_GlobalTheory_LiftBoundCpt_degLift_of_liftDeg
+import Theorems.hex_6e.hex_22.Thm_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_normal_form_left_hypothesis
+import Theorems.hex_46.hex_88.Thm_Formalism_FourierDecayAlt_P_PBG_liftDegAll_of
+import Theorems.hex_c4.hex_a3.Thm_Formalism_FourierDecayAlt_P_PBG_right_average_smooth_comm
+import Theorems.hex_67.hex_77.Thm_Formalism_FourierDecayAlt_P_left_fubini_normalized_tower
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.LiftBoundCpt
+noncomputable section
+open Matrix Finset Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.PBG Formalism.REAL Formalism.QuantumDeterminants
+open scoped ComplexConjugate
+namespace GlobalTheory.LiftBoundCpt
+theorem _root_.solution (hXi : B.XiExists) : KB.DegLift :=
+  degLift_of_liftDeg hXi (liftDegAll_of left_fubini_normalized_tower LeftFubiniLemmas.normal_form_left_hypothesis right_average_smooth_comm)
+end GlobalTheory.LiftBoundCpt

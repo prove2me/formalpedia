@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_14.Thm_BenignDegen_Supplement_theorem_6_2
 -- name    : BenignDegen.Supplement.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:31:17.43564+00:00
 -- url     : https://prove2.me/theorems/9714f252-ae5e-4555-ae83-25df42336f61
 -- title:

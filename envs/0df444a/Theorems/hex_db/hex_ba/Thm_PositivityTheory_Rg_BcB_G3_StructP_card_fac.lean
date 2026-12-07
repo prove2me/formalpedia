@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ba.Thm_PositivityTheory_Rg_BcB_G3_StructP_card_fac
 -- name    : PositivityTheory.Rg.BcB.G3.StructP.card_fac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:37.481289+00:00
 -- url     : https://prove2.me/theorems/dbba7fcb-284b-5e98-a214-adaa0403119b

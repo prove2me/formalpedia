@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_8a.Def_RobustQSC_canonPath
 -- name    : RobustQSC_canonPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:48:35.886947+00:00
 -- url     : https://prove2.me/theorems/718aa70d-9e4d-416f-8d93-1a33e537dbf1
 -- title:

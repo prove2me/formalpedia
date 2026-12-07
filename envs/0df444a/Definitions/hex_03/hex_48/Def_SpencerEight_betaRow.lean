@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_48.Def_SpencerEight_betaRow
 -- name    : SpencerEight_betaRow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:38.568745+00:00
 -- url     : https://prove2.me/theorems/0348d3b6-8065-471b-85b0-7e4070df8cae
 -- title:

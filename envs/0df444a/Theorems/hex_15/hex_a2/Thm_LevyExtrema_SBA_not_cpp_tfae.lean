@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_a2.Thm_LevyExtrema_SBA_not_cpp_tfae
 -- name    : LevyExtrema.SBA.not_cpp_tfae
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:23.891847+00:00
 -- url     : https://prove2.me/theorems/15a2120f-c76b-4423-ba15-afc3eda7ef42
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_e7.Def_AvgPHETH_Game
 -- name    : AvgPHETH_Game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:25:30.972721+00:00
 -- url     : https://prove2.me/theorems/3de790e3-150f-4179-a5ba-5c2bc479c25c
 -- title:

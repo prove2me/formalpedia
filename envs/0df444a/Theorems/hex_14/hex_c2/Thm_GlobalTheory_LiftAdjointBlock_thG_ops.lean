@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c2.Thm_GlobalTheory_LiftAdjointBlock_thG_ops
 -- name    : GlobalTheory.LiftAdjointBlock.thG_ops
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:22.397838+00:00
 -- url     : https://prove2.me/theorems/14c2c745-6ed5-5ba7-b960-d7dde5fb376f

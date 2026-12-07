@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_0f.Def_ReviewProvision_prior
 -- name    : ReviewProvision_prior
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:51:22.666668+00:00
 -- url     : https://prove2.me/theorems/3f0fbad3-bb54-4b62-817c-a9973fcc8a14
 -- title:

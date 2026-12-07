@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_6e.Thm_PubFrequency_lemma_EC_5
 -- name    : PubFrequency.lemma_EC_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:38.062338+00:00
 -- url     : https://prove2.me/theorems/476e28ec-3410-4785-80f3-68c3558f1b7c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_6f.Thm_NondualOpt_proposition_28
 -- name    : NondualOpt.proposition_28
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:40.681214+00:00
 -- url     : https://prove2.me/theorems/686f2103-5fcc-43d5-b039-8a68094439e2
 -- title:

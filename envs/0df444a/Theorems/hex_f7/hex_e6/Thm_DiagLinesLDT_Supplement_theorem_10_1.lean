@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_e6.Thm_DiagLinesLDT_Supplement_theorem_10_1
 -- name    : DiagLinesLDT.Supplement.theorem_10_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:22:03.473201+00:00
 -- url     : https://prove2.me/theorems/f7e66c43-f572-4359-9385-7c7d59e624ef
 -- title:

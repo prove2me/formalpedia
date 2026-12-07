@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_62.Thm_TorchFire_TF_lemma_7_5
 -- name    : TorchFire.TF.lemma_7_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:47:31.679935+00:00
 -- url     : https://prove2.me/theorems/8662220e-cf23-4c71-9bc6-91dad09fe9be
 -- title:

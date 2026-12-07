@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_0c.Thm_MenuCostPricing_claim_B_3
 -- name    : MenuCostPricing.claim_B_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:14.116333+00:00
 -- url     : https://prove2.me/theorems/600cbee9-1b6d-4211-8f3b-38fe31a12974
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_84.Thm_GlobalTheory_FockCompactW_exists_op_of_UAt
 -- name    : GlobalTheory.FockCompactW.exists_op_of_UAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:51:55.328749+00:00
 -- url     : https://prove2.me/theorems/868484ef-b009-5b8e-bd98-03b1f8693502

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_12.Thm_OptRobustCD_lemma_9_1
 -- name    : OptRobustCD.lemma_9_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:51:46.73969+00:00
 -- url     : https://prove2.me/theorems/6512e49c-44ab-42d9-a8ea-2aa9bc3b4bef
 -- title:

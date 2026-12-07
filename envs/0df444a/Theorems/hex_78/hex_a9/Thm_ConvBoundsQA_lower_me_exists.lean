@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_a9.Thm_ConvBoundsQA_lower_me_exists
 -- name    : ConvBoundsQA.lower_me_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:58.272249+00:00
 -- url     : https://prove2.me/theorems/78a93bf4-88d4-47b7-86af-2ce283abe0e1
 -- title:

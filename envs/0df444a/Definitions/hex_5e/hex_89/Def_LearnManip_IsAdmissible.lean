@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_89.Def_LearnManip_IsAdmissible
 -- name    : LearnManip_IsAdmissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:08.401679+00:00
 -- url     : https://prove2.me/theorems/5e89fb58-5e9c-46ef-8660-a6d7584f76f2
 -- title:

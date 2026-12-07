@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_29.Def_GradSuffice_seqRad
 -- name    : GradSuffice_seqRad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:31.993022+00:00
 -- url     : https://prove2.me/theorems/7829d842-36f3-4d3d-a1ab-93fb62b83062
 -- title:

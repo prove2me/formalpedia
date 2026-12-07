@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_8d.Def_KTCenter_Instance
 -- name    : KTCenter_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:26:47.358187+00:00
 -- url     : https://prove2.me/theorems/e78ddd4f-be1d-44f7-95f3-c279fbc3e140
 -- title:

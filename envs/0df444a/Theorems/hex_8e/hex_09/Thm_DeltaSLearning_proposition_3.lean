@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_09.Thm_DeltaSLearning_proposition_3
 -- name    : DeltaSLearning.proposition_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:11:30.626568+00:00
 -- url     : https://prove2.me/theorems/8e09f439-3111-4018-80d2-2d1b02e8c642
 -- title:

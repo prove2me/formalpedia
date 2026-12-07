@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_16.Thm_EffRobustLearn_lemma_3_8
 -- name    : EffRobustLearn.lemma_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:42:05.076542+00:00
 -- url     : https://prove2.me/theorems/991641b9-8247-49fa-a7eb-a84d37627e91
 -- title:

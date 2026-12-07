@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_ca.Def_GradSuffice_DetAlg_hist
 -- name    : GradSuffice_DetAlg_hist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:07.158914+00:00
 -- url     : https://prove2.me/theorems/d3ca96cc-7d12-49a0-b2d8-17f9069ef756
 -- title:

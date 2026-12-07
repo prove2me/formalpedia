@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_3c.Def_GroupIsoPoly_Supplement_LinPrimOn
 -- name    : GroupIsoPoly_Supplement_LinPrimOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:24:22.453484+00:00
 -- url     : https://prove2.me/theorems/103c6637-62e8-4554-8e23-994c45bb9f35
 -- title:

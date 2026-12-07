@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_88.Thm_Formalism_L2_SG_Closed_RealBracket_of_rowBlock
 -- name    : Formalism.L2.SG.Closed.RealBracket_of_rowBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:15:09.774554+00:00
 -- url     : https://prove2.me/theorems/dd88f77b-ac22-5242-a6b3-fe8e294dc0b4

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_2a.Def_FeedbackSwitching_IsBalancedEstimator
 -- name    : FeedbackSwitching_IsBalancedEstimator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:41:49.231751+00:00
 -- url     : https://prove2.me/theorems/952a01a1-2572-4146-8e2f-7afdb96aec1f
 -- title:

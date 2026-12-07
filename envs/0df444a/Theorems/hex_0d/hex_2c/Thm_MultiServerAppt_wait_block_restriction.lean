@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_2c.Thm_MultiServerAppt_wait_block_restriction
 -- name    : MultiServerAppt.wait_block_restriction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:28.114281+00:00
 -- url     : https://prove2.me/theorems/0d2cd241-9f75-4a8a-afb7-28b8c0c6d5e4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_f6.Def_AvgPHETH_Supplement_EventE
 -- name    : AvgPHETH_Supplement_EventE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:57:37.85736+00:00
 -- url     : https://prove2.me/theorems/46f6522c-e3d0-43d5-9199-8c67241bd9ff
 -- title:

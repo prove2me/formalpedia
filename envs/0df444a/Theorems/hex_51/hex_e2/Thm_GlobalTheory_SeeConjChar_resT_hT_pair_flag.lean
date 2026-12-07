@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_e2.Thm_GlobalTheory_SeeConjChar_resT_hT_pair_flag
 -- name    : GlobalTheory.SeeConjChar.resT_hT_pair_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:49.89574+00:00
 -- url     : https://prove2.me/theorems/51e21a49-76c8-590f-a6aa-0a63ef5d64db

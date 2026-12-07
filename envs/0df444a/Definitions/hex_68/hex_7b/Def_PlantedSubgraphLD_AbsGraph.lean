@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_7b.Def_PlantedSubgraphLD_AbsGraph
 -- name    : PlantedSubgraphLD_AbsGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:35.820017+00:00
 -- url     : https://prove2.me/theorems/687b177e-851b-4444-99ff-c7565517e0af
 -- title:

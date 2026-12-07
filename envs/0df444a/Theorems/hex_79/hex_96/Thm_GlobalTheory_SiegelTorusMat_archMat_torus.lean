@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_96.Thm_GlobalTheory_SiegelTorusMat_archMat_torus
 -- name    : GlobalTheory.SiegelTorusMat.archMat_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:55:21.128487+00:00
 -- url     : https://prove2.me/theorems/79962c87-5643-52d8-bcbb-164a371efce5

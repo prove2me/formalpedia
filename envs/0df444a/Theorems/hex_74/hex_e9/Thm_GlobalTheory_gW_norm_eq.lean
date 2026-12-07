@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_e9.Thm_GlobalTheory_gW_norm_eq
 -- name    : GlobalTheory.gW_norm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:56:36.295787+00:00
 -- url     : https://prove2.me/theorems/74e95d5a-f50f-583e-a25e-08bb85839628

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_4b.Def_MethodFulfillment_IsLPOpt
 -- name    : MethodFulfillment_IsLPOpt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:42.641204+00:00
 -- url     : https://prove2.me/theorems/084bb33d-d824-4f0f-9085-5f872871e985
 -- title:

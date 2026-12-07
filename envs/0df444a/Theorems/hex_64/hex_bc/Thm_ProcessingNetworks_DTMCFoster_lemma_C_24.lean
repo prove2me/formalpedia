@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_bc.Thm_ProcessingNetworks_DTMCFoster_lemma_C_24
 -- name    : ProcessingNetworks.DTMCFoster.lemma_C_24
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:20.673698+00:00
 -- url     : https://prove2.me/theorems/64bc28e9-65d8-4795-b47d-a2a8311d9303
 -- title:

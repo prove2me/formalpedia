@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_0a.Thm_ErasureQTanner_chernoff_24_25
 -- name    : ErasureQTanner.chernoff_24_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:08:23.776578+00:00
 -- url     : https://prove2.me/theorems/a70abac1-e415-4289-941d-73ec026c7f5f
 -- title:

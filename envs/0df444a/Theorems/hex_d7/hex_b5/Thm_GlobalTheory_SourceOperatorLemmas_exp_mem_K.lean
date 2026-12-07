@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_b5.Thm_GlobalTheory_SourceOperatorLemmas_exp_mem_K
 -- name    : GlobalTheory.SourceOperatorLemmas.exp_mem_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:25.76766+00:00
 -- url     : https://prove2.me/theorems/d7b54e96-6da7-5631-8957-0ca4fb3fb333

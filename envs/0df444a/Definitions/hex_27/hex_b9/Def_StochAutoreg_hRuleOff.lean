@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_b9.Def_StochAutoreg_hRuleOff
 -- name    : StochAutoreg_hRuleOff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:14:37.725247+00:00
 -- url     : https://prove2.me/theorems/27b99e91-d78a-48b8-9011-65d30fd74291
 -- title:

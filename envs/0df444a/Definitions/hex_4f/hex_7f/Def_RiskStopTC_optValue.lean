@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_7f.Def_RiskStopTC_optValue
 -- name    : RiskStopTC_optValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:26.245965+00:00
 -- url     : https://prove2.me/theorems/4f7f7838-8012-448c-ab60-1752841f9b91
 -- title:

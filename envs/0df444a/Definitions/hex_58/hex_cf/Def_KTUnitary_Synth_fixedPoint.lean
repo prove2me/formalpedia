@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_cf.Def_KTUnitary_Synth_fixedPoint
 -- name    : KTUnitary_Synth_fixedPoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:44.037811+00:00
 -- url     : https://prove2.me/theorems/58cfac41-604d-4d9d-9239-b54f0f3c584a
 -- title:

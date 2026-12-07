@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_0f.Thm_OptTwoSrcExt_lemma_4_1
 -- name    : OptTwoSrcExt.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:26:42.948205+00:00
 -- url     : https://prove2.me/theorems/8d0f8491-7e3d-4af7-bab2-92683fc156fc
 -- title:

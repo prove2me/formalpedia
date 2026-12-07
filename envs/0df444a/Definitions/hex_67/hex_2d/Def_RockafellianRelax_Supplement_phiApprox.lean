@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_2d.Def_RockafellianRelax_Supplement_phiApprox
 -- name    : RockafellianRelax_Supplement_phiApprox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:13:50.171358+00:00
 -- url     : https://prove2.me/theorems/672db158-51ce-40a0-a278-ee4aa3ec1685
 -- title:

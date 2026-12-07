@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_0a.Thm_AcceptSubcube_theorem_4_1
 -- name    : AcceptSubcube.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:01:18.394235+00:00
 -- url     : https://prove2.me/theorems/d70a24ba-494a-4c90-81b5-07c790ddc637
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_ee.Def_BauerleRiederMDP_MeanRisk_valuePLambda
 -- name    : BauerleRiederMDP_MeanRisk_valuePLambda
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:28:44.432408+00:00
 -- url     : https://prove2.me/theorems/b7ee342c-64e8-4d57-9a54-47838cb9e9e9
 -- title:

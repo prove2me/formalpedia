@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_bd.Thm_QaryCVP_Supplement_theorem_5_8
 -- name    : QaryCVP.Supplement.theorem_5_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:16:07.92355+00:00
 -- url     : https://prove2.me/theorems/a0bde0c7-05fd-49d5-b339-3dd57e75b5d3
 -- title:

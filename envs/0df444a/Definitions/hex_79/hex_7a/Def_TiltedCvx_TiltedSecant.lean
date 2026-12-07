@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_7a.Def_TiltedCvx_TiltedSecant
 -- name    : TiltedCvx_TiltedSecant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:14.532587+00:00
 -- url     : https://prove2.me/theorems/797a2e75-2cb8-4dc9-bf5f-c3d269e0d88a
 -- title:

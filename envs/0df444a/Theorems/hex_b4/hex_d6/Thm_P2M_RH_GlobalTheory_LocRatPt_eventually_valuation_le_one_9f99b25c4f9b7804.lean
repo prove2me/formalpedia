@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d6.Thm_P2M_RH_GlobalTheory_LocRatPt_eventually_valuation_le_one_9f99b25c4f9b7804
 -- name    : P2M_RH_GlobalTheory_LocRatPt_eventually_valuation_le_one_9f99b25c4f9b7804
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:47.523433+00:00
 -- url     : https://prove2.me/theorems/b4d6cfd4-1b03-5578-ae43-6d0c34404e61

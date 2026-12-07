@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a2.Thm_GlobalTheory_SplitConjPar_exists_par
 -- name    : GlobalTheory.SplitConjPar.exists_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:46.869526+00:00
 -- url     : https://prove2.me/theorems/6ca2a165-ac4c-552d-ab7e-0a0b5460b486

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_4b.Thm_LockingAccInfo_lemma5_conditional_entropy_bound
 -- name    : LockingAccInfo.lemma5_conditional_entropy_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:21.827966+00:00
 -- url     : https://prove2.me/theorems/784ba658-7f2b-4ed6-a4d7-692a2470737a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_48.Def_SilverRateSC_pOf
 -- name    : SilverRateSC_pOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:44:57.508065+00:00
 -- url     : https://prove2.me/theorems/7e48ff6e-daba-47cf-baee-a9dbd68dedb3
 -- title:

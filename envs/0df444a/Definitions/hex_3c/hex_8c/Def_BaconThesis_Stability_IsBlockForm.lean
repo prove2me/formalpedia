@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_8c.Def_BaconThesis_Stability_IsBlockForm
 -- name    : BaconThesis_Stability_IsBlockForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:56.512686+00:00
 -- url     : https://prove2.me/theorems/3c8c4aa0-43c5-4aea-864d-1780fed82a8b
 -- title:

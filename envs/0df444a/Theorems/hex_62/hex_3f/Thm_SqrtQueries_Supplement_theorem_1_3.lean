@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_3f.Thm_SqrtQueries_Supplement_theorem_1_3
 -- name    : SqrtQueries.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:00:47.321657+00:00
 -- url     : https://prove2.me/theorems/623fda11-22cf-45e3-a3a8-e72225786c4e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_77.Thm_LDPSelect_table_A6
 -- name    : LDPSelect.table_A6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:57:51.733309+00:00
 -- url     : https://prove2.me/theorems/6e7713a4-1dcd-426e-84ff-731fe8b392f4
 -- title:

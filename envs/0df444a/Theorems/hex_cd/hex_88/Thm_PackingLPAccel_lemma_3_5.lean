@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_88.Thm_PackingLPAccel_lemma_3_5
 -- name    : PackingLPAccel.lemma_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:02.131519+00:00
 -- url     : https://prove2.me/theorems/cd88eff2-f672-4b78-b4ff-8a499126e056
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_c3.Def_PolygonPack_eucl
 -- name    : PolygonPack_eucl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:36.912213+00:00
 -- url     : https://prove2.me/theorems/9bc3a84f-3d98-44c2-9848-1e062684f89e
 -- title:

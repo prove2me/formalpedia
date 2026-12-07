@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_e2.Thm_GlobalTheory_InertVacEquiv_acts_schr_of_ref
 -- name    : GlobalTheory.InertVacEquiv.acts_schr_of_ref
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:45.353565+00:00
 -- url     : https://prove2.me/theorems/5fe2a251-3395-5188-a826-4d357eee5724

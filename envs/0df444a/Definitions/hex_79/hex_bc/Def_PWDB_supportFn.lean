@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_bc.Def_PWDB_supportFn
 -- name    : PWDB_supportFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:16.511204+00:00
 -- url     : https://prove2.me/theorems/79bc9fdf-f62b-4ae5-aed4-6f312148c9a0
 -- title:

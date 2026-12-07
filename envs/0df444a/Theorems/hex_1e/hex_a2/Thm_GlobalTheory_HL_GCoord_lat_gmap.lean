@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_a2.Thm_GlobalTheory_HL_GCoord_lat_gmap
 -- name    : GlobalTheory.HL.GCoord.lat_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:42.358554+00:00
 -- url     : https://prove2.me/theorems/1ea2bf53-11e3-53ba-b458-6970f8ba6dbf

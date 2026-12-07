@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_b8.Thm_GlobalTheory_Hk3_OpsRows_eq_conj
 -- name    : GlobalTheory.Hk3.OpsRows.eq_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:42.045427+00:00
 -- url     : https://prove2.me/theorems/85b8534b-e3c8-581e-84b3-e130df56a3f2

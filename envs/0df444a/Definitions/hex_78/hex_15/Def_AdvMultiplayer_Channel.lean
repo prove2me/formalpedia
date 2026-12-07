@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_15.Def_AdvMultiplayer_Channel
 -- name    : AdvMultiplayer_Channel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:03.821337+00:00
 -- url     : https://prove2.me/theorems/7815575f-6347-4844-9e1e-c33e84878390
 -- title:

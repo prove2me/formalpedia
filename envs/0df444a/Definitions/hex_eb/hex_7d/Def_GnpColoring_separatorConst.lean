@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_7d.Def_GnpColoring_separatorConst
 -- name    : GnpColoring_separatorConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:33.344238+00:00
 -- url     : https://prove2.me/theorems/eb7de20e-9e76-4ddb-a40b-2152ee6a35bd
 -- title:

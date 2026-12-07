@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_d2.Def_AvoidPlast_Supplement_IsSampler
 -- name    : AvoidPlast_Supplement_IsSampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:57:04.412855+00:00
 -- url     : https://prove2.me/theorems/cfd2af86-139f-4a83-a9a1-1116357d5d84
 -- title:

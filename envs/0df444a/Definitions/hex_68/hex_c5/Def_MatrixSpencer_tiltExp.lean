@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_c5.Def_MatrixSpencer_tiltExp
 -- name    : MatrixSpencer_tiltExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:21.908932+00:00
 -- url     : https://prove2.me/theorems/68c580f7-1681-4ea1-9e4b-5ac1facf7c70
 -- title:

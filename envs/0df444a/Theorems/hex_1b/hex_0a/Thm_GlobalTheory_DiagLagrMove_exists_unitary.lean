@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_0a.Thm_GlobalTheory_DiagLagrMove_exists_unitary
 -- name    : GlobalTheory.DiagLagrMove.exists_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:34.025916+00:00
 -- url     : https://prove2.me/theorems/1b0a12f1-155d-56e2-b2d4-a57d4f2f6c4b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_31.Thm_UpperTheory_Lit_CharWD_chBasic
 -- name    : UpperTheory.Lit.CharWD.chBasic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:15.03628+00:00
 -- url     : https://prove2.me/theorems/fd313eeb-b60d-5322-9256-4b5e83941f7b

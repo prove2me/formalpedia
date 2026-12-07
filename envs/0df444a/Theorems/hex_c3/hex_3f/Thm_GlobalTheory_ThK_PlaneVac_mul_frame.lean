@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_3f.Thm_GlobalTheory_ThK_PlaneVac_mul_frame
 -- name    : GlobalTheory.ThK.PlaneVac.mul_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:23.754557+00:00
 -- url     : https://prove2.me/theorems/c33f78b1-4b6f-552c-ad2b-f6691d4e800f

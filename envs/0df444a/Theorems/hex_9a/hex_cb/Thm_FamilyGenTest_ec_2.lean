@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_cb.Thm_FamilyGenTest_ec_2
 -- name    : FamilyGenTest.ec_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:42.619063+00:00
 -- url     : https://prove2.me/theorems/9acb4bb1-e3c8-41c2-8502-226cb761604b
 -- title:

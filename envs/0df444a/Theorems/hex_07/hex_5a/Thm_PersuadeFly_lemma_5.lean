@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_5a.Thm_PersuadeFly_lemma_5
 -- name    : PersuadeFly.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:32:07.766966+00:00
 -- url     : https://prove2.me/theorems/075a3a1e-d531-4def-b6f3-ec4d01c4bd0b
 -- title:

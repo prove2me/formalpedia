@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_c0.Thm_LindbladStructLearn_lemma_2_10
 -- name    : LindbladStructLearn.lemma_2_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:05:39.142715+00:00
 -- url     : https://prove2.me/theorems/59c0482f-35f6-44b0-84f7-ef26e733ba75
 -- title:

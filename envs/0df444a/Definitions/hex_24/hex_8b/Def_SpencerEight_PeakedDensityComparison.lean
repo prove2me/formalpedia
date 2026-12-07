@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_8b.Def_SpencerEight_PeakedDensityComparison
 -- name    : SpencerEight_PeakedDensityComparison
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:37.400937+00:00
 -- url     : https://prove2.me/theorems/248bb7bc-f04f-45a7-b424-742fd3c81052
 -- title:

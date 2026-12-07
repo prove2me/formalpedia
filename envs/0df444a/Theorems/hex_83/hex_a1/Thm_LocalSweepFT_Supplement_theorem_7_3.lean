@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_a1.Thm_LocalSweepFT_Supplement_theorem_7_3
 -- name    : LocalSweepFT.Supplement.theorem_7_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:35:10.987993+00:00
 -- url     : https://prove2.me/theorems/83a1f850-2b21-4050-8b1e-babfae0ba9a6
 -- title:

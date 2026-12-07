@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_84.Thm_ClassicalShadow_Linear_eq_S5
 -- name    : ClassicalShadow.Linear.eq_S5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T20:11:40.874049+00:00
 -- url     : https://prove2.me/theorems/1284ba25-971c-45c0-a3e6-b42e2d07b662

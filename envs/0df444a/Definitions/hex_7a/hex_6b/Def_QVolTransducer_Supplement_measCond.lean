@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_6b.Def_QVolTransducer_Supplement_measCond
 -- name    : QVolTransducer_Supplement_measCond
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:33:21.721799+00:00
 -- url     : https://prove2.me/theorems/7a6b109e-314f-4ca8-bcdb-741492090062
 -- title:

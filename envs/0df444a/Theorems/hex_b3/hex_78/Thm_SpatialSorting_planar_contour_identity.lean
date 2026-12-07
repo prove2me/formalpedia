@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_78.Thm_SpatialSorting_planar_contour_identity
 -- name    : SpatialSorting.planar_contour_identity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:48:14.467373+00:00
 -- url     : https://prove2.me/theorems/b3787d22-9940-483c-b96f-687193d60cb5
 -- title:

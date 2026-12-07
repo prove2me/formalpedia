@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_5c.Def_CombOpt_HeldKarp_Graph_oneTreeBound
 -- name    : CombOpt_HeldKarp_Graph_oneTreeBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:11:45.178202+00:00
 -- url     : https://prove2.me/theorems/a65c49f3-4484-4990-ab2e-69047b246cf5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_57.Def_GeoQAC_IsCleanImpl
 -- name    : GeoQAC_IsCleanImpl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:39.468686+00:00
 -- url     : https://prove2.me/theorems/8e57078c-9a35-403c-bc83-133d5cf524f2
 -- title:

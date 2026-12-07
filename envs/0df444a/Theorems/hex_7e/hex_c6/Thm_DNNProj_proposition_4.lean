@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_c6.Thm_DNNProj_proposition_4
 -- name    : DNNProj.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:30.736968+00:00
 -- url     : https://prove2.me/theorems/7ec67085-e2f9-4707-8b04-e86552d40c64
 -- title:

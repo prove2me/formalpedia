@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_5d.Thm_GlobalTheory_StabLineLevi_incM_add
 -- name    : GlobalTheory.StabLineLevi.incM_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:46:08.308028+00:00
 -- url     : https://prove2.me/theorems/e65d4581-1549-5962-a832-e1b6f73c3727

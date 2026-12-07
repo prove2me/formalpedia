@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_c0.Thm_AuctionMatroidInt_lemma_5_14
 -- name    : AuctionMatroidInt.lemma_5_14
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:27:11.674244+00:00
 -- url     : https://prove2.me/theorems/cec04f33-bed4-4356-8cbb-200266046173
 -- title:

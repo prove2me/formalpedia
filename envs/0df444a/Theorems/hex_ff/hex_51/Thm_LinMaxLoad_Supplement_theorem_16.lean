@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_51.Thm_LinMaxLoad_Supplement_theorem_16
 -- name    : LinMaxLoad.Supplement.theorem_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:26:22.707206+00:00
 -- url     : https://prove2.me/theorems/ff51573c-863c-4529-9974-e83bf6abc0d6
 -- title:

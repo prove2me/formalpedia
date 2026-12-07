@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_5d.Thm_StochAutoreg_proposition_4_2
 -- name    : StochAutoreg.proposition_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:27:34.679265+00:00
 -- url     : https://prove2.me/theorems/2b5d3a55-c52d-49a9-a0c2-7a6eef4bfe2a
 -- title:

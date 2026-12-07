@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_f1.Thm_OptimalSpectrum_Entangled_lemma_A_1
 -- name    : OptimalSpectrum.Entangled.lemma_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:05.841198+00:00
 -- url     : https://prove2.me/theorems/d8f1ae6e-3c58-4b94-a9e8-d97601d2632c
 -- title:

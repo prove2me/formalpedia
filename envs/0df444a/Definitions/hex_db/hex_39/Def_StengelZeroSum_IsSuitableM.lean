@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_39.Def_StengelZeroSum_IsSuitableM
 -- name    : StengelZeroSum_IsSuitableM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:47.610984+00:00
 -- url     : https://prove2.me/theorems/db3999e1-545e-48a4-9caf-466f16009262
 -- title:

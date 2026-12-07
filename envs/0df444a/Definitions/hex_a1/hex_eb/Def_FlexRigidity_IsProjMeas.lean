@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_eb.Def_FlexRigidity_IsProjMeas
 -- name    : FlexRigidity_IsProjMeas
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:42.693804+00:00
 -- url     : https://prove2.me/theorems/a1ebf972-138a-46e3-95fe-d369b11c8d7d
 -- title:

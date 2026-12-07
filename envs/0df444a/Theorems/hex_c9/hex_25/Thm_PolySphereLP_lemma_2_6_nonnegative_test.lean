@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_25.Thm_PolySphereLP_lemma_2_6_nonnegative_test
 -- name    : PolySphereLP.lemma_2_6_nonnegative_test
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:55.214559+00:00
 -- url     : https://prove2.me/theorems/c9258646-0086-413e-a856-36dd5d20b600
 -- title:

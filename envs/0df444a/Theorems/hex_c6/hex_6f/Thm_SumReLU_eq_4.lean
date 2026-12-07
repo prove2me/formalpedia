@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_6f.Thm_SumReLU_eq_4
 -- name    : SumReLU.eq_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:27:53.222187+00:00
 -- url     : https://prove2.me/theorems/c66fb699-f64f-4328-9f55-468df057f297
 -- title:

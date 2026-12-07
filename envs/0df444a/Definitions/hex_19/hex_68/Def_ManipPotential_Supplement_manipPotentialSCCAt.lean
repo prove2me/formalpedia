@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_68.Def_ManipPotential_Supplement_manipPotentialSCCAt
 -- name    : ManipPotential_Supplement_manipPotentialSCCAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:56:07.897396+00:00
 -- url     : https://prove2.me/theorems/1968920b-e1a2-4c2e-9006-9a31c72373ff
 -- title:

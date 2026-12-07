@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_38.Def_GapAgnosticGS_branchSubspace
 -- name    : GapAgnosticGS_branchSubspace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:31:39.002718+00:00
 -- url     : https://prove2.me/theorems/f9388047-8314-42a6-a836-bfd410603907
 -- title:

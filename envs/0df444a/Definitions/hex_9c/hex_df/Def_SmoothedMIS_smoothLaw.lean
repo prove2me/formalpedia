@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_df.Def_SmoothedMIS_smoothLaw
 -- name    : SmoothedMIS_smoothLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:42.906561+00:00
 -- url     : https://prove2.me/theorems/9cdf4ff5-480d-4b1b-b27b-4b7e1b4c4379
 -- title:

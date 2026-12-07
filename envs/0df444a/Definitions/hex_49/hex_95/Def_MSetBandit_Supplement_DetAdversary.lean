@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_95.Def_MSetBandit_Supplement_DetAdversary
 -- name    : MSetBandit_Supplement_DetAdversary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:46:09.023261+00:00
 -- url     : https://prove2.me/theorems/4995ffc7-ef3e-4cac-a5a7-5ffbb9ce153c
 -- title:

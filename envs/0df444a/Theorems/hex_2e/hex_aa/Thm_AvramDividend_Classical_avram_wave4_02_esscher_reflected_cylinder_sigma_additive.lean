@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_aa.Thm_AvramDividend_Classical_avram_wave4_02_esscher_reflected_cylinder_sigma_additive
 -- name    : AvramDividend.Classical.avram_wave4_02_esscher_reflected_cylinder_sigma_additive
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-10-31T16:05:48.443923+00:00
 -- url     : https://prove2.me/theorems/2eaad5a6-76a9-4565-8537-8665d6194a86

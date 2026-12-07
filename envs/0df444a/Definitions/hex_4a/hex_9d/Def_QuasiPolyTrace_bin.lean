@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_9d.Def_QuasiPolyTrace_bin
 -- name    : QuasiPolyTrace_bin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:53.208021+00:00
 -- url     : https://prove2.me/theorems/4a9d14e4-2eb9-4639-86be-029f12dac870
 -- title:

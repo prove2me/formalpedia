@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_68.Def_NSWBetter_logNSWrr
 -- name    : NSWBetter_logNSWrr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:59.826983+00:00
 -- url     : https://prove2.me/theorems/d468de3c-7068-4a1a-813e-985f7e3de5e8
 -- title:

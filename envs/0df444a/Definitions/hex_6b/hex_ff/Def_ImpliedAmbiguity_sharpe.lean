@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_ff.Def_ImpliedAmbiguity_sharpe
 -- name    : ImpliedAmbiguity_sharpe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:08.842715+00:00
 -- url     : https://prove2.me/theorems/6bff1032-ef0e-42e6-a29d-c3b095db51e1
 -- title:

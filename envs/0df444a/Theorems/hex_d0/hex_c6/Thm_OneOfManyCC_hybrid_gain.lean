@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_c6.Thm_OneOfManyCC_hybrid_gain
 -- name    : OneOfManyCC.hybrid_gain
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:58.488954+00:00
 -- url     : https://prove2.me/theorems/d0c6181d-b387-4d57-bee7-b6088e10095c
 -- title:

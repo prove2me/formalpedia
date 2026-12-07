@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_41.Def_AvoidPlast_Supplement_InP
 -- name    : AvoidPlast_Supplement_InP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:46:16.811196+00:00
 -- url     : https://prove2.me/theorems/9441d87a-5f21-4099-90cd-277fede830a8
 -- title:

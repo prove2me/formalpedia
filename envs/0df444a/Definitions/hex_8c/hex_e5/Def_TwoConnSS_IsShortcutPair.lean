@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_e5.Def_TwoConnSS_IsShortcutPair
 -- name    : TwoConnSS_IsShortcutPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:44:03.909435+00:00
 -- url     : https://prove2.me/theorems/8ce539cb-de8d-4139-9e04-2413e081a8a1
 -- title:

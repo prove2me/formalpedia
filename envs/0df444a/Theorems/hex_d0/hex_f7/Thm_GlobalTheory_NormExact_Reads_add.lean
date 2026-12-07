@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_f7.Thm_GlobalTheory_NormExact_Reads_add
 -- name    : GlobalTheory.NormExact.Reads.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:31.643071+00:00
 -- url     : https://prove2.me/theorems/d0f79075-e02a-59a7-a62b-f62ff5cf23ac

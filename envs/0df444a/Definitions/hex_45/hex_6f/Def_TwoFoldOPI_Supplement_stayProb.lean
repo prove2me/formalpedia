@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_6f.Def_TwoFoldOPI_Supplement_stayProb
 -- name    : TwoFoldOPI_Supplement_stayProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:50:42.167198+00:00
 -- url     : https://prove2.me/theorems/456f3e99-7ed2-4ed7-861c-cbda3f6fbf33
 -- title:

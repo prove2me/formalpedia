@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_f8.Def_CongestionApproxPNE_gadget
 -- name    : CongestionApproxPNE_gadget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:53.275657+00:00
 -- url     : https://prove2.me/theorems/e1f8020d-d75a-4335-b9cc-0ad504647d54
 -- title:

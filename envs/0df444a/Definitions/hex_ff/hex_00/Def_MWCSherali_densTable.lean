@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_00.Def_MWCSherali_densTable
 -- name    : MWCSherali_densTable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:13.330697+00:00
 -- url     : https://prove2.me/theorems/ff00051d-4002-4a4a-bc28-91d55b1866a5
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c3.Thm_FiniteEnergyPlane_exists_chart_dbar_iteratedFDeriv_le
 -- name    : FiniteEnergyPlane.exists_chart_dbar_iteratedFDeriv_le
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-05T23:50:26.830632+00:00
 -- url     : https://prove2.me/theorems/4dc3b355-603a-5f43-bb63-e75776553134

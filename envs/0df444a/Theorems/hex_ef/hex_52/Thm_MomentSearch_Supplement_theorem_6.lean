@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_52.Thm_MomentSearch_Supplement_theorem_6
 -- name    : MomentSearch.Supplement.theorem_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:32:51.72572+00:00
 -- url     : https://prove2.me/theorems/ef524cc7-4009-4fe4-b0a7-6186b21af76e
 -- title:

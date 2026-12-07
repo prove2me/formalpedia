@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_72.Thm_EvasivePatterns_lemma_2_2
 -- name    : EvasivePatterns.lemma_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:28:35.748421+00:00
 -- url     : https://prove2.me/theorems/e472509d-c0ae-452c-91c9-8d323930b974
 -- title:

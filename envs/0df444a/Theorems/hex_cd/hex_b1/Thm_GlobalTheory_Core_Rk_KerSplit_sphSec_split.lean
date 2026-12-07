@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_b1.Thm_GlobalTheory_Core_Rk_KerSplit_sphSec_split
 -- name    : GlobalTheory.Core.Rk.KerSplit.sphSec_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:24:52.019541+00:00
 -- url     : https://prove2.me/theorems/cdb196f0-406c-5fd4-ac59-532d76a506ae

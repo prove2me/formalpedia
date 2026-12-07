@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_bd.Def_ProcNetStab_KWARPS
 -- name    : ProcNetStab_KWARPS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:34.171121+00:00
 -- url     : https://prove2.me/theorems/73bd9b00-620d-4274-bbdd-3c7d26403158
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_0d.Def_RandTreeUniv_InTreeFamily
 -- name    : RandTreeUniv_InTreeFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:12.980763+00:00
 -- url     : https://prove2.me/theorems/390da62d-c879-411f-a7d3-77a4e7054307
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_c8.Def_LaconicBarrier_AdviceBounded
 -- name    : LaconicBarrier_AdviceBounded
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:21.802509+00:00
 -- url     : https://prove2.me/theorems/cbc8c111-097c-4293-873b-434afe405466
 -- title:

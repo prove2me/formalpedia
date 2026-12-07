@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_a1.Thm_GlobalTheory_Core_Rk_IP_Model_up_eq_conj_lift
 -- name    : GlobalTheory.Core.Rk.IP.Model.up_eq_conj_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:56.984392+00:00
 -- url     : https://prove2.me/theorems/90a16059-ce1b-5361-86ee-412886dfb3eb

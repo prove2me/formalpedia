@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_db.Def_BBPSSW_Distill_singletFidelity
 -- name    : BBPSSW_Distill_singletFidelity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:53.182983+00:00
 -- url     : https://prove2.me/theorems/c4db4c5a-2f1a-4d77-b7f3-293cce1350b7
 -- title:

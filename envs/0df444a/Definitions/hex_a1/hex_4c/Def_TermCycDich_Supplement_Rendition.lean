@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_4c.Def_TermCycDich_Supplement_Rendition
 -- name    : TermCycDich_Supplement_Rendition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:45:32.176086+00:00
 -- url     : https://prove2.me/theorems/a14ca3e3-d680-4fcc-b36e-e7f0120d45e0
 -- title:

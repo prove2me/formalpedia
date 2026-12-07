@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_76.Thm_GlobalTheory_TwInputs_tau_eq_locK
 -- name    : GlobalTheory.TwInputs.tau_eq_locK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:12.631215+00:00
 -- url     : https://prove2.me/theorems/4a7670a6-d41b-56e9-b910-4412c720c0b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_4a.Thm_GlobalTheory_ArchIsom_continuous_splitEquiv_symm
 -- name    : GlobalTheory.ArchIsom.continuous_splitEquiv_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:49:03.145998+00:00
 -- url     : https://prove2.me/theorems/cc4a2be7-8cdd-572c-a8c2-ecffdd013707

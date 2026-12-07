@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_45.Def_AnchoredEP_Supplement_newtonUpperPasses
 -- name    : AnchoredEP_Supplement_newtonUpperPasses
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:07:28.317823+00:00
 -- url     : https://prove2.me/theorems/5a454cb3-0b72-441d-b8bf-e366628298d0
 -- title:

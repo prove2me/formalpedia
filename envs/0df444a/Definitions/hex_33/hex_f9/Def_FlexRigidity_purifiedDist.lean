@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_f9.Def_FlexRigidity_purifiedDist
 -- name    : FlexRigidity_purifiedDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:18:24.229869+00:00
 -- url     : https://prove2.me/theorems/33f912d4-fe15-4fb3-a682-f7e79271ba7b
 -- title:

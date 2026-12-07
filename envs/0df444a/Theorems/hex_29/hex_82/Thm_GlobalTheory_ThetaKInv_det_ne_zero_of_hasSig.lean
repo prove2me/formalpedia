@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_82.Thm_GlobalTheory_ThetaKInv_det_ne_zero_of_hasSig
 -- name    : GlobalTheory.ThetaKInv.det_ne_zero_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:19.515463+00:00
 -- url     : https://prove2.me/theorems/2982a85f-9090-51a8-b025-5b8063f45d5a

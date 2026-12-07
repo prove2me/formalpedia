@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d0.Thm_GlobalTheory_LocKerMod_sq_norm_mul_latIndex
 -- name    : GlobalTheory.LocKerMod.sq_norm_mul_latIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:08:14.307295+00:00
 -- url     : https://prove2.me/theorems/e5d0fcbd-ad80-583e-9b11-13c0bae3581e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_35.Def_WeldedPath_parent
 -- name    : WeldedPath_parent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:53:37.239806+00:00
 -- url     : https://prove2.me/theorems/d33562c0-fcb1-4613-8f82-311972800372
 -- title:

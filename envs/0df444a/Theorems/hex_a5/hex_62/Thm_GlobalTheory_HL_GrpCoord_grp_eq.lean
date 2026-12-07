@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_62.Thm_GlobalTheory_HL_GrpCoord_grp_eq
 -- name    : GlobalTheory.HL.GrpCoord.grp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:51.501466+00:00
 -- url     : https://prove2.me/theorems/a562c349-178f-5b13-96b1-088bbf489ac7

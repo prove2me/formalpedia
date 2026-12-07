@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_34.Def_ShallowShadows_ShadowNorm_tauCoeff
 -- name    : ShallowShadows_ShadowNorm_tauCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:48.129889+00:00
 -- url     : https://prove2.me/theorems/cb342e17-1ba7-461d-abc6-d3d2fc5723c5
 -- title:

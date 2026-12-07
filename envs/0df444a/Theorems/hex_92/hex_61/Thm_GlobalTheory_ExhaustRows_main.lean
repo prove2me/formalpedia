@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_61.Thm_GlobalTheory_ExhaustRows_main
 -- name    : GlobalTheory.ExhaustRows.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:39:50.565262+00:00
 -- url     : https://prove2.me/theorems/92619296-1c26-5d13-b00c-ac615ef3a812

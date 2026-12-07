@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_84.Thm_GlobalTheory_ThetaTransformMeas_main
 -- name    : GlobalTheory.ThetaTransformMeas.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:31:32.111179+00:00
 -- url     : https://prove2.me/theorems/c2846230-fb7a-5c30-9202-6720964a98cf

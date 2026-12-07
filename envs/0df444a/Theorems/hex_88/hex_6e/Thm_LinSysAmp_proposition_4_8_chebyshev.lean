@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_6e.Thm_LinSysAmp_proposition_4_8_chebyshev
 -- name    : LinSysAmp.proposition_4_8_chebyshev
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:59:41.074078+00:00
 -- url     : https://prove2.me/theorems/886e2e1e-7fee-47c2-bed2-aeb6cd63c72d
 -- title:

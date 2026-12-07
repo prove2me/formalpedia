@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_68.Def_LaconicBarrier_KWiseIndep
 -- name    : LaconicBarrier_KWiseIndep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:23.283191+00:00
 -- url     : https://prove2.me/theorems/1e68faa3-849f-4169-a155-4fd8abdc8c38
 -- title:

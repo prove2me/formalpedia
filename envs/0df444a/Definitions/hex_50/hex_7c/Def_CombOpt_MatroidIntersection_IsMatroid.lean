@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_7c.Def_CombOpt_MatroidIntersection_IsMatroid
 -- name    : CombOpt_MatroidIntersection_IsMatroid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:49.581731+00:00
 -- url     : https://prove2.me/theorems/507c10cf-cc4a-46aa-a931-3de7a2a4833a
 -- title:

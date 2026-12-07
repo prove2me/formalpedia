@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_37.Thm_GlobalTheory_Core_Rk_GlobMove_globalFormAt_move
 -- name    : GlobalTheory.Core.Rk.GlobMove.globalFormAt_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:51:15.101655+00:00
 -- url     : https://prove2.me/theorems/9e3747dd-0b12-5213-9afd-2b357889b766

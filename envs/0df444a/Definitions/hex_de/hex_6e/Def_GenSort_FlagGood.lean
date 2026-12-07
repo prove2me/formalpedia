@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_6e.Def_GenSort_FlagGood
 -- name    : GenSort_FlagGood
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:28:27.331208+00:00
 -- url     : https://prove2.me/theorems/de6eb609-d649-4860-9339-4e42989fa3fa
 -- title:

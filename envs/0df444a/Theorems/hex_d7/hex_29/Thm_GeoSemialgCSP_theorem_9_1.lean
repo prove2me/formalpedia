@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_29.Thm_GeoSemialgCSP_theorem_9_1
 -- name    : GeoSemialgCSP.theorem_9_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:00.990862+00:00
 -- url     : https://prove2.me/theorems/d7294c6a-936d-4583-a5ca-0d8bd82dac05
 -- title:

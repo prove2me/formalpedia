@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_b3.Def_MinorityDynamics_Chain
 -- name    : MinorityDynamics_Chain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:51.398215+00:00
 -- url     : https://prove2.me/theorems/3bb336b7-5414-401d-a591-d8e22bdef0db
 -- title:

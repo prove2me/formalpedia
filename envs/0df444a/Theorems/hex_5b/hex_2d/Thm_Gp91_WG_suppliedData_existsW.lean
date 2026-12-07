@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_2d.Thm_Gp91_WG_suppliedData_existsW
 -- name    : Gp91.WG.suppliedData_existsW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:57:18.673145+00:00
 -- url     : https://prove2.me/theorems/5b2d875e-135a-5b9d-a974-fe915a376208

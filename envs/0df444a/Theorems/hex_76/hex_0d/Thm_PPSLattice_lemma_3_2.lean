@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_0d.Thm_PPSLattice_lemma_3_2
 -- name    : PPSLattice.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:34:39.956859+00:00
 -- url     : https://prove2.me/theorems/760dfff4-f42a-4350-8922-8dbbc566965f
 -- title:

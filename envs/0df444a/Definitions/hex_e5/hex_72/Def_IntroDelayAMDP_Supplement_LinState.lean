@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_72.Def_IntroDelayAMDP_Supplement_LinState
 -- name    : IntroDelayAMDP_Supplement_LinState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:50:16.563131+00:00
 -- url     : https://prove2.me/theorems/e572ed73-f14c-4427-8326-fc3bedadf24d
 -- title:

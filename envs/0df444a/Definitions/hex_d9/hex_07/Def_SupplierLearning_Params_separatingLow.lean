@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_07.Def_SupplierLearning_Params_separatingLow
 -- name    : SupplierLearning_Params_separatingLow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:40.004483+00:00
 -- url     : https://prove2.me/theorems/d907d716-6f9a-4da8-b453-ca33c18255af
 -- title:

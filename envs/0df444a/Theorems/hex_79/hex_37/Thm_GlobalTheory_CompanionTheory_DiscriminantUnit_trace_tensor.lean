@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_37.Thm_GlobalTheory_CompanionTheory_DiscriminantUnit_trace_tensor
 -- name    : GlobalTheory.CompanionTheory.DiscriminantUnit.trace_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:22.652959+00:00
 -- url     : https://prove2.me/theorems/7937e8d4-81c6-5b6e-8f43-6ec6ecee167f

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_ec.Thm_PNormReg_lemma_12
 -- name    : PNormReg.lemma_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:04.506337+00:00
 -- url     : https://prove2.me/theorems/61ec4910-f784-4381-90ca-f77532f0070b
 -- title:

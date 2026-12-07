@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_a8.Def_ScalarMultiRisk_IsConditionalCone
 -- name    : ScalarMultiRisk_IsConditionalCone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:17.909642+00:00
 -- url     : https://prove2.me/theorems/f4a8fdd7-1da3-48b8-89f3-358e15723b39
 -- title:

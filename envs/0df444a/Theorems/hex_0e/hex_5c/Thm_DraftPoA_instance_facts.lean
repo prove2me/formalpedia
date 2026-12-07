@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_5c.Thm_DraftPoA_instance_facts
 -- name    : DraftPoA.instance_facts
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:20.295147+00:00
 -- url     : https://prove2.me/theorems/0e5c10c1-03c0-4f33-86f5-14a3a8f06dc6
 -- title:

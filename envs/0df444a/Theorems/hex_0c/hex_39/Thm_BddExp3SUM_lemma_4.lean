@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_39.Thm_BddExp3SUM_lemma_4
 -- name    : BddExp3SUM.lemma_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:59:49.995409+00:00
 -- url     : https://prove2.me/theorems/0c3933ea-0e4b-4838-9972-ddb2ea384ab9
 -- title:

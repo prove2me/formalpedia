@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_b3.Def_InvMarketMaking_LOB_IsRoundModel
 -- name    : InvMarketMaking_LOB_IsRoundModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:18:43.670397+00:00
 -- url     : https://prove2.me/theorems/1ab3d86f-e14c-4b83-a319-340c8adb8156
 -- title:

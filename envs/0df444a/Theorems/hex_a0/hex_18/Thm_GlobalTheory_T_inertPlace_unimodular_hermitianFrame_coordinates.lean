@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_18.Thm_GlobalTheory_T_inertPlace_unimodular_hermitianFrame_coordinates
 -- name    : GlobalTheory.T.inertPlace_unimodular_hermitianFrame_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:05.355485+00:00
 -- url     : https://prove2.me/theorems/a0180985-bb32-5f32-acaf-5d60503306d0

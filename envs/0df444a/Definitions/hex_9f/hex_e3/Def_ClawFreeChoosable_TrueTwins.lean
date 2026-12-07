@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_e3.Def_ClawFreeChoosable_TrueTwins
 -- name    : ClawFreeChoosable_TrueTwins
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:41.761373+00:00
 -- url     : https://prove2.me/theorems/9fe31bb3-31f3-4908-b90c-5befed4e2c0d
 -- title:

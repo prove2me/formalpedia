@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_ef.Thm_WeldedPath_lemma_2_8
 -- name    : WeldedPath.lemma_2_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:15:07.22148+00:00
 -- url     : https://prove2.me/theorems/afefe916-bac6-4c45-9b53-3fc6b26275f1
 -- title:

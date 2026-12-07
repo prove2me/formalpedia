@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_01.Thm_GlobalTheory_CompanionTheory_SiegelAssemble_tens_ext
 -- name    : GlobalTheory.CompanionTheory.SiegelAssemble.tens_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:57.797591+00:00
 -- url     : https://prove2.me/theorems/0201911e-45f3-52c2-8df9-8f1383c1e52b

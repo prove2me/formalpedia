@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_c6.Thm_MatMulTimeLP_lemma_5_8
 -- name    : MatMulTimeLP.lemma_5_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:51:24.119202+00:00
 -- url     : https://prove2.me/theorems/58c6bd03-0129-4f03-b629-16eafc7adc36
 -- title:

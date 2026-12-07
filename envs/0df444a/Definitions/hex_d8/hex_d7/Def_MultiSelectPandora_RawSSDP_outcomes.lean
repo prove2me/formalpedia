@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_d7.Def_MultiSelectPandora_RawSSDP_outcomes
 -- name    : MultiSelectPandora_RawSSDP_outcomes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:09:58.992029+00:00
 -- url     : https://prove2.me/theorems/d8d76e36-e4e4-4ca9-b94c-824c2b90daac
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_dc.Thm_GlobalTheory_RawLift_rallisConv_of_steps
 -- name    : GlobalTheory.RawLift.rallisConv_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:52:59.942234+00:00
 -- url     : https://prove2.me/theorems/b8dca7d9-992a-509c-b77c-c397442df965

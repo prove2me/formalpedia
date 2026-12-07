@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_51.Def_PolygonPack_Supplement_encTOut
 -- name    : PolygonPack_Supplement_encTOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:13:59.648896+00:00
 -- url     : https://prove2.me/theorems/7d515da2-3dab-41f2-92ca-b4adea61389e
 -- title:

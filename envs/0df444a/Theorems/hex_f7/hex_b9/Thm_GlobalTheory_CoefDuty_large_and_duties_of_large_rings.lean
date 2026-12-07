@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_b9.Thm_GlobalTheory_CoefDuty_large_and_duties_of_large_rings
 -- name    : GlobalTheory.CoefDuty.large_and_duties_of_large_rings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:24.121378+00:00
 -- url     : https://prove2.me/theorems/f7b966f2-482e-5c3a-bfdd-461a6baecc60

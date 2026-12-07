@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_84.Def_PartPredAlloc_Cust
 -- name    : PartPredAlloc_Cust
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:29.197086+00:00
 -- url     : https://prove2.me/theorems/b984bc7d-2a02-4cdc-9a14-d43a5517cf94
 -- title:

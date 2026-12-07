@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_87.Thm_AlickiFannes_lower_half
 -- name    : AlickiFannes.lower_half
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:22:11.304287+00:00
 -- url     : https://prove2.me/theorems/23871b78-0969-4f6a-9b84-9a99fd62fe2f
 -- title:

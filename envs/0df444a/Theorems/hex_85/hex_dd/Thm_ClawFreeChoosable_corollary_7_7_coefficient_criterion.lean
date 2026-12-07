@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_dd.Thm_ClawFreeChoosable_corollary_7_7_coefficient_criterion
 -- name    : ClawFreeChoosable.corollary_7_7_coefficient_criterion
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:04.288186+00:00
 -- url     : https://prove2.me/theorems/85ddc5fb-0a2c-4d85-b1dd-3f380202286d
 -- title:

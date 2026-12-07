@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_1c.Thm_QWildMatch_theorem_6_5
 -- name    : QWildMatch.theorem_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:18:10.187656+00:00
 -- url     : https://prove2.me/theorems/eb1c8c3e-377e-4e33-9469-5f62707bb97f
 -- title:

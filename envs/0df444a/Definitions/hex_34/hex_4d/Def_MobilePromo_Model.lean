@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_4d.Def_MobilePromo_Model
 -- name    : MobilePromo_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:09.915806+00:00
 -- url     : https://prove2.me/theorems/344d9006-c51d-4cc6-ba0a-dae122c83e55
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_ac.Thm_SinkhornHall_corollary_2_6_edge
 -- name    : SinkhornHall.corollary_2_6_edge
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:24.203995+00:00
 -- url     : https://prove2.me/theorems/c1ac3b85-ad78-4017-b57e-88a41bab941c
 -- title:

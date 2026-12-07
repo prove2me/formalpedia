@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_42.Def_SpatialSorting_Wt
 -- name    : SpatialSorting_Wt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:41:54.860208+00:00
 -- url     : https://prove2.me/theorems/c3427595-c384-4d60-b5a4-b2c6012fd6db
 -- title:

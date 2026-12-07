@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_9a.Thm_PreservePast_rank_lower_bound
 -- name    : PreservePast.rank_lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:42:52.911478+00:00
 -- url     : https://prove2.me/theorems/6f9a3946-35c2-4b21-83a1-c37e553918c4
 -- title:

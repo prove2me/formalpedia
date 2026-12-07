@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_25.Thm_GlobalTheory_BCT_OrbUnit_twOrb_unit
 -- name    : GlobalTheory.BCT.OrbUnit.twOrb_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:01:34.529493+00:00
 -- url     : https://prove2.me/theorems/9c25fe41-074c-5004-9e91-74deaf08c95d

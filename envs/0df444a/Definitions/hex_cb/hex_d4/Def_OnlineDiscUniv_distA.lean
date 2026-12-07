@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_d4.Def_OnlineDiscUniv_distA
 -- name    : OnlineDiscUniv_distA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:05.596083+00:00
 -- url     : https://prove2.me/theorems/cbd495a4-f293-454b-895c-d22214b35afe
 -- title:

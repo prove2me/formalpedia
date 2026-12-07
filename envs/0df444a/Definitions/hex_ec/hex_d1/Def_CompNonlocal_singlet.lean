@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_d1.Def_CompNonlocal_singlet
 -- name    : CompNonlocal_singlet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:33.07348+00:00
 -- url     : https://prove2.me/theorems/ecd149ad-e5a0-4b60-813d-726259aa4a86
 -- title:

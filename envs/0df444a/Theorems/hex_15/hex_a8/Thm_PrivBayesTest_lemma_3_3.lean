@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_a8.Thm_PrivBayesTest_lemma_3_3
 -- name    : PrivBayesTest.lemma_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:23.651205+00:00
 -- url     : https://prove2.me/theorems/15a83fd0-c3a2-4eb2-9c52-fc2c40587311
 -- title:

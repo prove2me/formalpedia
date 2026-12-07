@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_84.Def_FoundationsRL_DECLowerExamples_structuredNoiseClass
 -- name    : FoundationsRL_DECLowerExamples_structuredNoiseClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:28.226246+00:00
 -- url     : https://prove2.me/theorems/e084929a-d92b-4c25-9f10-d31bb18d01f8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_fb.Def_SecondBestMatch_sellerService
 -- name    : SecondBestMatch_sellerService
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:32.670105+00:00
 -- url     : https://prove2.me/theorems/79fb7c6c-5026-443d-996a-38d461216ae3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_49.Thm_RobustMultiStop_proposition_A_2_first_display
 -- name    : RobustMultiStop.proposition_A_2_first_display
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:07.08176+00:00
 -- url     : https://prove2.me/theorems/d249f8ff-04d2-4041-8041-a83c216c4322
 -- title:

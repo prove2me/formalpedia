@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_ed.Thm_QMCBeyondHK_lemma_3_1_1
 -- name    : QMCBeyondHK.lemma_3_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:08.316808+00:00
 -- url     : https://prove2.me/theorems/e8ed5129-ac00-4899-adeb-ef5e46641a8c
 -- title:

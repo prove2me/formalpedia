@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_77.Def_SparseDisc_IsOdd
 -- name    : SparseDisc_IsOdd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:52:26.232695+00:00
 -- url     : https://prove2.me/theorems/0b77f207-0b21-4e1a-aa1d-d379a4b62744
 -- title:

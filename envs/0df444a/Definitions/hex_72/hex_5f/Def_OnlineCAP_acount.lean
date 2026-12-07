@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_5f.Def_OnlineCAP_acount
 -- name    : OnlineCAP_acount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:42.463369+00:00
 -- url     : https://prove2.me/theorems/725f675e-cfb0-4669-97d2-3a3b70176771
 -- title:

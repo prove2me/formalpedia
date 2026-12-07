@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a6.Thm_GlobalTheory_T_normChartLineBundle_baseChange_field_extension
 -- name    : GlobalTheory.T.normChartLineBundle_baseChange_field_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:53.777587+00:00
 -- url     : https://prove2.me/theorems/6aa64854-77ad-598e-8058-e984101a21dd

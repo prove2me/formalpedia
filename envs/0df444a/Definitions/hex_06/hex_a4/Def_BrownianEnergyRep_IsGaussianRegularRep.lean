@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_a4.Def_BrownianEnergyRep_IsGaussianRegularRep
 -- name    : BrownianEnergyRep_IsGaussianRegularRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:15.029601+00:00
 -- url     : https://prove2.me/theorems/06a4b1eb-74b5-4ebf-b487-116fc0117aec
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_cc.Thm_GlobalTheory_MinorFrame_exists_mem_inv_eq_of_twisted
 -- name    : GlobalTheory.MinorFrame.exists_mem_inv_eq_of_twisted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:43.657844+00:00
 -- url     : https://prove2.me/theorems/7acc149a-9d2b-5a1a-93ee-9061f2045f44

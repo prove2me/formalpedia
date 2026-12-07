@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_03.Thm_PositivityTheory_AdelicQuotientData_WeightInverseContinuity_lipW
 -- name    : PositivityTheory.AdelicQuotientData.WeightInverseContinuity.lipW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:22.688358+00:00
 -- url     : https://prove2.me/theorems/f803879e-5827-5668-abe8-1a4281f0af67

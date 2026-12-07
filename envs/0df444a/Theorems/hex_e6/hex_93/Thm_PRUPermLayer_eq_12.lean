@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_93.Thm_PRUPermLayer_eq_12
 -- name    : PRUPermLayer.eq_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:29:34.24736+00:00
 -- url     : https://prove2.me/theorems/e693a0eb-8884-42c5-9ad2-b04547136255
 -- title:

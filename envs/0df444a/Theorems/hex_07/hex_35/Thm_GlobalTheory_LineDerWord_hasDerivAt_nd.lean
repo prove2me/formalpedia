@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_35.Thm_GlobalTheory_LineDerWord_hasDerivAt_nd
 -- name    : GlobalTheory.LineDerWord.hasDerivAt_nd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:08.414759+00:00
 -- url     : https://prove2.me/theorems/0735eeff-6096-54f9-8e6a-62837771e79c

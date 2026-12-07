@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_01.Def_GaussMixHH_Machine
 -- name    : GaussMixHH_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:56.32773+00:00
 -- url     : https://prove2.me/theorems/41014cbf-a8a3-4f78-8325-dda098948e7c
 -- title:

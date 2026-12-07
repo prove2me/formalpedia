@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_82.Thm_GlobalTheory_MtRead_Red_castE_rfl
 -- name    : GlobalTheory.MtRead.Red.castE_rfl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:12:39.269112+00:00
 -- url     : https://prove2.me/theorems/478272dc-9329-5d3b-b511-28d5e353cefa

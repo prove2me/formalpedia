@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_6e.Thm_SilverRateLB_Supplement_theorem_1_2
 -- name    : SilverRateLB.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:47:31.319205+00:00
 -- url     : https://prove2.me/theorems/d76e04b5-4dd8-4b7f-a2c5-760348329cf2
 -- title:

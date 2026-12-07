@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_fc.Thm_ZeroExtensionGap_theorem_1_earthmover_gap
 -- name    : ZeroExtensionGap.theorem_1_earthmover_gap
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:01:14.737527+00:00
 -- url     : https://prove2.me/theorems/97fc9622-b66d-40ff-9cc1-58eaa1be07bf
 -- title:

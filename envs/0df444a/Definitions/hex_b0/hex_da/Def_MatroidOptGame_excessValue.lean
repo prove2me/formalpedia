@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_da.Def_MatroidOptGame_excessValue
 -- name    : MatroidOptGame_excessValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:59:33.881719+00:00
 -- url     : https://prove2.me/theorems/b0da9b52-de15-43dd-af2a-043b437472d8
 -- title:

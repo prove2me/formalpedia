@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_d7.Thm_SatiationFisherNSW_rounding_nsw_approx
 -- name    : SatiationFisherNSW.rounding_nsw_approx
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:53.124397+00:00
 -- url     : https://prove2.me/theorems/5ed718ae-6fdc-44e6-81ce-135efd345b8b
 -- title:

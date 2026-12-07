@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_57.Thm_GlobalTheory_UnipCT_isCT_of_fundamentalDomain
 -- name    : GlobalTheory.UnipCT.isCT_of_fundamentalDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:40.958807+00:00
 -- url     : https://prove2.me/theorems/2d57c06c-ffcf-5938-86e4-5df9944e6e9c

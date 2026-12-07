@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_f4.Def_QuantumHMMR_acceptProb
 -- name    : QuantumHMMR_acceptProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:03.7617+00:00
 -- url     : https://prove2.me/theorems/e3f4fcad-3774-4c9b-8586-de1f1f9451fd
 -- title:

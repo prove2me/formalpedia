@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_a8.Def_WildeQIT_AFW_qMutualInfo
 -- name    : WildeQIT_AFW_qMutualInfo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:33.131587+00:00
 -- url     : https://prove2.me/theorems/1aa86775-dfc3-4f45-af79-a9c1ee0fa469
 -- title:

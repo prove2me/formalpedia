@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_99.Def_CharPSComp_IsWideMatMul
 -- name    : CharPSComp_IsWideMatMul
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:19.110241+00:00
 -- url     : https://prove2.me/theorems/62992b61-86de-423c-88a8-6d8fa2d27cbf
 -- title:

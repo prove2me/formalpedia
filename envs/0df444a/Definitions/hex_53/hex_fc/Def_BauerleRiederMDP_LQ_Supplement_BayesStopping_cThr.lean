@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_fc.Def_BauerleRiederMDP_LQ_Supplement_BayesStopping_cThr
 -- name    : BauerleRiederMDP_LQ_Supplement_BayesStopping_cThr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:01:15.639325+00:00
 -- url     : https://prove2.me/theorems/53fc1c30-8a51-4c2f-8dda-f85529738a50
 -- title:

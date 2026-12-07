@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_a7.Def_SeqHolevo_projProd
 -- name    : SeqHolevo_projProd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:59.437932+00:00
 -- url     : https://prove2.me/theorems/47a76ca2-db63-49e6-b347-b5db45833b04
 -- title:

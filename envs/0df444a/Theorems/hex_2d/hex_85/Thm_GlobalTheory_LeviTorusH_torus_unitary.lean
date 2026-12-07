@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_85.Thm_GlobalTheory_LeviTorusH_torus_unitary
 -- name    : GlobalTheory.LeviTorusH.torus_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:43:09.557312+00:00
 -- url     : https://prove2.me/theorems/2d8519ed-a13b-5578-8f2c-d2f02d35be9c

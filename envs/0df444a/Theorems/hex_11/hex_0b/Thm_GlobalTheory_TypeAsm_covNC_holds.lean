@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_0b.Thm_GlobalTheory_TypeAsm_covNC_holds
 -- name    : GlobalTheory.TypeAsm.covNC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:42:42.934704+00:00
 -- url     : https://prove2.me/theorems/110bed4f-acdc-5cc2-bcc2-c0701afc73e2

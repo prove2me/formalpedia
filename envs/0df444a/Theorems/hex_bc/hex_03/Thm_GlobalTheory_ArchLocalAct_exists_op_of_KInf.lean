@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_03.Thm_GlobalTheory_ArchLocalAct_exists_op_of_KInf
 -- name    : GlobalTheory.ArchLocalAct.exists_op_of_KInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:45:12.252484+00:00
 -- url     : https://prove2.me/theorems/bc03e90f-e1ad-5bb9-90b3-d451d7721a71

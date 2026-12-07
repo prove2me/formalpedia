@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_de.Thm_RankingCertGap_lemma_3
 -- name    : RankingCertGap.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:52:49.637788+00:00
 -- url     : https://prove2.me/theorems/18de0b48-c10a-4ede-bb93-3188c24f296f
 -- title:

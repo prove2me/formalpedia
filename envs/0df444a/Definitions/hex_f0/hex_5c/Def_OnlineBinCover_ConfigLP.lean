@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_5c.Def_OnlineBinCover_ConfigLP
 -- name    : OnlineBinCover_ConfigLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:48:54.952207+00:00
 -- url     : https://prove2.me/theorems/f05c7c4f-20b9-4522-b797-1a1c81a8ee90
 -- title:

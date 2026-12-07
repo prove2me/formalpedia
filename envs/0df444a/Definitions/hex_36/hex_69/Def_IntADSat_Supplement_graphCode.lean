@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_69.Def_IntADSat_Supplement_graphCode
 -- name    : IntADSat_Supplement_graphCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:40:50.351849+00:00
 -- url     : https://prove2.me/theorems/3669ee5c-0569-4af2-903f-f21545570954
 -- title:

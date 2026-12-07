@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_aa.Def_GeomDRSub_hAct
 -- name    : GeomDRSub_hAct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:12.824717+00:00
 -- url     : https://prove2.me/theorems/baaa96cb-9f57-4aed-b531-f378553acdf0
 -- title:

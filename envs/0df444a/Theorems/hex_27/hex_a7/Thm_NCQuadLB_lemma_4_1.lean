@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_a7.Thm_NCQuadLB_lemma_4_1
 -- name    : NCQuadLB.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:30:34.264467+00:00
 -- url     : https://prove2.me/theorems/27a7835f-2a99-4600-8a24-75364643fc23
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_0a.Thm_GlobalTheory_InertLatVac_vac_fixed_and_unique
 -- name    : GlobalTheory.InertLatVac.vac_fixed_and_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:14:01.949416+00:00
 -- url     : https://prove2.me/theorems/fa0a88b6-16fb-5d6e-bbf5-2d1f366f7509

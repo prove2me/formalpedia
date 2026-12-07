@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_34.Def_LCPlanarSteiner_lpQ
 -- name    : LCPlanarSteiner_lpQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:03:44.896575+00:00
 -- url     : https://prove2.me/theorems/0e34d0e1-01da-4bdc-a3cd-2a35e9e438d4
 -- title:

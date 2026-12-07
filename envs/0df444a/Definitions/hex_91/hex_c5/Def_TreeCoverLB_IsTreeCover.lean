@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_c5.Def_TreeCoverLB_IsTreeCover
 -- name    : TreeCoverLB_IsTreeCover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:22.443535+00:00
 -- url     : https://prove2.me/theorems/91c5329b-8891-4329-9cc7-8f003dd5a9e1
 -- title:

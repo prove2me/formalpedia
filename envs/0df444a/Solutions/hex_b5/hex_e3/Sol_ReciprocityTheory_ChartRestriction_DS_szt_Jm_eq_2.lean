@@ -1,0 +1,26 @@
+-- Prove2me | solution 2 for ReciprocityTheory.ChartRestriction.DS.szt_Jm_eq
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-07T13:15:37.114761+00:00
+-- url     : https://prove2.me/submissions/12daf8fa-0f8a-41ea-b042-11943db4e6ae
+
+import Definitions.hex_08.hex_99.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_MeasurePreservingMulRight
+import Definitions.hex_97.hex_15.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_ExpInPPosDef
+import Definitions.hex_93.hex_15.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_DecALogLower
+import Definitions.hex_5e.hex_3c.Def_Formalism_SharpRestriction_CuspSpanNormBounds_CayleySignature
+import Definitions.hex_08.hex_00.Def_Formalism_HermitianCurvature_StatementB
+import Definitions.hex_7a.hex_53.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_SigZeroTopA
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Finset Matrix
+open ReciprocityTheory ReciprocityTheory.ChartRestriction ReciprocityTheory.ChartRestriction.DS
+variable {n : ℕ}
+theorem solution (ε : Fin n → Bool) : Jm ε = Matrix.diagonal (sztJd ε) := by 
+  first | rfl | exact Iff.rfl | (ext; rfl) | simp

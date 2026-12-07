@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_22.Thm_FuchsThesis_Chernoff_theorem_2_1
 -- name    : FuchsThesis.Chernoff.theorem_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:57:16.223624+00:00
 -- url     : https://prove2.me/theorems/2022806f-aead-447a-bc39-b809014b8579
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_4e.Thm_GlobalTheory_FockMonoForm_form_self_eq_zero
 -- name    : GlobalTheory.FockMonoForm.form_self_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:18.310043+00:00
 -- url     : https://prove2.me/theorems/084e6d50-f2b5-5546-b6f5-1633e82ba3ed

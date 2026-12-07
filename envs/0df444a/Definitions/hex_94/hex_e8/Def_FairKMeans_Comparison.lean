@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_e8.Def_FairKMeans_Comparison
 -- name    : FairKMeans_Comparison
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:16.958986+00:00
 -- url     : https://prove2.me/theorems/94e8c66f-6bd9-40b3-9493-bb5a4370a969
 -- title:

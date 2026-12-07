@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_74.Thm_GlobalTheory_T_weil_operator_for_unipotent_matrix
 -- name    : GlobalTheory.T.weil_operator_for_unipotent_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:42.971539+00:00
 -- url     : https://prove2.me/theorems/6f74a503-4778-5ce8-8bb7-5d14edb62e9e

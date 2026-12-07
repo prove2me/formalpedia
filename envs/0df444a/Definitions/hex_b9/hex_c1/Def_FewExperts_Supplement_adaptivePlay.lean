@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_c1.Def_FewExperts_Supplement_adaptivePlay
 -- name    : FewExperts_Supplement_adaptivePlay
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:54:56.814208+00:00
 -- url     : https://prove2.me/theorems/b9c1d205-f33c-4b27-ba30-073855114d9a
 -- title:

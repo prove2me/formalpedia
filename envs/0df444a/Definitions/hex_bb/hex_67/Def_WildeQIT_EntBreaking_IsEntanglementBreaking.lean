@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_67.Def_WildeQIT_EntBreaking_IsEntanglementBreaking
 -- name    : WildeQIT_EntBreaking_IsEntanglementBreaking
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:28.242211+00:00
 -- url     : https://prove2.me/theorems/bb67ba16-1212-4fdf-9c62-92fcaf156252
 -- title:

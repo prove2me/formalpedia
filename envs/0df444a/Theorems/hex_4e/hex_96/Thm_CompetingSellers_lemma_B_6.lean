@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_96.Thm_CompetingSellers_lemma_B_6
 -- name    : CompetingSellers.lemma_B_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:31.855018+00:00
 -- url     : https://prove2.me/theorems/4e968ada-a2ce-481d-818b-00ab4ec0b503
 -- title:

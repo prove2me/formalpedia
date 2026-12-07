@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_71.Thm_AnchoredEP_eq_104
 -- name    : AnchoredEP.eq_104
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:49.429779+00:00
 -- url     : https://prove2.me/theorems/e6711756-2d3c-439e-b6b3-2c5994a8ac63
 -- title:

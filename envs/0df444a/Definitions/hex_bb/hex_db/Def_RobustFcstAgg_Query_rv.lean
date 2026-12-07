@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_db.Def_RobustFcstAgg_Query_rv
 -- name    : RobustFcstAgg_Query_rv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:46:46.404278+00:00
 -- url     : https://prove2.me/theorems/bbdb49c9-b0fc-4de0-bc08-90149a56e9b9
 -- title:

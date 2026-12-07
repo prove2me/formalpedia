@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_e6.Thm_QueryDepthMIS_claim_3_8
 -- name    : QueryDepthMIS.claim_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:40:17.942196+00:00
 -- url     : https://prove2.me/theorems/b6e670c6-cdc4-4740-ba90-712e2cc0b505
 -- title:

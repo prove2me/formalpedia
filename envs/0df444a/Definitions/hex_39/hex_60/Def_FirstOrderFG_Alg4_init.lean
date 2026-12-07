@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_60.Def_FirstOrderFG_Alg4_init
 -- name    : FirstOrderFG_Alg4_init
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:49:39.755835+00:00
 -- url     : https://prove2.me/theorems/39605ff7-7130-439b-83ae-7d05c63e8c75
 -- title:

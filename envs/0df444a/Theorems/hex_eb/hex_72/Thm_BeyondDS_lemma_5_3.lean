@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_72.Thm_BeyondDS_lemma_5_3
 -- name    : BeyondDS.lemma_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:14:31.021171+00:00
 -- url     : https://prove2.me/theorems/eb720a1b-e81b-4ecd-9258-431ac3b6d386
 -- title:

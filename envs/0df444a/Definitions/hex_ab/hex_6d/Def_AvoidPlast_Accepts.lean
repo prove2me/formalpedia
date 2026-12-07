@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_6d.Def_AvoidPlast_Accepts
 -- name    : AvoidPlast_Accepts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:46:23.984196+00:00
 -- url     : https://prove2.me/theorems/ab6d99f7-fb43-4b97-8120-f3b448492597
 -- title:

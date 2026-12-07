@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_9b.Thm_ResultantVNP_Supplement_theorem_1_8
 -- name    : ResultantVNP.Supplement.theorem_1_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:58:23.534621+00:00
 -- url     : https://prove2.me/theorems/809b4cd8-1d22-4c90-a915-ffc03e38d1ea
 -- title:

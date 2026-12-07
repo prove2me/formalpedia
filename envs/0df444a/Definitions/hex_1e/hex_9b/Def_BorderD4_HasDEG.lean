@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_9b.Def_BorderD4_HasDEG
 -- name    : BorderD4_HasDEG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:17.05889+00:00
 -- url     : https://prove2.me/theorems/1e9b966b-25d7-4b4f-ac81-f9182d2b5fa8
 -- title:

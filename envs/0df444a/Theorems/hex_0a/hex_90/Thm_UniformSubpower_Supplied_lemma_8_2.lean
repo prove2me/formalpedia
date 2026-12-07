@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_90.Thm_UniformSubpower_Supplied_lemma_8_2
 -- name    : UniformSubpower.Supplied.lemma_8_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T05:20:38.981895+00:00
 -- url     : https://prove2.me/theorems/0a909ed0-e6ad-4289-9ef7-01e72d187881

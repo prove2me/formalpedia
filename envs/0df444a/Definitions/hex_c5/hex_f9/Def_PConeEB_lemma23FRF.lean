@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_f9.Def_PConeEB_lemma23FRF
 -- name    : PConeEB_lemma23FRF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:27.562638+00:00
 -- url     : https://prove2.me/theorems/c5f9e362-2c5c-4d06-89bc-96f67c7a9ddb
 -- title:

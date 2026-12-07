@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_99.Def_MetricMinTest_Supplement_Cstar
 -- name    : MetricMinTest_Supplement_Cstar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:24:54.428186+00:00
 -- url     : https://prove2.me/theorems/03998aa6-6634-473e-ac9d-2056949ef89b
 -- title:

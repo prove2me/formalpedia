@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_27.Thm_QAlgorithms_Papers_Independent_Intake100_P31_lemma4
 -- name    : QAlgorithms.Papers.Independent.Intake100.P31.lemma4
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T17:48:31.840977+00:00
 -- url     : https://prove2.me/theorems/dc272fb2-1ac3-479a-b70e-14f3e8ae580e

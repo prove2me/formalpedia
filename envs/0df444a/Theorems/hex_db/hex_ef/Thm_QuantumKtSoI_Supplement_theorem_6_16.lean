@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_ef.Thm_QuantumKtSoI_Supplement_theorem_6_16
 -- name    : QuantumKtSoI.Supplement.theorem_6_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:44:30.62971+00:00
 -- url     : https://prove2.me/theorems/dbef32c3-f341-4409-9d7d-7083a430a9e5
 -- title:

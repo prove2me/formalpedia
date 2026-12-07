@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_be.Thm_DirectTradeCoffee_proposition_1
 -- name    : DirectTradeCoffee.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:51:13.153051+00:00
 -- url     : https://prove2.me/theorems/21be15ac-16d0-4f54-a100-17df8f066e72
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_89.Thm_LowDepthPRF_corollary_4_7
 -- name    : LowDepthPRF.corollary_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:04.839166+00:00
 -- url     : https://prove2.me/theorems/f9893092-a6c2-4e4f-9f51-ecff990ef396
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_7b.Thm_GlobalTheory_T_unitaryPairPullback_lattices_translates
 -- name    : GlobalTheory.T.unitaryPairPullback_lattices_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:11:00.418407+00:00
 -- url     : https://prove2.me/theorems/ec7bbc31-aeec-5906-bb8a-381bb6225f09

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_22.Thm_PositivityTheory_AdelicQuotientData_ExponentialDecomposition_cLoc_uu
 -- name    : PositivityTheory.AdelicQuotientData.ExponentialDecomposition.cLoc_uu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:21.647565+00:00
 -- url     : https://prove2.me/theorems/8e220318-5bd4-5c27-b289-c8c79c619269

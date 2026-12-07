@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ca.Thm_PositivityTheory_AdelicQuotientData_galois_fixed_adelic_matrices_descend
 -- name    : PositivityTheory.AdelicQuotientData.galois_fixed_adelic_matrices_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:47.615806+00:00
 -- url     : https://prove2.me/theorems/d9ca6be0-06ce-5e0a-8639-224f4e8e7a25

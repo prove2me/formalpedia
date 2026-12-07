@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_92.Thm_QAlgorithms_Papers_Independent_Intakethird100_P39_parameter_count_asymptotics
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P39.parameter_count_asymptotics
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T09:44:35.903944+00:00
 -- url     : https://prove2.me/theorems/77926485-7198-4393-81f8-b7247e1c5afd

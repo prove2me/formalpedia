@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_63.Def_ProofCryptoSynergy_KeyedOWP
 -- name    : ProofCryptoSynergy_KeyedOWP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:20.183323+00:00
 -- url     : https://prove2.me/theorems/eb630aa3-e5c6-40ec-b7b2-2f592d1a920c
 -- title:

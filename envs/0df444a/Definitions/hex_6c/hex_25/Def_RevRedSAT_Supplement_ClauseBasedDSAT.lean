@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_25.Def_RevRedSAT_Supplement_ClauseBasedDSAT
 -- name    : RevRedSAT_Supplement_ClauseBasedDSAT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:53:03.26823+00:00
 -- url     : https://prove2.me/theorems/6c25b8a7-d7ee-4410-b0e5-4cf157871fd1
 -- title:

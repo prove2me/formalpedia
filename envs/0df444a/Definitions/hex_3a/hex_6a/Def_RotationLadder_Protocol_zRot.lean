@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_6a.Def_RotationLadder_Protocol_zRot
 -- name    : RotationLadder_Protocol_zRot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:46.679238+00:00
 -- url     : https://prove2.me/theorems/3a6ae92b-2dc1-422d-af3a-c471ec4fb071
 -- title:

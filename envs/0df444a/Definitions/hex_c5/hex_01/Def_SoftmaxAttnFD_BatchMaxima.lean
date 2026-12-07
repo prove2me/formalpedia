@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_01.Def_SoftmaxAttnFD_BatchMaxima
 -- name    : SoftmaxAttnFD_BatchMaxima
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:21.251083+00:00
 -- url     : https://prove2.me/theorems/c501222c-3c9d-472b-8c49-6399ae3acad2
 -- title:

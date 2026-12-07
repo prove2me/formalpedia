@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_6b.Def_PrivLittlestone_IsInsDelNeighbor
 -- name    : PrivLittlestone_IsInsDelNeighbor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:58.494352+00:00
 -- url     : https://prove2.me/theorems/fc6b2f57-3fd0-4ede-8784-497fdf4362c1
 -- title:

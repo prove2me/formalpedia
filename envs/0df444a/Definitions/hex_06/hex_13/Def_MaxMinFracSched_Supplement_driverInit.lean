@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_13.Def_MaxMinFracSched_Supplement_driverInit
 -- name    : MaxMinFracSched_Supplement_driverInit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:21:22.471868+00:00
 -- url     : https://prove2.me/theorems/0613942a-d18e-45aa-beea-704221e74896
 -- title:

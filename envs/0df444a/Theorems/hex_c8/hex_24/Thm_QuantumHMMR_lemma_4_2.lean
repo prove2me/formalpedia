@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_24.Thm_QuantumHMMR_lemma_4_2
 -- name    : QuantumHMMR.lemma_4_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:30.684443+00:00
 -- url     : https://prove2.me/theorems/c824b29b-3772-4ed1-a9d6-a475e327f2fe
 -- title:

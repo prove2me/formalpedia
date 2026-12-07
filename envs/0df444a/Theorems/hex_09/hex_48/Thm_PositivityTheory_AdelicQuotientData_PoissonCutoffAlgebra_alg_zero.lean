@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_48.Thm_PositivityTheory_AdelicQuotientData_PoissonCutoffAlgebra_alg_zero
 -- name    : PositivityTheory.AdelicQuotientData.PoissonCutoffAlgebra.alg_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:54.718476+00:00
 -- url     : https://prove2.me/theorems/094873b3-14bb-5b37-838e-d8a81daa1139

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_d9.Def_GoodProphets_LipHyp
 -- name    : GoodProphets_LipHyp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:08.825623+00:00
 -- url     : https://prove2.me/theorems/00d998b5-e1ac-44c4-be4c-c62a083e6b69
 -- title:

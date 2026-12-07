@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_76.Def_NKtLB_allStrs
 -- name    : NKtLB_allStrs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:56:34.682393+00:00
 -- url     : https://prove2.me/theorems/9b76f8b2-64e4-4dc3-915c-789b90588156
 -- title:

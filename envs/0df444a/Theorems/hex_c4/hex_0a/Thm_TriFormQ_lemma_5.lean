@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_0a.Thm_TriFormQ_lemma_5
 -- name    : TriFormQ.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:00.417566+00:00
 -- url     : https://prove2.me/theorems/c40a74fa-fb9e-42e1-9c17-9fef186125aa
 -- title:

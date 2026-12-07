@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_d8.Thm_P2M_RH_GlobalTheory_LocRatPt_charpoly_mem_Ell_c2cd41224e41acad
 -- name    : P2M_RH_GlobalTheory_LocRatPt_charpoly_mem_Ell_c2cd41224e41acad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:04.888714+00:00
 -- url     : https://prove2.me/theorems/0dd81eaa-b3cb-534d-9eb2-a5b9ddc035d5

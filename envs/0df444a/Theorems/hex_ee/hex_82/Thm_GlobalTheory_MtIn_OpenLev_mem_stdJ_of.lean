@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_82.Thm_GlobalTheory_MtIn_OpenLev_mem_stdJ_of
 -- name    : GlobalTheory.MtIn.OpenLev.mem_stdJ_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:12.776857+00:00
 -- url     : https://prove2.me/theorems/ee82e617-9e9c-5569-a37c-2d30207c91c3

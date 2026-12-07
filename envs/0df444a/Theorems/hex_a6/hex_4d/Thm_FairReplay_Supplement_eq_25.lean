@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_4d.Thm_FairReplay_Supplement_eq_25
 -- name    : FairReplay.Supplement.eq_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:53:43.164325+00:00
 -- url     : https://prove2.me/theorems/a64d9325-2dbb-4974-a5a7-a15635ab9876
 -- title:

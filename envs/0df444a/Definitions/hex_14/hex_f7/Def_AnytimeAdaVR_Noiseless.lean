@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_f7.Def_AnytimeAdaVR_Noiseless
 -- name    : AnytimeAdaVR_Noiseless
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:44.646485+00:00
 -- url     : https://prove2.me/theorems/14f7f515-8cf3-4b84-a6b5-53722eebb78b
 -- title:

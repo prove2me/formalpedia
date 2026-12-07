@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_ea.Def_HierADA_Noise
 -- name    : HierADA_Noise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:57:26.837303+00:00
 -- url     : https://prove2.me/theorems/b9ead383-f429-4de9-a7c7-baafb74bc6fe
 -- title:

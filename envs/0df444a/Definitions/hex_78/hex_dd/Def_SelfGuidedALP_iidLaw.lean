@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_dd.Def_SelfGuidedALP_iidLaw
 -- name    : SelfGuidedALP_iidLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:48.144303+00:00
 -- url     : https://prove2.me/theorems/78dd6673-7c39-464f-a3cb-e7072df657ee
 -- title:

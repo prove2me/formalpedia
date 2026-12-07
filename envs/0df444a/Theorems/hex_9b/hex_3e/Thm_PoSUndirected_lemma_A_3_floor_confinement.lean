@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_3e.Thm_PoSUndirected_lemma_A_3_floor_confinement
 -- name    : PoSUndirected.lemma_A_3_floor_confinement
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:00:18.113635+00:00
 -- url     : https://prove2.me/theorems/9b3e353b-6040-4b71-99bf-30d966693e32
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_8b.Thm_GlobalTheory_PureLinear_isPure_linear_and_dRho
 -- name    : GlobalTheory.PureLinear.isPure_linear_and_dRho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:08:01.726485+00:00
 -- url     : https://prove2.me/theorems/648b03d8-20f4-5074-a5ce-3f7a6af98e5b

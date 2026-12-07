@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_16.Thm_GlobalTheory_T_archimedean_theta_local_action
 -- name    : GlobalTheory.T.archimedean_theta_local_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:12:36.285879+00:00
 -- url     : https://prove2.me/theorems/3616514c-bf48-5440-a68d-2f465583f304

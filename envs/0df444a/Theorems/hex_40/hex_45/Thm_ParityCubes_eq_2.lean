@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_45.Thm_ParityCubes_eq_2
 -- name    : ParityCubes.eq_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:16:15.967461+00:00
 -- url     : https://prove2.me/theorems/40453913-b7ee-4e81-94ae-e3879d63ac54
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_86.Thm_QaryCVP_Supplement_theorem_5_7
 -- name    : QaryCVP.Supplement.theorem_5_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:15:21.187594+00:00
 -- url     : https://prove2.me/theorems/5d86c2e1-f0df-4a14-8eb2-8070623e4921
 -- title:

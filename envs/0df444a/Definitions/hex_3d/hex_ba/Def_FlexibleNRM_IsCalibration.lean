@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_ba.Def_FlexibleNRM_IsCalibration
 -- name    : FlexibleNRM_IsCalibration
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:25:05.140562+00:00
 -- url     : https://prove2.me/theorems/3dba57fe-8fb0-4507-9fb4-759f75ff8de4
 -- title:

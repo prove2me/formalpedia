@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_1c.Def_SupplyRevenue_Demand
 -- name    : SupplyRevenue_Demand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:41.189742+00:00
 -- url     : https://prove2.me/theorems/071c449f-dfc7-44a4-9d36-a02b887944b1
 -- title:

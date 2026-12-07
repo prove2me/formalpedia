@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_ba.Thm_WildeQIT_EntBreaking_adjoint_completelyPositive_unital
 -- name    : WildeQIT.EntBreaking.adjoint_completelyPositive_unital
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:17.593522+00:00
 -- url     : https://prove2.me/theorems/e3babb00-0fb2-480b-816c-21e588c9a956
 -- title:

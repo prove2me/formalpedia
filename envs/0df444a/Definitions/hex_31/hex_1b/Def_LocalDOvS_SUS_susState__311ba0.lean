@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_1b.Def_LocalDOvS_SUS_susState__311ba0
 -- name    : LocalDOvS_SUS_susState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:28:44.636224+00:00
 -- url     : https://prove2.me/theorems/311ba053-4430-4c6b-8a7f-0efddc2a3b51
 -- title:

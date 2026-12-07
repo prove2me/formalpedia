@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_10.Thm_DynSetCover_claim_6_5
 -- name    : DynSetCover.claim_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:08.428791+00:00
 -- url     : https://prove2.me/theorems/b110648b-93cf-4ca1-9880-8eb4f17872c3
 -- title:

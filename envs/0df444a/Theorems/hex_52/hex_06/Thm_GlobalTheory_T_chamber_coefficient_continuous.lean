@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_06.Thm_GlobalTheory_T_chamber_coefficient_continuous
 -- name    : GlobalTheory.T.chamber_coefficient_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:49.957829+00:00
 -- url     : https://prove2.me/theorems/5206713a-65fc-5faa-9778-6ed8f7547fc2

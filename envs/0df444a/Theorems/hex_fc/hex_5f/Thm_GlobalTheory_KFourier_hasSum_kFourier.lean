@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_5f.Thm_GlobalTheory_KFourier_hasSum_kFourier
 -- name    : GlobalTheory.KFourier.hasSum_kFourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:59:23.130469+00:00
 -- url     : https://prove2.me/theorems/fc5f20a5-07d9-584d-b15e-613c1106b4d3

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_a8.Def_BauerleRiederMDP_LQ_Supplement_BayesModel_law
 -- name    : BauerleRiederMDP_LQ_Supplement_BayesModel_law
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:57:25.74266+00:00
 -- url     : https://prove2.me/theorems/baa84805-d262-5752-b2f0-93a2b9bbad0e
 -- title:

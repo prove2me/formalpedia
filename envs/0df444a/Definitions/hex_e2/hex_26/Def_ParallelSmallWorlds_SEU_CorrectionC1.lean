@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_26.Def_ParallelSmallWorlds_SEU_CorrectionC1
 -- name    : ParallelSmallWorlds_SEU_CorrectionC1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:20.942244+00:00
 -- url     : https://prove2.me/theorems/e2264cd8-65db-4f0f-93af-28c5f82cd6de
 -- title:

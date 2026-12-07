@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_94.Thm_GlobalTheory_Core_Rk_Exh_Model_unrOff_pow
 -- name    : GlobalTheory.Core.Rk.Exh.Model.unrOff_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:38.391987+00:00
 -- url     : https://prove2.me/theorems/2b94ddbe-f4f0-5064-bf26-0c5d74f6fcda

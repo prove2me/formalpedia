@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_f2.Thm_LaconicBarrier_lemma_6_2
 -- name    : LaconicBarrier.lemma_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:44:23.610637+00:00
 -- url     : https://prove2.me/theorems/01f2b694-6eb0-4fd5-bf46-11d643873c38
 -- title:

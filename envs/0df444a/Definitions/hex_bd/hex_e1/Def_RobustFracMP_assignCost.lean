@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_e1.Def_RobustFracMP_assignCost
 -- name    : RobustFracMP_assignCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:56:49.495407+00:00
 -- url     : https://prove2.me/theorems/bde11a14-27b9-4366-aeca-940046acc04b
 -- title:

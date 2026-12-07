@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_54.Def_LaconicBarrier_TwoMsg
 -- name    : LaconicBarrier_TwoMsg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:21.027378+00:00
 -- url     : https://prove2.me/theorems/1f543360-1a6f-4409-84fe-3f10477f2cf3
 -- title:

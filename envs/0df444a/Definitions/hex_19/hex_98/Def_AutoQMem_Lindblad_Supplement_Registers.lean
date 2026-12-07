@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_98.Def_AutoQMem_Lindblad_Supplement_Registers
 -- name    : AutoQMem_Lindblad_Supplement_Registers
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:44:24.564999+00:00
 -- url     : https://prove2.me/theorems/199860d2-b053-4313-9230-51fea0bbee79
 -- title:

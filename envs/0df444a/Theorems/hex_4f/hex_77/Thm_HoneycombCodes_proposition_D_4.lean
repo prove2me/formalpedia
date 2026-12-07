@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_77.Thm_HoneycombCodes_proposition_D_4
 -- name    : HoneycombCodes.proposition_D_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:29:20.292206+00:00
 -- url     : https://prove2.me/theorems/4f77f099-2f04-4b22-977f-690880bca08d
 -- title:

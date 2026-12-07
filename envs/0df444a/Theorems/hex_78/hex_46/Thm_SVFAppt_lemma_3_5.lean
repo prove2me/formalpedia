@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_46.Thm_SVFAppt_lemma_3_5
 -- name    : SVFAppt.lemma_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:22:46.110954+00:00
 -- url     : https://prove2.me/theorems/784689fe-1d97-4560-845d-35a4a5d0b9d6
 -- title:

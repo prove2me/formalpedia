@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_7e.Def_NondetConn_Supplement_PCPermBobInput
 -- name    : NondetConn_Supplement_PCPermBobInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:08:01.804399+00:00
 -- url     : https://prove2.me/theorems/f07e35b4-598f-4eed-bcc6-b6bf06a30715
 -- title:

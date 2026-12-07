@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_60.Thm_TetraOT_Supplement_theorem_10_1
 -- name    : TetraOT.Supplement.theorem_10_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:43:55.812852+00:00
 -- url     : https://prove2.me/theorems/5b609380-b28f-46c8-9a4a-7262c8b50aef
 -- title:

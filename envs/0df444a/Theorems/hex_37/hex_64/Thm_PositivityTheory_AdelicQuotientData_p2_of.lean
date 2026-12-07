@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_64.Thm_PositivityTheory_AdelicQuotientData_p2_of
 -- name    : PositivityTheory.AdelicQuotientData.p2_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:15.361821+00:00
 -- url     : https://prove2.me/theorems/3764e311-246a-56fb-997d-0e01e4432331

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_b8.Def_MalleableSched_Model
 -- name    : MalleableSched_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:16.199616+00:00
 -- url     : https://prove2.me/theorems/27b85195-9e82-494a-8366-80c9ffd79333
 -- title:

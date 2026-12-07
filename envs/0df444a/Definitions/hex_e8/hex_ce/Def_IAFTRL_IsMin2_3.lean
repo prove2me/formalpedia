@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_ce.Def_IAFTRL_IsMin2_3
 -- name    : IAFTRL_IsMin2_3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:47:56.14155+00:00
 -- url     : https://prove2.me/theorems/e8ce98c9-c72d-4ca6-9712-c568baad2bbd
 -- title:

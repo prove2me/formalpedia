@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_e2.Def_ClusterDecomp_Alg1Run
 -- name    : ClusterDecomp_Alg1Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:08:33.483929+00:00
 -- url     : https://prove2.me/theorems/6ce25943-e2ac-4c35-b7de-54c6424db797
 -- title:

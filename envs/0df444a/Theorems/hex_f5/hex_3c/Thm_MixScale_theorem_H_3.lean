@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_3c.Thm_MixScale_theorem_H_3
 -- name    : MixScale.theorem_H_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:12:57.964347+00:00
 -- url     : https://prove2.me/theorems/f53ca89b-a19b-4932-bc02-96308dddb5fc
 -- title:

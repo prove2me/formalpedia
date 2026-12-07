@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_2a.Thm_MinimalAccess_claim_1
 -- name    : MinimalAccess.claim_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:07.141755+00:00
 -- url     : https://prove2.me/theorems/152a55fc-7498-431c-a7b5-f7dd8024afdf
 -- title:

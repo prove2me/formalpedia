@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_3b.Thm_PositivityTheory_Rg_BcB_F_Eig_IndexUAAux_step2
 -- name    : PositivityTheory.Rg.BcB.F.Eig.IndexUAAux.step2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:36.652658+00:00
 -- url     : https://prove2.me/theorems/be3b1866-f3ea-5c75-a89c-38b0ea697347

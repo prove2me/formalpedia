@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_ba.Thm_StationarityTest_lemma_5_6
 -- name    : StationarityTest.lemma_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:54.923362+00:00
 -- url     : https://prove2.me/theorems/f8ba77f1-c7d6-4e6d-ab2c-11619ceb9416
 -- title:

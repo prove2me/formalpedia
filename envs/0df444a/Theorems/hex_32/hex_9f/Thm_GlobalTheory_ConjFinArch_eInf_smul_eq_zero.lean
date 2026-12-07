@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_9f.Thm_GlobalTheory_ConjFinArch_eInf_smul_eq_zero
 -- name    : GlobalTheory.ConjFinArch.eInf_smul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:43.554265+00:00
 -- url     : https://prove2.me/theorems/329f37de-40c3-5ea8-bb63-bbe3e00ef6b8

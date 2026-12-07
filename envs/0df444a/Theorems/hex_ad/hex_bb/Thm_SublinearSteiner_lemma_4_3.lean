@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_bb.Thm_SublinearSteiner_lemma_4_3
 -- name    : SublinearSteiner.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:43:50.232889+00:00
 -- url     : https://prove2.me/theorems/adbb3a98-f286-4f2c-b1d3-a54776da1b18
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_9a.Thm_GlobalTheory_CompHS_diagChar_zero
 -- name    : GlobalTheory.CompHS.diagChar_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:22.709487+00:00
 -- url     : https://prove2.me/theorems/099ae594-fbcc-5a53-bc0e-9fd054b866c4

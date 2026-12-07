@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d4.Thm_GlobalTheory_T_positive_hermitian_polynomial
 -- name    : GlobalTheory.T.positive_hermitian_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:53.334715+00:00
 -- url     : https://prove2.me/theorems/e3d4a106-2a09-5ac7-925a-02d4940fac4d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_b1.Def_StabTestMem_InMt
 -- name    : StabTestMem_InMt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:10:01.389188+00:00
 -- url     : https://prove2.me/theorems/9fb16243-1e1b-4b28-9210-f60ee994a800
 -- title:

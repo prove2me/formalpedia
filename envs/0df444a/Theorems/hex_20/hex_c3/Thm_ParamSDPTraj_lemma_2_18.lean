@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_c3.Thm_ParamSDPTraj_lemma_2_18
 -- name    : ParamSDPTraj.lemma_2_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:25.319164+00:00
 -- url     : https://prove2.me/theorems/20c36213-3841-4b60-9db6-e65b50c725a2
 -- title:

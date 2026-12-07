@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_7e.Thm_GlobalTheory_ThK_UnipDom_PlaneMat_form_swap
 -- name    : GlobalTheory.ThK.UnipDom.PlaneMat.form_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:08.188351+00:00
 -- url     : https://prove2.me/theorems/a37e0a6e-4b78-5249-b9d9-4375cc1d5335

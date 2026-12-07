@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_1c.Def_ParamSDPTraj_IsDiscIsolatedMultiplePoint
 -- name    : ParamSDPTraj_IsDiscIsolatedMultiplePoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:51.131815+00:00
 -- url     : https://prove2.me/theorems/af1cac1d-bd22-46e8-8279-9a2326993233
 -- title:

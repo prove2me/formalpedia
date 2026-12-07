@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_1b.Def_BoolCSPDel_TurnstileAlg
 -- name    : BoolCSPDel_TurnstileAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:48.185094+00:00
 -- url     : https://prove2.me/theorems/a71be4b1-8c43-4e78-ba69-64ae9fac9ad6
 -- title:

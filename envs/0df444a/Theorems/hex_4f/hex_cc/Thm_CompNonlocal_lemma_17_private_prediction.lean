@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_cc.Thm_CompNonlocal_lemma_17_private_prediction
 -- name    : CompNonlocal.lemma_17_private_prediction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:49:54.316173+00:00
 -- url     : https://prove2.me/theorems/4fcc3bb2-d021-4943-b959-e6995a309d29
 -- title:

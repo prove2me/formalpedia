@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_b5.Thm_AccessibleMaps_eq_16
 -- name    : AccessibleMaps.eq_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:08:41.541561+00:00
 -- url     : https://prove2.me/theorems/12b53ff1-aaf6-42ed-88f0-41d7141e419c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_35.Def_KashUpgrade_Assumption2
 -- name    : KashUpgrade_Assumption2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:52.409083+00:00
 -- url     : https://prove2.me/theorems/2a35c9db-6923-404f-8b71-04ce60592894
 -- title:

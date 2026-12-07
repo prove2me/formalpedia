@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_63.Thm_GlobalTheory_T_siegel_set_smooth_moderate_growth
 -- name    : GlobalTheory.T.siegel_set_smooth_moderate_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:33.021679+00:00
 -- url     : https://prove2.me/theorems/f5631a7a-7a37-5865-9f46-cd88e5678809

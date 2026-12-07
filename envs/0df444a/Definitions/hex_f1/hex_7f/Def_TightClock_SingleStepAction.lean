@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_7f.Def_TightClock_SingleStepAction
 -- name    : TightClock_SingleStepAction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:38:39.489438+00:00
 -- url     : https://prove2.me/theorems/f17f8462-bde7-4340-b3b4-fe3610ef0bbd
 -- title:

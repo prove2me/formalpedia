@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_0e.Thm_GlobalTheory_KerRel_mem_Th_const_mul
 -- name    : GlobalTheory.KerRel.mem_Th_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:28.052261+00:00
 -- url     : https://prove2.me/theorems/d60ee685-33fb-569d-9dc7-d4467423dcf6

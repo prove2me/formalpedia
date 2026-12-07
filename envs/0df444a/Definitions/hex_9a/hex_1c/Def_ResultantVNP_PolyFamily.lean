@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_1c.Def_ResultantVNP_PolyFamily
 -- name    : ResultantVNP_PolyFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:24:56.403097+00:00
 -- url     : https://prove2.me/theorems/9a1c17e7-f482-4dea-808b-1cfa6c488020
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_cc.Thm_GamblersFallacy_proposition_2_last_inequality
 -- name    : GamblersFallacy.proposition_2_last_inequality
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:16.86561+00:00
 -- url     : https://prove2.me/theorems/adcc37e4-d5d2-4d88-981c-19c87352b16e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_72.Def_UnionVolEst_estGood
 -- name    : UnionVolEst_estGood
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:04:34.562207+00:00
 -- url     : https://prove2.me/theorems/f37253ee-da8b-40f2-a785-9310bf4d7f6a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_3c.Def_MayersBC_bcjlProb
 -- name    : MayersBC_bcjlProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:41.436519+00:00
 -- url     : https://prove2.me/theorems/163c2436-ab20-4559-85a9-06d9ec7980cb
 -- title:

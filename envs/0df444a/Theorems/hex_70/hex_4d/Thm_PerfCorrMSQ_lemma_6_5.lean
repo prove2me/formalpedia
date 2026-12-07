@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_4d.Thm_PerfCorrMSQ_lemma_6_5
 -- name    : PerfCorrMSQ.lemma_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:41:47.360331+00:00
 -- url     : https://prove2.me/theorems/704d1950-f70b-4adb-b27b-88270d43489a
 -- title:

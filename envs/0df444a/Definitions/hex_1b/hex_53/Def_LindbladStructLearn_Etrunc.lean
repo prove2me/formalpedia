@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_53.Def_LindbladStructLearn_Etrunc
 -- name    : LindbladStructLearn_Etrunc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:01:18.668788+00:00
 -- url     : https://prove2.me/theorems/1b532cb9-b4f4-4e1d-a3b2-1b79c605c797
 -- title:

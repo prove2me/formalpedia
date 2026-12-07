@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_4a.Thm_BipColorHard_lemma_35
 -- name    : BipColorHard.lemma_35
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:54.611218+00:00
 -- url     : https://prove2.me/theorems/4b4a51a0-165e-40e8-a79d-d0bfc97bf198
 -- title:

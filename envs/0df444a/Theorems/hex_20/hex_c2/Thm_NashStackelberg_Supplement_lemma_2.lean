@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_c2.Thm_NashStackelberg_Supplement_lemma_2
 -- name    : NashStackelberg.Supplement.lemma_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:35:06.140787+00:00
 -- url     : https://prove2.me/theorems/20c2ea46-c941-4920-8613-0e30141c4937
 -- title:

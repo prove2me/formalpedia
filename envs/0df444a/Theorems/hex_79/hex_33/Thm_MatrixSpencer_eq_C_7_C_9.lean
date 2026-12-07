@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_33.Thm_MatrixSpencer_eq_C_7_C_9
 -- name    : MatrixSpencer.eq_C_7_C_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:53.97504+00:00
 -- url     : https://prove2.me/theorems/79331046-c896-4eae-8ba8-075c82331dc7
 -- title:

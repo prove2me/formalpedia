@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_7d.Thm_GlobalTheory_T_continuous_restrictedHeisenbergWeilTranslate_at_zero
 -- name    : GlobalTheory.T.continuous_restrictedHeisenbergWeilTranslate_at_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:48.874876+00:00
 -- url     : https://prove2.me/theorems/fc7d2094-90e9-53ad-a2d5-b59a618ef68e

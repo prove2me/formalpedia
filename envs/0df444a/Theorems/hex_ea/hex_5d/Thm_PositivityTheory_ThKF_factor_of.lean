@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_5d.Thm_PositivityTheory_ThKF_factor_of
 -- name    : PositivityTheory.ThKF.factor_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:33.367489+00:00
 -- url     : https://prove2.me/theorems/ea5dc8db-c453-556f-8e4e-c9c92f19aa2b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_56.Def_TreeCoverLB_agreementComplex
 -- name    : TreeCoverLB_agreementComplex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:00.159007+00:00
 -- url     : https://prove2.me/theorems/74562a7c-27d8-4070-afe2-c6651c2133a5
 -- title:

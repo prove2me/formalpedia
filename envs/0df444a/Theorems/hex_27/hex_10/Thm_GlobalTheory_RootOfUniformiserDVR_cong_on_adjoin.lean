@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_10.Thm_GlobalTheory_RootOfUniformiserDVR_cong_on_adjoin
 -- name    : GlobalTheory.RootOfUniformiserDVR.cong_on_adjoin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:20.459657+00:00
 -- url     : https://prove2.me/theorems/2710738b-4d8f-57f5-9152-5fea48e4247b

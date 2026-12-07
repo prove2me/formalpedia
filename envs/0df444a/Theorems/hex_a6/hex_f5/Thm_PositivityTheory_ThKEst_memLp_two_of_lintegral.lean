@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_f5.Thm_PositivityTheory_ThKEst_memLp_two_of_lintegral
 -- name    : PositivityTheory.ThKEst.memLp_two_of_lintegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:03.170735+00:00
 -- url     : https://prove2.me/theorems/a6f5e7bc-3bed-52e5-96d6-027f79053d62

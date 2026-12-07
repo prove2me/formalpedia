@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_3e.Thm_StabTestMem_clifford_goodPrefix_bound
 -- name    : StabTestMem.clifford_goodPrefix_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:15:18.442126+00:00
 -- url     : https://prove2.me/theorems/de3e3eef-d006-426d-9507-ebc13d53e12e
 -- title:

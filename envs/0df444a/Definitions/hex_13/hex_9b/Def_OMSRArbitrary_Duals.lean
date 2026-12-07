@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_9b.Def_OMSRArbitrary_Duals
 -- name    : OMSRArbitrary_Duals
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:59.539252+00:00
 -- url     : https://prove2.me/theorems/139b9dd2-4f62-43a5-9964-fc90077d7c77
 -- title:

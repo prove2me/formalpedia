@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_d1.Thm_GlobalTheory_StepVec_stepVecLocal
 -- name    : GlobalTheory.StepVec.stepVecLocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:04:23.104851+00:00
 -- url     : https://prove2.me/theorems/01d1e2bc-0140-5d2b-a547-9f0d226822fb

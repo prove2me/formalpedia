@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_c9.Thm_KMeansTaper_Supplement_theorem_5_7
 -- name    : KMeansTaper.Supplement.theorem_5_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T06:32:59.180469+00:00
 -- url     : https://prove2.me/theorems/c3c96f8f-3750-4003-9e59-0c419b4571e1
 -- title:

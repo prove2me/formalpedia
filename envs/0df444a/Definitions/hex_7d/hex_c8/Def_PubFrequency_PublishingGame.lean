@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_c8.Def_PubFrequency_PublishingGame
 -- name    : PubFrequency_PublishingGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:52.173151+00:00
 -- url     : https://prove2.me/theorems/7dc80a70-bcc3-419d-8b8f-7f86ed3929d6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_8a.Def_HypClass1_IsPseudorandomBip
 -- name    : HypClass1_IsPseudorandomBip
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:17:46.326096+00:00
 -- url     : https://prove2.me/theorems/be8a5833-b5ab-487e-801c-6be737c1bff4
 -- title:

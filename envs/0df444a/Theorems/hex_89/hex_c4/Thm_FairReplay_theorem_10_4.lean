@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_c4.Thm_FairReplay_theorem_10_4
 -- name    : FairReplay.theorem_10_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:50:58.776294+00:00
 -- url     : https://prove2.me/theorems/89c4449e-12d1-4681-b6b7-f97ea728e96f
 -- title:

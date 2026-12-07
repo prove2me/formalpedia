@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_e3.Thm_HousingRI_strongCore_unchanged_of_not_improved
 -- name    : HousingRI.strongCore_unchanged_of_not_improved
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:19.912999+00:00
 -- url     : https://prove2.me/theorems/6fe32f7d-15f5-4453-8548-e29660e56546
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_66.Thm_DesignTest_Supplement_theorem_4_1
 -- name    : DesignTest.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:08:35.756868+00:00
 -- url     : https://prove2.me/theorems/7b666ac6-0c75-4077-a523-38909c2c5398
 -- title:

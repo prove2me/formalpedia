@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_16.Def_RBMSensitivity_jointTransition
 -- name    : RBMSensitivity_jointTransition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:28.540208+00:00
 -- url     : https://prove2.me/theorems/e616ab72-e9d9-41bd-8625-fd5909074855
 -- title:

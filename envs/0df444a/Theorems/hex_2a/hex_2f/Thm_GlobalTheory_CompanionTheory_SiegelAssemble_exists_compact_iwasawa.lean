@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_2f.Thm_GlobalTheory_CompanionTheory_SiegelAssemble_exists_compact_iwasawa
 -- name    : GlobalTheory.CompanionTheory.SiegelAssemble.exists_compact_iwasawa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:06:03.512796+00:00
 -- url     : https://prove2.me/theorems/2a2fd5ae-2952-52f7-ab25-9f84887a695e

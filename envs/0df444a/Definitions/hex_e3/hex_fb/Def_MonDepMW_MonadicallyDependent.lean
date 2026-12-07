@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_fb.Def_MonDepMW_MonadicallyDependent
 -- name    : MonDepMW_MonadicallyDependent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:42.304295+00:00
 -- url     : https://prove2.me/theorems/e3fb177d-96b8-4005-a534-8fe3ce65ef66
 -- title:

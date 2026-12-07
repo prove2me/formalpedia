@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_7a.Thm_MinVolEllipsoid_lemma_1
 -- name    : MinVolEllipsoid.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:27.769121+00:00
 -- url     : https://prove2.me/theorems/da7a1ff8-2488-4f75-9e48-f71c300a19e1
 -- title:

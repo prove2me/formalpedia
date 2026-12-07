@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_eb.Thm_GlobalTheory_ThK_TorusCentre_pow_shear
 -- name    : GlobalTheory.ThK.TorusCentre.pow_shear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:21.506862+00:00
 -- url     : https://prove2.me/theorems/0eeb9bcd-8dc7-57a1-939f-f96fae9e629d

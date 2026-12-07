@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_27.Thm_SingleFactorPricing_LogBound_aggregateProfit_factor_eq
 -- name    : SingleFactorPricing.LogBound.aggregateProfit_factor_eq
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:57.899088+00:00
 -- url     : https://prove2.me/theorems/9527b3ed-7d53-4af2-8a33-90728ffe73fc
 -- title:

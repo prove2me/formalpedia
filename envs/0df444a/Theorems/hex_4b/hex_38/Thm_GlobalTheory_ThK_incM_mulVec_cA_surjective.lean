@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_38.Thm_GlobalTheory_ThK_incM_mulVec_cA_surjective
 -- name    : GlobalTheory.ThK.incM_mulVec_cA_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:52.377573+00:00
 -- url     : https://prove2.me/theorems/4b383f5d-2b15-52f0-9045-596cdb484ce0

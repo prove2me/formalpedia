@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_e5.Def_FasterPrimeEnum_Supplement_logStar
 -- name    : FasterPrimeEnum_Supplement_logStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:46:29.790343+00:00
 -- url     : https://prove2.me/theorems/cfe54897-252b-44d8-aa29-6ddee9bf6018
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_58.Def_ConstrSOSP_Supplement_FixedDimSosp2
 -- name    : ConstrSOSP_Supplement_FixedDimSosp2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:26:29.482493+00:00
 -- url     : https://prove2.me/theorems/6058533b-f4f4-4dcd-b649-97b2b0d46858
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_4c.Thm_GlobalTheory_ThK_PlaneCo_Rat_bA_repr_inclR
 -- name    : GlobalTheory.ThK.PlaneCo.Rat.bA_repr_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:11:55.668827+00:00
 -- url     : https://prove2.me/theorems/ad4caf7a-81d0-5520-a066-8ed26d67db4b

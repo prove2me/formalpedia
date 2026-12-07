@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_1e.Def_StrategicNRM_Fluid
 -- name    : StrategicNRM_Fluid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:34.412911+00:00
 -- url     : https://prove2.me/theorems/221e7ff5-1a5d-4a6c-bf4d-54ddb252e095
 -- title:

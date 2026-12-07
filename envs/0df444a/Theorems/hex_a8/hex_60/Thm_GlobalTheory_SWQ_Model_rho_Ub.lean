@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_60.Thm_GlobalTheory_SWQ_Model_rho_Ub
 -- name    : GlobalTheory.SWQ.Model.rho_Ub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:58.288916+00:00
 -- url     : https://prove2.me/theorems/a8606748-ee9d-5c24-824d-0686cbdbc02a

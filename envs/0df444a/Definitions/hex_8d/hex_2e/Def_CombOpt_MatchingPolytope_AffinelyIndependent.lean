@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_2e.Def_CombOpt_MatchingPolytope_AffinelyIndependent
 -- name    : CombOpt_MatchingPolytope_AffinelyIndependent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:20.879115+00:00
 -- url     : https://prove2.me/theorems/8d2efa0c-70e2-4885-971e-0070afe3de8b
 -- title:

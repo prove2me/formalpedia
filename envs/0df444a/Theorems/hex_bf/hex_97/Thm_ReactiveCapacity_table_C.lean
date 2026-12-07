@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_97.Thm_ReactiveCapacity_table_C
 -- name    : ReactiveCapacity.table_C
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:05.551381+00:00
 -- url     : https://prove2.me/theorems/bf97c30c-79c4-4a1f-ad99-e9a8c5eacf40
 -- title:

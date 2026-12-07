@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_43.Def_ForgetAlt_Machine
 -- name    : ForgetAlt_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:21:41.418907+00:00
 -- url     : https://prove2.me/theorems/87433d2e-b02b-4740-8d7f-8e4cca58d0f2
 -- title:

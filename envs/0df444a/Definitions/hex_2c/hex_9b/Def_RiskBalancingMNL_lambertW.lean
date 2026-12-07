@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_9b.Def_RiskBalancingMNL_lambertW
 -- name    : RiskBalancingMNL_lambertW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:29.92272+00:00
 -- url     : https://prove2.me/theorems/2c9bb7df-e27f-47c1-ac1c-dd31c14a4b1d
 -- title:

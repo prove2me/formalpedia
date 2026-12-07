@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_2a.Thm_GlobalTheory_RealWeil_exists_weylAlg_conj
 -- name    : GlobalTheory.RealWeil.exists_weylAlg_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:55:24.611882+00:00
 -- url     : https://prove2.me/theorems/172a26fc-a022-5e4c-b1f1-5eb5a178c5b8

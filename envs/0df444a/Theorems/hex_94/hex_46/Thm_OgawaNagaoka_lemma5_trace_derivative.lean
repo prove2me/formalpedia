@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_46.Thm_OgawaNagaoka_lemma5_trace_derivative
 -- name    : OgawaNagaoka.lemma5_trace_derivative
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:22:34.185834+00:00
 -- url     : https://prove2.me/theorems/94469cc5-8fec-4d0d-b75e-d8881430211e
 -- title:

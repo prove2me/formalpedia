@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_5f.Thm_PrivPCP_theorem_4_11
 -- name    : PrivPCP.theorem_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:44:44.907477+00:00
 -- url     : https://prove2.me/theorems/005fa5a2-517d-4932-bd3b-57e830cee114
 -- title:

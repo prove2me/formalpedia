@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_af.Thm_SparseSDP_TwoSided_Supplement_theorem_6_2
 -- name    : SparseSDP.TwoSided.Supplement.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:34:27.767266+00:00
 -- url     : https://prove2.me/theorems/c1afd766-e657-4c64-b23e-9f64ae26df2c
 -- title:

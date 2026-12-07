@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_d1.Thm_GenExactSched_eq_81
 -- name    : GenExactSched.eq_81
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:03.349811+00:00
 -- url     : https://prove2.me/theorems/64d12ad2-a387-48c9-9f48-4beb8746b3be
 -- title:

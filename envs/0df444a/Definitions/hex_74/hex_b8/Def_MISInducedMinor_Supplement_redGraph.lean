@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_b8.Def_MISInducedMinor_Supplement_redGraph
 -- name    : MISInducedMinor_Supplement_redGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:38:11.397181+00:00
 -- url     : https://prove2.me/theorems/74b8f37d-28b5-432d-b877-e2216c988cd9
 -- title:

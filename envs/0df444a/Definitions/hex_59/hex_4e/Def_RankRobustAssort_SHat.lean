@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_4e.Def_RankRobustAssort_SHat
 -- name    : RankRobustAssort_SHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:53.280011+00:00
 -- url     : https://prove2.me/theorems/594ea734-4dec-4bac-9539-9dab2d39eedb
 -- title:

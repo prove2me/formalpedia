@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_e3.Def_QuantumKtSoI_Desc
 -- name    : QuantumKtSoI_Desc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:38:13.693225+00:00
 -- url     : https://prove2.me/theorems/1ee38dfe-f5d7-4c6d-a1ec-dc53ad1f7834
 -- title:

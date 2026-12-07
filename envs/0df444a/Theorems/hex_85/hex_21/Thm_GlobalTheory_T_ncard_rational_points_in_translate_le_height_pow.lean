@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_21.Thm_GlobalTheory_T_ncard_rational_points_in_translate_le_height_pow
 -- name    : GlobalTheory.T.ncard_rational_points_in_translate_le_height_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:18.010112+00:00
 -- url     : https://prove2.me/theorems/8521db04-37c8-5d0e-8a54-14d75906ea08

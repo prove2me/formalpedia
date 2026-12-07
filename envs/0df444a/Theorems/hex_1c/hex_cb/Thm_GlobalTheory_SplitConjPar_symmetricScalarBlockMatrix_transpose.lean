@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_cb.Thm_GlobalTheory_SplitConjPar_symmetricScalarBlockMatrix_transpose
 -- name    : GlobalTheory.SplitConjPar.symmetricScalarBlockMatrix_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:54.350346+00:00
 -- url     : https://prove2.me/theorems/1ccb0a89-a957-5c86-8123-d5895d092dd5

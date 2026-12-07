@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_41.Thm_PlatformCournot_appendix_A3_efficient_welfare
 -- name    : PlatformCournot.appendix_A3_efficient_welfare
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:52.36701+00:00
 -- url     : https://prove2.me/theorems/f141472b-5646-4771-9107-2555514c3c58
 -- title:

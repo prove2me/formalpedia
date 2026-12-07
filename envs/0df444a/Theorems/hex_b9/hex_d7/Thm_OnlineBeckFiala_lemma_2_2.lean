@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_d7.Thm_OnlineBeckFiala_lemma_2_2
 -- name    : OnlineBeckFiala.lemma_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:49.046567+00:00
 -- url     : https://prove2.me/theorems/b9d71d9e-3312-48b8-9877-7445aa866eca
 -- title:

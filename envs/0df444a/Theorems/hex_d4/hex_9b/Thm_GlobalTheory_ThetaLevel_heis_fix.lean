@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_9b.Thm_GlobalTheory_ThetaLevel_heis_fix
 -- name    : GlobalTheory.ThetaLevel.heis_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:49:18.669497+00:00
 -- url     : https://prove2.me/theorems/d49b3bd7-b9f7-55f3-bed6-075a903e5158

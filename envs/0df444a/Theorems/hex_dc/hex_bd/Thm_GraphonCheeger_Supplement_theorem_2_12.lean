@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_bd.Thm_GraphonCheeger_Supplement_theorem_2_12
 -- name    : GraphonCheeger.Supplement.theorem_2_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:24:08.775912+00:00
 -- url     : https://prove2.me/theorems/dcbdf676-a286-495b-a6e9-570d11455138
 -- title:

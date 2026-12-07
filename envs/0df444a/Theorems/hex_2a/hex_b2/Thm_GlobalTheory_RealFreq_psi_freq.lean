@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b2.Thm_GlobalTheory_RealFreq_psi_freq
 -- name    : GlobalTheory.RealFreq.psi_freq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:47:01.798414+00:00
 -- url     : https://prove2.me/theorems/2ab2769e-9bed-56ba-aa53-85834774e32b

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_7e.Thm_ProxGapTight_amp_chernoff
 -- name    : ProxGapTight.amp_chernoff
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:51:11.455985+00:00
 -- url     : https://prove2.me/theorems/727e26d2-3cce-4898-8a19-5735e10e100f
 -- title:

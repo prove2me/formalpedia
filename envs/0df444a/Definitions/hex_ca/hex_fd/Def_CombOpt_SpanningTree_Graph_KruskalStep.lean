@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_fd.Def_CombOpt_SpanningTree_Graph_KruskalStep
 -- name    : CombOpt_SpanningTree_Graph_KruskalStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:06.790013+00:00
 -- url     : https://prove2.me/theorems/cafdac8d-154a-49d9-9e7a-8504345ffd98
 -- title:

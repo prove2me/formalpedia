@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_77.Def_GL2QFT_Codes
 -- name    : GL2QFT_Codes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:20:20.856269+00:00
 -- url     : https://prove2.me/theorems/9e7724c2-2926-4e19-af37-e5760502df5e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_b7.Def_FulfillFlex_expectedCost
 -- name    : FulfillFlex_expectedCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:32.650196+00:00
 -- url     : https://prove2.me/theorems/7db79e95-c8a0-4693-ac61-7cd655bebe11
 -- title:

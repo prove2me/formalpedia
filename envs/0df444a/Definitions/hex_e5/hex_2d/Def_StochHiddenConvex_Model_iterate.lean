@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_2d.Def_StochHiddenConvex_Model_iterate
 -- name    : StochHiddenConvex_Model_iterate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:42.269839+00:00
 -- url     : https://prove2.me/theorems/e52d592f-3935-460d-b652-5ae66b882d3d
 -- title:

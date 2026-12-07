@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_00.Thm_LearningBasedRO_lemma_1
 -- name    : LearningBasedRO.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:52.146551+00:00
 -- url     : https://prove2.me/theorems/9d000304-9780-4237-b0c0-7c694edc918e
 -- title:

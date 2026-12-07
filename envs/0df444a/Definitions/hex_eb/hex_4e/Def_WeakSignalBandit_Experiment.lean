@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_4e.Def_WeakSignalBandit_Experiment
 -- name    : WeakSignalBandit_Experiment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:21.568511+00:00
 -- url     : https://prove2.me/theorems/eb4e9aa5-abfc-4b48-8de8-fbf4f1f9dcba
 -- title:

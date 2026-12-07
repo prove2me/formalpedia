@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_7f.Def_KawasakiSOS_Threshold_mixingSet
 -- name    : KawasakiSOS_Threshold_mixingSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:05:13.296607+00:00
 -- url     : https://prove2.me/theorems/657f6d2c-cf6f-4d2a-8a59-db0f59b7424b
 -- title:

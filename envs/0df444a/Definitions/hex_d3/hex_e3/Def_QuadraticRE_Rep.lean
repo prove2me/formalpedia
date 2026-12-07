@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_e3.Def_QuadraticRE_Rep
 -- name    : QuadraticRE_Rep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:06:31.740248+00:00
 -- url     : https://prove2.me/theorems/d3e32f9c-eb1d-4a9f-9343-0fc2b981cd5b
 -- title:

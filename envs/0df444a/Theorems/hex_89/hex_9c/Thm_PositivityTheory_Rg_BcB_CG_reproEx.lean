@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_9c.Thm_PositivityTheory_Rg_BcB_CG_reproEx
 -- name    : PositivityTheory.Rg.BcB.CG.reproEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:10:39.32354+00:00
 -- url     : https://prove2.me/theorems/899c7ee9-50ba-58f2-aae4-5c1863143cd7

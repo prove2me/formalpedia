@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_e8.Def_SecondBestMatch_interimPay
 -- name    : SecondBestMatch_interimPay
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:21.910594+00:00
 -- url     : https://prove2.me/theorems/07e883c0-93b4-425b-b5ae-31312e67b243
 -- title:

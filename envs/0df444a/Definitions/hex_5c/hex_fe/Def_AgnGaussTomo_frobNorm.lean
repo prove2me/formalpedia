@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_fe.Def_AgnGaussTomo_frobNorm
 -- name    : AgnGaussTomo_frobNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:21.04235+00:00
 -- url     : https://prove2.me/theorems/5cfe639a-95db-4c92-bbcb-3533158fe074
 -- title:

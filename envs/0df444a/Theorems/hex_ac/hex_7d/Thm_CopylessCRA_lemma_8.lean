@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_7d.Thm_CopylessCRA_lemma_8
 -- name    : CopylessCRA.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:26.668195+00:00
 -- url     : https://prove2.me/theorems/ac7db533-78ca-4ba1-9042-7e4d0eac90be
 -- title:

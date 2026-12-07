@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_21.Def_DIObliviousTransfer_Negligible
 -- name    : DIObliviousTransfer_Negligible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:02:17.742358+00:00
 -- url     : https://prove2.me/theorems/fd2126a7-b597-4cba-9bd7-3e7417ca4ce8
 -- title:

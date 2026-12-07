@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_e4.Def_SmoothedNash_Supplement_perturbMap
 -- name    : SmoothedNash_Supplement_perturbMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:08:25.970468+00:00
 -- url     : https://prove2.me/theorems/7fe4ea4b-a4cb-4101-bcaf-af056d35e5b2
 -- title:

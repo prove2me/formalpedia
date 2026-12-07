@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_8d.Thm_GlobalTheory_T_hecke_coset_sum_compact
 -- name    : GlobalTheory.T.hecke_coset_sum_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:57.287593+00:00
 -- url     : https://prove2.me/theorems/988ddbc8-4a06-517a-ac9d-9949a6ec73f4

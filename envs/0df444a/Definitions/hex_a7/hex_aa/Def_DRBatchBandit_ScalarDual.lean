@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_aa.Def_DRBatchBandit_ScalarDual
 -- name    : DRBatchBandit_ScalarDual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:05.829502+00:00
 -- url     : https://prove2.me/theorems/a7aa52c1-b927-45c4-9c69-c83861230551
 -- title:

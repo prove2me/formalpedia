@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_6e.Thm_NashOrTriangle_eq_23
 -- name    : NashOrTriangle.eq_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:35.097882+00:00
 -- url     : https://prove2.me/theorems/a36ea89d-23a0-4d54-b2a4-81f70e0eab04
 -- title:

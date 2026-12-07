@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_ea.Def_DissolveCDF_Ainf
 -- name    : DissolveCDF_Ainf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:16.544727+00:00
 -- url     : https://prove2.me/theorems/dcea082d-3577-41c5-b8a0-9c5e08c73dc4
 -- title:

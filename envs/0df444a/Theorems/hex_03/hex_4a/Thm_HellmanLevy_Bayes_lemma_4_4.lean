@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_4a.Thm_HellmanLevy_Bayes_lemma_4_4
 -- name    : HellmanLevy.Bayes.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:40.666031+00:00
 -- url     : https://prove2.me/theorems/034af81c-f218-4ef8-93b6-ac6715882531
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_37.Thm_GlobalTheory_EvAdm_exists_rational_rep_scaledInt
 -- name    : GlobalTheory.EvAdm.exists_rational_rep_scaledInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:42.554612+00:00
 -- url     : https://prove2.me/theorems/1c370740-43f2-50d3-aeba-8dea06fb6fd8

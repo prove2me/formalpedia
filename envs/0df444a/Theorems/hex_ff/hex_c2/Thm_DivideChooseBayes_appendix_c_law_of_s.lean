@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_c2.Thm_DivideChooseBayes_appendix_c_law_of_s
 -- name    : DivideChooseBayes.appendix_c_law_of_s
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:55.886984+00:00
 -- url     : https://prove2.me/theorems/ffc2f3e3-bc04-4ad1-a9b5-3e903190cd6f
 -- title:

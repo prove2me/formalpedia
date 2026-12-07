@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_e6.Def_FeedbackSwitching_rateLaw
 -- name    : FeedbackSwitching_rateLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:38:15.325222+00:00
 -- url     : https://prove2.me/theorems/d4e687c8-6a5b-407a-aab3-1a2687abea79
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_c6.Thm_ShallowSym_prelim_de_morgan
 -- name    : ShallowSym.prelim_de_morgan
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:00:29.178128+00:00
 -- url     : https://prove2.me/theorems/30c66cc8-3daf-425b-a0e4-c3344e757d26
 -- title:

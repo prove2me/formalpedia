@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_ef.Def_ProofCryptoSynergy_Supplement_CoNPNotIoSubexpNTIME
 -- name    : ProofCryptoSynergy_Supplement_CoNPNotIoSubexpNTIME
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:47:44.457164+00:00
 -- url     : https://prove2.me/theorems/42ef3a41-e978-417a-b0cc-0fb3b57a0e10
 -- title:

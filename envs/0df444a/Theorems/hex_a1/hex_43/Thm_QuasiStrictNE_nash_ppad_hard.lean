@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_43.Thm_QuasiStrictNE_nash_ppad_hard
 -- name    : QuasiStrictNE.nash_ppad_hard
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:11:09.096428+00:00
 -- url     : https://prove2.me/theorems/a14339e5-2e7a-46b7-9f58-24e9819edc3f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_e7.Def_QuasiStrictNE_Supplement_NGame_enc
 -- name    : QuasiStrictNE_Supplement_NGame_enc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:41:52.638619+00:00
 -- url     : https://prove2.me/theorems/c3e79a25-6b77-45e3-9ef3-cdd88be40437
 -- title:

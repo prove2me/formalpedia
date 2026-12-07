@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_ce.Def_CubicPermFPRAS_Asg
 -- name    : CubicPermFPRAS_Asg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:15.520055+00:00
 -- url     : https://prove2.me/theorems/0fceb180-8c26-4011-9433-01fa92f2f863
 -- title:

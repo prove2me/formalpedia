@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_9b.Def_OnlineShadow_LogRate_IsHighTest
 -- name    : OnlineShadow_LogRate_IsHighTest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:04:00.335693+00:00
 -- url     : https://prove2.me/theorems/4c9baf81-9234-4f73-bf29-364217e591d4
 -- title:

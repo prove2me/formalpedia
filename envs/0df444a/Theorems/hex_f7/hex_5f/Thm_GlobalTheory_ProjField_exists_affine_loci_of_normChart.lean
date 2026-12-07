@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_5f.Thm_GlobalTheory_ProjField_exists_affine_loci_of_normChart
 -- name    : GlobalTheory.ProjField.exists_affine_loci_of_normChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:20.158342+00:00
 -- url     : https://prove2.me/theorems/f75f7339-0d62-57a3-af78-c76e2ef778ef

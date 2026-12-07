@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.ansatz_normal_limits_identify
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-03T23:55:51.280882+00:00
 -- url     : https://prove2.me/submissions/fb6ae9b7-edab-4433-b2f8-7967f0dc87b2
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_72.Def_BoundEntGauss_opS
 -- name    : BoundEntGauss_opS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:48:00.402387+00:00
 -- url     : https://prove2.me/theorems/5772fba7-22c6-4882-890e-c4aecacba442
 -- title:

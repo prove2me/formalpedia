@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_44.Def_DecrNbhdCover_Supplement_SSSP
 -- name    : DecrNbhdCover_Supplement_SSSP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:30:33.151919+00:00
 -- url     : https://prove2.me/theorems/88441911-7915-4b49-9530-165bd004ef03
 -- title:

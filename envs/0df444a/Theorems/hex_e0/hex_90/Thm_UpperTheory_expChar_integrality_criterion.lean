@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_90.Thm_UpperTheory_expChar_integrality_criterion
 -- name    : UpperTheory.expChar_integrality_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:40.260584+00:00
 -- url     : https://prove2.me/theorems/e0908a5a-528a-548c-bb84-2c3b35043edd

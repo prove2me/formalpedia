@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_16.Thm_RankingCertGap_chi_two_lt
 -- name    : RankingCertGap.chi_two_lt
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:55:16.680116+00:00
 -- url     : https://prove2.me/theorems/4716fbbb-b44c-4036-88cf-92d101e88ada
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_a8.Thm_GenSort_theorem_1_1
 -- name    : GenSort.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:30:20.079005+00:00
 -- url     : https://prove2.me/theorems/7da8273d-6b97-43e8-846e-8a4842216e9c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_5e.Def_MaxMinFracSched_work
 -- name    : MaxMinFracSched_work
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:00.800897+00:00
 -- url     : https://prove2.me/theorems/3b5e5887-ee46-4aa7-9a9c-4aabde27703d
 -- title:

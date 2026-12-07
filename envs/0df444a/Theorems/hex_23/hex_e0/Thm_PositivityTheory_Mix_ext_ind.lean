@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e0.Thm_PositivityTheory_Mix_ext_ind
 -- name    : PositivityTheory.Mix.ext_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:54.248183+00:00
 -- url     : https://prove2.me/theorems/23e066ca-0010-57db-9ca2-3996a8f94cef

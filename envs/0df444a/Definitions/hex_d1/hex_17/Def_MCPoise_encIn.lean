@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_17.Def_MCPoise_encIn
 -- name    : MCPoise_encIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:28:15.040213+00:00
 -- url     : https://prove2.me/theorems/d117a333-748f-4172-8fdd-6db1972f45d5
 -- title:

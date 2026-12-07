@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_08.Def_GeomRescale_VNStep
 -- name    : GeomRescale_VNStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:02.781621+00:00
 -- url     : https://prove2.me/theorems/d008e3f5-326a-43c5-b399-b051de550d38
 -- title:

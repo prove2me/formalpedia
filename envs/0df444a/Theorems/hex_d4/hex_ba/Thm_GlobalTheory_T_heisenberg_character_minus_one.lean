@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ba.Thm_GlobalTheory_T_heisenberg_character_minus_one
 -- name    : GlobalTheory.T.heisenberg_character_minus_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:11:37.475502+00:00
 -- url     : https://prove2.me/theorems/d4ba86b2-6894-5806-b008-34ade0f62b53

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_36.Def_PRUPermLayer_piEqPair
 -- name    : PRUPermLayer_piEqPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:04.646199+00:00
 -- url     : https://prove2.me/theorems/5a36b8e1-3ac9-4b18-ac59-a9fd76b79694
 -- title:

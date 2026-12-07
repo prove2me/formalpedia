@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_60.Def_GroupIsoPoly_encTransInst
 -- name    : GroupIsoPoly_encTransInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:54:20.885402+00:00
 -- url     : https://prove2.me/theorems/72606208-79ea-4195-a60a-fb4fb54bdcbd
 -- title:

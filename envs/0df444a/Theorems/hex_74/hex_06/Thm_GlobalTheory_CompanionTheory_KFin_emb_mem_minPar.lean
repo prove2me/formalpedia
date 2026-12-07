@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_06.Thm_GlobalTheory_CompanionTheory_KFin_emb_mem_minPar
 -- name    : GlobalTheory.CompanionTheory.KFin.emb_mem_minPar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:16:59.774858+00:00
 -- url     : https://prove2.me/theorems/74065947-d1ce-5fe0-b469-f77ced3c6208

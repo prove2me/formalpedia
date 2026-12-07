@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_25.Def_ApproxVI_Yc
 -- name    : ApproxVI_Yc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:15:10.607174+00:00
 -- url     : https://prove2.me/theorems/412575d6-9a85-4f74-879c-763f34272ce9
 -- title:

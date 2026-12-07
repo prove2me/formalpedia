@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_af.Thm_StationarityTest_lemma_5_3
 -- name    : StationarityTest.lemma_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:49.843018+00:00
 -- url     : https://prove2.me/theorems/81afe709-6056-4e5f-9344-af8d28101579
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_4f.Thm_GlobalTheory_MixW_UnipHeis_rho_rho
 -- name    : GlobalTheory.MixW.UnipHeis.rho_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:44:50.370488+00:00
 -- url     : https://prove2.me/theorems/164fba1b-fb84-53f2-b8d1-be214f942c63

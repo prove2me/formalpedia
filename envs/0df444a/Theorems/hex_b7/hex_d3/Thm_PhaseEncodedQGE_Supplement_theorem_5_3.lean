@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_d3.Thm_PhaseEncodedQGE_Supplement_theorem_5_3
 -- name    : PhaseEncodedQGE.Supplement.theorem_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:32:58.801455+00:00
 -- url     : https://prove2.me/theorems/b7d373c1-0034-42eb-b499-021929b62671
 -- title:

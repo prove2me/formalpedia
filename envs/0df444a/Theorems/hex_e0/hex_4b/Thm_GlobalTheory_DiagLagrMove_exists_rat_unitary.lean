@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_4b.Thm_GlobalTheory_DiagLagrMove_exists_rat_unitary
 -- name    : GlobalTheory.DiagLagrMove.exists_rat_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:34.264197+00:00
 -- url     : https://prove2.me/theorems/e04b3869-d1c2-5079-8715-ce0794abae58

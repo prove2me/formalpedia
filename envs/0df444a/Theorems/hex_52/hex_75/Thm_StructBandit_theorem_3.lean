@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_75.Thm_StructBandit_theorem_3
 -- name    : StructBandit.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:27.341221+00:00
 -- url     : https://prove2.me/theorems/527506e4-bedb-44f8-a9df-fb97da33197e
 -- title:

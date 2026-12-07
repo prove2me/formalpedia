@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_98.Thm_YuanDGD_Sublinear_lemma_1
 -- name    : YuanDGD.Sublinear.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T09:20:21.480625+00:00
 -- url     : https://prove2.me/theorems/21982668-b000-4524-b907-efc38414390a

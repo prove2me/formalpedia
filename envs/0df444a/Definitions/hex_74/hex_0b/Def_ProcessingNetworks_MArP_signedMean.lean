@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_0b.Def_ProcessingNetworks_MArP_signedMean
 -- name    : ProcessingNetworks_MArP_signedMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:29:20.050665+00:00
 -- url     : https://prove2.me/theorems/740baa03-275c-4c17-b718-33accd261b7e
 -- title:

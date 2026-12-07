@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_a0.Def_RGGDetect_Delta
 -- name    : RGGDetect_Delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:00.489147+00:00
 -- url     : https://prove2.me/theorems/4aa00b53-0413-4384-9c1b-c961cf88ccae
 -- title:

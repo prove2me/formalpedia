@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_55.Def_AutoQMem_Lindblad_Supplement_interactionGraph
 -- name    : AutoQMem_Lindblad_Supplement_interactionGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:40:52.79036+00:00
 -- url     : https://prove2.me/theorems/6d55dd09-917e-4027-ad5b-788ad96ebc9b
 -- title:

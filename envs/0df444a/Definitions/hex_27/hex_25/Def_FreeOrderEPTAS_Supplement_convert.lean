@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_25.Def_FreeOrderEPTAS_Supplement_convert
 -- name    : FreeOrderEPTAS_Supplement_convert
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:38:31.006281+00:00
 -- url     : https://prove2.me/theorems/272516b2-573c-4e1a-9e60-1e2bc1211091
 -- title:

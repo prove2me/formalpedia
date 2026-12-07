@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_b3.Thm_PositivityTheory_Rg_Rs_SliceClasses_aT_comm_parGL
 -- name    : PositivityTheory.Rg.Rs.SliceClasses.aT_comm_parGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:46:32.091826+00:00
 -- url     : https://prove2.me/theorems/25b33826-deff-592a-af39-3cb2ae58ff32

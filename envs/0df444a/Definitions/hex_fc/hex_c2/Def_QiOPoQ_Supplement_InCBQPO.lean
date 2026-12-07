@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_c2.Def_QiOPoQ_Supplement_InCBQPO
 -- name    : QiOPoQ_Supplement_InCBQPO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:59:00.224895+00:00
 -- url     : https://prove2.me/theorems/fcc28684-fe71-4bff-a2c8-976526364f7e
 -- title:

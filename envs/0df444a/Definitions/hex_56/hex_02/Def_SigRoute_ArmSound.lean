@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_02.Def_SigRoute_ArmSound
 -- name    : SigRoute_ArmSound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:40:19.796895+00:00
 -- url     : https://prove2.me/theorems/5602005f-3d3f-4da2-a388-6fc0d8d442d2
 -- title:

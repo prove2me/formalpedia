@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_93.Def_NashOrTriangle_upper
 -- name    : NashOrTriangle_upper
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:20.036219+00:00
 -- url     : https://prove2.me/theorems/2d932ed0-5d2a-4a66-bc68-215c388d1de3
 -- title:

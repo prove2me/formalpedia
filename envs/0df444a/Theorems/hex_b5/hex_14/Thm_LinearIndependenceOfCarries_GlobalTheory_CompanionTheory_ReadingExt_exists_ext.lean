@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_14.Thm_LinearIndependenceOfCarries_GlobalTheory_CompanionTheory_ReadingExt_exists_ext
 -- name    : LinearIndependenceOfCarries.GlobalTheory.CompanionTheory.ReadingExt.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:05.128567+00:00
 -- url     : https://prove2.me/theorems/b5142845-9441-5f89-990d-47572b25b826

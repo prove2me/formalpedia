@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f3.Thm_GlobalTheory_FockSubstComm_chain
 -- name    : GlobalTheory.FockSubstComm.chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:00:29.184185+00:00
 -- url     : https://prove2.me/theorems/aff3880d-e9f5-588a-9ae0-de1ac9d7a347

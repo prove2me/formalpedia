@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_d9.Def_CoupledLearning_payoffEquivSet
 -- name    : CoupledLearning_payoffEquivSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:52.121155+00:00
 -- url     : https://prove2.me/theorems/4ad9fb74-873f-4822-b365-fc64c117d766
 -- title:

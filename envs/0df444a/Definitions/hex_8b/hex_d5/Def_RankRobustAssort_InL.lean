@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_d5.Def_RankRobustAssort_InL
 -- name    : RankRobustAssort_InL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:21.473041+00:00
 -- url     : https://prove2.me/theorems/8bd589fe-3004-4413-8d90-dcec2a772fbe
 -- title:

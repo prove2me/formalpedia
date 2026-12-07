@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_da.Def_ActiveSaddleSGD_ProjectedIterates
 -- name    : ActiveSaddleSGD_ProjectedIterates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:25.882721+00:00
 -- url     : https://prove2.me/theorems/a4da8442-1f94-472f-8860-2ea1a30ef569
 -- title:

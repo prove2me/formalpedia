@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_27.Def_CompNonlocal_Supplement_omegaStar
 -- name    : CompNonlocal_Supplement_omegaStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:11:29.270184+00:00
 -- url     : https://prove2.me/theorems/c1275386-23e7-44af-9f15-741c30807fae
 -- title:

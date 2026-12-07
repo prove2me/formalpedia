@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_27.Def_TermCycDich_encodeOutcome
 -- name    : TermCycDich_encodeOutcome
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:43:52.820865+00:00
 -- url     : https://prove2.me/theorems/5c278d44-16fd-4229-b9cb-0452e3e33316
 -- title:

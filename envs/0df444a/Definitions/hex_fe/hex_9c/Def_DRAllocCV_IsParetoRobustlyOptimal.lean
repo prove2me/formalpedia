@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_9c.Def_DRAllocCV_IsParetoRobustlyOptimal
 -- name    : DRAllocCV_IsParetoRobustlyOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:06.1986+00:00
 -- url     : https://prove2.me/theorems/fe9c6f11-36cf-421c-b037-86e198543d29
 -- title:

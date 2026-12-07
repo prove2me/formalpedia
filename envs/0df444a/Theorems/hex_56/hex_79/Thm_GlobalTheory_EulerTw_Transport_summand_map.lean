@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_79.Thm_GlobalTheory_EulerTw_Transport_summand_map
 -- name    : GlobalTheory.EulerTw.Transport.summand_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:29.677487+00:00
 -- url     : https://prove2.me/theorems/56797ef3-d8a0-57a9-9fd3-2a1b9969bfaf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_85.Thm_QMaxCutBeyond_TwoQubit_eq_24
 -- name    : QMaxCutBeyond.TwoQubit.eq_24
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T13:39:11.687216+00:00
 -- url     : https://prove2.me/theorems/5f851460-efd0-4b09-86c4-2ecac4e439a8

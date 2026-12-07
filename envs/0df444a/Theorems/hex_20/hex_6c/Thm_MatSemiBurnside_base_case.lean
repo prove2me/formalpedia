@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_6c.Thm_MatSemiBurnside_base_case
 -- name    : MatSemiBurnside.base_case
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:35.82818+00:00
 -- url     : https://prove2.me/theorems/206cbe13-5700-45d9-9cbd-8a8611f64d64
 -- title:

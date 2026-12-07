@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_ba.Thm_PositivityTheory_Sph_relIndex_ne_zero_of_nhds
 -- name    : PositivityTheory.Sph.relIndex_ne_zero_of_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:37.050827+00:00
 -- url     : https://prove2.me/theorems/54ba9079-b5ca-567e-af72-a5f369b03350

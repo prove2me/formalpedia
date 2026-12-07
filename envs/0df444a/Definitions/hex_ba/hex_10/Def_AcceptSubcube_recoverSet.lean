@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_10.Def_AcceptSubcube_recoverSet
 -- name    : AcceptSubcube_recoverSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:01:50.119093+00:00
 -- url     : https://prove2.me/theorems/ba10062d-aad6-48c6-af2d-53f03a5a3711
 -- title:

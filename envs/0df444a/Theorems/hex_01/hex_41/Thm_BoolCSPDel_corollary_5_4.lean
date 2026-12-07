@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_41.Thm_BoolCSPDel_corollary_5_4
 -- name    : BoolCSPDel.corollary_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:29.114321+00:00
 -- url     : https://prove2.me/theorems/01416070-23f1-4620-83f7-5f3d971089fe
 -- title:

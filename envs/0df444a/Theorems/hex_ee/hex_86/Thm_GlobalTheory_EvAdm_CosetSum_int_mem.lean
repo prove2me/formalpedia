@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_86.Thm_GlobalTheory_EvAdm_CosetSum_int_mem
 -- name    : GlobalTheory.EvAdm.CosetSum.int_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:09:53.52167+00:00
 -- url     : https://prove2.me/theorems/ee865ea4-f57d-513f-87ea-75b8906a1eac

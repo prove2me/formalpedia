@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_bd.Def_DimFreeShadow_Supplement_pgmEffect
 -- name    : DimFreeShadow_Supplement_pgmEffect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:59:15.235129+00:00
 -- url     : https://prove2.me/theorems/87bd3361-0c78-4f98-90a7-6db25d97af7c
 -- title:

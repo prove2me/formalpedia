@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f6.Thm_GlobalTheory_LeviNormInj_phase_eq
 -- name    : GlobalTheory.LeviNormInj.phase_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:14.073206+00:00
 -- url     : https://prove2.me/theorems/def6fde6-7029-5bd2-82c0-ebf9de1d000b

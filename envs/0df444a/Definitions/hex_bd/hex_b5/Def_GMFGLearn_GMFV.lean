@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_b5.Def_GMFGLearn_GMFV
 -- name    : GMFGLearn_GMFV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:13.323811+00:00
 -- url     : https://prove2.me/theorems/bdb55d70-aac9-480a-a1a9-825a4f01f6d6
 -- title:

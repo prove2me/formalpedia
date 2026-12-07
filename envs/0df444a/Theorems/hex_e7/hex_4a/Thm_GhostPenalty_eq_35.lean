@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_4a.Thm_GhostPenalty_eq_35
 -- name    : GhostPenalty.eq_35
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:44.29399+00:00
 -- url     : https://prove2.me/theorems/e74ae725-26fb-44cb-86cd-8a60df22344e
 -- title:

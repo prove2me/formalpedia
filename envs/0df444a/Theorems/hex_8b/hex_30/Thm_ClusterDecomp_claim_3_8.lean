@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_30.Thm_ClusterDecomp_claim_3_8
 -- name    : ClusterDecomp.claim_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:09:38.346338+00:00
 -- url     : https://prove2.me/theorems/8b309167-b7c4-4323-9d3a-235cbd5736e8
 -- title:

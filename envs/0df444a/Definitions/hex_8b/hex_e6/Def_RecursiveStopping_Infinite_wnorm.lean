@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_e6.Def_RecursiveStopping_Infinite_wnorm
 -- name    : RecursiveStopping_Infinite_wnorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:20.000654+00:00
 -- url     : https://prove2.me/theorems/8be6e38d-4454-4656-a819-95d7a907be6d
 -- title:

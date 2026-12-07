@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_4c.Thm_MonDepMW_corollary_7_8
 -- name    : MonDepMW.corollary_7_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:18.15549+00:00
 -- url     : https://prove2.me/theorems/974cf77a-bff2-4e89-9cce-ba1a13fe0a0c
 -- title:

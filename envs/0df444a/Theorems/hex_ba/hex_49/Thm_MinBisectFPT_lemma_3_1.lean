@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_49.Thm_MinBisectFPT_lemma_3_1
 -- name    : MinBisectFPT.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:56:23.705595+00:00
 -- url     : https://prove2.me/theorems/ba493b0d-689a-4b21-ab2b-130eb118f34e
 -- title:

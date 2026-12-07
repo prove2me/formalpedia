@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_e3.Def_GeoQAC_ComputesExactly
 -- name    : GeoQAC_ComputesExactly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:34.007591+00:00
 -- url     : https://prove2.me/theorems/5de30072-dc3c-4df3-8ca7-23182187cda9
 -- title:

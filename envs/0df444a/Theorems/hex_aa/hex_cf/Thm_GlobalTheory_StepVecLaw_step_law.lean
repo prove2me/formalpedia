@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_cf.Thm_GlobalTheory_StepVecLaw_step_law
 -- name    : GlobalTheory.StepVecLaw.step_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:48:26.109414+00:00
 -- url     : https://prove2.me/theorems/aacf672f-8035-5f8b-af9a-48e650448eb5

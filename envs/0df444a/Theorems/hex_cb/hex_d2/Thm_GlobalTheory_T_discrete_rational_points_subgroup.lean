@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_d2.Thm_GlobalTheory_T_discrete_rational_points_subgroup
 -- name    : GlobalTheory.T.discrete_rational_points_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:22:13.650841+00:00
 -- url     : https://prove2.me/theorems/cbd2e64b-38fe-5544-a1ba-5fec62fa0397

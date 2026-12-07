@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_d2.Thm_LDPSelect_lemma_22
 -- name    : LDPSelect.lemma_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:55:38.877179+00:00
 -- url     : https://prove2.me/theorems/62d24053-cf4b-47d4-b57b-5f9e32a64d03
 -- title:

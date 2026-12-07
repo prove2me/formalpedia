@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_5a.Def_LCPlanarSteiner_Net
 -- name    : LCPlanarSteiner_Net
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:22.584062+00:00
 -- url     : https://prove2.me/theorems/715a9496-3d01-463a-a693-27573c98da0d
 -- title:

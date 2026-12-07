@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_24.Thm_MultiNashRepair_proposition_4_3
 -- name    : MultiNashRepair.proposition_4_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:35:23.679349+00:00
 -- url     : https://prove2.me/theorems/99241f96-279b-45b2-b37f-ec3f45715820
 -- title:

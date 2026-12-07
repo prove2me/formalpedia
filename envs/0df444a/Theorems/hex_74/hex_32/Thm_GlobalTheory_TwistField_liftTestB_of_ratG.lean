@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_32.Thm_GlobalTheory_TwistField_liftTestB_of_ratG
 -- name    : GlobalTheory.TwistField.liftTestB_of_ratG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:12:34.352808+00:00
 -- url     : https://prove2.me/theorems/74322299-da7f-5e5f-a888-4dc3522bf8ec

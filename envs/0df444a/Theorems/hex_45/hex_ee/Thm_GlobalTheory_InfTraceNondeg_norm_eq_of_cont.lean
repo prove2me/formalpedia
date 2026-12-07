@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ee.Thm_GlobalTheory_InfTraceNondeg_norm_eq_of_cont
 -- name    : GlobalTheory.InfTraceNondeg.norm_eq_of_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:10.057917+00:00
 -- url     : https://prove2.me/theorems/45ee0202-31f3-5d72-ac18-60ef430ac545

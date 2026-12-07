@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_64.Def_OptRobustCD_Supplement_symSubdiff
 -- name    : OptRobustCD_Supplement_symSubdiff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:51:18.831201+00:00
 -- url     : https://prove2.me/theorems/c4641e29-4e29-410a-a4ce-f9cca90b1a5f
 -- title:

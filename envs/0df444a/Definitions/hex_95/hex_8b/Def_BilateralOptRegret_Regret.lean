@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_8b.Def_BilateralOptRegret_Regret
 -- name    : BilateralOptRegret_Regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:18.683948+00:00
 -- url     : https://prove2.me/theorems/958bd989-49a8-4762-ad82-8645d441e348
 -- title:

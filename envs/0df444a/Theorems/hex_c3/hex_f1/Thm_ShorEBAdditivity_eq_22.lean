@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_f1.Thm_ShorEBAdditivity_eq_22
 -- name    : ShorEBAdditivity.eq_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:18:47.237613+00:00
 -- url     : https://prove2.me/theorems/c3f1fbb2-e2bc-4c12-882d-c1312353993d
 -- title:

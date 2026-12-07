@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_77.Def_SmoothNestedSim_nestedExpectation
 -- name    : SmoothNestedSim_nestedExpectation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:19.340263+00:00
 -- url     : https://prove2.me/theorems/0f771616-eb72-4bad-a495-dc195fdde5bf
 -- title:

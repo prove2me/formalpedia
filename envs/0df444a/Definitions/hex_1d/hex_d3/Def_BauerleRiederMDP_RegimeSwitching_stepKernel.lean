@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_d3.Def_BauerleRiederMDP_RegimeSwitching_stepKernel
 -- name    : BauerleRiederMDP_RegimeSwitching_stepKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:01.20114+00:00
 -- url     : https://prove2.me/theorems/1dd3e0c3-ab7a-408a-a546-f296b94c2fda
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_8a.Def_DDNNFNeg_IsProperEdgeColoring
 -- name    : DDNNFNeg_IsProperEdgeColoring
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:06.397052+00:00
 -- url     : https://prove2.me/theorems/c38a5836-8acd-4529-8278-aa60d5106636
 -- title:

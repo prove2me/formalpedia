@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_68.Def_RandMatDisc_goe
 -- name    : RandMatDisc_goe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:39:48.490718+00:00
 -- url     : https://prove2.me/theorems/4d68668b-dcc2-49d7-912d-cbf5ed60d550
 -- title:

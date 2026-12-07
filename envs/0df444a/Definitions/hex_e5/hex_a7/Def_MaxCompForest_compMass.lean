@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_a7.Def_MaxCompForest_compMass
 -- name    : MaxCompForest_compMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:55.909537+00:00
 -- url     : https://prove2.me/theorems/e5a7ac7c-2844-4e86-af81-12dbf74bed6f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_b8.Thm_GlobalTheory_IndLine_LeviK_blk_mul
 -- name    : GlobalTheory.IndLine.LeviK.blk_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:57.212487+00:00
 -- url     : https://prove2.me/theorems/a1b88572-7750-5da1-85dd-4feba620b3ff

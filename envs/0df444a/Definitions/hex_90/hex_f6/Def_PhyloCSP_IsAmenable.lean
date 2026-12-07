@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_f6.Def_PhyloCSP_IsAmenable
 -- name    : PhyloCSP_IsAmenable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:22:08.943163+00:00
 -- url     : https://prove2.me/theorems/90f6541a-1b24-455a-abeb-21602f0431d4
 -- title:

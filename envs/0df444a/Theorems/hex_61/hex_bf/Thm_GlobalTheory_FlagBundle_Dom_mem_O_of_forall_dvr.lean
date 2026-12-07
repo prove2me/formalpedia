@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_bf.Thm_GlobalTheory_FlagBundle_Dom_mem_O_of_forall_dvr
 -- name    : GlobalTheory.FlagBundle.Dom.mem_O_of_forall_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:26.208789+00:00
 -- url     : https://prove2.me/theorems/61bf8a32-41ac-5095-8c03-b0d6d266642a

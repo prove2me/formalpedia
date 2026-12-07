@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_20.Def_EnvelopeMSLP_MSLP_envelopeRHS
 -- name    : EnvelopeMSLP_MSLP_envelopeRHS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:28:05.129758+00:00
 -- url     : https://prove2.me/theorems/d020b218-1163-4e45-85b2-3ee85aecefc1
 -- title:

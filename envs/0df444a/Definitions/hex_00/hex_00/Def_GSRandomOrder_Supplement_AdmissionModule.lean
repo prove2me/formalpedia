@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_00.Def_GSRandomOrder_Supplement_AdmissionModule
 -- name    : GSRandomOrder_Supplement_AdmissionModule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:08:45.88922+00:00
 -- url     : https://prove2.me/theorems/0000a077-ac9c-476b-8c5c-e661951568c9
 -- title:

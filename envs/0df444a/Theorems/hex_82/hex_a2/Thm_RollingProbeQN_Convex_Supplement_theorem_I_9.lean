@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_a2.Thm_RollingProbeQN_Convex_Supplement_theorem_I_9
 -- name    : RollingProbeQN.Convex.Supplement.theorem_I_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:48:15.687201+00:00
 -- url     : https://prove2.me/theorems/82a28696-a7e1-4887-8d8e-8786dc9dcdd3
 -- title:

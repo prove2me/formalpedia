@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_44.Def_GaussDiffSVP_isoTreeLaw
 -- name    : GaussDiffSVP_isoTreeLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:02:08.976216+00:00
 -- url     : https://prove2.me/theorems/06440122-903e-4136-8fee-a41e4814467e
 -- title:

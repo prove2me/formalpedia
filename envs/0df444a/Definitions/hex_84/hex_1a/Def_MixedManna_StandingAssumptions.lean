@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_1a.Def_MixedManna_StandingAssumptions
 -- name    : MixedManna_StandingAssumptions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:42.796987+00:00
 -- url     : https://prove2.me/theorems/841aff96-e7df-4245-a25a-129e646450eb
 -- title:

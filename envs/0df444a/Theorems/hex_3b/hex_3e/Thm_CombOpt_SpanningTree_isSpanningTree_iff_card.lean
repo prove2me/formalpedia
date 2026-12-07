@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_3e.Thm_CombOpt_SpanningTree_isSpanningTree_iff_card
 -- name    : CombOpt.SpanningTree.isSpanningTree_iff_card
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:33.49116+00:00
 -- url     : https://prove2.me/theorems/3b3eb9bf-2f62-44d8-a4a6-4a07f408ce55
 -- title:

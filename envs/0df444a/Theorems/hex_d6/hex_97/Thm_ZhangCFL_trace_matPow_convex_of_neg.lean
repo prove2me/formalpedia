@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_97.Thm_ZhangCFL_trace_matPow_convex_of_neg
 -- name    : ZhangCFL.trace_matPow_convex_of_neg
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:50:18.017479+00:00
 -- url     : https://prove2.me/theorems/d697c59c-fac3-4cf1-8da8-c5712f6ad325
 -- title:

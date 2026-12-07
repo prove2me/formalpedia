@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_83.Thm_UpperTheory_ConvolutionTheory_R2_D_hatAE
 -- name    : UpperTheory.ConvolutionTheory.R2.D.hatAE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:46.153497+00:00
 -- url     : https://prove2.me/theorems/b08315de-9f4a-5d6f-a79e-4551abfd2db2

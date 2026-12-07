@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_f0.Def_PRUPermLayer_permUnitary
 -- name    : PRUPermLayer_permUnitary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:47.45123+00:00
 -- url     : https://prove2.me/theorems/06f078da-fa87-4c85-a4a1-03f836b93d6f
 -- title:

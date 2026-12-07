@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_75.Thm_GlobalTheory_InertiaTwoPlaces_eq_of_mem_Ine_of_mem_Ine
 -- name    : GlobalTheory.InertiaTwoPlaces.eq_of_mem_Ine_of_mem_Ine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:22.743984+00:00
 -- url     : https://prove2.me/theorems/8d75d525-72cb-5b2c-a981-fd9b511d87a7

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_33.Thm_FirstOrderFG_epoch_master_bound
 -- name    : FirstOrderFG.epoch_master_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:57:44.697487+00:00
 -- url     : https://prove2.me/theorems/64332594-f103-48cc-a151-3751d08957b5
 -- title:

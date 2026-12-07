@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_83.Def_DCAExtrap_Assumption2
 -- name    : DCAExtrap_Assumption2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:27.669125+00:00
 -- url     : https://prove2.me/theorems/e7831e6a-8bb6-4717-886d-b14f4a73c72a
 -- title:

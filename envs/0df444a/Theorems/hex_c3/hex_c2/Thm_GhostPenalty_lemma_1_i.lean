@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_c2.Thm_GhostPenalty_lemma_1_i
 -- name    : GhostPenalty.lemma_1_i
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:56.797919+00:00
 -- url     : https://prove2.me/theorems/c3c2bd09-614c-4bb0-b91f-a85098085204
 -- title:

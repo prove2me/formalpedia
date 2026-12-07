@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_02.Def_KallMayerSLP_RiskMeasures_IsCoherentRiskMeasure
 -- name    : KallMayerSLP_RiskMeasures_IsCoherentRiskMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:41:00.910529+00:00
 -- url     : https://prove2.me/theorems/c5023fe3-084a-44ec-920c-9e4476bf2daf
 -- title:

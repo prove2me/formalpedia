@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_8e.Def_CoverModular_FDPInstance_Standing
 -- name    : CoverModular_FDPInstance_Standing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:17.246178+00:00
 -- url     : https://prove2.me/theorems/948e88f9-14a6-490b-aaec-5733dc2018a9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_ac.Thm_NonadaptiveSFT_lemma_23
 -- name    : NonadaptiveSFT.lemma_23
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:00.2863+00:00
 -- url     : https://prove2.me/theorems/43ac7489-f3f3-4c5a-8ba9-8af564237fa4
 -- title:

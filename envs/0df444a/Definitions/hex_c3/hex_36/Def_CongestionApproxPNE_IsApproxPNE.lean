@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_36.Def_CongestionApproxPNE_IsApproxPNE
 -- name    : CongestionApproxPNE_IsApproxPNE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:16:38.741103+00:00
 -- url     : https://prove2.me/theorems/c33616e7-b5d4-49df-a527-62d7c0822e46
 -- title:

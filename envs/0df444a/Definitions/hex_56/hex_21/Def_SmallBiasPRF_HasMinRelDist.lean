@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_21.Def_SmallBiasPRF_HasMinRelDist
 -- name    : SmallBiasPRF_HasMinRelDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:09:38.018206+00:00
 -- url     : https://prove2.me/theorems/5621cdaf-92f8-469f-af78-fa5093dd2334
 -- title:

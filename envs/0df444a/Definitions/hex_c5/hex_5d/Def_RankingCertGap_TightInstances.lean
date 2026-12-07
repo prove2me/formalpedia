@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_5d.Def_RankingCertGap_TightInstances
 -- name    : RankingCertGap_TightInstances
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:49:14.603696+00:00
 -- url     : https://prove2.me/theorems/c55dd89a-d765-4801-bb91-4fff2b37a98e
 -- title:

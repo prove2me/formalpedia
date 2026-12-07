@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_7c.Def_PacingComplexity_stratPrime
 -- name    : PacingComplexity_stratPrime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:18.001012+00:00
 -- url     : https://prove2.me/theorems/6e7c6b29-10e4-4579-bb08-ae71db17187b
 -- title:

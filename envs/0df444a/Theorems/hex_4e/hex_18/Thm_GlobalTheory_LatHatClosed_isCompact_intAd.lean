@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_18.Thm_GlobalTheory_LatHatClosed_isCompact_intAd
 -- name    : GlobalTheory.LatHatClosed.isCompact_intAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:33.480043+00:00
 -- url     : https://prove2.me/theorems/4e186be5-6616-5e67-9d12-f09af4d73c11

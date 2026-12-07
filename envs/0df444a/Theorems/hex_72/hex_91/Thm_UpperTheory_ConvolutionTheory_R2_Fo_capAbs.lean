@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_91.Thm_UpperTheory_ConvolutionTheory_R2_Fo_capAbs
 -- name    : UpperTheory.ConvolutionTheory.R2.Fo.capAbs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:39.411352+00:00
 -- url     : https://prove2.me/theorems/729174dd-dd1b-50dc-8744-8aa3f350f5fb

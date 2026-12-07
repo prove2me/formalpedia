@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_99.Thm_GlobalTheory_TypeAsm_typeBound_of_amplitude_pairs
 -- name    : GlobalTheory.TypeAsm.typeBound_of_amplitude_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:55:05.019684+00:00
 -- url     : https://prove2.me/theorems/3599d7af-145d-51d1-ad60-4a96b135bcaa

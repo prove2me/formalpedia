@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_d8.Def_SymCircMM_indRep
 -- name    : SymCircMM_indRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:29:41.418103+00:00
 -- url     : https://prove2.me/theorems/afd8d08f-90d1-4b75-8aaf-6261afbc26e9
 -- title:

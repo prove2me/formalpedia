@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_04.Def_SubspaceConv_psiTr
 -- name    : SubspaceConv_psiTr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:16:05.305272+00:00
 -- url     : https://prove2.me/theorems/a8041e42-4413-4c99-bc2c-730c51532634
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_43.Def_StabTestMem_Aval
 -- name    : StabTestMem_Aval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:11:08.35145+00:00
 -- url     : https://prove2.me/theorems/7a43eebd-9628-48d4-b5e2-e3afd1f48031
 -- title:

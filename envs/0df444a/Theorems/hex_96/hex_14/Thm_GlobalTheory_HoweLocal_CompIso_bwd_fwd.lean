@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_14.Thm_GlobalTheory_HoweLocal_CompIso_bwd_fwd
 -- name    : GlobalTheory.HoweLocal.CompIso.bwd_fwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:26.999997+00:00
 -- url     : https://prove2.me/theorems/961417ca-1193-5f47-af4b-b97fef2a3470

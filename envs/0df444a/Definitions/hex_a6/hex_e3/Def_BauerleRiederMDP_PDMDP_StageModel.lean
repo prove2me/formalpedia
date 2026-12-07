@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_e3.Def_BauerleRiederMDP_PDMDP_StageModel
 -- name    : BauerleRiederMDP_PDMDP_StageModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:29:21.964193+00:00
 -- url     : https://prove2.me/theorems/a6e359ec-1d0d-46f5-b153-4c809789cb00
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_bb.Def_ShamirLLR_torus
 -- name    : ShamirLLR_torus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:25:59.396699+00:00
 -- url     : https://prove2.me/theorems/c4bbb1dc-a82a-425f-9ba6-b17df85f0678
 -- title:

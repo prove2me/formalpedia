@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_5b.Def_DeltaSLearning_confSize
 -- name    : DeltaSLearning_confSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:10:12.487879+00:00
 -- url     : https://prove2.me/theorems/6c5b2c1a-52ed-4a74-99da-de333cd6fca5
 -- title:

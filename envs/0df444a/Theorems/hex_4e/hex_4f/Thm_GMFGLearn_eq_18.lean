@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_4f.Thm_GMFGLearn_eq_18
 -- name    : GMFGLearn.eq_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:21.546012+00:00
 -- url     : https://prove2.me/theorems/4e4f077e-3197-4945-b6cc-0ce759dff5f3
 -- title:

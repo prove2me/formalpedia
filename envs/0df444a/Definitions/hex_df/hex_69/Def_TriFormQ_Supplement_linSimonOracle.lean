@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_69.Def_TriFormQ_Supplement_linSimonOracle
 -- name    : TriFormQ_Supplement_linSimonOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:58:47.721173+00:00
 -- url     : https://prove2.me/theorems/df69653b-f195-4457-b07c-63a78c8d9f47
 -- title:

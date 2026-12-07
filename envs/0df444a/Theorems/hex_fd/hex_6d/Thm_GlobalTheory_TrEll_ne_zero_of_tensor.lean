@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_6d.Thm_GlobalTheory_TrEll_ne_zero_of_tensor
 -- name    : GlobalTheory.TrEll.ne_zero_of_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:54.655071+00:00
 -- url     : https://prove2.me/theorems/fd6d00d1-d130-54a9-b417-02f0e1a1d52d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_6e.Def_AvgValueAlloc_Vec
 -- name    : AvgValueAlloc_Vec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:21.982412+00:00
 -- url     : https://prove2.me/theorems/d76e5e72-4af7-444a-96dd-c735630afe9e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_b9.Def_KempeCloning_FockVec
 -- name    : KempeCloning_FockVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:22:37.400241+00:00
 -- url     : https://prove2.me/theorems/f1b9b69a-e437-46c0-a6c2-1749c81d7e32
 -- title:

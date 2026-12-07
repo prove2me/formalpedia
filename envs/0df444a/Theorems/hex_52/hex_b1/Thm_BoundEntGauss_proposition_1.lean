@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_b1.Thm_BoundEntGauss_proposition_1
 -- name    : BoundEntGauss.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:23.921425+00:00
 -- url     : https://prove2.me/theorems/52b106b4-49a8-4434-92ae-3cdb0f1156cc
 -- title:

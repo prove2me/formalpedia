@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_0e.Def_SchmidtKPos_IsPureDecomposition
 -- name    : SchmidtKPos_IsPureDecomposition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:34.102785+00:00
 -- url     : https://prove2.me/theorems/4f0e7a62-4134-4e62-8303-92348dcb9bc6
 -- title:

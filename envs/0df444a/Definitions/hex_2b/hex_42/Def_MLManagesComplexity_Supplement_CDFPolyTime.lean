@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_42.Def_MLManagesComplexity_Supplement_CDFPolyTime
 -- name    : MLManagesComplexity_Supplement_CDFPolyTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:05:11.979567+00:00
 -- url     : https://prove2.me/theorems/2b422b05-c710-4077-b8b0-d50825b79153
 -- title:

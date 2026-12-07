@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_be.Def_RoundOptVSS_WSSDecoder
 -- name    : RoundOptVSS_WSSDecoder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:05:48.617234+00:00
 -- url     : https://prove2.me/theorems/53beb64c-df7d-4801-b2aa-ac13512bd146
 -- title:

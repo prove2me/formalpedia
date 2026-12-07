@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_bf.Def_ArbSlowFP_LiftParams
 -- name    : ArbSlowFP_LiftParams
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:52:34.722205+00:00
 -- url     : https://prove2.me/theorems/c2bf74fa-dbf7-4a69-80f2-87a98f055031
 -- title:

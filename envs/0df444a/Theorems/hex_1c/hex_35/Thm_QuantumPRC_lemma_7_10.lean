@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_35.Thm_QuantumPRC_lemma_7_10
 -- name    : QuantumPRC.lemma_7_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:13.276636+00:00
 -- url     : https://prove2.me/theorems/1c35e943-045f-462b-ab0c-cbeb4693f7d6
 -- title:

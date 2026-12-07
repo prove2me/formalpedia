@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ff.Thm_GlobalTheory_LevGeo_Reps_core
 -- name    : GlobalTheory.LevGeo.Reps.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:07:30.09206+00:00
 -- url     : https://prove2.me/theorems/0cff3d61-ba16-54b3-be1d-5380b3ae238c

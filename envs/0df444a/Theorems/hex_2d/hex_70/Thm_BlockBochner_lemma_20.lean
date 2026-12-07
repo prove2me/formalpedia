@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_70.Thm_BlockBochner_lemma_20
 -- name    : BlockBochner.lemma_20
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:09.365871+00:00
 -- url     : https://prove2.me/theorems/2d70c2ac-82bd-487e-bbd3-48ecea8c2a91
 -- title:

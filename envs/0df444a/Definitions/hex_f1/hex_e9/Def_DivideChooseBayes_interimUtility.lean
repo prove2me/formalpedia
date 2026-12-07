@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_e9.Def_DivideChooseBayes_interimUtility
 -- name    : DivideChooseBayes_interimUtility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:29:52.318657+00:00
 -- url     : https://prove2.me/theorems/f1e9da5c-17ca-4835-9305-a313c0577ea9
 -- title:

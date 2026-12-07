@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_77.Def_OnlineBinCover_LPOutput
 -- name    : OnlineBinCover_LPOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:50:28.740647+00:00
 -- url     : https://prove2.me/theorems/a477961c-365d-40e7-aae9-30f5e2787954
 -- title:

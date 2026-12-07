@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_c1.Thm_GlobalTheory_BCT_OrbUnit_avg_const
 -- name    : GlobalTheory.BCT.OrbUnit.avg_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:46.867201+00:00
 -- url     : https://prove2.me/theorems/56c146c3-c4d8-5b90-b92a-de41d428d461

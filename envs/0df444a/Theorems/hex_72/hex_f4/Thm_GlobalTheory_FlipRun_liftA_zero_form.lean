@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f4.Thm_GlobalTheory_FlipRun_liftA_zero_form
 -- name    : GlobalTheory.FlipRun.liftA_zero_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:37.680233+00:00
 -- url     : https://prove2.me/theorems/72f44d08-f8b7-5055-833e-9317166ac635

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_cc.Def_RhoArbitrage_Market
 -- name    : RhoArbitrage_Market
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:24:52.041196+00:00
 -- url     : https://prove2.me/theorems/4acc48c0-037c-46a5-945b-063b9ac37023
 -- title:

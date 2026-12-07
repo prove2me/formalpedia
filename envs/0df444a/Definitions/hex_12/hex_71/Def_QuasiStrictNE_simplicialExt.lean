@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_71.Def_QuasiStrictNE_simplicialExt
 -- name    : QuasiStrictNE_simplicialExt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:56.407726+00:00
 -- url     : https://prove2.me/theorems/12719530-4178-42cb-a53e-e4c2da6ea1c2
 -- title:

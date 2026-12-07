@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_82.Thm_PositivityTheory_Member_ZakTransform_good_std
 -- name    : PositivityTheory.Member.ZakTransform.good_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:32:14.522994+00:00
 -- url     : https://prove2.me/theorems/29826cca-9430-50eb-b29f-0620aa3b6413

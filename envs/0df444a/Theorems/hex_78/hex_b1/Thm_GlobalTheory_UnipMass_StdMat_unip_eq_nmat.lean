@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_b1.Thm_GlobalTheory_UnipMass_StdMat_unip_eq_nmat
 -- name    : GlobalTheory.UnipMass.StdMat.unip_eq_nmat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:41.656826+00:00
 -- url     : https://prove2.me/theorems/78b1352a-03c6-5730-b947-609c288c2cc8

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_09.Def_ConstrSOSP_groupPoly
 -- name    : ConstrSOSP_groupPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:58.614865+00:00
 -- url     : https://prove2.me/theorems/08099faf-e2b7-4fff-9e73-02e71a672167
 -- title:

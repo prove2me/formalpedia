@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_f3.Thm_LindbladStructLearn_lemma_2_7
 -- name    : LindbladStructLearn.lemma_2_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:52:43.231261+00:00
 -- url     : https://prove2.me/theorems/59f3f95e-ad88-40b5-a583-2a9f9a704b8f
 -- title:

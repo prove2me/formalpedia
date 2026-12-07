@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_d8.Def_ScarceIdeas_ClosedLoop
 -- name    : ScarceIdeas_ClosedLoop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:00.121179+00:00
 -- url     : https://prove2.me/theorems/49d81174-0e65-45d3-8fe2-9e042e487c92
 -- title:

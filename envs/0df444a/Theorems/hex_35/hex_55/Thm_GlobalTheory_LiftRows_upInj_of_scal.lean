@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_55.Thm_GlobalTheory_LiftRows_upInj_of_scal
 -- name    : GlobalTheory.LiftRows.upInj_of_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:19.725976+00:00
 -- url     : https://prove2.me/theorems/3555b13a-7d76-5a06-b00e-093560973f2a

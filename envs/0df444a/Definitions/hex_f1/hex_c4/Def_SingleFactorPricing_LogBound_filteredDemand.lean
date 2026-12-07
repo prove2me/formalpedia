@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_c4.Def_SingleFactorPricing_LogBound_filteredDemand
 -- name    : SingleFactorPricing_LogBound_filteredDemand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:43.160517+00:00
 -- url     : https://prove2.me/theorems/f1c4127a-74d3-425e-b8d7-88933602c197
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_40.Thm_PersistQMem_eq_66_finite_records
 -- name    : PersistQMem.eq_66_finite_records
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:37:48.363781+00:00
 -- url     : https://prove2.me/theorems/a1401096-7832-4718-931f-9a856db2fa27
 -- title:

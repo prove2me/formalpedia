@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_ef.Def_RoundOptVSS_BitProtocol
 -- name    : RoundOptVSS_BitProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:01:54.342209+00:00
 -- url     : https://prove2.me/theorems/c1ef5433-7a43-4c2a-95c6-50c9c70b7726
 -- title:

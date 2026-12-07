@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_b6.Def_BaconThesis_Universality_CompConnected
 -- name    : BaconThesis_Universality_CompConnected
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:43.438091+00:00
 -- url     : https://prove2.me/theorems/60b65f9b-71c5-4afc-aa6b-4579d40bef91
 -- title:

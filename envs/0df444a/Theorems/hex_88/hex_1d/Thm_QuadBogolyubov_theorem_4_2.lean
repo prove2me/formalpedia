@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_1d.Thm_QuadBogolyubov_theorem_4_2
 -- name    : QuadBogolyubov.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:04:49.256275+00:00
 -- url     : https://prove2.me/theorems/881d6b89-9e29-4108-a7e6-fd114e02a39c
 -- title:

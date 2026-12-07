@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_e1.Def_BlockBochner_condExpDiag
 -- name    : BlockBochner_condExpDiag
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:25.070041+00:00
 -- url     : https://prove2.me/theorems/14e1134e-1bba-455c-a495-17e9f5f17245
 -- title:

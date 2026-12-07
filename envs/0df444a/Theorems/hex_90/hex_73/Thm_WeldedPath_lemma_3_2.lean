@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_73.Thm_WeldedPath_lemma_3_2
 -- name    : WeldedPath.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:04:49.706653+00:00
 -- url     : https://prove2.me/theorems/9073fc47-211e-4a54-931c-7432122c2d21
 -- title:

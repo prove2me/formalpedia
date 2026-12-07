@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_29.Def_RandMatDisc_unifSphere
 -- name    : RandMatDisc_unifSphere
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:39:48.483229+00:00
 -- url     : https://prove2.me/theorems/f929c958-2ad7-4616-a0c4-3b4b705b22eb
 -- title:

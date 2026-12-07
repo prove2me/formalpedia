@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_aa.Def_MissionAbort_HasRateChainLaw
 -- name    : MissionAbort_HasRateChainLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:50.739564+00:00
 -- url     : https://prove2.me/theorems/7eaaaf3e-6c2b-4b9c-8fb4-bbd4cf0b55ca
 -- title:

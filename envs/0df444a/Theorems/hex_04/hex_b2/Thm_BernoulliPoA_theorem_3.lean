@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_b2.Thm_BernoulliPoA_theorem_3
 -- name    : BernoulliPoA.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:46:54.675493+00:00
 -- url     : https://prove2.me/theorems/04b24155-ec17-4084-a739-f77ed0f78312
 -- title:

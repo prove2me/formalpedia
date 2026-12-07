@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_ef.Thm_DecodablePOMDP_lemma_6
 -- name    : DecodablePOMDP.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:23:39.359492+00:00
 -- url     : https://prove2.me/theorems/f9ef6edf-ab3f-4240-a2f0-643f0bae712b
 -- title:

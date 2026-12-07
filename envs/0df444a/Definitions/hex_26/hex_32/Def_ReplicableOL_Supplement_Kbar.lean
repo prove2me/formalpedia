@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_32.Def_ReplicableOL_Supplement_Kbar
 -- name    : ReplicableOL_Supplement_Kbar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:19:12.03858+00:00
 -- url     : https://prove2.me/theorems/2632f56f-ca3b-4881-a567-0fe67d11455f
 -- title:

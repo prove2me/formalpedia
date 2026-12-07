@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_8b.Def_GMRDiversity_Nondeg
 -- name    : GMRDiversity_Nondeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:38:24.950424+00:00
 -- url     : https://prove2.me/theorems/758bca4d-9bf8-4cdb-b05c-270de3d78da2
 -- title:

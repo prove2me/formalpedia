@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f9.Thm_GlobalTheory_DefPt_IntNorm_cabs_le_matNorm_conj
 -- name    : GlobalTheory.DefPt.IntNorm.cabs_le_matNorm_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T18:55:04.458872+00:00
 -- url     : https://prove2.me/theorems/5bf9d740-f2af-57ec-b679-4a75a5ce9a55

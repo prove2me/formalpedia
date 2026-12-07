@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_a1.Def_WolfAreaLaw_freeEnergy
 -- name    : WolfAreaLaw_freeEnergy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:50:18.16614+00:00
 -- url     : https://prove2.me/theorems/a0a13d85-6b79-4b78-82a2-677a496da438
 -- title:

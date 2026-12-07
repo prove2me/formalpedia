@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_24.Thm_BeyondDS_lemma_7_3
 -- name    : BeyondDS.lemma_7_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:08:04.588787+00:00
 -- url     : https://prove2.me/theorems/9c24890b-ca19-4212-89de-1daf84be7311
 -- title:

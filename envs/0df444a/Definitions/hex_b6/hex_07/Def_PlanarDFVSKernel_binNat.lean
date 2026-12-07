@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_07.Def_PlanarDFVSKernel_binNat
 -- name    : PlanarDFVSKernel_binNat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:33:55.167201+00:00
 -- url     : https://prove2.me/theorems/b607de56-88e6-429e-8aeb-6f750ad349e5
 -- title:

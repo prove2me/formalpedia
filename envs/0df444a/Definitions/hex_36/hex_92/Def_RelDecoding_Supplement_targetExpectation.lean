@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_92.Def_RelDecoding_Supplement_targetExpectation
 -- name    : RelDecoding_Supplement_targetExpectation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:13:22.489355+00:00
 -- url     : https://prove2.me/theorems/369294f2-bfef-488d-b7ce-bf86a8bb4870
 -- title:

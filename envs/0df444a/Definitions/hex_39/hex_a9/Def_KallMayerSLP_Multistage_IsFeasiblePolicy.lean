@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_a9.Def_KallMayerSLP_Multistage_IsFeasiblePolicy
 -- name    : KallMayerSLP_Multistage_IsFeasiblePolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:15:17.281888+00:00
 -- url     : https://prove2.me/theorems/39a938f9-d430-4ca4-8f40-02efc640ce00
 -- title:

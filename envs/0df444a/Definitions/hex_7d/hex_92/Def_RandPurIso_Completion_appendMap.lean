@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_92.Def_RandPurIso_Completion_appendMap
 -- name    : RandPurIso_Completion_appendMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:28:59.736296+00:00
 -- url     : https://prove2.me/theorems/7d924fad-0845-43fe-b55e-e4f63fc7bdc2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_2e.Def_OfflineToOnline_IGInstance
 -- name    : OfflineToOnline_IGInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:16.491551+00:00
 -- url     : https://prove2.me/theorems/202e995a-8438-4dc6-a7b9-fa8f6dbe128c
 -- title:

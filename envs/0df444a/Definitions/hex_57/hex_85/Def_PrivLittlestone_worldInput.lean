@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_85.Def_PrivLittlestone_worldInput
 -- name    : PrivLittlestone_worldInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:24:49.752923+00:00
 -- url     : https://prove2.me/theorems/57852df5-4a39-45f0-8fdd-adbcfb365613
 -- title:

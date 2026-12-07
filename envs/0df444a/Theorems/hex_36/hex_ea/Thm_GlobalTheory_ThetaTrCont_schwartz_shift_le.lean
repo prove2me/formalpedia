@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_ea.Thm_GlobalTheory_ThetaTrCont_schwartz_shift_le
 -- name    : GlobalTheory.ThetaTrCont.schwartz_shift_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:09:02.536594+00:00
 -- url     : https://prove2.me/theorems/36eab46d-5075-5adf-9c38-03e3ad172324

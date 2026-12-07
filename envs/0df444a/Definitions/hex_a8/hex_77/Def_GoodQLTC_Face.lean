@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_77.Def_GoodQLTC_Face
 -- name    : GoodQLTC_Face
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:43:26.843227+00:00
 -- url     : https://prove2.me/theorems/a8770ba2-3738-486e-8bd5-e2d1f29bc4c7
 -- title:

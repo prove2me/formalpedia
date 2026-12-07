@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_69.Thm_HSElemKernel_trivial_cases
 -- name    : HSElemKernel.trivial_cases
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:24:42.756988+00:00
 -- url     : https://prove2.me/theorems/ed691f79-cbf4-4a55-bf03-23fe1f4dd3a3
 -- title:

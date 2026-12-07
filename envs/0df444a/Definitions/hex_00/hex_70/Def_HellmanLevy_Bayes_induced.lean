@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_70.Def_HellmanLevy_Bayes_induced
 -- name    : HellmanLevy_Bayes_induced
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:23.646372+00:00
 -- url     : https://prove2.me/theorems/0070329b-b8dc-4afb-ae02-31d5d24c7158
 -- title:

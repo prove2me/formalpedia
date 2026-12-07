@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_65.Thm_ApproxGKR_eq_C_8_fourier
 -- name    : ApproxGKR.eq_C_8_fourier
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:48.215985+00:00
 -- url     : https://prove2.me/theorems/2265a9fe-325c-4d30-b348-3126aa70d228
 -- title:

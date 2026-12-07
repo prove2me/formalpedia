@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_8f.Thm_DetCCHard_Supplement_theorem_5_3
 -- name    : DetCCHard.Supplement.theorem_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:57:31.623428+00:00
 -- url     : https://prove2.me/theorems/3f8f079a-e2ac-4c31-a18e-6f5219d4d184
 -- title:

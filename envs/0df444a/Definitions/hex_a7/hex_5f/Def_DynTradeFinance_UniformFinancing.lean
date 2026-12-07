@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_5f.Def_DynTradeFinance_UniformFinancing
 -- name    : DynTradeFinance_UniformFinancing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:12.454762+00:00
 -- url     : https://prove2.me/theorems/a75f949b-c3f2-4db4-8e93-033a3c6b2961
 -- title:

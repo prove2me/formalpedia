@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_46.Def_FowlerLSQC_Steane_stabilizer
 -- name    : FowlerLSQC_Steane_stabilizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:13.218023+00:00
 -- url     : https://prove2.me/theorems/08466720-1833-4b6b-b218-d191fb442e31
 -- title:

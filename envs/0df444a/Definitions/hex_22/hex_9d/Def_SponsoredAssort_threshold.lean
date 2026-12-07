@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_9d.Def_SponsoredAssort_threshold
 -- name    : SponsoredAssort_threshold
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:52.635683+00:00
 -- url     : https://prove2.me/theorems/229d5df6-7cae-4b10-8798-cac4d5cfb7ec
 -- title:

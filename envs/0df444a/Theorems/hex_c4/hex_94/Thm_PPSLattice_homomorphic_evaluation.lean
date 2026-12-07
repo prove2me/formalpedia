@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_94.Thm_PPSLattice_homomorphic_evaluation
 -- name    : PPSLattice.homomorphic_evaluation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:36:25.849559+00:00
 -- url     : https://prove2.me/theorems/c4943b58-67b7-4a79-b204-63ef15701a87
 -- title:

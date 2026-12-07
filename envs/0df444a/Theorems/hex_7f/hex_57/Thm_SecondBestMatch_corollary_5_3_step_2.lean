@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_57.Thm_SecondBestMatch_corollary_5_3_step_2
 -- name    : SecondBestMatch.corollary_5_3_step_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:37.739642+00:00
 -- url     : https://prove2.me/theorems/7f57fab7-e067-4352-a8ee-4b6398acdae4
 -- title:

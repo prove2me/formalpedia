@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_b0.Def_KhintchineTwoRegime_Cn
 -- name    : KhintchineTwoRegime_Cn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:32.227699+00:00
 -- url     : https://prove2.me/theorems/adb09ca1-c9f0-4438-9680-ae70bcc87aa8
 -- title:

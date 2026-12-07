@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_72.Def_ChenMaxEnt_linearFamily
 -- name    : ChenMaxEnt_linearFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:14.499163+00:00
 -- url     : https://prove2.me/theorems/1f7239da-b92e-4511-a869-0b17f8ad11bf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_8b.Thm_ShendeQSD_Synthesis_muxRy_cz_count
 -- name    : ShendeQSD.Synthesis.muxRy_cz_count
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:59.884778+00:00
 -- url     : https://prove2.me/theorems/668b0be7-6fff-4ee8-ae13-3465852fab3c
 -- title:

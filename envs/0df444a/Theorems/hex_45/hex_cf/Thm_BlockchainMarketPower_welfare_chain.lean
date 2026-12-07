@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_cf.Thm_BlockchainMarketPower_welfare_chain
 -- name    : BlockchainMarketPower.welfare_chain
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:31.898316+00:00
 -- url     : https://prove2.me/theorems/45cf9405-382a-49b9-8d16-6143220481b6
 -- title:

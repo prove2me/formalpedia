@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_a1.Thm_GlobalTheory_ThKUTr_cmConj_ne_id
 -- name    : GlobalTheory.ThKUTr.cmConj_ne_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:17:26.995083+00:00
 -- url     : https://prove2.me/theorems/4aa106a6-f55c-5e6e-a815-4b67629bb792

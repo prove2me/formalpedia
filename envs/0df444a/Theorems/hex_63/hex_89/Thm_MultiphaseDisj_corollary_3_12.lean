@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_89.Thm_MultiphaseDisj_corollary_3_12
 -- name    : MultiphaseDisj.corollary_3_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:29.495633+00:00
 -- url     : https://prove2.me/theorems/6389154e-a450-47b0-8794-1d53239da17c
 -- title:

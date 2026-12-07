@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_e6.Thm_GlobalTheory_T_character_multiplicative_stabilizer
 -- name    : GlobalTheory.T.character_multiplicative_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:35:41.062671+00:00
 -- url     : https://prove2.me/theorems/0ae61afc-5093-5af9-8913-3b0e837ba25c

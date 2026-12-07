@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_eb.Def_RGMISFast_tau
 -- name    : RGMISFast_tau
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:43.307231+00:00
 -- url     : https://prove2.me/theorems/e8eb2a78-048c-48d7-8a47-a5b5eaed5fc1
 -- title:

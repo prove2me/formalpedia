@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_30.Def_ReplicableOL_Learner
 -- name    : ReplicableOL_Learner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:34.292942+00:00
 -- url     : https://prove2.me/theorems/64303224-8aa1-4847-bf62-d634a55aa281
 -- title:

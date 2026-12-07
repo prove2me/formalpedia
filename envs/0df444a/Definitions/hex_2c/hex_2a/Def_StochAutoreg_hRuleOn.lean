@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_2a.Def_StochAutoreg_hRuleOn
 -- name    : StochAutoreg_hRuleOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:16:25.938168+00:00
 -- url     : https://prove2.me/theorems/2c2aff33-62b6-4f20-9f91-8862bc457fa1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_40.Thm_GlobalTheory_BCGalAll_main
 -- name    : GlobalTheory.BCGalAll.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:54:21.87749+00:00
 -- url     : https://prove2.me/theorems/2340a8aa-7c45-507e-8c54-8a7650e9d58f

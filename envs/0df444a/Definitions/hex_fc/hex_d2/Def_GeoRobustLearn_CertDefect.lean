@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_d2.Def_GeoRobustLearn_CertDefect
 -- name    : GeoRobustLearn_CertDefect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:07.322331+00:00
 -- url     : https://prove2.me/theorems/fcd27379-4015-41f7-95ec-7ed29a928d76
 -- title:

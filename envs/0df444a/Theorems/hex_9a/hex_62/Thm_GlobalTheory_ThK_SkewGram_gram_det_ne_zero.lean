@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_62.Thm_GlobalTheory_ThK_SkewGram_gram_det_ne_zero
 -- name    : GlobalTheory.ThK.SkewGram.gram_det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:22.944506+00:00
 -- url     : https://prove2.me/theorems/9a62dfe2-a909-51d4-98f4-f38b766daaf5

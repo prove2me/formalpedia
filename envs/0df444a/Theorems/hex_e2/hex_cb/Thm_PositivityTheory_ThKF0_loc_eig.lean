@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_cb.Thm_PositivityTheory_ThKF0_loc_eig
 -- name    : PositivityTheory.ThKF0.loc_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:52.400342+00:00
 -- url     : https://prove2.me/theorems/e2cbb1b5-8082-55d3-98ec-f05969cbdad7

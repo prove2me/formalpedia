@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_f3.Thm_DotySW_Deranged_range_sigma_eq_centralizer
 -- name    : DotySW.Deranged.range_sigma_eq_centralizer
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:36.600735+00:00
 -- url     : https://prove2.me/theorems/1af3db82-fab1-4803-b1e0-18f56f67efd8
 -- title:

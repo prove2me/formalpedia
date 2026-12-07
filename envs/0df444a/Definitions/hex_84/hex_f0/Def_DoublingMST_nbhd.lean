@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_f0.Def_DoublingMST_nbhd
 -- name    : DoublingMST_nbhd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:24:16.73077+00:00
 -- url     : https://prove2.me/theorems/84f048f6-94b0-48a5-9ccb-9b78755bbc4f
 -- title:

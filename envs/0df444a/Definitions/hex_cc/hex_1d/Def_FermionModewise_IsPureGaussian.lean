@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_1d.Def_FermionModewise_IsPureGaussian
 -- name    : FermionModewise_IsPureGaussian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:06.714514+00:00
 -- url     : https://prove2.me/theorems/cc1d94a5-9a39-437b-a564-c3c965ceb4c7
 -- title:

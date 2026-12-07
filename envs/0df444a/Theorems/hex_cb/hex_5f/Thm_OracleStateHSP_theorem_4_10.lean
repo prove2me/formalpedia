@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_5f.Thm_OracleStateHSP_theorem_4_10
 -- name    : OracleStateHSP.theorem_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:33:09.011202+00:00
 -- url     : https://prove2.me/theorems/cb5fedab-9c6b-452c-ad35-c64c9da4bc1d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_29.Def_SetMultCost_RPerm
 -- name    : SetMultCost_RPerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:01.308634+00:00
 -- url     : https://prove2.me/theorems/68299e6a-c43c-4808-be93-862bb86e56d8
 -- title:

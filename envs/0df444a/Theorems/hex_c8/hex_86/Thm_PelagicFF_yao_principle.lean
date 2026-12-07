@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_86.Thm_PelagicFF_yao_principle
 -- name    : PelagicFF.yao_principle
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:49.23799+00:00
 -- url     : https://prove2.me/theorems/c88681b8-1e7f-4699-ba6a-04a0b5eff476
 -- title:

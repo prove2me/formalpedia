@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_ad.Def_LeastMajorized_integralBasePolyhedron
 -- name    : LeastMajorized_integralBasePolyhedron
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:23.677235+00:00
 -- url     : https://prove2.me/theorems/09add96c-8a24-485c-b3e4-14f39dc1cc5d
 -- title:

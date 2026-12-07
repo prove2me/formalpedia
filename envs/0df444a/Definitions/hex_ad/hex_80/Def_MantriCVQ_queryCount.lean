@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_80.Def_MantriCVQ_queryCount
 -- name    : MantriCVQ_queryCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:13.940125+00:00
 -- url     : https://prove2.me/theorems/ad8031d0-72d1-43f1-8f33-89b2f56a995d
 -- title:

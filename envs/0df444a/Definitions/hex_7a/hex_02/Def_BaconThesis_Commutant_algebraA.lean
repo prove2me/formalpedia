@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_02.Def_BaconThesis_Commutant_algebraA
 -- name    : BaconThesis_Commutant_algebraA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:37:18.8263+00:00
 -- url     : https://prove2.me/theorems/7a0249c3-5c39-4e27-8033-e3fc92b6467a
 -- title:

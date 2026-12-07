@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_1a.Thm_DRSub4633_lemma_A_5
 -- name    : DRSub4633.lemma_A_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:10:06.661982+00:00
 -- url     : https://prove2.me/theorems/921aa822-2302-45aa-9345-1f200c85d75e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_38.Def_NNPartTree_GreedyTree
 -- name    : NNPartTree_GreedyTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:40.932202+00:00
 -- url     : https://prove2.me/theorems/c7382eb1-09dc-46d9-8e80-ac3a0b8a90e3
 -- title:

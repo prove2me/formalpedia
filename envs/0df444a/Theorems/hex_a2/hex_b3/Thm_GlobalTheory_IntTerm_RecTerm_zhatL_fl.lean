@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_b3.Thm_GlobalTheory_IntTerm_RecTerm_zhatL_fl
 -- name    : GlobalTheory.IntTerm.RecTerm.zhatL_fl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:07:50.963546+00:00
 -- url     : https://prove2.me/theorems/a2b3362f-4265-561f-a636-16427c483a9f

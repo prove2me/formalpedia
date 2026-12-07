@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_26.Def_ManipPotential_Ranking_top
 -- name    : ManipPotential_Ranking_top
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:00.249211+00:00
 -- url     : https://prove2.me/theorems/5f262f7d-5a64-430d-a978-4ad9f0829125
 -- title:

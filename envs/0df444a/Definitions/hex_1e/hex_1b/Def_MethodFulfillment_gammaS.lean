@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_1b.Def_MethodFulfillment_gammaS
 -- name    : MethodFulfillment_gammaS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:12.183516+00:00
 -- url     : https://prove2.me/theorems/1e1b0ca5-9013-40df-80b9-5640921ddb02
 -- title:

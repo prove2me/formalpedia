@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_1c.Def_TightQLB_Supplement_Squaring
 -- name    : TightQLB_Supplement_Squaring
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:21:36.412567+00:00
 -- url     : https://prove2.me/theorems/c81c6bab-34a5-4358-9e89-6d14cb926908
 -- title:

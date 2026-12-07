@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_d0.Def_NadlerCLS_kuhnInterp
 -- name    : NadlerCLS_kuhnInterp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:52:04.815379+00:00
 -- url     : https://prove2.me/theorems/c5d087e2-b63c-45a3-b2b3-a490175e206e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_77.Def_PlatformCournot_Assumption1
 -- name    : PlatformCournot_Assumption1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:26.2802+00:00
 -- url     : https://prove2.me/theorems/9477b519-4995-45c9-bc88-c0367a1f33cb
 -- title:

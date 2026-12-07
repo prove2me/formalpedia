@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_b1.Thm_MeanFieldContest_theorem_2_2
 -- name    : MeanFieldContest.theorem_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:55:12.175115+00:00
 -- url     : https://prove2.me/theorems/dbb1b69b-92b6-4ad4-a6c1-96a70624a101
 -- title:

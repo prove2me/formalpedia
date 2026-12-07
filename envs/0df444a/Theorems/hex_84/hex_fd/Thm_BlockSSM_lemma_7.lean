@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_fd.Thm_BlockSSM_lemma_7
 -- name    : BlockSSM.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:21:39.3642+00:00
 -- url     : https://prove2.me/theorems/84fd55c4-9d8c-4e95-8670-e763d0811a20
 -- title:

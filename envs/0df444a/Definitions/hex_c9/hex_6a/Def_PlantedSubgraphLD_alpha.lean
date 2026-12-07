@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_6a.Def_PlantedSubgraphLD_alpha
 -- name    : PlantedSubgraphLD_alpha
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:29.992091+00:00
 -- url     : https://prove2.me/theorems/c96ae8db-dcba-4c31-ba23-12b3c503ceb3
 -- title:

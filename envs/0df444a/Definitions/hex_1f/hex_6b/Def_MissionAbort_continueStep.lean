@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_6b.Def_MissionAbort_continueStep
 -- name    : MissionAbort_continueStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:27.591504+00:00
 -- url     : https://prove2.me/theorems/1f6b97b0-4f06-4fa6-bd2b-0f84beeeb356
 -- title:

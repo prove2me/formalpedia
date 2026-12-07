@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_7b.Thm_MagnonCode_AQEDC_lemma_7_7
 -- name    : MagnonCode.AQEDC.lemma_7_7
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:33.598054+00:00
 -- url     : https://prove2.me/theorems/257b2924-9b7e-4106-ad6b-967bba1afe88
 -- title:

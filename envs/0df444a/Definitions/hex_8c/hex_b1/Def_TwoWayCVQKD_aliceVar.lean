@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_b1.Def_TwoWayCVQKD_aliceVar
 -- name    : TwoWayCVQKD_aliceVar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:44.411218+00:00
 -- url     : https://prove2.me/theorems/8cb1f5c7-1d19-48ba-9d23-e5ae0d14403f
 -- title:

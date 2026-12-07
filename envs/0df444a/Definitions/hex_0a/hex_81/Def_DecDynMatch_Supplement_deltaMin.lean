@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_81.Def_DecDynMatch_Supplement_deltaMin
 -- name    : DecDynMatch_Supplement_deltaMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:32:19.80764+00:00
 -- url     : https://prove2.me/theorems/0a8110ed-8b3b-42eb-a7fd-e64131da6876
 -- title:

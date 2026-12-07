@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_aa.Thm_PositivityTheory_SiegelWeilFormula_Kdil_gf_real
 -- name    : PositivityTheory.SiegelWeilFormula.Kdil.gf_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:11:58.292006+00:00
 -- url     : https://prove2.me/theorems/cdaafe79-a4f7-560c-9fe2-a3b9f8b4014d

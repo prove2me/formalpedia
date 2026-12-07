@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_6b.Def_SybilClinch_Run_clinch
 -- name    : SybilClinch_Run_clinch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:42:47.581711+00:00
 -- url     : https://prove2.me/theorems/cb6bd529-927b-452e-8bf2-3d7535338cdd
 -- title:

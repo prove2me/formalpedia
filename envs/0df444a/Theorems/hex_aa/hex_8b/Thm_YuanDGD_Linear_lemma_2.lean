@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_8b.Thm_YuanDGD_Linear_lemma_2
 -- name    : YuanDGD.Linear.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T08:19:29.349927+00:00
 -- url     : https://prove2.me/theorems/aa8bf2b0-5987-4d40-b76b-5f6ed35f6b62

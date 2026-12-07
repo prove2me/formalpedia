@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_88.Thm_TwoStageMatch_realizationwise_bound
 -- name    : TwoStageMatch.realizationwise_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:33:33.656871+00:00
 -- url     : https://prove2.me/theorems/0788d131-7523-4d75-924b-94a5c3395e8c
 -- title:

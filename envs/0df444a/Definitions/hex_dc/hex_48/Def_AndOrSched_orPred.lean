@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_48.Def_AndOrSched_orPred
 -- name    : AndOrSched_orPred
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:08.118325+00:00
 -- url     : https://prove2.me/theorems/dc489fec-5193-4673-b3de-bd2ae999ae9b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_1f.Def_GeomDRSub_Supplement_OracleStrategy_markPt
 -- name    : GeomDRSub_Supplement_OracleStrategy_markPt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:40:58.821672+00:00
 -- url     : https://prove2.me/theorems/be1f17d5-a28a-4703-8594-e8428ea8ef26
 -- title:

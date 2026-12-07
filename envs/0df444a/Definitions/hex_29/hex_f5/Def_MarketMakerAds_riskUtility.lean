@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_f5.Def_MarketMakerAds_riskUtility
 -- name    : MarketMakerAds_riskUtility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:37.171557+00:00
 -- url     : https://prove2.me/theorems/29f58fa2-c468-443a-bfee-0e5465b7d5f3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_db.Def_DDNNFNeg_Gate
 -- name    : DDNNFNeg_Gate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:00.59826+00:00
 -- url     : https://prove2.me/theorems/1cdbf705-1abb-433a-bf4f-f1792909cc51
 -- title:

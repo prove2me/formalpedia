@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_41.Thm_UpperTheory_ConvolutionTheory_G2_finP
 -- name    : UpperTheory.ConvolutionTheory.G2.finP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:46.554925+00:00
 -- url     : https://prove2.me/theorems/354145e8-09e4-564b-b89b-643cff7ecf52

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_84.Thm_FunctorialResolution_EmbeddedResolution_isIndependentOfPresentedEmbedding_embeddedResolutionRule
 -- name    : FunctorialResolution.EmbeddedResolution.isIndependentOfPresentedEmbedding_embeddedResolutionRule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:39:48.643954+00:00
 -- url     : https://prove2.me/theorems/2884ac5d-2236-5c5c-8382-a97afad5bc59

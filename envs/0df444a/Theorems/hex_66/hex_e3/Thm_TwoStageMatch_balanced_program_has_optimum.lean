@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_e3.Thm_TwoStageMatch_balanced_program_has_optimum
 -- name    : TwoStageMatch.balanced_program_has_optimum
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:42.394191+00:00
 -- url     : https://prove2.me/theorems/66e33635-4e70-4bfa-ae52-90ca37ea0eca
 -- title:

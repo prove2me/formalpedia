@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_4c.Thm_PositivityTheory_RL_Up_sB_anti
 -- name    : PositivityTheory.RL.Up.sB_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:19:07.249643+00:00
 -- url     : https://prove2.me/theorems/834c197b-e61c-5861-bf1d-b530f781064c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_d8.Thm_GlobalTheory_CompanionTheory_GE_uniformGen_of_gradedNoeth
 -- name    : GlobalTheory.CompanionTheory.GE.uniformGen_of_gradedNoeth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:16:51.639499+00:00
 -- url     : https://prove2.me/theorems/10d8b6c6-2102-5470-b18b-70b056934789

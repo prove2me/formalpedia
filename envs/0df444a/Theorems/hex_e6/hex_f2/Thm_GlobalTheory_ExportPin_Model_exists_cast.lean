@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f2.Thm_GlobalTheory_ExportPin_Model_exists_cast
 -- name    : GlobalTheory.ExportPin.Model.exists_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:09.754261+00:00
 -- url     : https://prove2.me/theorems/e6f20d62-2ed0-5ca2-9579-dccf99f81cfd

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_f8.Thm_PolyVoting_power_condExp
 -- name    : PolyVoting.power_condExp
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:50:22.633155+00:00
 -- url     : https://prove2.me/theorems/b4f801a7-521c-4182-a10e-8f7eec186e86
 -- title:

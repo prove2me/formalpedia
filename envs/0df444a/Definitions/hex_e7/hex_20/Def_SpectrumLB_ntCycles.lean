@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_20.Def_SpectrumLB_ntCycles
 -- name    : SpectrumLB_ntCycles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:23.448352+00:00
 -- url     : https://prove2.me/theorems/e72063e5-72e1-48a5-9b8f-36380691e5c2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_b7.Thm_PickAnObject_lemma_1
 -- name    : PickAnObject.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:38.821971+00:00
 -- url     : https://prove2.me/theorems/26b7e4c2-6357-44c2-bff2-ec0905e63029
 -- title:

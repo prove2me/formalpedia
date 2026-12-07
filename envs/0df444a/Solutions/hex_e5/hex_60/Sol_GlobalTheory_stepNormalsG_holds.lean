@@ -1,0 +1,45 @@
+-- Prove2me | solution 1 for GlobalTheory.stepNormalsG_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T20:33:43.99323+00:00
+-- url     : https://prove2.me/submissions/3b7d3e29-7f62-4f57-8fba-0c1f42253dc7
+
+import Mathlib
+import Definitions.hex_91.hex_0e.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_MainEqWire
+import Definitions.hex_07.hex_e8.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_MainEqNml
+import Definitions.hex_4e.hex_5e.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_MainEqNormals
+import Definitions.hex_16.hex_b3.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NmlLineHolds
+import Definitions.hex_d3.hex_a5.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NmlIntHolds
+import Definitions.hex_c5.hex_b9.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NmlPtDCHolds
+import Definitions.hex_46.hex_9b.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NormalCount
+import Definitions.hex_13.hex_b8.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_EqualWordsNonGenericEstimatesChainStatement
+import Definitions.hex_97.hex_89.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_NormalCountGenericRow
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_d5.hex_95.Thm_Formalism_L2_SG_NGCut_NormalCount_NormCount_holds
+import Theorems.hex_54.hex_01.Thm_Formalism_L2_SG_NGCut_NormalIntegrality_NmlInt_holds
+import Theorems.hex_c4.hex_a7.Thm_Formalism_L2_SG_NGCut_NormalInvariants_Gen_stepNormalsG_of
+import Theorems.hex_eb.hex_7a.Thm_Formalism_L2_SG_NGCut_NormalVectorPairings_NmlLine_holds
+import Theorems.hex_a4.hex_03.Thm_Formalism_L2_SG_NGCut_NormalVectorPairings_NmlSep_holds
+import Theorems.hex_f1.hex_4d.Thm_Formalism_L2_SG_Pf_nmlInvG_of
+import Theorems.hex_5c.hex_c4.Thm_GlobalTheory_T_equalWords_nonGeneric_estimates_chain
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.L2.SG.Pf.MainEqSteps
+open GlobalTheory
+namespace GlobalTheory
+theorem _root_.solution : StepNormalsG :=
+  Formalism.L2.SG.NGCut.NormalInvariants.Gen.stepNormalsG_of
+    (Formalism.L2.SG.Pf.nmlInvG_of Formalism.L2.SG.NGCut.NormalVectorPairings.NmlLine_holds
+      Formalism.L2.SG.NGCut.NormalIntegrality.NmlInt_holds Formalism.L2.SG.NGCut.NormalVectorPairings.NmlSep_holds)
+    Formalism.L2.SG.NGCut.NormalCount.NormCount_holds
+    GlobalTheory.T.equalWords_nonGeneric_estimates_chain.2.2.2.1
+end GlobalTheory

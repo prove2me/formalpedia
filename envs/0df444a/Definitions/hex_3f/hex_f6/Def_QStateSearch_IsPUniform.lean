@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_f6.Def_QStateSearch_IsPUniform
 -- name    : QStateSearch_IsPUniform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:27.109208+00:00
 -- url     : https://prove2.me/theorems/3ff6388a-37a9-486e-bb45-5ce2c8f69e77
 -- title:

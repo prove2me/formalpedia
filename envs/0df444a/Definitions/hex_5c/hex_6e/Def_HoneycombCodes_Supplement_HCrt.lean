@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_6e.Def_HoneycombCodes_Supplement_HCrt
 -- name    : HoneycombCodes_Supplement_HCrt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:36:11.949368+00:00
 -- url     : https://prove2.me/theorems/5c6e200c-cf08-4978-91ff-d86a7dd8ee85
 -- title:

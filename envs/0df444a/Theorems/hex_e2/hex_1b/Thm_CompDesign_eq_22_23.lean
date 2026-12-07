@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_1b.Thm_CompDesign_eq_22_23
 -- name    : CompDesign.eq_22_23
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:53:07.996036+00:00
 -- url     : https://prove2.me/theorems/e21bb3bb-ef01-468b-82c0-9209aec2e046
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_0e.Thm_PrefixVR_eq_45
 -- name    : PrefixVR.eq_45
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:41.57521+00:00
 -- url     : https://prove2.me/theorems/dc0ed6b3-04cf-4fb0-894f-469fabd232e2
 -- title:

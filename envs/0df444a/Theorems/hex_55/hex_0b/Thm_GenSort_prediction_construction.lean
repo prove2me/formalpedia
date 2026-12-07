@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_0b.Thm_GenSort_prediction_construction
 -- name    : GenSort.prediction_construction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:28:42.239802+00:00
 -- url     : https://prove2.me/theorems/550b342f-7ae4-4cdd-9e12-c3a22d3f37cf
 -- title:

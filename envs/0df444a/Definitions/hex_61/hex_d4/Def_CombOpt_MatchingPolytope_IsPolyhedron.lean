@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_d4.Def_CombOpt_MatchingPolytope_IsPolyhedron
 -- name    : CombOpt_MatchingPolytope_IsPolyhedron
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:23.907611+00:00
 -- url     : https://prove2.me/theorems/61d461c7-2779-422b-b5d8-3aec71240b84
 -- title:

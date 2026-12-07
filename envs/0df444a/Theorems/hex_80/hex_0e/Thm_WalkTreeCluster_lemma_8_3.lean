@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_0e.Thm_WalkTreeCluster_lemma_8_3
 -- name    : WalkTreeCluster.lemma_8_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:57:02.727015+00:00
 -- url     : https://prove2.me/theorems/800e95b5-cef3-4b92-ac9b-f59f62c1aa4e
 -- title:

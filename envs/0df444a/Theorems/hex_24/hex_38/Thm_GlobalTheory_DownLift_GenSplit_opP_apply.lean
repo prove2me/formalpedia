@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_38.Thm_GlobalTheory_DownLift_GenSplit_opP_apply
 -- name    : GlobalTheory.DownLift.GenSplit.opP_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:08:09.777113+00:00
 -- url     : https://prove2.me/theorems/24380ca3-5443-5fdd-8c36-b3d388f5bd99

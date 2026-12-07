@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_a8.Def_SeededShannon_Supplement_Constr61
 -- name    : SeededShannon_Supplement_Constr61
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:38:09.547448+00:00
 -- url     : https://prove2.me/theorems/b8a839d6-1a6a-46a4-92f7-b77633598091
 -- title:

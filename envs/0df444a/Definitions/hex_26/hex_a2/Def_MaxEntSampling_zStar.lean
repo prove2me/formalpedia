@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_a2.Def_MaxEntSampling_zStar
 -- name    : MaxEntSampling_zStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:49.199662+00:00
 -- url     : https://prove2.me/theorems/26a2f5d3-cc53-4bb3-9a0e-e59540058c9c
 -- title:

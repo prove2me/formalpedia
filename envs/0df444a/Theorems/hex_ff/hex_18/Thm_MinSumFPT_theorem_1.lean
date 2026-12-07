@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_18.Thm_MinSumFPT_theorem_1
 -- name    : MinSumFPT.theorem_1
 -- status  : Disproved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:13.383296+00:00
 -- url     : https://prove2.me/theorems/ff18392e-efa4-41e8-8a13-8b1ac6640e40
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_de.Thm_PositivityTheory_ThKF0_Change_mem_span_finPr
 -- name    : PositivityTheory.ThKF0.Change.mem_span_finPr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:10:11.892721+00:00
 -- url     : https://prove2.me/theorems/12ded8f4-fe42-51d2-8b8b-a3be10f6a78e

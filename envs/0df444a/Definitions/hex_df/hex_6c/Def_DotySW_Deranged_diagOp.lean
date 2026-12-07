@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_6c.Def_DotySW_Deranged_diagOp
 -- name    : DotySW_Deranged_diagOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:25.621208+00:00
 -- url     : https://prove2.me/theorems/df6cf1e7-de89-4ca0-80a1-c8d0ade53edc
 -- title:

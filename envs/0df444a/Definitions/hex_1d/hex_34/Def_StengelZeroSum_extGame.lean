@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_34.Def_StengelZeroSum_extGame
 -- name    : StengelZeroSum_extGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:47.494673+00:00
 -- url     : https://prove2.me/theorems/1d342caa-efba-47b5-ad49-b01997306f67
 -- title:

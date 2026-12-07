@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_a0.Def_DDNNFNeg_NNF_IsConstFree
 -- name    : DDNNFNeg_NNF_IsConstFree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:21:06.939279+00:00
 -- url     : https://prove2.me/theorems/eba03999-8cf3-46b0-a679-a5c8021804f9
 -- title:

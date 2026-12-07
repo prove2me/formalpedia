@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_4c.Thm_GlobalTheory_T_weilOneParam_moves_fockVacuum_smoothly
 -- name    : GlobalTheory.T.weilOneParam_moves_fockVacuum_smoothly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:06:46.600673+00:00
 -- url     : https://prove2.me/theorems/b64cc58f-6716-550d-8e60-6b4fca211b2a

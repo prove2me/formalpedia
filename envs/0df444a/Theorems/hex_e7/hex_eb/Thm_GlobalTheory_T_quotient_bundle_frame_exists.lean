@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_eb.Thm_GlobalTheory_T_quotient_bundle_frame_exists
 -- name    : GlobalTheory.T.quotient_bundle_frame_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:10:02.670485+00:00
 -- url     : https://prove2.me/theorems/e7eb3d3a-3fe0-5bf7-8488-905746922293

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_a9.Def_AnytimeAdaVR_blockSeq
 -- name    : AnytimeAdaVR_blockSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:28:27.100502+00:00
 -- url     : https://prove2.me/theorems/a9a913ac-23ab-4b14-90c1-989727367086
 -- title:

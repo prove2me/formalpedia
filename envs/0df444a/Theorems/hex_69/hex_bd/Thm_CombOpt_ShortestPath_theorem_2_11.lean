@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_bd.Thm_CombOpt_ShortestPath_theorem_2_11
 -- name    : CombOpt.ShortestPath.theorem_2_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:59.037014+00:00
 -- url     : https://prove2.me/theorems/69bdea7d-2e38-49dc-a825-99c43abd2ad5
 -- title:

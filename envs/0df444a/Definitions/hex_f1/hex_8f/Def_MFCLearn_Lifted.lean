@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_8f.Def_MFCLearn_Lifted
 -- name    : MFCLearn_Lifted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:54.274993+00:00
 -- url     : https://prove2.me/theorems/f18fd2fd-3c1f-4e6c-9d90-b4c488b8daf3
 -- title:

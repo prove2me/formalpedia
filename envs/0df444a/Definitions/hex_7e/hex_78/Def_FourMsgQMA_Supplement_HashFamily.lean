@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_78.Def_FourMsgQMA_Supplement_HashFamily
 -- name    : FourMsgQMA_Supplement_HashFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:16:55.805709+00:00
 -- url     : https://prove2.me/theorems/7e782118-7960-4395-a186-003c803904f8
 -- title:

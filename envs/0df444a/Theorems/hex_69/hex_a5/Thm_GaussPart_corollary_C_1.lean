@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_a5.Thm_GaussPart_corollary_C_1
 -- name    : GaussPart.corollary_C_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:11.8902+00:00
 -- url     : https://prove2.me/theorems/69a5bfb5-f564-4fa5-883c-2e960dddf8a5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_01.Thm_PhaseEncodedQGE_lemma_B_3
 -- name    : PhaseEncodedQGE.lemma_B_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:50:30.613444+00:00
 -- url     : https://prove2.me/theorems/5d01576c-8800-4d70-bdac-45706ed44cb1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_bf.Def_WarrantyMatch_Model
 -- name    : WarrantyMatch_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:32.463854+00:00
 -- url     : https://prove2.me/theorems/60bfcb7e-c8d8-4b44-840a-e9abff0265b1
 -- title:

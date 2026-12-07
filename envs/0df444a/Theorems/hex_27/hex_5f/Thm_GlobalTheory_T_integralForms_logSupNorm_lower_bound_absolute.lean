@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_5f.Thm_GlobalTheory_T_integralForms_logSupNorm_lower_bound_absolute
 -- name    : GlobalTheory.T.integralForms_logSupNorm_lower_bound_absolute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:57.097756+00:00
 -- url     : https://prove2.me/theorems/275fc2ec-f70b-5739-a350-b26dc06c30cf

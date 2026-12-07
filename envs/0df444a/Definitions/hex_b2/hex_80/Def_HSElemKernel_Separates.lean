@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_80.Def_HSElemKernel_Separates
 -- name    : HSElemKernel_Separates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:50.355054+00:00
 -- url     : https://prove2.me/theorems/b2807876-83c0-4335-b2a5-7cdb92949470
 -- title:

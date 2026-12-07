@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_1c.Def_BayesBAI_tPrime
 -- name    : BayesBAI_tPrime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:54.725803+00:00
 -- url     : https://prove2.me/theorems/cc1c056a-fa63-4bec-aab9-acce25a2b2ae
 -- title:

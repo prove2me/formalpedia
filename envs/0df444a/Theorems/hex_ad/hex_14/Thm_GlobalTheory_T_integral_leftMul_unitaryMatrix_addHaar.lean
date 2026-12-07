@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_14.Thm_GlobalTheory_T_integral_leftMul_unitaryMatrix_addHaar
 -- name    : GlobalTheory.T.integral_leftMul_unitaryMatrix_addHaar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:02.621607+00:00
 -- url     : https://prove2.me/theorems/ad14939a-da5b-5498-a116-59ccaca8e586

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_84.Def_QIndInf_refState
 -- name    : QIndInf_refState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:26:51.849544+00:00
 -- url     : https://prove2.me/theorems/388400a7-7e1f-4fee-8b77-56cae413f717
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_b5.Def_SecondBestMatch_interimBuyerService
 -- name    : SecondBestMatch_interimBuyerService
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:35.2513+00:00
 -- url     : https://prove2.me/theorems/fab5188f-c154-4964-9c55-35d81e3c4c21
 -- title:

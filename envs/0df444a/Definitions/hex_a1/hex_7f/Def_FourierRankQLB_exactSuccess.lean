@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_7f.Def_FourierRankQLB_exactSuccess
 -- name    : FourierRankQLB_exactSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:41:07.602417+00:00
 -- url     : https://prove2.me/theorems/a17f3d34-8a38-4c92-a014-59950b811070
 -- title:

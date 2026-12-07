@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_93.Def_OnlineShadow_LogRate_spectralInd
 -- name    : OnlineShadow_LogRate_spectralInd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:10:35.265576+00:00
 -- url     : https://prove2.me/theorems/fe93ab8a-8cbc-40b1-8f31-3820ac2548ec
 -- title:

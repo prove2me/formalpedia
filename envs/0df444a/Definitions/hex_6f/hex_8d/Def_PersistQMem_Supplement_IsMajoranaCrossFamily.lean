@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_8d.Def_PersistQMem_Supplement_IsMajoranaCrossFamily
 -- name    : PersistQMem_Supplement_IsMajoranaCrossFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:14:48.548038+00:00
 -- url     : https://prove2.me/theorems/6f8dd821-69e5-4480-80cf-2c6c9c29981d
 -- title:

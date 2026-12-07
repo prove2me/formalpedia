@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_21.Thm_FairFlows_lemma_5_2
 -- name    : FairFlows.lemma_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:21.415218+00:00
 -- url     : https://prove2.me/theorems/ad21d288-108c-4c9b-bdde-20f5b303a08f
 -- title:

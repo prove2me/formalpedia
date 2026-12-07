@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_84.Def_UltrametricFit_IsFeasible
 -- name    : UltrametricFit_IsFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:32.898438+00:00
 -- url     : https://prove2.me/theorems/e684fb2a-f34c-4bf5-9e64-c696a3ba4ba2
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_88.Thm_GlobalTheory_T_restricted_tensor_local_operators
 -- name    : GlobalTheory.T.restricted_tensor_local_operators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:21:11.455368+00:00
 -- url     : https://prove2.me/theorems/9f88a735-701c-509f-91ab-02ef86926f99

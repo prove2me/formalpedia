@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_27.Def_TFNPRom_Supplement_sinkDagSol
 -- name    : TFNPRom_Supplement_sinkDagSol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:26:16.496491+00:00
 -- url     : https://prove2.me/theorems/8c2744c6-1cdc-442e-9a71-13b14c47c515
 -- title:

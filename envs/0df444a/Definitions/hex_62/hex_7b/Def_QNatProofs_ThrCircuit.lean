@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_7b.Def_QNatProofs_ThrCircuit
 -- name    : QNatProofs_ThrCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:02:17.701851+00:00
 -- url     : https://prove2.me/theorems/627b9b9e-b36c-4080-b841-62cc54cfa361
 -- title:

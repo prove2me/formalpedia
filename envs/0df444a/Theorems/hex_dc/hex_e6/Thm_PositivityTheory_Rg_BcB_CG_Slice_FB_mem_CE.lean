@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_e6.Thm_PositivityTheory_Rg_BcB_CG_Slice_FB_mem_CE
 -- name    : PositivityTheory.Rg.BcB.CG.Slice.FB_mem_CE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:10:52.898839+00:00
 -- url     : https://prove2.me/theorems/dce61659-fa46-5a76-8dc9-07f7272d13f9

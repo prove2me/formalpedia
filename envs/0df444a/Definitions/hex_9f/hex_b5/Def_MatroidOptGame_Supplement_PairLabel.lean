@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_b5.Def_MatroidOptGame_Supplement_PairLabel
 -- name    : MatroidOptGame_Supplement_PairLabel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:48:51.173195+00:00
 -- url     : https://prove2.me/theorems/9fb5d305-c3f3-4a2f-b3f2-ba12f809af12
 -- title:

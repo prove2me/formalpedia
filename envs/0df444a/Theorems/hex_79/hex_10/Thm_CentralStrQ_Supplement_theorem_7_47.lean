@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_10.Thm_CentralStrQ_Supplement_theorem_7_47
 -- name    : CentralStrQ.Supplement.theorem_7_47
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:53:05.715093+00:00
 -- url     : https://prove2.me/theorems/79102738-a7f6-4a97-89a3-d71f399924ea
 -- title:

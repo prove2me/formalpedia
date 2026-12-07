@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_83.Thm_BorelRobustMDP_lemma_3_3
 -- name    : BorelRobustMDP.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:50.899012+00:00
 -- url     : https://prove2.me/theorems/0f83a540-3de6-4077-a6a3-8447cab60eec
 -- title:

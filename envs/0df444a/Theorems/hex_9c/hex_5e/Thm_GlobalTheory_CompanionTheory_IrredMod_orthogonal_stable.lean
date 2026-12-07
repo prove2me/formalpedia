@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_5e.Thm_GlobalTheory_CompanionTheory_IrredMod_orthogonal_stable
 -- name    : GlobalTheory.CompanionTheory.IrredMod.orthogonal_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:06:44.046775+00:00
 -- url     : https://prove2.me/theorems/9c5e1c19-7090-5d22-8fe8-9d93defc78b9

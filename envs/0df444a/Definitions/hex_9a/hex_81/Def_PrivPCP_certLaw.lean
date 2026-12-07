@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_81.Def_PrivPCP_certLaw
 -- name    : PrivPCP_certLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:43:58.927814+00:00
 -- url     : https://prove2.me/theorems/9a81f985-23b9-4b3f-b189-f8240f6e456a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_30.Thm_GlobalTheory_T_unipotent_haar_fundamental_domain_unit
 -- name    : GlobalTheory.T.unipotent_haar_fundamental_domain_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:50:20.735645+00:00
 -- url     : https://prove2.me/theorems/f630a04e-6ab8-5ae5-aa58-33d0422190de

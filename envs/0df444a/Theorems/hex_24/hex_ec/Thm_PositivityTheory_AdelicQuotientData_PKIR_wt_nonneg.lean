@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ec.Thm_PositivityTheory_AdelicQuotientData_PKIR_wt_nonneg
 -- name    : PositivityTheory.AdelicQuotientData.PKIR.wt_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:28:14.745541+00:00
 -- url     : https://prove2.me/theorems/24ec9930-4269-53cf-b24a-e63bef67de83

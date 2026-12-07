@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_bd.Def_AvgPHETH_Supplement_OracleData_oracle
 -- name    : AvgPHETH_Supplement_OracleData_oracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:55:33.947665+00:00
 -- url     : https://prove2.me/theorems/09bd00b4-09e5-4c60-8a38-3b99c91b008a
 -- title:

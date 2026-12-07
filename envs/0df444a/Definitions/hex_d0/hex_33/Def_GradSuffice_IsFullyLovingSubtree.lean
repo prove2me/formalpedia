@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_33.Def_GradSuffice_IsFullyLovingSubtree
 -- name    : GradSuffice_IsFullyLovingSubtree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:43.863931+00:00
 -- url     : https://prove2.me/theorems/d03366a3-a75e-48c1-b5c9-a2e24bbb6e0d
 -- title:

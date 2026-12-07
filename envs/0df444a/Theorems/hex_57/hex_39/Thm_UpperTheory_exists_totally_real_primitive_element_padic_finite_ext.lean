@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_39.Thm_UpperTheory_exists_totally_real_primitive_element_padic_finite_ext
 -- name    : UpperTheory.exists_totally_real_primitive_element_padic_finite_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:23.350489+00:00
 -- url     : https://prove2.me/theorems/57396eae-494a-5c7d-9fc1-1ec825e7a9bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_7d.Thm_GlobalTheory_ThK_PlaneEvSB_glue_pr
 -- name    : GlobalTheory.ThK.PlaneEvSB.glue_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:34.330196+00:00
 -- url     : https://prove2.me/theorems/917d7309-616b-5011-bd8d-15755e996949

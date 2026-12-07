@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_8d.Def_GroupIsoPoly_transIn
 -- name    : GroupIsoPoly_transIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:53:11.062865+00:00
 -- url     : https://prove2.me/theorems/a58de596-04ad-45e5-9fe1-bb24f169dbe5
 -- title:

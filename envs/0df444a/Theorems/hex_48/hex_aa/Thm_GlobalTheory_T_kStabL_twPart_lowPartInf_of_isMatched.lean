@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_aa.Thm_GlobalTheory_T_kStabL_twPart_lowPartInf_of_isMatched
 -- name    : GlobalTheory.T.kStabL_twPart_lowPartInf_of_isMatched
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:26:41.01769+00:00
 -- url     : https://prove2.me/theorems/48aaed77-28d9-5ef3-874a-2ed6a82bdd67

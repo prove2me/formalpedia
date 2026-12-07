@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_50.Thm_BilateralProfit_theorem_4_2
 -- name    : BilateralProfit.theorem_4_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:45.821446+00:00
 -- url     : https://prove2.me/theorems/df50ecaf-e8ff-4871-b0f6-e4a094f4c5aa
 -- title:

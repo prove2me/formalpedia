@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_02.Def_PolySampIso_PsiPI
 -- name    : PolySampIso_PsiPI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:26:23.929524+00:00
 -- url     : https://prove2.me/theorems/2b02ccdf-d271-4e3f-aef4-746404d0b3d2
 -- title:

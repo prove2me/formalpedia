@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_9a.Thm_GlobalTheory_T_exists_tilt_zeros_untiltFrobeniusDoubleSeries
 -- name    : GlobalTheory.T.exists_tilt_zeros_untiltFrobeniusDoubleSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:08.593762+00:00
 -- url     : https://prove2.me/theorems/759a13a7-724f-529c-b075-32dd6d9db056

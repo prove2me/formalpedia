@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ad.Thm_PositivityTheory_Rg_BcB_G3_StructP_rho_injective
 -- name    : PositivityTheory.Rg.BcB.G3.StructP.rho_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:17.14616+00:00
 -- url     : https://prove2.me/theorems/8dade7f2-df83-582b-9d08-82b361fb3d72

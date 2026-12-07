@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_4c.Def_LatentMixDRO_empObj
 -- name    : LatentMixDRO_empObj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:46.853912+00:00
 -- url     : https://prove2.me/theorems/354c0389-ce7b-4a56-b71f-d3f9242ab56a
 -- title:

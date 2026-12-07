@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_42.Thm_DecrNbhdCover_Supplement_theorem_3_31
 -- name    : DecrNbhdCover.Supplement.theorem_3_31
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:35:41.052603+00:00
 -- url     : https://prove2.me/theorems/d8423173-58b7-4959-bd8b-0967affb5917
 -- title:

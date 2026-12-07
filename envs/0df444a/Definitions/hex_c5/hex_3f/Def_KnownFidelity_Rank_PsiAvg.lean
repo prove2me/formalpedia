@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_3f.Def_KnownFidelity_Rank_PsiAvg
 -- name    : KnownFidelity_Rank_PsiAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:51:02.226335+00:00
 -- url     : https://prove2.me/theorems/c53fe870-90b8-4fe7-b8c2-b9439fe949fe
 -- title:

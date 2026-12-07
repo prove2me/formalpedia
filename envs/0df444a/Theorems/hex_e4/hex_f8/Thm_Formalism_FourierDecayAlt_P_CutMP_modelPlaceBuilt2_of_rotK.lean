@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_f8.Thm_Formalism_FourierDecayAlt_P_CutMP_modelPlaceBuilt2_of_rotK
 -- name    : Formalism.FourierDecayAlt.P.CutMP.modelPlaceBuilt2_of_rotK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:28:27.660981+00:00
 -- url     : https://prove2.me/theorems/e4f89b26-c0c6-5625-ba7a-fd3b0896bb78

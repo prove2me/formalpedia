@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_ff.Def_CalendarDependentRM_DemandChain
 -- name    : CalendarDependentRM_DemandChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:28.170952+00:00
 -- url     : https://prove2.me/theorems/69ff10fb-7549-49d7-b360-48c504b2b0d4
 -- title:

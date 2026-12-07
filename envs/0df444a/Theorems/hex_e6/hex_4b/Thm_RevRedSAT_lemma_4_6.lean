@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_4b.Thm_RevRedSAT_lemma_4_6
 -- name    : RevRedSAT.lemma_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:44.89719+00:00
 -- url     : https://prove2.me/theorems/e64b67b2-6259-4238-9ec2-5790253d81a6
 -- title:

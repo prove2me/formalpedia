@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_2f.Thm_GlobalTheory_T_exists_equiv_howeDuality_realPlaces
 -- name    : GlobalTheory.T.exists_equiv_howeDuality_realPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:21:23.10405+00:00
 -- url     : https://prove2.me/theorems/ed2fdc7d-a16e-51ea-b115-f1b98cd8ab9c

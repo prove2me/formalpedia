@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_a6.Thm_RISRO_display_50_error_bound
 -- name    : RISRO.display_50_error_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:34:40.884032+00:00
 -- url     : https://prove2.me/theorems/a1a6e066-6461-43d3-9380-bfd115902592
 -- title:

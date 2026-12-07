@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_c8.Thm_AC02Frege_Supplement_theorem_6_3
 -- name    : AC02Frege.Supplement.theorem_6_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:59:08.674914+00:00
 -- url     : https://prove2.me/theorems/a0c85e23-496a-43d4-a589-08268df17aa7
 -- title:

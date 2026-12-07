@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_02.Thm_MCPoise_theorem_2_8
 -- name    : MCPoise.theorem_2_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:30:03.195955+00:00
 -- url     : https://prove2.me/theorems/bf02c8ae-d52d-4d44-b043-4a337d330e87
 -- title:

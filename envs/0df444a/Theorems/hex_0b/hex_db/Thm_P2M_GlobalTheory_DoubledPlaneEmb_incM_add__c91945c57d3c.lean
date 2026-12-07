@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_db.Thm_P2M_GlobalTheory_DoubledPlaneEmb_incM_add__c91945c57d3c
 -- name    : P2M_GlobalTheory_DoubledPlaneEmb_incM_add__c91945c57d3c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:56.895265+00:00
 -- url     : https://prove2.me/theorems/0bdb2bd9-e38b-576d-84d8-ab4af5fd9c8f

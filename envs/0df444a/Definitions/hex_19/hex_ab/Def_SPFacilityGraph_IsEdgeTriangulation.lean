@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_ab.Def_SPFacilityGraph_IsEdgeTriangulation
 -- name    : SPFacilityGraph_IsEdgeTriangulation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:01:27.772489+00:00
 -- url     : https://prove2.me/theorems/19aba47d-a961-4ce4-af06-ca9a911174d5
 -- title:

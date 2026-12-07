@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_ca.Thm_EThetaPoula_Risk_pi_beta_invariant
 -- name    : EThetaPoula.Risk.pi_beta_invariant
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:44.907358+00:00
 -- url     : https://prove2.me/theorems/f6ca22bb-e52c-48c2-899c-c133fe18ee30
 -- title:

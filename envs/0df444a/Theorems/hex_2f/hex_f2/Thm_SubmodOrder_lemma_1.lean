@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_f2.Thm_SubmodOrder_lemma_1
 -- name    : SubmodOrder.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:37.5011+00:00
 -- url     : https://prove2.me/theorems/2ff248db-5b72-4068-ab64-0ec864952349
 -- title:

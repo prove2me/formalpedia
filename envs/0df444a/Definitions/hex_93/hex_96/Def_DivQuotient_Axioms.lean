@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_96.Def_DivQuotient_Axioms
 -- name    : DivQuotient_Axioms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:14.417099+00:00
 -- url     : https://prove2.me/theorems/9396b694-2345-4a91-b29b-e259f73e5152
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_e7.Def_SYKLearn_Hermite
 -- name    : SYKLearn_Hermite
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:16:39.096197+00:00
 -- url     : https://prove2.me/theorems/cae77d34-ec96-49eb-ba93-0d8112b27958
 -- title:

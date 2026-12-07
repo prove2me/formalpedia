@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_92.Def_HDXHitting_BipSingLE
 -- name    : HDXHitting_BipSingLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:56:35.631203+00:00
 -- url     : https://prove2.me/theorems/f9922d18-174b-46b4-bddc-1f92e7fc22b6
 -- title:

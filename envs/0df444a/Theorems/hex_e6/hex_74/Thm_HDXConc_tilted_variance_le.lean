@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_74.Thm_HDXConc_tilted_variance_le
 -- name    : HDXConc.tilted_variance_le
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:00:08.987466+00:00
 -- url     : https://prove2.me/theorems/e674291d-c954-4f2b-8dbc-633bef769fb0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_a3.Thm_PositivityTheory_ThKG_Loc_uat_mul
 -- name    : PositivityTheory.ThKG.Loc.uat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:22:11.667174+00:00
 -- url     : https://prove2.me/theorems/b6a36612-47d0-5c70-bac3-9d8a8861c887

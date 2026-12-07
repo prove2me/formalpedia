@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_71.Thm_ReadTwiceCount_corollary_4_2
 -- name    : ReadTwiceCount.corollary_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:21.979257+00:00
 -- url     : https://prove2.me/theorems/da71fbae-ef28-49f1-ae3c-d3e9f6f8368c
 -- title:

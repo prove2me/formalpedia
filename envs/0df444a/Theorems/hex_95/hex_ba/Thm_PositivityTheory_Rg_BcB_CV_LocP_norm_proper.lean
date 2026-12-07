@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_ba.Thm_PositivityTheory_Rg_BcB_CV_LocP_norm_proper
 -- name    : PositivityTheory.Rg.BcB.CV.LocP.norm_proper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:57.91888+00:00
 -- url     : https://prove2.me/theorems/95bab736-eba7-5127-8d3a-5028abd5d7a8

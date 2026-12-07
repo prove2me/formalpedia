@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_71.Thm_EuclidSPAgg_Supplement_theorem_9_1
 -- name    : EuclidSPAgg.Supplement.theorem_9_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:46:39.374966+00:00
 -- url     : https://prove2.me/theorems/9671a22f-38b6-4d3f-a794-304b8458643d
 -- title:

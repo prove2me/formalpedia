@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_bf.Thm_GlobalTheory_NHwExist_sop_off
 -- name    : GlobalTheory.NHwExist.sop_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:11.475528+00:00
 -- url     : https://prove2.me/theorems/a5bf87e5-4e65-57e4-bd86-92f43cdd9039

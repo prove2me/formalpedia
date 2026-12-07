@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_a5.Def_PhysReaudit_sprtRule
 -- name    : PhysReaudit_sprtRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:45:47.243525+00:00
 -- url     : https://prove2.me/theorems/1ba54edd-53d8-4456-a166-16a63a013570
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c3.Thm_GlobalTheory_RowTransport_natSet_mul
 -- name    : GlobalTheory.RowTransport.natSet_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:51.44348+00:00
 -- url     : https://prove2.me/theorems/d1c3d99e-83ac-531d-8fe8-053198c54dab

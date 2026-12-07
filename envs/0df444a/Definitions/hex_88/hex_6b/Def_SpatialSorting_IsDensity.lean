@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_6b.Def_SpatialSorting_IsDensity
 -- name    : SpatialSorting_IsDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:41.743666+00:00
 -- url     : https://prove2.me/theorems/886bf52d-f1c7-4065-b231-169781e668ce
 -- title:

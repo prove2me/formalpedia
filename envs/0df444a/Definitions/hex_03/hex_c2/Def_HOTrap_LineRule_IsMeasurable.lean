@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_c2.Def_HOTrap_LineRule_IsMeasurable
 -- name    : HOTrap_LineRule_IsMeasurable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:47:08.619289+00:00
 -- url     : https://prove2.me/theorems/03c2c069-42c1-4cbe-affb-c7d28608caf1
 -- title:

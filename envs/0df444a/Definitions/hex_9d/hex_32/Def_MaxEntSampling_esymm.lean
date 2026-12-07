@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_32.Def_MaxEntSampling_esymm
 -- name    : MaxEntSampling_esymm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:26.333759+00:00
 -- url     : https://prove2.me/theorems/9d320e45-abb7-4471-8625-5ec09e13a96d
 -- title:

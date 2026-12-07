@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_26.Thm_GlobalTheory_StdUnn_Model_continuous_det
 -- name    : GlobalTheory.StdUnn.Model.continuous_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:40.312569+00:00
 -- url     : https://prove2.me/theorems/b126153a-89cb-50ac-b4dc-a11a3fe105b2

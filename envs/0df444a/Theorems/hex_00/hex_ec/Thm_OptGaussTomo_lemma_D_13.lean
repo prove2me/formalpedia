@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_ec.Thm_OptGaussTomo_lemma_D_13
 -- name    : OptGaussTomo.lemma_D_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:51.23432+00:00
 -- url     : https://prove2.me/theorems/00ec4722-6afa-4c28-8957-c1b891169659
 -- title:

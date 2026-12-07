@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_c2.Def_ForkJoinDelay_psi
 -- name    : ForkJoinDelay_psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:19.850771+00:00
 -- url     : https://prove2.me/theorems/94c2eb6d-2d34-4d70-ace6-f95d3f105025
 -- title:

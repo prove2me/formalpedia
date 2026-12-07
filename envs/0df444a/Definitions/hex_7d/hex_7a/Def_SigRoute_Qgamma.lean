@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_7a.Def_SigRoute_Qgamma
 -- name    : SigRoute_Qgamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:39:56.457885+00:00
 -- url     : https://prove2.me/theorems/7d7a0552-f4f6-40ec-a37c-4c0cd04a1ccc
 -- title:

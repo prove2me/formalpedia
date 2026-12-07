@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_52.Thm_GraphonCheeger_Supplement_theorem_2_11
 -- name    : GraphonCheeger.Supplement.theorem_2_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:23:38.43603+00:00
 -- url     : https://prove2.me/theorems/1952d0b4-5f79-458e-8eac-bc7013345ab1
 -- title:

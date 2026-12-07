@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_04.Def_AndOrSched_LP1Obj
 -- name    : AndOrSched_LP1Obj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:55.099588+00:00
 -- url     : https://prove2.me/theorems/2e0436a4-ad73-42f3-887c-37b3125d2fc9
 -- title:

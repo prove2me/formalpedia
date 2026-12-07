@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_72.Def_FTPLLinBandit_ellDens
 -- name    : FTPLLinBandit_ellDens
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:10.496182+00:00
 -- url     : https://prove2.me/theorems/8172e85c-6497-4d1e-a574-711ca4b6c702
 -- title:
