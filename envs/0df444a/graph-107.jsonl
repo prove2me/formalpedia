@@ -68411,7 +68411,7 @@
 {"parent": "Formalism.FourierDecayAlt.P.MAx3.NF.fin2", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_QuasiDeterminantFromEntries", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx3.NF.fin2", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_FreeOf2RmatrixTranspose", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx3.NF.fin2", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_PositionInsertionDiagonalCompat", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx3.NF.fin2", "child": "Formalism.FourierDecayAlt.P.MAx1.An.fin2", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx3.NF.fin2", "child": "Formalism.FourierDecayAlt.P.MAx1.An.fin2", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx3.NF.fin2", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_EnergyEstimateFromParts", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx3.NF.fin2", "child": "Formalism_HermitianCurvature_StatementR", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx3.NF.fin2", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ResidueForm", "via": ["solution", "statement"]}

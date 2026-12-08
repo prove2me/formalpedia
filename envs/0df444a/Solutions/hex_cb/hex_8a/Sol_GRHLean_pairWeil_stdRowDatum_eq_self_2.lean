@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for GRHLean.pairWeil_stdRowDatum_eq_self
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:34:13.540539+00:00
 -- url     : https://prove2.me/submissions/fc235799-32f4-40b8-ad4f-97412d7bc345
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.Algebra.Field

@@ -96276,9 +96276,9 @@
 {"parent": "BanditExpDesign.ipw_martingale", "child": "BanditExpDesign_EXP3EG", "via": ["statement"]}
 {"parent": "BanditExpDesign.ipw_martingale", "child": "BanditPolicy", "via": ["statement"]}
 {"parent": "BanditExpDesign.ipw_martingale", "child": "StochasticBandit", "via": ["statement"]}
-{"parent": "BanditExpDesign.theorem_7", "child": "BanditExpDesign_EXP3EG", "via": ["statement"]}
-{"parent": "BanditExpDesign.theorem_7", "child": "BanditPolicy", "via": ["statement"]}
-{"parent": "BanditExpDesign.theorem_7", "child": "StochasticBandit", "via": ["statement"]}
+{"parent": "BanditExpDesign.theorem_7", "child": "BanditExpDesign_EXP3EG", "via": ["solution", "statement"]}
+{"parent": "BanditExpDesign.theorem_7", "child": "BanditPolicy", "via": ["solution", "statement"]}
+{"parent": "BanditExpDesign.theorem_7", "child": "StochasticBandit", "via": ["solution", "statement"]}
 {"parent": "BanditExpDesign.unbiased", "child": "BanditExpDesign_EXP3EG", "via": ["statement"]}
 {"parent": "BanditExpDesign.unbiased", "child": "BanditPolicy", "via": ["statement"]}
 {"parent": "BanditExpDesign.unbiased", "child": "StochasticBandit", "via": ["statement"]}

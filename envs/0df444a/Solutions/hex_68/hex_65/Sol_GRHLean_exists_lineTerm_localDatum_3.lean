@@ -1,10 +1,8 @@
 -- Prove2me | solution 3 for GRHLean.exists_lineTerm_localDatum
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:40:55.841962+00:00
 -- url     : https://prove2.me/submissions/cc7e0338-215b-40a8-93df-519734ca4103
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.Algebra.Field

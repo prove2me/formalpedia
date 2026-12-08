@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_09.Thm_PottsCIZeroFree_proposition_3_4
 -- name    : PottsCIZeroFree.proposition_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T20:29:17.300352+00:00
 -- url     : https://prove2.me/theorems/0a09f677-f8c2-4177-98c8-7ca80db452f9

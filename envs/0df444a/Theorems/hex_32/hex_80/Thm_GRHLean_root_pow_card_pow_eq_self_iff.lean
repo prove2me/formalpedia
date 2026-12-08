@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_80.Thm_GRHLean_root_pow_card_pow_eq_self_iff
 -- name    : GRHLean.root_pow_card_pow_eq_self_iff
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:23:48.263689+00:00
 -- url     : https://prove2.me/theorems/3280e00a-bfa3-59dc-a3da-9bd4a852e646

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_3f.Thm_GRHLean_hasLeftInv_invLastRows_transpose
 -- name    : GRHLean.hasLeftInv_invLastRows_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:28:48.118992+00:00
 -- url     : https://prove2.me/theorems/0c3fc59b-8908-5f66-84f1-fd89de732e72

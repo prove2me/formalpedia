@@ -1,10 +1,8 @@
 -- Prove2me | solution 3 for GRHLean.real_matching
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:39:59.616984+00:00
 -- url     : https://prove2.me/submissions/6c0db214-8529-4254-ad1e-56bde6e31791
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.AffineMonoid.UniqueSums

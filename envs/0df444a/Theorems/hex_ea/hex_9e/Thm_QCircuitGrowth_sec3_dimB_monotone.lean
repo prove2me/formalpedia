@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_9e.Thm_QCircuitGrowth_sec3_dimB_monotone
 -- name    : QCircuitGrowth.sec3_dimB_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:30:02.096733+00:00
 -- url     : https://prove2.me/theorems/ea9e055a-b34f-5efe-8d63-de1582fd58cc

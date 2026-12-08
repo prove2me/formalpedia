@@ -4950,9 +4950,9 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ComplexUniformisationComponentsCovolumeEq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTransportSelfDualDataOneHermitianSpaceStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ComplexUniformisationComponentsCovolumeEq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFullLevelGroupDataSameCovolumeStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ComplexUniformisationComponentsCovolumeEq", "child": "Formalism_LocalToGlobal_ProjectiveLattices_UnFree", "via": ["statement"]}
-{"parent": "Helfgott.arcMass_le_book", "child": "Helfgott_ArcCounting", "via": ["statement"]}
-{"parent": "Helfgott.arcMass_le_book", "child": "Helfgott_LargeSieveArcs", "via": ["statement"]}
-{"parent": "Helfgott.arcMass_le_book", "child": "Helfgott_LargeSieveWeights", "via": ["statement"]}
+{"parent": "Helfgott.arcMass_le_book", "child": "Helfgott_ArcCounting", "via": ["solution", "statement"]}
+{"parent": "Helfgott.arcMass_le_book", "child": "Helfgott_LargeSieveArcs", "via": ["solution", "statement"]}
+{"parent": "Helfgott.arcMass_le_book", "child": "Helfgott_LargeSieveWeights", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HaarFJInt.uni_inl_inl", "child": "Formalism.MainNotions.BridgeLemma.IsOrthogonalProjection.app", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HaarFJInt.uni_inl_inl", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HaarFJInt.uni_inl_inl", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LevyProductMapToFourierJacobiPreimageIntegralGL", "via": ["solution", "statement"]}
@@ -11207,7 +11207,7 @@
 {"parent": "GlobalTheory.T.flatMap_intertwines_core_heisenbergOperators", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatMapIntertwinesCoreHeisenbergOperators", "via": ["statement"]}
 {"parent": "Formalism.L2.Col.GFamS.Ev.opOnC_apply", "child": "Formalism.ThetaLiftIndependence.ChainScalarLemmas.mem", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFamS.Ev.opOnC_apply", "child": "Formalism_LocalToGlobal_Columns_GFamEv", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Col.GFamS.Ev.opOnC_apply", "child": "Formalism.L2.Col.GFam.Ev.opOnC_apply", "via": ["statement"]}
+{"parent": "Formalism.L2.Col.GFamS.Ev.opOnC_apply", "child": "Formalism.L2.Col.GFam.Ev.opOnC_apply", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFamS.Ev.opOnC_apply", "child": "Formalism_LocalToGlobal_Columns_GFamSEv", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFamS.Ev.opOnC_apply", "child": "Formalism.MainNotions.G.KapIDef.mem", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFamS.Ev.opOnC_apply", "child": "Formalism_LocalToGlobal_Columns_GFamSH", "via": ["solution", "statement"]}
@@ -11218,8 +11218,8 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k2069", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFamS.Ev.evAt_apply", "child": "Formalism_LocalToGlobal_Columns_GFamEv", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFamS.Ev.evAt_apply", "child": "Formalism_LocalToGlobal_Columns_GFamSEv", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Col.GFamS.Ev.evAt_apply", "child": "Formalism.L2.Col.GSD.Ev.evAt_apply", "via": ["statement"]}
-{"parent": "Formalism.L2.Col.GFamS.Ev.evAt_apply", "child": "Formalism.L2.Col.GFam.Ev.evAt_apply", "via": ["statement"]}
+{"parent": "Formalism.L2.Col.GFamS.Ev.evAt_apply", "child": "Formalism.L2.Col.GSD.Ev.evAt_apply", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Col.GFamS.Ev.evAt_apply", "child": "Formalism.L2.Col.GFam.Ev.evAt_apply", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFamS.Ev.evAt_apply", "child": "Formalism_LocalToGlobal_Columns_GFamSH", "via": ["solution", "statement"]}
 {"parent": "TCS500.Atlas.TCS0722", "child": "TCS500_B_Riemannian", "via": ["statement"]}
 {"parent": "GlobalTheory.TrueCx.TorHolo.differentiable_stdMat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_ConjugateConjugate", "via": ["solution", "statement"]}

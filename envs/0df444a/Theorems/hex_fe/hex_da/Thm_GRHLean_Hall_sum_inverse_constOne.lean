@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_da.Thm_GRHLean_Hall_sum_inverse_constOne
 -- name    : GRHLean.Hall.sum_inverse_constOne
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:23:02.825919+00:00
 -- url     : https://prove2.me/theorems/feda1fe2-3070-5629-8f81-26333c47a5af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_7f.Thm_Helfgott_sum_arcs_eq_integral_Farc_book_v2
 -- name    : Helfgott.sum_arcs_eq_integral_Farc_book_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-08T07:19:06.117274+00:00
 -- url     : https://prove2.me/theorems/d57f4784-81fd-5e47-8cf8-b8a9885c1ede

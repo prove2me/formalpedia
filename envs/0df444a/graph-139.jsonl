@@ -577,12 +577,12 @@
 {"parent": "UpperTheory.V.Ws.Gys.zunrFin", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_WeakShimuraTheory_RamifiedLineCharacters_MemRamLine", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Ws.Gys.zunrFin", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_WeakShimuraTheory_RamifiedLineCharacters_Descend", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeviRes.mt_one", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_AdjointIsotropicDecomposition", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LeviRes.mt_one", "child": "GlobalTheory.WeilVacMove.mt_one", "via": ["statement"]}
+{"parent": "GlobalTheory.LeviRes.mt_one", "child": "GlobalTheory.WeilVacMove.mt_one", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeviRes.mt_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeisOApplyZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeviRes.mt_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_AdjEqZeroOfSymplO", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeviRes.mt_one", "child": "GlobalTheory.MixModel.mt_one", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeviRes.mt_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaRestrictionInvariantRationalLeviScaling", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LeviRes.mt_one", "child": "GlobalTheory.BesselCompare.mt_one", "via": ["statement"]}
+{"parent": "GlobalTheory.LeviRes.mt_one", "child": "GlobalTheory.BesselCompare.mt_one", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKEst.levelStructure.int_mul", "child": "Development_WeilBound_ThetaLifts_FrameEstimates_LatMeas", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKEst.levelStructure.int_mul", "child": "Development_WeilBound_ThetaLifts_LeviDeterminants_GrowFin", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKEst.levelStructure.int_mul", "child": "Development_WeilBound_ThetaLifts_FrameEstimates_LevelA", "via": ["solution", "statement"]}

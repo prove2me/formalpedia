@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_9d.Thm_GRHLean_Hall_mu_mul_constOne
 -- name    : GRHLean.Hall.mu_mul_constOne
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:23:52.661589+00:00
 -- url     : https://prove2.me/theorems/3a9d6389-10f8-549a-bd99-b084d7b2edb5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_85.Thm_GRHLean_IsValuationPair_exists_firstCols_iff
 -- name    : GRHLean.IsValuationPair.exists_firstCols_iff
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:23:44.606771+00:00
 -- url     : https://prove2.me/theorems/e88517d3-ad1d-5329-9e92-9cfcece3470d

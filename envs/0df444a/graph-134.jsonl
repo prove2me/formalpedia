@@ -59514,9 +59514,9 @@
 {"parent": "GroundTheory.Automorphic.GJGlobal.setIntegral_mul_tsum_eq_tsum_GL", "child": "GroundTheory_AutomorphicForms_GL2_GJGlobalMellin", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.GJGlobal.setIntegral_mul_tsum_eq_tsum_GL", "child": "GroundTheory_AutomorphicForms_GL2_GJGlobalRank", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.GJGlobal.setIntegral_mul_tsum_eq_tsum_GL", "child": "GroundTheory_AutomorphicForms_GL2_GJGlobalUnfold", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.ProfCoh.localClassFormationZ_inv", "child": "P2M_UpperTheory_Reformulated_B_AdicCompleteRootExistence_exists_root_of_dvd__8130b8fccf10", "via": ["statement"]}
+{"parent": "GroundTheory.ProfCoh.localClassFormationZ_inv", "child": "P2M_UpperTheory_Reformulated_B_AdicCompleteRootExistence_exists_root_of_dvd__8130b8fccf10", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.ProfCoh.localClassFormationZ_inv", "child": "GroundTheory_ProfiniteCohomology_LocalClassFormation_CupSymbolDefs", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.ProfCoh.localClassFormationZ_inv", "child": "P2M_UpperTheory_Reformulated_B_CyclicSubtraction_apply_eq_of_cycSub_eq_zero__fe379387d69c", "via": ["statement"]}
+{"parent": "GroundTheory.ProfCoh.localClassFormationZ_inv", "child": "P2M_UpperTheory_Reformulated_B_CyclicSubtraction_apply_eq_of_cycSub_eq_zero__fe379387d69c", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.ProfCoh.localClassFormationZ_inv", "child": "GroundTheory_ProfiniteCohomology_LocalClassFormationAlt", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.ProfCoh.localClassFormationZ_inv", "child": "GroundTheory_ProfiniteCohomology_LocalClassFormation_CupSymbolBridge", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.TwistDisc.isLocCompGL_map", "child": "Formalism.HN.twist", "via": ["solution", "statement"]}

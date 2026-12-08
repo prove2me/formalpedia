@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_52.Thm_PositivityTheory_PfSWUS_SwSpan_aTau_val
 -- name    : PositivityTheory.PfSWUS.SwSpan.aTau_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T07:16:44.423262+00:00
 -- url     : https://prove2.me/theorems/a552c936-32ed-5d61-9ddb-e2a122dd3986

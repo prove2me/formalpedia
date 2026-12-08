@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d6.Thm_Prove2MePlanePartitionRoots_sharp_first_comparison
 -- name    : Prove2MePlanePartitionRoots.sharp_first_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T07:41:51.948705+00:00
 -- url     : https://prove2.me/theorems/add6c76d-9c5e-5a64-8147-cac142f9a539

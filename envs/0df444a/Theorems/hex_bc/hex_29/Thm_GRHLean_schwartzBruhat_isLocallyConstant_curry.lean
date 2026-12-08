@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_29.Thm_GRHLean_schwartzBruhat_isLocallyConstant_curry
 -- name    : GRHLean.schwartzBruhat.isLocallyConstant_curry
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:23:50.994495+00:00
 -- url     : https://prove2.me/theorems/bc29acf2-c7e0-5e2f-9ee7-936427f6de14

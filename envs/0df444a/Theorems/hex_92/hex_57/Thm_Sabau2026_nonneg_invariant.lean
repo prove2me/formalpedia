@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_57.Thm_Sabau2026_nonneg_invariant
 -- name    : Sabau2026.nonneg_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-08T07:34:51.459401+00:00
 -- url     : https://prove2.me/theorems/925700a7-062c-5639-a55b-cabdf4191531

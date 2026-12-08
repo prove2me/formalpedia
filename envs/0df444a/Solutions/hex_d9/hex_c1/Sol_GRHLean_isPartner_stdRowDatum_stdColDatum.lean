@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GRHLean.isPartner_stdRowDatum_stdColDatum
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:30:49.448198+00:00
 -- url     : https://prove2.me/submissions/db87b326-87c5-49d9-9f2e-b6cd038bdf2d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.Algebra.Field

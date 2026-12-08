@@ -35729,7 +35729,7 @@
 {"parent": "GlobalTheory.CompanionTheory.GL2Factorization.SphericalWhittakerDualGL2.diag_uniformizer_zpow_torus_integral", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_KFiniteVectors_KFiniteThetaLifts_RationalPrimesBelowPlaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GL2Factorization.SphericalWhittakerDualGL2.diag_uniformizer_zpow_torus_integral", "child": "Development_WeilBound_RepresentationTheoryGL_JacquetShalikaBounds_CauchyIdentity_CauchyVariationInequality", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GL2Factorization.SphericalWhittakerDualGL2.diag_uniformizer_zpow_torus_integral", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ShintaniFormulaGL2LongWeylDual", "via": ["solution", "statement"]}
-{"parent": "UFThreshold.proposition_S6", "child": "UFThreshold_EdgeClustering", "via": ["statement"]}
+{"parent": "UFThreshold.proposition_S6", "child": "UFThreshold_EdgeClustering", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IsoTermMean.heis_comm_radical", "child": "Development_AbelianVarietyTheory_Counterexamples_HeightSurvey_StarPurelyImaginaryEqNeg", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IsoTermMean.heis_comm_radical", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_AdjointIsotropicDecomposition", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IsoTermMean.heis_comm_radical", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsEtaTildeUnramified", "via": ["solution", "statement"]}
@@ -44225,7 +44225,7 @@
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_BaseKnownTheoremsS", "child": "GlobalTheory.HkB.LocSplit.map", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_BaseKnownTheoremsS", "child": "GlobalTheory.Descent.flat", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_BaseKnownTheoremsS", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["statement"]}
-{"parent": "QCatCVQC.lemma_7", "child": "QCatCVQC_RealEnc_Defs", "via": ["statement"]}
+{"parent": "QCatCVQC.lemma_7", "child": "QCatCVQC_RealEnc_Defs", "via": ["solution", "statement"]}
 {"parent": "CityRSA.miller", "child": "CityRSA", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_NRowGlue", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_NRowGlue", "child": "Development_AutomorphicArithmetic_ResidueCharacters_RowGlue", "via": ["statement"]}
@@ -64606,7 +64606,7 @@
 {"parent": "GlobalTheory.CMTraceZero.exists_ne_zero_conj_neg_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CMTraceZero.exists_ne_zero_conj_neg_k", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNeZeroConjNegOfCmExtension", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CMTraceZero.exists_ne_zero_conj_neg_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_ExistsNeZeroConjNegK", "via": ["solution", "statement"]}
-{"parent": "UFThreshold.proposition_S7", "child": "UFThreshold_EdgeClustering", "via": ["statement"]}
+{"parent": "UFThreshold.proposition_S7", "child": "UFThreshold_EdgeClustering", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CrysFrobCoord.coe_toAc_eis", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_ConductorExponents", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CrysFrobCoord.coe_toAc_eis", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CrystalFrobeniusBreuilKisinCoordinates", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CrysFrobCoord.coe_toAc_eis", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsPotential", "via": ["solution", "statement"]}

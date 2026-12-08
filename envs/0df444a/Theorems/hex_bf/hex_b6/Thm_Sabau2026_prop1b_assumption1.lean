@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_b6.Thm_Sabau2026_prop1b_assumption1
 -- name    : Sabau2026.prop1b_assumption1
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-08T07:28:36.089963+00:00
 -- url     : https://prove2.me/theorems/bfb602dd-5647-56d7-97ad-d4f40235d886

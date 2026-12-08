@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_cd.Thm_GRHLean_Lift_rankPart_mulMu_mul_constOne
 -- name    : GRHLean.Lift.rankPart_mulMu_mul_constOne
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:28:47.606875+00:00
 -- url     : https://prove2.me/theorems/19cd6465-6d7b-53dc-8a9d-c5976ff71c25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_60.Thm_BanditExpDesign_theorem_7
 -- name    : BanditExpDesign.theorem_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T11:36:25.933029+00:00
 -- url     : https://prove2.me/theorems/126041fd-d717-4083-a04f-822a6e0d49ba

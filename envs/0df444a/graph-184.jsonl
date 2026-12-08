@@ -13462,7 +13462,7 @@
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_KCoinvOfNarrow", "child": "Development_WeilBound_CoreStatements_CompactAveragingSplitting_EigenvectorLifting_SplitTop", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_KCoinvOfNarrow", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_KCoinvOfNarrow", "child": "Development_WeilBound_CoreStatements_LocallyConstantCoinvariants_KCoinvOfDict", "via": ["statement"]}
-{"parent": "HKA.finite_dimensional_is_pi", "child": "HKA_Identities", "via": ["statement"]}
+{"parent": "HKA.finite_dimensional_is_pi", "child": "HKA_Identities", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thetaLift_vanishing_preserved_by_realLieDerivative", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thetaLift_vanishing_preserved_by_realLieDerivative", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ThetaLiftVanishingPreservedByRealLieDerivativeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thetaLift_vanishing_preserved_by_realLieDerivative", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
@@ -67184,9 +67184,9 @@
 {"parent": "P2M_GlobalTheory_CompanionTheory_Hypotheses__SdExist_selfDual_of_rich_bac569ee9cac", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_ExistsUnipotentInvariantCompactlySupportedWeight", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_Hypotheses__SdExist_selfDual_of_rich_bac569ee9cac", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_ExistsUnitScalingSelfdualAdelicMeasures", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_Hypotheses__SdExist_selfDual_of_rich_bac569ee9cac", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SelfdualMeasureTwistBySymmetricAuto", "via": ["solution", "statement"]}
-{"parent": "RGC.two_lift_charpoly_of_signing", "child": "RGC_Lifts", "via": ["statement"]}
-{"parent": "RGC.two_lift_charpoly_of_signing", "child": "RGC_Graphs", "via": ["statement"]}
-{"parent": "RGC.two_lift_charpoly_of_signing", "child": "RGC_Signings", "via": ["statement"]}
+{"parent": "RGC.two_lift_charpoly_of_signing", "child": "RGC_Lifts", "via": ["solution", "statement"]}
+{"parent": "RGC.two_lift_charpoly_of_signing", "child": "RGC_Graphs", "via": ["solution", "statement"]}
+{"parent": "RGC.two_lift_charpoly_of_signing", "child": "RGC_Signings", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k0460", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k4477", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NewformLiftHeckeEigenvaluesStatement", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_VerticalStrips_UnramifiedEulerProductIntegral", "via": ["statement"]}
@@ -84983,7 +84983,7 @@
 {"parent": "Formalism.L2.N.ExtNRows3.finrank_Mj_eq_D0", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_BaseRowsEqRecordRows", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.N.ExtNRows3.finrank_Mj_eq_D0", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.N.ExtNRows3.finrank_Mj_eq_D0", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_LinkedFamiliesKernelFrame", "via": ["solution", "statement"]}
-{"parent": "IncompatRoI.eps_faithful", "child": "IncompatRoI_Robustness", "via": ["statement"]}
+{"parent": "IncompatRoI.eps_faithful", "child": "IncompatRoI_Robustness", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThKCptBoundX.trace_tmul", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SecondConfigurationTripleCompatible", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThKCptBoundX.trace_tmul", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThKCptBoundX.trace_tmul", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DetNeZeroOfHasSig", "via": ["solution", "statement"]}
@@ -99094,13 +99094,13 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeviTorusMemIdelesAtPlace", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLocPart", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeviTorusMemIdelesAtPlace", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ScalarMemIdelesAtOfIsLevi", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k2175", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "LossyGBS.eq_S23", "child": "LossyGBS_Setup", "via": ["statement"]}
-{"parent": "LossyGBS.eq_S23", "child": "LossyGBS_Sampler", "via": ["statement"]}
-{"parent": "LossyGBS.eq_S23", "child": "BosonicLearn_IsGaussianState", "via": ["statement"]}
-{"parent": "LossyGBS.eq_S23", "child": "LossyGBS_Reset", "via": ["statement"]}
-{"parent": "LossyGBS.eq_S23", "child": "QAlgorithms_Papers_Independent_Dependency50_P33", "via": ["statement"]}
-{"parent": "LossyGBS.eq_S23", "child": "BosonicLearn_traceDist", "via": ["statement"]}
-{"parent": "LossyGBS.eq_S23", "child": "LossyGBS_Pair", "via": ["statement"]}
+{"parent": "LossyGBS.eq_S23", "child": "LossyGBS_Setup", "via": ["solution", "statement"]}
+{"parent": "LossyGBS.eq_S23", "child": "LossyGBS_Sampler", "via": ["solution", "statement"]}
+{"parent": "LossyGBS.eq_S23", "child": "BosonicLearn_IsGaussianState", "via": ["solution", "statement"]}
+{"parent": "LossyGBS.eq_S23", "child": "LossyGBS_Reset", "via": ["solution", "statement"]}
+{"parent": "LossyGBS.eq_S23", "child": "QAlgorithms_Papers_Independent_Dependency50_P33", "via": ["solution", "statement"]}
+{"parent": "LossyGBS.eq_S23", "child": "BosonicLearn_traceDist", "via": ["solution", "statement"]}
+{"parent": "LossyGBS.eq_S23", "child": "LossyGBS_Pair", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k2134", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Pure.inner_pure", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicUnitaryGroupProjections", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Pure.inner_pure", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_LatticeStableAlmostEverywhere", "via": ["solution", "statement"]}

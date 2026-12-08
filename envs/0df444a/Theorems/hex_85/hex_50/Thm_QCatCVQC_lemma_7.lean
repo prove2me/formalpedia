@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_50.Thm_QCatCVQC_lemma_7
 -- name    : QCatCVQC.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:29:04.989989+00:00
 -- url     : https://prove2.me/theorems/85508534-0b15-5835-af29-fb196be0316b

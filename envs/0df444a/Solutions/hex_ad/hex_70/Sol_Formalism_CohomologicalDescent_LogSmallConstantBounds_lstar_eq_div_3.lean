@@ -1,0 +1,39 @@
+-- Prove2me | solution 3 for Formalism.CohomologicalDescent.LogSmallConstantBounds.lstar_eq_div
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-08T09:48:30.865508+00:00
+-- url     : https://prove2.me/submissions/06c1c211-0857-470e-a7bb-4e9c37695064
+
+import Definitions.hex_97.hex_1c.Def_Formalism_PieriBlockIdeals_MertensReciprocalElementary
+import Definitions.hex_d4.hex_49.Def_Formalism_PieriBlockIdeals_PieriColumnMinors_SharperSizeNeedsMleKFalse
+import Definitions.hex_69.hex_7a.Def_Formalism_PieriBlockIdeals_PieriColumnMinors_LocalComponentGL
+import Definitions.hex_e6.hex_5d.Def_Formalism_PieriBlockIdeals_PieriColumnMinors_LogarithmEquivalence
+import Definitions.hex_23.hex_36.Def_Formalism_RankGapBounds_RankGapProofs_CardLargePrimeFactorsLeOneHolds
+import Definitions.hex_c7.hex_c2.Def_Formalism_PieriBlockIdeals_PieriColumnMinors_ParameterBounds
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Finset
+open Formalism Formalism.CohomologicalDescent Formalism.CohomologicalDescent.LogSmallConstantBounds
+open Classical
+theorem solution (P : Par) : P.lstar = (P.m : ℝ) * P.b / lstarDenom P := by
+  try intros
+  first
+  | rfl
+  | ring
+  | abel
+  | norm_num
+  | simp
+  | simp_all
+  | (simp_all; first | ring | abel | norm_num)
+  | (field_simp; first | ring | simp_all)
+  | (ext; simp_all)
+  | grind
+  | aesop
+  | (try unfold P.b; try unfold lstarDenom; first | rfl | ring | abel | norm_num | simp_all | grind)

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_80.Thm_Sabau2026_equilibrium_unique
 -- name    : Sabau2026.equilibrium_unique
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-08T07:29:22.662293+00:00
 -- url     : https://prove2.me/theorems/0e801816-b249-5118-8eb7-58700970067c

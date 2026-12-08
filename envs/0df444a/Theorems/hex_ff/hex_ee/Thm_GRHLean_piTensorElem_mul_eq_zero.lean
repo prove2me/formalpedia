@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ee.Thm_GRHLean_piTensorElem_mul_eq_zero
 -- name    : GRHLean.piTensorElem_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:23:43.588479+00:00
 -- url     : https://prove2.me/theorems/ffeef1e9-ee88-5084-8a15-0d0c9e0f8b36

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_3c.Thm_UFThreshold_proposition_S7
 -- name    : UFThreshold.proposition_S7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T10:08:49.295484+00:00
 -- url     : https://prove2.me/theorems/673c9577-a3d6-5aa1-80ce-4637f22e175e

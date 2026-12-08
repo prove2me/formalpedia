@@ -84854,23 +84854,23 @@
 {"parent": "WeilConjectures_CurveTrace_PerfectGeometricPerfectScalar", "child": "WeilConjectures_projectiveSpace", "via": ["statement"]}
 {"parent": "WeilConjectures_CurveTrace_PerfectGeometricPerfectScalar", "child": "WeilConjectures_CurveTrace_PerfectDescendedFrameDerivedHeavy", "via": ["statement"]}
 {"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "WeilConjectures_CurveTrace_TraceGodementTotalFr5", "via": ["solution", "statement"]}
-{"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "AlgebraicGeometry_NeronModelPropertyBundleCarrier", "via": ["statement"]}
+{"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "AlgebraicGeometry_NeronModelPropertyBundleCarrier", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "WeilConjectures_Etale_BaseChange", "via": ["solution", "statement"]}
-{"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "AlgebraicGeometry_TwoAffineOpenCover", "via": ["statement"]}
-{"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "AlgebraicCurve_CurveModel", "via": ["statement"]}
+{"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "AlgebraicGeometry_TwoAffineOpenCover", "via": ["solution", "statement"]}
+{"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "AlgebraicCurve_CurveModel", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "FiniteFields_Etale_Functoriality", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "WeilConjectures_Etale_GeometricFrobeniusFactorization", "via": ["solution", "statement"]}
-{"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "AlgebraicCurve_Repartitions", "via": ["statement"]}
+{"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "AlgebraicCurve_Repartitions", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "FiniteFields_Etale_Sites", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "WeilConjectures_CurveTrace_PerfectFiniteTorComplexTotal", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "AlgebraicCurve_DivisorClassGroup", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "FiniteFields_Etale_Cohomology", "via": ["solution", "statement"]}
-{"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "AlgebraicCurve_AdelicIndex", "via": ["statement"]}
+{"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "AlgebraicCurve_AdelicIndex", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "WeilConjectures_CurveTrace_TraceGodementTotalBase", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "WeilConjectures_CurveTrace_PerfectParallelFiniteTorComplex", "via": ["solution", "statement"]}
-{"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "AlgebraicGeometry_SmoothProperCurveBase", "via": ["statement"]}
+{"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "AlgebraicGeometry_SmoothProperCurveBase", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "WeilConjectures_Etale_P1BaseChangeStalk", "via": ["solution", "statement"]}
-{"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "AlgebraicCurve_IsCurveOver", "via": ["statement"]}
+{"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "AlgebraicCurve_IsCurveOver", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "WeilConjectures_projectiveSpace", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.CurveTrace.Trace.shriekPullBetaAbAll_eq", "child": "WeilConjectures_CurveTrace_PerfectFiniteTorComplexCoefficients", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnitTransl.coordU_mul", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["solution", "statement"]}

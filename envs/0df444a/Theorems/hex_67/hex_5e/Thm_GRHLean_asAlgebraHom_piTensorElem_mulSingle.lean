@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_5e.Thm_GRHLean_asAlgebraHom_piTensorElem_mulSingle
 -- name    : GRHLean.asAlgebraHom_piTensorElem_mulSingle
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:24:09.247236+00:00
 -- url     : https://prove2.me/theorems/675ee989-2b3d-54e4-a25e-7333d7217c70

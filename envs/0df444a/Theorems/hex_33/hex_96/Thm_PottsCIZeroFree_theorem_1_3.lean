@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_96.Thm_PottsCIZeroFree_theorem_1_3
 -- name    : PottsCIZeroFree.theorem_1_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T20:29:07.056324+00:00
 -- url     : https://prove2.me/theorems/3396626c-21ac-4f7c-a393-33df50584e02

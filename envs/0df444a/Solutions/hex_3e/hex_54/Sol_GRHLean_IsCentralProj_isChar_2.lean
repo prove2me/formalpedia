@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for GRHLean.IsCentralProj.isChar
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:40:31.709816+00:00
 -- url     : https://prove2.me/submissions/678bc5c0-aaf5-42aa-9208-ffa1fd8b1a3e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.Algebra.Rat

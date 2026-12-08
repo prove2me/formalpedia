@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_d3.Thm_Kyprianou_Ch10_Draft_exercise_10_3_ii_tilted_supermartingale
 -- name    : Kyprianou.Ch10.Draft.exercise_10_3_ii_tilted_supermartingale
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-07T10:33:53.890761+00:00
 -- url     : https://prove2.me/theorems/6bd3210b-d71a-5906-84bb-6718c389bb6c

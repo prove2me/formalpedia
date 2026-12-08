@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_94.Thm_FiniteMagmaE677_finite_counterexample
 -- name    : FiniteMagmaE677.finite_counterexample
--- status  : Open
+-- status  : Proved
 -- author  : @mysticflounder
 -- created : 2026-09-10T21:27:33.371245+00:00
 -- url     : https://prove2.me/theorems/1c944d9a-70af-4af5-b3d0-1b015fe84dcf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_af.Thm_Sabau2026_modes_invertible
 -- name    : Sabau2026.modes_invertible
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-08T07:29:43.627189+00:00
 -- url     : https://prove2.me/theorems/68af7c11-7100-5c58-a7bb-23d626cfd9fc

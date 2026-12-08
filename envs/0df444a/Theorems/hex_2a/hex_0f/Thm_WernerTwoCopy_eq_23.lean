@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_0f.Thm_WernerTwoCopy_eq_23
 -- name    : WernerTwoCopy.eq_23
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:19:42.514484+00:00
 -- url     : https://prove2.me/theorems/2a0f6eca-8021-5bcd-90f4-48ce4a6baaf8

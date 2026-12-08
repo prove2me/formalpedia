@@ -99491,7 +99491,7 @@
 {"parent": "GlobalTheory.HL.TracePart.span_rmul_inv", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CongruenceSubgroupLatticeStabilizerStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.TracePart.span_rmul_inv", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.TracePart.span_rmul_inv", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_DualInterSelfDualHermitianLatticeSubspace", "via": ["solution", "statement"]}
-{"parent": "GRHLean.Lift.KummerChart.PairingSide.pointsOver_nonempty_of_long_gap", "child": "GRHLeanT339", "via": ["statement"]}
+{"parent": "GRHLean.Lift.KummerChart.PairingSide.pointsOver_nonempty_of_long_gap", "child": "GRHLeanT339", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThetaAEqOfUnip", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_MirabolicDerivatives_TwistedKernels_ExPhiPlusOnto", "via": ["statement"]}
 {"parent": "GlobalTheory.MixModel.HypDec.subOne_mul", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsNormaliseMeanSquareOfCocompact", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixModel.HypDec.subOne_mul", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ComplexEmbeddingHermitianQuadrupleSum", "via": ["solution", "statement"]}

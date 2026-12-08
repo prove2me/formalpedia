@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_d7.Thm_HKA_finite_dimensional_is_pi
 -- name    : HKA.finite_dimensional_is_pi
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-06T11:04:25.645629+00:00
 -- url     : https://prove2.me/theorems/7ad76222-a301-5231-9ce4-9ec5f0381b0b

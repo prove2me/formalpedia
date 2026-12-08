@@ -83635,7 +83635,7 @@
 {"parent": "LeastSquares.linearEntropyIntegral_integrableOn", "child": "SLT_LeastSquares_LinearRegression_EuclideanReduction", "via": ["solution", "statement"]}
 {"parent": "LeastSquares.linearEntropyIntegral_integrableOn", "child": "SLT_LeastSquares_LinearRegression_EntropyIntegral", "via": ["solution", "statement"]}
 {"parent": "LeastSquares.linearEntropyIntegral_integrableOn", "child": "SLT_MetricEntropy", "via": ["solution", "statement"]}
-{"parent": "LoeffenRenaud2010.appendix_deficit", "child": "LoeffenRenaud2010_Model", "via": ["statement"]}
+{"parent": "LoeffenRenaud2010.appendix_deficit", "child": "LoeffenRenaud2010_Model", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_s85", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HighestPolynomial.exists_intertwiner", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsUnitaryGroupIntertwinerOfHighestWeightPoly", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HighestPolynomial.exists_intertwiner", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_RelevantZeroGramTerms", "via": ["solution", "statement"]}
@@ -93284,7 +93284,7 @@
 {"parent": "LeastSquares.l1norm_zero", "child": "SLT_LeastSquares_Defs", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.avram_locmoll_shifted_band_generator_occupation_bound", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.avram_locmoll_shifted_band_generator_occupation_bound", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
-{"parent": "LoeffenRenaud2010.lemma31", "child": "LoeffenRenaud2010_Model", "via": ["statement"]}
+{"parent": "LoeffenRenaud2010.lemma31", "child": "LoeffenRenaud2010_Model", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.ExplicitAffineRelativeCollar.RelativeGenericity.avoidsPositiveRayCodimTwo_of_relativeGeneric", "child": "NRR_PrimePolyhedron_FoxNeuwirth_EquivariantPrismSubdivisionMargin", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.ExplicitAffineRelativeCollar.RelativeGenericity.avoidsPositiveRayCodimTwo_of_relativeGeneric", "child": "NRR_PrimePolyhedron_FoxNeuwirth_ExplicitAffineRelativeCollarGenericity", "via": ["solution", "statement"]}
 {"parent": "NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.ExplicitAffineRelativeCollar.RelativeGenericity.avoidsPositiveRayCodimTwo_of_relativeGeneric", "child": "NRR_PrimePolyhedron_FoxNeuwirth_EquivariantPrismGenericPerturbation", "via": ["solution", "statement"]}

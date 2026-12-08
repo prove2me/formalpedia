@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_45.Thm_PottsCIZeroFree_lemma_3_2
 -- name    : PottsCIZeroFree.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T20:29:04.573537+00:00
 -- url     : https://prove2.me/theorems/be451e2e-be68-449a-a970-dba977cb1737

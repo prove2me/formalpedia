@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_b8.Thm_GlynnSTS_Length_proposition_2_7
 -- name    : GlynnSTS.Length.proposition_2_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:08:49.861015+00:00
 -- url     : https://prove2.me/theorems/8db8efc3-dd19-49c2-95c1-ee60cafdc178

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_8b.Thm_PriceQualityService_Dealer_optimal_level_sets
 -- name    : PriceQualityService.Dealer.optimal_level_sets
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T17:34:29.401235+00:00
 -- url     : https://prove2.me/theorems/938b71d2-e046-4cf3-be95-a2df3924c8fc

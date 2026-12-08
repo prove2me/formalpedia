@@ -31049,7 +31049,7 @@
 {"parent": "GlobalTheory.CongSelfDual.hform_sub_right", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsSelfDualAdelicFrameLevelOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CongSelfDual.hform_sub_right", "child": "PI.UnitaryGroupMassFormula.LCG.DualI.hform_sub_right", "via": ["statement"]}
 {"parent": "GlobalTheory.CongSelfDual.hform_sub_right", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_DepthPays", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitLeviDet.locU_val", "child": "Formalism.L2.JoinChr.locU_val", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitLeviDet.locU_val", "child": "Formalism.L2.JoinChr.locU_val", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitLeviDet.locU_val", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitLeviDet.locU_val", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsQuasiFam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitLeviDet.locU_val", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_AdjointIsotropicDecomposition", "via": ["solution", "statement"]}

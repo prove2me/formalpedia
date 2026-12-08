@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_16.Thm_GRHLean_shear_invariant
 -- name    : GRHLean.shear_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:23:45.353564+00:00
 -- url     : https://prove2.me/theorems/b416fa92-78b0-522c-8f95-56336caa1c98

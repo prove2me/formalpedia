@@ -1,10 +1,8 @@
 -- Prove2me | solution 3 for GRHLean.partner_mem_of_stdColDatum
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:39:26.041527+00:00
 -- url     : https://prove2.me/submissions/b8bf1beb-dd3d-400a-b8ba-20d0fe2bfa94
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.Algebra.Rat

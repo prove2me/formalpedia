@@ -65409,42 +65409,42 @@
 {"parent": "Potential.vertices_nil", "child": "MondererShapley_Solution", "via": ["solution", "statement"]}
 {"parent": "PottsCIZeroFree.Supplement.theorem_5_2", "child": "PottsCIZeroFree_Supplement_fieldNormPinned", "via": ["statement"]}
 {"parent": "PottsCIZeroFree.Supplement.theorem_5_2", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.Supplement.theorem_5_6", "child": "PottsCIZeroFree_Supplement_holantPoly", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.Supplement.theorem_5_6", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["statement"]}
+{"parent": "PottsCIZeroFree.Supplement.theorem_5_6", "child": "PottsCIZeroFree_Supplement_holantPoly", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.Supplement.theorem_5_6", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["solution", "statement"]}
 {"parent": "PottsCIZeroFree.corollary_4_13", "child": "PottsCIZeroFree_CouplingIndependent", "via": ["statement"]}
 {"parent": "PottsCIZeroFree.corollary_4_13", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["statement"]}
 {"parent": "PottsCIZeroFree.corollary_4_13", "child": "mm_transport", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.lemma_2_1", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.lemma_3_1", "child": "mm_transport", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.lemma_3_2", "child": "PottsCIZeroFree_CouplingIndependent", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.lemma_3_2", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.lemma_3_2", "child": "mm_transport", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.lemma_3_3", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.lemma_4_11", "child": "PottsCIZeroFree_CouplingIndependent", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.lemma_4_11", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.lemma_4_11", "child": "PottsCIZeroFree_softKernel", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.lemma_4_11", "child": "mm_transport", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.lemma_4_2", "child": "mm_transport", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.lemma_4_3", "child": "mm_transport", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.lemma_4_4", "child": "PottsCIZeroFree_CouplingIndependent", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.lemma_4_4", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.lemma_4_4", "child": "PottsCIZeroFree_softKernel", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.lemma_4_4", "child": "mm_transport", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.lemma_4_7", "child": "PottsCIZeroFree_CouplingIndependent", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.lemma_4_7", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.lemma_4_7", "child": "PottsCIZeroFree_softKernel", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.lemma_4_7", "child": "mm_transport", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.lemma_4_9", "child": "PottsCIZeroFree_CouplingIndependent", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.lemma_4_9", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.lemma_4_9", "child": "PottsCIZeroFree_softKernel", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.lemma_4_9", "child": "mm_transport", "via": ["statement"]}
+{"parent": "PottsCIZeroFree.lemma_2_1", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.lemma_3_1", "child": "mm_transport", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.lemma_3_2", "child": "PottsCIZeroFree_CouplingIndependent", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.lemma_3_2", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.lemma_3_2", "child": "mm_transport", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.lemma_3_3", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.lemma_4_11", "child": "PottsCIZeroFree_CouplingIndependent", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.lemma_4_11", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.lemma_4_11", "child": "PottsCIZeroFree_softKernel", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.lemma_4_11", "child": "mm_transport", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.lemma_4_2", "child": "mm_transport", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.lemma_4_3", "child": "mm_transport", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.lemma_4_4", "child": "PottsCIZeroFree_CouplingIndependent", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.lemma_4_4", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.lemma_4_4", "child": "PottsCIZeroFree_softKernel", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.lemma_4_4", "child": "mm_transport", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.lemma_4_7", "child": "PottsCIZeroFree_CouplingIndependent", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.lemma_4_7", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.lemma_4_7", "child": "PottsCIZeroFree_softKernel", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.lemma_4_7", "child": "mm_transport", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.lemma_4_9", "child": "PottsCIZeroFree_CouplingIndependent", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.lemma_4_9", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.lemma_4_9", "child": "PottsCIZeroFree_softKernel", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.lemma_4_9", "child": "mm_transport", "via": ["solution", "statement"]}
 {"parent": "PottsCIZeroFree.potts_zero_free", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.proposition_3_4", "child": "PottsCIZeroFree_CouplingIndependent", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.proposition_3_4", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.proposition_3_4", "child": "mm_transport", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.proposition_4_12", "child": "PottsCIZeroFree_CouplingIndependent", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.proposition_4_12", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["statement"]}
-{"parent": "PottsCIZeroFree.proposition_4_12", "child": "mm_transport", "via": ["statement"]}
+{"parent": "PottsCIZeroFree.proposition_3_4", "child": "PottsCIZeroFree_CouplingIndependent", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.proposition_3_4", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.proposition_3_4", "child": "mm_transport", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.proposition_4_12", "child": "PottsCIZeroFree_CouplingIndependent", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.proposition_4_12", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["solution", "statement"]}
+{"parent": "PottsCIZeroFree.proposition_4_12", "child": "mm_transport", "via": ["solution", "statement"]}
 {"parent": "PottsCIZeroFree.theorem_1_3", "child": "PottsCIZeroFree_CouplingIndependent", "via": ["statement"]}
 {"parent": "PottsCIZeroFree.theorem_1_3", "child": "PottsCIZeroFree_normPinnedPoly", "via": ["statement"]}
 {"parent": "PottsCIZeroFree.theorem_1_3", "child": "mm_transport", "via": ["statement"]}
@@ -69840,16 +69840,16 @@
 {"parent": "PriceOfStability_Undirected_Model", "child": "PriceOfStability_Harmonic_Model", "via": ["statement"]}
 {"parent": "PriceOfStability_Undirected_ThreeNode", "child": "PriceOfStability_Undirected_Model", "via": ["statement"]}
 {"parent": "PriceOfStability_WeightedSingle_SingleCommodity", "child": "PriceOfStability_WeightedSingle_Model", "via": ["statement"]}
-{"parent": "PriceQualityService.Dealer.H_fixed_point", "child": "PriceQualityService_Dealer_Breakpoints", "via": ["statement"]}
-{"parent": "PriceQualityService.Dealer.H_fixed_point", "child": "PriceQualityService_Dealer_Model", "via": ["statement"]}
+{"parent": "PriceQualityService.Dealer.H_fixed_point", "child": "PriceQualityService_Dealer_Breakpoints", "via": ["solution", "statement"]}
+{"parent": "PriceQualityService.Dealer.H_fixed_point", "child": "PriceQualityService_Dealer_Model", "via": ["solution", "statement"]}
 {"parent": "PriceQualityService.Dealer.breakpoints_order", "child": "PriceQualityService_Dealer_Breakpoints", "via": ["solution", "statement"]}
 {"parent": "PriceQualityService.Dealer.breakpoints_order", "child": "PriceQualityService_Dealer_Model", "via": ["solution", "statement"]}
 {"parent": "PriceQualityService.Dealer.eq_EC_11", "child": "PriceQualityService_Dealer_Breakpoints", "via": ["solution", "statement"]}
 {"parent": "PriceQualityService.Dealer.eq_EC_11", "child": "PriceQualityService_Dealer_Model", "via": ["solution", "statement"]}
 {"parent": "PriceQualityService.Dealer.hMax_piecewise", "child": "PriceQualityService_Dealer_Breakpoints", "via": ["solution", "statement"]}
 {"parent": "PriceQualityService.Dealer.hMax_piecewise", "child": "PriceQualityService_Dealer_Model", "via": ["solution", "statement"]}
-{"parent": "PriceQualityService.Dealer.optimal_level_sets", "child": "PriceQualityService_Dealer_Breakpoints", "via": ["statement"]}
-{"parent": "PriceQualityService.Dealer.optimal_level_sets", "child": "PriceQualityService_Dealer_Model", "via": ["statement"]}
+{"parent": "PriceQualityService.Dealer.optimal_level_sets", "child": "PriceQualityService_Dealer_Breakpoints", "via": ["solution", "statement"]}
+{"parent": "PriceQualityService.Dealer.optimal_level_sets", "child": "PriceQualityService_Dealer_Model", "via": ["solution", "statement"]}
 {"parent": "PriceQualityService.Dealer.theorem_5", "child": "PriceQualityService_Dealer_Breakpoints", "via": ["solution", "statement"]}
 {"parent": "PriceQualityService.Dealer.theorem_5", "child": "PriceQualityService_Dealer_Model", "via": ["solution", "statement"]}
 {"parent": "PriceQualityService.Joint.duration_step", "child": "PriceQualityService_Joint_Model", "via": ["solution", "statement"]}

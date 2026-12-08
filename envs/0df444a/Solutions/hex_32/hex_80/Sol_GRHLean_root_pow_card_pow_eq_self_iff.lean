@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GRHLean.root_pow_card_pow_eq_self_iff
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:44:19.257393+00:00
 -- url     : https://prove2.me/submissions/0a2545f4-dca7-4ed1-8d14-c8d05dc66b17
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.Algebra.Rat

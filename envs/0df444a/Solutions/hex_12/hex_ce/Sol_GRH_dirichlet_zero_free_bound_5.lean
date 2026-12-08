@@ -1,0 +1,267 @@
+-- Prove2me | solution 5 for GRH.dirichlet_zero_free_bound
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-12-08T09:32:21.29441+00:00
+-- url     : https://prove2.me/submissions/2e4352c7-d8b7-4c86-a403-a7a7b9d29c9b
+
+import Mathlib.Algebra.AffineMonoid.Basic
+import Mathlib.Algebra.Algebra.Rat
+import Mathlib.Algebra.DirectSum.Internal
+import Mathlib.Algebra.GradedMonoid
+import Mathlib.Algebra.Group.Action.Units
+import Mathlib.Algebra.Group.Units.Hom
+import Mathlib.Algebra.Lie.Basic
+import Mathlib.Algebra.LieRinehartAlgebra.Defs
+import Mathlib.Algebra.Module.Torsion.Basic
+import Mathlib.Algebra.NonAssoc.LieAdmissible.Defs
+import Mathlib.Algebra.NonAssoc.PreLie.Basic
+import Mathlib.Algebra.Order.Chebyshev
+import Mathlib.Algebra.Order.Group.Cone
+import Mathlib.Algebra.Order.Quantale
+import Mathlib.Algebra.Order.Ring.Cast
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Algebra.Pointwise.Stabilizer
+import Mathlib.Algebra.Polynomial.Eval.Irreducible
+import Mathlib.Algebra.Ring.Action.Basic
+import Mathlib.Algebra.Ring.Action.End
+import Mathlib.Algebra.Ring.BooleanRing
+import Mathlib.Algebra.Ring.CentroidHom
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Analysis.Complex.ExponentialBounds
+import Mathlib.Analysis.Complex.Polynomial.Basic
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.Analysis.InnerProductSpace.Reproducing
+import Mathlib.Analysis.Matrix.Order
+import Mathlib.Analysis.Meromorphic.Order
+import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
+import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.PosPart.Basic
+import Mathlib.CategoryTheory.Action.Concrete
+import Mathlib.CategoryTheory.Countable
+import Mathlib.CategoryTheory.Elements
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
+import Mathlib.CategoryTheory.Limits.Shapes.FiniteProducts
+import Mathlib.CategoryTheory.Limits.Shapes.Products
+import Mathlib.CategoryTheory.Monoidal.Category
+import Mathlib.CategoryTheory.Monoidal.Internal.Types.Basic
+import Mathlib.CategoryTheory.Monoidal.Internal.Types.Grp
+import Mathlib.Combinatorics.Quiver.ReflQuiver
+import Mathlib.Data.Complex.Basic
+import Mathlib.Data.FinEnum
+import Mathlib.Data.FunLike.Fintype
+import Mathlib.Data.Int.Cast.Lemmas
+import Mathlib.Data.Int.Star
+import Mathlib.Data.Rat.Star
+import Mathlib.Data.SetLike.Basic
+import Mathlib.Data.ZMod.Units
+import Mathlib.FieldTheory.Galois.IsGaloisGroup
+import Mathlib.FieldTheory.Galois.Profinite
+import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.FieldTheory.Perfect
+import Mathlib.FieldTheory.PurelyInseparable.Basic
+import Mathlib.GroupTheory.DoubleCoset
+import Mathlib.GroupTheory.GroupAction.Defs
+import Mathlib.GroupTheory.SpecificGroups.KleinFour
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
+import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.LinearAlgebra.Lagrange
+import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
+import Mathlib.LinearAlgebra.Matrix.SchurComplement
+import Mathlib.LinearAlgebra.RootSystem.Defs
+import Mathlib.LinearAlgebra.Vandermonde
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.MeasureTheory.MeasurableSpace.Constructions
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.NumberTheory.Cyclotomic.CyclotomicCharacter
+import Mathlib.NumberTheory.Cyclotomic.Gal
+import Mathlib.NumberTheory.DirichletCharacter.Basic
+import Mathlib.NumberTheory.Harmonic.EulerMascheroni
+import Mathlib.NumberTheory.LSeries.DirichletContinuation
+import Mathlib.NumberTheory.LSeries.Nonvanishing
+import Mathlib.NumberTheory.LSeries.PrimesInAP
+import Mathlib.NumberTheory.LSeries.SumCoeff
+import Mathlib.NumberTheory.LegendreSymbol.Basic
+import Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol
+import Mathlib.NumberTheory.LegendreSymbol.QuadraticReciprocity
+import Mathlib.NumberTheory.Multiplicity
+import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.NumberTheory.NumberField.CMField
+import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
+import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
+import Mathlib.NumberTheory.NumberField.Discriminant.Basic
+import Mathlib.NumberTheory.NumberField.Ideal.Basic
+import Mathlib.NumberTheory.NumberField.Ideal.KummerDedekind
+import Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings
+import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
+import Mathlib.NumberTheory.NumberField.Norm
+import Mathlib.NumberTheory.NumberField.Units.Basic
+import Mathlib.NumberTheory.RamificationInertia.Valuation
+import Mathlib.Order.CompletePartialOrder
+import Mathlib.Probability.Moments.ComplexMGF
+import Mathlib.RepresentationTheory.Basic
+import Mathlib.RepresentationTheory.Invariants
+import Mathlib.RingTheory.Algebraic.Integral
+import Mathlib.RingTheory.Artinian.Module
+import Mathlib.RingTheory.Bialgebra.Hom
+import Mathlib.RingTheory.Coalgebra.Hom
+import Mathlib.RingTheory.DedekindDomain.AdicValuation
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.RingTheory.DedekindDomain.Different
+import Mathlib.RingTheory.DedekindDomain.FiniteAdeleRing
+import Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas
+import Mathlib.RingTheory.Etale.Weakly
+import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Henselian
+import Mathlib.RingTheory.Ideal.GoingUp
+import Mathlib.RingTheory.Ideal.Int
+import Mathlib.RingTheory.Ideal.Operations
+import Mathlib.RingTheory.Ideal.Span
+import Mathlib.RingTheory.IdealFilter.Basic
+import Mathlib.RingTheory.IsGaloisGroup.Defs
+import Mathlib.RingTheory.LittleWedderburn
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Polynomial.UniversalFactorizationRing
+import Mathlib.RingTheory.PowerSeries.Derivative
+import Mathlib.RingTheory.PowerSeries.Order
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
+import Mathlib.RingTheory.SimpleRing.Principal
+import Mathlib.RingTheory.TotallySplit
+import Mathlib.RingTheory.Valuation.Discrete.Basic
+import Mathlib.RingTheory.Valuation.Extension
+import Mathlib.RingTheory.Valuation.ValuationSubring
+import Mathlib.Tactic.Algebra.Basic
+import Mathlib.Tactic.Bound
+import Mathlib.Tactic.Have
+import Mathlib.Tactic.Monotonicity.Basic
+import Mathlib.Tactic.NormNum.Prime
+import Mathlib.Tactic.Qify
+import Mathlib.Topology.Algebra.ContinuousMonoidHom
+import Mathlib.Topology.Algebra.Group.Basic
+import Mathlib.Topology.Algebra.Group.TopologicalAbelianization
+import Mathlib.Topology.Algebra.IsUniformGroup.Basic
+import Mathlib.Topology.Algebra.Nonarchimedean.Basic
+import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Topology.Algebra.ValuativeRel.ValuativeTopology
+import Mathlib.Topology.Algebra.Valued.ValuationTopology
+import Mathlib.Topology.Connected.Separation
+import Mathlib.Topology.Instances.AddCircle.Defs
+import Mathlib.Topology.Separation.CompletelyRegular
+import Definitions.hex_22.hex_43.Def_GRHLeanT001
+import Definitions.hex_e4.hex_77.Def_GRHLeanT339
+import Definitions.hex_6b.hex_a0.Def_GRHLeanT366
+import Definitions.hex_48.hex_a3.Def_GRHLeanT370
+import Definitions.hex_e7.hex_df.Def_GRHLeanT377
+import Theorems.hex_64.hex_48.Thm_GRHLean_New_grh
+
+-- Compact edition of the Lean proof of GRH for Dirichlet L-functions (lsernau/grh-lean @72fead1, grh-compact;
+-- Anthropic, Apache-2.0; the proof is Levent Alpöge's, with Claude), as ported to Prove2Me by @dbenbenn.
+-- https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact/NOTICE
+-- Readable route: the original proof with its hidden local lemmas replaced by imports of their own nodes.
+
+section
+-- module Solutions.GRHLean.Lib.General.NumberTheory.QuadField
+attribute [-instance] _root_.GRHLean.instCoeFunValuationSubringForallValueGroup_solutions _root_.GRHLean.instCompactSpaceSubtypeMemSubgroup_solutions _root_.GRHLean.instContinuousConstSMul_solutions _root_.GRHLean.instFactIsOpenCoeSubgroup_solutions _root_.GRHLean.instIsClosedCoeSubgroupOfContinuousMul_solutions
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+
+namespace GRHLean
+open GRHLean
+
+/-! General lemmas of algebraic number theory (textbook or folklore).
+
+This file: Imaginary quadratic field Q(√-d): degree, CM structure, integers, different, quadratic
+character. -/
+
+noncomputable section
+
+open _root_.NumberField _root_.Complex _root_.Polynomial _root_.NumberField.InfinitePlace _root_.Module _root_.IntermediateField _root_.AddChar
+
+
+variable {N} [NeZero N] (χ : DirichletCharacter ℂ N) (d : ℕ) [Fact d.Prime]
+
+attribute [local simp] neg_eq_self NeZero.ne NeZero.pos mul_pow RingOfIntegers.ext_iff
+attribute [local simp ←] ofReal_pow
+
+end
+
+end GRHLean
+end
+
+section
+-- module Solutions.GRHLean.New.Data.Different
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+
+namespace GRHLean
+open GRHLean
+
+/-! Set-up for this proof: records of the data and parameters of this proof, names for its objects.
+
+Set-up for this proof: dictionaries between two encodings of the same objects.
+
+This file: Parameters N₀, d; fields K, E; infinite places as a group; CM type. Dictionary between
+places, Galois elements and residue classes; counts of all infinite places of E and of those
+congruent to 1 modulo N₀. Permutation of infinite
+places of E by an automorphism of ℂ over K. Roots of unity of K(ζ) are powers of ζ; the norm to K.
+Different of K(ζ) over K and ℚ, monogenicity, imaginary generator, its size. -/
+
+noncomputable section
+
+section
+
+open _root_.NumberField _root_.Polynomial _root_.IsCyclotomicExtension _root_.jacobiSym _root_.NumberField.InfinitePlace _root_.GRHLean.IsAlgClosed _root_.IsAlgClosed _root_.Polynomial.cyclotomic
+  _root_.NeZero _root_.IsMulCommutative
+
+namespace Parameters
+
+variable (P : Parameters) (s) {p : ℕ}
+
+attribute [local grind] _root_.GRHLean.Parameters
+attribute [local grind! .] _root_.GRHLean.Parameters.instHeegD
+
+
+end Parameters
+
+open _root_.GRHLean.Finset _root_.Finset _root_.Fintype _root_.IsCoprime _root_.ZMod
+
+end
+
+end
+
+end GRHLean
+end
+
+section
+-- module Solutions.GRHLean.TopCut.Level1
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+
+/-! The top of the compact GRH proof, cut for prove2.me. The source proves the goal in
+`New/Main.lean` as `New.grh`, from `eventually_primeError_le_rpow` (`New/Main.lean`) and
+`entireL_ne_zero_of_primeError_le` (`New/Endgame/OneSidedCriterion.lean`), which are published as
+statements stated exactly as in the source; `New.grh` and the goal keep the source's proofs. -/
+
+namespace GRHLean
+open GRHLean
+
+section Main
+open _root_.DirichletCharacter _root_.Real _root_.GRHLean.Finset _root_.Finset _root_.Filter _root_.GRHLean.Parameters _root_.ZMod _root_.Module
+
+/-- The goal, as `Goal.lean` proves it (`LFunction_ne_zero_of_half_lt_re` is `New.grh` in `Main.lean`). -/
+theorem dirichlet_zero_free_bound {q : ℕ} [NeZero q] (χ : DirichletCharacter ℂ q) {s : ℂ}
+    (hs : (1 / 2 : ℝ) < s.re) (hpole : ¬ (χ = 1 ∧ s = 1)) :
+    DirichletCharacter.LFunction χ s ≠ 0 :=
+  New.grh q χ s hs (not_and_or.mp hpole)
+
+
+end Main
+end GRHLean
+end
+
+theorem solution : type_of% @GRHLean.dirichlet_zero_free_bound := @GRHLean.dirichlet_zero_free_bound

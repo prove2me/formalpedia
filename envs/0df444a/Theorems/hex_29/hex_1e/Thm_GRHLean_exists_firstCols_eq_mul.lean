@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_1e.Thm_GRHLean_exists_firstCols_eq_mul
 -- name    : GRHLean.exists_firstCols_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:23:21.685784+00:00
 -- url     : https://prove2.me/theorems/291e46ba-c92b-577f-975f-a5633d7ef617

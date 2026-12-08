@@ -12783,7 +12783,7 @@
 {"parent": "GlobalTheory.Mem.Top.evLgOnG_of_evLgOn", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_CmQuadraticFormEqAlternatingForm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Top.evLgOnG_of_evLgOn", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_IsRationalUnitaryDeterminantMapRationalUnitaryTo", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Top.evLgOnG_of_evLgOn", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_CdScaleTieIff", "via": ["solution", "statement"]}
-{"parent": "GRHLean.Lift.KummerChart.PairingSide.exists_inclKer_eq_of_projTriv_eq_zero", "child": "GRHLeanT339", "via": ["statement"]}
+{"parent": "GRHLean.Lift.KummerChart.PairingSide.exists_inclKer_eq_of_projTriv_eq_zero", "child": "GRHLeanT339", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.DIV.pb_fockS_int", "child": "Formalism_LocalToGlobal_Divisibility_CoefModLemmas", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.DIV.pb_fockS_int", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_PairingNondegenerateHolds", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.DIV.pb_fockS_int", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_FkPderivBlockEmbNe", "via": ["solution", "statement"]}
@@ -56406,7 +56406,7 @@
 {"parent": "GlobalTheory.FlagBasis.flagLevelCharacter_eq_psi_divN", "child": "Formalism_LocalToGlobal_Divisibility_DefGroup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagBasis.flagLevelCharacter_eq_psi_divN", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_HidaSetting", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagBasis.flagLevelCharacter_eq_psi_divN", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlagLevelCharacterEqPsiDivN", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FlagBasis.flagLevelCharacter_eq_psi_divN", "child": "Formalism.L2.SG.Pf.unitaryCongruence.flagLevelCharacter_eq_psi_divN", "via": ["statement"]}
+{"parent": "GlobalTheory.FlagBasis.flagLevelCharacter_eq_psi_divN", "child": "Formalism.L2.SG.Pf.unitaryCongruence.flagLevelCharacter_eq_psi_divN", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagBasis.flagLevelCharacter_eq_psi_divN", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_LevelSubgroupCharacterUnitary", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_RightMultiplicationEulerProductStatement", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_RightMultiplicationEulerProduct", "via": ["statement"]}
 {"parent": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_RightMultiplicationEulerProductStatement", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["statement"]}

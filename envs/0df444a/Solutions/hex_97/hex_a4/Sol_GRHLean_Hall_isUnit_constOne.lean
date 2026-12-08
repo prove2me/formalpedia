@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GRHLean.Hall.isUnit_constOne
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:44:38.177603+00:00
 -- url     : https://prove2.me/submissions/51d58bb0-ff71-47e2-b746-09f73c8e3622
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.Algebra.Rat

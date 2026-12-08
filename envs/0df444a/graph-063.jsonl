@@ -15283,7 +15283,7 @@
 {"parent": "UpperTheory.V.Alg.M.mem_oz", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_CommutativeAlgebra_GradedModulesLength_ToDegInjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LoopC.Partner.smul_coe", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CardLeOfSpan", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LoopC.Partner.smul_coe", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsPartnerLift", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LoopC.Partner.smul_coe", "child": "Reformulated.AutPerF.CK.smul_coe", "via": ["statement"]}
+{"parent": "GlobalTheory.LoopC.Partner.smul_coe", "child": "Reformulated.AutPerF.CK.smul_coe", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LoopC.Partner.smul_coe", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_CongruenceAtSplitFrobeniusHolds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LoopC.Partner.smul_coe", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsUniquePlace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LoopC.Partner.smul_coe", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_DefiniteLatticeDiscriminantModuleCardDetSq", "via": ["solution", "statement"]}
@@ -22142,7 +22142,7 @@
 {"parent": "Formalism.MainNotions.UnusedSlot80.KWP.aeval_mul_apply", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ExistsGammaPi0EqPi0Mul", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.UnusedSlot80.KWP.aeval_mul_apply", "child": "Formalism_SharpRestriction_LevelLetterCocycles_KillWinFromCut", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.UnusedSlot80.KWP.aeval_mul_apply", "child": "Formalism_SharpRestriction_LevelLetterCocycles_PsCoprimeOf", "via": ["solution", "statement"]}
-{"parent": "Formalism.MainNotions.UnusedSlot80.KWP.aeval_mul_apply", "child": "Formalism.MainNotions.UnusedSlot80.KL.aeval_mul_apply", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.UnusedSlot80.KWP.aeval_mul_apply", "child": "Formalism.MainNotions.UnusedSlot80.KL.aeval_mul_apply", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.UnusedSlot80.KWP.aeval_mul_apply", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.certOK_m5D9p5b_w118", "child": "PinwheelDensity_ExactRange_Cert_m5D9p5b_w118", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.certOK_m5D9p5b_w118", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["statement"]}
@@ -55820,7 +55820,7 @@
 {"parent": "DiscreteGroups.sglob.LConvU.diagPow_zero", "child": "Development_DiscreteGroups_GlobalIrreducibility_LConvUnifA", "via": ["solution", "statement"]}
 {"parent": "DiscreteGroups.sglob.LConvU.diagPow_zero", "child": "GroundTheory_AutomorphicForms_IwahoriFactorization", "via": ["solution", "statement"]}
 {"parent": "DiscreteGroups.sglob.LConvU.diagPow_zero", "child": "Development_DiscreteGroups_GlobalIrreducibility_LConvCut", "via": ["solution", "statement"]}
-{"parent": "DiscreteGroups.sglob.LConvU.diagPow_zero", "child": "GroundTheory.Automorphic.Parabolic.diagPow_zero", "via": ["statement"]}
+{"parent": "DiscreteGroups.sglob.LConvU.diagPow_zero", "child": "GroundTheory.Automorphic.Parabolic.diagPow_zero", "via": ["solution", "statement"]}
 {"parent": "DiscreteGroups.sglob.LConvU.diagPow_zero", "child": "Development_DiscreteGroups_GlobalIrreducibility_LConvUnifB", "via": ["solution", "statement"]}
 {"parent": "DiscreteGroups.sglob.LConvU.diagPow_zero", "child": "GroundTheory_AutomorphicForms_JacquetAdmissible", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsFiniteLiftRestrict", "child": "Development_AbelianVarietyTheory_Statements_HeckeInFamilies_GenericMemChart", "via": ["statement"]}
@@ -64175,7 +64175,7 @@
 {"parent": "GlobalTheory.Forms.glAction_mem_balForms_of_semilinear", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_MapSpanBaseChangeEquivSubmoduleOf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Forms.glAction_mem_balForms_of_semilinear", "child": "Development_AbelianVarietyTheory_Definitions_QuasicoherentCohomology_MemSaturatedOrderIsoSubspaceSpanSymmApply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Forms.glAction_mem_balForms_of_semilinear", "child": "Development_AbelianVarietyTheory_Definitions_ShimuraVarieties_GlActionMemBalFormsOfSemilinear", "via": ["solution", "statement"]}
-{"parent": "GRHLean.Lift.KummerChart.JumpLattice.exists_reaches_depth_succ", "child": "GRHLeanT339", "via": ["statement"]}
+{"parent": "GRHLean.Lift.KummerChart.JumpLattice.exists_reaches_depth_succ", "child": "GRHLeanT339", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StabClassCount.exists_card_le", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_T2SpaceAdeleRing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StabClassCount.exists_card_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_StrongApproximationLatticeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StabClassCount.exists_card_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BoundedCountFiniteIndexSubgroupsStatement", "via": ["solution", "statement"]}
@@ -98034,7 +98034,7 @@
 {"parent": "GroundTheory.PAdicHodge.SenTateChar.div_natCast_prime_mem_valBall", "child": "GroundTheory_LocalFields_Examples", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.SenTateChar.div_natCast_prime_mem_valBall", "child": "GroundTheory_LocalFields_PadicExp", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.SenTateChar.div_natCast_prime_mem_valBall", "child": "GroundTheory_LocalFields_PrincipalUnitsModule", "via": ["solution", "statement"]}
-{"parent": "GRHLean.Lift.tame_types_exponent", "child": "GRHLeanT339", "via": ["statement"]}
+{"parent": "GRHLean.Lift.tame_types_exponent", "child": "GRHLeanT339", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.V.Pf.V2.Calc.E1.isHomSub_ker", "child": "Formalism_SharpRestriction_ValuationFrobeniusEpsilon_LeastPrimeTwists_QuotientShiftIrreducible_NoetherianQuotientCalc_EulerVanishingBelowDimension", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.V.Pf.V2.Calc.E1.isHomSub_ker", "child": "Formalism_SharpRestriction_ValuationFrobeniusEpsilon_LeastPrimeTwists_QuotientShiftIrreducible_NoetherianQuotientCalc_EulerAdditivityExactSequence", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.WittFrameLocaliserOrders.bx_Gr_zero", "child": "Formalism_PolynomialDimension_FinalNum", "via": ["solution", "statement"]}

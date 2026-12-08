@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_2b.Thm_GRHLean_fockPairing_polarisation
 -- name    : GRHLean.fockPairing_polarisation
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:28:47.415176+00:00
 -- url     : https://prove2.me/theorems/2f2b5fc1-a221-53e8-bf3f-1a246386bf4b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_6f.Thm_PottsCIZeroFree_lemma_2_1
 -- name    : PottsCIZeroFree.lemma_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T20:27:55.059196+00:00
 -- url     : https://prove2.me/theorems/356f987f-7511-429b-b2c7-bb7f7226eaaa

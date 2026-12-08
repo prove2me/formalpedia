@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GRHLean.shear_invariant
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:31:00.535497+00:00
 -- url     : https://prove2.me/submissions/806273de-7201-4497-a110-237b69e0dc55
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.Algebra.Field

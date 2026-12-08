@@ -89704,7 +89704,7 @@
 {"parent": "GlobalTheory.CompanionTheory.WeilSiegel.Free.hLin_apply", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeil_ArchimedeanSiegelWeil_PlaceIntegrals_ZeroBlockCoefficientRankIncreaseStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WeilSiegel.Free.hLin_apply", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeil_ArchimedeanSiegelWeil_PlaceIntegrals_SiegelWeilFreeOfBlockNonemptyFrames", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WeilSiegel.Free.hLin_apply", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SplitAnisotropic", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.WeilSiegel.Free.hLin_apply", "child": "GlobalTheory.CompanionTheory.SW.HypSplit.hLin_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.WeilSiegel.Free.hLin_apply", "child": "GlobalTheory.CompanionTheory.SW.HypSplit.hLin_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WeilSiegel.Free.hLin_apply", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_CoordinateHaarMeasure", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WeilSiegel.Free.hLin_apply", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_BlockOneDetHermitianGram", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WeilSiegel.Free.hLin_apply", "child": "Development_WeilBound_CoreStatements_ThetaDilations_ContinuousPm", "via": ["solution", "statement"]}

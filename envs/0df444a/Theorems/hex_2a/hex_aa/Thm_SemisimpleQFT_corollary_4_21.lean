@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_aa.Thm_SemisimpleQFT_corollary_4_21
 -- name    : SemisimpleQFT.corollary_4_21
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-19T15:12:17.522775+00:00
 -- url     : https://prove2.me/theorems/2aaa6a8a-52ec-4426-a5ae-4d72e0d8f577

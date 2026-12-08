@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_d0.Thm_GRHLean_Membership_mem_transpose_mem_schwartzBruhat
 -- name    : GRHLean.Membership.mem.transpose_mem_schwartzBruhat
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:28:47.473274+00:00
 -- url     : https://prove2.me/theorems/bbd0323d-06b4-56d1-b33d-22989da0dde0

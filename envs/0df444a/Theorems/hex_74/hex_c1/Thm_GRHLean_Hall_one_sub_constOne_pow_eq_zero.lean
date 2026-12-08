@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_c1.Thm_GRHLean_Hall_one_sub_constOne_pow_eq_zero
 -- name    : GRHLean.Hall.one_sub_constOne_pow_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:30:00.829697+00:00
 -- url     : https://prove2.me/theorems/74c1d895-5fe9-5f66-984b-4c4fa12544e1

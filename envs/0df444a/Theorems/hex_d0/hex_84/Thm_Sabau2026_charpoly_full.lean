@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_84.Thm_Sabau2026_charpoly_full
 -- name    : Sabau2026.charpoly_full
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-08T07:20:30.713397+00:00
 -- url     : https://prove2.me/theorems/d084d2c1-9ea6-5b73-a2bb-eca047ab4f6f

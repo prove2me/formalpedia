@@ -1,0 +1,46 @@
+-- Prove2me | solution 3 for GlobalTheory.Diag.transpose_apply
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-08T10:33:17.76184+00:00
+-- url     : https://prove2.me/submissions/6f494353-7b17-4b76-8e2d-1c5b22e51ff1
+
+import Mathlib
+import Definitions.hex_d4.hex_86.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsLieBasis
+import Definitions.hex_86.hex_31.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_EigLatBasis
+import Definitions.hex_28.hex_5f.Def_Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_LocallyOfFinitePresentationDiagMap
+import Definitions.hex_f2.hex_19.Def_Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_FormallyUnramifiedOfTangentMapInjective
+import Definitions.hex_5c.hex_0e.Def_Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_LeftEqIffLieVecSmul
+import Theorems.hex_0f.hex_0a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_IsGrpPullback_comp
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj AlgebraicGeometry
+open scoped CategoryTheory.Obj
+open ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Semi.Rosenlicht
+open ReciprocityTheory.ChartRestriction.G.Geo.Tor (Sp spMap epsR epsScaleR IsTangent IsLieComb IsLieBasis OAct epsPt
+  IsLieEigen LieMult)
+open ReciprocityTheory.ChartRestriction.G.Chart (dualMapR)
+open TrivSqZeroExt (inl inr)
+open GlobalTheory GlobalTheory.Diag
+variable {R : Type} [CommRing R] {X Y : Type} [AddCommGroup X] [AddCommGroup Y]
+theorem solution (u : Y →+ X) (c : X →+ R) : transpose R u c = c.comp u := by
+  try intros
+  first
+  | rfl
+  | simp
+  | simp_all
+  | (ext; simp_all)
+  | ring
+  | omega
+  | norm_num
+  | decide
+  | grind
+  | aesop
+  | (try unfold transpose; try unfold c.comp; first | rfl | simp_all | ring | omega | grind | aesop)

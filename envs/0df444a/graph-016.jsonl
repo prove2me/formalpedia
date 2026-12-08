@@ -20248,7 +20248,7 @@
 {"parent": "GlynnSTS.Length.display_2_9", "child": "GlynnSTS_Length_Setting", "via": ["solution", "statement"]}
 {"parent": "GlynnSTS.Length.display_4_2", "child": "GlynnSTS_Length_Setting", "via": ["solution", "statement"]}
 {"parent": "GlynnSTS.Length.lemma_4_7", "child": "GlynnSTS_Length_Setting", "via": ["statement"]}
-{"parent": "GlynnSTS.Length.proposition_2_7", "child": "GlynnSTS_Length_Setting", "via": ["statement"]}
+{"parent": "GlynnSTS.Length.proposition_2_7", "child": "GlynnSTS_Length_Setting", "via": ["solution", "statement"]}
 {"parent": "GlynnSTS.Length.proposition_2_8", "child": "GlynnSTS_Length_Setting", "via": ["solution", "statement"]}
 {"parent": "GlynnSTS.Length.proposition_4_1_a", "child": "GlynnSTS.Length.display_4_2", "via": ["solution"]}
 {"parent": "GlynnSTS.Length.proposition_4_1_a", "child": "GlynnSTS_Length_Setting", "via": ["solution", "statement"]}

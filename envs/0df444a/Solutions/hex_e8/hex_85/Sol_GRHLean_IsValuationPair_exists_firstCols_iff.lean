@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GRHLean.IsValuationPair.exists_firstCols_iff
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:36:15.07365+00:00
 -- url     : https://prove2.me/submissions/63d6d3f7-f1ff-4033-b4e2-6cd4e7b407f8
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.AffineMonoid.UniqueSums

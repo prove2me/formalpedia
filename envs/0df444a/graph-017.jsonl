@@ -11737,10 +11737,10 @@
 {"parent": "HOTrap.Supplement.theorem_3_1", "child": "HOTrap_HolderClass", "via": ["statement"]}
 {"parent": "HOTrap.Supplement.theorem_3_1", "child": "HOTrap_Supplement_StrictBatchAlg", "via": ["statement"]}
 {"parent": "HOTrap.Supplement.theorem_3_1", "child": "HOTrap_projGrad", "via": ["statement"]}
-{"parent": "HOTrap.Supplement.theorem_5_1", "child": "GeomDRSub_cube", "via": ["statement"]}
-{"parent": "HOTrap.Supplement.theorem_5_1", "child": "HOTrap_HolderClass", "via": ["statement"]}
-{"parent": "HOTrap.Supplement.theorem_5_1", "child": "HOTrap_Supplement_StrictBatchAlg", "via": ["statement"]}
-{"parent": "HOTrap.Supplement.theorem_5_1", "child": "HOTrap_projGrad", "via": ["statement"]}
+{"parent": "HOTrap.Supplement.theorem_5_1", "child": "GeomDRSub_cube", "via": ["solution", "statement"]}
+{"parent": "HOTrap.Supplement.theorem_5_1", "child": "HOTrap_HolderClass", "via": ["solution", "statement"]}
+{"parent": "HOTrap.Supplement.theorem_5_1", "child": "HOTrap_Supplement_StrictBatchAlg", "via": ["solution", "statement"]}
+{"parent": "HOTrap.Supplement.theorem_5_1", "child": "HOTrap_projGrad", "via": ["solution", "statement"]}
 {"parent": "HOTrap.Supplement.theorem_5_2", "child": "GeomDRSub_cube", "via": ["statement"]}
 {"parent": "HOTrap.Supplement.theorem_5_2", "child": "HOTrap_HolderClass", "via": ["statement"]}
 {"parent": "HOTrap.Supplement.theorem_5_2", "child": "HOTrap_Supplement_StrictBatchAlg", "via": ["statement"]}
@@ -11751,26 +11751,26 @@
 {"parent": "HOTrap.Supplement.theorem_6_5", "child": "HOTrap_Supplement_effectiveCurvature", "via": ["statement"]}
 {"parent": "HOTrap.Supplement.theorem_A_10", "child": "HOTrap_HolderNear", "via": ["statement"]}
 {"parent": "HOTrap.Supplement.theorem_A_10", "child": "HOTrap_Supplement_hyperrectangle", "via": ["statement"]}
-{"parent": "HOTrap.corollary_A_8", "child": "HOTrap_GradModelBounds", "via": ["statement"]}
-{"parent": "HOTrap.corollary_A_8", "child": "HOTrap_HolderNear", "via": ["statement"]}
-{"parent": "HOTrap.corollary_A_8", "child": "HOTrap_IsLagrangeBasis", "via": ["statement"]}
-{"parent": "HOTrap.corollary_A_8", "child": "HOTrap_IsUnisolvent", "via": ["statement"]}
-{"parent": "HOTrap.corollary_A_8", "child": "HOTrap_PolyLE", "via": ["statement"]}
-{"parent": "HOTrap.corollary_A_8", "child": "HOTrap_interpolant", "via": ["statement"]}
-{"parent": "HOTrap.corollary_A_8", "child": "HOTrap_lineIntegralModel", "via": ["statement"]}
-{"parent": "HOTrap.corollary_A_8", "child": "HOTrap_taylorConst", "via": ["statement"]}
-{"parent": "HOTrap.lemma_3_9", "child": "GeomDRSub_cube", "via": ["statement"]}
-{"parent": "HOTrap.lemma_3_9", "child": "HOTrap_CkNear", "via": ["statement"]}
-{"parent": "HOTrap.lemma_3_9", "child": "HOTrap_Unreachable", "via": ["statement"]}
-{"parent": "HOTrap.lemma_3_9", "child": "HOTrap_cubeBoundary", "via": ["statement"]}
-{"parent": "HOTrap.lemma_3_9", "child": "HOTrap_cubeInterior", "via": ["statement"]}
-{"parent": "HOTrap.lemma_3_9", "child": "HOTrap_penalizedModel", "via": ["statement"]}
-{"parent": "HOTrap.lemma_3_9", "child": "HOTrap_projGrad", "via": ["statement"]}
-{"parent": "HOTrap.lemma_4_2", "child": "HOTrap_HolderNear", "via": ["statement"]}
-{"parent": "HOTrap.lemma_4_2", "child": "HOTrap_LineRule", "via": ["statement"]}
-{"parent": "HOTrap.lemma_4_2", "child": "HOTrap_LineRule_IsMeasurable", "via": ["statement"]}
-{"parent": "HOTrap.lemma_4_2", "child": "HOTrap_LineRule_estimate", "via": ["statement"]}
-{"parent": "HOTrap.lemma_4_2", "child": "HOTrap_seedLaw", "via": ["statement"]}
+{"parent": "HOTrap.corollary_A_8", "child": "HOTrap_GradModelBounds", "via": ["solution", "statement"]}
+{"parent": "HOTrap.corollary_A_8", "child": "HOTrap_HolderNear", "via": ["solution", "statement"]}
+{"parent": "HOTrap.corollary_A_8", "child": "HOTrap_IsLagrangeBasis", "via": ["solution", "statement"]}
+{"parent": "HOTrap.corollary_A_8", "child": "HOTrap_IsUnisolvent", "via": ["solution", "statement"]}
+{"parent": "HOTrap.corollary_A_8", "child": "HOTrap_PolyLE", "via": ["solution", "statement"]}
+{"parent": "HOTrap.corollary_A_8", "child": "HOTrap_interpolant", "via": ["solution", "statement"]}
+{"parent": "HOTrap.corollary_A_8", "child": "HOTrap_lineIntegralModel", "via": ["solution", "statement"]}
+{"parent": "HOTrap.corollary_A_8", "child": "HOTrap_taylorConst", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_3_9", "child": "GeomDRSub_cube", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_3_9", "child": "HOTrap_CkNear", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_3_9", "child": "HOTrap_Unreachable", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_3_9", "child": "HOTrap_cubeBoundary", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_3_9", "child": "HOTrap_cubeInterior", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_3_9", "child": "HOTrap_penalizedModel", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_3_9", "child": "HOTrap_projGrad", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_4_2", "child": "HOTrap_HolderNear", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_4_2", "child": "HOTrap_LineRule", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_4_2", "child": "HOTrap_LineRule_IsMeasurable", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_4_2", "child": "HOTrap_LineRule_estimate", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_4_2", "child": "HOTrap_seedLaw", "via": ["solution", "statement"]}
 {"parent": "HOTrap.lemma_A_3", "child": "HOTrap_HolderNear", "via": ["solution", "statement"]}
 {"parent": "HOTrap.lemma_A_3", "child": "HOTrap_taylorConst", "via": ["solution", "statement"]}
 {"parent": "HOTrap.lemma_A_3", "child": "HOTrap_taylorPoly", "via": ["solution", "statement"]}
@@ -11783,11 +11783,11 @@
 {"parent": "HOTrap.lemma_A_4", "child": "HOTrap_interpolant", "via": ["solution", "statement"]}
 {"parent": "HOTrap.lemma_A_4", "child": "HOTrap_polyEval", "via": ["solution", "statement"]}
 {"parent": "HOTrap.lemma_A_4", "child": "HOTrap_taylorConst", "via": ["solution", "statement"]}
-{"parent": "HOTrap.lemma_A_7", "child": "HOTrap_CkNear", "via": ["statement"]}
-{"parent": "HOTrap.lemma_A_7", "child": "HOTrap_PolyLE", "via": ["statement"]}
-{"parent": "HOTrap.lemma_A_7", "child": "HOTrap_lineIntegralModel", "via": ["statement"]}
-{"parent": "HOTrap.proposition_A_5", "child": "HOTrap_HolderNear", "via": ["statement"]}
-{"parent": "HOTrap.proposition_A_5", "child": "HOTrap_LocalReconstruction", "via": ["statement"]}
+{"parent": "HOTrap.lemma_A_7", "child": "HOTrap_CkNear", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_A_7", "child": "HOTrap_PolyLE", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_A_7", "child": "HOTrap_lineIntegralModel", "via": ["solution", "statement"]}
+{"parent": "HOTrap.proposition_A_5", "child": "HOTrap_HolderNear", "via": ["solution", "statement"]}
+{"parent": "HOTrap.proposition_A_5", "child": "HOTrap_LocalReconstruction", "via": ["solution", "statement"]}
 {"parent": "HOTrap.theorem_4_1", "child": "GeomDRSub_cube", "via": ["statement"]}
 {"parent": "HOTrap.theorem_4_1", "child": "HOTrap_BatchAlg", "via": ["statement"]}
 {"parent": "HOTrap.theorem_4_1", "child": "HOTrap_BatchAlg_numQueries", "via": ["statement"]}

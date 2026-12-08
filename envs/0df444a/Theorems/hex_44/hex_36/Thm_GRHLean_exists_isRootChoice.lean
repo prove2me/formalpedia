@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_36.Thm_GRHLean_exists_isRootChoice
 -- name    : GRHLean.exists_isRootChoice
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:24:09.279199+00:00
 -- url     : https://prove2.me/theorems/443668b2-6207-5b54-81bd-c8b8527cff5a

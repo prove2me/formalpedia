@@ -33946,7 +33946,7 @@
 {"parent": "GlobalTheory.T.local_embedding_weil_action_finite_extension", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Z.Sym.Loc.GL.kg_of_det", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_SymmetricPowerTransfer_LocalHermitianForms_NormOneIsCoboundaryUnramifiedQuadratic", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Z.Sym.Loc.GL.kg_of_det", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_SymmetricPowerTransfer_LocalHermitianForms_LatticeProperties_LeftMulMatrixEmbeddingDetEqNorm", "via": ["solution", "statement"]}
-{"parent": "GRHLean.Lift.KummerChart.PairingSide.exists_reaches_deep", "child": "GRHLeanT339", "via": ["statement"]}
+{"parent": "GRHLean.Lift.KummerChart.PairingSide.exists_reaches_deep", "child": "GRHLeanT339", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_StdLatIsOrthoLatticeAndMassProperties", "child": "Formalism_SharpRestriction_GlobalSchurBounds_ThickPlacesCorollaryOfAnyTranslate", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_StdLatIsOrthoLatticeAndMassProperties", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ChartGen", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_StdLatIsOrthoLatticeAndMassProperties", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_CongruenceAtSplitFrobeniusHolds", "via": ["statement"]}
@@ -75603,7 +75603,7 @@
 {"parent": "CrystallineSemistableComparison.ExtensionDiagram.mk_congr", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_CechPairings_DcColSurj", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.ExtensionDiagram.mk_congr", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_CechPairings_MapHComp", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.ExtensionDiagram.mk_congr", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_CechPairings_CechDesc", "via": ["solution", "statement"]}
-{"parent": "GRHLean.Lift.KummerChart.PairingSide.phi_pow_smul_mem_pointsOver", "child": "GRHLeanT339", "via": ["statement"]}
+{"parent": "GRHLean.Lift.KummerChart.PairingSide.phi_pow_smul_mem_pointsOver", "child": "GRHLeanT339", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.AdelicHeis.isLocallyConstant_fin", "child": "GroundTheory_GlobalFields_TateThesis_AdelicCharDual", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.AdelicHeis.isLocallyConstant_fin", "child": "Development_AutomorphicSpectrum_Proofs_MembershipProofs_ThetaDistributionNonzeroAdmissible", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.AdelicHeis.isLocallyConstant_fin", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HilbertNinetyQuotientHomEqIff", "via": ["solution", "statement"]}

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GRHLean.Hall.conj_mu
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:44:34.644807+00:00
 -- url     : https://prove2.me/submissions/f6ff9e46-2d8f-4b37-8a51-b032e0d06808
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.Algebra.Rat

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_20.Thm_GaloisQudits_Review_ccz_conj
 -- name    : GaloisQudits.Review.ccz_conj
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:36.09556+00:00
 -- url     : https://prove2.me/theorems/6120b2f5-e726-59d6-a6fd-b13a28a292bb

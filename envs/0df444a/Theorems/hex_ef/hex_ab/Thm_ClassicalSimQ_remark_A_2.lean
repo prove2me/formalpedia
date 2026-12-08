@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ab.Thm_ClassicalSimQ_remark_A_2
 -- name    : ClassicalSimQ.remark_A_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:20:11.457266+00:00
 -- url     : https://prove2.me/theorems/efab8482-e714-5f8b-9238-ae95b5f4fe27

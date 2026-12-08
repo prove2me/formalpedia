@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_37.Thm_GRHLean_Hall_isSemisimple_of_mu_ne_zero
 -- name    : GRHLean.Hall.isSemisimple_of_mu_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:35:47.468523+00:00
 -- url     : https://prove2.me/theorems/2b37ae73-eded-507c-a3d7-869721672089

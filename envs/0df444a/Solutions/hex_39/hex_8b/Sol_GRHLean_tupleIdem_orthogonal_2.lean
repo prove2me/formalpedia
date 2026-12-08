@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for GRHLean.tupleIdem_orthogonal
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:34:36.189077+00:00
 -- url     : https://prove2.me/submissions/dbe8b842-9410-4710-9d0f-2323ca87b32e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.Algebra.Rat

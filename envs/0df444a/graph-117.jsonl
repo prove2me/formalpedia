@@ -56818,7 +56818,7 @@
 {"parent": "GlobalTheory.Cyc.InvBasis.bound_le", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CyclotomicPowerSeriesAlgHomActionLaws", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Cyc.InvBasis.bound_le", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_MemEurOfTeichmullerSeries", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Cyc.InvBasis.bound_le", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NormPowSubOneOfNotDvd", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanLoc.smul_coe", "child": "Reformulated.AutPerF.CK.smul_coe", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanLoc.smul_coe", "child": "Reformulated.AutPerF.CK.smul_coe", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanLoc.smul_coe", "child": "Formalism_LocalToGlobal_PairingIndexBounds_OrthogonalChartLevels_IsOrthCo", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanLoc.smul_coe", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LocalizationUnimodularCompanionEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KFinExists.exists_kfin", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_PseudoCoefficientSeparation", "via": ["solution", "statement"]}

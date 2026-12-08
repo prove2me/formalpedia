@@ -1,10 +1,8 @@
 -- Prove2me | solution 3 for GRHLean.Data.IsTidy.exists_square_move
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:38:45.726346+00:00
 -- url     : https://prove2.me/submissions/7626c997-5c25-41c9-934f-d6860b34fe28
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.AffineMonoid.UniqueSums

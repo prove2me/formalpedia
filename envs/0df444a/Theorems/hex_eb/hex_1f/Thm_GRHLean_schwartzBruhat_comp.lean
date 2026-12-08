@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_1f.Thm_GRHLean_schwartzBruhat_comp
 -- name    : GRHLean.schwartzBruhat.comp
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:23:38.231167+00:00
 -- url     : https://prove2.me/theorems/eb1fe70f-7af8-5d1b-8765-db4a8dccefcd

@@ -27617,9 +27617,9 @@
 {"parent": "BookProof.ChapterFreeFieldBornSignFiber.signFlip_involutive", "child": "ChapterFreeFieldBorn", "via": ["statement"]}
 {"parent": "BookProof.ChapterFreeFieldBornSignFiber.signFlip_involutive", "child": "ChapterFreeFieldBornSignFiber", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterFreeFieldBornSignFiber.signFlip_involutive", "child": "ChapterFreeFieldBornSignGauge", "via": ["statement"]}
-{"parent": "BookProof.ChapterFreeFieldBornSignFiber.signFlip_one", "child": "ChapterFreeFieldBorn", "via": ["statement"]}
+{"parent": "BookProof.ChapterFreeFieldBornSignFiber.signFlip_one", "child": "ChapterFreeFieldBorn", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterFreeFieldBornSignFiber.signFlip_one", "child": "ChapterFreeFieldBornSignFiber", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterFreeFieldBornSignFiber.signFlip_one", "child": "ChapterFreeFieldBornSignGauge", "via": ["statement"]}
+{"parent": "BookProof.ChapterFreeFieldBornSignFiber.signFlip_one", "child": "ChapterFreeFieldBornSignGauge", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterFreeFieldBornSignGauge.bornMap_signFlip", "child": "ChapterFreeFieldBorn", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterFreeFieldBornSignGauge.bornMap_signFlip", "child": "ChapterFreeFieldBornSignGauge", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterFreeFieldBornSignGauge.signFlip_mem_sphere", "child": "BookProof.ChapterFreeFieldBornSignGauge.signFlip_norm", "via": ["solution"]}

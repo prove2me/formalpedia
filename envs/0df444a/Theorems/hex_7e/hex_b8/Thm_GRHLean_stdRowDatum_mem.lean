@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_b8.Thm_GRHLean_stdRowDatum_mem
 -- name    : GRHLean.stdRowDatum_mem
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:23:25.845005+00:00
 -- url     : https://prove2.me/theorems/7eb8ab91-d52a-52dd-8cc9-ac122a01de94

@@ -1,10 +1,8 @@
 -- Prove2me | solution 3 for GRHLean.exists_inertia_eigenvalues
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:39:05.68148+00:00
 -- url     : https://prove2.me/submissions/1603839a-b662-4aa6-bb6e-0eb665e042e1
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AddConstMap.Basic
 import Mathlib.Algebra.AffineMonoid.Basic

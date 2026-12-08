@@ -29378,7 +29378,7 @@
 {"parent": "Formalism.MainNotions.G.exists_smul_mem_of_mem_span", "child": "Formalism_SharpRestriction_GrowthBounds_IsResidueClassZero", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.exists_smul_mem_of_mem_span", "child": "Formalism_SharpRestriction_GrowthBounds_Joints", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.exists_smul_mem_of_mem_span", "child": "Formalism_SharpRestriction_GrowthBounds_CornerGLContinuity", "via": ["solution", "statement"]}
-{"parent": "GRHLean.Lift.KummerChart.PairingSide.exists_lift_of_mem_liftIdeal", "child": "GRHLeanT339", "via": ["statement"]}
+{"parent": "GRHLean.Lift.KummerChart.PairingSide.exists_lift_of_mem_liftIdeal", "child": "GRHLeanT339", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_ScaledFSHProps_norm_le_rho_a6575bed0833", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PScaledFSHProps", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_ScaledFSHProps_norm_le_rho_a6575bed0833", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsScaledFSHProps", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_ScaledFSHProps_norm_le_rho_a6575bed0833", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_StatementsAntisym", "via": ["solution", "statement"]}

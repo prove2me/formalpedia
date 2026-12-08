@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GRHLean.Lift.rankPart_mulMu_mul_constOne
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:44:41.938283+00:00
 -- url     : https://prove2.me/submissions/526c4d33-4501-4e66-8661-170a1a4e0c0e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.Algebra.Rat

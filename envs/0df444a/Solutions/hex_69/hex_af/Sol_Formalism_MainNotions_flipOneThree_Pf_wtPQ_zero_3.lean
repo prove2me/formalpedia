@@ -1,0 +1,39 @@
+-- Prove2me | solution 3 for Formalism.MainNotions.flipOneThree.Pf.wtPQ_zero
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-08T09:39:36.950738+00:00
+-- url     : https://prove2.me/submissions/68058ae4-ed19-4854-968b-c66b02db84f2
+
+import Definitions.hex_ec.hex_27.Def_Formalism_SharpRestriction_GrowthBounds_HermitianTensor_CloudADef
+import Definitions.hex_17.hex_50.Def_Formalism_SharpRestriction_GrowthBounds_HermitianTensor_CloudIso
+import Definitions.hex_15.hex_dd.Def_Formalism_SharpRestriction_GrowthBounds_HermitianTensor_MemInvariantSectionsTwoWeightIff
+import Definitions.hex_19.hex_8a.Def_Formalism_SharpRestriction_GrowthBounds_HermitianTensor_CcDualWtAnti
+import Definitions.hex_0e.hex_12.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_Tensor
+import Definitions.hex_be.hex_cf.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_LDrowLemmas
+import Definitions.hex_4b.hex_e3.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_LClosedeqLemmas
+import Definitions.hex_de.hex_8f.Def_Formalism_SharpRestriction_GrowthBounds_HermitianTensor_MemInvariantSectionsIffIntegral
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.flipOneThree Formalism.MainNotions.flipOneThree.Pf
+open Formalism.MainNotions.G Formalism.MainNotions.flipOneThree Formalism.CountingSumsFrames Formalism.GradedWeylDivisibility MvPolynomial Formalism.MainNotions.G.LatticeSystems
+theorem solution (m a b : ℕ) : wtPQ m a b 0 = a := by
+  try intros
+  first
+  | rfl
+  | simp
+  | simp_all
+  | (ext; simp_all)
+  | ring
+  | omega
+  | norm_num
+  | decide
+  | grind
+  | aesop
+  | (try unfold wtPQ; first | rfl | simp_all | ring | omega | grind | aesop)

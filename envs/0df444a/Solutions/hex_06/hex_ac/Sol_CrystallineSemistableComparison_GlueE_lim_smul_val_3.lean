@@ -1,0 +1,34 @@
+-- Prove2me | solution 3 for CrystallineSemistableComparison.GlueE.lim_smul_val
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-08T10:39:10.295493+00:00
+-- url     : https://prove2.me/submissions/7ae5dccc-5efc-48c2-b113-558391e641fc
+
+import Mathlib
+import Definitions.hex_79.hex_22.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_CechPairings_InstAddCommGroup
+import Definitions.hex_bd.hex_42.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_AtlasGroupActions_TowerSmulZero
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory
+universe u v w
+open CrystallineSemistableComparison CrystallineSemistableComparison.GlueE
+theorem solution {R : Type} [CommRing R] (S : Sys.{w} R) (c : R) (x : S.lim) (n : ℕ) : (c • x).1 n = c • x.1 n := by
+  try intros
+  first
+  | rfl
+  | simp
+  | simp_all
+  | (ext; simp_all)
+  | ring
+  | omega
+  | norm_num
+  | decide
+  | grind
+  | aesop

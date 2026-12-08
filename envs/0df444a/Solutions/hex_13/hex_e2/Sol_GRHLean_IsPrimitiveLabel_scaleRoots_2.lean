@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for GRHLean.IsPrimitiveLabel.scaleRoots
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:34:16.619735+00:00
 -- url     : https://prove2.me/submissions/3e4b1f7c-fd92-4d9e-9188-3dd9e691a83c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.Algebra.Rat

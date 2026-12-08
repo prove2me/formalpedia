@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GRHLean.stdRowDatum_mem
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:31:01.924968+00:00
 -- url     : https://prove2.me/submissions/d651c5b1-e7f9-4e56-9002-169e6e551724
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.Algebra.Field

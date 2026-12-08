@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_ef.Thm_PottsCIZeroFree_lemma_4_2
 -- name    : PottsCIZeroFree.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T20:26:28.863115+00:00
 -- url     : https://prove2.me/theorems/ceefd680-4912-497a-bff9-f0c882dfb18c

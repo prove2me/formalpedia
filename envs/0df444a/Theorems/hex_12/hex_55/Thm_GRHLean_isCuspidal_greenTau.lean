@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_55.Thm_GRHLean_isCuspidal_greenTau
 -- name    : GRHLean.isCuspidal_greenTau
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:23:29.070681+00:00
 -- url     : https://prove2.me/theorems/1255761f-921b-5167-95eb-7f6176fcdc95

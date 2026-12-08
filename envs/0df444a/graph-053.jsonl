@@ -90677,9 +90677,9 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LocalL2BoundHeightStatement", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_ConvolutionSmoothL2", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LocalL2BoundHeightStatement", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_DiscreteSpectrumKFiniteDecomposition", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LocalL2BoundHeightStatement", "child": "Formalism_HarderNarasimhan_ShiftInvariance", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.BetaLUniq.EigB.coe_smul", "child": "Reformulated.AutPerF.PFlat.coe_smul", "via": ["statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.BetaLUniq.EigB.coe_smul", "child": "Reformulated.AutPerF.PFlat.coe_smul", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.BetaLUniq.EigB.coe_smul", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_BetaUniqueness_EqZeroOfNormLtOne", "via": ["solution", "statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.BetaLUniq.EigB.coe_smul", "child": "Reformulated.AutPerF.tateModule.coe_smul", "via": ["statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.BetaLUniq.EigB.coe_smul", "child": "Reformulated.AutPerF.tateModule.coe_smul", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.BetaLUniq.EigB.coe_smul", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_BetaUniqueness_FlagVectorMemLocalization", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.BetaLUniq.EigB.coe_smul", "child": "Formalism_PeriodIntegrals_BetaLUniq", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.BetaLUniq.EigB.coe_smul", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_BetaUniqueness_Lemmas", "via": ["solution", "statement"]}

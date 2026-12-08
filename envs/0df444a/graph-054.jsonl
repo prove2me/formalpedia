@@ -28906,7 +28906,7 @@
 {"parent": "TFIMPhaseDiagram_Classical_M11L_CH2b2b2", "child": "TFIMPhaseDiagram_Classical_M11L_G_MXCH", "via": ["statement"]}
 {"parent": "GlobalTheory.T.schwartz_double_integral_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchwartzDoubleIntegralExistsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.schwartz_double_integral_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchwartzDoubleIntegralExists", "via": ["solution", "statement"]}
-{"parent": "GRHLean.Lift.KummerChart.JumpLattice.exists_comb_of_jumpMultiplicity_le", "child": "GRHLeanT339", "via": ["statement"]}
+{"parent": "GRHLean.Lift.KummerChart.JumpLattice.exists_comb_of_jumpMultiplicity_le", "child": "GRHLeanT339", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.CWeight.contDiffAt_blockPot", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_SelM", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.CWeight.contDiffAt_blockPot", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_IsClosedSectionBoundary", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.CWeight.contDiffAt_blockPot", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_HasStepCharts", "via": ["solution", "statement"]}

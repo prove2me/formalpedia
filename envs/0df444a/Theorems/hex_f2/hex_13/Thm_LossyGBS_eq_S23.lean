@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_13.Thm_LossyGBS_eq_S23
 -- name    : LossyGBS.eq_S23
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:32:19.260807+00:00
 -- url     : https://prove2.me/theorems/f21337ef-7081-56f1-aef6-dde9232843aa

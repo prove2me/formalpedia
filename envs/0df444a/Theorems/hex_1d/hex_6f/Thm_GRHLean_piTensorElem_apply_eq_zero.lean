@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_6f.Thm_GRHLean_piTensorElem_apply_eq_zero
 -- name    : GRHLean.piTensorElem_apply_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:23:41.186382+00:00
 -- url     : https://prove2.me/theorems/1d6f7dfd-48e1-5a98-8f8b-d897eea28791

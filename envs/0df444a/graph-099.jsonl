@@ -37684,7 +37684,7 @@
 {"parent": "GlobalTheory.MemLoc.ThetaD.toC_injective", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_IsCrisP", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.FamVal.pt_fst", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PhiGenPf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.FamVal.pt_fst", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_HomExtSt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Ex.FamVal.pt_fst", "child": "ReciprocityTheory.ChartRestriction.G.Semi.TorusInj.pt_fst", "via": ["statement"]}
+{"parent": "GlobalTheory.Ex.FamVal.pt_fst", "child": "ReciprocityTheory.ChartRestriction.G.Semi.TorusInj.pt_fst", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.FamVal.pt_fst", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ThetaEmbeddingSectionsBaseChangeAffine", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.FamVal.pt_fst", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsUniqueFamOfReps", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.FamVal.pt_fst", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_FamiliesValuesCorrespond", "via": ["solution", "statement"]}

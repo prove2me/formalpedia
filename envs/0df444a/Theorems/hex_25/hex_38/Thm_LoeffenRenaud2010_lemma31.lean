@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_38.Thm_LoeffenRenaud2010_lemma31
 -- name    : LoeffenRenaud2010.lemma31
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T07:06:47.220693+00:00
 -- url     : https://prove2.me/theorems/2538e213-9da2-5b31-ac8b-98646f8de4ef

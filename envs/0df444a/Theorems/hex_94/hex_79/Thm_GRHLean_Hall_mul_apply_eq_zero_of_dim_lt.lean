@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_79.Thm_GRHLean_Hall_mul_apply_eq_zero_of_dim_lt
 -- name    : GRHLean.Hall.mul_apply_eq_zero_of_dim_lt
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:35:46.509284+00:00
 -- url     : https://prove2.me/theorems/94796761-034a-5d54-ab09-d5917146825d

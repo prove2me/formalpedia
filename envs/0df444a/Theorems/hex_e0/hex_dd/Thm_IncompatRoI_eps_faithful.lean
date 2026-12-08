@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_dd.Thm_IncompatRoI_eps_faithful
 -- name    : IncompatRoI.eps_faithful
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:38:12.037486+00:00
 -- url     : https://prove2.me/theorems/e0dd36f7-e133-5c10-a017-da81d4410d48

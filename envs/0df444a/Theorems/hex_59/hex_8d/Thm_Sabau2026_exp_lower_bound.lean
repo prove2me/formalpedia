@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_8d.Thm_Sabau2026_exp_lower_bound
 -- name    : Sabau2026.exp_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-08T07:30:34.440484+00:00
 -- url     : https://prove2.me/theorems/598d137b-f386-5125-a4cf-44c8ba234d48

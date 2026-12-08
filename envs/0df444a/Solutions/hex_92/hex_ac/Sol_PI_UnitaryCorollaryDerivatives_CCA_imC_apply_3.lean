@@ -1,0 +1,37 @@
+-- Prove2me | solution 3 for PI.UnitaryCorollaryDerivatives.CCA.imC_apply
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-08T10:37:31.53936+00:00
+-- url     : https://prove2.me/submissions/421ebbc2-b46a-4f40-94e7-b672cab3e928
+
+import Definitions.hex_e6.hex_b8.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnipotentCorrectionU1_CoreStar
+import Definitions.hex_44.hex_d9.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_BetaSesquilinearity
+import Definitions.hex_2b.hex_4a.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnipotentCorrectionU1_CompCA
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Matrix
+open scoped ComplexConjugate ContDiff
+noncomputable section
+open PI PI.UnitaryCorollaryDerivatives PI.UnitaryCorollaryDerivatives.CCA
+open Formalism.REAL Formalism.QuantumDeterminants Formalism.FourierDecayAlt Formalism.FourierDecayAlt.B Formalism.FourierDecayAlt.P.BetaSesquilinearity
+attribute [local instance] Matrix.normedAddCommGroup Matrix.normedSpace
+variable {k r : ℕ}
+theorem solution (z : ℂ) : imC z = (z.im : ℂ) := by
+  try intros
+  first
+  | rfl
+  | simp
+  | simp_all
+  | (ext; simp_all)
+  | ring
+  | omega
+  | norm_num
+  | decide
+  | grind
+  | aesop

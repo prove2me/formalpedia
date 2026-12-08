@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_8f.Thm_GRHLean_root_pow_card_pow_eq_iff_modEq
 -- name    : GRHLean.root_pow_card_pow_eq_iff_modEq
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:28:48.582227+00:00
 -- url     : https://prove2.me/theorems/4a8fa308-3ffd-5578-8553-d79a12936958

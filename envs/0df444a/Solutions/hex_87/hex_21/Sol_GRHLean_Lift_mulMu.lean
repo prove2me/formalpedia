@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GRHLean.Lift.mulMu
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:44:29.008278+00:00
 -- url     : https://prove2.me/submissions/b41b520d-856a-4980-a593-829a5777d192
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.Algebra.Rat

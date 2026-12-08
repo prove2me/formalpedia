@@ -3687,7 +3687,7 @@
 {"parent": "GlobalTheory.ContrComb.heis_right", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_CombAtSingleZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HessForm.sesq_apply", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FderivApplyEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HessForm.sesq_apply", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BetaLowerAndSmul", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HessForm.sesq_apply", "child": "GlobalTheory.PeriodChart.sesq_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.HessForm.sesq_apply", "child": "GlobalTheory.PeriodChart.sesq_apply", "via": ["solution", "statement"]}
 {"parent": "PlanckThermal.eq_D6", "child": "PlanckThermal_ChiTilde", "via": ["statement"]}
 {"parent": "PlanckThermal.eq_D6", "child": "PlanckThermal_Basic", "via": ["statement"]}
 {"parent": "GlobalTheory.T.exists_coprime_multiplier_one_sub_norm_congr_zero", "child": "Formalism.MainNotions.G.KapIDef.mem", "via": ["solution", "statement"]}
@@ -9492,7 +9492,7 @@
 {"parent": "Formalism.L2.Col.GFam.Ev.opOn_apply", "child": "Formalism_LocalToGlobal_Columns_FiniteDimensionalForms", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFam.Ev.opOn_apply", "child": "Formalism_LocalToGlobal_Columns_GFamEv", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFam.Ev.opOn_apply", "child": "Formalism_LocalToGlobal_Columns_Record", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Col.GFam.Ev.opOn_apply", "child": "Formalism.L2.Col.GSD.Ev.opOn_apply", "via": ["statement"]}
+{"parent": "Formalism.L2.Col.GFam.Ev.opOn_apply", "child": "Formalism.L2.Col.GSD.Ev.opOn_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.siegel_line_derivative_commutator", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsSquareIntegrableIffMemL2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.siegel_line_derivative_commutator", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MaxCompactConjugate", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.siegel_line_derivative_commutator", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_ConstTermOnMulLeftOfNormalizer", "via": ["solution", "statement"]}
@@ -19738,7 +19738,7 @@
 {"parent": "Formalism.L2.Col.GFamS.Ev.part_apply", "child": "Formalism.ThetaLiftIndependence.ChainScalarLemmas.mem", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFamS.Ev.part_apply", "child": "Formalism_LocalToGlobal_Columns_GFamSEv", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFamS.Ev.part_apply", "child": "Formalism_LocalToGlobal_Columns_GFamSH", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Col.GFamS.Ev.part_apply", "child": "Formalism.L2.Col.GFam.Ev.part_apply", "via": ["statement"]}
+{"parent": "Formalism.L2.Col.GFamS.Ev.part_apply", "child": "Formalism.L2.Col.GFam.Ev.part_apply", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFamS.Ev.part_apply", "child": "Formalism_LocalToGlobal_Columns_GFamEv", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaContractionExtendByZeroDoubleCombination", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SymplOHZeroRight", "via": ["statement"]}
 {"parent": "GlobalTheory.FinPl.GlobImage.image_moves", "child": "Formalism_LocalToGlobal_IndefiniteReal_SubgroupCharExtensionOneApply", "via": ["solution", "statement"]}
@@ -24446,7 +24446,7 @@
 {"parent": "GlobalTheory.GLHaar.isOpenEmbedding_jG", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHaarGLRealPointsDensityDetInv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GLHaar.isOpenEmbedding_jG", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CentralNilGL", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ContrComb.extL_apply", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SymplOHZeroRight", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ContrComb.extL_apply", "child": "Formalism.IndefR.Bridge.ClassPres.extL_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.ContrComb.extL_apply", "child": "Formalism.IndefR.Bridge.ClassPres.extL_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ContrComb.extL_apply", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_CombAtSingleZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.finite_sum_fiber_decomposition", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_FmTools", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.finite_sum_fiber_decomposition", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RelIndexNeZeroOfIsOpen", "via": ["solution", "statement"]}
@@ -24639,7 +24639,7 @@
 {"parent": "P2M_GlobalTheory_LocMod_StepVec___eq_moved_7f710c9403ad", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IndexEquivalenceReduction", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_LocMod_StepVec___eq_moved_7f710c9403ad", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_AllPositions", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevZeroRead.finE_val", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LevZeroRead.finE_val", "child": "GlobalTheory.LevSplit.finE_val", "via": ["statement"]}
+{"parent": "GlobalTheory.LevZeroRead.finE_val", "child": "GlobalTheory.LevSplit.finE_val", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevZeroRead.finE_val", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceLocalGroupElementsJacobiBessel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevZeroRead.finE_val", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LevelHyperspecialTrivialCharacterSplitsOffPlaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevZeroRead.finE_val", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsCombAt", "via": ["solution", "statement"]}
@@ -31334,7 +31334,7 @@
 {"parent": "GlobalTheory.T.mem_lattice_of_rational_mem_completion_all_places", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsAuxiliaryVectorWittDec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.mem_lattice_of_rational_mem_completion_all_places", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdelicPointComponentsAtPlacesLatticesVacua", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.mem_lattice_of_rational_mem_completion_all_places", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemLatticeOfRationalMemCompletionAllPlaces", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Col.GFamS.Ev.emb_apply", "child": "Formalism.L2.Col.GFam.Ev.emb_apply", "via": ["statement"]}
+{"parent": "Formalism.L2.Col.GFamS.Ev.emb_apply", "child": "Formalism.L2.Col.GFam.Ev.emb_apply", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFamS.Ev.emb_apply", "child": "Formalism.MainNotions.G.KapIDef.mem", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFamS.Ev.emb_apply", "child": "Formalism.ThetaLiftIndependence.ChainScalarLemmas.mem", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFamS.Ev.emb_apply", "child": "Formalism_LocalToGlobal_Columns_GFamSEv", "via": ["solution", "statement"]}

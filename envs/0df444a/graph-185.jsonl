@@ -58674,8 +58674,8 @@
 {"parent": "GlobalTheory.FlatCM.HomLat.LieSpan.eigLat_le_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EigenLatticeImageLeSpanAfterBaseChangeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatCM.HomLat.LieSpan.eigLat_le_span", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_IntegralTangentVectorCoordinates", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatCM.HomLat.LieSpan.eigLat_le_span", "child": "GlobalTheory.CompHt.PointOver.act", "via": ["solution", "statement"]}
-{"parent": "QCircuitGrowth.eq_13", "child": "QCircuitGrowth_Gates", "via": ["statement"]}
-{"parent": "QCircuitGrowth.eq_13", "child": "QCircuitGrowth_Discrete", "via": ["statement"]}
+{"parent": "QCircuitGrowth.eq_13", "child": "QCircuitGrowth_Gates", "via": ["solution", "statement"]}
+{"parent": "QCircuitGrowth.eq_13", "child": "QCircuitGrowth_Discrete", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmulNonnegOfShortRuleAnyLevel", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmulNonnegOfShortRule", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k1648", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch10.Exercise103Repair.exercise_10_3_extended_logarithmic_moment", "child": "Kyprianou_Ch10_Core03", "via": ["solution", "statement"]}
@@ -69315,8 +69315,8 @@
 {"parent": "GlobalTheory.CompanionTheory.RankinTestVector.test_vector_hecke_sum", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NewformMultiplicityOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RankinTestVector.test_vector_hecke_sum", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerRightTranslation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RankinTestVector.test_vector_hecke_sum", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerLinearity", "via": ["solution", "statement"]}
-{"parent": "QCircuitGrowth.sec3_dimB_monotone", "child": "QCircuitGrowth_Gates", "via": ["statement"]}
-{"parent": "QCircuitGrowth.sec3_dimB_monotone", "child": "QCircuitGrowth_Dimension", "via": ["statement"]}
+{"parent": "QCircuitGrowth.sec3_dimB_monotone", "child": "QCircuitGrowth_Gates", "via": ["solution", "statement"]}
+{"parent": "QCircuitGrowth.sec3_dimB_monotone", "child": "QCircuitGrowth_Dimension", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_SymplecticGSp4_RgAdjConj", "child": "GroundTheory.Global.infiniteAdeleInl_snd", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_SymplecticGSp4_RgAdjConj", "child": "GroundTheory.Global.IdeleGroup.infiniteProj_infiniteEmbedding", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_SymplecticGSp4_RgAdjConj", "child": "P2M_GroundTheory_ProfCoh_galUnits___apply_5e27268f2c21", "via": ["statement"]}

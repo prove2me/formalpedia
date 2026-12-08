@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_87.Thm_HOTrap_lemma_4_2
 -- name    : HOTrap.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T00:48:16.85802+00:00
 -- url     : https://prove2.me/theorems/b5878321-95b3-4ce1-8fe7-d2dd4c094b55

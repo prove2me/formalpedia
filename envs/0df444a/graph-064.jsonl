@@ -65422,7 +65422,7 @@
 {"parent": "Formalism.L2.Th1.B.KFin.norm_coe", "child": "Formalism_LocalToGlobal_TorsionIntegrality_FrobeniusFibreCurves_LogarithmicSubstitution_LatticePointInKernelSubgroup", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.B.KFin.norm_coe", "child": "Formalism_LocalToGlobal_TorsionIntegrality_FrobeniusFibreCurves_FinalJ", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.B.KFin.norm_coe", "child": "Formalism_LocalToGlobal_TorsionIntegrality_FrobeniusFibreCurves_StatementK", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Th1.B.KFin.norm_coe", "child": "Formalism.L2.Th1.D.FAux.norm_coe", "via": ["statement"]}
+{"parent": "Formalism.L2.Th1.B.KFin.norm_coe", "child": "Formalism.L2.Th1.D.FAux.norm_coe", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.B.KFin.norm_coe", "child": "Formalism_EllipticTorsion_FormalGroupPointsNoTorsion", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.B.KFin.norm_coe", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_GoodModelLattice", "via": ["solution", "statement"]}
 {"parent": "ClassNumberFormula.sum_chi_multiplicative", "child": "ClassNumberFormula_Kronecker", "via": ["solution", "statement"]}

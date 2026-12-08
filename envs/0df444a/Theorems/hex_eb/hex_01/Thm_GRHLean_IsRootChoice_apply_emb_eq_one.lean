@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_01.Thm_GRHLean_IsRootChoice_apply_emb_eq_one
 -- name    : GRHLean.IsRootChoice.apply_emb_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:23:47.213578+00:00
 -- url     : https://prove2.me/theorems/eb019705-6b82-59d3-95f8-9b7463acb4e3

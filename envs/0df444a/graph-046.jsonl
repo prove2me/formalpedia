@@ -64620,7 +64620,7 @@
 {"parent": "SemilocalAdicCompletion", "child": "AdicCompletionRingFunctoriality", "via": ["statement"]}
 {"parent": "Seminorm.exists_inner_le_of_apply", "child": "BasicResults_JohnIngredients", "via": ["solution", "statement"]}
 {"parent": "SemisimpleQFT.corollary_2_12", "child": "SemisimpleQFT_Fourier", "via": ["statement"]}
-{"parent": "SemisimpleQFT.corollary_4_21", "child": "SemisimpleQFT_Diagram", "via": ["statement"]}
+{"parent": "SemisimpleQFT.corollary_4_21", "child": "SemisimpleQFT_Diagram", "via": ["solution", "statement"]}
 {"parent": "SemisimpleQFT.corollary_4_24", "child": "SemisimpleQFT_Diagram", "via": ["statement"]}
 {"parent": "SemisimpleQFT.corollary_4_25", "child": "SemisimpleQFT_Diagram", "via": ["statement"]}
 {"parent": "SemisimpleQFT.lemma_2_13", "child": "SemisimpleQFT_Fourier", "via": ["statement"]}

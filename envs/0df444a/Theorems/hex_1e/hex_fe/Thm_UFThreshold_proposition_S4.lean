@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_fe.Thm_UFThreshold_proposition_S4
 -- name    : UFThreshold.proposition_S4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T10:08:46.557485+00:00
 -- url     : https://prove2.me/theorems/1efe4d92-9000-5ab7-91d0-b10714b177bd

@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for GRHLean.exists_isRootChoice_GL
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-08T07:34:27.282009+00:00
 -- url     : https://prove2.me/submissions/90afb791-18bb-4887-922d-da024f801f87
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.AffineMonoid.Basic
 import Mathlib.Algebra.Algebra.Rat

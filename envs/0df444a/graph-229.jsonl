@@ -90293,7 +90293,7 @@
 {"parent": "Formalism.L2.Col.GFam.Ev.evAt_apply", "child": "Formalism_LocalToGlobal_Columns_FiniteDimensionalForms", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFam.Ev.evAt_apply", "child": "Formalism_LocalToGlobal_Columns_GFamEv", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFam.Ev.evAt_apply", "child": "Formalism_LocalToGlobal_Columns_Record", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Col.GFam.Ev.evAt_apply", "child": "Formalism.L2.Col.GSD.Ev.evAt_apply", "via": ["statement"]}
+{"parent": "Formalism.L2.Col.GFam.Ev.evAt_apply", "child": "Formalism.L2.Col.GSD.Ev.evAt_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.CombProof.comb_zero_left", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceSchwartzBruhatActsAsSupportedCombinati", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.CombProof.comb_zero_left", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_IsSelfDualCLatFrame", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.CombProof.comb_zero_left", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsNatMulSplitHalfLatticeCoordinatesIntegral", "via": ["solution", "statement"]}

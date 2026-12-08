@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_97.Thm_GRHLean_exists_pow_card_pow_eq_of_root
 -- name    : GRHLean.exists_pow_card_pow_eq_of_root
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:24:09.283773+00:00
 -- url     : https://prove2.me/theorems/a99723aa-f202-577f-97b8-6cfb0cfff1d3

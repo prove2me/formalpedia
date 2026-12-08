@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_be.Thm_GRHLean_Hall_conj_mu
 -- name    : GRHLean.Hall.conj_mu
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:30:00.480477+00:00
 -- url     : https://prove2.me/theorems/a9be6c74-949f-5907-810b-b9f94248f3e8

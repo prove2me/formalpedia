@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_cb.Thm_GRHLean_aroots_pow_eq_frobenius_orbit
 -- name    : GRHLean.aroots_pow_eq_frobenius_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:23:37.038469+00:00
 -- url     : https://prove2.me/theorems/47cb996a-7b3c-5f24-9c5d-6fb16f8dd76a

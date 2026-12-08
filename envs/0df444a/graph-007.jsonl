@@ -67557,7 +67557,7 @@
 {"parent": "FiniteMagmaE677.exists_idempotent_of_card_seven", "child": "FiniteMagmaE677", "via": ["solution", "statement"]}
 {"parent": "FiniteMagmaE677.exists_minimal_counterexample_normal_form", "child": "FiniteMagmaE677", "via": ["solution", "statement"]}
 {"parent": "FiniteMagmaE677.exists_rows_ne_of_congruence_q_ne", "child": "FiniteMagmaE677", "via": ["solution", "statement"]}
-{"parent": "FiniteMagmaE677.finite_counterexample", "child": "FiniteMagmaE677", "via": ["statement"]}
+{"parent": "FiniteMagmaE677.finite_counterexample", "child": "FiniteMagmaE677", "via": ["solution", "statement"]}
 {"parent": "FiniteMagmaE677.fixer_candidate_predecessor", "child": "FiniteMagmaE677", "via": ["solution", "statement"]}
 {"parent": "FiniteMagmaE677.fixer_candidate_predecessor", "child": "FiniteMagmaE677.left_bijective", "via": ["solution", "statement"]}
 {"parent": "FiniteMagmaE677.fixer_exists", "child": "FiniteMagmaE677", "via": ["statement"]}

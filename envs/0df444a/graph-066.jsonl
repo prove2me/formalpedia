@@ -63,7 +63,7 @@
 {"parent": "GlobalTheory.CMVal.LatBound.integral_of_mem_hatO", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDenominatorOfAdelicLattice", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CMVal.LatBound.integral_of_mem_hatO", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteRingClassGroupOfConductorNeZero", "via": ["solution", "statement"]}
 {"parent": "PI.NRL.smul_coe", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_NormRepresentationLift_ExistsMulEqOneAddSmulOfRowsGe", "via": ["solution", "statement"]}
-{"parent": "PI.NRL.smul_coe", "child": "Reformulated.AutPerF.CK.smul_coe", "via": ["statement"]}
+{"parent": "PI.NRL.smul_coe", "child": "Reformulated.AutPerF.CK.smul_coe", "via": ["solution", "statement"]}
 {"parent": "PI.NRL.smul_coe", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_NormRepresentationLift_ActsByFrameAct", "via": ["solution", "statement"]}
 {"parent": "PI.NRL.smul_coe", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_IsPrimitiveSub", "via": ["solution", "statement"]}
 {"parent": "PI.NRL.smul_coe", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_NormRepresentationLift_TvMapApply", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_a4.Thm_GRHLean_Hall_isUnit_constOne
 -- name    : GRHLean.Hall.isUnit_constOne
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:30:00.920253+00:00
 -- url     : https://prove2.me/theorems/97a4615b-e077-5a3b-a6b1-c87a591ba722

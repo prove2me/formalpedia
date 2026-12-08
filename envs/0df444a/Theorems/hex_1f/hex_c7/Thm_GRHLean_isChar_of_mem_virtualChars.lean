@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_c7.Thm_GRHLean_isChar_of_mem_virtualChars
 -- name    : GRHLean.isChar_of_mem_virtualChars
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:23:37.440957+00:00
 -- url     : https://prove2.me/theorems/1fc7c86b-5b90-52db-99aa-59f7b4caed3e

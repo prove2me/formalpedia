@@ -42415,7 +42415,7 @@
 {"parent": "GarrettFA.isQuasiComplete_pointwiseConvergenceCLM", "child": "GarrettFA_IsLFSpace", "via": ["solution", "statement"]}
 {"parent": "GarrettFA.isQuasiComplete_pointwiseConvergenceCLM", "child": "GarrettFA_IsQuasiComplete", "via": ["solution", "statement"]}
 {"parent": "GarrettFA.isQuasiComplete_submodule_of_isClosed", "child": "GarrettFA_IsQuasiComplete", "via": ["solution", "statement"]}
-{"parent": "GarrettFA.isQuasiComplete_testFunction", "child": "GarrettFA_IsQuasiComplete", "via": ["statement"]}
+{"parent": "GarrettFA.isQuasiComplete_testFunction", "child": "GarrettFA_IsQuasiComplete", "via": ["solution", "statement"]}
 {"parent": "GarrettFA.isQuasiComplete_weakDual", "child": "GarrettFA.banach_steinhaus", "via": ["solution"]}
 {"parent": "GarrettFA.isQuasiComplete_weakDual", "child": "GarrettFA_IsFrechetSpace", "via": ["solution", "statement"]}
 {"parent": "GarrettFA.isQuasiComplete_weakDual", "child": "GarrettFA_IsLFSpace", "via": ["solution", "statement"]}

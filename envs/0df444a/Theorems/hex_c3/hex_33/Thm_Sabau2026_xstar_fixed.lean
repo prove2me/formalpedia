@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_33.Thm_Sabau2026_xstar_fixed
 -- name    : Sabau2026.xstar_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-08T07:28:58.848295+00:00
 -- url     : https://prove2.me/theorems/c333bd46-cb38-5c6d-9618-2c5c437068b6

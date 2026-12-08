@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_12.Thm_RGC_two_lift_charpoly_of_signing
 -- name    : RGC.two_lift_charpoly_of_signing
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-07T17:41:35.027206+00:00
 -- url     : https://prove2.me/theorems/c012025f-73b9-5dd8-b005-6deb027cb1eb

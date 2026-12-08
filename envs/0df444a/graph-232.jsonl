@@ -57876,7 +57876,7 @@
 {"parent": "GlobalTheory.EqCovol.SameSpace.embGL_val", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CramerMemAdelicCompletionOfElementSet", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EqCovol.SameSpace.embGL_val", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsotropicIndefiniteSelfDualTraceFormStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EqCovol.SameSpace.embGL_val", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemFullLevelGroupIffCongruenceLcmStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EqCovol.SameSpace.embGL_val", "child": "GlobalTheory.FiniteCovolume.embGL_val", "via": ["statement"]}
+{"parent": "GlobalTheory.EqCovol.SameSpace.embGL_val", "child": "GlobalTheory.FiniteCovolume.embGL_val", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EqCovol.SameSpace.embGL_val", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsAdelicMatrix", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConfigAThetaIntegralEqualStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConfigAThetaIntegralEqualStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConfigAThetaIntegralEqual", "via": ["statement"]}
@@ -89535,10 +89535,10 @@
 {"parent": "GlobalTheory.FlagFibre.reindex_conj_glue", "child": "GlobalTheory.IsSymplecticBasis.reindex", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagFibre.reindex_conj_glue", "child": "GlobalTheory.GlueTwoLB.glue", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagFibre.reindex_conj_glue", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LeadingMinorFlagDensityGlueLowerUnitriangular", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Col.GFamS.Ev.opOn_apply", "child": "Formalism.L2.Col.GSD.Ev.opOn_apply", "via": ["statement"]}
+{"parent": "Formalism.L2.Col.GFamS.Ev.opOn_apply", "child": "Formalism.L2.Col.GSD.Ev.opOn_apply", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFamS.Ev.opOn_apply", "child": "Formalism_LocalToGlobal_Columns_GFamEv", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFamS.Ev.opOn_apply", "child": "Formalism_LocalToGlobal_Columns_GFamSEv", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Col.GFamS.Ev.opOn_apply", "child": "Formalism.L2.Col.GFam.Ev.opOn_apply", "via": ["statement"]}
+{"parent": "Formalism.L2.Col.GFamS.Ev.opOn_apply", "child": "Formalism.L2.Col.GFam.Ev.opOn_apply", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GFamS.Ev.opOn_apply", "child": "Formalism_LocalToGlobal_Columns_GFamSH", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GSD.Ev.ev_injective", "child": "Formalism_LocalToGlobal_Columns_TiedValRat", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.GSD.Ev.ev_injective", "child": "Formalism_LocalToGlobal_Columns_TiedVal", "via": ["solution", "statement"]}

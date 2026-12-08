@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_69.Thm_LoeffenRenaud2010_Bridges_positive_volterra_solution_log_convex
 -- name    : LoeffenRenaud2010.Bridges.positive_volterra_solution_log_convex
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-08T07:31:56.78774+00:00
 -- url     : https://prove2.me/theorems/15698998-44b9-5066-9c71-a29990bff14a

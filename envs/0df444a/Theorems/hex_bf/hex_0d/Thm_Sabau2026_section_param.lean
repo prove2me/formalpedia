@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_0d.Thm_Sabau2026_section_param
 -- name    : Sabau2026.section_param
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-08T07:30:22.527681+00:00
 -- url     : https://prove2.me/theorems/bf0d25fe-12ff-5276-8fda-0a21fafb1a46

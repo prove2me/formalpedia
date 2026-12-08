@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_c1.Thm_GRHLean_isPartner_stdRowDatum_stdColDatum
 -- name    : GRHLean.isPartner_stdRowDatum_stdColDatum
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:23:38.919519+00:00
 -- url     : https://prove2.me/theorems/d9c1a2fd-5f82-5741-82e1-dd0bde293618

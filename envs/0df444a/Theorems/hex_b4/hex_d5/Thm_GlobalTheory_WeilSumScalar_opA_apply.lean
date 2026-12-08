@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d5.Thm_GlobalTheory_WeilSumScalar_opA_apply
 -- name    : GlobalTheory.WeilSumScalar.opA_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:44:10.869959+00:00
 -- url     : https://prove2.me/theorems/b4d5d92f-2ff3-58e2-a13c-fbfef022f91b

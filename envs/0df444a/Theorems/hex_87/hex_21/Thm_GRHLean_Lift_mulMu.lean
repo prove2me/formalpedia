@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_21.Thm_GRHLean_Lift_mulMu
 -- name    : GRHLean.Lift.mulMu
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-08T07:24:08.586807+00:00
 -- url     : https://prove2.me/theorems/8721b6ce-01b2-52f8-9118-dc40df2bc8dc

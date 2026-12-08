@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_b2.Thm_LoeffenRenaud2010_appendix_deficit
 -- name    : LoeffenRenaud2010.appendix_deficit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T07:10:29.902689+00:00
 -- url     : https://prove2.me/theorems/00b2f524-1299-5d0a-b7ca-09cc27f1134e

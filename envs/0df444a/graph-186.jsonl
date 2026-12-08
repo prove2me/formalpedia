@@ -11896,7 +11896,7 @@
 {"parent": "GlobalTheory.T.localFrames_movedTerm_unitriangular_change", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsDatumOfTwoCongruentFramesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.localFrames_movedTerm_unitriangular_change", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RationalUnitriangularFrameChangeLocalScalings", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.localFrames_movedTerm_unitriangular_change", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_NGData", "via": ["solution", "statement"]}
-{"parent": "ClassicalSimQ.remark_A_2", "child": "ClassicalSimQ_Sim", "via": ["statement"]}
+{"parent": "ClassicalSimQ.remark_A_2", "child": "ClassicalSimQ_Sim", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Global.Quadratic.LFunction_kronecker_one_pos", "child": "GroundTheory_GlobalFields_Artin_Regular", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Global.Quadratic.LFunction_kronecker_one_pos", "child": "GroundTheory_GlobalFields_AnalyticClassNumber_Quadratic", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Global.Quadratic.LFunction_kronecker_one_pos", "child": "GroundTheory_GlobalFields_Artin_OneDimExistence", "via": ["solution", "statement"]}
