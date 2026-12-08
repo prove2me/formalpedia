@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_7d.Thm_GlobalTheory_CosDualStep_coset_equation_mul_right_congruent_one_mod_depthIdeal
 -- name    : GlobalTheory.CosDualStep.coset_equation_mul_right_congruent_one_mod_depthIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:34:03.518979+00:00
 -- url     : https://prove2.me/theorems/367da87c-48fa-53b6-bf22-e8fb0b095143

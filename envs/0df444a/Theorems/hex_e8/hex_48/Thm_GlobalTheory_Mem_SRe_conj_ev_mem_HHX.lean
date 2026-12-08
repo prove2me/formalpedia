@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_48.Thm_GlobalTheory_Mem_SRe_conj_ev_mem_HHX
 -- name    : GlobalTheory.Mem.SRe.conj_ev_mem_HHX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:21:02.024592+00:00
 -- url     : https://prove2.me/theorems/e848f2b4-da90-524b-a27a-fe7daaf352a2

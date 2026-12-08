@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_1c.Thm_GlobalTheory_Unf_MajLoc_maj_add_le
 -- name    : GlobalTheory.Unf.MajLoc.maj_add_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:39:05.813876+00:00
 -- url     : https://prove2.me/theorems/821c5d66-496d-5d59-8e63-82a5087484d6

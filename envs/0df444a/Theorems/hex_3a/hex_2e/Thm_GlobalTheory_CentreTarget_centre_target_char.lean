@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_2e.Thm_GlobalTheory_CentreTarget_centre_target_char
 -- name    : GlobalTheory.CentreTarget.centre_target_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:22:41.817536+00:00
 -- url     : https://prove2.me/theorems/3a2e098b-4376-5e19-86f5-33637b503b86

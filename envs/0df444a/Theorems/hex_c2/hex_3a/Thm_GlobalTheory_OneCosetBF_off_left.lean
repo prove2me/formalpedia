@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_3a.Thm_GlobalTheory_OneCosetBF_off_left
 -- name    : GlobalTheory.OneCosetBF.off_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:05:17.136926+00:00
 -- url     : https://prove2.me/theorems/c23af448-dfb5-5d40-9a9d-941c2e4f7626

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ec.Thm_GlobalTheory_T_smooth_cutoff_translate_contDiff
 -- name    : GlobalTheory.T.smooth_cutoff_translate_contDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:48:09.628835+00:00
 -- url     : https://prove2.me/theorems/3eec587a-cf99-524c-90ae-e957525a8945

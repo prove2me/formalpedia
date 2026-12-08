@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_08.Thm_GlobalTheory_FinPl_SplitPt_mem_intAf_iff
 -- name    : GlobalTheory.FinPl.SplitPt.mem_intAf_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:29:00.357341+00:00
 -- url     : https://prove2.me/theorems/1f0891f0-b2e3-51f6-9763-0cc03cbccaac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d5.Thm_PositivityTheory_Rg_Rsw_L_LWMaj_sobK_dRho_le
 -- name    : PositivityTheory.Rg.Rsw.L.LWMaj.sobK_dRho_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:27:42.699277+00:00
 -- url     : https://prove2.me/theorems/15d509de-5d39-522b-a30b-8d5bbc525085

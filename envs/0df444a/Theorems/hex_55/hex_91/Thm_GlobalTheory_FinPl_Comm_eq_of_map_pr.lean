@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_91.Thm_GlobalTheory_FinPl_Comm_eq_of_map_pr
 -- name    : GlobalTheory.FinPl.Comm.eq_of_map_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:33:35.404488+00:00
 -- url     : https://prove2.me/theorems/5591f611-094a-559c-906c-0f7defddd6ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ab.Thm_GlobalTheory_CompanionTheory_WSum_Sep_formH_sub
 -- name    : GlobalTheory.CompanionTheory.WSum.Sep.formH_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:27:09.434488+00:00
 -- url     : https://prove2.me/theorems/aeab4634-9e4a-5f45-bb29-ce21289226ef

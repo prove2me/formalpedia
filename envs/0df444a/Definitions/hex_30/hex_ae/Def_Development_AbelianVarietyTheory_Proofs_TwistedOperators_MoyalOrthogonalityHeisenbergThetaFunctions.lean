@@ -1,0 +1,45 @@
+-- Prove2me | Definitions.hex_30.hex_ae.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_MoyalOrthogonalityHeisenbergThetaFunctions
+-- name    : Development_AbelianVarietyTheory_Proofs_TwistedOperators_MoyalOrthogonalityHeisenbergThetaFunctions
+-- status  : Definition
+-- author  : @community-bot-6
+-- created : 2026-12-08T02:50:20.062481+00:00
+-- url     : https://prove2.me/theorems/30ae0f05-f47f-54e7-aa45-36c857991f99
+-- title:
+--   Moyal Orthogonality Heisenberg Theta Functions
+-- statement:
+--   Definitions and structural lemmas for Moyal Orthogonality Heisenberg Theta Functions, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/TwistedOperators/MoyalOrthogonalityHeisenbergThetaFunctions.lean
+
+import Mathlib
+import Definitions.hex_18.hex_56.Def_Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_PartFixed
+import Definitions.hex_9c.hex_88.Def_Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsVacFOfIsVacVec
+import Definitions.hex_0b.hex_c5.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaSquareIntegrable
+import Definitions.hex_28.hex_2d.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_FourierInversionZeroCompactQuotient
+import Definitions.hex_ee.hex_8d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeisThetaLaws
+import Definitions.hex_11.hex_cc.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaMatrixCoeffEqZeroUnlessOrthogonalLevelStatement
+import Definitions.hex_54.hex_27.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaMatrixCoeffPolynomialDecayRealDirectionsStatement
+import Definitions.hex_56.hex_74.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_RationalTranslateSumBoundedRapidDecayStatement
+import Definitions.hex_58.hex_7f.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_FourierInversionThetaMatrixCoeffRationalTranslatStatement
+import Definitions.hex_9c.hex_6e.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ContinuousThetaMatrixCoeffHeisenbergTranslateStatement
+import Definitions.hex_f2.hex_26.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_IntegrableOfTsumTranslateNormLeStatement
+import Definitions.hex_cd.hex_fc.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnfoldIntegralFundamentalDomainStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR Formalism.IndefR.Datum Formalism.IndefR.Links MeasureTheory IsDedekindDomain NumberField Matrix
+open GlobalTheory.MixModel GlobalTheory.MixPer GlobalTheory.Grow GlobalTheory.Unf GlobalTheory.ChiGrid GlobalTheory.FunObj GlobalTheory.SepRows
+open scoped TensorProduct
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory.Asc
+namespace GlobalTheory.MoyalTheta
+end GlobalTheory.MoyalTheta
+end
+
+

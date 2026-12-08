@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_14.Thm_GlobalTheory_Core_Rk_SchwInj_eq_zero_of_sch_eq_zero
 -- name    : GlobalTheory.Core.Rk.SchwInj.eq_zero_of_sch_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:56:40.816953+00:00
 -- url     : https://prove2.me/theorems/0b14305f-d7c6-59a0-81c1-77bb52538da3

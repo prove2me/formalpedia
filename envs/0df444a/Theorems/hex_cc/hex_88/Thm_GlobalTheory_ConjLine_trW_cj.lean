@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_88.Thm_GlobalTheory_ConjLine_trW_cj
 -- name    : GlobalTheory.ConjLine.trW_cj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:25:41.854413+00:00
 -- url     : https://prove2.me/theorems/cc88987a-0913-523c-90f7-f2b34512afc8

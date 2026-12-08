@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_b9.Thm_GlobalTheory_FockTransl_conjMono_single_one
 -- name    : GlobalTheory.FockTransl.conjMono_single_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:33:09.497999+00:00
 -- url     : https://prove2.me/theorems/a7b9d769-7083-5052-89fd-a13f6bc6be71

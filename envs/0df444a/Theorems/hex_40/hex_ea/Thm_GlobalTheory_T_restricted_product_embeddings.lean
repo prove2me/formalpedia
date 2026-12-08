@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ea.Thm_GlobalTheory_T_restricted_product_embeddings
 -- name    : GlobalTheory.T.restricted_product_embeddings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:52:08.895483+00:00
 -- url     : https://prove2.me/theorems/40ea8272-89e7-580c-a2f2-1f2817a26020

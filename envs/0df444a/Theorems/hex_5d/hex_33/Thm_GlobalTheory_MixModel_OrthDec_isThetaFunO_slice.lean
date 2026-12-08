@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_33.Thm_GlobalTheory_MixModel_OrthDec_isThetaFunO_slice
 -- name    : GlobalTheory.MixModel.OrthDec.isThetaFunO_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:32:06.224785+00:00
 -- url     : https://prove2.me/theorems/5d33288f-0287-57e3-86f5-9f194ef974a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_fb.Thm_GlobalTheory_T_integral_unitaryAdelic_eq_sum_finiteCosets_realIntegrals
 -- name    : GlobalTheory.T.integral_unitaryAdelic_eq_sum_finiteCosets_realIntegrals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:43:13.353922+00:00
 -- url     : https://prove2.me/theorems/28fb67f6-3a22-51be-a48c-c098ac5a1e43

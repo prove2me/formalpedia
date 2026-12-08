@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_cc.Thm_GlobalTheory_Core_SBesLevi_rat_mulVec
 -- name    : GlobalTheory.Core.SBesLevi.rat_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:42:51.800335+00:00
 -- url     : https://prove2.me/theorems/37cc54cc-df64-5b9c-afd6-94e1212a51ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_fc.Thm_GlobalTheory_FlagFibre_lminor_pos_of_posDef
 -- name    : GlobalTheory.FlagFibre.lminor_pos_of_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:34:06.200488+00:00
 -- url     : https://prove2.me/theorems/68fcde63-946c-5fce-9d06-b7bb8f94a407

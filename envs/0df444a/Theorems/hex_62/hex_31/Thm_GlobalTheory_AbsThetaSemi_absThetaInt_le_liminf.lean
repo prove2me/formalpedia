@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_31.Thm_GlobalTheory_AbsThetaSemi_absThetaInt_le_liminf
 -- name    : GlobalTheory.AbsThetaSemi.absThetaInt_le_liminf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:22:08.129538+00:00
 -- url     : https://prove2.me/theorems/62314e27-baba-5074-856d-2b2c609e2aa5

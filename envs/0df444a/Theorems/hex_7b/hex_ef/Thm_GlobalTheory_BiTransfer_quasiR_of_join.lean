@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ef.Thm_GlobalTheory_BiTransfer_quasiR_of_join
 -- name    : GlobalTheory.BiTransfer.quasiR_of_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:03:11.410798+00:00
 -- url     : https://prove2.me/theorems/7bef4d40-4804-5519-b088-b831c46eef3a

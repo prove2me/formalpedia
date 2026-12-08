@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d6.Thm_GlobalTheory_T_mem_closure_heckeSplitCongruence_of_finPart_one
 -- name    : GlobalTheory.T.mem_closure_heckeSplitCongruence_of_finPart_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:44:14.215727+00:00
 -- url     : https://prove2.me/theorems/44d6420f-1b4e-5ab5-bb7d-f35a43263212

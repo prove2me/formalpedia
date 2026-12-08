@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_f5.Thm_GlobalTheory_ThetaTransform_RealSchwartz_continuous_of_bdd_partials
 -- name    : GlobalTheory.ThetaTransform.RealSchwartz.continuous_of_bdd_partials
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:41:35.996068+00:00
 -- url     : https://prove2.me/theorems/90f58bcc-ca53-5fb6-bfb0-7dbec16103ac

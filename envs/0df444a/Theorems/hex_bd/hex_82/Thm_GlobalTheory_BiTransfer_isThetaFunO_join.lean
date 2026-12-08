@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_82.Thm_GlobalTheory_BiTransfer_isThetaFunO_join
 -- name    : GlobalTheory.BiTransfer.isThetaFunO_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:06:10.022104+00:00
 -- url     : https://prove2.me/theorems/bd823404-e1b6-5f37-a888-2d300002f1a5

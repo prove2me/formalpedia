@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_9f.Thm_GlobalTheory_UnitaryEmbeddingGroup_fix_ker
 -- name    : GlobalTheory.UnitaryEmbeddingGroup.fix_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:18:17.669152+00:00
 -- url     : https://prove2.me/theorems/759fb650-420b-5c58-ab10-1d70d6d68d1d

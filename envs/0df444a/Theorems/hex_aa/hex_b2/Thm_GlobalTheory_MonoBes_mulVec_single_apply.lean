@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_b2.Thm_GlobalTheory_MonoBes_mulVec_single_apply
 -- name    : GlobalTheory.MonoBes.mulVec_single_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:24:52.843606+00:00
 -- url     : https://prove2.me/theorems/aab222ff-aec2-5db8-9e52-ecbd374a072d

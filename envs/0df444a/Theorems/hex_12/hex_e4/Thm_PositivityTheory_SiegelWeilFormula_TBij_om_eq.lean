@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_e4.Thm_PositivityTheory_SiegelWeilFormula_TBij_om_eq
 -- name    : PositivityTheory.SiegelWeilFormula.TBij.om_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:10:42.824921+00:00
 -- url     : https://prove2.me/theorems/12e4aeba-43e7-5292-a996-5eb01b208f8c

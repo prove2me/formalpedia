@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_99.Thm_GlobalTheory_T_local_embedding_range_characterization
 -- name    : GlobalTheory.T.local_embedding_range_characterization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:00:29.713657+00:00
 -- url     : https://prove2.me/theorems/09992e78-8369-5779-b28b-bd08627daf02

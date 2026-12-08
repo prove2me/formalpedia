@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_01.Thm_GlobalTheory_T_besselCharacter_localElement_eq_simpleEntrySum
 -- name    : GlobalTheory.T.besselCharacter_localElement_eq_simpleEntrySum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:27:04.347696+00:00
 -- url     : https://prove2.me/theorems/170167f6-2e37-5906-8a07-f0e635551b3a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_41.Thm_GlobalTheory_ConjWeil_weil_conjTarget
 -- name    : GlobalTheory.ConjWeil.weil_conjTarget
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:02:05.321837+00:00
 -- url     : https://prove2.me/theorems/9f41a149-06f3-5172-8634-942892775570

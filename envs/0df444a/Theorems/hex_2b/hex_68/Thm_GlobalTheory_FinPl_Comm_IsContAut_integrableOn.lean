@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_68.Thm_GlobalTheory_FinPl_Comm_IsContAut_integrableOn
 -- name    : GlobalTheory.FinPl.Comm.IsContAut.integrableOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:36:18.250528+00:00
 -- url     : https://prove2.me/theorems/2b6821a0-6451-5c62-9429-ee9981c94f76

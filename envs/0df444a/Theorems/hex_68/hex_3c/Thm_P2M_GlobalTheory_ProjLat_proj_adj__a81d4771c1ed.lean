@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_3c.Thm_P2M_GlobalTheory_ProjLat_proj_adj__a81d4771c1ed
 -- name    : P2M_GlobalTheory_ProjLat_proj_adj__a81d4771c1ed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:07:04.135024+00:00
 -- url     : https://prove2.me/theorems/683cbee0-5d76-590d-9511-24ecaffb3a5e

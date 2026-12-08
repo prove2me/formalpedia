@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ae.Thm_GlobalTheory_Unf_flagUnipotent_anisotropic_projection_eq_one
 -- name    : GlobalTheory.Unf.flagUnipotent_anisotropic_projection_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:04:39.197118+00:00
 -- url     : https://prove2.me/theorems/ebae72c5-60e9-52bf-ab36-55a1b851327e

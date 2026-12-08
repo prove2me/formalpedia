@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_3c.Thm_GlobalTheory_FinPl_FrameLat_sum_mem_idAt
 -- name    : GlobalTheory.FinPl.FrameLat.sum_mem_idAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:36:17.719962+00:00
 -- url     : https://prove2.me/theorems/763cbc1e-a6ef-573e-86fc-07a9c20e2403

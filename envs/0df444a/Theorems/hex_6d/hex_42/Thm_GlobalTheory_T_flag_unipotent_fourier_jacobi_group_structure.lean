@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_42.Thm_GlobalTheory_T_flag_unipotent_fourier_jacobi_group_structure
 -- name    : GlobalTheory.T.flag_unipotent_fourier_jacobi_group_structure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T20:54:41.791712+00:00
 -- url     : https://prove2.me/theorems/6d42303b-2eb7-50bd-9f8b-6391738c4c5e

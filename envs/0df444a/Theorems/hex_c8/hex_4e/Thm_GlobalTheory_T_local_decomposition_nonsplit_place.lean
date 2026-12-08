@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_4e.Thm_GlobalTheory_T_local_decomposition_nonsplit_place
 -- name    : GlobalTheory.T.local_decomposition_nonsplit_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:05:54.623783+00:00
 -- url     : https://prove2.me/theorems/c84e8e3a-49c4-5462-8d4b-4cae69ce91f5

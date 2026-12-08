@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_3a.Thm_GlobalTheory_HeckeSplitGen_mem_closure_grpHF_of_finPart_eq_one
 -- name    : GlobalTheory.HeckeSplitGen.mem_closure_grpHF_of_finPart_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:37:39.545945+00:00
 -- url     : https://prove2.me/theorems/833ae484-a21b-57c6-ab35-0eaceaf5e1d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_72.Thm_GlobalTheory_CongMember_congLev_clauses
 -- name    : GlobalTheory.CongMember.congLev_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:22:35.47666+00:00
 -- url     : https://prove2.me/theorems/5272142f-adc6-5221-baa1-6a3ef01809f7

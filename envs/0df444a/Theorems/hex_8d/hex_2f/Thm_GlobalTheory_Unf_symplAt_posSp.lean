@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_2f.Thm_GlobalTheory_Unf_symplAt_posSp
 -- name    : GlobalTheory.Unf.symplAt_posSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:31:35.253415+00:00
 -- url     : https://prove2.me/theorems/8d2ff5be-fdc9-539e-8c0d-5923b5b8fec2

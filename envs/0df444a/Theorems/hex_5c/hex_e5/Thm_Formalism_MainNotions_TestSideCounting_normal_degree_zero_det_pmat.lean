@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_e5.Thm_Formalism_MainNotions_TestSideCounting_normal_degree_zero_det_pmat
 -- name    : Formalism.MainNotions.TestSideCounting.normal_degree_zero_det_pmat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:19:49.848483+00:00
 -- url     : https://prove2.me/theorems/5ce5e1e9-187e-5318-b799-55741829b634

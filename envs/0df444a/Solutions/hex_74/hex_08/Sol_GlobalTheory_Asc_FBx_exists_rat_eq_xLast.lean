@@ -1,0 +1,46 @@
+-- Prove2me | solution 1 for GlobalTheory.Asc.FBx.exists_rat_eq_xLast
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-08T01:55:06.865483+00:00
+-- url     : https://prove2.me/submissions/b7ff7c89-25f5-47b3-a766-d23c5204660d
+
+import Mathlib
+import Definitions.hex_18.hex_56.Def_Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_PartFixed
+import Definitions.hex_9c.hex_88.Def_Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsVacFOfIsVacVec
+import Definitions.hex_0e.hex_3e.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_ExistsIsFundU
+import Definitions.hex_97.hex_3e.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_KerBF
+import Definitions.hex_aa.hex_01.Def_Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum
+import Definitions.hex_e4.hex_33.Def_Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction
+import Definitions.hex_25.hex_92.Def_Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence
+import Definitions.hex_5b.hex_9d.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsRationalOrbitPointEqBesselBasePoint
+import Definitions.hex_23.hex_8e.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsRationalFullRankBesselBasePoint
+import Theorems.hex_7d.hex_5c.Thm_GlobalTheory_Asc_FBx_rat_xRat
+import Theorems.hex_f8.hex_b1.Thm_GlobalTheory_Asc_FBx_gramSkew_xRat
+import Theorems.hex_f6.hex_96.Thm_GlobalTheory_Asc_FBx_linearIndependent_xRat
+import Theorems.hex_19.hex_f6.Thm_GlobalTheory_Unf_FB_ell_succ_eq
+import Theorems.hex_0f.hex_3e.Thm_GlobalTheory_Unf_FB_mul_mul_mul_of_gram
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR Formalism.IndefR.Datum Formalism.IndefR.Links MeasureTheory IsDedekindDomain NumberField Matrix
+open GlobalTheory.MixModel GlobalTheory.MixPer GlobalTheory.Grow GlobalTheory.Unf GlobalTheory.ChiGrid GlobalTheory.FunObj GlobalTheory.SepRows
+open scoped TensorProduct
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory.Asc
+open GlobalTheory GlobalTheory.Asc GlobalTheory.Asc.FBx
+open GlobalTheory.Unf.FB (mul_mul_mul_of_gram selFirst lastE ell_succ_eq)
+variable {D : D7} {σ : ℕ}
+namespace GlobalTheory.Asc.FBx
+theorem _root_.solution : ∀ (D : D7) (σ : ℕ) (B : BesL D σ), ∃ x ∈ {x : Matrix (Fin B.V.rank) (Fin (σ + 1)) D.host.E |
+    LinearIndependent D.host.E x.transpose ∧ GlobalTheory.IndefiniteRowSideFullHecke.SkewGramHalfModule.gramSkew B.V (rat x : Mx D B.V.rank (σ + 1)) =
+      GlobalTheory.IndefiniteRowSideFullHecke.SkewGramHalfModule.gramSkew B.L (zEll B.L (σ + 1) B.ζ)}, (rat x : Mx D B.V.rank (σ + 1)) = xLast B.d (vecB B.o B.ζ) :=
+  fun _ _ B => ⟨xRat B, ⟨linearIndependent_xRat B, gramSkew_xRat B⟩, rat_xRat B⟩
+end GlobalTheory.Asc.FBx

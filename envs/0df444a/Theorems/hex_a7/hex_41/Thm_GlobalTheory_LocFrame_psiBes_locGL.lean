@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_41.Thm_GlobalTheory_LocFrame_psiBes_locGL
 -- name    : GlobalTheory.LocFrame.psiBes_locGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T20:54:45.199247+00:00
 -- url     : https://prove2.me/theorems/a74193be-d700-5d66-90db-d5c6244415a8

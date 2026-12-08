@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_f2.Thm_GlobalTheory_BiTransfer_smooth_of_join
 -- name    : GlobalTheory.BiTransfer.smooth_of_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:03:33.40562+00:00
 -- url     : https://prove2.me/theorems/d0f206c7-8288-5236-975b-5737249bf768

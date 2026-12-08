@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_af.Thm_GlobalTheory_Unf_FB_fourierBesselBasePoint_leftInverse_rational
 -- name    : GlobalTheory.Unf.FB.fourierBesselBasePoint_leftInverse_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:11:48.366988+00:00
 -- url     : https://prove2.me/theorems/60af40b6-c01b-549d-abe9-4d886da1188a

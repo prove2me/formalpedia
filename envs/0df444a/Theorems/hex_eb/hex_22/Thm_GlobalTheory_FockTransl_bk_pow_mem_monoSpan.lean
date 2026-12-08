@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_22.Thm_GlobalTheory_FockTransl_bk_pow_mem_monoSpan
 -- name    : GlobalTheory.FockTransl.bk_pow_mem_monoSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:33:08.758408+00:00
 -- url     : https://prove2.me/theorems/eb225f69-050c-5378-8f47-a4afbf9cf971

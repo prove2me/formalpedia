@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_1e.Thm_Formalism_L2_Ker_cp1EquivOn_mu0D
 -- name    : Formalism.L2.Ker.cp1EquivOn_mu0D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:51:36.16962+00:00
 -- url     : https://prove2.me/theorems/7d1e4188-b031-5b2d-85dd-3b576aec633d

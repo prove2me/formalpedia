@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_c5.Thm_GlobalTheory_LocGrp_flag_of_strict
 -- name    : GlobalTheory.LocGrp.flag_of_strict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:55:10.478883+00:00
 -- url     : https://prove2.me/theorems/d9c5b6de-3aef-5f7f-8767-676a6d5506e3

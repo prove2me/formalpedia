@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_08.Thm_GlobalTheory_Asc_FBx_exists_rat_eq_xLast
 -- name    : GlobalTheory.Asc.FBx.exists_rat_eq_xLast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:06:48.551107+00:00
 -- url     : https://prove2.me/theorems/740865c6-f54e-577f-aa32-e29d467fd036

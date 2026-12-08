@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ef.Thm_GlobalTheory_QPl_Model_om_ind
 -- name    : GlobalTheory.QPl.Model.om_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:42:14.049166+00:00
 -- url     : https://prove2.me/theorems/3bef387e-ee9d-55e8-9ef1-ea2a0ce65ba8

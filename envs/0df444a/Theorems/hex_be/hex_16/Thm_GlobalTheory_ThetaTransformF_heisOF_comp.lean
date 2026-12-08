@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_16.Thm_GlobalTheory_ThetaTransformF_heisOF_comp
 -- name    : GlobalTheory.ThetaTransformF.heisOF_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:08:08.048892+00:00
 -- url     : https://prove2.me/theorems/be16d198-f44d-565f-8147-b32341c8732f

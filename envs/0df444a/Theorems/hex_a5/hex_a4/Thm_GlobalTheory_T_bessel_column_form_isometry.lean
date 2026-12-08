@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_a4.Thm_GlobalTheory_T_bessel_column_form_isometry
 -- name    : GlobalTheory.T.bessel_column_form_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:41:27.415586+00:00
 -- url     : https://prove2.me/theorems/a5a451a6-94e9-5573-98fe-f7678b62ac3d

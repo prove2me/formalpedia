@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_28.Thm_GlobalTheory_ProjLat_latO_mul_rat
 -- name    : GlobalTheory.ProjLat.latO_mul_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:04:18.75048+00:00
 -- url     : https://prove2.me/theorems/c928880b-7fd7-5599-93e1-df8bf38d8aa9

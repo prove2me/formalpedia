@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_02.Thm_GlobalTheory_Core_SBesLevi_transport_fix
 -- name    : GlobalTheory.Core.SBesLevi.transport_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:44:13.8243+00:00
 -- url     : https://prove2.me/theorems/0a0287a7-e59e-54f5-b89b-68ec12970886

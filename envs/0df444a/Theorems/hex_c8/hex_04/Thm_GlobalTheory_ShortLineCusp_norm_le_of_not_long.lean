@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_04.Thm_GlobalTheory_ShortLineCusp_norm_le_of_not_long
 -- name    : GlobalTheory.ShortLineCusp.norm_le_of_not_long
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:02:39.616484+00:00
 -- url     : https://prove2.me/theorems/c8043f07-7b97-5d49-b17d-9464a4feef58

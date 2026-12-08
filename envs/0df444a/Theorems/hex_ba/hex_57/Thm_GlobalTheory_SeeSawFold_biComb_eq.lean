@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_57.Thm_GlobalTheory_SeeSawFold_biComb_eq
 -- name    : GlobalTheory.SeeSawFold.biComb_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:30:50.906225+00:00
 -- url     : https://prove2.me/theorems/ba575786-4d16-52fe-baeb-e55cba0f9907

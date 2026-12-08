@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_09.Thm_GlobalTheory_RefProjFlag_orthProjReferenceFrame_mem_finiteAdelicLattice
 -- name    : GlobalTheory.RefProjFlag.orthProjReferenceFrame_mem_finiteAdelicLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:00:05.302259+00:00
 -- url     : https://prove2.me/theorems/8e0952ae-25d7-5ba4-bf0e-680e2104c3df

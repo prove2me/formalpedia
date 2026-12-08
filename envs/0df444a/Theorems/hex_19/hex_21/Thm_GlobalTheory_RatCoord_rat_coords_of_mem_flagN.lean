@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_21.Thm_GlobalTheory_RatCoord_rat_coords_of_mem_flagN
 -- name    : GlobalTheory.RatCoord.rat_coords_of_mem_flagN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:08:52.222766+00:00
 -- url     : https://prove2.me/theorems/1921d30c-8d74-518c-9c87-d728300b8d4b

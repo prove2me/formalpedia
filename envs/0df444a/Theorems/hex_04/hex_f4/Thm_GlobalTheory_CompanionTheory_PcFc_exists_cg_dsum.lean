@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_f4.Thm_GlobalTheory_CompanionTheory_PcFc_exists_cg_dsum
 -- name    : GlobalTheory.CompanionTheory.PcFc.exists_cg_dsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:08:09.074693+00:00
 -- url     : https://prove2.me/theorems/04f441f0-aa40-5a5a-a474-13c5570ea361

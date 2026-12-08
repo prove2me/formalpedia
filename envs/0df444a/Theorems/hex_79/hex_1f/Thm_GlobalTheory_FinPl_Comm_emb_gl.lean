@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_1f.Thm_GlobalTheory_FinPl_Comm_emb_gl
 -- name    : GlobalTheory.FinPl.Comm.emb_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:36:19.500542+00:00
 -- url     : https://prove2.me/theorems/791f85e8-0a00-5cde-8ae8-9c906b98dde1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_78.Thm_Helfgott_expSum_l2_book
 -- name    : Helfgott.expSum_l2_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-07T15:42:26.180257+00:00
 -- url     : https://prove2.me/theorems/24787b52-0605-5e4a-af9f-596740f606e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_5b.Thm_GlobalTheory_AscFin_ProjTgt_coef_one
 -- name    : GlobalTheory.AscFin.ProjTgt.coef_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:04:39.273795+00:00
 -- url     : https://prove2.me/theorems/bb5b8e87-7f25-5ce4-9415-cf068e5ced3a

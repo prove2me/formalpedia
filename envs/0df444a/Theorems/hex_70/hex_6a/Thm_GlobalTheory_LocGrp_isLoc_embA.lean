@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_6a.Thm_GlobalTheory_LocGrp_isLoc_embA
 -- name    : GlobalTheory.LocGrp.isLoc_embA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:08:15.395779+00:00
 -- url     : https://prove2.me/theorems/706aa659-cd9f-53f9-823c-b07188f3d8cc

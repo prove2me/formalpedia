@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_be.Thm_GlobalTheory_HtWitt_main
 -- name    : GlobalTheory.HtWitt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:47:11.502438+00:00
 -- url     : https://prove2.me/theorems/d2be2d9c-dde5-5661-bef3-0f992524585d

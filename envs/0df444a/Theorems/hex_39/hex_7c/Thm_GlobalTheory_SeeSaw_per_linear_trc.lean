@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_7c.Thm_GlobalTheory_SeeSaw_per_linear_trc
 -- name    : GlobalTheory.SeeSaw.per_linear_trc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:53:49.505911+00:00
 -- url     : https://prove2.me/theorems/397cd9b0-792f-52ef-b5c5-1c058ffa0571

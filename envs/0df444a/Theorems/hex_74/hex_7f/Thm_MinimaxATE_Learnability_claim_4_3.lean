@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_7f.Thm_MinimaxATE_Learnability_claim_4_3
 -- name    : MinimaxATE.Learnability.claim_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T05:02:26.754027+00:00
 -- url     : https://prove2.me/theorems/747fe4f6-92de-4dd8-a3e3-444b7fb8d89c

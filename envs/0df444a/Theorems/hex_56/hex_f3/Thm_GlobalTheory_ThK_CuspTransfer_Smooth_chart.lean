@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_f3.Thm_GlobalTheory_ThK_CuspTransfer_Smooth_chart
 -- name    : GlobalTheory.ThK.CuspTransfer.Smooth.chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:32:02.211458+00:00
 -- url     : https://prove2.me/theorems/56f3d9c1-315a-5991-8518-c5892c4ad232

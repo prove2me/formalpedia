@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_e3.Thm_GlobalTheory_FixedConjMat_fmat_iota_conj_stdPsi
 -- name    : GlobalTheory.FixedConjMat.fmat_iota_conj_stdPsi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:59:42.721016+00:00
 -- url     : https://prove2.me/theorems/d3e30690-76df-5cdf-99f5-55331211028d

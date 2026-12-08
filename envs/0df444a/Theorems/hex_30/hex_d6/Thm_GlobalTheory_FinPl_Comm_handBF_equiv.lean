@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d6.Thm_GlobalTheory_FinPl_Comm_handBF_equiv
 -- name    : GlobalTheory.FinPl.Comm.handBF_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:33:41.499991+00:00
 -- url     : https://prove2.me/theorems/30d6fc9a-d611-5fed-aeb3-ed597005dd9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_39.Thm_GlobalTheory_CompanionTheory_WhitFree_Coefs_indicator_intH
 -- name    : GlobalTheory.CompanionTheory.WhitFree.Coefs.indicator_intH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:31:42.812036+00:00
 -- url     : https://prove2.me/theorems/4939df40-9840-5899-a289-66b30c078955

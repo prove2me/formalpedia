@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_1f.Thm_GlobalTheory_EqCovol_Transport_isSelfDualTr_move
 -- name    : GlobalTheory.EqCovol.Transport.isSelfDualTr_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:05:53.173322+00:00
 -- url     : https://prove2.me/theorems/e01f7cdb-2c56-5e63-8f37-f171818a4dfc

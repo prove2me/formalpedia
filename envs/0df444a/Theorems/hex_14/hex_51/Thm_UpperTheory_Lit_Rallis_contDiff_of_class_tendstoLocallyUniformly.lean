@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_51.Thm_UpperTheory_Lit_Rallis_contDiff_of_class_tendstoLocallyUniformly
 -- name    : UpperTheory.Lit.Rallis.contDiff_of_class_tendstoLocallyUniformly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:52:43.151481+00:00
 -- url     : https://prove2.me/theorems/14514e34-0e58-5e4a-a2e6-b4d690fcbfda

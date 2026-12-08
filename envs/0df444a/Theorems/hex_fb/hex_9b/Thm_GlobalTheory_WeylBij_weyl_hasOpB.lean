@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_9b.Thm_GlobalTheory_WeylBij_weyl_hasOpB
 -- name    : GlobalTheory.WeylBij.weyl_hasOpB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:08:12.807476+00:00
 -- url     : https://prove2.me/theorems/fb9bac4b-1901-5b9e-8f84-163a22dabafd

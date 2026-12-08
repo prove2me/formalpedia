@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_6c.Thm_GlobalTheory_WeylBij_fourier_twice_loc
 -- name    : GlobalTheory.WeylBij.fourier_twice_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:08:42.148492+00:00
 -- url     : https://prove2.me/theorems/7b6cb744-5eb4-56fe-b7d3-fb770c163315

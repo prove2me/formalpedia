@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_fc.Thm_GlobalTheory_T_isSchwartzBruhatAdelicMatrix_closed_deriv_linear_add
 -- name    : GlobalTheory.T.isSchwartzBruhatAdelicMatrix_closed_deriv_linear_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:32:15.167706+00:00
 -- url     : https://prove2.me/theorems/82fc5ff9-bd40-5733-b2ad-839c2c399216

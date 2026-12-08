@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_fc.Thm_PositivityTheory_Rg_BcB_F_Slots_pair_compact
 -- name    : PositivityTheory.Rg.BcB.F.Slots.pair_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:40:51.87561+00:00
 -- url     : https://prove2.me/theorems/8efc4e37-a609-5bd9-bb4a-89d4c05abedf

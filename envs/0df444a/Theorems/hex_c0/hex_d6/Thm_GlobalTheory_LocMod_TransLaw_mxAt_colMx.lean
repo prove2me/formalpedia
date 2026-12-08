@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_d6.Thm_GlobalTheory_LocMod_TransLaw_mxAt_colMx
 -- name    : GlobalTheory.LocMod.TransLaw.mxAt_colMx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:54:31.71295+00:00
 -- url     : https://prove2.me/theorems/c0d67b4a-c11c-59bf-94ce-c22b5fa04aac

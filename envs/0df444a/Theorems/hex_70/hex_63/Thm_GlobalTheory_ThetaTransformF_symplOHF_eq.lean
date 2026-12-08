@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_63.Thm_GlobalTheory_ThetaTransformF_symplOHF_eq
 -- name    : GlobalTheory.ThetaTransformF.symplOHF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:07:11.482462+00:00
 -- url     : https://prove2.me/theorems/70635fe9-3021-56c4-b0c9-658b9daf64d1

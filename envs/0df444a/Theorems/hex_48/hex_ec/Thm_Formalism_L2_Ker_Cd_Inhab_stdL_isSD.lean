@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ec.Thm_Formalism_L2_Ker_Cd_Inhab_stdL_isSD
 -- name    : Formalism.L2.Ker.Cd.Inhab.stdL_isSD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:21:00.565562+00:00
 -- url     : https://prove2.me/theorems/48ec0fd7-4e2e-595e-9e41-55a4160fd118

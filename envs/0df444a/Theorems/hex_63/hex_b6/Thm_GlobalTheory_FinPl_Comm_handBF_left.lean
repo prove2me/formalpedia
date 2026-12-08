@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_b6.Thm_GlobalTheory_FinPl_Comm_handBF_left
 -- name    : GlobalTheory.FinPl.Comm.handBF_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:33:50.425896+00:00
 -- url     : https://prove2.me/theorems/63b61b5c-57f1-508a-b705-b7d07c5bcef1

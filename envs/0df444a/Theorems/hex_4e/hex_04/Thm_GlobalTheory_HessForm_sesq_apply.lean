@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_04.Thm_GlobalTheory_HessForm_sesq_apply
 -- name    : GlobalTheory.HessForm.sesq_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:04:37.752331+00:00
 -- url     : https://prove2.me/theorems/4e048557-2279-5998-8ead-891873e31ad8

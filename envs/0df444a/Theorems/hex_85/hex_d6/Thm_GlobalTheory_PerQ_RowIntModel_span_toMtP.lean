@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_d6.Thm_GlobalTheory_PerQ_RowIntModel_span_toMtP
 -- name    : GlobalTheory.PerQ.RowIntModel.span_toMtP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:25:52.662694+00:00
 -- url     : https://prove2.me/theorems/85d65f99-57e9-5f6c-a406-0d6693fa642b

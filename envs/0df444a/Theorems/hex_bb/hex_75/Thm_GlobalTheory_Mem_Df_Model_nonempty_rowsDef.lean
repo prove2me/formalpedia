@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_75.Thm_GlobalTheory_Mem_Df_Model_nonempty_rowsDef
 -- name    : GlobalTheory.Mem.Df.Model.nonempty_rowsDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:23:05.092769+00:00
 -- url     : https://prove2.me/theorems/bb75b51f-ba41-5747-8342-825c34fd8337

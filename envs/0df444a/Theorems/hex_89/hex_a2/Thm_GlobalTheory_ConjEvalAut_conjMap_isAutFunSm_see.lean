@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_a2.Thm_GlobalTheory_ConjEvalAut_conjMap_isAutFunSm_see
 -- name    : GlobalTheory.ConjEvalAut.conjMap_isAutFunSm_see
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:54:11.482478+00:00
 -- url     : https://prove2.me/theorems/89a21dbc-9d6e-5b9d-a9cd-6198dd4a9d59

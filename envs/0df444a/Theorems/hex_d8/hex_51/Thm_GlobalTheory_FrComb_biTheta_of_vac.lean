@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_51.Thm_GlobalTheory_FrComb_biTheta_of_vac
 -- name    : GlobalTheory.FrComb.biTheta_of_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:08:40.748955+00:00
 -- url     : https://prove2.me/theorems/d8517761-c05f-5e72-b90e-44027df06bf1

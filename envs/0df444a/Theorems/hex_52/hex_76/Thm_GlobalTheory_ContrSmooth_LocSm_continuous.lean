@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_76.Thm_GlobalTheory_ContrSmooth_LocSm_continuous
 -- name    : GlobalTheory.ContrSmooth.LocSm.continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:41:37.887231+00:00
 -- url     : https://prove2.me/theorems/527686f7-d88b-5cc4-a5b7-57d6fd7d4e16

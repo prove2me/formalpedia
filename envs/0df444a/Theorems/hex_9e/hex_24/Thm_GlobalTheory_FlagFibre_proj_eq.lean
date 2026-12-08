@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_24.Thm_GlobalTheory_FlagFibre_proj_eq
 -- name    : GlobalTheory.FlagFibre.proj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:11:20.118384+00:00
 -- url     : https://prove2.me/theorems/9e249325-179e-5c08-a57c-c74f7a768e64

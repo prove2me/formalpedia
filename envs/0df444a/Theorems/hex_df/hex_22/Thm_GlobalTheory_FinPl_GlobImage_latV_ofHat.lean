@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_22.Thm_GlobalTheory_FinPl_GlobImage_latV_ofHat
 -- name    : GlobalTheory.FinPl.GlobImage.latV_ofHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:22:32.428691+00:00
 -- url     : https://prove2.me/theorems/df22314e-72cf-5715-95ab-685bece676f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_98.Thm_GlobalTheory_ThetaTransformF_phase_hasDerivAt
 -- name    : GlobalTheory.ThetaTransformF.phase_hasDerivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:04:32.038211+00:00
 -- url     : https://prove2.me/theorems/55984dfa-028d-5101-ac07-5c5a229a6f75

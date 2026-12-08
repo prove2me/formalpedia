@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_3d.Thm_P2M_GlobalTheory_FlatRow_map_____0718093a18a6
 -- name    : P2M_GlobalTheory_FlatRow_map_____0718093a18a6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:26:03.290778+00:00
 -- url     : https://prove2.me/theorems/4d3dc60f-f8f5-5cce-9870-b678fdf13532

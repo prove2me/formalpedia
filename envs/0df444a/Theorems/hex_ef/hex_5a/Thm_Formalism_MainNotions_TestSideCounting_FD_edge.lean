@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_5a.Thm_Formalism_MainNotions_TestSideCounting_FD_edge
 -- name    : Formalism.MainNotions.TestSideCounting.FD_edge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:20:08.979083+00:00
 -- url     : https://prove2.me/theorems/ef5a117c-635d-5121-872e-a21619937a05

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_25.Thm_GlobalTheory_T_isAutFunSm_thetaLift_of_isCuspOfType
 -- name    : GlobalTheory.T.isAutFunSm_thetaLift_of_isCuspOfType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:19:18.375543+00:00
 -- url     : https://prove2.me/theorems/54259046-57ee-5687-b9ef-d79a4b30487c

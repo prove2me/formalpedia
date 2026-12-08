@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_e7.Thm_GlobalTheory_FinPl_RamUnit_ramUnitary_holds
 -- name    : GlobalTheory.FinPl.RamUnit.ramUnitary_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:13:04.293176+00:00
 -- url     : https://prove2.me/theorems/10e7fca9-28b4-53c9-9091-78572f3b72da

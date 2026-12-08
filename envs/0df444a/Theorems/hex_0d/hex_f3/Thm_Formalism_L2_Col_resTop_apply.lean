@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f3.Thm_Formalism_L2_Col_resTop_apply
 -- name    : Formalism.L2.Col.resTop_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:42:51.88517+00:00
 -- url     : https://prove2.me/theorems/0df3343c-a81d-5bf5-89f5-c8e424ebff70

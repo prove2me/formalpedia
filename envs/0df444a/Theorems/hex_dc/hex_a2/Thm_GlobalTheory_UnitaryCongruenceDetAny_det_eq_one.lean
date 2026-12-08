@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a2.Thm_GlobalTheory_UnitaryCongruenceDetAny_det_eq_one
 -- name    : GlobalTheory.UnitaryCongruenceDetAny.det_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:06:59.337484+00:00
 -- url     : https://prove2.me/theorems/dca22ec4-d8c8-5179-8ced-2a25da89bc1a

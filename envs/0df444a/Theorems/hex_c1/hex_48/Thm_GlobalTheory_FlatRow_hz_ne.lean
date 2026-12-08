@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_48.Thm_GlobalTheory_FlatRow_hz_ne
 -- name    : GlobalTheory.FlatRow.hz_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:27:04.827234+00:00
 -- url     : https://prove2.me/theorems/c1489c34-cf38-54f6-bbc0-a76a543d2450

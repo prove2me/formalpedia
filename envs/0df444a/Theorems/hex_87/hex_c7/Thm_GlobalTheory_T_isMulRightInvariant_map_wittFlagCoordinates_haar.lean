@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_c7.Thm_GlobalTheory_T_isMulRightInvariant_map_wittFlagCoordinates_haar
 -- name    : GlobalTheory.T.isMulRightInvariant_map_wittFlagCoordinates_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:39:38.387835+00:00
 -- url     : https://prove2.me/theorems/87c7f66e-7799-558b-9659-60f3086f3b74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_7c.Thm_GlobalTheory_ChartLevel_lower_iff
 -- name    : GlobalTheory.ChartLevel.lower_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:33:35.058052+00:00
 -- url     : https://prove2.me/theorems/a27c39b4-2315-5721-b4b9-28903666890a

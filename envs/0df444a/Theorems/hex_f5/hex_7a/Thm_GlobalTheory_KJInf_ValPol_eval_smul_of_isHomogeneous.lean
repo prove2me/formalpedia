@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_7a.Thm_GlobalTheory_KJInf_ValPol_eval_smul_of_isHomogeneous
 -- name    : GlobalTheory.KJInf.ValPol.eval_smul_of_isHomogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:28:53.475154+00:00
 -- url     : https://prove2.me/theorems/f57a71b7-6e29-5b5e-9356-fdbf331301ec

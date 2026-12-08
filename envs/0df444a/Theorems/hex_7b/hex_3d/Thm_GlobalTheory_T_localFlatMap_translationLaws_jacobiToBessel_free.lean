@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_3d.Thm_GlobalTheory_T_localFlatMap_translationLaws_jacobiToBessel_free
 -- name    : GlobalTheory.T.localFlatMap_translationLaws_jacobiToBessel_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:26:58.305674+00:00
 -- url     : https://prove2.me/theorems/7b3df6ef-9a89-5081-864d-202e2c4f0cd2

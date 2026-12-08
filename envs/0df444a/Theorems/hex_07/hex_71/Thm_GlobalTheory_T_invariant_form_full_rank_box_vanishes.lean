@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_71.Thm_GlobalTheory_T_invariant_form_full_rank_box_vanishes
 -- name    : GlobalTheory.T.invariant_form_full_rank_box_vanishes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:23:31.41012+00:00
 -- url     : https://prove2.me/theorems/07719140-3014-5ac4-884a-6146e14a6756

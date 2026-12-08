@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_fb.Thm_GlobalTheory_T_exists_splitLocal_supported_scalar_component
 -- name    : GlobalTheory.T.exists_splitLocal_supported_scalar_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:06:56.415621+00:00
 -- url     : https://prove2.me/theorems/55fb17cf-5caa-5ad9-9f95-e5317528c830

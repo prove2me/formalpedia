@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_38.Thm_GlobalTheory_SWLink_skew_xi
 -- name    : GlobalTheory.SWLink.skew_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:29:35.765758+00:00
 -- url     : https://prove2.me/theorems/9038cd17-ac27-5b45-b6f3-9c21899c0b59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_b6.Thm_GlobalTheory_ThetaConv_exists_den_of_inBox
 -- name    : GlobalTheory.ThetaConv.exists_den_of_inBox
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:45:17.428271+00:00
 -- url     : https://prove2.me/theorems/33b667ea-4a84-5796-8dcd-1d46f180c0de

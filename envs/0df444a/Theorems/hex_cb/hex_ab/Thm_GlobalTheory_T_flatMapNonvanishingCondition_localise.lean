@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ab.Thm_GlobalTheory_T_flatMapNonvanishingCondition_localise
 -- name    : GlobalTheory.T.flatMapNonvanishingCondition_localise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:44:05.024312+00:00
 -- url     : https://prove2.me/theorems/cbab7b90-d704-58b8-b5bf-d2937352f303

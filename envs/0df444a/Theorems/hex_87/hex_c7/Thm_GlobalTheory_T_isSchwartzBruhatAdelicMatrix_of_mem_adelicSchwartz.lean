@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_c7.Thm_GlobalTheory_T_isSchwartzBruhatAdelicMatrix_of_mem_adelicSchwartz
 -- name    : GlobalTheory.T.isSchwartzBruhatAdelicMatrix_of_mem_adelicSchwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:09:06.174586+00:00
 -- url     : https://prove2.me/theorems/87c7f158-9700-5b10-a7b6-85442af72a0d

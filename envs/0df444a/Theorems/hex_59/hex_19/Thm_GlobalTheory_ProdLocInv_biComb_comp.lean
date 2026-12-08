@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_19.Thm_GlobalTheory_ProdLocInv_biComb_comp
 -- name    : GlobalTheory.ProdLocInv.biComb_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:28:13.338139+00:00
 -- url     : https://prove2.me/theorems/59198a2a-1d00-524b-a35b-88310141c4ab

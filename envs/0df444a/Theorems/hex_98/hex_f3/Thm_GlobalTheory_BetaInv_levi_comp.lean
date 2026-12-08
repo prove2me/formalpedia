@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f3.Thm_GlobalTheory_BetaInv_levi_comp
 -- name    : GlobalTheory.BetaInv.levi_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:00:17.346161+00:00
 -- url     : https://prove2.me/theorems/98f3259d-233c-5b07-aa3c-fe7de1ec214e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_94.Thm_GlobalTheory_MonoBes_monoAt_of_proj
 -- name    : GlobalTheory.MonoBes.monoAt_of_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:24:51.915886+00:00
 -- url     : https://prove2.me/theorems/7894b78e-13f6-5d95-8f73-61a59b107586

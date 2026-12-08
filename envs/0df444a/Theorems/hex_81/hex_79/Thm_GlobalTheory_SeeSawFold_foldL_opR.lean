@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_79.Thm_GlobalTheory_SeeSawFold_foldL_opR
 -- name    : GlobalTheory.SeeSawFold.foldL_opR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:31:14.417694+00:00
 -- url     : https://prove2.me/theorems/81798ead-77ac-5d9d-9274-c4d55a380880

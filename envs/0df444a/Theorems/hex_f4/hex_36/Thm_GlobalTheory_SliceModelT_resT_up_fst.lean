@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_36.Thm_GlobalTheory_SliceModelT_resT_up_fst
 -- name    : GlobalTheory.SliceModelT.resT_up_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:25:48.761519+00:00
 -- url     : https://prove2.me/theorems/f436563d-3943-536e-a5f0-4c12eeb167a3

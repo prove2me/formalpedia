@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_4f.Thm_GlobalTheory_FlatTrans_factor_trans
 -- name    : GlobalTheory.FlatTrans.factor_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:24:25.406611+00:00
 -- url     : https://prove2.me/theorems/984fec8c-dc84-5400-971f-3787b49be27d

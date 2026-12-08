@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_7e.Thm_GlobalTheory_T_chernTop_density_model_metric_origin
 -- name    : GlobalTheory.T.chernTop_density_model_metric_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:09:17.539875+00:00
 -- url     : https://prove2.me/theorems/cd7ea270-1ab6-5af2-8be6-b330887319db

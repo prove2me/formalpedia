@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_14.Thm_GlobalTheory_FlatBFLoc_ModelModul_core_up
 -- name    : GlobalTheory.FlatBFLoc.ModelModul.core_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:27:46.33548+00:00
 -- url     : https://prove2.me/theorems/fe14f9d2-01ba-5c9e-935e-8795d1468546

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_cf.Thm_GlobalTheory_IwFinFlag_matrix_map_ringHom_add_smul_sandwich
 -- name    : GlobalTheory.IwFinFlag.matrix_map_ringHom_add_smul_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:43:00.507852+00:00
 -- url     : https://prove2.me/theorems/73cf9214-116c-5ee6-aff0-e07fcc54d58a

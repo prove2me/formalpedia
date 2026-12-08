@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_ac.Thm_GlobalTheory_lattice_count_diag_mul
 -- name    : GlobalTheory.lattice_count_diag_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:43:51.141394+00:00
 -- url     : https://prove2.me/theorems/9dace2c4-92ca-50ef-b177-8d9c4d02a40f

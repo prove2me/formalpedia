@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_0a.Thm_GlobalTheory_T_contDiff_poincareSumOverRationalHom_realDirections
 -- name    : GlobalTheory.T.contDiff_poincareSumOverRationalHom_realDirections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:52:20.305483+00:00
 -- url     : https://prove2.me/theorems/550a5750-b829-5fb1-9d0a-fe1142d3a385

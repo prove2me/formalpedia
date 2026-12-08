@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_3b.Thm_GlobalTheory_FlatCore_Model_det_eq_one_of_half
 -- name    : GlobalTheory.FlatCore.Model.det_eq_one_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:30:53.182933+00:00
 -- url     : https://prove2.me/theorems/9c3b0c18-5e45-58dc-a65c-d912e583d2c8

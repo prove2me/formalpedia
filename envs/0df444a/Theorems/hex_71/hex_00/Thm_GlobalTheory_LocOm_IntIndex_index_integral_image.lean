@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_00.Thm_GlobalTheory_LocOm_IntIndex_index_integral_image
 -- name    : GlobalTheory.LocOm.IntIndex.index_integral_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:27:23.122475+00:00
 -- url     : https://prove2.me/theorems/71007da4-4bd7-5651-aa2c-986c20f3df03

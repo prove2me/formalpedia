@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_12.Thm_GlobalTheory_T_exists_integralAdele_atPlace_with_component
 -- name    : GlobalTheory.T.exists_integralAdele_atPlace_with_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:05:42.972932+00:00
 -- url     : https://prove2.me/theorems/ba12de22-6983-51aa-9fbf-0f56bf902e26

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_54.Thm_GlobalTheory_MonoBes_colMul_pX
 -- name    : GlobalTheory.MonoBes.colMul_pX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:24:17.166455+00:00
 -- url     : https://prove2.me/theorems/805490d1-7ef7-5ad9-adbe-f0ab0f811cb6

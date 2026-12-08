@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_93.Thm_GlobalTheory_LocOm_exists_detAt_loc
 -- name    : GlobalTheory.LocOm.exists_detAt_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:29:43.534487+00:00
 -- url     : https://prove2.me/theorems/eb936ea6-2e64-5d12-ad60-2f02e73df2d7

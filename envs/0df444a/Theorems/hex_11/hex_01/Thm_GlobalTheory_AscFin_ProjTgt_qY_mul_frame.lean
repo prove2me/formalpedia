@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_01.Thm_GlobalTheory_AscFin_ProjTgt_qY_mul_frame
 -- name    : GlobalTheory.AscFin.ProjTgt.qY_mul_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:57:05.009426+00:00
 -- url     : https://prove2.me/theorems/11013589-3cee-5e45-a24b-5118640ec727

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c1.Thm_GlobalTheory_T_wittTowerRestriction_intertwines_weil_upToCharacter
 -- name    : GlobalTheory.T.wittTowerRestriction_intertwines_weil_upToCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:23:24.828673+00:00
 -- url     : https://prove2.me/theorems/b2c173fd-44c7-5a08-a7ba-33baa11e218b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_74.Thm_GlobalTheory_Unf_HaarCoord_isMulRightInvariant_map_coord
 -- name    : GlobalTheory.Unf.HaarCoord.isMulRightInvariant_map_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:14:02.568288+00:00
 -- url     : https://prove2.me/theorems/ac741b46-a2dd-5b3d-89fe-6e7308079ae6

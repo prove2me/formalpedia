@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_2b.Thm_GlobalTheory_FinPl_ExtZero_comb_extT_resT_symm
 -- name    : GlobalTheory.FinPl.ExtZero.comb_extT_resT_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:32:37.008105+00:00
 -- url     : https://prove2.me/theorems/662b886f-d7c1-5a11-879d-b38f2ea0c4be

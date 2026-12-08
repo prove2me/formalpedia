@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_32.Thm_GlobalTheory_Unf_MajLoc_realSize_neg
 -- name    : GlobalTheory.Unf.MajLoc.realSize_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:39:04.825016+00:00
 -- url     : https://prove2.me/theorems/b03237f4-7fb1-5f19-9ed2-c293c7f39650

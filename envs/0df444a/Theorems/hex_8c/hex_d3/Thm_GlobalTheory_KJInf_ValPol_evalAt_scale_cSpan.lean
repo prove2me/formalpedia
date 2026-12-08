@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_d3.Thm_GlobalTheory_KJInf_ValPol_evalAt_scale_cSpan
 -- name    : GlobalTheory.KJInf.ValPol.evalAt_scale_cSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:28:37.571002+00:00
 -- url     : https://prove2.me/theorems/8cd374ea-1979-5f2c-9d6a-bc42a2542b6f

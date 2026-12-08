@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_59.Thm_GlobalTheory_LevelPlaces_places
 -- name    : GlobalTheory.LevelPlaces.places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:55:04.159231+00:00
 -- url     : https://prove2.me/theorems/0a59e6e4-2ca9-51c7-a33c-62bd94b25e5a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_20.Thm_GlobalTheory_CapTrace_sub1_ones
 -- name    : GlobalTheory.CapTrace.sub1_ones
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:03:50.239368+00:00
 -- url     : https://prove2.me/theorems/ea2009db-3bb3-5560-9faf-76a6d9dca888

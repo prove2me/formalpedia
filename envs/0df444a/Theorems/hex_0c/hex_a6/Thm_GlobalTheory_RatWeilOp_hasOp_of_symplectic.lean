@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_a6.Thm_GlobalTheory_RatWeilOp_hasOp_of_symplectic
 -- name    : GlobalTheory.RatWeilOp.hasOp_of_symplectic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:10:19.909738+00:00
 -- url     : https://prove2.me/theorems/0ca6ec15-d41a-5cc1-8e5d-1a8c13ee2599

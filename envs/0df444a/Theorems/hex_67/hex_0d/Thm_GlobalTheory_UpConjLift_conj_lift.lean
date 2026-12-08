@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_0d.Thm_GlobalTheory_UpConjLift_conj_lift
 -- name    : GlobalTheory.UpConjLift.conj_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:25:01.894931+00:00
 -- url     : https://prove2.me/theorems/670d4219-1226-5f1f-93b0-20cd0fdd3d3e

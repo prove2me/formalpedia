@@ -97119,7 +97119,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.bell_basis", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.bloch_representation", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.bunching_cloner", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P40.buzek_hillery", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P40.buzek_hillery", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.cascade_bound", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.cerf_qubit", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.cerf_qudit", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}

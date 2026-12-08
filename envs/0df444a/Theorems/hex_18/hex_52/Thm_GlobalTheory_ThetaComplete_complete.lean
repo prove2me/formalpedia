@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_52.Thm_GlobalTheory_ThetaComplete_complete
 -- name    : GlobalTheory.ThetaComplete.complete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:05:32.602258+00:00
 -- url     : https://prove2.me/theorems/1852ba3b-654d-5b16-9f1f-554715e414f7

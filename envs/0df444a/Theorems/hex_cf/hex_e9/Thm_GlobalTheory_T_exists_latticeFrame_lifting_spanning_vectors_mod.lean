@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_e9.Thm_GlobalTheory_T_exists_latticeFrame_lifting_spanning_vectors_mod
 -- name    : GlobalTheory.T.exists_latticeFrame_lifting_spanning_vectors_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:12:11.7738+00:00
 -- url     : https://prove2.me/theorems/cfe98512-dd29-53d4-ad36-49459eb61ccb

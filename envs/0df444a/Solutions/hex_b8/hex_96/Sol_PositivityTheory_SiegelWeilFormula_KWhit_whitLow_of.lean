@@ -1,0 +1,44 @@
+-- Prove2me | solution 1 for PositivityTheory.SiegelWeilFormula.KWhit.whitLow_of
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-08T02:40:52.913157+00:00
+-- url     : https://prove2.me/submissions/b0c9bb08-b43a-4c4f-a435-b40611e6b0d6
+
+import Definitions.hex_df.hex_66.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerCovolume_IwaRedOfC
+import Definitions.hex_1d.hex_d7.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerCovolume_PureGenSubFock
+import Definitions.hex_cb.hex_f3.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerCovolume_LinRedC
+import Definitions.hex_75.hex_08.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerCovolume_CoreX
+import Definitions.hex_55.hex_93.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerCovolume_GramZeroLeft
+import Definitions.hex_67.hex_fd.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerCovolume_VacIsPureBy
+import Definitions.hex_dc.hex_c8.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerCovolume_DictAsm
+import Definitions.hex_19.hex_c5.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerCovolume_ThGramIncM
+import Definitions.hex_f0.hex_fc.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerCovolume_MeasHermTop
+import Definitions.hex_61.hex_22.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerCovolume_Height
+import Definitions.hex_fb.hex_3d.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerCovolume_RelExOf
+import Definitions.hex_9a.hex_f8.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerCovolume_GenDictXOf
+import Theorems.hex_ea.hex_d3.Thm_PositivityTheory_SiegelWeilFormula_KWhit_genDictX_of
+import Theorems.hex_7b.hex_47.Thm_PositivityTheory_SiegelWeilFormula_KWhit_coreX
+import Theorems.hex_a9.hex_82.Thm_PositivityTheory_SiegelWeilFormula_KWhit_iwaRedC
+import Theorems.hex_4f.hex_88.Thm_PositivityTheory_SiegelWeilFormula_KWhit_linRedC
+import Theorems.hex_30.hex_2b.Thm_PositivityTheory_SiegelWeilFormula_KWhit_vacSpan
+import Theorems.hex_46.hex_ec.Thm_PositivityTheory_SiegelWeilFormula_KWhit_whitLow_of_X
+import Theorems.hex_63.hex_6c.Thm_ReciprocityTheory_ChartRestriction_G_Out_TLinPf_hA
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open PositivityTheory PositivityTheory.SiegelWeilFormula PositivityTheory.SiegelWeilFormula.KWhit
+open PositivityTheory.SiegelWeilFormula
+namespace PositivityTheory.SiegelWeilFormula.KWhit
+theorem _root_.solution (hVK : VacK)
+    (hT : TAll) (hA : AuxiliaryPrimeFunction) (hF : FockMem) (hS : SecK) (hU : Unfold) (hEW : EisWk) (hW : Gen.WhitGenLow)
+    (hTC : ThetaCoef) (hLB : LamBd) (hPK : PolyKFin) : WhitLow :=
+  whitLow_of_X iwaRedC vacSpan linRedC coreX genDictX_of hVK hT hA hF hS hU hEW hW hTC hLB hPK
+end PositivityTheory.SiegelWeilFormula.KWhit

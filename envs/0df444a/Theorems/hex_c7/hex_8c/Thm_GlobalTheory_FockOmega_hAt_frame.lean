@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_8c.Thm_GlobalTheory_FockOmega_hAt_frame
 -- name    : GlobalTheory.FockOmega.hAt_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:24:58.533317+00:00
 -- url     : https://prove2.me/theorems/c78c0fc7-7dd8-5f51-8737-af975885a955

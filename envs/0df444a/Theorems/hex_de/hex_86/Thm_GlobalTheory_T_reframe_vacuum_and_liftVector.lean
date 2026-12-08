@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_86.Thm_GlobalTheory_T_reframe_vacuum_and_liftVector
 -- name    : GlobalTheory.T.reframe_vacuum_and_liftVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:40:00.996504+00:00
 -- url     : https://prove2.me/theorems/de8637e0-dbef-5647-9ef9-431aef92cc51

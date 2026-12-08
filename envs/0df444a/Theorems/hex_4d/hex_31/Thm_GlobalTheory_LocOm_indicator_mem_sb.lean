@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_31.Thm_GlobalTheory_LocOm_indicator_mem_sb
 -- name    : GlobalTheory.LocOm.indicator_mem_sb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:29:43.886477+00:00
 -- url     : https://prove2.me/theorems/4d31d407-b402-567f-a706-c69288af14c1

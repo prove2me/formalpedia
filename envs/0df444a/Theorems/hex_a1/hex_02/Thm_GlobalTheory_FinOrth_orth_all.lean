@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_02.Thm_GlobalTheory_FinOrth_orth_all
 -- name    : GlobalTheory.FinOrth.orth_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:25:29.916437+00:00
 -- url     : https://prove2.me/theorems/a102fb27-7a2e-5391-8854-f2dae03695c0

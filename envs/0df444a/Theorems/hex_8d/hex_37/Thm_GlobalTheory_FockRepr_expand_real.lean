@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_37.Thm_GlobalTheory_FockRepr_expand_real
 -- name    : GlobalTheory.FockRepr.expand_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:37:45.995819+00:00
 -- url     : https://prove2.me/theorems/8d37139a-0124-5a4b-9e1e-aed312a11909

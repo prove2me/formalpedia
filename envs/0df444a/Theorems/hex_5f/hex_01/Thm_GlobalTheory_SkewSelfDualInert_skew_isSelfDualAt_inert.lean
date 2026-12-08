@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_01.Thm_GlobalTheory_SkewSelfDualInert_skew_isSelfDualAt_inert
 -- name    : GlobalTheory.SkewSelfDualInert.skew_isSelfDualAt_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:41:28.121664+00:00
 -- url     : https://prove2.me/theorems/5f01e818-1f01-5f47-9cf7-f48e2b04161d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_fa.Thm_GlobalTheory_SeeSaw_Model_exists_besAt
 -- name    : GlobalTheory.SeeSaw.Model.exists_besAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:47:17.075684+00:00
 -- url     : https://prove2.me/theorems/6efa44df-82ad-517a-8fc9-68513fe61917

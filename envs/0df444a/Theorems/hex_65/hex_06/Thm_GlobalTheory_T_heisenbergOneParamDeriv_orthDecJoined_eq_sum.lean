@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_06.Thm_GlobalTheory_T_heisenbergOneParamDeriv_orthDecJoined_eq_sum
 -- name    : GlobalTheory.T.heisenbergOneParamDeriv_orthDecJoined_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:41:34.6817+00:00
 -- url     : https://prove2.me/theorems/6506759f-24e0-5ad6-8490-d7ad4886499b

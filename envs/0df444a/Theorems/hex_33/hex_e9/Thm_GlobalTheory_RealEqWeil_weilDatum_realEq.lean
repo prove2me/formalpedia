@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_e9.Thm_GlobalTheory_RealEqWeil_weilDatum_realEq
 -- name    : GlobalTheory.RealEqWeil.weilDatum_realEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:27:47.965356+00:00
 -- url     : https://prove2.me/theorems/33e9139b-1467-5354-9460-b7f07845119b

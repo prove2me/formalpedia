@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_54.Thm_PositivityTheory_ThKG_Loc_Iwa_iwaLoc
 -- name    : PositivityTheory.ThKG.Loc.Iwa.iwaLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:48:23.50482+00:00
 -- url     : https://prove2.me/theorems/3f544c42-2983-555b-bda4-34071f201754

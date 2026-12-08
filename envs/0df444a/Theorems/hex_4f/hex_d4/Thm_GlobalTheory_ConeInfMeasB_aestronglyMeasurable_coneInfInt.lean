@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_d4.Thm_GlobalTheory_ConeInfMeasB_aestronglyMeasurable_coneInfInt
 -- name    : GlobalTheory.ConeInfMeasB.aestronglyMeasurable_coneInfInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:21:59.986034+00:00
 -- url     : https://prove2.me/theorems/4fd44a73-2d45-51d6-b672-8b5b3f64d3f5

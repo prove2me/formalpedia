@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_8b.Thm_GlobalTheory_T_siegelTorusElement_inv_finitePart_one_dualFrame_eigen
 -- name    : GlobalTheory.T.siegelTorusElement_inv_finitePart_one_dualFrame_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:42:14.807818+00:00
 -- url     : https://prove2.me/theorems/a38bcb57-3de8-5f42-8aa1-8509f7ee6ff6

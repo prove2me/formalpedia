@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_27.Thm_GlobalTheory_FinPl_Rebase_eq_add_halves
 -- name    : GlobalTheory.FinPl.Rebase.eq_add_halves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:57:15.347468+00:00
 -- url     : https://prove2.me/theorems/b6278dfc-6655-51ef-bea2-48762446292d

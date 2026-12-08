@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_5b.Thm_GlobalTheory_SplitCut_key
 -- name    : GlobalTheory.SplitCut.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:58:21.438331+00:00
 -- url     : https://prove2.me/theorems/115b5b86-cd47-529b-9c0a-28b3634effb2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_3f.Thm_GlobalTheory_PlaceIdemFacts_idem_facts
 -- name    : GlobalTheory.PlaceIdemFacts.idem_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:05:27.78295+00:00
 -- url     : https://prove2.me/theorems/af3f8e90-6b37-5aab-94fa-6291dd933a92

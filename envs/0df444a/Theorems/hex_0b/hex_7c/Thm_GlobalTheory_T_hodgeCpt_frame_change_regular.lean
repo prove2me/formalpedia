@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_7c.Thm_GlobalTheory_T_hodgeCpt_frame_change_regular
 -- name    : GlobalTheory.T.hodgeCpt_frame_change_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:04:29.502861+00:00
 -- url     : https://prove2.me/theorems/0b7ca559-78c7-5eca-9da5-0e487bb4d352

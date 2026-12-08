@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_89.Thm_Formalism_L2_SG_Pf_Cnt_gluing_mass_holds
 -- name    : Formalism.L2.SG.Pf.Cnt.gluing_mass_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:59:57.833633+00:00
 -- url     : https://prove2.me/theorems/48893160-2abd-51a6-9dee-e8cffa419b06

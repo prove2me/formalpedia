@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_48.Thm_GlobalTheory_SplitRes_tensCastR_comm_symm_one_tmul
 -- name    : GlobalTheory.SplitRes.tensCastR_comm_symm_one_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:09:48.465843+00:00
 -- url     : https://prove2.me/theorems/cc481f25-f6ec-5dac-bc6e-d0d51511c730

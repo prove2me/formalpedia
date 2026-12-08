@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d2.Thm_GlobalTheory_FinPl_HeisExchange_sympl_resS
 -- name    : GlobalTheory.FinPl.HeisExchange.sympl_resS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:25:31.981926+00:00
 -- url     : https://prove2.me/theorems/b6d2add7-d88e-5ead-87e7-d9521fd4d04b

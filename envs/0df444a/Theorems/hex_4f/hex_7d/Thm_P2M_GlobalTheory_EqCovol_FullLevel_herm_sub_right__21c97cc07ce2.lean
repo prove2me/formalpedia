@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_7d.Thm_P2M_GlobalTheory_EqCovol_FullLevel_herm_sub_right__21c97cc07ce2
 -- name    : P2M_GlobalTheory_EqCovol_FullLevel_herm_sub_right__21c97cc07ce2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:05:04.601015+00:00
 -- url     : https://prove2.me/theorems/4f7dc281-0546-5fe4-b9a2-46c038eeca8f

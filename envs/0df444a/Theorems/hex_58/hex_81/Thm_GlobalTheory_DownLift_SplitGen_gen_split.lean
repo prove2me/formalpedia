@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_81.Thm_GlobalTheory_DownLift_SplitGen_gen_split
 -- name    : GlobalTheory.DownLift.SplitGen.gen_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:30.621246+00:00
 -- url     : https://prove2.me/theorems/58813011-b1b0-5c87-8a0c-c381bb5c447b

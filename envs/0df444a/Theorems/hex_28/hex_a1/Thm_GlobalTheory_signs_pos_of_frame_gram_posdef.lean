@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_a1.Thm_GlobalTheory_signs_pos_of_frame_gram_posdef
 -- name    : GlobalTheory.signs_pos_of_frame_gram_posdef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:24:13.156951+00:00
 -- url     : https://prove2.me/theorems/28a1c70c-d0f4-51a2-ad3e-19d5b4a0e3e1

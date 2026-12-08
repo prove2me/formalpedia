@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_3c.Thm_GlobalTheory_ContrComb_LatT_jA_latA
 -- name    : GlobalTheory.ContrComb.LatT.jA_latA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:41:45.670696+00:00
 -- url     : https://prove2.me/theorems/163c4ed4-96e3-5ee8-ae46-ab061cd572d2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_06.Thm_GlobalTheory_FlagHeight_exists_rat_translate_height_le
 -- name    : GlobalTheory.FlagHeight.exists_rat_translate_height_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:52:53.732331+00:00
 -- url     : https://prove2.me/theorems/06067f39-c995-54b5-adf2-398b2d8280e9

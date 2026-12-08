@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_1e.Thm_GlobalTheory_FinPl_FrameLat_sec_mul_right
 -- name    : GlobalTheory.FinPl.FrameLat.sec_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:36:27.383817+00:00
 -- url     : https://prove2.me/theorems/1e1ed12f-3113-5354-bfc3-ba637cd5457d

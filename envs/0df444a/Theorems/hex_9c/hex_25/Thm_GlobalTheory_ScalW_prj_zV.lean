@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_25.Thm_GlobalTheory_ScalW_prj_zV
 -- name    : GlobalTheory.ScalW.prj_zV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:02:55.366227+00:00
 -- url     : https://prove2.me/theorems/9c25b7c5-9df0-5759-834b-cd5692cc42c4

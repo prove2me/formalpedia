@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_0c.Thm_GlobalTheory_InertIwasawaIso_exists_of_inert
 -- name    : GlobalTheory.InertIwasawaIso.exists_of_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:09:09.293071+00:00
 -- url     : https://prove2.me/theorems/700c0ac1-c2df-586a-a552-0ac26804a357

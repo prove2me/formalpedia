@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_23.Thm_GlobalTheory_T_heckeCharacter_eq_one_of_trivial_splitPlaces
 -- name    : GlobalTheory.T.heckeCharacter_eq_one_of_trivial_splitPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:39:40.536149+00:00
 -- url     : https://prove2.me/theorems/8323236b-0d22-5878-9f47-d585f85e5bde

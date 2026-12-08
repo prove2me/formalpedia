@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_0d.Thm_GlobalTheory_LocTwist_conj_isModel
 -- name    : GlobalTheory.LocTwist.conj_isModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:30:56.386296+00:00
 -- url     : https://prove2.me/theorems/f40d53a0-dcb3-5ffe-a8f7-a1230c9fa05c

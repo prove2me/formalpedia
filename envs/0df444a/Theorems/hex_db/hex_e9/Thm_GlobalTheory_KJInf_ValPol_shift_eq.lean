@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_e9.Thm_GlobalTheory_KJInf_ValPol_shift_eq
 -- name    : GlobalTheory.KJInf.ValPol.shift_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:26:04.078103+00:00
 -- url     : https://prove2.me/theorems/dbe958f0-e283-5b54-b722-9e156d7d86d5

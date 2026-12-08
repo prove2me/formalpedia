@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_06.Thm_GlobalTheory_T_secondModel_finitePart_frameActionMatrix
 -- name    : GlobalTheory.T.secondModel_finitePart_frameActionMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:09:31.254599+00:00
 -- url     : https://prove2.me/theorems/270641a9-b2b0-59a7-a640-e22616c24c08

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_18.Thm_GlobalTheory_LocIntw_aUp_embArchUp
 -- name    : GlobalTheory.LocIntw.aUp_embArchUp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:43:16.177222+00:00
 -- url     : https://prove2.me/theorems/f91847b0-3a87-572d-8030-c969241b9ced

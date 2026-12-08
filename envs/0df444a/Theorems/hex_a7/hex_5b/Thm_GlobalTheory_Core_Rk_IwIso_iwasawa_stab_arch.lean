@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_5b.Thm_GlobalTheory_Core_Rk_IwIso_iwasawa_stab_arch
 -- name    : GlobalTheory.Core.Rk.IwIso.iwasawa_stab_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:21:21.077489+00:00
 -- url     : https://prove2.me/theorems/a75b1c1d-cd0f-5229-9cfc-fd2ab139e9e5

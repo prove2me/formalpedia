@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_f9.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_MonicBlock_monic_block_c295f5476dac
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_MonicBlock_monic_block_c295f5476dac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:44:21.409727+00:00
 -- url     : https://prove2.me/theorems/66f97c2a-98cc-53ad-b7b1-aff39dedb77a

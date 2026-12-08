@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_02.Thm_GlobalTheory_FinPl_GlobImage_col_iff
 -- name    : GlobalTheory.FinPl.GlobImage.col_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:24:12.314508+00:00
 -- url     : https://prove2.me/theorems/19026f7d-5d00-5289-a2df-2fdce6ddafbd

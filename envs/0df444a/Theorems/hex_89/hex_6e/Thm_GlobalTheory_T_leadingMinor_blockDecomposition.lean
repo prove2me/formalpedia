@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_6e.Thm_GlobalTheory_T_leadingMinor_blockDecomposition
 -- name    : GlobalTheory.T.leadingMinor_blockDecomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:33:11.449481+00:00
 -- url     : https://prove2.me/theorems/896e0875-8719-5314-affe-1578bae2f451

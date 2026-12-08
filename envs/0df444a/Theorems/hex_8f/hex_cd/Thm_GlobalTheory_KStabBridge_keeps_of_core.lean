@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_cd.Thm_GlobalTheory_KStabBridge_keeps_of_core
 -- name    : GlobalTheory.KStabBridge.keeps_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:12:22.757332+00:00
 -- url     : https://prove2.me/theorems/8fcd6bce-c8ca-5fe3-b7b7-b6fd07f7cadc

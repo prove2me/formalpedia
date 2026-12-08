@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_c3.Thm_GlobalTheory_AscFinBumpAdj_finLat_comap
 -- name    : GlobalTheory.AscFinBumpAdj.finLat_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:22:26.452482+00:00
 -- url     : https://prove2.me/theorems/adc346a2-c1d3-5328-9066-01fc15bf249d

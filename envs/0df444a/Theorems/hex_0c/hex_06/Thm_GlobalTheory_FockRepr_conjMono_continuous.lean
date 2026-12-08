@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_06.Thm_GlobalTheory_FockRepr_conjMono_continuous
 -- name    : GlobalTheory.FockRepr.conjMono_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:36:56.787074+00:00
 -- url     : https://prove2.me/theorems/0c06cb6c-abf7-5774-9a22-e65b14369a5c

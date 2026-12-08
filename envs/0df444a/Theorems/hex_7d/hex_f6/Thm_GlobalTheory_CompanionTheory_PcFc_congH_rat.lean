@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_f6.Thm_GlobalTheory_CompanionTheory_PcFc_congH_rat
 -- name    : GlobalTheory.CompanionTheory.PcFc.congH_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:09:56.404789+00:00
 -- url     : https://prove2.me/theorems/7df6c35e-d986-5d18-bcc2-4184dc7722b8

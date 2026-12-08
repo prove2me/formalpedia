@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_08.Thm_GlobalTheory_LocFlat_CQLast_coupleBil_injective
 -- name    : GlobalTheory.LocFlat.CQLast.coupleBil_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:20:47.397341+00:00
 -- url     : https://prove2.me/theorems/4e086910-1d01-5926-a847-a47adc0f4b7a

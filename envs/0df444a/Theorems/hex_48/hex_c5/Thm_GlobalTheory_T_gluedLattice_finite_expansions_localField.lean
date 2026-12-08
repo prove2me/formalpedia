@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c5.Thm_GlobalTheory_T_gluedLattice_finite_expansions_localField
 -- name    : GlobalTheory.T.gluedLattice_finite_expansions_localField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:29:22.021656+00:00
 -- url     : https://prove2.me/theorems/48c51925-8ea1-58e7-9b45-9bb4c4d08df3

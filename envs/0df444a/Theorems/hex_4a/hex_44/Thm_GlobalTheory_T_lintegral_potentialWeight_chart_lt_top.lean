@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_44.Thm_GlobalTheory_T_lintegral_potentialWeight_chart_lt_top
 -- name    : GlobalTheory.T.lintegral_potentialWeight_chart_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:10:46.445698+00:00
 -- url     : https://prove2.me/theorems/4a44742d-b117-5498-9725-620c69ef4ef6

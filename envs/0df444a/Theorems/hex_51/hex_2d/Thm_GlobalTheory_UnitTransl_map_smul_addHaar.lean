@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_2d.Thm_GlobalTheory_UnitTransl_map_smul_addHaar
 -- name    : GlobalTheory.UnitTransl.map_smul_addHaar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:08:49.774865+00:00
 -- url     : https://prove2.me/theorems/512d4d0b-2a58-55da-9b44-a29e2c806df8

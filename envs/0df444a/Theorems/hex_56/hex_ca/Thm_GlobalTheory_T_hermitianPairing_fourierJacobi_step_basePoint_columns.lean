@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ca.Thm_GlobalTheory_T_hermitianPairing_fourierJacobi_step_basePoint_columns
 -- name    : GlobalTheory.T.hermitianPairing_fourierJacobi_step_basePoint_columns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:39:44.759842+00:00
 -- url     : https://prove2.me/theorems/56cac1c2-32d2-58cf-9832-f74b140054a5

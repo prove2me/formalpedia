@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_e0.Thm_GlobalTheory_ThK_exists_clm_coneInfFun
 -- name    : GlobalTheory.ThK.exists_clm_coneInfFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:03:40.641883+00:00
 -- url     : https://prove2.me/theorems/b5e0dfa5-9c2b-55e4-b138-04186584c630

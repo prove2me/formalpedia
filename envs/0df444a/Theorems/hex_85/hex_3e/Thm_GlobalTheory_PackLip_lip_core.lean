@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_3e.Thm_GlobalTheory_PackLip_lip_core
 -- name    : GlobalTheory.PackLip.lip_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:27:21.00408+00:00
 -- url     : https://prove2.me/theorems/853e38f7-2b79-5394-84c4-45ddcb73f2c2

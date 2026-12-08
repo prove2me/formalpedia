@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_aa.Thm_GlobalTheory_T_wittCoreEmbedding_mulVec_mem_lattice_of_splits
 -- name    : GlobalTheory.T.wittCoreEmbedding_mulVec_mem_lattice_of_splits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:29:07.562685+00:00
 -- url     : https://prove2.me/theorems/61aa0e8b-53b8-590e-b02f-a839e0b12557

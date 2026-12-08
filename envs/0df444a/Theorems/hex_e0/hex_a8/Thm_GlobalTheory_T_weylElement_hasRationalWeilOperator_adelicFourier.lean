@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a8.Thm_GlobalTheory_T_weylElement_hasRationalWeilOperator_adelicFourier
 -- name    : GlobalTheory.T.weylElement_hasRationalWeilOperator_adelicFourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:32:03.693535+00:00
 -- url     : https://prove2.me/theorems/e0a89190-50b2-572b-8801-28fd68655563

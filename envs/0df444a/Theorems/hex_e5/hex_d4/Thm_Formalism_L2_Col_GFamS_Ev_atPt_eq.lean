@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d4.Thm_Formalism_L2_Col_GFamS_Ev_atPt_eq
 -- name    : Formalism.L2.Col.GFamS.Ev.atPt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:24:57.128558+00:00
 -- url     : https://prove2.me/theorems/e5d4aef0-68a7-5dbb-89a1-b7ed901b57be

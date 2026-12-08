@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_c4.Thm_GlobalTheory_CompanionTheory_FinTestTw_tsupport_indicator_subset
 -- name    : GlobalTheory.CompanionTheory.FinTestTw.tsupport_indicator_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:43:55.056488+00:00
 -- url     : https://prove2.me/theorems/c8c4dfe1-00af-5647-af45-36cc4a06f040

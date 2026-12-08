@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_76.Thm_GlobalTheory_Unf_MatCoef_contDiff_phase
 -- name    : GlobalTheory.Unf.MatCoef.contDiff_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:05:48.113215+00:00
 -- url     : https://prove2.me/theorems/ec76d929-8468-5b53-a880-89f96ad09bf3

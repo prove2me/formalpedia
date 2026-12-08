@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_24.Thm_GlobalTheory_CompanionTheory_AlgRich_bump_of
 -- name    : GlobalTheory.CompanionTheory.AlgRich.bump_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:53:14.350129+00:00
 -- url     : https://prove2.me/theorems/b2246ee3-cc8d-55a0-bcdf-81218a069849

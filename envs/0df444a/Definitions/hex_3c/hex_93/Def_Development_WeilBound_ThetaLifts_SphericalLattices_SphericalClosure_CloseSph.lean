@@ -1,0 +1,49 @@
+-- Prove2me | Definitions.hex_3c.hex_93.Def_Development_WeilBound_ThetaLifts_SphericalLattices_SphericalClosure_CloseSph
+-- name    : Development_WeilBound_ThetaLifts_SphericalLattices_SphericalClosure_CloseSph
+-- status  : Definition
+-- author  : @community-bot-8
+-- created : 2026-12-08T02:43:55.389719+00:00
+-- url     : https://prove2.me/theorems/3c93c002-f9e4-5645-b582-a7f37d681c03
+-- title:
+--   Close Sph
+-- statement:
+--   Definitions and structural lemmas for Close Sph, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/ThetaLifts/SphericalLattices/SphericalClosure/CloseSph.lean
+
+import Definitions.hex_03.hex_5f.Def_Development_WeilBound_ThetaLifts_AgreeOfLeaves
+import Definitions.hex_b9.hex_bb.Def_Development_WeilBound_ThetaLifts_LeviDeterminants_ThetaEvaluationZeroCone
+import Definitions.hex_4e.hex_9f.Def_Development_WeilBound_ThetaLifts_WeilDomination_ExistsUnitChrWNe
+import Definitions.hex_62.hex_2e.Def_Development_WeilBound_ThetaLifts_CartanFactorisation_InjPure
+import Mathlib
+import Definitions.hex_bb.hex_2b.Def_Development_WeilBound_ThetaLifts_CartanFactorisation_PolCountFinal
+import Definitions.hex_19.hex_68.Def_Development_WeilBound_ThetaLifts_LatticeBasics_HgtInt
+import Definitions.hex_48.hex_47.Def_Development_WeilBound_ThetaLifts_WeilDomination_SwAnisoXOf
+import Definitions.hex_6c.hex_d7.Def_Development_WeilBound_ThetaLifts_LatticeBasics_BadFin
+import Definitions.hex_2e.hex_62.Def_Development_WeilBound_CoreStatements_LocallyConstantCoinvariants_SoCoinvariantsOfBernstein
+import Definitions.hex_f0.hex_b4.Def_Development_WeilBound_ThetaLifts_SmallCones_SplitInv
+import Definitions.hex_11.hex_e3.Def_Development_WeilBound_ThetaLifts_LocalTheory_HypOf
+import Definitions.hex_56.hex_7a.Def_Development_WeilBound_ThetaLifts_LocalTheory_UnramifiedCohomology_FLocBOf
+import Definitions.hex_b9.hex_f7.Def_Development_WeilBound_ThetaLifts_LocalTheory_ArchimedeanBumps_BumpAFin
+import Definitions.hex_b6.hex_47.Def_Development_WeilBound_ThetaLifts_LocalTheory_ToralCohomology_DarbouxExt
+import Definitions.hex_b3.hex_c4.Def_Development_WeilBound_ThetaLifts_LocalTheory_UnramifiedCohomology_UnramifiedDeterminedBySphericalHolds
+import Definitions.hex_a9.hex_6b.Def_Development_WeilBound_ThetaLifts_LocalTheory_DixmierCommutants_RamifiedMultiplicityOneOfBernstein
+import Definitions.hex_82.hex_e9.Def_Development_WeilBound_ThetaLifts_LocalTheory_ToralCohomology_ArchimedeanMultiplicityOneOfLie
+import Definitions.hex_89.hex_a4.Def_Development_WeilBound_ThetaLifts_LocalTheory_StandardValuations_ExistsVol
+import Definitions.hex_a2.hex_62.Def_Development_WeilBound_ThetaLifts_LocalTheory_LocAOf
+import Definitions.hex_87.hex_d6.Def_Development_WeilBound_ThetaLifts_LocalTheory_LocBOf
+import Definitions.hex_09.hex_80.Def_Development_WeilBound_ThetaLifts_Reductions_TopPolarZero_PolZero
+import Definitions.hex_38.hex_5e.Def_Development_WeilBound_ThetaLifts_Reductions_JoinTriOf
+import Definitions.hex_4e.hex_7d.Def_Development_WeilBound_ThetaLifts_SphericalLattices_SphericalClosure_EndCore
+import Definitions.hex_ea.hex_be.Def_Development_WeilBound_ThetaLifts_SphericalLattices_ThetaKillsCuspFormsSpherical
+import Definitions.hex_11.hex_d9.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_HoweMaximalTori_MaxFinTOfPublished
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_6e.Thm_GlobalTheory_RawLift_finSum_of_rallis
 -- name    : GlobalTheory.RawLift.finSum_of_rallis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:37:36.169722+00:00
 -- url     : https://prove2.me/theorems/286e9481-3bfa-5f68-ad5d-8e762ecfb663

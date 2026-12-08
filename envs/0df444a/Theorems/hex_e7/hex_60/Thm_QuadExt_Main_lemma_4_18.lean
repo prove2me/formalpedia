@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_60.Thm_QuadExt_Main_lemma_4_18
 -- name    : QuadExt.Main.lemma_4_18
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T07:03:45.208322+00:00
 -- url     : https://prove2.me/theorems/e7603292-86f8-4546-965a-9db078e5687e

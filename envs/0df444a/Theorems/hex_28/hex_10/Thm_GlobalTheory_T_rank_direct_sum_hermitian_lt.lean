@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_10.Thm_GlobalTheory_T_rank_direct_sum_hermitian_lt
 -- name    : GlobalTheory.T.rank_direct_sum_hermitian_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:29:43.522313+00:00
 -- url     : https://prove2.me/theorems/28101feb-4e3a-5ad1-aa7d-6aea1bba7de8

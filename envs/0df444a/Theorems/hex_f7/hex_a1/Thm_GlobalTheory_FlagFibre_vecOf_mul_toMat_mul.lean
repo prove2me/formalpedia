@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a1.Thm_GlobalTheory_FlagFibre_vecOf_mul_toMat_mul
 -- name    : GlobalTheory.FlagFibre.vecOf_mul_toMat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:14:25.486484+00:00
 -- url     : https://prove2.me/theorems/f7a1bd2e-f717-5806-a9f0-c742ffff365f

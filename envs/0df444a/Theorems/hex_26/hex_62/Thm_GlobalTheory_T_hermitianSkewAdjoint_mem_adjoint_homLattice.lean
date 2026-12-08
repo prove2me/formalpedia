@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_62.Thm_GlobalTheory_T_hermitianSkewAdjoint_mem_adjoint_homLattice
 -- name    : GlobalTheory.T.hermitianSkewAdjoint_mem_adjoint_homLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:41:48.316489+00:00
 -- url     : https://prove2.me/theorems/26628cf0-13c3-5c75-990a-fea2a54eb5cf

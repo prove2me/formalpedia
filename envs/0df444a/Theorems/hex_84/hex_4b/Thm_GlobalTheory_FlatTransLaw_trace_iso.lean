@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_4b.Thm_GlobalTheory_FlatTransLaw_trace_iso
 -- name    : GlobalTheory.FlatTransLaw.trace_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:57:53.509037+00:00
 -- url     : https://prove2.me/theorems/844bef0e-205c-5985-ace3-1ccf45d18edb

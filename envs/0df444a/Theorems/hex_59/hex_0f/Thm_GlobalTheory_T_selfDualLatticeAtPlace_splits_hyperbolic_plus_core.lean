@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_0f.Thm_GlobalTheory_T_selfDualLatticeAtPlace_splits_hyperbolic_plus_core
 -- name    : GlobalTheory.T.selfDualLatticeAtPlace_splits_hyperbolic_plus_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:35:37.997199+00:00
 -- url     : https://prove2.me/theorems/590f6084-25c7-5332-96fe-55f38f59e20a

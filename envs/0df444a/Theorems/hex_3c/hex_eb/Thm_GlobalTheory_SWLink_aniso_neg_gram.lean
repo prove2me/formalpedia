@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_eb.Thm_GlobalTheory_SWLink_aniso_neg_gram
 -- name    : GlobalTheory.SWLink.aniso_neg_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:27:23.760478+00:00
 -- url     : https://prove2.me/theorems/3ceb6599-0cc6-5e41-83fe-7c95e2bdae1a

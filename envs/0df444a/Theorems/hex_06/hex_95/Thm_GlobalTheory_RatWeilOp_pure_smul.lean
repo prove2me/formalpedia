@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_95.Thm_GlobalTheory_RatWeilOp_pure_smul
 -- name    : GlobalTheory.RatWeilOp.pure_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:07:36.009653+00:00
 -- url     : https://prove2.me/theorems/06951bcf-a448-5a73-b7e4-ca7de2cb3520

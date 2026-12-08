@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ac.Thm_GlobalTheory_T_smooth_vector_matrixCoeff_integrable
 -- name    : GlobalTheory.T.smooth_vector_matrixCoeff_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:56:52.654341+00:00
 -- url     : https://prove2.me/theorems/9bac01f0-64e3-5369-826f-275e1f3e0560

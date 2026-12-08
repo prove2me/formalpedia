@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_a5.Thm_GlobalTheory_FlagBasis_flagCond_iff_unipSym
 -- name    : GlobalTheory.FlagBasis.flagCond_iff_unipSym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:26:40.481756+00:00
 -- url     : https://prove2.me/theorems/c2a5feb0-9a1f-51dd-856a-6fcdeb7f8539

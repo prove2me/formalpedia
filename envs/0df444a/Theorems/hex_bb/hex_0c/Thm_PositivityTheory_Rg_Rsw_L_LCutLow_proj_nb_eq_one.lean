@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_0c.Thm_PositivityTheory_Rg_Rsw_L_LCutLow_proj_nb_eq_one
 -- name    : PositivityTheory.Rg.Rsw.L.LCutLow.proj_nb_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:23:10.433582+00:00
 -- url     : https://prove2.me/theorems/bb0cc0df-876a-5083-8c9f-c221e0a72b79

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_42.Thm_GlobalTheory_FinFactor_Loc_mul
 -- name    : GlobalTheory.FinFactor.Loc.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:38:44.960367+00:00
 -- url     : https://prove2.me/theorems/b0426008-0aa4-5947-8965-b39db2cb6b79

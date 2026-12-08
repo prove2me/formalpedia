@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_c6.Thm_GlobalTheory_T_isSelfDual_fractionalIdealSmulLattice_of_norm_one
 -- name    : GlobalTheory.T.isSelfDual_fractionalIdealSmulLattice_of_norm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:09:58.387405+00:00
 -- url     : https://prove2.me/theorems/cec68e9a-344b-5522-9def-200e38d6783f

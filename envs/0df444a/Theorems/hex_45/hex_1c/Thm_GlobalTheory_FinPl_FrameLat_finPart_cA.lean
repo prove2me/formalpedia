@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_1c.Thm_GlobalTheory_FinPl_FrameLat_finPart_cA
 -- name    : GlobalTheory.FinPl.FrameLat.finPart_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:36:00.226672+00:00
 -- url     : https://prove2.me/theorems/451c7bac-bb19-5af8-ad5d-37360a07307b

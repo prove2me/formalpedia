@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_2f.Thm_Formalism_L2_SG_Pf_Cnt_AtD_densMultIntAt_of
 -- name    : Formalism.L2.SG.Pf.Cnt.AtD.densMultIntAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:39:14.373248+00:00
 -- url     : https://prove2.me/theorems/672fd05e-6cdf-519b-9647-efbe4479d496

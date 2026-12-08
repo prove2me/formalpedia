@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_33.Thm_GlobalTheory_CompanionTheory_Chain_Frames_grpN_alt
 -- name    : GlobalTheory.CompanionTheory.Chain.Frames.grpN_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:38:57.147145+00:00
 -- url     : https://prove2.me/theorems/b6330cf6-a94b-5a1d-9a75-02b201b908a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_90.Thm_GlobalTheory_SWLink_formula_lin
 -- name    : GlobalTheory.SWLink.formula_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:04:17.466699+00:00
 -- url     : https://prove2.me/theorems/e59044e4-dba5-5022-aebf-30893210faea

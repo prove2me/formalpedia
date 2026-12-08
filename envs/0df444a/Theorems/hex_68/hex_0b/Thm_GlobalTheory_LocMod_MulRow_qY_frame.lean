@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_0b.Thm_GlobalTheory_LocMod_MulRow_qY_frame
 -- name    : GlobalTheory.LocMod.MulRow.qY_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:23:46.797012+00:00
 -- url     : https://prove2.me/theorems/680b6040-d7c4-58eb-8d9a-e94616cad073

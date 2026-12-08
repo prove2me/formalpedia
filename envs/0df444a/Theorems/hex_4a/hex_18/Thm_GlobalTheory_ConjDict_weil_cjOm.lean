@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_18.Thm_GlobalTheory_ConjDict_weil_cjOm
 -- name    : GlobalTheory.ConjDict.weil_cjOm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:56:39.601835+00:00
 -- url     : https://prove2.me/theorems/4a1829f6-69d8-5b6a-8f68-40ef1c41203c

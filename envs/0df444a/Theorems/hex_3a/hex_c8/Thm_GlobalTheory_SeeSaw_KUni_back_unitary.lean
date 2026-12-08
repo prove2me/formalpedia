@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_c8.Thm_GlobalTheory_SeeSaw_KUni_back_unitary
 -- name    : GlobalTheory.SeeSaw.KUni.back_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:27:09.697849+00:00
 -- url     : https://prove2.me/theorems/3ac8963c-277b-511a-be9b-0ed53822202b

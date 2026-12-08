@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_76.Thm_GlobalTheory_SplitVac_idem_latO
 -- name    : GlobalTheory.SplitVac.idem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:06:25.475773+00:00
 -- url     : https://prove2.me/theorems/1776069b-95ba-5b54-b5d7-ac8c17a80325

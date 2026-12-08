@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_da.Thm_P2M_GlobalTheory_FinPl_ExtZero_RowSB_halfInd_ne_zero_iff__91bb7ef0ece2
 -- name    : P2M_GlobalTheory_FinPl_ExtZero_RowSB_halfInd_ne_zero_iff__91bb7ef0ece2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:33:06.07718+00:00
 -- url     : https://prove2.me/theorems/d9da9ac2-5d80-584a-805a-e56699d3e0c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_63.Thm_GlobalTheory_T_besselToJacobi_flatMap_vacuum_at_goodPlace
 -- name    : GlobalTheory.T.besselToJacobi_flatMap_vacuum_at_goodPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:41:43.400677+00:00
 -- url     : https://prove2.me/theorems/22636a1b-31da-5239-be78-843fb5165655

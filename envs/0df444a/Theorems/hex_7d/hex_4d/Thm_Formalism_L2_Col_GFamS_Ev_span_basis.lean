@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_4d.Thm_Formalism_L2_Col_GFamS_Ev_span_basis
 -- name    : Formalism.L2.Col.GFamS.Ev.span_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:26:53.513657+00:00
 -- url     : https://prove2.me/theorems/7d4d8f1d-e19e-534d-a2bd-70f3a6633e9b

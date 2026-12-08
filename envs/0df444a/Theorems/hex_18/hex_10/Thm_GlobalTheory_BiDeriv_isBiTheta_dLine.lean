@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_10.Thm_GlobalTheory_BiDeriv_isBiTheta_dLine
 -- name    : GlobalTheory.BiDeriv.isBiTheta_dLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:00:28.239238+00:00
 -- url     : https://prove2.me/theorems/1810b55b-96a0-5a4b-a183-f3ac9dd251f6

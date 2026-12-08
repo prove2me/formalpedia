@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_bf.Thm_GlobalTheory_LatHatStab_mulVec_gen
 -- name    : GlobalTheory.LatHatStab.mulVec_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:23:22.762463+00:00
 -- url     : https://prove2.me/theorems/e7bfb2c2-e737-5df7-95c6-462c901a4d20

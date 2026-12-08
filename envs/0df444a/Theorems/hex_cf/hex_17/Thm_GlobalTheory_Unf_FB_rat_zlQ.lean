@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_17.Thm_GlobalTheory_Unf_FB_rat_zlQ
 -- name    : GlobalTheory.Unf.FB.rat_zlQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:58:45.85103+00:00
 -- url     : https://prove2.me/theorems/cf17ad7d-aeb7-56e4-90b0-cb5024e23496

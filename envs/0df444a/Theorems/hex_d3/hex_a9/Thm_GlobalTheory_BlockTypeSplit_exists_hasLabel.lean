@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a9.Thm_GlobalTheory_BlockTypeSplit_exists_hasLabel
 -- name    : GlobalTheory.BlockTypeSplit.exists_hasLabel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:25:02.933483+00:00
 -- url     : https://prove2.me/theorems/d3a9d63f-5726-59e8-82dd-3fffd307bc33

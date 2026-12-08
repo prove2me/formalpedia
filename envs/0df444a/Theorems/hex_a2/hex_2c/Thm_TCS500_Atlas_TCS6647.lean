@@ -1,0 +1,53 @@
+-- Prove2me | Theorems.hex_a2.hex_2c.Thm_TCS500_Atlas_TCS6647
+-- name    : TCS500.Atlas.TCS6647
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:44:42.377482+00:00
+-- url     : https://prove2.me/theorems/a22c490c-0276-5946-b366-21c5a074c276
+-- title:
+--   Rigidity of the Turing degrees (TCS-6647)
+-- statement:
+--   Let $D_T=\mathcal P(\mathbb N)/{\equiv_T}$ be the set of all Turing degrees, ordered by Turing reducibility. Is this order rigid? The exact assertion is
+--
+--
+--   $$
+--   \forall\pi:D_T\to D_T,\quad \Bigl[\pi\text{ is bijective}\ \land\ \forall a,b\in D_T\,\bigl(a\le_T b\iff\pi(a)\le_T\pi(b)\bigr)\Bigr]\ \Longrightarrow\ \forall a\in D_T\,\pi(a)=a.
+--   $$
+--
+--
+--   The domain is the full quotient of all subsets of the standard natural numbers. The quantifier over $\pi$ ranges over arbitrary functions on this quotient in ordinary classical set theory, with ZFC as the set-theoretic background.
+--
+--   Write $\mathbb N=\{0,1,2,\ldots\}$, $\mathcal P(\mathbb N)$ for its full power set, and $\chi_A:\mathbb N\to\{0,1\}$ for a set's characteristic function. A deterministic oracle Turing machine is a finite program with ordinary unbounded work tapes and an additional operation that receives $\chi_B(k)$ when it asks whether $k$ belongs to the oracle set $B$. Each terminating computation takes finitely many steps and makes finitely many queries; no uniform bound on their number, time or space is imposed. Natural inputs and queries have the usual finite binary encodings. Any fixed effective enumeration $(\Phi_e)_{e\in\mathbb N}$ of all such programs gives
+--
+--
+--   $$
+--   A\le_T B\quad\Longleftrightarrow\quad\exists e\in\mathbb N\ \forall n\in\mathbb N,\ \Phi_e^B(n)\text{ halts with output }\chi_A(n).
+--   $$
+--
+--
+--   The same index must work on every input, but may depend on $A,B$. Programs contain no additional oracle, infinite advice or noncomputable constants. All subsets are eligible oracle sets, including noncomputable ones.
+--
+--   Define $A\equiv_T B$ by $A\le_T B$ and $B\le_T A$. A degree $[A]$ is the equivalence class of $A$, and $[A]\le_T[B]$ means $A\le_T B$; this is independent of the representatives. Equality of degrees is mutual reducibility, not equality of their representatives. The set $D_T$ includes every degree, not just degrees containing computably enumerable sets, arithmetical degrees, or degrees below a selected bound. A set is computably enumerable if a program with no oracle lists exactly its members, with arbitrary repetition and delay allowed.
+--
+--   An order automorphism is a total injective and surjective map $\pi:D_T\to D_T$ that preserves and reflects every reducibility comparison. It need not be computable, definable, continuous or induced by a prescribed operation on sets. A representation $F:\mathcal P(\mathbb N)\to\mathcal P(\mathbb N)$, if used to specify it, must satisfy $[F(A)]=\pi([A])$ for every $A$; the representation itself need not be bijective. The order language has only equality and $\le_T$. Jump preservation is a known consequence of this order structure, not an extra assumption in the target.
+--
+--   For the dated context, $\mathbf 0=[\varnothing]$. The join $[A]\vee[B]$ is $[A\oplus B]$, where $A\oplus B=\{2n:n\in A\}\cup\{2n+1:n\in B\}$. Set $A'=\{e:\Phi_e^A(e)\text{ halts}\}$; the Turing jump is $[A]'=[A']$, and $\mathbf 0''=(\mathbf 0')'$. These degrees are independent of the chosen effective machine enumeration. The upper cone with base $b$ is $\{a:b\le_T a\}$. Its complement includes both degrees below $b$ and degrees incomparable with $b$.
+--
+--   The assertion concerns the degree order built from the full power set in the ambient universe, not a selected countable model's internally computed degrees. The continuum hypothesis and determinacy are not hypotheses of the target. There are no finite input sizes, efficiency bounds or numerical approximation parameters in this structural question.
+--
+--   Give a complete, mathematically correct proof checked in Lean of the displayed universal assertion or its exact negation. A positive answer must apply to every set-theoretic order automorphism of the entire $D_T$. A negative answer must prove
+--
+--
+--   $$
+--   \exists\pi:D_T\to D_T\ \exists a\in D_T,\quad\pi\text{ is bijective},\quad \forall b,c\in D_T\,\bigl(b\le_Tc\iff\pi(b)\le_T\pi(c)\bigr),\quad\pi(a)\ne a.
+--   $$
+--
+--
+--   An existence proof is sufficient; no computable formula for the automorphism is required. A construction on representatives must establish that it descends to this full quotient and has all the stated properties. Proving rigidity only on a proper substructure or for a restricted family of maps does not meet the criterion. Nor does a non-surjective order embedding or a permutation of representatives that fixes every degree. Both answer directions retain the stated classical background without an unproved extra hypothesis; relative consistency or independence alone does not assert either of these two mathematical conclusions. All supporting formalized definitions and theorems needed for the chosen direction must be included or supplied by verified Lean libraries.
+-- source:
+--   TCS-6647, Rigidity of the Turing degrees, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6647. Richard A. Shore; Theodore A. Slaman Defining the Turing Jump, Mathematical Research Letters 6(5–6):711–722; inspected author manuscript Section 1, definitions on pp. 1–2 and Theorem 1.15 on p. 6; journal identity checked in the author bibliography https://math.berkeley.edu/~slaman/papers/jump.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Computability.lean (Atlas500.B.tcs6647).
+
+import Definitions.hex_2a.hex_94.Def_TCS500_B_Foundations
+
+theorem TCS500.Atlas.TCS6647 :
+    Atlas500.B.tcs6647 := by sorry

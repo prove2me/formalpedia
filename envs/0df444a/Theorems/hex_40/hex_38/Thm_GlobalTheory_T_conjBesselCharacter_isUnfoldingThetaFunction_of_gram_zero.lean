@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_38.Thm_GlobalTheory_T_conjBesselCharacter_isUnfoldingThetaFunction_of_gram_zero
 -- name    : GlobalTheory.T.conjBesselCharacter_isUnfoldingThetaFunction_of_gram_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:06:26.01173+00:00
 -- url     : https://prove2.me/theorems/4038f99a-ed01-59a9-9c0a-38aef468d7b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_0b.Thm_GlobalTheory_FlatRow_trace_single
 -- name    : GlobalTheory.FlatRow.trace_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:27:08.927981+00:00
 -- url     : https://prove2.me/theorems/cc0be31a-8125-58e8-b292-2d952478bab5

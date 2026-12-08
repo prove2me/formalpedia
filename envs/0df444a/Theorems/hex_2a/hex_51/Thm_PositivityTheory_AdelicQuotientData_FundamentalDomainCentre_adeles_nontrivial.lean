@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_51.Thm_PositivityTheory_AdelicQuotientData_FundamentalDomainCentre_adeles_nontrivial
 -- name    : PositivityTheory.AdelicQuotientData.FundamentalDomainCentre.adeles_nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:42:58.482789+00:00
 -- url     : https://prove2.me/theorems/2a513137-577a-5334-bec8-a14b0f36d427

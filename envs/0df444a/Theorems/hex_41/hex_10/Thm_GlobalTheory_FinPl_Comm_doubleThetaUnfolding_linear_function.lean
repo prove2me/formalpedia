@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_10.Thm_GlobalTheory_FinPl_Comm_doubleThetaUnfolding_linear_function
 -- name    : GlobalTheory.FinPl.Comm.doubleThetaUnfolding_linear_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:35:12.82992+00:00
 -- url     : https://prove2.me/theorems/4110f562-48c2-550d-9a29-d1b533bc3c88

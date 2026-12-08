@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ab.Thm_PI_UnitaryGroupMassFormula_CntFormula_RowsMassW_GluedLatticeMass_isomFix_iff
 -- name    : PI.UnitaryGroupMassFormula.CntFormula.RowsMassW.GluedLatticeMass.isomFix_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:35:25.498768+00:00
 -- url     : https://prove2.me/theorems/92ab4052-197f-50ec-b1aa-674e9be16f96

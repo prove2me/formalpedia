@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_0f.Thm_GlobalTheory_IntCount_card_bounded_integers_le
 -- name    : GlobalTheory.IntCount.card_bounded_integers_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:05:45.524343+00:00
 -- url     : https://prove2.me/theorems/ca0f8cae-6ee0-5685-90d3-417d52b0dfab

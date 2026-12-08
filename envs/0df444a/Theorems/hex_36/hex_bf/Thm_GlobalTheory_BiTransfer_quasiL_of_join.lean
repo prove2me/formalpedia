@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_bf.Thm_GlobalTheory_BiTransfer_quasiL_of_join
 -- name    : GlobalTheory.BiTransfer.quasiL_of_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:01:57.133501+00:00
 -- url     : https://prove2.me/theorems/36bf6100-e13f-5239-8dc5-b31a8f6ec0c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_4b.Thm_GlobalTheory_DetIdeleUnit_absFin_single
 -- name    : GlobalTheory.DetIdeleUnit.absFin_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:43:31.857234+00:00
 -- url     : https://prove2.me/theorems/be4b6b1b-dd97-56e3-a573-15de011bfe9d

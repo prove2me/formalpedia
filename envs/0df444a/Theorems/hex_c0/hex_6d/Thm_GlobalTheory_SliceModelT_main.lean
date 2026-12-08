@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_6d.Thm_GlobalTheory_SliceModelT_main
 -- name    : GlobalTheory.SliceModelT.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:59:41.934781+00:00
 -- url     : https://prove2.me/theorems/c06dc01d-12a7-5790-a023-1d6cb91d4357

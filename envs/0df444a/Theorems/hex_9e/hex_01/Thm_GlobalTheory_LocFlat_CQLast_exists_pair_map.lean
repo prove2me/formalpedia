@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_01.Thm_GlobalTheory_LocFlat_CQLast_exists_pair_map
 -- name    : GlobalTheory.LocFlat.CQLast.exists_pair_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:21:16.093998+00:00
 -- url     : https://prove2.me/theorems/9e01ad2a-fbd7-582d-8cbd-f02d057bbbc6

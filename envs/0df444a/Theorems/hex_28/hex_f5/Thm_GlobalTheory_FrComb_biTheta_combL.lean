@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_f5.Thm_GlobalTheory_FrComb_biTheta_combL
 -- name    : GlobalTheory.FrComb.biTheta_combL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:09:08.539055+00:00
 -- url     : https://prove2.me/theorems/28f5dab5-1279-5a38-b2cb-1ba78d030b9e

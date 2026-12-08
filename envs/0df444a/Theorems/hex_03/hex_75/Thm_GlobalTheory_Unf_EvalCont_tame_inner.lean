@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_75.Thm_GlobalTheory_Unf_EvalCont_tame_inner
 -- name    : GlobalTheory.Unf.EvalCont.tame_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T20:57:49.664996+00:00
 -- url     : https://prove2.me/theorems/03759df5-e004-5445-b0a2-c7e0be2a90f5

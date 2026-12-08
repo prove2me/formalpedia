@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_48.Thm_GlobalTheory_T_bessel_period_right_translation_invariant
 -- name    : GlobalTheory.T.bessel_period_right_translation_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:42:28.216487+00:00
 -- url     : https://prove2.me/theorems/2748403b-5b6c-5fcc-ac41-edfe8c80ce68

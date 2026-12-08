@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_37.Thm_GlobalTheory_CompanionTheory_Jp_B3_shift
 -- name    : GlobalTheory.CompanionTheory.Jp.B3.shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:44:32.880537+00:00
 -- url     : https://prove2.me/theorems/9f372224-3e6a-5fb3-b487-37f3c87dcc54

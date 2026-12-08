@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_1e.Thm_GlobalTheory_T_adjointExchange_laws_thetaHeisenberg
 -- name    : GlobalTheory.T.adjointExchange_laws_thetaHeisenberg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:36:20.122945+00:00
 -- url     : https://prove2.me/theorems/2c1ec6e9-7157-5522-9138-65219b10ed5b

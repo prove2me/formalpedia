@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_8b.Thm_GlobalTheory_MiTop_CentralShift_postOn_mem_EEat_of_center
 -- name    : GlobalTheory.MiTop.CentralShift.postOn_mem_EEat_of_center
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:12:32.527319+00:00
 -- url     : https://prove2.me/theorems/7d8b8917-caf5-58a7-b906-feb6495cc93d

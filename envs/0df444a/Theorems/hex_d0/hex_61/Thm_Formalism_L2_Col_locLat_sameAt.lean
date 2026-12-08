@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_61.Thm_Formalism_L2_Col_locLat_sameAt
 -- name    : Formalism.L2.Col.locLat_sameAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:32:47.710813+00:00
 -- url     : https://prove2.me/theorems/d0617ec6-bed1-585f-9a06-49003b83dd58

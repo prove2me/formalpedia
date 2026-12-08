@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_cd.Thm_GlobalTheory_Unf_heisO_extX_zero
 -- name    : GlobalTheory.Unf.heisO_extX_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:08:50.116041+00:00
 -- url     : https://prove2.me/theorems/30cdfa95-5086-5327-a146-16c23fd263ee

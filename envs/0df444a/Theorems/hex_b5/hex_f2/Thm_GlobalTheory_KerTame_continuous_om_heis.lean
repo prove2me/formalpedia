@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_f2.Thm_GlobalTheory_KerTame_continuous_om_heis
 -- name    : GlobalTheory.KerTame.continuous_om_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:08:57.991809+00:00
 -- url     : https://prove2.me/theorems/b5f21257-464f-5ee6-b061-e6f197b7ba6b

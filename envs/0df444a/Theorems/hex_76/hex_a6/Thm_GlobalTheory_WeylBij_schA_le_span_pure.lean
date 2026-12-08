@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_a6.Thm_GlobalTheory_WeylBij_schA_le_span_pure
 -- name    : GlobalTheory.WeylBij.schA_le_span_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:08:25.531507+00:00
 -- url     : https://prove2.me/theorems/76a60e27-39d2-5588-8f17-b1c8aaf16010

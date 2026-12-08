@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a6.Thm_GlobalTheory_ChainOnto_RealData_multiplicityMap_value_kFinite_mem_cuspForms
 -- name    : GlobalTheory.ChainOnto.RealData.multiplicityMap_value_kFinite_mem_cuspForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:22:50.757925+00:00
 -- url     : https://prove2.me/theorems/d3a63df9-2f74-5b00-9508-f061fb0bc61b

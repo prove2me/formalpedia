@@ -25411,7 +25411,7 @@
 {"parent": "CellProbeTree.Matching.lemma_3_3", "child": "CellProbeTree_Matching_Execution", "via": ["solution", "statement"]}
 {"parent": "CellProbeTree.Matching.lemma_3_3", "child": "DynOracleConn_ProbeTree", "via": ["solution", "statement"]}
 {"parent": "CellProbeTree.Matching.lemma_3_4", "child": "DynOracleConn_ProbeTree", "via": ["statement"]}
-{"parent": "CellProbeTree.Matching.lemma_4_1", "child": "CellProbeTree_Matching_LRBlock", "via": ["statement"]}
+{"parent": "CellProbeTree.Matching.lemma_4_1", "child": "CellProbeTree_Matching_LRBlock", "via": ["solution", "statement"]}
 {"parent": "CellProbeTree.Matching.lemma_4_2", "child": "CellProbeTree_Matching_LRBlock", "via": ["statement"]}
 {"parent": "CellProbeTree.Matching.lemma_4_2", "child": "CellProbeTree_Matching_Mate", "via": ["statement"]}
 {"parent": "CellProbeTree.Matching.lemma_A_1", "child": "CellProbeTree_Matching_LRBlock", "via": ["solution", "statement"]}

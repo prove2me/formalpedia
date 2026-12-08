@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_c2.Thm_GlobalTheory_AscFin_AnnPieces_annY_eq_image
 -- name    : GlobalTheory.AscFin.AnnPieces.annY_eq_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:58:59.575225+00:00
 -- url     : https://prove2.me/theorems/f1c23757-3713-5b00-b82b-1d7bb4245da2

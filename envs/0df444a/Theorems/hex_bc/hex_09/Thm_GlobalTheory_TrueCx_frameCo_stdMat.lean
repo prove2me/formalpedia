@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_09.Thm_GlobalTheory_TrueCx_frameCo_stdMat
 -- name    : GlobalTheory.TrueCx.frameCo_stdMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:08:06.409285+00:00
 -- url     : https://prove2.me/theorems/bc09a905-3d4b-5827-9dba-0e716563de5c

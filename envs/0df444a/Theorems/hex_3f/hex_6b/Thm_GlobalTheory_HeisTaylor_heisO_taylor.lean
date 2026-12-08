@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_6b.Thm_GlobalTheory_HeisTaylor_heisO_taylor
 -- name    : GlobalTheory.HeisTaylor.heisO_taylor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:05:28.762138+00:00
 -- url     : https://prove2.me/theorems/3f6b1448-66f7-5fc2-99f8-1e0963d0b73e

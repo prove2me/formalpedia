@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_e6.Thm_GlobalTheory_HeckeSplitAll_mem_closure_grpH_of_finPart_eq_one
 -- name    : GlobalTheory.HeckeSplitAll.mem_closure_grpH_of_finPart_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:18:31.454485+00:00
 -- url     : https://prove2.me/theorems/e4e6f579-5f7a-596b-bb4a-47a08296daee

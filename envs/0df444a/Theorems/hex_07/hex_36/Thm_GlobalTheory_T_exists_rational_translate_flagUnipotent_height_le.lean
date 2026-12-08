@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_36.Thm_GlobalTheory_T_exists_rational_translate_flagUnipotent_height_le
 -- name    : GlobalTheory.T.exists_rational_translate_flagUnipotent_height_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:17:50.543793+00:00
 -- url     : https://prove2.me/theorems/073608ec-592d-5be3-8d30-8d79f38634bd

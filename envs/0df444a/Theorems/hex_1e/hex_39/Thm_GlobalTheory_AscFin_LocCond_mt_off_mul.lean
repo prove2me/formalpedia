@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_39.Thm_GlobalTheory_AscFin_LocCond_mt_off_mul
 -- name    : GlobalTheory.AscFin.LocCond.mt_off_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:00:55.998515+00:00
 -- url     : https://prove2.me/theorems/1e3985da-c24a-585c-8e88-917fbe043fbc

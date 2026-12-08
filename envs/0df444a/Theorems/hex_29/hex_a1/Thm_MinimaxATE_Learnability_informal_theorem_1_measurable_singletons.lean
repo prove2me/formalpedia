@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a1.Thm_MinimaxATE_Learnability_informal_theorem_1_measurable_singletons
 -- name    : MinimaxATE.Learnability.informal_theorem_1_measurable_singletons
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T16:17:50.200358+00:00
 -- url     : https://prove2.me/theorems/29a1279f-4302-4583-8652-2ab91f8be777

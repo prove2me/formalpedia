@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_95.Thm_GlobalTheory_T_isWeilDatumSignedHomPair_transport_isometries
 -- name    : GlobalTheory.T.isWeilDatumSignedHomPair_transport_isometries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:47:08.798379+00:00
 -- url     : https://prove2.me/theorems/9b950d3a-4c6a-51cb-92e2-2f17efe87888

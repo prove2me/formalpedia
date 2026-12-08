@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_f2.Thm_GlobalTheory_CompanionTheory_Jp_B3_eq_of_mul_eq_one
 -- name    : GlobalTheory.CompanionTheory.Jp.B3.eq_of_mul_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:42:42.340668+00:00
 -- url     : https://prove2.me/theorems/8ff2bd52-1963-5f36-a882-0534465d0d0c

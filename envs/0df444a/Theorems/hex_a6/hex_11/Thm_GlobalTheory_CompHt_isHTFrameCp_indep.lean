@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_11.Thm_GlobalTheory_CompHt_isHTFrameCp_indep
 -- name    : GlobalTheory.CompHt.isHTFrameCp_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:48:58.279332+00:00
 -- url     : https://prove2.me/theorems/a611e7c7-f598-5c45-bfd3-ce23ef315c70

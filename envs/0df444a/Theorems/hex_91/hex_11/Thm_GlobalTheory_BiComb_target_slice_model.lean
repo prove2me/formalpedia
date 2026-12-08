@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_11.Thm_GlobalTheory_BiComb_target_slice_model
 -- name    : GlobalTheory.BiComb.target_slice_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:46:24.086887+00:00
 -- url     : https://prove2.me/theorems/91114180-e0a5-5a66-ad63-72fcd4f679ae

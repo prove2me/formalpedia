@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_0b.Thm_GlobalTheory_LocMod_DblInhab_eventually_isUnram
 -- name    : GlobalTheory.LocMod.DblInhab.eventually_isUnram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:06:32.541236+00:00
 -- url     : https://prove2.me/theorems/c40bf489-a253-5729-a6e4-8752770639c7

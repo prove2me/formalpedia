@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_5f.Thm_GlobalTheory_CompanionTheory_IwJac_StepIdx_ker_phi
 -- name    : GlobalTheory.CompanionTheory.IwJac.StepIdx.ker_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:26:35.94386+00:00
 -- url     : https://prove2.me/theorems/3f5f251f-32d3-5903-900b-bfb6dcfd183d

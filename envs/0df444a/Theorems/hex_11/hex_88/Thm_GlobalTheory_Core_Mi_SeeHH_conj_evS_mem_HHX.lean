@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_88.Thm_GlobalTheory_Core_Mi_SeeHH_conj_evS_mem_HHX
 -- name    : GlobalTheory.Core.Mi.SeeHH.conj_evS_mem_HHX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:48:38.526087+00:00
 -- url     : https://prove2.me/theorems/1188676a-a416-59b4-9d95-151109cbbc27

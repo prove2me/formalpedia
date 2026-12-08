@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_98.Thm_GlobalTheory_AscFin_IsoDiag_last_diag_int_iso
 -- name    : GlobalTheory.AscFin.IsoDiag.last_diag_int_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:21:08.847792+00:00
 -- url     : https://prove2.me/theorems/a5982c97-b368-53fa-bae2-0ab19d73b4fb

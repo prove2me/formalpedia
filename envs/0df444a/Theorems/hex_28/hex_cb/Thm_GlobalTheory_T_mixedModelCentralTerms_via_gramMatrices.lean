@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_cb.Thm_GlobalTheory_T_mixedModelCentralTerms_via_gramMatrices
 -- name    : GlobalTheory.T.mixedModelCentralTerms_via_gramMatrices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:02:40.008493+00:00
 -- url     : https://prove2.me/theorems/28cb73ff-25c0-50c0-9ce1-ca11cfe530bb

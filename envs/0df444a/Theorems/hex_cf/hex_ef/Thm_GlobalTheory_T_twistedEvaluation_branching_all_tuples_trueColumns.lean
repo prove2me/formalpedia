@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ef.Thm_GlobalTheory_T_twistedEvaluation_branching_all_tuples_trueColumns
 -- name    : GlobalTheory.T.twistedEvaluation_branching_all_tuples_trueColumns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:02:29.411034+00:00
 -- url     : https://prove2.me/theorems/cfefe4b0-9913-50c3-93f9-91b658b8227a

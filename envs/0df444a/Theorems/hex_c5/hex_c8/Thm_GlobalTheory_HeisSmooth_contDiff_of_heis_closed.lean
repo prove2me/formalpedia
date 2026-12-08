@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_c8.Thm_GlobalTheory_HeisSmooth_contDiff_of_heis_closed
 -- name    : GlobalTheory.HeisSmooth.contDiff_of_heis_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:46:44.092498+00:00
 -- url     : https://prove2.me/theorems/c5c83284-8ebe-5d75-9c78-a8976c4d958b

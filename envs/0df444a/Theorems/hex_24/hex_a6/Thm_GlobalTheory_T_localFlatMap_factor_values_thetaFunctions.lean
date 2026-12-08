@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_a6.Thm_GlobalTheory_T_localFlatMap_factor_values_thetaFunctions
 -- name    : GlobalTheory.T.localFlatMap_factor_values_thetaFunctions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:03:45.523282+00:00
 -- url     : https://prove2.me/theorems/24a67567-0f00-52b0-a288-0111f9dd9e27

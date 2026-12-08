@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_65.Thm_GlobalTheory_TameCharLabel_label_reduction
 -- name    : GlobalTheory.TameCharLabel.label_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:55:37.53674+00:00
 -- url     : https://prove2.me/theorems/82657579-59c2-50a6-93f0-111db06638c4

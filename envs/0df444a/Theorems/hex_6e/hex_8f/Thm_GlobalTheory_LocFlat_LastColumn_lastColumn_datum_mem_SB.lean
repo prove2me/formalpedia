@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_8f.Thm_GlobalTheory_LocFlat_LastColumn_lastColumn_datum_mem_SB
 -- name    : GlobalTheory.LocFlat.LastColumn.lastColumn_datum_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:17:49.001335+00:00
 -- url     : https://prove2.me/theorems/6e8fce01-46b0-5a7b-8ad5-b95ebd2c5006

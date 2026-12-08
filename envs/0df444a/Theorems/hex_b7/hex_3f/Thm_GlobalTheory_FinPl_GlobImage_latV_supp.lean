@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_3f.Thm_GlobalTheory_FinPl_GlobImage_latV_supp
 -- name    : GlobalTheory.FinPl.GlobImage.latV_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:11:29.876742+00:00
 -- url     : https://prove2.me/theorems/b73f9a27-7106-5653-a47f-14f7d031a7d2

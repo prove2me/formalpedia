@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_a2.Thm_GlobalTheory_SliceLine_resS_up_snd
 -- name    : GlobalTheory.SliceLine.resS_up_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:28:19.19248+00:00
 -- url     : https://prove2.me/theorems/02a276cd-5bd3-5a3a-9cc2-12982d92d786

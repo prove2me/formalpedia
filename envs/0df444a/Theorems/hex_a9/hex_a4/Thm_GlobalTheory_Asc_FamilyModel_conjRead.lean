@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_a4.Thm_GlobalTheory_Asc_FamilyModel_conjRead
 -- name    : GlobalTheory.Asc.FamilyModel.conjRead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:49:47.965579+00:00
 -- url     : https://prove2.me/theorems/a9a43570-4cc2-509a-b5eb-b0c3f0fdbe81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_8a.Thm_GlobalTheory_FinFactor_Loc_trans
 -- name    : GlobalTheory.FinFactor.Loc.trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:40:11.358491+00:00
 -- url     : https://prove2.me/theorems/1a8a7cbb-38aa-5736-a318-b6a133b2b885

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_86.Thm_GlobalTheory_FinPl_DblInh_exists_data
 -- name    : GlobalTheory.FinPl.DblInh.exists_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:42:13.854319+00:00
 -- url     : https://prove2.me/theorems/eb86e0bc-17cd-5353-9e49-782669c16ce1

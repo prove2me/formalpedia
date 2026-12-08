@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_3c.Thm_GlobalTheory_UnitTransl_haar_val_add_invariant
 -- name    : GlobalTheory.UnitTransl.haar_val_add_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:08:47.993388+00:00
 -- url     : https://prove2.me/theorems/d53c24c3-b065-55bf-a464-8ef4ea715130

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_df.Thm_P2M_GlobalTheory_LocMod_TransLaw_rat_mul_map___e7485000d8f8
 -- name    : P2M_GlobalTheory_LocMod_TransLaw_rat_mul_map___e7485000d8f8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:55:01.693429+00:00
 -- url     : https://prove2.me/theorems/04df55bf-4f33-5358-9296-606f39f74ad8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_d8.Thm_GlobalTheory_ThetaTransform_RealSchwartz_fin_embR
 -- name    : GlobalTheory.ThetaTransform.RealSchwartz.fin_embR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:43:43.874623+00:00
 -- url     : https://prove2.me/theorems/1cd8921e-ab41-5d1b-870e-ff285b9c107b

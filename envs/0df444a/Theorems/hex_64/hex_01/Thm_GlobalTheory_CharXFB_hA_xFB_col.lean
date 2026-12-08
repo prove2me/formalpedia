@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_01.Thm_GlobalTheory_CharXFB_hA_xFB_col
 -- name    : GlobalTheory.CharXFB.hA_xFB_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:31:09.108181+00:00
 -- url     : https://prove2.me/theorems/64015ae4-86c2-5580-800c-b3a5426b2893

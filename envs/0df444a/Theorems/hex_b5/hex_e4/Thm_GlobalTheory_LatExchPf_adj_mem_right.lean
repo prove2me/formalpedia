@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_e4.Thm_GlobalTheory_LatExchPf_adj_mem_right
 -- name    : GlobalTheory.LatExchPf.adj_mem_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:07:49.039949+00:00
 -- url     : https://prove2.me/theorems/b5e46d34-93fc-50d4-82f9-b36740a2d4c8

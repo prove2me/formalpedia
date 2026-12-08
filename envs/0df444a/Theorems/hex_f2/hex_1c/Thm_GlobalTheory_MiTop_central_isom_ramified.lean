@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_1c.Thm_GlobalTheory_MiTop_central_isom_ramified
 -- name    : GlobalTheory.MiTop.central_isom_ramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:14:45.747269+00:00
 -- url     : https://prove2.me/theorems/f21c5d63-9a68-51c8-b3f2-4954ea805d58

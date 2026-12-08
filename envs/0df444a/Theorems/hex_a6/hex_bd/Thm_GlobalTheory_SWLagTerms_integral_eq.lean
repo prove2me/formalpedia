@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_bd.Thm_GlobalTheory_SWLagTerms_integral_eq
 -- name    : GlobalTheory.SWLagTerms.integral_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:47:55.457324+00:00
 -- url     : https://prove2.me/theorems/a6bd1bff-f1fb-522f-a490-da3fe72ac895

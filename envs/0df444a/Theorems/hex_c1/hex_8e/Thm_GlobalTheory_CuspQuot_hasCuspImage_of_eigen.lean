@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_8e.Thm_GlobalTheory_CuspQuot_hasCuspImage_of_eigen
 -- name    : GlobalTheory.CuspQuot.hasCuspImage_of_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:24:10.995268+00:00
 -- url     : https://prove2.me/theorems/c18ec897-6fd0-58a2-881d-9e12c2e2bb81

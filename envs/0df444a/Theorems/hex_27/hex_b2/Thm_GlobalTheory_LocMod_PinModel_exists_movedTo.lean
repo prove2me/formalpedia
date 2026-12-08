@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_b2.Thm_GlobalTheory_LocMod_PinModel_exists_movedTo
 -- name    : GlobalTheory.LocMod.PinModel.exists_movedTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:26:34.32912+00:00
 -- url     : https://prove2.me/theorems/27b27bbb-1101-5925-a486-399c065371b5

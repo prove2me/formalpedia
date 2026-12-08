@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_39.Thm_GlobalTheory_T_exists_dualPair_positiveWeightCoefficientSpace
 -- name    : GlobalTheory.T.exists_dualPair_positiveWeightCoefficientSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:34:41.125543+00:00
 -- url     : https://prove2.me/theorems/1c3966dc-cece-5f86-a6ca-91072ff8b481

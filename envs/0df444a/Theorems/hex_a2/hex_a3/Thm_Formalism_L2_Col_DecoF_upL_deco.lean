@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_a3.Thm_Formalism_L2_Col_DecoF_upL_deco
 -- name    : Formalism.L2.Col.DecoF.upL_deco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:32:52.591573+00:00
 -- url     : https://prove2.me/theorems/a2a37230-d749-5c6e-b469-9a57c26f0d86

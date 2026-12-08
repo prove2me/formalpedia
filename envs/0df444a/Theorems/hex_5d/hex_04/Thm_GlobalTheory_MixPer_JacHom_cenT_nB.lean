@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_04.Thm_GlobalTheory_MixPer_JacHom_cenT_nB
 -- name    : GlobalTheory.MixPer.JacHom.cenT_nB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T20:49:44.961538+00:00
 -- url     : https://prove2.me/theorems/5d04aab3-137c-5088-be1f-739d1d41e8d9

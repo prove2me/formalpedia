@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_33.Thm_GlobalTheory_T_exists_finiteAdele_projection_integral_reduction
 -- name    : GlobalTheory.T.exists_finiteAdele_projection_integral_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:11:22.106392+00:00
 -- url     : https://prove2.me/theorems/e53351fd-3fd6-5c03-8cf4-a6539e19e576

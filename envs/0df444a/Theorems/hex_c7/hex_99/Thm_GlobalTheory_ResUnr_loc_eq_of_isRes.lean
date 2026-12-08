@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_99.Thm_GlobalTheory_ResUnr_loc_eq_of_isRes
 -- name    : GlobalTheory.ResUnr.loc_eq_of_isRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:35:54.925814+00:00
 -- url     : https://prove2.me/theorems/c799db21-16de-5ddb-ae7e-a6ade8880d0c

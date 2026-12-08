@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_03.Thm_GlobalTheory_CenterVac_exists_center_char
 -- name    : GlobalTheory.CenterVac.exists_center_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:21:31.4591+00:00
 -- url     : https://prove2.me/theorems/9003bed5-223d-528b-aaff-89e30eb81826

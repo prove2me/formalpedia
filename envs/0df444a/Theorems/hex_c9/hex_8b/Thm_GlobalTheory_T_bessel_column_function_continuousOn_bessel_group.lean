@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_8b.Thm_GlobalTheory_T_bessel_column_function_continuousOn_bessel_group
 -- name    : GlobalTheory.T.bessel_column_function_continuousOn_bessel_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:55:53.907985+00:00
 -- url     : https://prove2.me/theorems/c98bd2ec-256d-5502-bbce-fe3f494f2736

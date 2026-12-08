@@ -49446,9 +49446,9 @@
 {"parent": "GlobalTheory.T.measurableSet_twistPlaceChainStepDatumMatrixSupport", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.measurableSet_twistPlaceChainStepDatumMatrixSupport", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.levelZeroEnergyBound_decayingCasimirEigenfunction", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LevelZeroEnergyBoundDecayingCasimirEigenfunctionStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.levelZeroEnergyBound_decayingCasimirEigenfunction", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["statement"]}
+{"parent": "GlobalTheory.T.levelZeroEnergyBound_decayingCasimirEigenfunction", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.levelZeroEnergyBound_decayingCasimirEigenfunction", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutLimE", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.levelZeroEnergyBound_decayingCasimirEigenfunction", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPolyS.id", "via": ["statement"]}
+{"parent": "GlobalTheory.T.levelZeroEnergyBound_decayingCasimirEigenfunction", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPolyS.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.levelZeroEnergyBound_decayingCasimirEigenfunction", "child": "Development_AbelianVarietyTheory_PublishedTheorems_BesselIntegrals_BesselXiIntegrable", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.levelZeroEnergyBound_decayingCasimirEigenfunction", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LevelZeroEnergyBoundDecayingCasimirEigenfunction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.levelZeroEnergyBound_decayingCasimirEigenfunction", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_NormSqLeShifted", "via": ["solution", "statement"]}
@@ -55417,10 +55417,10 @@
 {"parent": "P2M_GlobalTheory_VolBr_NuEq_ratVal_pow__e3a1fa77642a", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsAlgClosedBaseChange_f3cff642965d7767", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_VolBr_NuEq_ratVal_pow__e3a1fa77642a", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_VolBr_NuEq_ratVal_pow__e3a1fa77642a", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__VolGe_c283be8826040447", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.limBd_fpm_and_fpmSh", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["statement"]}
+{"parent": "GlobalTheory.limBd_fpm_and_fpmSh", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.limBd_fpm_and_fpmSh", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutLimE", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.limBd_fpm_and_fpmSh", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_EnergyBoundPolynomialWeightPowCapelliEigenStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.limBd_fpm_and_fpmSh", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPolyS.id", "via": ["statement"]}
+{"parent": "GlobalTheory.limBd_fpm_and_fpmSh", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPolyS.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.limBd_fpm_and_fpmSh", "child": "Development_AbelianVarietyTheory_PublishedTheorems_BesselIntegrals_BesselXiIntegrable", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.limBd_fpm_and_fpmSh", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LevelZeroEnergyBoundDecayingCasimirEigenfunction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.limBd_fpm_and_fpmSh", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_NormSqLeShifted", "via": ["solution", "statement"]}

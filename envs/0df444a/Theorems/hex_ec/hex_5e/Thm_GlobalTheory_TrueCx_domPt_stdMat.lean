@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_5e.Thm_GlobalTheory_TrueCx_domPt_stdMat
 -- name    : GlobalTheory.TrueCx.domPt_stdMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:08:05.530127+00:00
 -- url     : https://prove2.me/theorems/ec5e7b67-56ee-5a19-a2ce-7623640bf273

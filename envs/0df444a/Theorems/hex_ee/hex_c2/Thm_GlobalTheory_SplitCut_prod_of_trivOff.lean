@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_c2.Thm_GlobalTheory_SplitCut_prod_of_trivOff
 -- name    : GlobalTheory.SplitCut.prod_of_trivOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:59:39.102372+00:00
 -- url     : https://prove2.me/theorems/eec2667e-00f6-5c6b-b56f-d027c70eb566

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_73.Thm_GlobalTheory_CompanionTheory_Chain_Frames_mem_grpR
 -- name    : GlobalTheory.CompanionTheory.Chain.Frames.mem_grpR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:39:44.730869+00:00
 -- url     : https://prove2.me/theorems/6973b6c3-e7a4-5c44-9e1d-4235cea0510b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_84.Thm_GlobalTheory_Unf_FB_UniRad_simpleSum_eq_upSum
 -- name    : GlobalTheory.Unf.FB.UniRad.simpleSum_eq_upSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:16:37.125724+00:00
 -- url     : https://prove2.me/theorems/7484ef83-10a2-516e-87f4-70d2569995b8

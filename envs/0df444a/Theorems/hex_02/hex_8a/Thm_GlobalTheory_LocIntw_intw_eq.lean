@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_8a.Thm_GlobalTheory_LocIntw_intw_eq
 -- name    : GlobalTheory.LocIntw.intw_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:44:08.105067+00:00
 -- url     : https://prove2.me/theorems/028a1556-ca1d-50e2-8eb1-f1c1347c5a74

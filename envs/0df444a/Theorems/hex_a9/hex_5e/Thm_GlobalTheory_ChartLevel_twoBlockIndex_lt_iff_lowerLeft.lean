@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_5e.Thm_GlobalTheory_ChartLevel_twoBlockIndex_lt_iff_lowerLeft
 -- name    : GlobalTheory.ChartLevel.twoBlockIndex_lt_iff_lowerLeft
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:35:15.187861+00:00
 -- url     : https://prove2.me/theorems/a95e434b-b4a8-59b9-8c66-53499e8beab2

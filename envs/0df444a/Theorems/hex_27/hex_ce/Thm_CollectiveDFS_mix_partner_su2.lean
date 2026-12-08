@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_ce.Thm_CollectiveDFS_mix_partner_su2
 -- name    : CollectiveDFS.mix_partner_su2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T16:09:58.840604+00:00
 -- url     : https://prove2.me/theorems/27ce4d28-aae8-4958-878f-279d71bedab4

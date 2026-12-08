@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_85.Thm_GlobalTheory_SeeSaw_Model_kerDat_free
 -- name    : GlobalTheory.SeeSaw.Model.kerDat_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:47:27.479382+00:00
 -- url     : https://prove2.me/theorems/b985bc3f-fd7a-5b16-9c03-20f95621108d

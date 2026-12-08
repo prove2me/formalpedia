@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_73.Thm_GlobalTheory_ScalW_EfNear_term_near
 -- name    : GlobalTheory.ScalW.EfNear.term_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:02:23.6933+00:00
 -- url     : https://prove2.me/theorems/2e73327a-aa49-587a-9638-3f7625539d3c

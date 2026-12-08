@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_23.Thm_GlobalTheory_T_splitSupportedClassScalar_mem_valuationRing
 -- name    : GlobalTheory.T.splitSupportedClassScalar_mem_valuationRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:02:18.925394+00:00
 -- url     : https://prove2.me/theorems/6623bb46-a596-5a05-b418-f44d8ab07045

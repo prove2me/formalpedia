@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_d5.Thm_GlobalTheory_Unf_CutChar_conjBessel_isTh
 -- name    : GlobalTheory.Unf.CutChar.conjBessel_isTh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:05:25.171174+00:00
 -- url     : https://prove2.me/theorems/31d5c8a8-68d0-593d-8a5a-a32a11f3a976

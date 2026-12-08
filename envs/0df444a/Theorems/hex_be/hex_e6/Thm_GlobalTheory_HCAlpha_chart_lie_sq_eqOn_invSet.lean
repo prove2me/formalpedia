@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_e6.Thm_GlobalTheory_HCAlpha_chart_lie_sq_eqOn_invSet
 -- name    : GlobalTheory.HCAlpha.chart_lie_sq_eqOn_invSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:55:59.505519+00:00
 -- url     : https://prove2.me/theorems/bee665db-d5f9-517f-98ce-092d36835b9b

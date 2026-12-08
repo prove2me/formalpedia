@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_8d.Thm_GlobalTheory_T_fourierInversion_inverseRowTransform_negOne
 -- name    : GlobalTheory.T.fourierInversion_inverseRowTransform_negOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:52:18.703947+00:00
 -- url     : https://prove2.me/theorems/4f8d5943-d002-5a75-89b6-5f63ab286668

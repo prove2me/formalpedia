@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_8c.Thm_GlobalTheory_CompanionTheory_FinActS_continuous_factorEmb
 -- name    : GlobalTheory.CompanionTheory.FinActS.continuous_factorEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:21:16.393022+00:00
 -- url     : https://prove2.me/theorems/608c66ac-0254-550c-81da-7ae33c123b2d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_7f.Thm_GlobalTheory_LocMod_TransLaw_uInv_colMx
 -- name    : GlobalTheory.LocMod.TransLaw.uInv_colMx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:55:41.099687+00:00
 -- url     : https://prove2.me/theorems/dc7f91be-0344-540d-a0e1-4ea0b84544e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_9f.Thm_GlobalTheory_CompanionTheory_PullSch_injective_comp
 -- name    : GlobalTheory.CompanionTheory.PullSch.injective_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:33:52.433295+00:00
 -- url     : https://prove2.me/theorems/4c9fbf06-4760-5e9e-b4fa-955c16d7d498

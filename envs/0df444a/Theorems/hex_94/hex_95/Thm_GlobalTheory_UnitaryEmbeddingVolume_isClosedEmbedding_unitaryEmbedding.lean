@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_95.Thm_GlobalTheory_UnitaryEmbeddingVolume_isClosedEmbedding_unitaryEmbedding
 -- name    : GlobalTheory.UnitaryEmbeddingVolume.isClosedEmbedding_unitaryEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:44:12.324866+00:00
 -- url     : https://prove2.me/theorems/9495876a-1dd5-5639-9f80-97f1a0d7d781

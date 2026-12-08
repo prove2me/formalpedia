@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_3b.Thm_GlobalTheory_T_mixedModelSource_support_finiteComponentInBox
 -- name    : GlobalTheory.T.mixedModelSource_support_finiteComponentInBox
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:56:35.116015+00:00
 -- url     : https://prove2.me/theorems/483b55e9-3dc4-5b01-bed9-5171b593f1ce

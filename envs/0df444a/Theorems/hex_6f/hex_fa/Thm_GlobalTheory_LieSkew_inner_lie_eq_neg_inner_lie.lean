@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_fa.Thm_GlobalTheory_LieSkew_inner_lie_eq_neg_inner_lie
 -- name    : GlobalTheory.LieSkew.inner_lie_eq_neg_inner_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:44:54.456301+00:00
 -- url     : https://prove2.me/theorems/6ffaa828-f5bf-5208-b13b-b2feb728774d

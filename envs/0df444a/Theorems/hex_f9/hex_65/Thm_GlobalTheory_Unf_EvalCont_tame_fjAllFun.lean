@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_65.Thm_GlobalTheory_Unf_EvalCont_tame_fjAllFun
 -- name    : GlobalTheory.Unf.EvalCont.tame_fjAllFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T20:58:42.849354+00:00
 -- url     : https://prove2.me/theorems/f9656216-1b64-561b-974d-12df03cae7cd

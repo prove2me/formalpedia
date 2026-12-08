@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_5e.Thm_GlobalTheory_FinPl_FrameLat_mt_sec
 -- name    : GlobalTheory.FinPl.FrameLat.mt_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:35:22.061269+00:00
 -- url     : https://prove2.me/theorems/655e9ae6-79d3-5ba8-ae21-45f272dae075

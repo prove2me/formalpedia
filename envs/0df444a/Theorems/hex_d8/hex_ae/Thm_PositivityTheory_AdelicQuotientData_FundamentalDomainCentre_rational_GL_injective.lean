@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_ae.Thm_PositivityTheory_AdelicQuotientData_FundamentalDomainCentre_rational_GL_injective
 -- name    : PositivityTheory.AdelicQuotientData.FundamentalDomainCentre.rational_GL_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:43:10.668943+00:00
 -- url     : https://prove2.me/theorems/d8aee3b3-649a-58f8-92e7-4fe781260983

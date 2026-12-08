@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_16.Thm_Formalism_MainNotions_TestSideCounting_nd_Lin_op
 -- name    : Formalism.MainNotions.TestSideCounting.nd_Lin_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:17:32.621137+00:00
 -- url     : https://prove2.me/theorems/0c1632fd-3a02-5609-95cb-595b1ec778dd

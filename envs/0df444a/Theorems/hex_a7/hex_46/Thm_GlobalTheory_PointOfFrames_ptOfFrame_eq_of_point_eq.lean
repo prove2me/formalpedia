@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_46.Thm_GlobalTheory_PointOfFrames_ptOfFrame_eq_of_point_eq
 -- name    : GlobalTheory.PointOfFrames.ptOfFrame_eq_of_point_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:41:12.829726+00:00
 -- url     : https://prove2.me/theorems/a7465d86-6e7c-51d2-a2e3-4214cb05fb35

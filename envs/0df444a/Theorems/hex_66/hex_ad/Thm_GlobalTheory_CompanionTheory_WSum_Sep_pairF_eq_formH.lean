@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ad.Thm_GlobalTheory_CompanionTheory_WSum_Sep_pairF_eq_formH
 -- name    : GlobalTheory.CompanionTheory.WSum.Sep.pairF_eq_formH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:25:19.525986+00:00
 -- url     : https://prove2.me/theorems/66ad54d6-0da2-52dd-a535-3fb966132e88

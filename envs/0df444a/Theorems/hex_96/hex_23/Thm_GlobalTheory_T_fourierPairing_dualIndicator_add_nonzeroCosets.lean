@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_23.Thm_GlobalTheory_T_fourierPairing_dualIndicator_add_nonzeroCosets
 -- name    : GlobalTheory.T.fourierPairing_dualIndicator_add_nonzeroCosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:10:26.018146+00:00
 -- url     : https://prove2.me/theorems/9623d8d8-d4a8-551a-9990-955df20476a0

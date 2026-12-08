@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_90.Thm_GlobalTheory_FinFactor_loc_listProd
 -- name    : GlobalTheory.FinFactor.loc_listProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:39:36.147124+00:00
 -- url     : https://prove2.me/theorems/70906fa6-5922-50d1-8a91-49be51d0c6cd

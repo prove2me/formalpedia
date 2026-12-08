@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_0d.Thm_Formalism_L2_Col_recPerC_lower_emb
 -- name    : Formalism.L2.Col.recPerC_lower_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:42:44.618047+00:00
 -- url     : https://prove2.me/theorems/280d9933-1c66-5d7d-ac67-856e0e4793da

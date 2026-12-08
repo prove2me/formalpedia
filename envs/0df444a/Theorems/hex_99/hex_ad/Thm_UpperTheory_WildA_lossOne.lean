@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ad.Thm_UpperTheory_WildA_lossOne
 -- name    : UpperTheory.WildA.lossOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:06:00.951329+00:00
 -- url     : https://prove2.me/theorems/99ad13dd-6514-5186-97ce-fd02b754958f

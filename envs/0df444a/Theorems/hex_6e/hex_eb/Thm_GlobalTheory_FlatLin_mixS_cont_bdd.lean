@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_eb.Thm_GlobalTheory_FlatLin_mixS_cont_bdd
 -- name    : GlobalTheory.FlatLin.mixS_cont_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:47:16.147019+00:00
 -- url     : https://prove2.me/theorems/6eebb858-f37f-5506-9f23-1fde9255017c

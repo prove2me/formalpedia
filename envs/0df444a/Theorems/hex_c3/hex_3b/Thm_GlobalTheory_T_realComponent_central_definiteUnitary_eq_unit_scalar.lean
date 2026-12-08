@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_3b.Thm_GlobalTheory_T_realComponent_central_definiteUnitary_eq_unit_scalar
 -- name    : GlobalTheory.T.realComponent_central_definiteUnitary_eq_unit_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:05:11.070272+00:00
 -- url     : https://prove2.me/theorems/c33b7eac-1bcb-5225-ada4-3ce812c2f966

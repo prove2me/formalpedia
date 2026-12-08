@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_06.Thm_GlobalTheory_SplitLinUnram_lam_unram
 -- name    : GlobalTheory.SplitLinUnram.lam_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:34:43.119857+00:00
 -- url     : https://prove2.me/theorems/36069c5b-038d-50e7-a9e1-b26fdb6c0a8f

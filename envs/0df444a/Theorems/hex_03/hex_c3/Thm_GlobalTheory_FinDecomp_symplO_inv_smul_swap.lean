@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_c3.Thm_GlobalTheory_FinDecomp_symplO_inv_smul_swap
 -- name    : GlobalTheory.FinDecomp.symplO_inv_smul_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:33:15.221216+00:00
 -- url     : https://prove2.me/theorems/03c332b0-daeb-5b2d-865b-f0e422e3fd7b

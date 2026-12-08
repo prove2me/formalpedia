@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_04.Thm_GlobalTheory_SplitPairK_hAf_unitary
 -- name    : GlobalTheory.SplitPairK.hAf_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:04:20.261525+00:00
 -- url     : https://prove2.me/theorems/0304a7b3-9fc8-5724-ab06-89ff9106dcae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_9c.Thm_GlobalTheory_T_exists_fullLevelGroup_data_same_covolume
 -- name    : GlobalTheory.T.exists_fullLevelGroup_data_same_covolume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:41:41.126486+00:00
 -- url     : https://prove2.me/theorems/5e9ceace-c8b5-5d72-a969-45cd4e2fd064

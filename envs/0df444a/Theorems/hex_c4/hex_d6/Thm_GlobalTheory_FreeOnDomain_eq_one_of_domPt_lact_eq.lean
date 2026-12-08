@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_d6.Thm_GlobalTheory_FreeOnDomain_eq_one_of_domPt_lact_eq
 -- name    : GlobalTheory.FreeOnDomain.eq_one_of_domPt_lact_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:06:01.910326+00:00
 -- url     : https://prove2.me/theorems/c4d6477a-c3df-5b64-99df-9b4cbe84d299

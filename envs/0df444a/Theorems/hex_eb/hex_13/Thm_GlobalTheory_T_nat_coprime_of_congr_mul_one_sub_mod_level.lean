@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_13.Thm_GlobalTheory_T_nat_coprime_of_congr_mul_one_sub_mod_level
 -- name    : GlobalTheory.T.nat_coprime_of_congr_mul_one_sub_mod_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:41:01.804522+00:00
 -- url     : https://prove2.me/theorems/eb137923-b507-5536-916f-cfb23727a996

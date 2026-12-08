@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_fa.Thm_GlobalTheory_MtRead_exists_reading
 -- name    : GlobalTheory.MtRead.exists_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T19:27:38.795423+00:00
 -- url     : https://prove2.me/theorems/bafa2c0a-b385-55a6-a738-87059d508ef6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_df.Thm_GlobalTheory_T_thetaAtIdempotent_hermitianHomIsometry_transport
 -- name    : GlobalTheory.T.thetaAtIdempotent_hermitianHomIsometry_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:44:55.634452+00:00
 -- url     : https://prove2.me/theorems/67df059c-bc11-5bc0-8698-488a272c74fe

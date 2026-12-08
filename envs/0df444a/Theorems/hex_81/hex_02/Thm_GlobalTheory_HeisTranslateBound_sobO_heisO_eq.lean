@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_02.Thm_GlobalTheory_HeisTranslateBound_sobO_heisO_eq
 -- name    : GlobalTheory.HeisTranslateBound.sobO_heisO_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:06:24.178889+00:00
 -- url     : https://prove2.me/theorems/8102aacf-9069-511d-b6f8-123e637ad509

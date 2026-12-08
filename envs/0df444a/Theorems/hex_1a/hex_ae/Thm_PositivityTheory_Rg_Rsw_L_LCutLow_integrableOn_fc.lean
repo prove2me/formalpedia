@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ae.Thm_PositivityTheory_Rg_Rsw_L_LCutLow_integrableOn_fc
 -- name    : PositivityTheory.Rg.Rsw.L.LCutLow.integrableOn_fc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:37:41.540267+00:00
 -- url     : https://prove2.me/theorems/1aae7d0b-81a4-5f02-8c06-c0dd3447a2a6

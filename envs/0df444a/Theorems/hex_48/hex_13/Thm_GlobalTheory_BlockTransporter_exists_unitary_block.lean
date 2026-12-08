@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_13.Thm_GlobalTheory_BlockTransporter_exists_unitary_block
 -- name    : GlobalTheory.BlockTransporter.exists_unitary_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:50:59.362483+00:00
 -- url     : https://prove2.me/theorems/48138186-f397-5c20-9bdf-0578acdd73df

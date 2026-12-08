@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_4f.Thm_GlobalTheory_AvgMid_biLift_sum
 -- name    : GlobalTheory.AvgMid.biLift_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:02:06.484034+00:00
 -- url     : https://prove2.me/theorems/934fecdc-356d-5da7-9a72-cf140ff0fc82

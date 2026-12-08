@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b3.Thm_GlobalTheory_T_isotropic_frame_rank_le_witt_index
 -- name    : GlobalTheory.T.isotropic_frame_rank_le_witt_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:02:52.465419+00:00
 -- url     : https://prove2.me/theorems/ddb34006-b0cd-5ea7-9b0e-c9617eb72742

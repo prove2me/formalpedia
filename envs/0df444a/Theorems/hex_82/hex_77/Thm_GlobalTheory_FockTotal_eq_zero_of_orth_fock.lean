@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_77.Thm_GlobalTheory_FockTotal_eq_zero_of_orth_fock
 -- name    : GlobalTheory.FockTotal.eq_zero_of_orth_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:36:30.119966+00:00
 -- url     : https://prove2.me/theorems/8277ee95-8db1-541a-8b85-197007ca40eb

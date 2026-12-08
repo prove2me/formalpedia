@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_c1.Thm_GlobalTheory_T_injective_pairing_finite_family
 -- name    : GlobalTheory.T.injective_pairing_finite_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:41:16.973402+00:00
 -- url     : https://prove2.me/theorems/26c15068-57a5-5588-a6c1-066dd691d979

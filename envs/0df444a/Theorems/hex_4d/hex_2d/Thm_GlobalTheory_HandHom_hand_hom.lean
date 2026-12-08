@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_2d.Thm_GlobalTheory_HandHom_hand_hom
 -- name    : GlobalTheory.HandHom.hand_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:06:05.171984+00:00
 -- url     : https://prove2.me/theorems/4d2ddc1e-ab05-54be-bf5e-ea6f569c377b

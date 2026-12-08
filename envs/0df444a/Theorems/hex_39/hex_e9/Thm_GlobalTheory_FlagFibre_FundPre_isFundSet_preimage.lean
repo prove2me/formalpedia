@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e9.Thm_GlobalTheory_FlagFibre_FundPre_isFundSet_preimage
 -- name    : GlobalTheory.FlagFibre.FundPre.isFundSet_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:10:05.172251+00:00
 -- url     : https://prove2.me/theorems/39e9a89c-96ba-5969-a810-61158744d856

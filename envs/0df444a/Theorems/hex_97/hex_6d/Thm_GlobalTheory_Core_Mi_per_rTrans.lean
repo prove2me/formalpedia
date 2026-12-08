@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_6d.Thm_GlobalTheory_Core_Mi_per_rTrans
 -- name    : GlobalTheory.Core.Mi.per_rTrans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:18:27.228043+00:00
 -- url     : https://prove2.me/theorems/976d350e-dce7-53df-971a-40f8b79fc707

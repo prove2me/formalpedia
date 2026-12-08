@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_9b.Thm_GlobalTheory_LevZeroRead_red_of_isLoc
 -- name    : GlobalTheory.LevZeroRead.red_of_isLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:06:21.234486+00:00
 -- url     : https://prove2.me/theorems/cc9be687-1e49-57b7-9912-54d9a026b4a3

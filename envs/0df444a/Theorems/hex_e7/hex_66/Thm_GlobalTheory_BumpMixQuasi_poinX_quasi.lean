@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_66.Thm_GlobalTheory_BumpMixQuasi_poinX_quasi
 -- name    : GlobalTheory.BumpMixQuasi.poinX_quasi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:21:10.330548+00:00
 -- url     : https://prove2.me/theorems/e76610cd-1855-5c1d-bb5b-8893b26d75cb

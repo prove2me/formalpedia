@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_8e.Thm_GlobalTheory_FinPl_HeisExchange_integral_exchange
 -- name    : GlobalTheory.FinPl.HeisExchange.integral_exchange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:25:04.476536+00:00
 -- url     : https://prove2.me/theorems/8e8ec7fd-5dbc-5ea9-886c-71bb440f3d25

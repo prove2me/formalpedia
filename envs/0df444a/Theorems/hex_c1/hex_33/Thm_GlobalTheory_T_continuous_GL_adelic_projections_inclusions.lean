@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_33.Thm_GlobalTheory_T_continuous_GL_adelic_projections_inclusions
 -- name    : GlobalTheory.T.continuous_GL_adelic_projections_inclusions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:34:23.059265+00:00
 -- url     : https://prove2.me/theorems/c133b136-dfb9-5ee4-91cc-31cb4a0d026a

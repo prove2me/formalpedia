@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_60.Thm_P2M_GlobalTheory_IwaFlag_cA_mem_idAt__2672cc0dcda3
 -- name    : P2M_GlobalTheory_IwaFlag_cA_mem_idAt__2672cc0dcda3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:35:33.403172+00:00
 -- url     : https://prove2.me/theorems/e460b973-bb0d-5934-b409-fb7aa43b67dc

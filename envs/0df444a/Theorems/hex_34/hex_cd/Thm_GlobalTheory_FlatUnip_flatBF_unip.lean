@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_cd.Thm_GlobalTheory_FlatUnip_flatBF_unip
 -- name    : GlobalTheory.FlatUnip.flatBF_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:31:20.491583+00:00
 -- url     : https://prove2.me/theorems/34cdc4ab-e63f-5da9-9292-5f3370bec309

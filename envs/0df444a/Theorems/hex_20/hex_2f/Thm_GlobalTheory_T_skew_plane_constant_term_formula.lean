@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_2f.Thm_GlobalTheory_T_skew_plane_constant_term_formula
 -- name    : GlobalTheory.T.skew_plane_constant_term_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:33:54.057896+00:00
 -- url     : https://prove2.me/theorems/202f5877-0767-5ed7-86f3-32477f7707be

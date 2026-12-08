@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_02.Thm_GlobalTheory_CuspQuot_mem_weakIn
 -- name    : GlobalTheory.CuspQuot.mem_weakIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:23:25.049493+00:00
 -- url     : https://prove2.me/theorems/97023c7f-54c9-57da-aea8-804edb517ae5

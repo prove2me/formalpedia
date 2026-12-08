@@ -41003,7 +41003,7 @@
 {"parent": "GlobalTheory.IdemModTwo.exists_global", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsSplitIdempotentsOfRelTraceOneModTwo", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IdemModTwo.exists_global", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsWeakOfDatum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IdemModTwo.exists_global", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsHeatZero", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.IdemModTwo.exists_global", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "GlobalTheory.IdemModTwo.exists_global", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "Formalism.ExponentWindows.E.Prim.unit_phiIt", "child": "Formalism_DistinguishedUnitIdeals_DistinguishedOrderProofs_LemmaC", "via": ["solution", "statement"]}
 {"parent": "Formalism.ExponentWindows.E.Prim.unit_phiIt", "child": "Formalism_DistinguishedUnitIdeals_DistinguishedOrderProofs_LemmaCFull", "via": ["solution", "statement"]}
 {"parent": "Formalism.ExponentWindows.E.Prim.unit_phiIt", "child": "Formalism_DistinguishedUnitIdeals_DistinguishedOrderProofs_Descent", "via": ["solution", "statement"]}

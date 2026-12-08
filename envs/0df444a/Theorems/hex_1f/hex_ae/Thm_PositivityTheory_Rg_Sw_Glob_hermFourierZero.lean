@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ae.Thm_PositivityTheory_Rg_Sw_Glob_hermFourierZero
 -- name    : PositivityTheory.Rg.Sw.Glob.hermFourierZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:41:43.710211+00:00
 -- url     : https://prove2.me/theorems/1fae78c0-caaf-5b5e-a92f-4d1447e547d3

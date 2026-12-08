@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_70.Thm_GlobalTheory_LocMod_StepVec_red_iff
 -- name    : GlobalTheory.LocMod.StepVec.red_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:09:58.008487+00:00
 -- url     : https://prove2.me/theorems/70707edc-b804-58ea-b2bd-44004a810a83

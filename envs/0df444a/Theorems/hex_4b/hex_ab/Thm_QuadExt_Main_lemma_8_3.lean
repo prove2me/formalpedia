@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ab.Thm_QuadExt_Main_lemma_8_3
 -- name    : QuadExt.Main.lemma_8_3
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T07:04:38.114205+00:00
 -- url     : https://prove2.me/theorems/4babae1d-2e5a-4db0-be6f-4b14ef53b1c5

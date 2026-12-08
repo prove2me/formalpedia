@@ -56865,7 +56865,7 @@
 {"parent": "FairProxy.ClosedFormDD.endpoint_attainment", "child": "FairProxy_ClosedFormDD_Model", "via": ["statement"]}
 {"parent": "FairProxy.ClosedFormDD.eq_13_bounds", "child": "FairProxy_ClosedFormDD_Model", "via": ["solution", "statement"]}
 {"parent": "FairProxy.ClosedFormDD.proposition_1", "child": "FairProxy_ClosedFormDD_Coupling", "via": ["solution", "statement"]}
-{"parent": "FairProxy.ClosedFormDD.proposition_5_dd", "child": "FairProxy_ClosedFormDD_Model", "via": ["statement"]}
+{"parent": "FairProxy.ClosedFormDD.proposition_5_dd", "child": "FairProxy_ClosedFormDD_Model", "via": ["solution", "statement"]}
 {"parent": "FairProxy.ClosedFormDD.proposition_6_w", "child": "FairProxy_ClosedFormDD_Model", "via": ["statement"]}
 {"parent": "FairProxy.ClosedFormDD.proposition_7", "child": "FairProxy_ClosedFormDD_Model", "via": ["solution", "statement"]}
 {"parent": "FairProxy_ClosedFormDD_Model", "child": "FairProxy_ClosedFormDD_Coupling", "via": ["statement"]}

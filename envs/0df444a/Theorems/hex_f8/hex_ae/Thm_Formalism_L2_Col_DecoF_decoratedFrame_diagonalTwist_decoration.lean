@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ae.Thm_Formalism_L2_Col_DecoF_decoratedFrame_diagonalTwist_decoration
 -- name    : Formalism.L2.Col.DecoF.decoratedFrame_diagonalTwist_decoration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:33:49.169808+00:00
 -- url     : https://prove2.me/theorems/f8aeb303-541d-598b-a469-4b6d2710fd6a

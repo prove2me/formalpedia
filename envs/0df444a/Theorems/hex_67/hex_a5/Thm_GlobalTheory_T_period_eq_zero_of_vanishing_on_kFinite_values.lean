@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_a5.Thm_GlobalTheory_T_period_eq_zero_of_vanishing_on_kFinite_values
 -- name    : GlobalTheory.T.period_eq_zero_of_vanishing_on_kFinite_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:54:10.239049+00:00
 -- url     : https://prove2.me/theorems/67a5a033-0b7a-59ad-908e-e54b11b5f4b8

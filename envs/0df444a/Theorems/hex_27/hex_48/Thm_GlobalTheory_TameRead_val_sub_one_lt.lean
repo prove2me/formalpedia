@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_48.Thm_GlobalTheory_TameRead_val_sub_one_lt
 -- name    : GlobalTheory.TameRead.val_sub_one_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:56:35.71601+00:00
 -- url     : https://prove2.me/theorems/2748c390-54d5-5c9d-a672-4f91d9180e83

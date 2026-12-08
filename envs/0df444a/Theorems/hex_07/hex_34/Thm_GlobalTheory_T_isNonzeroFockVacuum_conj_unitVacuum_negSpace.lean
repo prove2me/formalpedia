@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_34.Thm_GlobalTheory_T_isNonzeroFockVacuum_conj_unitVacuum_negSpace
 -- name    : GlobalTheory.T.isNonzeroFockVacuum_conj_unitVacuum_negSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:11:12.462619+00:00
 -- url     : https://prove2.me/theorems/07349be7-5483-5418-860d-bd817dec0708

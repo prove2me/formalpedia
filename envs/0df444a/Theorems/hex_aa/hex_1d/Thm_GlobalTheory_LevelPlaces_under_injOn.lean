@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_1d.Thm_GlobalTheory_LevelPlaces_under_injOn
 -- name    : GlobalTheory.LevelPlaces.under_injOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:55:04.150898+00:00
 -- url     : https://prove2.me/theorems/aa1d7aa3-831e-51b3-ba15-d84ce0a036e6

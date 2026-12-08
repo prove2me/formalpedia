@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_30.Thm_GlobalTheory_ConjCompl_prod_mem_clos
 -- name    : GlobalTheory.ConjCompl.prod_mem_clos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:33:47.907846+00:00
 -- url     : https://prove2.me/theorems/003047e3-aba2-5200-b3d5-d1e2e37a8cdd

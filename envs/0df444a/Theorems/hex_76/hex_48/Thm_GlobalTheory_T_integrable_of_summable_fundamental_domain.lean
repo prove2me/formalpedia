@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_48.Thm_GlobalTheory_T_integrable_of_summable_fundamental_domain
 -- name    : GlobalTheory.T.integrable_of_summable_fundamental_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:53:42.354563+00:00
 -- url     : https://prove2.me/theorems/7648e994-0908-5ade-a023-f9c6c9081e71

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_01.Thm_GlobalTheory_SliceForm_isSobForm_slice
 -- name    : GlobalTheory.SliceForm.isSobForm_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:30:29.451767+00:00
 -- url     : https://prove2.me/theorems/6e019c64-2efd-5c7f-a473-e3987dfdba10

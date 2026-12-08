@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_cf.Thm_GlobalTheory_FinPl_FrameLat_pairing_inv
 -- name    : GlobalTheory.FinPl.FrameLat.pairing_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:35:59.584941+00:00
 -- url     : https://prove2.me/theorems/88cf8071-6d36-54c2-9438-61880fa1e64e

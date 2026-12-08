@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_cd.Thm_GlobalTheory_FockOmega_trace_jm
 -- name    : GlobalTheory.FockOmega.trace_jm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:22:08.305484+00:00
 -- url     : https://prove2.me/theorems/50cd0bf5-b42b-5de8-baf4-927f825ec808

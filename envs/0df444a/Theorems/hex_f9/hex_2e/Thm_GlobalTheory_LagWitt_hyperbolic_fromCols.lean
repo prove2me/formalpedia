@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_2e.Thm_GlobalTheory_LagWitt_hyperbolic_fromCols
 -- name    : GlobalTheory.LagWitt.hyperbolic_fromCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:07:07.767473+00:00
 -- url     : https://prove2.me/theorems/f92e4410-f323-5a98-b405-e2ea64254a2b

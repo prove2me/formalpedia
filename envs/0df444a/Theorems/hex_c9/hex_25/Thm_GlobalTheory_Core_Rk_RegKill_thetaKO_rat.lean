@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_25.Thm_GlobalTheory_Core_Rk_RegKill_thetaKO_rat
 -- name    : GlobalTheory.Core.Rk.RegKill.thetaKO_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:42:33.841487+00:00
 -- url     : https://prove2.me/theorems/c9254ad7-dd85-51e3-a736-cbf1b2e95fc2

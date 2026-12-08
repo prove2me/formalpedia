@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_1b.Thm_GlobalTheory_LocMod_Exist_exists_char_comp_loc
 -- name    : GlobalTheory.LocMod.Exist.exists_char_comp_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:26:51.915746+00:00
 -- url     : https://prove2.me/theorems/7b1b28c3-1114-596a-a259-b742314d3c95

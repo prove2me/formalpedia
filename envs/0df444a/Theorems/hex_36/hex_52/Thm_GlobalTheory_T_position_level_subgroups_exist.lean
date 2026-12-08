@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_52.Thm_GlobalTheory_T_position_level_subgroups_exist
 -- name    : GlobalTheory.T.position_level_subgroups_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:55:43.047241+00:00
 -- url     : https://prove2.me/theorems/3652cdc2-4536-577e-ad9e-57516624bb37

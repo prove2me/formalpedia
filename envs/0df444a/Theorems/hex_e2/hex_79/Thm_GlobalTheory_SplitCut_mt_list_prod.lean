@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_79.Thm_GlobalTheory_SplitCut_mt_list_prod
 -- name    : GlobalTheory.SplitCut.mt_list_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:00:10.847405+00:00
 -- url     : https://prove2.me/theorems/e2797616-7cb7-57e1-b7ff-5cfcc8e0b169

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_40.Thm_P2M_GlobalTheory_SeeSawFold_theta_const_mul__d94205cada9f
 -- name    : P2M_GlobalTheory_SeeSawFold_theta_const_mul__d94205cada9f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:31:01.81262+00:00
 -- url     : https://prove2.me/theorems/7b40af31-fe81-5f51-b15b-deedfbfe7987

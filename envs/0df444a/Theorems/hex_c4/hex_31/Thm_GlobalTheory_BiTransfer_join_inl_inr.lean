@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_31.Thm_GlobalTheory_BiTransfer_join_inl_inr
 -- name    : GlobalTheory.BiTransfer.join_inl_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:05:00.650816+00:00
 -- url     : https://prove2.me/theorems/c431cc8e-92da-5a57-a1c6-27a376713040

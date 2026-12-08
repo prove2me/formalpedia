@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_96.Thm_PositivityTheory_SiegelWeilFormula_KWhit_whitLow_of
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.whitLow_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:38:09.591172+00:00
 -- url     : https://prove2.me/theorems/b896f961-5399-5ca4-96af-63365d8022bc

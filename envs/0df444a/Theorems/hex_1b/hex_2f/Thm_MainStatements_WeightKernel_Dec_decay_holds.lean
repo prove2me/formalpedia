@@ -1,0 +1,38 @@
+-- Prove2me | Theorems.hex_1b.hex_2f.Thm_MainStatements_WeightKernel_Dec_decay_holds
+-- name    : MainStatements.WeightKernel.Dec.decay_holds
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-12-08T02:40:19.988606+00:00
+-- url     : https://prove2.me/theorems/1b2f7b4e-097f-5580-ba23-ea95e7a8f496
+-- title:
+--   Dec: decay holds
+-- statement:
+--   The Dec construction uses the decay holds property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/LimitMultiplicityWeights/RegularClassIntegrals/DecayFinal.lean#L15-L16
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/LimitMultiplicityWeights/RegularClassIntegrals/DecayFinal.lean#L15-L16
+
+import Definitions.hex_24.hex_ac.Def_Development_WeilBound_RepresentationTheoryGL_LimitMultiplicityWeights_RegularClassIntegrals_DSmOfb
+import Definitions.hex_15.hex_4d.Def_Development_WeilBound_RepresentationTheoryGL_LimitMultiplicityWeights_RegularClassIntegrals_DDerMemc
+import Definitions.hex_ea.hex_c8.Def_Development_WeilBound_RepresentationTheoryGL_LimitMultiplicityWeights_RegularClassIntegrals_DDerVan
+import Definitions.hex_5f.hex_4f.Def_Development_WeilBound_RepresentationTheoryGL_LimitMultiplicityWeights_RegularClassIntegrals_DLevel
+import Definitions.hex_88.hex_ef.Def_Development_WeilBound_RepresentationTheoryGL_LimitMultiplicityWeights_RegularClassIntegrals_DSumSm
+import Definitions.hex_4e.hex_f8.Def_Development_WeilBound_RepresentationTheoryGL_LimitMultiplicityWeights_RegularClassIntegrals_DVariationb
+import Definitions.hex_dc.hex_4f.Def_Development_WeilBound_RepresentationTheoryGL_LimitMultiplicityWeights_RegularClassIntegrals_DNearCusp
+import Definitions.hex_97.hex_2b.Def_Development_WeilBound_RepresentationTheoryGL_LimitMultiplicityWeights_RegularClassIntegrals_NcardBiUnionLe
+import Definitions.hex_77.hex_6f.Def_Development_WeilBound_RepresentationTheoryGL_LimitMultiplicityWeights_RegularClassIntegrals_NsumLevel
+import Definitions.hex_4d.hex_de.Def_Development_WeilBound_RepresentationTheoryGL_LimitMultiplicityWeights_RegularClassIntegrals_DBridge
+import Definitions.hex_ef.hex_8e.Def_Development_WeilBound_RepresentationTheoryGL_LimitMultiplicityWeights_RegularClassIntegrals_DDecay
+import Definitions.hex_ac.hex_4e.Def_Development_WeilBound_RepresentationTheoryGL_LimitMultiplicityWeights_RegularClassIntegrals_DecayFinal
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MainStatements MainStatements.WeightKernel MainStatements.WeightKernel.Dec
+
+theorem MainStatements.WeightKernel.Dec.decay_holds : Decay := by sorry

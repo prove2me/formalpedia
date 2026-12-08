@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_8f.Thm_GlobalTheory_T_labels_of_depth_zero
 -- name    : GlobalTheory.T.labels_of_depth_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:10:11.358484+00:00
 -- url     : https://prove2.me/theorems/188fa678-46c2-5653-a834-cc99d383b507

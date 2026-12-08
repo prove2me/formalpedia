@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d2.Thm_GlobalTheory_HessForm_ext_of_re
 -- name    : GlobalTheory.HessForm.ext_of_re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:05:06.744899+00:00
 -- url     : https://prove2.me/theorems/ecd2c013-31f6-5f9b-bb0c-5d77b5e6cd35

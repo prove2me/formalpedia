@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_aa.Thm_GlobalTheory_FinPl_ExtZero_SBBox_halfInd_ne_zero
 -- name    : GlobalTheory.FinPl.ExtZero.SBBox.halfInd_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:31:52.948038+00:00
 -- url     : https://prove2.me/theorems/98aaa77c-e9fa-5bac-b732-054076d97deb

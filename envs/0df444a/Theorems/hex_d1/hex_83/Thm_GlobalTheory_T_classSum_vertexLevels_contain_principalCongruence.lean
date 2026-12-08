@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_83.Thm_GlobalTheory_T_classSum_vertexLevels_contain_principalCongruence
 -- name    : GlobalTheory.T.classSum_vertexLevels_contain_principalCongruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:13:37.522992+00:00
 -- url     : https://prove2.me/theorems/d183cf41-19cf-5981-afe1-9aab3b0022c2

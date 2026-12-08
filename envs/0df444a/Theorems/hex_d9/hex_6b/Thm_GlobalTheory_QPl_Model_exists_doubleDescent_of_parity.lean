@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_6b.Thm_GlobalTheory_QPl_Model_exists_doubleDescent_of_parity
 -- name    : GlobalTheory.QPl.Model.exists_doubleDescent_of_parity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:39:35.592835+00:00
 -- url     : https://prove2.me/theorems/d96bdee0-0772-5f8f-8947-32b4e7dc1159

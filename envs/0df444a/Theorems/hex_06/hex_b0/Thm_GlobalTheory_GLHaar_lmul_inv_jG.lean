@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_b0.Thm_GlobalTheory_GLHaar_lmul_inv_jG
 -- name    : GlobalTheory.GLHaar.lmul_inv_jG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:45:17.41874+00:00
 -- url     : https://prove2.me/theorems/06b0da74-79fa-5711-963d-158b9d2140b4

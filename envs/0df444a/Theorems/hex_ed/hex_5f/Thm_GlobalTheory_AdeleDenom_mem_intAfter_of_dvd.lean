@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_5f.Thm_GlobalTheory_AdeleDenom_mem_intAfter_of_dvd
 -- name    : GlobalTheory.AdeleDenom.mem_intAfter_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:52:38.850117+00:00
 -- url     : https://prove2.me/theorems/ed5fb4e1-e2f9-5cd3-a1fc-6a9d5dbcbfbe

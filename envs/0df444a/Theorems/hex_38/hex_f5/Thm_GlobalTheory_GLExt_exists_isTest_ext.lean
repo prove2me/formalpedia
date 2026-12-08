@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_f5.Thm_GlobalTheory_GLExt_exists_isTest_ext
 -- name    : GlobalTheory.GLExt.exists_isTest_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:59:38.204175+00:00
 -- url     : https://prove2.me/theorems/38f58c8f-0d52-555c-a78b-dc1d97bab26e

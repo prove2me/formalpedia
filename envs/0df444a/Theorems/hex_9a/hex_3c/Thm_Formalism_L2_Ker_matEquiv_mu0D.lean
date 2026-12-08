@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_3c.Thm_Formalism_L2_Ker_matEquiv_mu0D
 -- name    : Formalism.L2.Ker.matEquiv_mu0D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:52:34.541+00:00
 -- url     : https://prove2.me/theorems/9a3c148c-d0ee-5c82-8dfa-c4cb2a8c94b1

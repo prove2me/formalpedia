@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_49.Thm_GlobalTheory_T_isSelfDualLatticeAtPlace_comap_unitarySupported
 -- name    : GlobalTheory.T.isSelfDualLatticeAtPlace_comap_unitarySupported
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:35:14.222371+00:00
 -- url     : https://prove2.me/theorems/15499e8a-1489-544a-ac20-e03afe1e464c

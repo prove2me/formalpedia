@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_42.Thm_Formalism_L2_Col_GFamS_Ev_ipB_lin
 -- name    : Formalism.L2.Col.GFamS.Ev.ipB_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:25:18.062584+00:00
 -- url     : https://prove2.me/theorems/5e424013-2d31-5f44-8251-f6d1a72969a2

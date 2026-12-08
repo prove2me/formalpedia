@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_f9.Thm_GlobalTheory_CongOff_finE_mem_congLev_of_off
 -- name    : GlobalTheory.CongOff.finE_mem_congLev_of_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:33:46.46248+00:00
 -- url     : https://prove2.me/theorems/d6f93cc3-7f50-5713-b9f5-e14f1742284d

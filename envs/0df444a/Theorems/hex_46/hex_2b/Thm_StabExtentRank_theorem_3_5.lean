@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_2b.Thm_StabExtentRank_theorem_3_5
 -- name    : StabExtentRank.theorem_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:44:01.175829+00:00
 -- url     : https://prove2.me/theorems/462b9c26-757a-59e3-81f6-8766e2ed8128

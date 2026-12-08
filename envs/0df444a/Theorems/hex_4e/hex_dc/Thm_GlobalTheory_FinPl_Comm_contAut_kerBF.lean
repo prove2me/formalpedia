@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_dc.Thm_GlobalTheory_FinPl_Comm_contAut_kerBF
 -- name    : GlobalTheory.FinPl.Comm.contAut_kerBF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:33:54.178901+00:00
 -- url     : https://prove2.me/theorems/4edc79bf-a983-5520-82b4-946922b48263

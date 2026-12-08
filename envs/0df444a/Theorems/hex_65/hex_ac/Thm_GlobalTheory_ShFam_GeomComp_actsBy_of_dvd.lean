@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ac.Thm_GlobalTheory_ShFam_GeomComp_actsBy_of_dvd
 -- name    : GlobalTheory.ShFam.GeomComp.actsBy_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:31:29.78858+00:00
 -- url     : https://prove2.me/theorems/65ac8c51-7c5f-54d7-bcc7-d216f8dfc8c3

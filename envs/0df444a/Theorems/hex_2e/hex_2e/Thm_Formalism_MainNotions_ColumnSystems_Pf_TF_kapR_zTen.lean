@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_2e.Thm_Formalism_MainNotions_ColumnSystems_Pf_TF_kapR_zTen
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.TF.kapR_zTen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:21:59.922021+00:00
 -- url     : https://prove2.me/theorems/2e2e5215-c878-52f7-b86f-9bf4bd5f6b8d

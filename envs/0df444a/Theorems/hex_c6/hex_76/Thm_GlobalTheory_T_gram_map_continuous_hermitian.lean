@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_76.Thm_GlobalTheory_T_gram_map_continuous_hermitian
 -- name    : GlobalTheory.T.gram_map_continuous_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:01:42.675394+00:00
 -- url     : https://prove2.me/theorems/c67664e5-b9fa-5ff0-9f33-4e1045fcaf9a

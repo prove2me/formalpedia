@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_65.Thm_GlobalTheory_LocMod_TransLaw_mxAt_rowMx
 -- name    : GlobalTheory.LocMod.TransLaw.mxAt_rowMx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:55:48.90007+00:00
 -- url     : https://prove2.me/theorems/4b65f529-3df9-5341-b93c-c5d67615e964

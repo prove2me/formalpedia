@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_2f.Thm_MinimaxATE_Learnability_theorem_5_1
 -- name    : MinimaxATE.Learnability.theorem_5_1
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T05:02:04.945698+00:00
 -- url     : https://prove2.me/theorems/b92f124e-25b4-4c00-affc-e5f7753c61d9

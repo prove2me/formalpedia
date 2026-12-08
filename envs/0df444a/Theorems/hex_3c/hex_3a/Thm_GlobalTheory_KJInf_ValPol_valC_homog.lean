@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_3a.Thm_GlobalTheory_KJInf_ValPol_valC_homog
 -- name    : GlobalTheory.KJInf.ValPol.valC_homog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:27:23.38523+00:00
 -- url     : https://prove2.me/theorems/3c3a154c-4008-5408-a8b3-847f53dbbc8f

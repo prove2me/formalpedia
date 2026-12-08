@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_db.Thm_Formalism_L2_Col_DecoSet_sameOn_dn
 -- name    : Formalism.L2.Col.DecoSet.sameOn_dn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:33:07.71248+00:00
 -- url     : https://prove2.me/theorems/2fdbb55a-f747-5a9a-9570-af234b0cf3c5

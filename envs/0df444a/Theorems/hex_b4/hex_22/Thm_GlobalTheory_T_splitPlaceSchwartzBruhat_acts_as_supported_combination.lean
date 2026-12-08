@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_22.Thm_GlobalTheory_T_splitPlaceSchwartzBruhat_acts_as_supported_combination
 -- name    : GlobalTheory.T.splitPlaceSchwartzBruhat_acts_as_supported_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:37:27.689623+00:00
 -- url     : https://prove2.me/theorems/b422c107-bee8-53d5-9b28-8346e8deb6f4

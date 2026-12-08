@@ -1,0 +1,55 @@
+-- Prove2me | Theorems.hex_56.hex_2a.Thm_TCS500_Atlas_TCS6545
+-- name    : TCS500.Atlas.TCS6545
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:44:34.838526+00:00
+-- url     : https://prove2.me/theorems/562a627b-697f-5d3c-a67c-023b610268cb
+-- title:
+--   Public-key encryption from one-way functions (TCS-6545)
+-- statement:
+--   Does the existence of a classical cryptographic one-way function imply the existence of a classical public-key encryption scheme for one-bit messages, with negligible correctness error and security against every uniform probabilistic polynomial-time chosen-plaintext adversary, in the plain model specified below? This is an unrelativized existence implication. The construction and its security proof may inspect the program of the one-way function and need not be black-box.
+--
+--   The security parameter is $\lambda\in\mathbb N_{\geq1}$, supplied as the unary string $1^{\lambda}$. All algorithms are uniform classical Turing machines on bits: one finite program works for every parameter, with no advice, oracle or quantum resource. A PPT algorithm uses independent fair random bits and halts within a fixed polynomial in its total input length on every input and every random tape. Each algorithm has its own polynomial bound. Reading, computing, random-bit generation, communication and output all have ordinary bit-machine costs. Bit-string tuples use the component encoding $s\mapsto1^{|s|}0s$; finite lists prepend an encoded binary component count. Binary integers have no leading zeros except the representation of zero. Explicitly proved polynomial-time equivalent encodings are acceptable.
+--
+--   Use the [negligible-function convention](https://vaclavrozhon.github.io/atlas/definitions.html#crypto) in $\lambda$. A one-way function is a total deterministic polynomial-time map $f:\{0,1\}^{*}\to\{0,1\}^{*}$ such that for every uniform classical PPT algorithm $I$,
+--
+--
+--   $$
+--   \Pr[\,|Y|=\lambda\ \land\ f(Y)=f(X)\,]
+--   $$
+--
+--
+--   is negligible, where $X$ is uniform on $\{0,1\}^{\lambda}$ and $Y=I(1^{\lambda},f(X))$. The probability also includes the independent coins of $I$. Any preimage of length $\lambda$ counts as success; failure or a different output length does not. Injectivity and preservation of length are not required.
+--
+--   A candidate encryption scheme is a triple $(\mathsf{Gen},\mathsf{Enc},\mathsf{Dec})$ of uniform polynomial-time algorithms. The randomized algorithm $\mathsf{Gen}(1^{\lambda})$ returns two finite bit strings $(pk,sk)$, the public and secret keys. The randomized algorithm $\mathsf{Enc}(1^{\lambda},pk,b)$, for $b\in\{0,1\}$, returns a finite ciphertext bit string $c$. The deterministic algorithm $\mathsf{Dec}(1^{\lambda},sk,c)$ returns $0$, $1$, or the failure symbol $\bot$. Algorithms are total on well-formed inputs, including arbitrary key and ciphertext strings; malformed encodings return a fixed failure response in polynomial time. Their runtime bounds use the full input length, so all honestly generated keys and ciphertexts have length polynomial in $\lambda$. Encryption uses fresh private coins on each invocation, independently of key generation.
+--
+--   Correctness requires, for each $b\in\{0,1\}$, negligible
+--
+--
+--   $$
+--   \Pr[\mathsf{Dec}(1^{\lambda},sk,\mathsf{Enc}(1^{\lambda},pk,b))\ne b],\qquad (pk,sk)\leftarrow\mathsf{Gen}(1^{\lambda}),
+--   $$
+--
+--
+--   over key-generation and encryption coins; failure counts as an error. This is average correctness over honestly generated keys and coins, not a requirement that every key and every random tape decrypt correctly.
+--
+--   Security requires that for every uniform classical PPT algorithm $E$ outputting a bit, its advantage
+--
+--
+--   $$
+--   \left|\Pr[E(1^{\lambda},pk,c)=B]-\frac12\right|
+--   $$
+--
+--
+--   be negligible, where $(pk,sk)\leftarrow\mathsf{Gen}(1^{\lambda})$, $B$ is an independent uniform bit, and $c\leftarrow\mathsf{Enc}(1^{\lambda},pk,B)$. All coins, including those of $E$, are independent except for the displayed dependencies. The programs are public. The adversary may perform any polynomial amount of computation and generate encryptions of arbitrarily chosen bits using $pk$ and its own fresh coins; it has no decryption oracle. This is the standard one-bit indistinguishability formulation of chosen-plaintext security for public-key encryption. Security holds for every such adversary, with its own negligible bound eventually at all sufficiently large parameters. There is no restriction to infinitely many parameters, to an average choice of the adversary, or to a particular fixed polynomial attack time.
+--
+--   There is no pre-existing shared secret, trusted setup, random oracle, auxiliary hardness assumption or quantum information. The quantifier order is: if some $f$ satisfying the stated one-wayness condition exists, then some single scheme satisfying the format, cost, correctness and security requirements exists. Neither its algorithms nor its proof must use $f$ through an oracle interface. A uniform compiler taking the code of $f$ as input is not an additional requirement.
+--
+--   Give a complete, mathematically correct proof checked in Lean of this existence implication or its logical negation. A positive answer must obtain the stated uniform classical encryption scheme from the existence of one-way functions alone and prove the full correctness and chosen-plaintext guarantees. A negative answer must prove that a one-way function exists while no scheme in the stated class meets both guarantees. An oracle separation, a lower bound on a restricted class of reductions, a break of one proposed scheme, or a construction requiring some additional unproved hardness assumption does not settle the target. One-bit messages are the specified target; polynomially many independently encrypted bits yield the standard extension to longer messages with polynomial security loss. A cited or unchecked proof claim does not satisfy Lean acceptance.
+-- source:
+--   TCS-6545, Public-key encryption from one-way functions, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6545. MIT 6.875 Foundations of Cryptography, Lecture 10, Fall 2023 slides, PDF page 55: A Big Open Question. Full slide checked; dated statement of openness and oracle-query limitation. https://mit6875.github.io/FA23SLIDES/lec10.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Circuits.lean (Atlas500.B.tcs6545).
+
+import Definitions.hex_2a.hex_94.Def_TCS500_B_Foundations
+
+theorem TCS500.Atlas.TCS6545 :
+    Atlas500.B.tcs6545 := by sorry

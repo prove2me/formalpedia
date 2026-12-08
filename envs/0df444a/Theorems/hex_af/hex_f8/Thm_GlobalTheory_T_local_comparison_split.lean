@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f8.Thm_GlobalTheory_T_local_comparison_split
 -- name    : GlobalTheory.T.local_comparison_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:42:56.241676+00:00
 -- url     : https://prove2.me/theorems/aff8413e-4dd1-5347-a100-7de9d8ad5e96

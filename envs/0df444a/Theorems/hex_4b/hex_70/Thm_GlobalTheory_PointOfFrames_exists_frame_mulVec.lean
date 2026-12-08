@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_70.Thm_GlobalTheory_PointOfFrames_exists_frame_mulVec
 -- name    : GlobalTheory.PointOfFrames.exists_frame_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:40:08.154852+00:00
 -- url     : https://prove2.me/theorems/4b700740-ba85-5fb6-aaef-ef9c2860471c

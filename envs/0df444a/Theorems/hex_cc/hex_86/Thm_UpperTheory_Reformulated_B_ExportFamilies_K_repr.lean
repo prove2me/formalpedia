@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_86.Thm_UpperTheory_Reformulated_B_ExportFamilies_K_repr
 -- name    : UpperTheory.Reformulated.B.ExportFamilies.K_repr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:21:40.831535+00:00
 -- url     : https://prove2.me/theorems/cc86d865-546a-5f41-9d9a-83a084d23a2a

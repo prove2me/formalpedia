@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_30.Thm_GlobalTheory_T_contDiff_of_heisenbergDerivativeClosedClass
 -- name    : GlobalTheory.T.contDiff_of_heisenbergDerivativeClosedClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:23:39.611194+00:00
 -- url     : https://prove2.me/theorems/3d30b97c-47ad-5701-911e-cb3cba2e9ad0

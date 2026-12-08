@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_1e.Thm_GlobalTheory_T_kappa_conjugateHalfPoint_translates_lastColumn
 -- name    : GlobalTheory.T.kappa_conjugateHalfPoint_translates_lastColumn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:20:21.278557+00:00
 -- url     : https://prove2.me/theorems/ad1ed85b-780e-5b93-8419-1560344af1c4

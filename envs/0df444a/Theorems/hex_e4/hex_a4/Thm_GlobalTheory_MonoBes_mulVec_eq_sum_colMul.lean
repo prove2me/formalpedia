@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_a4.Thm_GlobalTheory_MonoBes_mulVec_eq_sum_colMul
 -- name    : GlobalTheory.MonoBes.mulVec_eq_sum_colMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:23:33.338388+00:00
 -- url     : https://prove2.me/theorems/e4a4320b-7f95-5ce3-8c2d-669ed7d4be18

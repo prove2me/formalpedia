@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_c0.Thm_GlobalTheory_SeeSaw_KUni_gB
 -- name    : GlobalTheory.SeeSaw.KUni.gB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:27:26.507849+00:00
 -- url     : https://prove2.me/theorems/a2c02a7c-da8c-597e-b598-ce11ae4f1841

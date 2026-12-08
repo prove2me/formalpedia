@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_52.Thm_GlobalTheory_TailFix_tendsto_spl
 -- name    : GlobalTheory.TailFix.tendsto_spl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:54:54.705913+00:00
 -- url     : https://prove2.me/theorems/d5520658-d5f5-5dd8-abaf-bde18ef8506b

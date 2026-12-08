@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_fe.Thm_GlobalTheory_FlagFibre_signs_of_blocks
 -- name    : GlobalTheory.FlagFibre.signs_of_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:34:44.467603+00:00
 -- url     : https://prove2.me/theorems/17fe20ee-a771-575a-8b30-3e2ed821a1d8

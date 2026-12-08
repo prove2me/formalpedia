@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_a6.Thm_GlobalTheory_JacMeas_isClosed_radX
 -- name    : GlobalTheory.JacMeas.isClosed_radX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:13:37.382827+00:00
 -- url     : https://prove2.me/theorems/a9a60afc-6a2e-5cdd-a113-537ae8f2e02b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_de.Thm_Formalism_MainNotions_TestSideCounting_Lin_OpCl
 -- name    : Formalism.MainNotions.TestSideCounting.Lin_OpCl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:43:07.137482+00:00
 -- url     : https://prove2.me/theorems/90de48e7-0d71-595f-9577-329a7a7fb8b2

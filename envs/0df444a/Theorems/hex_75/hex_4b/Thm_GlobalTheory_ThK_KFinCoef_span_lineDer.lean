@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_4b.Thm_GlobalTheory_ThK_KFinCoef_span_lineDer
 -- name    : GlobalTheory.ThK.KFinCoef.span_lineDer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:42:54.013557+00:00
 -- url     : https://prove2.me/theorems/754bb7af-f8a1-53f3-855b-98e2ce0ef6d6

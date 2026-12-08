@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_95.Thm_GlobalTheory_SeeSaw_RealComm_om_comb
 -- name    : GlobalTheory.SeeSaw.RealComm.om_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:05:17.243288+00:00
 -- url     : https://prove2.me/theorems/b3959469-5c99-5793-833f-bd35bfe73cfb

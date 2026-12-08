@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_8a.Thm_GlobalTheory_T_archimedean_multiplier_temperate
 -- name    : GlobalTheory.T.archimedean_multiplier_temperate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:39:48.302868+00:00
 -- url     : https://prove2.me/theorems/df8a884e-2c87-5977-b0e0-3ff5e59de159

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_8e.Thm_GlobalTheory_LatSandwich_sandwich_hatMx
 -- name    : GlobalTheory.LatSandwich.sandwich_hatMx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:56:41.026569+00:00
 -- url     : https://prove2.me/theorems/d68ef39c-8929-51fe-8e99-0ba0da7bb1e3

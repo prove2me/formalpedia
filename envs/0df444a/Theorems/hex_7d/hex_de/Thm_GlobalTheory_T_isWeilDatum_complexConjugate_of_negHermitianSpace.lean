@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_de.Thm_GlobalTheory_T_isWeilDatum_complexConjugate_of_negHermitianSpace
 -- name    : GlobalTheory.T.isWeilDatum_complexConjugate_of_negHermitianSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:24:09.045593+00:00
 -- url     : https://prove2.me/theorems/7dded7c4-471c-556e-8bcd-aa5983ba5e17

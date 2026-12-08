@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_b6.Thm_GlobalTheory_SeeSaw_Scale_isThetaFunO_smul
 -- name    : GlobalTheory.SeeSaw.Scale.isThetaFunO_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:55:28.413476+00:00
 -- url     : https://prove2.me/theorems/74b623db-310c-5921-a981-e10de16365d9

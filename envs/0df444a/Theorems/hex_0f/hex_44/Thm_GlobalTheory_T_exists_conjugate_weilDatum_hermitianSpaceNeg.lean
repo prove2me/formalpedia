@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_44.Thm_GlobalTheory_T_exists_conjugate_weilDatum_hermitianSpaceNeg
 -- name    : GlobalTheory.T.exists_conjugate_weilDatum_hermitianSpaceNeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:44:23.800988+00:00
 -- url     : https://prove2.me/theorems/0f44569b-4a48-5a8b-8390-48bdb82dd0be

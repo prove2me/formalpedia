@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_08.Thm_GlobalTheory_T_exists_cmPack_field_ge_of_isPeriod
 -- name    : GlobalTheory.T.exists_cmPack_field_ge_of_isPeriod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:57.234471+00:00
 -- url     : https://prove2.me/theorems/bc08e65a-044a-5d2f-b0ca-b7b9af6fe6f9

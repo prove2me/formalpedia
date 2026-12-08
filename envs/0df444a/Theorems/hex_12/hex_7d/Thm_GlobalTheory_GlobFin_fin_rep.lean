@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_7d.Thm_GlobalTheory_GlobFin_fin_rep
 -- name    : GlobalTheory.GlobFin.fin_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:35:16.351753+00:00
 -- url     : https://prove2.me/theorems/127d6460-0329-53ad-9b3d-20d2944ac03c

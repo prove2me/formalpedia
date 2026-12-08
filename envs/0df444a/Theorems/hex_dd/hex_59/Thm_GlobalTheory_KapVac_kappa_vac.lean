@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_59.Thm_GlobalTheory_KapVac_kappa_vac
 -- name    : GlobalTheory.KapVac.kappa_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:05:17.154009+00:00
 -- url     : https://prove2.me/theorems/dd598247-66d9-58fb-a325-395ae3d5334d

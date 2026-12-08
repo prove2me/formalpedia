@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_49.Thm_GlobalTheory_Chain_KFinOnto_itW_onto_kFin
 -- name    : GlobalTheory.Chain.KFinOnto.itW_onto_kFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:19:26.884256+00:00
 -- url     : https://prove2.me/theorems/79492c44-568a-5338-9807-ba083d4a8568

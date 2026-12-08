@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_db.Thm_Formalism_L2_Col_recPerC_evz_one
 -- name    : Formalism.L2.Col.recPerC_evz_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:43:10.626653+00:00
 -- url     : https://prove2.me/theorems/6cdbc227-3062-528e-8458-a6fb1a22ef8e

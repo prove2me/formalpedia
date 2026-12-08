@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_3f.Thm_GlobalTheory_BiTransfer_isBiTheta_iff_join
 -- name    : GlobalTheory.BiTransfer.isBiTheta_iff_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:05:44.987381+00:00
 -- url     : https://prove2.me/theorems/ce3fe8dc-89a2-52d6-bb9b-eb172877b01d

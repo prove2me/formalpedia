@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_78.Thm_GlobalTheory_T_fourier_coefficient_conjugation
 -- name    : GlobalTheory.T.fourier_coefficient_conjugation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:44:56.354575+00:00
 -- url     : https://prove2.me/theorems/37785a3b-8015-5178-be26-721f092b055d

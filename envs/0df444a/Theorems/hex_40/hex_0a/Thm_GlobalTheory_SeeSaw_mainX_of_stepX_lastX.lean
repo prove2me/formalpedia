@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_0a.Thm_GlobalTheory_SeeSaw_mainX_of_stepX_lastX
 -- name    : GlobalTheory.SeeSaw.mainX_of_stepX_lastX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:01:36.818757+00:00
 -- url     : https://prove2.me/theorems/400aee70-fc6d-5884-85ee-891cc92c872b

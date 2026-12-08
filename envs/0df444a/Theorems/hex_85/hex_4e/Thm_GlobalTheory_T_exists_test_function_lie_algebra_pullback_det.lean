@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_4e.Thm_GlobalTheory_T_exists_test_function_lie_algebra_pullback_det
 -- name    : GlobalTheory.T.exists_test_function_lie_algebra_pullback_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:36:34.386149+00:00
 -- url     : https://prove2.me/theorems/854e25fa-4085-5117-9bc1-69131a227a16

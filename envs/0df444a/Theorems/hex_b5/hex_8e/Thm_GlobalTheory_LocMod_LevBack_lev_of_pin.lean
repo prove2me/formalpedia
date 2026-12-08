@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_8e.Thm_GlobalTheory_LocMod_LevBack_lev_of_pin
 -- name    : GlobalTheory.LocMod.LevBack.lev_of_pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:20:42.065477+00:00
 -- url     : https://prove2.me/theorems/b58e86d6-7809-5ecd-a0fa-1d16e4980932

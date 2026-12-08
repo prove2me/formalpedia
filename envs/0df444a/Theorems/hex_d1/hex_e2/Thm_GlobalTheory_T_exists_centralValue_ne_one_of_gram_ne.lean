@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_e2.Thm_GlobalTheory_T_exists_centralValue_ne_one_of_gram_ne
 -- name    : GlobalTheory.T.exists_centralValue_ne_one_of_gram_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:57:22.785583+00:00
 -- url     : https://prove2.me/theorems/d1e2c137-c05b-56da-a61e-11b1b2fa19f9

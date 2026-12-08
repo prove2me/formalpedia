@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_e8.Thm_Formalism_L2_Col_Deco_yOfAt_sub_iff
 -- name    : Formalism.L2.Col.Deco.yOfAt_sub_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:28:54.952488+00:00
 -- url     : https://prove2.me/theorems/30e8f121-79f0-5d3c-b32f-5124ea5eacba

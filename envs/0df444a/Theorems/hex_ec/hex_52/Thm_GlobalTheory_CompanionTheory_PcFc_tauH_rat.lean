@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_52.Thm_GlobalTheory_CompanionTheory_PcFc_tauH_rat
 -- name    : GlobalTheory.CompanionTheory.PcFc.tauH_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:09:53.410481+00:00
 -- url     : https://prove2.me/theorems/ec5230b4-d903-5bfb-aee5-3631779d2ba2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_e1.Thm_NondetConn_lemma_4_5
 -- name    : NondetConn.lemma_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-08T06:27:34.040364+00:00
 -- url     : https://prove2.me/theorems/1ee105d7-5ee9-41f6-9e0f-7f596a3bb5b7

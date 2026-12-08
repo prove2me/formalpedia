@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c3.Thm_GlobalTheory_Unf_Inhab_exists_chain
 -- name    : GlobalTheory.Unf.Inhab.exists_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T20:52:58.039415+00:00
 -- url     : https://prove2.me/theorems/14c36bff-c42a-5960-bd0b-971737227ba8

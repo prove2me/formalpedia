@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_e4.Thm_PositivityTheory_Rg_Rsw_L_LWMaj_unifSob
 -- name    : PositivityTheory.Rg.Rsw.L.LWMaj.unifSob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:28:36.874891+00:00
 -- url     : https://prove2.me/theorems/d1e4e575-da24-589d-80bb-99331a25c791

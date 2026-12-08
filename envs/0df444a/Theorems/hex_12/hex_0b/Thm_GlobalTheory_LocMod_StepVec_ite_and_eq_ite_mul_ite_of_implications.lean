@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_0b.Thm_GlobalTheory_LocMod_StepVec_ite_and_eq_ite_mul_ite_of_implications
 -- name    : GlobalTheory.LocMod.StepVec.ite_and_eq_ite_mul_ite_of_implications
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:10:04.065608+00:00
 -- url     : https://prove2.me/theorems/120bc2f5-56fb-5b3c-91e6-2370c9c9da62

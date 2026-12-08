@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_88.Thm_GlobalTheory_OneCosetBF_off_right
 -- name    : GlobalTheory.OneCosetBF.off_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:04:20.825489+00:00
 -- url     : https://prove2.me/theorems/9a88554f-6078-5d0f-b555-799131011769

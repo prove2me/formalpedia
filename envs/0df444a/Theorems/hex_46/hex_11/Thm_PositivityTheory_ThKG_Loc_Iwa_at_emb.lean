@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_11.Thm_PositivityTheory_ThKG_Loc_Iwa_at_emb
 -- name    : PositivityTheory.ThKG.Loc.Iwa.at_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:49:42.406701+00:00
 -- url     : https://prove2.me/theorems/4611ff25-7907-528e-ba11-0a37e1552a2e

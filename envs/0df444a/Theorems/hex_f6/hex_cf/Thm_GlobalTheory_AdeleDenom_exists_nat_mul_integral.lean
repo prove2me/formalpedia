@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_cf.Thm_GlobalTheory_AdeleDenom_exists_nat_mul_integral
 -- name    : GlobalTheory.AdeleDenom.exists_nat_mul_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:54:06.397003+00:00
 -- url     : https://prove2.me/theorems/f6cfc802-4407-577a-afea-4023a25b6895

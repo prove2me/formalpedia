@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_f2.Thm_GlobalTheory_MonoBes_antiDiagonalEpsilonGram_mulVec_of_rev_ne
 -- name    : GlobalTheory.MonoBes.antiDiagonalEpsilonGram_mulVec_of_rev_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:23:39.818493+00:00
 -- url     : https://prove2.me/theorems/c8f2aa0c-dc9c-54b0-853f-f43d69a6d1e4

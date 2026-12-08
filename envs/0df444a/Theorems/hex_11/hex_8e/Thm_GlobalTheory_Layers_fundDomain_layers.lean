@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_8e.Thm_GlobalTheory_Layers_fundDomain_layers
 -- name    : GlobalTheory.Layers.fundDomain_layers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:05:16.434476+00:00
 -- url     : https://prove2.me/theorems/118eab65-f77c-5b7e-a212-d8c37bacbe63

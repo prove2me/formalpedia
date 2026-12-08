@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_0a.Thm_GlobalTheory_T_schwartzDatum_eq_of_thetaFunction_eq
 -- name    : GlobalTheory.T.schwartzDatum_eq_of_thetaFunction_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:46:04.573576+00:00
 -- url     : https://prove2.me/theorems/370ac360-173a-5f74-b6f5-b9ec3d45e7d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_4a.Thm_GlobalTheory_EmbHeight_unitaryAdelicHeight_wittEmbedding_le
 -- name    : GlobalTheory.EmbHeight.unitaryAdelicHeight_wittEmbedding_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:57:18.638094+00:00
 -- url     : https://prove2.me/theorems/534a2860-db76-51c1-94e7-4c00f96e7c9d

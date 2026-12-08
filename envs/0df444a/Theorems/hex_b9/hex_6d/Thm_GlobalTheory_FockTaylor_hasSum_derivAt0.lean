@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_6d.Thm_GlobalTheory_FockTaylor_hasSum_derivAt0
 -- name    : GlobalTheory.FockTaylor.hasSum_derivAt0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:21:34.983088+00:00
 -- url     : https://prove2.me/theorems/b96d54ac-8971-523c-8116-81563e3a2c06

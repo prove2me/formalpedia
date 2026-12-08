@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_22.Thm_Formalism_MainNotions_TestSideCounting_Lin_word
 -- name    : Formalism.MainNotions.TestSideCounting.Lin_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:43:09.691392+00:00
 -- url     : https://prove2.me/theorems/14229677-1e22-5d38-b3db-50a051135bba

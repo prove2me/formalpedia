@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_9a.Thm_GlobalTheory_CompanionTheory_RswPolar_polar
 -- name    : GlobalTheory.CompanionTheory.RswPolar.polar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:10:43.366808+00:00
 -- url     : https://prove2.me/theorems/069a5d4e-7afa-5a6b-9e22-21cdd0211aae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_da.Thm_GlobalTheory_Unf_base_point
 -- name    : GlobalTheory.Unf.base_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:03:46.670299+00:00
 -- url     : https://prove2.me/theorems/76dac3a9-72f7-5c92-a3a5-ba9b1fee1697

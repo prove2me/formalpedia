@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_2a.Thm_GlobalTheory_FinPl_ExtZero_SBBox_half_nsmul
 -- name    : GlobalTheory.FinPl.ExtZero.SBBox.half_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:31:53.36172+00:00
 -- url     : https://prove2.me/theorems/772aa9fb-d60c-5fe5-b6ff-808a92c716b6

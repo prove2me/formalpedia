@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_4a.Thm_GlobalTheory_Core_Rk_RegKill_laurent_zero
 -- name    : GlobalTheory.Core.Rk.RegKill.laurent_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:42:24.340563+00:00
 -- url     : https://prove2.me/theorems/074a33da-48b4-5603-87d6-404a504880b0

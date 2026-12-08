@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_c7.Thm_GlobalTheory_T_exists_finiteComponent_unitary_acting_on_finiteSupported
 -- name    : GlobalTheory.T.exists_finiteComponent_unitary_acting_on_finiteSupported
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:05:44.855717+00:00
 -- url     : https://prove2.me/theorems/26c7bdda-63df-53b3-8e01-b63f48fb1b9c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b5.Thm_GlobalTheory_Unf_Inhab_nonempty_stepBF
 -- name    : GlobalTheory.Unf.Inhab.nonempty_stepBF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T20:54:58.620264+00:00
 -- url     : https://prove2.me/theorems/3db56e7e-ce0a-59f8-99de-e54ae0b618ef

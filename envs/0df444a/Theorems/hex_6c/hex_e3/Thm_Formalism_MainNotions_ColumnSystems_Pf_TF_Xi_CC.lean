@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_e3.Thm_Formalism_MainNotions_ColumnSystems_Pf_TF_Xi_CC
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.TF.Xi_CC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:21:40.297859+00:00
 -- url     : https://prove2.me/theorems/6ce3a7a8-4e5e-50b6-9fa3-1acb787bc38b

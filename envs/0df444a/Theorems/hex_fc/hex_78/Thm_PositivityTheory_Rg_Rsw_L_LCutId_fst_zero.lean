@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_78.Thm_PositivityTheory_Rg_Rsw_L_LCutId_fst_zero
 -- name    : PositivityTheory.Rg.Rsw.L.LCutId.fst_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:39:59.863169+00:00
 -- url     : https://prove2.me/theorems/fc78b9c2-18cc-53f0-8463-0985c5568a4d

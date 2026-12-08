@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_22.Thm_GlobalTheory_T_conjugate_evaluation_map_intertwines_real_places
 -- name    : GlobalTheory.T.conjugate_evaluation_map_intertwines_real_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:18:19.584458+00:00
 -- url     : https://prove2.me/theorems/da22c5c0-341a-584e-ad06-aa830f0e229b

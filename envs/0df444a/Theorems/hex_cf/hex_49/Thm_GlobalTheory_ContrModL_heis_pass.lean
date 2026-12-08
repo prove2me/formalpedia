@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_49.Thm_GlobalTheory_ContrModL_heis_pass
 -- name    : GlobalTheory.ContrModL.heis_pass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:05:09.553479+00:00
 -- url     : https://prove2.me/theorems/cf492338-c50d-56e2-808d-cbd55851eaa7

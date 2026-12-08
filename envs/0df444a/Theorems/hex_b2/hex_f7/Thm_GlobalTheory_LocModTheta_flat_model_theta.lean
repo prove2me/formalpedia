@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_f7.Thm_GlobalTheory_LocModTheta_flat_model_theta
 -- name    : GlobalTheory.LocModTheta.flat_model_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:24:28.448479+00:00
 -- url     : https://prove2.me/theorems/b2f79abf-68f6-5393-a129-fd45ba3a7f35

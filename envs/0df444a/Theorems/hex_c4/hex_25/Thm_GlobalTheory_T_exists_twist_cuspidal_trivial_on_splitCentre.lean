@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_25.Thm_GlobalTheory_T_exists_twist_cuspidal_trivial_on_splitCentre
 -- name    : GlobalTheory.T.exists_twist_cuspidal_trivial_on_splitCentre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:33:52.511794+00:00
 -- url     : https://prove2.me/theorems/c4250bac-c06f-56e2-ba6e-3fdda8b10f22

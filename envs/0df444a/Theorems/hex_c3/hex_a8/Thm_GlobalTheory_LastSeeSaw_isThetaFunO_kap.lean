@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_a8.Thm_GlobalTheory_LastSeeSaw_isThetaFunO_kap
 -- name    : GlobalTheory.LastSeeSaw.isThetaFunO_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:29:11.830958+00:00
 -- url     : https://prove2.me/theorems/c3a85b08-c7b6-50b7-8bb0-69bbee9a396d

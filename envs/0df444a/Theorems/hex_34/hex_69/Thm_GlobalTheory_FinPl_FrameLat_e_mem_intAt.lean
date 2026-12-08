@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_69.Thm_GlobalTheory_FinPl_FrameLat_e_mem_intAt
 -- name    : GlobalTheory.FinPl.FrameLat.e_mem_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:36:11.979582+00:00
 -- url     : https://prove2.me/theorems/34699d74-bfe1-5d7c-8f80-b388ff95e289

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_c6.Thm_GlobalTheory_ConjWeilBack_weil_conjRep_of_neg
 -- name    : GlobalTheory.ConjWeilBack.weil_conjRep_of_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:46:15.915996+00:00
 -- url     : https://prove2.me/theorems/e0c67cfa-8ebe-5f04-9cb5-9123da4344a8

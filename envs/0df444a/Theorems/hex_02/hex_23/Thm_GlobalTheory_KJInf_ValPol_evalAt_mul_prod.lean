@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_23.Thm_GlobalTheory_KJInf_ValPol_evalAt_mul_prod
 -- name    : GlobalTheory.KJInf.ValPol.evalAt_mul_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:27:24.156484+00:00
 -- url     : https://prove2.me/theorems/0223fb14-3e52-5f67-a823-82b730950348

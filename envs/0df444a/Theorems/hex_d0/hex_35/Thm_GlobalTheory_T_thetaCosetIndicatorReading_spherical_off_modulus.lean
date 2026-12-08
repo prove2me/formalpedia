@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_35.Thm_GlobalTheory_T_thetaCosetIndicatorReading_spherical_off_modulus
 -- name    : GlobalTheory.T.thetaCosetIndicatorReading_spherical_off_modulus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:45:38.058397+00:00
 -- url     : https://prove2.me/theorems/d0351377-c83d-5546-9056-6f2a0dd14350

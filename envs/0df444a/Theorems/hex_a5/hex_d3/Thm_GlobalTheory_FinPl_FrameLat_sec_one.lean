@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_d3.Thm_GlobalTheory_FinPl_FrameLat_sec_one
 -- name    : GlobalTheory.FinPl.FrameLat.sec_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:36:43.632979+00:00
 -- url     : https://prove2.me/theorems/a5d34dd3-a912-5366-b716-ce904426e712

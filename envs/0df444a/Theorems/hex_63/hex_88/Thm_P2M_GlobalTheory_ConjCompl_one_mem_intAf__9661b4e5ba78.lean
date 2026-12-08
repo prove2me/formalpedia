@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_88.Thm_P2M_GlobalTheory_ConjCompl_one_mem_intAf__9661b4e5ba78
 -- name    : P2M_GlobalTheory_ConjCompl_one_mem_intAf__9661b4e5ba78
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:34:27.848091+00:00
 -- url     : https://prove2.me/theorems/63888e1d-c681-57fb-a4d8-f1eff192f08a

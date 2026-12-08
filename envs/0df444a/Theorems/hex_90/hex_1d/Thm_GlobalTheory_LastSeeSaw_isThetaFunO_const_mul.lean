@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_1d.Thm_GlobalTheory_LastSeeSaw_isThetaFunO_const_mul
 -- name    : GlobalTheory.LastSeeSaw.isThetaFunO_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:29:03.129385+00:00
 -- url     : https://prove2.me/theorems/901d4ac8-e843-5ed2-baa9-d1545ab18fd1

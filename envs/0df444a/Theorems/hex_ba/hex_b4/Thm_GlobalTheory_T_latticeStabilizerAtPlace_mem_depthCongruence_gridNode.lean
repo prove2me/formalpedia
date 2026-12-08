@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_b4.Thm_GlobalTheory_T_latticeStabilizerAtPlace_mem_depthCongruence_gridNode
 -- name    : GlobalTheory.T.latticeStabilizerAtPlace_mem_depthCongruence_gridNode
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:41:23.454626+00:00
 -- url     : https://prove2.me/theorems/bab4a84a-4ebc-5edc-b402-6de8f9825b2f

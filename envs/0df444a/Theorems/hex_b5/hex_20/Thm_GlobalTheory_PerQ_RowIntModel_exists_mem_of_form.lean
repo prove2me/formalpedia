@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_20.Thm_GlobalTheory_PerQ_RowIntModel_exists_mem_of_form
 -- name    : GlobalTheory.PerQ.RowIntModel.exists_mem_of_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:25:38.553153+00:00
 -- url     : https://prove2.me/theorems/b520f084-9666-5190-8554-4bf4918e8a48

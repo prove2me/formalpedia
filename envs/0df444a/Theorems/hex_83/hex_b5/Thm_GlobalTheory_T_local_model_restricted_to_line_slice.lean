@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b5.Thm_GlobalTheory_T_local_model_restricted_to_line_slice
 -- name    : GlobalTheory.T.local_model_restricted_to_line_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:42:32.570833+00:00
 -- url     : https://prove2.me/theorems/83b50a9d-06e5-5c33-9823-cbd4798637d9

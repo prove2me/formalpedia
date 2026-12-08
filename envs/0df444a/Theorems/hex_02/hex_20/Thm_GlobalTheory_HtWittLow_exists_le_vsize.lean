@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_20.Thm_GlobalTheory_HtWittLow_exists_le_vsize
 -- name    : GlobalTheory.HtWittLow.exists_le_vsize
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:59:09.830957+00:00
 -- url     : https://prove2.me/theorems/0220bdfb-828e-5a85-ae19-4ddfca23d4a4

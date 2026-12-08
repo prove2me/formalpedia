@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_b7.Thm_GlobalTheory_T_splitPlaceFrameLattice_of_movedLattice
 -- name    : GlobalTheory.T.splitPlaceFrameLattice_of_movedLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:07:12.899886+00:00
 -- url     : https://prove2.me/theorems/eab75113-c3e8-56cb-b917-01278bbad896

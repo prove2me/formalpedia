@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_bf.Thm_GlobalTheory_UpConjLift_up_isAutFunSm
 -- name    : GlobalTheory.UpConjLift.up_isAutFunSm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:51:43.376337+00:00
 -- url     : https://prove2.me/theorems/ebbf0ddb-5bfa-58ae-927d-d7cab053d936

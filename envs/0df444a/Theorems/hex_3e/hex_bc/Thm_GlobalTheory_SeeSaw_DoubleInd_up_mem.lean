@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_bc.Thm_GlobalTheory_SeeSaw_DoubleInd_up_mem
 -- name    : GlobalTheory.SeeSaw.DoubleInd.up_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:04:11.764146+00:00
 -- url     : https://prove2.me/theorems/3ebc0b1e-78c3-5357-91f8-3d6a257733bd

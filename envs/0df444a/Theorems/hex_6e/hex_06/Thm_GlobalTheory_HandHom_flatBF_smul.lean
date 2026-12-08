@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_06.Thm_GlobalTheory_HandHom_flatBF_smul
 -- name    : GlobalTheory.HandHom.flatBF_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:05:53.780023+00:00
 -- url     : https://prove2.me/theorems/6e06242a-71bd-5bec-95f4-d4b5823c2e6b

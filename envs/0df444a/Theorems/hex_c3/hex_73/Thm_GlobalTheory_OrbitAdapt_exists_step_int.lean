@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_73.Thm_GlobalTheory_OrbitAdapt_exists_step_int
 -- name    : GlobalTheory.OrbitAdapt.exists_step_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:52:40.605494+00:00
 -- url     : https://prove2.me/theorems/c3733003-5e18-5dfd-98b0-482d8803a76b

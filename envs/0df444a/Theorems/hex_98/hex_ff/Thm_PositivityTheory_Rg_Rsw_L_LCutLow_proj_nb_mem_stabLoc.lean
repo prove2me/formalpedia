@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ff.Thm_PositivityTheory_Rg_Rsw_L_LCutLow_proj_nb_mem_stabLoc
 -- name    : PositivityTheory.Rg.Rsw.L.LCutLow.proj_nb_mem_stabLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:43:54.747481+00:00
 -- url     : https://prove2.me/theorems/98ff3d05-063d-5912-907a-98fd9ed1f7f3

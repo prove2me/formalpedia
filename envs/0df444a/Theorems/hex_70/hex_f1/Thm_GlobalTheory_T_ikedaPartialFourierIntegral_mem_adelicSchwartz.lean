@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_f1.Thm_GlobalTheory_T_ikedaPartialFourierIntegral_mem_adelicSchwartz
 -- name    : GlobalTheory.T.ikedaPartialFourierIntegral_mem_adelicSchwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:02:18.828889+00:00
 -- url     : https://prove2.me/theorems/70f1d9aa-80af-5567-ad96-83a5a530d40c

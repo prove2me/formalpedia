@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d5.Thm_Formalism_L2_Col_GFamS_Ev_perCl_apply
 -- name    : Formalism.L2.Col.GFamS.Ev.perCl_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:27:29.665834+00:00
 -- url     : https://prove2.me/theorems/12d5be39-1b71-5691-b088-cb6f45823451

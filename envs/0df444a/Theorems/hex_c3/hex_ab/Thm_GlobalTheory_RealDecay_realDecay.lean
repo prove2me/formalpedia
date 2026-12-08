@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ab.Thm_GlobalTheory_RealDecay_realDecay
 -- name    : GlobalTheory.RealDecay.realDecay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:01:36.899249+00:00
 -- url     : https://prove2.me/theorems/c3ab3b98-474e-5f77-b632-2d342cf7b8d5

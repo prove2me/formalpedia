@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_98.Thm_GlobalTheory_T_leftInvariantLaplacian_eq_casimir_decomposition
 -- name    : GlobalTheory.T.leftInvariantLaplacian_eq_casimir_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:43:37.183693+00:00
 -- url     : https://prove2.me/theorems/f2987d90-3c24-5a40-9d86-b2daa26acac4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f4.Thm_GlobalTheory_FinPl_ExtZero_rd_sum_inr
 -- name    : GlobalTheory.FinPl.ExtZero.rd_sum_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:33:04.023091+00:00
 -- url     : https://prove2.me/theorems/17f45850-a06c-503a-bf5e-e67a869cdb5d

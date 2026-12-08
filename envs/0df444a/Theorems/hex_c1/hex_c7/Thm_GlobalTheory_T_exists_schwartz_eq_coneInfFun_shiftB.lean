@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_c7.Thm_GlobalTheory_T_exists_schwartz_eq_coneInfFun_shiftB
 -- name    : GlobalTheory.T.exists_schwartz_eq_coneInfFun_shiftB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:06:12.633393+00:00
 -- url     : https://prove2.me/theorems/c1c76e7d-fc6d-575d-9d76-f0cb62b0bacd

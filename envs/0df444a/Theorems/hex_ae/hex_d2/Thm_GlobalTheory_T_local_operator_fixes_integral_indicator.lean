@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_d2.Thm_GlobalTheory_T_local_operator_fixes_integral_indicator
 -- name    : GlobalTheory.T.local_operator_fixes_integral_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:10:55.482481+00:00
 -- url     : https://prove2.me/theorems/aed2e4d1-da69-5790-986d-9097803d1924

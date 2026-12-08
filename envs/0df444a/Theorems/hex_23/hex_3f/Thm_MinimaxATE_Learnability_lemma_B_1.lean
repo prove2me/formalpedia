@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_3f.Thm_MinimaxATE_Learnability_lemma_B_1
 -- name    : MinimaxATE.Learnability.lemma_B_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T05:02:17.895431+00:00
 -- url     : https://prove2.me/theorems/233f3872-7cd9-45f8-9cbd-484dcffc9061

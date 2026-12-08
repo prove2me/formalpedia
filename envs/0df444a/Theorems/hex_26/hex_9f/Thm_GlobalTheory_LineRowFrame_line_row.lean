@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_9f.Thm_GlobalTheory_LineRowFrame_line_row
 -- name    : GlobalTheory.LineRowFrame.line_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:46:38.972592+00:00
 -- url     : https://prove2.me/theorems/269f1393-989f-5d30-aca7-ef554d77509c

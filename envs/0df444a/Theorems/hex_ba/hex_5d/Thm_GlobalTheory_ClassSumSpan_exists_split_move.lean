@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_5d.Thm_GlobalTheory_ClassSumSpan_exists_split_move
 -- name    : GlobalTheory.ClassSumSpan.exists_split_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:13:05.872088+00:00
 -- url     : https://prove2.me/theorems/ba5d56fd-4708-5fc3-8648-ce1336182515

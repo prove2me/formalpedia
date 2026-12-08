@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_31.Thm_GlobalTheory_AscFinInhab_FCh_eq_zero_iff
 -- name    : GlobalTheory.AscFinInhab.FCh_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:59:09.227419+00:00
 -- url     : https://prove2.me/theorems/dc314b4f-8f24-5e81-85be-9571174eb760

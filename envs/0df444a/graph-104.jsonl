@@ -38613,19 +38613,19 @@
 {"parent": "GlobalTheory.goodClass_of_lattice_families", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ThetaCosetNonvanishingOfHasThStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.goodClass_of_lattice_families", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ThetaPointDeterminesShapeComplexStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.goodClass_of_lattice_families", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.goodClass_of_lattice_families", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["statement"]}
+{"parent": "GlobalTheory.goodClass_of_lattice_families", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.goodClass_of_lattice_families", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_FiniteHomogeneousInf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.goodClass_of_lattice_families", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsLatticeAutOfIsomorphicThetaObjectsStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.goodClass_of_lattice_families", "child": "GlobalTheory.IsGradedMap.pi", "via": ["statement"]}
+{"parent": "GlobalTheory.goodClass_of_lattice_families", "child": "GlobalTheory.IsGradedMap.pi", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.goodClass_of_lattice_families", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_GoodThetaClassOfLatticeFamilies", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.goodClass_of_lattice_families", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
-{"parent": "GlobalTheory.goodClass_of_lattice_families", "child": "GlobalTheory.ThetaFn.HasAnConst.act", "via": ["statement"]}
+{"parent": "GlobalTheory.goodClass_of_lattice_families", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.goodClass_of_lattice_families", "child": "GlobalTheory.ThetaFn.HasAnConst.act", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.goodClass_of_lattice_families", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ShapeOfUniformisedThetaObjectStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.goodClass_of_lattice_families", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsThetaObjectOfPolarisedLatticeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.goodClass_of_lattice_families", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_UnimodularSymplecticCoordinatesAndLatticeRank", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.goodClass_of_lattice_families", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.goodClass_of_lattice_families", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.goodClass_of_lattice_families", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
+{"parent": "GlobalTheory.goodClass_of_lattice_families", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.KappaOffDiagonal.isIdentity_of_equal_flags", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_RelevantSetZeroGNotIdentity", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.KappaOffDiagonal.isIdentity_of_equal_flags", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_IsIdentityOfEqualFlags", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.KappaOffDiagonal.isIdentity_of_equal_flags", "child": "Formalism.ThetaLiftIndependence.ChainScalarLemmas.mem", "via": ["solution", "statement"]}
@@ -41279,17 +41279,17 @@
 {"parent": "GlobalTheory.SharpGood.goodClass_sharpClass", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SharpGood.goodClass_sharpClass", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsGoodThetaComplexClassE8Sharp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SharpGood.goodClass_sharpClass", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SharpGood.goodClass_sharpClass", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["statement"]}
+{"parent": "GlobalTheory.SharpGood.goodClass_sharpClass", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SharpGood.goodClass_sharpClass", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_GoodThetaClassOfLatticeFamiliesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SharpGood.goodClass_sharpClass", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_FiniteHomogeneousInf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SharpGood.goodClass_sharpClass", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_BijectiveTensorOmegaStd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SharpGood.goodClass_sharpClass", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsPeriodsEighthPowerEvenUnimodularBundleStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SharpGood.goodClass_sharpClass", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
+{"parent": "GlobalTheory.SharpGood.goodClass_sharpClass", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SharpGood.goodClass_sharpClass", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SharpGood.goodClass_sharpClass", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_EighthPowerThetaObjectOfUniformisationStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SharpGood.goodClass_sharpClass", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SharpGood.goodClass_sharpClass", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_E8SharpClassPrimitiveIsoClosedStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SharpGood.goodClass_sharpClass", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
+{"parent": "GlobalTheory.SharpGood.goodClass_sharpClass", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.Inhab.twoPrimeField_mem_level_of_split", "child": "Formalism_SharpRestriction_InertJacobiLevels_PrimeSupply", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.Inhab.twoPrimeField_mem_level_of_split", "child": "Formalism_LocalRingCardinality_RankBoundMonotoneInDimension", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.Inhab.twoPrimeField_mem_level_of_split", "child": "Formalism.FrobeniusOrbits.Final.splitK", "via": ["solution", "statement"]}
@@ -57260,29 +57260,29 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HyperbolicPairSplitTorus", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HyperbolicPairSplitTorus", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LeviFactorInverseModulusProperties", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HyperbolicPairSplitTorus", "child": "Formalism_RealPlaceAnalysis_StatementB", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.RepUniq.Frame.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.RepUniq.Frame.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.RepUniq.Same.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.RepUniq.Same.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_FiniteHomogeneousInf", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.ZM.TMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.ZM.TMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsGenericObjectMinimalPrimeModuliChart", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsGenericObjectMinimalPrimeModuliChartStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx3.L.raising_constant_affine", "child": "Formalism_HermitianCurvature_StatementFr", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx3.L.raising_constant_affine", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_DerivedCoefficientIntegrable", "via": ["solution", "statement"]}

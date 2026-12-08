@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_c7.Thm_GlobalTheory_DetIdeleUnit_absFin_idemSum_eq_one
 -- name    : GlobalTheory.DetIdeleUnit.absFin_idemSum_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:44:13.063723+00:00
 -- url     : https://prove2.me/theorems/81c7001a-8e79-55e7-8755-5d78b1a78f00

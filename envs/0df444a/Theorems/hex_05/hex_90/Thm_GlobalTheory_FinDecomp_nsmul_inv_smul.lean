@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_90.Thm_GlobalTheory_FinDecomp_nsmul_inv_smul
 -- name    : GlobalTheory.FinDecomp.nsmul_inv_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:34:33.166469+00:00
 -- url     : https://prove2.me/theorems/0590547c-5b2f-5933-8d90-37e782f6dfa2

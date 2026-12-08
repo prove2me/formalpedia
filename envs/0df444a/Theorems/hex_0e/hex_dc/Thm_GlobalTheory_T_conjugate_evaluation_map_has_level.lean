@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_dc.Thm_GlobalTheory_T_conjugate_evaluation_map_has_level
 -- name    : GlobalTheory.T.conjugate_evaluation_map_has_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:25:16.998086+00:00
 -- url     : https://prove2.me/theorems/0edcfb54-91b7-58df-afc6-d54d4aef4371

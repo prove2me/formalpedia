@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_57.Thm_GlobalTheory_QuotZero_left_and_zero
 -- name    : GlobalTheory.QuotZero.left_and_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:05:14.738794+00:00
 -- url     : https://prove2.me/theorems/c15754bf-df3a-5889-b707-913797d42187

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d5.Thm_GlobalTheory_T_thetaMatrixCoeff_polynomialDecay_realDirections
 -- name    : GlobalTheory.T.thetaMatrixCoeff_polynomialDecay_realDirections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:42:59.523908+00:00
 -- url     : https://prove2.me/theorems/37d555ed-c42b-5160-bab0-99d50fdfa02d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_c5.Thm_GlobalTheory_MajSum_maj_le_shift
 -- name    : GlobalTheory.MajSum.maj_le_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:59:03.727103+00:00
 -- url     : https://prove2.me/theorems/18c5f320-91a4-5031-a312-97eda61c9113

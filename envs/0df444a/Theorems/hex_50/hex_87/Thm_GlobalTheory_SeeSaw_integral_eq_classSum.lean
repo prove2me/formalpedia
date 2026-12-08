@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_87.Thm_GlobalTheory_SeeSaw_integral_eq_classSum
 -- name    : GlobalTheory.SeeSaw.integral_eq_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:23:38.278654+00:00
 -- url     : https://prove2.me/theorems/50873029-330f-58d0-b42a-e477dcdea83d

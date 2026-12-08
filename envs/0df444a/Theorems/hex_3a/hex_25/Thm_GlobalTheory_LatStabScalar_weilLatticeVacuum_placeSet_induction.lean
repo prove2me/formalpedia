@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_25.Thm_GlobalTheory_LatStabScalar_weilLatticeVacuum_placeSet_induction
 -- name    : GlobalTheory.LatStabScalar.weilLatticeVacuum_placeSet_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:37:42.001955+00:00
 -- url     : https://prove2.me/theorems/3a255d3e-86f6-5b0a-a8f1-8738c0942341

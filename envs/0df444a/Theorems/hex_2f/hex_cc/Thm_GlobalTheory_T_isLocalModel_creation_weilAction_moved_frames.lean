@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_cc.Thm_GlobalTheory_T_isLocalModel_creation_weilAction_moved_frames
 -- name    : GlobalTheory.T.isLocalModel_creation_weilAction_moved_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:43:38.401547+00:00
 -- url     : https://prove2.me/theorems/2fcc1f19-85a2-5f55-a149-51515db07ba7

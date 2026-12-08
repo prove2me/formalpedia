@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_2f.Thm_GlobalTheory_ContrComb_LatT_smul_latV_mem_latA
 -- name    : GlobalTheory.ContrComb.LatT.smul_latV_mem_latA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:41:50.971591+00:00
 -- url     : https://prove2.me/theorems/cd2fad1f-1a69-5b5c-822b-37bfe721add3

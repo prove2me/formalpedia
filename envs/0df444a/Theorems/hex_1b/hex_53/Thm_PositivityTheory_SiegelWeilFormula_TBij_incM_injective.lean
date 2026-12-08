@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_53.Thm_PositivityTheory_SiegelWeilFormula_TBij_incM_injective
 -- name    : PositivityTheory.SiegelWeilFormula.TBij.incM_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:10:28.712492+00:00
 -- url     : https://prove2.me/theorems/1b53a209-b247-5588-bbea-956f807a2fd0

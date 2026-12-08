@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_4a.Thm_GlobalTheory_FinPl_FrameLat_cA_int_iff
 -- name    : GlobalTheory.FinPl.FrameLat.cA_int_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:34:07.996572+00:00
 -- url     : https://prove2.me/theorems/f94a2b42-c4ff-5f24-a2bd-8618d2875765

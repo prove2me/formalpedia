@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_15.Thm_GlobalTheory_CompanionTheory_IwJac_DCoset_conj_mem_iwahori
 -- name    : GlobalTheory.CompanionTheory.IwJac.DCoset.conj_mem_iwahori
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:33:42.802804+00:00
 -- url     : https://prove2.me/theorems/b1150ab8-f25b-5351-bb1b-ae6d547bac2b

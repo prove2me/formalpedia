@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_66.Thm_GlobalTheory_GLHaar_measurable_rho
 -- name    : GlobalTheory.GLHaar.measurable_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:43:57.275721+00:00
 -- url     : https://prove2.me/theorems/1366e7db-06f0-5e71-baf1-2a1aca181644

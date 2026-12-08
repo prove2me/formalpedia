@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_5c.Thm_GlobalTheory_FinPl_FrameLat_cA_incA
 -- name    : GlobalTheory.FinPl.FrameLat.cA_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:34:08.606244+00:00
 -- url     : https://prove2.me/theorems/515c7b2b-275e-5964-b9c1-c59bc7729b66

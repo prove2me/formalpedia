@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_75.Thm_GlobalTheory_FlatLin_evalAt_add
 -- name    : GlobalTheory.FlatLin.evalAt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:46:28.295995+00:00
 -- url     : https://prove2.me/theorems/2b75d02e-4d1a-5604-9798-ff71969dcadc

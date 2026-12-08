@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_b1.Thm_GlobalTheory_CapTrace_prod_affine
 -- name    : GlobalTheory.CapTrace.prod_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:03:25.76661+00:00
 -- url     : https://prove2.me/theorems/d7b1b7df-a6fd-5e4c-8787-20acc5844f09

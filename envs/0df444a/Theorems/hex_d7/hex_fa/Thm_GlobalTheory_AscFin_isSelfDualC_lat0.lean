@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_fa.Thm_GlobalTheory_AscFin_isSelfDualC_lat0
 -- name    : GlobalTheory.AscFin.isSelfDualC_lat0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:58:39.049645+00:00
 -- url     : https://prove2.me/theorems/d7fa6c9d-2bf1-54f7-862f-826160facd53

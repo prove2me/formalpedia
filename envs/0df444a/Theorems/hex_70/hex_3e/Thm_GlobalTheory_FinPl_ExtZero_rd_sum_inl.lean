@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_3e.Thm_GlobalTheory_FinPl_ExtZero_rd_sum_inl
 -- name    : GlobalTheory.FinPl.ExtZero.rd_sum_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:32:37.211425+00:00
 -- url     : https://prove2.me/theorems/703e97dd-0ec5-5c6e-aea4-338680376a81

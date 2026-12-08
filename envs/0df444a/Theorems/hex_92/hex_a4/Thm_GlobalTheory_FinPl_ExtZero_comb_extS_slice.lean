@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_a4.Thm_GlobalTheory_FinPl_ExtZero_comb_extS_slice
 -- name    : GlobalTheory.FinPl.ExtZero.comb_extS_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:30:16.070554+00:00
 -- url     : https://prove2.me/theorems/92a4a8a6-cfc0-51bf-9944-4575ccd5631f

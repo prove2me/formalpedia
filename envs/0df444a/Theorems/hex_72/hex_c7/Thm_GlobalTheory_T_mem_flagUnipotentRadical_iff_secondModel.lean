@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_c7.Thm_GlobalTheory_T_mem_flagUnipotentRadical_iff_secondModel
 -- name    : GlobalTheory.T.mem_flagUnipotentRadical_iff_secondModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:44:12.180725+00:00
 -- url     : https://prove2.me/theorems/72c77bc4-5d38-5e0f-904b-7de50e50fa33

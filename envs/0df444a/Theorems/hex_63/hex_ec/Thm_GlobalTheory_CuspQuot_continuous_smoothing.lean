@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ec.Thm_GlobalTheory_CuspQuot_continuous_smoothing
 -- name    : GlobalTheory.CuspQuot.continuous_smoothing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:06:17.878486+00:00
 -- url     : https://prove2.me/theorems/63ec29cf-0c81-52b2-8e37-edf81d2eb601

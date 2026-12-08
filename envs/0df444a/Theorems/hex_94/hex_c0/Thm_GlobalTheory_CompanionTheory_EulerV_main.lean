@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_c0.Thm_GlobalTheory_CompanionTheory_EulerV_main
 -- name    : GlobalTheory.CompanionTheory.EulerV.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:08:48.857144+00:00
 -- url     : https://prove2.me/theorems/94c033fe-b46b-513e-bbef-fa058b146672

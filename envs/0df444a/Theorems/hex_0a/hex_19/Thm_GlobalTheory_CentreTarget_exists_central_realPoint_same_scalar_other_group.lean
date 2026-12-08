@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_19.Thm_GlobalTheory_CentreTarget_exists_central_realPoint_same_scalar_other_group
 -- name    : GlobalTheory.CentreTarget.exists_central_realPoint_same_scalar_other_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:08:55.474414+00:00
 -- url     : https://prove2.me/theorems/0a193996-1374-52eb-b7c3-2b88957e2fb8

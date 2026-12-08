@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d8.Thm_GlobalTheory_QPl_Model_isOpen_ker
 -- name    : GlobalTheory.QPl.Model.isOpen_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:38:38.042127+00:00
 -- url     : https://prove2.me/theorems/fad8a9e5-5350-5209-a6af-a2aa11980cad

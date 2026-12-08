@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_a4.Thm_GlobalTheory_AscFin_ProjTgt_keepY
 -- name    : GlobalTheory.AscFin.ProjTgt.keepY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:00:05.635209+00:00
 -- url     : https://prove2.me/theorems/05a46a97-9f8a-5855-8d84-f87ba4272b9d

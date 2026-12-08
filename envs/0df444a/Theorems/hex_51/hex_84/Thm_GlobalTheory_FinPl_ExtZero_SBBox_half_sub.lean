@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_84.Thm_GlobalTheory_FinPl_ExtZero_SBBox_half_sub
 -- name    : GlobalTheory.FinPl.ExtZero.SBBox.half_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:31:54.296977+00:00
 -- url     : https://prove2.me/theorems/518446ec-fad7-56cc-bfd4-36545efa33bb

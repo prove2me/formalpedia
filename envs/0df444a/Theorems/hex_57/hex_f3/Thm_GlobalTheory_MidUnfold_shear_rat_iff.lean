@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f3.Thm_GlobalTheory_MidUnfold_shear_rat_iff
 -- name    : GlobalTheory.MidUnfold.shear_rat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:30:02.528469+00:00
 -- url     : https://prove2.me/theorems/57f319e9-54a7-5350-9741-fc843dafdf30

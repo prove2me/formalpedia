@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_bf.Thm_GlobalTheory_LatStabScalar_om_eq_prod_splitFac
 -- name    : GlobalTheory.LatStabScalar.om_eq_prod_splitFac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:36:29.692137+00:00
 -- url     : https://prove2.me/theorems/b4bfb8a5-a7bc-5456-b2ac-add104a1c2fb

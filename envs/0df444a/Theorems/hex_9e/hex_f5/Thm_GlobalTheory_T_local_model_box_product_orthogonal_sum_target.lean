@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_f5.Thm_GlobalTheory_T_local_model_box_product_orthogonal_sum_target
 -- name    : GlobalTheory.T.local_model_box_product_orthogonal_sum_target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:42:36.582747+00:00
 -- url     : https://prove2.me/theorems/9ef52f7e-b52d-5d90-87b1-29ae495c228d

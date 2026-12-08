@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_d1.Thm_GlobalTheory_IwaPlace_DualIso_isotropic_core
 -- name    : GlobalTheory.IwaPlace.DualIso.isotropic_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:17:15.763452+00:00
 -- url     : https://prove2.me/theorems/ebd1a287-a231-57be-bdd9-188a52b2d383

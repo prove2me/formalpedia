@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_12.Thm_GlobalTheory_T_splitPlace_base_ne_of_distinct_type_primes
 -- name    : GlobalTheory.T.splitPlace_base_ne_of_distinct_type_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:38:43.087503+00:00
 -- url     : https://prove2.me/theorems/cd123125-f513-55e5-88cc-ac8f8f5a6ab6

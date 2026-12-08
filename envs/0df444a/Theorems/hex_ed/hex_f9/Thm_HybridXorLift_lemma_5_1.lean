@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_f9.Thm_HybridXorLift_lemma_5_1
 -- name    : HybridXorLift.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-08T12:23:22.614569+00:00
 -- url     : https://prove2.me/theorems/edf96e42-0105-4f2d-ad89-3182b08cf39d

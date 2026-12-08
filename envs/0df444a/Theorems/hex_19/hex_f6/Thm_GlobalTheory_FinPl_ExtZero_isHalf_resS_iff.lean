@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_f6.Thm_GlobalTheory_FinPl_ExtZero_isHalf_resS_iff
 -- name    : GlobalTheory.FinPl.ExtZero.isHalf_resS_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:33:32.395511+00:00
 -- url     : https://prove2.me/theorems/19f6d6bb-d184-5304-9d82-36ad7ef753d0

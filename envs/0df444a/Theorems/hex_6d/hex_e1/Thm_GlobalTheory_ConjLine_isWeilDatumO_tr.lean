@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_e1.Thm_GlobalTheory_ConjLine_isWeilDatumO_tr
 -- name    : GlobalTheory.ConjLine.isWeilDatumO_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:25:28.108514+00:00
 -- url     : https://prove2.me/theorems/6de1d829-42b4-5262-99d4-417f958563c6

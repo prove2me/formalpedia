@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_3a.Thm_GlobalTheory_Unf_ratBlock_unitri
 -- name    : GlobalTheory.Unf.ratBlock_unitri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:07:19.722482+00:00
 -- url     : https://prove2.me/theorems/933a0025-7905-5eaa-8dea-38812e267058

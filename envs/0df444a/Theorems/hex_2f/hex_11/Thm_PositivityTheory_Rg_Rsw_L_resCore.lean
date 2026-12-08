@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_11.Thm_PositivityTheory_Rg_Rsw_L_resCore
 -- name    : PositivityTheory.Rg.Rsw.L.resCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:42:19.431161+00:00
 -- url     : https://prove2.me/theorems/2f111690-7caf-52e6-9459-d5c0f229afe5

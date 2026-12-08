@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_47.Thm_GlobalTheory_ContrComb_integrand_cont_per
 -- name    : GlobalTheory.ContrComb.integrand_cont_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:39:46.307024+00:00
 -- url     : https://prove2.me/theorems/6947433f-d2d5-5a7f-bce1-a83f3c7952f1

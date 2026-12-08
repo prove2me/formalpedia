@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_9e.Thm_Formalism_L2_Col_unfTh_stepCD
 -- name    : Formalism.L2.Col.unfTh_stepCD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:51:46.403483+00:00
 -- url     : https://prove2.me/theorems/019e0271-907c-586b-b4b6-73597b9eba6f

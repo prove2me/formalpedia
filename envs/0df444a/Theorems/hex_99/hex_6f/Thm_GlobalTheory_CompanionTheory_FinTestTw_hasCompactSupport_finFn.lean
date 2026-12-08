@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_6f.Thm_GlobalTheory_CompanionTheory_FinTestTw_hasCompactSupport_finFn
 -- name    : GlobalTheory.CompanionTheory.FinTestTw.hasCompactSupport_finFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:43:15.273296+00:00
 -- url     : https://prove2.me/theorems/996f78d3-200e-52a2-8552-116f623d40bf

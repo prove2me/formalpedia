@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_33.Thm_GlobalTheory_SepPer_KFinPer_per_eq_zero_of_kF
 -- name    : GlobalTheory.SepPer.KFinPer.per_eq_zero_of_kF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:25:39.830791+00:00
 -- url     : https://prove2.me/theorems/b03303c9-545e-5bca-9b1f-f227bbbbe501

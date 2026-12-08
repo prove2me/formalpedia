@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_02.Thm_Formalism_L2_Col_GFamS_Ev_part_apply
 -- name    : Formalism.L2.Col.GFamS.Ev.part_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:43:39.577593+00:00
 -- url     : https://prove2.me/theorems/6f02f998-96f0-52a0-be22-563319739331

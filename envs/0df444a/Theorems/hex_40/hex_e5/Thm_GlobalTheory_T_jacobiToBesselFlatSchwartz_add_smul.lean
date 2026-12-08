@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_e5.Thm_GlobalTheory_T_jacobiToBesselFlatSchwartz_add_smul
 -- name    : GlobalTheory.T.jacobiToBesselFlatSchwartz_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:24:41.602991+00:00
 -- url     : https://prove2.me/theorems/40e5c96b-8f4b-5a65-b3ad-abda4f549bec

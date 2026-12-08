@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_43.Thm_GlobalTheory_T_exists_realBasis_glLieAlgebra_sum_sq_elementary
 -- name    : GlobalTheory.T.exists_realBasis_glLieAlgebra_sum_sq_elementary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:37:21.900301+00:00
 -- url     : https://prove2.me/theorems/1a43b2ac-b0f5-5203-91bd-e81ef3eccff4

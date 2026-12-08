@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_d3.Thm_GlobalTheory_T_doubledLagrangian_eq_iff_siegelParabolic_coset
 -- name    : GlobalTheory.T.doubledLagrangian_eq_iff_siegelParabolic_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:42:37.220224+00:00
 -- url     : https://prove2.me/theorems/d3d3d1b3-ff71-58ee-930e-036476034717

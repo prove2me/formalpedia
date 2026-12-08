@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_31.Thm_GlobalTheory_T_schur_l2Pairing_realFiniteTranslate
 -- name    : GlobalTheory.T.schur_l2Pairing_realFiniteTranslate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:26:28.765527+00:00
 -- url     : https://prove2.me/theorems/d6311742-0d5b-5ff9-8646-109645a081a1

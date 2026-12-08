@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_91.Thm_GlobalTheory_LevelSeries_flipScal_mem_valRing_of_unit
 -- name    : GlobalTheory.LevelSeries.flipScal_mem_valRing_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:02:04.465629+00:00
 -- url     : https://prove2.me/theorems/5c91324a-4431-56f4-a00f-f192c5da522c

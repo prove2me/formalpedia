@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_dd.Thm_GlobalTheory_FinPl_ExtZero_SBBox_zcol_zero
 -- name    : GlobalTheory.FinPl.ExtZero.SBBox.zcol_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:33:41.578481+00:00
 -- url     : https://prove2.me/theorems/a0dd5242-3964-570c-a85f-cc3a1b538ead

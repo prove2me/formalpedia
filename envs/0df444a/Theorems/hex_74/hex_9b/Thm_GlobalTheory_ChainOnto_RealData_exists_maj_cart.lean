@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_9b.Thm_GlobalTheory_ChainOnto_RealData_exists_maj_cart
 -- name    : GlobalTheory.ChainOnto.RealData.exists_maj_cart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:30:35.050963+00:00
 -- url     : https://prove2.me/theorems/749be674-b236-5dc6-904f-03688a356d33

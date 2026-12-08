@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_20.Thm_GlobalTheory_FinDecomp_qCharM_apply
 -- name    : GlobalTheory.FinDecomp.qCharM_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:33:32.816561+00:00
 -- url     : https://prove2.me/theorems/ff206d9b-aaac-50dc-b75c-bfb6f73c2b8f

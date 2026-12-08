@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_8f.Thm_GlobalTheory_VacUnion_idemE_smul_mem
 -- name    : GlobalTheory.VacUnion.idemE_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:56:11.124482+00:00
 -- url     : https://prove2.me/theorems/538f02bd-3bd4-574a-88f0-8415f1ee1c13

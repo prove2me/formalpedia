@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_d6.Thm_GlobalTheory_CuspQuot_hasCuspImage_of_invariant
 -- name    : GlobalTheory.CuspQuot.hasCuspImage_of_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:23:54.091589+00:00
 -- url     : https://prove2.me/theorems/9ed6627d-f852-55d2-8c60-c4700fae50ad

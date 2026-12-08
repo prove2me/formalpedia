@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_78.Thm_GlobalTheory_ChartLevel_eps_inr_ge
 -- name    : GlobalTheory.ChartLevel.eps_inr_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:33:34.202653+00:00
 -- url     : https://prove2.me/theorems/a978a9f3-8965-5945-a411-2e0ab982ba49

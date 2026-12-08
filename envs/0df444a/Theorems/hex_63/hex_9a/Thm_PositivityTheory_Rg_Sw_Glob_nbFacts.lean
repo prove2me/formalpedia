@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_9a.Thm_PositivityTheory_Rg_Sw_Glob_nbFacts
 -- name    : PositivityTheory.Rg.Sw.Glob.nbFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:33:43.863208+00:00
 -- url     : https://prove2.me/theorems/639ace17-8292-58b3-ac9d-1ae5de9b314a

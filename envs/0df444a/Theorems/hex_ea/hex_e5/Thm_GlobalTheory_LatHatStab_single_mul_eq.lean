@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_e5.Thm_GlobalTheory_LatHatStab_single_mul_eq
 -- name    : GlobalTheory.LatHatStab.single_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:25:12.36227+00:00
 -- url     : https://prove2.me/theorems/eae53fd7-8ebe-5466-8631-55af19b8b086

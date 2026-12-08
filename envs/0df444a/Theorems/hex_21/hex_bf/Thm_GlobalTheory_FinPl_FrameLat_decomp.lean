@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_bf.Thm_GlobalTheory_FinPl_FrameLat_decomp
 -- name    : GlobalTheory.FinPl.FrameLat.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:36:17.257483+00:00
 -- url     : https://prove2.me/theorems/21bf3643-0b49-5d3e-9e22-674b4a46e053

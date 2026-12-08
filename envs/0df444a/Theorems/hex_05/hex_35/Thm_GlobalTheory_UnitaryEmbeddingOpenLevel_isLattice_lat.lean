@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_35.Thm_GlobalTheory_UnitaryEmbeddingOpenLevel_isLattice_lat
 -- name    : GlobalTheory.UnitaryEmbeddingOpenLevel.isLattice_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:44:39.050819+00:00
 -- url     : https://prove2.me/theorems/0535f11e-379b-50c4-82e5-3ac2e78ee5fc

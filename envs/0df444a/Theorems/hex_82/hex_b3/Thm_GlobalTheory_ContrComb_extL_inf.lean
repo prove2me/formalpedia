@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_b3.Thm_GlobalTheory_ContrComb_extL_inf
 -- name    : GlobalTheory.ContrComb.extL_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:03:03.742554+00:00
 -- url     : https://prove2.me/theorems/82b3e84a-7517-553c-a528-114b390178cd

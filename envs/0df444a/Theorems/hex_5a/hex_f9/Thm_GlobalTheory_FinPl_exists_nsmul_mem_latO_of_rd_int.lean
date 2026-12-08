@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_f9.Thm_GlobalTheory_FinPl_exists_nsmul_mem_latO_of_rd_int
 -- name    : GlobalTheory.FinPl.exists_nsmul_mem_latO_of_rd_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:09:45.113685+00:00
 -- url     : https://prove2.me/theorems/5af93d24-6c37-5478-9b5b-ba5e86d1fe33

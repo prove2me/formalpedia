@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ab.Thm_GlobalTheory_ProjLat_of_tmul_mul_rat
 -- name    : GlobalTheory.ProjLat.of_tmul_mul_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:06:14.890559+00:00
 -- url     : https://prove2.me/theorems/e1ab485d-1706-5f52-9451-b6dfcf4f7436

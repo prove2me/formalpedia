@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_9f.Thm_Formalism_L2_Col_GFam_Ev_perCl_emb
 -- name    : Formalism.L2.Col.GFam.Ev.perCl_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:55:49.950685+00:00
 -- url     : https://prove2.me/theorems/959fdcf3-b8d6-50d5-9a98-35d879f613dd

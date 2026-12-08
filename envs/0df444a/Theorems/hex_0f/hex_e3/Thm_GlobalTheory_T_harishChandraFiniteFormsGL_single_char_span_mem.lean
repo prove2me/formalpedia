@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_e3.Thm_GlobalTheory_T_harishChandraFiniteFormsGL_single_char_span_mem
 -- name    : GlobalTheory.T.harishChandraFiniteFormsGL_single_char_span_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:41:48.196186+00:00
 -- url     : https://prove2.me/theorems/0fe34e52-859b-5bd6-af6a-c8415895a088

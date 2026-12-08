@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_d9.Thm_GlobalTheory_T_exists_unitarySupportedAtPlace_of_dual_isotropic_frames
 -- name    : GlobalTheory.T.exists_unitarySupportedAtPlace_of_dual_isotropic_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:42:42.805392+00:00
 -- url     : https://prove2.me/theorems/35d9117f-277e-5780-8ee3-7b9b27f78c61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_40.Thm_GlobalTheory_CompanionTheory_FinActS_component_conj_localEmbedding_eq_one_of_ne
 -- name    : GlobalTheory.CompanionTheory.FinActS.component_conj_localEmbedding_eq_one_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:23:30.023286+00:00
 -- url     : https://prove2.me/theorems/2c40c602-ec3c-53b8-890f-39365d1f2ee3

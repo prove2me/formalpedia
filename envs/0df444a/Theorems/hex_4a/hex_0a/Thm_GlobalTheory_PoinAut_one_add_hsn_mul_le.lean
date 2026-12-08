@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_0a.Thm_GlobalTheory_PoinAut_one_add_hsn_mul_le
 -- name    : GlobalTheory.PoinAut.one_add_hsn_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:58:39.586861+00:00
 -- url     : https://prove2.me/theorems/4a0a5ba5-1a5c-5b5c-898a-c618315c3608

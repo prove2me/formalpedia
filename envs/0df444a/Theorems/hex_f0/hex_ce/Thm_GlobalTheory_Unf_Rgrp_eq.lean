@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_ce.Thm_GlobalTheory_Unf_Rgrp_eq
 -- name    : GlobalTheory.Unf.Rgrp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:04:19.91913+00:00
 -- url     : https://prove2.me/theorems/f0ce4d29-b1cf-552b-90e8-3a1ad12df113

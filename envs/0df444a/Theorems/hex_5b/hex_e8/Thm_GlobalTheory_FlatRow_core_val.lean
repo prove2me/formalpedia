@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_e8.Thm_GlobalTheory_FlatRow_core_val
 -- name    : GlobalTheory.FlatRow.core_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:26:21.151428+00:00
 -- url     : https://prove2.me/theorems/5be82b5f-d554-500b-8254-884cb9616784

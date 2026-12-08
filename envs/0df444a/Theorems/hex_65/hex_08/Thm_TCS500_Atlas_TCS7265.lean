@@ -1,0 +1,91 @@
+-- Prove2me | Theorems.hex_65.hex_08.Thm_TCS500_Atlas_TCS7265
+-- name    : TCS500.Atlas.TCS7265
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:44:37.8131+00:00
+-- url     : https://prove2.me/theorems/6508ce79-98d7-57e5-95f3-6fb1684fdf51
+-- title:
+--   Deterministic polynomial-time construction of a prime of a given bit length (TCS-7265)
+-- statement:
+--   Is there a uniform deterministic algorithm that constructs a prime of every requested bit length in polynomial bit time?
+--
+--   The input is the unary string $1^n$, for any integer $n\ge2$. The output must be the binary expansion of some prime $p$ satisfying
+--
+--
+--   $$
+--
+--   2^{n-1}\le p<2^n.
+--
+--   $$
+--
+--
+--   The prime may be any one in this interval; no particular choice, such as the smallest prime, is prescribed.
+--
+--   With the finite machine model and output predicate below, the precise assertion is
+--
+--
+--   $$
+--
+--   \exists A\ \exists C,k\in\mathbb N_{\ge1}\
+--   \forall n\in\mathbb N_{\ge2}\quad
+--   \exists y\in\{0,1\}^{\ast}\
+--   \bigl(
+--   \operatorname{HaltWithin}(A,1^n,y,Cn^k)
+--   \land \operatorname{PrimeOutput}(n,y)
+--   \bigr).
+--
+--   $$
+--
+--
+--   One fixed deterministic program and one polynomial bound must work for every requested length. This retains the source's unary-input prime-construction question and makes its bit-computation convention explicit.
+--
+--   For an integer $n\ge2$, the unary string $1^n$ consists of exactly $n$ consecutive copies of the symbol one. Its length, rather than the binary length of the integer $n$, is the input size. Valid inputs are precisely these strings; other input strings impose no requirements.
+--
+--   A positive integer $p$ is prime when $p\ge2$ and every positive integer dividing $p$ is either one or $p$ itself. A binary output string $y=y_0y_1\cdots y_{n-1}$ of length $n$, with $y_0=1$, represents
+--
+--
+--   $$
+--
+--   \operatorname{val}(y)=\sum_{i=0}^{n-1}y_i2^{n-1-i}.
+--
+--   $$
+--
+--
+--   Here each symbol $y_i$ is identified with the integer zero or one. The predicate $\operatorname{PrimeOutput}(n,y)$ means that $y$ has exactly this length, its first bit is one, and $\operatorname{val}(y)$ is prime. No leading zeros, additional bits, compressed description or separate certificate form part of the output. This predicate is equivalent to requiring the ordinary binary expansion of a prime in the displayed interval.
+--
+--   An algorithm $A$ is a deterministic multitape Turing machine with one read-only input tape, finitely many work tapes, and a binary output stream. Its finite control, finite tape alphabets and number of tapes are fixed independently of the input. Tape cells have nonnegative integer addresses. Initially all heads are at cell zero, work tapes are blank, the input tape contains the input followed by blanks, and the output is empty. Each transition reads the symbols under the heads, changes the finite control, writes at most one symbol on each work tape, moves each head left, right or not at all by at most one cell, and appends at most one bit to the output. A move left from cell zero leaves the head there. The transition rule is a finite deterministic table, defined on every nonhalting state and tuple of scanned symbols, and a designated halt state ends the computation.
+--
+--   One transition costs one bit-computation step. All computation, preprocessing, reading and writing count, including production of all $n$ output bits. There are no random bits, quantum operations, oracle calls, input-dependent advice or unbounded integers with unit-cost operations. The finite program may contain fixed constants, but receives no additional information depending on $n$.
+--
+--   The predicate $\operatorname{HaltWithin}(A,x,y,T)$ means that the computation on input $x$ reaches its halt state after at most $T$ transitions and has produced exactly the finite output string $y$. Requiring positive integer constants $C,k$ expresses ordinary polynomial time: increasing them covers any fixed polynomial bound. Both constants and the whole finite program precede the universal quantifier over $n$. The assertion is unconditional; an unproved hypothesis about primes or computational hardness is not an additional assumption.
+--
+--   Give a complete mathematically correct proof checked in Lean of the stated existence assertion or of its full logical negation.
+--
+--   A positive answer must supply one finite deterministic program $A$ and positive integers $C,k$, and prove for every $n\ge2$ that it halts on $1^n$ within $Cn^k$ bit steps and outputs exactly the binary expansion of an $n$-bit prime. The output prime need not be the first prime in its interval.
+--
+--   A negative answer must prove
+--
+--
+--   $$
+--
+--   \forall A\ \forall C,k\in\mathbb N_{\ge1}\quad
+--   \exists n\in\mathbb N_{\ge2}\quad
+--   \neg\exists y\in\{0,1\}^{\ast}\
+--   \bigl(
+--   \operatorname{HaltWithin}(A,1^n,y,Cn^k)
+--   \land \operatorname{PrimeOutput}(n,y)
+--   \bigr).
+--
+--   $$
+--
+--
+--   Thus each proposed deterministic program and polynomial bound must fail at some length, which may depend on both. Failure includes running longer than the bound, never halting, or producing an invalid prime output. This does not assert that some bit length contains no prime.
+--
+--   A randomized or pseudodeterministic construction, success only at infinitely many lengths, or a bound that is polynomial in the numerical value of the output instead of its bit length does not establish the positive assertion. A conditional result establishes the target only if its additional hypothesis is also proved. A lower bound for one search procedure does not establish the unrestricted negative assertion. This is an exact algorithm-existence question, so numerical $1/100$ approximation is not a substitute for the required proof.
+-- source:
+--   TCS-7265, Deterministic polynomial-time construction of a prime of a given bit length, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7265. Zhenjian Lu; Igor C. Oliveira Theory and Applications of Probabilistic Kolmogorov Complexity, ECCC TR22-081, posted 27 May 2022. Actual PDF read: §1, printed/PDF p. 3, Explicit Construction of Primes, input integer n at least 2 and deterministic n-bit prime output; §4, p. 10, connection with succinct probabilistic descriptions. The separate probabilistic questions in §4 are not the target retained here. https://eccc.weizmann.ac.il/report/2022/081/. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/Arithmetic.lean (TCS500.Full.D.primeByLength).
+
+import Definitions.hex_72.hex_be.Def_TCS500_D_Foundations
+
+theorem TCS500.Atlas.TCS7265 :
+    TCS500.Full.D.primeByLength := by sorry

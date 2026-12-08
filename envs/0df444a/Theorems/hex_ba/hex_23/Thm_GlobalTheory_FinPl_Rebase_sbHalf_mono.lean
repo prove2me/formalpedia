@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_23.Thm_GlobalTheory_FinPl_Rebase_sbHalf_mono
 -- name    : GlobalTheory.FinPl.Rebase.sbHalf_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:57:00.000592+00:00
 -- url     : https://prove2.me/theorems/ba232c76-9840-5709-8c00-1132d3907d29

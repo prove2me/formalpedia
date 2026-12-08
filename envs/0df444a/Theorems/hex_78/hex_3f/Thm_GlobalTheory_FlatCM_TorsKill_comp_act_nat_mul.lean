@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_3f.Thm_GlobalTheory_FlatCM_TorsKill_comp_act_nat_mul
 -- name    : GlobalTheory.FlatCM.TorsKill.comp_act_nat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:46:29.713725+00:00
 -- url     : https://prove2.me/theorems/783f435a-08b0-5c27-93af-19c5cdf43fe0

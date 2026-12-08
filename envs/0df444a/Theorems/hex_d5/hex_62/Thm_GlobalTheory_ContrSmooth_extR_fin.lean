@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_62.Thm_GlobalTheory_ContrSmooth_extR_fin
 -- name    : GlobalTheory.ContrSmooth.extR_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:41:32.89802+00:00
 -- url     : https://prove2.me/theorems/d5624a84-eaca-5dce-ab1c-54f5d20dc494

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_c1.Thm_GlobalTheory_QPl_Model_isCO_sph
 -- name    : GlobalTheory.QPl.Model.isCO_sph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:42:45.789999+00:00
 -- url     : https://prove2.me/theorems/82c13aca-7a3f-520a-87c6-9579374e7af0

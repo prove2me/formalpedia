@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_e7.Thm_Formalism_L2_GlobalTheoryTheory_global_reduction_of_compatible_family
 -- name    : Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:04:03.780825+00:00
 -- url     : https://prove2.me/theorems/32e7adb9-983d-5ad6-9d88-cf9741f7afc0

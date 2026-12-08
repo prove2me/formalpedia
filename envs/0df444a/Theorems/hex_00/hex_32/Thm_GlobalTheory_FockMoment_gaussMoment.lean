@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_32.Thm_GlobalTheory_FockMoment_gaussMoment
 -- name    : GlobalTheory.FockMoment.gaussMoment
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:31:15.372351+00:00
 -- url     : https://prove2.me/theorems/0032bfc7-6f4b-5ae2-a8c3-2aa62e99b4d6

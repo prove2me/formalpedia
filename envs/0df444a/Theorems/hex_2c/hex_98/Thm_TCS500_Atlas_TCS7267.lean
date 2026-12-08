@@ -1,0 +1,76 @@
+-- Prove2me | Theorems.hex_2c.hex_98.Thm_TCS500_Atlas_TCS7267
+-- name    : TCS500.Atlas.TCS7267
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:44:41.925574+00:00
+-- url     : https://prove2.me/theorems/2c983960-fdcc-50b5-b300-7fe5f0d85640
+-- title:
+--   Binary codes beyond the Gilbert–Varshamov bound (TCS-7267)
+-- statement:
+--   Do binary error-correcting codes have an asymptotic rate strictly above the Gilbert–Varshamov bound at some fixed positive relative Hamming distance?
+--
+--   Precisely, do there exist real constants $0<\delta<1/2$ and $\eta>0$ such that for every integer $N\ge1$ there are an integer $n\ge N$ and a nonempty code $C\subseteq\{0,1\}^n$ satisfying
+--
+--
+--   $$
+--   \forall x,y\in C,\quad x\ne y\ \Longrightarrow\ d_H(x,y)\ge\lceil\delta n\rceil,
+--   $$
+--
+--
+--
+--
+--   $$
+--   \frac{\log_2|C|}{n}\ \ge\ 1-H_2(\delta)+\eta?
+--   $$
+--
+--
+--   The constants precede the block length and code. Codes may be nonlinear, and neither an efficient construction nor an efficient decoder is required.
+--
+--   A binary word of block length $n$ is a function from $\{1,\ldots,n\}$ to $\{0,1\}$. Its Hamming distance from another word is
+--
+--
+--   $$
+--   d_H(x,y)=|\{i\in\{1,\ldots,n\}:x_i\ne y_i\}|.
+--   $$
+--
+--
+--   A code is a nonempty subset of this finite set of words, with distinct elements counted once. The pairwise distance condition is vacuous for a singleton, which has rate zero and cannot meet the stated positive-rate target. The ceiling $\lceil\delta n\rceil$ is the least integer at least $\delta n$; using the real threshold $\delta n$ is equivalent because distance is integral.
+--
+--   The rate of $C$ is $\log_2|C|/n$, measured in information bits per transmitted binary symbol. No assumption that $|C|$ is a power of two is made. The binary entropy function is
+--
+--
+--   $$
+--   H_2(t)=-t\log_2 t-(1-t)\log_2(1-t)\quad(0<t<1),
+--   $$
+--
+--
+--   with endpoint values $H_2(0)=H_2(1)=0$. All logarithms in the statement are base two. The comparison $1-H_2(\delta)$ is the binary Gilbert–Varshamov asymptotic rate benchmark at relative minimum distance $\delta$.
+--
+--   For integers $n\ge1$ and $0\le d\le n$, define
+--
+--
+--   $$
+--   A_2(n,d)=\max\{|C|:\varnothing\ne C\subseteq\{0,1\}^n,\ d_H(x,y)\ge d\text{ for all distinct }x,y\in C\}.
+--   $$
+--
+--
+--   The maximum exists because the cube is finite. Equivalently, the target asks whether
+--
+--
+--   $$
+--   \exists\delta\in(0,1/2):\quad R_2^*(\delta)>1-H_2(\delta),\qquad R_2^*(\delta)=\limsup_{n\to\infty}\frac{\log_2 A_2(n,\lceil\delta n\rceil)}{n}.
+--   $$
+--
+--
+--   Here the limit superior of the bounded sequence $a_n$ means $\inf_{N\ge1}\sup_{n\ge N}a_n$. An unbounded sequence of successful lengths suffices; codes need not be supplied at every length. The additive improvement $\eta$ must remain a fixed positive constant. Letting the distance fraction or the improvement depend on $n$ does not satisfy the displayed quantifiers.
+--
+--   This is an existence problem over ordinary finite subsets, with no time, space, randomness, encoding or decoding constraint. A linear binary code, meaning a vector subspace over the two-element field, is allowed but not required. Error distance concerns coordinate substitutions; insertions, deletions, erasures and quantum errors define other tasks. The target is a pairwise minimum-distance condition, not a list-decoding radius or the capacity of a channel with independently random errors.
+--
+--   Provide a complete mathematically correct proof checked in Lean of the displayed existence proposition or its full logical negation. A positive answer must establish fixed constants $\delta\in(0,1/2)$, $\eta>0$ and suitable binary codes for unbounded lengths, with the stated distance and rate. A negative answer must show that for every such $\delta$ and every $\eta>0$, some integer $N\ge1$ satisfies: every $n\ge N$ and every eligible binary code of distance at least $\lceil\delta n\rceil$ has rate strictly less than $1-H_2(\delta)+\eta$. The universal upper bound must cover nonlinear codes as well as linear ones. A finite-length gain, a gain tending to zero in normalized rate, or a result for a different alphabet or error metric does not establish the positive answer. No algorithmic efficiency is required.
+-- source:
+--   TCS-7267, Binary codes beyond the Gilbert–Varshamov bound, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7267. Venkatesan Guruswami; Atri Rudra; Madhu Sudan Essential Coding Theory (draft of 26 August 2025), Full draft inspected: §4.2 Theorem 4.2.1, printed p.75; end of §8.2 and §8.3, printed pp.166–168, especially Open Questions 8.3.1 and 8.3.2 distinguishing optimal rate-distance from explicit binary constructions. https://cse.buffalo.edu/faculty/atri/courses/coding-theory/book/web-coding-book.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/Codes.lean (TCS500.Full.D.gvGap).
+
+import Definitions.hex_72.hex_be.Def_TCS500_D_Foundations
+
+theorem TCS500.Atlas.TCS7267 :
+    TCS500.Full.D.gvGap := by sorry

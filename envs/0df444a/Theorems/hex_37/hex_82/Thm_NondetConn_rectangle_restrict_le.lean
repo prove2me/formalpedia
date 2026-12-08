@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_82.Thm_NondetConn_rectangle_restrict_le
 -- name    : NondetConn.rectangle_restrict_le
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-08T06:31:04.474511+00:00
 -- url     : https://prove2.me/theorems/37826578-42c3-4141-9104-d4915f46f87c

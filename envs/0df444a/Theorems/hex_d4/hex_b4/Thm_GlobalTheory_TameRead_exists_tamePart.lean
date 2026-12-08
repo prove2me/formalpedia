@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_b4.Thm_GlobalTheory_TameRead_exists_tamePart
 -- name    : GlobalTheory.TameRead.exists_tamePart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:56:35.261591+00:00
 -- url     : https://prove2.me/theorems/d4b436c1-8feb-53ab-b90d-48d08242328b

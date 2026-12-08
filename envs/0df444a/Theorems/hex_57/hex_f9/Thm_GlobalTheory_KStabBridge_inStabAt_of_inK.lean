@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f9.Thm_GlobalTheory_KStabBridge_inStabAt_of_inK
 -- name    : GlobalTheory.KStabBridge.inStabAt_of_inK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:13:45.858369+00:00
 -- url     : https://prove2.me/theorems/57f91a62-b4eb-5551-8246-366e2afd77f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ec.Thm_GlobalTheory_HeisTranslateBound_sobO_finsupp_sum_le
 -- name    : GlobalTheory.HeisTranslateBound.sobO_finsupp_sum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:05:46.368158+00:00
 -- url     : https://prove2.me/theorems/e6ecb9b2-4cdf-5ba1-9777-3e0479ee8138

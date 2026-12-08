@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_e5.Thm_GlobalTheory_TameRead_units_toZMod_surj
 -- name    : GlobalTheory.TameRead.units_toZMod_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:57:25.293955+00:00
 -- url     : https://prove2.me/theorems/f4e558d3-41a9-546b-8ae2-b6251d049acb

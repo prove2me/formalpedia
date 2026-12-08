@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_fb.Thm_GlobalTheory_IsoBoth_isWeil_omH
 -- name    : GlobalTheory.IsoBoth.isWeil_omH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:22:44.409002+00:00
 -- url     : https://prove2.me/theorems/1dfb118e-846b-5aca-affb-74c2191a3bf4

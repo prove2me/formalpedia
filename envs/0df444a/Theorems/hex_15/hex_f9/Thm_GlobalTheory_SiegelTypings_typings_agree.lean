@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_f9.Thm_GlobalTheory_SiegelTypings_typings_agree
 -- name    : GlobalTheory.SiegelTypings.typings_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T20:52:36.244571+00:00
 -- url     : https://prove2.me/theorems/15f9815e-a5c3-50e2-bf66-cd6817dc6fc1

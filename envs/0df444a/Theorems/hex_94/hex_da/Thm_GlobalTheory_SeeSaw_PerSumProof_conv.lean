@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_da.Thm_GlobalTheory_SeeSaw_PerSumProof_conv
 -- name    : GlobalTheory.SeeSaw.PerSumProof.conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:06:58.736692+00:00
 -- url     : https://prove2.me/theorems/94dade74-aa6f-58a6-8e46-2c5a9aa3172d

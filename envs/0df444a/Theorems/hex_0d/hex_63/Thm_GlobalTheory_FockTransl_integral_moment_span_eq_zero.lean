@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_63.Thm_GlobalTheory_FockTransl_integral_moment_span_eq_zero
 -- name    : GlobalTheory.FockTransl.integral_moment_span_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:34:37.537366+00:00
 -- url     : https://prove2.me/theorems/0d633c5f-b836-5c66-8442-4de8629c6a35

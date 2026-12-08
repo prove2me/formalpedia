@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_37.Thm_GlobalTheory_FlatRow_smul_xiPt
 -- name    : GlobalTheory.FlatRow.smul_xiPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:26:57.298914+00:00
 -- url     : https://prove2.me/theorems/45372687-c49d-5409-9a4e-9e006b218ef5

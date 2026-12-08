@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_52.Thm_GlobalTheory_LagWitt_exists_hyperbolic_complement
 -- name    : GlobalTheory.LagWitt.exists_hyperbolic_complement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:06:18.386665+00:00
 -- url     : https://prove2.me/theorems/6d52dbbd-7152-519d-8f5a-73652f65eb03

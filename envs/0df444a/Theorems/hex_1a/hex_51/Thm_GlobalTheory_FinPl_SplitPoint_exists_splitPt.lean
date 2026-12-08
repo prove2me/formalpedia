@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_51.Thm_GlobalTheory_FinPl_SplitPoint_exists_splitPt
 -- name    : GlobalTheory.FinPl.SplitPoint.exists_splitPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:03:27.807731+00:00
 -- url     : https://prove2.me/theorems/1a513641-7c91-59e5-aa69-ae24ae03e106

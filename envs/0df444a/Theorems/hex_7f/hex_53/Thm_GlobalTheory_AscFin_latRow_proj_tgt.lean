@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_53.Thm_GlobalTheory_AscFin_latRow_proj_tgt
 -- name    : GlobalTheory.AscFin.latRow_proj_tgt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:58:29.255557+00:00
 -- url     : https://prove2.me/theorems/7f53178e-5278-5109-b3f5-94a707c80047

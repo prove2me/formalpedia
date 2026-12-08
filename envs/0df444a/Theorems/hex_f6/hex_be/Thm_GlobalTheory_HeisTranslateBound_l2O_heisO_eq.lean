@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_be.Thm_GlobalTheory_HeisTranslateBound_l2O_heisO_eq
 -- name    : GlobalTheory.HeisTranslateBound.l2O_heisO_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:06:11.481095+00:00
 -- url     : https://prove2.me/theorems/f6be9271-30ba-5393-a798-bd49029897ca

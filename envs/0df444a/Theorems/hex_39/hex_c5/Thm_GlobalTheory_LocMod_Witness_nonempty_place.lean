@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_c5.Thm_GlobalTheory_LocMod_Witness_nonempty_place
 -- name    : GlobalTheory.LocMod.Witness.nonempty_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:29:22.071766+00:00
 -- url     : https://prove2.me/theorems/39c5e35c-4692-5986-adce-a930c79b9987

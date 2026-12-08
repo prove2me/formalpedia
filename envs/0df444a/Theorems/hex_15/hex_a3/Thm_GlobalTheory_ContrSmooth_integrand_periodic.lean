@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_a3.Thm_GlobalTheory_ContrSmooth_integrand_periodic
 -- name    : GlobalTheory.ContrSmooth.integrand_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:39:09.854755+00:00
 -- url     : https://prove2.me/theorems/15a3d080-b0ad-5b46-b1cb-4294b767abb2

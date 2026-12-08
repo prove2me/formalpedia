@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_9a.Thm_P2M_GlobalTheory_FirstVec_coefX_nB__6731774331f5
 -- name    : P2M_GlobalTheory_FirstVec_coefX_nB__6731774331f5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:53:09.134627+00:00
 -- url     : https://prove2.me/theorems/809a92a5-099d-5ae0-85c7-1eae947feccd

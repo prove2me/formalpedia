@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_f4.Thm_GlobalTheory_SeeSaw_PerX_of_onFrames
 -- name    : GlobalTheory.SeeSaw.PerX.of_onFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:25:30.131043+00:00
 -- url     : https://prove2.me/theorems/a7f4747e-60ce-5a57-b062-6e1ca2119287

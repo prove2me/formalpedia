@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_12.Thm_GlobalTheory_Core_Rk_Aniso_thetaKO_one_translate
 -- name    : GlobalTheory.Core.Rk.Aniso.thetaKO_one_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:44:05.941725+00:00
 -- url     : https://prove2.me/theorems/3312c10b-b3e3-5f56-9e2a-795820edf966

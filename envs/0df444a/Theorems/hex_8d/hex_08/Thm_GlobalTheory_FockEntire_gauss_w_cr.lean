@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_08.Thm_GlobalTheory_FockEntire_gauss_w_cr
 -- name    : GlobalTheory.FockEntire.gauss_w_cr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:32:25.299331+00:00
 -- url     : https://prove2.me/theorems/8d0883ab-0275-58c8-9c92-d3f451edcb2b

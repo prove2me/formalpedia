@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_e8.Thm_GlobalTheory_Core_Rk_SumBox_box_sum_target
 -- name    : GlobalTheory.Core.Rk.SumBox.box_sum_target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:46:08.17594+00:00
 -- url     : https://prove2.me/theorems/46e8c235-ac9b-5dc5-baeb-e2d19205728d

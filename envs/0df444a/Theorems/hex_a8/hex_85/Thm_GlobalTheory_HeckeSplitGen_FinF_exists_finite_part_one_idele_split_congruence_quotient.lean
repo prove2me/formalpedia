@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_85.Thm_GlobalTheory_HeckeSplitGen_FinF_exists_finite_part_one_idele_split_congruence_quotient
 -- name    : GlobalTheory.HeckeSplitGen.FinF.exists_finite_part_one_idele_split_congruence_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:36:45.029466+00:00
 -- url     : https://prove2.me/theorems/a8857fe7-9f3f-5a7e-8415-c98284c6d2f2

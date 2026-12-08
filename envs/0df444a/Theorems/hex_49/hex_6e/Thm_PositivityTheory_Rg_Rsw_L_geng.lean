@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_6e.Thm_PositivityTheory_Rg_Rsw_L_geng
 -- name    : PositivityTheory.Rg.Rsw.L.geng
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:43:47.283509+00:00
 -- url     : https://prove2.me/theorems/496e9e93-e5d7-572f-88a2-abffd3d803cd

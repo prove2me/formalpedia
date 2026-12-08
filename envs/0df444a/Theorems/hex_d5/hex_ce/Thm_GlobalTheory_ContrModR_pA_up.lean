@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ce.Thm_GlobalTheory_ContrModR_pA_up
 -- name    : GlobalTheory.ContrModR.pA_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:47:14.663035+00:00
 -- url     : https://prove2.me/theorems/d5ce6611-09ba-5d42-a176-c255e1da7517

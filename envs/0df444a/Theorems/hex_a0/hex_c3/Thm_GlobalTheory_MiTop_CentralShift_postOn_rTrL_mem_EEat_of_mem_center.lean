@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_c3.Thm_GlobalTheory_MiTop_CentralShift_postOn_rTrL_mem_EEat_of_mem_center
 -- name    : GlobalTheory.MiTop.CentralShift.postOn_rTrL_mem_EEat_of_mem_center
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:30:17.696004+00:00
 -- url     : https://prove2.me/theorems/a0c3c48a-71cf-5973-a467-dfe4a12ca45c

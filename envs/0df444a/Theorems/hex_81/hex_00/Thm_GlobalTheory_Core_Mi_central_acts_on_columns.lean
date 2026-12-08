@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_00.Thm_GlobalTheory_Core_Mi_central_acts_on_columns
 -- name    : GlobalTheory.Core.Mi.central_acts_on_columns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:38:45.26925+00:00
 -- url     : https://prove2.me/theorems/81007ad1-642c-5fc8-96f2-45a2f7cbf7b9

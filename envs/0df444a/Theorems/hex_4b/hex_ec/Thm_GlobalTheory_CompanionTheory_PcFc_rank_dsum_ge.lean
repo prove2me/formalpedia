@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ec.Thm_GlobalTheory_CompanionTheory_PcFc_rank_dsum_ge
 -- name    : GlobalTheory.CompanionTheory.PcFc.rank_dsum_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:53:10.676885+00:00
 -- url     : https://prove2.me/theorems/4bec87b4-2c64-576e-8b3c-ac8742a00a57

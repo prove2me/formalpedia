@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_bf.Thm_GlobalTheory_BiDeriv_dLine_inr
 -- name    : GlobalTheory.BiDeriv.dLine_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:00:15.164124+00:00
 -- url     : https://prove2.me/theorems/90bfec23-f004-5c26-ae03-ff3626307b6a

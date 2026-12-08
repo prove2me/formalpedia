@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_8b.Thm_GlobalTheory_unitTorus_unit
 -- name    : GlobalTheory.unitTorus_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:58:45.749555+00:00
 -- url     : https://prove2.me/theorems/9d8badcb-d585-5f8c-ac5c-895f93c60093

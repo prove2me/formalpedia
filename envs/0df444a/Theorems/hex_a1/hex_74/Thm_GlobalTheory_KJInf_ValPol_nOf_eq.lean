@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_74.Thm_GlobalTheory_KJInf_ValPol_nOf_eq
 -- name    : GlobalTheory.KJInf.ValPol.nOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:27:11.265489+00:00
 -- url     : https://prove2.me/theorems/a174b211-9feb-5a7b-b852-16fe5b455f39

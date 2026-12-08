@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_65.Thm_GlobalTheory_LocMod_Witness_lat_compact
 -- name    : GlobalTheory.LocMod.Witness.lat_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:26:24.20692+00:00
 -- url     : https://prove2.me/theorems/5665fdfc-a47d-5b18-8885-10c1a67fe5df

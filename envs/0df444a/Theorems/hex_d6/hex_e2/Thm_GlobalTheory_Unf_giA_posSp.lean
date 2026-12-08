@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e2.Thm_GlobalTheory_Unf_giA_posSp
 -- name    : GlobalTheory.Unf.giA_posSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:32:49.447777+00:00
 -- url     : https://prove2.me/theorems/d6e2a6af-d50f-58e0-ac3c-eb5e7541a616

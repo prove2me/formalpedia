@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_d8.Thm_GlobalTheory_LinBarCoords_exists_split_coords
 -- name    : GlobalTheory.LinBarCoords.exists_split_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:19:34.507755+00:00
 -- url     : https://prove2.me/theorems/50d80789-8dff-565a-b29b-828e0d7e02d1

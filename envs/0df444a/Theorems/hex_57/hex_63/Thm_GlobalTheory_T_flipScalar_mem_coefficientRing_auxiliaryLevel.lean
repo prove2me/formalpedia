@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_63.Thm_GlobalTheory_T_flipScalar_mem_coefficientRing_auxiliaryLevel
 -- name    : GlobalTheory.T.flipScalar_mem_coefficientRing_auxiliaryLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:42:56.682922+00:00
 -- url     : https://prove2.me/theorems/57634987-5074-51df-94ce-b67f7fbe34df

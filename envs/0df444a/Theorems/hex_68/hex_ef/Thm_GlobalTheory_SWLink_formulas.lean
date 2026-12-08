@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_ef.Thm_GlobalTheory_SWLink_formulas
 -- name    : GlobalTheory.SWLink.formulas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:04:11.726721+00:00
 -- url     : https://prove2.me/theorems/68efc9df-cef2-5bd2-aeab-e268c3763935

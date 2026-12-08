@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_e6.Thm_GlobalTheory_Unf_ContrHeis_contr_heisO
 -- name    : GlobalTheory.Unf.ContrHeis.contr_heisO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:44:50.878776+00:00
 -- url     : https://prove2.me/theorems/f1e64a8e-bc03-5ccb-806a-59a185b5dcc3

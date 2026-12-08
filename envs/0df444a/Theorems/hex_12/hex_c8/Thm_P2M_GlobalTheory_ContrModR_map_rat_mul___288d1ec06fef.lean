@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c8.Thm_P2M_GlobalTheory_ContrModR_map_rat_mul___288d1ec06fef
 -- name    : P2M_GlobalTheory_ContrModR_map_rat_mul___288d1ec06fef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:47:45.371909+00:00
 -- url     : https://prove2.me/theorems/12c8306c-f742-5335-a69c-68445c0d9077

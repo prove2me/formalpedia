@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_48.Thm_GlobalTheory_T_hyperbolic_plane_complement_second
 -- name    : GlobalTheory.T.hyperbolic_plane_complement_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:02:25.877094+00:00
 -- url     : https://prove2.me/theorems/f948a9d4-5d3d-5288-b07c-db72b8b996f1

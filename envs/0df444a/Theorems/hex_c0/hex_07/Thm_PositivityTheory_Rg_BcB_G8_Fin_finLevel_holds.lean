@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_07.Thm_PositivityTheory_Rg_BcB_G8_Fin_finLevel_holds
 -- name    : PositivityTheory.Rg.BcB.G8.Fin.finLevel_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:26:37.868467+00:00
 -- url     : https://prove2.me/theorems/c0074afe-6d8c-59aa-9545-26f9a2119b11

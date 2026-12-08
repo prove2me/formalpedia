@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_26.Thm_GlobalTheory_FlatColLaw_trace_row_mul
 -- name    : GlobalTheory.FlatColLaw.trace_row_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:51:38.854482+00:00
 -- url     : https://prove2.me/theorems/45265d01-9fdc-5028-baa8-b6014e892f39

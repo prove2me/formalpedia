@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_3b.Thm_PositivityTheory_Rg_BcB_F_FA_fmAtP_holds
 -- name    : PositivityTheory.Rg.BcB.F.FA.fmAtP_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:14:03.609476+00:00
 -- url     : https://prove2.me/theorems/a33bfb29-8504-5d79-ad9c-f45c7baaa629

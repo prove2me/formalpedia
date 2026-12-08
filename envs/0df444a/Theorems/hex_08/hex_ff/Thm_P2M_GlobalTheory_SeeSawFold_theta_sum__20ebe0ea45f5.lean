@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ff.Thm_P2M_GlobalTheory_SeeSawFold_theta_sum__20ebe0ea45f5
 -- name    : P2M_GlobalTheory_SeeSawFold_theta_sum__20ebe0ea45f5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:30:37.265298+00:00
 -- url     : https://prove2.me/theorems/08ff9588-b56e-59b2-9145-9a176853d782

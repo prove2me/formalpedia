@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_db.Thm_GlobalTheory_T_localSelfDualLattice_split_place_decomposition
 -- name    : GlobalTheory.T.localSelfDualLattice_split_place_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:51:46.339334+00:00
 -- url     : https://prove2.me/theorems/b5dbf16e-0fa0-5ebf-8903-30d36512bbb3

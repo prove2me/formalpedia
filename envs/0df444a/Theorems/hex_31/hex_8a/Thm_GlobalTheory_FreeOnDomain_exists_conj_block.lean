@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_8a.Thm_GlobalTheory_FreeOnDomain_exists_conj_block
 -- name    : GlobalTheory.FreeOnDomain.exists_conj_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:10:01.117643+00:00
 -- url     : https://prove2.me/theorems/318a3e26-fa31-501d-9224-06f9ab771a43

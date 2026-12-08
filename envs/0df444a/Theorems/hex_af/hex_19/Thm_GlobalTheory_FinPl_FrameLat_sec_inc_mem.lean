@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_19.Thm_GlobalTheory_FinPl_FrameLat_sec_inc_mem
 -- name    : GlobalTheory.FinPl.FrameLat.sec_inc_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:36:15.167479+00:00
 -- url     : https://prove2.me/theorems/af1900f9-850e-5e11-a5f7-84d1c1ad51e5

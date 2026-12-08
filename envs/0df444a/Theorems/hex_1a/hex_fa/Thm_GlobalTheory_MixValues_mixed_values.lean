@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_fa.Thm_GlobalTheory_MixValues_mixed_values
 -- name    : GlobalTheory.MixValues.mixed_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:42:27.432189+00:00
 -- url     : https://prove2.me/theorems/1afafab5-96e9-5cf4-a160-ea3fb0d998ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_d9.Thm_GlobalTheory_CompanionTheory_PullSch_continuous_lift_mul
 -- name    : GlobalTheory.CompanionTheory.PullSch.continuous_lift_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:34:53.041086+00:00
 -- url     : https://prove2.me/theorems/6bd958b3-f61d-5285-a71c-acf7bbe2a08d

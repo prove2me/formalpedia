@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_15.Thm_GlobalTheory_EigAgree_cls_eq_of_locV_eq
 -- name    : GlobalTheory.EigAgree.cls_eq_of_locV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:41:29.512465+00:00
 -- url     : https://prove2.me/theorems/6315fcfb-455b-520a-81a3-330712fd7cbc

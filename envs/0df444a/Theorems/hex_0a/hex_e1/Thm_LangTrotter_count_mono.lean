@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_e1.Thm_LangTrotter_count_mono
 -- name    : LangTrotter.count_mono
--- status  : Open
+-- status  : Proved
 -- author  : @fangshuming
 -- created : 2026-11-30T09:16:16.709645+00:00
 -- url     : https://prove2.me/theorems/0ae1a8dd-f544-5594-8950-2b3279f58f38

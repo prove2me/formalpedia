@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_25.Thm_Formalism_L2_Col_DecoF_dnL_deco
 -- name    : Formalism.L2.Col.DecoF.dnL_deco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:32:55.737126+00:00
 -- url     : https://prove2.me/theorems/25250b68-3c45-5af3-9200-40c5168b1b5c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_05.Thm_GlobalTheory_T_isThetaFunction_comp_skewAdjointSimilitude
 -- name    : GlobalTheory.T.isThetaFunction_comp_skewAdjointSimilitude
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:52:52.045506+00:00
 -- url     : https://prove2.me/theorems/db056124-a4bf-5fad-96c3-3500a95350b2

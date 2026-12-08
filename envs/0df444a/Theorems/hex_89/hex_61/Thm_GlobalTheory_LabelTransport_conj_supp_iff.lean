@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_61.Thm_GlobalTheory_LabelTransport_conj_supp_iff
 -- name    : GlobalTheory.LabelTransport.conj_supp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:30:18.066478+00:00
 -- url     : https://prove2.me/theorems/8961cd32-5ab9-5743-b883-0a25edde811b

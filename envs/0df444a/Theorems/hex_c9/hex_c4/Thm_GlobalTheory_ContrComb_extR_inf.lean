@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_c4.Thm_GlobalTheory_ContrComb_extR_inf
 -- name    : GlobalTheory.ContrComb.extR_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:01:04.056294+00:00
 -- url     : https://prove2.me/theorems/c9c4a1f5-194a-5896-93b8-ce749ce4a3e4

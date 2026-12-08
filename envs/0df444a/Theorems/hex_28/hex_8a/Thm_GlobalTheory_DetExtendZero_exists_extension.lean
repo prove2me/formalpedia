@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_8a.Thm_GlobalTheory_DetExtendZero_exists_extension
 -- name    : GlobalTheory.DetExtendZero.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T15:31:25.262642+00:00
 -- url     : https://prove2.me/theorems/288a3c89-c0e1-5a26-b8d3-13ba272276f0

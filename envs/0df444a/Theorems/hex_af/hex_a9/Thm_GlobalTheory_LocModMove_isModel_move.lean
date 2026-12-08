@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_a9.Thm_GlobalTheory_LocModMove_isModel_move
 -- name    : GlobalTheory.LocModMove.isModel_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:19:09.722694+00:00
 -- url     : https://prove2.me/theorems/afa9223c-b165-5ccf-865f-0167b330c3aa

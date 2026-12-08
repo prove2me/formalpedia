@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_94.Thm_GlobalTheory_LocMod_PinModel_exists_gAt
 -- name    : GlobalTheory.LocMod.PinModel.exists_gAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:27:49.364219+00:00
 -- url     : https://prove2.me/theorems/919483a1-9e17-5f1d-a8a8-365f82dc4fb3

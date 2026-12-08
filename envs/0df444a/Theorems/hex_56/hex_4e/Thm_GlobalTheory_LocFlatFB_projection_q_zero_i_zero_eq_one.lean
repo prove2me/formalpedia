@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_4e.Thm_GlobalTheory_LocFlatFB_projection_q_zero_i_zero_eq_one
 -- name    : GlobalTheory.LocFlatFB.projection_q_zero_i_zero_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:04:51.583182+00:00
 -- url     : https://prove2.me/theorems/564e6ac5-5f30-5f9e-9d4b-683ed229c8d7

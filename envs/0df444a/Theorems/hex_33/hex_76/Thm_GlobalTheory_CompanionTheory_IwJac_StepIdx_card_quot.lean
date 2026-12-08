@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_76.Thm_GlobalTheory_CompanionTheory_IwJac_StepIdx_card_quot
 -- name    : GlobalTheory.CompanionTheory.IwJac.StepIdx.card_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:27:05.985892+00:00
 -- url     : https://prove2.me/theorems/337681cc-731b-5c7e-bb5d-4dce00c6dd25

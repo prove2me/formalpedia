@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_e4.Thm_GlobalTheory_FinPl_ExtZero_isHalf_add_of
 -- name    : GlobalTheory.FinPl.ExtZero.isHalf_add_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:33:24.177227+00:00
 -- url     : https://prove2.me/theorems/28e43150-cbf3-52b3-8cb8-d73751f5d587

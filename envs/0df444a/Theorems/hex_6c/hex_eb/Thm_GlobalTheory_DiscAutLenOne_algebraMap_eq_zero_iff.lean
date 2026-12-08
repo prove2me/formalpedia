@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_eb.Thm_GlobalTheory_DiscAutLenOne_algebraMap_eq_zero_iff
 -- name    : GlobalTheory.DiscAutLenOne.algebraMap_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:58:09.580593+00:00
 -- url     : https://prove2.me/theorems/6ceb9d61-1fa6-54da-8fcb-b932c47e02be

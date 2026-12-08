@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_3e.Thm_GlobalTheory_LocIntw_hgtUp_mul_of_isCompact
 -- name    : GlobalTheory.LocIntw.hgtUp_mul_of_isCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:27:53.920339+00:00
 -- url     : https://prove2.me/theorems/0a3ed192-351c-588a-87b8-5c477556ff82

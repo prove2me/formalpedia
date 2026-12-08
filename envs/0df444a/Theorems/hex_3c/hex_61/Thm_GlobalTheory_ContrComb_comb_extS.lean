@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_61.Thm_GlobalTheory_ContrComb_comb_extS
 -- name    : GlobalTheory.ContrComb.comb_extS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:41:37.312519+00:00
 -- url     : https://prove2.me/theorems/3c6144b3-4dc6-5a11-afc4-8204d5e1765c

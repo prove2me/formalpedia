@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_49.Thm_GlobalTheory_LatStabScalar_keeps_mul
 -- name    : GlobalTheory.LatStabScalar.keeps_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:36:48.950409+00:00
 -- url     : https://prove2.me/theorems/2449bc50-6854-5665-ac3c-af4a61f140e7

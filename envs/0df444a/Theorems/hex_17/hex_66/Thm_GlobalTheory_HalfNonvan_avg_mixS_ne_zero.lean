@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_66.Thm_GlobalTheory_HalfNonvan_avg_mixS_ne_zero
 -- name    : GlobalTheory.HalfNonvan.avg_mixS_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:47:23.565078+00:00
 -- url     : https://prove2.me/theorems/17665ba7-1309-538b-888f-889d9354fff1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_3c.Thm_GlobalTheory_MixModel_HypDec_exists_emb0_eq_of_fix_jX_jY
 -- name    : GlobalTheory.MixModel.HypDec.exists_emb0_eq_of_fix_jX_jY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:37:56.666613+00:00
 -- url     : https://prove2.me/theorems/4b3c5a15-4cc4-5390-bf77-8ae21a58a2d0

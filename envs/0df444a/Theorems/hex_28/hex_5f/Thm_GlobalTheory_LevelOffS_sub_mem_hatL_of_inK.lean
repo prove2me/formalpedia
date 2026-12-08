@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_5f.Thm_GlobalTheory_LevelOffS_sub_mem_hatL_of_inK
 -- name    : GlobalTheory.LevelOffS.sub_mem_hatL_of_inK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:59:36.704783+00:00
 -- url     : https://prove2.me/theorems/285fbda8-ef8c-5739-bfbe-9429345c5358

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_55.Thm_GlobalTheory_LabelTransport_transport_label
 -- name    : GlobalTheory.LabelTransport.transport_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:28:41.466635+00:00
 -- url     : https://prove2.me/theorems/d1558e59-b398-5cdd-b201-fb3846247887

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b9.Thm_Formalism_MainNotions_TestSideCounting_nd_op
 -- name    : Formalism.MainNotions.TestSideCounting.nd_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:17:36.174221+00:00
 -- url     : https://prove2.me/theorems/73b907ea-0c99-5413-bc8b-c09272c8690d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_e4.Thm_GlobalTheory_PlaceProducts_exists_list
 -- name    : GlobalTheory.PlaceProducts.exists_list
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:15:40.695337+00:00
 -- url     : https://prove2.me/theorems/efe40980-0f39-5b1b-9f67-bfe90bd98ba1

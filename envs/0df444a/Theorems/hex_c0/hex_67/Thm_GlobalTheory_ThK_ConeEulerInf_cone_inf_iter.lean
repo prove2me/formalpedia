@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_67.Thm_GlobalTheory_ThK_ConeEulerInf_cone_inf_iter
 -- name    : GlobalTheory.ThK.ConeEulerInf.cone_inf_iter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:06:42.320412+00:00
 -- url     : https://prove2.me/theorems/c0670916-99c7-581c-9010-81c6a99c87c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_b2.Thm_GlobalTheory_FunObj_TieLev_iterPhi_read
 -- name    : GlobalTheory.FunObj.TieLev.iterPhi_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:27:40.530487+00:00
 -- url     : https://prove2.me/theorems/c5b23f19-038a-53ea-ba37-4b33edc04a7f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_cf.Thm_GlobalTheory_FrameHyp_mem_hyp_iff
 -- name    : GlobalTheory.FrameHyp.mem_hyp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:53:25.776292+00:00
 -- url     : https://prove2.me/theorems/c0cfaec8-b291-5b86-9cee-ecc5c8d2307e

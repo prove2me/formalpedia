@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_46.Thm_GlobalTheory_CompanionTheory_RswPolar_FJ_const_mul
 -- name    : GlobalTheory.CompanionTheory.RswPolar.FJ_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:28:03.113479+00:00
 -- url     : https://prove2.me/theorems/5e46562f-3f26-5bff-a262-bfdd8778b386

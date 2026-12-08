@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_30.Thm_GlobalTheory_MonoBes_auxiliaryVectors_pairing_eq_antiDiagonal_gram
 -- name    : GlobalTheory.MonoBes.auxiliaryVectors_pairing_eq_antiDiagonal_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:24:50.828116+00:00
 -- url     : https://prove2.me/theorems/2a302ecc-6f36-50e7-88f4-760718bca819

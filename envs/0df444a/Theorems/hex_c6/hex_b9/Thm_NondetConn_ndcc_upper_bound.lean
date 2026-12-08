@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_b9.Thm_NondetConn_ndcc_upper_bound
 -- name    : NondetConn.ndcc_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-08T06:28:19.705951+00:00
 -- url     : https://prove2.me/theorems/c6b93afc-93ca-484f-a6e1-23f4bbf125fc

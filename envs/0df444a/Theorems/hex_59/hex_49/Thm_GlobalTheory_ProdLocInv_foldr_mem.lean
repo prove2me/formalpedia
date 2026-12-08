@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_49.Thm_GlobalTheory_ProdLocInv_foldr_mem
 -- name    : GlobalTheory.ProdLocInv.foldr_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:28:09.597044+00:00
 -- url     : https://prove2.me/theorems/5949b564-bdd4-5554-ac49-1295f24de880

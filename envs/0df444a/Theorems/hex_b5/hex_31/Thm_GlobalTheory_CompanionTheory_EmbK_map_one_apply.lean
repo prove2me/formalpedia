@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_31.Thm_GlobalTheory_CompanionTheory_EmbK_map_one_apply
 -- name    : GlobalTheory.CompanionTheory.EmbK.map_one_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:44:05.148256+00:00
 -- url     : https://prove2.me/theorems/b5316a30-869f-5e59-9096-aed319024ad7

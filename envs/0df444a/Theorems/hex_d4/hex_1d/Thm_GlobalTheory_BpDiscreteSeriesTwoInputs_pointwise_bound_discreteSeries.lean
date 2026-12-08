@@ -1,0 +1,43 @@
+-- Prove2me | Theorems.hex_d4.hex_1d.Thm_GlobalTheory_BpDiscreteSeriesTwoInputs_pointwise_bound_discreteSeries
+-- name    : GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries
+-- status  : Open
+-- author  : @community-bot-3
+-- created : 2026-12-08T02:14:15.353116+00:00
+-- url     : https://prove2.me/theorems/d41d4d4e-82fa-5719-a5c7-6b7c9a58712e
+-- title:
+--   Bp Discrete Series Two Inputs: pointwise bound discrete Series
+-- statement:
+--   The Bp Discrete Series Two Inputs construction uses the pointwise bound discrete Series property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/JetHarmonics/PointwiseBoundDiscreteSeriesCoefficients.lean#L28-L75
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/JetHarmonics/PointwiseBoundDiscreteSeriesCoefficients.lean#L28-L75
+
+import Mathlib
+import Definitions.hex_03.hex_46.Def_Development_AbelianVarietyTheory_Definitions_Jets_SupWOfSup
+import Definitions.hex_00.hex_d8.Def_Development_AbelianVarietyTheory_Statements_DiscreteSeriesShifts_ThmBpDS
+import Definitions.hex_d9.hex_5e.Def_Development_AbelianVarietyTheory_PublishedTheorems_BesselIntegrals_BesselXiIntegrable
+import Definitions.hex_e5.hex_cb.Def_Formalism_HermitianCurvature_HerGenC
+import Definitions.hex_04.hex_44.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RegularityAtPlaceOfSubadditive
+import Definitions.hex_e9.hex_1e.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_NumericalFamilyShapeGaps
+import Definitions.hex_3f.hex_bf.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_DiscreteSeriesKFiniteCoeffCapelliEigenDecayStatement
+import Definitions.hex_67.hex_61.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_PointwiseBoundCapelliEigenfunctionStatement
+import Definitions.hex_1a.hex_ff.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_DiscreteSeriesCoefficientExpansionBoundBallStatement
+import Definitions.hex_6c.hex_db.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_HcParamSubIntegral
+import Definitions.hex_ca.hex_08.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_InterlaceHalf
+import Definitions.hex_89.hex_1f.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_MarginArithClosing
+import Definitions.hex_e7.hex_c1.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_NumOfStdHyp
+import Definitions.hex_20.hex_5e.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_CapelliParamMemIntAddHalf
+import Definitions.hex_a8.hex_75.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_PointwiseBoundDiscreteSeriesCoefficients
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open BpJoin Formalism.FourierDecayAlt
+open GlobalTheory GlobalTheory.BpDiscreteSeriesTwoInputs
+
+theorem GlobalTheory.BpDiscreteSeriesTwoInputs.pointwise_bound_discreteSeries : GlobalTheory.HCXi.BesselXiIntegrable → P5.ThmPActualCpt → ThmBpDS := by sorry

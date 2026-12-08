@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_3d.Thm_GlobalTheory_T_exists_unit_mem_span_staircaseIdeal_products
 -- name    : GlobalTheory.T.exists_unit_mem_span_staircaseIdeal_products
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:43:36.333299+00:00
 -- url     : https://prove2.me/theorems/673db332-8446-5159-906c-ce32f139618d

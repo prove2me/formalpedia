@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_21.Thm_GlobalTheory_FlatRow_char_incAdj
 -- name    : GlobalTheory.FlatRow.char_incAdj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:27:13.234903+00:00
 -- url     : https://prove2.me/theorems/b5218f06-b143-5954-8f3c-0798c6653713

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_42.Thm_GlobalTheory_KappaSplitPairing_key
 -- name    : GlobalTheory.KappaSplitPairing.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:07:00.719968+00:00
 -- url     : https://prove2.me/theorems/2a42f1ee-86ac-5935-8e47-5ce2f1b23a14

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_23.Thm_GlobalTheory_T_config_a_two_triples_identity_second
 -- name    : GlobalTheory.T.config_a_two_triples_identity_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:20:55.644626+00:00
 -- url     : https://prove2.me/theorems/01234f85-aaf3-54fa-8905-219345d7bcf3

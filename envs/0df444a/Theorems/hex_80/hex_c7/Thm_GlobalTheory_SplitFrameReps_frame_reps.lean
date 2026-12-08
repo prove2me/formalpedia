@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_c7.Thm_GlobalTheory_SplitFrameReps_frame_reps
 -- name    : GlobalTheory.SplitFrameReps.frame_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:09:11.531484+00:00
 -- url     : https://prove2.me/theorems/80c7c8d5-63b0-5a65-bc9a-db2abd021c12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c9.Thm_GlobalTheory_NormRatio_SphCoset_sph
 -- name    : GlobalTheory.NormRatio.SphCoset.sph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:32:36.929426+00:00
 -- url     : https://prove2.me/theorems/19c9ce3e-918e-5a80-bbdb-8611e1423062

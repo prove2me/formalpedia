@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c8.Thm_GlobalTheory_FinPl_HeisExchange_act_resT
 -- name    : GlobalTheory.FinPl.HeisExchange.act_resT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:24:58.366718+00:00
 -- url     : https://prove2.me/theorems/f3c8fbee-d1ef-55e0-b1fe-91f05e48e144

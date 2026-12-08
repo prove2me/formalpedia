@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_70.Thm_GlobalTheory_DefPt_OrbitGeo_homN_actLev
 -- name    : GlobalTheory.DefPt.OrbitGeo.homN_actLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:32:27.321683+00:00
 -- url     : https://prove2.me/theorems/0a703ea3-a0bd-5f36-a923-7428669cdd7d

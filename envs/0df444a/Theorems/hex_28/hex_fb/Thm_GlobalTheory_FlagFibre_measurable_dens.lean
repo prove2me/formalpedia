@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_fb.Thm_GlobalTheory_FlagFibre_measurable_dens
 -- name    : GlobalTheory.FlagFibre.measurable_dens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:09:55.610748+00:00
 -- url     : https://prove2.me/theorems/28fbd2a6-2a3c-572c-baf3-78b3d2aef972

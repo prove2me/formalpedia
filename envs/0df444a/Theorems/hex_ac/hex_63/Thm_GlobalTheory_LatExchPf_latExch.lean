@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_63.Thm_GlobalTheory_LatExchPf_latExch
 -- name    : GlobalTheory.LatExchPf.latExch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:09:45.727079+00:00
 -- url     : https://prove2.me/theorems/ac637575-62d7-57c0-b75b-501a891ff066

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e5.Thm_GlobalTheory_ContrFrameCol_frame_col
 -- name    : GlobalTheory.ContrFrameCol.frame_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:59:37.299363+00:00
 -- url     : https://prove2.me/theorems/23e53bf4-ed3c-54d4-a2a2-2ebe0a8b354c

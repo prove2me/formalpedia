@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_8f.Thm_GlobalTheory_IsoBoth_theta_trS
 -- name    : GlobalTheory.IsoBoth.theta_trS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:21:12.476144+00:00
 -- url     : https://prove2.me/theorems/f38f1742-772b-55ec-b7f5-e521896e199c

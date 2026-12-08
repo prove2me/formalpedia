@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ab.Thm_GlobalTheory_LocFlatFB_flRow_translate
 -- name    : GlobalTheory.LocFlatFB.flRow_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:23:13.876364+00:00
 -- url     : https://prove2.me/theorems/73abe253-b9a6-5a84-b0ef-caeb2e7c84e2

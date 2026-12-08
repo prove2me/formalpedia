@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_52.Thm_GlobalTheory_HkAnyField_exists_hkRelFr_down
 -- name    : GlobalTheory.HkAnyField.exists_hkRelFr_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:55:44.154243+00:00
 -- url     : https://prove2.me/theorems/3852c1fa-7ba2-559e-a9df-6e68f8145b2c

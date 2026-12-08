@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_d8.Thm_GlobalTheory_Core_Rk_Collect_dblInt_collect
 -- name    : GlobalTheory.Core.Rk.Collect.dblInt_collect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:26:10.014212+00:00
 -- url     : https://prove2.me/theorems/bdd84d12-83be-5cc1-92a8-775c7c8d64ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_77.Thm_GlobalTheory_ThK_CuspTransfer_Smooth_exp_conj_unitary
 -- name    : GlobalTheory.ThK.CuspTransfer.Smooth.exp_conj_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:31:33.922615+00:00
 -- url     : https://prove2.me/theorems/6f779947-6121-57fe-aafa-14e07147df89

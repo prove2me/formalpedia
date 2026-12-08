@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_8c.Thm_GlobalTheory_AscFinInhab_infPart_eq_zero_iff
 -- name    : GlobalTheory.AscFinInhab.infPart_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:05:09.968342+00:00
 -- url     : https://prove2.me/theorems/b08cee11-ae38-52f5-910a-7dac550dfb34

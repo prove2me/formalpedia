@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_d3.Thm_GlobalTheory_FlatRow_hO_incAdj_xiPt
 -- name    : GlobalTheory.FlatRow.hO_incAdj_xiPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:27:26.261661+00:00
 -- url     : https://prove2.me/theorems/32d3b433-5e33-51f5-b532-9031ee8671d9

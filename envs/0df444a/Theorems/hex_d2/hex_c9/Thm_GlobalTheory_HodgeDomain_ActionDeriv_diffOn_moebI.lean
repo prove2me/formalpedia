@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_c9.Thm_GlobalTheory_HodgeDomain_ActionDeriv_diffOn_moebI
 -- name    : GlobalTheory.HodgeDomain.ActionDeriv.diffOn_moebI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:09:29.915346+00:00
 -- url     : https://prove2.me/theorems/d2c9121f-68e1-59ab-ac3d-6ecb97868323

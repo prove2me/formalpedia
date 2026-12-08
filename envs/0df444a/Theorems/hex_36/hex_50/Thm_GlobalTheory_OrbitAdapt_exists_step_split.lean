@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_50.Thm_GlobalTheory_OrbitAdapt_exists_step_split
 -- name    : GlobalTheory.OrbitAdapt.exists_step_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:41:35.278031+00:00
 -- url     : https://prove2.me/theorems/36505025-b524-536f-823d-6dc10300d37d

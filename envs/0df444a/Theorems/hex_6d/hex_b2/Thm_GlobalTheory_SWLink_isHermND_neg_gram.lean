@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_b2.Thm_GlobalTheory_SWLink_isHermND_neg_gram
 -- name    : GlobalTheory.SWLink.isHermND_neg_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:29:10.193474+00:00
 -- url     : https://prove2.me/theorems/6db2a006-7c5f-58e8-9de7-08625614e543

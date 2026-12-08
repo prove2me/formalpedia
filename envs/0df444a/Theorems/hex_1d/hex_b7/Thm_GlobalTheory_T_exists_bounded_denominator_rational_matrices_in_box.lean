@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_b7.Thm_GlobalTheory_T_exists_bounded_denominator_rational_matrices_in_box
 -- name    : GlobalTheory.T.exists_bounded_denominator_rational_matrices_in_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:01:16.957696+00:00
 -- url     : https://prove2.me/theorems/1db72d2e-d284-5658-9f69-4d3a16f7def0

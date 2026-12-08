@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_a4.Thm_GlobalTheory_ContrComb_heisO_resT_symm_zero
 -- name    : GlobalTheory.ContrComb.heisO_resT_symm_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:40:08.431122+00:00
 -- url     : https://prove2.me/theorems/eba4a684-3ee9-5887-9e31-c2ff17c888fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_86.Thm_GlobalTheory_T_theta_kernel_exists_for_continuous
 -- name    : GlobalTheory.T.theta_kernel_exists_for_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:02:47.716489+00:00
 -- url     : https://prove2.me/theorems/82865f07-4423-52af-a7fc-d8c073817ab3

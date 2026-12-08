@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_ae.Thm_GlobalTheory_Unf_flagUnipotent_mul_emb_mem_rational_iff
 -- name    : GlobalTheory.Unf.flagUnipotent_mul_emb_mem_rational_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:03:29.187324+00:00
 -- url     : https://prove2.me/theorems/2dae9918-e38a-5b38-9f13-4fbde2f832b9

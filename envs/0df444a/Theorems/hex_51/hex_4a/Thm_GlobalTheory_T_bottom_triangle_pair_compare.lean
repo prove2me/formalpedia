@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_4a.Thm_GlobalTheory_T_bottom_triangle_pair_compare
 -- name    : GlobalTheory.T.bottom_triangle_pair_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:44:59.163329+00:00
 -- url     : https://prove2.me/theorems/514acdbc-6c7c-5ed4-b541-e4d739ae9233

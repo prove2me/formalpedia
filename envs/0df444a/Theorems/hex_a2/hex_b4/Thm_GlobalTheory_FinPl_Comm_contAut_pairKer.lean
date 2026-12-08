@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_b4.Thm_GlobalTheory_FinPl_Comm_contAut_pairKer
 -- name    : GlobalTheory.FinPl.Comm.contAut_pairKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:33:58.983948+00:00
 -- url     : https://prove2.me/theorems/a2b4c42d-deb4-5c16-b72b-e84a23d6faf9

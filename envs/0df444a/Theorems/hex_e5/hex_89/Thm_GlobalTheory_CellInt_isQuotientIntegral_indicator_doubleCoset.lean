@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_89.Thm_GlobalTheory_CellInt_isQuotientIntegral_indicator_doubleCoset
 -- name    : GlobalTheory.CellInt.isQuotientIntegral_indicator_doubleCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:05:39.192812+00:00
 -- url     : https://prove2.me/theorems/e589d076-17f3-5c11-adea-10b84ee9c90f

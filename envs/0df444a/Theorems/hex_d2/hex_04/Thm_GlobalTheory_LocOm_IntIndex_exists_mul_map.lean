@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_04.Thm_GlobalTheory_LocOm_IntIndex_exists_mul_map
 -- name    : GlobalTheory.LocOm.IntIndex.exists_mul_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:26:29.202985+00:00
 -- url     : https://prove2.me/theorems/d2049642-23a9-5b4b-ae38-14b951a64e5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_fd.Thm_GlobalTheory_FinPl_OffModel_offDat_nonempty
 -- name    : GlobalTheory.FinPl.OffModel.offDat_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:52:24.365725+00:00
 -- url     : https://prove2.me/theorems/3afdcdad-55d8-5cd5-83b2-c86c1920ea93

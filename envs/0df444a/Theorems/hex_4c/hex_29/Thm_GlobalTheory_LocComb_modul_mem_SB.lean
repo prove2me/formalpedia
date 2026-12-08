@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_29.Thm_GlobalTheory_LocComb_modul_mem_SB
 -- name    : GlobalTheory.LocComb.modul_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:27:36.456554+00:00
 -- url     : https://prove2.me/theorems/4c29bb1b-a61f-5249-9579-028c2c00e927

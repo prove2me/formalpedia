@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_c2.Thm_GlobalTheory_FlatTrans_up_bigPt
 -- name    : GlobalTheory.FlatTrans.up_bigPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:24:31.769639+00:00
 -- url     : https://prove2.me/theorems/61c28c60-ed41-5afe-a5e0-95764b3cec86

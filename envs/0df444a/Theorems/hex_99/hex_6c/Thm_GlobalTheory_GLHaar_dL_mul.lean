@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_6c.Thm_GlobalTheory_GLHaar_dL_mul
 -- name    : GlobalTheory.GLHaar.dL_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:44:48.103478+00:00
 -- url     : https://prove2.me/theorems/996c6ab9-2780-59f2-9ecb-0c92e033aff7

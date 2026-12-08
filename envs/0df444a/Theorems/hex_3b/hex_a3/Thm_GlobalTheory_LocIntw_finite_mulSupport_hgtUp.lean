@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_a3.Thm_GlobalTheory_LocIntw_finite_mulSupport_hgtUp
 -- name    : GlobalTheory.LocIntw.finite_mulSupport_hgtUp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:43:26.747329+00:00
 -- url     : https://prove2.me/theorems/3ba3d5b8-74e3-564b-bfae-743d95437ac2

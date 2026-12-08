@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_c9.Thm_GlobalTheory_Unf_FlagSub_flag_subgroups_closed_normal_cocompact
 -- name    : GlobalTheory.Unf.FlagSub.flag_subgroups_closed_normal_cocompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:10:16.082332+00:00
 -- url     : https://prove2.me/theorems/cac98060-fd5d-5c76-90a7-9fc62a42f9e2

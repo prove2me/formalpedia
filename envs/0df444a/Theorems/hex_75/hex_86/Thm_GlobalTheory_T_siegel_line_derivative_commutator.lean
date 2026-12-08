@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_86.Thm_GlobalTheory_T_siegel_line_derivative_commutator
 -- name    : GlobalTheory.T.siegel_line_derivative_commutator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:51:55.551902+00:00
 -- url     : https://prove2.me/theorems/7586b0a9-da2d-5adc-a945-25b648f8fa69

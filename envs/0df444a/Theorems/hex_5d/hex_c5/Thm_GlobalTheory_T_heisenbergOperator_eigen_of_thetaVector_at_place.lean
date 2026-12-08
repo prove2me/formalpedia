@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c5.Thm_GlobalTheory_T_heisenbergOperator_eigen_of_thetaVector_at_place
 -- name    : GlobalTheory.T.heisenbergOperator_eigen_of_thetaVector_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:42:48.977399+00:00
 -- url     : https://prove2.me/theorems/5dc50e19-035a-5ad2-aef4-eb5db9e6f47e

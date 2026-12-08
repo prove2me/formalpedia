@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_65.Thm_GlobalTheory_FinFactor_uAt_fin_of_uAt
 -- name    : GlobalTheory.FinFactor.uAt_fin_of_uAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:39:59.29761+00:00
 -- url     : https://prove2.me/theorems/7365e64c-46ff-55c0-8030-22676251f1b7

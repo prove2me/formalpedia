@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_25.Thm_GlobalTheory_AbsThetaQuot_absThetaInt_le_setLIntegral_of_cover
 -- name    : GlobalTheory.AbsThetaQuot.absThetaInt_le_setLIntegral_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:53:26.837664+00:00
 -- url     : https://prove2.me/theorems/1025fe0d-00ff-592c-a5e9-46958fb00298

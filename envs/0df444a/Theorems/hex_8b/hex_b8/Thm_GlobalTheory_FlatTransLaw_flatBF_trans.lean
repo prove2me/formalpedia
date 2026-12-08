@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b8.Thm_GlobalTheory_FlatTransLaw_flatBF_trans
 -- name    : GlobalTheory.FlatTransLaw.flatBF_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:56:26.228659+00:00
 -- url     : https://prove2.me/theorems/8bb83270-285c-5a3e-8610-3d2512cea571

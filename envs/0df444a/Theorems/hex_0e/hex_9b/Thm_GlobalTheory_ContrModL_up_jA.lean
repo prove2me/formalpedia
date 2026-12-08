@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_9b.Thm_GlobalTheory_ContrModL_up_jA
 -- name    : GlobalTheory.ContrModL.up_jA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:05:25.534826+00:00
 -- url     : https://prove2.me/theorems/0e9bde17-d239-534f-aeb8-8db624da1557

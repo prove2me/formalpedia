@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_28.Thm_GlobalTheory_FinPl_HeisExchange_quasi_resS
 -- name    : GlobalTheory.FinPl.HeisExchange.quasi_resS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:23:48.828106+00:00
 -- url     : https://prove2.me/theorems/d728a212-ad6f-52a8-a9d1-a106e244b27a

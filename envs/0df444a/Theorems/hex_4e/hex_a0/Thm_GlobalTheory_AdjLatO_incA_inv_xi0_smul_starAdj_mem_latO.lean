@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a0.Thm_GlobalTheory_AdjLatO_incA_inv_xi0_smul_starAdj_mem_latO
 -- name    : GlobalTheory.AdjLatO.incA_inv_xi0_smul_starAdj_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:00:25.587501+00:00
 -- url     : https://prove2.me/theorems/4ea03250-dcc3-5f80-9d40-0869f12db5d6

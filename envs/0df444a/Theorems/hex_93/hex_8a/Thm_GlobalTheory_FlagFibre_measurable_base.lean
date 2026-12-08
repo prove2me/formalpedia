@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_8a.Thm_GlobalTheory_FlagFibre_measurable_base
 -- name    : GlobalTheory.FlagFibre.measurable_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:11:19.129319+00:00
 -- url     : https://prove2.me/theorems/938a864b-299c-5944-ac32-3b8688264154

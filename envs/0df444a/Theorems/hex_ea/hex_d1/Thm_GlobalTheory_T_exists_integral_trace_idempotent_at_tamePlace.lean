@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d1.Thm_GlobalTheory_T_exists_integral_trace_idempotent_at_tamePlace
 -- name    : GlobalTheory.T.exists_integral_trace_idempotent_at_tamePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:52:54.470245+00:00
 -- url     : https://prove2.me/theorems/ead1e7cd-5ebb-5659-9081-e5f0a75de6ff

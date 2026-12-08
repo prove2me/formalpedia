@@ -1,0 +1,101 @@
+-- Prove2me | Theorems.hex_30.hex_ec.Thm_TCS500_Atlas_TCS7262
+-- name    : TCS500.Atlas.TCS7262
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:44:37.761892+00:00
+-- url     : https://prove2.me/theorems/30ec7cb4-2f0e-5a78-9963-f67c4c030535
+-- title:
+--   Strassen’s asymptotic rank conjecture (TCS-7262)
+-- statement:
+--   Work over the complex field $\mathbb C$. Is the following general cubic formulation of the asymptotic rank conjecture true?
+--
+--
+--   $$
+--   \forall n\in\mathbb N_{>0}\ \forall T\in\mathbb C^n\otimes\mathbb C^n\otimes\mathbb C^n:\quad \bigl(\operatorname{rank}F_1(T)=\operatorname{rank}F_2(T)=\operatorname{rank}F_3(T)=n\bigr)\ \Longrightarrow\ \widetilde R(T)=n,
+--   $$
+--
+--
+--   where $F_i(T)$ are the three matrix flattenings and
+--
+--
+--   $$
+--   \widetilde R(T)=\lim_{k\to\infty}R(T^{\boxtimes k})^{1/k}=\inf_{k\ge1}R(T^{\boxtimes k})^{1/k}?
+--   $$
+--
+--
+--   Here $R$ is exact tensor rank, and $\boxtimes$ groups corresponding factors of tensor products. The tensor $T$ and its dimension $n$ are fixed while $k$ tends to infinity. The quantifier covers all complex tensors satisfying the flattening condition; no additional symmetry, support or computational promise is imposed.
+--
+--   Tensors and flattenings. For a positive integer $d$, let $[d]=\{1,\ldots,d\}$ and let $e_1,\ldots,e_d$ be the standard basis of $\mathbb C^d$. A tensor $T$ in three factors of dimensions $a,b,c$ is the coefficient array $(t_{ij\ell})_{(i,j,\ell)\in[a]\times[b]\times[c]}$, interpreted as $\sum_{i,j,\ell}t_{ij\ell}e_i\otimes e_j\otimes e_\ell$. For the cubic format $a=b=c=n$, define three $n$-by-$n^2$ matrices by
+--
+--
+--   $$
+--   (F_1(T))_{i,(j,\ell)}=t_{ij\ell},\qquad(F_2(T))_{j,(i,\ell)}=t_{ij\ell},\qquad(F_3(T))_{\ell,(i,j)}=t_{ij\ell}.
+--   $$
+--
+--
+--   Pairs are ordered lexicographically; the ordering does not affect matrix rank. Matrix rank is the dimension of the column span over $\mathbb C$. A tensor is concise in this format when all three matrix ranks are $n$. This excludes zero tensors and tensors that effectively use a smaller subspace in some factor. For $n=1$, it just means a nonzero scalar.
+--
+--   Exact rank. For any positive dimensions $a,b,c$, define
+--
+--
+--   $$
+--   R(S)=\min\left\{r\in\mathbb N:\ S=\sum_{s=1}^{r}u_s\otimes v_s\otimes w_s,\quad u_s\in\mathbb C^a,\ v_s\in\mathbb C^b,\ w_s\in\mathbb C^c\right\}.
+--   $$
+--
+--
+--   The empty sum is zero. A pure tensor has coefficients $(u_i v_j w_\ell)$; equality in a decomposition is exact coefficientwise equality. Finite decompositions always exist, so the minimum is well-defined. The three vectors in a summand are independent choices: there is no symmetric-rank restriction. Their complex entries are unrestricted, including noncomputable numbers; the question does not ask for a finite input encoding or an algorithm to find the decomposition.
+--
+--   Grouped powers. For $k\ge1$, the tensor $T^{\boxtimes k}$ has exactly three factors, each with coordinates indexed by $[n]^k$, and hence each of dimension $n^k$. Its entries are
+--
+--
+--   $$
+--   (T^{\boxtimes k})_{(i_1,\ldots,i_k),(j_1,\ldots,j_k),(\ell_1,\ldots,\ell_k)}=\prod_{h=1}^{k}t_{i_h j_h\ell_h}.
+--   $$
+--
+--
+--   Its rank is taken after this grouping. A vector in a rank decomposition may be any element of $\mathbb C^{n^k}$; it need not itself split into $k$ vectors of dimension $n$. Thus ranks of grouped powers need not equal $R(T)^k$.
+--
+--   Asymptotic value. Tensoring decompositions gives
+--
+--
+--   $$
+--   R(T^{\boxtimes(k+\ell)})\le R(T^{\boxtimes k})R(T^{\boxtimes\ell}).
+--   $$
+--
+--
+--   For a concise tensor the elementary flattening lower bound and a slice decomposition give
+--
+--
+--   $$
+--   n^k\le R(T^{\boxtimes k})\le n^{2k}.
+--   $$
+--
+--
+--   Subadditivity of the logarithms therefore proves existence of the positive real limit in the question and its equality with the displayed infimum. In particular $n\le\widetilde R(T)\le n^2$. The proposed equality is equivalently
+--
+--
+--   $$
+--   \forall n\ \forall T\text{ concise}\ \forall\varepsilon\in\mathbb R_{>0}\ \exists K\ge1\ \forall k\ge K:\quad R(T^{\boxtimes k})\le(n+\varepsilon)^k.
+--   $$
+--
+--
+--   Here $K$ may depend on $n,T,\varepsilon$, with no uniform or effective rate required. The actual decompositions may depend on $k$ as well. Neither attainment of the infimum at a finite power nor rank $n^k$ for any finite power is asserted.
+--
+--   Related ranks. Border rank of $S$ is the least integer $r$ such that $S$ is a Euclidean limit of tensors of exact rank at most $r$ in its fixed complex coefficient space. The defining ranks in this card are exact ranks. A finite-power border-rank result or a finite-power exact-rank lower bound must be connected to the quantified asymptotic statement before it can settle this question.
+--
+--   Provide a complete, mathematically correct Lean-checked proof of the proposition or its logical negation, including the stated limit convention. An affirmative proof must cover every positive dimension and every concise complex tensor, with arbitrarily small positive $\varepsilon$ in the equivalent power bound. A negative proof must establish the existence of a positive integer $n$, a concise $T$ in the specified cubic format, and a real $\eta>0$ such that
+--
+--
+--   $$
+--   \forall k\in\mathbb N_{>0}:\quad R(T^{\boxtimes k})\ge(n+\eta)^k.
+--   $$
+--
+--
+--   This is equivalent to a counterexample with $\widetilde R(T)>n$; no explicitness or computability condition is added to the counterexample. A large rank at one power is insufficient. A result only for a restricted class of tensors, only over another field, or conditional on an unproved complexity assumption does not settle the universal complex-field target. This is an exact yes/no conjecture, so a fixed additive tolerance such as $1/100$ does not replace the equality.
+-- source:
+--   TCS-7262, Strassen’s asymptotic rank conjecture, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7262. Matthias Christandl; Koen Hoeberechts; Harold Nieuwboer; Péter Vrana; Jeroen Zuiddam Asymptotic tensor rank is characterized by polynomials, Revision 2, 7 June 2026: introduction, pp. 2–3; §1.1, Theorems 1.1–1.2 and nonuniformity note; §1.2, Theorems 1.3–1.4. https://arxiv.org/abs/2411.15789. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/Circuits.lean (TCS500.Full.D.asymptoticRank).
+
+import Definitions.hex_72.hex_be.Def_TCS500_D_Foundations
+
+theorem TCS500.Atlas.TCS7262 :
+    TCS500.Full.D.asymptoticRank := by sorry

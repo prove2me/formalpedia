@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_22.Thm_GlobalTheory_MatCoeffDeriv_hasDerivAt_form_heisO_line
 -- name    : GlobalTheory.MatCoeffDeriv.hasDerivAt_form_heisO_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:50:06.0105+00:00
 -- url     : https://prove2.me/theorems/8722af3c-2c29-5efc-8d68-33b5d8392ce7

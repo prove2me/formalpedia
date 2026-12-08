@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_6e.Thm_FairProxy_ClosedFormDD_proposition_5_dd
 -- name    : FairProxy.ClosedFormDD.proposition_5_dd
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-19T01:23:58.724101+00:00
 -- url     : https://prove2.me/theorems/856e4d36-0ca3-4be5-8c51-515cc448f28f

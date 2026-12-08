@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_3d.Thm_GlobalTheory_CompanionTheory_Jp_B3_lawV_mul
 -- name    : GlobalTheory.CompanionTheory.Jp.B3.lawV_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:44:53.42369+00:00
 -- url     : https://prove2.me/theorems/5c3d4a96-2cdd-5aea-832a-072b9e4703d8

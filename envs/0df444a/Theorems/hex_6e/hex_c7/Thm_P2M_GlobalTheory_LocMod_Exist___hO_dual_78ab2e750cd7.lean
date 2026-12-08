@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_c7.Thm_P2M_GlobalTheory_LocMod_Exist___hO_dual_78ab2e750cd7
 -- name    : P2M_GlobalTheory_LocMod_Exist___hO_dual_78ab2e750cd7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:41:30.275017+00:00
 -- url     : https://prove2.me/theorems/6ec747b5-ec67-50db-af92-d216b31270b2

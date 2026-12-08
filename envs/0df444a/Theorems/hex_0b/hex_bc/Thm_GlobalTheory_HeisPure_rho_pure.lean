@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_bc.Thm_GlobalTheory_HeisPure_rho_pure
 -- name    : GlobalTheory.HeisPure.rho_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:21:10.82949+00:00
 -- url     : https://prove2.me/theorems/0bbcb546-3305-5731-9790-4a4592857c8b

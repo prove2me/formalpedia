@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_30.Thm_GlobalTheory_FockConjNeg_cj_ptF_neg
 -- name    : GlobalTheory.FockConjNeg.cj_ptF_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:46:09.461215+00:00
 -- url     : https://prove2.me/theorems/403050c1-a6b0-5057-8a5d-14d29bd8e77f

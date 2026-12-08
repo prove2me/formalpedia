@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_48.Thm_GlobalTheory_FockTransl_Jet_omF_eq
 -- name    : GlobalTheory.FockTransl.Jet.omF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:10:51.215398+00:00
 -- url     : https://prove2.me/theorems/d248b0f1-4ad0-534c-a10e-4a23c29f6cd2

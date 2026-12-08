@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_cb.Thm_GlobalTheory_LocOm_enl_scalar_denominator
 -- name    : GlobalTheory.LocOm.enl_scalar_denominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:31:45.450436+00:00
 -- url     : https://prove2.me/theorems/decb9c7c-3098-5665-8638-68eab097691f

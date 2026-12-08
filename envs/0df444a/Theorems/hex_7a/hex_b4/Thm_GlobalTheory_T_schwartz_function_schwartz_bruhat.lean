@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_b4.Thm_GlobalTheory_T_schwartz_function_schwartz_bruhat
 -- name    : GlobalTheory.T.schwartz_function_schwartz_bruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:02:45.477459+00:00
 -- url     : https://prove2.me/theorems/7ab49ff7-db44-5a5c-bfca-8b0e88af9006

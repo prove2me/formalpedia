@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_e0.Thm_GlobalTheory_ThK_InfB_coneFun_continuousOn
 -- name    : GlobalTheory.ThK.InfB.coneFun_continuousOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:30:08.834696+00:00
 -- url     : https://prove2.me/theorems/2be06504-e6be-5906-ade2-75fb5c7bd21b

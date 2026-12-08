@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b3.Thm_GlobalTheory_SeeSaw_ClsDat_Is_toT
 -- name    : GlobalTheory.SeeSaw.ClsDat.Is.toT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:26:57.162525+00:00
 -- url     : https://prove2.me/theorems/84b3d522-e0dc-59cf-8854-c7b04f17991a

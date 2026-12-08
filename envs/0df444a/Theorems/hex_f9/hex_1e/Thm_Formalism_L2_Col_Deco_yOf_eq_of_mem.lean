@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_1e.Thm_Formalism_L2_Col_Deco_yOf_eq_of_mem
 -- name    : Formalism.L2.Col.Deco.yOf_eq_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:29:45.864554+00:00
 -- url     : https://prove2.me/theorems/f91e71c4-86dd-5636-a659-152ad610e48a

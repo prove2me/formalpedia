@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_2d.Thm_GlobalTheory_T_isOpen_congruence_embedding
 -- name    : GlobalTheory.T.isOpen_congruence_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:22:25.181654+00:00
 -- url     : https://prove2.me/theorems/aa2df788-669a-5c44-8de6-899c28016829

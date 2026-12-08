@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_7e.Thm_GlobalTheory_T_unfolding_base_point_fourierJacobi_group
 -- name    : GlobalTheory.T.unfolding_base_point_fourierJacobi_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:21:00.797484+00:00
 -- url     : https://prove2.me/theorems/f37e0179-b513-54fc-ae26-b79d5c988352

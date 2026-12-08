@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_42.Thm_Formalism_L2_Col_GFamS_Ev_mem_ev
 -- name    : Formalism.L2.Col.GFamS.Ev.mem_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:44:10.410637+00:00
 -- url     : https://prove2.me/theorems/3c42bd33-b80a-50c9-b163-2947662a657d

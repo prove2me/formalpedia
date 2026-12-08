@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_c6.Thm_PositivityTheory_AdelicQuotientData_FundamentalDomainCentre_rational_centre_injective
 -- name    : PositivityTheory.AdelicQuotientData.FundamentalDomainCentre.rational_centre_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:44:14.249117+00:00
 -- url     : https://prove2.me/theorems/40c63a7d-b3f0-5d7a-baa0-35b416c79a95

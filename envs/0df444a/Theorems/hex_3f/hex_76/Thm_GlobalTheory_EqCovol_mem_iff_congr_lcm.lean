@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_76.Thm_GlobalTheory_EqCovol_mem_iff_congr_lcm
 -- name    : GlobalTheory.EqCovol.mem_iff_congr_lcm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:03:29.341972+00:00
 -- url     : https://prove2.me/theorems/3f760b8f-0b61-5bb2-916a-fedbaab8915d

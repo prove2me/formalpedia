@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_57.Thm_GlobalTheory_EqCovol_Transport_exists_similitude
 -- name    : GlobalTheory.EqCovol.Transport.exists_similitude
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:09:34.082545+00:00
 -- url     : https://prove2.me/theorems/a557eb3e-198f-5a11-a6dd-15ee27497cf0

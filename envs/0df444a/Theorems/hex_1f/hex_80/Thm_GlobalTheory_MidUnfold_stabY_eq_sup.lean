@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_80.Thm_GlobalTheory_MidUnfold_stabY_eq_sup
 -- name    : GlobalTheory.MidUnfold.stabY_eq_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:27:45.22376+00:00
 -- url     : https://prove2.me/theorems/1f8008a3-e561-5c6c-b251-5d6f47491dbf

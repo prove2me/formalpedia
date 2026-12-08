@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_85.Thm_GlobalTheory_Core_Mi_CenAct_toH_fst
 -- name    : GlobalTheory.Core.Mi.CenAct.toH_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:38:30.748367+00:00
 -- url     : https://prove2.me/theorems/4b8574a3-b9d2-5d04-a41b-33f556fdfca2

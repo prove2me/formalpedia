@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_92.Thm_GlobalTheory_OneCosetBF_congGrp_mono
 -- name    : GlobalTheory.OneCosetBF.congGrp_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:58:21.512866+00:00
 -- url     : https://prove2.me/theorems/58928945-1dcf-5e0c-baf4-f1ba57925842

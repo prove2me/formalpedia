@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_7f.Thm_GlobalTheory_LocComb_comb_smul
 -- name    : GlobalTheory.LocComb.comb_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:27:35.79822+00:00
 -- url     : https://prove2.me/theorems/117fe21b-b281-5aed-9871-c4fbd08be1b8

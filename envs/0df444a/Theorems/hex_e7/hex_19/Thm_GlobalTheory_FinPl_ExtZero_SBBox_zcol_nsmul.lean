@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_19.Thm_GlobalTheory_FinPl_ExtZero_SBBox_zcol_nsmul
 -- name    : GlobalTheory.FinPl.ExtZero.SBBox.zcol_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:34:05.050416+00:00
 -- url     : https://prove2.me/theorems/e71955b1-6bb6-5689-a065-888e890167d9

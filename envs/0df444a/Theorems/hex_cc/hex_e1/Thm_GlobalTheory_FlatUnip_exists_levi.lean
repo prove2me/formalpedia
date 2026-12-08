@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_e1.Thm_GlobalTheory_FlatUnip_exists_levi
 -- name    : GlobalTheory.FlatUnip.exists_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:30:41.451485+00:00
 -- url     : https://prove2.me/theorems/cce1169b-90f9-5dbe-9958-fce59528c94c

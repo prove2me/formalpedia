@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_3f.Thm_GlobalTheory_T_position_embeddings_exist
 -- name    : GlobalTheory.T.position_embeddings_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:55:26.65402+00:00
 -- url     : https://prove2.me/theorems/003f0e88-062f-584f-8b21-9ed38e42c904

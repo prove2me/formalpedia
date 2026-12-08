@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_69.Thm_GlobalTheory_SeeSaw_KUni_inv_eq
 -- name    : GlobalTheory.SeeSaw.KUni.inv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:26:41.526813+00:00
 -- url     : https://prove2.me/theorems/8069d301-19ba-523a-b37e-2065923077c9

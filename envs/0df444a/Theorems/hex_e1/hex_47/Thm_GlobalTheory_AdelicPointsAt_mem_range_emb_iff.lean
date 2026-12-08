@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_47.Thm_GlobalTheory_AdelicPointsAt_mem_range_emb_iff
 -- name    : GlobalTheory.AdelicPointsAt.mem_range_emb_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:19:19.930928+00:00
 -- url     : https://prove2.me/theorems/e147a970-0d38-531a-b895-0e4bf1b89319

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_7a.Thm_GlobalTheory_PoincareLower_fderiv_anti
 -- name    : GlobalTheory.PoincareLower.fderiv_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:39:30.559342+00:00
 -- url     : https://prove2.me/theorems/5c7a56b8-603b-5534-a7c7-7136665661bf

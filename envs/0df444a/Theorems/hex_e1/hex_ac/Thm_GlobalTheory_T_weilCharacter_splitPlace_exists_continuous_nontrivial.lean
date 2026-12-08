@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ac.Thm_GlobalTheory_T_weilCharacter_splitPlace_exists_continuous_nontrivial
 -- name    : GlobalTheory.T.weilCharacter_splitPlace_exists_continuous_nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:30:43.522223+00:00
 -- url     : https://prove2.me/theorems/e1acb145-9aa2-5ff3-8012-655dbb361f3e

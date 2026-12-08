@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_cb.Thm_PositivityTheory_Rg_Rsw_L_LCutLow_pch_rat
 -- name    : PositivityTheory.Rg.Rsw.L.LCutLow.pch_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:34:53.417704+00:00
 -- url     : https://prove2.me/theorems/7bcbb2b4-ef70-59c6-939d-9443b8fc5b22

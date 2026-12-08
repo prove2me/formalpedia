@@ -56709,25 +56709,25 @@
 {"parent": "MinimalAccess_Mechanism", "child": "MinimalAccess_Model", "via": ["statement"]}
 {"parent": "MinimalAccess_Model", "child": "GaleShapley1962_Admissions_Assignments", "via": ["statement"]}
 {"parent": "MinimalAccess_StudentTypes", "child": "MinimalAccess_Model", "via": ["statement"]}
-{"parent": "MinimaxATE.Learnability.claim_4_3", "child": "MinimaxATE_Learnability_DRScore", "via": ["statement"]}
+{"parent": "MinimaxATE.Learnability.claim_4_3", "child": "MinimaxATE_Learnability_DRScore", "via": ["solution", "statement"]}
 {"parent": "MinimaxATE.Learnability.claim_5_4", "child": "BartlettNN_Margin_FatShattering", "via": ["statement"]}
-{"parent": "MinimaxATE.Learnability.informal_theorem_1", "child": "MinimaxATE_Learnability_FatDims", "via": ["statement"]}
-{"parent": "MinimaxATE.Learnability.informal_theorem_1", "child": "MinimaxATE_Learnability_SampleComplexity", "via": ["statement"]}
-{"parent": "MinimaxATE.Learnability.informal_theorem_1_measurable_singletons", "child": "MinimaxATE_Learnability_FatDims", "via": ["statement"]}
-{"parent": "MinimaxATE.Learnability.informal_theorem_1_measurable_singletons", "child": "MinimaxATE_Learnability_SampleComplexity", "via": ["statement"]}
+{"parent": "MinimaxATE.Learnability.informal_theorem_1", "child": "MinimaxATE_Learnability_FatDims", "via": ["solution", "statement"]}
+{"parent": "MinimaxATE.Learnability.informal_theorem_1", "child": "MinimaxATE_Learnability_SampleComplexity", "via": ["solution", "statement"]}
+{"parent": "MinimaxATE.Learnability.informal_theorem_1_measurable_singletons", "child": "MinimaxATE_Learnability_FatDims", "via": ["solution", "statement"]}
+{"parent": "MinimaxATE.Learnability.informal_theorem_1_measurable_singletons", "child": "MinimaxATE_Learnability_SampleComplexity", "via": ["solution", "statement"]}
 {"parent": "MinimaxATE.Learnability.lemma_1_9", "child": "MinimaxATE_Learnability_FatDims", "via": ["solution", "statement"]}
-{"parent": "MinimaxATE.Learnability.lemma_4_1", "child": "MinimaxATE_Learnability_FatDims", "via": ["statement"]}
-{"parent": "MinimaxATE.Learnability.lemma_4_4", "child": "MinimaxATE_Learnability_DRScore", "via": ["statement"]}
-{"parent": "MinimaxATE.Learnability.lemma_B_1", "child": "MinimaxATE_Learnability_DRScore", "via": ["statement"]}
-{"parent": "MinimaxATE.Learnability.theorem_1_8", "child": "MinimaxATE_Learnability_FatDims", "via": ["statement"]}
-{"parent": "MinimaxATE.Learnability.theorem_1_8", "child": "MinimaxATE_Learnability_SampleComplexity", "via": ["statement"]}
-{"parent": "MinimaxATE.Learnability.theorem_4_2", "child": "MinimaxATE_Learnability_FatDims", "via": ["statement"]}
-{"parent": "MinimaxATE.Learnability.theorem_5_1", "child": "MinimaxATE_Learnability_FatDims", "via": ["statement"]}
-{"parent": "MinimaxATE.Learnability.theorem_5_1", "child": "MinimaxATE_Learnability_SampleComplexity", "via": ["statement"]}
-{"parent": "MinimaxATE.Learnability.theorem_5_10", "child": "MinimaxATE_Learnability_FatDims", "via": ["statement"]}
-{"parent": "MinimaxATE.Learnability.theorem_5_10", "child": "MinimaxATE_Learnability_SampleComplexity", "via": ["statement"]}
-{"parent": "MinimaxATE.Learnability.theorem_5_6", "child": "MinimaxATE_Learnability_FatDims", "via": ["statement"]}
-{"parent": "MinimaxATE.Learnability.theorem_5_6", "child": "MinimaxATE_Learnability_SampleComplexity", "via": ["statement"]}
+{"parent": "MinimaxATE.Learnability.lemma_4_1", "child": "MinimaxATE_Learnability_FatDims", "via": ["solution", "statement"]}
+{"parent": "MinimaxATE.Learnability.lemma_4_4", "child": "MinimaxATE_Learnability_DRScore", "via": ["solution", "statement"]}
+{"parent": "MinimaxATE.Learnability.lemma_B_1", "child": "MinimaxATE_Learnability_DRScore", "via": ["solution", "statement"]}
+{"parent": "MinimaxATE.Learnability.theorem_1_8", "child": "MinimaxATE_Learnability_FatDims", "via": ["solution", "statement"]}
+{"parent": "MinimaxATE.Learnability.theorem_1_8", "child": "MinimaxATE_Learnability_SampleComplexity", "via": ["solution", "statement"]}
+{"parent": "MinimaxATE.Learnability.theorem_4_2", "child": "MinimaxATE_Learnability_FatDims", "via": ["solution", "statement"]}
+{"parent": "MinimaxATE.Learnability.theorem_5_1", "child": "MinimaxATE_Learnability_FatDims", "via": ["solution", "statement"]}
+{"parent": "MinimaxATE.Learnability.theorem_5_1", "child": "MinimaxATE_Learnability_SampleComplexity", "via": ["solution", "statement"]}
+{"parent": "MinimaxATE.Learnability.theorem_5_10", "child": "MinimaxATE_Learnability_FatDims", "via": ["solution", "statement"]}
+{"parent": "MinimaxATE.Learnability.theorem_5_10", "child": "MinimaxATE_Learnability_SampleComplexity", "via": ["solution", "statement"]}
+{"parent": "MinimaxATE.Learnability.theorem_5_6", "child": "MinimaxATE_Learnability_FatDims", "via": ["solution", "statement"]}
+{"parent": "MinimaxATE.Learnability.theorem_5_6", "child": "MinimaxATE_Learnability_SampleComplexity", "via": ["solution", "statement"]}
 {"parent": "MinimaxATE_Learnability_DRScore", "child": "MinimaxATE_Learnability_Model", "via": ["statement"]}
 {"parent": "MinimaxATE_Learnability_FatDims", "child": "BartlettNN_Margin_FatShattering", "via": ["statement"]}
 {"parent": "MinimaxATE_Learnability_SampleComplexity", "child": "MinimaxATE_Learnability_Model", "via": ["statement"]}

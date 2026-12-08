@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_0e.Thm_GlobalTheory_FockEntire_cplxO_smulC
 -- name    : GlobalTheory.FockEntire.cplxO_smulC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:32:33.287752+00:00
 -- url     : https://prove2.me/theorems/4a0e0b9f-0e9b-5961-9ceb-b5345caed34f

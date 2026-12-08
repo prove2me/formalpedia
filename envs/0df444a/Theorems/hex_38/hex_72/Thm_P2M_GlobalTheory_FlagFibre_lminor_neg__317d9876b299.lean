@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_72.Thm_P2M_GlobalTheory_FlagFibre_lminor_neg__317d9876b299
 -- name    : P2M_GlobalTheory_FlagFibre_lminor_neg__317d9876b299
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:34:46.372488+00:00
 -- url     : https://prove2.me/theorems/38727060-a77a-5feb-bcac-a091e7ecdc84

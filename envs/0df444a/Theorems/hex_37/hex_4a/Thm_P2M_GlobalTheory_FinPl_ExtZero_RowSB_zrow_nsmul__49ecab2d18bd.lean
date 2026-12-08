@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_4a.Thm_P2M_GlobalTheory_FinPl_ExtZero_RowSB_zrow_nsmul__49ecab2d18bd
 -- name    : P2M_GlobalTheory_FinPl_ExtZero_RowSB_zrow_nsmul__49ecab2d18bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:31:34.182652+00:00
 -- url     : https://prove2.me/theorems/374a32a7-b332-5541-bd19-2df981b4d0e0

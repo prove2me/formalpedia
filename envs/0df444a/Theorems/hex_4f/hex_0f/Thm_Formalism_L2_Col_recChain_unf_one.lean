@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_0f.Thm_Formalism_L2_Col_recChain_unf_one
 -- name    : Formalism.L2.Col.recChain_unf_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:39:18.144171+00:00
 -- url     : https://prove2.me/theorems/4f0f4e92-6d00-58c4-8973-34f0099ad7c7

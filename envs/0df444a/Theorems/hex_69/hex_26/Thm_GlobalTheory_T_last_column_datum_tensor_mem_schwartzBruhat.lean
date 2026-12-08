@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_26.Thm_GlobalTheory_T_last_column_datum_tensor_mem_schwartzBruhat
 -- name    : GlobalTheory.T.last_column_datum_tensor_mem_schwartzBruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:40:30.650067+00:00
 -- url     : https://prove2.me/theorems/6926bd2a-900f-5638-a017-4e86d778a1e5

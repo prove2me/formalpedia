@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_fd.Thm_GlobalTheory_FlatTransLaw_up_eq_incX
 -- name    : GlobalTheory.FlatTransLaw.up_eq_incX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:58:14.883487+00:00
 -- url     : https://prove2.me/theorems/37fd2c13-d28c-5107-8d80-7474cee6715c

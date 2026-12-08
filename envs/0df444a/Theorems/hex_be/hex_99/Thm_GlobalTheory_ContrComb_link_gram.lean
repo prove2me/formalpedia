@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_99.Thm_GlobalTheory_ContrComb_link_gram
 -- name    : GlobalTheory.ContrComb.link_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:42:26.093726+00:00
 -- url     : https://prove2.me/theorems/be995e4f-7308-57ac-98ee-5a9598bc2454

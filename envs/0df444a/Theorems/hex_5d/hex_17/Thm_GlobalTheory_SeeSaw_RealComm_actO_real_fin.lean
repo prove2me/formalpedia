@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_17.Thm_GlobalTheory_SeeSaw_RealComm_actO_real_fin
 -- name    : GlobalTheory.SeeSaw.RealComm.actO_real_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:37:54.90249+00:00
 -- url     : https://prove2.me/theorems/5d176306-9ef3-5fb2-a564-ee28961a1bad

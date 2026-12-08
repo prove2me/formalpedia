@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ea.Thm_GlobalTheory_ContrModR_up_fromRows
 -- name    : GlobalTheory.ContrModR.up_fromRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:46:45.699483+00:00
 -- url     : https://prove2.me/theorems/64ea137d-2d98-53ac-8272-025cda62bd30

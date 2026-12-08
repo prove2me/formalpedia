@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_1e.Thm_GlobalTheory_LatChoiceSplit_exists_split_lattices
 -- name    : GlobalTheory.LatChoiceSplit.exists_split_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:28:37.52048+00:00
 -- url     : https://prove2.me/theorems/b91ed6ad-655a-5485-b59f-667fc95711ca

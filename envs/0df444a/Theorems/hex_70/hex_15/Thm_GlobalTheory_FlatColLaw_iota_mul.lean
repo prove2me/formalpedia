@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_15.Thm_GlobalTheory_FlatColLaw_iota_mul
 -- name    : GlobalTheory.FlatColLaw.iota_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:51:26.438482+00:00
 -- url     : https://prove2.me/theorems/70150759-b306-5c3c-88d1-86402d4b6c2a

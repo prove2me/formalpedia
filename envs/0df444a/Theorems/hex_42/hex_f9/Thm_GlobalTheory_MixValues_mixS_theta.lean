@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_f9.Thm_GlobalTheory_MixValues_mixS_theta
 -- name    : GlobalTheory.MixValues.mixS_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:42:37.229703+00:00
 -- url     : https://prove2.me/theorems/42f903dd-8a66-5a48-922b-21e053486cb6

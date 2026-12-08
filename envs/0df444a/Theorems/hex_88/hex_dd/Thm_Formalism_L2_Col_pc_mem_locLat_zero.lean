@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_dd.Thm_Formalism_L2_Col_pc_mem_locLat_zero
 -- name    : Formalism.L2.Col.pc_mem_locLat_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:28:49.141771+00:00
 -- url     : https://prove2.me/theorems/88dde220-08b4-5b94-bbe5-2d6fca890964

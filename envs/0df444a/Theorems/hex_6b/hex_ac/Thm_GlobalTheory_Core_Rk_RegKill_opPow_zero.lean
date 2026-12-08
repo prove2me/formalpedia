@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ac.Thm_GlobalTheory_Core_Rk_RegKill_opPow_zero
 -- name    : GlobalTheory.Core.Rk.RegKill.opPow_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:40:41.152321+00:00
 -- url     : https://prove2.me/theorems/6bac31a6-0200-5c5b-bb09-5d6d28063a00

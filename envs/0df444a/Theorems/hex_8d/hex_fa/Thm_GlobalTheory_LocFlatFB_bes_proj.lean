@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_fa.Thm_GlobalTheory_LocFlatFB_bes_proj
 -- name    : GlobalTheory.LocFlatFB.bes_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:22:15.34059+00:00
 -- url     : https://prove2.me/theorems/8dfa8de4-36ce-57cb-8d4f-9ac23aba34ce

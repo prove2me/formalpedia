@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_06.Thm_GlobalTheory_hasSum_finsupp_prod_pow_div_factorial_exp
 -- name    : GlobalTheory.hasSum_finsupp_prod_pow_div_factorial_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:42:38.595588+00:00
 -- url     : https://prove2.me/theorems/cd06dfcd-a41a-583c-ba1c-998cca035a70

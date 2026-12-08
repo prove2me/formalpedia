@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_10.Thm_GlobalTheory_T_splitLocalPlace_local_models_linear_subspace
 -- name    : GlobalTheory.T.splitLocalPlace_local_models_linear_subspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:42:45.510479+00:00
 -- url     : https://prove2.me/theorems/60103998-833b-5c98-a246-f9930bde7b41

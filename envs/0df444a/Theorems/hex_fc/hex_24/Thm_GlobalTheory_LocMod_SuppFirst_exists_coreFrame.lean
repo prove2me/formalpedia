@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_24.Thm_GlobalTheory_LocMod_SuppFirst_exists_coreFrame
 -- name    : GlobalTheory.LocMod.SuppFirst.exists_coreFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:22:12.462871+00:00
 -- url     : https://prove2.me/theorems/fc24b58f-fed4-5df4-b4fd-39d86fd01edd

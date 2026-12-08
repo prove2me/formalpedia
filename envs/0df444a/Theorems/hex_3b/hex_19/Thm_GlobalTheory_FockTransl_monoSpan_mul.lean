@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_19.Thm_GlobalTheory_FockTransl_monoSpan_mul
 -- name    : GlobalTheory.FockTransl.monoSpan_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:35:26.441403+00:00
 -- url     : https://prove2.me/theorems/3b19e338-e1bd-5676-ba3a-f8fd24ed8ce9

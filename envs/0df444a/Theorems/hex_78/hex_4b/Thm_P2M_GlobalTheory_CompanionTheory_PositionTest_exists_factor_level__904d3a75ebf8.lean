@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_4b.Thm_P2M_GlobalTheory_CompanionTheory_PositionTest_exists_factor_level__904d3a75ebf8
 -- name    : P2M_GlobalTheory_CompanionTheory_PositionTest_exists_factor_level__904d3a75ebf8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:40:33.024485+00:00
 -- url     : https://prove2.me/theorems/784b2b7f-ed6e-5160-a0c9-07a6d9ad9890

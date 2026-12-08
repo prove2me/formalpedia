@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ba.Thm_GlobalTheory_T_rationalMatrix_sandwich_mem_completed_ideal_latticeHom
 -- name    : GlobalTheory.T.rationalMatrix_sandwich_mem_completed_ideal_latticeHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:25:39.250245+00:00
 -- url     : https://prove2.me/theorems/83bacd58-34ba-5bfa-92b9-edfb0a00499d

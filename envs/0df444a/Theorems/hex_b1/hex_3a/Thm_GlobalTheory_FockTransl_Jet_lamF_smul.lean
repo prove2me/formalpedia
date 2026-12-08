@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_3a.Thm_GlobalTheory_FockTransl_Jet_lamF_smul
 -- name    : GlobalTheory.FockTransl.Jet.lamF_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:27:34.748918+00:00
 -- url     : https://prove2.me/theorems/b13a83f6-f2db-55e0-89af-27345650db3b

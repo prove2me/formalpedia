@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_ee.Thm_P2M_GlobalTheory_FinPl_ExtZero_RowSB_inDual_nsmul__dabec91e7c78
 -- name    : P2M_GlobalTheory_FinPl_ExtZero_RowSB_inDual_nsmul__dabec91e7c78
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:33:33.396067+00:00
 -- url     : https://prove2.me/theorems/41eec944-0bc4-5f0a-85e3-789a9cb0b86c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_42.Thm_GlobalTheory_SplitHalf_isCompact_half
 -- name    : GlobalTheory.SplitHalf.isCompact_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:10:19.069133+00:00
 -- url     : https://prove2.me/theorems/a542c212-2e59-5c87-a0ea-b3ed500ca7af

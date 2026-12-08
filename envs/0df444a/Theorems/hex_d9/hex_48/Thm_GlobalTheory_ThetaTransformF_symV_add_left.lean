@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_48.Thm_GlobalTheory_ThetaTransformF_symV_add_left
 -- name    : GlobalTheory.ThetaTransformF.symV_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:08:45.343055+00:00
 -- url     : https://prove2.me/theorems/d94843d1-b092-5cae-9184-14f66b78a97a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_55.Thm_Formalism_MainNotions_TestSideCounting_wspan_le_OpCl
 -- name    : Formalism.MainNotions.TestSideCounting.wspan_le_OpCl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:43:24.913319+00:00
 -- url     : https://prove2.me/theorems/a555f524-e83f-598c-ac54-9d2556966527

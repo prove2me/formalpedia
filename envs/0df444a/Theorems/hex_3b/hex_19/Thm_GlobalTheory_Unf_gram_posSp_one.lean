@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_19.Thm_GlobalTheory_Unf_gram_posSp_one
 -- name    : GlobalTheory.Unf.gram_posSp_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:31:46.219935+00:00
 -- url     : https://prove2.me/theorems/3b190910-9e0c-55d4-8c7e-286f99fdce66

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_af.Thm_GlobalTheory_T_uniformCauchySeqOn_heisenbergWord_sobolevCauchy
 -- name    : GlobalTheory.T.uniformCauchySeqOn_heisenbergWord_sobolevCauchy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:43:38.612237+00:00
 -- url     : https://prove2.me/theorems/46af2dde-4cf8-53ae-a571-b90ea8220562

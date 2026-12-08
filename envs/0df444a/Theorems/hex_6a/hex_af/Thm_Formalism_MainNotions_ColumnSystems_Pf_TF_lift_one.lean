@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_af.Thm_Formalism_MainNotions_ColumnSystems_Pf_TF_lift_one
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.TF.lift_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:43:13.661481+00:00
 -- url     : https://prove2.me/theorems/6aaf6278-7619-581e-a271-a3bdefa17dd6

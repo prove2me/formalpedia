@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_5b.Thm_Formalism_L2_Col_DecoF_mv_deco
 -- name    : Formalism.L2.Col.DecoF.mv_deco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:32:26.414456+00:00
 -- url     : https://prove2.me/theorems/c15bde60-a1ac-56d2-a062-4fdbfa77349d

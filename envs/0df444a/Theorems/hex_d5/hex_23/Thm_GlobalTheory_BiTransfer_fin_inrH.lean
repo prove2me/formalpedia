@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_23.Thm_GlobalTheory_BiTransfer_fin_inrH
 -- name    : GlobalTheory.BiTransfer.fin_inrH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:05:36.512095+00:00
 -- url     : https://prove2.me/theorems/d523a937-d453-5187-ae19-2f418a31f17f

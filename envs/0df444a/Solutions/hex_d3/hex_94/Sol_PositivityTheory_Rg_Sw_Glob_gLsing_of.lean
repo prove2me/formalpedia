@@ -1,0 +1,48 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.Sw.Glob.gLsing_of
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-08T02:18:25.899928+00:00
+-- url     : https://prove2.me/submissions/b6027c31-002f-48c1-a294-e9fdee3e6587
+
+import Definitions.hex_3e.hex_c7.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_LamSing
+import Definitions.hex_fd.hex_22.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_UnipotentBlockMulAdd
+import Definitions.hex_77.hex_ae.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_HermFourierZero
+import Definitions.hex_a8.hex_82.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_PlaceFacts
+import Definitions.hex_f3.hex_a1.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnipotentMapContinuousAdditiveStatement
+import Definitions.hex_d5.hex_86.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HermitianCharacterContinuousUnitStatement
+import Definitions.hex_5a.hex_8c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CoefficientDataExistsStatement
+import Definitions.hex_6c.hex_5f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BlockWeilActionThetaUnfolding
+import Definitions.hex_00.hex_c1.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_MixedModelHeisenbergPhaseEqCexpRealPoints
+import Definitions.hex_f0.hex_54.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsRealParOfIsCharAF
+import Definitions.hex_4a.hex_e4.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_LamTop
+import Theorems.hex_63.hex_9a.Thm_PositivityTheory_Rg_Sw_Glob_nbFacts
+import Theorems.hex_8e.hex_76.Thm_PositivityTheory_Rg_Sw_Glob_charFacts
+import Theorems.hex_6c.hex_46.Thm_PositivityTheory_Rg_Sw_Glob_splitTauP
+import Theorems.hex_48.hex_50.Thm_PositivityTheory_Rg_Sw_Glob_LamTopH_chiPer
+import Theorems.hex_e7.hex_5e.Thm_PositivityTheory_Rg_Sw_Glob_LamTopH_nbTauP
+import Theorems.hex_f9.hex_a5.Thm_GlobalTheory_T_coefficient_data_exists
+import Theorems.hex_c6.hex_f1.Thm_PositivityTheory_Rg_Sw_Glob_gLsing_core
+import Theorems.hex_9c.hex_95.Thm_PositivityTheory_Rg_Sw_Glob_hermCocompact
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped Matrix NNReal ENNReal ComplexConjugate TensorProduct
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.L2.Theta Formalism.L2.Pj Formalism.IndefR.Datum MeasureTheory
+open GlobalTheory.AutomorphicL2Unitary GlobalTheory.AdelicU GlobalTheory.Doubling GlobalTheory.Cont GlobalTheory.MixModel
+open GlobalTheory.IndefiniteRowSideFullHecke.ModerateGrowthSchwartz (schwartzA)
+open GlobalTheory.StdUnn PositivityTheory.GramSchwartzFunctions PositivityTheory.GramSchwartzFunctions.BC
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.Sw PositivityTheory.Rg.Sw.Glob
+open LamTopH
+namespace PositivityTheory.Rg.Sw.Glob
+theorem _root_.solution (hFZ : FourierZeroN) (hTS : TwoSided) (hD : DenseTau) : GLsing :=
+  gLsing_core hFZ hTS hD GlobalTheory.T.coefficient_data_exists nbFacts charFacts hermCocompact splitTauP nbTauP chiPer
+end PositivityTheory.Rg.Sw.Glob

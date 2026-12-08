@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_46.Thm_GlobalTheory_T_aux_statement_22
 -- name    : GlobalTheory.T.aux_statement_22
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:08:52.314532+00:00
 -- url     : https://prove2.me/theorems/5846ac9d-eb8d-5965-a28d-082f7081158f

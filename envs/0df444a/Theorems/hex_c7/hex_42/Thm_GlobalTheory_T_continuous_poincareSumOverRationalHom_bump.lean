@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_42.Thm_GlobalTheory_T_continuous_poincareSumOverRationalHom_bump
 -- name    : GlobalTheory.T.continuous_poincareSumOverRationalHom_bump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:56:28.067484+00:00
 -- url     : https://prove2.me/theorems/c74239af-e2b8-5c2f-8849-6725735dd82e

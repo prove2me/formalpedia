@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_2f.Thm_GlobalTheory_T_local_fourier_inversion_up_to_constant
 -- name    : GlobalTheory.T.local_fourier_inversion_up_to_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:44:02.827669+00:00
 -- url     : https://prove2.me/theorems/e72f49b9-6f10-5acc-b548-cc1ac83f6458

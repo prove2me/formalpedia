@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_44.Thm_GlobalTheory_SplitPairK_eps_mem
 -- name    : GlobalTheory.SplitPairK.eps_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:04:01.2269+00:00
 -- url     : https://prove2.me/theorems/4544edaa-502f-5f03-9048-0c660aa14363

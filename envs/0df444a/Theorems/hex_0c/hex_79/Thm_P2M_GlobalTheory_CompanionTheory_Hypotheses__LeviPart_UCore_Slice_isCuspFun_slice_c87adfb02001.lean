@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_79.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Slice_isCuspFun_slice_c87adfb02001
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Slice_isCuspFun_slice_c87adfb02001
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:40:05.172646+00:00
 -- url     : https://prove2.me/theorems/0c7924c5-7ff2-5af7-bd33-664531e21619

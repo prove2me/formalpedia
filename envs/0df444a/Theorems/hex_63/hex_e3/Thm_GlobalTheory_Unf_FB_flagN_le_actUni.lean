@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_e3.Thm_GlobalTheory_Unf_FB_flagN_le_actUni
 -- name    : GlobalTheory.Unf.FB.flagN_le_actUni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:11:34.643434+00:00
 -- url     : https://prove2.me/theorems/63e3c0ad-833f-58ec-b32d-f2bddb4086df

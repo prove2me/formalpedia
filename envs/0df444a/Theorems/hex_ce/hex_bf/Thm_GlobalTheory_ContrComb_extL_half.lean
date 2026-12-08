@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_bf.Thm_GlobalTheory_ContrComb_extL_half
 -- name    : GlobalTheory.ContrComb.extL_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:02:51.915645+00:00
 -- url     : https://prove2.me/theorems/cebff6af-94ba-5f79-9ee4-135c67aa9cc9

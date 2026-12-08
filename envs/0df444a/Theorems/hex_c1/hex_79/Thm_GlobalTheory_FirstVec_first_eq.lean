@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_79.Thm_GlobalTheory_FirstVec_first_eq
 -- name    : GlobalTheory.FirstVec.first_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:52:52.557784+00:00
 -- url     : https://prove2.me/theorems/c179835f-b6f6-5eb0-a678-41a2dd8f4f9d

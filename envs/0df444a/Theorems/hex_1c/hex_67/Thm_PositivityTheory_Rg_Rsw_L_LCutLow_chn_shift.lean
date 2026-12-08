@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_67.Thm_PositivityTheory_Rg_Rsw_L_LCutLow_chn_shift
 -- name    : PositivityTheory.Rg.Rsw.L.LCutLow.chn_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:35:06.630122+00:00
 -- url     : https://prove2.me/theorems/1c67c221-ed5a-537a-9523-eb9b870f6590

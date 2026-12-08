@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ff.Thm_GlobalTheory_SchwartzCoord_surjective_realCoord
 -- name    : GlobalTheory.SchwartzCoord.surjective_realCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:00:54.137123+00:00
 -- url     : https://prove2.me/theorems/90ff8a95-5e73-5c28-af00-e9ec8cf1ebbe

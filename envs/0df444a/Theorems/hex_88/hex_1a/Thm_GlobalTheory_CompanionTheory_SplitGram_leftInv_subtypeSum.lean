@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_1a.Thm_GlobalTheory_CompanionTheory_SplitGram_leftInv_subtypeSum
 -- name    : GlobalTheory.CompanionTheory.SplitGram.leftInv_subtypeSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:40:02.855361+00:00
 -- url     : https://prove2.me/theorems/881aeb0a-1241-5569-90d2-5c0d01e8483f

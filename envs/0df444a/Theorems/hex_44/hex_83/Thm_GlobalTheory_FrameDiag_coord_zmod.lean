@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_83.Thm_GlobalTheory_FrameDiag_coord_zmod
 -- name    : GlobalTheory.FrameDiag.coord_zmod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:03:34.840401+00:00
 -- url     : https://prove2.me/theorems/4483f271-2255-5420-917a-84cfc84b554e

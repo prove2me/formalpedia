@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_7e.Thm_GlobalTheory_FreeOnDomain_exists_conj_triangular
 -- name    : GlobalTheory.FreeOnDomain.exists_conj_triangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:09:22.716495+00:00
 -- url     : https://prove2.me/theorems/7b7ea2a6-ec48-523d-8959-bf8a2c77071d

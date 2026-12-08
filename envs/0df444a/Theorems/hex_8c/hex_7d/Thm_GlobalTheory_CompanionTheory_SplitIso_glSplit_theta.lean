@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_7d.Thm_GlobalTheory_CompanionTheory_SplitIso_glSplit_theta
 -- name    : GlobalTheory.CompanionTheory.SplitIso.glSplit_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:37:42.76249+00:00
 -- url     : https://prove2.me/theorems/8c7d904a-cbed-5987-9183-feabf3a2a366

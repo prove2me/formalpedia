@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_bd.Thm_GlobalTheory_ContrComb_heis_left
 -- name    : GlobalTheory.ContrComb.heis_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:03:07.318156+00:00
 -- url     : https://prove2.me/theorems/cbbd11e9-5623-5397-85f3-ebb944eee5da

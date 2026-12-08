@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_70.Thm_GlobalTheory_SeeSaw_Scale_isLatVac_smul
 -- name    : GlobalTheory.SeeSaw.Scale.isLatVac_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:55:29.137104+00:00
 -- url     : https://prove2.me/theorems/b170dca9-3ed2-5431-a837-ab8937db09d9

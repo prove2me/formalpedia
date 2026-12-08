@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_3c.Thm_GlobalTheory_T_integrable_conjMonomial_bargmann_gaussian
 -- name    : GlobalTheory.T.integrable_conjMonomial_bargmann_gaussian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:55:58.199004+00:00
 -- url     : https://prove2.me/theorems/9e3cdcee-235b-570d-8a3b-76ee035a3faf

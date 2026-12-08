@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_27.Thm_GlobalTheory_ThetaMap_heisO_apply_zero
 -- name    : GlobalTheory.ThetaMap.heisO_apply_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:24:21.448907+00:00
 -- url     : https://prove2.me/theorems/8a27c017-ce90-57eb-b5d2-85864df2e0fd

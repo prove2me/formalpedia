@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_71.Thm_GlobalTheory_LocFrame_exists_isBesFrame
 -- name    : GlobalTheory.LocFrame.exists_isBesFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T20:54:39.631815+00:00
 -- url     : https://prove2.me/theorems/ac71a884-7c95-5e83-bc6f-5ed9b601385f

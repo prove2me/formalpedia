@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_93.Thm_GlobalTheory_ThK_DescB_GenGrowth_growth_block
 -- name    : GlobalTheory.ThK.DescB.GenGrowth.growth_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:31:08.862471+00:00
 -- url     : https://prove2.me/theorems/329312c5-1db3-5471-876b-02394970039c

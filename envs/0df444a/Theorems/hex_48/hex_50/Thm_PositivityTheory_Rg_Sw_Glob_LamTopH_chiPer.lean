@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_50.Thm_PositivityTheory_Rg_Sw_Glob_LamTopH_chiPer
 -- name    : PositivityTheory.Rg.Sw.Glob.LamTopH.chiPer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:34:11.364515+00:00
 -- url     : https://prove2.me/theorems/4850c67b-6a9e-5f3a-baa9-7e45fcc385a2

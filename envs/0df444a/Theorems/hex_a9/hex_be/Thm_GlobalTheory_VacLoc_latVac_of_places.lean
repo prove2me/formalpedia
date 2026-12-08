@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_be.Thm_GlobalTheory_VacLoc_latVac_of_places
 -- name    : GlobalTheory.VacLoc.latVac_of_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:07:43.521584+00:00
 -- url     : https://prove2.me/theorems/a9be9e11-f73b-5420-9a3b-12dcadc3142a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_31.Thm_GlobalTheory_HCAlpha_chart_lapOp_pow
 -- name    : GlobalTheory.HCAlpha.chart_lapOp_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:55:16.353032+00:00
 -- url     : https://prove2.me/theorems/8c316a03-6000-519c-bc27-97a7d99ce612

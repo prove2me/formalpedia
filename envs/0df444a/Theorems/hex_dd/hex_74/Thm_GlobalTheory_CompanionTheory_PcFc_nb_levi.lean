@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_74.Thm_GlobalTheory_CompanionTheory_PcFc_nb_levi
 -- name    : GlobalTheory.CompanionTheory.PcFc.nb_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:04:40.653948+00:00
 -- url     : https://prove2.me/theorems/dd74df98-262f-5b72-959d-211bb5a9bd75

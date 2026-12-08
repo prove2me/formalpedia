@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_9e.Thm_P2M_GlobalTheory_SeeSawFold_theta_add__4fa6b3577612
 -- name    : P2M_GlobalTheory_SeeSawFold_theta_add__4fa6b3577612
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:31:25.083489+00:00
 -- url     : https://prove2.me/theorems/b39e2143-7bc4-5a04-bd91-1f540cbe2eef

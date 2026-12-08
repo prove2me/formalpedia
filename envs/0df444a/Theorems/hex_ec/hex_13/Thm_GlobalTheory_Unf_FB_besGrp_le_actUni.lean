@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_13.Thm_GlobalTheory_Unf_FB_besGrp_le_actUni
 -- name    : GlobalTheory.Unf.FB.besGrp_le_actUni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:11:31.662176+00:00
 -- url     : https://prove2.me/theorems/ec13bf69-5440-5646-8591-a92064c59570

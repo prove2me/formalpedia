@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_91.Thm_GlobalTheory_HeisTranslCR_heis_translate_cauchy_riemann
 -- name    : GlobalTheory.HeisTranslCR.heis_translate_cauchy_riemann
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:24:37.710745+00:00
 -- url     : https://prove2.me/theorems/9691794a-1a08-5a5f-bfe6-9ae860f241de

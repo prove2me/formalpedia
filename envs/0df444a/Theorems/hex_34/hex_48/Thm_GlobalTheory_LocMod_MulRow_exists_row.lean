@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_48.Thm_GlobalTheory_LocMod_MulRow_exists_row
 -- name    : GlobalTheory.LocMod.MulRow.exists_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:21:24.421541+00:00
 -- url     : https://prove2.me/theorems/34487d17-a112-5f34-a926-f296a324a6aa

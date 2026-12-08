@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d6.Thm_GlobalTheory_ConjEvalAut_conjMap_isAutFunSm_gen
 -- name    : GlobalTheory.ConjEvalAut.conjMap_isAutFunSm_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:53:37.223485+00:00
 -- url     : https://prove2.me/theorems/b3d6caae-ba3b-55d4-8766-4570651b0c83

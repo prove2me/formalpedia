@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_61.Thm_GlobalTheory_WeylBij_fourier_twice_arch
 -- name    : GlobalTheory.WeylBij.fourier_twice_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:08:25.237801+00:00
 -- url     : https://prove2.me/theorems/e4610a17-0659-56d1-b5f6-ea939e32fbf7

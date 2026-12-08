@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_e6.Thm_GlobalTheory_SliceLine_up_fromCols
 -- name    : GlobalTheory.SliceLine.up_fromCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:29:27.322817+00:00
 -- url     : https://prove2.me/theorems/50e694fe-0318-52b1-b42c-7f3b88f90fc2

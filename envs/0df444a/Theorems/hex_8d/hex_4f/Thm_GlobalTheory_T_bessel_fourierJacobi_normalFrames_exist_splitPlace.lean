@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_4f.Thm_GlobalTheory_T_bessel_fourierJacobi_normalFrames_exist_splitPlace
 -- name    : GlobalTheory.T.bessel_fourierJacobi_normalFrames_exist_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:25:57.183352+00:00
 -- url     : https://prove2.me/theorems/8d4fd74b-4ad3-56fd-a271-f12ea8cf61d4

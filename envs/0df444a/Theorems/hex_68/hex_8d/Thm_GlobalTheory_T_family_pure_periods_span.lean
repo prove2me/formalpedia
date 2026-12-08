@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_8d.Thm_GlobalTheory_T_family_pure_periods_span
 -- name    : GlobalTheory.T.family_pure_periods_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:10:39.202475+00:00
 -- url     : https://prove2.me/theorems/688d3b86-05a3-54c8-bfc0-6dbb70542d7a

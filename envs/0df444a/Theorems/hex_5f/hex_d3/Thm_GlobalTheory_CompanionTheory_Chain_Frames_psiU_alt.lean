@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_d3.Thm_GlobalTheory_CompanionTheory_Chain_Frames_psiU_alt
 -- name    : GlobalTheory.CompanionTheory.Chain.Frames.psiU_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:37:17.449002+00:00
 -- url     : https://prove2.me/theorems/5fd371d3-dc2d-5cd2-b96e-cac8c9d841cf

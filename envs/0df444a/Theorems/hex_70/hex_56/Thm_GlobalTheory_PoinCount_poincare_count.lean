@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_56.Thm_GlobalTheory_PoinCount_poincare_count
 -- name    : GlobalTheory.PoinCount.poincare_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:03:28.689496+00:00
 -- url     : https://prove2.me/theorems/7056b9cb-ebb0-53ff-b66f-d3f31bcbac0d

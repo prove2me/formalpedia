@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_68.Thm_GaloisQudits_Review_trace_properties
 -- name    : GaloisQudits.Review.trace_properties
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:45:46.507133+00:00
 -- url     : https://prove2.me/theorems/5f685f29-3f9d-507f-9afa-ccabb4b1d599

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_e0.Thm_PositivityTheory_Rg_Rsw_L_LResCore_kAt_le_kOff
 -- name    : PositivityTheory.Rg.Rsw.L.LResCore.kAt_le_kOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:05:17.630335+00:00
 -- url     : https://prove2.me/theorems/c0e05e80-6097-5b84-96d0-c7dd47ca2b1f

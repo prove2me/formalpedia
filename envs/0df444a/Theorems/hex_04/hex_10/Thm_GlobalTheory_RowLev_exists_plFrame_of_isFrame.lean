@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_10.Thm_GlobalTheory_RowLev_exists_plFrame_of_isFrame
 -- name    : GlobalTheory.RowLev.exists_plFrame_of_isFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:49:52.537322+00:00
 -- url     : https://prove2.me/theorems/0410d630-f66d-5dfe-a470-e279b422d49b

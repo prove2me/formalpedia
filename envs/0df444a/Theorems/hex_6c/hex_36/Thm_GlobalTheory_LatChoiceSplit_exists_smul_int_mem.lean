@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_36.Thm_GlobalTheory_LatChoiceSplit_exists_smul_int_mem
 -- name    : GlobalTheory.LatChoiceSplit.exists_smul_int_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:29:22.738391+00:00
 -- url     : https://prove2.me/theorems/6c368f95-d150-525f-a379-b812031cecce

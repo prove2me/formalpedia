@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_87.Thm_GlobalTheory_LocFrame_isBesFrame_of_scale
 -- name    : GlobalTheory.LocFrame.isBesFrame_of_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T20:54:25.93267+00:00
 -- url     : https://prove2.me/theorems/7587fbdf-1972-5dda-b39e-6309af7942ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_b9.Thm_GlobalTheory_CompanionTheory_CutOff_glue_cLoc_mem
 -- name    : GlobalTheory.CompanionTheory.CutOff.glue_cLoc_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:25:37.660245+00:00
 -- url     : https://prove2.me/theorems/9cb9d8cc-59a7-51eb-84a8-c74b1d45c311

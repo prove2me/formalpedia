@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_1c.Thm_GlobalTheory_FlatRow_xi_ne
 -- name    : GlobalTheory.FlatRow.xi_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:27:18.317766+00:00
 -- url     : https://prove2.me/theorems/fd1cab0c-559b-569f-868a-c8a0a322a218

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_7b.Thm_GlobalTheory_SWLagSame_keeps_iff_rows
 -- name    : GlobalTheory.SWLagSame.keeps_iff_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:12:26.997482+00:00
 -- url     : https://prove2.me/theorems/a87b8c9b-ae3c-53c4-bcd8-53f79fd4ba31

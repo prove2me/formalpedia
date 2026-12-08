@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_9b.Thm_GlobalTheory_BottomGrid_bottom
 -- name    : GlobalTheory.BottomGrid.bottom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:07:33.073476+00:00
 -- url     : https://prove2.me/theorems/789b0f17-58e9-5d3b-9564-9c2dcc16f7b6

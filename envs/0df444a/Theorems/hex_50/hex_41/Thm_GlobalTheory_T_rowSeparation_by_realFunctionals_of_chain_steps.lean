@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_41.Thm_GlobalTheory_T_rowSeparation_by_realFunctionals_of_chain_steps
 -- name    : GlobalTheory.T.rowSeparation_by_realFunctionals_of_chain_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:53:35.23327+00:00
 -- url     : https://prove2.me/theorems/50410c48-9d64-5553-880b-b7b4c6f68ba4

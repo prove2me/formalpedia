@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_cc.Thm_GlobalTheory_T_diagonalAdelic_entries_congr_one_of_ratios_at_place
 -- name    : GlobalTheory.T.diagonalAdelic_entries_congr_one_of_ratios_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:43:00.906763+00:00
 -- url     : https://prove2.me/theorems/90cc38fe-07f3-543c-8fdd-b8b39a846844

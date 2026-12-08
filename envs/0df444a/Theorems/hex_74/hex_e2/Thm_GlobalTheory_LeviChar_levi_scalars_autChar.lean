@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_e2.Thm_GlobalTheory_LeviChar_levi_scalars_autChar
 -- name    : GlobalTheory.LeviChar.levi_scalars_autChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:15:01.573678+00:00
 -- url     : https://prove2.me/theorems/74e2cb54-44dd-5cde-8c6f-5aaa95016942

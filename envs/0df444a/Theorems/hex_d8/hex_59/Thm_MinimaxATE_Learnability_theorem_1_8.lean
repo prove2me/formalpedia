@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_59.Thm_MinimaxATE_Learnability_theorem_1_8
 -- name    : MinimaxATE.Learnability.theorem_1_8
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T05:02:03.205228+00:00
 -- url     : https://prove2.me/theorems/d8599e64-8941-488e-be56-de68b3ffb1cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_cc.Thm_GlobalTheory_linearModel_fourier
 -- name    : GlobalTheory.linearModel_fourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:03:50.241477+00:00
 -- url     : https://prove2.me/theorems/2bcc9da5-fc02-59f5-90ad-4b57863834ba

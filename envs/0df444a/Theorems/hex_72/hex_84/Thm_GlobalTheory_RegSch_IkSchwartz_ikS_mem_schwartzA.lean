@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_84.Thm_GlobalTheory_RegSch_IkSchwartz_ikS_mem_schwartzA
 -- name    : GlobalTheory.RegSch.IkSchwartz.ikS_mem_schwartzA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:32:51.749938+00:00
 -- url     : https://prove2.me/theorems/728420d3-283c-5ca0-8d6f-c87569b8f2cc

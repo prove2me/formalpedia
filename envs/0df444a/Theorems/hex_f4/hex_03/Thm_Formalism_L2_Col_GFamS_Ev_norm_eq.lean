@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_03.Thm_Formalism_L2_Col_GFamS_Ev_norm_eq
 -- name    : Formalism.L2.Col.GFamS.Ev.norm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:26:14.437874+00:00
 -- url     : https://prove2.me/theorems/f4035964-edfc-57b0-90fe-bc9a709cb9fd

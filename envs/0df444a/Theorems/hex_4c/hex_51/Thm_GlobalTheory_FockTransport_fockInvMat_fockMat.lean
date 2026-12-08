@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_51.Thm_GlobalTheory_FockTransport_fockInvMat_fockMat
 -- name    : GlobalTheory.FockTransport.fockInvMat_fockMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:28:09.659037+00:00
 -- url     : https://prove2.me/theorems/4c51f42f-c1c1-5c01-89d1-b3707c687655

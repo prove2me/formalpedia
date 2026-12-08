@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ad.Thm_GlobalTheory_CompanionTheory_IwJac_StepIdx_phi_surjective
 -- name    : GlobalTheory.CompanionTheory.IwJac.StepIdx.phi_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:26:38.33631+00:00
 -- url     : https://prove2.me/theorems/18ad7cea-ebf9-58ac-92f0-58537afcd40e

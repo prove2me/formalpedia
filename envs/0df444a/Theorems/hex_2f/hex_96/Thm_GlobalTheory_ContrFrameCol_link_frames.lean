@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_96.Thm_GlobalTheory_ContrFrameCol_link_frames
 -- name    : GlobalTheory.ContrFrameCol.link_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:59:51.163558+00:00
 -- url     : https://prove2.me/theorems/2f96056c-7286-588d-8785-256c9ff0e4d4

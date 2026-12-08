@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_57.Thm_GlobalTheory_ThetaInj_theta_inj
 -- name    : GlobalTheory.ThetaInj.theta_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:07:07.73133+00:00
 -- url     : https://prove2.me/theorems/db5764fb-9d1e-5b26-88aa-30f3c9c4dddd

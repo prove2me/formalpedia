@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_6a.Thm_GlobalTheory_InertIwasawaUnram_main
 -- name    : GlobalTheory.InertIwasawaUnram.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:48:42.649689+00:00
 -- url     : https://prove2.me/theorems/606a4d10-6cfa-5ec1-a892-3fcf95201ee6

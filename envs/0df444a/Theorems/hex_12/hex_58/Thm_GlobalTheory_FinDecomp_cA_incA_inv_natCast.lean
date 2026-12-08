@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_58.Thm_GlobalTheory_FinDecomp_cA_incA_inv_natCast
 -- name    : GlobalTheory.FinDecomp.cA_incA_inv_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:34:16.717575+00:00
 -- url     : https://prove2.me/theorems/12581095-ace6-5587-ba48-884ebb796887

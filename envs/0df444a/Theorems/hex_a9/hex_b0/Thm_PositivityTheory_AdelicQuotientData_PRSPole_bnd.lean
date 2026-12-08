@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_b0.Thm_PositivityTheory_AdelicQuotientData_PRSPole_bnd
 -- name    : PositivityTheory.AdelicQuotientData.PRSPole.bnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:47:35.623782+00:00
 -- url     : https://prove2.me/theorems/a9b07e01-b7ca-5949-a9c0-3071e1ea7dd3

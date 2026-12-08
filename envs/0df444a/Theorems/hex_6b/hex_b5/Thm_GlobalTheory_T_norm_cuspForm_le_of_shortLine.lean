@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_b5.Thm_GlobalTheory_T_norm_cuspForm_le_of_shortLine
 -- name    : GlobalTheory.T.norm_cuspForm_le_of_shortLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:39:26.189382+00:00
 -- url     : https://prove2.me/theorems/6bb5148c-3d78-50f3-ba96-ea5babea2de1

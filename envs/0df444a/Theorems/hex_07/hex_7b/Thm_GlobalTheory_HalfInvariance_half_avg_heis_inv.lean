@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_7b.Thm_GlobalTheory_HalfInvariance_half_avg_heis_inv
 -- name    : GlobalTheory.HalfInvariance.half_avg_heis_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:23:24.332572+00:00
 -- url     : https://prove2.me/theorems/077b1f23-13dc-5bf1-b1a4-88576f7e6c1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_77.Thm_HybridXorLift_theorem_5_3
 -- name    : HybridXorLift.theorem_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-08T12:19:13.358191+00:00
 -- url     : https://prove2.me/theorems/1a777b53-cc82-442f-85e3-85c8feab0f5f

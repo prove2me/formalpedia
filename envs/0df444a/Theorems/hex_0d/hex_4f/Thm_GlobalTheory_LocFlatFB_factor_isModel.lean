@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_4f.Thm_GlobalTheory_LocFlatFB_factor_isModel
 -- name    : GlobalTheory.LocFlatFB.factor_isModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:22:12.51648+00:00
 -- url     : https://prove2.me/theorems/0d4f4ba3-27ea-5992-9804-cecc931708a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_c5.Thm_GlobalTheory_FockRealNeg_om_pureTensorO_neg
 -- name    : GlobalTheory.FockRealNeg.om_pureTensorO_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:02:40.447772+00:00
 -- url     : https://prove2.me/theorems/70c5e96c-36b6-55b5-a76a-965ac4753f89

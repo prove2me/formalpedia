@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_a4.Thm_GlobalTheory_ThK_CuspTransfer_Smooth_isRealLine_image
 -- name    : GlobalTheory.ThK.CuspTransfer.Smooth.isRealLine_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:32:10.792834+00:00
 -- url     : https://prove2.me/theorems/08a447bb-8b00-5b73-a7f3-bc8418b38b86

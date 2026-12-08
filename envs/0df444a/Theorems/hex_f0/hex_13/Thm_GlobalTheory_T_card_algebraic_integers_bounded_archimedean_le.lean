@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_13.Thm_GlobalTheory_T_card_algebraic_integers_bounded_archimedean_le
 -- name    : GlobalTheory.T.card_algebraic_integers_bounded_archimedean_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:42:26.925951+00:00
 -- url     : https://prove2.me/theorems/f013de24-a603-59be-8a54-1c7d5af2a4e1

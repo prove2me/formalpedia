@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_3f.Thm_GlobalTheory_SplitRes_projE_adeleEquiv
 -- name    : GlobalTheory.SplitRes.projE_adeleEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:09:11.627815+00:00
 -- url     : https://prove2.me/theorems/b53f87e0-9406-5218-89ba-8cc12500f435

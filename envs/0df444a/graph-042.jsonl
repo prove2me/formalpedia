@@ -23807,9 +23807,9 @@
 {"parent": "QuadExt.Main.corollary_5_2", "child": "QuadExt_Main_Pure", "via": ["statement"]}
 {"parent": "QuadExt.Main.corollary_5_2", "child": "QuadExt_Main_Sources", "via": ["statement"]}
 {"parent": "QuadExt.Main.corollary_5_2", "child": "SSNonExt_TV", "via": ["statement"]}
-{"parent": "QuadExt.Main.lemma_4_18", "child": "QuadExt_Main_Closeness", "via": ["statement"]}
-{"parent": "QuadExt.Main.lemma_4_18", "child": "QuadExt_Main_Sources", "via": ["statement"]}
-{"parent": "QuadExt.Main.lemma_4_18", "child": "SSNonExt_TV", "via": ["statement"]}
+{"parent": "QuadExt.Main.lemma_4_18", "child": "QuadExt_Main_Closeness", "via": ["solution", "statement"]}
+{"parent": "QuadExt.Main.lemma_4_18", "child": "QuadExt_Main_Sources", "via": ["solution", "statement"]}
+{"parent": "QuadExt.Main.lemma_4_18", "child": "SSNonExt_TV", "via": ["solution", "statement"]}
 {"parent": "QuadExt.Main.lemma_4_19", "child": "QuadExt_Main_Pure", "via": ["solution", "statement"]}
 {"parent": "QuadExt.Main.lemma_4_19", "child": "QuadExt_Main_Sources", "via": ["solution", "statement"]}
 {"parent": "QuadExt.Main.lemma_6_1", "child": "QuadExt_Main_Closeness", "via": ["statement"]}
@@ -23821,8 +23821,8 @@
 {"parent": "QuadExt.Main.lemma_7_3", "child": "QuadExt_Main_SeededExt", "via": ["statement"]}
 {"parent": "QuadExt.Main.lemma_7_3", "child": "QuadExt_Main_Sources", "via": ["statement"]}
 {"parent": "QuadExt.Main.lemma_7_3", "child": "SSNonExt_TV", "via": ["statement"]}
-{"parent": "QuadExt.Main.lemma_8_3", "child": "QuadExt_Main_RankCombiner", "via": ["statement"]}
-{"parent": "QuadExt.Main.lemma_8_3", "child": "QuadExt_Main_SeededExt", "via": ["statement"]}
+{"parent": "QuadExt.Main.lemma_8_3", "child": "QuadExt_Main_RankCombiner", "via": ["solution", "statement"]}
+{"parent": "QuadExt.Main.lemma_8_3", "child": "QuadExt_Main_SeededExt", "via": ["solution", "statement"]}
 {"parent": "QuadExt.Main.lemma_8_6", "child": "QuadExt_Main_RankCombiner", "via": ["statement"]}
 {"parent": "QuadExt.Main.lemma_9_2", "child": "QuadExt_Main_Closeness", "via": ["statement"]}
 {"parent": "QuadExt.Main.lemma_9_2", "child": "QuadExt_Main_Pure", "via": ["statement"]}

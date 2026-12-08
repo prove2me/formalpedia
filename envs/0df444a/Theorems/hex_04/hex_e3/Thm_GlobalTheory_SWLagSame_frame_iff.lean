@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e3.Thm_GlobalTheory_SWLagSame_frame_iff
 -- name    : GlobalTheory.SWLagSame.frame_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:12:31.66994+00:00
 -- url     : https://prove2.me/theorems/04e30a5f-483e-5ba3-a29b-73569084884e

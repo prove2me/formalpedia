@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_be.Thm_GlobalTheory_FinPl_Comm_suppAt_emb
 -- name    : GlobalTheory.FinPl.Comm.suppAt_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:35:29.517718+00:00
 -- url     : https://prove2.me/theorems/07be37bc-80d5-53ff-bb55-152c03de4e08

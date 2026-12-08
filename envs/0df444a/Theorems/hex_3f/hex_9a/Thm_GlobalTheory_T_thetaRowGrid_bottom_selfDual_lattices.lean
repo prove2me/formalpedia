@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_9a.Thm_GlobalTheory_T_thetaRowGrid_bottom_selfDual_lattices
 -- name    : GlobalTheory.T.thetaRowGrid_bottom_selfDual_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:43:48.063529+00:00
 -- url     : https://prove2.me/theorems/3f9a86d9-f5b9-569e-87d4-8aed696d4da6

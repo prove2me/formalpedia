@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_13.Thm_GlobalTheory_LocFlatFB_up_embR
 -- name    : GlobalTheory.LocFlatFB.up_embR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:22:49.312523+00:00
 -- url     : https://prove2.me/theorems/a413627a-ab11-54f9-bc1f-0f6c704df2f7

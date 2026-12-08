@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_31.Thm_GlobalTheory_KJInf_ValPol_sum_w_eq
 -- name    : GlobalTheory.KJInf.ValPol.sum_w_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:28:44.743858+00:00
 -- url     : https://prove2.me/theorems/7e316319-99e4-579e-9a8a-afd4d2888b59

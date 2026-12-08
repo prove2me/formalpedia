@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_7b.Thm_GlobalTheory_MiTop_exists_linear_isometry_colForm_rTrans_of_pin
 -- name    : GlobalTheory.MiTop.exists_linear_isometry_colForm_rTrans_of_pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:30:49.795265+00:00
 -- url     : https://prove2.me/theorems/797b1d0c-d6e4-55f8-abbc-7c5879daac0d

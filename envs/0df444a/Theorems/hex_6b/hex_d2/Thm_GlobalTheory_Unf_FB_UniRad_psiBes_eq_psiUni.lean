@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_d2.Thm_GlobalTheory_Unf_FB_UniRad_psiBes_eq_psiUni
 -- name    : GlobalTheory.Unf.FB.UniRad.psiBes_eq_psiUni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:16:30.925344+00:00
 -- url     : https://prove2.me/theorems/6bd2f7bf-aa80-5bb7-8df6-9e5b2c1e60d4

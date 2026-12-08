@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_86.Thm_GlobalTheory_AscFinInhab_bump_core
 -- name    : GlobalTheory.AscFinInhab.bump_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:59:12.198384+00:00
 -- url     : https://prove2.me/theorems/4c86fb8c-16a7-5dd1-be91-f576b35a8a19

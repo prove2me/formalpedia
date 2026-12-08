@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_0a.Thm_GlobalTheory_SympChange_hasOp_mul
 -- name    : GlobalTheory.SympChange.hasOp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:42:10.936981+00:00
 -- url     : https://prove2.me/theorems/4a0a4ed7-2f5c-5bea-b8a7-94f3dc63585b

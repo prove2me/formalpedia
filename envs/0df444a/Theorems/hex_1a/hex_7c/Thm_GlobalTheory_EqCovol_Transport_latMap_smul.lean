@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_7c.Thm_GlobalTheory_EqCovol_Transport_latMap_smul
 -- name    : GlobalTheory.EqCovol.Transport.latMap_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:10:26.209431+00:00
 -- url     : https://prove2.me/theorems/1a7c6c6f-fefb-5ce8-a798-4e8ead6059a5

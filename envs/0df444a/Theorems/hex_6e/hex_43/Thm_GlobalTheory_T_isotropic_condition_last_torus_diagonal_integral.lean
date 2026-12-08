@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_43.Thm_GlobalTheory_T_isotropic_condition_last_torus_diagonal_integral
 -- name    : GlobalTheory.T.isotropic_condition_last_torus_diagonal_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:42:25.242555+00:00
 -- url     : https://prove2.me/theorems/6e43492a-2396-5dd0-b004-43eeb840bf4e

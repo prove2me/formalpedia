@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_71.Thm_Formalism_L2_Col_DecoF_smul_deco
 -- name    : Formalism.L2.Col.DecoF.smul_deco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:33:33.570287+00:00
 -- url     : https://prove2.me/theorems/4b7136bc-5048-57ae-b007-3fb3f2fe37df

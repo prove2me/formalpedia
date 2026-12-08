@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_fb.Thm_GlobalTheory_SplitVac_eq_finIncl
 -- name    : GlobalTheory.SplitVac.eq_finIncl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:38:43.285708+00:00
 -- url     : https://prove2.me/theorems/1cfba512-800a-5420-b059-a12176b3a737

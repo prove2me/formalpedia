@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_27.Thm_GlobalTheory_T_skew_plane_stabilizer_action
 -- name    : GlobalTheory.T.skew_plane_stabilizer_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:54:04.660828+00:00
 -- url     : https://prove2.me/theorems/4427674d-766a-5492-9ab4-6237302b6564

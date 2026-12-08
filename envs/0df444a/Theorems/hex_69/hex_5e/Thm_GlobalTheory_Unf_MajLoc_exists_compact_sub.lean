@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_5e.Thm_GlobalTheory_Unf_MajLoc_exists_compact_sub
 -- name    : GlobalTheory.Unf.MajLoc.exists_compact_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:38:44.52334+00:00
 -- url     : https://prove2.me/theorems/695e52c1-d4a1-5deb-8ce0-833c9d67f8a0

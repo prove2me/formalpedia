@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_7f.Thm_GlobalTheory_Core_Rk_SW_Model_dbl_vacAt_inhabited
 -- name    : GlobalTheory.Core.Rk.SW.Model.dbl_vacAt_inhabited
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:30:53.174486+00:00
 -- url     : https://prove2.me/theorems/527fb666-a6f3-5fc8-b9ca-0da3ada3b398

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_bd.Thm_GlobalTheory_EigInert_satParam
 -- name    : GlobalTheory.EigInert.satParam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:42:19.009704+00:00
 -- url     : https://prove2.me/theorems/4ebda250-138b-5d19-9610-02f4ea87b3bf

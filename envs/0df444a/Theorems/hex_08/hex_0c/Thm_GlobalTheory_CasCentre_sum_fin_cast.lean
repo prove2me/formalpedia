@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_0c.Thm_GlobalTheory_CasCentre_sum_fin_cast
 -- name    : GlobalTheory.CasCentre.sum_fin_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:41:30.003984+00:00
 -- url     : https://prove2.me/theorems/080c12f7-6d17-56a5-b199-e197d575c152

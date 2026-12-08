@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_fb.Thm_GlobalTheory_SeeSaw_KerX_of_onFrames
 -- name    : GlobalTheory.SeeSaw.KerX.of_onFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:25:30.120218+00:00
 -- url     : https://prove2.me/theorems/9afb922d-082e-500f-a7ff-65ac065427e0

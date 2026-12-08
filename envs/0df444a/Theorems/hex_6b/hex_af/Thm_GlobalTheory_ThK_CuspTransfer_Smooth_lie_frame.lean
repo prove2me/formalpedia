@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_af.Thm_GlobalTheory_ThK_CuspTransfer_Smooth_lie_frame
 -- name    : GlobalTheory.ThK.CuspTransfer.Smooth.lie_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:32:47.593658+00:00
 -- url     : https://prove2.me/theorems/6bafc3db-f12c-5c70-b9dd-9a2cb2927b70

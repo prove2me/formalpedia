@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_fc.Thm_GlobalTheory_CompanionTheory_PiVec_admissible_coordinates_bounded_rise
 -- name    : GlobalTheory.CompanionTheory.PiVec.admissible_coordinates_bounded_rise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:40:50.341329+00:00
 -- url     : https://prove2.me/theorems/aefc9047-e7cf-5696-8c60-20ff3f062969

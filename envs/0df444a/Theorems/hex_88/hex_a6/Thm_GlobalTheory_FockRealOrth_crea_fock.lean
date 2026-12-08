@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_a6.Thm_GlobalTheory_FockRealOrth_crea_fock
 -- name    : GlobalTheory.FockRealOrth.crea_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:22:27.099274+00:00
 -- url     : https://prove2.me/theorems/88a6bf3c-915d-58cf-b8b2-4a9fb21d106b

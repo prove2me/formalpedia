@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_3d.Thm_GlobalTheory_T_partial_coefficient_sub
 -- name    : GlobalTheory.T.partial_coefficient_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:47:10.638613+00:00
 -- url     : https://prove2.me/theorems/d83df8c9-ce69-5e01-ac24-126410f7b058

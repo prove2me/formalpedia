@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_48.Thm_GlobalTheory_FlatRow_infPart_conj_e
 -- name    : GlobalTheory.FlatRow.infPart_conj_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:27:09.845259+00:00
 -- url     : https://prove2.me/theorems/8e48042e-27a2-5026-954a-e99ed513fcc1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_57.Thm_GlobalTheory_OrthSumLat_exists_selfDual_orthAt
 -- name    : GlobalTheory.OrthSumLat.exists_selfDual_orthAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:45:43.657632+00:00
 -- url     : https://prove2.me/theorems/0f57eb38-5107-5f22-95d9-e67eff834419

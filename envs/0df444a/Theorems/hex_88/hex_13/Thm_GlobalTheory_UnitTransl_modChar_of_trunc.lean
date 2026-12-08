@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_13.Thm_GlobalTheory_UnitTransl_modChar_of_trunc
 -- name    : GlobalTheory.UnitTransl.modChar_of_trunc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:08:42.505226+00:00
 -- url     : https://prove2.me/theorems/88135543-e1c0-5c45-a62c-c825f92008f9

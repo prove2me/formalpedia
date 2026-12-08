@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_3e.Thm_GlobalTheory_QuotZero_bes_haar_inv
 -- name    : GlobalTheory.QuotZero.bes_haar_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:05:52.328601+00:00
 -- url     : https://prove2.me/theorems/ea3e0b0a-cd4a-5b85-b572-874e468cc9f6

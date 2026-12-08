@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_00.Thm_GlobalTheory_AscFin_exists_bump_le
 -- name    : GlobalTheory.AscFin.exists_bump_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:58:52.768945+00:00
 -- url     : https://prove2.me/theorems/61004a65-41a1-559f-b3dd-8d5d24ccd07a

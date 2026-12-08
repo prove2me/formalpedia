@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_35.Thm_GlobalTheory_RawLift_finSumAt_of
 -- name    : GlobalTheory.RawLift.finSumAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:38:11.983239+00:00
 -- url     : https://prove2.me/theorems/d33525c3-82ad-50d4-8d6f-3b6000732fc1

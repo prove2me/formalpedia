@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_15.Thm_GlobalTheory_CompanionTheory_FinTestTw_factors_ne_zero
 -- name    : GlobalTheory.CompanionTheory.FinTestTw.factors_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:43:15.097846+00:00
 -- url     : https://prove2.me/theorems/c815eb41-9f0c-5be4-9f04-778d1727e3d5

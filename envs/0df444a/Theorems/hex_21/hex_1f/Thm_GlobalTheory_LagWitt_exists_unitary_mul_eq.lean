@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_1f.Thm_GlobalTheory_LagWitt_exists_unitary_mul_eq
 -- name    : GlobalTheory.LagWitt.exists_unitary_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:06:52.735918+00:00
 -- url     : https://prove2.me/theorems/211fa816-c94a-5039-aea4-e53058dbfbe1

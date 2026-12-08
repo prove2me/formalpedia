@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_d7.Thm_GlobalTheory_LocMod_GValProof_sliceCol_mem
 -- name    : GlobalTheory.LocMod.GValProof.sliceCol_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:22:18.78151+00:00
 -- url     : https://prove2.me/theorems/39d756e1-d473-5d2b-b832-68a9cca73805

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_a3.Thm_GlobalTheory_AvgMid_comb_mean
 -- name    : GlobalTheory.AvgMid.comb_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:01:14.323392+00:00
 -- url     : https://prove2.me/theorems/aba30c0f-01db-56ec-a09f-d07de1881f99

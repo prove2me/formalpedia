@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_98.Thm_GlobalTheory_StabLine_exists_stab_decomp
 -- name    : GlobalTheory.StabLine.exists_stab_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:39:02.175177+00:00
 -- url     : https://prove2.me/theorems/1f98936f-7f97-509f-b1a3-9a39a82793d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_fb.Thm_GlobalTheory_SplitLinUnram_absFin_idl
 -- name    : GlobalTheory.SplitLinUnram.absFin_idl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:34:39.051371+00:00
 -- url     : https://prove2.me/theorems/51fbbd72-ec6d-5f42-a788-cbf0c25a8ad3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_d7.Thm_GlobalTheory_FinPl_FrameLat_csec_mem_idAt
 -- name    : GlobalTheory.FinPl.FrameLat.csec_mem_idAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:36:11.693698+00:00
 -- url     : https://prove2.me/theorems/83d7d26f-22a5-5abd-8b81-2fa4cc0a76c3

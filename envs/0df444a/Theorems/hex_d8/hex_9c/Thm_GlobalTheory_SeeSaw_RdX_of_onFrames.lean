@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_9c.Thm_GlobalTheory_SeeSaw_RdX_of_onFrames
 -- name    : GlobalTheory.SeeSaw.RdX.of_onFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:25:30.155034+00:00
 -- url     : https://prove2.me/theorems/d89cf741-808d-5a0e-bcd0-cdb910bd5ffc

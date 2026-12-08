@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_a9.Thm_GlobalTheory_T_seesaw_identity_config_a_fourth
 -- name    : GlobalTheory.T.seesaw_identity_config_a_fourth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:42:49.407305+00:00
 -- url     : https://prove2.me/theorems/d8a9b884-b4ad-56ca-82d0-7d5f82375995

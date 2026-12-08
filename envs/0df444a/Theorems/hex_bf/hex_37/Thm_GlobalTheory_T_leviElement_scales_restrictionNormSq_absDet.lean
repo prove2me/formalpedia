@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_37.Thm_GlobalTheory_T_leviElement_scales_restrictionNormSq_absDet
 -- name    : GlobalTheory.T.leviElement_scales_restrictionNormSq_absDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T16:34:15.432134+00:00
 -- url     : https://prove2.me/theorems/bf370a73-c3a5-5348-930f-7167ba84ef16

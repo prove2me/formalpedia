@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_07.Thm_P2M_PositivityTheory_Rg_Rsw_L_LCutId_repr_map__4b372479a4cd
 -- name    : P2M_PositivityTheory_Rg_Rsw_L_LCutId_repr_map__4b372479a4cd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:40:18.852358+00:00
 -- url     : https://prove2.me/theorems/45077d8b-3947-5ba5-a318-906bd6abd90f

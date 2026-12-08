@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c8.Thm_GlobalTheory_ContrSmooth_LocSm_mul
 -- name    : GlobalTheory.ContrSmooth.LocSm.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:40:20.620872+00:00
 -- url     : https://prove2.me/theorems/12c89d0b-1ea7-59ff-8baf-c882f5f3a62e

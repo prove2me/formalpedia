@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_a0.Thm_PositivityTheory_Rg_BcB_F_Slots_pair_exists
 -- name    : PositivityTheory.Rg.BcB.F.Slots.pair_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:39:12.961487+00:00
 -- url     : https://prove2.me/theorems/f1a00856-3867-5e2a-8ecc-8f25fbc2a47d

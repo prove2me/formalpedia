@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_30.Thm_P2M_GlobalTheory_ConjCompl_intAf_mul__aa594d766902
 -- name    : P2M_GlobalTheory_ConjCompl_intAf_mul__aa594d766902
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:33:44.727587+00:00
 -- url     : https://prove2.me/theorems/3730542a-b1a9-5eb6-9c4b-d07ac54ea14f

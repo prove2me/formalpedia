@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_5a.Thm_GlobalTheory_LocMod_StepVec_omegaG_eq_prod
 -- name    : GlobalTheory.LocMod.StepVec.omegaG_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:09:57.681883+00:00
 -- url     : https://prove2.me/theorems/de5a8e7c-f76a-5e55-8d51-1ef9de93c5c2

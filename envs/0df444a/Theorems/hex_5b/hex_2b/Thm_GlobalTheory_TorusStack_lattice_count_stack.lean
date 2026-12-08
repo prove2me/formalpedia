@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_2b.Thm_GlobalTheory_TorusStack_lattice_count_stack
 -- name    : GlobalTheory.TorusStack.lattice_count_stack
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:32:41.878954+00:00
 -- url     : https://prove2.me/theorems/5b2b962a-3e6d-573f-bfeb-e76f39f3c34c

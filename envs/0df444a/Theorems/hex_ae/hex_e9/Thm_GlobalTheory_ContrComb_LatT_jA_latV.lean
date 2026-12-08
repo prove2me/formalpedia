@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_e9.Thm_GlobalTheory_ContrComb_LatT_jA_latV
 -- name    : GlobalTheory.ContrComb.LatT.jA_latV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:39:02.096062+00:00
 -- url     : https://prove2.me/theorems/aee96050-9489-5883-8a8f-0acc716fc1c0

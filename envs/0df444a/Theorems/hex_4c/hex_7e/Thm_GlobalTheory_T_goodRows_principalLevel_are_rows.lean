@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_7e.Thm_GlobalTheory_T_goodRows_principalLevel_are_rows
 -- name    : GlobalTheory.T.goodRows_principalLevel_are_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:52:26.435616+00:00
 -- url     : https://prove2.me/theorems/4c7e3a03-26c7-5379-8e67-d5ad278b092a

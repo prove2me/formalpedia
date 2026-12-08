@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_b8.Thm_GlobalTheory_T_doubled_theta_series_law_and_level
 -- name    : GlobalTheory.T.doubled_theta_series_law_and_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:33:34.81868+00:00
 -- url     : https://prove2.me/theorems/76b8bce7-7314-5682-a1a6-ce755b09b95e

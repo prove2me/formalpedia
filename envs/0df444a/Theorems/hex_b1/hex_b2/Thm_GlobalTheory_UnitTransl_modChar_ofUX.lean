@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_b2.Thm_GlobalTheory_UnitTransl_modChar_ofUX
 -- name    : GlobalTheory.UnitTransl.modChar_ofUX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:08:45.614053+00:00
 -- url     : https://prove2.me/theorems/b1b226e6-0fd9-5058-b3a8-b4f2de6cc61b

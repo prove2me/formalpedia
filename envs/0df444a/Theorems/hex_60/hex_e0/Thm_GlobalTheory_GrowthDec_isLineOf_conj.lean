@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_e0.Thm_GlobalTheory_GrowthDec_isLineOf_conj
 -- name    : GlobalTheory.GrowthDec.isLineOf_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:39:50.065347+00:00
 -- url     : https://prove2.me/theorems/60e0d293-2f67-56a0-bb2a-111989dcdd7c

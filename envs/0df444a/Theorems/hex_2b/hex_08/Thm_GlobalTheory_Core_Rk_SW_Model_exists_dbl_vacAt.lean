@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_08.Thm_GlobalTheory_Core_Rk_SW_Model_exists_dbl_vacAt
 -- name    : GlobalTheory.Core.Rk.SW.Model.exists_dbl_vacAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:33:27.681642+00:00
 -- url     : https://prove2.me/theorems/2b0874d6-3aa4-5c91-b880-3a513ac64d76

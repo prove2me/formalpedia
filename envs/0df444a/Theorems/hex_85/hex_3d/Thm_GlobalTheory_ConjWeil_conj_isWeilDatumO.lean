@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_3d.Thm_GlobalTheory_ConjWeil_conj_isWeilDatumO
 -- name    : GlobalTheory.ConjWeil.conj_isWeilDatumO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:01:05.978229+00:00
 -- url     : https://prove2.me/theorems/853d2ac6-16e4-5db6-bb53-0f4f011123e2

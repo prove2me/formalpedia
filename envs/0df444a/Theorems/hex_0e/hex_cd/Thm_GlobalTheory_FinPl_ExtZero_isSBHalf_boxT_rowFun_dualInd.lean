@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_cd.Thm_GlobalTheory_FinPl_ExtZero_isSBHalf_boxT_rowFun_dualInd
 -- name    : GlobalTheory.FinPl.ExtZero.isSBHalf_boxT_rowFun_dualInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:34:09.800099+00:00
 -- url     : https://prove2.me/theorems/0ecd8581-3788-521d-ae1d-ffa7afe556b2

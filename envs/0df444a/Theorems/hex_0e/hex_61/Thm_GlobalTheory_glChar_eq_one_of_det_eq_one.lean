@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_61.Thm_GlobalTheory_glChar_eq_one_of_det_eq_one
 -- name    : GlobalTheory.glChar_eq_one_of_det_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:24:35.734152+00:00
 -- url     : https://prove2.me/theorems/0e61ee12-dcfc-5069-8d01-caf9cfdd1c34

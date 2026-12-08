@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_61.Thm_MinimaxATE_Learnability_informal_theorem_1
 -- name    : MinimaxATE.Learnability.informal_theorem_1
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T05:01:57.23224+00:00
 -- url     : https://prove2.me/theorems/696181a0-3c60-4846-9628-f600bdc3aca0

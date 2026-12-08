@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_58.Thm_GlobalTheory_T_exists_admitted_diagonal_integral_linearForm
 -- name    : GlobalTheory.T.exists_admitted_diagonal_integral_linearForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:10:21.907397+00:00
 -- url     : https://prove2.me/theorems/cd58c58f-3b16-5437-b8b7-4a41b0ee45ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_a4.Thm_GlobalTheory_PoinAut_coefR_le_majorant
 -- name    : GlobalTheory.PoinAut.coefR_le_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:59:19.254641+00:00
 -- url     : https://prove2.me/theorems/c2a4365e-dd5a-506d-b58a-e4191af1f56f

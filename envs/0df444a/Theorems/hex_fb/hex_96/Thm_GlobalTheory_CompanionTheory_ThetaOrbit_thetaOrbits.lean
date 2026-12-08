@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_96.Thm_GlobalTheory_CompanionTheory_ThetaOrbit_thetaOrbits
 -- name    : GlobalTheory.CompanionTheory.ThetaOrbit.thetaOrbits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:08:18.946936+00:00
 -- url     : https://prove2.me/theorems/fb964b9d-fa85-5d2f-9c87-182919f3d489

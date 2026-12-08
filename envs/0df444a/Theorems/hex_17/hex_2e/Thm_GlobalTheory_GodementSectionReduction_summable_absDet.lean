@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_2e.Thm_GlobalTheory_GodementSectionReduction_summable_absDet
 -- name    : GlobalTheory.GodementSectionReduction.summable_absDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T20:58:00.956736+00:00
 -- url     : https://prove2.me/theorems/172e8bad-dd6d-5b4a-8f79-861bd11f0408

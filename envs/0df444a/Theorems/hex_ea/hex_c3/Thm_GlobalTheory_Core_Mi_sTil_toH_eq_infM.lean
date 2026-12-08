@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_c3.Thm_GlobalTheory_Core_Mi_sTil_toH_eq_infM
 -- name    : GlobalTheory.Core.Mi.sTil_toH_eq_infM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:09:04.893148+00:00
 -- url     : https://prove2.me/theorems/eac382c1-0f41-5471-ac4e-48418116bb78

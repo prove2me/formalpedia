@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_35.Thm_PositivityTheory_AdelicQuotientData_rspole_of
 -- name    : PositivityTheory.AdelicQuotientData.rspole_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:48:10.55014+00:00
 -- url     : https://prove2.me/theorems/8d35375e-095f-5c1c-a9e3-d5c7c27b0308

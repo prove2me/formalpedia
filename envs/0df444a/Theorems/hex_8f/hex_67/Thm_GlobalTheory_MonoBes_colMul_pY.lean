@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_67.Thm_GlobalTheory_MonoBes_colMul_pY
 -- name    : GlobalTheory.MonoBes.colMul_pY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:23:20.88148+00:00
 -- url     : https://prove2.me/theorems/8f670006-6e2b-586e-88ea-2cc515d52ad3

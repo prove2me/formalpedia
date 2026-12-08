@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_3d.Thm_Formalism_MainNotions_TestSideCounting_wspan_op
 -- name    : Formalism.MainNotions.TestSideCounting.wspan_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:42:31.687933+00:00
 -- url     : https://prove2.me/theorems/0b3de788-4e4b-5ee0-bd31-46b9a556326f

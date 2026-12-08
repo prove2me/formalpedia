@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_cb.Thm_UpperTheory_Lit_Rallis_ThetaDens_sm_of_tendstoUniformly_words
 -- name    : UpperTheory.Lit.Rallis.ThetaDens.sm_of_tendstoUniformly_words
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:49:53.77702+00:00
 -- url     : https://prove2.me/theorems/4fcb77b0-29a2-5104-9448-9f2678c11d4f

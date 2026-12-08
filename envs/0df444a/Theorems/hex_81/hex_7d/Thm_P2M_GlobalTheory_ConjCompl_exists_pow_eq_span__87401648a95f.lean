@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_7d.Thm_P2M_GlobalTheory_ConjCompl_exists_pow_eq_span__87401648a95f
 -- name    : P2M_GlobalTheory_ConjCompl_exists_pow_eq_span__87401648a95f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:34:17.14249+00:00
 -- url     : https://prove2.me/theorems/817d7ceb-2ff3-561a-a9b9-77986d86efb0

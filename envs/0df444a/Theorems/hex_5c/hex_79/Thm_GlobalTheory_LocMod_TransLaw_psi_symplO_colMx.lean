@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_79.Thm_GlobalTheory_LocMod_TransLaw_psi_symplO_colMx
 -- name    : GlobalTheory.LocMod.TransLaw.psi_symplO_colMx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:55:51.273393+00:00
 -- url     : https://prove2.me/theorems/5c799d96-f24b-5f39-af55-b04720a5aeaa

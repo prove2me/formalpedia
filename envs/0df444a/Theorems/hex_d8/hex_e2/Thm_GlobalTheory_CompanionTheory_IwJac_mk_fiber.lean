@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_e2.Thm_GlobalTheory_CompanionTheory_IwJac_mk_fiber
 -- name    : GlobalTheory.CompanionTheory.IwJac.mk_fiber
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:44:56.463482+00:00
 -- url     : https://prove2.me/theorems/d8e21e23-da8a-5a4e-abbd-7a546e17ea96

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_4c.Thm_Helfgott_integrable_expSum_sq_mul_etaStar_book
 -- name    : Helfgott.integrable_expSum_sq_mul_etaStar_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-07T15:42:33.976283+00:00
 -- url     : https://prove2.me/theorems/3f4c2e2c-2272-5c94-b0d3-1ed6c3a01709

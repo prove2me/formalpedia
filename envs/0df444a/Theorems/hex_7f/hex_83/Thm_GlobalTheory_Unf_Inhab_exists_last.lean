@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_83.Thm_GlobalTheory_Unf_Inhab_exists_last
 -- name    : GlobalTheory.Unf.Inhab.exists_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T20:55:00.432484+00:00
 -- url     : https://prove2.me/theorems/7f83cefe-3307-57d0-a6e4-55441dd8b66c

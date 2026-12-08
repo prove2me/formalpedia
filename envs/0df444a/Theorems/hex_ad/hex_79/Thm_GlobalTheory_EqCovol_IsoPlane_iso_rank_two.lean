@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_79.Thm_GlobalTheory_EqCovol_IsoPlane_iso_rank_two
 -- name    : GlobalTheory.EqCovol.IsoPlane.iso_rank_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:52:51.785478+00:00
 -- url     : https://prove2.me/theorems/ad790ac3-ec0f-562d-ac9e-a96b3e2794ba

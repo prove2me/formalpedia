@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_05.Thm_GlobalTheory_SeeSaw_ClsDat_Is_toK
 -- name    : GlobalTheory.SeeSaw.ClsDat.Is.toK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:25:29.052592+00:00
 -- url     : https://prove2.me/theorems/600549ca-0209-5045-996a-e1593d547edd

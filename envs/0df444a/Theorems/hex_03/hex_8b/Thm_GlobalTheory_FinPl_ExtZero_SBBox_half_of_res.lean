@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_8b.Thm_GlobalTheory_FinPl_ExtZero_SBBox_half_of_res
 -- name    : GlobalTheory.FinPl.ExtZero.SBBox.half_of_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:32:44.607816+00:00
 -- url     : https://prove2.me/theorems/038bc7e9-3eef-555f-b28d-0325f73955f3

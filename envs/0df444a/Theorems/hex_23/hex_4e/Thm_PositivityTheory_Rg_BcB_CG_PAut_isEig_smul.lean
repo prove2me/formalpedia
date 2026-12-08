@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_4e.Thm_PositivityTheory_Rg_BcB_CG_PAut_isEig_smul
 -- name    : PositivityTheory.Rg.BcB.CG.PAut.isEig_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:48:59.409051+00:00
 -- url     : https://prove2.me/theorems/234e7a09-f744-5330-a574-9e3f8fd3ccbb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_bc.Thm_GlobalTheory_T_thetaLatticeVacuum_of_carriesLatticeCompletions
 -- name    : GlobalTheory.T.thetaLatticeVacuum_of_carriesLatticeCompletions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:01:14.19414+00:00
 -- url     : https://prove2.me/theorems/01bccef6-35eb-51c1-870a-c9cfc58e9397

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_89.Thm_Formalism_L2_Col_DecoF_mv_smul
 -- name    : Formalism.L2.Col.DecoF.mv_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:32:48.273988+00:00
 -- url     : https://prove2.me/theorems/2689904f-a05f-5b46-afeb-8ad12a5f065e

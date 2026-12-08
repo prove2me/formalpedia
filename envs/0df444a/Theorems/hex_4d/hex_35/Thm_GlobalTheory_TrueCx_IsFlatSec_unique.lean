@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_35.Thm_GlobalTheory_TrueCx_IsFlatSec_unique
 -- name    : GlobalTheory.TrueCx.IsFlatSec.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:07:57.96949+00:00
 -- url     : https://prove2.me/theorems/4d35d226-2b66-5671-8e38-3adea7b35d14

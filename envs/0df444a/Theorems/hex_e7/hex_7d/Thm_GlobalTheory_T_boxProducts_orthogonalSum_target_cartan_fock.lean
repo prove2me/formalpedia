@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_7d.Thm_GlobalTheory_T_boxProducts_orthogonalSum_target_cartan_fock
 -- name    : GlobalTheory.T.boxProducts_orthogonalSum_target_cartan_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:18:37.283479+00:00
 -- url     : https://prove2.me/theorems/e77d5f68-71aa-5c35-8b42-1bc8b883bf5c

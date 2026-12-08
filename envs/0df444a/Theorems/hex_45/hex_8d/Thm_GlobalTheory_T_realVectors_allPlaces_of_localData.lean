@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_8d.Thm_GlobalTheory_T_realVectors_allPlaces_of_localData
 -- name    : GlobalTheory.T.realVectors_allPlaces_of_localData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:13:56.623654+00:00
 -- url     : https://prove2.me/theorems/458d2d85-ba47-5973-8ebe-4d7a67a34265

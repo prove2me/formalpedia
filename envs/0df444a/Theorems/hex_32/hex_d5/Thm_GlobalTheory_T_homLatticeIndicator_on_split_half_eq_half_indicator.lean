@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_d5.Thm_GlobalTheory_T_homLatticeIndicator_on_split_half_eq_half_indicator
 -- name    : GlobalTheory.T.homLatticeIndicator_on_split_half_eq_half_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:07:09.103714+00:00
 -- url     : https://prove2.me/theorems/32d5d48f-39de-50fe-93b3-ef1685572cb4

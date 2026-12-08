@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_12.Thm_PositivityTheory_Rg_Rsw_L_LCutId_block_matrix_map_ringHom
 -- name    : PositivityTheory.Rg.Rsw.L.LCutId.block_matrix_map_ringHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:41:14.113563+00:00
 -- url     : https://prove2.me/theorems/19123e5f-fe12-5b2f-bf68-1cc30571bc90

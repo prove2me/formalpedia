@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_5d.Thm_GlobalTheory_Core_Rk_Aniso_thetaInt_translate
 -- name    : GlobalTheory.Core.Rk.Aniso.thetaInt_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:43:34.710563+00:00
 -- url     : https://prove2.me/theorems/825deaa4-811e-5457-87b7-f6d1ac516418

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_a0.Thm_GlobalTheory_HeckeSplitGen_FinF_mem_grpH_of_good
 -- name    : GlobalTheory.HeckeSplitGen.FinF.mem_grpH_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:00:18.778748+00:00
 -- url     : https://prove2.me/theorems/30a0efd7-8140-5c32-9241-dba9eeafe3ce

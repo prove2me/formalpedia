@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_38.Thm_GlobalTheory_BiComb_comb_resT_slice
 -- name    : GlobalTheory.BiComb.comb_resT_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:46:07.180694+00:00
 -- url     : https://prove2.me/theorems/cf381157-3110-570c-9d12-1c7be6b463bb

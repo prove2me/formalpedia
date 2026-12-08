@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_44.Thm_GlobalTheory_FlatBFLoc_ModelModul_q_zero_jacobi_frame_projection
 -- name    : GlobalTheory.FlatBFLoc.ModelModul.q_zero_jacobi_frame_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:21:37.887515+00:00
 -- url     : https://prove2.me/theorems/c544192b-9827-5252-b667-555569cccfba

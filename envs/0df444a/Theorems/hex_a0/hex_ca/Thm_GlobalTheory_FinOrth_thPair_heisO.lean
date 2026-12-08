@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_ca.Thm_GlobalTheory_FinOrth_thPair_heisO
 -- name    : GlobalTheory.FinOrth.thPair_heisO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:25:24.176566+00:00
 -- url     : https://prove2.me/theorems/a0ca0a1d-358c-520c-9c52-0ed4efb9eca4

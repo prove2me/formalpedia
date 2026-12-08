@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_85.Thm_GlobalTheory_TrueCx_domTor_domPt
 -- name    : GlobalTheory.TrueCx.domTor_domPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:11:49.732878+00:00
 -- url     : https://prove2.me/theorems/bd8506d7-73dd-51a4-8e93-3b1f82a437fc

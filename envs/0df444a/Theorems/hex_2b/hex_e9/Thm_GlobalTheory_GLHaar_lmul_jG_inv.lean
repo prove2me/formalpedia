@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_e9.Thm_GlobalTheory_GLHaar_lmul_jG_inv
 -- name    : GlobalTheory.GLHaar.lmul_jG_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:43:23.508586+00:00
 -- url     : https://prove2.me/theorems/2be9c2fe-10fc-5a0b-8157-a5205f828035

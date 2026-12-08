@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_a2.Thm_GlobalTheory_BlockTransporter_finite_blockTransporter
 -- name    : GlobalTheory.BlockTransporter.finite_blockTransporter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:50:31.800851+00:00
 -- url     : https://prove2.me/theorems/b1a2ad7f-3dc5-5a83-8d84-032506d34043

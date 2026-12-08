@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_aa.Thm_GlobalTheory_fixes_latV_of_mem_grpOff
 -- name    : GlobalTheory.fixes_latV_of_mem_grpOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:35:31.784885+00:00
 -- url     : https://prove2.me/theorems/afaac942-b813-57cc-9d92-1281bdeb5e40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_5e.Thm_PositivityTheory_PRW_GKD_expG_zero
 -- name    : PositivityTheory.PRW.GKD.expG_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:23:30.493565+00:00
 -- url     : https://prove2.me/theorems/e05ed5d3-a4dd-54d5-a9e8-67b8f1eae439

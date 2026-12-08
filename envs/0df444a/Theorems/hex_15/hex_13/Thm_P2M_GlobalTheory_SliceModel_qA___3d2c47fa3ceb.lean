@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_13.Thm_P2M_GlobalTheory_SliceModel_qA___3d2c47fa3ceb
 -- name    : P2M_GlobalTheory_SliceModel_qA___3d2c47fa3ceb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:21:30.653658+00:00
 -- url     : https://prove2.me/theorems/15130e0d-25d3-560d-a870-09e6f9627d85

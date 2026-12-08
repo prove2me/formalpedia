@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_50.Thm_GlobalTheory_CellInt_quotInt_finiteCells
 -- name    : GlobalTheory.CellInt.quotInt_finiteCells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:06:00.744489+00:00
 -- url     : https://prove2.me/theorems/f2504ef6-4959-5e03-812d-917e4b3cc782

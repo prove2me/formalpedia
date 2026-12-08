@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_9f.Thm_GlobalTheory_BiTransfer_levR_of_join
 -- name    : GlobalTheory.BiTransfer.levR_of_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:03:19.840529+00:00
 -- url     : https://prove2.me/theorems/ca9f1ae3-490d-50e7-970b-090657b18530

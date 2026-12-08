@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a0.Thm_GlobalTheory_LevelOffS_inK_mem_lev
 -- name    : GlobalTheory.LevelOffS.inK_mem_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:03:38.683857+00:00
 -- url     : https://prove2.me/theorems/1fa012f9-4240-592e-9abc-c7f06cd2cab4

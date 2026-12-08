@@ -50535,7 +50535,7 @@
 {"parent": "GlobalTheory.RiemannThetaModel.one_le_re_riemannTheta_I_smul_one", "child": "ReciprocityTheory_ThetaQuasiPeriods_Change", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RiemannThetaModel.riemannThetaTerm_eq_thetaTerm", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_ExistsEventuallyNormRiemannThetaTermLe", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RiemannThetaModel.riemannThetaTerm_eq_thetaTerm", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_NormSqRiemannThetaMulExpPeriodic", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RiemannThetaModel.riemannThetaTerm_eq_thetaTerm", "child": "GlobalTheory.riemannThetaTerm_eq_thetaTerm", "via": ["statement"]}
+{"parent": "GlobalTheory.RiemannThetaModel.riemannThetaTerm_eq_thetaTerm", "child": "GlobalTheory.riemannThetaTerm_eq_thetaTerm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RiemannThetaModel.riemannThetaTerm_eq_thetaTerm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsLieBasis", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RiemannThetaModel.riemannThetaTerm_eq_thetaTerm", "child": "ReciprocityTheory_ThetaQuasiPeriods_Change", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RiemannThetaModel.riemannTheta_eq_theta", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_ExistsEventuallyNormRiemannThetaTermLe", "via": ["solution", "statement"]}

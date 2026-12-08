@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_56.Thm_P2M_GlobalTheory_EqCovol_FullLevel_herm_smul_left___8831a4175004
 -- name    : P2M_GlobalTheory_EqCovol_FullLevel_herm_smul_left___8831a4175004
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:05:10.247614+00:00
 -- url     : https://prove2.me/theorems/6c560f08-6156-545a-8086-7a53f475b65e

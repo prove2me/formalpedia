@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_51.Thm_GlobalTheory_Core_SBesLevi_fix_cols
 -- name    : GlobalTheory.Core.SBesLevi.fix_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:42:16.830891+00:00
 -- url     : https://prove2.me/theorems/c051cbc7-49ee-5d0c-b40e-b7b3d1e0aaa8

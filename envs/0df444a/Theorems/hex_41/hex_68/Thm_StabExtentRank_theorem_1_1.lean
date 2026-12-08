@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_68.Thm_StabExtentRank_theorem_1_1
 -- name    : StabExtentRank.theorem_1_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:44:19.753576+00:00
 -- url     : https://prove2.me/theorems/41688f8a-2739-5347-b92c-6a851375a538

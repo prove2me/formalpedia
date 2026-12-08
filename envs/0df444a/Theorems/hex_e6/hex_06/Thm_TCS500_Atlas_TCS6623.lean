@@ -1,0 +1,67 @@
+-- Prove2me | Theorems.hex_e6.hex_06.Thm_TCS500_Atlas_TCS6623
+-- name    : TCS500.Atlas.TCS6623
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:44:36.654638+00:00
+-- url     : https://prove2.me/theorems/e6061b8c-15b3-53f4-88d7-844654a5579b
+-- title:
+--   Polynomial-sample worst-case trace reconstruction (TCS-6623)
+-- statement:
+--   For every fixed real deletion probability $\delta\in(0,1)$, do there exist constants $C_\delta>0$ and $a_\delta\in\mathbb N_{\ge1}$ such that
+--
+--   $$
+--   N_\delta(n)\le C_\delta n^{a_\delta}\qquad\text{for every }n\ge2?
+--   $$
+--
+--    Here $N_\delta(n)$, defined below, is the number of independent deletion traces needed to reconstruct every unknown $n$-bit string exactly with success probability at least $2/3$. Processing is unrestricted, and the length and deletion probability are known. Constants may depend on fixed $\delta$.
+--
+--   Observation space. Fix $n\in\mathbb N$ with $n\ge2$, and a real $\delta\in(0,1)$. An arbitrary fixed string $x=(x_1,\ldots,x_n)\in\{0,1\}^n$ is unknown. A deletion trace independently keeps each input bit with probability $p=1-\delta$ and concatenates the surviving bits in their original order. The output lies in the finite set
+--
+--
+--   $$
+--   \mathcal Y_n=\bigcup_{k=0}^{n}\{0,1\}^k,
+--   $$
+--
+--
+--   where $\{0,1\}^0$ consists of the empty string. The length of each received trace is observable. Its original retained indices and deletion mask are not supplied. There are no substitutions, insertions, reversals, cyclic shifts or alignment labels.
+--
+--   Trace law. For $y\in\{0,1\}^k$, let $e_x(y)$ be the number of increasing index tuples $1\le i_1<\cdots<i_k\le n$ with $x_{i_j}=y_j$ for all $j$. Define $e_x(\varnothing)=1$. The trace distribution is
+--
+--
+--   $$
+--   \mu_{x,\delta}(y)=e_x(y)(1-\delta)^k\delta^{n-k}.
+--   $$
+--
+--
+--   Different deletion masks producing the same observed string all contribute to this probability. For example, for $x=00$, the one-bit trace $0$ has probability $2(1-\delta)\delta$. All $m$ observations use independent masks on the same original $x$, so their joint distribution is $\mu_{x,\delta}^{\otimes m}$.
+--
+--   Estimators. A randomized estimator for fixed $n,\delta,m$ is a stochastic kernel $K$ assigning every observed tuple $\mathbf y\in\mathcal Y_n^m$ a probability distribution on $\{0,1\}^n$. Thus $K(\mathbf y,z)\ge0$ and $\sum_zK(\mathbf y,z)=1$. The kernel may depend on $n,\delta,m$, but not on the unknown string. It describes all permitted internal randomization; a deterministic estimator assigns probability one to a single output. Its success probability on $x$ is
+--
+--
+--   $$
+--   s_{x,\delta}(K)=\sum_{\mathbf y\in\mathcal Y_n^m}\left(\prod_{j=1}^{m}\mu_{x,\delta}(y_j)\right)K(\mathbf y,x).
+--   $$
+--
+--
+--   The output must equal the whole original string, with its original linear order. Small edit distance, a list containing the string, or recovery of only some coordinates does not count as success. There is no prior distribution on $x$; the success inequality must hold separately for every string.
+--
+--   Sample complexity. With $\mathbb N_0=\{0,1,2,\ldots\}$, set
+--
+--
+--   $$
+--   N_\delta(n)=\min\left\{m\in\mathbb N_0:\exists K\ \forall x\in\{0,1\}^n,\ s_{x,\delta}(K)\ge\frac23\right\}.
+--   $$
+--
+--
+--   For $m=0$, the observation tuple is empty and the product is one. The minimum is finite: a single trace has length $n$ with probability $(1-\delta)^n>0$, and any such trace equals $x$. Consequently the probability of receiving at least one complete trace tends to one with the number of independent samples. The cost is the fixed total number of traces, including empty or repeated traces, not their total bit length. Allowing a procedure to use at most $m$ traces gives the same convention by ignoring unused samples; a bound only on the expected number of observations is not the definition.
+--
+--   Information-theoretic scope. There is no limit on running time, storage, description length or processing between observations, and no computability or uniformity restriction on the kernel family. The real deletion probability is a known mathematical parameter, so no finite encoding or estimation of $\delta$ is required. These conventions make the question purely statistical. The input string has no codebook, sparsity, separation, random-generation or other promise. The asymptotic limit varies $n$ while keeping $\delta$ fixed; a simultaneous guarantee for $\delta$ depending on $n$, or uniform constants as $\delta$ approaches an endpoint, is not required.
+--
+--   Prove in Lean that for each fixed deletion probability the worst-case trace count for exact reconstruction at success probability $2/3$ is polynomial in the string length. A refutation requires one fixed deletion probability for which no polynomial bound suffices.
+-- source:
+--   TCS-6623, Polynomial-sample worst-case trace reconstruction, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6623. Zachary Chase New lower bounds for trace reconstruction, Annales de l’Institut Henri Poincaré, Probabilités et Statistiques 57(2), 627–643 (2021); full arXiv:1905.03031v2, 23 July 2020, §1 trace law and Theorem 1 checked; original preprint 2019 https://www.math.kent.edu/~zchase/tr_lower.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/Codes.lean (TCS500.Full.D.traceSamples).
+
+import Definitions.hex_72.hex_be.Def_TCS500_D_Foundations
+
+theorem TCS500.Atlas.TCS6623 :
+    TCS500.Full.D.traceSamples := by sorry

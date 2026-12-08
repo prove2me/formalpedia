@@ -47178,20 +47178,20 @@
 {"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "Development_AbelianVarietyTheory_BlockTheory_TorsionBlocks_RayContainment", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "Development_AbelianVarietyTheory_Counterexamples_HeightSurvey_ExistsNotIntegralLie", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ValuesAlgIffValuesUnitOfNe", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "P2M_GlobalTheory_TanMod_spMap_comp__ec2060aa7fa9", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "P2M_GlobalTheory_ClsVal_Cmp_spMap_comp__43316dde567d", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "P2M_GlobalTheory_Frames_NonzeroGenerates_spMap_comp__4a0bc5d1b73d", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "P2M_GlobalTheory_Frames_SecCalc_spMap_comp__7a01e427db9f", "via": ["statement"]}
+{"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "P2M_GlobalTheory_TanMod_spMap_comp__ec2060aa7fa9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "P2M_GlobalTheory_ClsVal_Cmp_spMap_comp__43316dde567d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "P2M_GlobalTheory_Frames_NonzeroGenerates_spMap_comp__4a0bc5d1b73d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "P2M_GlobalTheory_Frames_SecCalc_spMap_comp__7a01e427db9f", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "Development_AbelianVarietyTheory_Proofs_ToricGeometry_ExistsEquivOfSumEq", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "P2M_GlobalTheory_SecGlue_spMap_comp__8f671bc530ae", "via": ["statement"]}
+{"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "P2M_GlobalTheory_SecGlue_spMap_comp__8f671bc530ae", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ShortSpanUnitOfExactValues", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "GlobalTheory.ClsVal.Cmp.coe_incl", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "P2M_GlobalTheory_ThetaClosed_spMap_comp__cc2d372c5419", "via": ["statement"]}
+{"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "GlobalTheory.ClsVal.Cmp.coe_incl", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "P2M_GlobalTheory_ThetaClosed_spMap_comp__cc2d372c5419", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ThClassPinsRec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "Development_AbelianVarietyTheory_Counterexamples_LevelGroupExamples_AdmissibleSmulIffOfCoprime", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "GlobalTheory.ClsVal.Cmp.eq_incl", "via": ["statement"]}
+{"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "GlobalTheory.ClsVal.Cmp.eq_incl", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsCovPinNotIsXiDet", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "GlobalTheory.ClsVal.Cmp.overBase_of_ne", "via": ["statement"]}
+{"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "GlobalTheory.ClsVal.Cmp.overBase_of_ne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_LevelMapFiniteEtaleSurjectiveOfLaws", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoverPinCompare.coversExistOne_iff", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsDeltaDatumHigherLevel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.PhiQ_comp_of_red", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_XiAtPenultimateEqXiCpl1", "via": ["solution", "statement"]}
@@ -75047,7 +75047,7 @@
 {"parent": "GlobalTheory.LamT.exists_good_cmPt_at_frame", "child": "Development_AbelianVarietyTheory_Definitions_RegularCharts_BaseNorm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LamT.exists_good_cmPt_at_frame", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_NonvanishingNearMaximum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LamT.exists_good_cmPt_at_frame", "child": "Formalism_LocalToGlobal_ProjectiveLattices_L2DefiniteCuspForms", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LamT.exists_good_cmPt_at_frame", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["statement"]}
+{"parent": "GlobalTheory.LamT.exists_good_cmPt_at_frame", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LamT.exists_good_cmPt_at_frame", "child": "Development_AbelianVarietyTheory_Definitions_CMLattices_IntegralOf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LamT.exists_good_cmPt_at_frame", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_SabMapCancelAndCompOver", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LamT.exists_good_cmPt_at_frame", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_NonemptyUnitAt", "via": ["solution", "statement"]}
@@ -94088,39 +94088,39 @@
 {"parent": "Formalism.FourierDecayAlt.P.z_only_of_levi_curve", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LevelPointEntryContDiffOn", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.z_only_of_levi_curve", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ZOnlyOfLeviCurve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsThetaObjectOverCompleteDvrSpecialisationStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsThetaLevelAbelianSchemePullbackStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.RepUniq.Same.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.RepUniq.Same.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_FiniteHomogeneousInf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_HasThetaConstantsIffOfThetaLevelPullbackStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.RepUniq.Frame.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.PureType.IsHomFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.RepUniq.Frame.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.PureType.IsHomFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_VeryDenseClosedPointObjectsOfMinimalPrimes", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ThetaLevelShapePrimitivityPullbackDescentStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_DescendToThetaConstantFieldStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ThetaLevelShapeOfGenericPointStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_HasThetaConstantsRingBaseChangeStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.ZM.TMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.ZM.TMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.veryDense_objPrimes_of_minimalPrimes", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_WeakShimuraTheory_AdjointCoefficients_Descend", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_WeakShimuraTheory_AdjointMemSp4", "via": ["statement"]}
 {"parent": "GlobalTheory.ArcQ.ExFr.push_prod", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ThetaSectionOfArcNonzeroOnFibres", "via": ["solution", "statement"]}

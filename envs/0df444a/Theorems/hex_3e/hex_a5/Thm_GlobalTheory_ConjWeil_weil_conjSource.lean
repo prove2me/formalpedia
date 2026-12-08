@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a5.Thm_GlobalTheory_ConjWeil_weil_conjSource
 -- name    : GlobalTheory.ConjWeil.weil_conjSource
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:00:32.693201+00:00
 -- url     : https://prove2.me/theorems/3ea5635f-daa4-5c89-9fc3-6bd7151b8959

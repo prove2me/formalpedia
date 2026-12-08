@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_0b.Thm_GlobalTheory_FinPl_GlobImage_compAt_pure
 -- name    : GlobalTheory.FinPl.GlobImage.compAt_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:24:42.901557+00:00
 -- url     : https://prove2.me/theorems/c30bd166-989a-59d1-8cf7-a53850a15808

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_03.Thm_GlobalTheory_SuperposSmooth_main
 -- name    : GlobalTheory.SuperposSmooth.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:47:25.637826+00:00
 -- url     : https://prove2.me/theorems/e803f799-ec1e-5419-bbe6-f3aa1c004228

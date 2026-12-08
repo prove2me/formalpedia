@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_a2.Thm_GlobalTheory_HtWittLow_size_minor_le
 -- name    : GlobalTheory.HtWittLow.size_minor_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:01:25.369403+00:00
 -- url     : https://prove2.me/theorems/6ba2eef8-4f92-5c38-a701-0c42b000b0a0

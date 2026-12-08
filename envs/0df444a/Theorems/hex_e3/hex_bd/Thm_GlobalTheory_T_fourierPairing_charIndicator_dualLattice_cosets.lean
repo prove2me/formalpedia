@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_bd.Thm_GlobalTheory_T_fourierPairing_charIndicator_dualLattice_cosets
 -- name    : GlobalTheory.T.fourierPairing_charIndicator_dualLattice_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:58:01.12393+00:00
 -- url     : https://prove2.me/theorems/e3bd1e24-5555-57f5-ada1-6b733da51fda

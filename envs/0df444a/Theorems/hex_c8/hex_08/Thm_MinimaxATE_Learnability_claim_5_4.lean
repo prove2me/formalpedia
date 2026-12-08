@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_08.Thm_MinimaxATE_Learnability_claim_5_4
 -- name    : MinimaxATE.Learnability.claim_5_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T05:00:45.980794+00:00
 -- url     : https://prove2.me/theorems/c80873cf-59c8-4cf5-a7a6-65d3abfdecc3

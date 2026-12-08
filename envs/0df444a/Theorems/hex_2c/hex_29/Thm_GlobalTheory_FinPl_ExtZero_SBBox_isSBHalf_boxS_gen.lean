@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_29.Thm_GlobalTheory_FinPl_ExtZero_SBBox_isSBHalf_boxS_gen
 -- name    : GlobalTheory.FinPl.ExtZero.SBBox.isSBHalf_boxS_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:33:36.04372+00:00
 -- url     : https://prove2.me/theorems/2c299ecf-b2a1-50b0-b536-c295360375a3

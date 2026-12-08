@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_3d.Thm_GlobalTheory_T_exists_bound_multiplicity_value_exceeds_half
 -- name    : GlobalTheory.T.exists_bound_multiplicity_value_exceeds_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:43:54.860469+00:00
 -- url     : https://prove2.me/theorems/623d9b5b-a664-5793-ad2e-560e59200f4d

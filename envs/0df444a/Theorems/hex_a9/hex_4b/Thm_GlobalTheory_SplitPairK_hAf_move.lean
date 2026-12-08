@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_4b.Thm_GlobalTheory_SplitPairK_hAf_move
 -- name    : GlobalTheory.SplitPairK.hAf_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:01:45.265513+00:00
 -- url     : https://prove2.me/theorems/a94b2082-f3af-57ef-8de4-aad2238d1444

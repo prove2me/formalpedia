@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_2f.Thm_GlobalTheory_PairVac_vac_fixed_cofinite
 -- name    : GlobalTheory.PairVac.vac_fixed_cofinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:41:33.868836+00:00
 -- url     : https://prove2.me/theorems/372f50d3-3692-56be-a008-4c969991727b

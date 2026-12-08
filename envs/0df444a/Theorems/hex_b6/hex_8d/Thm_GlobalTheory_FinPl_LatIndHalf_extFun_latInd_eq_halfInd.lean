@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_8d.Thm_GlobalTheory_FinPl_LatIndHalf_extFun_latInd_eq_halfInd
 -- name    : GlobalTheory.FinPl.LatIndHalf.extFun_latInd_eq_halfInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:04:29.361391+00:00
 -- url     : https://prove2.me/theorems/b68d4467-b848-5049-88c6-908097cfec1f

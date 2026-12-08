@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_a7.Thm_GlobalTheory_CompanionTheory_PullSch_mul_map_finPart
 -- name    : GlobalTheory.CompanionTheory.PullSch.mul_map_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:32:35.584058+00:00
 -- url     : https://prove2.me/theorems/0ba7385a-a96f-5239-9452-9af7d8009b3b

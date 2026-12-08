@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_00.Thm_GlobalTheory_T_seesaw_type_a_triple_fourth
 -- name    : GlobalTheory.T.seesaw_type_a_triple_fourth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:10:58.289224+00:00
 -- url     : https://prove2.me/theorems/54005947-2636-5619-8ad9-a5b8d2bd0162

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_31.Thm_GlobalTheory_CompanionTheory_RswPolar_fj_eq
 -- name    : GlobalTheory.CompanionTheory.RswPolar.fj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:23:49.235947+00:00
 -- url     : https://prove2.me/theorems/b031f216-3a85-5fd2-b7e6-8e748b759dce

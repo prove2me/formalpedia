@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_4d.Thm_GlobalTheory_ProdLocInv_keyList
 -- name    : GlobalTheory.ProdLocInv.keyList
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:29:13.615805+00:00
 -- url     : https://prove2.me/theorems/564d656d-d965-5682-837b-4ae666c6ca8d

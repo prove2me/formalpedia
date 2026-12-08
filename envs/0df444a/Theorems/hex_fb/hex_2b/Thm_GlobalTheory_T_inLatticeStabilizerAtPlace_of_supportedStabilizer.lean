@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_2b.Thm_GlobalTheory_T_inLatticeStabilizerAtPlace_of_supportedStabilizer
 -- name    : GlobalTheory.T.inLatticeStabilizerAtPlace_of_supportedStabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:40:16.853555+00:00
 -- url     : https://prove2.me/theorems/fb2bb216-3fde-5500-abc9-77f07f26f1cc

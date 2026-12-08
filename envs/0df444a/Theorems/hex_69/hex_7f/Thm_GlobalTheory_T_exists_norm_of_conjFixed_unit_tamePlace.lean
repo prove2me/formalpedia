@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_7f.Thm_GlobalTheory_T_exists_norm_of_conjFixed_unit_tamePlace
 -- name    : GlobalTheory.T.exists_norm_of_conjFixed_unit_tamePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:46:21.415914+00:00
 -- url     : https://prove2.me/theorems/697f8e02-1f54-532f-bf0f-77c5d525cc78

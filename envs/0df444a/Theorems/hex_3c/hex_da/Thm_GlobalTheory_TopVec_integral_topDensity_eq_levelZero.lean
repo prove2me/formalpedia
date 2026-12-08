@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_da.Thm_GlobalTheory_TopVec_integral_topDensity_eq_levelZero
 -- name    : GlobalTheory.TopVec.integral_topDensity_eq_levelZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:17:03.884705+00:00
 -- url     : https://prove2.me/theorems/3cda703a-4378-5e9a-894e-4377906f8bd1

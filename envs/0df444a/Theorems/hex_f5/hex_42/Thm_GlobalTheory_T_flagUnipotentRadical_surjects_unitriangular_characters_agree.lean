@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_42.Thm_GlobalTheory_T_flagUnipotentRadical_surjects_unitriangular_characters_agree
 -- name    : GlobalTheory.T.flagUnipotentRadical_surjects_unitriangular_characters_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:40:07.728579+00:00
 -- url     : https://prove2.me/theorems/f5428a84-878e-556a-9115-49b5eddd911e

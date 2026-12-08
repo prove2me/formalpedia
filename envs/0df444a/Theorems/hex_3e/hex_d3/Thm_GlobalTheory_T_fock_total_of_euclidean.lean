@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_d3.Thm_GlobalTheory_T_fock_total_of_euclidean
 -- name    : GlobalTheory.T.fock_total_of_euclidean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:42:06.497394+00:00
 -- url     : https://prove2.me/theorems/3ed3e63e-e343-5c39-b263-43573aab624c

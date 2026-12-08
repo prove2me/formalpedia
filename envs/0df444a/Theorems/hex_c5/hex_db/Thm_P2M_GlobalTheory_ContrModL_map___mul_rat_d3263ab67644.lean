@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_db.Thm_P2M_GlobalTheory_ContrModL_map___mul_rat_d3263ab67644
 -- name    : P2M_GlobalTheory_ContrModL_map___mul_rat_d3263ab67644
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:03:43.806221+00:00
 -- url     : https://prove2.me/theorems/c5db7dbe-c6d1-5ac0-8923-e9930588ab7a

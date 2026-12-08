@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_fb.Thm_GlobalTheory_HeisComb_comb_comb
 -- name    : GlobalTheory.HeisComb.comb_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:51:35.959483+00:00
 -- url     : https://prove2.me/theorems/84fb0418-0be4-524f-97f4-6088b4e23b00

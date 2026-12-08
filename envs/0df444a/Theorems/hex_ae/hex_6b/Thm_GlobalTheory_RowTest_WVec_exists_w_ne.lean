@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_6b.Thm_GlobalTheory_RowTest_WVec_exists_w_ne
 -- name    : GlobalTheory.RowTest.WVec.exists_w_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:26:08.207368+00:00
 -- url     : https://prove2.me/theorems/ae6b8588-8a75-5518-b69c-37beea93bb02

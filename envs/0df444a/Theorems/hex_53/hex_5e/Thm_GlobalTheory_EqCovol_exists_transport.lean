@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_5e.Thm_GlobalTheory_EqCovol_exists_transport
 -- name    : GlobalTheory.EqCovol.exists_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:10:22.020483+00:00
 -- url     : https://prove2.me/theorems/535eea93-e28f-5799-ba72-74235cfd5c58

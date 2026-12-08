@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_42.Thm_GlobalTheory_T_restriction_wittTower_intertwines_levi_weilRep
 -- name    : GlobalTheory.T.restriction_wittTower_intertwines_levi_weilRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:11:51.264737+00:00
 -- url     : https://prove2.me/theorems/31420a55-6e0a-55f0-b340-3f5b2d48098e

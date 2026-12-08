@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_f4.Thm_GlobalTheory_T_rational_flagUnipotent_isotropicBlock_unitriangular
 -- name    : GlobalTheory.T.rational_flagUnipotent_isotropicBlock_unitriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:26:59.844156+00:00
 -- url     : https://prove2.me/theorems/02f4b587-7655-53a8-8d7b-62d124a25087

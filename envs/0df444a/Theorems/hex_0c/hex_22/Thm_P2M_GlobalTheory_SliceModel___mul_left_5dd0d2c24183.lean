@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_22.Thm_P2M_GlobalTheory_SliceModel___mul_left_5dd0d2c24183
 -- name    : P2M_GlobalTheory_SliceModel___mul_left_5dd0d2c24183
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:26:33.842679+00:00
 -- url     : https://prove2.me/theorems/0c22e15f-c689-51f1-8fa6-83194181f71c

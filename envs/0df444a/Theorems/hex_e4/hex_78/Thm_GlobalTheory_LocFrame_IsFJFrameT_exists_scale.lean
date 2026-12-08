@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_78.Thm_GlobalTheory_LocFrame_IsFJFrameT_exists_scale
 -- name    : GlobalTheory.LocFrame.IsFJFrameT.exists_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T20:53:58.469278+00:00
 -- url     : https://prove2.me/theorems/e478a42c-c693-5e5c-ba7f-c57d05d70290

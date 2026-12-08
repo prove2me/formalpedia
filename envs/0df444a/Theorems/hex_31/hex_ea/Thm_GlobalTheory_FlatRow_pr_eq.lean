@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_ea.Thm_GlobalTheory_FlatRow_pr_eq
 -- name    : GlobalTheory.FlatRow.pr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:27:15.275834+00:00
 -- url     : https://prove2.me/theorems/31ea1a86-9238-5dcb-a088-a1032445aad2

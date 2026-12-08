@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_a1.Thm_GlobalTheory_SuperposSmooth_contDiff_superpos_nat
 -- name    : GlobalTheory.SuperposSmooth.contDiff_superpos_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:47:27.189879+00:00
 -- url     : https://prove2.me/theorems/e4a185e9-d847-5c15-8364-f49aab95c14d

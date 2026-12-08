@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_c4.Thm_GlobalTheory_T_exists_rational_hom_approx_half_mod_ideal
 -- name    : GlobalTheory.T.exists_rational_hom_approx_half_mod_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:42:57.533485+00:00
 -- url     : https://prove2.me/theorems/09c4c5a2-48d6-519f-9f9e-628a58d2a90e

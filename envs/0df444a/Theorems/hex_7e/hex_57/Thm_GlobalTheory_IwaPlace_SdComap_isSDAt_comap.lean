@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_57.Thm_GlobalTheory_IwaPlace_SdComap_isSDAt_comap
 -- name    : GlobalTheory.IwaPlace.SdComap.isSDAt_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:12:22.605348+00:00
 -- url     : https://prove2.me/theorems/7e5749b0-0016-5205-8ac8-f0bbe9d0538a

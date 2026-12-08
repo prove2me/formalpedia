@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_af.Thm_GlobalTheory_T_label_tame_character
 -- name    : GlobalTheory.T.label_tame_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:32:25.823502+00:00
 -- url     : https://prove2.me/theorems/72af398a-cd0c-5f4d-ad9f-2b479f9f4ca2

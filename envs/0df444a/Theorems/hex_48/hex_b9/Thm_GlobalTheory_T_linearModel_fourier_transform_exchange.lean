@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b9.Thm_GlobalTheory_T_linearModel_fourier_transform_exchange
 -- name    : GlobalTheory.T.linearModel_fourier_transform_exchange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:42:21.150219+00:00
 -- url     : https://prove2.me/theorems/48b90db8-593e-5461-8f09-d2a402489d5e

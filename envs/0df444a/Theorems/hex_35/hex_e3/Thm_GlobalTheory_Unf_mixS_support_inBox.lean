@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_e3.Thm_GlobalTheory_Unf_mixS_support_inBox
 -- name    : GlobalTheory.Unf.mixS_support_inBox
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:09:05.23478+00:00
 -- url     : https://prove2.me/theorems/35e3e4a6-e3bc-5f5d-b751-ccc92318fd01

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_67.Thm_GlobalTheory_SplitPairK_sig_mem
 -- name    : GlobalTheory.SplitPairK.sig_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:04:41.797237+00:00
 -- url     : https://prove2.me/theorems/e4675aba-e158-513e-a91f-3833a8f858d4

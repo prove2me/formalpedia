@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_08.Thm_GlobalTheory_LocMod_GValProof_hz_link
 -- name    : GlobalTheory.LocMod.GValProof.hz_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:23:07.274784+00:00
 -- url     : https://prove2.me/theorems/5408f0f8-0710-5328-af6b-5408cb3984fc

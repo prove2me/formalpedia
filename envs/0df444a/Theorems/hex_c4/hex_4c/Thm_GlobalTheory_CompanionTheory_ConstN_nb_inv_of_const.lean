@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_4c.Thm_GlobalTheory_CompanionTheory_ConstN_nb_inv_of_const
 -- name    : GlobalTheory.CompanionTheory.ConstN.nb_inv_of_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:21:15.13228+00:00
 -- url     : https://prove2.me/theorems/c44cb0c5-5617-51dc-bdbd-b80cf07f15a5

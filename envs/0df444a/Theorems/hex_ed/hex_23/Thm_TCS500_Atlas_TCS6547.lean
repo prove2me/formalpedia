@@ -1,0 +1,72 @@
+-- Prove2me | Theorems.hex_ed.hex_23.Thm_TCS500_Atlas_TCS6547
+-- name    : TCS500.Atlas.TCS6547
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:44:37.818198+00:00
+-- url     : https://prove2.me/theorems/ed239314-b224-569e-be48-bc64b3df8adf
+-- title:
+--   Collision-resistant hashing from one-way functions (TCS-6547)
+-- statement:
+--   In the ordinary classical computational model, is the following existence implication true?
+--
+--
+--   $$
+--   \bigl(\exists f\;\operatorname{OWF}(f)\bigr)\ \Longrightarrow\ \bigl(\exists\operatorname{Gen},H\;\operatorname{CRH}(\operatorname{Gen},H)\bigr).
+--   $$
+--
+--
+--   The predicates are defined below. The honest functions and algorithms are uniform and polynomial-time, and security is against every nonuniform family of polynomial-size classical Boolean circuits. The hash family has a freshly sampled public key $k$ and maps $H_k:\{0,1\}^{2\lambda}\to\{0,1\}^{\lambda}$ for every positive integer security parameter $\lambda$. Both members of a proposed collision may be chosen after the key is known. The implication permits unrestricted constructions and proof techniques, including use of a one-way function's implementation.
+--
+--   Parameters and computation. All strings are finite binary strings. The security parameters $n,\lambda$ range over the positive integers, and $1^n$ denotes the unary string of $n$ ones. Honest algorithms are ordinary Turing machines with one fixed finite program, no advice and no oracles. Deterministic algorithms have polynomial bit running time in the total input length. A probabilistic polynomial-time algorithm additionally uses independent fair random bits and has a polynomial running-time bound on every random tape; it therefore uses at most polynomially many random bits. The polynomial and its degree are fixed for each program, independent of the parameter and sampled inputs.
+--
+--   Adversaries. A nonuniform polynomial-size circuit family $(A_n)_{n\ge1}$ consists of finite acyclic Boolean circuits over AND, OR, NOT and constant gates, with fan-in at most two and unrestricted fan-out. Size counts all gates and input and output wires, including random input wires. There are constants $C,d\in\mathbb N_{>0}$ such that each size is at most $C(n+1)^d$. A randomized circuit receives independent uniform bits on its random wires. Circuit descriptions may be arbitrary functions of the parameter and the fixed public honest programs; no algorithm generating the family is required. They are fixed before the fresh challenge or hash key is sampled. Each family has its own polynomial bound.
+--
+--   Finite-string encoding. To supply a string $z$ of length at most an integer bound $P$ to a fixed-width circuit, use $\operatorname{enc}_P(z)$: the binary representation of $|z|$, padded to exactly $\lceil\log_2(P+1)\rceil$ bits, followed by $z$ and enough zero bits to fill a $P$-bit data field. Bounds used below are positive integer-valued polynomials. This encoding reveals the string and its length and adds only polynomial overhead. In particular, variable-length function outputs and public keys are not supplied as a length-regularity promise.
+--
+--   Negligibility. Use the [negligible-function convention](https://vaclavrozhon.github.io/atlas/definitions.html#crypto) in the security parameter of each experiment.
+--   The threshold may depend on the exponent and the adversary, as well as on the fixed primitive. Security must hold eventually for every parameter, not merely on an infinite subsequence. No fixed inverse-polynomial or constant error is allowed.
+--
+--   One-way function. A candidate $f:\{0,1\}^{*}\to\{0,1\}^{*}$ is total and uniformly deterministic polynomial-time computable. Fix a positive integer-valued polynomial $p$ bounding $|f(x)|$ whenever $|x|=n$. In its inversion experiment, sample $X$ uniformly from $\{0,1\}^n$, independently sample the circuit's random wires $R$, and compute exactly once
+--
+--
+--   $$
+--   Y=A_n(1^n,\operatorname{enc}_{p(n)}(f(X));R)\in\{0,1\}^n.
+--   $$
+--
+--
+--   Define $\operatorname{Inv}_{f,A}(n)=\Pr[f(Y)=f(X)]$. Then $\operatorname{OWF}(f)$ means this probability is negligible for every permitted family $A$. Any preimage of the challenge of length $n$ is accepted; recovery of the original $X$ is not required. Restricting the circuit output to $n$ bits only removes invalid answers, which could always be replaced by a fixed $n$-bit candidate. The choice of the polynomial padding bound does not change security because valid encodings with different bounds can be converted in polynomial time.
+--
+--   Publicly keyed hash family. A candidate consists of a uniform probabilistic polynomial-time generator $\operatorname{Gen}(1^\lambda)$ and a uniform deterministic polynomial-time evaluator $H(1^\lambda,k,x)$. There is a fixed positive integer-valued polynomial $q$ such that every generated key has length at most $q(\lambda)$. For every key in the support of the generator and every $x\in\{0,1\}^{2\lambda}$, the evaluator outputs exactly $\lambda$ bits. Write $H_k(x)=H(1^\lambda,k,x)$ when the parameter is understood. No evaluator property is required for keys outside that support. The key need not be uniform over all strings; its actual distribution is the output of the generator. It is fully public, and evaluation needs no secret.
+--
+--   Collision experiment. Independently sample the generator's random tape $S$ and the adversary's random wires $R$, set $k=\operatorname{Gen}(1^\lambda;S)$, and compute exactly once
+--
+--
+--   $$
+--   (x,x')=B_\lambda(1^\lambda,\operatorname{enc}_{q(\lambda)}(k);R)\in\{0,1\}^{2\lambda}\times\{0,1\}^{2\lambda}.
+--   $$
+--
+--
+--   Define
+--
+--
+--   $$
+--   \operatorname{Coll}_{\operatorname{Gen},H,B}(\lambda)=\Pr[x\ne x'\ \land\ H(1^\lambda,k,x)=H(1^\lambda,k,x')].
+--   $$
+--
+--
+--   The predicate $\operatorname{CRH}(\operatorname{Gen},H)$ means this probability is negligible for every permitted circuit family $B$. The adversary can compute the public evaluator within its circuit budget and select both inputs as functions of the key. It does not receive the generator's private random tape. Fixed-width candidate outputs again lose no successful attacks.
+--
+--   Scope of the implication. Existence of any one-way function in this model is the only cryptographic hypothesis. The conclusion is existence of some secure hash family; it need not be a particular proposed transformation applied to every one-way function. There is no requirement that a single algorithm transform arbitrary program descriptions into hash-family descriptions. No random oracle, trusted setup, quantum computation, extra hardness assumption or stronger exponential-security requirement is supplied. The all-parameter, nonuniform security and exact factor-two compression conventions are retained from the inherited card.
+--
+--   Give a complete mathematically correct proof checked in Lean of the stated implication or its logical negation. A positive proof must establish the existence of the specified public-key generator and evaluator from the one-way-function hypothesis alone, including uniform polynomial-time computability, exact compression for every generated key, and negligible collision success against every nonuniform polynomial-size circuit family. All transformations of parameters and security guarantees used in that proof must be justified. A proof may use function implementations and need not be black-box.
+--
+--   The logical negation requires proving both that a one-way function exists and that no hash family satisfying this model exists. For the latter assertion, every pair of uniform polynomial-time programs meeting the hash syntax must admit a permitted circuit family with nonnegligible collision probability. Equivalently, for each such pair there must be an adversary and a fixed $c\in\mathbb N_{>0}$ whose success exceeds $\lambda^{-c}$ for infinitely many $\lambda$. Merely proving that a chosen construction fails, even for one secure one-way function, is insufficient.
+--
+--   An oracle world separating these primitives or an impossibility theorem restricted to black-box reductions establishes a barrier, not this ordinary-model negation. Target-collision resistance, resistance only to finding three or more colliding inputs, injective noncompressing functions, security only for uniform adversaries or only infinitely often, and constructions assuming quantitative product hardness do not meet the full conclusion. This is an exact yes-or-no implication, with no additive numerical tolerance on the security requirement.
+-- source:
+--   TCS-6547, Collision-resistant hashing from one-way functions, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6547. John Rompel One-Way Functions are Necessary and Sufficient for Secure Signatures, STOC 1990, 387–394; full primary PDF introduction, §2.2 target-before-key game and §2.3 nonuniform model checked; Rothblum 2026 §3.1 also records the UOWHF theorem and later full proof https://www.cs.princeton.edu/courses/archive/spr08/cos598D/Rompel.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Circuits.lean (Atlas500.B.tcs6547).
+
+import Definitions.hex_2a.hex_94.Def_TCS500_B_Foundations
+
+theorem TCS500.Atlas.TCS6547 :
+    Atlas500.B.tcs6547 := by sorry

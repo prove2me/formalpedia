@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_6e.Thm_GlobalTheory_T_star_smul_mem_span_modulusDivConjugate_lattice
 -- name    : GlobalTheory.T.star_smul_mem_span_modulusDivConjugate_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:27:57.910601+00:00
 -- url     : https://prove2.me/theorems/106ef35f-538f-5e40-8916-a85cde70dab4

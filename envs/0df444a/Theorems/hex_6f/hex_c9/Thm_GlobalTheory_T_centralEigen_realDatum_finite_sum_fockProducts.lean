@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_c9.Thm_GlobalTheory_T_centralEigen_realDatum_finite_sum_fockProducts
 -- name    : GlobalTheory.T.centralEigen_realDatum_finite_sum_fockProducts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:52:48.413572+00:00
 -- url     : https://prove2.me/theorems/6fc96aef-2db7-522b-bcdd-869f29bf9add

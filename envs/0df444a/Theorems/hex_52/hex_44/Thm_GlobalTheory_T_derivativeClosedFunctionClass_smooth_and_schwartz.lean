@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_44.Thm_GlobalTheory_T_derivativeClosedFunctionClass_smooth_and_schwartz
 -- name    : GlobalTheory.T.derivativeClosedFunctionClass_smooth_and_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:37:42.010234+00:00
 -- url     : https://prove2.me/theorems/52442da9-7d6d-5168-9c62-becb87296659

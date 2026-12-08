@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_95.Thm_GlobalTheory_AscFin_cond_loc
 -- name    : GlobalTheory.AscFin.cond_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:58:31.202712+00:00
 -- url     : https://prove2.me/theorems/b8953b8e-1a5e-5268-828d-1276e0f95ddb

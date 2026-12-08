@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_e5.Thm_GlobalTheory_TrueCx_exists_mem_framesOn
 -- name    : GlobalTheory.TrueCx.exists_mem_framesOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:11:04.266894+00:00
 -- url     : https://prove2.me/theorems/5ee51a6a-1977-5153-8d26-f1ba6f5924d2

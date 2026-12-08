@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_30.Thm_GlobalTheory_ShFam_GeomComp_splitLat_all
 -- name    : GlobalTheory.ShFam.GeomComp.splitLat_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:31:58.814347+00:00
 -- url     : https://prove2.me/theorems/0b306622-6805-5b8f-9f14-b2aec27d829a

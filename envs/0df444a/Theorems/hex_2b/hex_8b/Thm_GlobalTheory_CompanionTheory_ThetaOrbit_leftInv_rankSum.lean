@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_8b.Thm_GlobalTheory_CompanionTheory_ThetaOrbit_leftInv_rankSum
 -- name    : GlobalTheory.CompanionTheory.ThetaOrbit.leftInv_rankSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:07:31.939935+00:00
 -- url     : https://prove2.me/theorems/2b8bedc2-68d6-57d2-9b2a-25a185a6e90e

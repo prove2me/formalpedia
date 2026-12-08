@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_45.Thm_GlobalTheory_Unf_hasDerivAt_mixS_extY
 -- name    : GlobalTheory.Unf.hasDerivAt_mixS_extY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:04:55.367218+00:00
 -- url     : https://prove2.me/theorems/e9454cae-7659-563a-8e19-7bdae52aa90a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_94.Thm_PositivityTheory_Rg_Rsw_L_LCutId_map_comm
 -- name    : PositivityTheory.Rg.Rsw.L.LCutId.map_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:40:24.99049+00:00
 -- url     : https://prove2.me/theorems/6e94dc58-540d-51f3-a20b-1d826b0c847c

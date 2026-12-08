@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_44.Thm_GlobalTheory_LocFrame_isFJFrameT_of_scale
 -- name    : GlobalTheory.LocFrame.isFJFrameT_of_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T20:54:25.694095+00:00
 -- url     : https://prove2.me/theorems/ea447f78-a1b0-5309-bd92-75546c4ac699

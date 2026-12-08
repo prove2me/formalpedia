@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_44.Thm_GlobalTheory_SchwartzPure_isSchwartzBruhat_of_mem_schwartzA
 -- name    : GlobalTheory.SchwartzPure.isSchwartzBruhat_of_mem_schwartzA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:03:03.927355+00:00
 -- url     : https://prove2.me/theorems/3a446228-f843-5688-bb96-32599f9c5b5b

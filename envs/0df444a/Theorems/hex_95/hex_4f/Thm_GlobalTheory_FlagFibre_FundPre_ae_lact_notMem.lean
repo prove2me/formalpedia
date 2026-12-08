@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_4f.Thm_GlobalTheory_FlagFibre_FundPre_ae_lact_notMem
 -- name    : GlobalTheory.FlagFibre.FundPre.ae_lact_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:07:39.087191+00:00
 -- url     : https://prove2.me/theorems/954f4bbf-76d5-584e-9a06-62889f2b8cd2

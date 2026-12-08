@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_fd.Thm_GlobalTheory_FrCombAny_psi_fin_eq
 -- name    : GlobalTheory.FrCombAny.psi_fin_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:51:36.958328+00:00
 -- url     : https://prove2.me/theorems/63fd548e-697f-5375-865c-06d4b7829cbe

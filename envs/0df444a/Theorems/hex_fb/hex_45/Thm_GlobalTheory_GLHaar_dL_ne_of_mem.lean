@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_45.Thm_GlobalTheory_GLHaar_dL_ne_of_mem
 -- name    : GlobalTheory.GLHaar.dL_ne_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:44:00.948591+00:00
 -- url     : https://prove2.me/theorems/fb450f57-33f5-553f-a31d-3af44ebfd243

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_92.Thm_GlobalTheory_FinPl_ExtZeroLat_smul_isHalf
 -- name    : GlobalTheory.FinPl.ExtZeroLat.smul_isHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:30:33.667301+00:00
 -- url     : https://prove2.me/theorems/f6929468-6522-5c53-af40-578b8c977008

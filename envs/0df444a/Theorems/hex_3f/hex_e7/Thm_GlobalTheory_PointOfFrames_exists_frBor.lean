@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e7.Thm_GlobalTheory_PointOfFrames_exists_frBor
 -- name    : GlobalTheory.PointOfFrames.exists_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:06:47.351519+00:00
 -- url     : https://prove2.me/theorems/3fe744a8-a380-5dc3-8fdf-1580eeaec05e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_76.Thm_GlobalTheory_Core_Mi_FinFrame_repM_toH
 -- name    : GlobalTheory.Core.Mi.FinFrame.repM_toH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:13:43.891485+00:00
 -- url     : https://prove2.me/theorems/a576ba26-93d7-5e93-94c0-f6e2e7d6b947

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_8f.Thm_GlobalTheory_T_exists_nsmul_mem_homLattice_of_integral_frameCoords
 -- name    : GlobalTheory.T.exists_nsmul_mem_homLattice_of_integral_frameCoords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:39:46.606207+00:00
 -- url     : https://prove2.me/theorems/828fb955-b52b-5ac9-bdc4-bcc1e6fddccb

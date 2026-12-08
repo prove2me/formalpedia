@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_62.Thm_GlobalTheory_FinPl_HalfInd_exists_SB_extFun_eq_halfInd
 -- name    : GlobalTheory.FinPl.HalfInd.exists_SB_extFun_eq_halfInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:36:44.866061+00:00
 -- url     : https://prove2.me/theorems/74628d3d-b534-56f2-a221-98634a054b8f

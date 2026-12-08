@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d2.Thm_GlobalTheory_CentreTarget_exists_scalar
 -- name    : GlobalTheory.CentreTarget.exists_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:22:08.02499+00:00
 -- url     : https://prove2.me/theorems/d0d2d9ad-55e3-5c5c-9a27-49f9be620588

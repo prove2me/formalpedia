@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_69.Thm_GlobalTheory_CompanionTheory_PcFc_exists_congr_diag_rank
 -- name    : GlobalTheory.CompanionTheory.PcFc.exists_congr_diag_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:08:05.490571+00:00
 -- url     : https://prove2.me/theorems/b069898b-a9cd-581e-ac23-cefd5c2ebdef

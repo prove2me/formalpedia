@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_09.Thm_GlobalTheory_FockTransl_Jet_omF_I_I
 -- name    : GlobalTheory.FockTransl.Jet.omF_I_I
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:27:52.07129+00:00
 -- url     : https://prove2.me/theorems/98097cdd-d19e-5444-8c68-5951260c0623

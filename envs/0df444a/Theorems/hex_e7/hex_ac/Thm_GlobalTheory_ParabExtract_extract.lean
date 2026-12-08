@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ac.Thm_GlobalTheory_ParabExtract_extract
 -- name    : GlobalTheory.ParabExtract.extract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:38:10.273487+00:00
 -- url     : https://prove2.me/theorems/e7aca3c4-be72-5fa2-89b8-cdb0f7c8f93a

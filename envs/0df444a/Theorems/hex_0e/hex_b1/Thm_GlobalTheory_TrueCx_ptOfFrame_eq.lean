@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_b1.Thm_GlobalTheory_TrueCx_ptOfFrame_eq
 -- name    : GlobalTheory.TrueCx.ptOfFrame_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:29:32.428966+00:00
 -- url     : https://prove2.me/theorems/0eb12593-f2f8-584d-af33-70999b938d1d

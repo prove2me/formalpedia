@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_e6.Thm_GlobalTheory_FlagFibre_glue_surjective
 -- name    : GlobalTheory.FlagFibre.glue_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:10:05.114583+00:00
 -- url     : https://prove2.me/theorems/51e65fe4-bda3-5f01-b7a7-34844020a068

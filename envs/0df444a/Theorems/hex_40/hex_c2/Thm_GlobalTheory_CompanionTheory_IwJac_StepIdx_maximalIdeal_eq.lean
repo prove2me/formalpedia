@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_c2.Thm_GlobalTheory_CompanionTheory_IwJac_StepIdx_maximalIdeal_eq
 -- name    : GlobalTheory.CompanionTheory.IwJac.StepIdx.maximalIdeal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:26:54.225329+00:00
 -- url     : https://prove2.me/theorems/40c250c2-7091-56a0-b202-83c4a96ffdd2

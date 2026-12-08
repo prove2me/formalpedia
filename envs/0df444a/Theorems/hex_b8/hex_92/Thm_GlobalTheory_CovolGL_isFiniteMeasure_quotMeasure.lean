@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_92.Thm_GlobalTheory_CovolGL_isFiniteMeasure_quotMeasure
 -- name    : GlobalTheory.CovolGL.isFiniteMeasure_quotMeasure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:18:57.305881+00:00
 -- url     : https://prove2.me/theorems/b8927c20-202c-5b45-976f-624ae3293ba3

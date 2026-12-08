@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_cc.Thm_PositivityTheory_Rg_BcB_F_FA_fm_term_zero
 -- name    : PositivityTheory.Rg.BcB.F.FA.fm_term_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:13:55.560412+00:00
 -- url     : https://prove2.me/theorems/bccc987d-42cc-589c-bbb1-60243833a0c8

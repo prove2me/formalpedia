@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_2c.Thm_GlobalTheory_LvT_Built_Assemble_sharpBound_stability_latticeColumnChain
 -- name    : GlobalTheory.LvT.Built.Assemble.sharpBound_stability_latticeColumnChain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T16:19:09.606951+00:00
 -- url     : https://prove2.me/theorems/042c06bb-c104-5b82-85c3-62127271ff0d

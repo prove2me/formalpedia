@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_35.Thm_GlobalTheory_LocFrame_isFJFrameS_iff_of_norm
 -- name    : GlobalTheory.LocFrame.isFJFrameS_iff_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T20:54:43.980178+00:00
 -- url     : https://prove2.me/theorems/6f35ee2c-70db-5e33-ad08-416a72151e44

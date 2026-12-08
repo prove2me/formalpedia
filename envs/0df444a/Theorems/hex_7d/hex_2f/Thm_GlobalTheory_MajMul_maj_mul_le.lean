@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_2f.Thm_GlobalTheory_MajMul_maj_mul_le
 -- name    : GlobalTheory.MajMul.maj_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:26:27.04278+00:00
 -- url     : https://prove2.me/theorems/7d2f2840-c077-58ac-a854-dc4e7d3fe0a8

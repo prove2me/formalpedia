@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_8d.Thm_GlobalTheory_TrueCx_PointWell_pt_eq_of_ptOfFrame_eq
 -- name    : GlobalTheory.TrueCx.PointWell.pt_eq_of_ptOfFrame_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:42:40.55757+00:00
 -- url     : https://prove2.me/theorems/af8d8216-ff67-5861-b6bd-6aa3f41e827c

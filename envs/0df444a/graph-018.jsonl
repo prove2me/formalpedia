@@ -20569,45 +20569,45 @@
 {"parent": "HybridXorLift.lemma_3_3", "child": "HybridXorLift_ParallelHybridAlg_histories", "via": ["solution", "statement"]}
 {"parent": "HybridXorLift.lemma_3_3", "child": "HybridXorLift_avgLikelihood", "via": ["solution", "statement"]}
 {"parent": "HybridXorLift.lemma_3_3", "child": "HybridXorLift_delta", "via": ["solution", "statement"]}
-{"parent": "HybridXorLift.lemma_3_4", "child": "HybridXorLift_ParallelHybridAlg_SlotsAtMost", "via": ["statement"]}
-{"parent": "HybridXorLift.lemma_3_4", "child": "HybridXorLift_ParallelHybridAlg_histories", "via": ["statement"]}
-{"parent": "HybridXorLift.lemma_3_4", "child": "HybridXorLift_phi", "via": ["statement"]}
-{"parent": "HybridXorLift.lemma_4_1", "child": "HybridXorLift_ParallelHybridAlg_SlotsAtMost", "via": ["statement"]}
-{"parent": "HybridXorLift.lemma_4_1", "child": "HybridXorLift_encodeStep", "via": ["statement"]}
-{"parent": "HybridXorLift.lemma_4_1", "child": "HybridXorLift_phi", "via": ["statement"]}
-{"parent": "HybridXorLift.lemma_4_1", "child": "HybridXorLift_queryWeightAt", "via": ["statement"]}
-{"parent": "HybridXorLift.lemma_4_2", "child": "HybridXorLift_ParallelHybridAlg_SlotsAtMost", "via": ["statement"]}
-{"parent": "HybridXorLift.lemma_4_2", "child": "HybridXorLift_ParallelHybridAlg_histories", "via": ["statement"]}
-{"parent": "HybridXorLift.lemma_4_2", "child": "HybridXorLift_delta", "via": ["statement"]}
-{"parent": "HybridXorLift.lemma_4_2", "child": "HybridXorLift_encodeStep", "via": ["statement"]}
-{"parent": "HybridXorLift.lemma_4_2", "child": "HybridXorLift_potentialAt", "via": ["statement"]}
-{"parent": "HybridXorLift.lemma_5_1", "child": "HybridXorLift_IsGood", "via": ["statement"]}
-{"parent": "HybridXorLift.lemma_5_1", "child": "HybridXorLift_ParallelHybridAlg_SlotsAtMost", "via": ["statement"]}
-{"parent": "HybridXorLift.lemma_5_1", "child": "HybridXorLift_ParallelHybridAlg_terminals", "via": ["statement"]}
-{"parent": "HybridXorLift.lemma_5_1", "child": "HybridXorLift_simProb", "via": ["statement"]}
-{"parent": "HybridXorLift.lemma_5_2", "child": "HybridXorLift_ParallelHybridAlg_SlotsAtMost", "via": ["statement"]}
-{"parent": "HybridXorLift.lemma_5_2", "child": "HybridXorLift_badProb", "via": ["statement"]}
+{"parent": "HybridXorLift.lemma_3_4", "child": "HybridXorLift_ParallelHybridAlg_SlotsAtMost", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.lemma_3_4", "child": "HybridXorLift_ParallelHybridAlg_histories", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.lemma_3_4", "child": "HybridXorLift_phi", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.lemma_4_1", "child": "HybridXorLift_ParallelHybridAlg_SlotsAtMost", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.lemma_4_1", "child": "HybridXorLift_encodeStep", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.lemma_4_1", "child": "HybridXorLift_phi", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.lemma_4_1", "child": "HybridXorLift_queryWeightAt", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.lemma_4_2", "child": "HybridXorLift_ParallelHybridAlg_SlotsAtMost", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.lemma_4_2", "child": "HybridXorLift_ParallelHybridAlg_histories", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.lemma_4_2", "child": "HybridXorLift_delta", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.lemma_4_2", "child": "HybridXorLift_encodeStep", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.lemma_4_2", "child": "HybridXorLift_potentialAt", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.lemma_5_1", "child": "HybridXorLift_IsGood", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.lemma_5_1", "child": "HybridXorLift_ParallelHybridAlg_SlotsAtMost", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.lemma_5_1", "child": "HybridXorLift_ParallelHybridAlg_terminals", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.lemma_5_1", "child": "HybridXorLift_simProb", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.lemma_5_2", "child": "HybridXorLift_ParallelHybridAlg_SlotsAtMost", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.lemma_5_2", "child": "HybridXorLift_badProb", "via": ["solution", "statement"]}
 {"parent": "HybridXorLift.one_query_eq_parallel_one_slot", "child": "HybridXorLift_HybridAlg_RoundsAtMost", "via": ["solution", "statement"]}
 {"parent": "HybridXorLift.one_query_eq_parallel_one_slot", "child": "HybridXorLift_HybridAlg_cost", "via": ["solution", "statement"]}
 {"parent": "HybridXorLift.one_query_eq_parallel_one_slot", "child": "HybridXorLift_HybridAlg_outProb", "via": ["solution", "statement"]}
 {"parent": "HybridXorLift.one_query_eq_parallel_one_slot", "child": "HybridXorLift_ParallelHybridAlg_SlotsAtMost", "via": ["solution", "statement"]}
 {"parent": "HybridXorLift.one_query_eq_parallel_one_slot", "child": "HybridXorLift_ParallelHybridAlg_cost", "via": ["solution", "statement"]}
 {"parent": "HybridXorLift.one_query_eq_parallel_one_slot", "child": "HybridXorLift_ParallelHybridAlg_outProb", "via": ["solution", "statement"]}
-{"parent": "HybridXorLift.theorem_1_1", "child": "HybridXorLift_hybridQ", "via": ["statement"]}
-{"parent": "HybridXorLift.theorem_1_1", "child": "HybridXorLift_xorComp", "via": ["statement"]}
-{"parent": "HybridXorLift.theorem_1_1", "child": "NoPerfectRandComp_Reps", "via": ["statement"]}
-{"parent": "HybridXorLift.theorem_1_5", "child": "HybridXorLift_ParallelHybridAlg_SlotsAtMost", "via": ["statement"]}
-{"parent": "HybridXorLift.theorem_1_5", "child": "HybridXorLift_ParallelHybridAlg_cost", "via": ["statement"]}
-{"parent": "HybridXorLift.theorem_1_5", "child": "HybridXorLift_ParallelHybridAlg_outProb", "via": ["statement"]}
-{"parent": "HybridXorLift.theorem_1_5", "child": "HybridXorLift_xorComp", "via": ["statement"]}
-{"parent": "HybridXorLift.theorem_1_5", "child": "NoPerfectRandComp_Reps", "via": ["statement"]}
-{"parent": "HybridXorLift.theorem_5_3", "child": "HybridXorLift_ParallelHybridAlg_SlotsAtMost", "via": ["statement"]}
-{"parent": "HybridXorLift.theorem_5_3", "child": "HybridXorLift_ParallelHybridAlg_cost", "via": ["statement"]}
-{"parent": "HybridXorLift.theorem_5_3", "child": "HybridXorLift_ParallelHybridAlg_terminals", "via": ["statement"]}
+{"parent": "HybridXorLift.theorem_1_1", "child": "HybridXorLift_hybridQ", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.theorem_1_1", "child": "HybridXorLift_xorComp", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.theorem_1_1", "child": "NoPerfectRandComp_Reps", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.theorem_1_5", "child": "HybridXorLift_ParallelHybridAlg_SlotsAtMost", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.theorem_1_5", "child": "HybridXorLift_ParallelHybridAlg_cost", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.theorem_1_5", "child": "HybridXorLift_ParallelHybridAlg_outProb", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.theorem_1_5", "child": "HybridXorLift_xorComp", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.theorem_1_5", "child": "NoPerfectRandComp_Reps", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.theorem_5_3", "child": "HybridXorLift_ParallelHybridAlg_SlotsAtMost", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.theorem_5_3", "child": "HybridXorLift_ParallelHybridAlg_cost", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.theorem_5_3", "child": "HybridXorLift_ParallelHybridAlg_terminals", "via": ["solution", "statement"]}
 {"parent": "HybridXorLift.theorem_5_3", "child": "HybridXorLift_fibreAvg", "via": ["statement"]}
 {"parent": "HybridXorLift.theorem_5_3", "child": "HybridXorLift_pathProb", "via": ["statement"]}
-{"parent": "HybridXorLift.theorem_5_3", "child": "HybridXorLift_tvDist", "via": ["statement"]}
-{"parent": "HybridXorLift.theorem_5_3", "child": "QAlgorithms_Defs_Classical", "via": ["statement"]}
+{"parent": "HybridXorLift.theorem_5_3", "child": "HybridXorLift_tvDist", "via": ["solution", "statement"]}
+{"parent": "HybridXorLift.theorem_5_3", "child": "QAlgorithms_Defs_Classical", "via": ["solution", "statement"]}
 {"parent": "HybridXorLift_HybridAlg", "child": "QAlgorithms_Defs_Query", "via": ["statement"]}
 {"parent": "HybridXorLift_HybridAlg_RoundsAtMost", "child": "HybridXorLift_HybridAlg", "via": ["statement"]}
 {"parent": "HybridXorLift_HybridAlg_cost", "child": "HybridXorLift_HybridAlg", "via": ["statement"]}

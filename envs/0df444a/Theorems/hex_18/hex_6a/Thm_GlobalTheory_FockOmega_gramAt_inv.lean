@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_6a.Thm_GlobalTheory_FockOmega_gramAt_inv
 -- name    : GlobalTheory.FockOmega.gramAt_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:25:20.496405+00:00
 -- url     : https://prove2.me/theorems/186aec78-7528-5041-a41d-66f31c728d0f

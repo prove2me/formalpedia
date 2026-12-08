@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b6.Thm_GlobalTheory_SliceForm_word_slice
 -- name    : GlobalTheory.SliceForm.word_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:30:22.056614+00:00
 -- url     : https://prove2.me/theorems/83b6c1ec-8cc1-557d-bf09-bc33c43c81e1

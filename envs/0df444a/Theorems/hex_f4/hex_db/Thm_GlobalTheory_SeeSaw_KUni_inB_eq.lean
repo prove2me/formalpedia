@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_db.Thm_GlobalTheory_SeeSaw_KUni_inB_eq
 -- name    : GlobalTheory.SeeSaw.KUni.inB_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:26:49.585577+00:00
 -- url     : https://prove2.me/theorems/f4dbf368-9341-5e21-be5a-c504b92042ef

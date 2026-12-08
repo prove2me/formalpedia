@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f9.Thm_GlobalTheory_T_localFlatMap_factor_intertwines_translations
 -- name    : GlobalTheory.T.localFlatMap_factor_intertwines_translations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:05:17.972086+00:00
 -- url     : https://prove2.me/theorems/6bf96186-3a5c-5759-b49e-cd0670200735

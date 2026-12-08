@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_69.Thm_GlobalTheory_FinPl_ExtZero_RowSB_rowFun_dualInd_add_nsmul
 -- name    : GlobalTheory.FinPl.ExtZero.RowSB.rowFun_dualInd_add_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:32:55.827216+00:00
 -- url     : https://prove2.me/theorems/8c690897-19e0-54be-9486-66582791de0d

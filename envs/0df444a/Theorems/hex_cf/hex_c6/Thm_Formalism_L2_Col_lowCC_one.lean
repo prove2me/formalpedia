@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c6.Thm_Formalism_L2_Col_lowCC_one
 -- name    : Formalism.L2.Col.lowCC_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:40:24.028104+00:00
 -- url     : https://prove2.me/theorems/cfc60e22-2d94-5595-9c71-700b906745ef

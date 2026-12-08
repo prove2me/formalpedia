@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_af.Thm_GlobalTheory_CompanionTheory_FinActS_finFn_eq_finprod_factor
 -- name    : GlobalTheory.CompanionTheory.FinActS.finFn_eq_finprod_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:22:23.850556+00:00
 -- url     : https://prove2.me/theorems/59afaeb7-ad8b-58ff-b6d6-2f2b8710d6c1

@@ -28379,8 +28379,8 @@
 {"parent": "PDASNewton.NormCone.merit_bound_3_7", "child": "RobinsonSR_Schur_Setting", "via": ["statement"]}
 {"parent": "PDASNewton.NormCone.sign_facts", "child": "PDASNewton_NormCone_Setting", "via": ["statement"]}
 {"parent": "PDASNewton.NormCone.sign_facts", "child": "RobinsonSR_Schur_Setting", "via": ["statement"]}
-{"parent": "PDASNewton.NormCone.solution_of_inactive_repeat", "child": "PDASNewton_NormCone_Setting", "via": ["statement"]}
-{"parent": "PDASNewton.NormCone.solution_of_inactive_repeat", "child": "RobinsonSR_Schur_Setting", "via": ["statement"]}
+{"parent": "PDASNewton.NormCone.solution_of_inactive_repeat", "child": "PDASNewton_NormCone_Setting", "via": ["solution", "statement"]}
+{"parent": "PDASNewton.NormCone.solution_of_inactive_repeat", "child": "RobinsonSR_Schur_Setting", "via": ["solution", "statement"]}
 {"parent": "PDASNewton.NormCone.sum_decrease_3_6", "child": "PDASNewton_NormCone_Setting", "via": ["statement"]}
 {"parent": "PDASNewton.NormCone.sum_decrease_3_6", "child": "RobinsonSR_Schur_Setting", "via": ["statement"]}
 {"parent": "PDASNewton.NormCone.theorem_3_3", "child": "PDASNewton_NormCone_Setting", "via": ["statement"]}

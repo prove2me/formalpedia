@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_0e.Thm_Formalism_L2_SG_Pf_Cnt_alpha_discriminant_holds
 -- name    : Formalism.L2.SG.Pf.Cnt.alpha_discriminant_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:08:05.299311+00:00
 -- url     : https://prove2.me/theorems/7e0e5983-80e4-5eb2-8446-0e50b56fbf82

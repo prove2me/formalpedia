@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_b6.Thm_GlobalTheory_LieSkew_hasDerivAt_inner_R
 -- name    : GlobalTheory.LieSkew.hasDerivAt_inner_R
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:46:09.083009+00:00
 -- url     : https://prove2.me/theorems/92b69685-815d-5142-9ae1-bfc66f9f790a

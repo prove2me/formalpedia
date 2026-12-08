@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_dc.Thm_GlobalTheory_SWLagTerms_exists_rat_unitary_lagFrame
 -- name    : GlobalTheory.SWLagTerms.exists_rat_unitary_lagFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:07:02.931912+00:00
 -- url     : https://prove2.me/theorems/70dc6ffd-3504-5c9e-8f32-a7167684fadc

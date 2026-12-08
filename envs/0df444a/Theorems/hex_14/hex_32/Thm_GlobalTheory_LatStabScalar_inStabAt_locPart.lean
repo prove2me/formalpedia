@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_32.Thm_GlobalTheory_LatStabScalar_inStabAt_locPart
 -- name    : GlobalTheory.LatStabScalar.inStabAt_locPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:37:14.589468+00:00
 -- url     : https://prove2.me/theorems/14329e87-9172-5f53-892d-f274294a71ab

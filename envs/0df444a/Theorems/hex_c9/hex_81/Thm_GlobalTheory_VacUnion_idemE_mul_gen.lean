@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_81.Thm_GlobalTheory_VacUnion_idemE_mul_gen
 -- name    : GlobalTheory.VacUnion.idemE_mul_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:55:22.033484+00:00
 -- url     : https://prove2.me/theorems/c9813d99-320d-5bdd-885f-3174e767cd9d

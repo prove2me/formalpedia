@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_79.Thm_GlobalTheory_EigInert_heckeFunI_umax_sum
 -- name    : GlobalTheory.EigInert.heckeFunI_umax_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:39:14.699279+00:00
 -- url     : https://prove2.me/theorems/5f796d8e-5bac-5020-baba-4db687fbecf3

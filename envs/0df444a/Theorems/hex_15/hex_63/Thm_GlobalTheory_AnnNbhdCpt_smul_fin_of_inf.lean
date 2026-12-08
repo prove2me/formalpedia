@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_63.Thm_GlobalTheory_AnnNbhdCpt_smul_fin_of_inf
 -- name    : GlobalTheory.AnnNbhdCpt.smul_fin_of_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:24:55.365849+00:00
 -- url     : https://prove2.me/theorems/15633d6a-9e68-5dde-9c84-4891aaac2a78

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a4.Thm_GlobalTheory_LocMod_StepVec_isModel_extend
 -- name    : GlobalTheory.LocMod.StepVec.isModel_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:10:18.969715+00:00
 -- url     : https://prove2.me/theorems/6ca437e4-8596-57b5-a1a5-3c56ec0d117f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_d0.Thm_GlobalTheory_LocMod_TransLaw_wittExtZero_inclusionX_adelicSingleRowMatrix
 -- name    : GlobalTheory.LocMod.TransLaw.wittExtZero_inclusionX_adelicSingleRowMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:55:08.467267+00:00
 -- url     : https://prove2.me/theorems/65d0624d-f6ed-5d25-8d3d-054d3b732bbe

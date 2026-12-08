@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b3.Thm_PositivityTheory_jumpWindows_BoundedInvariantL2_norm_toL2_sub_le_sup_norm
 -- name    : PositivityTheory.jumpWindows.BoundedInvariantL2.norm_toL2_sub_le_sup_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:42:40.876708+00:00
 -- url     : https://prove2.me/theorems/84b3d81d-0e72-52ca-833a-0142d1d4abdc

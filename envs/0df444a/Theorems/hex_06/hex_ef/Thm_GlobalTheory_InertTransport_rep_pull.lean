@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_ef.Thm_GlobalTheory_InertTransport_rep_pull
 -- name    : GlobalTheory.InertTransport.rep_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:24:31.083948+00:00
 -- url     : https://prove2.me/theorems/06ef54c1-268a-52ff-b582-79c4b8bf3228

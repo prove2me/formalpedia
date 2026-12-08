@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_df.Thm_GlobalTheory_XCharBF_DiagCoord_diag_mem_complId
 -- name    : GlobalTheory.XCharBF.DiagCoord.diag_mem_complId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:43:02.583632+00:00
 -- url     : https://prove2.me/theorems/dddf0ae8-3802-5a86-aea0-c754a8cff3b2

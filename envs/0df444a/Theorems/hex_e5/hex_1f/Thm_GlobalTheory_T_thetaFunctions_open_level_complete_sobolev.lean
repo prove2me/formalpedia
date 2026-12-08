@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_1f.Thm_GlobalTheory_T_thetaFunctions_open_level_complete_sobolev
 -- name    : GlobalTheory.T.thetaFunctions_open_level_complete_sobolev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:40:53.279973+00:00
 -- url     : https://prove2.me/theorems/e51f5fe3-caf0-564c-b6fe-b817a466bc07

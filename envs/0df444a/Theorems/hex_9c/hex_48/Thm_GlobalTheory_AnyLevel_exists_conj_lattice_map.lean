@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_48.Thm_GlobalTheory_AnyLevel_exists_conj_lattice_map
 -- name    : GlobalTheory.AnyLevel.exists_conj_lattice_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:08:37.798058+00:00
 -- url     : https://prove2.me/theorems/9c48de28-6972-56b3-bf38-16055049854a

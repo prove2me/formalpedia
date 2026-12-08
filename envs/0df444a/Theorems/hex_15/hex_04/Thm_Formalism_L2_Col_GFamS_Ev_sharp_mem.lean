@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_04.Thm_Formalism_L2_Col_GFamS_Ev_sharp_mem
 -- name    : Formalism.L2.Col.GFamS.Ev.sharp_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:45:09.614137+00:00
 -- url     : https://prove2.me/theorems/150402ab-1c39-5e4d-abcf-7fb2f736776f

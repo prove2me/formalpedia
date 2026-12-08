@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_42.Thm_GlobalTheory_LocIntw_aUp_embUp
 -- name    : GlobalTheory.LocIntw.aUp_embUp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:24:56.675311+00:00
 -- url     : https://prove2.me/theorems/5b42f68e-adf8-5e1a-a8b0-f6c8cd748c7a

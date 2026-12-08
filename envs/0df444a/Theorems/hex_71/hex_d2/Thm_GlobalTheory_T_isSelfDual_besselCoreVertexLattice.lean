@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_d2.Thm_GlobalTheory_T_isSelfDual_besselCoreVertexLattice
 -- name    : GlobalTheory.T.isSelfDual_besselCoreVertexLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:43:27.224504+00:00
 -- url     : https://prove2.me/theorems/71d2d8b9-463d-5780-aac7-5a8a57f287e6

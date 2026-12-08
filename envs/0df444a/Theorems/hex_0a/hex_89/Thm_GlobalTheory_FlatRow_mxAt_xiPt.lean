@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_89.Thm_GlobalTheory_FlatRow_mxAt_xiPt
 -- name    : GlobalTheory.FlatRow.mxAt_xiPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:26:13.324464+00:00
 -- url     : https://prove2.me/theorems/0a890aa9-b61e-55c8-9384-755404b8e797

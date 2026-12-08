@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_31.Thm_GlobalTheory_T_multiplicity_map_apply_mem_A0_of_kfin
 -- name    : GlobalTheory.T.multiplicity_map_apply_mem_A0_of_kfin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:49:52.56815+00:00
 -- url     : https://prove2.me/theorems/43314d57-9e68-5729-be33-3bbef6fd063b

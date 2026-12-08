@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_43.Thm_GlobalTheory_HCF_formsGL_single_span
 -- name    : GlobalTheory.HCF.formsGL_single_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:04:27.263041+00:00
 -- url     : https://prove2.me/theorems/b44388c1-33e6-5fa6-9673-e2cb2323fd43

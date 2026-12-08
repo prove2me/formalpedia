@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_55.Thm_GlobalTheory_ThetaInj_coeff_zero
 -- name    : GlobalTheory.ThetaInj.coeff_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:43:24.81971+00:00
 -- url     : https://prove2.me/theorems/55557156-51df-5b7a-b690-000f7bb574c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_1b.Thm_GlobalTheory_HuaIntegral_lintegral_det_inv_pow
 -- name    : GlobalTheory.HuaIntegral.lintegral_det_inv_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:24:37.593056+00:00
 -- url     : https://prove2.me/theorems/8c1ba850-12ed-5046-97d7-5a4cec2a6e9a

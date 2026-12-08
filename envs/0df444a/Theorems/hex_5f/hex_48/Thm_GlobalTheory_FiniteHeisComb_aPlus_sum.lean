@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_48.Thm_GlobalTheory_FiniteHeisComb_aPlus_sum
 -- name    : GlobalTheory.FiniteHeisComb.aPlus_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:53:01.973482+00:00
 -- url     : https://prove2.me/theorems/5f481ec0-b562-5cbf-9f22-e1253239593d

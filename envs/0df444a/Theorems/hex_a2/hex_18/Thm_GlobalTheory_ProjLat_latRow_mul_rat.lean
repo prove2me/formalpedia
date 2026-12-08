@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_18.Thm_GlobalTheory_ProjLat_latRow_mul_rat
 -- name    : GlobalTheory.ProjLat.latRow_mul_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:06:08.25572+00:00
 -- url     : https://prove2.me/theorems/a21829d2-a228-5231-bbc6-5fcd7d037064

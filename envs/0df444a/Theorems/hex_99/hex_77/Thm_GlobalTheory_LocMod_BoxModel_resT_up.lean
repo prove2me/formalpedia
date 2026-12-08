@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_77.Thm_GlobalTheory_LocMod_BoxModel_resT_up
 -- name    : GlobalTheory.LocMod.BoxModel.resT_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:22:36.06348+00:00
 -- url     : https://prove2.me/theorems/9977227c-e8d4-502a-8b6b-76013fb7f8cf

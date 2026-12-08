@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ce.Thm_GlobalTheory_T_finitePoint_mem_congruenceSubgroup_offPlaces
 -- name    : GlobalTheory.T.finitePoint_mem_congruenceSubgroup_offPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:00:18.965198+00:00
 -- url     : https://prove2.me/theorems/87ce9f6e-6515-54df-ae4f-1e418733fff8

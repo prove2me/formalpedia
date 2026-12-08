@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_1c.Thm_GlobalTheory_SeeSaw_KUni_conj_unitary
 -- name    : GlobalTheory.SeeSaw.KUni.conj_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:25:25.962103+00:00
 -- url     : https://prove2.me/theorems/7f1c48b8-9101-5786-a548-95a0ec2a7e6d

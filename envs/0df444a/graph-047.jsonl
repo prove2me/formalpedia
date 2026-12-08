@@ -12462,9 +12462,9 @@
 {"parent": "ShamirLLR.Supplement.theorem_4", "child": "ShamirLLR_deltaClass", "via": ["statement"]}
 {"parent": "ShamirLLR.Supplement.theorem_4", "child": "ShamirLLR_evalTuples", "via": ["statement"]}
 {"parent": "ShamirLLR.Supplement.theorem_4", "child": "ShamirLLR_insec", "via": ["statement"]}
-{"parent": "ShamirLLR.eq_2", "child": "ShamirLLR_deltaClass", "via": ["statement"]}
-{"parent": "ShamirLLR.eq_2", "child": "ShamirLLR_evalTuples", "via": ["statement"]}
-{"parent": "ShamirLLR.eq_2", "child": "ShamirLLR_insec", "via": ["statement"]}
+{"parent": "ShamirLLR.eq_2", "child": "ShamirLLR_deltaClass", "via": ["solution", "statement"]}
+{"parent": "ShamirLLR.eq_2", "child": "ShamirLLR_evalTuples", "via": ["solution", "statement"]}
+{"parent": "ShamirLLR.eq_2", "child": "ShamirLLR_insec", "via": ["solution", "statement"]}
 {"parent": "ShamirLLR.imported_lemma_2_2", "child": "ShamirLLR_gowersU3", "via": ["solution", "statement"]}
 {"parent": "ShamirLLR.imported_theorem_4_3", "child": "LSSNil", "via": ["statement"]}
 {"parent": "ShamirLLR.imported_theorem_4_3", "child": "ShamirLLR_gowersU3", "via": ["statement"]}
@@ -23020,7 +23020,7 @@
 {"parent": "SmallSecretLWE.Classical.lemma_4_1", "child": "PrefixMixLearn_Proper_Machine", "via": ["statement"]}
 {"parent": "SmallSecretLWE.Classical.lemma_4_1", "child": "SmallSecretLWE_Classical_Encoding", "via": ["statement"]}
 {"parent": "SmallSecretLWE.Classical.lemma_4_1", "child": "SmallSecretLWE_Classical_Kikuchi", "via": ["statement"]}
-{"parent": "SmallSecretLWE.Classical.lemma_4_2", "child": "SmallSecretLWE_Classical_Digraph", "via": ["statement"]}
+{"parent": "SmallSecretLWE.Classical.lemma_4_2", "child": "SmallSecretLWE_Classical_Digraph", "via": ["solution", "statement"]}
 {"parent": "SmallSecretLWE.Classical.lemma_4_3", "child": "SmallSecretLWE_Classical_Digraph", "via": ["statement"]}
 {"parent": "SmallSecretLWE.Classical.lemma_4_5", "child": "SmallSecretLWE_Classical_Kikuchi", "via": ["solution", "statement"]}
 {"parent": "SmallSecretLWE.Classical.lemma_4_6", "child": "SmallSecretLWE_Classical_Kikuchi", "via": ["statement"]}
@@ -70556,8 +70556,8 @@
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.forestwidth_characterisation", "child": "SymmetricDepthHierarchy_ConstantDepth_Forestwidth", "via": ["statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.forestwidth_characterisation", "child": "SymmetricDepthHierarchy_ConstantDepth_Pattern", "via": ["statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.forestwidth_characterisation", "child": "SymmetricDepthHierarchy_ConstantDepth_Support", "via": ["statement"]}
-{"parent": "SymmetricDepthHierarchy.ConstantDepth.full_tree_forestwidth", "child": "SymmetricDepthHierarchy_ConstantDepth_Forestwidth", "via": ["statement"]}
-{"parent": "SymmetricDepthHierarchy.ConstantDepth.full_tree_forestwidth", "child": "SymmetricDepthHierarchy_ConstantDepth_Pattern", "via": ["statement"]}
+{"parent": "SymmetricDepthHierarchy.ConstantDepth.full_tree_forestwidth", "child": "SymmetricDepthHierarchy_ConstantDepth_Forestwidth", "via": ["solution", "statement"]}
+{"parent": "SymmetricDepthHierarchy.ConstantDepth.full_tree_forestwidth", "child": "SymmetricDepthHierarchy_ConstantDepth_Pattern", "via": ["solution", "statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.full_tree_richness", "child": "SymmetricDepthHierarchy_ConstantDepth_Pattern", "via": ["solution", "statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.full_tree_richness", "child": "SymmetricDepthHierarchy_ConstantDepth_Richness", "via": ["solution", "statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.modified_cfi_hom", "child": "SymmetricDepthHierarchy_ConstantDepth_CFI", "via": ["statement"]}

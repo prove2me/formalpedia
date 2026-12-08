@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_9f.Thm_GlobalTheory_FinLikeClosure_fix_of_finLike
 -- name    : GlobalTheory.FinLikeClosure.fix_of_finLike
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:43:03.447572+00:00
 -- url     : https://prove2.me/theorems/509f493c-af37-5016-b191-edcc72923fa0

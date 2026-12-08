@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_19.Thm_GlobalTheory_FinPl_Comm_integrableOn_pair
 -- name    : GlobalTheory.FinPl.Comm.integrableOn_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:35:13.675053+00:00
 -- url     : https://prove2.me/theorems/35194aa3-673a-5fd2-a4e0-41cd3a728147

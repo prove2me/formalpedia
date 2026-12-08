@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_be.Thm_GlobalTheory_T_theta_function_orthogonal_sum_approx_finite_sums
 -- name    : GlobalTheory.T.theta_function_orthogonal_sum_approx_finite_sums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:02:27.523601+00:00
 -- url     : https://prove2.me/theorems/6ebe6820-2c29-5b4f-b5e6-2560ab05fc9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_40.Thm_GlobalTheory_SeeSaw_Tup_onFrames_is
 -- name    : GlobalTheory.SeeSaw.Tup.onFrames_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:27:14.858927+00:00
 -- url     : https://prove2.me/theorems/8a40cfa4-e97d-559d-a596-8b989272676c

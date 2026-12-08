@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_d2.Thm_GlobalTheory_T_fourierPairing_pairCharIndicator_cosetIndicator
 -- name    : GlobalTheory.T.fourierPairing_pairCharIndicator_cosetIndicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:08:46.543635+00:00
 -- url     : https://prove2.me/theorems/d9d2f998-979f-5233-86e3-c445dc7ed1ad

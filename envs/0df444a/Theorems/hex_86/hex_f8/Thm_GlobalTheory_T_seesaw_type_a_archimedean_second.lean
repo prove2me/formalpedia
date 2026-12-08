@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_f8.Thm_GlobalTheory_T_seesaw_type_a_archimedean_second
 -- name    : GlobalTheory.T.seesaw_type_a_archimedean_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:44:50.691571+00:00
 -- url     : https://prove2.me/theorems/86f85b29-49ad-51e9-b8c9-d40a8c5330cc

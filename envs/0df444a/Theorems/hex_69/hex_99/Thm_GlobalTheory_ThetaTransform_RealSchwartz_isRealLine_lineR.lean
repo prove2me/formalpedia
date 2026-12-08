@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_99.Thm_GlobalTheory_ThetaTransform_RealSchwartz_isRealLine_lineR
 -- name    : GlobalTheory.ThetaTransform.RealSchwartz.isRealLine_lineR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:43:51.882612+00:00
 -- url     : https://prove2.me/theorems/69990959-68e7-5be7-b238-ca8a80598ae7

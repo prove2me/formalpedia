@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_40.Thm_GlobalTheory_EigRows_heckeOn_partR
 -- name    : GlobalTheory.EigRows.heckeOn_partR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:22:30.599239+00:00
 -- url     : https://prove2.me/theorems/bc408765-011b-598a-a727-8b29b88f7e0c

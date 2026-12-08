@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_ff.Thm_Formalism_L2_Ker_Cd_Inhab_mem_stdL
 -- name    : Formalism.L2.Ker.Cd.Inhab.mem_stdL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:21:00.589712+00:00
 -- url     : https://prove2.me/theorems/ceffaf24-a3fc-55bc-85a5-c6fb8cb0fdfe

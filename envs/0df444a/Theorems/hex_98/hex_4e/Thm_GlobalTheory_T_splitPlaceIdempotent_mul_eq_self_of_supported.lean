@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_4e.Thm_GlobalTheory_T_splitPlaceIdempotent_mul_eq_self_of_supported
 -- name    : GlobalTheory.T.splitPlaceIdempotent_mul_eq_self_of_supported
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:43:45.282901+00:00
 -- url     : https://prove2.me/theorems/984e9934-6c2f-5bac-bfe1-c01870bb7462

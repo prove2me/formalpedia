@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_4d.Thm_GlobalTheory_QPl_Model_hasTypes_ind
 -- name    : GlobalTheory.QPl.Model.hasTypes_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:41:25.039252+00:00
 -- url     : https://prove2.me/theorems/814da0a1-a945-52ef-81a1-fc2a3ac40077

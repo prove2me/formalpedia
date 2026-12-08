@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_42.Thm_GlobalTheory_FixedUnitNorm_fixed_unit_norm
 -- name    : GlobalTheory.FixedUnitNorm.fixed_unit_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:25:09.474105+00:00
 -- url     : https://prove2.me/theorems/ba426503-b3df-5cd6-80af-314fa8713f80

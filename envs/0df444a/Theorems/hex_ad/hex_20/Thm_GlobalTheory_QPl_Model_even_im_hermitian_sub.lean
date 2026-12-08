@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_20.Thm_GlobalTheory_QPl_Model_even_im_hermitian_sub
 -- name    : GlobalTheory.QPl.Model.even_im_hermitian_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:40:50.507241+00:00
 -- url     : https://prove2.me/theorems/ad20fc88-4fd5-5ec1-a576-ad040b4bb97f

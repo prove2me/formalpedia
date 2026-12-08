@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_88.Thm_Formalism_MainNotions_ColumnSystems_Pf_TF_sandwich
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.TF.sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:49:18.340909+00:00
 -- url     : https://prove2.me/theorems/b988d873-58b4-5a9a-86de-670a97d6dd9e

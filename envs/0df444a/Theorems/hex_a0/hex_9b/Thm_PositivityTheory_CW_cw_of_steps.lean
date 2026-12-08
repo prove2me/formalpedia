@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_9b.Thm_PositivityTheory_CW_cw_of_steps
 -- name    : PositivityTheory.CW.cw_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:19:31.327369+00:00
 -- url     : https://prove2.me/theorems/a09b5323-fb72-5665-b495-bb6b0237c707

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_bb.Thm_P2M_GlobalTheory_FinPl_ExtZero_RowSB_inDual_add__3c1cafec9aa6
 -- name    : P2M_GlobalTheory_FinPl_ExtZero_RowSB_inDual_add__3c1cafec9aa6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:32:27.837012+00:00
 -- url     : https://prove2.me/theorems/d4bb4148-7d47-53c2-9174-d955def1fac4

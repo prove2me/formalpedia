@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_c4.Thm_SymmetricDepthHierarchy_ConstantDepth_full_tree_forestwidth
 -- name    : SymmetricDepthHierarchy.ConstantDepth.full_tree_forestwidth
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:31:41.272201+00:00
 -- url     : https://prove2.me/theorems/b0c4ff2c-784a-499b-bdbb-36c1f6197593

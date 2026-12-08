@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_1c.Thm_GlobalTheory_CompanionTheory_CuspFinGL_Split_invariant_of_lie_oneL_eq_zero
 -- name    : GlobalTheory.CompanionTheory.CuspFinGL.Split.invariant_of_lie_oneL_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:05:36.125802+00:00
 -- url     : https://prove2.me/theorems/d11c7021-c41a-56f5-be80-f584c8bce66b

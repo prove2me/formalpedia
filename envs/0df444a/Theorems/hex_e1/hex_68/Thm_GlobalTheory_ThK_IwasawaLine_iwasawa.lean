@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_68.Thm_GlobalTheory_ThK_IwasawaLine_iwasawa
 -- name    : GlobalTheory.ThK.IwasawaLine.iwasawa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:43:23.185499+00:00
 -- url     : https://prove2.me/theorems/e168ee6f-40fa-5471-8e99-861ecf15ca2e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_be.Thm_GlobalTheory_RefProjFlag_orthProjReferenceFrame_middle_mem_levelMultiple
 -- name    : GlobalTheory.RefProjFlag.orthProjReferenceFrame_middle_mem_levelMultiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:57:11.278813+00:00
 -- url     : https://prove2.me/theorems/91bebf18-a26b-54ff-b928-e6907b3794f9

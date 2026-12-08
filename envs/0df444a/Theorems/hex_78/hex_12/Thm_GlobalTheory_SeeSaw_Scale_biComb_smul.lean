@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_12.Thm_GlobalTheory_SeeSaw_Scale_biComb_smul
 -- name    : GlobalTheory.SeeSaw.Scale.biComb_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:54:30.971485+00:00
 -- url     : https://prove2.me/theorems/78127eed-4239-593d-8d0f-bc76727b5cd9

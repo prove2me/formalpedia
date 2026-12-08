@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_25.Thm_GlobalTheory_AdeleDenom_exists_common_denom
 -- name    : GlobalTheory.AdeleDenom.exists_common_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:52:41.894325+00:00
 -- url     : https://prove2.me/theorems/f025b66f-4055-5445-9469-f90880843def

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_62.Thm_GlobalTheory_CompanionTheory_LocHypProof_split_all
 -- name    : GlobalTheory.CompanionTheory.LocHypProof.split_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:23:24.523509+00:00
 -- url     : https://prove2.me/theorems/8462fda5-31b1-51ff-84ad-c515263c0845

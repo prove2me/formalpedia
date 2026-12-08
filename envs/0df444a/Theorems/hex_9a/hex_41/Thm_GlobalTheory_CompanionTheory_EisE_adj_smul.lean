@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_41.Thm_GlobalTheory_CompanionTheory_EisE_adj_smul
 -- name    : GlobalTheory.CompanionTheory.EisE.adj_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:43:59.293+00:00
 -- url     : https://prove2.me/theorems/9a41b11e-d83d-577d-9aaf-2bf3e99c885b

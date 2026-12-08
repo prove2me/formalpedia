@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_77.Thm_GlobalTheory_Asc_conjRead_holds
 -- name    : GlobalTheory.Asc.conjRead_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:27:34.066484+00:00
 -- url     : https://prove2.me/theorems/7f77f763-33b2-5bcf-ba66-fee749e45ec1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ee.Thm_GlobalTheory_KapVac_kap_heis
 -- name    : GlobalTheory.KapVac.kap_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:04:44.946485+00:00
 -- url     : https://prove2.me/theorems/50eebd4b-322b-50ad-a5a2-318d6991bf51

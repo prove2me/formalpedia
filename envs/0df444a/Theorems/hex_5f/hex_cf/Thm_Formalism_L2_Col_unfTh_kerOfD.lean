@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_cf.Thm_Formalism_L2_Col_unfTh_kerOfD
 -- name    : Formalism.L2.Col.unfTh_kerOfD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:52:22.656337+00:00
 -- url     : https://prove2.me/theorems/5fcf4870-b761-5d91-a63d-fb9d76be3d79

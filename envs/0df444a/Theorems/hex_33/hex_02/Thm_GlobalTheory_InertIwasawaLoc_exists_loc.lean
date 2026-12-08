@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_02.Thm_GlobalTheory_InertIwasawaLoc_exists_loc
 -- name    : GlobalTheory.InertIwasawaLoc.exists_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:06:36.04087+00:00
 -- url     : https://prove2.me/theorems/33024f39-fd68-5f55-b18d-8a4942e88f0e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_a4.Thm_GlobalTheory_CompanionTheory_AlgRich_algRich
 -- name    : GlobalTheory.CompanionTheory.AlgRich.algRich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:53:28.543483+00:00
 -- url     : https://prove2.me/theorems/4ba48940-85dc-5762-96b4-3de7d3111762

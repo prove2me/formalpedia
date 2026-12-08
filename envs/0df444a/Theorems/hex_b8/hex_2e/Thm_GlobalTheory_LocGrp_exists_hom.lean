@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_2e.Thm_GlobalTheory_LocGrp_exists_hom
 -- name    : GlobalTheory.LocGrp.exists_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:52:46.999484+00:00
 -- url     : https://prove2.me/theorems/b82e7b0c-f2d9-56b6-8822-45c2ee660105

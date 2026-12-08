@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_55.Thm_GlobalTheory_ShFam_GeomComp_fnAlgClosed_of_fixed_points
 -- name    : GlobalTheory.ShFam.GeomComp.fnAlgClosed_of_fixed_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:30:02.772288+00:00
 -- url     : https://prove2.me/theorems/e9555581-e169-5b7c-98c7-f767624fc4f0

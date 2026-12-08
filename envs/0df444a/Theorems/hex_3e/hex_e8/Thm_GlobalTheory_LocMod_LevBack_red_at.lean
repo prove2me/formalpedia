@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_e8.Thm_GlobalTheory_LocMod_LevBack_red_at
 -- name    : GlobalTheory.LocMod.LevBack.red_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:19:29.39774+00:00
 -- url     : https://prove2.me/theorems/3ee834e4-3411-5d25-9e1c-f0ca949f8953

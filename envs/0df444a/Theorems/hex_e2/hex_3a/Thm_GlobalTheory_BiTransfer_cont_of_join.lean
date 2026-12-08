@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_3a.Thm_GlobalTheory_BiTransfer_cont_of_join
 -- name    : GlobalTheory.BiTransfer.cont_of_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:06:12.024699+00:00
 -- url     : https://prove2.me/theorems/e23a7d07-11e4-5a73-b64b-ef4fa78d2a67

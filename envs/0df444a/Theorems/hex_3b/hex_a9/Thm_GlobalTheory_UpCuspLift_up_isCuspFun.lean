@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_a9.Thm_GlobalTheory_UpCuspLift_up_isCuspFun
 -- name    : GlobalTheory.UpCuspLift.up_isCuspFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:19:46.914112+00:00
 -- url     : https://prove2.me/theorems/3ba99584-d28e-5dec-b863-370f8f0cbb7e

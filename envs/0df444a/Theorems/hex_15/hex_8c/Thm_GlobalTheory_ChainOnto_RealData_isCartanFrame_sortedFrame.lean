@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_8c.Thm_GlobalTheory_ChainOnto_RealData_isCartanFrame_sortedFrame
 -- name    : GlobalTheory.ChainOnto.RealData.isCartanFrame_sortedFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:29:23.343902+00:00
 -- url     : https://prove2.me/theorems/158c74ce-fbbd-5663-90b5-8b7366e7d5c2

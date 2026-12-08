@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_48.Thm_GlobalTheory_FinPl_CombProof_isSBHalf_extFun
 -- name    : GlobalTheory.FinPl.CombProof.isSBHalf_extFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:59:41.945048+00:00
 -- url     : https://prove2.me/theorems/bc4828f5-be25-5cac-adde-4c47dad81316

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_62.Thm_GlobalTheory_Core_Rk_SWQ_LatHalf_mem_latO_iff_intM
 -- name    : GlobalTheory.Core.Rk.SWQ.LatHalf.mem_latO_iff_intM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:28:15.847298+00:00
 -- url     : https://prove2.me/theorems/49620b51-0618-5751-a66b-ce3624c49a7d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_91.Thm_GlobalTheory_FinPl_Comm_quasi_handBF
 -- name    : GlobalTheory.FinPl.Comm.quasi_handBF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:36:16.838245+00:00
 -- url     : https://prove2.me/theorems/3991a21e-69e0-5425-a762-4ebc89ac4d21

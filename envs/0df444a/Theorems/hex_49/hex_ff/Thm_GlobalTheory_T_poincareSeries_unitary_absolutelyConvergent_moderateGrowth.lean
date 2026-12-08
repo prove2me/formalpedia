@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ff.Thm_GlobalTheory_T_poincareSeries_unitary_absolutelyConvergent_moderateGrowth
 -- name    : GlobalTheory.T.poincareSeries_unitary_absolutelyConvergent_moderateGrowth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:07:58.124419+00:00
 -- url     : https://prove2.me/theorems/49ff0d38-a9c4-5b52-ab07-3d1a0d2d2505

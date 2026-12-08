@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_6a.Thm_GlobalTheory_T_splitPlace_hermitianForm_half_skewAdjointImage
 -- name    : GlobalTheory.T.splitPlace_hermitianForm_half_skewAdjointImage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:55:45.609144+00:00
 -- url     : https://prove2.me/theorems/4a6af3fd-80d4-5aee-9af8-e672cdabaa24

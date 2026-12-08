@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_2c.Thm_GlobalTheory_LocMod_StepVec_isIx_of_isOrd
 -- name    : GlobalTheory.LocMod.StepVec.isIx_of_isOrd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:07:41.960488+00:00
 -- url     : https://prove2.me/theorems/862cdfd4-8812-530f-9720-53c7387946e8

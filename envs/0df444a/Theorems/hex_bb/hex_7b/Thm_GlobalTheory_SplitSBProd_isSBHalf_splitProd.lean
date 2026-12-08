@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_7b.Thm_GlobalTheory_SplitSBProd_isSBHalf_splitProd
 -- name    : GlobalTheory.SplitSBProd.isSBHalf_splitProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:29:07.086977+00:00
 -- url     : https://prove2.me/theorems/bb7b042e-9dda-5b2c-b82c-3409d856b782

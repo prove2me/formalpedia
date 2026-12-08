@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ed.Thm_GlobalTheory_T_adapted_real_line_third
 -- name    : GlobalTheory.T.adapted_real_line_third
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:55:07.323993+00:00
 -- url     : https://prove2.me/theorems/efeda017-4411-581e-81a8-7c5723d22f05

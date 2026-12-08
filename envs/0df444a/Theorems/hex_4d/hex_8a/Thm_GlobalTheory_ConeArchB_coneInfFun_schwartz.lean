@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_8a.Thm_GlobalTheory_ConeArchB_coneInfFun_schwartz
 -- name    : GlobalTheory.ConeArchB.coneInfFun_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:28:28.416805+00:00
 -- url     : https://prove2.me/theorems/4d8a9dc7-815d-5987-aa3e-745d20f30099

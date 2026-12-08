@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_84.Thm_GlobalTheory_FinPl_HeisExchange_kappa_mul
 -- name    : GlobalTheory.FinPl.HeisExchange.kappa_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:25:05.954698+00:00
 -- url     : https://prove2.me/theorems/3a849473-d15d-5071-a9eb-b2c04990a396

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_5b.Thm_GlobalTheory_T_finite_restricted_product_quotient
 -- name    : GlobalTheory.T.finite_restricted_product_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:47:10.608288+00:00
 -- url     : https://prove2.me/theorems/065b2749-de5d-5c5f-a11f-0572aba86cd0

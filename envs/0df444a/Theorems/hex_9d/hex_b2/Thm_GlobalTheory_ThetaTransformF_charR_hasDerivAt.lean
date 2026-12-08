@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b2.Thm_GlobalTheory_ThetaTransformF_charR_hasDerivAt
 -- name    : GlobalTheory.ThetaTransformF.charR_hasDerivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:07:22.703899+00:00
 -- url     : https://prove2.me/theorems/9db2e616-1afe-54e7-a0e7-d170d2423f3d

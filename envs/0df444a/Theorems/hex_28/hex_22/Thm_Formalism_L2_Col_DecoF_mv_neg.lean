@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_22.Thm_Formalism_L2_Col_DecoF_mv_neg
 -- name    : Formalism.L2.Col.DecoF.mv_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:33:00.137487+00:00
 -- url     : https://prove2.me/theorems/2822eef7-624e-5e68-b929-d29532a72e34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_76.Thm_GlobalTheory_RealDecay_step_bound
 -- name    : GlobalTheory.RealDecay.step_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:59:20.792176+00:00
 -- url     : https://prove2.me/theorems/6c76e428-1cba-5420-86f9-1587fd84e8ea

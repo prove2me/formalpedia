@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ac.Thm_GlobalTheory_LocFlatFB_bes_inc
 -- name    : GlobalTheory.LocFlatFB.bes_inc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:06:27.486996+00:00
 -- url     : https://prove2.me/theorems/22ac05e8-563e-5fad-b2b8-68dd1d89161e

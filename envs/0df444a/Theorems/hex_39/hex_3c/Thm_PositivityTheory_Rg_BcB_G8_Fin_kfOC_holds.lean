@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_3c.Thm_PositivityTheory_Rg_BcB_G8_Fin_kfOC_holds
 -- name    : PositivityTheory.Rg.BcB.G8.Fin.kfOC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:27:27.3338+00:00
 -- url     : https://prove2.me/theorems/393cffa4-950a-53ec-b01a-da9b9fd38493

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_42.Thm_GlobalTheory_CompanionTheory_PullSch_injective_mulR
 -- name    : GlobalTheory.CompanionTheory.PullSch.injective_mulR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:33:51.982708+00:00
 -- url     : https://prove2.me/theorems/d1421968-a9ba-54d7-999f-6cfd9a81f1a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f6.Thm_Formalism_L2_Col_Deco_yOfAt_iff
 -- name    : Formalism.L2.Col.Deco.yOfAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:29:26.337547+00:00
 -- url     : https://prove2.me/theorems/c9f61b38-f544-51b6-a7ad-d7de3f8353b4

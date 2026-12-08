@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_39.Thm_GlobalTheory_FinPl_Comm_block_calc
 -- name    : GlobalTheory.FinPl.Comm.block_calc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:35:30.437945+00:00
 -- url     : https://prove2.me/theorems/4f39597e-1216-5e1c-94ec-fb4721d68fd3

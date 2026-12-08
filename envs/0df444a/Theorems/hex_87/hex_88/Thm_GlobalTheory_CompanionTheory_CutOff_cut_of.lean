@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_88.Thm_GlobalTheory_CompanionTheory_CutOff_cut_of
 -- name    : GlobalTheory.CompanionTheory.CutOff.cut_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:24:38.970139+00:00
 -- url     : https://prove2.me/theorems/87884bf1-c629-5310-8573-6c26cd73ea5b

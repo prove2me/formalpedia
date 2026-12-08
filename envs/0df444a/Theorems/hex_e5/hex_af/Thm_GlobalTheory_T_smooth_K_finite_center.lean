@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_af.Thm_GlobalTheory_T_smooth_K_finite_center
 -- name    : GlobalTheory.T.smooth_K_finite_center
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:09:19.586147+00:00
 -- url     : https://prove2.me/theorems/e5af5218-1931-59f1-ba7b-001d94a589cb

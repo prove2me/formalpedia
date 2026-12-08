@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f8.Thm_GlobalTheory_T_latticeCount_sum_bound_of_rational_diagonalising
 -- name    : GlobalTheory.T.latticeCount_sum_bound_of_rational_diagonalising
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:56:34.341769+00:00
 -- url     : https://prove2.me/theorems/4cf8138b-9df4-5979-a02a-8490e974c689

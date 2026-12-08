@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_3f.Thm_GlobalTheory_FlatTransLaw_trace_dual
 -- name    : GlobalTheory.FlatTransLaw.trace_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:56:45.407899+00:00
 -- url     : https://prove2.me/theorems/a33f031e-53f8-526e-a2be-d31aaa25850d

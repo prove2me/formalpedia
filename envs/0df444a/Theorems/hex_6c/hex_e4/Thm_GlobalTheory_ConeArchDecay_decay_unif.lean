@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_e4.Thm_GlobalTheory_ConeArchDecay_decay_unif
 -- name    : GlobalTheory.ConeArchDecay.decay_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:57:11.955757+00:00
 -- url     : https://prove2.me/theorems/6ce46a23-7cd1-550c-afb0-ae8d904df31c

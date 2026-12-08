@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_53.Thm_GlobalTheory_T_frame_matrix_diagonal_mod_level_of_diagonal_action
 -- name    : GlobalTheory.T.frame_matrix_diagonal_mod_level_of_diagonal_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:42:47.60429+00:00
 -- url     : https://prove2.me/theorems/4c538c53-5945-5678-b4eb-182dbaa306c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_46.Thm_GlobalTheory_T_adelicMatrixSchwartzMajorant_measurable_rationalShift
 -- name    : GlobalTheory.T.adelicMatrixSchwartzMajorant_measurable_rationalShift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:31:42.860541+00:00
 -- url     : https://prove2.me/theorems/c84641ea-3cc2-5116-8f69-4ea3d5d6d9d4

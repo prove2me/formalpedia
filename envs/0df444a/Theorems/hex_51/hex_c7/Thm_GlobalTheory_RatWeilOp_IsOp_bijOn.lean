@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_c7.Thm_GlobalTheory_RatWeilOp_IsOp_bijOn
 -- name    : GlobalTheory.RatWeilOp.IsOp.bijOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:09:28.88181+00:00
 -- url     : https://prove2.me/theorems/51c78012-bf3c-52ff-8acb-d59c977a7077

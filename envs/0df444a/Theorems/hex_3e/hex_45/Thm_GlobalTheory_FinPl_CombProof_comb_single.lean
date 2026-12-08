@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_45.Thm_GlobalTheory_FinPl_CombProof_comb_single
 -- name    : GlobalTheory.FinPl.CombProof.comb_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:58:32.526337+00:00
 -- url     : https://prove2.me/theorems/3e45f768-6a72-507d-9a44-b7226a051d35

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ff.Thm_GlobalTheory_T_wittMixedModel_unipotent_formulas
 -- name    : GlobalTheory.T.wittMixedModel_unipotent_formulas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:46:54.064712+00:00
 -- url     : https://prove2.me/theorems/faff99e1-0439-5b62-b8d5-dceb0982a2c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_1f.Thm_Formalism_L2_Col_tilR_smulFC
 -- name    : Formalism.L2.Col.tilR_smulFC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:43:04.255698+00:00
 -- url     : https://prove2.me/theorems/9c1f2ff7-7a13-50e1-bcce-975ad5b14727

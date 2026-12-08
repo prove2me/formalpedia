@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_79.Thm_GlobalTheory_SeeConjProd_resS_cP
 -- name    : GlobalTheory.SeeConjProd.resS_cP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:08:24.558185+00:00
 -- url     : https://prove2.me/theorems/85793e39-59e8-521b-8e49-25572f6aff6a

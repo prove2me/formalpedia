@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_d8.Thm_P2M_GlobalTheory_FinPl_ExtZero_RowSB_inDual_sub__00130cba81a8
 -- name    : P2M_GlobalTheory_FinPl_ExtZero_RowSB_inDual_sub__00130cba81a8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:32:42.541812+00:00
 -- url     : https://prove2.me/theorems/25d8e98e-4283-54f1-995e-02006a7fc9e9

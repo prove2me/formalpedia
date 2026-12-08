@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_30.Thm_GlobalTheory_T_lastDiagonalEntry_torus_integral_of_flatMap_ne_zero
 -- name    : GlobalTheory.T.lastDiagonalEntry_torus_integral_of_flatMap_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:22:06.295516+00:00
 -- url     : https://prove2.me/theorems/0830fcbd-aa13-545e-819d-cbdb18d0339a

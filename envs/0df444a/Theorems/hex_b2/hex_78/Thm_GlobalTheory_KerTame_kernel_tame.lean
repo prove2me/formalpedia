@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_78.Thm_GlobalTheory_KerTame_kernel_tame
 -- name    : GlobalTheory.KerTame.kernel_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:27:39.84659+00:00
 -- url     : https://prove2.me/theorems/b278bb8c-a55b-5d1b-a2ed-69e7b9c69e0d

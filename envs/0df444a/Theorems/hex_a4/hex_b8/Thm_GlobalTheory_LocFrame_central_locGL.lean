@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b8.Thm_GlobalTheory_LocFrame_central_locGL
 -- name    : GlobalTheory.LocFrame.central_locGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T20:54:18.412175+00:00
 -- url     : https://prove2.me/theorems/a4b83c65-5314-5f8b-b16f-dc1f1a828c88

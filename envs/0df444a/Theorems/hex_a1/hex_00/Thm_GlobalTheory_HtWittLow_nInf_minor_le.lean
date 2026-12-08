@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_00.Thm_GlobalTheory_HtWittLow_nInf_minor_le
 -- name    : GlobalTheory.HtWittLow.nInf_minor_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:01:21.18192+00:00
 -- url     : https://prove2.me/theorems/a100fe06-f10d-5e72-af74-5bb55c55a4f4

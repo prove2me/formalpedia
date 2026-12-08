@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a1.Thm_GlobalTheory_UnfLink_link
 -- name    : GlobalTheory.UnfLink.link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:05:04.388489+00:00
 -- url     : https://prove2.me/theorems/7fa1eef3-a985-54c2-8576-db15f867ec4e

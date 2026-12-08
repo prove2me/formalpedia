@@ -1,0 +1,65 @@
+-- Prove2me | Theorems.hex_93.hex_dc.Thm_TCS500_Atlas_TCS6613
+-- name    : TCS500.Atlas.TCS6613
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:44:38.069047+00:00
+-- url     : https://prove2.me/theorems/93dcf33b-440e-56da-a4ae-0a6c1694cb8d
+-- title:
+--   Polynomial-size arithmetic formulas for the determinant (TCS-6613)
+-- statement:
+--   Do there exist positive integers $K,C$ such that for every integer $n\ge1$ there is an arithmetic formula $F_n$ over $\mathbb C$ satisfying
+--
+--
+--   $$
+--   \operatorname{size}(F_n)\le K n^C,\qquad \llbracket F_n\rrbracket=\operatorname{Det}_n(X),
+--   $$
+--
+--
+--   where $\llbracket F_n\rrbracket$ is its output as a formal commutative polynomial and
+--
+--
+--   $$
+--   \operatorname{Det}_n(X)=\sum_{\pi\in S_n}\operatorname{sgn}(\pi)\prod_{i=1}^{n}x_{i,\pi(i)}?
+--   $$
+--
+--
+--   The formula is a binary expression tree with arbitrary complex constants and addition, subtraction and multiplication. Computations may use cancellations, but intermediate expressions cannot be shared. The same constants $K,C$ must work for all dimensions.
+--
+--   Polynomial and parameters. The matrix $X=(x_{ij})_{1\le i,j\le n}$ has $n^2$ distinct commuting indeterminates as its entries. The positive integer $n$ is the matrix dimension, not the number of variables. The set $S_n$ consists of all permutations of $[n]=\{1,\ldots,n\}$. Define $\operatorname{sgn}(\pi)=(-1)^{\operatorname{inv}(\pi)}$, where $\operatorname{inv}(\pi)$ counts pairs $i<j$ with $\pi(i)>\pi(j)$. All calculations take place in the polynomial ring $\mathbb C[x_{11},\ldots,x_{nn}]$. In particular $\operatorname{Det}_1=x_{11}$; no invertibility or numerical-entry promise is imposed.
+--
+--   Formula syntax and evaluation. A formula is a finite rooted binary tree with ordered children. A leaf is labelled by one input variable or one constant in $\mathbb C$. Each internal node is labelled $+$, $-$ or $\times$ and computes the corresponding operation on the two child polynomials; subtraction uses left child minus right child. The root’s polynomial is denoted $\llbracket F\rrbracket$. Every node other than the root has exactly one parent. Repeated uses of an expression therefore require separate copies of its entire subtree. No powers, determinants, summations or other compound expressions are primitive gates: any such shorthand in a proposed family must expand to allowed binary nodes.
+--
+--   Size. Every node counts once, including each occurrence of a variable or constant. Equivalently, a leaf has size one and a node with children $A,B$ has size $1+\operatorname{size}(A)+\operatorname{size}(B)$. Distinct leaves carrying the same value count separately. Define
+--
+--
+--   $$
+--   L_{\det}(n)=\min\{\operatorname{size}(F):\llbracket F\rrbracket=\operatorname{Det}_n\}.
+--   $$
+--
+--
+--   The set is nonempty by the finite permutation expansion, so this positive-integer minimum exists. The question is whether $L_{\det}(n)$ is bounded by one fixed polynomial in $n$. Allowing real constants in a size bound rather than positive integer $K,C$ would give the same polynomial-boundedness claim.
+--
+--   Constants and nonuniformity. Each constant leaf has unit size regardless of its magnitude, algebraic degree or description length. Constants and the tree may depend arbitrarily on $n$, and complex constants need not be computable or rational. They cannot depend on the values later substituted for input variables. There is no algorithmic or efficiency requirement for generating the family, and no bit-cost bound on its representation: the resource is algebraic tree size. The field $\mathbb C$ is fixed throughout; the target is not a simultaneous assertion for all fields.
+--
+--   Exact unrestricted computation. The equality at the root is an exact polynomial identity, coefficient by coefficient. Approximation of coefficients, a limit of formulas or correct evaluation only on a restricted input set does not meet it. Division, inverses, comparisons, branching, input-dependent constants and additional input variables are not allowed. There is no restriction on depth, homogeneity, signs or coefficient magnitudes. Intermediate polynomials may have powers or monomials absent from the determinant, provided they cancel in the final identity. A polynomial is multilinear if every variable has exponent at most one in every monomial. The output determinant is multilinear, but the formula is not required to be multilinear at intermediate nodes.
+--
+--   Give a complete mathematically correct proof checked in Lean of the existence claim or its negation. For a positive answer, prove the existence of allowed formula trees for every dimension, their exact determinant identity, and one common polynomial size bound. A uniform construction is welcome but is not required by this nonuniform target. Count all copied subtrees and constant occurrences.
+--
+--   A negative answer must prove
+--
+--
+--   $$
+--   \forall K,C\in\mathbb N_{>0}\ \exists n\ge1:\ L_{\det}(n)>K n^C.
+--   $$
+--
+--
+--   It must cover arbitrary complex constants and all unrestricted intermediate computations permitted above. Equivalently, for every $K,C,N\ge1$, there must be some $n\ge N$ violating that polynomial bound; finitely many exceptional dimensions can always be absorbed into its constant. It is not necessary to prove that every sufficiently large dimension violates every given polynomial, a stronger eventual-growth claim.
+--
+--   A fixed-power lower bound, such as $\Omega(n^3)$, leaves larger polynomial bounds possible. Lower bounds only for multilinear, homogeneous, symmetric, monotone, bounded-depth, bounded-coefficient or noncommutative computations do not refute the stated unrestricted commutative claim. An exact identity using a small circuit with shared intermediate results is not yet a small formula, and a large size for one particular determinant expansion is not a lower bound for all formulas. A proof conditional on an unresolved separation must keep that assumption explicit and does not settle this unconditional question.
+-- source:
+--   TCS-6613, Polynomial-size arithmetic formulas for the determinant, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6613. Stuart J. Berkowitz On computing the determinant in small parallel time using a small number of processors, Information Processing Letters 18(3), 147–150, 30 March 1984; full primary PDF abstract and §2 checked: binary straight-line +/× computation, no divisions, polynomial size and O(log² n) depth over commutative rings https://www.sciencedirect.com/science/article/pii/0020019084900188. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/Circuits.lean (TCS500.Full.D.determinantFormulas).
+
+import Definitions.hex_72.hex_be.Def_TCS500_D_Foundations
+
+theorem TCS500.Atlas.TCS6613 :
+    TCS500.Full.D.determinantFormulas := by sorry

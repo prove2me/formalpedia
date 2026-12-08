@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7d.Thm_GlobalTheory_TrueCx_FrameOnto_frame_onto
 -- name    : GlobalTheory.TrueCx.FrameOnto.frame_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:11:40.888228+00:00
 -- url     : https://prove2.me/theorems/877d3d19-e65a-5721-9081-2a52c551a829

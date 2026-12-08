@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_48.Thm_GlobalTheory_supPet_principal
 -- name    : GlobalTheory.supPet_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:58:57.076491+00:00
 -- url     : https://prove2.me/theorems/354852fe-9ab6-5aac-8834-1e6a4d73717f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_87.Thm_GlobalTheory_T_bessel_level_step_fourierJacobi_period_link
 -- name    : GlobalTheory.T.bessel_level_step_fourierJacobi_period_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:43:56.784914+00:00
 -- url     : https://prove2.me/theorems/548763b5-7bb7-52ec-9222-b4edf2bd9a6b

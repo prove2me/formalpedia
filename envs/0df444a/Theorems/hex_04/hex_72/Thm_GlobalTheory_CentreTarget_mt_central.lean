@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_72.Thm_GlobalTheory_CentreTarget_mt_central
 -- name    : GlobalTheory.CentreTarget.mt_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:23:41.53449+00:00
 -- url     : https://prove2.me/theorems/04728dae-bd30-57d8-b3b4-1f86459fb3ad

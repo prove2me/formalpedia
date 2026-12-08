@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_96.Thm_GlobalTheory_HandFam_handBF_isQuasiFam
 -- name    : GlobalTheory.HandFam.handBF_isQuasiFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:01:49.973494+00:00
 -- url     : https://prove2.me/theorems/f1969196-5762-5313-95f6-191ec0fd1479

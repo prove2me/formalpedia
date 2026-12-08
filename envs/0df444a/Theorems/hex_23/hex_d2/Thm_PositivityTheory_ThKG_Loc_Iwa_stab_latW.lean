@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d2.Thm_PositivityTheory_ThKG_Loc_Iwa_stab_latW
 -- name    : PositivityTheory.ThKG.Loc.Iwa.stab_latW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:50:11.01156+00:00
 -- url     : https://prove2.me/theorems/23d21444-ce46-5497-9950-22e90619d26b

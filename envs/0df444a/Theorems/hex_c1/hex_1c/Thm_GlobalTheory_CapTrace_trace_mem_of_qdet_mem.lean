@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_1c.Thm_GlobalTheory_CapTrace_trace_mem_of_qdet_mem
 -- name    : GlobalTheory.CapTrace.trace_mem_of_qdet_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:05:20.190564+00:00
 -- url     : https://prove2.me/theorems/c11cc4cf-3241-51a3-9ffc-b7bbcf4fa727

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_b7.Thm_GlobalTheory_T_exists_orthogonalComplement_preimage_of_fix_line
 -- name    : GlobalTheory.T.exists_orthogonalComplement_preimage_of_fix_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:08:30.757691+00:00
 -- url     : https://prove2.me/theorems/e6b7428d-d6e1-5871-8fb3-64a8b0877471

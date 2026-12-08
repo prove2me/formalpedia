@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ca.Thm_GlobalTheory_FinPl_SBHalfAt_isSBHalf_extFun_latO
 -- name    : GlobalTheory.FinPl.SBHalfAt.isSBHalf_extFun_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:37:46.190835+00:00
 -- url     : https://prove2.me/theorems/92ca62d4-feee-5f5c-8652-cc52a74842f5

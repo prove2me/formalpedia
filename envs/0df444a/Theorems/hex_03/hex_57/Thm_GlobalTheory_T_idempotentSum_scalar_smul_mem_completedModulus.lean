@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_57.Thm_GlobalTheory_T_idempotentSum_scalar_smul_mem_completedModulus
 -- name    : GlobalTheory.T.idempotentSum_scalar_smul_mem_completedModulus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:42:52.79669+00:00
 -- url     : https://prove2.me/theorems/03573531-4ace-586a-8157-b7021f8231a8

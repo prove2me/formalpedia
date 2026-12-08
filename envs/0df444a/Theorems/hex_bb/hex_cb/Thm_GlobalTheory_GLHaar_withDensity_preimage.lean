@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_cb.Thm_GlobalTheory_GLHaar_withDensity_preimage
 -- name    : GlobalTheory.GLHaar.withDensity_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:44:07.65626+00:00
 -- url     : https://prove2.me/theorems/bbcbae46-f368-5800-b27f-cca3db33d765

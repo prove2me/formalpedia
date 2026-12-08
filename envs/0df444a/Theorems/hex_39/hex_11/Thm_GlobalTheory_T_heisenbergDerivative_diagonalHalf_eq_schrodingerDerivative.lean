@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_11.Thm_GlobalTheory_T_heisenbergDerivative_diagonalHalf_eq_schrodingerDerivative
 -- name    : GlobalTheory.T.heisenbergDerivative_diagonalHalf_eq_schrodingerDerivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:41:20.840477+00:00
 -- url     : https://prove2.me/theorems/3911efde-9251-5bf2-b608-97c4cbc4cf7c

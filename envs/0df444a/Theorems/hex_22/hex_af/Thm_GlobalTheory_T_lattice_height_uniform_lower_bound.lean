@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_af.Thm_GlobalTheory_T_lattice_height_uniform_lower_bound
 -- name    : GlobalTheory.T.lattice_height_uniform_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:24:51.981723+00:00
 -- url     : https://prove2.me/theorems/22af65b0-ee89-57b8-9688-378c31a186d0

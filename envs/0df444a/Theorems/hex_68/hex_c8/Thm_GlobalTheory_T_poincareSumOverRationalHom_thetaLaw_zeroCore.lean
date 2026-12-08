@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_c8.Thm_GlobalTheory_T_poincareSumOverRationalHom_thetaLaw_zeroCore
 -- name    : GlobalTheory.T.poincareSumOverRationalHom_thetaLaw_zeroCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:00:26.914104+00:00
 -- url     : https://prove2.me/theorems/68c8b7bf-420e-5045-802c-5f35cc3532be

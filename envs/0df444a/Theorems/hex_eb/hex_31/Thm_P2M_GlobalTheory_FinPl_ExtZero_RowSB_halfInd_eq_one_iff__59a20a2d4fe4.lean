@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_31.Thm_P2M_GlobalTheory_FinPl_ExtZero_RowSB_halfInd_eq_one_iff__59a20a2d4fe4
 -- name    : P2M_GlobalTheory_FinPl_ExtZero_RowSB_halfInd_eq_one_iff__59a20a2d4fe4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:31:33.106956+00:00
 -- url     : https://prove2.me/theorems/eb31bfd9-2ef2-555b-b9d3-8ca17fa674aa

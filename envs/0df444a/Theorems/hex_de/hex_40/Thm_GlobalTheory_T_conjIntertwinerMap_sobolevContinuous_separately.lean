@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_40.Thm_GlobalTheory_T_conjIntertwinerMap_sobolevContinuous_separately
 -- name    : GlobalTheory.T.conjIntertwinerMap_sobolevContinuous_separately
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:43:29.319483+00:00
 -- url     : https://prove2.me/theorems/de407207-93d1-5362-966b-abbd6c11cf1b

@@ -80586,13 +80586,13 @@
 {"parent": "GlobalTheory.ThK.PlaneEv.ei_apply", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.heckeQuotient_exists_listed_kernels_smooth_base", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_HeckeQuotientExistsListedKernelsSmoothBaseStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.heckeQuotient_exists_listed_kernels_smooth_base", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_KerScheme", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.heckeQuotient_exists_listed_kernels_smooth_base", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
+{"parent": "GlobalTheory.T.heckeQuotient_exists_listed_kernels_smooth_base", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.heckeQuotient_exists_listed_kernels_smooth_base", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ThetaUnifAV", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.heckeQuotient_exists_listed_kernels_smooth_base", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.heckeQuotient_exists_listed_kernels_smooth_base", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["statement"]}
+{"parent": "GlobalTheory.T.heckeQuotient_exists_listed_kernels_smooth_base", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.heckeQuotient_exists_listed_kernels_smooth_base", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_HeckeQuotientExistsListedKernelsSmoothBase", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.heckeQuotient_exists_listed_kernels_smooth_base", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["statement"]}
-{"parent": "GlobalTheory.T.heckeQuotient_exists_listed_kernels_smooth_base", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
+{"parent": "GlobalTheory.T.heckeQuotient_exists_listed_kernels_smooth_base", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.heckeQuotient_exists_listed_kernels_smooth_base", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.heckeQuotient_exists_listed_kernels_smooth_base", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKG.Loc.Cone.Fin.opF_eq", "child": "Development_WeilBound_ThetaLifts_LocalTheory_ConeShifts_ArchCone", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKG.Loc.Cone.Fin.opF_eq", "child": "Development_WeilBound_CoreStatements_CompactAveragingSplitting_EigenvectorLifting_Vaceigen", "via": ["solution", "statement"]}

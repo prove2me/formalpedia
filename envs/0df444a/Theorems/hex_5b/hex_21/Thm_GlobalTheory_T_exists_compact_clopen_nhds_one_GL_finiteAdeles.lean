@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_21.Thm_GlobalTheory_T_exists_compact_clopen_nhds_one_GL_finiteAdeles
 -- name    : GlobalTheory.T.exists_compact_clopen_nhds_one_GL_finiteAdeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:44:32.845638+00:00
 -- url     : https://prove2.me/theorems/5b213d40-4f4b-51b3-9406-22b633222523

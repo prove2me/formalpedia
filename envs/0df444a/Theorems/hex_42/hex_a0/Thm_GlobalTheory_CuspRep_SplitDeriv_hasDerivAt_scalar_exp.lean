@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_a0.Thm_GlobalTheory_CuspRep_SplitDeriv_hasDerivAt_scalar_exp
 -- name    : GlobalTheory.CuspRep.SplitDeriv.hasDerivAt_scalar_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:44:45.913303+00:00
 -- url     : https://prove2.me/theorems/42a08533-9638-5812-8a62-441780d9df41

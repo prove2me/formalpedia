@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_2b.Thm_GlobalTheory_FinPl_Comm_doubleThetaUnfolding_linear_second_datum
 -- name    : GlobalTheory.FinPl.Comm.doubleThetaUnfolding_linear_second_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:33:26.862746+00:00
 -- url     : https://prove2.me/theorems/2e2b70d2-6aa4-50bc-892c-339b8ccc9789

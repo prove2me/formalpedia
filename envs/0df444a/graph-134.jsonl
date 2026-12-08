@@ -14739,38 +14739,38 @@
 {"parent": "Formalism.L2.KerInert.ISd.rep_self", "child": "Formalism_LocalToGlobal_GlobalTheory_GL3_LinkThetaStatementFamily", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_CubePullbacks_CubePull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_HomExtSt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ArcDataDescendsFromCompleteDVRStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RigidSys", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_PelSt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_FibrewiseNonvanishingOfInvertiblePushforward", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExtendedArcUAdicUniformisationOfArcData", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AmplePt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TwistBCPf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_MorAlgSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_ToATotal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsUniformisationCompleteLocalNormalPrime", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.IsGradedMap.id", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissiblePadicIntMaximalIdeal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_QkToAkU", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ClosedFibreSplitOfArcDataFiniteExtensionStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.ThetaSpecialise.IsPull.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.ThetaSpecialise.IsPull.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_SplitOverOfHasArcData", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsPrincipalIdealRingOfIsLocalization", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_trait", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_IsNsmul", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.crystallineComparison.PinP.close_dvd", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_TeichmullerRootsUnity_RootsUnityPullback_TeichDvd", "via": ["solution", "statement"]}
@@ -41097,7 +41097,7 @@
 {"parent": "GlobalTheory.ArcData.hasArcData_of_traitData", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_MorAlgSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_of_traitData", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_ToATotal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_of_traitData", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsUniformisationCompleteLocalNormalPrime", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ArcData.hasArcData_of_traitData", "child": "GlobalTheory.IsGradedMap.id", "via": ["statement"]}
+{"parent": "GlobalTheory.ArcData.hasArcData_of_traitData", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_of_traitData", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RigidSys", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_of_traitData", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_PelSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcData.hasArcData_of_traitData", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissiblePadicIntMaximalIdeal", "via": ["solution", "statement"]}
@@ -50198,7 +50198,7 @@
 {"parent": "GlobalTheory.Weight.locDens_locPot", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecondCountableTopologyOfIsProjOver", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Df.mtHL_good_basis", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IntegralFormsHermLatticeGoodAndComplexBasis", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Df.mtHL_good_basis", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_SameForm", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Mem.Df.mtHL_good_basis", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
+{"parent": "GlobalTheory.Mem.Df.mtHL_good_basis", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Df.mtHL_good_basis", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFiniteDetermining", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Df.mtHL_good_basis", "child": "Formalism_LocalToGlobal_Columns_ToHLatLemmas", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.ProfCoh.mackeyLocalMap_pi_cup", "child": "GroundTheory_ProfiniteCohomology_PoincarePairs_MackeyCup", "via": ["solution", "statement"]}
@@ -56421,7 +56421,7 @@
 {"parent": "GlobalTheory.MinkowskiTate.eq_one_of_prime", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_OfDerivationFnOn", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MinkowskiTate.eq_one_of_prime", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqOneOfFiniteOrderOfTrivialModSqTateModule", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevGeo.adelicProb_mul_volFund", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CuspSquareIntegrableIffUnfolded", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LevGeo.adelicProb_mul_volFund", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
+{"parent": "GlobalTheory.LevGeo.adelicProb_mul_volFund", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevGeo.adelicProb_mul_volFund", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagQuotientIntegralEqUniversalConstMulStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevGeo.adelicProb_mul_volFund", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_UnifOfSpaceEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevGeo.adelicProb_mul_volFund", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}

@@ -32955,8 +32955,8 @@
 {"parent": "GlobalTheory.HeckeEx.hkPt_along", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeckeKernelValueSumWeightTriangularFrameStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeEx.hkPt_along", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsRationalIsometryOfTraceSimilitudeSqStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeEx.hkPt_along", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsFunctionOfSmoothLocalDescentReducedStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HeckeEx.hkPt_along", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["statement"]}
-{"parent": "GlobalTheory.HeckeEx.hkPt_along", "child": "GlobalTheory.IsSiegel.mk", "via": ["statement"]}
+{"parent": "GlobalTheory.HeckeEx.hkPt_along", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HeckeEx.hkPt_along", "child": "GlobalTheory.IsSiegel.mk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeEx.hkPt_along", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeckeIsogenyGeneratorRatioLeTraceTermsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeEx.hkPt_along", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsScalarHeckeTraceThetaGeneratorFamilyStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeEx.hkPt_along", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsFiniteEtaleAlgebraPullbackAffineStatement", "via": ["solution", "statement"]}
@@ -51832,7 +51832,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NonemptyIsoOfEquivariantHomIntoIsotypicSum", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NonemptyIsoOfEquivariantHomIntoIsotypicSum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinRepApply", "via": ["statement"]}
 {"parent": "GlobalTheory.SquareAgree.HeisCov.cA_inc", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SquareAgree.HeisCov.cA_inc", "child": "GlobalTheory.BesselCompare.cA_inc", "via": ["statement"]}
+{"parent": "GlobalTheory.SquareAgree.HeisCov.cA_inc", "child": "GlobalTheory.BesselCompare.cA_inc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SquareAgree.HeisCov.cA_inc", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GenPtSubset", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SquareAgree.HeisCov.cA_inc", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilRepresentationPreservesSchwartz", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SquareAgree.HeisCov.cA_inc", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNatMulIntegralOfIsCompact", "via": ["solution", "statement"]}
@@ -53983,7 +53983,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnipotentHaarFundamentalDomainUnitStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnipotentHaarFundamentalDomainUnit", "via": ["statement"]}
 {"parent": "GlobalTheory.T.exists_familyMember_functional_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsFamilyMemberFunctionalNeZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_familyMember_functional_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsFamilyMemberFunctionalNeZeroStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_familyMember_functional_ne_zero", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_familyMember_functional_ne_zero", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_familyMember_functional_ne_zero", "child": "Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_ModelsAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.RuleVal.exists_cast", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.RuleVal.exists_cast", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_IsEigFrameOfFrPt", "via": ["solution", "statement"]}
@@ -63724,12 +63724,12 @@
 {"parent": "GlobalTheory.HeckeEx.exists_term", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeckeKernelValueSumWeightTriangularFrameStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeEx.exists_term", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsRationalIsometryOfTraceSimilitudeSqStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeEx.exists_term", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsFunctionOfSmoothLocalDescentReducedStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HeckeEx.exists_term", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["statement"]}
+{"parent": "GlobalTheory.HeckeEx.exists_term", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeEx.exists_term", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeckeIsogenyGeneratorRatioLeTraceTermsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeEx.exists_term", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsScalarHeckeTraceThetaGeneratorFamilyStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeEx.exists_term", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsFiniteEtaleAlgebraPullbackAffineStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeEx.exists_term", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsHkIsogEtaleUnique", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HeckeEx.exists_term", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
+{"parent": "GlobalTheory.HeckeEx.exists_term", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeEx.exists_term", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FramesDifferByIsometryOfTriangularPeriodsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeEx.exists_term", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsThetaLineGeneratorZariskiLocallyStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeEx.exists_term", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsTraceEqFinsumGeometricPointsEtaleStatement", "via": ["solution", "statement"]}
@@ -68970,7 +68970,7 @@
 {"parent": "GlobalTheory.MtRead.WtEmb.linInd_mapVV", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_NoFormsOff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MtRead.WtEmb.linInd_mapVV", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContinuousCoeffBlockAct", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeVacuum.card_halfReps", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemLocalHomLatticeOfKeepsCompletedLattices", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HeckeVacuum.card_halfReps", "child": "GlobalTheory.ThetaTrace.IsRepsModTors.card", "via": ["statement"]}
+{"parent": "GlobalTheory.HeckeVacuum.card_halfReps", "child": "GlobalTheory.ThetaTrace.IsRepsModTors.card", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeVacuum.card_halfReps", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ModulusUnramifiedCharDetHeckeDoubleCosetSplit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeVacuum.card_halfReps", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_TameAtOfUnrAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeVacuum.card_halfReps", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FinPartMulIncAMem", "via": ["solution", "statement"]}
@@ -75304,20 +75304,20 @@
 {"parent": "PositivityTheory.Rg.BcB.F.Inert.lem_b", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_LemA", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_k3817", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_halfCosetRepresentatives_card_dvd", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_halfCosetRepresentatives_card_dvd", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_halfCosetRepresentatives_card_dvd", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_halfCosetRepresentatives_card_dvd", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_NormSmall", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_halfCosetRepresentatives_card_dvd", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_TwistPlacesOffPrimeQZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_halfCosetRepresentatives_card_dvd", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_ToricSymbols", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_halfCosetRepresentatives_card_dvd", "child": "GlobalTheory.LFun.HasParamOff.card", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_halfCosetRepresentatives_card_dvd", "child": "GlobalTheory.LFun.HasParamOff.card", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_halfCosetRepresentatives_card_dvd", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsHalfCosetRepresentativesCardDvd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_halfCosetRepresentatives_card_dvd", "child": "Development_AbelianVarietyTheory_Statements_HeckeThetaIntegrals_ThetaIntegralsAgree", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_halfCosetRepresentatives_card_dvd", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsHalfCosetRepresentativesCardDvdStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_halfCosetRepresentatives_card_dvd", "child": "GlobalTheory.LFun.HasSatGL.card", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_halfCosetRepresentatives_card_dvd", "child": "GlobalTheory.LFun.HasSatGL.card", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_halfCosetRepresentatives_card_dvd", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_CuspAlongSmoothRows", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_halfCosetRepresentatives_card_dvd", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeilTensorModels", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_halfCosetRepresentatives_card_dvd", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_DictAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_halfCosetRepresentatives_card_dvd", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_NormSumPairRankZeroOfCurveCoordNorm", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_halfCosetRepresentatives_card_dvd", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_halfCosetRepresentatives_card_dvd", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PairIndProd.modExp_pair_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeviBlockSizesSum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PairIndProd.modExp_pair_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WittRankLeSkewSignature", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PairIndProd.modExp_pair_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ToGAdMat", "via": ["solution", "statement"]}
@@ -83778,22 +83778,22 @@
 {"parent": "GlobalTheory.ProjIdem.adj_incM", "child": "GlobalTheory.Orb.IsRegSS.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ProjIdem.adj_incM", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ProjIdem.adj_incM", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_GoodIdempotentFixesMemGoodTypeSpace", "via": ["statement"]}
-{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RankWeightComponentEq", "via": ["statement"]}
-{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaLiftLevelsGoodPrimesProperties", "via": ["statement"]}
-{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Formalism_LocalRingCardinality_DataTies", "via": ["statement"]}
-{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LevelOperatorsAtPrimeOffLevelDatum", "via": ["statement"]}
-{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_InvolutionSphericalHeckeAnti", "via": ["statement"]}
-{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsGoodRowHeckeOfOcc", "via": ["statement"]}
-{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeEqSmulOfIsot", "via": ["statement"]}
-{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsCoordLattice", "via": ["statement"]}
-{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RowTypeHasSphericalHeckeEigensystem", "via": ["statement"]}
-{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["statement"]}
-{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinPartConjMem", "via": ["statement"]}
-{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SphericalHeckeScalarOnSphericalVectors", "via": ["statement"]}
-{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_DivisorsAtInvDualLabelAndStabilizerMul", "via": ["statement"]}
-{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_InjPrimeTo", "via": ["statement"]}
-{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Formalism_LocalToGlobal_IndefiniteReal_DoubleCosetOperators_NHkRow", "via": ["statement"]}
+{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_GoodIdempotentFixesMemGoodTypeSpace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RankWeightComponentEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaLiftLevelsGoodPrimesProperties", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Formalism_LocalRingCardinality_DataTies", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LevelOperatorsAtPrimeOffLevelDatum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_InvolutionSphericalHeckeAnti", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsGoodRowHeckeOfOcc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeEqSmulOfIsot", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsCoordLattice", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RowTypeHasSphericalHeckeEigensystem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinPartConjMem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SphericalHeckeScalarOnSphericalVectors", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_DivisorsAtInvDualLabelAndStabilizerMul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_InjPrimeTo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EigRows.heckeOn_partR", "child": "Formalism_LocalToGlobal_IndefiniteReal_DoubleCosetOperators_NHkRow", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.LocInh.fund_map_eigen", "child": "Development_WeilBound_CoreStatements_CrystallinePeriodRings_ExistsMapEqOfPowMul", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.LocInh.fund_map_eigen", "child": "GroundTheory_PAdicHodge_FundamentalSeqFixed", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.LocInh.fund_map_eigen", "child": "Development_WeilBound_CoreStatements_CrystallinePeriodRings_FrobAinfMapFrobenius", "via": ["solution", "statement"]}

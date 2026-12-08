@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_05.Thm_GlobalTheory_T_sum_equalSign_kernel_losses_bounded
 -- name    : GlobalTheory.T.sum_equalSign_kernel_losses_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:09:11.184751+00:00
 -- url     : https://prove2.me/theorems/7f05d682-8ed0-5a0e-89da-bdf1e5f3a80f

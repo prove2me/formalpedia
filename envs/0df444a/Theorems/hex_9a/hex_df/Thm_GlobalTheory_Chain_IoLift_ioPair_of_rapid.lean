@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_df.Thm_GlobalTheory_Chain_IoLift_ioPair_of_rapid
 -- name    : GlobalTheory.Chain.IoLift.ioPair_of_rapid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T22:40:05.84622+00:00
 -- url     : https://prove2.me/theorems/9adf6925-81e1-5dd1-b6dd-8124844c35fa

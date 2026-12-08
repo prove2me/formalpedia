@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_21.Thm_GlobalTheory_FinPl_Comm_DualCosets_integrable_of_periodic
 -- name    : GlobalTheory.FinPl.Comm.DualCosets.integrable_of_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:29:15.437264+00:00
 -- url     : https://prove2.me/theorems/562143e6-1677-52d2-99dc-58ba401c59da

@@ -98773,22 +98773,22 @@
 {"parent": "Formalism.L2.DIV.linkDIV_L2R3", "child": "Formalism.ThetaLiftIndependence.GaussOperatorLemmas.core", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.DIV.linkDIV_L2R3", "child": "Formalism_LocalToGlobal_Divisibility_ConstantGeTwentyEight", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_AuxiliaryInertOddPrime", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RigidSys", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsTransitionMapRaisedModels", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "Development_AbelianVarietyTheory_Statements_HeckeInFamilies_GenericMemChart", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_Splits", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GtBaseChangeSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsTransitionMapRaisedModelsStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_transition_map_raised_models", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.PBL.qf_gramH", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_BlockOfChoices", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.PBL.qf_gramH", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LoeZeroOfPsd", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.Eqv.upq_mat_one", "child": "Formalism_LocalToGlobal_IndefiniteReal_LevelTypeEquivalence_MeasFr", "via": ["solution", "statement"]}

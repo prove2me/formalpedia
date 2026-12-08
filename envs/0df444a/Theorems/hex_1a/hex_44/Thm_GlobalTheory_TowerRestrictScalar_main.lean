@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_44.Thm_GlobalTheory_TowerRestrictScalar_main
 -- name    : GlobalTheory.TowerRestrictScalar.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:21:32.124514+00:00
 -- url     : https://prove2.me/theorems/1a44358d-ccee-5369-b78a-23f5a3f449ca

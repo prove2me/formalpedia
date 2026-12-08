@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_49.Thm_GlobalTheory_LevelOffS_latV_le_smul
 -- name    : GlobalTheory.LevelOffS.latV_le_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:00:11.067767+00:00
 -- url     : https://prove2.me/theorems/cc49aea1-0314-5485-807c-d72ca752ec3c

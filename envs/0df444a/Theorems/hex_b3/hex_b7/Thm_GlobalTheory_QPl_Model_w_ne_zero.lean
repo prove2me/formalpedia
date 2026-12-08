@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_b7.Thm_GlobalTheory_QPl_Model_w_ne_zero
 -- name    : GlobalTheory.QPl.Model.w_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:40:26.241098+00:00
 -- url     : https://prove2.me/theorems/b3b7f063-b15e-5755-b5ec-6e4a45307bce

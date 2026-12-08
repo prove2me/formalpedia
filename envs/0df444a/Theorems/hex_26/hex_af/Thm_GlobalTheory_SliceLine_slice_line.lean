@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_af.Thm_GlobalTheory_SliceLine_slice_line
 -- name    : GlobalTheory.SliceLine.slice_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:29:36.261522+00:00
 -- url     : https://prove2.me/theorems/26af3ee6-c830-50d4-9c0e-3286271ecd73

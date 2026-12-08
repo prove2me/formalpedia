@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ce.Thm_GlobalTheory_T_completed_hom_lattice_stable_split_idempotent
 -- name    : GlobalTheory.T.completed_hom_lattice_stable_split_idempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:03:24.313759+00:00
 -- url     : https://prove2.me/theorems/b5ce8051-e3fa-58aa-b5d9-49210e035ed0

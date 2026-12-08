@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_81.Thm_GlobalTheory_T_besselGroup_semidirectProduct_rational
 -- name    : GlobalTheory.T.besselGroup_semidirectProduct_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:50:23.553537+00:00
 -- url     : https://prove2.me/theorems/8281215b-87db-5625-b806-c139c6a707df

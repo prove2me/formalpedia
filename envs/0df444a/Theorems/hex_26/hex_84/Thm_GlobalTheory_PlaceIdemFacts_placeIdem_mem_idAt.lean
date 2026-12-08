@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_84.Thm_GlobalTheory_PlaceIdemFacts_placeIdem_mem_idAt
 -- name    : GlobalTheory.PlaceIdemFacts.placeIdem_mem_idAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:03:17.001797+00:00
 -- url     : https://prove2.me/theorems/2684691b-c001-5b10-aeba-2b5bc97d7487

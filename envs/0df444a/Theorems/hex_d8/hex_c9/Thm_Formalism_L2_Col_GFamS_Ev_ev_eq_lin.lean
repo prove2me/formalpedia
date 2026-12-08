@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c9.Thm_Formalism_L2_Col_GFamS_Ev_ev_eq_lin
 -- name    : Formalism.L2.Col.GFamS.Ev.ev_eq_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:23:39.147112+00:00
 -- url     : https://prove2.me/theorems/d8c9cea4-9586-5998-82ce-327d4ef4d816

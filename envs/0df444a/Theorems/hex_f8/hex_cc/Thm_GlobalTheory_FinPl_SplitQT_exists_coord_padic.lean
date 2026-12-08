@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_cc.Thm_GlobalTheory_FinPl_SplitQT_exists_coord_padic
 -- name    : GlobalTheory.FinPl.SplitQT.exists_coord_padic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:17:25.110971+00:00
 -- url     : https://prove2.me/theorems/f8cc030f-6251-50ad-ab7c-9d404e92b263

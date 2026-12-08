@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_3c.Thm_GlobalTheory_RawLift_exists_basis_vec
 -- name    : GlobalTheory.RawLift.exists_basis_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:37:58.178648+00:00
 -- url     : https://prove2.me/theorems/b23ce65c-8afc-5093-b568-b1fc20cf436d

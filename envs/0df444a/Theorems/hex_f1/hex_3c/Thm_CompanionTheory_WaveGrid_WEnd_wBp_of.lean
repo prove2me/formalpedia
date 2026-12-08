@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_3c.Thm_CompanionTheory_WaveGrid_WEnd_wBp_of
 -- name    : CompanionTheory.WaveGrid.WEnd.wBp_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:03:18.260261+00:00
 -- url     : https://prove2.me/theorems/f13c5596-b825-5c8c-8aea-b0428659cd97

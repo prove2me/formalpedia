@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_00.Thm_PositivityTheory_SiegelWeilFormula_KWhit_whitK_of_k
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.whitK_of_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:00:26.156073+00:00
 -- url     : https://prove2.me/theorems/06005433-e08a-5744-afc2-449b26c8e6b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_3e.Thm_GlobalTheory_CentreTarget_cA_incA
 -- name    : GlobalTheory.CentreTarget.cA_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:23:33.223629+00:00
 -- url     : https://prove2.me/theorems/f13e3983-70d2-5aae-8144-b1985239b376

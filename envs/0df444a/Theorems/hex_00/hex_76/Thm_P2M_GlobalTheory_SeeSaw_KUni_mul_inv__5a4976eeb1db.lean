@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_76.Thm_P2M_GlobalTheory_SeeSaw_KUni_mul_inv__5a4976eeb1db
 -- name    : P2M_GlobalTheory_SeeSaw_KUni_mul_inv__5a4976eeb1db
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:27:17.869866+00:00
 -- url     : https://prove2.me/theorems/0076ea0e-4d1f-5b1f-9714-8ecb41a6c40e

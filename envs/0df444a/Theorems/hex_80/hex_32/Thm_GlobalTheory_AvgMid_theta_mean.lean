@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_32.Thm_GlobalTheory_AvgMid_theta_mean
 -- name    : GlobalTheory.AvgMid.theta_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:01:22.59464+00:00
 -- url     : https://prove2.me/theorems/80325c4a-6092-52ae-8774-42d0ad78fbd5

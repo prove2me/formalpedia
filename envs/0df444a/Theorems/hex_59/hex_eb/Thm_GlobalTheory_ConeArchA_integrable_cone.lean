@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_eb.Thm_GlobalTheory_ConeArchA_integrable_cone
 -- name    : GlobalTheory.ConeArchA.integrable_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:28:41.153585+00:00
 -- url     : https://prove2.me/theorems/59ebaa05-b25f-5327-a4b0-99ea3f59b359

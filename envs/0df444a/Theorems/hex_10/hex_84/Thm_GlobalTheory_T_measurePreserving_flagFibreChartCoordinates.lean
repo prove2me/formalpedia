@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_84.Thm_GlobalTheory_T_measurePreserving_flagFibreChartCoordinates
 -- name    : GlobalTheory.T.measurePreserving_flagFibreChartCoordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:40:15.995474+00:00
 -- url     : https://prove2.me/theorems/10840bf7-6282-56af-b483-43bab7fff17b

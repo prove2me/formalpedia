@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_03.Thm_P2M_GlobalTheory_CoreFrameLat_qB___e6bb05190a72
 -- name    : P2M_GlobalTheory_CoreFrameLat_qB___e6bb05190a72
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:50:02.746783+00:00
 -- url     : https://prove2.me/theorems/8b037535-469a-5d9d-bf4f-95f3e02e9e88

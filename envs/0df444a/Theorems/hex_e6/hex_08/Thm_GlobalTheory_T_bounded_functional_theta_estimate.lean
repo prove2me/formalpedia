@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_08.Thm_GlobalTheory_T_bounded_functional_theta_estimate
 -- name    : GlobalTheory.T.bounded_functional_theta_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:32:10.528612+00:00
 -- url     : https://prove2.me/theorems/e608616c-2937-520b-a6b1-bd544062abe3

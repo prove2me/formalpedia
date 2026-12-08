@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ef.Thm_GlobalTheory_CompanionTheory_FinActS_cp_factorEmb
 -- name    : GlobalTheory.CompanionTheory.FinActS.cp_factorEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:22:12.572134+00:00
 -- url     : https://prove2.me/theorems/76ef1b05-fbee-5876-94fd-566975496f14

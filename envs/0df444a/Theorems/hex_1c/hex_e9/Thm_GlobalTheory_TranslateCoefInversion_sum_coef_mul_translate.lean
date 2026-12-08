@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e9.Thm_GlobalTheory_TranslateCoefInversion_sum_coef_mul_translate
 -- name    : GlobalTheory.TranslateCoefInversion.sum_coef_mul_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:57:05.642936+00:00
 -- url     : https://prove2.me/theorems/1ce9656e-aada-5895-a659-c33c1c39ced9

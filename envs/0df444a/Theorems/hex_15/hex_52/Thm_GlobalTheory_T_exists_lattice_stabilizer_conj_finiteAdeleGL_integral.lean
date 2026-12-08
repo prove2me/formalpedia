@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_52.Thm_GlobalTheory_T_exists_lattice_stabilizer_conj_finiteAdeleGL_integral
 -- name    : GlobalTheory.T.exists_lattice_stabilizer_conj_finiteAdeleGL_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T20:59:28.039803+00:00
 -- url     : https://prove2.me/theorems/1552efbf-5e98-5e21-af91-85d0c1cd2e35

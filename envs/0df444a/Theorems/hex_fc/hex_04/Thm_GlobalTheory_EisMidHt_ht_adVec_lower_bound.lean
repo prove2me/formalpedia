@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_04.Thm_GlobalTheory_EisMidHt_ht_adVec_lower_bound
 -- name    : GlobalTheory.EisMidHt.ht_adVec_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:08:41.047619+00:00
 -- url     : https://prove2.me/theorems/fc047238-077c-5a0c-9fdd-def56edf2dfc

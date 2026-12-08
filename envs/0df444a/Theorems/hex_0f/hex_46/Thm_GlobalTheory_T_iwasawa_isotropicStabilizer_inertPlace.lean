@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_46.Thm_GlobalTheory_T_iwasawa_isotropicStabilizer_inertPlace
 -- name    : GlobalTheory.T.iwasawa_isotropicStabilizer_inertPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:44:51.193826+00:00
 -- url     : https://prove2.me/theorems/0f46a526-491b-57ae-8db5-d0375f8c04fe

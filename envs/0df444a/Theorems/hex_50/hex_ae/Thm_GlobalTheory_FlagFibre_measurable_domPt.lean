@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ae.Thm_GlobalTheory_FlagFibre_measurable_domPt
 -- name    : GlobalTheory.FlagFibre.measurable_domPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:11:38.73623+00:00
 -- url     : https://prove2.me/theorems/50ae66de-a4d0-5ab9-99b2-25f752fccd23

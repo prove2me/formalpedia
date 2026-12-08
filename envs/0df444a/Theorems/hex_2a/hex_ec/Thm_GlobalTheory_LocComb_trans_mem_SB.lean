@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_ec.Thm_GlobalTheory_LocComb_trans_mem_SB
 -- name    : GlobalTheory.LocComb.trans_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:28:37.153316+00:00
 -- url     : https://prove2.me/theorems/2aec8acb-19ba-553b-a096-12fb5710c3c9

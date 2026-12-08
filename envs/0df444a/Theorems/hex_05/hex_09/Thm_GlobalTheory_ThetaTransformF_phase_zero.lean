@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_09.Thm_GlobalTheory_ThetaTransformF_phase_zero
 -- name    : GlobalTheory.ThetaTransformF.phase_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:09:07.925071+00:00
 -- url     : https://prove2.me/theorems/0509157c-90b7-59ca-8b46-fbfcb15c53c4

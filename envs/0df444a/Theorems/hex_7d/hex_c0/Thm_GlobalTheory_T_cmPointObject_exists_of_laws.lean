@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c0.Thm_GlobalTheory_T_cmPointObject_exists_of_laws
 -- name    : GlobalTheory.T.cmPointObject_exists_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:45:37.591543+00:00
 -- url     : https://prove2.me/theorems/7dc0d7be-faa4-5e43-9bea-78769821abd4

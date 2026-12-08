@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_f1.Thm_GlobalTheory_JacMeas_exists_proj_lv
 -- name    : GlobalTheory.JacMeas.exists_proj_lv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:14:29.194858+00:00
 -- url     : https://prove2.me/theorems/19f1f8c0-d6a4-5c56-a15a-517024276fd6

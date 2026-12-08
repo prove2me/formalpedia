@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_8c.Thm_PDASNewton_NormCone_solution_of_inactive_repeat
 -- name    : PDASNewton.NormCone.solution_of_inactive_repeat
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T03:10:20.117389+00:00
 -- url     : https://prove2.me/theorems/c58c6943-8af1-42b5-8dd0-6a3a3308aebf

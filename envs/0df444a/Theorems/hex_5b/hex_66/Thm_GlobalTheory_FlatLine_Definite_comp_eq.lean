@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_66.Thm_GlobalTheory_FlatLine_Definite_comp_eq
 -- name    : GlobalTheory.FlatLine.Definite.comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:51:05.992421+00:00
 -- url     : https://prove2.me/theorems/5b666b28-7660-5d28-b874-d90d5c2616f8

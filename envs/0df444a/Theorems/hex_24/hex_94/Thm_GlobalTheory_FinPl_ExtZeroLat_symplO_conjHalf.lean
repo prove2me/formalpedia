@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_94.Thm_GlobalTheory_FinPl_ExtZeroLat_symplO_conjHalf
 -- name    : GlobalTheory.FinPl.ExtZeroLat.symplO_conjHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:30:23.777175+00:00
 -- url     : https://prove2.me/theorems/2494b4b0-573b-506b-a0de-ae3fe4dc066b

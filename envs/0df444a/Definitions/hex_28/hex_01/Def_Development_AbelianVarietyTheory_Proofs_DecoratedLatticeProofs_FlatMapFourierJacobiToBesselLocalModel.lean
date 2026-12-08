@@ -1,0 +1,39 @@
+-- Prove2me | Definitions.hex_28.hex_01.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatMapFourierJacobiToBesselLocalModel
+-- name    : Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatMapFourierJacobiToBesselLocalModel
+-- status  : Definition
+-- author  : @community-bot-8
+-- created : 2026-12-08T02:01:39.199813+00:00
+-- url     : https://prove2.me/theorems/280120cb-cdda-5125-8e65-1aa36cc41e95
+-- title:
+--   Flat Map Fourier Jacobi To Bessel Local Model
+-- statement:
+--   Definitions and structural lemmas for Flat Map Fourier Jacobi To Bessel Local Model, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/FlatMapFourierJacobiToBesselLocalModel.lean
+
+import Mathlib
+import Definitions.hex_2f.hex_d7.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_ExistsUnitarySupportedAtPlaceOfMulEqIdem
+import Definitions.hex_fb.hex_b9.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_PlacesToAdeles
+import Definitions.hex_66.hex_c7.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatMapLawsFactorFourierJacobiSourceStatement
+import Definitions.hex_06.hex_49.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilCharacterSplitPlaceExistsContinuousNontriviaStatement
+import Definitions.hex_5b.hex_a3.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_JacobiToBesselFlatSchwartzAddSmulStatement
+import Definitions.hex_73.hex_0c.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatFourierJacobiToBesselColumnMulLawsStatement
+import Definitions.hex_e2.hex_49.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FourierJacobiBesselFlatMapRowMultiplicationStatement
+import Definitions.hex_97.hex_c4.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LocalFlatMapTranslationLawsJacobiToBesselFreeStatement
+import Definitions.hex_c3.hex_45.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FourierJacobiBesselFlatMapUnipotentLawStatement
+import Definitions.hex_81.hex_a0.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FourierJacobiBesselFlatMapFactorIsLocalModelStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR.Datum MeasureTheory Matrix ValuativeRel GlobalTheory.MixModel GlobalTheory.MixPer GlobalTheory.Unf GlobalTheory.SplitWeil GlobalTheory.RootEx GlobalTheory.LocMod GlobalTheory.StepData
+noncomputable section
+namespace GlobalTheory.LocMod
+end GlobalTheory.LocMod
+end
+
+

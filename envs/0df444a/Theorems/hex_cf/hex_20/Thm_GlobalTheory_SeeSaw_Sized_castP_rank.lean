@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_20.Thm_GlobalTheory_SeeSaw_Sized_castP_rank
 -- name    : GlobalTheory.SeeSaw.Sized.castP_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:27:15.124701+00:00
 -- url     : https://prove2.me/theorems/cf20964d-aaa5-57b6-9629-26597d74cbe4

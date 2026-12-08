@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_c2.Thm_GlobalTheory_T_mem_lattice_of_rational_mem_completion_all_places
 -- name    : GlobalTheory.T.mem_lattice_of_rational_mem_completion_all_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:42:16.221482+00:00
 -- url     : https://prove2.me/theorems/fcc26e4a-5c89-5b7d-afe5-3d25abe47bfb

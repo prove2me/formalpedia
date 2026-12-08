@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_94.Thm_Formalism_L2_SG_Pf_formulaExplicitAt_of
 -- name    : Formalism.L2.SG.Pf.formulaExplicitAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:37:34.769097+00:00
 -- url     : https://prove2.me/theorems/9d940f3d-bdef-5f8e-aafb-f321117c24a6

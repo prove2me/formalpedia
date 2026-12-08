@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_b7.Thm_GlobalTheory_T_exists_flagDomainData_of_finiteIndex_subgroup
 -- name    : GlobalTheory.T.exists_flagDomainData_of_finiteIndex_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:41:31.140679+00:00
 -- url     : https://prove2.me/theorems/03b7cf9c-2500-58d1-bd39-d281f75138e1

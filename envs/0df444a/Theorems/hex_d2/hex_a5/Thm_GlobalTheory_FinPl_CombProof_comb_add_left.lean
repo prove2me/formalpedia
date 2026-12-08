@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_a5.Thm_GlobalTheory_FinPl_CombProof_comb_add_left
 -- name    : GlobalTheory.FinPl.CombProof.comb_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:59:47.059765+00:00
 -- url     : https://prove2.me/theorems/d2a5d8b2-38e1-5874-9925-201f54f0ac4a

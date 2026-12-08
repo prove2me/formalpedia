@@ -59707,22 +59707,22 @@
 {"parent": "Formalism.L2.Col.eigSum_ne_bot", "child": "Formalism_LocalToGlobal_Columns_HeckeSp", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.eigSum_ne_bot", "child": "Formalism_LocalToGlobal_Columns_RhoEqOfSmulEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RigidSys", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_IsAbelianSchemeAndExtendOfGenericHoms", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_GenRelNeZero", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ClosedFibreSplitOfArcDataFiniteExtension", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsCompleteDVRResidueGaloisAutomorphismsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsSplitTorusExtensionDescentGaloisInvariantStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_HomBaseChangeBijectiveOfLeNilradical", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsMonHomOfMul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_HomExtSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ArcDatumMatchLengthSymmPreimagesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_TorusPointWithCharactersIffPullDegStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_QkToAkU", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_QkToAkInjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitAtTrait.splitOver_of_hasArcData", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}

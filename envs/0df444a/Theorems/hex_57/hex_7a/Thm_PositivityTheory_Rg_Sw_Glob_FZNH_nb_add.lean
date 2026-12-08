@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_7a.Thm_PositivityTheory_Rg_Sw_Glob_FZNH_nb_add
 -- name    : PositivityTheory.Rg.Sw.Glob.FZNH.nb_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:52:34.489486+00:00
 -- url     : https://prove2.me/theorems/577adc25-ee05-5921-bbd1-c1c949b7f53f

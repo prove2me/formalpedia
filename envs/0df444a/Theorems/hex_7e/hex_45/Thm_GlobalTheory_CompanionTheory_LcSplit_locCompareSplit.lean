@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_45.Thm_GlobalTheory_CompanionTheory_LcSplit_locCompareSplit
 -- name    : GlobalTheory.CompanionTheory.LcSplit.locCompareSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:06:47.381089+00:00
 -- url     : https://prove2.me/theorems/7e4555e1-3912-5d1c-9f99-d240c5c2a591

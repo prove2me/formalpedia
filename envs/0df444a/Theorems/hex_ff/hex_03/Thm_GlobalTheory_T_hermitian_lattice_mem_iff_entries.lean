@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_03.Thm_GlobalTheory_T_hermitian_lattice_mem_iff_entries
 -- name    : GlobalTheory.T.hermitian_lattice_mem_iff_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:55:28.536002+00:00
 -- url     : https://prove2.me/theorems/ff03e22c-502e-580a-9603-0c8bb4fb9538

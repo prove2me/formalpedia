@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ff.Thm_GlobalTheory_LatPairInt_pairing_mem_at
 -- name    : GlobalTheory.LatPairInt.pairing_mem_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:59:55.702954+00:00
 -- url     : https://prove2.me/theorems/23ff6ec9-c1d8-50be-8f27-955d2d9a0251

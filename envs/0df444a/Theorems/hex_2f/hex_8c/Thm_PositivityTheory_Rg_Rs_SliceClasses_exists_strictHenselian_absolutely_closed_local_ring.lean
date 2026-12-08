@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_8c.Thm_PositivityTheory_Rg_Rs_SliceClasses_exists_strictHenselian_absolutely_closed_local_ring
 -- name    : PositivityTheory.Rg.Rs.SliceClasses.exists_strictHenselian_absolutely_closed_local_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:47:48.108232+00:00
 -- url     : https://prove2.me/theorems/2f8cadcb-8348-5f31-aba0-250187fd5638

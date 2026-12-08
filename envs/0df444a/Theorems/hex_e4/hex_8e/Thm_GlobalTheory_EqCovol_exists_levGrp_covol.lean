@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_8e.Thm_GlobalTheory_EqCovol_exists_levGrp_covol
 -- name    : GlobalTheory.EqCovol.exists_levGrp_covol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:08:07.237925+00:00
 -- url     : https://prove2.me/theorems/e48eeafd-a587-5164-8b42-a4482511f583

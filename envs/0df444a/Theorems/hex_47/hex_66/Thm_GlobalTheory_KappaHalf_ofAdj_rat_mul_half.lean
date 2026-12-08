@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_66.Thm_GlobalTheory_KappaHalf_ofAdj_rat_mul_half
 -- name    : GlobalTheory.KappaHalf.ofAdj_rat_mul_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:20:17.910485+00:00
 -- url     : https://prove2.me/theorems/4766e237-c426-50eb-9357-96e18bb27deb

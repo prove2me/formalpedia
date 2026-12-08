@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_de.Thm_Formalism_L2_Col_DecoF_dnL_fr
 -- name    : Formalism.L2.Col.DecoF.dnL_fr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:30:58.641373+00:00
 -- url     : https://prove2.me/theorems/c8de4aba-00c6-5dfa-8cf7-2e72ad3e1d53

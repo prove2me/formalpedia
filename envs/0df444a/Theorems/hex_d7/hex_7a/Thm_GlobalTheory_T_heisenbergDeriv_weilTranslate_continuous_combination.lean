@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_7a.Thm_GlobalTheory_T_heisenbergDeriv_weilTranslate_continuous_combination
 -- name    : GlobalTheory.T.heisenbergDeriv_weilTranslate_continuous_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:36:52.018173+00:00
 -- url     : https://prove2.me/theorems/d77af3fc-99fc-5bd9-9c2e-605f36cbdb37

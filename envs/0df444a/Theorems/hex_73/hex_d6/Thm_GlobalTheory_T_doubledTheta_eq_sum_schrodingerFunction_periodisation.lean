@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_d6.Thm_GlobalTheory_T_doubledTheta_eq_sum_schrodingerFunction_periodisation
 -- name    : GlobalTheory.T.doubledTheta_eq_sum_schrodingerFunction_periodisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:06:19.630588+00:00
 -- url     : https://prove2.me/theorems/73d6c4ea-6251-5151-b810-584c7fc03751

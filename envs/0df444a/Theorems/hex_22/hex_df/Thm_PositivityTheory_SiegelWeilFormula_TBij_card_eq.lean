@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_df.Thm_PositivityTheory_SiegelWeilFormula_TBij_card_eq
 -- name    : PositivityTheory.SiegelWeilFormula.TBij.card_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:09:54.553616+00:00
 -- url     : https://prove2.me/theorems/22df6a57-611e-596f-a6c2-c8a8e3f86316

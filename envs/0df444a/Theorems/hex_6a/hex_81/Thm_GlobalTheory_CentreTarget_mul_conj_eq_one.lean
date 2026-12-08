@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_81.Thm_GlobalTheory_CentreTarget_mul_conj_eq_one
 -- name    : GlobalTheory.CentreTarget.mul_conj_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:21:06.251017+00:00
 -- url     : https://prove2.me/theorems/6a8142d3-19b8-52ec-93ef-50f624581b02

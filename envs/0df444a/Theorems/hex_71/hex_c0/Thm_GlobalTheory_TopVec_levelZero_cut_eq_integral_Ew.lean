@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_c0.Thm_GlobalTheory_TopVec_levelZero_cut_eq_integral_Ew
 -- name    : GlobalTheory.TopVec.levelZero_cut_eq_integral_Ew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:17:18.299858+00:00
 -- url     : https://prove2.me/theorems/71c06c97-bcdf-5e6a-ad10-d837f5e0f937

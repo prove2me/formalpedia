@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_15.Thm_GlobalTheory_LatStabScalar_om_locPart_pair
 -- name    : GlobalTheory.LatStabScalar.om_locPart_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:37:53.738137+00:00
 -- url     : https://prove2.me/theorems/cf1583ac-e2b2-58d1-8ff5-becb01df8045

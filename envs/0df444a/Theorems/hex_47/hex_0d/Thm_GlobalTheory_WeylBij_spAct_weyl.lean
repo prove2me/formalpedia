@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_0d.Thm_GlobalTheory_WeylBij_spAct_weyl
 -- name    : GlobalTheory.WeylBij.spAct_weyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:07:22.24159+00:00
 -- url     : https://prove2.me/theorems/470d5c93-79a1-582d-9264-f509fc922ea0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_50.Thm_GlobalTheory_ThetaEigen_heisO_eigen_of_isThetaAt
 -- name    : GlobalTheory.ThetaEigen.heisO_eigen_of_isThetaAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:24:48.977458+00:00
 -- url     : https://prove2.me/theorems/d350cc6a-1a2d-556b-b268-f1bfb7999904

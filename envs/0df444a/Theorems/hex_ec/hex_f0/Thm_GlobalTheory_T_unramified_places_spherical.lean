@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_f0.Thm_GlobalTheory_T_unramified_places_spherical
 -- name    : GlobalTheory.T.unramified_places_spherical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:33:26.829197+00:00
 -- url     : https://prove2.me/theorems/ecf0c438-b47f-5970-b35f-36244dad492e

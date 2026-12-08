@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_07.Thm_GlobalTheory_FockTransl_exp_norm_le_four
 -- name    : GlobalTheory.FockTransl.exp_norm_le_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:35:08.845151+00:00
 -- url     : https://prove2.me/theorems/b4078ec8-0bf8-528d-bc4b-9d2d1a4b7bbc

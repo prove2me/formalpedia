@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_eb.Thm_GlobalTheory_UnitaryEmbeddingOpenLevel_levOpen
 -- name    : GlobalTheory.UnitaryEmbeddingOpenLevel.levOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:45:15.917947+00:00
 -- url     : https://prove2.me/theorems/6beb065e-81a9-5e89-80a9-aefc481565d0

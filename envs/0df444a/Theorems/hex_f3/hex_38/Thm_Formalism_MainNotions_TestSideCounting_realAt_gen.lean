@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_38.Thm_Formalism_MainNotions_TestSideCounting_realAt_gen
 -- name    : Formalism.MainNotions.TestSideCounting.realAt_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:39:34.207724+00:00
 -- url     : https://prove2.me/theorems/f338576b-4789-5537-a2e7-e5b865f56af7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_a6.Thm_NondetConn_cover_lower_bound
 -- name    : NondetConn.cover_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-08T06:31:58.454203+00:00
 -- url     : https://prove2.me/theorems/40a6ec92-5b1f-4ca8-8e32-d0fb24ee5f1f

@@ -1,0 +1,51 @@
+-- Prove2me | Theorems.hex_94.hex_6d.Thm_TCS500_Atlas_TCS7528
+-- name    : TCS500.Atlas.TCS7528
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:44:38.705366+00:00
+-- url     : https://prove2.me/theorems/946d46a5-f217-5aa4-9c7b-354fb3f74126
+-- title:
+--   Sub-two-thirds exponent for random-function inversion (TCS-7528)
+-- statement:
+--   An inverter stores a short advice string about a function before seeing the output it will be asked to invert. Can both its stored advice and its number of later function evaluations beat the exponent $2/3$ by a fixed positive amount?
+--
+--   Precisely, do there exist real constants $0<\varepsilon<2/3$, $C>0$, and an integer $N_0\ge2$ such that, for every integer $N\ge N_0$, there is a deterministic classical advice map $P_N$ and adaptive oracle decoder $D_N$, as defined in Model & notation, with
+--
+--
+--   $$
+--
+--   s_N\le C N^{2/3-\varepsilon},\qquad
+--   t_N\le C N^{2/3-\varepsilon},
+--
+--   $$
+--
+--
+--   and
+--
+--
+--   $$
+--
+--   \Pr_{f\sim U(\mathcal F_N)}\!\left[
+--   \Pr_{x\sim U([N])}\!\left[
+--   f\bigl(D_N^f(f(x),P_N(f))\bigr)=f(x)
+--   \right]\ge\frac12\right]\ge\frac12?
+--
+--   $$
+--
+--
+--   Here $[N]=\{1,\ldots,N\}$, $\mathcal F_N$ is the set of all functions from $[N]$ to $[N]$, and $U(E)$ means the uniform distribution on a finite nonempty set $E$. The nonnegative integers $s_N$ and $t_N$ count advice bits and bound oracle queries, respectively. Finding any preimage counts as success.
+--
+--   For each $N$, preprocessing is an arbitrary map $P_N:\mathcal F_N\to\{0,1\}^{s_N}$, where $\mathcal F_N$ contains all $N^N$ functions. The map sees the complete function before the challenge is chosen. Preprocessing time is unrestricted, and only its $s_N$-bit output persists to the query phase.
+--
+--   The decoder receives a challenge $y\in[N]$ and an advice string. It may query the oracle at an input $z\in[N]$ and obtain $f(z)$. Each new query can depend on the challenge, advice and all previous answers. It halts after at most $t_N$ queries on every oracle and input, and outputs an element of $[N]$. Its computation between queries and temporary workspace are unrestricted. This is an advice-length versus query-count model, not a bound on all working memory or elapsed computation time.
+--
+--   The maps and decoding rules may depend on $N$; no algorithm generating them uniformly is required. The decoder is fixed before $f$ is sampled: it can depend on the sampled function only through the advice and the oracle replies. A uniformly random function has independent uniform values at its $N$ inputs. For at least half of these functions, decoding must work on at least half of the independently uniform inputs $x$ when challenged with $f(x)$. The target does not sample $y$ uniformly from the whole codomain, and it does not restrict $f$ to permutations.
+--
+--   Give a complete Lean-checked proof that some fixed $\varepsilon>0$ permits the stated family and success probabilities, or prove the logical negation. A logarithmic saving at exponent $2/3$ does not meet the fixed-exponent target. A negative answer must cover arbitrary advice maps and adaptive decoders in the stated model, not only a named inversion method.
+-- source:
+--   TCS-7528, Sub-two-thirds exponent for random-function inversion, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7528. Henry Corrigan-Gibbs; Dmitry Kogan The Function-Inversion Problem: Barriers and Opportunities, TCC 2019 abstract; full version introduction. ECCC TR18-182 introduction also attributes the optimality question to Yao (1990). https://people.eecs.berkeley.edu/~henrycg/pubs/function-inversion/. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Combinatorics.lean (Atlas500.B.tcs7528).
+
+import Definitions.hex_2a.hex_94.Def_TCS500_B_Foundations
+
+theorem TCS500.Atlas.TCS7528 :
+    Atlas500.B.tcs7528 := by sorry

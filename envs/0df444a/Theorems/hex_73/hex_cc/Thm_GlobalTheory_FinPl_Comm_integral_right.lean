@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_cc.Thm_GlobalTheory_FinPl_Comm_integral_right
 -- name    : GlobalTheory.FinPl.Comm.integral_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:35:14.124768+00:00
 -- url     : https://prove2.me/theorems/73cca45d-0735-554c-ba39-05dece1c528a

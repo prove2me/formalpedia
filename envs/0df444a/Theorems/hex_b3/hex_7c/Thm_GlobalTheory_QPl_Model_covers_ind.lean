@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_7c.Thm_GlobalTheory_QPl_Model_covers_ind
 -- name    : GlobalTheory.QPl.Model.covers_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:39:01.778663+00:00
 -- url     : https://prove2.me/theorems/b37c6263-802d-569b-951f-ffeb8a043491

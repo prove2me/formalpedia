@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_c0.Thm_GlobalTheory_Unf_EvalCont_continuous_integrand
 -- name    : GlobalTheory.Unf.EvalCont.continuous_integrand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T20:57:53.324884+00:00
 -- url     : https://prove2.me/theorems/c2c0923a-fb3f-5541-be3e-d229303b0c4e

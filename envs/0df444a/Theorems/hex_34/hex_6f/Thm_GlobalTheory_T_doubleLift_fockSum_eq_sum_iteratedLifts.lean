@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_6f.Thm_GlobalTheory_T_doubleLift_fockSum_eq_sum_iteratedLifts
 -- name    : GlobalTheory.T.doubleLift_fockSum_eq_sum_iteratedLifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:03:42.599753+00:00
 -- url     : https://prove2.me/theorems/346fa75f-028e-53e4-bc8c-8e0123004e88

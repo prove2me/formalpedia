@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_86.Thm_GlobalTheory_ChartLevel_val_lt_one_iff
 -- name    : GlobalTheory.ChartLevel.val_lt_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:33:39.534497+00:00
 -- url     : https://prove2.me/theorems/0b869ed5-dc57-5ea8-8447-378f1814c05c

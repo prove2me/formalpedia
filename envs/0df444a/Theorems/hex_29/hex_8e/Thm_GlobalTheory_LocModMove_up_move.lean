@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_8e.Thm_GlobalTheory_LocModMove_up_move
 -- name    : GlobalTheory.LocModMove.up_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:18:57.961753+00:00
 -- url     : https://prove2.me/theorems/298ea468-8185-5989-9fec-f4d9b34444a7

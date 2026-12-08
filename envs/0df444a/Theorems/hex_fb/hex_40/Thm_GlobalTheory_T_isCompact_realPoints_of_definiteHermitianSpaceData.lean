@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_40.Thm_GlobalTheory_T_isCompact_realPoints_of_definiteHermitianSpaceData
 -- name    : GlobalTheory.T.isCompact_realPoints_of_definiteHermitianSpaceData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:52:57.637491+00:00
 -- url     : https://prove2.me/theorems/fb40a2d9-0035-54d3-a866-7af46aaa2eb3

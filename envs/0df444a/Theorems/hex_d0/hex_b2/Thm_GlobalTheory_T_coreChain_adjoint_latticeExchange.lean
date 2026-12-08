@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_b2.Thm_GlobalTheory_T_coreChain_adjoint_latticeExchange
 -- name    : GlobalTheory.T.coreChain_adjoint_latticeExchange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:29:51.851522+00:00
 -- url     : https://prove2.me/theorems/d0b21a5e-35a8-5f01-95a3-dd321870fe2c

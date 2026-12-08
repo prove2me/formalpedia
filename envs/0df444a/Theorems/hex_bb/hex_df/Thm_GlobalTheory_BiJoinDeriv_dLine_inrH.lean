@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_df.Thm_GlobalTheory_BiJoinDeriv_dLine_inrH
 -- name    : GlobalTheory.BiJoinDeriv.dLine_inrH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:03:44.43197+00:00
 -- url     : https://prove2.me/theorems/bbdfc8eb-102d-5700-b9b1-f612ebd56bed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c1.Thm_P2M_GlobalTheory_PackLoc_isEnum_cast__91e72c4ddc53
 -- name    : P2M_GlobalTheory_PackLoc_isEnum_cast__91e72c4ddc53
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:06:46.189688+00:00
 -- url     : https://prove2.me/theorems/11c1647a-cfe4-517b-abf1-f4a774589c69

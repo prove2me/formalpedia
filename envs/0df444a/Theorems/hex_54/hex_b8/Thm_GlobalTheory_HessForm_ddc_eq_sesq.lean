@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_b8.Thm_GlobalTheory_HessForm_ddc_eq_sesq
 -- name    : GlobalTheory.HessForm.ddc_eq_sesq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:06:05.560403+00:00
 -- url     : https://prove2.me/theorems/54b85d97-4174-5221-81cb-04b29801bb37

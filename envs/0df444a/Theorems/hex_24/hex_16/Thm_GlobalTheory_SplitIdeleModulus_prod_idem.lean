@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_16.Thm_GlobalTheory_SplitIdeleModulus_prod_idem
 -- name    : GlobalTheory.SplitIdeleModulus.prod_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:38:27.551165+00:00
 -- url     : https://prove2.me/theorems/2416f629-0f8c-5928-a2bd-73377eb2f4fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_d0.Thm_GlobalTheory_Unf_wittDecomposition_levi_emb_acts_isotropic
 -- name    : GlobalTheory.Unf.wittDecomposition_levi_emb_acts_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:08:14.067631+00:00
 -- url     : https://prove2.me/theorems/88d0fd2e-f0de-5a38-8750-d594e74024d8

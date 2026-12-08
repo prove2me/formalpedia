@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_29.Thm_GlobalTheory_T_gaussian_conjMonomial_moment_eq_taylor_coefficient
 -- name    : GlobalTheory.T.gaussian_conjMonomial_moment_eq_taylor_coefficient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:06:24.160372+00:00
 -- url     : https://prove2.me/theorems/3b29ee5a-2405-52a1-ad5a-b85699a9a15f

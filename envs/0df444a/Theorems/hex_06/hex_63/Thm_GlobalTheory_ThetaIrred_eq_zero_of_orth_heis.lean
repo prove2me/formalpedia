@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_63.Thm_GlobalTheory_ThetaIrred_eq_zero_of_orth_heis
 -- name    : GlobalTheory.ThetaIrred.eq_zero_of_orth_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:41:23.181974+00:00
 -- url     : https://prove2.me/theorems/066342e0-339e-561d-8123-7004ca2afeeb

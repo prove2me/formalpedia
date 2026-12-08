@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_13.Thm_GlobalTheory_PerQ_Model_span_toMtP_gen
 -- name    : GlobalTheory.PerQ.Model.span_toMtP_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T19:09:25.565407+00:00
 -- url     : https://prove2.me/theorems/d4134aae-c7c3-57cc-aec8-900cd59ce5bf

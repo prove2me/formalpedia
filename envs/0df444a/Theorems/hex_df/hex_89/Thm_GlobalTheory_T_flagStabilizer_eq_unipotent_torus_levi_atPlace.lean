@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_89.Thm_GlobalTheory_T_flagStabilizer_eq_unipotent_torus_levi_atPlace
 -- name    : GlobalTheory.T.flagStabilizer_eq_unipotent_torus_levi_atPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:04:31.798489+00:00
 -- url     : https://prove2.me/theorems/df89043b-d521-5409-86f8-93d149fa131d

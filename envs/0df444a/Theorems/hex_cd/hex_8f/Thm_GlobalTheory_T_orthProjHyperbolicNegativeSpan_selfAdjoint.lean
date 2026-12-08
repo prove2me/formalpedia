@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_8f.Thm_GlobalTheory_T_orthProjHyperbolicNegativeSpan_selfAdjoint
 -- name    : GlobalTheory.T.orthProjHyperbolicNegativeSpan_selfAdjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:38:57.404382+00:00
 -- url     : https://prove2.me/theorems/cd8f1b8f-5b43-583e-8a22-3f0ab9144de7

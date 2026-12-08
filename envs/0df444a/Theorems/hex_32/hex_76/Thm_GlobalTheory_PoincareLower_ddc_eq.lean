@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_76.Thm_GlobalTheory_PoincareLower_ddc_eq
 -- name    : GlobalTheory.PoincareLower.ddc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:39:42.982508+00:00
 -- url     : https://prove2.me/theorems/32762277-9124-5ae9-bab0-78ebe7576b96

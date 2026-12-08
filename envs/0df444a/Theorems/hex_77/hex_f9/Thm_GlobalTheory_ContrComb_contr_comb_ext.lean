@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f9.Thm_GlobalTheory_ContrComb_contr_comb_ext
 -- name    : GlobalTheory.ContrComb.contr_comb_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:42:07.122606+00:00
 -- url     : https://prove2.me/theorems/77f95b56-b483-5f9b-a37e-666b19aafd42

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_98.Thm_GlobalTheory_CompanionTheory_PullSch_mulR_apply
 -- name    : GlobalTheory.CompanionTheory.PullSch.mulR_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:33:43.430629+00:00
 -- url     : https://prove2.me/theorems/0598ade8-b215-575b-9c72-483af80a70c2

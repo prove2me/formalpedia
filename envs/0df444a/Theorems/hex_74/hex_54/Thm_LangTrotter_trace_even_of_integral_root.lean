@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_54.Thm_LangTrotter_trace_even_of_integral_root
 -- name    : LangTrotter.trace_even_of_integral_root
--- status  : Open
+-- status  : Proved
 -- author  : @fangshuming
 -- created : 2026-11-30T09:16:16.985571+00:00
 -- url     : https://prove2.me/theorems/74547d10-c1b7-5bbb-b101-7d2ebb3a206a

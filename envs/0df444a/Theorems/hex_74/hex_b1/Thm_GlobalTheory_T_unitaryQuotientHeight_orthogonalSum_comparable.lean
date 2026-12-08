@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_b1.Thm_GlobalTheory_T_unitaryQuotientHeight_orthogonalSum_comparable
 -- name    : GlobalTheory.T.unitaryQuotientHeight_orthogonalSum_comparable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:08:26.442485+00:00
 -- url     : https://prove2.me/theorems/74b1aec8-4356-5a11-adbe-499746d33eca

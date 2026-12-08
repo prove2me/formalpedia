@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_06.Thm_GlobalTheory_LatChoiceSplit_symplO_nsmul_swap
 -- name    : GlobalTheory.LatChoiceSplit.symplO_nsmul_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:22:00.000697+00:00
 -- url     : https://prove2.me/theorems/4c0670bd-7864-5b86-9d91-89fec75e144a

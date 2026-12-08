@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_f2.Thm_GlobalTheory_Core_TieSign_star_psiE_div
 -- name    : GlobalTheory.Core.TieSign.star_psiE_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:30:34.923768+00:00
 -- url     : https://prove2.me/theorems/d0f2bdb2-02b6-58b9-b713-c777fec50922

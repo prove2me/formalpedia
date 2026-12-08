@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_84.Thm_GlobalTheory_Asc_FBL_besselBasePointLevelNorm_ne_zero
 -- name    : GlobalTheory.Asc.FBL.besselBasePointLevelNorm_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:20:45.640552+00:00
 -- url     : https://prove2.me/theorems/9e849c7e-f352-5b00-9191-87cffabac3a1

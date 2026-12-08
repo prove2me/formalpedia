@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_a8.Thm_GlobalTheory_ThK_KFinCoef_bounded_differentiable_foldr_lineDer
 -- name    : GlobalTheory.ThK.KFinCoef.bounded_differentiable_foldr_lineDer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:42:37.367952+00:00
 -- url     : https://prove2.me/theorems/bda815ca-ecf2-54c0-953c-1ea0839a371d

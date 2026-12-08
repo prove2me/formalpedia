@@ -1,0 +1,61 @@
+-- Prove2me | Theorems.hex_7d.hex_7f.Thm_TCS500_Atlas_TCS0016
+-- name    : TCS500.Atlas.TCS0016
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:44:22.817247+00:00
+-- url     : https://prove2.me/theorems/7d7fc92c-d3f4-5d11-ba3b-f710aff48d13
+-- title:
+--   Exponential circuit lower bounds for 3-SAT (TCS-0016)
+-- statement:
+--   For the explicitly encoded $n$-variable 3-SAT function $\mathrm{SAT}_n$ below, do there exist constants $c>0$ and integer $n_0\ge1$ such that
+--
+--
+--   $$
+--   \forall n\ge n_0,\qquad \operatorname{CC}_{B_2}(\mathrm{SAT}_n)\ge 2^{cn}?
+--   $$
+--
+--
+--   The circuit lower bound is against arbitrary nonuniform Boolean circuits of fan-in at most two. Its exponential parameter is the number $n$ of variables, not the number of input bits in the clause-incidence encoding. The card retains this previously recorded variable-parameter specialization of the source’s exponential-SAT conjecture.
+--
+--   Fix an integer $n\ge1$ and variables $x_1,\ldots,x_n$. A clause is a disjunction of zero, one, two or three literals on distinct variables. Each literal is either $x_i$ or $\neg x_i$. The empty clause is false. Clauses never contain both signs of one variable or repeated variables. The list contains
+--
+--
+--   $$
+--   M(n)=\sum_{j=0}^{3}2^{j}\binom{n}{j}
+--   $$
+--
+--
+--   clauses, with $\binom{n}{j}=0$ when $j>n$. Order them first by their length, then lexicographically by their increasing tuple of variable indices, then lexicographically by their sign bits, with 0 meaning positive and 1 negated.
+--
+--   An input is a bit vector $b\in\{0,1\}^{M(n)}$. Its $i$-th bit specifies whether clause $i$ is included. Let $\Phi_b$ be the conjunction of exactly those included clauses; the empty conjunction is true. Define
+--
+--
+--   $$
+--   \mathrm{SAT}_n(b)=1\quad\Longleftrightarrow\quad \exists a\in\{0,1\}^{n}\text{ satisfying }\Phi_b.
+--   $$
+--
+--
+--   Every input vector is valid. Formulas are specified in full, not by a circuit or oracle that answers clause queries. All assignments are permitted; there is no uniqueness, sparsity or satisfiability promise. This representation includes clauses of width at most three. In ordinary lists, repeated literals can be removed, tautological clauses discarded and duplicate clauses merged without changing satisfiability.
+--
+--   Use the [Boolean circuit convention](https://vaclavrozhon.github.io/atlas/definitions.html#boolean-circuits) with the full $B_2$ basis and free constants. A competing circuit has $M(n)$ input bits and one output, and must compute $\mathrm{SAT}_n$ exactly on every clause-incidence vector. Its minimum size is $\operatorname{CC}_{B_2}(\mathrm{SAT}_n)$. The circuit choice for each $n$ is arbitrary; no uniform generator is required. Here the encoded input length is $N=M(n)$, while the exponential lower-bound parameter is the variable count $n$.
+--
+--   The circuit has $M(n)=\Theta(n^3)$ inputs, so the conjectured size is $2^{\Omega(n)}=2^{\Omega(M(n)^{1/3})}$. A claim exponential in the raw input length would be a different target and is not asserted. Switching between $B_2$ and the bounded-fan-in AND/OR/NOT basis changes size by at most a fixed constant factor, preserving the existence of a positive exponential lower-bound exponent after adjusting constants.
+--
+--   The quantifiers are almost everywhere in the variable count: one positive exponent $c$ must work at every sufficiently large $n$. Their exact negation is
+--
+--
+--   $$
+--   \forall c>0\ \forall N\ge1\ \exists n\ge N:\quad \operatorname{CC}_{B_2}(\mathrm{SAT}_n)<2^{cn}.
+--   $$
+--
+--
+--   The integers $n_0,N,n$ and real $c$ have the domains just stated. A size bound $2^{o(n)}$ at all lengths would imply the negative answer, but is stronger than this negation, which permits different favorable lengths for different exponents.
+--
+--   Give a complete Lean-checked proof or refutation of the displayed eventual exponential circuit lower bound for the exact total function family defined here. A positive answer must establish one fixed $c>0$ and threshold $n_0$, and prove the lower bound against every correct circuit at every $n\ge n_0$. A negative answer must establish the quantified negation stated above. Lower bounds only for formulas, monotone circuits, bounded depth, uniform algorithms or restricted proof systems do not meet the criterion. A uniform exponential-time upper bound with a fixed positive exponent remains compatible with a smaller positive lower-bound exponent. Neither a conditional theorem nor an oracle-relative theorem alone resolves this unconditional target. Asymptotic quantifiers are exact; numerical acceptance tolerance is not applied to exponents or big-O notation.
+-- source:
+--   TCS-0016, Exponential circuit lower bounds for 3-SAT, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-0016. Avi Wigderson Mathematics and Computation, 27 March draft, §5.2.1, Conjecture 5.7 and footnote 49, printed page 65; encoding and variable parameter are fixed editorially here https://www.math.ias.edu/files/mathandcomp.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupA/Circuits.lean (AtlasA.TCS0016).
+
+import Definitions.hex_59.hex_d0.Def_TCS500_A_Foundations
+
+theorem TCS500.Atlas.TCS0016 :
+    AtlasA.TCS0016 := by sorry

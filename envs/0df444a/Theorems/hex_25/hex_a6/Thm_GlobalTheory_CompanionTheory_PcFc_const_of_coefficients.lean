@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_a6.Thm_GlobalTheory_CompanionTheory_PcFc_const_of_coefficients
 -- name    : GlobalTheory.CompanionTheory.PcFc.const_of_coefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:56:49.729474+00:00
 -- url     : https://prove2.me/theorems/25a64ed8-a6b4-5ab5-85ba-806c143c4641

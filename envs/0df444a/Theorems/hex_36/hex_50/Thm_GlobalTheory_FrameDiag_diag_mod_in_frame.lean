@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_50.Thm_GlobalTheory_FrameDiag_diag_mod_in_frame
 -- name    : GlobalTheory.FrameDiag.diag_mod_in_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:03:09.564299+00:00
 -- url     : https://prove2.me/theorems/36507f0a-5a96-57e5-a936-ba42076b9c66

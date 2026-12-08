@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_1d.Thm_GlobalTheory_ConjCompl_tmul_mem_clos
 -- name    : GlobalTheory.ConjCompl.tmul_mem_clos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:34:09.361508+00:00
 -- url     : https://prove2.me/theorems/441d7488-df18-59de-9a9d-18dc8a5efb85

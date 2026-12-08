@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_a5.Thm_GlobalTheory_T_coefficient_data_exists
 -- name    : GlobalTheory.T.coefficient_data_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:31:03.430835+00:00
 -- url     : https://prove2.me/theorems/f9a52d50-1e18-5070-b35e-d76832371bcf

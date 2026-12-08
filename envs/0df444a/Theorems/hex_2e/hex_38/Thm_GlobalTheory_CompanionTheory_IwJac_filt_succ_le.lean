@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_38.Thm_GlobalTheory_CompanionTheory_IwJac_filt_succ_le
 -- name    : GlobalTheory.CompanionTheory.IwJac.filt_succ_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:44:55.807775+00:00
 -- url     : https://prove2.me/theorems/2e389f99-f076-508a-90a3-7acc5fee0026

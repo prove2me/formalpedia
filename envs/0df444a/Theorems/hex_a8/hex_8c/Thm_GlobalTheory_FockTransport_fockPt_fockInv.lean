@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_8c.Thm_GlobalTheory_FockTransport_fockPt_fockInv
 -- name    : GlobalTheory.FockTransport.fockPt_fockInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:29:20.640636+00:00
 -- url     : https://prove2.me/theorems/a88c7bb9-6122-5318-8f37-b6527e0cc8de

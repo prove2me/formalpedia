@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_fb.Thm_Formalism_L2_Col_ybSet_sameAt
 -- name    : Formalism.L2.Col.ybSet_sameAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:31:05.542546+00:00
 -- url     : https://prove2.me/theorems/89fb752f-c9e5-55c7-9c83-acd6399bf7ff

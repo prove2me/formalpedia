@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d5.Thm_GlobalTheory_FockTransl_conjMono_add
 -- name    : GlobalTheory.FockTransl.conjMono_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:36:10.164134+00:00
 -- url     : https://prove2.me/theorems/13d5714b-ff80-5ecc-8b29-3e66597a2dd9

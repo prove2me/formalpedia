@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_ca.Thm_GlobalTheory_AdjTr_downArrow_transport
 -- name    : GlobalTheory.AdjTr.downArrow_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:22:18.646512+00:00
 -- url     : https://prove2.me/theorems/adca78fc-e321-54f8-946a-c8b896aa40ae

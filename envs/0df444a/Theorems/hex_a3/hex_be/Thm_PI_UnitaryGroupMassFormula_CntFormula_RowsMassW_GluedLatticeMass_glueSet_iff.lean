@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_be.Thm_PI_UnitaryGroupMassFormula_CntFormula_RowsMassW_GluedLatticeMass_glueSet_iff
 -- name    : PI.UnitaryGroupMassFormula.CntFormula.RowsMassW.GluedLatticeMass.glueSet_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:36:19.017342+00:00
 -- url     : https://prove2.me/theorems/a3beade1-5994-503f-8822-8d436c670f09

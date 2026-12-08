@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_63.Thm_GlobalTheory_T_pureTensorFock_unitScaledBasis_monomial
 -- name    : GlobalTheory.T.pureTensorFock_unitScaledBasis_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:01:15.847054+00:00
 -- url     : https://prove2.me/theorems/716332cc-5c9f-58ac-ba05-6664177f67b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_93.Thm_GlobalTheory_BumpMixSmooth_poinX_smooth
 -- name    : GlobalTheory.BumpMixSmooth.poinX_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:22:09.219988+00:00
 -- url     : https://prove2.me/theorems/7093e674-ec58-56cb-9c09-067916adc1cd

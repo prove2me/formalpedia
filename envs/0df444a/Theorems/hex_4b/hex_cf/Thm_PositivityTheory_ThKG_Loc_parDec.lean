@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_cf.Thm_PositivityTheory_ThKG_Loc_parDec
 -- name    : PositivityTheory.ThKG.Loc.parDec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:29:58.384939+00:00
 -- url     : https://prove2.me/theorems/4bcffa06-d14b-5c3b-8743-737f69c781bd

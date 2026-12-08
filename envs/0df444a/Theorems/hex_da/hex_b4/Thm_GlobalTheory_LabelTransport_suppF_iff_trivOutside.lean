@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_b4.Thm_GlobalTheory_LabelTransport_suppF_iff_trivOutside
 -- name    : GlobalTheory.LabelTransport.suppF_iff_trivOutside
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:10:45.774265+00:00
 -- url     : https://prove2.me/theorems/dab4395d-982d-5d0c-b771-99d66f23279b

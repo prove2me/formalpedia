@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_46.Thm_GlobalTheory_BiTransfer_symplOH_split
 -- name    : GlobalTheory.BiTransfer.symplOH_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:05:44.072128+00:00
 -- url     : https://prove2.me/theorems/8b46e6dd-320a-587f-8f6a-c30d127e749e

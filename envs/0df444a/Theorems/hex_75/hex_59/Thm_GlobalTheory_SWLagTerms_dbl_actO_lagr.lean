@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_59.Thm_GlobalTheory_SWLagTerms_dbl_actO_lagr
 -- name    : GlobalTheory.SWLagTerms.dbl_actO_lagr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:08:51.316378+00:00
 -- url     : https://prove2.me/theorems/7559ef1d-4254-53b9-8c03-7ea3a05d3152

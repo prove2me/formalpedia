@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_1c.Thm_GlobalTheory_CompanionTheory_AlgRich_sep_pts
 -- name    : GlobalTheory.CompanionTheory.AlgRich.sep_pts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:53:24.570368+00:00
 -- url     : https://prove2.me/theorems/f91c7da7-b3f3-5679-92ea-a2ac8af9ff2a

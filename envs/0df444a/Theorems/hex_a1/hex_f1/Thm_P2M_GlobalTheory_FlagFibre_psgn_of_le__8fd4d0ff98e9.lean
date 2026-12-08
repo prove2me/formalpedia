@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_f1.Thm_P2M_GlobalTheory_FlagFibre_psgn_of_le__8fd4d0ff98e9
 -- name    : P2M_GlobalTheory_FlagFibre_psgn_of_le__8fd4d0ff98e9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:33:31.494483+00:00
 -- url     : https://prove2.me/theorems/a1f1bcb5-54bf-59c0-9720-b7bd534ce9c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_2a.Thm_GlobalTheory_HuaIntegral_exists_measurePreserving_rowSucc
 -- name    : GlobalTheory.HuaIntegral.exists_measurePreserving_rowSucc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:23:56.752718+00:00
 -- url     : https://prove2.me/theorems/612a6d27-931b-5642-b67b-1affed609de5

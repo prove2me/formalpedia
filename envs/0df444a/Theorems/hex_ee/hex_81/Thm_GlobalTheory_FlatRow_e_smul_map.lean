@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_81.Thm_GlobalTheory_FlatRow_e_smul_map
 -- name    : GlobalTheory.FlatRow.e_smul_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:27:23.758314+00:00
 -- url     : https://prove2.me/theorems/ee81ada1-aace-5185-b291-6aabc80e8898

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_08.Thm_GlobalTheory_FinPl_PlacesAdeles_congGrp_mono
 -- name    : GlobalTheory.FinPl.PlacesAdeles.congGrp_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:45:03.112062+00:00
 -- url     : https://prove2.me/theorems/1d0815f4-3fb8-5bc1-b433-9784ef64a0f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_d3.Thm_GlobalTheory_MixPer_jacT_hom
 -- name    : GlobalTheory.MixPer.jacT_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T20:49:29.962261+00:00
 -- url     : https://prove2.me/theorems/ced38875-d6f6-594e-bb1f-249969ef1c8c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_d8.Thm_Formalism_L2_Col_stepF_mem_top
 -- name    : Formalism.L2.Col.stepF_mem_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:42:45.623481+00:00
 -- url     : https://prove2.me/theorems/0bd89bd4-7aa3-5e93-96d9-7a78e66fa3fc

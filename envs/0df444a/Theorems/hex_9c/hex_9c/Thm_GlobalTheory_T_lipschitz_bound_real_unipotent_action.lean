@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_9c.Thm_GlobalTheory_T_lipschitz_bound_real_unipotent_action
 -- name    : GlobalTheory.T.lipschitz_bound_real_unipotent_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:30:10.188598+00:00
 -- url     : https://prove2.me/theorems/9c9c11eb-4635-55c4-971d-539a67667128

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_39.Thm_GlobalTheory_LocIntw_continuous_aUp
 -- name    : GlobalTheory.LocIntw.continuous_aUp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:07:14.730586+00:00
 -- url     : https://prove2.me/theorems/3439ee99-b3d1-591c-b696-74c8f730d8dd

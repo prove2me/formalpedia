@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_67.Thm_GlobalTheory_T_thetaFunctions_sum_uniform_limit_product_span
 -- name    : GlobalTheory.T.thetaFunctions_sum_uniform_limit_product_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:58:11.695805+00:00
 -- url     : https://prove2.me/theorems/fe676a12-c567-594d-9252-6b80776df2c0

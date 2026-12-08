@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_39.Thm_GlobalTheory_FinPl_ExtZero_RowSB_rowFun_dualInd_eq_one
 -- name    : GlobalTheory.FinPl.ExtZero.RowSB.rowFun_dualInd_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:31:34.484791+00:00
 -- url     : https://prove2.me/theorems/b839b674-e1b3-57c0-812d-235fc561cab1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_8c.Thm_GlobalTheory_ContrModR_heis_pass
 -- name    : GlobalTheory.ContrModR.heis_pass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:49:14.803944+00:00
 -- url     : https://prove2.me/theorems/8c8c4a4d-09c5-5bdb-b3be-a10c1634d451

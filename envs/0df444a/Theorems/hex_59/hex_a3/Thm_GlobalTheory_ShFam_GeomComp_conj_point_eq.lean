@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a3.Thm_GlobalTheory_ShFam_GeomComp_conj_point_eq
 -- name    : GlobalTheory.ShFam.GeomComp.conj_point_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:31:23.893179+00:00
 -- url     : https://prove2.me/theorems/59a3fd8e-f8dd-5035-9ca0-6343f097db7c

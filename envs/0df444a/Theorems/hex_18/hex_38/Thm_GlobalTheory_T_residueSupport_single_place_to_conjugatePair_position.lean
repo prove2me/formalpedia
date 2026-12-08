@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_38.Thm_GlobalTheory_T_residueSupport_single_place_to_conjugatePair_position
 -- name    : GlobalTheory.T.residueSupport_single_place_to_conjugatePair_position
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:14:07.755657+00:00
 -- url     : https://prove2.me/theorems/18388ce0-73f5-558f-9993-689aa33b7c53

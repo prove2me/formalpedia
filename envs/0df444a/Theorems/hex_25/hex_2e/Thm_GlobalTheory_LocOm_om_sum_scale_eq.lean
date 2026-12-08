@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_2e.Thm_GlobalTheory_LocOm_om_sum_scale_eq
 -- name    : GlobalTheory.LocOm.om_sum_scale_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:28:52.149485+00:00
 -- url     : https://prove2.me/theorems/252e67d6-f324-5f60-9812-0eec8efea1fd

@@ -7234,11 +7234,11 @@
 {"parent": "GroupFiniteness.fg_of_extension", "child": "MilnorWolf_Growth", "via": ["solution"]}
 {"parent": "GroupFiniteness.isFinitelyPresented_of_extension", "child": "GroupFiniteness.fg_of_extension", "via": ["solution"]}
 {"parent": "GroupFiniteness.isFinitelyPresented_of_extension", "child": "MilnorWolf_Growth", "via": ["solution"]}
-{"parent": "GroupIsoDepth.LowerBounds.lemma_5_8", "child": "GroupIsoDepth_LowerBounds_CayleyTables", "via": ["statement"]}
-{"parent": "GroupIsoDepth.LowerBounds.lemma_5_8", "child": "GroupIsoDepth_LowerBounds_MatrixGroup", "via": ["statement"]}
-{"parent": "GroupIsoDepth.LowerBounds.lemma_5_8", "child": "GroupIsoDepth_LowerBounds_RowCubes", "via": ["statement"]}
-{"parent": "GroupIsoDepth.LowerBounds.lemma_5_8", "child": "LiftSAParity_CNF", "via": ["statement"]}
-{"parent": "GroupIsoDepth.LowerBounds.lemma_5_9", "child": "GroupIsoDepth_LowerBounds_RowCubes", "via": ["statement"]}
+{"parent": "GroupIsoDepth.LowerBounds.lemma_5_8", "child": "GroupIsoDepth_LowerBounds_CayleyTables", "via": ["solution", "statement"]}
+{"parent": "GroupIsoDepth.LowerBounds.lemma_5_8", "child": "GroupIsoDepth_LowerBounds_MatrixGroup", "via": ["solution", "statement"]}
+{"parent": "GroupIsoDepth.LowerBounds.lemma_5_8", "child": "GroupIsoDepth_LowerBounds_RowCubes", "via": ["solution", "statement"]}
+{"parent": "GroupIsoDepth.LowerBounds.lemma_5_8", "child": "LiftSAParity_CNF", "via": ["solution", "statement"]}
+{"parent": "GroupIsoDepth.LowerBounds.lemma_5_9", "child": "GroupIsoDepth_LowerBounds_RowCubes", "via": ["solution", "statement"]}
 {"parent": "GroupIsoDepth.LowerBounds.observation_5_1_diagonal", "child": "GroupIsoDepth_LowerBounds_CayleyTables", "via": ["solution", "statement"]}
 {"parent": "GroupIsoDepth.LowerBounds.proposition_5_5", "child": "GroupIsoDepth_LowerBounds_CayleyTables", "via": ["statement"]}
 {"parent": "GroupIsoDepth.LowerBounds.proposition_5_5", "child": "GroupIsoDepth_LowerBounds_MatrixGroup", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_bd.Thm_GlobalTheory_FinDecomp_symplO_inv_smul_nsmul
 -- name    : GlobalTheory.FinDecomp.symplO_inv_smul_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:32:20.508894+00:00
 -- url     : https://prove2.me/theorems/debdd065-145e-5472-9514-1a27ec89608c

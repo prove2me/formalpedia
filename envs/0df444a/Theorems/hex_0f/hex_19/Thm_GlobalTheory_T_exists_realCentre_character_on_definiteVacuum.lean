@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_19.Thm_GlobalTheory_T_exists_realCentre_character_on_definiteVacuum
 -- name    : GlobalTheory.T.exists_realCentre_character_on_definiteVacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:08:31.067588+00:00
 -- url     : https://prove2.me/theorems/0f19dce6-9f4c-5c8f-8165-e7ac9c78ff94

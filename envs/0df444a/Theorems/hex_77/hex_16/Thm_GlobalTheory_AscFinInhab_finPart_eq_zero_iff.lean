@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_16.Thm_GlobalTheory_AscFinInhab_finPart_eq_zero_iff
 -- name    : GlobalTheory.AscFinInhab.finPart_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:05:50.658489+00:00
 -- url     : https://prove2.me/theorems/77161c1d-7dd0-5284-9de1-7d3ab0839bc7

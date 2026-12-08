@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_89.Thm_GlobalTheory_SWTrans_exists_trans
 -- name    : GlobalTheory.SWTrans.exists_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:39:21.274504+00:00
 -- url     : https://prove2.me/theorems/fd89ec5d-2375-5e5e-80a7-971ae729b6d9

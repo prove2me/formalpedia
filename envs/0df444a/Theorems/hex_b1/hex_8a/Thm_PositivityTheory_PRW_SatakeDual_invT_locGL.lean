@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_8a.Thm_PositivityTheory_PRW_SatakeDual_invT_locGL
 -- name    : PositivityTheory.PRW.SatakeDual.invT_locGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:04:59.95951+00:00
 -- url     : https://prove2.me/theorems/b18ac9ac-8a17-5d63-ae95-44f45f47e741

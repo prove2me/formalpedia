@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_c5.Thm_GlobalTheory_FibreAtTauEmb_isClosedEmbedding_atP
 -- name    : GlobalTheory.FibreAtTauEmb.isClosedEmbedding_atP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:48:41.808407+00:00
 -- url     : https://prove2.me/theorems/d2c5c2eb-506f-58e6-a4af-c16e44536d7c

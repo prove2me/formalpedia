@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_c9.Thm_GlobalTheory_EqCovol_Transport_cc_ratio
 -- name    : GlobalTheory.EqCovol.Transport.cc_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:09:43.664061+00:00
 -- url     : https://prove2.me/theorems/f1c94f22-8141-514d-bb34-48e992e19caa

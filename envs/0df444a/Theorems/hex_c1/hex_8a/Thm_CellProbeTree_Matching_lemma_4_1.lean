@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_8a.Thm_CellProbeTree_Matching_lemma_4_1
 -- name    : CellProbeTree.Matching.lemma_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T18:35:43.595195+00:00
 -- url     : https://prove2.me/theorems/c18a85aa-c279-46e2-a6ab-9b4660514723

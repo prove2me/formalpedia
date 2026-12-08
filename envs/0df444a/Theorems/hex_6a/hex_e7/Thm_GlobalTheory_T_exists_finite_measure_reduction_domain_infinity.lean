@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e7.Thm_GlobalTheory_T_exists_finite_measure_reduction_domain_infinity
 -- name    : GlobalTheory.T.exists_finite_measure_reduction_domain_infinity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:51:56.836483+00:00
 -- url     : https://prove2.me/theorems/6ae719da-cd4e-5a10-ac1d-9720edeeca6a

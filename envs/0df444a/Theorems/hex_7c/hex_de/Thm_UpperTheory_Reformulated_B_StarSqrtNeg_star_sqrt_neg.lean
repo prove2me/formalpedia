@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_de.Thm_UpperTheory_Reformulated_B_StarSqrtNeg_star_sqrt_neg
 -- name    : UpperTheory.Reformulated.B.StarSqrtNeg.star_sqrt_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:21:47.909738+00:00
 -- url     : https://prove2.me/theorems/7cde4c62-6c1c-5080-aec1-5ac156b897c4

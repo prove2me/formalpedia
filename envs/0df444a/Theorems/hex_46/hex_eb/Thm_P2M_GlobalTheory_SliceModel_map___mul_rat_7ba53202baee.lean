@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_eb.Thm_P2M_GlobalTheory_SliceModel_map___mul_rat_7ba53202baee
 -- name    : P2M_GlobalTheory_SliceModel_map___mul_rat_7ba53202baee
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:21:19.086681+00:00
 -- url     : https://prove2.me/theorems/46eb8a7c-bb29-5f6d-a40b-9752010d28cb

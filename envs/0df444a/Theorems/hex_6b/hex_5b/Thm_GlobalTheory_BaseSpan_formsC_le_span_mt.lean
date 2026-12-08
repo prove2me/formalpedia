@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_5b.Thm_GlobalTheory_BaseSpan_formsC_le_span_mt
 -- name    : GlobalTheory.BaseSpan.formsC_le_span_mt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:16:54.113358+00:00
 -- url     : https://prove2.me/theorems/6b5b6e5b-91d4-55e9-aa4e-80ac6b195f4c

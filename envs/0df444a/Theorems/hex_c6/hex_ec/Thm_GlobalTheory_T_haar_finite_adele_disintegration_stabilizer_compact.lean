@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ec.Thm_GlobalTheory_T_haar_finite_adele_disintegration_stabilizer_compact
 -- name    : GlobalTheory.T.haar_finite_adele_disintegration_stabilizer_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:23:40.297469+00:00
 -- url     : https://prove2.me/theorems/c6ecf9b6-9313-5f0d-aba8-ff83b57f5dbb

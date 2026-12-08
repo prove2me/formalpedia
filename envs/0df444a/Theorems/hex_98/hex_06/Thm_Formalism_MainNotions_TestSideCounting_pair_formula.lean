@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_06.Thm_Formalism_MainNotions_TestSideCounting_pair_formula
 -- name    : Formalism.MainNotions.TestSideCounting.pair_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:01:57.566561+00:00
 -- url     : https://prove2.me/theorems/98066e06-66e7-550d-8075-ab3d243221bd

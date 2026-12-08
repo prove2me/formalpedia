@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_74.Thm_GlobalTheory_LocMod_BoxModel_isModel_boxT
 -- name    : GlobalTheory.LocMod.BoxModel.isModel_boxT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:21:42.229356+00:00
 -- url     : https://prove2.me/theorems/d174d89d-4d8e-5409-9395-84e0211e9552

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_c5.Thm_Formalism_L2_SG_Pf_Cnt_AtD_densProdValAt_of
 -- name    : Formalism.L2.SG.Pf.Cnt.AtD.densProdValAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:37:39.767638+00:00
 -- url     : https://prove2.me/theorems/30c58dfe-d96e-5958-b298-55f5c909fe5b

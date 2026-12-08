@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_12.Thm_CompanionTheory_WaveGrid_WGlue_weighted_uniform_rotated_of_expansion_alt_alt
 -- name    : CompanionTheory.WaveGrid.WGlue.weighted_uniform_rotated_of_expansion_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:20:00.428193+00:00
 -- url     : https://prove2.me/theorems/65127fe9-3a07-5b7f-9551-6cd0a6d7852e

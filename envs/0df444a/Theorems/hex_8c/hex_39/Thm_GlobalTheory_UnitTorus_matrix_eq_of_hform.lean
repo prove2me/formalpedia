@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_39.Thm_GlobalTheory_UnitTorus_matrix_eq_of_hform
 -- name    : GlobalTheory.UnitTorus.matrix_eq_of_hform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:55:43.1287+00:00
 -- url     : https://prove2.me/theorems/8c394e1d-ead9-5c40-988e-729c88eb793c

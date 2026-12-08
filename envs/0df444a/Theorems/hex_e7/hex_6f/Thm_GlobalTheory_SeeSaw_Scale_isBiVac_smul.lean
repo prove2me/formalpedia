@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_6f.Thm_GlobalTheory_SeeSaw_Scale_isBiVac_smul
 -- name    : GlobalTheory.SeeSaw.Scale.isBiVac_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:54:32.381849+00:00
 -- url     : https://prove2.me/theorems/e76fe54d-3a78-5db0-8e89-0b239fd7efba

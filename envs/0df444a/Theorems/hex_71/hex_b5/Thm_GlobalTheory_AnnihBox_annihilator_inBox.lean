@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_b5.Thm_GlobalTheory_AnnihBox_annihilator_inBox
 -- name    : GlobalTheory.AnnihBox.annihilator_inBox
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:47:52.942857+00:00
 -- url     : https://prove2.me/theorems/71b50bdf-52de-585b-b5fd-23e438aef1fd

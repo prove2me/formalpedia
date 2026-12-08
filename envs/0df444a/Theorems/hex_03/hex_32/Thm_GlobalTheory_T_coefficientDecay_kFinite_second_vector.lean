@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_32.Thm_GlobalTheory_T_coefficientDecay_kFinite_second_vector
 -- name    : GlobalTheory.T.coefficientDecay_kFinite_second_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:31:32.43448+00:00
 -- url     : https://prove2.me/theorems/03328da8-9104-529b-b880-527c7232c395

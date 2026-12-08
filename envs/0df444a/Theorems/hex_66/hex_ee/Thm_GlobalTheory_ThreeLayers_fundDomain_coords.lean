@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ee.Thm_GlobalTheory_ThreeLayers_fundDomain_coords
 -- name    : GlobalTheory.ThreeLayers.fundDomain_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:03:50.172486+00:00
 -- url     : https://prove2.me/theorems/66ee4fba-0477-5c17-bf2f-e8ed01d8f11b

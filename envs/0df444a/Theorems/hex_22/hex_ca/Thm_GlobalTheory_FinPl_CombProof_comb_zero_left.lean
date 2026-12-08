@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ca.Thm_GlobalTheory_FinPl_CombProof_comb_zero_left
 -- name    : GlobalTheory.FinPl.CombProof.comb_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:59:58.673482+00:00
 -- url     : https://prove2.me/theorems/22ca3f83-dce5-5abc-b82d-e6a50a26777c

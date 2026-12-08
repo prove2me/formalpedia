@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_df.Thm_GlobalTheory_T_heisenbergTranslate_fockVacuum_cauchyRiemann
 -- name    : GlobalTheory.T.heisenbergTranslate_fockVacuum_cauchyRiemann
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:50:00.605756+00:00
 -- url     : https://prove2.me/theorems/69df76a1-5f81-53c1-8762-f028b2507a40

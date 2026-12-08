@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_29.Thm_GlobalTheory_ScalW_prj_fix_idem
 -- name    : GlobalTheory.ScalW.prj_fix_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:02:38.585929+00:00
 -- url     : https://prove2.me/theorems/1c2942fc-fcab-541e-8829-26f7e5387984

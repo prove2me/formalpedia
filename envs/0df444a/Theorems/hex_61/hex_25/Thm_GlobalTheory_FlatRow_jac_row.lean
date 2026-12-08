@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_25.Thm_GlobalTheory_FlatRow_jac_row
 -- name    : GlobalTheory.FlatRow.jac_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:27:26.289137+00:00
 -- url     : https://prove2.me/theorems/6125ced7-77f7-50ca-9fd6-58809198a21e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_c4.Thm_GlobalTheory_T_period_sum_holds
 -- name    : GlobalTheory.T.period_sum_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:56:42.607253+00:00
 -- url     : https://prove2.me/theorems/91c40884-f954-5797-a4c4-0c4dcf101b55

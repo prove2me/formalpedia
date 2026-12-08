@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_fb.Thm_GlobalTheory_ThK_CuspTransfer_Smooth_contDiff_of_oneParam
 -- name    : GlobalTheory.ThK.CuspTransfer.Smooth.contDiff_of_oneParam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:32:27.67525+00:00
 -- url     : https://prove2.me/theorems/7dfbcdd4-ce29-5363-b454-9c4bbdc99158

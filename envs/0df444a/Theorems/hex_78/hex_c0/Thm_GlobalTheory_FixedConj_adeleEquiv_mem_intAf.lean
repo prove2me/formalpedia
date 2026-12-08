@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c0.Thm_GlobalTheory_FixedConj_adeleEquiv_mem_intAf
 -- name    : GlobalTheory.FixedConj.adeleEquiv_mem_intAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:08:58.095262+00:00
 -- url     : https://prove2.me/theorems/78c08beb-f9f2-51ce-8c3b-e1c2e9fb308b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_15.Thm_GlobalTheory_T_fourierJacobiHandOff_automorphic
 -- name    : GlobalTheory.T.fourierJacobiHandOff_automorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:58:06.26876+00:00
 -- url     : https://prove2.me/theorems/2115230e-2f90-51af-b128-79270c38fe52

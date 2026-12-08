@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_ae.Thm_UpperTheory_Lit_Rallis_T_smooth_of_limit_class_stable_under_directional_derivs
 -- name    : UpperTheory.Lit.Rallis.T.smooth_of_limit_class_stable_under_directional_derivs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:52:44.217603+00:00
 -- url     : https://prove2.me/theorems/7eae2cce-7683-5f83-9e31-b2773f169e0c

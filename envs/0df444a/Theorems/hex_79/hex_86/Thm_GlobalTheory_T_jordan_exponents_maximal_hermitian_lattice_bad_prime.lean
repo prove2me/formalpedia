@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_86.Thm_GlobalTheory_T_jordan_exponents_maximal_hermitian_lattice_bad_prime
 -- name    : GlobalTheory.T.jordan_exponents_maximal_hermitian_lattice_bad_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:21:20.780549+00:00
 -- url     : https://prove2.me/theorems/7986651e-a732-504b-b75b-c547c9b334b6

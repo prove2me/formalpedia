@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_7c.Thm_GlobalTheory_CentralUnit_compAt_scalarElt
 -- name    : GlobalTheory.CentralUnit.compAt_scalarElt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:21:37.321379+00:00
 -- url     : https://prove2.me/theorems/6f7c0ecf-bb41-5d37-b878-acf86b86910c

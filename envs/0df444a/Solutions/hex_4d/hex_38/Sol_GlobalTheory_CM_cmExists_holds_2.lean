@@ -1,0 +1,40 @@
+-- Prove2me | solution 2 for GlobalTheory.CM.cmExists_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-08T01:49:17.144889+00:00
+-- url     : https://prove2.me/submissions/141afd5e-bae0-4aea-97c0-baa99030efb8
+
+import Mathlib
+import Definitions.hex_64.hex_0b.Def_Development_AbelianVarietyTheory_Statements_PrincipalLattices_ExistsPrincipalLattice
+import Definitions.hex_80.hex_9a.Def_Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_CmPointObjectExistsOfLaws
+import Definitions.hex_d1.hex_8d.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsCmEllipticCurveWithPeriod
+import Definitions.hex_06.hex_28.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_CmPointClosed
+import Definitions.hex_8b.hex_79.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_SemiAbelianHomExtensionDvr
+import Definitions.hex_6b.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllUniformizationLawsHold
+import Definitions.hex_0f.hex_0c.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ThetaUniformisationComplexAbelianVariety
+import Definitions.hex_7a.hex_be.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_KernelFiniteFlatHolds
+import Definitions.hex_03.hex_22.Def_Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_CmExistsHolds
+import Theorems.hex_c3.hex_0f.Thm_GlobalTheory_CM_ExObj_cmExists
+import Theorems.hex_88.hex_3e.Thm_GlobalTheory_cmCurve_closed
+import Theorems.hex_6b.hex_10.Thm_GlobalTheory_cmPoint_closed
+import Theorems.hex_9e.hex_8e.Thm_GlobalTheory_firstFiveLaws
+import Theorems.hex_90.hex_1c.Thm_GlobalTheory_homExtension_semiAbelian_dvr_unconditional
+import Theorems.hex_e7.hex_e2.Thm_GlobalTheory_kernelFiniteFlat_holds
+import Theorems.hex_13.hex_43.Thm_GlobalTheory_thetaUnifAV_all
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.CM
+namespace GlobalTheory.CM
+theorem _root_.solution : GlobalTheory.CM.CMExistsSt :=
+  GlobalTheory.CM.ExObj.cmExists GlobalTheory.cmCurve_closed GlobalTheory.cmPoint_closed GlobalTheory.thetaUnifAV_all
+    GlobalTheory.firstFiveLaws.1 GlobalTheory.firstFiveLaws.2.1 GlobalTheory.homExtension_semiAbelian_dvr_unconditional
+    GlobalTheory.kernelFiniteFlat_holds
+end GlobalTheory.CM

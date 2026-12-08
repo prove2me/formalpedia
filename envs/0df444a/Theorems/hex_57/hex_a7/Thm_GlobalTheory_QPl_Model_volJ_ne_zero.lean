@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_a7.Thm_GlobalTheory_QPl_Model_volJ_ne_zero
 -- name    : GlobalTheory.QPl.Model.volJ_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:43:43.861014+00:00
 -- url     : https://prove2.me/theorems/57a738e9-bbaa-5e16-a1a0-45355bc84b55

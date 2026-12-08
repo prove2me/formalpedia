@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_73.Thm_GlobalTheory_BiComb_comb_resS_slice
 -- name    : GlobalTheory.BiComb.comb_resS_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:46:21.41587+00:00
 -- url     : https://prove2.me/theorems/707308a8-4d90-5177-b169-6db6451e9220

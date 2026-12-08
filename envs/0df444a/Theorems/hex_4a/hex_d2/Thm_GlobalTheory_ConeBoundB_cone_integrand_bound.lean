@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_d2.Thm_GlobalTheory_ConeBoundB_cone_integrand_bound
 -- name    : GlobalTheory.ConeBoundB.cone_integrand_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:23:39.766021+00:00
 -- url     : https://prove2.me/theorems/4ad25da0-a03f-553e-be7a-5d8b4a8c2b5f

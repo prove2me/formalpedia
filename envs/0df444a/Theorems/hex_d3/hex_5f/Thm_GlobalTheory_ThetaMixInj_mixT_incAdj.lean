@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_5f.Thm_GlobalTheory_ThetaMixInj_mixT_incAdj
 -- name    : GlobalTheory.ThetaMixInj.mixT_incAdj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:46:41.012409+00:00
 -- url     : https://prove2.me/theorems/d35fca0d-4bdc-50cb-a3cc-bf53d3819566

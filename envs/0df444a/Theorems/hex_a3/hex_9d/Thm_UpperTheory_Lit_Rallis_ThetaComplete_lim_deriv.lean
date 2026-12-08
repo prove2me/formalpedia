@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_9d.Thm_UpperTheory_Lit_Rallis_ThetaComplete_lim_deriv
 -- name    : UpperTheory.Lit.Rallis.ThetaComplete.lim_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:52:44.469656+00:00
 -- url     : https://prove2.me/theorems/a39d1148-1010-5757-9c69-b5e0297d4ccc

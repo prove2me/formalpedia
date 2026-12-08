@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_82.Thm_GlobalTheory_FinFactor_Loc_symm
 -- name    : GlobalTheory.FinFactor.Loc.symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:40:04.964712+00:00
 -- url     : https://prove2.me/theorems/9782fe23-9c51-56d0-b5ff-7ac6e9e70f5a

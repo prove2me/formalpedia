@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_fb.Thm_GlobalTheory_PlaceSupp_AE_eq_zero
 -- name    : GlobalTheory.PlaceSupp.AE_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:06:13.251649+00:00
 -- url     : https://prove2.me/theorems/08fbc750-6197-5be1-83c3-c6036a1495fc

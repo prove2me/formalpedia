@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_be.Thm_GlobalTheory_AbsThetaSemi_absThetaInt_add_le
 -- name    : GlobalTheory.AbsThetaSemi.absThetaInt_add_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:22:14.828479+00:00
 -- url     : https://prove2.me/theorems/aabeab4f-78b1-539e-97d9-0442194b56d4

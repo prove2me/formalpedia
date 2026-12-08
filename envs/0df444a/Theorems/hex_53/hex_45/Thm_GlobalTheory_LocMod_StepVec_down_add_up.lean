@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_45.Thm_GlobalTheory_LocMod_StepVec_down_add_up
 -- name    : GlobalTheory.LocMod.StepVec.down_add_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:10:19.017484+00:00
 -- url     : https://prove2.me/theorems/5345aa54-97c2-5a6e-a6d3-00c0b738020a

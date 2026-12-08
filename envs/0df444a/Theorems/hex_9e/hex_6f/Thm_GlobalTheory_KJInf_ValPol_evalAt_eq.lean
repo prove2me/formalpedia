@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_6f.Thm_GlobalTheory_KJInf_ValPol_evalAt_eq
 -- name    : GlobalTheory.KJInf.ValPol.evalAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:27:41.752485+00:00
 -- url     : https://prove2.me/theorems/9e6fe184-9fab-59bc-9ee1-727c975c07b7

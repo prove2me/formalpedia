@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_63.Thm_GlobalTheory_DomainDens_chernTop_model_origin
 -- name    : GlobalTheory.DomainDens.chernTop_model_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:28:47.425487+00:00
 -- url     : https://prove2.me/theorems/7b63c2a5-1d75-59a3-9a5b-551f80ce847a

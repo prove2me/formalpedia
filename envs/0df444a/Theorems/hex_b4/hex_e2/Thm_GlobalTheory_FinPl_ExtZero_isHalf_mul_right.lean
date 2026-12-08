@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e2.Thm_GlobalTheory_FinPl_ExtZero_isHalf_mul_right
 -- name    : GlobalTheory.FinPl.ExtZero.isHalf_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:33:07.436565+00:00
 -- url     : https://prove2.me/theorems/b4e2ca00-55dc-505e-80f3-4229a8e917e7

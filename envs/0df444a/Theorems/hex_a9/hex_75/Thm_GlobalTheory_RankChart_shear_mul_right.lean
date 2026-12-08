@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_75.Thm_GlobalTheory_RankChart_shear_mul_right
 -- name    : GlobalTheory.RankChart.shear_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:47:38.310324+00:00
 -- url     : https://prove2.me/theorems/a975e101-b2e8-57c6-b82d-e0b9da254be9

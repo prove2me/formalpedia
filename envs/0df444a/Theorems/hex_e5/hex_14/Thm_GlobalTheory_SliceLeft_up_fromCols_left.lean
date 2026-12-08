@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_14.Thm_GlobalTheory_SliceLeft_up_fromCols_left
 -- name    : GlobalTheory.SliceLeft.up_fromCols_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:37:01.5355+00:00
 -- url     : https://prove2.me/theorems/e5149ddc-57ee-51b5-a357-92ef061542b0

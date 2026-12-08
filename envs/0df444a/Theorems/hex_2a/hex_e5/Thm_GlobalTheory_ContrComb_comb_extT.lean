@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_e5.Thm_GlobalTheory_ContrComb_comb_extT
 -- name    : GlobalTheory.ContrComb.comb_extT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:42:13.954484+00:00
 -- url     : https://prove2.me/theorems/2ae59c68-48da-53c8-9c95-5b13c832dc25

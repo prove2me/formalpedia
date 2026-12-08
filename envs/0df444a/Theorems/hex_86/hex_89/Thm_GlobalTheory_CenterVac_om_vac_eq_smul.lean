@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_89.Thm_GlobalTheory_CenterVac_om_vac_eq_smul
 -- name    : GlobalTheory.CenterVac.om_vac_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:22:06.91865+00:00
 -- url     : https://prove2.me/theorems/8689aeea-09ad-5534-ab84-bb584ac5ee56

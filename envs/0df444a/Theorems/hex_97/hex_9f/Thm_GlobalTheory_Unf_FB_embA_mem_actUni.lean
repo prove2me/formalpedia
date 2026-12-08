@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_9f.Thm_GlobalTheory_Unf_FB_embA_mem_actUni
 -- name    : GlobalTheory.Unf.FB.embA_mem_actUni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:12:15.578245+00:00
 -- url     : https://prove2.me/theorems/979ffb7e-83f2-5732-ad29-97b06cbd3bdd

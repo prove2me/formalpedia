@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_c9.Thm_GlobalTheory_Core_SBesLevi_fix_smul
 -- name    : GlobalTheory.Core.SBesLevi.fix_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:42:29.961519+00:00
 -- url     : https://prove2.me/theorems/74c92455-b264-561c-9837-534c647a3dcd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_f7.Thm_GlobalTheory_LocSympl_halves_at_split
 -- name    : GlobalTheory.LocSympl.halves_at_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:57:26.820812+00:00
 -- url     : https://prove2.me/theorems/6df7f82c-5300-5b71-b6c7-e09300559b47

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_3c.Thm_GlobalTheory_T_compactAverage_thetaFamily_smooth
 -- name    : GlobalTheory.T.compactAverage_thetaFamily_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:37:35.263224+00:00
 -- url     : https://prove2.me/theorems/a43cf978-df7f-5508-b7ce-5fe25d4194e9

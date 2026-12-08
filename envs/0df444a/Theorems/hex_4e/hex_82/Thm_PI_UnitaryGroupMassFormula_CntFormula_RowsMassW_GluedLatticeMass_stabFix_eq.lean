@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_82.Thm_PI_UnitaryGroupMassFormula_CntFormula_RowsMassW_GluedLatticeMass_stabFix_eq
 -- name    : PI.UnitaryGroupMassFormula.CntFormula.RowsMassW.GluedLatticeMass.stabFix_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:35:25.470739+00:00
 -- url     : https://prove2.me/theorems/4e821987-2d75-56b8-a715-dc9b60c3ac47

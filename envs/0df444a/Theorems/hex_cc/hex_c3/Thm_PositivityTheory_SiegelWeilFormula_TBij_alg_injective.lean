@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_c3.Thm_PositivityTheory_SiegelWeilFormula_TBij_alg_injective
 -- name    : PositivityTheory.SiegelWeilFormula.TBij.alg_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:09:51.793354+00:00
 -- url     : https://prove2.me/theorems/ccc323b9-e0d8-59ac-b501-81c543115e30

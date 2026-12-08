@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_4e.Thm_GlobalTheory_FibreAtTau_decomp
 -- name    : GlobalTheory.FibreAtTau.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:41:28.350794+00:00
 -- url     : https://prove2.me/theorems/6c4e4d3e-6904-5071-9343-ecadce2f0db4

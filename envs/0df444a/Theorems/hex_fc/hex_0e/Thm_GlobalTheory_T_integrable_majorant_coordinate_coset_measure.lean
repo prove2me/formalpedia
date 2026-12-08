@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_0e.Thm_GlobalTheory_T_integrable_majorant_coordinate_coset_measure
 -- name    : GlobalTheory.T.integrable_majorant_coordinate_coset_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:08:16.471681+00:00
 -- url     : https://prove2.me/theorems/fc0e4dca-ff08-5eae-b784-ecfd14a1b0e7

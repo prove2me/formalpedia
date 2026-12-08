@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f2.Thm_GlobalTheory_BiDeriv_dLine_inl
 -- name    : GlobalTheory.BiDeriv.dLine_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:01:41.254392+00:00
 -- url     : https://prove2.me/theorems/47f2d16f-7e7e-57db-9a58-d8608b54ff4a

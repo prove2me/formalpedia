@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_45.Thm_GlobalTheory_InertIwasawaIso_iwasawa_inert
 -- name    : GlobalTheory.InertIwasawaIso.iwasawa_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:08:49.712777+00:00
 -- url     : https://prove2.me/theorems/8b4517c2-49c9-52b9-8e10-77699f94c38b

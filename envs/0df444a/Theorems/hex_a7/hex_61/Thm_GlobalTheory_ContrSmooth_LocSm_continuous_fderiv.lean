@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_61.Thm_GlobalTheory_ContrSmooth_LocSm_continuous_fderiv
 -- name    : GlobalTheory.ContrSmooth.LocSm.continuous_fderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:39:27.682861+00:00
 -- url     : https://prove2.me/theorems/a761a425-0347-57a8-80ac-afdba7682eea

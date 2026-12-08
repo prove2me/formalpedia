@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_d9.Thm_GlobalTheory_T_heisenbergVacuumCommutant_preserves_latticeVacua
 -- name    : GlobalTheory.T.heisenbergVacuumCommutant_preserves_latticeVacua
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:17:49.704691+00:00
 -- url     : https://prove2.me/theorems/f5d91410-570c-561d-ab11-6b8a34963a46

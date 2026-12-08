@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_aa.Thm_GlobalTheory_CompanionTheory_PcFc_isPer_pm
 -- name    : GlobalTheory.CompanionTheory.PcFc.isPer_pm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:52:29.660184+00:00
 -- url     : https://prove2.me/theorems/c5aaea60-0c12-542e-99aa-bab9e0e46124

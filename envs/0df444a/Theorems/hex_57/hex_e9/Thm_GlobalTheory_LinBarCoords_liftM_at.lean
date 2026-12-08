@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_e9.Thm_GlobalTheory_LinBarCoords_liftM_at
 -- name    : GlobalTheory.LinBarCoords.liftM_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:19:39.993842+00:00
 -- url     : https://prove2.me/theorems/57e9b688-0b47-567f-a336-9ed2f732d5f3

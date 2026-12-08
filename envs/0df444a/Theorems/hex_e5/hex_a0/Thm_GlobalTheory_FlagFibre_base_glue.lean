@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_a0.Thm_GlobalTheory_FlagFibre_base_glue
 -- name    : GlobalTheory.FlagFibre.base_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:10:38.858025+00:00
 -- url     : https://prove2.me/theorems/e5a0e8ab-1d08-577d-bdb7-169456fb884d

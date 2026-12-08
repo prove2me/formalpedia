@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ff.Thm_Formalism_L2_Col_tilClC_one
 -- name    : Formalism.L2.Col.tilClC_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:40:30.050629+00:00
 -- url     : https://prove2.me/theorems/f1ff6c96-03f4-5a86-9e6a-ef32c13efcdc

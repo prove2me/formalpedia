@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_91.Thm_P2M_GlobalTheory_FreeOnDomain_toBlocks___eq_zero_c72320a313a7
 -- name    : P2M_GlobalTheory_FreeOnDomain_toBlocks___eq_zero_c72320a313a7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:10:06.346718+00:00
 -- url     : https://prove2.me/theorems/c691cd17-fe4b-5d95-87b1-49657bcf43b9

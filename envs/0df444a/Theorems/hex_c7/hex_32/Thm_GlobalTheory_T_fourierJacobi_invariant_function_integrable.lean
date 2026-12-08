@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_32.Thm_GlobalTheory_T_fourierJacobi_invariant_function_integrable
 -- name    : GlobalTheory.T.fourierJacobi_invariant_function_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:20:28.695574+00:00
 -- url     : https://prove2.me/theorems/c73285ed-42c7-5134-b5a4-632a1af819cf

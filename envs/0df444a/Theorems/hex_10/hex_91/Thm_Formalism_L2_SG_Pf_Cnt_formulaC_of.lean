@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_91.Thm_Formalism_L2_SG_Pf_Cnt_formulaC_of
 -- name    : Formalism.L2.SG.Pf.Cnt.formulaC_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:39:17.850594+00:00
 -- url     : https://prove2.me/theorems/109168ad-a977-5624-8b35-c951c2a3d07e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ee.Thm_GlobalTheory_FinPlaceDense_tendsto_cut
 -- name    : GlobalTheory.FinPlaceDense.tendsto_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:24:57.796947+00:00
 -- url     : https://prove2.me/theorems/78eeb820-d013-5a2e-84a0-8578d1dfef51

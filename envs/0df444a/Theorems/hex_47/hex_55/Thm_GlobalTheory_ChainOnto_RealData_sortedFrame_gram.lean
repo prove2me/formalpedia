@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_55.Thm_GlobalTheory_ChainOnto_RealData_sortedFrame_gram
 -- name    : GlobalTheory.ChainOnto.RealData.sortedFrame_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:31:44.414899+00:00
 -- url     : https://prove2.me/theorems/47553989-7559-5ff2-9cc2-a324ee7a9065

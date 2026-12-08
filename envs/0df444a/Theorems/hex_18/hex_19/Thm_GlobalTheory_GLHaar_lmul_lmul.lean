@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_19.Thm_GlobalTheory_GLHaar_lmul_lmul
 -- name    : GlobalTheory.GLHaar.lmul_lmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:45:17.528486+00:00
 -- url     : https://prove2.me/theorems/1819c917-56a9-553b-9393-d0e71eb7bc08

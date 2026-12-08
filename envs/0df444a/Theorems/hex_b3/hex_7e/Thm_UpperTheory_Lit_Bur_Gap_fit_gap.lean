@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_7e.Thm_UpperTheory_Lit_Bur_Gap_fit_gap
 -- name    : UpperTheory.Lit.Bur.Gap.fit_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:39:46.270673+00:00
 -- url     : https://prove2.me/theorems/b37e876c-f8fa-563d-83a3-011e9f99502c

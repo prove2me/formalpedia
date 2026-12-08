@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_be.Thm_GlobalTheory_SiegelTypings_existence_iff
 -- name    : GlobalTheory.SiegelTypings.existence_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T20:53:57.466565+00:00
 -- url     : https://prove2.me/theorems/dbbe0a29-f01d-50f3-9f13-046b8d252404

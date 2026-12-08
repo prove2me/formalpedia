@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_3a.Thm_GlobalTheory_BiJoinDeriv_dLine_add_line
 -- name    : GlobalTheory.BiJoinDeriv.dLine_add_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:06:47.577105+00:00
 -- url     : https://prove2.me/theorems/ba3aa899-6a79-50b1-9380-54df4803755f

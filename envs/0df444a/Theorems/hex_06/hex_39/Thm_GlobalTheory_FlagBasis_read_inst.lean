@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_39.Thm_GlobalTheory_FlagBasis_read_inst
 -- name    : GlobalTheory.FlagBasis.read_inst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:28:05.934533+00:00
 -- url     : https://prove2.me/theorems/0639f298-0b56-5b9d-b40c-ce66381c0444

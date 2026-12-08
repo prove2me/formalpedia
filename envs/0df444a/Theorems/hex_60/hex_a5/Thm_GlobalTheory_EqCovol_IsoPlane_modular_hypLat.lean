@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_a5.Thm_GlobalTheory_EqCovol_IsoPlane_modular_hypLat
 -- name    : GlobalTheory.EqCovol.IsoPlane.modular_hypLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:54:13.524334+00:00
 -- url     : https://prove2.me/theorems/60a5d49c-c7fe-50d4-abd7-86a991045ead

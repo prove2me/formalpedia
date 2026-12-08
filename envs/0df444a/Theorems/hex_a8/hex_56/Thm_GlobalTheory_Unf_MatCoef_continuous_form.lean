@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_56.Thm_GlobalTheory_Unf_MatCoef_continuous_form
 -- name    : GlobalTheory.Unf.MatCoef.continuous_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:41:09.809385+00:00
 -- url     : https://prove2.me/theorems/a8560871-4c7b-545f-9983-79e7b50a02a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_b6.Thm_GlobalTheory_T_transvection_isUnitaryAdelic
 -- name    : GlobalTheory.T.transvection_isUnitaryAdelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:38:25.093943+00:00
 -- url     : https://prove2.me/theorems/63b6c3ad-18d4-5bb0-bf58-a36966887db8

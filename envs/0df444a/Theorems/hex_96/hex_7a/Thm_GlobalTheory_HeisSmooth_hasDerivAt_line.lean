@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_7a.Thm_GlobalTheory_HeisSmooth_hasDerivAt_line
 -- name    : GlobalTheory.HeisSmooth.hasDerivAt_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:46:31.871961+00:00
 -- url     : https://prove2.me/theorems/967adf86-f07a-512c-9407-85ea075e194b

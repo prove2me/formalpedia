@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_11.Thm_GlobalTheory_CompanionTheory_ThTot_fockTotal_of_eucTotal
 -- name    : GlobalTheory.CompanionTheory.ThTot.fockTotal_of_eucTotal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:01:19.486493+00:00
 -- url     : https://prove2.me/theorems/18114077-dfdd-553e-9e51-ed35097f9bc0

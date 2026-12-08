@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_77.Thm_GlobalTheory_FinPl_ExtZero_map_rat_pr
 -- name    : GlobalTheory.FinPl.ExtZero.map_rat_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:32:41.361153+00:00
 -- url     : https://prove2.me/theorems/be771376-5208-503d-a64f-358f83bdd102

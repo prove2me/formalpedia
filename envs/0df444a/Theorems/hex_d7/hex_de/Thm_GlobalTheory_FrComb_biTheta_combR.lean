@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_de.Thm_GlobalTheory_FrComb_biTheta_combR
 -- name    : GlobalTheory.FrComb.biTheta_combR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:07:03.05349+00:00
 -- url     : https://prove2.me/theorems/d7de99ed-be77-5dfa-b919-805d9fafe347

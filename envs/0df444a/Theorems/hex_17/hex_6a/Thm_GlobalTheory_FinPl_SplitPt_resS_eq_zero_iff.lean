@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_6a.Thm_GlobalTheory_FinPl_SplitPt_resS_eq_zero_iff
 -- name    : GlobalTheory.FinPl.SplitPt.resS_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:29:56.801693+00:00
 -- url     : https://prove2.me/theorems/176a5c80-7ea0-5beb-8d17-9e6986d68f70

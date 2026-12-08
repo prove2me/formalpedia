@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_78.Thm_GlobalTheory_Core_SBesLevi_range_embA_iff
 -- name    : GlobalTheory.Core.SBesLevi.range_embA_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:43:59.815067+00:00
 -- url     : https://prove2.me/theorems/9378900e-2fcd-5495-8f2a-ae105df41490

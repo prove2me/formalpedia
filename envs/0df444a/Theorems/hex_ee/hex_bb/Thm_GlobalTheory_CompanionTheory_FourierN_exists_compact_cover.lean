@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_bb.Thm_GlobalTheory_CompanionTheory_FourierN_exists_compact_cover
 -- name    : GlobalTheory.CompanionTheory.FourierN.exists_compact_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:24:38.621848+00:00
 -- url     : https://prove2.me/theorems/eebbe916-aacc-5942-bb71-12651cfe41c7

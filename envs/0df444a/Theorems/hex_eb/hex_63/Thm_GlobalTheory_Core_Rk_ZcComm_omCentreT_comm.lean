@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_63.Thm_GlobalTheory_Core_Rk_ZcComm_omCentreT_comm
 -- name    : GlobalTheory.Core.Rk.ZcComm.omCentreT_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:05:07.644895+00:00
 -- url     : https://prove2.me/theorems/eb6366f7-18c6-5d35-866b-fab5cae7f132

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_0b.Thm_GlobalTheory_FreeOnDomain_exists_conj_first_col
 -- name    : GlobalTheory.FreeOnDomain.exists_conj_first_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:10:34.974799+00:00
 -- url     : https://prove2.me/theorems/6d0bdbe6-c076-5e5f-899e-ef50aebb595c

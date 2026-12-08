@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_29.Thm_GlobalTheory_ContrSmooth_extL_fin
 -- name    : GlobalTheory.ContrSmooth.extL_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:41:56.090487+00:00
 -- url     : https://prove2.me/theorems/9b29da86-ed36-5bd3-b884-a5e649079d40

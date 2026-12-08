@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_f7.Thm_GlobalTheory_FockCoeffImage_fockCoefficientC
 -- name    : GlobalTheory.FockCoeffImage.fockCoefficientC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:01:57.609133+00:00
 -- url     : https://prove2.me/theorems/d7f78309-12aa-5fe8-bd05-40520e382cde

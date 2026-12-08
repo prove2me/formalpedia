@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_89.Thm_GlobalTheory_InhPt_exists_splitPt_frame_char
 -- name    : GlobalTheory.InhPt.exists_splitPt_frame_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:51:58.351742+00:00
 -- url     : https://prove2.me/theorems/c289889d-952b-5797-8937-9763a61d83ca

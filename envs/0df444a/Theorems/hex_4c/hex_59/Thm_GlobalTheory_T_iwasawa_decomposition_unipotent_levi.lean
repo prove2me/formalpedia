@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_59.Thm_GlobalTheory_T_iwasawa_decomposition_unipotent_levi
 -- name    : GlobalTheory.T.iwasawa_decomposition_unipotent_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:56:50.850845+00:00
 -- url     : https://prove2.me/theorems/4c596e66-d98a-53a2-a11c-8c4d06ebf998

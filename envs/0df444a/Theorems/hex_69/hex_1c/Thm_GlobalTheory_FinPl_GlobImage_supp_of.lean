@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_1c.Thm_GlobalTheory_FinPl_GlobImage_supp_of
 -- name    : GlobalTheory.FinPl.GlobImage.supp_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:28:47.580965+00:00
 -- url     : https://prove2.me/theorems/691c9072-b9dd-576c-ab62-6598ba1a31af

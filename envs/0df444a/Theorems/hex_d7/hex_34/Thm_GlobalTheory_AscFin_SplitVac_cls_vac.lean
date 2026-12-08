@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_34.Thm_GlobalTheory_AscFin_SplitVac_cls_vac
 -- name    : GlobalTheory.AscFin.SplitVac.cls_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:54:44.926814+00:00
 -- url     : https://prove2.me/theorems/d7345778-6de5-5f13-b22b-0ca08d9e8479

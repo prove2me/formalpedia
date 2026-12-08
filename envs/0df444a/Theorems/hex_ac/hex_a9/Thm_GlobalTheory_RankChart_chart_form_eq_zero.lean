@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_a9.Thm_GlobalTheory_RankChart_chart_form_eq_zero
 -- name    : GlobalTheory.RankChart.chart_form_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:45:28.409749+00:00
 -- url     : https://prove2.me/theorems/aca954fe-c183-50e6-b8f0-abc21f493b66

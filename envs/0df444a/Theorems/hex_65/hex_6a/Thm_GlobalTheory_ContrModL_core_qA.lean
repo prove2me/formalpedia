@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_6a.Thm_GlobalTheory_ContrModL_core_qA
 -- name    : GlobalTheory.ContrModL.core_qA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:03:41.933077+00:00
 -- url     : https://prove2.me/theorems/656a0c23-c21b-5ffc-9bca-3542595c243a

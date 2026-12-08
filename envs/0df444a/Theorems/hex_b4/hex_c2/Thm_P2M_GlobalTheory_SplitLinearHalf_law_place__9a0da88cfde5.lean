@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_c2.Thm_P2M_GlobalTheory_SplitLinearHalf_law_place__9a0da88cfde5
 -- name    : P2M_GlobalTheory_SplitLinearHalf_law_place__9a0da88cfde5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:30:34.754932+00:00
 -- url     : https://prove2.me/theorems/b4c29bef-ebf6-54e9-8ee6-f6adb2854904

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_3d.Thm_GlobalTheory_T_local_stabilizer_levi_decomposition
 -- name    : GlobalTheory.T.local_stabilizer_levi_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:47:49.104161+00:00
 -- url     : https://prove2.me/theorems/3c3d5396-5242-527b-8a3b-a37d4bf453e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_58.Thm_GlobalTheory_T_besselStep_coreComponent_mem_depthLatticeGridCore
 -- name    : GlobalTheory.T.besselStep_coreComponent_mem_depthLatticeGridCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:40:37.599389+00:00
 -- url     : https://prove2.me/theorems/5558ff25-19c2-5011-8d49-1e285ffd4a32

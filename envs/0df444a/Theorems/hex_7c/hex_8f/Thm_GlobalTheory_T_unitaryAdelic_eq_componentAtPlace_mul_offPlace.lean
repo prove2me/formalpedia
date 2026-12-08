@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_8f.Thm_GlobalTheory_T_unitaryAdelic_eq_componentAtPlace_mul_offPlace
 -- name    : GlobalTheory.T.unitaryAdelic_eq_componentAtPlace_mul_offPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:12:52.773053+00:00
 -- url     : https://prove2.me/theorems/7c8f5bcb-d685-5d5e-b119-56c452a45e32

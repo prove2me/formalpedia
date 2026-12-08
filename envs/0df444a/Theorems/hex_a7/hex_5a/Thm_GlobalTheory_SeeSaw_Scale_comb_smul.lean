@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_5a.Thm_GlobalTheory_SeeSaw_Scale_comb_smul
 -- name    : GlobalTheory.SeeSaw.Scale.comb_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:55:28.203577+00:00
 -- url     : https://prove2.me/theorems/a75aded8-84d2-5958-840b-727c055a921b

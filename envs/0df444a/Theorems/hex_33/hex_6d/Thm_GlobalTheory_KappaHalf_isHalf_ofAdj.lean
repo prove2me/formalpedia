@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_6d.Thm_GlobalTheory_KappaHalf_isHalf_ofAdj
 -- name    : GlobalTheory.KappaHalf.isHalf_ofAdj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:20:00.469494+00:00
 -- url     : https://prove2.me/theorems/336dbd4d-a2e5-5429-b5a1-c31d57d31505

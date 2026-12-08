@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_c3.Thm_GlobalTheory_FinDecomp_qCharM_eq_zero_iff
 -- name    : GlobalTheory.FinDecomp.qCharM_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:33:21.279661+00:00
 -- url     : https://prove2.me/theorems/a9c376a6-3661-562b-8aec-155402607180

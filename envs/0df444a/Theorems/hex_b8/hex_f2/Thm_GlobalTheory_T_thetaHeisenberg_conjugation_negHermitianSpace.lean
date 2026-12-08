@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_f2.Thm_GlobalTheory_T_thetaHeisenberg_conjugation_negHermitianSpace
 -- name    : GlobalTheory.T.thetaHeisenberg_conjugation_negHermitianSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:09:41.37351+00:00
 -- url     : https://prove2.me/theorems/b8f2a225-f7ae-5717-b240-ba8a05cf4269

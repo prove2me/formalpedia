@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_a2.Thm_Formalism_L2_Col_DecoF_decoratedFrame_diagonalTwist_smul
 -- name    : Formalism.L2.Col.DecoF.decoratedFrame_diagonalTwist_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:33:59.757993+00:00
 -- url     : https://prove2.me/theorems/5ea23b1a-6888-5a15-98aa-e8e3ec3b5541

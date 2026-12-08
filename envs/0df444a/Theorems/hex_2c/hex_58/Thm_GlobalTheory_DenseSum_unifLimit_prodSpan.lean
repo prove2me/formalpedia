@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_58.Thm_GlobalTheory_DenseSum_unifLimit_prodSpan
 -- name    : GlobalTheory.DenseSum.unifLimit_prodSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:06:03.183643+00:00
 -- url     : https://prove2.me/theorems/2c580010-de30-502a-b968-de0f22b47785

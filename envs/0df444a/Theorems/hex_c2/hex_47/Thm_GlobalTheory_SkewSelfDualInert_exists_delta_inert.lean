@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_47.Thm_GlobalTheory_SkewSelfDualInert_exists_delta_inert
 -- name    : GlobalTheory.SkewSelfDualInert.exists_delta_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:40:43.826012+00:00
 -- url     : https://prove2.me/theorems/c247ba10-8c5b-5f7f-8fc7-e9a7e3b8d71e

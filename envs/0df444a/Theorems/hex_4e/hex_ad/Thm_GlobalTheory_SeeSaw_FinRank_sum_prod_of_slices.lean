@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ad.Thm_GlobalTheory_SeeSaw_FinRank_sum_prod_of_slices
 -- name    : GlobalTheory.SeeSaw.FinRank.sum_prod_of_slices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:05:51.1449+00:00
 -- url     : https://prove2.me/theorems/4eada836-1a0e-5423-9a14-e22fc3015352

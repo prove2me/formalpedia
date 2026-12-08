@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_fc.Thm_GlobalTheory_PerQ_lowerTieTwAt_all
 -- name    : GlobalTheory.PerQ.lowerTieTwAt_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T19:44:29.830434+00:00
 -- url     : https://prove2.me/theorems/7afc2b05-2349-5f85-bb9d-320ad44611f2

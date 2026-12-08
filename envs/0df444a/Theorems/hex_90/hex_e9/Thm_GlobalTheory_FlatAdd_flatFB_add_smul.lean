@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_e9.Thm_GlobalTheory_FlatAdd_flatFB_add_smul
 -- name    : GlobalTheory.FlatAdd.flatFB_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:47:18.794294+00:00
 -- url     : https://prove2.me/theorems/90e99bd5-c1e7-5b27-9ce4-2849d37da02a

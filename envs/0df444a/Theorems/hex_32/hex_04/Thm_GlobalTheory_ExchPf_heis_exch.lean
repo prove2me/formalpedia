@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_04.Thm_GlobalTheory_ExchPf_heis_exch
 -- name    : GlobalTheory.ExchPf.heis_exch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:18:22.990707+00:00
 -- url     : https://prove2.me/theorems/32041f7a-daf3-5aab-a9ee-633707a7a7bc

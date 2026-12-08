@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_d3.Thm_GlobalTheory_CosetDisint_integral_eq_cosetSum
 -- name    : GlobalTheory.CosetDisint.integral_eq_cosetSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:19:46.230202+00:00
 -- url     : https://prove2.me/theorems/36d38185-8c38-52df-87f9-fbfcb5e97092

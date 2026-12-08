@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_9b.Thm_PI_UnitaryGroupMassFormula_CntFormula_RowsMassW_GluedLatticeMass_z_ne_zero
 -- name    : PI.UnitaryGroupMassFormula.CntFormula.RowsMassW.GluedLatticeMass.z_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:36:19.799962+00:00
 -- url     : https://prove2.me/theorems/289bafcc-20d7-5e23-8fef-071a286d3c09

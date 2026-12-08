@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_1a.Thm_QAlgorithms_Papers_Independent_Extend50_P40_buzek_hillery
 -- name    : QAlgorithms.Papers.Independent.Extend50.P40.buzek_hillery
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T18:00:04.328697+00:00
 -- url     : https://prove2.me/theorems/681a134b-bf05-4155-a7c8-11e344352db7

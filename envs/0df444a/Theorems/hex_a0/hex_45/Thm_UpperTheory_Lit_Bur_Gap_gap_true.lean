@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_45.Thm_UpperTheory_Lit_Bur_Gap_gap_true
 -- name    : UpperTheory.Lit.Bur.Gap.gap_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:40:04.653127+00:00
 -- url     : https://prove2.me/theorems/a04564c9-3664-5934-8e9e-22565a567f35

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c3.Thm_GlobalTheory_T_lie_skew_adjoint_matrix
 -- name    : GlobalTheory.T.lie_skew_adjoint_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:23:54.044614+00:00
 -- url     : https://prove2.me/theorems/86c3081d-c81c-5737-9ecd-388f0907c719

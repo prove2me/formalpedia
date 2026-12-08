@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f7.Thm_GlobalTheory_CompanionTheory_Jp_B3_det_cT
 -- name    : GlobalTheory.CompanionTheory.Jp.B3.det_cT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:44:51.256104+00:00
 -- url     : https://prove2.me/theorems/65f7612c-422b-5638-9468-02187744c554

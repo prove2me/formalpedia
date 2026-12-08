@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_7f.Thm_PositivityTheory_Rg_Rsw_L_LCutLow_per_nb
 -- name    : PositivityTheory.Rg.Rsw.L.LCutLow.per_nb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:35:05.731787+00:00
 -- url     : https://prove2.me/theorems/7b7ff21d-1c27-5df3-9a01-bba84b38ad7d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_b1.Thm_GlobalTheory_Asc_FBx_gramSkew_xRat
 -- name    : GlobalTheory.Asc.FBx.gramSkew_xRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:19:36.565694+00:00
 -- url     : https://prove2.me/theorems/f8b1455b-419e-5d7d-b1d9-4e83b8ec8a84

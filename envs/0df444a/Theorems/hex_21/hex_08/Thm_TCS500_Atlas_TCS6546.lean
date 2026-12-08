@@ -1,0 +1,68 @@
+-- Prove2me | Theorems.hex_21.hex_08.Thm_TCS500_Atlas_TCS6546
+-- name    : TCS500.Atlas.TCS6546
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:44:34.827922+00:00
+-- url     : https://prove2.me/theorems/210800ca-49f3-55b6-aa06-206c61a6c857
+-- title:
+--   One-way permutations from one-way functions (TCS-6546)
+-- statement:
+--   Does the existence of a classical one-way function secure against every nonuniform polynomial-size classical adversary imply the existence of an efficiently generated public-key family of one-way permutations on full Boolean cubes, with the same adversary convention? Require a bijection on the entire cube for every key the generator can output, and negligible inversion probability averaged over an honestly generated public key and a uniform input. No trapdoor is required.
+--
+--   All inputs and outputs are finite binary strings. Uniform polynomial time means one finite classical Turing program with a polynomial worst-case bit-operation bound in its input length. Randomized programs use independent fair random bits within that bound. A nonuniform polynomial-size adversary is a family of polynomial-size Boolean circuits, with polynomially many random input bits allowed. Its description and any auxiliary advice have polynomial length in the security parameter and may depend on that parameter, but not on independently sampled secret experiment coins.
+--
+--   A function $\mu:\mathbb N\to[0,1]$ is negligible if, for every integer $a\ge1$, there exists $N_a$ such that $\mu(n)\le n^{-a}$ for all $n\ge N_a$.
+--
+--   The premise is that a single deterministic polynomial-time program computes a family
+--
+--
+--   $$
+--
+--    f_n:\{0,1\}^n\longrightarrow\{0,1\}^{\ell(n)},
+--
+--   $$
+--
+--
+--   where $\ell(n)$ is a nonnegative integer, polynomially bounded and computable in polynomial time from $1^n$, such that every nonuniform polynomial-size randomized family $I_n$ has negligible success probability in the following experiment. Sample $X$ uniformly from $\{0,1\}^n$, give $(1^n,f_n(X))$ to $I_n$, and declare its output $Z$ successful exactly when $Z\in\{0,1\}^n$ and $f_n(Z)=f_n(X)$. Any preimage counts. The function's description is public, and no injectivity or subexponential hardness is assumed.
+--
+--   The desired permutation family consists of a fixed polynomially bounded integer function $m(n)\ge n$, computable in polynomial time from $1^n$, a uniform probabilistic polynomial-time algorithm $\operatorname{Gen}(1^n)\to pk$, and a uniform deterministic polynomial-time evaluation algorithm $\operatorname{Eval}(1^n,pk,x)$. Let $K_n$ be the support of Gen: the finite set of keys that occur with positive probability. For every $n\ge1$ and every $pk\in K_n$, evaluation on the whole input cube defines a map
+--
+--
+--   $$
+--
+--    \pi_{n,pk}:\{0,1\}^{m(n)}\longrightarrow\{0,1\}^{m(n)},
+--    \qquad \pi_{n,pk}(x)=\operatorname{Eval}(1^n,pk,x),
+--
+--   $$
+--
+--
+--   and this map must be a bijection. Equivalently, for each output in that cube there is exactly one input in the cube with that output. This is an exact structural property for every generated key, not a property permitted to fail on a negligible fraction of keys or inputs.
+--
+--   One-wayness requires that, for every nonuniform polynomial-size randomized adversary $A_n$, the probability of the event
+--
+--
+--   $$
+--
+--    Z=A_n(1^n,pk,\pi_{n,pk}(X))\in\{0,1\}^{m(n)}
+--    \quad\text{and}\quad
+--    \pi_{n,pk}(Z)=\pi_{n,pk}(X)
+--
+--   $$
+--
+--
+--   is negligible in $n$, where $pk\leftarrow\operatorname{Gen}(1^n)$, $X$ is independently uniform on $\{0,1\}^{m(n)}$, and adversary coins are independent. An incorrectly sized or malformed output fails. Each adversary may have its own polynomial resource bound and negligible success bound. The public key and all algorithm descriptions are available to the adversary; the generator's private coins are not supplied.
+--
+--   Full domain refers to each permutation's input and output sets, both the complete Boolean cube. It does not require $K_n$ to contain all strings of some length, to have efficiently recognizable membership, or to be independent of the construction's building blocks. No requirement is imposed on bijectivity for keys outside $K_n$, although the evaluation program must still terminate within its polynomial bound on all inputs. No inverse algorithm, secret trapdoor, key recovery or hardness for every individual key is demanded. A trapdoor construction would qualify if its public family has the required properties and satisfies the stated security.
+--
+--   All algorithms and security guarantees are classical. The implication is about existence in the ordinary model with no ideal oracles. It may use the full description of an underlying one-way function, and its polynomial bounds may depend on that function. It is not restricted to a black-box compiler or reduction and assumes no obfuscator, additional cryptographic primitive or stronger security level.
+--
+--   Give a complete Lean-checked proof of the stated existence implication, supplying uniform generation and evaluation, the length function, every-key bijectivity and the negligible inversion bound against all stated adversaries; or give a complete Lean-checked proof of its negation in the ordinary computational model.
+--
+--   A restricted-domain permutation or merely injective length-expanding function does not satisfy the target. Additional assumptions must themselves be derived from ordinary one-way functions. An oracle separation or exclusion of a class of black-box constructions is a barrier, not a refutation of this unrestricted implication. Proving that ordinary one-way functions do not exist would establish the implication vacuously, not refute it. No numerical approximation tolerance applies.
+-- source:
+--   TCS-6546, One-way permutations from one-way functions, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6546. Gilad Asharov; Gil Segev On Constructing One-Way Permutations from Indistinguishability Obfuscation, Revision 11 October 2015; primary abstract, two distinct barrier statements; TCC 2016 and Journal of Cryptology 31(3), 698–736 (2018) https://eprint.iacr.org/2015/752. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Circuits.lean (Atlas500.B.tcs6546).
+
+import Definitions.hex_2a.hex_94.Def_TCS500_B_Foundations
+
+theorem TCS500.Atlas.TCS6546 :
+    Atlas500.B.tcs6546 := by sorry

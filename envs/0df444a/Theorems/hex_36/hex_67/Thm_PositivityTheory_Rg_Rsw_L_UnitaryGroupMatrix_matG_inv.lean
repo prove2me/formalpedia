@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_67.Thm_PositivityTheory_Rg_Rsw_L_UnitaryGroupMatrix_matG_inv
 -- name    : PositivityTheory.Rg.Rsw.L.UnitaryGroupMatrix.matG_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:43:51.352524+00:00
 -- url     : https://prove2.me/theorems/3667d8d3-b9f1-5618-84c6-608da42a8a1c

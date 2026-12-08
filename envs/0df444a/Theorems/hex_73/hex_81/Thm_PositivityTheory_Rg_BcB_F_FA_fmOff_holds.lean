@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_81.Thm_PositivityTheory_Rg_BcB_F_FA_fmOff_holds
 -- name    : PositivityTheory.Rg.BcB.F.FA.fmOff_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:13:30.073547+00:00
 -- url     : https://prove2.me/theorems/7381eaac-f2b2-5c72-b691-0555ae4dd41a

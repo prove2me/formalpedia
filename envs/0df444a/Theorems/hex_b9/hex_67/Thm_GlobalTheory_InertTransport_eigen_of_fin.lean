@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_67.Thm_GlobalTheory_InertTransport_eigen_of_fin
 -- name    : GlobalTheory.InertTransport.eigen_of_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:28:16.481462+00:00
 -- url     : https://prove2.me/theorems/b96719bd-36c5-5b7a-91c7-d7cb0d203426

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a2.Thm_GlobalTheory_TrueCx_stdFrame_val
 -- name    : GlobalTheory.TrueCx.stdFrame_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:07:51.601693+00:00
 -- url     : https://prove2.me/theorems/41a20552-e7e2-5d8c-b3d2-89b7c5b53d77

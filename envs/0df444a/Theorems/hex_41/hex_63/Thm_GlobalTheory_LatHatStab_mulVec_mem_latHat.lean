@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_63.Thm_GlobalTheory_LatHatStab_mulVec_mem_latHat
 -- name    : GlobalTheory.LatHatStab.mulVec_mem_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:23:52.378051+00:00
 -- url     : https://prove2.me/theorems/41637970-6246-5223-aa55-87cf6283e2be

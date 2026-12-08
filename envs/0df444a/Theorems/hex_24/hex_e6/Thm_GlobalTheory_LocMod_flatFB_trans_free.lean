@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_e6.Thm_GlobalTheory_LocMod_flatFB_trans_free
 -- name    : GlobalTheory.LocMod.flatFB_trans_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:53:57.763422+00:00
 -- url     : https://prove2.me/theorems/24e60b68-76dd-528a-aa41-5b03a5de8e4c

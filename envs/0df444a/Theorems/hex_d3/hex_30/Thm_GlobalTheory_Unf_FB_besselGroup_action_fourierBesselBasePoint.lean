@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_30.Thm_GlobalTheory_Unf_FB_besselGroup_action_fourierBesselBasePoint
 -- name    : GlobalTheory.Unf.FB.besselGroup_action_fourierBesselBasePoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:12:32.106047+00:00
 -- url     : https://prove2.me/theorems/d33044b0-ff46-5843-8025-d5d3cb7df48d

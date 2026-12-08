@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_27.Thm_GlobalTheory_FlatRow_core_col
 -- name    : GlobalTheory.FlatRow.core_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:27:25.446488+00:00
 -- url     : https://prove2.me/theorems/f0271b4f-a244-558d-a1ce-251bd75f39a2

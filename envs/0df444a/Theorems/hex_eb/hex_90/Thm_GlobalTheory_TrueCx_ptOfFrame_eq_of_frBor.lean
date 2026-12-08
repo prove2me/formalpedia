@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_90.Thm_GlobalTheory_TrueCx_ptOfFrame_eq_of_frBor
 -- name    : GlobalTheory.TrueCx.ptOfFrame_eq_of_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:31:50.623513+00:00
 -- url     : https://prove2.me/theorems/eb90695c-8bde-5402-bec2-10e667fff9a5

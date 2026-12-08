@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_1d.Thm_GlobalTheory_T_isClosedEmbedding_realComponent_unipotentRadical
 -- name    : GlobalTheory.T.isClosedEmbedding_realComponent_unipotentRadical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:22:47.811632+00:00
 -- url     : https://prove2.me/theorems/641d52d3-97cf-5dd7-95f2-3db93cdd13ab

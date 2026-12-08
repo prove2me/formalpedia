@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_c3.Thm_GlobalTheory_T_multiplicityMap_realTranslate_eq_rightTranslation
 -- name    : GlobalTheory.T.multiplicityMap_realTranslate_eq_rightTranslation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:41:22.233308+00:00
 -- url     : https://prove2.me/theorems/f7c3cfa8-bbb8-50e4-a593-2a0c13cdabc6

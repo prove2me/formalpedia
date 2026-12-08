@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_20.Thm_GlobalTheory_SeeSaw_perSum_all
 -- name    : GlobalTheory.SeeSaw.perSum_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:10:05.526586+00:00
 -- url     : https://prove2.me/theorems/ca20fbeb-f66f-551f-8847-e30c9dc03282

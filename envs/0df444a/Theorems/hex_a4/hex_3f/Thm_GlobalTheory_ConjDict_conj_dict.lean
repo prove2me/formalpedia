@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_3f.Thm_GlobalTheory_ConjDict_conj_dict
 -- name    : GlobalTheory.ConjDict.conj_dict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:56:21.824397+00:00
 -- url     : https://prove2.me/theorems/a43f08be-5319-51ab-adb5-1764244fbee6

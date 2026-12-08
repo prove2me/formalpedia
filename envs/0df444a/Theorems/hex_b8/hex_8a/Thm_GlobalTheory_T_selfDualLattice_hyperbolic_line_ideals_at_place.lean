@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_8a.Thm_GlobalTheory_T_selfDualLattice_hyperbolic_line_ideals_at_place
 -- name    : GlobalTheory.T.selfDualLattice_hyperbolic_line_ideals_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:01:34.564853+00:00
 -- url     : https://prove2.me/theorems/b88aba7f-8821-50bc-88f8-9e628bfda52f

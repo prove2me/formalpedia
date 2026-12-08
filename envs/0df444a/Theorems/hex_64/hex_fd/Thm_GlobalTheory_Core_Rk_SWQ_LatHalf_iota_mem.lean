@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_fd.Thm_GlobalTheory_Core_Rk_SWQ_LatHalf_iota_mem
 -- name    : GlobalTheory.Core.Rk.SWQ.LatHalf.iota_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:25:58.852487+00:00
 -- url     : https://prove2.me/theorems/64fd6fc8-43fa-5cdb-996d-a4b4cfd3e38c

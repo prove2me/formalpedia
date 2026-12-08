@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ac.Thm_CuspFormAutomorphicBounds_cuspFormsBoundedGL
 -- name    : CuspFormAutomorphicBounds.cuspFormsBoundedGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:59:52.832457+00:00
 -- url     : https://prove2.me/theorems/16ac060b-2499-5856-aecf-f7e47ae80346

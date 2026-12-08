@@ -12785,7 +12785,7 @@
 {"parent": "GlobalTheory.QLog.Window.ql_add_smul", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_EqZeroOfForallPowDvd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_global_model_of_local_models", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_AuxiliaryInertOddPrime", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_global_model_of_local_models", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_Splits", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_global_model_of_local_models", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_global_model_of_local_models", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_global_model_of_local_models", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_global_model_of_local_models", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RigidSys", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_global_model_of_local_models", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsGlobalModelOfLocalModelsStatement", "via": ["solution", "statement"]}
@@ -74875,10 +74875,10 @@
 {"parent": "GlobalTheory.PelGood.goodClass_pelClass", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_TransportThetaLevelUniformisationCoordinates", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PelGood.goodClass_pelClass", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PelGood.goodClass_pelClass", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PelGood.goodClass_pelClass", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["statement"]}
+{"parent": "GlobalTheory.PelGood.goodClass_pelClass", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PelGood.goodClass_pelClass", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_GoodThetaClassOfLatticeFamiliesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PelGood.goodClass_pelClass", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_FiniteHomogeneousInf", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PelGood.goodClass_pelClass", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
+{"parent": "GlobalTheory.PelGood.goodClass_pelClass", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PelGood.goodClass_pelClass", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsPeriodDomainParam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PelGood.goodClass_pelClass", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_FiniteMarkedDataInGenus", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PelGood.goodClass_pelClass", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ImAdjointOfSpan", "via": ["solution", "statement"]}
@@ -74888,7 +74888,7 @@
 {"parent": "GlobalTheory.PelGood.goodClass_pelClass", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsPELObjectOfPrimitivePeriodMapUniformisedStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PelGood.goodClass_pelClass", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsGoodThetaComplexClassUnitaryFullLevel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PelGood.goodClass_pelClass", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PelGood.goodClass_pelClass", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
+{"parent": "GlobalTheory.PelGood.goodClass_pelClass", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.D.gk.RF.adelic_cusp_of_infinite_cusp", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_FundamentalDomainCusps_PBAdel", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.D.gk.RF.adelic_cusp_of_infinite_cusp", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_ConcreteLevelAdelicSubset", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.D.gk.RF.adelic_cusp_of_infinite_cusp", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_AdelClassFin", "via": ["solution", "statement"]}

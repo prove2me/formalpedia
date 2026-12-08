@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_dc.Thm_GlobalTheory_T_orth_allHeisenbergTranslates_of_orth_real_latticeVacuum
 -- name    : GlobalTheory.T.orth_allHeisenbergTranslates_of_orth_real_latticeVacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:53:57.144485+00:00
 -- url     : https://prove2.me/theorems/e3dc367b-92d8-5ef0-8343-542223cb9c2e

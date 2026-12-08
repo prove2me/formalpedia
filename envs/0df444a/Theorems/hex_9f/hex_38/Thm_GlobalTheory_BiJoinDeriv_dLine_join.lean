@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_38.Thm_GlobalTheory_BiJoinDeriv_dLine_join
 -- name    : GlobalTheory.BiJoinDeriv.dLine_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:06:27.481531+00:00
 -- url     : https://prove2.me/theorems/9f3879fc-bca0-533f-9893-d31bd4fa9de6

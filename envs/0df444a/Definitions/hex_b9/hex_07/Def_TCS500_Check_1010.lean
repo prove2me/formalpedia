@@ -1,0 +1,71 @@
+-- Prove2me | Definitions.hex_b9.hex_07.Def_TCS500_Check_1010
+-- name    : TCS500_Check_1010
+-- status  : Definition
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:44:24.925294+00:00
+-- url     : https://prove2.me/theorems/b907148c-75d3-54f0-a641-ea5e45ce4177
+-- title:
+--   TCS-1010 · Optimal asymptotic binary rate–distance tradeoff
+-- statement:
+--   Determine the optimal asymptotic binary rate–distance function
+--
+--   $$
+--   R_2(\delta)=\limsup_{n\to\infty}\frac{\log_2 A_2(n,\lceil\delta n\rceil)}{n},\qquad 0<\delta<\frac12,
+--   $$
+--
+--   where $A_2(n,d)$ is the largest cardinality of any nonempty binary code of length $n$ whose distinct codewords have Hamming distance at least $d$. Supply an unambiguous real-valued approximation $g:(0,1/2)\to\mathbb R$, with a complete Lean proof that
+--
+--   $$
+--   \forall\delta\in(0,1/2),\qquad |g(\delta)-R_2(\delta)|\le\frac1{100}.
+--   $$
+--
+--   The error is absolute rate error in information bits per transmitted bit. Codes may be nonlinear and have no construction, encoding or decoding efficiency requirement. The same error bound must hold on the entire real domain.
+--
+--   ### Definitions and conventions
+--
+--   Finite codes. For integers $n\ge1$ and $0\le d\le n$, a binary length-$n$ code is a nonempty subset $C\subseteq\{0,1\}^n$. Its elements are codewords. For $x,y\in\{0,1\}^n$, define their Hamming distance by
+--
+--   $$
+--   d_H(x,y)=|\{i\in\{1,\ldots,n\}:x_i\ne y_i\}|.
+--   $$
+--
+--   The distance requirement means $d_H(x,y)\ge d$ for every distinct pair $x,y\in C$. A singleton satisfies it vacuously; no minimum over an empty set needs to be chosen. Define
+--
+--   $$
+--   A_2(n,d)=\max\{|C|:\varnothing\ne C\subseteq\{0,1\}^n,\ \forall x,y\in C,\ x\ne y\Rightarrow d_H(x,y)\ge d\}.
+--   $$
+--
+--   This is a finite maximum over a nonempty collection, and $1\le A_2(n,d)\le2^n$. The rate of $C$ is $r(C)=\log_2|C|/n$. The distance parameter $d/n$ is a required relative separation, not the fraction of independent random channel errors. All logarithms are base two.
+--
+--   Asymptotic convention. Fix the real parameter $\delta$ before taking the block length to infinity. The integer $\lceil\delta n\rceil$ is the smallest integer at least $\delta n$. For $0\le\delta\le1$, write $a_n(\delta)=\log_2 A_2(n,\lceil\delta n\rceil)/n$. Explicitly,
+--
+--   $$
+--   R_2(\delta)=\inf_{N\in\mathbb N_{>0}}\ \sup_{n\in\mathbb N,\ n\ge N} a_n(\delta).
+--   $$
+--
+--   Every term is in $[0,1]$, so the tail suprema and infimum are well-defined finite real numbers. The limsup allows a favorable infinite subsequence of block lengths and does not assert that the ordinary limit exists. The optimum ranges over all codes, without linearity or a single effective code-family generator. The requested domain is exactly $(0,1/2)$; the same definition outside it gives the known regimes $R_2(0)=1$ and $R_2(\delta)=0$ for $1/2\le\delta\le1$.
+--
+--   Conventions for bounds. A lower curve $L$ satisfies $L(\delta)\le R_2(\delta)$ precisely when, for each fixed $\delta\in(0,1/2)$, every $\varepsilon>0$ and every integer $N\ge1$, there are an integer $n\ge N$ and a valid code of length $n$, distance at least $\lceil\delta n\rceil$, and rate at least $L(\delta)-\varepsilon$. An upper curve $U$ satisfies $R_2(\delta)\le U(\delta)$ precisely when, for each fixed $\delta\in(0,1/2)$ and every $\varepsilon>0$, some integer $N\ge1$ has the following property: for every $n\ge N$, every valid code at that distance has rate at most $U(\delta)+\varepsilon$. Block length thresholds may depend on $\delta$ and $\varepsilon$; a common threshold for all real distances is not required. These existence bounds do not impose polynomial-time code construction.
+--
+--   For the background bounds, the binary entropy is $h_2(t)=-t\log_2t-(1-t)\log_2(1-t)$ on $[0,1]$, with each endpoint term $0\log_2 0$ interpreted as zero.
+--
+--   Shared definitions for this card include [Input encodings and size parameters](https://vaclavrozhon.github.io/atlas/definitions.html#encoding), [Asymptotic bounds and quantifiers](https://vaclavrozhon.github.io/atlas/definitions.html#asymptotics), [Certified numerical answers and infimum exponents](https://vaclavrozhon.github.io/atlas/definitions.html#numerical-answers).
+--
+--   ### Answer criterion
+--
+--   Supply a specified function $g:(0,1/2)\to\mathbb R$ and a complete, mathematically correct Lean-checked proof of $|g(\delta)-R_2(\delta)|\le1/100$ for every real $\delta$ in that domain, using the finite-code maximum, rounding, limsup and normalization above. This requires both $g(\delta)-1/100\le R_2(\delta)$ and $R_2(\delta)\le g(\delta)+1/100$; the preceding quantified code statements specify the corresponding lower and upper guarantees. Alternatively, certified curves $L,U$ satisfying $L(\delta)\le R_2(\delta)\le U(\delta)$ and $U(\delta)-L(\delta)\le1/50$ everywhere qualify through their midpoint. A formula, certified evaluation rule or another unambiguous mathematical description may specify the answer; no predetermined formula grammar or evaluation-time bound is imposed. Merely renaming the defining optimization or limsup does not supply the requested determination. An exact determination qualifies, but exact equality to the Gilbert–Varshamov curve is not required. Finitely many samples, an uncertified numerical plot, a bound on only one side, or a result restricted to linear codes or to some distances does not establish the stated whole-domain guarantee.
+--
+--   ### Using the answer checker
+--
+--   Specify your candidate separately and follow the mathematical answer criterion above. The Lean argument is `g : ℝ → ℝ`. Import `Definitions.Def_TCS500_Check_1010` and use `TCS500_Check_1010 g` with your actual answer in each argument position as the statement of a new theorem. Include the candidate's definition in a separately importable module if needed. A positive proof of that instantiated statement certifies the formal condition for the stated answer. Prove2Me accepts this proof on the candidate-specific theorem page. [Atlas answer submission instructions](https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/PLATFORM.md#admitting-a-proposed-answer)
+-- source:
+--   TCS-1010, Optimal asymptotic binary rate–distance tradeoff. https://vaclavrozhon.github.io/atlas/index.html#TCS-1010
+--   Lean: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/Codes.lean
+--   Reference: Pseudorandomness Foundations and Trends in Theoretical Computer Science 7(1–3):1–336; §5.1, Open Problem 5.9, printed page 137 / PDF page 140 https://people.seas.harvard.edu/~salil/pseudorandomness/
+
+import Definitions.hex_72.hex_be.Def_TCS500_D_Foundations
+
+def TCS500_Check_1010 (g : ℝ → ℝ) : Prop :=
+  TCS500.Full.D.binaryRate g
+
+

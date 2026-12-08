@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_62.Thm_GlobalTheory_JacMeas_isClosed_flagN
 -- name    : GlobalTheory.JacMeas.isClosed_flagN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:14:03.893232+00:00
 -- url     : https://prove2.me/theorems/2d622ed0-24f4-54c4-b8ff-de8218aaaba8

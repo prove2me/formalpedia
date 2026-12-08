@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_36.Thm_GlobalTheory_CompanionTheory_PullSch_isRealParam_mulR_comp
 -- name    : GlobalTheory.CompanionTheory.PullSch.isRealParam_mulR_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:33:52.559585+00:00
 -- url     : https://prove2.me/theorems/9a36f76d-0e0f-5ef6-8fe5-7098a26baa62

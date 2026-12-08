@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_8a.Thm_GlobalTheory_IwaFlag_flag_stab
 -- name    : GlobalTheory.IwaFlag.flag_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:35:03.480175+00:00
 -- url     : https://prove2.me/theorems/8b8a6155-8f91-542b-8fdb-7c0ec193a493

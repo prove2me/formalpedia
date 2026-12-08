@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ec.Thm_GlobalTheory_ConjRowAut_iota_data
 -- name    : GlobalTheory.ConjRowAut.iota_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:08:16.018223+00:00
 -- url     : https://prove2.me/theorems/ececab6f-043a-5f93-9d9a-d10625a69a1d

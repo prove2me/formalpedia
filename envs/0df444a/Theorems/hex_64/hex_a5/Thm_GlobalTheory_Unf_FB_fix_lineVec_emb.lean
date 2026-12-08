@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_a5.Thm_GlobalTheory_Unf_FB_fix_lineVec_emb
 -- name    : GlobalTheory.Unf.FB.fix_lineVec_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:11:55.631754+00:00
 -- url     : https://prove2.me/theorems/64a5e0c5-bc05-50e3-ab43-57fa45529876

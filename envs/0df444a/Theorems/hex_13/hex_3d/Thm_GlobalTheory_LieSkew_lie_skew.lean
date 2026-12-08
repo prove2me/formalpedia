@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_3d.Thm_GlobalTheory_LieSkew_lie_skew
 -- name    : GlobalTheory.LieSkew.lie_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:45:44.144408+00:00
 -- url     : https://prove2.me/theorems/133db1dd-c5e3-5dee-aa27-7b63d4c585aa

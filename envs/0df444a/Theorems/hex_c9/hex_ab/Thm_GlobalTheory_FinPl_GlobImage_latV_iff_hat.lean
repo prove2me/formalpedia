@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ab.Thm_GlobalTheory_FinPl_GlobImage_latV_iff_hat
 -- name    : GlobalTheory.FinPl.GlobImage.latV_iff_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:27:10.238503+00:00
 -- url     : https://prove2.me/theorems/c9aba554-0c5b-5505-927c-ec6050fcd189

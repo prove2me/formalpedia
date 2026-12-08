@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_22.Thm_GlobalTheory_CompanionTheory_Jp_B3_exists_det_parabolic
 -- name    : GlobalTheory.CompanionTheory.Jp.B3.exists_det_parabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:42:49.555551+00:00
 -- url     : https://prove2.me/theorems/0a22e8bc-1c2d-5335-a0f3-74d56443f899

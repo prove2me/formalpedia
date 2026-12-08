@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_68.Thm_GlobalTheory_SplitFrameReps_pre_mul_eq
 -- name    : GlobalTheory.SplitFrameReps.pre_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:16:37.778092+00:00
 -- url     : https://prove2.me/theorems/196877a2-9168-5115-9688-67d6f45c991f

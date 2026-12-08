@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_fd.Thm_GlobalTheory_T_exists_finiteAdditiveChar_ne_one_at_each_prime
 -- name    : GlobalTheory.T.exists_finiteAdditiveChar_ne_one_at_each_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:21:23.263157+00:00
 -- url     : https://prove2.me/theorems/08fd8ee1-5f1f-503f-9de2-6559e1f3de7e

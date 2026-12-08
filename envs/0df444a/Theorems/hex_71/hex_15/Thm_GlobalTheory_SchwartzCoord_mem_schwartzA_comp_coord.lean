@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_15.Thm_GlobalTheory_SchwartzCoord_mem_schwartzA_comp_coord
 -- name    : GlobalTheory.SchwartzCoord.mem_schwartzA_comp_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:31:09.796485+00:00
 -- url     : https://prove2.me/theorems/7115ab2b-5472-50b1-a07e-b2b7fb57bccb

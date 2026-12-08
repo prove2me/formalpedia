@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_45.Thm_Formalism_L2_Col_DecoSet_dnL_val
 -- name    : Formalism.L2.Col.DecoSet.dnL_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:10:35.182378+00:00
 -- url     : https://prove2.me/theorems/3e455916-2a01-5f19-adb9-d88415f11dd7

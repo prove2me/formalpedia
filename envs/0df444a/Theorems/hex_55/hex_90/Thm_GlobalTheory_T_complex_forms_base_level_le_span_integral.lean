@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_90.Thm_GlobalTheory_T_complex_forms_base_level_le_span_integral
 -- name    : GlobalTheory.T.complex_forms_base_level_le_span_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:04:36.140083+00:00
 -- url     : https://prove2.me/theorems/55904d97-3eb3-5f29-aee0-390ef0c03982

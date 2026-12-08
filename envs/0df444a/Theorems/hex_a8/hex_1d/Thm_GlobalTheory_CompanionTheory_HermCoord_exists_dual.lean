@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_1d.Thm_GlobalTheory_CompanionTheory_HermCoord_exists_dual
 -- name    : GlobalTheory.CompanionTheory.HermCoord.exists_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:24:13.653672+00:00
 -- url     : https://prove2.me/theorems/a81d52d1-b2c4-5d1b-9a17-b438948b2e2a

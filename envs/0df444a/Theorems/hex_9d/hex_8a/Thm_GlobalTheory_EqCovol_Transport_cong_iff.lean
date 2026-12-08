@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_8a.Thm_GlobalTheory_EqCovol_Transport_cong_iff
 -- name    : GlobalTheory.EqCovol.Transport.cong_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:09:57.127042+00:00
 -- url     : https://prove2.me/theorems/9d8a0301-7f9a-5e0e-b7f6-fc3ff1d9c8a7

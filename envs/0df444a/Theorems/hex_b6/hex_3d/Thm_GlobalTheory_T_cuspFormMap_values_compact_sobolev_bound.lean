@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_3d.Thm_GlobalTheory_T_cuspFormMap_values_compact_sobolev_bound
 -- name    : GlobalTheory.T.cuspFormMap_values_compact_sobolev_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:24:32.688588+00:00
 -- url     : https://prove2.me/theorems/b63debfe-b577-5ae6-a1c7-3c5d5e309313

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_33.Thm_GlobalTheory_HeisComb_main
 -- name    : GlobalTheory.HeisComb.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:52:18.636021+00:00
 -- url     : https://prove2.me/theorems/3a33944c-22f0-5371-8873-802715e9589b

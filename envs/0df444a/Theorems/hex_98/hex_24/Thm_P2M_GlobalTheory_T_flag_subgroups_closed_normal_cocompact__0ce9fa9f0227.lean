@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_24.Thm_P2M_GlobalTheory_T_flag_subgroups_closed_normal_cocompact__0ce9fa9f0227
 -- name    : P2M_GlobalTheory_T_flag_subgroups_closed_normal_cocompact__0ce9fa9f0227
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:29:41.582325+00:00
 -- url     : https://prove2.me/theorems/98244c3b-3858-5171-a139-40d25e7aded2

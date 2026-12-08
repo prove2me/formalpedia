@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_4b.Thm_GlobalTheory_DiagLocal_exists_diag_form
 -- name    : GlobalTheory.DiagLocal.exists_diag_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T18:56:04.489909+00:00
 -- url     : https://prove2.me/theorems/6d4ba9f9-e388-5e25-bac1-cc98f1870e00

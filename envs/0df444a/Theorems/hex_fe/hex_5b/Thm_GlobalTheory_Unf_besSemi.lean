@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_5b.Thm_GlobalTheory_Unf_besSemi
 -- name    : GlobalTheory.Unf.besSemi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:20:49.32466+00:00
 -- url     : https://prove2.me/theorems/fe5bf94b-5d5f-57c4-8960-d310c845016b

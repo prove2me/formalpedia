@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_0a.Thm_GlobalTheory_ThetaRecordCompare_typings_equiv
 -- name    : GlobalTheory.ThetaRecordCompare.typings_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:59:31.820659+00:00
 -- url     : https://prove2.me/theorems/dc0a8518-6222-54f3-a0f1-d32db7c195ad

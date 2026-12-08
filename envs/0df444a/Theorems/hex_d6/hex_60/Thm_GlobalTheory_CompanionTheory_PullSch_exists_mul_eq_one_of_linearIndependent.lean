@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_60.Thm_GlobalTheory_CompanionTheory_PullSch_exists_mul_eq_one_of_linearIndependent
 -- name    : GlobalTheory.CompanionTheory.PullSch.exists_mul_eq_one_of_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:32:34.954227+00:00
 -- url     : https://prove2.me/theorems/d660bac9-7d90-5da7-9378-269e218710f8

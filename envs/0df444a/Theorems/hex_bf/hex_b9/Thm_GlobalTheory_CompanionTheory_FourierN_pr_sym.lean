@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_b9.Thm_GlobalTheory_CompanionTheory_FourierN_pr_sym
 -- name    : GlobalTheory.CompanionTheory.FourierN.pr_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:19:25.835682+00:00
 -- url     : https://prove2.me/theorems/bfb9dc98-9890-50e7-a53b-40ddba7d0f58

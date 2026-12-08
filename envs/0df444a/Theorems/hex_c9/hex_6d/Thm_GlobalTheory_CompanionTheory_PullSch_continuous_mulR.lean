@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_6d.Thm_GlobalTheory_CompanionTheory_PullSch_continuous_mulR
 -- name    : GlobalTheory.CompanionTheory.PullSch.continuous_mulR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:32:34.528153+00:00
 -- url     : https://prove2.me/theorems/c96d7ef0-16fe-5ad2-858a-7ffbef803d2c

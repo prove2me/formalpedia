@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_47.Thm_GlobalTheory_CompanionTheory_EmbK_entry
 -- name    : GlobalTheory.CompanionTheory.EmbK.entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:44:06.476305+00:00
 -- url     : https://prove2.me/theorems/7d470b56-529a-5af1-8a2e-0e673fa17422

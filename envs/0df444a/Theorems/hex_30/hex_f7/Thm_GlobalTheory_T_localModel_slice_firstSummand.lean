@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_f7.Thm_GlobalTheory_T_localModel_slice_firstSummand
 -- name    : GlobalTheory.T.localModel_slice_firstSummand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:57:21.088196+00:00
 -- url     : https://prove2.me/theorems/30f71141-63be-5f38-ae2c-2aeef6087c07

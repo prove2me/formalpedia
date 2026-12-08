@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_9c.Thm_GlobalTheory_Mem_Df_Model_packI
 -- name    : GlobalTheory.Mem.Df.Model.packI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:23:28.743199+00:00
 -- url     : https://prove2.me/theorems/5d9c9e62-9613-5e20-9d85-c4a1c10b990e

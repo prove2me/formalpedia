@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_10.Thm_GlobalTheory_CasCentre_coeff_pS_next
 -- name    : GlobalTheory.CasCentre.coeff_pS_next
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:43:43.772289+00:00
 -- url     : https://prove2.me/theorems/8f100720-ac96-596e-875d-e112a4b60b5e

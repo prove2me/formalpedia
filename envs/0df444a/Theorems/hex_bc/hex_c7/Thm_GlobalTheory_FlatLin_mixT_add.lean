@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c7.Thm_GlobalTheory_FlatLin_mixT_add
 -- name    : GlobalTheory.FlatLin.mixT_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:47:22.966186+00:00
 -- url     : https://prove2.me/theorems/bcc7e9ff-5f53-5ac1-bb4e-43603ae417cb

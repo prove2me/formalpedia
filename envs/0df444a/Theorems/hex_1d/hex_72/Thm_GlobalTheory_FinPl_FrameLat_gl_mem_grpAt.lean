@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_72.Thm_GlobalTheory_FinPl_FrameLat_gl_mem_grpAt
 -- name    : GlobalTheory.FinPl.FrameLat.gl_mem_grpAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:35:59.27131+00:00
 -- url     : https://prove2.me/theorems/1d727d4c-b04e-579c-b52f-a4398659f6bd

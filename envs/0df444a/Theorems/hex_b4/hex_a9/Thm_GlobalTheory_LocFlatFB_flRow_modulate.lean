@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_a9.Thm_GlobalTheory_LocFlatFB_flRow_modulate
 -- name    : GlobalTheory.LocFlatFB.flRow_modulate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:22:45.670703+00:00
 -- url     : https://prove2.me/theorems/b4a9486a-863f-54a5-bc94-600908fc1d98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_08.Thm_Formalism_L2_Col_GFam_Ev_extend_ev
 -- name    : Formalism.L2.Col.GFam.Ev.extend_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:05:10.789486+00:00
 -- url     : https://prove2.me/theorems/2108d618-f3a9-5342-b7b5-88dd0dea47dc

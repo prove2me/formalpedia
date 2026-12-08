@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_c9.Thm_P2M_Formalism_L2_Col_recDGamAll_prime_le__3f8648a98b92
 -- name    : P2M_Formalism_L2_Col_recDGamAll_prime_le__3f8648a98b92
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:10:51.463746+00:00
 -- url     : https://prove2.me/theorems/30c9f874-053f-5e24-b0d4-fb1e224d0799

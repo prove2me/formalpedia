@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_fd.Thm_GlobalTheory_ScalW_ef_near_ref
 -- name    : GlobalTheory.ScalW.ef_near_ref
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:02:37.408491+00:00
 -- url     : https://prove2.me/theorems/94fd1a9a-84f3-5038-b99b-871ab2786e3a

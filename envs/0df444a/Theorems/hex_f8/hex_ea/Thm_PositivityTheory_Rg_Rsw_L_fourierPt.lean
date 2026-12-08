@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ea.Thm_PositivityTheory_Rg_Rsw_L_fourierPt
 -- name    : PositivityTheory.Rg.Rsw.L.fourierPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:42:11.191836+00:00
 -- url     : https://prove2.me/theorems/f8ea278b-a5b5-5240-8387-f049f87c6a4b

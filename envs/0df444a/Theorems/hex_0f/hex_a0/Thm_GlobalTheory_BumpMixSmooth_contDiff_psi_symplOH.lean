@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a0.Thm_GlobalTheory_BumpMixSmooth_contDiff_psi_symplOH
 -- name    : GlobalTheory.BumpMixSmooth.contDiff_psi_symplOH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:21:54.257605+00:00
 -- url     : https://prove2.me/theorems/0fa0d171-6383-5c8c-84cf-78d23d616084

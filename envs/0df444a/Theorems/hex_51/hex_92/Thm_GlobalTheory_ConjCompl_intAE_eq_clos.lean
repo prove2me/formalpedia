@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_92.Thm_GlobalTheory_ConjCompl_intAE_eq_clos
 -- name    : GlobalTheory.ConjCompl.intAE_eq_clos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:34:30.785349+00:00
 -- url     : https://prove2.me/theorems/51923760-1b4a-5bde-90a9-f467276c3451

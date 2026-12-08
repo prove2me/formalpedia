@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_1d.Thm_GlobalTheory_Core_Mi_FinFrame_transport
 -- name    : GlobalTheory.Core.Mi.FinFrame.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:11:43.80056+00:00
 -- url     : https://prove2.me/theorems/de1d6731-a1f9-5625-b18c-a4f2425e08a4

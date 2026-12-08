@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_68.Thm_GlobalTheory_FinPl_ExtZero_SBBox_colFun_ne_zero
 -- name    : GlobalTheory.FinPl.ExtZero.SBBox.colFun_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:31:51.879135+00:00
 -- url     : https://prove2.me/theorems/a86806b3-0cf3-5130-ac72-0bafbf478970

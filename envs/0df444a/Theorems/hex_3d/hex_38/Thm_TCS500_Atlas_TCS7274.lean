@@ -1,0 +1,107 @@
+-- Prove2me | Theorems.hex_3d.hex_38.Thm_TCS500_Atlas_TCS7274
+-- name    : TCS500.Atlas.TCS7274
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:44:37.821795+00:00
+-- url     : https://prove2.me/theorems/3d380e85-33f4-5059-8d44-a2beffb03e0f
+-- title:
+--   One-way functions in \(\mathrm{NC}^{0}\) from one-way functions (TCS-7274)
+-- statement:
+--   Does the existence of a classical one-way function imply the existence of a classical one-way function computed by a polynomial-time uniform $\mathrm{NC}^{0}$ circuit family? With the definitions below, the proposition is
+--
+--
+--   $$
+--
+--   \bigl[\exists f\;\mathrm{OWF}(f)\bigr]
+--   \quad\Longrightarrow\quad
+--   \bigl[\exists g\;\mathrm{OWF}(g)\land\mathrm{PUniformNC}^{0}(g)\bigr].
+--
+--   $$
+--
+--
+--   Both sides require security against every nonuniform polynomial-size classical circuit family. The conclusion asks for the existence of some such $g$, with some constant depth and some polynomial bounds. These constants may depend on $g$, but not on its input length or on an adversary. There is no additional assumption on the starting function's circuit depth, no requirement that $f$ and $g$ have the same input or output lengths, and no requirement of a black-box construction or an efficient compiler from descriptions of $f$.
+--
+--   A candidate function is a family $f=(f_n)_{n\ge1}$, with a length function $m_f:\mathbb N_{\ge1}\to\mathbb N$ and total maps
+--
+--
+--   $$
+--
+--   f_n:\{0,1\}^{n}\longrightarrow\{0,1\}^{m_f(n)}.
+--
+--   $$
+--
+--
+--   The output length depends only on $n$, and zero is an allowed length. Let $\mathrm{PolyEval}(f)$ mean that there are a single deterministic machine $M$ and integers $B,k\ge1$ such that, for every $n\ge1$ and every $x\in\{0,1\}^{n}$, the machine outputs exactly $f_n(x)$ and halts within $B(n+1)^k$ steps, with $m_f(n)\le B(n+1)^k$. The machine is a deterministic multitape Turing machine with finitely many tapes, a fixed finite alphabet containing binary symbols, a separator and a blank, and one-cell head moves; each transition counts as one step. The input is the binary string on a read-only input tape with end markers, work tapes are initially blank, and output bits are written sequentially on an output tape. This fixes ordinary bit computation; the number of tapes, alphabet and program are fixed independently of $n$. No advice, oracle or random coins are supplied to the evaluator.
+--
+--   A Boolean circuit is a finite directed acyclic graph whose input nodes carry the input bits, whose constant nodes carry $0$ or $1$, and whose internal gates are binary AND, binary OR or unary NOT. Fan-out is unrestricted, and the same predecessor may occupy both input positions. Outputs are an ordered list of references to nodes, with repetitions allowed. Size is the number of nodes plus the number of output positions. Depth is the largest number of internal gates on a path from an input or constant node to an output. Circuit descriptions list the nodes in a topological order, with gate tags and predecessor indices, followed by the output indices; indices and list lengths are in binary with separators from a fixed finite alphabet. No gates for arbitrary functions or oracle evaluation are present.
+--
+--   For a candidate $f$, an allowed inverter is any family $A=(A_n)_{n\ge1}$ of Boolean circuits of this basis, together with integers $r(n)\ge0$, such that
+--
+--
+--   $$
+--
+--   A_n:\{0,1\}^{n+m_f(n)+r(n)}\longrightarrow\{0,1\}^{n},
+--   \qquad
+--   \exists C,c\in\mathbb N_{\ge1}\ \forall n\ge1,
+--   \quad\max\{\operatorname{size}(A_n),r(n)\}\le C(n+1)^c.
+--
+--   $$
+--
+--
+--   No uniform procedure for producing $A_n$ is required, and its depth is unrestricted. The input blocks are $1^n$, a proposed function value, and $r(n)$ independent fair random bits. Thus the security parameter is given in unary, the adversary may depend on the input length nonuniformly, and it is not restricted to shallow circuits. For independent uniform strings $X\in\{0,1\}^{n}$ and $R\in\{0,1\}^{r(n)}$, put
+--
+--
+--   $$
+--
+--   s_{f,A}(n)=\Pr\!\left[
+--   f_n\bigl(A_n(1^n,f_n(X),R)\bigr)=f_n(X)
+--   \right].
+--
+--   $$
+--
+--
+--   Success means finding any preimage of the specified length $n$, not necessarily the sampled $X$. The function itself is deterministic; the probability is only over $X$ and the adversary's coins $R$. The negligible-success requirement is
+--
+--
+--   $$
+--
+--   \forall A\text{ allowed}\ \forall a\in\mathbb N_{\ge1}\ \exists N\ge2\ \forall n\ge N,
+--   \qquad s_{f,A}(n)\le n^{-a}.
+--
+--   $$
+--
+--
+--   The threshold $N$ may depend on $f,A,a$. Define $\mathrm{OWF}(f)$ to mean $\mathrm{PolyEval}(f)$ together with this requirement. Security holds at every sufficiently large length for each adversary and exponent, rather than merely on infinitely many lengths. There is no requirement of injectivity, length preservation, expansion, or any fixed ratio of output to input length.
+--
+--   The predicate $\mathrm{PUniformNC}^{0}(g)$ means that there are a single deterministic circuit-generating Turing machine $G$, integers $B,k\ge1$, and an integer $D\ge0$, such that for every $n\ge1$, on input $1^n$, the machine $G$ outputs the full description of a circuit $C_n$ in at most $B(n+1)^k$ steps. That circuit has exactly $n$ input bits, exactly $m_g(n)$ outputs, size at most $B(n+1)^k$, and depth at most $D$, and satisfies $C_n(x)=g_n(x)$ for every $x\in\{0,1\}^{n}$. Generation uses the same deterministic bit-computation convention as above. The depth bound is a single constant for the entire family; in particular, every output depends on at most $2^D$ input bits. The question places no bound on how many outputs a given input bit may influence. Circuit generation has no random setup, randomly chosen graph, public key or advice. The two existentially quantified functions may have different length functions and polynomial bounds.
+--
+--   An accepted answer is a complete, mathematically correct Lean proof of the displayed implication or of its logical negation, using exactly the evaluation, uniformity and nonuniform-security conventions above. A positive proof must establish the existence of a secure family with one constant depth bound from the sole assumption that a one-way function exists. A negative proof must establish both
+--
+--
+--   $$
+--
+--   \exists f\;\mathrm{OWF}(f)
+--   \qquad\text{and}\qquad
+--   \forall g,\quad\mathrm{PUniformNC}^{0}(g)\Longrightarrow\neg\mathrm{OWF}(g).
+--
+--   $$
+--
+--
+--   Equivalently, for every candidate $g$ with such a uniform constant-depth implementation, it must establish an allowed polynomial-size inverter family $A$ and an integer $a\ge1$ with
+--
+--
+--   $$
+--
+--   \forall N\ge2\ \exists n\ge N,\qquad s_{g,A}(n)>n^{-a},
+--
+--   $$
+--
+--
+--   as well as the existence of an unrestricted one-way function. The inverter and exponent may depend on $g$. A separation only relative to an oracle, an obstruction only to a selected kind of reduction, or failure of a particular local candidate does not prove this negation. A theorem under an additional computational assumption establishes only that conditional result.
+-- source:
+--   TCS-7274, One-way functions in \(\mathrm{NC}^{0}\) from one-way functions, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7274. Benny Applebaum; Yuval Ishai; Eyal Kushilevitz Cryptography in \(\mathrm{NC}^{0}\), Full author version dated 27 September 2006, https://www.wisdom.weizmann.ac.il/~bennyap/pubs/nc0-full.pdf: Section 3, length regularity and output locality on page 6, polynomial-time uniformity on page 7; Theorem 4.20 on page 14; Definition 5.1 on page 15; Theorem 5.6 and its proof on pages 17–18; nonuniform-security extension in Section 5.2, remark 3 on page 19; Section 9, first open question on page 33. In this author PDF, printed and PDF page numbers agree. Journal: SIAM Journal on Computing 36(4), 845–888, published online 15 December 2006. https://doi.org/10.1137/S0097539705446950. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Circuits.lean (Atlas500.B.tcs7274).
+
+import Definitions.hex_2a.hex_94.Def_TCS500_B_Foundations
+
+theorem TCS500.Atlas.TCS7274 :
+    Atlas500.B.tcs7274 := by sorry

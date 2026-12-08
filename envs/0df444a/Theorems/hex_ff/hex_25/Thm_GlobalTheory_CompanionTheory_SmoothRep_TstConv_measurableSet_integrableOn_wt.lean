@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_25.Thm_GlobalTheory_CompanionTheory_SmoothRep_TstConv_measurableSet_integrableOn_wt
 -- name    : GlobalTheory.CompanionTheory.SmoothRep.TstConv.measurableSet_integrableOn_wt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:44:18.875551+00:00
 -- url     : https://prove2.me/theorems/ff255223-e93d-569f-8bf9-7af005cb9233

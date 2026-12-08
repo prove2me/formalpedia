@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_2f.Thm_GlobalTheory_T_fourierJacobi_bessel_flatMap_row_multiplication
 -- name    : GlobalTheory.T.fourierJacobi_bessel_flatMap_row_multiplication
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:58:49.551248+00:00
 -- url     : https://prove2.me/theorems/ff2f1056-5623-5d25-a609-f13e1f2967ac

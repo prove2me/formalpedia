@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d3.Thm_GlobalTheory_T_exists_signature_matrix_extension
 -- name    : GlobalTheory.T.exists_signature_matrix_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:25:33.620106+00:00
 -- url     : https://prove2.me/theorems/ead33a67-404f-5eea-8c22-c20bcb9e0e21

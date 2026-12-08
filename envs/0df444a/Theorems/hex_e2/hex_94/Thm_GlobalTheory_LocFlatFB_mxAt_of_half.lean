@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_94.Thm_GlobalTheory_LocFlatFB_mxAt_of_half
 -- name    : GlobalTheory.LocFlatFB.mxAt_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:21:19.2296+00:00
 -- url     : https://prove2.me/theorems/e2945dab-d02c-54c3-a6f2-7e54d22200f2

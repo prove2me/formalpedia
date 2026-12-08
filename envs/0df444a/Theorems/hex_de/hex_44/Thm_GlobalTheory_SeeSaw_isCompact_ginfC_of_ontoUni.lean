@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_44.Thm_GlobalTheory_SeeSaw_isCompact_ginfC_of_ontoUni
 -- name    : GlobalTheory.SeeSaw.isCompact_ginfC_of_ontoUni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:24:06.668349+00:00
 -- url     : https://prove2.me/theorems/de447d19-5917-5d2b-9514-79dd098b809d

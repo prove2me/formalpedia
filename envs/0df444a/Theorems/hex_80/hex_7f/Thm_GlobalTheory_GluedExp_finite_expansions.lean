@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_7f.Thm_GlobalTheory_GluedExp_finite_expansions
 -- name    : GlobalTheory.GluedExp.finite_expansions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:06:59.422332+00:00
 -- url     : https://prove2.me/theorems/807fb872-8e21-56fc-bb5e-0a507f7766a3

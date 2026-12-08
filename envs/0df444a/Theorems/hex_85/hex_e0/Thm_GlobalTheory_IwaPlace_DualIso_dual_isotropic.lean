@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e0.Thm_GlobalTheory_IwaPlace_DualIso_dual_isotropic
 -- name    : GlobalTheory.IwaPlace.DualIso.dual_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:17:10.521021+00:00
 -- url     : https://prove2.me/theorems/85e04130-0b21-5b86-853d-91873971e173

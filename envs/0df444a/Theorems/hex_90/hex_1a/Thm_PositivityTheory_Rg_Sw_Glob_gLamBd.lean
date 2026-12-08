@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_1a.Thm_PositivityTheory_Rg_Sw_Glob_gLamBd
 -- name    : PositivityTheory.Rg.Sw.Glob.gLamBd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:33:18.151926+00:00
 -- url     : https://prove2.me/theorems/901aaafa-cac8-5617-b49e-400019035841

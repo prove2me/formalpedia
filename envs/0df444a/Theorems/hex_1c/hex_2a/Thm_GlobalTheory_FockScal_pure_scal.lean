@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_2a.Thm_GlobalTheory_FockScal_pure_scal
 -- name    : GlobalTheory.FockScal.pure_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:07:50.001366+00:00
 -- url     : https://prove2.me/theorems/1c2a575d-1bc1-5e2a-a68a-6c51ae9f01a1

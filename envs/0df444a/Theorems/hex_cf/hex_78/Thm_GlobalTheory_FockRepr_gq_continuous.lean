@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_78.Thm_GlobalTheory_FockRepr_gq_continuous
 -- name    : GlobalTheory.FockRepr.gq_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:37:35.675812+00:00
 -- url     : https://prove2.me/theorems/cf785ecb-7c3e-5c96-952e-a041e02be72c

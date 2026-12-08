@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_58.Thm_UpperTheory_Lit_Rallis_T_uniformCauchySeqOn_heisenbergWord_sobolevCauchy
 -- name    : UpperTheory.Lit.Rallis.T.uniformCauchySeqOn_heisenbergWord_sobolevCauchy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:53:36.885127+00:00
 -- url     : https://prove2.me/theorems/c7583dcf-b2e1-5ef5-ad0d-cb6da25cee75

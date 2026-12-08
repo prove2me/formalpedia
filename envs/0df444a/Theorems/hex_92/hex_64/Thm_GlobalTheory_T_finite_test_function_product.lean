@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_64.Thm_GlobalTheory_T_finite_test_function_product
 -- name    : GlobalTheory.T.finite_test_function_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:07:47.730812+00:00
 -- url     : https://prove2.me/theorems/9264f415-d476-5839-9026-27445eda84df

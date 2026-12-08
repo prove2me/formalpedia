@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_2e.Thm_GlobalTheory_CompanionTheory_RswPolar_isLaw_fam
 -- name    : GlobalTheory.CompanionTheory.RswPolar.isLaw_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:09:02.383553+00:00
 -- url     : https://prove2.me/theorems/912ea8fc-4dc6-5a88-8c73-6c81345ac854

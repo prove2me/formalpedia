@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_ea.Thm_GlobalTheory_LocFrame_isFJFrameS_srcDec_iff
 -- name    : GlobalTheory.LocFrame.isFJFrameS_srcDec_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T20:54:32.830593+00:00
 -- url     : https://prove2.me/theorems/12ea2232-41e5-52b1-a477-420be5f9149c

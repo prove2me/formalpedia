@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a7.Thm_GlobalTheory_ScalW_EfNear_dvd_smul_mL
 -- name    : GlobalTheory.ScalW.EfNear.dvd_smul_mL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:02:43.006366+00:00
 -- url     : https://prove2.me/theorems/18a7e302-5179-565d-8e05-220fb1e922e9

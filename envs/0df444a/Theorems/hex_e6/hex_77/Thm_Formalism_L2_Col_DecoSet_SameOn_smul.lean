@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_77.Thm_Formalism_L2_Col_DecoSet_SameOn_smul
 -- name    : Formalism.L2.Col.DecoSet.SameOn.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:32:56.963371+00:00
 -- url     : https://prove2.me/theorems/e677086d-232e-5c96-8658-dac499bbaeff

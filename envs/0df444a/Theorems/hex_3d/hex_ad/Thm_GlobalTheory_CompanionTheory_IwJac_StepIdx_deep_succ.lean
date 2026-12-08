@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ad.Thm_GlobalTheory_CompanionTheory_IwJac_StepIdx_deep_succ
 -- name    : GlobalTheory.CompanionTheory.IwJac.StepIdx.deep_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:27:28.519784+00:00
 -- url     : https://prove2.me/theorems/3dadcb9f-9a95-5b6e-b62e-747276b7f40b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_b4.Thm_GlobalTheory_SeeSaw_ontoUni_inB
 -- name    : GlobalTheory.SeeSaw.ontoUni_inB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:27:56.980257+00:00
 -- url     : https://prove2.me/theorems/92b42a47-7e20-59b2-b811-19d11d64341f

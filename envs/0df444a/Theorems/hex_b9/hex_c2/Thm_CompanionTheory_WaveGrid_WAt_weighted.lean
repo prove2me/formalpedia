@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_c2.Thm_CompanionTheory_WaveGrid_WAt_weighted
 -- name    : CompanionTheory.WaveGrid.WAt.weighted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:33:32.812365+00:00
 -- url     : https://prove2.me/theorems/b9c2da58-730f-52c6-ab83-e102b63530ec

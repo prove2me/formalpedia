@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_42.Thm_GlobalTheory_T_hermitianAdjoint_symplectic_action_theta_heisenberg
 -- name    : GlobalTheory.T.hermitianAdjoint_symplectic_action_theta_heisenberg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:15:12.428216+00:00
 -- url     : https://prove2.me/theorems/0642f1d1-b9f2-5a8d-b2aa-a1f1e52797cc

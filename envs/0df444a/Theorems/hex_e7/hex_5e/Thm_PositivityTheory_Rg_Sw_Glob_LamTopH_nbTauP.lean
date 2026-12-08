@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_5e.Thm_PositivityTheory_Rg_Sw_Glob_LamTopH_nbTauP
 -- name    : PositivityTheory.Rg.Sw.Glob.LamTopH.nbTauP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:34:27.85061+00:00
 -- url     : https://prove2.me/theorems/e75ecc35-9180-5d9c-ba48-19b260ebe7f8

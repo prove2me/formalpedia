@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_f1.Thm_GlobalTheory_T_splitPlaceLocalCharacter_isUnramified_of_heckeUnramified
 -- name    : GlobalTheory.T.splitPlaceLocalCharacter_isUnramified_of_heckeUnramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:03:04.409582+00:00
 -- url     : https://prove2.me/theorems/c8f1bad3-acfe-5094-a980-dc15b4a19ae7

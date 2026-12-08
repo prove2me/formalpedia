@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_96.Thm_GlobalTheory_HtWittLow_nFin_minor_le
 -- name    : GlobalTheory.HtWittLow.nFin_minor_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:01:44.179761+00:00
 -- url     : https://prove2.me/theorems/c3968ed8-c5a0-51c7-872e-61d98e6b01bf

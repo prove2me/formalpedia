@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_97.Thm_GlobalTheory_SeeSaw_isCompact_ginfC_of_defSp
 -- name    : GlobalTheory.SeeSaw.isCompact_ginfC_of_defSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:39:04.380604+00:00
 -- url     : https://prove2.me/theorems/84978355-4476-5c7f-9ce3-04bdc37dad67

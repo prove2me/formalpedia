@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_32.Thm_GlobalTheory_ScalW_prj_prj
 -- name    : GlobalTheory.ScalW.prj_prj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:02:09.330032+00:00
 -- url     : https://prove2.me/theorems/363209d0-334e-5215-9f97-840aee1d1c38

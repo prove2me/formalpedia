@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_21.Thm_GlobalTheory_FinPl_GlobImage_finRep
 -- name    : GlobalTheory.FinPl.GlobImage.finRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:26:30.855748+00:00
 -- url     : https://prove2.me/theorems/6821c4c0-0b0c-5dc8-af1b-11c826ed53a9

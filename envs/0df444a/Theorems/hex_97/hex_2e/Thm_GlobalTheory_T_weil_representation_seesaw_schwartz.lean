@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_2e.Thm_GlobalTheory_T_weil_representation_seesaw_schwartz
 -- name    : GlobalTheory.T.weil_representation_seesaw_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:49:00.070485+00:00
 -- url     : https://prove2.me/theorems/972ec3b1-97fb-5487-b10c-f6f3e03725bc

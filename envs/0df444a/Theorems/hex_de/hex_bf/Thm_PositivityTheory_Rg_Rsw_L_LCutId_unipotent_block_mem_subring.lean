@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_bf.Thm_PositivityTheory_Rg_Rsw_L_LCutId_unipotent_block_mem_subring
 -- name    : PositivityTheory.Rg.Rsw.L.LCutId.unipotent_block_mem_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:39:55.253851+00:00
 -- url     : https://prove2.me/theorems/debfa159-14b7-58d5-ba98-1c2d4bc6b1a8

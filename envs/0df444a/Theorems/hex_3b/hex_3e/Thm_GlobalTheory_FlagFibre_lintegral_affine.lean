@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_3e.Thm_GlobalTheory_FlagFibre_lintegral_affine
 -- name    : GlobalTheory.FlagFibre.lintegral_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:11:12.743889+00:00
 -- url     : https://prove2.me/theorems/3b3e9318-d1f4-5bb6-85fc-c2c7d78b4f94

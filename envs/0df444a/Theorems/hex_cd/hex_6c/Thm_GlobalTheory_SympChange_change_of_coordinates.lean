@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_6c.Thm_GlobalTheory_SympChange_change_of_coordinates
 -- name    : GlobalTheory.SympChange.change_of_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:42:01.609751+00:00
 -- url     : https://prove2.me/theorems/cd6c2dfb-5b43-5082-89d5-ece8003b9070

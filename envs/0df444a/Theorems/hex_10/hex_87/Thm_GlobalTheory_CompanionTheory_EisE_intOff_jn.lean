@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_87.Thm_GlobalTheory_CompanionTheory_EisE_intOff_jn
 -- name    : GlobalTheory.CompanionTheory.EisE.intOff_jn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:44:04.290782+00:00
 -- url     : https://prove2.me/theorems/10878729-7ffe-5004-978f-261248af80b9

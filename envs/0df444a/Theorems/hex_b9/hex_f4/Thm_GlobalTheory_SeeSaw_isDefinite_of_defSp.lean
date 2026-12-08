@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f4.Thm_GlobalTheory_SeeSaw_isDefinite_of_defSp
 -- name    : GlobalTheory.SeeSaw.isDefinite_of_defSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:39:30.146632+00:00
 -- url     : https://prove2.me/theorems/b9f4fa58-801e-5514-81a8-7af93b8e4087

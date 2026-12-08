@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_47.Thm_Formalism_L2_Col_DecoF_mv_pos
 -- name    : Formalism.L2.Col.DecoF.mv_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:30:56.531725+00:00
 -- url     : https://prove2.me/theorems/7f47d244-9956-5e9c-82b1-32394b99ddd5

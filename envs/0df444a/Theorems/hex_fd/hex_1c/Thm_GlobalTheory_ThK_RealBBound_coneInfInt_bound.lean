@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_1c.Thm_GlobalTheory_ThK_RealBBound_coneInfInt_bound
 -- name    : GlobalTheory.ThK.RealBBound.coneInfInt_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:07:33.242212+00:00
 -- url     : https://prove2.me/theorems/fd1c984e-e33f-555d-94cf-53b0c05d943f

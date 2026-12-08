@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_04.Thm_Formalism_L2_Col_ChIdx_exists_low
 -- name    : Formalism.L2.Col.ChIdx.exists_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:32:31.187663+00:00
 -- url     : https://prove2.me/theorems/ac04d740-574d-5c9a-b960-7d3408d46a50

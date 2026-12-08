@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_01.Thm_GlobalTheory_T_isWeilDatum_conj_negHermitianSpaces
 -- name    : GlobalTheory.T.isWeilDatum_conj_negHermitianSpaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:18:45.779235+00:00
 -- url     : https://prove2.me/theorems/540170cc-1820-5d74-b273-c324842a3fa7

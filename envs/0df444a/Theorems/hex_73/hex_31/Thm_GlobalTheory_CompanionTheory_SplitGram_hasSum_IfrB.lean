@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_31.Thm_GlobalTheory_CompanionTheory_SplitGram_hasSum_IfrB
 -- name    : GlobalTheory.CompanionTheory.SplitGram.hasSum_IfrB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:43:25.522597+00:00
 -- url     : https://prove2.me/theorems/7331d5c9-f7a1-59e0-b9ee-bdae740004bb

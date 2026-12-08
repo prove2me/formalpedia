@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ef.Thm_GlobalTheory_T_finite_restriction_vanishing
 -- name    : GlobalTheory.T.finite_restriction_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:34:55.745372+00:00
 -- url     : https://prove2.me/theorems/49ef8318-6b8e-5188-978e-02b284b14aef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_23.Thm_PositivityTheory_Rg_BcB_CG_PAut_growth_of_bound
 -- name    : PositivityTheory.Rg.BcB.CG.PAut.growth_of_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:48:12.561796+00:00
 -- url     : https://prove2.me/theorems/0423ec23-dcd7-5ca5-b947-dc41cfe2ab2c

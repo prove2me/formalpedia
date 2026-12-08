@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_47.Thm_GlobalTheory_FinPl_LastDiag_last_diag_int
 -- name    : GlobalTheory.FinPl.LastDiag.last_diag_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:46:24.36192+00:00
 -- url     : https://prove2.me/theorems/1e472818-8653-5acc-b3dd-d66c4c9bf830

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_fb.Thm_GlobalTheory_LocMod_Exist_char_sympl
 -- name    : GlobalTheory.LocMod.Exist.char_sympl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:05:17.954851+00:00
 -- url     : https://prove2.me/theorems/c2fb4039-8681-5c83-a582-7bae301a0587

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_c6.Thm_GlobalTheory_T_fourierInversion_thetaMatrixCoeff_rationalTranslates
 -- name    : GlobalTheory.T.fourierInversion_thetaMatrixCoeff_rationalTranslates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:43:33.500481+00:00
 -- url     : https://prove2.me/theorems/23c6b0f5-e139-530e-86e2-b31136ce72cd

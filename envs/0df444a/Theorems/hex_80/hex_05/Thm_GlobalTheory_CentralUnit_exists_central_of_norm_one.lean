@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_05.Thm_GlobalTheory_CentralUnit_exists_central_of_norm_one
 -- name    : GlobalTheory.CentralUnit.exists_central_of_norm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:07:32.327716+00:00
 -- url     : https://prove2.me/theorems/80056338-2858-513c-be15-7bd23d6a6f8a

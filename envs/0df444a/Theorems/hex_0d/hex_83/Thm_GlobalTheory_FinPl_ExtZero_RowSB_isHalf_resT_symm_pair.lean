@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_83.Thm_GlobalTheory_FinPl_ExtZero_RowSB_isHalf_resT_symm_pair
 -- name    : GlobalTheory.FinPl.ExtZero.RowSB.isHalf_resT_symm_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:33:08.495696+00:00
 -- url     : https://prove2.me/theorems/0d83e3a8-f44a-5440-a24c-3613740a281b

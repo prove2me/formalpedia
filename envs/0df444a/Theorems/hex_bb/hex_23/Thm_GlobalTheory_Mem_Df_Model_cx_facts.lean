@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_23.Thm_GlobalTheory_Mem_Df_Model_cx_facts
 -- name    : GlobalTheory.Mem.Df.Model.cx_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:19:21.667975+00:00
 -- url     : https://prove2.me/theorems/bb236144-b195-59ac-9827-a9d50a18a5a0

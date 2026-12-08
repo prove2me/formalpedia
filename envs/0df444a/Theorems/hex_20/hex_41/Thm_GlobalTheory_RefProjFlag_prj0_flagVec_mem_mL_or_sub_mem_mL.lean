@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_41.Thm_GlobalTheory_RefProjFlag_prj0_flagVec_mem_mL_or_sub_mem_mL
 -- name    : GlobalTheory.RefProjFlag.prj0_flagVec_mem_mL_or_sub_mem_mL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:00:04.657734+00:00
 -- url     : https://prove2.me/theorems/204135f7-9b45-5020-b0cd-172cc7c9de20

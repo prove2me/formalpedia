@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_bb.Thm_GlobalTheory_Unf_StepFour_integrand_eq
 -- name    : GlobalTheory.Unf.StepFour.integrand_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:04:56.236623+00:00
 -- url     : https://prove2.me/theorems/5dbb4d25-f0a8-5691-a762-8716e80eae70

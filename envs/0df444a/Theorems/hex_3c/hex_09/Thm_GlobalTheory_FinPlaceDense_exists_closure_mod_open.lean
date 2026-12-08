@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_09.Thm_GlobalTheory_FinPlaceDense_exists_closure_mod_open
 -- name    : GlobalTheory.FinPlaceDense.exists_closure_mod_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:25:46.78855+00:00
 -- url     : https://prove2.me/theorems/3c09405c-ef21-5acf-9517-28bb4f5c2735

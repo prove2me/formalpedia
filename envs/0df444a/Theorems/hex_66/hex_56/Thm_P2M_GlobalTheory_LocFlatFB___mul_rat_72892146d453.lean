@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_56.Thm_P2M_GlobalTheory_LocFlatFB___mul_rat_72892146d453
 -- name    : P2M_GlobalTheory_LocFlatFB___mul_rat_72892146d453
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:05:56.056488+00:00
 -- url     : https://prove2.me/theorems/6656902a-6264-58e9-9ddd-401852027e26

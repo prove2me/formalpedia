@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_17.Thm_GlobalTheory_CompanionTheory_Ar_Fl_exists_cmPoint_locBasis_frames
 -- name    : GlobalTheory.CompanionTheory.Ar.Fl.exists_cmPoint_locBasis_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T18:34:41.751592+00:00
 -- url     : https://prove2.me/theorems/211712f1-1b7d-5502-baa7-f8a639f23d39

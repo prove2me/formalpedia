@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_0b.Thm_GlobalTheory_LocOm_actO_up_loc
 -- name    : GlobalTheory.LocOm.actO_up_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:30:06.787149+00:00
 -- url     : https://prove2.me/theorems/770b49c2-b69e-53f0-83d2-17a9465093ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c9.Thm_GlobalTheory_GLHaar_mE
 -- name    : GlobalTheory.GLHaar.mE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:44:56.349735+00:00
 -- url     : https://prove2.me/theorems/4fc98be1-bf70-5ca1-abaf-265a5c91e5f9

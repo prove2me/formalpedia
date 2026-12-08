@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_6a.Thm_Formalism_L2_Col_GFamS_Ev_mem_Y
 -- name    : Formalism.L2.Col.GFamS.Ev.mem_Y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:23:23.652562+00:00
 -- url     : https://prove2.me/theorems/9e6a7213-9542-505c-b208-763029d0fbfa

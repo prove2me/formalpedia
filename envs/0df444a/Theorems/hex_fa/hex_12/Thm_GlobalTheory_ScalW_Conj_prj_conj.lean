@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_12.Thm_GlobalTheory_ScalW_Conj_prj_conj
 -- name    : GlobalTheory.ScalW.Conj.prj_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:07:08.818082+00:00
 -- url     : https://prove2.me/theorems/fa125e32-ce50-5134-9317-667205023ec7

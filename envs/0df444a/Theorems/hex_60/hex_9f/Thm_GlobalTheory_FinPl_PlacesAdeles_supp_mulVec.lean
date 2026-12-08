@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_9f.Thm_GlobalTheory_FinPl_PlacesAdeles_supp_mulVec
 -- name    : GlobalTheory.FinPl.PlacesAdeles.supp_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:45:16.22711+00:00
 -- url     : https://prove2.me/theorems/609fa9ae-68f2-5b20-8b49-d9b24207a84c

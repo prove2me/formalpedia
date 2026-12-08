@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_88.Thm_GlobalTheory_T_heisenbergTranslate_theta_continuous_differentiable_sobolev
 -- name    : GlobalTheory.T.heisenbergTranslate_theta_continuous_differentiable_sobolev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:23:52.883721+00:00
 -- url     : https://prove2.me/theorems/56885e68-c848-51ec-b5fd-45b69cfddc6e

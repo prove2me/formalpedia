@@ -1,0 +1,68 @@
+-- Prove2me | Theorems.hex_d7.hex_dc.Thm_TCS500_Atlas_TCS6615
+-- name    : TCS500.Atlas.TCS6615
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:44:41.993541+00:00
+-- url     : https://prove2.me/theorems/d7dcb540-b609-532a-b7d4-ce17048032dd
+-- title:
+--   Polynomial-time finite-group isomorphism in the Cayley-table model (TCS-6615)
+-- statement:
+--   Is isomorphism of finite groups given by their complete multiplication tables decidable in deterministic polynomial time?
+--
+--   Precisely, do there exist one uniform deterministic machine $A$ and integers $C,c\ge1$ such that, on every binary input of length $N$, $A$ halts within $C(N+1)^c$ steps and outputs YES exactly when the input encodes two finite groups $G,H$ and there is a bijection $\varphi:G\to H$ satisfying
+--
+--
+--   $$
+--
+--   \forall x,y\in G,\qquad
+--   \varphi(x\cdot_G y)=\varphi(x)\cdot_H\varphi(y)?
+--
+--   $$
+--
+--
+--   The constants and program are independent of the orders and structure of both groups.
+--
+--   A table of order $n\ge1$ is a function $T:[n]\times[n]\to[n]$, given by listing every one of its $n^2$ entries. It defines a group precisely when the following three conditions hold:
+--
+--
+--   $$
+--
+--   \begin{aligned}
+--   &\forall x,y,z\in[n],\quad T(T(x,y),z)=T(x,T(y,z));\\
+--   &\exists e\in[n]\ \forall x\in[n],\quad T(e,x)=x=T(x,e);\\
+--   &\forall x\in[n]\ \exists y\in[n],\quad T(x,y)=e=T(y,x).
+--   \end{aligned}
+--
+--   $$
+--
+--
+--   The identity $e$ in the inverse condition is the same identity supplied by the second condition. All entries already belong to $[n]$, so closure is part of the table definition. Commutativity is not required. A group of order one is allowed; an empty group is not.
+--
+--   The input contains tables $T_G$ and $T_H$ of orders $n$ and $m$, respectively. If $n\ne m$, they cannot be isomorphic. When $n=m$, an isomorphism uses one bijection on elements in all three positions of the multiplication equation. Independent permutations of table rows, columns and entries are not the definition of the predicate. The labels $1,\ldots,n$ have no mathematical significance, and the identity need not have label one.
+--
+--   Encode a table by $1^n0$, followed by its $n^2$ entries in row-major order, each in exactly $\ell_n=\lceil\log_2(n+1)\rceil$ bits, using ordinary most-significant-bit-first binary. Each entry must be in $\{1,\ldots,n\}$. Concatenate exactly two such encodings, with no trailing bits. The input bit length is
+--
+--
+--   $$
+--
+--   N=n+m+2+n^2\ell_n+m^2\ell_m.
+--
+--   $$
+--
+--
+--   Malformed encodings, entries outside the indicated range and tables failing any group axiom are NO instances. Group axioms can be checked in polynomial time, so this total-language convention does not add a new algorithmic obstacle to the promised-group version.
+--
+--   The output is only the decision bit. An explicit isomorphism, a canonical table and generators of an automorphism group are not required. There is no restriction to abelian, solvable, nilpotent or prime-power-order groups, and no distinguished subgroups, generators or decompositions are supplied.
+--
+--   The machine is a deterministic multitape Turing machine with a fixed finite program, a fixed finite number of tapes and fixed finite tape alphabets. Its input tape is read-only; work tapes begin blank. Each transition accesses only the cells under the heads and moves each head by at most one cell. Parsing, checking the group axioms, accessing table entries, computing auxiliary data and returning the answer all count. There is no randomness, advice, oracle or free preprocessing.
+--
+--   Polynomial time is measured in the full explicit bit length $N$. For equal-order groups this is polynomially equivalent to polynomial time in $n$, since the table already has $n^2$ entries. It is not polynomial time in $\log n$, the length needed merely to name the group order. An input consisting only of generators, a presentation, matrices, permutations or oracle access to multiplication would define a different representation model.
+--
+--   Supply a complete Lean-checked construction of $A,C,c$, proving exact correctness and the polynomial worst-case bound on all encoded pairs and invalid strings; or supply a complete Lean-checked proof that no such deterministic polynomial-time decider exists. A lower bound for bounded-depth circuits or a restricted algorithmic method is not a lower bound for this entire machine class. An algorithm for only a proper family of groups, an average-case guarantee, a quasipolynomial bound or an unverified claimed general algorithm does not settle the target.
+-- source:
+--   TCS-6615, Polynomial-time finite-group isomorphism in the Cayley-table model, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6615. V. Arvind; Samir Datta; Asif Khan; Shivdutt Sharma; Yadu Vasudev; Shankar Ram Vasudevan The Parallel Dynamic Complexity of the Abelian Cayley Group Membership Problem, FSTTCS 2024, Article 4, published 5 December 2024; §1, p. 4:2, Parallel Complexity of CGM and Group Isomorphism https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FSTTCS.2024.4. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/Arithmetic.lean (TCS500.Full.D.groupIso).
+
+import Definitions.hex_72.hex_be.Def_TCS500_D_Foundations
+
+theorem TCS500.Atlas.TCS6615 :
+    TCS500.Full.D.groupIso := by sorry

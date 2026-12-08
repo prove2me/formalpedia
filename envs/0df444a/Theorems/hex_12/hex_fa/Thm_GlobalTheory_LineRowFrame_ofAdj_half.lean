@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_fa.Thm_GlobalTheory_LineRowFrame_ofAdj_half
 -- name    : GlobalTheory.LineRowFrame.ofAdj_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:45:32.769486+00:00
 -- url     : https://prove2.me/theorems/12fa719c-4fb8-5ef4-95ba-8c210e07079e

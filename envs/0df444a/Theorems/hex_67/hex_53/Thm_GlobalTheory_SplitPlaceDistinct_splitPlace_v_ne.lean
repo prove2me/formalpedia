@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_53.Thm_GlobalTheory_SplitPlaceDistinct_splitPlace_v_ne
 -- name    : GlobalTheory.SplitPlaceDistinct.splitPlace_v_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:59:13.550129+00:00
 -- url     : https://prove2.me/theorems/6753925e-d002-575a-ad60-0a12b51a423c

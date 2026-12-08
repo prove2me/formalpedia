@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_53.Thm_GlobalTheory_AscFin_AnnPieces_mul_jY_mem_annY
 -- name    : GlobalTheory.AscFin.AnnPieces.mul_jY_mem_annY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:58:49.871488+00:00
 -- url     : https://prove2.me/theorems/bd533e01-422e-5b2b-a2a4-783e3904b54f

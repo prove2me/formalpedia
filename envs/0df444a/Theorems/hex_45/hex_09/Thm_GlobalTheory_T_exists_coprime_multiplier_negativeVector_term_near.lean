@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_09.Thm_GlobalTheory_T_exists_coprime_multiplier_negativeVector_term_near
 -- name    : GlobalTheory.T.exists_coprime_multiplier_negativeVector_term_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:42:52.01749+00:00
 -- url     : https://prove2.me/theorems/4509c6d0-f0ce-5b6f-889d-cdf38d492295

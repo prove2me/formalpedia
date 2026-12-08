@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_07.Thm_GlobalTheory_T_lintegral_pi_fibre_measurePreserving
 -- name    : GlobalTheory.T.lintegral_pi_fibre_measurePreserving
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:34:14.894911+00:00
 -- url     : https://prove2.me/theorems/3407a9d1-71d0-5ae1-a7d7-afbf0f49b365

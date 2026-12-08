@@ -9735,7 +9735,7 @@
 {"parent": "Noncritical", "child": "PHigherOrder_PHarmRestrict", "via": ["solution", "statement"]}
 {"parent": "Noncritical", "child": "PHigherOrder_PHarmWeakGradClassical", "via": ["solution", "statement"]}
 {"parent": "Noncritical", "child": "PHigherOrder_SmoothAwayFromCriticalInput", "via": ["solution", "statement"]}
-{"parent": "NondetConn.S_upper_bound", "child": "NondetConn_S", "via": ["statement"]}
+{"parent": "NondetConn.S_upper_bound", "child": "NondetConn_S", "via": ["solution", "statement"]}
 {"parent": "NondetConn.Supplement.theorem_5_1", "child": "NondetConn_Supplement_solves", "via": ["statement"]}
 {"parent": "NondetConn.Supplement.theorem_5_1", "child": "NondetConn_Supplement_startsWith", "via": ["statement"]}
 {"parent": "NondetConn.Supplement.theorem_5_1", "child": "NondetConn_bConn", "via": ["statement"]}
@@ -9761,24 +9761,24 @@
 {"parent": "NondetConn.Supplement.theorem_C_1", "child": "NondetConn_Supplement_solves", "via": ["statement"]}
 {"parent": "NondetConn.Supplement.theorem_C_1", "child": "NondetConn_Supplement_startsWith", "via": ["statement"]}
 {"parent": "NondetConn.card_bConn_ones", "child": "NondetConn_bConn", "via": ["solution", "statement"]}
-{"parent": "NondetConn.cover_lower_bound", "child": "ExtensionComplexity_TSP_SlackMatrix", "via": ["statement"]}
-{"parent": "NondetConn.cover_lower_bound", "child": "NondetConn_S", "via": ["statement"]}
-{"parent": "NondetConn.cover_lower_bound", "child": "NondetConn_bConn", "via": ["statement"]}
+{"parent": "NondetConn.cover_lower_bound", "child": "ExtensionComplexity_TSP_SlackMatrix", "via": ["solution", "statement"]}
+{"parent": "NondetConn.cover_lower_bound", "child": "NondetConn_S", "via": ["solution", "statement"]}
+{"parent": "NondetConn.cover_lower_bound", "child": "NondetConn_bConn", "via": ["solution", "statement"]}
 {"parent": "NondetConn.lemma_4_3", "child": "NondetConn_S", "via": ["statement"]}
-{"parent": "NondetConn.lemma_4_4", "child": "NondetConn_bConn", "via": ["statement"]}
-{"parent": "NondetConn.lemma_4_4", "child": "NondetConn_restrictAt", "via": ["statement"]}
-{"parent": "NondetConn.lemma_4_4", "child": "NondetConn_shortcut", "via": ["statement"]}
-{"parent": "NondetConn.lemma_4_5", "child": "NondetConn_W", "via": ["statement"]}
-{"parent": "NondetConn.lemma_4_5", "child": "NondetConn_bConn", "via": ["statement"]}
-{"parent": "NondetConn.lemma_4_5", "child": "NondetConn_shortcut", "via": ["statement"]}
+{"parent": "NondetConn.lemma_4_4", "child": "NondetConn_bConn", "via": ["solution", "statement"]}
+{"parent": "NondetConn.lemma_4_4", "child": "NondetConn_restrictAt", "via": ["solution", "statement"]}
+{"parent": "NondetConn.lemma_4_4", "child": "NondetConn_shortcut", "via": ["solution", "statement"]}
+{"parent": "NondetConn.lemma_4_5", "child": "NondetConn_W", "via": ["solution", "statement"]}
+{"parent": "NondetConn.lemma_4_5", "child": "NondetConn_bConn", "via": ["solution", "statement"]}
+{"parent": "NondetConn.lemma_4_5", "child": "NondetConn_shortcut", "via": ["solution", "statement"]}
 {"parent": "NondetConn.lemma_4_6", "child": "NondetConn_W", "via": ["statement"]}
 {"parent": "NondetConn.lemma_4_6", "child": "NondetConn_bConn", "via": ["statement"]}
-{"parent": "NondetConn.ndcc_upper_bound", "child": "NondetConn_bConn", "via": ["statement"]}
-{"parent": "NondetConn.ndcc_upper_bound", "child": "NondetConn_ndcc", "via": ["statement"]}
-{"parent": "NondetConn.rectangle_restrict_le", "child": "NondetConn_Auv", "via": ["statement"]}
-{"parent": "NondetConn.rectangle_restrict_le", "child": "NondetConn_Buv", "via": ["statement"]}
-{"parent": "NondetConn.rectangle_restrict_le", "child": "NondetConn_S", "via": ["statement"]}
-{"parent": "NondetConn.rectangle_restrict_le", "child": "NondetConn_bConn", "via": ["statement"]}
+{"parent": "NondetConn.ndcc_upper_bound", "child": "NondetConn_bConn", "via": ["solution", "statement"]}
+{"parent": "NondetConn.ndcc_upper_bound", "child": "NondetConn_ndcc", "via": ["solution", "statement"]}
+{"parent": "NondetConn.rectangle_restrict_le", "child": "NondetConn_Auv", "via": ["solution", "statement"]}
+{"parent": "NondetConn.rectangle_restrict_le", "child": "NondetConn_Buv", "via": ["solution", "statement"]}
+{"parent": "NondetConn.rectangle_restrict_le", "child": "NondetConn_S", "via": ["solution", "statement"]}
+{"parent": "NondetConn.rectangle_restrict_le", "child": "NondetConn_bConn", "via": ["solution", "statement"]}
 {"parent": "NondetConn.theorem_4_1", "child": "NondetConn_bConn", "via": ["statement"]}
 {"parent": "NondetConn.theorem_4_1", "child": "NondetConn_ndcc", "via": ["statement"]}
 {"parent": "NondetConn_Buv", "child": "NondetConn_shortcut", "via": ["statement"]}

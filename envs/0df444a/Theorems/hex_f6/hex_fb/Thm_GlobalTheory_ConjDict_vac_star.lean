@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_fb.Thm_GlobalTheory_ConjDict_vac_star
 -- name    : GlobalTheory.ConjDict.vac_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:56:31.615359+00:00
 -- url     : https://prove2.me/theorems/f6fb8c5c-18ee-5aa1-aa48-6e1871acb1dd

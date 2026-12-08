@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_44.Thm_GlobalTheory_T_levelZeroPairing_eq_integral_inner_topVectors
 -- name    : GlobalTheory.T.levelZeroPairing_eq_integral_inner_topVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T12:58:57.898611+00:00
 -- url     : https://prove2.me/theorems/3044f6a3-eca6-506e-b48e-59b4a26dc99b

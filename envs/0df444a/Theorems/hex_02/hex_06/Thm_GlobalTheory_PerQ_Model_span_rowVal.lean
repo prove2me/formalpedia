@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_06.Thm_GlobalTheory_PerQ_Model_span_rowVal
 -- name    : GlobalTheory.PerQ.Model.span_rowVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T19:06:31.271487+00:00
 -- url     : https://prove2.me/theorems/020677da-b6fd-51d3-8fda-c9fbeb270c75

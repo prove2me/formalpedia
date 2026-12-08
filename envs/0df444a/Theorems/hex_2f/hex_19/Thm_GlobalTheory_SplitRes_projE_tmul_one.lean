@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_19.Thm_GlobalTheory_SplitRes_projE_tmul_one
 -- name    : GlobalTheory.SplitRes.projE_tmul_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:09:13.695485+00:00
 -- url     : https://prove2.me/theorems/2f192191-6dcd-5642-bf6f-dbcd0ef70cc9

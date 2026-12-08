@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_6f.Thm_GlobalTheory_Core_SBesLevi_bridge_fix
 -- name    : GlobalTheory.Core.SBesLevi.bridge_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:44:49.963553+00:00
 -- url     : https://prove2.me/theorems/436f7274-09cd-5cd1-8a46-aa57a1a0e8e5

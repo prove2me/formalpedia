@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_5a.Thm_GlobalTheory_ThK_CuspTransfer_Smooth_map_eq_one
 -- name    : GlobalTheory.ThK.CuspTransfer.Smooth.map_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:31:53.511946+00:00
 -- url     : https://prove2.me/theorems/4c5ac972-2c6e-5420-acd8-68b38c48447a

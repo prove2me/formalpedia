@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_69.Thm_GlobalTheory_LocMod_DblInhab_hasConductor
 -- name    : GlobalTheory.LocMod.DblInhab.hasConductor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:08:25.772743+00:00
 -- url     : https://prove2.me/theorems/a669893a-941c-55dd-98bc-aa741abf97ea

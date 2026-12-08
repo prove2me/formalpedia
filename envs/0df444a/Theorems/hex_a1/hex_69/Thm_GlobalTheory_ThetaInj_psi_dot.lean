@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_69.Thm_GlobalTheory_ThetaInj_psi_dot
 -- name    : GlobalTheory.ThetaInj.psi_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:07:49.321325+00:00
 -- url     : https://prove2.me/theorems/a169f9b3-5c14-5f97-8c20-054c0d984761

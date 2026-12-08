@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_d6.Thm_GlobalTheory_FinPl_SplitPt_exists_lift_isRed
 -- name    : GlobalTheory.FinPl.SplitPt.exists_lift_isRed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:28:14.935488+00:00
 -- url     : https://prove2.me/theorems/61d6561e-2a23-5e67-afef-587d5813d506

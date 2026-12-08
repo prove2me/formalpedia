@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_79.Thm_GlobalTheory_Core_TieSign_core
 -- name    : GlobalTheory.Core.TieSign.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:27:53.951568+00:00
 -- url     : https://prove2.me/theorems/0879e194-5c4f-5552-9f5c-1360d4920315

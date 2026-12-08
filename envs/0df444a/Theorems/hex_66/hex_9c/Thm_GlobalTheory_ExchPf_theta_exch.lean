@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_9c.Thm_GlobalTheory_ExchPf_theta_exch
 -- name    : GlobalTheory.ExchPf.theta_exch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:18:31.646553+00:00
 -- url     : https://prove2.me/theorems/669c321c-7cea-57c4-9f70-b003c87fdbb4

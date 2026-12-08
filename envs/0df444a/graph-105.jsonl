@@ -1226,7 +1226,7 @@
 {"parent": "Formalism.L2.GlobalTheoryTheory.linkIn_of", "child": "Formalism_LocalToGlobal_GlobalTheory_LinkTiesOm", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.linkIn_of", "child": "Formalism_LocalToGlobal_UnitaryNorms_MemFIffReal", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.linkIn_of", "child": "Formalism_LocalToGlobal_GlobalTheory_BaseLatticeConventionOfHermitian", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.linkIn_of", "child": "Formalism.LFunctionChainParameters.PrimeWindowSizeBounds.Facts.x1", "via": ["statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.linkIn_of", "child": "Formalism.LFunctionChainParameters.PrimeWindowSizeBounds.Facts.x1", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.linkIn_of", "child": "Formalism_LocalToGlobal_HermitianForms_FormsTied", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.linkIn_of", "child": "Formalism_LocalToGlobal_GlobalTheory_PlacesP", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.linkIn_of", "child": "Formalism_LocalToGlobal_GlobalTheory_PowFourLtCeilThresholdPrime", "via": ["solution", "statement"]}
@@ -14765,7 +14765,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsThetaVectorFamilyOfCurveDatum", "child": "Formalism_LocalToGlobal_KernelLattices_LateralTheory", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsThetaVectorFamilyOfCurveDatum", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsMovesOfSelfDual", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsThetaVectorFamilyOfCurveDatum", "child": "Formalism_SharpRestriction_GlobalSchurBounds_StandardLatticesGL3", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.moduli_of_deeper_level", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
+{"parent": "GlobalTheory.ZM.moduli_of_deeper_level", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.moduli_of_deeper_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_NonemptyLevelQuotStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.moduli_of_deeper_level", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.moduli_of_deeper_level", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsGaloisCover", "via": ["solution", "statement"]}
@@ -14775,7 +14775,7 @@
 {"parent": "GlobalTheory.ZM.moduli_of_deeper_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_LevelQuotientUnramifiedDualNumberPointsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.moduli_of_deeper_level", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_NonemptyCmModuliOfDeeperLevel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.moduli_of_deeper_level", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZM.moduli_of_deeper_level", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
+{"parent": "GlobalTheory.ZM.moduli_of_deeper_level", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GoodParDualPar", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ParCanon", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GoodParDualPar", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DsExistsOfDiscreteSeriesExists_0140fb83f6ff0c4c", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GoodParDualPar", "child": "Formalism_LocalRingCardinality_DataKap", "via": ["statement"]}
@@ -25902,7 +25902,7 @@
 {"parent": "GlobalTheory.BaseModelEx.exists_baseModel", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CoprimeLevelStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BaseModelEx.exists_baseModel", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ModuliLevelQuotientByFiniteGroupStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BaseModelEx.exists_baseModel", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_Splits", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.BaseModelEx.exists_baseModel", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
+{"parent": "GlobalTheory.BaseModelEx.exists_baseModel", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BaseModelEx.exists_baseModel", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_LevelChangeExtendsBaseModelStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BaseModelEx.exists_baseModel", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsBaseModelSemiAbelian", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BaseModelEx.exists_baseModel", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IterateEqIdOfTrivialOnFixedFibreStatement", "via": ["solution", "statement"]}

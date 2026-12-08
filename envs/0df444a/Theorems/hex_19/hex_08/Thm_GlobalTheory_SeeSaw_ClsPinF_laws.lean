@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_08.Thm_GlobalTheory_SeeSaw_ClsPinF_laws
 -- name    : GlobalTheory.SeeSaw.ClsPinF.laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:25:54.168826+00:00
 -- url     : https://prove2.me/theorems/1908f2ad-b7e9-5481-91cf-9e1986cbeaf5

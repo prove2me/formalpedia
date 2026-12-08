@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_2f.Thm_Formalism_L2_Col_GFamS_Ev_emb_valAt
 -- name    : Formalism.L2.Col.GFamS.Ev.emb_valAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:25:11.920863+00:00
 -- url     : https://prove2.me/theorems/202f2d49-7817-59a4-a669-d5e6b3c4847d

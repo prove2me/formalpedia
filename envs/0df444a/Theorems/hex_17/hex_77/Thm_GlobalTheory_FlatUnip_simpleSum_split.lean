@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_77.Thm_GlobalTheory_FlatUnip_simpleSum_split
 -- name    : GlobalTheory.FlatUnip.simpleSum_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:31:14.956882+00:00
 -- url     : https://prove2.me/theorems/177727bf-1778-5fab-8f9c-e19d59e6cfe4

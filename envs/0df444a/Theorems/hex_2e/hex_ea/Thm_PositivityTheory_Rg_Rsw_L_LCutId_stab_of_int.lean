@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ea.Thm_PositivityTheory_Rg_Rsw_L_LCutId_stab_of_int
 -- name    : PositivityTheory.Rg.Rsw.L.LCutId.stab_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:41:35.888149+00:00
 -- url     : https://prove2.me/theorems/2eeae4df-acdc-58ef-a994-73d6367f391c

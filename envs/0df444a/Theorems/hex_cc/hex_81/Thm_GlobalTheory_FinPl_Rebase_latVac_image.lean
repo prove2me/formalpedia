@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_81.Thm_GlobalTheory_FinPl_Rebase_latVac_image
 -- name    : GlobalTheory.FinPl.Rebase.latVac_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:56:45.541588+00:00
 -- url     : https://prove2.me/theorems/cc81b153-ee27-529c-ad6d-9c618a5bc053

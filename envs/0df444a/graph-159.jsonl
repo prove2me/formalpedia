@@ -9644,7 +9644,7 @@
 {"parent": "P2M_ChowFormHeightComparison__CF_V_ptIdeal_eq_coneIdeal_64b17d4374eb", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ProjPointIdealMemProjComponentsOfIsProjPureDim", "via": ["solution", "statement"]}
 {"parent": "P2M_ChowFormHeightComparison__CF_V_ptIdeal_eq_coneIdeal_64b17d4374eb", "child": "Development_WeilBound_CoreStatements_MinimalPrimeDimensions_FinrankEqOfDimZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.integralFormsHermLattice_good_and_complexBasis", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IntegralFormsHermLatticeGoodAndComplexBasisStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.integralFormsHermLattice_good_and_complexBasis", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
+{"parent": "GlobalTheory.T.integralFormsHermLattice_good_and_complexBasis", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.integralFormsHermLattice_good_and_complexBasis", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IntegralFormsHermLatticeGoodAndComplexBasis", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.integralFormsHermLattice_good_and_complexBasis", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_SameForm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.fock_vector_finite_under_compact_commuting_cartan", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FockVectorFiniteUnderCompactCommutingCartanStatement", "via": ["solution", "statement"]}

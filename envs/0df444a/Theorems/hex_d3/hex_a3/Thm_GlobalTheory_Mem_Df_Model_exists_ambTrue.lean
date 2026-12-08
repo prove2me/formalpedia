@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a3.Thm_GlobalTheory_Mem_Df_Model_exists_ambTrue
 -- name    : GlobalTheory.Mem.Df.Model.exists_ambTrue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:17:24.416577+00:00
 -- url     : https://prove2.me/theorems/d3a30fe6-a0b3-55eb-b47b-6e2a0742c927

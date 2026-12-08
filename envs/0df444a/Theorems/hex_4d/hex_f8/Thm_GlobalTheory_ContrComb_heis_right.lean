@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_f8.Thm_GlobalTheory_ContrComb_heis_right
 -- name    : GlobalTheory.ContrComb.heis_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:02:51.666132+00:00
 -- url     : https://prove2.me/theorems/4df8aeb3-d406-5ca8-a017-e78bb3025bda

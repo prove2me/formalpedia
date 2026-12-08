@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_34.Thm_PositivityTheory_SiegelWeilFormula_KWhit_measDict
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.measDict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:55:24.269173+00:00
 -- url     : https://prove2.me/theorems/e334c7a9-65f7-54da-800f-7fc2d4067397

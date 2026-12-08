@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_12.Thm_GlobalTheory_T_exists_finPartOne_mul_inv_mem_heckeSplitCongruence
 -- name    : GlobalTheory.T.exists_finPartOne_mul_inv_mem_heckeSplitCongruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:38:44.852766+00:00
 -- url     : https://prove2.me/theorems/4612e63b-5120-5792-a3dd-339edc2897b6

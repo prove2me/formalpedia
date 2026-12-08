@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_08.Thm_GlobalTheory_Unf_RatBlock_blockX_mem_UX
 -- name    : GlobalTheory.Unf.RatBlock.blockX_mem_UX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:07:50.937381+00:00
 -- url     : https://prove2.me/theorems/c40823bb-9a6a-5077-87b2-fa01d0337d2d

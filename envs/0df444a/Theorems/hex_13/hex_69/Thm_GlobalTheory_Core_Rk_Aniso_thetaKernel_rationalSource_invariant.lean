@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_69.Thm_GlobalTheory_Core_Rk_Aniso_thetaKernel_rationalSource_invariant
 -- name    : GlobalTheory.Core.Rk.Aniso.thetaKernel_rationalSource_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:43:47.092835+00:00
 -- url     : https://prove2.me/theorems/13696403-fb25-5ad4-94d8-a6c067fe90b6

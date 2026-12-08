@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_2b.Thm_GlobalTheory_SeeSawFold_foldR_apply
 -- name    : GlobalTheory.SeeSawFold.foldR_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:29:36.245536+00:00
 -- url     : https://prove2.me/theorems/752b402d-6a32-5646-9aa2-314da6e2b82c

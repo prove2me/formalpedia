@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_4d.Thm_GlobalTheory_KerTame_om_superpos
 -- name    : GlobalTheory.KerTame.om_superpos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:32:38.155482+00:00
 -- url     : https://prove2.me/theorems/5b4d9a71-f042-58c0-a5a2-67c6887154ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_98.Thm_GlobalTheory_PinnedPre_actLev_of_levIs
 -- name    : GlobalTheory.PinnedPre.actLev_of_levIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:35:40.055356+00:00
 -- url     : https://prove2.me/theorems/e298af12-fec5-5a44-95ee-7d146505f244

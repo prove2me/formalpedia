@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_44.Thm_GlobalTheory_SeeSaw_TrcProof_contAut_sum
 -- name    : GlobalTheory.SeeSaw.TrcProof.contAut_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:54:32.859621+00:00
 -- url     : https://prove2.me/theorems/ef441a78-939e-5a61-ac88-fa07b8b73546

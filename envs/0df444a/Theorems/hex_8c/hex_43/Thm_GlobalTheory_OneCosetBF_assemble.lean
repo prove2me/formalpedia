@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_43.Thm_GlobalTheory_OneCosetBF_assemble
 -- name    : GlobalTheory.OneCosetBF.assemble
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:58:21.769027+00:00
 -- url     : https://prove2.me/theorems/8c435b10-9de4-56ff-b035-31b1f1365624

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_0a.Thm_GlobalTheory_T_row_fourier_onto_and_span_transformed_last_row
 -- name    : GlobalTheory.T.row_fourier_onto_and_span_transformed_last_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:40:06.464802+00:00
 -- url     : https://prove2.me/theorems/8d0a4420-71a0-5843-a012-ff2930d71748

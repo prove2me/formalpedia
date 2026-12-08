@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_3f.Thm_GlobalTheory_CompanionTheory_ThetaOrbit_pull_mt
 -- name    : GlobalTheory.CompanionTheory.ThetaOrbit.pull_mt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:06:11.22424+00:00
 -- url     : https://prove2.me/theorems/5a3f83c1-6d3e-517e-a12c-93f49cf0041d

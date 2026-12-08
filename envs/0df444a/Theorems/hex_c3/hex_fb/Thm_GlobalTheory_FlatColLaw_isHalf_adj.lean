@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_fb.Thm_GlobalTheory_FlatColLaw_isHalf_adj
 -- name    : GlobalTheory.FlatColLaw.isHalf_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:51:45.012164+00:00
 -- url     : https://prove2.me/theorems/c3fb4b43-63e1-56ff-a9f7-8b93421d744e

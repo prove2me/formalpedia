@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a1.Thm_GlobalTheory_CompanionTheory_ThetaOrbit_countable_submodule
 -- name    : GlobalTheory.CompanionTheory.ThetaOrbit.countable_submodule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:06:28.281237+00:00
 -- url     : https://prove2.me/theorems/43a1362b-3e5f-510e-8a67-14665d66780b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_00.Thm_GlobalTheory_LocFrame_IsHermitianAuxiliaryVectorSystem_trace_sum
 -- name    : GlobalTheory.LocFrame.IsHermitianAuxiliaryVectorSystem.trace_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T20:54:30.106286+00:00
 -- url     : https://prove2.me/theorems/4e00b2f4-822d-584b-b3d3-9566d44e0c96

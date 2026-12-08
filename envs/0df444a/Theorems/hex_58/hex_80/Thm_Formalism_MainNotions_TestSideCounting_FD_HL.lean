@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_80.Thm_Formalism_MainNotions_TestSideCounting_FD_HL
 -- name    : Formalism.MainNotions.TestSideCounting.FD_HL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:20:20.725309+00:00
 -- url     : https://prove2.me/theorems/58808753-d983-52ff-b391-1bf64f0507f8

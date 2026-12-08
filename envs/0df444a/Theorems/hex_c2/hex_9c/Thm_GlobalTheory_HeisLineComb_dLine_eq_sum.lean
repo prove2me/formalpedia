@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_9c.Thm_GlobalTheory_HeisLineComb_dLine_eq_sum
 -- name    : GlobalTheory.HeisLineComb.dLine_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:00:04.665696+00:00
 -- url     : https://prove2.me/theorems/c29cdd32-bd11-5aca-92be-18ba3872a939

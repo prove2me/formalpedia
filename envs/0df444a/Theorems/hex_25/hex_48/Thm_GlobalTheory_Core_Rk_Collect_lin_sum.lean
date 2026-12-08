@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_48.Thm_GlobalTheory_Core_Rk_Collect_lin_sum
 -- name    : GlobalTheory.Core.Rk.Collect.lin_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:26:55.194554+00:00
 -- url     : https://prove2.me/theorems/2548d63a-2361-5495-95d5-792dee3e25af

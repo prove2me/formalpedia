@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_9a.Thm_GlobalTheory_Core_Rk_RegKill_centreAct_zero
 -- name    : GlobalTheory.Core.Rk.RegKill.centreAct_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:42:34.920086+00:00
 -- url     : https://prove2.me/theorems/eb9a93c8-ecf3-512f-bbb3-946e5ede789b

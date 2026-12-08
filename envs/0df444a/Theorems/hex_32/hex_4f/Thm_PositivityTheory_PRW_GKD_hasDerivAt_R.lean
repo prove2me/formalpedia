@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_4f.Thm_PositivityTheory_PRW_GKD_hasDerivAt_R
 -- name    : PositivityTheory.PRW.GKD.hasDerivAt_R
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:22:42.925266+00:00
 -- url     : https://prove2.me/theorems/324f5f87-c405-5db7-815c-85b1660e6760

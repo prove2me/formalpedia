@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_a5.Thm_GlobalTheory_T_unipotentRadical_eq_atRealPlace_mul_trivialAtPlace
 -- name    : GlobalTheory.T.unipotentRadical_eq_atRealPlace_mul_trivialAtPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:13:50.362625+00:00
 -- url     : https://prove2.me/theorems/4aa50715-874d-5784-8db5-d18250e3a339

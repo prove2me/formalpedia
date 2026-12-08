@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_2e.Thm_GlobalTheory_InertTransport_suppF_iff
 -- name    : GlobalTheory.InertTransport.suppF_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:11:46.386017+00:00
 -- url     : https://prove2.me/theorems/7e2e0063-70c1-577a-9c14-180d639a9d26

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_3b.Thm_GlobalTheory_FlagBasis_read_in_frame
 -- name    : GlobalTheory.FlagBasis.read_in_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:06:17.501476+00:00
 -- url     : https://prove2.me/theorems/873bf354-27d8-58f7-8037-1c6457613a85

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_2e.Thm_GlobalTheory_SliceModelT_up_fromRows
 -- name    : GlobalTheory.SliceModelT.up_fromRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:26:01.294639+00:00
 -- url     : https://prove2.me/theorems/922efc0e-9288-5aa2-b945-22cef626ee74

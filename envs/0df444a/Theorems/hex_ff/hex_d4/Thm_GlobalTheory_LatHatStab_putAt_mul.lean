@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_d4.Thm_GlobalTheory_LatHatStab_putAt_mul
 -- name    : GlobalTheory.LatHatStab.putAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:23:08.055802+00:00
 -- url     : https://prove2.me/theorems/ffd4fffb-634b-545f-81dc-2e814e1af5d1

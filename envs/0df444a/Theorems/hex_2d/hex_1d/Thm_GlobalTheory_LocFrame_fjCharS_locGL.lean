@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_1d.Thm_GlobalTheory_LocFrame_fjCharS_locGL
 -- name    : GlobalTheory.LocFrame.fjCharS_locGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T20:54:28.013588+00:00
 -- url     : https://prove2.me/theorems/2d1db296-6604-56a5-91a9-6b3c6db9bd6f

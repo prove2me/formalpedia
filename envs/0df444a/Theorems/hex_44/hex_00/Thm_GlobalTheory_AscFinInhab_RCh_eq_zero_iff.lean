@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_00.Thm_GlobalTheory_AscFinInhab_RCh_eq_zero_iff
 -- name    : GlobalTheory.AscFinInhab.RCh_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:59:05.741166+00:00
 -- url     : https://prove2.me/theorems/44000b7a-3230-59d1-8eae-68741f8a8f0b

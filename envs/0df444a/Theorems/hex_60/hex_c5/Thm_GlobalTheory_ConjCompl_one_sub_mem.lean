@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_c5.Thm_GlobalTheory_ConjCompl_one_sub_mem
 -- name    : GlobalTheory.ConjCompl.one_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:32:07.053716+00:00
 -- url     : https://prove2.me/theorems/60c507bd-faae-5ecc-aa63-d4b881491e92

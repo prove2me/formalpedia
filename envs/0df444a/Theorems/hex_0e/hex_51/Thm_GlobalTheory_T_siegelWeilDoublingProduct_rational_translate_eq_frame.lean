@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_51.Thm_GlobalTheory_T_siegelWeilDoublingProduct_rational_translate_eq_frame
 -- name    : GlobalTheory.T.siegelWeilDoublingProduct_rational_translate_eq_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:42:25.560617+00:00
 -- url     : https://prove2.me/theorems/0e51d26d-3473-5636-a5f2-8e721615096d

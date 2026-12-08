@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_c7.Thm_PositivityTheory_Rg_Sw_Glob_FZNH_nb_continuous
 -- name    : PositivityTheory.Rg.Sw.Glob.FZNH.nb_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:54:00.651193+00:00
 -- url     : https://prove2.me/theorems/44c7c134-ecca-5cdf-9e20-f75d5059fa84

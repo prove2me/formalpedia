@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_e6.Thm_GlobalTheory_Asc_FBL_xLast_rat_leftInv
 -- name    : GlobalTheory.Asc.FBL.xLast_rat_leftInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:21:37.259471+00:00
 -- url     : https://prove2.me/theorems/bfe6f9dd-b4e3-5955-a94f-32ac2c535ef0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_96.Thm_GlobalTheory_CompanionTheory_SplitGram_gramQ_mul
 -- name    : GlobalTheory.CompanionTheory.SplitGram.gramQ_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:43:19.937985+00:00
 -- url     : https://prove2.me/theorems/3796ec71-72a8-5573-b919-33920920a8a4

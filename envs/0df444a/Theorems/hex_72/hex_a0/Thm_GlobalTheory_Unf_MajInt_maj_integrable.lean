@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_a0.Thm_GlobalTheory_Unf_MajInt_maj_integrable
 -- name    : GlobalTheory.Unf.MajInt.maj_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:02:10.228849+00:00
 -- url     : https://prove2.me/theorems/72a0c65c-a28d-5305-8343-e0d0d44c8bdc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_b7.Thm_GlobalTheory_LocMod_Place_exists_isModel_chg
 -- name    : GlobalTheory.LocMod.Place.exists_isModel_chg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:27:46.522424+00:00
 -- url     : https://prove2.me/theorems/0fb70f5e-3055-5cac-943f-4adbc461ef27

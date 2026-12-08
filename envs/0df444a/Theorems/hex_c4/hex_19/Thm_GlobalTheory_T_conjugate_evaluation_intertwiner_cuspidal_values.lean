@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_19.Thm_GlobalTheory_T_conjugate_evaluation_intertwiner_cuspidal_values
 -- name    : GlobalTheory.T.conjugate_evaluation_intertwiner_cuspidal_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:24:44.381214+00:00
 -- url     : https://prove2.me/theorems/c4197da2-0180-5167-a846-f54235194174

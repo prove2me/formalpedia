@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_4e.Thm_GlobalTheory_ScalW_znear_term
 -- name    : GlobalTheory.ScalW.znear_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:04:58.989508+00:00
 -- url     : https://prove2.me/theorems/e54ea7fc-3702-558f-b248-4974faa6462a

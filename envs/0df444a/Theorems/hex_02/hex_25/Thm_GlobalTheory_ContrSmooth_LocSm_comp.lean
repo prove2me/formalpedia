@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_25.Thm_GlobalTheory_ContrSmooth_LocSm_comp
 -- name    : GlobalTheory.ContrSmooth.LocSm.comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:39:13.672676+00:00
 -- url     : https://prove2.me/theorems/02254940-7370-53e3-b265-1948bbf23046

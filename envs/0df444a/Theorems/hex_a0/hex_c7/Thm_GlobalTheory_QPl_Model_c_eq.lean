@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_c7.Thm_GlobalTheory_QPl_Model_c_eq
 -- name    : GlobalTheory.QPl.Model.c_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:41:50.98697+00:00
 -- url     : https://prove2.me/theorems/a0c7d033-c13c-5a16-9398-f5777a90ab35

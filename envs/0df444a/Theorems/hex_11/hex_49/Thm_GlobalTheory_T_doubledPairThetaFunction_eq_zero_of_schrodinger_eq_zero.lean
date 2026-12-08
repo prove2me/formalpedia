@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_49.Thm_GlobalTheory_T_doubledPairThetaFunction_eq_zero_of_schrodinger_eq_zero
 -- name    : GlobalTheory.T.doubledPairThetaFunction_eq_zero_of_schrodinger_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:35:31.280566+00:00
 -- url     : https://prove2.me/theorems/11492343-9ff5-5b9d-8081-addae804d12e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_1d.Thm_GlobalTheory_HoweLocal_DblLocal_exists_dbl_local
 -- name    : GlobalTheory.HoweLocal.DblLocal.exists_dbl_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T22:18:36.343824+00:00
 -- url     : https://prove2.me/theorems/8e1d8374-58d4-5216-afc9-0cc44e9bf843

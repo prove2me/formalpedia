@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_22.Thm_GlobalTheory_UnitAtPl_idem_mul_mem_of_unit
 -- name    : GlobalTheory.UnitAtPl.idem_mul_mem_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:20:40.327511+00:00
 -- url     : https://prove2.me/theorems/ed2234a1-f1c2-5029-9a1a-18116b88941f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_4e.Thm_GlobalTheory_HCAlpha_lapF_eqOn_invSet
 -- name    : GlobalTheory.HCAlpha.lapF_eqOn_invSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:55:23.050556+00:00
 -- url     : https://prove2.me/theorems/334e63a0-4713-560b-8bad-a0630dd66ff9

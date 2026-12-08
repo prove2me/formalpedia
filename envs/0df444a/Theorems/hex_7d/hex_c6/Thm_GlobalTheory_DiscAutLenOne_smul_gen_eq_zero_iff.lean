@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c6.Thm_GlobalTheory_DiscAutLenOne_smul_gen_eq_zero_iff
 -- name    : GlobalTheory.DiscAutLenOne.smul_gen_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:59:02.742014+00:00
 -- url     : https://prove2.me/theorems/7dc61077-ef73-5af0-aa5f-e0cd84825fa7

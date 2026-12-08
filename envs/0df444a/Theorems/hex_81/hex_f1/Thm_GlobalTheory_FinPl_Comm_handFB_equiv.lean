@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_f1.Thm_GlobalTheory_FinPl_Comm_handFB_equiv
 -- name    : GlobalTheory.FinPl.Comm.handFB_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:36:18.574456+00:00
 -- url     : https://prove2.me/theorems/81f17b84-e9da-58e4-b3de-082565a33a9c

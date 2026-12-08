@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_32.Thm_GlobalTheory_T_auxiliaryWittIsotropicCoordinate_eq_pairing
 -- name    : GlobalTheory.T.auxiliaryWittIsotropicCoordinate_eq_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:32:46.382855+00:00
 -- url     : https://prove2.me/theorems/26328050-cb25-583d-8a6b-5d3c7443837c

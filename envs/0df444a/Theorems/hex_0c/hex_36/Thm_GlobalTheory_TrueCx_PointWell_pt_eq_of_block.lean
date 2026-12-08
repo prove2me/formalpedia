@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_36.Thm_GlobalTheory_TrueCx_PointWell_pt_eq_of_block
 -- name    : GlobalTheory.TrueCx.PointWell.pt_eq_of_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:09:03.124687+00:00
 -- url     : https://prove2.me/theorems/0c36e964-35e8-5fde-96c1-d989eb6f6367

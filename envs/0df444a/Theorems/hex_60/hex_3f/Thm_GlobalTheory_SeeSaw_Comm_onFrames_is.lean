@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_3f.Thm_GlobalTheory_SeeSaw_Comm_onFrames_is
 -- name    : GlobalTheory.SeeSaw.Comm.onFrames_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:28:06.832653+00:00
 -- url     : https://prove2.me/theorems/603f4d09-853e-5eff-9b28-380741c34955

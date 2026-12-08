@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_9d.Thm_GlobalTheory_ThK_CuspTransfer_Smooth_contDiff_list_prod
 -- name    : GlobalTheory.ThK.CuspTransfer.Smooth.contDiff_list_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:30:31.458941+00:00
 -- url     : https://prove2.me/theorems/129d95ae-b7b6-5384-bb27-dd1454744c82

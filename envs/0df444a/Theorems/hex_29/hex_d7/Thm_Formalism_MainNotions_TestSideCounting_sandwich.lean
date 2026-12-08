@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d7.Thm_Formalism_MainNotions_TestSideCounting_sandwich
 -- name    : Formalism.MainNotions.TestSideCounting.sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:18:24.256117+00:00
 -- url     : https://prove2.me/theorems/29d74485-a2c9-5728-a4a6-faf202b38769

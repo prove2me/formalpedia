@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_e1.Thm_GlobalTheory_CompanionTheory_HermCoord_tB_nondegenerate
 -- name    : GlobalTheory.CompanionTheory.HermCoord.tB_nondegenerate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:25:58.871268+00:00
 -- url     : https://prove2.me/theorems/57e1a742-4224-50f0-82bc-b6a5fb651b5c

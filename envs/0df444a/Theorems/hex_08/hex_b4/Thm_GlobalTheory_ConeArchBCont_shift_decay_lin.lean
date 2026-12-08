@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_b4.Thm_GlobalTheory_ConeArchBCont_shift_decay_lin
 -- name    : GlobalTheory.ConeArchBCont.shift_decay_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:28:52.152143+00:00
 -- url     : https://prove2.me/theorems/08b400f1-74a4-5d40-bbc8-bd2167821aa3

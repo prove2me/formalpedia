@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_cc.Thm_GlobalTheory_CompanionTheory_WSum_multM_tempered
 -- name    : GlobalTheory.CompanionTheory.WSum.multM_tempered
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:17:29.861849+00:00
 -- url     : https://prove2.me/theorems/85cc37bf-9be0-5d35-bf4c-6f4e9fa0f4d3

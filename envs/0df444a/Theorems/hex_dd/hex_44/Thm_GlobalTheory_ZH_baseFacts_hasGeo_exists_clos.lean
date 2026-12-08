@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_44.Thm_GlobalTheory_ZH_baseFacts_hasGeo_exists_clos
 -- name    : GlobalTheory.ZH.baseFacts_hasGeo_exists_clos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:10:41.205693+00:00
 -- url     : https://prove2.me/theorems/dd441049-3719-5754-94fb-4f918013db2e

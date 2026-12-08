@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_52.Thm_GlobalTheory_T_weilAction_negPair_pureTensor_fock
 -- name    : GlobalTheory.T.weilAction_negPair_pureTensor_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:45:03.031305+00:00
 -- url     : https://prove2.me/theorems/ad52887d-dfc2-5395-9c71-fda8b765fc5d

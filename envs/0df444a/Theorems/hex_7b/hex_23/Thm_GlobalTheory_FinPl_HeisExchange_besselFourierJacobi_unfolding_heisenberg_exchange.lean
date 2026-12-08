@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_23.Thm_GlobalTheory_FinPl_HeisExchange_besselFourierJacobi_unfolding_heisenberg_exchange
 -- name    : GlobalTheory.FinPl.HeisExchange.besselFourierJacobi_unfolding_heisenberg_exchange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:25:06.534317+00:00
 -- url     : https://prove2.me/theorems/7b23e5f0-a6d8-5ad4-a9db-cb5a2206cc6f

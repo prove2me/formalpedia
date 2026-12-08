@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_07.Thm_GlobalTheory_T_iwahori_double_coset_torus_nilpotent
 -- name    : GlobalTheory.T.iwahori_double_coset_torus_nilpotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:01:36.501924+00:00
 -- url     : https://prove2.me/theorems/e5073d63-c36c-5bb5-b6d0-8fd16df1ac7a

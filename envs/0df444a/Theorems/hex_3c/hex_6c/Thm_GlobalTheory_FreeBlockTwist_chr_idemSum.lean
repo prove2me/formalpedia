@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_6c.Thm_GlobalTheory_FreeBlockTwist_chr_idemSum
 -- name    : GlobalTheory.FreeBlockTwist.chr_idemSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:48:10.030201+00:00
 -- url     : https://prove2.me/theorems/3c6cc3d1-043f-5756-9382-f567fdb1e209

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_f7.Thm_GlobalTheory_LocScalar_exists_isLoc_scalar
 -- name    : GlobalTheory.LocScalar.exists_isLoc_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:27:34.29748+00:00
 -- url     : https://prove2.me/theorems/9bf7603d-2c65-52a4-b8f5-d9ac096bfed0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_1c.Thm_PositivityTheory_Rg_BcB_G8_Fin_suppFin_holds
 -- name    : PositivityTheory.Rg.BcB.G8.Fin.suppFin_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:27:21.371439+00:00
 -- url     : https://prove2.me/theorems/7a1cb956-275d-555e-8aff-f1407e58c91c

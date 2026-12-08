@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_4a.Thm_GlobalTheory_T_contDiff_heisenbergSuperposition_thetaFunction_real
 -- name    : GlobalTheory.T.contDiff_heisenbergSuperposition_thetaFunction_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:23:29.096952+00:00
 -- url     : https://prove2.me/theorems/134a5206-d707-5a7f-aabc-0f5b992382fb

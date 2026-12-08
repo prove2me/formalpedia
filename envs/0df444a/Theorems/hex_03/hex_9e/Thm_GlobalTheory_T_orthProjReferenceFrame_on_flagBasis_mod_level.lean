@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_9e.Thm_GlobalTheory_T_orthProjReferenceFrame_on_flagBasis_mod_level
 -- name    : GlobalTheory.T.orthProjReferenceFrame_on_flagBasis_mod_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:38:16.503962+00:00
 -- url     : https://prove2.me/theorems/039e2b65-ca71-5f1a-b7bf-f2f1ebf6e130

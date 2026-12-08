@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_b1.Thm_GlobalTheory_FockTransl_Jet_formAt_eq_omAt
 -- name    : GlobalTheory.FockTransl.Jet.formAt_eq_omAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:23:49.825673+00:00
 -- url     : https://prove2.me/theorems/a6b184a3-a8ad-5cfe-b3ea-b994523eada8

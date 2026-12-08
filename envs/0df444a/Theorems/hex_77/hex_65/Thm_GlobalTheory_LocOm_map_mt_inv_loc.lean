@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_65.Thm_GlobalTheory_LocOm_map_mt_inv_loc
 -- name    : GlobalTheory.LocOm.map_mt_inv_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:28:45.38102+00:00
 -- url     : https://prove2.me/theorems/7765f696-90a8-5bc2-8435-226c26702eb3

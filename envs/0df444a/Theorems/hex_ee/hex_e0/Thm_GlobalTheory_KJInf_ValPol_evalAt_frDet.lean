@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_e0.Thm_GlobalTheory_KJInf_ValPol_evalAt_frDet
 -- name    : GlobalTheory.KJInf.ValPol.evalAt_frDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:27:27.947888+00:00
 -- url     : https://prove2.me/theorems/eee0b432-2dd9-5388-b6ba-f1599cfac2e5

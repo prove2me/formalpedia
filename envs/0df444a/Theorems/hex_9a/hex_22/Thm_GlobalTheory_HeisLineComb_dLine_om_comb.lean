@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_22.Thm_GlobalTheory_HeisLineComb_dLine_om_comb
 -- name    : GlobalTheory.HeisLineComb.dLine_om_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:00:09.877712+00:00
 -- url     : https://prove2.me/theorems/9a229836-25fa-5e01-b5e8-2433ce3d0b84

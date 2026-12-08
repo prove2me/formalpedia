@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_1d.Thm_GlobalTheory_T_config_A_local_part_equal
 -- name    : GlobalTheory.T.config_A_local_part_equal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:09:34.644575+00:00
 -- url     : https://prove2.me/theorems/131d85ad-582e-5351-9a45-052785c445f1

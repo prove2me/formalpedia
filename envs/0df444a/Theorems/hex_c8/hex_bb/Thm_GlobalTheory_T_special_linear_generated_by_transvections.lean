@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_bb.Thm_GlobalTheory_T_special_linear_generated_by_transvections
 -- name    : GlobalTheory.T.special_linear_generated_by_transvections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:00:44.560997+00:00
 -- url     : https://prove2.me/theorems/c8bba6da-38ae-5852-a4b3-bc97d551225f

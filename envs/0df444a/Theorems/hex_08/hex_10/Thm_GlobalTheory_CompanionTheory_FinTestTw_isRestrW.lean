@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_10.Thm_GlobalTheory_CompanionTheory_FinTestTw_isRestrW
 -- name    : GlobalTheory.CompanionTheory.FinTestTw.isRestrW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:43:28.159816+00:00
 -- url     : https://prove2.me/theorems/08104b1b-aed7-5bad-ba3f-a36474bee256

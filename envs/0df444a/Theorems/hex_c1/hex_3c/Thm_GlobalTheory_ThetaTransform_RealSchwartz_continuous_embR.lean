@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_3c.Thm_GlobalTheory_ThetaTransform_RealSchwartz_continuous_embR
 -- name    : GlobalTheory.ThetaTransform.RealSchwartz.continuous_embR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:43:17.796649+00:00
 -- url     : https://prove2.me/theorems/c13c049e-a999-5ca2-b566-af04e10b8fad

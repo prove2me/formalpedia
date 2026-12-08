@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_22.Thm_GlobalTheory_SplitUnr_unrAt_and_val_inv
 -- name    : GlobalTheory.SplitUnr.unrAt_and_val_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:38:22.873691+00:00
 -- url     : https://prove2.me/theorems/e022823c-d8f8-56d8-a5b3-4500960338f5

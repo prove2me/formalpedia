@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_75.Thm_GlobalTheory_T_exists_placeStabilizer_partialProducts_finiteSet
 -- name    : GlobalTheory.T.exists_placeStabilizer_partialProducts_finiteSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:37:37.165343+00:00
 -- url     : https://prove2.me/theorems/847578b3-52a4-5620-a145-94e0a856e7a9

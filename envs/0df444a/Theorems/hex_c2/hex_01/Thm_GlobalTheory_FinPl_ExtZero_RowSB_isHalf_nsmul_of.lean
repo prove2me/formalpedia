@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_01.Thm_GlobalTheory_FinPl_ExtZero_RowSB_isHalf_nsmul_of
 -- name    : GlobalTheory.FinPl.ExtZero.RowSB.isHalf_nsmul_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:33:54.488815+00:00
 -- url     : https://prove2.me/theorems/c20156f8-f9e4-5cf5-bd3e-18e58485e1a1

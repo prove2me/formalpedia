@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_4c.Thm_GlobalTheory_GLHaar_lmul_one
 -- name    : GlobalTheory.GLHaar.lmul_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:46:17.352249+00:00
 -- url     : https://prove2.me/theorems/534c0849-4417-52e1-bd41-066c953f2e03

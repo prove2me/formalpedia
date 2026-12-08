@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_61.Thm_GlobalTheory_TransOrth_integral_eq_zero_of_translates
 -- name    : GlobalTheory.TransOrth.integral_eq_zero_of_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:05:50.634525+00:00
 -- url     : https://prove2.me/theorems/3361abda-c092-5c93-80c6-9a22a996d2f2

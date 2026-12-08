@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b2.Thm_GlobalTheory_LatStabScalar_om_fixed
 -- name    : GlobalTheory.LatStabScalar.om_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:37:41.25349+00:00
 -- url     : https://prove2.me/theorems/8bb2595e-1e14-568f-86ae-790470150103

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_1f.Thm_GlobalTheory_LocMod_StepVec_frMapO_smul
 -- name    : GlobalTheory.LocMod.StepVec.frMapO_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:10:00.71704+00:00
 -- url     : https://prove2.me/theorems/de1f3aeb-adcb-5619-b70d-9c0f07386c2d

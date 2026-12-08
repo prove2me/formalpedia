@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_f1.Thm_GlobalTheory_AdSpan_ReVec_reframe_thPVecOf
 -- name    : GlobalTheory.AdSpan.ReVec.reframe_thPVecOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:11:34.631299+00:00
 -- url     : https://prove2.me/theorems/c0f18613-29d1-53b7-8cd4-91c89e0bc29f

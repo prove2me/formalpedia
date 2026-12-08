@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_29.Thm_GlobalTheory_FunObj_TieLev_firstBlock_topBlockMatrix_reduction_eq
 -- name    : GlobalTheory.FunObj.TieLev.firstBlock_topBlockMatrix_reduction_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:20:48.306075+00:00
 -- url     : https://prove2.me/theorems/b8295488-d49c-5588-ba19-e578ffdaaf55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_9c.Thm_GlobalTheory_ArchEigen_exists_param_eigen
 -- name    : GlobalTheory.ArchEigen.exists_param_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:26:45.387382+00:00
 -- url     : https://prove2.me/theorems/699cfacc-cfbe-5b45-8f13-1e9a2e6587af

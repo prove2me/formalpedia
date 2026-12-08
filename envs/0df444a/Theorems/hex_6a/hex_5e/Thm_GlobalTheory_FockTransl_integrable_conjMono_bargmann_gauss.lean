@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_5e.Thm_GlobalTheory_FockTransl_integrable_conjMono_bargmann_gauss
 -- name    : GlobalTheory.FockTransl.integrable_conjMono_bargmann_gauss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:26:11.898723+00:00
 -- url     : https://prove2.me/theorems/6a5e5915-a894-5acc-b40f-4ac8a467f8d0

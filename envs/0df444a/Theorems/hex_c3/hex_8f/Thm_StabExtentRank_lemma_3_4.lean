@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_8f.Thm_StabExtentRank_lemma_3_4
 -- name    : StabExtentRank.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:43:55.970774+00:00
 -- url     : https://prove2.me/theorems/c38f994d-541b-5d75-9b0e-eec786130d61

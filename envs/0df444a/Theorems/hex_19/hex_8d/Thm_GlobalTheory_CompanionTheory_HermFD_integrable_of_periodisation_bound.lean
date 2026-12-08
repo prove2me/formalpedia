@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_8d.Thm_GlobalTheory_CompanionTheory_HermFD_integrable_of_periodisation_bound
 -- name    : GlobalTheory.CompanionTheory.HermFD.integrable_of_periodisation_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:28:54.199297+00:00
 -- url     : https://prove2.me/theorems/198db43c-132b-5e63-bc0e-293e1f88258a

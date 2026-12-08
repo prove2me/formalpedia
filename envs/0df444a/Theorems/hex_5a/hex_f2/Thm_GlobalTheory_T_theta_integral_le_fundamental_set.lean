@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_f2.Thm_GlobalTheory_T_theta_integral_le_fundamental_set
 -- name    : GlobalTheory.T.theta_integral_le_fundamental_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:43:26.000421+00:00
 -- url     : https://prove2.me/theorems/5af23dd2-2561-507e-a8ba-75b21924f646

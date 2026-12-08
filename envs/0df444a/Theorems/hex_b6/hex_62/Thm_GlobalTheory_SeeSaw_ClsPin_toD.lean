@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_62.Thm_GlobalTheory_SeeSaw_ClsPin_toD
 -- name    : GlobalTheory.SeeSaw.ClsPin.toD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:26:44.493868+00:00
 -- url     : https://prove2.me/theorems/b6621f99-5fc4-57cd-ad7d-8ef74646db6f

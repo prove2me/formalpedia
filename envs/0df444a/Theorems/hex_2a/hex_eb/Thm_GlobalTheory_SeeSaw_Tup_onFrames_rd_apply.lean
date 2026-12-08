@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_eb.Thm_GlobalTheory_SeeSaw_Tup_onFrames_rd_apply
 -- name    : GlobalTheory.SeeSaw.Tup.onFrames_rd_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:28:18.7851+00:00
 -- url     : https://prove2.me/theorems/2aeb943b-67b7-507f-9577-be216d458ae4

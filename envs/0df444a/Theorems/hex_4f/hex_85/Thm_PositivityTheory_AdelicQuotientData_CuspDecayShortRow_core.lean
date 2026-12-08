@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_85.Thm_PositivityTheory_AdelicQuotientData_CuspDecayShortRow_core
 -- name    : PositivityTheory.AdelicQuotientData.CuspDecayShortRow.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:49:53.74771+00:00
 -- url     : https://prove2.me/theorems/4f857458-41d4-5ec2-8121-e3b98696fda1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_40.Thm_GlobalTheory_VacMove_vac_of_moves
 -- name    : GlobalTheory.VacMove.vac_of_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:33:53.665871+00:00
 -- url     : https://prove2.me/theorems/94409b19-7853-5bf5-8bda-8fad842fa281

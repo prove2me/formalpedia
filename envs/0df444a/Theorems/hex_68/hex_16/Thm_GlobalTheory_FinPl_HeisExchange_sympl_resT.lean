@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_16.Thm_GlobalTheory_FinPl_HeisExchange_sympl_resT
 -- name    : GlobalTheory.FinPl.HeisExchange.sympl_resT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:23:41.57879+00:00
 -- url     : https://prove2.me/theorems/6816d0a6-8e33-5b3c-9f35-8dc18660367a

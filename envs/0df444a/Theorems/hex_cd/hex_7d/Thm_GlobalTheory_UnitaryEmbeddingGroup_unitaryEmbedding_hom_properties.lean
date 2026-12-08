@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_7d.Thm_GlobalTheory_UnitaryEmbeddingGroup_unitaryEmbedding_hom_properties
 -- name    : GlobalTheory.UnitaryEmbeddingGroup.unitaryEmbedding_hom_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:17:03.935608+00:00
 -- url     : https://prove2.me/theorems/cd7de278-a1ee-58d1-8025-449377b3ff3b

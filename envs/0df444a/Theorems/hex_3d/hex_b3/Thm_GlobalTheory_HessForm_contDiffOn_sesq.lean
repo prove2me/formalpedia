@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b3.Thm_GlobalTheory_HessForm_contDiffOn_sesq
 -- name    : GlobalTheory.HessForm.contDiffOn_sesq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:04:19.736975+00:00
 -- url     : https://prove2.me/theorems/3db39fc2-4425-55ca-bb01-41e7b8952130

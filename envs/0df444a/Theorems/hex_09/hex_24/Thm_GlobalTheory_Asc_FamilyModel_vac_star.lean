@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_24.Thm_GlobalTheory_Asc_FamilyModel_vac_star
 -- name    : GlobalTheory.Asc.FamilyModel.vac_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:49:48.04796+00:00
 -- url     : https://prove2.me/theorems/092459dc-3596-5ecf-8589-bab2e713b09c

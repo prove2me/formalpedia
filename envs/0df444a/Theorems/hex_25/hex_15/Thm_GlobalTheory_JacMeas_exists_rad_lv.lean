@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_15.Thm_GlobalTheory_JacMeas_exists_rad_lv
 -- name    : GlobalTheory.JacMeas.exists_rad_lv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:13:15.494734+00:00
 -- url     : https://prove2.me/theorems/25155b54-fcc9-574f-8f88-b36d1d772119

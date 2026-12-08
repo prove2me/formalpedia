@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_33.Thm_GlobalTheory_ConjRepBound_contRep_bound
 -- name    : GlobalTheory.ConjRepBound.contRep_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:05:51.741485+00:00
 -- url     : https://prove2.me/theorems/ac33d267-c112-5af9-a659-29a634f5fdcf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_35.Thm_GlobalTheory_SchwartzCoord_exists_schA_comp_coord_eq
 -- name    : GlobalTheory.SchwartzCoord.exists_schA_comp_coord_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:01:46.864875+00:00
 -- url     : https://prove2.me/theorems/3d355fc9-0c69-5a23-9ec2-a5a52dd05a98

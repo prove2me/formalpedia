@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d6.Thm_GlobalTheory_PoinCount_point_den
 -- name    : GlobalTheory.PoinCount.point_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:03:02.479685+00:00
 -- url     : https://prove2.me/theorems/f1d6940e-35ae-557f-b4cd-30a5ccca4b59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b5.Thm_GlobalTheory_InertIwasawaLoc_eq_mul_stab_of_not_split
 -- name    : GlobalTheory.InertIwasawaLoc.eq_mul_stab_of_not_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:21:39.381411+00:00
 -- url     : https://prove2.me/theorems/09b52503-a885-53cb-ae46-b93d51e8fdc1

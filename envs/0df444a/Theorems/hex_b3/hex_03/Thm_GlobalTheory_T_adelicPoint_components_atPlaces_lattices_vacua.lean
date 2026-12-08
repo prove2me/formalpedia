@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_03.Thm_GlobalTheory_T_adelicPoint_components_atPlaces_lattices_vacua
 -- name    : GlobalTheory.T.adelicPoint_components_atPlaces_lattices_vacua
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:11:58.577515+00:00
 -- url     : https://prove2.me/theorems/b3038405-3fcf-54ad-8495-96ee611f65ee

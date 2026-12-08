@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_1b.Thm_GlobalTheory_MiTop_exists_isShift_of_center
 -- name    : GlobalTheory.MiTop.exists_isShift_of_center
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:21:08.743776+00:00
 -- url     : https://prove2.me/theorems/f31b5efa-001a-557c-b65a-03740f64c8c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_11.Thm_GlobalTheory_IsoBoth_isWeilDatumO_omS
 -- name    : GlobalTheory.IsoBoth.isWeilDatumO_omS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:19:14.438712+00:00
 -- url     : https://prove2.me/theorems/ee110c3c-3298-5eda-b252-434ae0219437

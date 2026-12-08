@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_d7.Thm_GlobalTheory_T_exists_degreeOne_prime_frame_reduced_matrices
 -- name    : GlobalTheory.T.exists_degreeOne_prime_frame_reduced_matrices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:25:41.624039+00:00
 -- url     : https://prove2.me/theorems/4ad7ba78-1a21-5986-adc5-3e6e150d517c

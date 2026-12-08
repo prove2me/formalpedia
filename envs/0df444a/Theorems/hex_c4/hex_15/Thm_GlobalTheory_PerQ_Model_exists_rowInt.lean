@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_15.Thm_GlobalTheory_PerQ_Model_exists_rowInt
 -- name    : GlobalTheory.PerQ.Model.exists_rowInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T19:07:00.9525+00:00
 -- url     : https://prove2.me/theorems/c4150724-8fc4-5965-92f2-db64d5474103

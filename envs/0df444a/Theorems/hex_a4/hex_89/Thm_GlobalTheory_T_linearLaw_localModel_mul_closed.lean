@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_89.Thm_GlobalTheory_T_linearLaw_localModel_mul_closed
 -- name    : GlobalTheory.T.linearLaw_localModel_mul_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:41:15.153488+00:00
 -- url     : https://prove2.me/theorems/a489ca26-a3f5-5a0b-92eb-97b7a4237d4f

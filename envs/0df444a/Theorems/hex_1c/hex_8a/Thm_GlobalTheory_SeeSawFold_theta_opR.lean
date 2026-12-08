@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_8a.Thm_GlobalTheory_SeeSawFold_theta_opR
 -- name    : GlobalTheory.SeeSawFold.theta_opR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:30:55.901414+00:00
 -- url     : https://prove2.me/theorems/1c8a71c2-f418-53b6-8b25-a6604048d143

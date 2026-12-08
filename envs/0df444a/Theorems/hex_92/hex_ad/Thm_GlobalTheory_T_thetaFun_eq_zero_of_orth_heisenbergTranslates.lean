@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ad.Thm_GlobalTheory_T_thetaFun_eq_zero_of_orth_heisenbergTranslates
 -- name    : GlobalTheory.T.thetaFun_eq_zero_of_orth_heisenbergTranslates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:59:22.281862+00:00
 -- url     : https://prove2.me/theorems/92ad835e-472e-5103-9838-1a9a4c975bdc

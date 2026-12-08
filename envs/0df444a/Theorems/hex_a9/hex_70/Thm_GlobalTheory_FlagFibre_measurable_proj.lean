@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_70.Thm_GlobalTheory_FlagFibre_measurable_proj
 -- name    : GlobalTheory.FlagFibre.measurable_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:08:16.107788+00:00
 -- url     : https://prove2.me/theorems/a970e797-cd05-50da-a43b-373e6cbac18b

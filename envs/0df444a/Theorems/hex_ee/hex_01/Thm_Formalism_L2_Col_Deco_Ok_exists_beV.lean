@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_01.Thm_Formalism_L2_Col_Deco_Ok_exists_beV
 -- name    : Formalism.L2.Col.Deco.Ok.exists_beV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:29:31.244098+00:00
 -- url     : https://prove2.me/theorems/ee0121d4-30b1-564b-b864-89a09fa2a716

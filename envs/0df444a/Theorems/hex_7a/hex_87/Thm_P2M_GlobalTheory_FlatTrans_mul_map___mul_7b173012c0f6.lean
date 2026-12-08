@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_87.Thm_P2M_GlobalTheory_FlatTrans_mul_map___mul_7b173012c0f6
 -- name    : P2M_GlobalTheory_FlatTrans_mul_map___mul_7b173012c0f6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:39:56.944847+00:00
 -- url     : https://prove2.me/theorems/7a87f2f2-26e3-50cb-81dc-11a3849dfef3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_07.Thm_GlobalTheory_T_exists_skew_scalar_self_dual_at_place
 -- name    : GlobalTheory.T.exists_skew_scalar_self_dual_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:52:51.00224+00:00
 -- url     : https://prove2.me/theorems/0c0714d7-72b2-51e8-9dc0-7db7290f7196

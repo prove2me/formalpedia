@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_30.Thm_GlobalTheory_Core_Rk_DownCompare_frameLat_reset
 -- name    : GlobalTheory.Core.Rk.DownCompare.frameLat_reset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:35:07.922917+00:00
 -- url     : https://prove2.me/theorems/7330df14-4c89-53ec-9a56-74491fe97306

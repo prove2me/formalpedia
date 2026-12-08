@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_54.Thm_GlobalTheory_CompanionTheory_Jp_B3_law_emb
 -- name    : GlobalTheory.CompanionTheory.Jp.B3.law_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:44:53.929323+00:00
 -- url     : https://prove2.me/theorems/6554fa7d-d588-5430-9267-d14bcae7db36

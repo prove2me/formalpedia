@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_2d.Thm_GlobalTheory_KJInf_ValPol_isHomogeneous_of_mem_delSq
 -- name    : GlobalTheory.KJInf.ValPol.isHomogeneous_of_mem_delSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:27:36.470956+00:00
 -- url     : https://prove2.me/theorems/522db80e-2f4d-538e-bc1c-768690690f34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5a.Thm_GlobalTheory_T_exists_scalar_preservesIntegralMatricesSubst
 -- name    : GlobalTheory.T.exists_scalar_preservesIntegralMatricesSubst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:42:14.737123+00:00
 -- url     : https://prove2.me/theorems/5d5a0cdb-585d-56a4-9924-8390518c504a

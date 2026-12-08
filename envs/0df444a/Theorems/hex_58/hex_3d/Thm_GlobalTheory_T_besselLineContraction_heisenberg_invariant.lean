@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_3d.Thm_GlobalTheory_T_besselLineContraction_heisenberg_invariant
 -- name    : GlobalTheory.T.besselLineContraction_heisenberg_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:22:12.765679+00:00
 -- url     : https://prove2.me/theorems/583d7c4b-50d2-55f9-a3a1-54fa4df1879c

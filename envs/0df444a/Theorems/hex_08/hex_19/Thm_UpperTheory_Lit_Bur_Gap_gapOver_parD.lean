@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_19.Thm_UpperTheory_Lit_Bur_Gap_gapOver_parD
 -- name    : UpperTheory.Lit.Bur.Gap.gapOver_parD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:39:36.648259+00:00
 -- url     : https://prove2.me/theorems/08198843-c5dd-5a5b-9051-806fce53cb8e

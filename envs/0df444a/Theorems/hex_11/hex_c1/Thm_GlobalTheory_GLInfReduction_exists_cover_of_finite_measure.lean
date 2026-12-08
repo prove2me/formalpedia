@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c1.Thm_GlobalTheory_GLInfReduction_exists_cover_of_finite_measure
 -- name    : GlobalTheory.GLInfReduction.exists_cover_of_finite_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:27:52.805298+00:00
 -- url     : https://prove2.me/theorems/11c16555-e141-5986-8582-a4b9a36d8388

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_8f.Thm_GlobalTheory_CommProd_cutProd
 -- name    : GlobalTheory.CommProd.cutProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:08:16.24331+00:00
 -- url     : https://prove2.me/theorems/6d8f8305-40d2-5af5-9242-9505a25478f8

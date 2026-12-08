@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_c9.Thm_GlobalTheory_FlatLin_flatBF_linear
 -- name    : GlobalTheory.FlatLin.flatBF_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:46:11.448015+00:00
 -- url     : https://prove2.me/theorems/1cc90cbe-5768-504c-9a1c-ceb9b8061aae

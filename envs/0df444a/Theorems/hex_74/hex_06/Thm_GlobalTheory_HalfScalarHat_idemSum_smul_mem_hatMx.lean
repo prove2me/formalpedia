@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_06.Thm_GlobalTheory_HalfScalarHat_idemSum_smul_mem_hatMx
 -- name    : GlobalTheory.HalfScalarHat.idemSum_smul_mem_hatMx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:05:59.060518+00:00
 -- url     : https://prove2.me/theorems/74069e2f-e1bc-5795-9e38-e2e29ffe04ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_9c.Thm_GlobalTheory_SplitRes_projE_apply
 -- name    : GlobalTheory.SplitRes.projE_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:07:06.715503+00:00
 -- url     : https://prove2.me/theorems/5d9cf106-5415-5eb7-b519-a1a8bbe19898

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_e5.Thm_GlobalTheory_T_adeleIdempotent_mul_integral_of_unit_factor
 -- name    : GlobalTheory.T.adeleIdempotent_mul_integral_of_unit_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:41:07.786187+00:00
 -- url     : https://prove2.me/theorems/f1e5fec9-7ceb-516c-bc11-f663e0af9506

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_16.Thm_GlobalTheory_HCAlpha_lapOp_eq_casKOp_add_cas
 -- name    : GlobalTheory.HCAlpha.lapOp_eq_casKOp_add_cas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:02:58.643463+00:00
 -- url     : https://prove2.me/theorems/11161e1c-1556-5762-8736-a7a1ac96be82

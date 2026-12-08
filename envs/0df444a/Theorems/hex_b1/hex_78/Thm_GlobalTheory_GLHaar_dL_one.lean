@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_78.Thm_GlobalTheory_GLHaar_dL_one
 -- name    : GlobalTheory.GLHaar.dL_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:44:50.444184+00:00
 -- url     : https://prove2.me/theorems/b17863a8-e0c9-527f-b380-8544d998591b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_56.Thm_GlobalTheory_FockTransl_Jet_fmR_I
 -- name    : GlobalTheory.FockTransl.Jet.fmR_I
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:24:11.996477+00:00
 -- url     : https://prove2.me/theorems/475602b7-4c91-55b9-b7ff-84dc0464ee01

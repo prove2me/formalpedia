@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ea.Thm_GlobalTheory_AdjointPair_adjoint_clauses
 -- name    : GlobalTheory.AdjointPair.adjoint_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:00:33.516139+00:00
 -- url     : https://prove2.me/theorems/69ea0b69-4c82-5add-bdf6-159000b06ceb

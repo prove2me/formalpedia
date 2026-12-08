@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_4f.Thm_GlobalTheory_CompanionTheory_Growth_moderate_growth
 -- name    : GlobalTheory.CompanionTheory.Growth.moderate_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:24:36.778879+00:00
 -- url     : https://prove2.me/theorems/8a4f9610-5821-597d-ac34-9437164e8664

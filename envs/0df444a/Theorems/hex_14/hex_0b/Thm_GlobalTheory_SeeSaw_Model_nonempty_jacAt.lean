@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_0b.Thm_GlobalTheory_SeeSaw_Model_nonempty_jacAt
 -- name    : GlobalTheory.SeeSaw.Model.nonempty_jacAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:47:32.860733+00:00
 -- url     : https://prove2.me/theorems/140b93cd-4b7a-5a2b-9abb-c91ac78d44b4

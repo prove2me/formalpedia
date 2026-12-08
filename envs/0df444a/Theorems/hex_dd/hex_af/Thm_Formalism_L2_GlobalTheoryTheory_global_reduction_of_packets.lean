@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_af.Thm_Formalism_L2_GlobalTheoryTheory_global_reduction_of_packets
 -- name    : Formalism.L2.GlobalTheoryTheory.global_reduction_of_packets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:56:02.356255+00:00
 -- url     : https://prove2.me/theorems/ddaf32ef-e247-548c-a36c-6b565be0558c

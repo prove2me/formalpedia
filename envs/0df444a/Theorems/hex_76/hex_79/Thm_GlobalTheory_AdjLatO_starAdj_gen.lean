@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_79.Thm_GlobalTheory_AdjLatO_starAdj_gen
 -- name    : GlobalTheory.AdjLatO.starAdj_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:00:37.874484+00:00
 -- url     : https://prove2.me/theorems/76797a48-efb3-5363-9504-1eccf33ff642

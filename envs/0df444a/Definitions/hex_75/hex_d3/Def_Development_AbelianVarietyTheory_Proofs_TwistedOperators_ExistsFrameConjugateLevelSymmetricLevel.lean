@@ -1,0 +1,43 @@
+-- Prove2me | Definitions.hex_75.hex_d3.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsFrameConjugateLevelSymmetricLevel
+-- name    : Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsFrameConjugateLevelSymmetricLevel
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-12-08T04:12:06.843483+00:00
+-- url     : https://prove2.me/theorems/75d30a9a-bdde-5436-b6c7-ca0f2821bf80
+-- title:
+--   Exists Frame Conjugate Level Symmetric Level
+-- statement:
+--   Definitions and structural lemmas for Exists Frame Conjugate Level Symmetric Level, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/TwistedOperators/ExistsFrameConjugateLevelSymmetricLevel.lean
+
+import Definitions.hex_41.hex_8f.Def_Formalism_LocalToGlobal_IndefiniteReal_ZeroPartEigenvalueConvention
+import Definitions.hex_4f.hex_9f.Def_Formalism_LocalToGlobal_IndefiniteReal_EvalTieTOne
+import Definitions.hex_95.hex_3d.Def_Formalism_LocalToGlobal_IndefiniteReal_RationalEmbedding
+import Definitions.hex_a3.hex_19.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RowLevelMatch
+import Definitions.hex_d2.hex_50.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_DiscreteSeriesUnitary__DiscreteSeriesClassificationIff_9075060b63dba916
+import Definitions.hex_66.hex_99.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_DiagGLConjApply
+import Definitions.hex_0b.hex_26.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_InstanceIotaReadoutRealTrivialStabilizerUnitaryStatement
+import Definitions.hex_66.hex_57.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemSymmetricPositionLevelFirstSpaceIffStatement
+import Definitions.hex_95.hex_9e.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsFrameReductionEqFlagBasisOtherInstanceStatement
+import Definitions.hex_74.hex_26.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemDeeperLevelIffReductionsSymmetricUnipotentStatement
+import Definitions.hex_bb.hex_77.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ConjCharacterEqProdSymmetricEdgeCharactersStatement
+import Definitions.hex_d2.hex_24.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsDiagonalConjEdgeSumAddCharFiniteFieldStatement
+import Definitions.hex_37.hex_be.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsFrameRescaleConjReductionsDiagonalStatement
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.S Formalism.L2.Theta Formalism.L2.DIV Formalism.IndefR.Links Formalism.IndefR.Lev Formalism.IndefR.Mult Formalism.IndefR.AutomorphicEvaluation Formalism.L2.SG.RowDict Formalism.L2.SG.RowsJoinPinned Formalism.L2.SG.RowLevelMatch Formalism.L2.SG.PoincareInHH.PoincareSetting MeasureTheory NumberField IsDedekindDomain
+open scoped InnerProductSpace
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory.SeeConjRead
+
+

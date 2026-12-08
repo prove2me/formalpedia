@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a3.Thm_GlobalTheory_T_omega_centre_linear
 -- name    : GlobalTheory.T.omega_centre_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:23:53.601486+00:00
 -- url     : https://prove2.me/theorems/9ca3af30-0aac-5842-ad11-63df4722f68d

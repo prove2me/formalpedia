@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_15.Thm_GlobalTheory_T_quotientIntegral_finitelyManyCells_weightedSum
 -- name    : GlobalTheory.T.quotientIntegral_finitelyManyCells_weightedSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:41:40.857151+00:00
 -- url     : https://prove2.me/theorems/ad150fdb-1894-5b63-a384-bd380f8ac318

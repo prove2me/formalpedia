@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_fc.Thm_GlobalTheory_KJInf_ValPol_fnOf_one_apply
 -- name    : GlobalTheory.KJInf.ValPol.fnOf_one_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:26:23.973964+00:00
 -- url     : https://prove2.me/theorems/28fcff34-612c-5f55-86c6-b1485d4d011c

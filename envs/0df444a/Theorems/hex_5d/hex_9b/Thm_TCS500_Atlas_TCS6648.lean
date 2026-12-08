@@ -1,0 +1,122 @@
+-- Prove2me | Theorems.hex_5d.hex_9b.Thm_TCS500_Atlas_TCS6648
+-- name    : TCS500.Atlas.TCS6648
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:44:46.577061+00:00
+-- url     : https://prove2.me/theorems/5d9b1b96-0a7b-5530-ad1d-916afa80eefe
+-- title:
+--   Kolmogorov–Loveland randomness versus Martin-Löf randomness (TCS-6648)
+-- statement:
+--   Is every Kolmogorov–Loveland random infinite binary sequence Martin-Löf random for the fair-coin product measure? In the precise model below, determine whether
+--
+--
+--   $$
+--   \forall X\in\{0,1\}^{\mathbb N},\qquad
+--   \operatorname{KLR}(X)\Longrightarrow\operatorname{MLR}(X).
+--   $$
+--
+--
+--   The reverse implication is known, so this is equivalently equality of the two randomness classes. Betting strategies may choose fresh coordinates adaptively, need not visit every coordinate, and are ordinary partial computable procedures without an oracle.
+--
+--   Space and measure. Let $\mathbb N=\{0,1,2,\ldots\}$. Cantor space $2^{\mathbb N}=\{0,1\}^{\mathbb N}$ consists of all functions $X:\mathbb N\to\{0,1\}$, including noncomputable ones. Let $2^{<\mathbb N}$ be the finite binary strings. For a string $\sigma$, its length is $|\sigma|$, and its cylinder is
+--
+--
+--   $$
+--   [\sigma]=\{X:\ X(i)=\sigma(i)\text{ for all }i<|\sigma|\}.
+--   $$
+--
+--
+--   The fair-coin product probability measure $\mu$ makes coordinates independent and assigns $\mu([\sigma])=2^{-|\sigma|}$. No bias, alternative measure or oracle relativization is involved.
+--
+--   Martin-Löf tests. A uniformly effectively open family is specified by one ordinary Turing program enumerating a set $W\subseteq\mathbb N_{\ge1}\times2^{<\mathbb N}$. Put
+--
+--
+--   $$
+--   U_k=\bigcup_{(k,\sigma)\in W}[\sigma].
+--   $$
+--
+--
+--   It is a Martin-Löf test when $\mu(U_k)\le2^{-k}$ for every $k\ge1$. This condition concerns the measure of the union, not the sum of cylinder measures when cylinders overlap. Repetitions in an enumeration are harmless, no disjointness or prefix-free presentation is required, and levels need not be nested. The measure bound is a mathematical condition on a test; the enumerating program is not required to certify it or compute the exact measure. Define
+--
+--
+--   $$
+--   \operatorname{MLR}(X)\quad\Longleftrightarrow\quad
+--   \text{for every Martin-Löf test }(U_k)_{k\ge1},\quad X\notin\bigcap_{k\ge1}U_k.
+--   $$
+--
+--
+--   Uniform enumeration across all levels is mandatory.
+--
+--   Histories and betting procedures. A history is a finite ordered list
+--
+--
+--   $$
+--   h=((j_0,a_0),\ldots,(j_{s-1},a_{s-1}))
+--   $$
+--
+--
+--   with distinct $j_i\in\mathbb N$ and $a_i\in\{0,1\}$. It records precisely the coordinates already queried and their observed values, in query order. A strategy is a deterministic partial computable function $S$ which, on such a history, either fails to return an action or returns
+--
+--
+--   $$
+--   S(h)=(j,q),\qquad j\notin\{j_0,\ldots,j_{s-1}\},\quad q\in\mathbb Q\cap[0,2].
+--   $$
+--
+--
+--   Every returned action on a valid history must meet these conditions. Computability means a finite Turing-machine program operating on an effective finite encoding of this list, natural coordinates, and rational numerator/positive-denominator pairs. These encodings carry no resource bound. The program receives only the history; it cannot inspect any further bit of $X$ before choosing its action, use an oracle, or use an uncomputable real parameter. Internal deterministic work and previously computed data can be recovered from the history and program. The equivalent history of observed bit values alone suffices when the query coordinates are reconstructed by rerunning that same strategy.
+--
+--   Run and capital. Start at empty history with capital $C_0^S(X)=1$. If $S(h_s)=(j_s,q_s)$ returns, reveal $a_s=X(j_s)$, append $(j_s,a_s)$, and update
+--
+--
+--   $$
+--   C_{s+1}^S(X)=\begin{cases}
+--   C_s^S(X)q_s,&a_s=0,\\
+--   C_s^S(X)(2-q_s),&a_s=1.
+--   \end{cases}
+--   $$
+--
+--
+--   The two possible multipliers average to one, so the bet is fair on a fresh unbiased bit. Capital is always nonnegative, with no borrowing or outside deposits; zero capital remains zero. The choice $q_s=1$ reads a bit without risking capital. Coordinates may be arbitrarily large and need not increase. They cannot repeat, including after a zero wager. There is no requirement to query every coordinate even on an infinite run.
+--
+--   If the next computation diverges or returns no action, the run has no further completed bets and earns no further capital. Computation time itself does not increase capital. There are no time or space bounds. Let $D_S(X)\subseteq\mathbb N$ be the finite or infinite initial segment of completed-bet counts, including zero. The strategy succeeds precisely when
+--
+--
+--   $$
+--   \forall K\in\mathbb N\ \exists s\in D_S(X):\quad C_s^S(X)>K.
+--   $$
+--
+--
+--   This is unbounded supremum of capital, not a requirement that capital converge to infinity, grow at a computable rate, or exceed a single fixed threshold.
+--
+--   Kolmogorov–Loveland randomness. Let $\mathcal S$ be the class of all strategies just specified. Define
+--
+--
+--   $$
+--   \operatorname{KLR}(X)\quad\Longleftrightarrow\quad
+--   \forall S\in\mathcal S\ \exists K\in\mathbb N\ \forall s\in D_S(X):\quad C_s^S(X)\le K.
+--   $$
+--
+--
+--   The bound may depend on both $S$ and $X$, and no algorithm producing those bounds is required. Rational stakes and unit initial capital give the standard notion. Replacing partial computability by total computability gives the same randomness class, but requiring every coordinate to be visited is a separate condition and is not imposed here.
+--
+--   Give a complete mathematically correct proof checked in Lean of the stated implication or its negation, with these exact measure, effectiveness and betting conventions.
+--
+--   A positive answer must hold for every infinite binary sequence and every uniformly effective Martin-Löf test. Equivalently, prove that for each $X$ failing some Martin-Löf test there exists an admissible computable strategy with unbounded capital on $X$. That existential strategy may depend on $X$; it must still be a finite oracle-free program. A uniform conversion of tests to a finite universal family of strategies is not an additional requirement.
+--
+--   A negative answer must prove the existence of one sequence $X$ and one Martin-Löf test $(U_k)_{k\ge1}$ such that
+--
+--
+--   $$
+--   X\in\bigcap_{k\ge1}U_k\qquad\text{and}\qquad
+--   \forall S\in\mathcal S\ \exists K\in\mathbb N\ \forall s\in D_S(X):\ C_s^S(X)\le K.
+--   $$
+--
+--
+--   The same sequence must satisfy every test level and defeat every allowed strategy. A nonconstructive existence proof qualifies; an algorithm computing the bits of $X$ is not required. Different sequences for different levels or strategies, a separation for fixed query orders, a generalized betting game, or a frequency-only stochasticity result does not settle the full target. Finite simulations or a one-sided known implication are insufficient.
+-- source:
+--   TCS-6648, Kolmogorov–Loveland randomness versus Martin-Löf randomness, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6648. Tomislav Petrović Kolmogorov-Loveland betting strategies lose the Betting game on open sets, arXiv:2403.19817v2 uploaded 4 March 2025 (title page 6 March); full introduction, Definition 2.2, Theorem 1, Definition 3.1 and Lemma 3.2 checked; TCS 1037, 115177, 11 May 2025, DOI 10.1016/j.tcs.2025.115177 https://arxiv.org/abs/2403.19817. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Computability.lean (Atlas500.B.tcs6648).
+
+import Definitions.hex_2a.hex_94.Def_TCS500_B_Foundations
+
+theorem TCS500.Atlas.TCS6648 :
+    Atlas500.B.tcs6648 := by sorry

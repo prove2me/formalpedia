@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_2a.Thm_GlobalTheory_FlatRow_char_half
 -- name    : GlobalTheory.FlatRow.char_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:26:55.439865+00:00
 -- url     : https://prove2.me/theorems/2d2a0f1e-c74b-5437-a4c5-dd5de5abb705

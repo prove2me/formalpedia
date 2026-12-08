@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_cb.Thm_GlobalTheory_T_realThetaIntertwiner_span_kFiniteTensors
 -- name    : GlobalTheory.T.realThetaIntertwiner_span_kFiniteTensors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:07:10.383717+00:00
 -- url     : https://prove2.me/theorems/72cb7a6d-89d8-56ce-a810-e0f0d87fc8b7

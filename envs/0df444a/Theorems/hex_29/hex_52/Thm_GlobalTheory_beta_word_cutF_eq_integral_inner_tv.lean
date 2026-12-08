@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_52.Thm_GlobalTheory_beta_word_cutF_eq_integral_inner_tv
 -- name    : GlobalTheory.beta_word_cutF_eq_integral_inner_tv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:36:33.275311+00:00
 -- url     : https://prove2.me/theorems/29523fb9-1d75-5913-91b7-1de4d1375319

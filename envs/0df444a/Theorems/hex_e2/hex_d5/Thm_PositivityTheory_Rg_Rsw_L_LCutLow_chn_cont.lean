@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d5.Thm_PositivityTheory_Rg_Rsw_L_LCutLow_chn_cont
 -- name    : PositivityTheory.Rg.Rsw.L.LCutLow.chn_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:38:25.442163+00:00
 -- url     : https://prove2.me/theorems/e2d5e9ef-a3ca-5b10-adf2-cc9f8850959f

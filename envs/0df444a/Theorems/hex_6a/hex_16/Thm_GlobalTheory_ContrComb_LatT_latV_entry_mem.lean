@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_16.Thm_GlobalTheory_ContrComb_LatT_latV_entry_mem
 -- name    : GlobalTheory.ContrComb.LatT.latV_entry_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:39:09.882089+00:00
 -- url     : https://prove2.me/theorems/6a166f01-aa19-5474-967a-23b63bbcb5a6

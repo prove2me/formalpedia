@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_33.Thm_GlobalTheory_AscFin_exists_gl_congr_cols_rows
 -- name    : GlobalTheory.AscFin.exists_gl_congr_cols_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:05:51.933024+00:00
 -- url     : https://prove2.me/theorems/3a33ef18-d398-5982-80ea-222c66bcabc2

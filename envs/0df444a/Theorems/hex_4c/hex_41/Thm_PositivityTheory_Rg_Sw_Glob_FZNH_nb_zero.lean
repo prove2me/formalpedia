@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_41.Thm_PositivityTheory_Rg_Sw_Glob_FZNH_nb_zero
 -- name    : PositivityTheory.Rg.Sw.Glob.FZNH.nb_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:53:23.624483+00:00
 -- url     : https://prove2.me/theorems/4c41d5a4-e259-5c56-850e-24fdcffc2ac4

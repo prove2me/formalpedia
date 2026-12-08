@@ -16381,17 +16381,17 @@
 {"parent": "CollectiveDFS.exchange_pauli", "child": "CollectiveDFS_exchange", "via": ["solution", "statement"]}
 {"parent": "CollectiveDFS.exchange_pauli", "child": "CollectiveDFS_onWire", "via": ["solution", "statement"]}
 {"parent": "CollectiveDFS.exchange_pauli", "child": "CollectiveDFS_pauli", "via": ["solution", "statement"]}
-{"parent": "CollectiveDFS.mix_any_su2", "child": "CollectiveDFS_SectorUniversal", "via": ["statement"]}
-{"parent": "CollectiveDFS.mix_partner_su2", "child": "CollectiveDFS_IsPath", "via": ["statement"]}
-{"parent": "CollectiveDFS.mix_partner_su2", "child": "CollectiveDFS_SectorUniversal", "via": ["statement"]}
-{"parent": "CollectiveDFS.mix_partner_su2", "child": "CollectiveDFS_pathSpace", "via": ["statement"]}
+{"parent": "CollectiveDFS.mix_any_su2", "child": "CollectiveDFS_SectorUniversal", "via": ["solution", "statement"]}
+{"parent": "CollectiveDFS.mix_partner_su2", "child": "CollectiveDFS_IsPath", "via": ["solution", "statement"]}
+{"parent": "CollectiveDFS.mix_partner_su2", "child": "CollectiveDFS_SectorUniversal", "via": ["solution", "statement"]}
+{"parent": "CollectiveDFS.mix_partner_su2", "child": "CollectiveDFS_pathSpace", "via": ["solution", "statement"]}
 {"parent": "CollectiveDFS.partial_casimir_commute", "child": "CollectiveDFS_partialS", "via": ["solution", "statement"]}
 {"parent": "CollectiveDFS.path_basis", "child": "CollectiveDFS_IsPath", "via": ["solution", "statement"]}
 {"parent": "CollectiveDFS.path_basis", "child": "CollectiveDFS_LegalJ", "via": ["solution", "statement"]}
 {"parent": "CollectiveDFS.path_basis", "child": "CollectiveDFS_LegalM", "via": ["solution", "statement"]}
 {"parent": "CollectiveDFS.path_basis", "child": "CollectiveDFS_dfs", "via": ["solution", "statement"]}
 {"parent": "CollectiveDFS.path_basis", "child": "CollectiveDFS_pathSpace", "via": ["solution", "statement"]}
-{"parent": "CollectiveDFS.special_top_sector", "child": "CollectiveDFS_SectorUniversal", "via": ["statement"]}
+{"parent": "CollectiveDFS.special_top_sector", "child": "CollectiveDFS_SectorUniversal", "via": ["solution", "statement"]}
 {"parent": "CollectiveDFS.theorem_5", "child": "CollectiveDFS_IsSuOn", "via": ["statement"]}
 {"parent": "CollectiveDFS.theorem_5", "child": "CollectiveDFS_LegalJ", "via": ["statement"]}
 {"parent": "CollectiveDFS.theorem_5", "child": "CollectiveDFS_LegalM", "via": ["statement"]}
@@ -34580,7 +34580,7 @@
 {"parent": "ConstGapCircuits_walks", "child": "ConstGapCircuits_spectralGap", "via": ["statement"]}
 {"parent": "ConstOverheadCompile.Main.Supplement.lemma_11", "child": "ConstOverheadCompile_Main_Supplement_LCU", "via": ["solution", "statement"]}
 {"parent": "ConstOverheadCompile.Main.Supplement.lemma_12", "child": "ConstOverheadCompile_Main_GateSets", "via": ["statement"]}
-{"parent": "ConstOverheadCompile.Main.Supplement.lemma_12", "child": "ConstOverheadCompile_Main_Supplement_LCU", "via": ["statement"]}
+{"parent": "ConstOverheadCompile.Main.Supplement.lemma_12", "child": "ConstOverheadCompile_Main_Supplement_LCU", "via": ["solution", "statement"]}
 {"parent": "ConstOverheadCompile.Main.Supplement.lemma_13", "child": "ConstOverheadCompile_Main_GateSets", "via": ["solution", "statement"]}
 {"parent": "ConstOverheadCompile.Main.Supplement.lemma_13", "child": "ConstOverheadCompile_Main_Supplement_LCU", "via": ["solution", "statement"]}
 {"parent": "ConstOverheadCompile.Main.Supplement.theorem_10", "child": "ConstOverheadCompile_Main_GateSets", "via": ["statement"]}

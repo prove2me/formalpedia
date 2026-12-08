@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ae.Thm_GlobalTheory_FixedConjMat_finE_conj_stdPsi
 -- name    : GlobalTheory.FixedConjMat.finE_conj_stdPsi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:00:12.405038+00:00
 -- url     : https://prove2.me/theorems/2bae35e5-1455-59c9-a4eb-590d50f04dee

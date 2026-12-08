@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_b7.Thm_GlobalTheory_LocMod_DblInhab_sec_mem_intAt
 -- name    : GlobalTheory.LocMod.DblInhab.sec_mem_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:10:56.465307+00:00
 -- url     : https://prove2.me/theorems/dfb76923-1917-5859-a2c7-bb38d7e3b331

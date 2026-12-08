@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_cb.Thm_GlobalTheory_SWLagTerms_exists_unitary_frame
 -- name    : GlobalTheory.SWLagTerms.exists_unitary_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:06:32.436819+00:00
 -- url     : https://prove2.me/theorems/72cb8b8c-b13e-5898-894b-c03dc22b000a

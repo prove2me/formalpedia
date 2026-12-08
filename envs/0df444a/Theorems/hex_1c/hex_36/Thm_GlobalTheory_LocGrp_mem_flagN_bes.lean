@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_36.Thm_GlobalTheory_LocGrp_mem_flagN_bes
 -- name    : GlobalTheory.LocGrp.mem_flagN_bes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:54:05.754295+00:00
 -- url     : https://prove2.me/theorems/1c365367-e97d-5cd1-9161-17254b0653c6

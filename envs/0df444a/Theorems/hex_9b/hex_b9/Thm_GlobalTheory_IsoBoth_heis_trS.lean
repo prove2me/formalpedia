@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_b9.Thm_GlobalTheory_IsoBoth_heis_trS
 -- name    : GlobalTheory.IsoBoth.heis_trS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:23:07.962121+00:00
 -- url     : https://prove2.me/theorems/9bb921b5-f7e4-545f-98de-dcdd3e188424

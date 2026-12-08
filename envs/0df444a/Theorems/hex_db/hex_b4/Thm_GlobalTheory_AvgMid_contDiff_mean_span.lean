@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_b4.Thm_GlobalTheory_AvgMid_contDiff_mean_span
 -- name    : GlobalTheory.AvgMid.contDiff_mean_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:01:37.641029+00:00
 -- url     : https://prove2.me/theorems/dbb4086a-41a1-5fc6-bc15-f60119c76dd4

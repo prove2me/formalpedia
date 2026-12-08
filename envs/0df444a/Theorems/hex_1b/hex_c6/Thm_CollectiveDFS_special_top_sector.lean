@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_c6.Thm_CollectiveDFS_special_top_sector
 -- name    : CollectiveDFS.special_top_sector
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T16:08:53.046528+00:00
 -- url     : https://prove2.me/theorems/1bc64ff5-9c31-45c4-b208-3710bf457c79

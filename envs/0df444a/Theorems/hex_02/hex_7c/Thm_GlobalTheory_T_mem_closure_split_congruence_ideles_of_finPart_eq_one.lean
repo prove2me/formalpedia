@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_7c.Thm_GlobalTheory_T_mem_closure_split_congruence_ideles_of_finPart_eq_one
 -- name    : GlobalTheory.T.mem_closure_split_congruence_ideles_of_finPart_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:09:37.932794+00:00
 -- url     : https://prove2.me/theorems/027cabbc-917f-5720-9c31-f114a9c906a2

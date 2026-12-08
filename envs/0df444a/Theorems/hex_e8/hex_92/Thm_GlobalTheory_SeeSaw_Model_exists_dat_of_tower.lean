@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_92.Thm_GlobalTheory_SeeSaw_Model_exists_dat_of_tower
 -- name    : GlobalTheory.SeeSaw.Model.exists_dat_of_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:45:28.498684+00:00
 -- url     : https://prove2.me/theorems/e8926c4e-c235-5877-992b-1c7ba4b376d8

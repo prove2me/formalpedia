@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_f2.Thm_GlobalTheory_T_integrable_gaussian_exp_linear_norm_term_complex_matrix
 -- name    : GlobalTheory.T.integrable_gaussian_exp_linear_norm_term_complex_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:39:55.439409+00:00
 -- url     : https://prove2.me/theorems/b4f27ffb-adf7-5e80-92b3-3199642196d3

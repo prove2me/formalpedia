@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_77.Thm_GlobalTheory_LeviHC_LineBracket_exists_line_bracket
 -- name    : GlobalTheory.LeviHC.LineBracket.exists_line_bracket
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:26:01.394019+00:00
 -- url     : https://prove2.me/theorems/eb77dc2d-32e5-5615-b09c-e24cc22073c5

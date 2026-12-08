@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_04.Thm_GlobalTheory_ProjLat_hatMx_mul_rat
 -- name    : GlobalTheory.ProjLat.hatMx_mul_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:05:59.905531+00:00
 -- url     : https://prove2.me/theorems/7a0452be-c43c-5775-bb03-c64b2148759c

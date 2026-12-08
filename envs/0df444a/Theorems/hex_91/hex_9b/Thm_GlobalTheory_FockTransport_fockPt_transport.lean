@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_9b.Thm_GlobalTheory_FockTransport_fockPt_transport
 -- name    : GlobalTheory.FockTransport.fockPt_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:30:11.879794+00:00
 -- url     : https://prove2.me/theorems/919bdd52-adb6-5ee7-9060-ce1d93d05e99

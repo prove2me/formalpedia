@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_17.Thm_PositivityTheory_Rg_Rsw_L_LWMaj_word_om_sup_le
 -- name    : PositivityTheory.Rg.Rsw.L.LWMaj.word_om_sup_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:28:39.064624+00:00
 -- url     : https://prove2.me/theorems/bc171886-4675-506d-872f-7265e20ec393

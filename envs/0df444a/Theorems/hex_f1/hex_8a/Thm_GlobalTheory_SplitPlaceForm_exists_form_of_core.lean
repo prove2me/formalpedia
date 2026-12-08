@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_8a.Thm_GlobalTheory_SplitPlaceForm_exists_form_of_core
 -- name    : GlobalTheory.SplitPlaceForm.exists_form_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:38:07.316589+00:00
 -- url     : https://prove2.me/theorems/f18a266d-fa23-57f0-9677-440f892b84dd

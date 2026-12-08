@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_e8.Thm_GlobalTheory_FockTransl_bk_smul_left
 -- name    : GlobalTheory.FockTransl.bk_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:35:05.745902+00:00
 -- url     : https://prove2.me/theorems/1ee89649-d609-5107-9fa3-54f8a882d961

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_57.Thm_GlobalTheory_HeckeSplitGen_FinF_exists_of_good
 -- name    : GlobalTheory.HeckeSplitGen.FinF.exists_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:42:02.452259+00:00
 -- url     : https://prove2.me/theorems/8257035b-27ec-5e40-81c3-c68beb987fc1

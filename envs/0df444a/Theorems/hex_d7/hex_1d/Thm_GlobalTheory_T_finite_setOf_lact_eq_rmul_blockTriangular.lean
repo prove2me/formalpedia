@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_1d.Thm_GlobalTheory_T_finite_setOf_lact_eq_rmul_blockTriangular
 -- name    : GlobalTheory.T.finite_setOf_lact_eq_rmul_blockTriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:30:10.297405+00:00
 -- url     : https://prove2.me/theorems/d71d5b6a-bded-504b-b43a-edb45474f60f

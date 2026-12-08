@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_45.Thm_GlobalTheory_T_periodic_partial_fourier_mean
 -- name    : GlobalTheory.T.periodic_partial_fourier_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:33:28.567482+00:00
 -- url     : https://prove2.me/theorems/51452ba4-4a6b-58da-8565-c7584608f9ef

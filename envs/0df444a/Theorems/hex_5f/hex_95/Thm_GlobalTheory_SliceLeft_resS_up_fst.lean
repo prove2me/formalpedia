@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_95.Thm_GlobalTheory_SliceLeft_resS_up_fst
 -- name    : GlobalTheory.SliceLeft.resS_up_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:36:25.079964+00:00
 -- url     : https://prove2.me/theorems/5f951fde-f6f8-5127-89bb-025417922684

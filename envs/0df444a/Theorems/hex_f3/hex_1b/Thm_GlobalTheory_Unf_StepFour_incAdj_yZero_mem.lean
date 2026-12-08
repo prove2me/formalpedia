@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_1b.Thm_GlobalTheory_Unf_StepFour_incAdj_yZero_mem
 -- name    : GlobalTheory.Unf.StepFour.incAdj_yZero_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:42:37.132983+00:00
 -- url     : https://prove2.me/theorems/f31bfbdd-b69b-54d6-8ec1-1ab9ddfdc2f3

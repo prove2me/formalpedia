@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_2a.Thm_GlobalTheory_SWLagSame_sameClass
 -- name    : GlobalTheory.SWLagSame.sameClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:12:59.560498+00:00
 -- url     : https://prove2.me/theorems/7f2afcde-d253-5a61-931e-fbea77b81395

@@ -43614,9 +43614,9 @@
 {"parent": "BookProof.NavierStokesFlow.LagrangianEsa.LagrangianFullData.drift_isSymmetricDom", "child": "ChapterNavierStokesFlow", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.LagrangianEsa.LagrangianFullData.drift_isSymmetricDom", "child": "ChapterNavierStokesFullEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.LagrangianEsa.LagrangianFullData.drift_isSymmetricDom", "child": "ChapterNavierStokesLagrangianEsa", "via": ["solution", "statement"]}
-{"parent": "BookProof.NavierStokesFlow.LagrangianEsa.LagrangianFullData.hFull_decomposition", "child": "ChapterF7", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.LagrangianEsa.LagrangianFullData.hFull_decomposition", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["statement"]}
-{"parent": "BookProof.NavierStokesFlow.LagrangianEsa.LagrangianFullData.hFull_decomposition", "child": "ChapterNavierStokesFlow", "via": ["statement"]}
+{"parent": "BookProof.NavierStokesFlow.LagrangianEsa.LagrangianFullData.hFull_decomposition", "child": "ChapterF7", "via": ["solution", "statement"]}
+{"parent": "BookProof.NavierStokesFlow.LagrangianEsa.LagrangianFullData.hFull_decomposition", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.NavierStokesFlow.LagrangianEsa.LagrangianFullData.hFull_decomposition", "child": "ChapterNavierStokesFlow", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.LagrangianEsa.LagrangianFullData.hFull_decomposition", "child": "ChapterNavierStokesLagrangianEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.NavierStokesFlow.LagrangianEsa.LagrangianFullData.hFull_eigenvector", "child": "ChapterBRSTNilpotent", "via": ["statement"]}
 {"parent": "BookProof.NavierStokesFlow.LagrangianEsa.LagrangianFullData.hFull_eigenvector", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["statement"]}

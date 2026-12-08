@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_7b.Thm_GlobalTheory_ExchPf_exchLaw
 -- name    : GlobalTheory.ExchPf.exchLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:18:17.518221+00:00
 -- url     : https://prove2.me/theorems/927b9182-43db-5c71-a1ae-8945293d6e69

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_bd.Thm_GlobalTheory_AvgMid_sm_mean
 -- name    : GlobalTheory.AvgMid.sm_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:01:52.409097+00:00
 -- url     : https://prove2.me/theorems/d9bd4a0e-baed-5d93-a2f0-e92b184380e3

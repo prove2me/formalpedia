@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_e9.Thm_GlobalTheory_LocMod_StepVec_redM_eq
 -- name    : GlobalTheory.LocMod.StepVec.redM_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:09:58.971953+00:00
 -- url     : https://prove2.me/theorems/5de9a12a-e251-5dd1-9b6f-876bf50b29f7

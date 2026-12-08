@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e5.Thm_GlobalTheory_Core_Rk_RegKill_thetaKO_one_om
 -- name    : GlobalTheory.Core.Rk.RegKill.thetaKO_one_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:40:41.952709+00:00
 -- url     : https://prove2.me/theorems/d7e5ef09-193c-5ce2-9413-3b2f785fd39b

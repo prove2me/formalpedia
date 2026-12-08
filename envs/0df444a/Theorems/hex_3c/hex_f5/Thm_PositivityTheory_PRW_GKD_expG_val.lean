@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_f5.Thm_PositivityTheory_PRW_GKD_expG_val
 -- name    : PositivityTheory.PRW.GKD.expG_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:21:55.702621+00:00
 -- url     : https://prove2.me/theorems/3cf5b7f4-0fe3-5576-bcfe-391315d4a3cd

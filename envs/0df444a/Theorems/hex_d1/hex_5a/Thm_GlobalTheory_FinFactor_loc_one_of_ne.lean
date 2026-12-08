@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_5a.Thm_GlobalTheory_FinFactor_loc_one_of_ne
 -- name    : GlobalTheory.FinFactor.loc_one_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:40:33.353095+00:00
 -- url     : https://prove2.me/theorems/d15a7325-1760-55db-9f44-b11867ad4b14

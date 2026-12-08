@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_b1.Thm_UpperTheory_Reformulated_B_IntegralClosureCriterion_okc_of
 -- name    : UpperTheory.Reformulated.B.IntegralClosureCriterion.okc_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:21:45.703899+00:00
 -- url     : https://prove2.me/theorems/28b14de5-c987-5f4a-8c4e-b75156e1ce53

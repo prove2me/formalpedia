@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_ed.Thm_GlobalTheory_T_rowTruth_of_labelTie
 -- name    : GlobalTheory.T.rowTruth_of_labelTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:42:02.601497+00:00
 -- url     : https://prove2.me/theorems/59ed9835-32c0-57cd-be92-cf5e8f41dd1b

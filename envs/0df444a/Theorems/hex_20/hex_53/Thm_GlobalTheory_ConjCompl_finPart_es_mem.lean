@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_53.Thm_GlobalTheory_ConjCompl_finPart_es_mem
 -- name    : GlobalTheory.ConjCompl.finPart_es_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:33:45.615915+00:00
 -- url     : https://prove2.me/theorems/2053473f-5c77-5b9e-8fea-ac52306e4219

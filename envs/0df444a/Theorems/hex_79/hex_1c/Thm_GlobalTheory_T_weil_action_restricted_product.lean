@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_1c.Thm_GlobalTheory_T_weil_action_restricted_product
 -- name    : GlobalTheory.T.weil_action_restricted_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:11:33.791356+00:00
 -- url     : https://prove2.me/theorems/791ce5e5-663b-5c68-ab34-71e301a71fbb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_a5.Thm_GlobalTheory_Core_Mi_Shift_inner_left
 -- name    : GlobalTheory.Core.Mi.Shift.inner_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:18:29.894304+00:00
 -- url     : https://prove2.me/theorems/99a5ad66-b7c2-5233-893f-3ee519c88e31

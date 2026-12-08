@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d6.Thm_GlobalTheory_FreeBlockTwist_exists_sub_idem
 -- name    : GlobalTheory.FreeBlockTwist.exists_sub_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:46:18.858837+00:00
 -- url     : https://prove2.me/theorems/e2d6b8aa-524f-58d9-a986-f4c6fd39538b

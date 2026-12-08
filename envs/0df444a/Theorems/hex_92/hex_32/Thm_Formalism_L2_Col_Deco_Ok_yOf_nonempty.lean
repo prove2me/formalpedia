@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_32.Thm_Formalism_L2_Col_Deco_Ok_yOf_nonempty
 -- name    : Formalism.L2.Col.Deco.Ok.yOf_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:29:42.13807+00:00
 -- url     : https://prove2.me/theorems/9232733f-cc10-541c-a67f-8f90b8c14873

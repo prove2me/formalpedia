@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_51.Thm_GlobalTheory_Unf_FB_gramQ_eq_of_gramSkew
 -- name    : GlobalTheory.Unf.FB.gramQ_eq_of_gramSkew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:59:03.286585+00:00
 -- url     : https://prove2.me/theorems/74517ee4-2837-56eb-ae80-286b0e29b046

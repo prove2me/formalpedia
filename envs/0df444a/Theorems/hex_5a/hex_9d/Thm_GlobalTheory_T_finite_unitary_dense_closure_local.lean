@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_9d.Thm_GlobalTheory_T_finite_unitary_dense_closure_local
 -- name    : GlobalTheory.T.finite_unitary_dense_closure_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:55:33.491583+00:00
 -- url     : https://prove2.me/theorems/5a9d3a4f-2e03-52df-8093-ca1a798aab19

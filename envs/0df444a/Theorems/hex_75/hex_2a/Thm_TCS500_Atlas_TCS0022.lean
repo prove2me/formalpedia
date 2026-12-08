@@ -1,0 +1,57 @@
+-- Prove2me | Theorems.hex_75.hex_2a.Thm_TCS500_Atlas_TCS0022
+-- name    : TCS500.Atlas.TCS0022
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:44:22.731592+00:00
+-- url     : https://prove2.me/theorems/752a953c-3525-588f-a53c-048e7851c8c2
+-- title:
+--   One-way functions from \(\mathrm{P} \ne  \mathrm{NP}\) (TCS-0022)
+-- statement:
+--   Does $\mathrm{P}\ne\mathrm{NP}$ imply the existence of a classical one-way function secure against uniform probabilistic polynomial-time inversion? Precisely, under that premise alone, must there exist one total deterministic polynomial-time computable function
+--
+--
+--   $$
+--   f:\{0,1\}^{*}\longrightarrow\{0,1\}^{*}
+--   $$
+--
+--
+--   such that, for every uniform probabilistic polynomial-time inverter $I$ and every real constant $c>0$, there is an integer $N\ge1$ for which every $n\ge N$ satisfies
+--
+--
+--   $$
+--   \Pr_{x\sim U_n,\,r}\!\left[z\in\{0,1\}^{n}\ \land\ f(z)=f(x),\quad z=I(1^n,f(x);r)\right]\le n^{-c}?
+--   $$
+--
+--
+--   Here $U_n$ is the uniform distribution on length-$n$ binary strings, and $r$ denotes the inverter’s independent fair random coins. Finding any length-$n$ preimage counts as successful inversion. The function must be fixed before the inverter and security exponent are chosen.
+--
+--   All computation is by ordinary multitape Turing machines with fixed finite programs and finite tape alphabets, unit-cost transitions and explicitly encoded inputs/outputs. There are no oracles, nonuniform advice strings, quantum operations or external uncounted computations. Polynomial time means a bound $a(m+1)^d$ on every input of length $m$, for fixed positive integers $a,d$ depending on the machine. Reading input, evaluating functions, generating random bits and writing outputs are included in the running time.
+--
+--   A language $L\subseteq\{0,1\}^{*}$ lies in $\mathrm{P}$ if one deterministic polynomial-time machine decides membership on every input. It lies in $\mathrm{NP}$ if membership is equivalent to existence of a binary certificate of polynomially bounded length accepted by one deterministic polynomial-time verifier. The verifier is total on all input/certificate pairs. The premise compares these uniform total decision classes, not circuit classes or average-case classes.
+--
+--   The function $f$ is computed by one deterministic machine in polynomial time on every binary string, including the empty string; its output length is consequently polynomially bounded. No length-preserving or injectivity requirement is imposed. Its description is public and may be built into an inverter’s fixed program. Security is required at positive input lengths $n$.
+--
+--   An inverter $I$ receives the explicitly separated pair $(1^n,y)$, with the input length $n$ in unary and $y$ a binary string. It has one fixed program, obtains independent unbiased coin bits, and halts within one polynomial in $n+|y|+1$ on every input and every coin sequence. It outputs a finite binary string or the failure symbol $\bot$. Its polynomial may depend on $I$ but not on $n,y$. An output of the wrong length, $\bot$, or a string whose image differs from $y$ is a failure. The retained convention is same-length inversion: a preimage must have the sampled input length $n$. The original sampled $x$ need not be recovered if another such preimage exists.
+--
+--   The experiment first draws $x$ uniformly from all $2^n$ inputs, evaluates $y=f(x)$, and runs $I$ with fresh independent random coins. Thus outputs with more length-$n$ preimages are encountered more frequently; $y$ is not sampled uniformly from the range. The probability is a finite exact average, since the inverter has an all-path polynomial clock. The constants in the forward evaluation bound and the inverter bound can differ.
+--
+--   Negligible inversion probability means exactly the quantifier order
+--
+--
+--   $$
+--   \exists f\ \forall I\ \forall c>0\ \exists N=N(f,I,c)\ \forall n\ge N.
+--   $$
+--
+--
+--   Neither the inverter nor $f$ can vary with the input length, although each may use the supplied length in its computation. Security at only infinitely many lengths is not the target. Failure of one-wayness for a fixed $f$ means that some single polynomial-time inverter has success greater than $n^{-c}$, for some fixed $c>0$, at arbitrarily large lengths; the logical negation does not demand success at every sufficiently large length.
+--
+--   Supply a complete mathematically correct proof checked in Lean of the implication in the statement or its full logical negation. An affirmative proof must establish, under $\mathrm{P}\ne\mathrm{NP}$ alone, a total function with one uniform polynomial-time evaluator and the stated eventual negligible-success guarantee against every permitted inverter. No additional circuit lower bound, average-case hardness assumption or conjectured cryptographic primitive may be left unproved. The proof may use the premise without proving it separately.
+--
+--   A negative proof must establish $\mathrm{P}\ne\mathrm{NP}$ and show that for every total deterministic polynomial-time function $f$, there exist a single permitted inverter $I$ and a constant $c>0$ such that for every threshold $N$, some $n\ge N$ has inversion success greater than $n^{-c}$. An oracle separation, a barrier to one reduction technique, or an efficient inverter for a particular candidate is insufficient. The target is an existence implication and imposes no black-box-construction requirement or prescribed proof method.
+-- source:
+--   TCS-0022, One-way functions from \(\mathrm{P} \ne  \mathrm{NP}\), formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-0022. Avi Wigderson Mathematics and Computation, Draft dated 6 August 2019; Section 4.5, printed pp. 44–47, one-way-function discussion and Open Problem 4.10 read. The earlier 2018 numbering is not used for this inspected edition https://www.math.ias.edu/files/Book-online-Aug0619.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Circuits.lean (Atlas500.B.tcs0022).
+
+import Definitions.hex_2a.hex_94.Def_TCS500_B_Foundations
+
+theorem TCS500.Atlas.TCS0022 :
+    Atlas500.B.tcs0022 := by sorry

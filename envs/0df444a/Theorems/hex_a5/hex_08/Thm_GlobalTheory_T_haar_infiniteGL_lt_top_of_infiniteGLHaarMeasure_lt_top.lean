@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_08.Thm_GlobalTheory_T_haar_infiniteGL_lt_top_of_infiniteGLHaarMeasure_lt_top
 -- name    : GlobalTheory.T.haar_infiniteGL_lt_top_of_infiniteGLHaarMeasure_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T20:58:28.088674+00:00
 -- url     : https://prove2.me/theorems/a5081d45-a272-5e99-b549-59b48fb6a276

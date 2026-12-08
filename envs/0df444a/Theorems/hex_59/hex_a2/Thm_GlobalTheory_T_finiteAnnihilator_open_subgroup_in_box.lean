@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a2.Thm_GlobalTheory_T_finiteAnnihilator_open_subgroup_in_box
 -- name    : GlobalTheory.T.finiteAnnihilator_open_subgroup_in_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:24:16.572459+00:00
 -- url     : https://prove2.me/theorems/59a20c96-6436-5fae-adda-938834121525

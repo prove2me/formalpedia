@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_cb.Thm_GlobalTheory_FockRealOrth_orth_real_translate
 -- name    : GlobalTheory.FockRealOrth.orth_real_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:22:32.652483+00:00
 -- url     : https://prove2.me/theorems/57cb2b81-35c6-54d5-b7de-a2831a243acb

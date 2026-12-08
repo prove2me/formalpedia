@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_4d.Thm_UpperTheory_Reformulated_B_WeightThresholdDefs_exists_smul_mem
 -- name    : UpperTheory.Reformulated.B.WeightThresholdDefs.exists_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:22:01.545482+00:00
 -- url     : https://prove2.me/theorems/ff4dc59e-f038-50f5-9597-ae67eab7f299

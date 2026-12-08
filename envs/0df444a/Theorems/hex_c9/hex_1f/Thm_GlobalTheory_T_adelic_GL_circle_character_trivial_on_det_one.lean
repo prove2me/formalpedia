@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_1f.Thm_GlobalTheory_T_adelic_GL_circle_character_trivial_on_det_one
 -- name    : GlobalTheory.T.adelic_GL_circle_character_trivial_on_det_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:49:27.424203+00:00
 -- url     : https://prove2.me/theorems/c91ffb91-af34-59d6-82d4-e13f3c2282c5

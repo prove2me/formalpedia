@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_25.Thm_GlobalTheory_CompanionTheory_AlgRich_row_prod
 -- name    : GlobalTheory.CompanionTheory.AlgRich.row_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:20:50.55624+00:00
 -- url     : https://prove2.me/theorems/142556fb-a39f-523f-a8af-8c438049593d

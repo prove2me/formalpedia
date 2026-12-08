@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_f2.Thm_GlobalTheory_LocMod_DblInhab_exists_levels
 -- name    : GlobalTheory.LocMod.DblInhab.exists_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:26:44.456701+00:00
 -- url     : https://prove2.me/theorems/84f20114-b78c-5b5e-b985-3bf4427acd4d

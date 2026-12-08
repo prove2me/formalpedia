@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_64.Thm_GlobalTheory_HuaIntegral_dual_mass
 -- name    : GlobalTheory.HuaIntegral.dual_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:27:50.504419+00:00
 -- url     : https://prove2.me/theorems/6b645dc6-8863-5138-bb18-e1d9ba8c34e2

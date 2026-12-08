@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_7c.Thm_GlobalTheory_FinPl_Comm_DualCosets_fpair_charInd_dualInd_add_cosets
 -- name    : GlobalTheory.FinPl.Comm.DualCosets.fpair_charInd_dualInd_add_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:24:58.570491+00:00
 -- url     : https://prove2.me/theorems/437cf76f-8e40-54b2-a434-f474ecaa2847

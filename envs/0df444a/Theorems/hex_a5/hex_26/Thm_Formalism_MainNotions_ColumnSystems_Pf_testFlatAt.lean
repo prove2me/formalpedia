@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_26.Thm_Formalism_MainNotions_ColumnSystems_Pf_testFlatAt
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.testFlatAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:21:37.383332+00:00
 -- url     : https://prove2.me/theorems/a5262710-aa24-5a9e-8ea5-067466718090

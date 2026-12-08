@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_5b.Thm_GlobalTheory_SliceForm_sobO_slice_le
 -- name    : GlobalTheory.SliceForm.sobO_slice_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:30:47.843505+00:00
 -- url     : https://prove2.me/theorems/e15be646-fd8a-5508-b07c-356ed30f96a2

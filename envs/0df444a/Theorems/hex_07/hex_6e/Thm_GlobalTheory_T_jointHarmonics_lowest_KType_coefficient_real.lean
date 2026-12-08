@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_6e.Thm_GlobalTheory_T_jointHarmonics_lowest_KType_coefficient_real
 -- name    : GlobalTheory.T.jointHarmonics_lowest_KType_coefficient_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:43:15.802804+00:00
 -- url     : https://prove2.me/theorems/076e2481-73c0-5d25-a197-561758a68446

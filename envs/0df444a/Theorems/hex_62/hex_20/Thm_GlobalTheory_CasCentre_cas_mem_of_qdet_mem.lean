@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_20.Thm_GlobalTheory_CasCentre_cas_mem_of_qdet_mem
 -- name    : GlobalTheory.CasCentre.cas_mem_of_qdet_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:43:22.863305+00:00
 -- url     : https://prove2.me/theorems/622080e9-0253-5d80-a205-05ff1811ce52

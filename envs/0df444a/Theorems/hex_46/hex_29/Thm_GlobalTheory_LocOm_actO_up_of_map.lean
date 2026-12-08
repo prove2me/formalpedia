@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_29.Thm_GlobalTheory_LocOm_actO_up_of_map
 -- name    : GlobalTheory.LocOm.actO_up_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:29:44.598722+00:00
 -- url     : https://prove2.me/theorems/4629757a-b06e-5bff-9e61-af417dfa7c69

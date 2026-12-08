@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_55.Thm_GlobalTheory_T_exists_bound_matrix_by_symplecticFormHomAtRealPlace
 -- name    : GlobalTheory.T.exists_bound_matrix_by_symplecticFormHomAtRealPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:42:36.592519+00:00
 -- url     : https://prove2.me/theorems/f8558b5e-21c4-57cd-a039-72fb190efceb

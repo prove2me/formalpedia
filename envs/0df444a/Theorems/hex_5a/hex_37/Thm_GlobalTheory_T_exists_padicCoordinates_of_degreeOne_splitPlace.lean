@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_37.Thm_GlobalTheory_T_exists_padicCoordinates_of_degreeOne_splitPlace
 -- name    : GlobalTheory.T.exists_padicCoordinates_of_degreeOne_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:41:19.847611+00:00
 -- url     : https://prove2.me/theorems/5a37dd02-ae35-53c1-b0e7-4debe073c037

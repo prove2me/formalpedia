@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_b5.Thm_GlobalTheory_T_conj_translated_evaluation_mem_all_rows_space
 -- name    : GlobalTheory.T.conj_translated_evaluation_mem_all_rows_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:18:15.073759+00:00
 -- url     : https://prove2.me/theorems/28b561fc-7f88-5fb2-ba5d-ae3437d5ea4b

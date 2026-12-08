@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_0d.Thm_GlobalTheory_SeeConjProd_conj_res_oToS
 -- name    : GlobalTheory.SeeConjProd.conj_res_oToS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:38:24.182482+00:00
 -- url     : https://prove2.me/theorems/4b0dd778-daf8-505e-bd06-f374a3983429

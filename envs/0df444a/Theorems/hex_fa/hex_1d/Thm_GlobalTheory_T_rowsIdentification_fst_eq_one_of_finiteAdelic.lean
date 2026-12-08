@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_1d.Thm_GlobalTheory_T_rowsIdentification_fst_eq_one_of_finiteAdelic
 -- name    : GlobalTheory.T.rowsIdentification_fst_eq_one_of_finiteAdelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:33:18.41516+00:00
 -- url     : https://prove2.me/theorems/fa1d932c-07cd-59c5-b615-bc695667169b

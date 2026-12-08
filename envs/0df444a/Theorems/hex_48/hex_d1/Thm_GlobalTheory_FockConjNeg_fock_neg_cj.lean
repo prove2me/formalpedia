@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_d1.Thm_GlobalTheory_FockConjNeg_fock_neg_cj
 -- name    : GlobalTheory.FockConjNeg.fock_neg_cj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:45:44.276355+00:00
 -- url     : https://prove2.me/theorems/48d14d25-8cdf-5c51-9e48-95a090d45271

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_27.Thm_GlobalTheory_T_up_image_integral_matrix_mem_completed_hom_lattice
 -- name    : GlobalTheory.T.up_image_integral_matrix_mem_completed_hom_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:06:48.758692+00:00
 -- url     : https://prove2.me/theorems/f827df0f-ab3a-557c-b83a-9b5bac31aa91

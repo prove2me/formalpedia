@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_02.Thm_GlobalTheory_LocMod_StepVec_coords_down
 -- name    : GlobalTheory.LocMod.StepVec.coords_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:09:52.403489+00:00
 -- url     : https://prove2.me/theorems/ba02e8f7-7f26-516d-ae61-58d53b272d93

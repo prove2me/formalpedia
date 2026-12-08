@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_01.Thm_GlobalTheory_FinPl_CombProof_extFun_comb
 -- name    : GlobalTheory.FinPl.CombProof.extFun_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:59:31.751429+00:00
 -- url     : https://prove2.me/theorems/f0012c08-29c4-5dc6-be3e-9a2421127c4f

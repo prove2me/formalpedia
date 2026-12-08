@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_b5.Thm_GlobalTheory_T_mem_fullLevelGroup_iff_congruence_lcm
 -- name    : GlobalTheory.T.mem_fullLevelGroup_iff_congruence_lcm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:43:46.806968+00:00
 -- url     : https://prove2.me/theorems/d6b5c814-0612-56dd-8905-203273479f88

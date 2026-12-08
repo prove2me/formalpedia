@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_32.Thm_GlobalTheory_FockOmega_omO_fockMat
 -- name    : GlobalTheory.FockOmega.omO_fockMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:20:42.88934+00:00
 -- url     : https://prove2.me/theorems/903219b1-9d36-5b82-a08a-28063e24335e

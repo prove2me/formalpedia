@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_93.Thm_GlobalTheory_FlatTransLaw_up_eq_extY
 -- name    : GlobalTheory.FlatTransLaw.up_eq_extY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:58:21.016172+00:00
 -- url     : https://prove2.me/theorems/02936579-5681-53df-afb2-23c851ce4753

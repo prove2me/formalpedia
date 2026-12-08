@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_5b.Thm_GlobalTheory_T_inertPlace_localTraceCharacter_conductor_integers
 -- name    : GlobalTheory.T.inertPlace_localTraceCharacter_conductor_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:24.593481+00:00
 -- url     : https://prove2.me/theorems/f65bef98-20fd-52b3-842b-63c8c89eae5f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_b9.Thm_GlobalTheory_GKNorm_exists_twist_isNormalised
 -- name    : GlobalTheory.GKNorm.exists_twist_isNormalised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:56:09.781518+00:00
 -- url     : https://prove2.me/theorems/77b97f8c-38a0-595b-a3cd-51a62fd7bd48

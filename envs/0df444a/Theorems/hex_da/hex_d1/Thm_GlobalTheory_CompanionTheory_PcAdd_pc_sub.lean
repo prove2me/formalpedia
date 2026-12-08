@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_d1.Thm_GlobalTheory_CompanionTheory_PcAdd_pc_sub
 -- name    : GlobalTheory.CompanionTheory.PcAdd.pc_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:31:59.651129+00:00
 -- url     : https://prove2.me/theorems/dad1db0f-30a9-5b2e-b3e6-4eb7c0e69506

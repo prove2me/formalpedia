@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ed.Thm_GlobalTheory_CompanionTheory_JacobiMaps_mapsExist
 -- name    : GlobalTheory.CompanionTheory.JacobiMaps.mapsExist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:05:29.757866+00:00
 -- url     : https://prove2.me/theorems/d9edd58f-5b33-5c12-9629-2e0237a21b7c

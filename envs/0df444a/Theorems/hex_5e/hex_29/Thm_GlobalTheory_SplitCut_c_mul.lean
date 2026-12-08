@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_29.Thm_GlobalTheory_SplitCut_c_mul
 -- name    : GlobalTheory.SplitCut.c_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:00:02.322584+00:00
 -- url     : https://prove2.me/theorems/5e29a9c6-9eed-51a1-8be3-cd593ab4eb55

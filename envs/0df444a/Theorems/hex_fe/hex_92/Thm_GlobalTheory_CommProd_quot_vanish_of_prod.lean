@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_92.Thm_GlobalTheory_CommProd_quot_vanish_of_prod
 -- name    : GlobalTheory.CommProd.quot_vanish_of_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:08:22.196107+00:00
 -- url     : https://prove2.me/theorems/fe92f1a6-fb4d-584a-9b53-33ef9c544903

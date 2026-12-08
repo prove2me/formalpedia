@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_1a.Thm_GlobalTheory_LocBesChar_psiBes_isLoc
 -- name    : GlobalTheory.LocBesChar.psiBes_isLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:55:13.527231+00:00
 -- url     : https://prove2.me/theorems/211a160e-d000-599d-9d83-645d8badb737

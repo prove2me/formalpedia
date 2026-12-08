@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_13.Thm_GlobalTheory_CompanionTheory_ThetaOrbit_hasSum_average_descend
 -- name    : GlobalTheory.CompanionTheory.ThetaOrbit.hasSum_average_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:07:16.613704+00:00
 -- url     : https://prove2.me/theorems/36131684-f50b-5a39-8387-192de54a1279

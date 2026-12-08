@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b3.Thm_GlobalTheory_ContrSmooth_locSm_theta
 -- name    : GlobalTheory.ContrSmooth.locSm_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:42:10.675929+00:00
 -- url     : https://prove2.me/theorems/41b3f558-df1b-5e49-8908-be83cbdbe136

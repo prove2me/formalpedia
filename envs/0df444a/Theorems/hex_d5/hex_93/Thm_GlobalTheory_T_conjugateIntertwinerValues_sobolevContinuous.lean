@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_93.Thm_GlobalTheory_T_conjugateIntertwinerValues_sobolevContinuous
 -- name    : GlobalTheory.T.conjugateIntertwinerValues_sobolevContinuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:19:47.161885+00:00
 -- url     : https://prove2.me/theorems/d593e8be-087f-56f1-a175-55e2ca8abe91

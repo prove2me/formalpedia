@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_4e.Thm_GlobalTheory_CuspQuot_eq_zero_of_mem_weakIn
 -- name    : GlobalTheory.CuspQuot.eq_zero_of_mem_weakIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:22:26.639486+00:00
 -- url     : https://prove2.me/theorems/864e2d48-c74d-5446-90ce-6d91384c110a

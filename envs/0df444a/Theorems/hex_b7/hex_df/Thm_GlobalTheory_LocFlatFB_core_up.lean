@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_df.Thm_GlobalTheory_LocFlatFB_core_up
 -- name    : GlobalTheory.LocFlatFB.core_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:24:48.211618+00:00
 -- url     : https://prove2.me/theorems/b7df1612-b173-5da2-bb4c-b1a855b88d85

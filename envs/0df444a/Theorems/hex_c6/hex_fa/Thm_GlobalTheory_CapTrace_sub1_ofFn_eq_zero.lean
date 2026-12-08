@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_fa.Thm_GlobalTheory_CapTrace_sub1_ofFn_eq_zero
 -- name    : GlobalTheory.CapTrace.sub1_ofFn_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:03:33.767341+00:00
 -- url     : https://prove2.me/theorems/c6fa1683-d7dc-52fa-aa57-af9eac1ed13d

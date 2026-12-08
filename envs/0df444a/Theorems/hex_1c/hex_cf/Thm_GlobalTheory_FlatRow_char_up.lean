@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_cf.Thm_GlobalTheory_FlatRow_char_up
 -- name    : GlobalTheory.FlatRow.char_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:27:25.017221+00:00
 -- url     : https://prove2.me/theorems/1ccf0982-9442-573d-968d-0e6f5a02015f

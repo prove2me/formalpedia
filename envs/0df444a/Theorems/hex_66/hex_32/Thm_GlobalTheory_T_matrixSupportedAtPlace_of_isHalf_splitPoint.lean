@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_32.Thm_GlobalTheory_T_matrixSupportedAtPlace_of_isHalf_splitPoint
 -- name    : GlobalTheory.T.matrixSupportedAtPlace_of_isHalf_splitPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:41:24.864998+00:00
 -- url     : https://prove2.me/theorems/66327636-6341-5a38-baab-e6565e18cf90

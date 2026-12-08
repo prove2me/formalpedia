@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_8d.Thm_GlobalTheory_QPl_Model_exists_haar
 -- name    : GlobalTheory.QPl.Model.exists_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:38:49.814102+00:00
 -- url     : https://prove2.me/theorems/e68d2dcf-6e5d-5821-b927-b53b052ef36e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ba.Thm_PositivityTheory_PRW_GKD_hasDerivAt_toL_exp
 -- name    : PositivityTheory.PRW.GKD.hasDerivAt_toL_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:22:09.222485+00:00
 -- url     : https://prove2.me/theorems/8eba2fa8-dc91-5365-9811-2bbf4b59222b

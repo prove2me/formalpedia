@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_c4.Thm_Formalism_L2_Col_pc_rowSG
 -- name    : Formalism.L2.Col.pc_rowSG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:29:49.225614+00:00
 -- url     : https://prove2.me/theorems/ccc4979c-84a2-5a9c-af8f-d1fce9686c5b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_1a.Thm_GlobalTheory_CompanionTheory_SuppFinTw_suppFinOf
 -- name    : GlobalTheory.CompanionTheory.SuppFinTw.suppFinOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:38:00.925503+00:00
 -- url     : https://prove2.me/theorems/571a99df-ceb0-525b-9965-020ef8940ecd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_35.Thm_GlobalTheory_GLGen_mem_of_det_eq_one
 -- name    : GlobalTheory.GLGen.mem_of_det_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T20:55:36.611543+00:00
 -- url     : https://prove2.me/theorems/87356737-b1e7-5bfb-9746-720b11a5bed3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_8d.Thm_GlobalTheory_CasCentre_natDegree_pS
 -- name    : GlobalTheory.CasCentre.natDegree_pS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:43:14.114857+00:00
 -- url     : https://prove2.me/theorems/768db8fb-1af7-5676-8a37-0c728c2d09cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_7d.Thm_GlobalTheory_CompanionTheory_SmoothClosed_isClosed_image_of_sobolev_lower
 -- name    : GlobalTheory.CompanionTheory.SmoothClosed.isClosed_image_of_sobolev_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:53:03.690465+00:00
 -- url     : https://prove2.me/theorems/787d2120-a7de-5c22-8e7d-c80d402bd982

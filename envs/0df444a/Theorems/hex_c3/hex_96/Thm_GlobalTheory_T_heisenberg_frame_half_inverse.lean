@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_96.Thm_GlobalTheory_T_heisenberg_frame_half_inverse
 -- name    : GlobalTheory.T.heisenberg_frame_half_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:31:22.373067+00:00
 -- url     : https://prove2.me/theorems/c396eb13-0adc-55a4-8250-dd33b6a675fa

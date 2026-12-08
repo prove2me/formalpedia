@@ -1,0 +1,69 @@
+-- Prove2me | Theorems.hex_c8.hex_76.Thm_TCS500_Atlas_TCS0005
+-- name    : TCS500.Atlas.TCS0005
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:44:25.09085+00:00
+-- url     : https://prove2.me/theorems/c87686fa-b46f-574c-9e48-9eb0f2df24bd
+-- title:
+--   VP versus VNP (TCS-0005)
+-- statement:
+--   Over the complex field $\mathbb C$, do there exist integers $B,k\ge1$ such that, for every integer $n\ge1$, some arithmetic circuit with at most $B(n+1)^k$ operation gates computes the permanent polynomial
+--
+--
+--   $$
+--   \operatorname{perm}_n(X)=\sum_{\sigma\in S_n}\prod_{i=1}^{n}x_{i,\sigma(i)}\ \in\mathbb C[x_{ij}:1\le i,j\le n]?
+--   $$
+--
+--
+--   Circuits are division-free, have binary addition, subtraction and multiplication gates, allow arbitrary complex constants and unrestricted reuse, and compute exact formal polynomials. No uniform construction of the circuits is required. Equivalently, is $\mathrm{VP}_{\mathbb C}=\mathrm{VNP}_{\mathbb C}$, with the classes defined below? The usual conjecture is that the answer is no.
+--
+--   Polynomial and parameter. For $n\in\mathbb N_{>0}$, write $[n]=\{1,\ldots,n\}$, and let $S_n$ be the set of bijections from $[n]$ to itself. The matrix $X=(x_{ij})_{i,j\in[n]}$ consists of $n^2$ independent commuting indeterminates. The displayed sum has one product for each permutation; each product chooses one variable in each row and column. Its total degree is $n$. The growing parameter in the size bound is the matrix dimension $n$, not the number of monomials or the magnitude of a numerical input. The number of input variables is $N=n^2$.
+--
+--   Circuit model. A circuit is a finite directed acyclic graph with a distinguished output node. Each input node carries either one of the indeterminates or one exact constant from $\mathbb C$. Each other node has two ordered incoming wires and a label $+$, $-$ or $\times$; the same preceding node may feed both incoming wires. A node is evaluated in the commutative polynomial ring by applying its operation to the polynomials at its two predecessors. An input node itself may be the output. The circuit's size $s(D)$ is the number of operation nodes; input nodes are not counted. A computed value may feed arbitrarily many subsequent nodes at no additional gate cost. Cancellations are allowed. Neither depth nor the degrees of intermediate polynomials are restricted. All constants are freely selected as part of the finite circuit and may depend on $n$; their numerical bit lengths, descriptions or computability are not charged. Each arithmetic operation costs one gate. This is an arithmetic circuit measure, not a Turing-machine bit-time model. Input constants supply no operation other than their fixed field value: there are no bit-extraction, comparison, branching, oracle or division gates. Approximation and limits of circuits are also outside this model.
+--
+--   Exact computation and families. A circuit computes $f$ when its output equals $f$ as an element of the polynomial ring, meaning that every monomial has the same coefficient. Agreement at a selected finite set of matrices is not the correctness definition. Let $c_{\mathbb C}(f)$ be the minimum size of such a circuit for $f$. Every polynomial has a finite circuit, so this minimum is a nonnegative integer. In the main question the quantifier order is
+--
+--
+--   $$
+--   \exists B,k\in\mathbb N_{>0}\ \forall n\in\mathbb N_{>0}\ \exists D_n:\quad s(D_n)\le B(n+1)^k,\quad D_n\text{ computes }\operatorname{perm}_n.
+--   $$
+--
+--
+--   The constants $B,k$ are shared across all matrix dimensions. The circuits themselves may be unrelated from one dimension to the next: no machine, advice-generation procedure or polynomial-time algorithm for producing them is part of the assertion. Restricting constants to integers or rationals, or asking for a uniform family, would change this selected model.
+--
+--   Complexity classes. A sequence $a(n)$ of nonnegative integers is polynomially bounded if some integers $B,k\ge1$ satisfy $a(n)\le B(n+1)^k$ for every $n\ge1$. A polynomial family is a sequence $(m(n),f_n)_{n\ge1}$ with $m(n)\ge0$ and $f_n\in\mathbb C[x_1,\ldots,x_{m(n)}]$; both $m(n)$ and the total degree of $f_n$ must be polynomially bounded. Total degree is the largest sum of exponents of a monomial with nonzero coefficient; for this boundedness condition give the zero polynomial degree zero. The family lies in $\mathrm{VP}_{\mathbb C}$ if $c_{\mathbb C}(f_n)$ is polynomially bounded as well, using the circuit model above. These are bounds on the resulting polynomials, not extra syntactic degree bounds at circuit gates.
+--
+--   Such a family lies in $\mathrm{VNP}_{\mathbb C}$ if there are a polynomially bounded witness length $w(n)\in\mathbb N$ and a family
+--
+--
+--   $$
+--   g_n\in\mathbb C[x_1,\ldots,x_{m(n)},y_1,\ldots,y_{w(n)}]
+--   $$
+--
+--
+--   in $\mathrm{VP}_{\mathbb C}$, with combined variable counts and total degrees polynomially bounded in $n$, such that
+--
+--
+--   $$
+--   f_n(x)=\sum_{a\in\{0,1\}^{w(n)}}g_n(x,a).
+--   $$
+--
+--
+--   Each Boolean witness is embedded into $\mathbb C^{w(n)}$ using the field elements zero and one; the sum is a finite algebraic sum over exactly those witnesses, not an existential quantifier and not a sum over all complex tuples. If $w(n)=0$, there is one empty witness, so $\mathrm{VP}_{\mathbb C}\subseteq\mathrm{VNP}_{\mathbb C}$. No uniformity is imposed on these families or their circuit constants. Class equality means equality of these collections of polynomial families.
+--
+--   Provide a complete, mathematically correct Lean-checked proof of the stated existence proposition or its logical negation. A positive answer must establish common integers $B,k\ge1$ and an appropriate finite circuit for every $n$, with exact polynomial identity and the size bound in this model. A uniform construction is sufficient but is not required. A negative answer must prove
+--
+--
+--   $$
+--   \forall B,k\in\mathbb N_{>0}\ \exists n\in\mathbb N_{>0}:\quad c_{\mathbb C}(\operatorname{perm}_n)>B(n+1)^k.
+--   $$
+--
+--
+--   Equivalently, the violating dimension can be required to exceed any specified lower threshold, since finitely many exceptions can be absorbed into the coefficient $B$. The lower bound must cover every finite circuit with arbitrary complex constants, cancellations and reuse. A result proved via the class-equality formulation must include the equivalence to this concrete permanent target. A fixed polynomial lower bound, even superlinear in $n^2$, is insufficient to prove the negation. Lower bounds confined to formulas, monotone circuits, fixed depth, or superpolynomial determinantal complexity do not by themselves establish the required general-circuit separation. A numerical approximation scheme, a border-limit construction, or a result only over another field does not supply the exact circuits quantified here.
+-- source:
+--   TCS-0005, VP versus VNP, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-0005. Avi Wigderson Mathematics and Computation, 27 March 2018 author draft; §12.2 circuit model, printed p.146; §12.3 Theorem 12.16 and Conjecture 12.17, p.151; §12.4 Definitions 12.19–12.20, Conjecture 12.21 and Theorem 12.22, pp.152–153 https://www.math.ias.edu/files/mathandcomp.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/Circuits.lean (TCS500.Full.D.vpVnp).
+
+import Definitions.hex_72.hex_be.Def_TCS500_D_Foundations
+
+theorem TCS500.Atlas.TCS0005 :
+    TCS500.Full.D.vpVnp := by sorry

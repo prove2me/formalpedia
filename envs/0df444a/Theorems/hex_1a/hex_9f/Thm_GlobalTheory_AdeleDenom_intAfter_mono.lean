@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_9f.Thm_GlobalTheory_AdeleDenom_intAfter_mono
 -- name    : GlobalTheory.AdeleDenom.intAfter_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:51:42.948849+00:00
 -- url     : https://prove2.me/theorems/1a9f1709-bb35-5c93-a087-c7a0b4c92dd0

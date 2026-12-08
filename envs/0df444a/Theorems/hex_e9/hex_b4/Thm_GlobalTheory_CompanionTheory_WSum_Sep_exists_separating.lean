@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_b4.Thm_GlobalTheory_CompanionTheory_WSum_Sep_exists_separating
 -- name    : GlobalTheory.CompanionTheory.WSum.Sep.exists_separating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:26:41.505742+00:00
 -- url     : https://prove2.me/theorems/e9b443e4-919b-5350-a176-968d2e089467

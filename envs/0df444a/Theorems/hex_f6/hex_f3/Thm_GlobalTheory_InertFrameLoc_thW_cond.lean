@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f3.Thm_GlobalTheory_InertFrameLoc_thW_cond
 -- name    : GlobalTheory.InertFrameLoc.thW_cond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:48:11.315139+00:00
 -- url     : https://prove2.me/theorems/f6f3fbb1-3be0-5e7a-aa25-c76ba5ede18e

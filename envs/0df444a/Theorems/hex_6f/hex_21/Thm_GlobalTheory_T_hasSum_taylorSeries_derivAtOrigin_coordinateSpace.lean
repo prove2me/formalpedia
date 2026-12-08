@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_21.Thm_GlobalTheory_T_hasSum_taylorSeries_derivAtOrigin_coordinateSpace
 -- name    : GlobalTheory.T.hasSum_taylorSeries_derivAtOrigin_coordinateSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:03:15.603114+00:00
 -- url     : https://prove2.me/theorems/6f219c98-5cf3-5f62-a2b3-40b8da09feae

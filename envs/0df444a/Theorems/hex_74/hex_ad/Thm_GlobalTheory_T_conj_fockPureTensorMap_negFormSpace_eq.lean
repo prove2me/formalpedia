@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ad.Thm_GlobalTheory_T_conj_fockPureTensorMap_negFormSpace_eq
 -- name    : GlobalTheory.T.conj_fockPureTensorMap_negFormSpace_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:24:30.827287+00:00
 -- url     : https://prove2.me/theorems/74adaf0d-57b5-5353-abf3-76cb3a053555

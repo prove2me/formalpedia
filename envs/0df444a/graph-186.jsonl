@@ -9309,9 +9309,9 @@
 {"parent": "GlobalTheory.BigTop.Fun.LeafConditions.of_noTie", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch10.Grey.laplace_parameter_infinity_recovers_zero_mass", "child": "Kyprianou_Ch10_Core01", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k2435", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.twistedEvaluation_branching_all_tuples_trueColumns", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_LowerTieTwAt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twistedEvaluation_branching_all_tuples_trueColumns", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_TwistedEvaluationBranchingAllTuplesTrueColumns", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twistedEvaluation_branching_all_tuples_trueColumns", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_TwistedEvaluationBranchingAllTuplesTrueColumnsStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.twistedEvaluation_branching_all_tuples_trueColumns", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_LowerTieTwAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twistedEvaluation_branching_all_tuples_trueColumns", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_TwistedEvaluationBranchingAllTuplesTrueColumns", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twistedEvaluation_branching_all_tuples_trueColumns", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_TwistedEvaluationBranchingAllTuplesTrueColumnsStatement", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Global.Quadratic.conj_mem_inertia_of_dvd", "child": "GroundTheory_GlobalFields_AnalyticClassNumber_Quadratic", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Global.Quadratic.conj_mem_inertia_of_dvd", "child": "GroundTheory_GlobalFields_AnalyticClassNumber_QuadraticLegendre", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CocycleNat.exists_pow_smul_mem", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_ConductorExponents", "via": ["solution", "statement"]}

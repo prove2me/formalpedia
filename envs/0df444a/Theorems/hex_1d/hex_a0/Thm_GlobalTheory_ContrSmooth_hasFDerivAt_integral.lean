@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_a0.Thm_GlobalTheory_ContrSmooth_hasFDerivAt_integral
 -- name    : GlobalTheory.ContrSmooth.hasFDerivAt_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:39:02.322821+00:00
 -- url     : https://prove2.me/theorems/1da0a7d8-8463-56a9-af53-94109b6a2de6

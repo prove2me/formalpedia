@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_2f.Thm_UpperTheory_TP_W_etaProdK
 -- name    : UpperTheory.TP.W.etaProdK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T23:10:12.071258+00:00
 -- url     : https://prove2.me/theorems/da2f6add-37b8-57ae-9481-efa9c01e15c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_18.Thm_GlobalTheory_GrowthDec_dec
 -- name    : GlobalTheory.GrowthDec.dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:39:24.760001+00:00
 -- url     : https://prove2.me/theorems/9818da2e-7bc1-5e6a-9990-ed701894d24b

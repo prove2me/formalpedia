@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_23.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_MonicBlock_van_3a03c30cffc1
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_MonicBlock_van_3a03c30cffc1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:39:33.622479+00:00
 -- url     : https://prove2.me/theorems/97239ead-2c75-57ca-b224-c8511d5a4745

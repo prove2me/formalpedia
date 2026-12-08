@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ab.Thm_GlobalTheory_TrueCx_domPt_stdFrame
 -- name    : GlobalTheory.TrueCx.domPt_stdFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:10:40.569571+00:00
 -- url     : https://prove2.me/theorems/46abed2c-daef-5bab-b8c1-011a9142ce25

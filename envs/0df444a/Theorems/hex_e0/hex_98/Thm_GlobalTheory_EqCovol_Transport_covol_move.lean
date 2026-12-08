@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_98.Thm_GlobalTheory_EqCovol_Transport_covol_move
 -- name    : GlobalTheory.EqCovol.Transport.covol_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:05:51.24448+00:00
 -- url     : https://prove2.me/theorems/e098dd7e-8f7b-5b5c-98a7-01b90b50c0d6

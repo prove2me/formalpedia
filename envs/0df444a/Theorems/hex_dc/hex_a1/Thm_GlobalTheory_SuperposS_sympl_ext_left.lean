@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a1.Thm_GlobalTheory_SuperposS_sympl_ext_left
 -- name    : GlobalTheory.SuperposS.sympl_ext_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:38:45.458765+00:00
 -- url     : https://prove2.me/theorems/dca18db9-0994-55a2-ad4f-3217f58543e5

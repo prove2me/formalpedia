@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_aa.Thm_GlobalTheory_T_exists_tameInflationCharacter_of_padic_iso
 -- name    : GlobalTheory.T.exists_tameInflationCharacter_of_padic_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:33:55.781858+00:00
 -- url     : https://prove2.me/theorems/3baaa5d1-05b0-536d-881e-a6bbda3b6a79

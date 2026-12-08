@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_c4.Thm_GlobalTheory_CompanionTheory_WSum_multM_eq_quadForm
 -- name    : GlobalTheory.CompanionTheory.WSum.multM_eq_quadForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:17:37.554152+00:00
 -- url     : https://prove2.me/theorems/c7c4aa1e-640c-5f90-bf10-095a3f0fc23f

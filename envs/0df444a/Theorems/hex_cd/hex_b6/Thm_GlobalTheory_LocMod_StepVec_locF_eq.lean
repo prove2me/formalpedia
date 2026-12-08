@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_b6.Thm_GlobalTheory_LocMod_StepVec_locF_eq
 -- name    : GlobalTheory.LocMod.StepVec.locF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:10:13.165846+00:00
 -- url     : https://prove2.me/theorems/cdb653f4-7997-5729-87b5-c779acbb3332

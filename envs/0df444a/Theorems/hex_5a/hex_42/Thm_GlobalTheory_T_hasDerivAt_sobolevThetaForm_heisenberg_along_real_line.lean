@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_42.Thm_GlobalTheory_T_hasDerivAt_sobolevThetaForm_heisenberg_along_real_line
 -- name    : GlobalTheory.T.hasDerivAt_sobolevThetaForm_heisenberg_along_real_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:24:19.422193+00:00
 -- url     : https://prove2.me/theorems/5a42e14f-9e5b-5f2c-b41d-18019279e9a7

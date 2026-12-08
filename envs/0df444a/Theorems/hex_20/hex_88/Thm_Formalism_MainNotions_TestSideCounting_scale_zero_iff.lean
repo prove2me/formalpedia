@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_88.Thm_Formalism_MainNotions_TestSideCounting_scale_zero_iff
 -- name    : Formalism.MainNotions.TestSideCounting.scale_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:37:50.939908+00:00
 -- url     : https://prove2.me/theorems/20888d27-8ace-5e78-931e-009f4096624c

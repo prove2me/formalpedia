@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_c5.Thm_GlobalTheory_FinPl_HeisExchange_act_resS
 -- name    : GlobalTheory.FinPl.HeisExchange.act_resS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:24:54.136248+00:00
 -- url     : https://prove2.me/theorems/adc5bcd0-decf-53a6-a5a6-077c4bbfc94a

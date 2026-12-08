@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a1.Thm_GlobalTheory_BiTransfer_levL_of_join
 -- name    : GlobalTheory.BiTransfer.levL_of_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:05:46.71362+00:00
 -- url     : https://prove2.me/theorems/7fa1a1a6-e1fd-599e-ac51-7af9f60b8652

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_c9.Thm_GlobalTheory_T_torsion_cmUnitaryShimura_mem_closure_linearHom_images
 -- name    : GlobalTheory.T.torsion_cmUnitaryShimura_mem_closure_linearHom_images
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:43:39.591977+00:00
 -- url     : https://prove2.me/theorems/a6c9e0d7-df7d-57ed-921f-8eef42273b30

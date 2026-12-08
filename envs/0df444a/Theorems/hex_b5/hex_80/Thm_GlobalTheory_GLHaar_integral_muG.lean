@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_80.Thm_GlobalTheory_GLHaar_integral_muG
 -- name    : GlobalTheory.GLHaar.integral_muG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:45:23.504702+00:00
 -- url     : https://prove2.me/theorems/b5807b1b-c29b-575c-bb06-d1118c19596d

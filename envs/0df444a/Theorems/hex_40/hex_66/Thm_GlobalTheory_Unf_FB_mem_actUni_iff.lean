@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_66.Thm_GlobalTheory_Unf_FB_mem_actUni_iff
 -- name    : GlobalTheory.Unf.FB.mem_actUni_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:11:34.814487+00:00
 -- url     : https://prove2.me/theorems/406623a5-90af-5640-bf64-6087c5152aba

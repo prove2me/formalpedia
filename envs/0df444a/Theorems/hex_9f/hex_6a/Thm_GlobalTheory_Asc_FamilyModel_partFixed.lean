@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_6a.Thm_GlobalTheory_Asc_FamilyModel_partFixed
 -- name    : GlobalTheory.Asc.FamilyModel.partFixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:46:55.292436+00:00
 -- url     : https://prove2.me/theorems/9f6a97c7-69b3-5ca2-bd6d-e0c9e3199a39

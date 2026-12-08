@@ -1,0 +1,51 @@
+-- Prove2me | Theorems.hex_dd.hex_5e.Thm_TCS500_Atlas_TCS6817
+-- name    : TCS500.Atlas.TCS6817
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:44:37.399266+00:00
+-- url     : https://prove2.me/theorems/dd5e0b76-1bf9-5801-88d4-3972d2a9c7d1
+-- title:
+--   Directed reachability in polynomial time and polylogarithmic space (TCS-6817)
+-- statement:
+--   Is there one deterministic algorithm that decides directed reachability using polynomial time and polylogarithmic working space simultaneously?
+--
+--   Precisely, does there exist a uniform deterministic Turing decider $M$ and fixed positive integers $a,k,c$ such that, for every encoded instance $(G,s,t)$ of bit length $N$, it correctly decides whether $t$ is reachable from $s$, while
+--
+--
+--   $$
+--   \operatorname{time}_M(G,s,t)\le c(N+2)^a\qquad\text{and}\qquad\operatorname{space}_M(G,s,t)\le c\lceil\log_2(N+2)\rceil^k?
+--   $$
+--
+--
+--   Both bounds must hold for the same computation on every input. This is the question whether directed reachability belongs to the class SC.
+--
+--   For an integer $v\ge1$, the directed graph $G=([v],E)$ has $[v]=\{1,\ldots,v\}$ and $E\subseteq[v]\times[v]$. Loops are allowed, and repeated edges have no separate meaning. The graph may have cycles, arbitrary in- and out-degree and arbitrarily many paths. No planarity, acyclicity, uniqueness, few-path or connectivity promise is imposed. The marked vertices satisfy $s,t\in[v]$.
+--
+--   Reachability means that for some integer $\ell\ge0$ there are vertices $u_0,\ldots,u_\ell$ with $u_0=s$, $u_\ell=t$ and $(u_i,u_{i+1})\in E$ for every $i<\ell$. The zero-edge path makes every vertex reachable from itself. Whenever reachability holds, a path with at most $v-1$ edges also exists. The required output is one membership bit; a path itself need not be output.
+--
+--   Use the explicit binary encoding $1^v0$, followed by the $v^2$ adjacency-matrix bits in row-major order, followed by fixed-width binary encodings of $s,t$. Each vertex field has $b_v=\lceil\log_2(v+1)\rceil$ bits and must represent an integer between $1$ and $v$. The total length is
+--
+--
+--   $$
+--   N=v+1+v^2+2b_v.
+--   $$
+--
+--
+--   There are no trailing fields. Any binary string failing this format is rejected. The machine must also meet the same time and space bounds on malformed inputs, measured by their actual length. This representation is polynomially related to the vertex count; it is not a succinct circuit description of an exponentially large graph.
+--
+--   The machine has one two-way read-only input tape and a fixed finite number of ordinary work tapes over fixed finite alphabets, initially blank. Each step changes the finite control, reads or writes a bounded number of tape symbols and moves each head by at most one cell. Time is the total number of steps until its accept/reject halt, in the worst case. Space is the maximum number of work-tape cells ever visited during the run, multiplied by a fixed number of bits sufficient to encode a tape symbol. In particular all counters, indices, remembered input bits and temporary data count toward space. Input storage and the finite control do not count. The single decision bit is the halting state, so no uncharged output tape can be used as working memory.
+--
+--   No random bits, nondeterministic choices, quantum register, oracle, advice, writable input or extra catalytic memory are available. The same finite program and constants work for all graph orders and all valid and malformed inputs. An algorithm may depend on the fixed encoding, but cannot be chosen separately for each graph. The input is read sequentially by its head rather than supplied as a unit-cost adjacency oracle; scanning it is charged to time.
+--
+--   For an ordinary language of binary strings, SC means decidability by a single uniform deterministic machine with a polynomial time bound and a fixed-power logarithmic space bound as above. It differs from merely supplying one polynomial-time algorithm and another polylogarithmic-space algorithm. The exponent $k$ is allowed to be any fixed positive integer; the target does not specifically demand logarithmic or squared-logarithmic space.
+--
+--   Equivalently, the question is $\mathrm{NL}\subseteq\mathrm{SC}$. Here NL consists of languages decided by a nondeterministic Turing machine with logarithmic charged work space and a fixed polynomial clock on every branch, accepting an input exactly when at least one branch accepts. Directed reachability is NL-complete under deterministic logarithmic-space many-one reductions, and those reductions preserve membership in SC. In particular, $\mathrm{L}=\mathrm{NL}$ would imply an affirmative answer, but this card asks only for the weaker simultaneous bounds and does not assert the converse.
+--
+--   Give a complete mathematically correct Lean-checked proof or refutation of the simultaneous-bound existence statement. An affirmative answer must give one exact deterministic decider for all directed graphs and prove its polynomial time and fixed-power logarithmic space bounds with constants independent of the instance. A negative answer must prove that no such decider exists: for every correct uniform decider and every proposed constants, some input violates at least one bound. Separate algorithms meeting separate bounds, a restriction to a special graph family, or a simulation with randomness, advice or catalytic memory is insufficient.
+-- source:
+--   TCS-6817, Directed reachability in polynomial time and polylogarithmic space, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6817. Sanjeev Arora; Boaz Barak Computational Complexity: A Modern Approach (web draft), Web draft dated 8 January 2007. Chapter 4, Exercise 9, printed page 89 / PDF page 105, explicitly asks whether PATH is in SC; Section 4.4 establishes NL-completeness, and Section 4.3 discusses the Savitch simulation. https://theory.cs.princeton.edu/complexity/book.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupA/Finite.lean (AtlasA.TCS6817).
+
+import Definitions.hex_59.hex_d0.Def_TCS500_A_Foundations
+
+theorem TCS500.Atlas.TCS6817 :
+    AtlasA.TCS6817 := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_91.Thm_GlobalTheory_chart_level_iff
 -- name    : GlobalTheory.chart_level_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:35:14.658828+00:00
 -- url     : https://prove2.me/theorems/a291cc0f-26a3-5aec-b2ab-e21d850b0a2e

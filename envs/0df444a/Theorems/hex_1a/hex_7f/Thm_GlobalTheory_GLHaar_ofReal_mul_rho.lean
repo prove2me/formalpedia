@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_7f.Thm_GlobalTheory_GLHaar_ofReal_mul_rho
 -- name    : GlobalTheory.GLHaar.ofReal_mul_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:43:43.542108+00:00
 -- url     : https://prove2.me/theorems/1a7f96bc-2d10-595a-bd53-188774bc239f

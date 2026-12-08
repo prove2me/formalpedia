@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_89.Thm_GlobalTheory_SliceModel_exists_isModel_slice
 -- name    : GlobalTheory.SliceModel.exists_isModel_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:21:25.354798+00:00
 -- url     : https://prove2.me/theorems/8889f372-9bc6-5d25-839c-6f54a68545df

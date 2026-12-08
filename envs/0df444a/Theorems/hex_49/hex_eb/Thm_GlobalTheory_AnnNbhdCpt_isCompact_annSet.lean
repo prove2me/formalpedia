@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_eb.Thm_GlobalTheory_AnnNbhdCpt_isCompact_annSet
 -- name    : GlobalTheory.AnnNbhdCpt.isCompact_annSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:22:34.805243+00:00
 -- url     : https://prove2.me/theorems/49eb8590-6347-50ea-8cd1-3f1b5f99d4ef

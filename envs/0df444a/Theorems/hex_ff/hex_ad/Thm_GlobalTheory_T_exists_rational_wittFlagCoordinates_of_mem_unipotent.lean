@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ad.Thm_GlobalTheory_T_exists_rational_wittFlagCoordinates_of_mem_unipotent
 -- name    : GlobalTheory.T.exists_rational_wittFlagCoordinates_of_mem_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:28:05.339743+00:00
 -- url     : https://prove2.me/theorems/ffad9c6a-9807-5b4e-9111-ce7ea636cbc9

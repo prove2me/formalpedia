@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_7f.Thm_PositivityTheory_Rg_Rsw_L_LCutId_mat_nb_map_one
 -- name    : PositivityTheory.Rg.Rsw.L.LCutId.mat_nb_map_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:40:49.823332+00:00
 -- url     : https://prove2.me/theorems/007fa933-0063-5b81-9f63-c246fa40420e

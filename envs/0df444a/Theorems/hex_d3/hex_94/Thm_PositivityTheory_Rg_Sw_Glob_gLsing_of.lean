@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_94.Thm_PositivityTheory_Rg_Sw_Glob_gLsing_of
 -- name    : PositivityTheory.Rg.Sw.Glob.gLsing_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:33:17.219496+00:00
 -- url     : https://prove2.me/theorems/d3942e0f-b3f9-535b-9a11-796312a90e20

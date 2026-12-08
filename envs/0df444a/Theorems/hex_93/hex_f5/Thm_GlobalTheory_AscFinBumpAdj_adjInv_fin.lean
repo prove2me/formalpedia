@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f5.Thm_GlobalTheory_AscFinBumpAdj_adjInv_fin
 -- name    : GlobalTheory.AscFinBumpAdj.adjInv_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:23:16.68283+00:00
 -- url     : https://prove2.me/theorems/93f59483-0b26-56c0-931d-6a7703131f8c

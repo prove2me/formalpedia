@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_d7.Thm_GlobalTheory_AutGrowth_self_mem_spanK
 -- name    : GlobalTheory.AutGrowth.self_mem_spanK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:37:26.257844+00:00
 -- url     : https://prove2.me/theorems/f0d73288-c749-513c-ac97-a3122df3e99d

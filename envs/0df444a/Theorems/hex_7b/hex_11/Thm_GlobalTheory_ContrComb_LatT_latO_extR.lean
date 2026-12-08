@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_11.Thm_GlobalTheory_ContrComb_LatT_latO_extR
 -- name    : GlobalTheory.ContrComb.LatT.latO_extR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:41:58.448858+00:00
 -- url     : https://prove2.me/theorems/7b11745e-a5b4-52fb-846c-a34f20c71a8d

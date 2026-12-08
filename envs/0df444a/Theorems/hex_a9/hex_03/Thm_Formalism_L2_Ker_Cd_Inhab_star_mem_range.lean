@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_03.Thm_Formalism_L2_Ker_Cd_Inhab_star_mem_range
 -- name    : Formalism.L2.Ker.Cd.Inhab.star_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:21:28.777997+00:00
 -- url     : https://prove2.me/theorems/a903a7f5-6998-5254-a98a-469b640060a4

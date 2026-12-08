@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_08.Thm_GlobalTheory_BoundedFundDomain_eventually_finite
 -- name    : GlobalTheory.BoundedFundDomain.eventually_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:01:16.110873+00:00
 -- url     : https://prove2.me/theorems/b608c311-77a2-5eb0-80a1-9a0485649fd2

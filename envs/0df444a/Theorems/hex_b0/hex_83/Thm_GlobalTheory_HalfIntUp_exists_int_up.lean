@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_83.Thm_GlobalTheory_HalfIntUp_exists_int_up
 -- name    : GlobalTheory.HalfIntUp.exists_int_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:05:54.457633+00:00
 -- url     : https://prove2.me/theorems/b0833db7-1cc4-59a6-b818-5e933d34b23b

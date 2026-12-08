@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_a4.Thm_GlobalTheory_FrCombAny_exists_orth_any
 -- name    : GlobalTheory.FrCombAny.exists_orth_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:51:37.730609+00:00
 -- url     : https://prove2.me/theorems/e1a474a6-775b-55fb-b85b-084bc10b6227

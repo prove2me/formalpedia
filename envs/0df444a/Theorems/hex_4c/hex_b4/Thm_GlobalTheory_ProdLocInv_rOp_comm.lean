@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_b4.Thm_GlobalTheory_ProdLocInv_rOp_comm
 -- name    : GlobalTheory.ProdLocInv.rOp_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:28:14.787089+00:00
 -- url     : https://prove2.me/theorems/4cb4b2f4-c08b-5468-9b37-66eebfc48365

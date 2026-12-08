@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_0a.Thm_GlobalTheory_EqCovol_covol_reGrp
 -- name    : GlobalTheory.EqCovol.covol_reGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:07:17.75331+00:00
 -- url     : https://prove2.me/theorems/420a6d1d-0b5d-5032-8ab2-29eb86a01857

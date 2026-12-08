@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_13.Thm_GlobalTheory_CompanionTheory_PcFc_tauH_apply
 -- name    : GlobalTheory.CompanionTheory.PcFc.tauH_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:08:59.283481+00:00
 -- url     : https://prove2.me/theorems/8613f522-9a34-5f26-878f-ba15652a43e7

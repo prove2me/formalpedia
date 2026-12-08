@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_f6.Thm_GlobalTheory_ThetaTransformF_continuous_phase
 -- name    : GlobalTheory.ThetaTransformF.continuous_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:06:21.868581+00:00
 -- url     : https://prove2.me/theorems/46f6d1f3-e2ad-5b11-a9eb-0b37a50b3c60

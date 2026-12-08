@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_b8.Thm_GlobalTheory_T_exists_local_unipotent_additive
 -- name    : GlobalTheory.T.exists_local_unipotent_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:07:02.254198+00:00
 -- url     : https://prove2.me/theorems/dbb8bfdc-5ebb-5cb3-b181-8502f69692db

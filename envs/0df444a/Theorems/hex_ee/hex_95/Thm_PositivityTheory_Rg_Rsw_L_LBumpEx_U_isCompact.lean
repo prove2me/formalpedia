@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_95.Thm_PositivityTheory_Rg_Rsw_L_LBumpEx_U_isCompact
 -- name    : PositivityTheory.Rg.Rsw.L.LBumpEx.U_isCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:06:11.248498+00:00
 -- url     : https://prove2.me/theorems/ee9509a0-b79f-5a61-8c34-72ca22a446b2

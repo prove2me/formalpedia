@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_b8.Thm_GlobalTheory_FinPl_ExtZero_isHalf_add
 -- name    : GlobalTheory.FinPl.ExtZero.isHalf_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:32:35.49978+00:00
 -- url     : https://prove2.me/theorems/90b8b32e-242b-597c-99d0-4eac8c39a155

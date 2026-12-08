@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_0e.Thm_GlobalTheory_MixUnip_mixS_unip
 -- name    : GlobalTheory.MixUnip.mixS_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:39:16.864815+00:00
 -- url     : https://prove2.me/theorems/390e3072-132f-512c-8c81-388ad785f556

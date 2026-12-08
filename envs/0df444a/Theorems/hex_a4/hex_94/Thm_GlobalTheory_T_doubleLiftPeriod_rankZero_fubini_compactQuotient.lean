@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_94.Thm_GlobalTheory_T_doubleLiftPeriod_rankZero_fubini_compactQuotient
 -- name    : GlobalTheory.T.doubleLiftPeriod_rankZero_fubini_compactQuotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:35:28.89941+00:00
 -- url     : https://prove2.me/theorems/a494a038-8108-5e0a-8e95-a489ee8c7b10

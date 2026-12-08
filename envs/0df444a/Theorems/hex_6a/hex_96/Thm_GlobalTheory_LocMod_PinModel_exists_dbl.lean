@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_96.Thm_GlobalTheory_LocMod_PinModel_exists_dbl
 -- name    : GlobalTheory.LocMod.PinModel.exists_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:29:16.119204+00:00
 -- url     : https://prove2.me/theorems/6a96ca01-2fc1-57f4-8506-4615b9b5f975

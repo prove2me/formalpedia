@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_e2.Thm_GlobalTheory_FockTransport_fockMat_eq
 -- name    : GlobalTheory.FockTransport.fockMat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:30:05.646843+00:00
 -- url     : https://prove2.me/theorems/79e21a0e-b288-5451-adb6-0ac63ee2321b

@@ -43783,8 +43783,8 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReductionCommutesFormalGroupLawCoboundaries", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsIntegralReducingToMvPowerSeriesSubst", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReductionCommutesFormalGroupLawCoboundaries", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_FormalCoboundarySmul", "via": ["statement"]}
 {"parent": "GlobalTheory.LevelActionOfLifts.actLev_of_lifts", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ActLevFullLevelGroupFramedPoints", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LevelActionOfLifts.actLev_of_lifts", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["statement"]}
-{"parent": "GlobalTheory.LevelActionOfLifts.actLev_of_lifts", "child": "GlobalTheory.IsGradedMap.id", "via": ["statement"]}
+{"parent": "GlobalTheory.LevelActionOfLifts.actLev_of_lifts", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevelActionOfLifts.actLev_of_lifts", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelActionOfLifts.actLev_of_lifts", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ThClassPins", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelActionOfLifts.actLev_of_lifts", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ActLevOfLiftsOfEqOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CovDom.ModelIso.model_adapted", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_BesselTransportIsometryFrameAdapted", "via": ["solution", "statement"]}
@@ -84487,9 +84487,9 @@
 {"parent": "GlobalTheory.T.interior_point_lattice_data", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_BdryChart", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.interior_point_lattice_data", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_InteriorPointLatticeData", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.interior_point_lattice_data", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_NineGeoU", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.interior_point_lattice_data", "child": "GlobalTheory.IsGradedMap.id", "via": ["statement"]}
+{"parent": "GlobalTheory.T.interior_point_lattice_data", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.interior_point_lattice_data", "child": "ReciprocityTheory_AnalyticForms_PlurisubharmonicFunctions_IsPshLocallyIntegrableStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.interior_point_lattice_data", "child": "GlobalTheory.IsGradedMap.pi", "via": ["statement"]}
+{"parent": "GlobalTheory.T.interior_point_lattice_data", "child": "GlobalTheory.IsGradedMap.pi", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.Fin.cont_symplOH_left", "child": "Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_CharLem", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.Fin.cont_symplOH_left", "child": "Formalism_LocalToGlobal_IndefiniteReal_PHeisFC", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.Fin.cont_symplOH_left", "child": "Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_IntegrableOnOfPeriodic", "via": ["solution", "statement"]}

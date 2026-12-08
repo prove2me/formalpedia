@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ee.Thm_GlobalTheory_CompanionTheory_SmoothRep_hasCompactSupport_ker
 -- name    : GlobalTheory.CompanionTheory.SmoothRep.hasCompactSupport_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:04:48.48836+00:00
 -- url     : https://prove2.me/theorems/71ee63fb-1b1e-5f14-8f13-5397cbd2bb2d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_7f.Thm_Formalism_L2_Col_DecoF_decoratedFrame_diagonalTwist_eq_move
 -- name    : Formalism.L2.Col.DecoF.decoratedFrame_diagonalTwist_eq_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:33:13.169979+00:00
 -- url     : https://prove2.me/theorems/277f4c45-50ea-5d0d-b8c0-df3206b3fdbf

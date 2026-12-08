@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_95.Thm_GlobalTheory_QPl_Model_xi_ind
 -- name    : GlobalTheory.QPl.Model.xi_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:42:03.922037+00:00
 -- url     : https://prove2.me/theorems/9395fcd1-009c-5d05-854b-ff74db01c326

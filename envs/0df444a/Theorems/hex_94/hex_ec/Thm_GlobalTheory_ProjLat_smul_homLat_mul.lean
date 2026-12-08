@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ec.Thm_GlobalTheory_ProjLat_smul_homLat_mul
 -- name    : GlobalTheory.ProjLat.smul_homLat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:06:19.086673+00:00
 -- url     : https://prove2.me/theorems/94ec4efd-964b-565b-8737-eff66b100b7c

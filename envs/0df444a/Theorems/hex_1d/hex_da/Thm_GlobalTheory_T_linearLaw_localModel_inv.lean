@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_da.Thm_GlobalTheory_T_linearLaw_localModel_inv
 -- name    : GlobalTheory.T.linearLaw_localModel_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:41:17.445035+00:00
 -- url     : https://prove2.me/theorems/1ddac095-6883-5637-8c22-ab0ecd3b6f0b

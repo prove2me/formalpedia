@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_40.Thm_P2M_GlobalTheory_FlagFibre_psgn_add__68bcaf877b3b
 -- name    : P2M_GlobalTheory_FlagFibre_psgn_add__68bcaf877b3b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:34:07.566676+00:00
 -- url     : https://prove2.me/theorems/dc40e70f-f8f7-5d75-b893-3d960a16fb49

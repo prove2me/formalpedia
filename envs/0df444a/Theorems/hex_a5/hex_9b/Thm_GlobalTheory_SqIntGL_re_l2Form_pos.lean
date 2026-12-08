@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_9b.Thm_GlobalTheory_SqIntGL_re_l2Form_pos
 -- name    : GlobalTheory.SqIntGL.re_l2Form_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:39:30.06269+00:00
 -- url     : https://prove2.me/theorems/a59b1bf7-dbcd-5bd2-89cd-a53df913b467

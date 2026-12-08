@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_0e.Thm_GlobalTheory_SplitIdeleModulus_idemAt_mul_eq_zero
 -- name    : GlobalTheory.SplitIdeleModulus.idemAt_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:36:10.81483+00:00
 -- url     : https://prove2.me/theorems/9c0e3401-2e64-5a0c-8722-dc071bb01ff0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_56.Thm_GlobalTheory_FockTransl_Jet_omF_smul
 -- name    : GlobalTheory.FockTransl.Jet.omF_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:28:03.212929+00:00
 -- url     : https://prove2.me/theorems/0b569afd-83ed-524d-9f6f-134b3376cc9e

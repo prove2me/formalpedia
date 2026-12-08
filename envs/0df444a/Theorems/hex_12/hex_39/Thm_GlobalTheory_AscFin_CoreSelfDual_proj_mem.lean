@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_39.Thm_GlobalTheory_AscFin_CoreSelfDual_proj_mem
 -- name    : GlobalTheory.AscFin.CoreSelfDual.proj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:00:31.78543+00:00
 -- url     : https://prove2.me/theorems/123908cf-1460-57aa-8c57-57961098f5a8

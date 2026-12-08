@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_b2.Thm_P2M_GlobalTheory_EqCovol_FullLevel_cc_cc__92b65c6246d0
 -- name    : P2M_GlobalTheory_EqCovol_FullLevel_cc_cc__92b65c6246d0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:04:35.938895+00:00
 -- url     : https://prove2.me/theorems/bbb2fa68-ddb9-5379-a62f-570fcb3dff9b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_c9.Thm_GlobalTheory_TorusInv_torus_inv
 -- name    : GlobalTheory.TorusInv.torus_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:04:55.402009+00:00
 -- url     : https://prove2.me/theorems/ddc902ea-3c08-57b3-98b8-39399c324413

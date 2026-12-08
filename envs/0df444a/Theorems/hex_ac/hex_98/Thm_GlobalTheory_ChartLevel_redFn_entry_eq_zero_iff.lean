@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_98.Thm_GlobalTheory_ChartLevel_redFn_entry_eq_zero_iff
 -- name    : GlobalTheory.ChartLevel.redFn_entry_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:33:37.116736+00:00
 -- url     : https://prove2.me/theorems/ac98c907-a48f-5a65-9eac-88412d248b44

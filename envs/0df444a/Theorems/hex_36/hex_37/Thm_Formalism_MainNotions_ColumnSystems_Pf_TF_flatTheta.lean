@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_37.Thm_Formalism_MainNotions_ColumnSystems_Pf_TF_flatTheta
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.TF.flatTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:43:16.954931+00:00
 -- url     : https://prove2.me/theorems/3637bf77-9e36-5b1e-beb7-f46a886ca8bd

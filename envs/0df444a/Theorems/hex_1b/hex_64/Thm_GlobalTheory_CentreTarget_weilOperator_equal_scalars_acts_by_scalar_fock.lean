@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_64.Thm_GlobalTheory_CentreTarget_weilOperator_equal_scalars_acts_by_scalar_fock
 -- name    : GlobalTheory.CentreTarget.weilOperator_equal_scalars_acts_by_scalar_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:08:22.496683+00:00
 -- url     : https://prove2.me/theorems/1b64a1b6-f269-5cb3-9687-aab06c4e3467

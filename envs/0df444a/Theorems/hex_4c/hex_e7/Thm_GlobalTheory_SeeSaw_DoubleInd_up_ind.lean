@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_e7.Thm_GlobalTheory_SeeSaw_DoubleInd_up_ind
 -- name    : GlobalTheory.SeeSaw.DoubleInd.up_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:03:34.119487+00:00
 -- url     : https://prove2.me/theorems/4ce7b90f-0c2e-5cb5-a24e-fbfaf203a4f8

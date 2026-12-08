@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_11.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_ComplFrame_frame_cols_14f12ca9b058
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_ComplFrame_frame_cols_14f12ca9b058
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:10:33.740958+00:00
 -- url     : https://prove2.me/theorems/a6116965-aab6-5a8c-837c-a121a75ebbb5

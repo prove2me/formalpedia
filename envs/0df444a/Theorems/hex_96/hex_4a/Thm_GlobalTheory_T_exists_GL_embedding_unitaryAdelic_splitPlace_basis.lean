@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_4a.Thm_GlobalTheory_T_exists_GL_embedding_unitaryAdelic_splitPlace_basis
 -- name    : GlobalTheory.T.exists_GL_embedding_unitaryAdelic_splitPlace_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:15:20.201386+00:00
 -- url     : https://prove2.me/theorems/964a8156-41a8-58fe-9b72-aef4b61ffe92

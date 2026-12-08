@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ad.Thm_GlobalTheory_EqCovol_Transport_trace_ratio
 -- name    : GlobalTheory.EqCovol.Transport.trace_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:05:50.671924+00:00
 -- url     : https://prove2.me/theorems/4fadd76f-73c7-5ec7-8cb9-07eb3db39ec6

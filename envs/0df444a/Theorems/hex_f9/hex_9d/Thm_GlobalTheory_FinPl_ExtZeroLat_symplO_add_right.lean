@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_9d.Thm_GlobalTheory_FinPl_ExtZeroLat_symplO_add_right
 -- name    : GlobalTheory.FinPl.ExtZeroLat.symplO_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:32:03.733955+00:00
 -- url     : https://prove2.me/theorems/f99de6ea-7ecc-56ea-ada4-98b2d2c80d41

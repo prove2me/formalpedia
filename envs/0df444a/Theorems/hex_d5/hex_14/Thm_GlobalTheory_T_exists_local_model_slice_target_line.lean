@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_14.Thm_GlobalTheory_T_exists_local_model_slice_target_line
 -- name    : GlobalTheory.T.exists_local_model_slice_target_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:40:38.65659+00:00
 -- url     : https://prove2.me/theorems/d514ec51-3534-54bd-aaff-1a9944dd20fc

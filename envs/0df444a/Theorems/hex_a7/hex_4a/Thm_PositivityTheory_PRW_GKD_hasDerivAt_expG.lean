@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_4a.Thm_PositivityTheory_PRW_GKD_hasDerivAt_expG
 -- name    : PositivityTheory.PRW.GKD.hasDerivAt_expG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:21:52.409486+00:00
 -- url     : https://prove2.me/theorems/a74a389e-0e54-519f-97f0-ec3006193472

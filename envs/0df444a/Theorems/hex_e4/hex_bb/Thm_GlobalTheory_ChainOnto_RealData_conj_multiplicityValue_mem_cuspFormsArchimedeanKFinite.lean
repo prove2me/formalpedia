@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_bb.Thm_GlobalTheory_ChainOnto_RealData_conj_multiplicityValue_mem_cuspFormsArchimedeanKFinite
 -- name    : GlobalTheory.ChainOnto.RealData.conj_multiplicityValue_mem_cuspFormsArchimedeanKFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:30:35.832403+00:00
 -- url     : https://prove2.me/theorems/e4bbcb5a-ec05-59d2-b0e7-1ca520c743a6

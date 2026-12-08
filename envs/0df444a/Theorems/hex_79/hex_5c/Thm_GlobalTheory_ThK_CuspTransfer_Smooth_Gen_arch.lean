@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_5c.Thm_GlobalTheory_ThK_CuspTransfer_Smooth_Gen_arch
 -- name    : GlobalTheory.ThK.CuspTransfer.Smooth.Gen.arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:32:09.570484+00:00
 -- url     : https://prove2.me/theorems/795c216e-befe-54bd-96b8-815edd427f12

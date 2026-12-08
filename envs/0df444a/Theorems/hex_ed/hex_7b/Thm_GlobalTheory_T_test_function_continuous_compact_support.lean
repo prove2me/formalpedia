@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_7b.Thm_GlobalTheory_T_test_function_continuous_compact_support
 -- name    : GlobalTheory.T.test_function_continuous_compact_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:42:51.025064+00:00
 -- url     : https://prove2.me/theorems/ed7b1161-3b8b-5909-aa10-ed154113848d

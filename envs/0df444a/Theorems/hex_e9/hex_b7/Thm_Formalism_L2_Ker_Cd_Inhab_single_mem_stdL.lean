@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_b7.Thm_Formalism_L2_Ker_Cd_Inhab_single_mem_stdL
 -- name    : Formalism.L2.Ker.Cd.Inhab.single_mem_stdL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:21:36.388674+00:00
 -- url     : https://prove2.me/theorems/e9b7709d-3938-5390-85dc-122410d6f7ff

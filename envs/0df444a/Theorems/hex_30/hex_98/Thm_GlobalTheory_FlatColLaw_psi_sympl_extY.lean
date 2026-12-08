@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_98.Thm_GlobalTheory_FlatColLaw_psi_sympl_extY
 -- name    : GlobalTheory.FlatColLaw.psi_sympl_extY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:51:39.01048+00:00
 -- url     : https://prove2.me/theorems/309827b7-ab42-5b59-bec9-00ae0fd69594

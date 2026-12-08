@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_78.Thm_GlobalTheory_ConjIdeal_stA_modul_conj_inv
 -- name    : GlobalTheory.ConjIdeal.stA_modul_conj_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:56:22.050718+00:00
 -- url     : https://prove2.me/theorems/0678f6c4-b008-5831-acf3-b0b74b4f96e8

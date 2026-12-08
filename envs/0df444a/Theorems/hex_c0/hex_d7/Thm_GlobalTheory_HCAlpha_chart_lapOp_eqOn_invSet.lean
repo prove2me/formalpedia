@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_d7.Thm_GlobalTheory_HCAlpha_chart_lapOp_eqOn_invSet
 -- name    : GlobalTheory.HCAlpha.chart_lapOp_eqOn_invSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:56:11.103883+00:00
 -- url     : https://prove2.me/theorems/c0d7f741-17af-593e-9503-9c97da6350fd

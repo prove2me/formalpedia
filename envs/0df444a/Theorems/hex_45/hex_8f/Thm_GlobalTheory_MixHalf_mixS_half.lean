@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_8f.Thm_GlobalTheory_MixHalf_mixS_half
 -- name    : GlobalTheory.MixHalf.mixS_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:04:54.268752+00:00
 -- url     : https://prove2.me/theorems/458f7e39-375f-55cb-ad46-2806cb3bcba7

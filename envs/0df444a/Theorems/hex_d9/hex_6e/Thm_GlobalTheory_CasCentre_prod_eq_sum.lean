@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_6e.Thm_GlobalTheory_CasCentre_prod_eq_sum
 -- name    : GlobalTheory.CasCentre.prod_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:43:11.860582+00:00
 -- url     : https://prove2.me/theorems/d96e4f62-3fc9-59e3-94c5-58e68d48a209

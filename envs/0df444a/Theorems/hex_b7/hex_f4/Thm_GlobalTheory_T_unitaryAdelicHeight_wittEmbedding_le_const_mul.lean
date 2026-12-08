@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_f4.Thm_GlobalTheory_T_unitaryAdelicHeight_wittEmbedding_le_const_mul
 -- name    : GlobalTheory.T.unitaryAdelicHeight_wittEmbedding_le_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:30:00.939126+00:00
 -- url     : https://prove2.me/theorems/b7f4bfec-9f4e-528d-9575-a13174341206

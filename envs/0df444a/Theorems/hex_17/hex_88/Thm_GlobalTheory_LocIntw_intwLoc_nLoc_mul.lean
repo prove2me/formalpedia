@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_88.Thm_GlobalTheory_LocIntw_intwLoc_nLoc_mul
 -- name    : GlobalTheory.LocIntw.intwLoc_nLoc_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:43:19.711145+00:00
 -- url     : https://prove2.me/theorems/17889af1-810e-5017-b76e-a5cda1487750

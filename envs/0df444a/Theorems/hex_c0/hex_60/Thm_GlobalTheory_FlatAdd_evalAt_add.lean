@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_60.Thm_GlobalTheory_FlatAdd_evalAt_add
 -- name    : GlobalTheory.FlatAdd.evalAt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:47:35.757331+00:00
 -- url     : https://prove2.me/theorems/c0606973-afc2-5e7c-813e-19a443961a89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_07.Thm_MinimaxATE_Learnability_lemma_4_4
 -- name    : MinimaxATE.Learnability.lemma_4_4
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T05:02:34.468978+00:00
 -- url     : https://prove2.me/theorems/ab07e768-e13b-4ad6-be08-7219a4942d90

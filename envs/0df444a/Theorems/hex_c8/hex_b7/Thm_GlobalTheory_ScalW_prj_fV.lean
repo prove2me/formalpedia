@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b7.Thm_GlobalTheory_ScalW_prj_fV
 -- name    : GlobalTheory.ScalW.prj_fV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:00:41.189631+00:00
 -- url     : https://prove2.me/theorems/c8b78ff5-dd6a-5994-8de7-ef311f55b9d6

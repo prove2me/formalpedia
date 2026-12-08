@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_37.Thm_GlobalTheory_T_lineRow_translation_heisenberg_splitPlace
 -- name    : GlobalTheory.T.lineRow_translation_heisenberg_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:24:54.047377+00:00
 -- url     : https://prove2.me/theorems/90373b44-64a0-54c5-ac7c-2d215cc4cca8

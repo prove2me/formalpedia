@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_2a.Thm_GlobalTheory_EqCovol_Transport_isLevGrp_move
 -- name    : GlobalTheory.EqCovol.Transport.isLevGrp_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:05:54.450758+00:00
 -- url     : https://prove2.me/theorems/f72aaa1b-6e31-5002-8041-9ba95e39d54a

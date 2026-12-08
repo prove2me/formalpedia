@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_14.Thm_GlobalTheory_Unf_halfMod_eq_detPow
 -- name    : GlobalTheory.Unf.halfMod_eq_detPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:08:25.22149+00:00
 -- url     : https://prove2.me/theorems/d8142db1-3bc4-5136-a17f-807c724e528a

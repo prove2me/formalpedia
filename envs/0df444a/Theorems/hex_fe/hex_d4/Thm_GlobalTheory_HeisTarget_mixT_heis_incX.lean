@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_d4.Thm_GlobalTheory_HeisTarget_mixT_heis_incX
 -- name    : GlobalTheory.HeisTarget.mixT_heis_incX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:25:07.516483+00:00
 -- url     : https://prove2.me/theorems/fed43ce0-2e94-5a5d-b502-5423536d3e3d

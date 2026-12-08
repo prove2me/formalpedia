@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d3.Thm_GlobalTheory_LocMod_TopFrames_top_frames
 -- name    : GlobalTheory.LocMod.TopFrames.top_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:24:33.038486+00:00
 -- url     : https://prove2.me/theorems/e5d32e25-fd5d-5314-bca7-28545c9bec01

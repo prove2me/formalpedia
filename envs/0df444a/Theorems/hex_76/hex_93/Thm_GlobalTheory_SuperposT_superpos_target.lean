@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_93.Thm_GlobalTheory_SuperposT_superpos_target
 -- name    : GlobalTheory.SuperposT.superpos_target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:23:40.504297+00:00
 -- url     : https://prove2.me/theorems/76933243-a294-579e-8389-1af056ab4d49

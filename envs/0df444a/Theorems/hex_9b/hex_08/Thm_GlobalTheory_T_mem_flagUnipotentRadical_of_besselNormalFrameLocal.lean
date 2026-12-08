@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_08.Thm_GlobalTheory_T_mem_flagUnipotentRadical_of_besselNormalFrameLocal
 -- name    : GlobalTheory.T.mem_flagUnipotentRadical_of_besselNormalFrameLocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:42:00.878471+00:00
 -- url     : https://prove2.me/theorems/9b081449-10f3-504e-8d36-bcda6b7d60cd

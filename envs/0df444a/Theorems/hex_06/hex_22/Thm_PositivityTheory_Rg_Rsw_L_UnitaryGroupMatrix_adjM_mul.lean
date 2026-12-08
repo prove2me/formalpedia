@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_22.Thm_PositivityTheory_Rg_Rsw_L_UnitaryGroupMatrix_adjM_mul
 -- name    : PositivityTheory.Rg.Rsw.L.UnitaryGroupMatrix.adjM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:44:35.196483+00:00
 -- url     : https://prove2.me/theorems/06226c78-3dcc-5c32-8d49-f96f74ac9122

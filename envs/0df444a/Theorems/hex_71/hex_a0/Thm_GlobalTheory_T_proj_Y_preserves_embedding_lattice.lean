@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_a0.Thm_GlobalTheory_T_proj_Y_preserves_embedding_lattice
 -- name    : GlobalTheory.T.proj_Y_preserves_embedding_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:41:52.208394+00:00
 -- url     : https://prove2.me/theorems/71a0a811-fae2-5be4-b97c-36c8f21866ba

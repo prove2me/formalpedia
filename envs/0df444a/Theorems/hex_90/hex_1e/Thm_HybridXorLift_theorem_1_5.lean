@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_1e.Thm_HybridXorLift_theorem_1_5
 -- name    : HybridXorLift.theorem_1_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-08T12:16:53.5489+00:00
 -- url     : https://prove2.me/theorems/901ea26d-ef6d-47de-bc33-3326cdb018f2

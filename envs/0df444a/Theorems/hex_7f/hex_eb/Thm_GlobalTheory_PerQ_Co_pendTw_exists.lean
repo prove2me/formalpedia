@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_eb.Thm_GlobalTheory_PerQ_Co_pendTw_exists
 -- name    : GlobalTheory.PerQ.Co.pendTw_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:08:09.399649+00:00
 -- url     : https://prove2.me/theorems/7feb73e4-a8af-52b6-9b42-d3083357ba64

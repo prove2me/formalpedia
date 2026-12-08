@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_32.Thm_GlobalTheory_T_hermitianPairing_selfDual_completion_integral_at_place
 -- name    : GlobalTheory.T.hermitianPairing_selfDual_completion_integral_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:41:46.679527+00:00
 -- url     : https://prove2.me/theorems/41325bc9-841c-5840-af6d-6cf46716504a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_60.Thm_GlobalTheory_ThK_CuspTransfer_Smooth_pi_exp
 -- name    : GlobalTheory.ThK.CuspTransfer.Smooth.pi_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:31:23.17874+00:00
 -- url     : https://prove2.me/theorems/5f600e9a-d237-5376-aaeb-0199f45b1448

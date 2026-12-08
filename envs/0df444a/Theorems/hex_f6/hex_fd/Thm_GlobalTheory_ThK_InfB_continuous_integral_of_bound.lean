@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_fd.Thm_GlobalTheory_ThK_InfB_continuous_integral_of_bound
 -- name    : GlobalTheory.ThK.InfB.continuous_integral_of_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:28:58.807396+00:00
 -- url     : https://prove2.me/theorems/f6fd90bd-1926-5a40-92a1-0efda4206594

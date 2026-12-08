@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_d4.Thm_GlobalTheory_Unf_exists_central_ne
 -- name    : GlobalTheory.Unf.exists_central_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:39:45.970261+00:00
 -- url     : https://prove2.me/theorems/8ad4e49c-d5ef-5b21-b0ce-1ba1e465ae04

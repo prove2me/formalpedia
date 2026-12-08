@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_0d.Thm_GlobalTheory_LocGrp_mem_jacGrp
 -- name    : GlobalTheory.LocGrp.mem_jacGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:52:11.568719+00:00
 -- url     : https://prove2.me/theorems/1a0dda70-f5c8-5e6a-b4ec-e8ed3d77ce04

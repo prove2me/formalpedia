@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_46.Thm_GlobalTheory_GLHaar_muG_pos
 -- name    : GlobalTheory.GLHaar.muG_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:43:43.257487+00:00
 -- url     : https://prove2.me/theorems/7646467b-8168-53e0-bd5a-12a97b94ea37

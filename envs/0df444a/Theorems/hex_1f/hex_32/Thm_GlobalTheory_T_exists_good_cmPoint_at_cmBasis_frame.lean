@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_32.Thm_GlobalTheory_T_exists_good_cmPoint_at_cmBasis_frame
 -- name    : GlobalTheory.T.exists_good_cmPoint_at_cmBasis_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:28:58.575088+00:00
 -- url     : https://prove2.me/theorems/1f322027-3508-5f34-a70b-6690ed161913

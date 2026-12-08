@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c2.Thm_GlobalTheory_DblIntw_doubling_intertwiner
 -- name    : GlobalTheory.DblIntw.doubling_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:05:21.443303+00:00
 -- url     : https://prove2.me/theorems/5dc26cf5-d392-598c-8950-2ae4db6165b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_88.Thm_GlobalTheory_T_secondModel_realPart_matrix_frame
 -- name    : GlobalTheory.T.secondModel_realPart_matrix_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:41:17.052991+00:00
 -- url     : https://prove2.me/theorems/a688c910-a9c1-51a2-9f15-145b57091f40

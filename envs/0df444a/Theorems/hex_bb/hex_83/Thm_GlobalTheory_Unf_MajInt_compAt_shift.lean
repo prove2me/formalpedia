@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_83.Thm_GlobalTheory_Unf_MajInt_compAt_shift
 -- name    : GlobalTheory.Unf.MajInt.compAt_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:02:16.473241+00:00
 -- url     : https://prove2.me/theorems/bb83a7d8-9148-5d03-a88a-279d27d88e66

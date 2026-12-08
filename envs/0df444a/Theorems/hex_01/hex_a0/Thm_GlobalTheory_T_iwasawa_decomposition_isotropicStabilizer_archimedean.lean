@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_a0.Thm_GlobalTheory_T_iwasawa_decomposition_isotropicStabilizer_archimedean
 -- name    : GlobalTheory.T.iwasawa_decomposition_isotropicStabilizer_archimedean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:46:54.825799+00:00
 -- url     : https://prove2.me/theorems/01a0a676-bb6f-50ea-8ac5-6a31f776e56a

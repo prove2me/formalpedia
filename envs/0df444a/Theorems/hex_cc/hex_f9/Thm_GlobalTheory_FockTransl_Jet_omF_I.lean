@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_f9.Thm_GlobalTheory_FockTransl_Jet_omF_I
 -- name    : GlobalTheory.FockTransl.Jet.omF_I
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:11:42.70809+00:00
 -- url     : https://prove2.me/theorems/ccf9b1d8-2d9f-50b7-9ca4-6c89b9302503

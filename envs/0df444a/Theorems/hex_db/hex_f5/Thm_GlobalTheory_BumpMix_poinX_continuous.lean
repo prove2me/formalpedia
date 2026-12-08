@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_f5.Thm_GlobalTheory_BumpMix_poinX_continuous
 -- name    : GlobalTheory.BumpMix.poinX_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:22:14.645485+00:00
 -- url     : https://prove2.me/theorems/dbf5b413-e971-5b95-9328-d443ae39d3f7

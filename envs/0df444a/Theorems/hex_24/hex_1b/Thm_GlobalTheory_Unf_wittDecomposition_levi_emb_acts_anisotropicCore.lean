@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_1b.Thm_GlobalTheory_Unf_wittDecomposition_levi_emb_acts_anisotropicCore
 -- name    : GlobalTheory.Unf.wittDecomposition_levi_emb_acts_anisotropicCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:09:05.627472+00:00
 -- url     : https://prove2.me/theorems/241bb553-e24e-5a7a-af28-d1a1c11c86fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_f2.Thm_GlobalTheory_FinPl_FrameLat_exists_gen
 -- name    : GlobalTheory.FinPl.FrameLat.exists_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:35:59.337205+00:00
 -- url     : https://prove2.me/theorems/c3f26c57-d337-56a5-85ca-f1dfec7ce2a5

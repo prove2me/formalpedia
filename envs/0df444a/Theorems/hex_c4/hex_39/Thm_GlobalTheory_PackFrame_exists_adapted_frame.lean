@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_39.Thm_GlobalTheory_PackFrame_exists_adapted_frame
 -- name    : GlobalTheory.PackFrame.exists_adapted_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:42:48.837488+00:00
 -- url     : https://prove2.me/theorems/c4398320-f07f-5e24-9cd0-fcedd39a96b5

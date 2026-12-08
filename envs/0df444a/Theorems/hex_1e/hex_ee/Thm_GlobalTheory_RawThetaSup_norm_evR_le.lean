@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_ee.Thm_GlobalTheory_RawThetaSup_norm_evR_le
 -- name    : GlobalTheory.RawThetaSup.norm_evR_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:10:45.942559+00:00
 -- url     : https://prove2.me/theorems/1eeec0e3-54de-5f1b-bb14-676614e6803f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_97.Thm_PositivityTheory_Rg_Rsw_L_rowTotal
 -- name    : PositivityTheory.Rg.Rsw.L.rowTotal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:02:20.177304+00:00
 -- url     : https://prove2.me/theorems/2c9779a0-acf8-543f-9b58-1d7cfbb8d3cd

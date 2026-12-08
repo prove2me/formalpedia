@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ed.Thm_GlobalTheory_T_adelicMatrixSchwartzMajorant_inv_mul_le
 -- name    : GlobalTheory.T.adelicMatrixSchwartzMajorant_inv_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:44:07.3046+00:00
 -- url     : https://prove2.me/theorems/63ed38c4-6b62-50c4-af36-82365b146098

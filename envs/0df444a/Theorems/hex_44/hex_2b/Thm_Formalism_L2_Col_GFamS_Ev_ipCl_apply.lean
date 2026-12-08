@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_2b.Thm_Formalism_L2_Col_GFamS_Ev_ipCl_apply
 -- name    : Formalism.L2.Col.GFamS.Ev.ipCl_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:25:41.986267+00:00
 -- url     : https://prove2.me/theorems/442bf979-0d67-5b9b-855c-76f92a5072f0

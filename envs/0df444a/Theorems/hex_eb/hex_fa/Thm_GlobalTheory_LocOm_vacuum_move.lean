@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_fa.Thm_GlobalTheory_LocOm_vacuum_move
 -- name    : GlobalTheory.LocOm.vacuum_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:28:57.625235+00:00
 -- url     : https://prove2.me/theorems/ebfae4b2-ae60-55f4-a40b-9a194c699083

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c1.Thm_GlobalTheory_SWLink_formula_levi
 -- name    : GlobalTheory.SWLink.formula_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:04:07.777647+00:00
 -- url     : https://prove2.me/theorems/19c171b9-6803-5aa6-8652-b727812c9167

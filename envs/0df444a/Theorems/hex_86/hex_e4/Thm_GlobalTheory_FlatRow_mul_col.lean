@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_e4.Thm_GlobalTheory_FlatRow_mul_col
 -- name    : GlobalTheory.FlatRow.mul_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:26:58.175171+00:00
 -- url     : https://prove2.me/theorems/86e4df37-6e7f-528c-8e46-6c32c597894d

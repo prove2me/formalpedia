@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_f1.Thm_GlobalTheory_AscFin_AnnPieces_pieces_dualA
 -- name    : GlobalTheory.AscFin.AnnPieces.pieces_dualA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:01:55.615458+00:00
 -- url     : https://prove2.me/theorems/44f1e7fc-16af-5cb6-bf7f-e811dd1f6322

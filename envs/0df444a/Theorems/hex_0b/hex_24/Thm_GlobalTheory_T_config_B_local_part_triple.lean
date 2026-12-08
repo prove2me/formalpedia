@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_24.Thm_GlobalTheory_T_config_B_local_part_triple
 -- name    : GlobalTheory.T.config_B_local_part_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:48:27.21638+00:00
 -- url     : https://prove2.me/theorems/0b24a77e-b1a7-5ada-8cc2-b11523617dce

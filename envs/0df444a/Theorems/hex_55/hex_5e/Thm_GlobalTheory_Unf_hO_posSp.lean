@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_5e.Thm_GlobalTheory_Unf_hO_posSp
 -- name    : GlobalTheory.Unf.hO_posSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:33:47.104927+00:00
 -- url     : https://prove2.me/theorems/555eb6df-3fe7-5e19-8661-bebefc381fbe

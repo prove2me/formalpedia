@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_e8.Thm_GlobalTheory_CompanionTheory_FourierN_fourierZero
 -- name    : GlobalTheory.CompanionTheory.FourierN.fourierZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:23:16.539271+00:00
 -- url     : https://prove2.me/theorems/96e876ef-7beb-5b04-8ce7-42c5e39fd66f

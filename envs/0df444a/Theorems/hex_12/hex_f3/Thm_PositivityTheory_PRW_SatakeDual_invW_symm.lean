@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_f3.Thm_PositivityTheory_PRW_SatakeDual_invW_symm
 -- name    : PositivityTheory.PRW.SatakeDual.invW_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:03:24.075514+00:00
 -- url     : https://prove2.me/theorems/12f37fb3-2688-5dac-8fa7-a43b6635bb8c

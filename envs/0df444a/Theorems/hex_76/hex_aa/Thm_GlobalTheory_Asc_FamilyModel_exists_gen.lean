@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_aa.Thm_GlobalTheory_Asc_FamilyModel_exists_gen
 -- name    : GlobalTheory.Asc.FamilyModel.exists_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:47:42.467775+00:00
 -- url     : https://prove2.me/theorems/76aa84c6-208c-53f6-b023-43e905228de9

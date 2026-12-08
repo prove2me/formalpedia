@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_a9.Thm_GlobalTheory_Unf_MajLoc_summable_of_tsum_ne_top
 -- name    : GlobalTheory.Unf.MajLoc.summable_of_tsum_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:39:15.833197+00:00
 -- url     : https://prove2.me/theorems/2ea910d0-9071-5229-8219-916408249f51

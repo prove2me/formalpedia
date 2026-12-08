@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_63.Thm_GlobalTheory_CoreVacRe_vacExists_reLat
 -- name    : GlobalTheory.CoreVacRe.vacExists_reLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:23:56.632247+00:00
 -- url     : https://prove2.me/theorems/62637a93-5582-551c-89c8-a169a2ccccb4

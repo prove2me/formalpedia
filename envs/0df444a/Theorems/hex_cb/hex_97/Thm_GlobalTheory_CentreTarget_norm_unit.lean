@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_97.Thm_GlobalTheory_CentreTarget_norm_unit
 -- name    : GlobalTheory.CentreTarget.norm_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:08:05.498741+00:00
 -- url     : https://prove2.me/theorems/cb97c8d9-c717-5e15-8b1e-4db40c6dfb72

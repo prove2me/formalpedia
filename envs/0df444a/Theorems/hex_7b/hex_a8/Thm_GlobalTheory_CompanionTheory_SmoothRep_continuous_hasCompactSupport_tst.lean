@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_a8.Thm_GlobalTheory_CompanionTheory_SmoothRep_continuous_hasCompactSupport_tst
 -- name    : GlobalTheory.CompanionTheory.SmoothRep.continuous_hasCompactSupport_tst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:05:18.231029+00:00
 -- url     : https://prove2.me/theorems/7ba8fe23-722f-5266-812e-61e261400e45

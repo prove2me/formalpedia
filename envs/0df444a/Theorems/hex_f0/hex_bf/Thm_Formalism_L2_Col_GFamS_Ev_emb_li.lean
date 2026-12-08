@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_bf.Thm_Formalism_L2_Col_GFamS_Ev_emb_li
 -- name    : Formalism.L2.Col.GFamS.Ev.emb_li
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:26:33.533823+00:00
 -- url     : https://prove2.me/theorems/f0bf5e9c-d1e7-541e-b736-9ecfd649f20b

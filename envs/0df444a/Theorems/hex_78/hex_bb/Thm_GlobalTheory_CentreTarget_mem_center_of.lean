@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_bb.Thm_GlobalTheory_CentreTarget_mem_center_of
 -- name    : GlobalTheory.CentreTarget.mem_center_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:22:44.933023+00:00
 -- url     : https://prove2.me/theorems/78bb2e98-9448-5621-b225-efd420806739

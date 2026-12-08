@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_a8.Thm_GlobalTheory_NegWeil_weil_twist
 -- name    : GlobalTheory.NegWeil.weil_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:20:28.549485+00:00
 -- url     : https://prove2.me/theorems/3ba8f964-789d-5f87-806f-bb9eccd8eb43

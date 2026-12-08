@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_de.Thm_GlobalTheory_BiTransfer_inf_inrH
 -- name    : GlobalTheory.BiTransfer.inf_inrH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:04:01.858764+00:00
 -- url     : https://prove2.me/theorems/1ede50d9-bd7e-51e0-a1e8-948683935efd

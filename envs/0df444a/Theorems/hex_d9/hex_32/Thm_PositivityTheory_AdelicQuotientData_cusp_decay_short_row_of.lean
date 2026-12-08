@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_32.Thm_PositivityTheory_AdelicQuotientData_cusp_decay_short_row_of
 -- name    : PositivityTheory.AdelicQuotientData.cusp_decay_short_row_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:49:31.56879+00:00
 -- url     : https://prove2.me/theorems/d93225e4-0c39-567c-b6ac-697c6b214351

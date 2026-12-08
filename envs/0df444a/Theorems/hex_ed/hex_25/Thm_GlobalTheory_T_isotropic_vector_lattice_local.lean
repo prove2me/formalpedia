@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_25.Thm_GlobalTheory_T_isotropic_vector_lattice_local
 -- name    : GlobalTheory.T.isotropic_vector_lattice_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:25:54.702451+00:00
 -- url     : https://prove2.me/theorems/ed25f1dd-a506-584d-8f52-70b83c97ca65

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_14.Thm_GlobalTheory_LocComb_exists_comb
 -- name    : GlobalTheory.LocComb.exists_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:26:57.643797+00:00
 -- url     : https://prove2.me/theorems/6f147c08-6daa-5853-93b5-7aadeff5fa38

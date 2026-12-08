@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ca.Thm_PositivityTheory_ThKG_Loc_Iwa_core
 -- name    : PositivityTheory.ThKG.Loc.Iwa.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:43:54.860633+00:00
 -- url     : https://prove2.me/theorems/05ca642d-f5a7-5874-a9e0-50b1fa4500d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_94.Thm_CompanionTheory_WaveGrid_WGlue_w_in_frame
 -- name    : CompanionTheory.WaveGrid.WGlue.w_in_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:21:24.832172+00:00
 -- url     : https://prove2.me/theorems/d9946198-20b9-55e5-8f4a-e49925468d8b

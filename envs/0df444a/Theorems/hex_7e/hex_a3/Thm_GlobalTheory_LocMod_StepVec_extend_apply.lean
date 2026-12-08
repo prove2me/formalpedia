@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_a3.Thm_GlobalTheory_LocMod_StepVec_extend_apply
 -- name    : GlobalTheory.LocMod.StepVec.extend_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:09:58.49822+00:00
 -- url     : https://prove2.me/theorems/7ea35d82-5d1f-5129-ba82-8cadfc676ea1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_09.Thm_GlobalTheory_ScalW_prj_eV
 -- name    : GlobalTheory.ScalW.prj_eV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:04:11.786283+00:00
 -- url     : https://prove2.me/theorems/3e0961e8-0042-5359-b76f-68926a6f42e4

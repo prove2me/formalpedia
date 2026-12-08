@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b6.Thm_GlobalTheory_RankZeroVac_isThetaFunction_comp_wittExtendByZero
 -- name    : GlobalTheory.RankZeroVac.isThetaFunction_comp_wittExtendByZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:56:11.074492+00:00
 -- url     : https://prove2.me/theorems/f9b6e991-14fa-5511-bd27-bbbf1b88ba72

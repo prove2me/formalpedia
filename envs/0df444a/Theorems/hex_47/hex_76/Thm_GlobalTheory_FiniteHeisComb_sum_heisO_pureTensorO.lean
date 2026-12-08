@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_76.Thm_GlobalTheory_FiniteHeisComb_sum_heisO_pureTensorO
 -- name    : GlobalTheory.FiniteHeisComb.sum_heisO_pureTensorO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:56:07.97156+00:00
 -- url     : https://prove2.me/theorems/47764e65-b973-59c9-95b2-8854d6d1ce97

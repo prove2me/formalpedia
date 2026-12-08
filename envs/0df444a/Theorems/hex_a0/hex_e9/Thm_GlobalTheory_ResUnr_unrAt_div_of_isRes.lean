@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_e9.Thm_GlobalTheory_ResUnr_unrAt_div_of_isRes
 -- name    : GlobalTheory.ResUnr.unrAt_div_of_isRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:34:12.776767+00:00
 -- url     : https://prove2.me/theorems/a0e93936-a2c9-5773-a0ac-0749f856f3a2

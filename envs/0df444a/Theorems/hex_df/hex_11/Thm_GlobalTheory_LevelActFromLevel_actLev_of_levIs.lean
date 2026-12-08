@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_11.Thm_GlobalTheory_LevelActFromLevel_actLev_of_levIs
 -- name    : GlobalTheory.LevelActFromLevel.actLev_of_levIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:37:03.224013+00:00
 -- url     : https://prove2.me/theorems/df1111d4-077f-539d-a05b-a3bdab80c05e

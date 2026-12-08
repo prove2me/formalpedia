@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_30.Thm_GlobalTheory_T_fockVector_negSpace_frameChange_conjSubst
 -- name    : GlobalTheory.T.fockVector_negSpace_frameChange_conjSubst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:34:37.85048+00:00
 -- url     : https://prove2.me/theorems/9330e0e4-2585-51cb-86eb-9be6c3f95935

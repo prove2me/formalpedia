@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_7e.Thm_GlobalTheory_T_exists_thetaTriple_baseData_characters
 -- name    : GlobalTheory.T.exists_thetaTriple_baseData_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:44:49.115254+00:00
 -- url     : https://prove2.me/theorems/ca7e7e8c-783d-5f5f-8879-ee52ec593f40

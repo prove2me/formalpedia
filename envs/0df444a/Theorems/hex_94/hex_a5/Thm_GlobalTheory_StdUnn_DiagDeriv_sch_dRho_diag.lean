@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_a5.Thm_GlobalTheory_StdUnn_DiagDeriv_sch_dRho_diag
 -- name    : GlobalTheory.StdUnn.DiagDeriv.sch_dRho_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:13:20.722611+00:00
 -- url     : https://prove2.me/theorems/94a53c46-277b-560c-a674-2fea0550f626

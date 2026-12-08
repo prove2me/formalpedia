@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_43.Thm_GlobalTheory_ThetaAvgSmooth_avg_smooth
 -- name    : GlobalTheory.ThetaAvgSmooth.avg_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:58:38.654856+00:00
 -- url     : https://prove2.me/theorems/9f43f6e4-775e-5b4c-84ca-bb03a69d1e9f

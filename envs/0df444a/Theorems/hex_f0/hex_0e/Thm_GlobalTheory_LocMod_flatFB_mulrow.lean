@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_0e.Thm_GlobalTheory_LocMod_flatFB_mulrow
 -- name    : GlobalTheory.LocMod.flatFB_mulrow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:24:47.104579+00:00
 -- url     : https://prove2.me/theorems/f00e7475-ab36-507f-b305-624fb42db3dc

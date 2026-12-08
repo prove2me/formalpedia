@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_ba.Thm_GlobalTheory_PoinCount_level_den
 -- name    : GlobalTheory.PoinCount.level_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:03:23.698607+00:00
 -- url     : https://prove2.me/theorems/8bba478b-c8ce-5ea6-a09a-ae7796cb497f

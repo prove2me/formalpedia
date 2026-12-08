@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_04.Thm_P2M_GlobalTheory_KJInf_ValPol_natW_anti__cfd91a6f005e
 -- name    : P2M_GlobalTheory_KJInf_ValPol_natW_anti__cfd91a6f005e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:27:05.051321+00:00
 -- url     : https://prove2.me/theorems/3104d60e-abaa-5e21-8bfd-0d4aea125467

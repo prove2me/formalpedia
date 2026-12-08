@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_04.Thm_Formalism_L2_Col_yOf_nonempty
 -- name    : Formalism.L2.Col.yOf_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:29:44.945088+00:00
 -- url     : https://prove2.me/theorems/e604d8e8-4ce5-55b3-97cf-ecf0a0af8679

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_09.Thm_GlobalTheory_LocMod_StepVec_firstOrd_val
 -- name    : GlobalTheory.LocMod.StepVec.firstOrd_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:10:15.972592+00:00
 -- url     : https://prove2.me/theorems/08092c67-782d-597a-8fa2-633a068a43e5

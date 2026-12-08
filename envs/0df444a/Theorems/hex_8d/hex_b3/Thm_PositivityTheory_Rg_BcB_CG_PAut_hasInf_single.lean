@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_b3.Thm_PositivityTheory_Rg_BcB_CG_PAut_hasInf_single
 -- name    : PositivityTheory.Rg.BcB.CG.PAut.hasInf_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:48:40.589542+00:00
 -- url     : https://prove2.me/theorems/8db39eb8-f065-51a2-8dc1-08d25b0cd99b

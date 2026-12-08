@@ -1,0 +1,59 @@
+-- Prove2me | Theorems.hex_57.hex_6b.Thm_TCS500_Atlas_TCS4968
+-- name    : TCS500.Atlas.TCS4968
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:44:31.936619+00:00
+-- url     : https://prove2.me/theorems/576b16eb-9a32-5385-8ede-d691014876c0
+-- title:
+--   Do nonlinear binary codes have a strictly better asymptotic rate? (TCS-4968)
+-- statement:
+--   Does there exist a fixed real $\delta\in(0,1/2)$ such that
+--
+--
+--   $$
+--
+--   R_2(\delta)>R_2^{\mathrm{lin}}(\delta),
+--
+--   $$
+--
+--
+--   where these are the optimal asymptotic rates of arbitrary binary codes and binary linear codes, respectively, at relative minimum Hamming distance $\delta$, as defined below? Any fixed strictly positive gap qualifies.
+--
+--   For integers $n\ge1$ and $0\le d\le n$, let
+--
+--
+--   $$
+--
+--   A_2(n,d)=\max\{|C|:\varnothing\ne C\subseteq\{0,1\}^n,
+--   \ \forall x\ne y\in C,\ \Delta(x,y)\ge d\},
+--
+--   $$
+--
+--
+--   where $\Delta(x,y)=|\{j\in\{1,\ldots,n\}:x_j\ne y_j\}|$. Let $A_2^{\mathrm{lin}}(n,d)$ be the same maximum restricted to vector subspaces $C\le\mathbb F_2^n$, where addition is coordinatewise modulo two. The one-word code is allowed, and its pairwise distance condition is vacuous. Both finite maxima are well defined.
+--
+--   For a fixed real $\delta\in(0,1/2)$, define
+--
+--
+--   $$
+--
+--   R_2(\delta)=\limsup_{n\to\infty}\frac{\log_2 A_2(n,\lfloor\delta n\rfloor)}{n},\qquad
+--   R_2^{\mathrm{lin}}(\delta)=\limsup_{n\to\infty}\frac{\log_2 A_2^{\mathrm{lin}}(n,\lfloor\delta n\rfloor)}{n}.
+--
+--   $$
+--
+--
+--   These bounded-sequence limit superiors are real numbers in $[0,1]$, measured in message bits per transmitted bit. The limsup of $(a_n)$ means $\inf_{N\ge1}\sup_{n\ge N}a_n$. No assumption that the ordinary limits exist is made. The distance fraction is fixed before taking either limit superior.
+--
+--   All finite codes are eligible regardless of encoding, decoding, description or construction complexity. The arbitrary-code side includes linear codes. The linear side permits every binary subspace and every dimension. Affine translates do not change attainable cardinality and distance, so permitting affine codes on that side gives the same maximum.
+--
+--   A positive answer establishes $R_2(\delta)\ge R_2^{\mathrm{lin}}(\delta)+\eta$ for some fixed $\delta\in(0,1/2)$ and $\eta>0$. Neither constant has a prescribed magnitude. A negative answer proves equality of the two rates for every $\delta\in(0,1/2)$, since the reverse inequality always follows from inclusion. An isolated finite-block advantage, a subexponential size advantage, or a comparison with one particular linear construction is not sufficient. This is a binary existence question, not a request to approximate the two entire rate curves.
+--
+--   Give a complete mathematically correct Lean-checked proof or refutation of the existence of a fixed relative distance with a strictly positive asymptotic rate gap. A positive result must compare with all binary linear codes, and a negative result must establish equality throughout (0,1/2). No minimum improvement such as 1/100 is imposed.
+-- source:
+--   TCS-4968, Do nonlinear binary codes have a strictly better asymptotic rate?, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-4968. Leonardo Nagami Coregliano; Fernando Granha Jeronimo; Chris Jones A Complete Linear Programming Hierarchy for Linear Codes, §1 p.51:2 defines the binary rate; §6 p.51:21 asks about distance from linearity and states the weaker condition (9) https://doi.org/10.4230/LIPIcs.ITCS.2022.51. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/Codes.lean (TCS500.Full.D.nonlinearGap).
+
+import Definitions.hex_72.hex_be.Def_TCS500_D_Foundations
+
+theorem TCS500.Atlas.TCS4968 :
+    TCS500.Full.D.nonlinearGap := by sorry

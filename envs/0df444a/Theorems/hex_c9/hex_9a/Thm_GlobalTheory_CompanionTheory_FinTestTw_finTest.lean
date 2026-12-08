@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_9a.Thm_GlobalTheory_CompanionTheory_FinTestTw_finTest
 -- name    : GlobalTheory.CompanionTheory.FinTestTw.finTest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:43:17.483264+00:00
 -- url     : https://prove2.me/theorems/c99a6811-ab24-5765-8983-593ccb46ab30

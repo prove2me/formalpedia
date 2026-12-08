@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_f1.Thm_PositivityTheory_Rg_Sw_Glob_gLsing_core
 -- name    : PositivityTheory.Rg.Sw.Glob.gLsing_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:41:32.155092+00:00
 -- url     : https://prove2.me/theorems/c6f10be9-8421-5c7c-9065-a5401072657f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_a5.Thm_GlobalTheory_Unf_jac_absConv
 -- name    : GlobalTheory.Unf.jac_absConv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:03:26.686091+00:00
 -- url     : https://prove2.me/theorems/b3a55147-d120-51f4-bec1-5b406d144f65

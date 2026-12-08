@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ec.Thm_GlobalTheory_SWLink_formula_weyl
 -- name    : GlobalTheory.SWLink.formula_weyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:04:30.580721+00:00
 -- url     : https://prove2.me/theorems/c1ecfc45-4a3b-52be-8fc5-21bd548de1f9

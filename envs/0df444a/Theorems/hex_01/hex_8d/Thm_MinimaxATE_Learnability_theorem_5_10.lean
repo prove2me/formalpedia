@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_8d.Thm_MinimaxATE_Learnability_theorem_5_10
 -- name    : MinimaxATE.Learnability.theorem_5_10
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T05:02:19.419308+00:00
 -- url     : https://prove2.me/theorems/018d9bcc-4ed8-4814-b370-18880a5f235c

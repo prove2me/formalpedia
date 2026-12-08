@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ee.Thm_GlobalTheory_CompanionTheory_SmoothRep_TstConv_integrand_eq_zero
 -- name    : GlobalTheory.CompanionTheory.SmoothRep.TstConv.integrand_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:44:12.230753+00:00
 -- url     : https://prove2.me/theorems/abee7d4f-8095-58a3-9007-215eb7202969

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_64.Thm_GlobalTheory_LevInv_fibConst_iff_invariant
 -- name    : GlobalTheory.LevInv.fibConst_iff_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:53:57.416202+00:00
 -- url     : https://prove2.me/theorems/8f641070-608c-533a-9221-012729c07eee

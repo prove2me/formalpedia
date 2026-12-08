@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_6a.Thm_GlobalTheory_FinPl_GlobImage_pure_mem
 -- name    : GlobalTheory.FinPl.GlobImage.pure_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:21:49.616219+00:00
 -- url     : https://prove2.me/theorems/2e6a8552-c59a-58ca-ad44-bdde150bfd57

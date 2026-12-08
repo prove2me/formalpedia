@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_a1.Thm_Formalism_L2_SG_Pf_Cnt_AtD_densAllAt_of
 -- name    : Formalism.L2.SG.Pf.Cnt.AtD.densAllAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:37:57.506015+00:00
 -- url     : https://prove2.me/theorems/75a10dad-c2ad-557d-8493-fd535c2c748a

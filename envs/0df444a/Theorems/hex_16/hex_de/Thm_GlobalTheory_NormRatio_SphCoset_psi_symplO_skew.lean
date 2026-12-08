@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_de.Thm_GlobalTheory_NormRatio_SphCoset_psi_symplO_skew
 -- name    : GlobalTheory.NormRatio.SphCoset.psi_symplO_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:33:17.643364+00:00
 -- url     : https://prove2.me/theorems/16de8247-2544-53a4-9fbf-b7a86bf55d3c

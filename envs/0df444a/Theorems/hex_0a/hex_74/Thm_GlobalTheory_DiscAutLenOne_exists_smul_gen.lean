@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_74.Thm_GlobalTheory_DiscAutLenOne_exists_smul_gen
 -- name    : GlobalTheory.DiscAutLenOne.exists_smul_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:58:08.866686+00:00
 -- url     : https://prove2.me/theorems/0a747201-6738-512e-89fa-4546fa519a3f

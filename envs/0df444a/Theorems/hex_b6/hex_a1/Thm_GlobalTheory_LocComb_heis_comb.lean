@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_a1.Thm_GlobalTheory_LocComb_heis_comb
 -- name    : GlobalTheory.LocComb.heis_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:27:24.349487+00:00
 -- url     : https://prove2.me/theorems/b6a1e4aa-2ccf-53d2-a1aa-57fdb8b45eb5

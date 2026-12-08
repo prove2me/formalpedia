@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ab.Thm_GlobalTheory_Unf_Inhab_exists_chain_of_isStdChar
 -- name    : GlobalTheory.Unf.Inhab.exists_chain_of_isStdChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T20:55:11.576602+00:00
 -- url     : https://prove2.me/theorems/f1abcfe3-438d-554d-8069-ece795955e80

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_4d.Thm_GlobalTheory_GLHaar_dL_jG_ne
 -- name    : GlobalTheory.GLHaar.dL_jG_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:45:21.852671+00:00
 -- url     : https://prove2.me/theorems/544d1e63-fd27-56b9-86d2-f415ee6117a9

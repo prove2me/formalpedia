@@ -62328,11 +62328,11 @@
 {"parent": "GlobalTheory.T.heckeQuotient_descends_etale_surjective_cover", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_HeckeQuotientDescendsEtaleSurjectiveCover", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.heckeQuotient_descends_etale_surjective_cover", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_KerScheme", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.heckeQuotient_descends_etale_surjective_cover", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.heckeQuotient_descends_etale_surjective_cover", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["statement"]}
+{"parent": "GlobalTheory.T.heckeQuotient_descends_etale_surjective_cover", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.heckeQuotient_descends_etale_surjective_cover", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ThetaUnifAV", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.heckeQuotient_descends_etale_surjective_cover", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
+{"parent": "GlobalTheory.T.heckeQuotient_descends_etale_surjective_cover", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.heckeQuotient_descends_etale_surjective_cover", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.heckeQuotient_descends_etale_surjective_cover", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
+{"parent": "GlobalTheory.T.heckeQuotient_descends_etale_surjective_cover", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_short_finite_generators_thetaLattice", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_LatOfLamSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_short_finite_generators_thetaLattice", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_AdmissibleModuleIffLatticeQuotients", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_short_finite_generators_thetaLattice", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_NoCommonZeroSt", "via": ["solution", "statement"]}
@@ -75970,20 +75970,20 @@
 {"parent": "GlobalTheory.CoreThree.exists_two", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ExistsParameterConditions", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoreThree.exists_two", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoreThree.exists_two", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoreClausesOfWeakCharacterisation", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_SharpRestriction_GlobalSchurBounds_LinkPk", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_Lemmas", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_LocalToGlobal_HermitianColumns_StarConj", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_LocalToGlobal_GlobalTheory_LinkTiesTh", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_LocalToGlobal_HermitianForms_FormsTied", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_LocalToGlobal_GlobalTheory_LinkTiesOm", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_LocalToGlobal_GlobalTheory_NormSqLatticeFunctionEq", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism.LFunctionChainParameters.PrimeWindowSizeBounds.Facts.x1", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_LocalToGlobal_GlobalTheory_GlobalReductionOfCompatibleFamily", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_LocalToGlobal_GlobalTheory_PlacesP", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_LocalToGlobal_GlobalTheory_PowFourLtCeilThresholdPrime", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_LocalToGlobal_UnitaryNorms_MemFIffReal", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_LocalToGlobal_GlobalTheory_BaseLatticeConventionOfFlags", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_LocalToGlobal_GlobalTheory_BaseLatticeConventionOfHermitian", "via": ["statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_SharpRestriction_GlobalSchurBounds_LinkPk", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_Lemmas", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_LocalToGlobal_HermitianColumns_StarConj", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_LocalToGlobal_GlobalTheory_LinkTiesTh", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_LocalToGlobal_HermitianForms_FormsTied", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_LocalToGlobal_GlobalTheory_LinkTiesOm", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_LocalToGlobal_GlobalTheory_NormSqLatticeFunctionEq", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism.LFunctionChainParameters.PrimeWindowSizeBounds.Facts.x1", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_LocalToGlobal_GlobalTheory_GlobalReductionOfCompatibleFamily", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_LocalToGlobal_GlobalTheory_PlacesP", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_LocalToGlobal_GlobalTheory_PowFourLtCeilThresholdPrime", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_LocalToGlobal_UnitaryNorms_MemFIffReal", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_LocalToGlobal_GlobalTheory_BaseLatticeConventionOfFlags", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.global_reduction_of_compatible_family", "child": "Formalism_LocalToGlobal_GlobalTheory_BaseLatticeConventionOfHermitian", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKH.Iwas.comp_sgE", "child": "Development_WeilBound_CoreStatements_LocalThetaKernels_IwasAd", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKH.Iwas.comp_sgE", "child": "Development_WeilBound_CoreStatements_CompactAveragingSplitting_EigenvectorLifting_InertDef", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKH.Iwas.comp_sgE", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsUniqueIsConjAt", "via": ["solution", "statement"]}
@@ -78623,23 +78623,23 @@
 {"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "Development_AbelianVarietyTheory_BlockTheory_TorsionBlocks_RayContainment", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "Development_AbelianVarietyTheory_Counterexamples_HeightSurvey_ExistsNotIntegralLie", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "GlobalTheory.LatticeBetaCompare.exists_iff", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "P2M_GlobalTheory_TanMod_spMap_comp__ec2060aa7fa9", "via": ["statement"]}
+{"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "P2M_GlobalTheory_TanMod_spMap_comp__ec2060aa7fa9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ValuesAlgIffValuesUnitOfNe", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "GlobalTheory.FrameBiextId.hA", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "P2M_GlobalTheory_ClsVal_Cmp_spMap_comp__43316dde567d", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "P2M_GlobalTheory_Frames_NonzeroGenerates_spMap_comp__4a0bc5d1b73d", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "P2M_GlobalTheory_Frames_SecCalc_spMap_comp__7a01e427db9f", "via": ["statement"]}
+{"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "GlobalTheory.FrameBiextId.hA", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "P2M_GlobalTheory_ClsVal_Cmp_spMap_comp__43316dde567d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "P2M_GlobalTheory_Frames_NonzeroGenerates_spMap_comp__4a0bc5d1b73d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "P2M_GlobalTheory_Frames_SecCalc_spMap_comp__7a01e427db9f", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "Development_AbelianVarietyTheory_Proofs_ToricGeometry_ExistsEquivOfSumEq", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "P2M_GlobalTheory_SecGlue_spMap_comp__8f671bc530ae", "via": ["statement"]}
+{"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "P2M_GlobalTheory_SecGlue_spMap_comp__8f671bc530ae", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ShortSpanUnitOfExactValues", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "GlobalTheory.ClsVal.Cmp.coe_incl", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "P2M_GlobalTheory_ThetaClosed_spMap_comp__cc2d372c5419", "via": ["statement"]}
+{"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "GlobalTheory.ClsVal.Cmp.coe_incl", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "P2M_GlobalTheory_ThetaClosed_spMap_comp__cc2d372c5419", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ThClassPinsRec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "Development_AbelianVarietyTheory_Counterexamples_LevelGroupExamples_AdmissibleSmulIffOfCoprime", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "GlobalTheory.ClsVal.Cmp.eq_incl", "via": ["statement"]}
+{"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "GlobalTheory.ClsVal.Cmp.eq_incl", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsCovPinNotIsXiDet", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "GlobalTheory.ClsVal.Cmp.overBase_of_ne", "via": ["statement"]}
+{"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "GlobalTheory.ClsVal.Cmp.overBase_of_ne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_LevelMapFiniteEtaleSurjectiveOfLaws", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoverPinCompare.exists_iff", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsDeltaDatumHigherLevel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftScalarTest.of_scalC", "child": "Formalism_LocalToGlobal_IndefiniteReal_BaseLiftsPackageOfPrimitiveLinks", "via": ["solution", "statement"]}

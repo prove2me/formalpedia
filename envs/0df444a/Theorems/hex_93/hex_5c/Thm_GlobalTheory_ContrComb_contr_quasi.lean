@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_5c.Thm_GlobalTheory_ContrComb_contr_quasi
 -- name    : GlobalTheory.ContrComb.contr_quasi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:41:49.980636+00:00
 -- url     : https://prove2.me/theorems/935c3a4f-4cd2-5234-8d8d-80b08a5bf8bd

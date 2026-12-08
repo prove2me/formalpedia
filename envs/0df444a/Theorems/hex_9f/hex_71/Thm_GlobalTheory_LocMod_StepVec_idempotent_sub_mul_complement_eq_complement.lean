@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_71.Thm_GlobalTheory_LocMod_StepVec_idempotent_sub_mul_complement_eq_complement
 -- name    : GlobalTheory.LocMod.StepVec.idempotent_sub_mul_complement_eq_complement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:09:50.721881+00:00
 -- url     : https://prove2.me/theorems/9f71d913-bc41-5b26-8a96-da2148dc67ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_b7.Thm_GlobalTheory_T_bessel_column_scalar_form_norm_bound
 -- name    : GlobalTheory.T.bessel_column_scalar_form_norm_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:52:05.338391+00:00
 -- url     : https://prove2.me/theorems/88b7fde1-3b24-591e-9f7d-97c877f6655b

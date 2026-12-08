@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ab.Thm_GlobalTheory_SeeSaw_TrcProof_per_sum_right
 -- name    : GlobalTheory.SeeSaw.TrcProof.per_sum_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:53:30.261431+00:00
 -- url     : https://prove2.me/theorems/9bab4481-de33-5c09-a72c-38b4e7c5f9f0

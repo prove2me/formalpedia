@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_3d.Thm_GlobalTheory_JacMeas_wittFlagUnipotentFixer_sup_anisotropic_eq_stabilizer
 -- name    : GlobalTheory.JacMeas.wittFlagUnipotentFixer_sup_anisotropic_eq_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:13:59.133555+00:00
 -- url     : https://prove2.me/theorems/4b3d0190-c894-5005-a10e-974ce180f599

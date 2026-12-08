@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_78.Thm_GlobalTheory_SplitSelfDual_selfDual_lattice_split
 -- name    : GlobalTheory.SplitSelfDual.selfDual_lattice_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:08:26.185867+00:00
 -- url     : https://prove2.me/theorems/c678ee39-25fa-5a68-bddd-9a984af63ffa

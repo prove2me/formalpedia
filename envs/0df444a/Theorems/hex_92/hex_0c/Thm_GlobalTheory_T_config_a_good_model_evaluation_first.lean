@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_0c.Thm_GlobalTheory_T_config_a_good_model_evaluation_first
 -- name    : GlobalTheory.T.config_a_good_model_evaluation_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:28:51.157802+00:00
 -- url     : https://prove2.me/theorems/920cec9c-9a47-5d78-8584-7275b81236b2

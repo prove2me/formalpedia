@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_d6.Thm_Formalism_L2_Col_GFam_Ev_opOnC_id
 -- name    : Formalism.L2.Col.GFam.Ev.opOnC_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:18:33.868627+00:00
 -- url     : https://prove2.me/theorems/8fd6b235-90d1-57fd-b511-038f4a9a2a44

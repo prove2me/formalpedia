@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_cb.Thm_GlobalTheory_MiTop_FirstVec_first_eq
 -- name    : GlobalTheory.MiTop.FirstVec.first_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T20:54:50.091242+00:00
 -- url     : https://prove2.me/theorems/eacb0001-7080-53f0-b68f-e6203457a2ca

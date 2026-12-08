@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_c8.Thm_GlobalTheory_T_exists_pair_space_linear_map_via_partial_fourier
 -- name    : GlobalTheory.T.exists_pair_space_linear_map_via_partial_fourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:41:35.833921+00:00
 -- url     : https://prove2.me/theorems/e1c893c8-c912-5c62-ba26-1b41f37e1f94

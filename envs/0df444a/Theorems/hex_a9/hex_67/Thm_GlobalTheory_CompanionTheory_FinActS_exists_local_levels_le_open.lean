@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_67.Thm_GlobalTheory_CompanionTheory_FinActS_exists_local_levels_le_open
 -- name    : GlobalTheory.CompanionTheory.FinActS.exists_local_levels_le_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:20:38.827122+00:00
 -- url     : https://prove2.me/theorems/a967cb0c-52f5-5d0f-8171-fa21e84f16d5

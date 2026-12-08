@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_58.Thm_GlobalTheory_T_exists_isometry_colForm_eq_rTrans_of_pin
 -- name    : GlobalTheory.T.exists_isometry_colForm_eq_rTrans_of_pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:07:11.014264+00:00
 -- url     : https://prove2.me/theorems/ce58a6f9-416d-5fd8-bc7b-fdfc5decc57b

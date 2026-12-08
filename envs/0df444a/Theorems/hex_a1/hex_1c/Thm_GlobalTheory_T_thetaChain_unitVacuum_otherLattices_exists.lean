@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_1c.Thm_GlobalTheory_T_thetaChain_unitVacuum_otherLattices_exists
 -- name    : GlobalTheory.T.thetaChain_unitVacuum_otherLattices_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:02:45.87571+00:00
 -- url     : https://prove2.me/theorems/a11c0aec-7780-5549-8351-cee4cfe657ab

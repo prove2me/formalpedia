@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_6f.Thm_GlobalTheory_LatExchPf_adj_mem_left
 -- name    : GlobalTheory.LatExchPf.adj_mem_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:07:58.74909+00:00
 -- url     : https://prove2.me/theorems/966f5bb3-9084-5448-b232-6a3a3a7206cd

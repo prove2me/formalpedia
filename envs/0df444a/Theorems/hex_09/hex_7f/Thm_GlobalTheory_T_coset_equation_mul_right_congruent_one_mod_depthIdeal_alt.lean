@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_7f.Thm_GlobalTheory_T_coset_equation_mul_right_congruent_one_mod_depthIdeal_alt
 -- name    : GlobalTheory.T.coset_equation_mul_right_congruent_one_mod_depthIdeal_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:02:15.336282+00:00
 -- url     : https://prove2.me/theorems/097f06da-32c5-53aa-9532-92eaf428dea3

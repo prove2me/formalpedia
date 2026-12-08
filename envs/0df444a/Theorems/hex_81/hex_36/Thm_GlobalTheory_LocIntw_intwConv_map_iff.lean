@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_36.Thm_GlobalTheory_LocIntw_intwConv_map_iff
 -- name    : GlobalTheory.LocIntw.intwConv_map_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:43:14.546881+00:00
 -- url     : https://prove2.me/theorems/813637ae-4d62-5f7a-8495-237f05e14783

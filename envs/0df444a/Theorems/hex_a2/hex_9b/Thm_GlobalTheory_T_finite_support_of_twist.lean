@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_9b.Thm_GlobalTheory_T_finite_support_of_twist
 -- name    : GlobalTheory.T.finite_support_of_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:10:59.431632+00:00
 -- url     : https://prove2.me/theorems/a29b0860-321c-572c-b5c9-469c7dc78cb7

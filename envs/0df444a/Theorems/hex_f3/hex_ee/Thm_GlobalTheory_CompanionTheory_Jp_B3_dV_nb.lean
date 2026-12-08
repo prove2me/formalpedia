@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ee.Thm_GlobalTheory_CompanionTheory_Jp_B3_dV_nb
 -- name    : GlobalTheory.CompanionTheory.Jp.B3.dV_nb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:44:50.754057+00:00
 -- url     : https://prove2.me/theorems/f3eecd15-5cd7-5f48-8e28-0c7bbd37df3a

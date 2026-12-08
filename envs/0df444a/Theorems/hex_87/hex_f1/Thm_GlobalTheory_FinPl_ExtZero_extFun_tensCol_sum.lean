@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_f1.Thm_GlobalTheory_FinPl_ExtZero_extFun_tensCol_sum
 -- name    : GlobalTheory.FinPl.ExtZero.extFun_tensCol_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:32:47.536388+00:00
 -- url     : https://prove2.me/theorems/87f17d5c-6d65-5283-8ff4-ed0f38e73001

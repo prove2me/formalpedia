@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_1a.Thm_GlobalTheory_CompanionTheory_WeilConv_absThetaInt_le_of_meets_orbits
 -- name    : GlobalTheory.CompanionTheory.WeilConv.absThetaInt_le_of_meets_orbits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:02:10.691337+00:00
 -- url     : https://prove2.me/theorems/881a3f0e-a6f7-5a63-8bca-a65b61d7b20d

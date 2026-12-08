@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_fb.Thm_GlobalTheory_OneCosetBF_congGrp_inf
 -- name    : GlobalTheory.OneCosetBF.congGrp_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:04:03.679096+00:00
 -- url     : https://prove2.me/theorems/24fb7a62-5bd2-56c0-b4e6-4640687539e2

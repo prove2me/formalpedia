@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_47.Thm_GlobalTheory_Core_Mi_tiepsi_sign
 -- name    : GlobalTheory.Core.Mi.tiepsi_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:29:32.290655+00:00
 -- url     : https://prove2.me/theorems/a547dff0-f509-5816-bb83-9a30952c2d50

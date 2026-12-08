@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_7f.Thm_GlobalTheory_T_continuous_splitPlaceHermitianFrame_GL_embedding
 -- name    : GlobalTheory.T.continuous_splitPlaceHermitianFrame_GL_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:26:32.261173+00:00
 -- url     : https://prove2.me/theorems/2c7f77f7-64f1-5371-b11c-eb52242b2575

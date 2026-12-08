@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_c7.Thm_GlobalTheory_LevelSupport_exists_sum_heisO_eq_zero
 -- name    : GlobalTheory.LevelSupport.exists_sum_heisO_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:51.187095+00:00
 -- url     : https://prove2.me/theorems/edc7a22f-f2d6-52dc-a8ed-301f5f800f0f

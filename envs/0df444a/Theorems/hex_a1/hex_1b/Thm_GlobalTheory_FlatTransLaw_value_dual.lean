@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_1b.Thm_GlobalTheory_FlatTransLaw_value_dual
 -- name    : GlobalTheory.FlatTransLaw.value_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:56:01.515947+00:00
 -- url     : https://prove2.me/theorems/a11b3cbb-e105-5ffa-858d-5f3eaf810d69

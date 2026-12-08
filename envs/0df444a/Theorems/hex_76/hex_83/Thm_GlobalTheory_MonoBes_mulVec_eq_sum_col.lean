@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_83.Thm_GlobalTheory_MonoBes_mulVec_eq_sum_col
 -- name    : GlobalTheory.MonoBes.mulVec_eq_sum_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:23:54.199741+00:00
 -- url     : https://prove2.me/theorems/76831878-bbc3-5529-8eee-d90c1d1dfe22

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_96.Thm_GlobalTheory_Unf_jac_bound
 -- name    : GlobalTheory.Unf.jac_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:03:44.776485+00:00
 -- url     : https://prove2.me/theorems/0e962280-3b6f-5586-95bb-48cce73d92cb

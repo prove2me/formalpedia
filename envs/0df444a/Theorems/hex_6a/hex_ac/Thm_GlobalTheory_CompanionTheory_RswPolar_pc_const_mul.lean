@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ac.Thm_GlobalTheory_CompanionTheory_RswPolar_pc_const_mul
 -- name    : GlobalTheory.CompanionTheory.RswPolar.pc_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:24:01.754168+00:00
 -- url     : https://prove2.me/theorems/6aacc38e-661d-5760-80dc-8b4157a87d7d

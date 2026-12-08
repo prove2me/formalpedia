@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_d0.Thm_GlobalTheory_ChainTw_ExactNS_stepExactNS
 -- name    : GlobalTheory.ChainTw.ExactNS.stepExactNS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:23:31.737686+00:00
 -- url     : https://prove2.me/theorems/20d08aa8-8925-5780-9388-c5b34c0ea968

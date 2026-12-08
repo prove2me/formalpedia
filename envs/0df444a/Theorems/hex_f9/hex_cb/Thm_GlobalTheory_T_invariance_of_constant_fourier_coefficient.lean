@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_cb.Thm_GlobalTheory_T_invariance_of_constant_fourier_coefficient
 -- name    : GlobalTheory.T.invariance_of_constant_fourier_coefficient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:07:33.499511+00:00
 -- url     : https://prove2.me/theorems/f9cb38f5-8540-5b8c-9474-db5c5ed9bdc6

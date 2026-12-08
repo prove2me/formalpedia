@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_7a.Thm_GlobalTheory_FinPl_Comm_doubleThetaUnfolding_equivariant_unitaryGroups
 -- name    : GlobalTheory.FinPl.Comm.doubleThetaUnfolding_equivariant_unitaryGroups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:35:29.524585+00:00
 -- url     : https://prove2.me/theorems/1d7ae3cb-7e9f-5340-a533-d4db5cb26175

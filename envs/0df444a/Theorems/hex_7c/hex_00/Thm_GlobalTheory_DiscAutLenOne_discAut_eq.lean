@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_00.Thm_GlobalTheory_DiscAutLenOne_discAut_eq
 -- name    : GlobalTheory.DiscAutLenOne.discAut_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:58:48.417046+00:00
 -- url     : https://prove2.me/theorems/7c00deb0-6762-50a2-a23b-d8992e6456ab

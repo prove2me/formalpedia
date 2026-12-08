@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_5f.Thm_GlobalTheory_FlagFibre_reindex_uni_glue
 -- name    : GlobalTheory.FlagFibre.reindex_uni_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:09:34.12848+00:00
 -- url     : https://prove2.me/theorems/aa5f4306-5126-5b38-a1f2-8d026d600763

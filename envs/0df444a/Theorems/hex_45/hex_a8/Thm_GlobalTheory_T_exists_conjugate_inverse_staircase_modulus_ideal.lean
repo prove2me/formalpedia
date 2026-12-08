@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_a8.Thm_GlobalTheory_T_exists_conjugate_inverse_staircase_modulus_ideal
 -- name    : GlobalTheory.T.exists_conjugate_inverse_staircase_modulus_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:32:07.973365+00:00
 -- url     : https://prove2.me/theorems/45a8eb6d-3f91-559b-a1db-b30dca29d366

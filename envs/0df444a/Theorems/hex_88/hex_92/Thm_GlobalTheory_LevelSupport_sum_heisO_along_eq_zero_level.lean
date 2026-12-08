@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_92.Thm_GlobalTheory_LevelSupport_sum_heisO_along_eq_zero_level
 -- name    : GlobalTheory.LevelSupport.sum_heisO_along_eq_zero_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:54.301606+00:00
 -- url     : https://prove2.me/theorems/8892c55f-e812-54bd-8007-dbc385297f62

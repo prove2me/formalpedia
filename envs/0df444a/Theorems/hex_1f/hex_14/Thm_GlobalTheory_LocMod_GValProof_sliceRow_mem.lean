@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_14.Thm_GlobalTheory_LocMod_GValProof_sliceRow_mem
 -- name    : GlobalTheory.LocMod.GValProof.sliceRow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:22:28.845867+00:00
 -- url     : https://prove2.me/theorems/1f14a05c-2c0e-5366-9c2f-f73aac655cc9

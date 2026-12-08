@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_0a.Thm_GlobalTheory_T_levi_lines_smooth_function_span
 -- name    : GlobalTheory.T.levi_lines_smooth_function_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:00:43.514809+00:00
 -- url     : https://prove2.me/theorems/dc0a45ed-e8f5-5b65-9b4d-65dd99c574ec

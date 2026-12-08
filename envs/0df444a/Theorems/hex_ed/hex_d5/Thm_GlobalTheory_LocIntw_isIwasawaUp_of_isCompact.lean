@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_d5.Thm_GlobalTheory_LocIntw_isIwasawaUp_of_isCompact
 -- name    : GlobalTheory.LocIntw.isIwasawaUp_of_isCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:08:34.730474+00:00
 -- url     : https://prove2.me/theorems/edd52140-419d-5761-a18d-b93ef359902c

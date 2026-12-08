@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_0e.Thm_GlobalTheory_UnitaryEmbeddingGroup_mem_range_of_fix
 -- name    : GlobalTheory.UnitaryEmbeddingGroup.mem_range_of_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:17:20.236734+00:00
 -- url     : https://prove2.me/theorems/150ea751-6d13-591e-85f6-3f48e15e655e

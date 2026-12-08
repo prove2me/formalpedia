@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_8e.Thm_GlobalTheory_LocMod_GValProof_cont_of_cond
 -- name    : GlobalTheory.LocMod.GValProof.cont_of_cond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:22:02.194207+00:00
 -- url     : https://prove2.me/theorems/798e5723-4524-59f0-b32f-51e7789138d7

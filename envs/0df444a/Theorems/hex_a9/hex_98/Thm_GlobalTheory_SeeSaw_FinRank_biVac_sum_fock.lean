@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_98.Thm_GlobalTheory_SeeSaw_FinRank_biVac_sum_fock
 -- name    : GlobalTheory.SeeSaw.FinRank.biVac_sum_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:37:35.674661+00:00
 -- url     : https://prove2.me/theorems/a998b255-73cf-51c9-a61d-2afaa2d9eb4c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_fa.Thm_GlobalTheory_LevelSeries_clsScal_mem_valRing
 -- name    : GlobalTheory.LevelSeries.clsScal_mem_valRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:24:23.394599+00:00
 -- url     : https://prove2.me/theorems/6ffa1c7b-8f3b-51f3-9708-a611e02e4d1b

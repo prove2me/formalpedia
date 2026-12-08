@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_33.Thm_GlobalTheory_CompanionTheory_PcFc_trace_cg
 -- name    : GlobalTheory.CompanionTheory.PcFc.trace_cg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:04:43.06763+00:00
 -- url     : https://prove2.me/theorems/5533d6b7-01d0-5e6b-84ec-d59accda1c21

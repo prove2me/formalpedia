@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_48.Thm_GlobalTheory_HessForm_re_sesq_self
 -- name    : GlobalTheory.HessForm.re_sesq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:04:18.732483+00:00
 -- url     : https://prove2.me/theorems/d54889b5-3822-5aa8-bbfa-c16dfff88a43

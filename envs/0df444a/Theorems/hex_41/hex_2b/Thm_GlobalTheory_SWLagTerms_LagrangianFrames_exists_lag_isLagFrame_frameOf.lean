@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_2b.Thm_GlobalTheory_SWLagTerms_LagrangianFrames_exists_lag_isLagFrame_frameOf
 -- name    : GlobalTheory.SWLagTerms.LagrangianFrames.exists_lag_isLagFrame_frameOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:09:34.13248+00:00
 -- url     : https://prove2.me/theorems/412bb63a-aeb1-559b-9bd0-eaf848895a8f

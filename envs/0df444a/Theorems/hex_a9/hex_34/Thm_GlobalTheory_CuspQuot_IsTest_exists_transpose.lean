@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_34.Thm_GlobalTheory_CuspQuot_IsTest_exists_transpose
 -- name    : GlobalTheory.CuspQuot.IsTest.exists_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:20:50.56236+00:00
 -- url     : https://prove2.me/theorems/a934e4d2-fd08-55c6-add4-3226a2c119a2

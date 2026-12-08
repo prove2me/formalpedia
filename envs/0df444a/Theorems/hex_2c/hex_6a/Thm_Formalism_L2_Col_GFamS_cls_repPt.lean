@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_6a.Thm_Formalism_L2_Col_GFamS_cls_repPt
 -- name    : Formalism.L2.Col.GFamS.cls_repPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:45:17.796487+00:00
 -- url     : https://prove2.me/theorems/2c6ac36f-ff83-50ef-aeda-6ec0a72191e6

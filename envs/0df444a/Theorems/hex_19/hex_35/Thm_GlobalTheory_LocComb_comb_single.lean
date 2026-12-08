@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_35.Thm_GlobalTheory_LocComb_comb_single
 -- name    : GlobalTheory.LocComb.comb_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:27:15.786476+00:00
 -- url     : https://prove2.me/theorems/1935924b-eaff-52f9-a610-27b75763a0ce

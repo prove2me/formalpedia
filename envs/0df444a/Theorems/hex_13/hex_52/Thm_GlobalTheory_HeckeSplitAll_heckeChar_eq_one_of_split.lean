@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_52.Thm_GlobalTheory_HeckeSplitAll_heckeChar_eq_one_of_split
 -- name    : GlobalTheory.HeckeSplitAll.heckeChar_eq_one_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:13:10.261257+00:00
 -- url     : https://prove2.me/theorems/135213f4-512c-570a-9b52-8029559e8985

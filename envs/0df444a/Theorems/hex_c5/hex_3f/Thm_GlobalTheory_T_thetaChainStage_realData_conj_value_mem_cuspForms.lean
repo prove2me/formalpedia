@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_3f.Thm_GlobalTheory_T_thetaChainStage_realData_conj_value_mem_cuspForms
 -- name    : GlobalTheory.T.thetaChainStage_realData_conj_value_mem_cuspForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:43:58.051481+00:00
 -- url     : https://prove2.me/theorems/c53f106f-33c7-5258-80d8-fac8aa6c915d

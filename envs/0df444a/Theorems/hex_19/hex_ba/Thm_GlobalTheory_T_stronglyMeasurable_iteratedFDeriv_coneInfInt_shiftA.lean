@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ba.Thm_GlobalTheory_T_stronglyMeasurable_iteratedFDeriv_coneInfInt_shiftA
 -- name    : GlobalTheory.T.stronglyMeasurable_iteratedFDeriv_coneInfInt_shiftA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:09:16.32554+00:00
 -- url     : https://prove2.me/theorems/19ba2a3e-3784-52e1-a7a7-5f5a121e542a

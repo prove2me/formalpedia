@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_07.Thm_GlobalTheory_CompanionTheory_AlgRich_exists_of_mem_algA
 -- name    : GlobalTheory.CompanionTheory.AlgRich.exists_of_mem_algA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:55:42.481557+00:00
 -- url     : https://prove2.me/theorems/bf079fc2-7680-58d7-ad2e-cf21b67262d5

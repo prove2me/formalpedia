@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_7a.Thm_GlobalTheory_T_isSmoothFun_and_rightDeriv_eq_leftInvariantVectorField
 -- name    : GlobalTheory.T.isSmoothFun_and_rightDeriv_eq_leftInvariantVectorField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:41:26.933548+00:00
 -- url     : https://prove2.me/theorems/917a4039-6f35-539f-ac16-2094df18856a

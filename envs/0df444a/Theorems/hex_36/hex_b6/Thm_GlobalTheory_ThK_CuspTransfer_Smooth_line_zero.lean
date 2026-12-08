@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_b6.Thm_GlobalTheory_ThK_CuspTransfer_Smooth_line_zero
 -- name    : GlobalTheory.ThK.CuspTransfer.Smooth.line_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:33:00.018585+00:00
 -- url     : https://prove2.me/theorems/36b6a187-bf78-5339-beb5-a856b0be1460

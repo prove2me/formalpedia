@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_48.Thm_P2M_GlobalTheory_T_absThetaInt_le_setLIntegral_of_cover__f78a13b743a4
 -- name    : P2M_GlobalTheory_T_absThetaInt_le_setLIntegral_of_cover__f78a13b743a4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:35:05.004485+00:00
 -- url     : https://prove2.me/theorems/b8489a30-cdc9-5aef-8eeb-bf839445a248

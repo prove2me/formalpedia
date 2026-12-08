@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_a2.Thm_GlobalTheory_ShFam_GeomComp_congr_of_section
 -- name    : GlobalTheory.ShFam.GeomComp.congr_of_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:32:14.734543+00:00
 -- url     : https://prove2.me/theorems/5aa28388-b0e1-57a5-b4d3-84db7bf49f59

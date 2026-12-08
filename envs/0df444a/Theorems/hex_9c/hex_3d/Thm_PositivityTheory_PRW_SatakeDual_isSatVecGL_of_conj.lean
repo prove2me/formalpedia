@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_3d.Thm_PositivityTheory_PRW_SatakeDual_isSatVecGL_of_conj
 -- name    : PositivityTheory.PRW.SatakeDual.isSatVecGL_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:05:16.695421+00:00
 -- url     : https://prove2.me/theorems/9c3d292f-5010-5a01-8751-4da92c369115

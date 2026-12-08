@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_43.Thm_GlobalTheory_FinPl_ExtZeroLat_symplO_add_left
 -- name    : GlobalTheory.FinPl.ExtZeroLat.symplO_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:31:23.159053+00:00
 -- url     : https://prove2.me/theorems/dc43faaa-05ae-544b-85be-48599fe98366

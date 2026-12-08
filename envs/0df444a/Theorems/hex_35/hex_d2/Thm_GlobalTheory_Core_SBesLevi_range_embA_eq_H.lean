@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_d2.Thm_GlobalTheory_Core_SBesLevi_range_embA_eq_H
 -- name    : GlobalTheory.Core.SBesLevi.range_embA_eq_H
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:42:44.431729+00:00
 -- url     : https://prove2.me/theorems/35d2adaf-a390-552e-bb5c-24425e9edcbe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_f1.Thm_GlobalTheory_CompanionTheory_HermCoord_coords
 -- name    : GlobalTheory.CompanionTheory.HermCoord.coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:23:57.995575+00:00
 -- url     : https://prove2.me/theorems/6af146bb-3210-575c-a648-f4af1747de5e

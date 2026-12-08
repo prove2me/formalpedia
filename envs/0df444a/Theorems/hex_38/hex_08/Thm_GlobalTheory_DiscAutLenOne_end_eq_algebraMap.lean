@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_08.Thm_GlobalTheory_DiscAutLenOne_end_eq_algebraMap
 -- name    : GlobalTheory.DiscAutLenOne.end_eq_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:58:52.806234+00:00
 -- url     : https://prove2.me/theorems/38082031-a2cd-5f9b-922a-0bd9c5d324ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_30.Thm_GlobalTheory_OrbitAdapt_shortRule_change_mat
 -- name    : GlobalTheory.OrbitAdapt.shortRule_change_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:40:07.444251+00:00
 -- url     : https://prove2.me/theorems/1c30b403-0924-594f-8cd0-7a638df16441

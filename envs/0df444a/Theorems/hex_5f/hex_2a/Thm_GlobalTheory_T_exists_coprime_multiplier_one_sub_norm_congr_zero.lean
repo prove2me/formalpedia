@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_2a.Thm_GlobalTheory_T_exists_coprime_multiplier_one_sub_norm_congr_zero
 -- name    : GlobalTheory.T.exists_coprime_multiplier_one_sub_norm_congr_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:42:01.905488+00:00
 -- url     : https://prove2.me/theorems/5f2a9c30-a854-56c1-b83c-8ba169600ecf

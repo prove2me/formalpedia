@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_43.Thm_GlobalTheory_TrueCx_FrameOnto_exists_moeb_zero
 -- name    : GlobalTheory.TrueCx.FrameOnto.exists_moeb_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:12:04.38189+00:00
 -- url     : https://prove2.me/theorems/9b43989b-1570-5f45-93d5-5f91000f0db1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_0c.Thm_GlobalTheory_LastCompare_map_mem_integer
 -- name    : GlobalTheory.LastCompare.map_mem_integer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:34:24.533021+00:00
 -- url     : https://prove2.me/theorems/aa0cb823-82b8-5541-80e7-f5ea9be7a058

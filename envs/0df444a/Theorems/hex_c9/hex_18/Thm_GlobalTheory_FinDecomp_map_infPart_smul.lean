@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_18.Thm_GlobalTheory_FinDecomp_map_infPart_smul
 -- name    : GlobalTheory.FinDecomp.map_infPart_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:33:52.891458+00:00
 -- url     : https://prove2.me/theorems/c9184333-e1ac-50b3-bdf3-529f25c5d5a7

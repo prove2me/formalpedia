@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_fb.Thm_GlobalTheory_RatWeilOp_IsOp_theta
 -- name    : GlobalTheory.RatWeilOp.IsOp.theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:10:42.379853+00:00
 -- url     : https://prove2.me/theorems/0ffb772a-1c92-5681-a5fc-66970144de73

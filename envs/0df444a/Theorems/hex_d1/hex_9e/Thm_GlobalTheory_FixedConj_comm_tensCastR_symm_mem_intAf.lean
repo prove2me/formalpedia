@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_9e.Thm_GlobalTheory_FixedConj_comm_tensCastR_symm_mem_intAf
 -- name    : GlobalTheory.FixedConj.comm_tensCastR_symm_mem_intAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:09:52.956898+00:00
 -- url     : https://prove2.me/theorems/d19eafd6-eb4b-50a9-a343-093326097efb

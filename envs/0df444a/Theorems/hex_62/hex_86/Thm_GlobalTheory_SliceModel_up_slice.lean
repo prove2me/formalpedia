@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_86.Thm_GlobalTheory_SliceModel_up_slice
 -- name    : GlobalTheory.SliceModel.up_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:22:11.69193+00:00
 -- url     : https://prove2.me/theorems/62860455-d4c3-595f-a28b-031863519b26

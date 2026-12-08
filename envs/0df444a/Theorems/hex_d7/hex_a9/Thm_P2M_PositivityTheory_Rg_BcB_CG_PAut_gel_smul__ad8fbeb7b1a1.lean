@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_a9.Thm_P2M_PositivityTheory_Rg_BcB_CG_PAut_gel_smul__ad8fbeb7b1a1
 -- name    : P2M_PositivityTheory_Rg_BcB_CG_PAut_gel_smul__ad8fbeb7b1a1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:48:41.555289+00:00
 -- url     : https://prove2.me/theorems/d7a946a5-f7b2-5bfb-8f40-1b3c6eebb655

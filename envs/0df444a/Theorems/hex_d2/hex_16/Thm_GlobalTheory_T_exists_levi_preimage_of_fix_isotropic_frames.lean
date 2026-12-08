@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_16.Thm_GlobalTheory_T_exists_levi_preimage_of_fix_isotropic_frames
 -- name    : GlobalTheory.T.exists_levi_preimage_of_fix_isotropic_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:07:28.975015+00:00
 -- url     : https://prove2.me/theorems/d2164276-035f-5c8f-b3c4-108af039111e

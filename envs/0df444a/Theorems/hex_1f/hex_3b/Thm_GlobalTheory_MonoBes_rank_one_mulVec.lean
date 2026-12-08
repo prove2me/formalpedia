@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_3b.Thm_GlobalTheory_MonoBes_rank_one_mulVec
 -- name    : GlobalTheory.MonoBes.rank_one_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:23:33.22551+00:00
 -- url     : https://prove2.me/theorems/1f3b8c4e-8057-5d89-ae78-44b32db7628e

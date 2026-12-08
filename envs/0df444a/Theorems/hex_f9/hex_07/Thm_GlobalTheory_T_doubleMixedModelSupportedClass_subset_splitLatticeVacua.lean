@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_07.Thm_GlobalTheory_T_doubleMixedModelSupportedClass_subset_splitLatticeVacua
 -- name    : GlobalTheory.T.doubleMixedModelSupportedClass_subset_splitLatticeVacua
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:30:56.374391+00:00
 -- url     : https://prove2.me/theorems/f9070fec-8940-5634-afa5-339550fc1a3b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_e8.Thm_GlobalTheory_SchwartzIff_isSchwartzBruhat_iff_mem_schwartzA
 -- name    : GlobalTheory.SchwartzIff.isSchwartzBruhat_iff_mem_schwartzA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:56:30.165484+00:00
 -- url     : https://prove2.me/theorems/72e88073-d259-55e3-95b4-b35d0246402c

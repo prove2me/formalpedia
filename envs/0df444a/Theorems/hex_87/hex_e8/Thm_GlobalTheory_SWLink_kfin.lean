@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e8.Thm_GlobalTheory_SWLink_kfin
 -- name    : GlobalTheory.SWLink.kfin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:29:03.062082+00:00
 -- url     : https://prove2.me/theorems/87e86ad0-9751-5391-a768-726825a7ed1e

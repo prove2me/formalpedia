@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_de.Thm_GlobalTheory_SquareAgree_KerStabFin_stab_fin
 -- name    : GlobalTheory.SquareAgree.KerStabFin.stab_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:04:17.441787+00:00
 -- url     : https://prove2.me/theorems/f2dee778-bec5-57c6-8b90-629cf05fbae7

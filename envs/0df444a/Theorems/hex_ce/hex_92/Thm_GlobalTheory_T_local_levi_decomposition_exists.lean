@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_92.Thm_GlobalTheory_T_local_levi_decomposition_exists
 -- name    : GlobalTheory.T.local_levi_decomposition_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:05:30.842687+00:00
 -- url     : https://prove2.me/theorems/ce92b32a-7628-5567-976e-f4dbf02a960e

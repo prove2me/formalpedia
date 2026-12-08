@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_87.Thm_GlobalTheory_T_vacuum_fixed_almost_all_places
 -- name    : GlobalTheory.T.vacuum_fixed_almost_all_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:56:07.623258+00:00
 -- url     : https://prove2.me/theorems/1c87c3ac-0c09-53fd-9334-6ddcb7f3d562

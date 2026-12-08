@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_b1.Thm_Formalism_MainNotions_TestSideCounting_nd_word
 -- name    : Formalism.MainNotions.TestSideCounting.nd_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:17:37.010001+00:00
 -- url     : https://prove2.me/theorems/27b16e3f-e458-5bcf-a473-8c63558018b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_fb.Thm_GlobalTheory_T_isotropic_plane_constant_term_growth
 -- name    : GlobalTheory.T.isotropic_plane_constant_term_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:44:46.312847+00:00
 -- url     : https://prove2.me/theorems/90fbe1d5-01c7-5d99-a701-36a0e6c71c85

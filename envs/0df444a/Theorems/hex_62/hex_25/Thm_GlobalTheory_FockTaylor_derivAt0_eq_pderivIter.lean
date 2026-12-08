@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_25.Thm_GlobalTheory_FockTaylor_derivAt0_eq_pderivIter
 -- name    : GlobalTheory.FockTaylor.derivAt0_eq_pderivIter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:29:41.820018+00:00
 -- url     : https://prove2.me/theorems/622588fa-6ae6-5544-9eec-f248305a5425

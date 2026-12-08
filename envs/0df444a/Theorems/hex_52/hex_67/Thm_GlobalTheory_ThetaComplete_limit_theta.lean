@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_67.Thm_GlobalTheory_ThetaComplete_limit_theta
 -- name    : GlobalTheory.ThetaComplete.limit_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:06:37.067108+00:00
 -- url     : https://prove2.me/theorems/52676301-8d5a-5110-afba-dc5ed5cf6f7e

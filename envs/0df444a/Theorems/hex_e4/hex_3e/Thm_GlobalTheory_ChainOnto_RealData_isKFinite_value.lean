@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_3e.Thm_GlobalTheory_ChainOnto_RealData_isKFinite_value
 -- name    : GlobalTheory.ChainOnto.RealData.isKFinite_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:32:13.396484+00:00
 -- url     : https://prove2.me/theorems/e43e176c-ff4c-53ba-8b92-f838bdc47312

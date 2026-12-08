@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_87.Thm_GlobalTheory_FinPl_Comm_DualCosets_cosetInd_supp
 -- name    : GlobalTheory.FinPl.Comm.DualCosets.cosetInd_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:22:15.521989+00:00
 -- url     : https://prove2.me/theorems/33875054-40c6-5ef9-839c-44d36720ae27

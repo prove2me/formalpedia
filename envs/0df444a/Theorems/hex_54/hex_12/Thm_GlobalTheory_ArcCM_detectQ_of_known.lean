@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_12.Thm_GlobalTheory_ArcCM_detectQ_of_known
 -- name    : GlobalTheory.ArcCM.detectQ_of_known
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:45:53.989237+00:00
 -- url     : https://prove2.me/theorems/5412b986-2469-58b8-897e-6794142953ea

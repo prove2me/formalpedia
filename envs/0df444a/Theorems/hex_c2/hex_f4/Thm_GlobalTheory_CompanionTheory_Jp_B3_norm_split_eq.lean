@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_f4.Thm_GlobalTheory_CompanionTheory_Jp_B3_norm_split_eq
 -- name    : GlobalTheory.CompanionTheory.Jp.B3.norm_split_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:42:55.638873+00:00
 -- url     : https://prove2.me/theorems/c2f4c6c4-fa73-5726-96c3-8660f7e8c311

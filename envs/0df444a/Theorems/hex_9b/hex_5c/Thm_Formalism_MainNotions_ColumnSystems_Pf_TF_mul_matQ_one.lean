@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_5c.Thm_Formalism_MainNotions_ColumnSystems_Pf_TF_mul_matQ_one
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.TF.mul_matQ_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:43:23.376393+00:00
 -- url     : https://prove2.me/theorems/9b5c359a-e0d1-5876-98a8-017c9f4f6891

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_45.Thm_GlobalTheory_LeviScalar_main
 -- name    : GlobalTheory.LeviScalar.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:07:56.838057+00:00
 -- url     : https://prove2.me/theorems/804565ba-150e-5617-bcb5-9e79ca938c5f

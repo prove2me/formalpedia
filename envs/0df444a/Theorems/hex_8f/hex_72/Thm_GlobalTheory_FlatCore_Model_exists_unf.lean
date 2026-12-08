@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_72.Thm_GlobalTheory_FlatCore_Model_exists_unf
 -- name    : GlobalTheory.FlatCore.Model.exists_unf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:33:30.16623+00:00
 -- url     : https://prove2.me/theorems/8f72a368-bb37-50bb-a5c1-da1836e9cc9f

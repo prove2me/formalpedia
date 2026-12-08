@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_2e.Thm_GlobalTheory_CompanionTheory_SmoothRep_TstConv_wt_apply
 -- name    : GlobalTheory.CompanionTheory.SmoothRep.TstConv.wt_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:45:09.864963+00:00
 -- url     : https://prove2.me/theorems/da2e6a19-49d6-58f6-b31a-4b3bc92223a7

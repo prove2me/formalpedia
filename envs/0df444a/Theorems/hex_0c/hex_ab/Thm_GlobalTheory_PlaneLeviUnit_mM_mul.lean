@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ab.Thm_GlobalTheory_PlaneLeviUnit_mM_mul
 -- name    : GlobalTheory.PlaneLeviUnit.mM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:37:54.243834+00:00
 -- url     : https://prove2.me/theorems/0cab001e-2360-5850-8e30-5d0eacd0cb8c

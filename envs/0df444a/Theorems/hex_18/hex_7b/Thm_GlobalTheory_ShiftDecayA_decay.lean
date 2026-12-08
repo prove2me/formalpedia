@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_7b.Thm_GlobalTheory_ShiftDecayA_decay
 -- name    : GlobalTheory.ShiftDecayA.decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:49:47.074081+00:00
 -- url     : https://prove2.me/theorems/187bc2c0-a604-5e98-a4a8-97a86265fe24

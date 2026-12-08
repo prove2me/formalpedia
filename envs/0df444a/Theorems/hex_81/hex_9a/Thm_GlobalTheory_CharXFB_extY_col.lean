@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_9a.Thm_GlobalTheory_CharXFB_extY_col
 -- name    : GlobalTheory.CharXFB.extY_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:32:06.744384+00:00
 -- url     : https://prove2.me/theorems/819a47f2-dbc8-5283-b304-e7cbadb618f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_7d.Thm_GlobalTheory_DiscAutLenOne_cond_iff
 -- name    : GlobalTheory.DiscAutLenOne.cond_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:59:06.602833+00:00
 -- url     : https://prove2.me/theorems/287da10c-218f-5073-93fb-0aac63ef0bc3

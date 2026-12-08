@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_be.Thm_Formalism_MainNotions_ColumnSystems_Pf_TF_FD_edge
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.TF.FD_edge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:17:03.350726+00:00
 -- url     : https://prove2.me/theorems/14bebbf5-048c-5488-936f-e2859f8f0a02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_53.Thm_GlobalTheory_ContrModL_up_fromCols
 -- name    : GlobalTheory.ContrModL.up_fromCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:05:22.299105+00:00
 -- url     : https://prove2.me/theorems/a2530652-0434-5ac4-98cf-6b77f7b9c0b9

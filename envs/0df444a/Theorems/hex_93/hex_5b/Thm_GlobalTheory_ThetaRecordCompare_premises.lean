@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_5b.Thm_GlobalTheory_ThetaRecordCompare_premises
 -- name    : GlobalTheory.ThetaRecordCompare.premises
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:59:31.89094+00:00
 -- url     : https://prove2.me/theorems/935ba900-aa91-5d08-a0c5-b879ebc6b48b

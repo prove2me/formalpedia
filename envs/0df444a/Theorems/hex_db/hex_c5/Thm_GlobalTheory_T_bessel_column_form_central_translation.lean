@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_c5.Thm_GlobalTheory_T_bessel_column_form_central_translation
 -- name    : GlobalTheory.T.bessel_column_form_central_translation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:13:38.893248+00:00
 -- url     : https://prove2.me/theorems/dbc54f43-3110-5c78-9834-898b4baea7b2

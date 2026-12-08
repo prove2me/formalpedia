@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ea.Thm_GlobalTheory_T_rationalMatrix_sandwich_mem_completed_homLattice_selfDual
 -- name    : GlobalTheory.T.rationalMatrix_sandwich_mem_completed_homLattice_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:26:40.185164+00:00
 -- url     : https://prove2.me/theorems/1aea6549-c3ab-5f1b-9cfd-5f5a55c5be9f

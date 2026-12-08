@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_92.Thm_GlobalTheory_WeilConjAdjoint_conjAdjoint_holds
 -- name    : GlobalTheory.WeilConjAdjoint.conjAdjoint_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:42:37.796094+00:00
 -- url     : https://prove2.me/theorems/98927574-0449-5731-af0c-b5a2587ccb98

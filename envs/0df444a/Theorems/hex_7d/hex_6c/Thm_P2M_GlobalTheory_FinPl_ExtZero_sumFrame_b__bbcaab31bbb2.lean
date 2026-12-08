@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_6c.Thm_P2M_GlobalTheory_FinPl_ExtZero_sumFrame_b__bbcaab31bbb2
 -- name    : P2M_GlobalTheory_FinPl_ExtZero_sumFrame_b__bbcaab31bbb2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:32:40.332759+00:00
 -- url     : https://prove2.me/theorems/7d6c304b-0663-5bad-8449-f86ebc3006d2

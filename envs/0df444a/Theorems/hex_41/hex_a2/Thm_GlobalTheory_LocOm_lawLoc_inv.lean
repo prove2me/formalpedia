@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a2.Thm_GlobalTheory_LocOm_lawLoc_inv
 -- name    : GlobalTheory.LocOm.lawLoc_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:31:09.510861+00:00
 -- url     : https://prove2.me/theorems/41a24db0-2d93-5995-beee-e85e47d37185

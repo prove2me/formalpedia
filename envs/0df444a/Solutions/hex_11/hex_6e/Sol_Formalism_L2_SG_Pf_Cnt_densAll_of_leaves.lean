@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for Formalism.L2.SG.Pf.Cnt.densAll_of_leaves
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-08T03:59:11.652335+00:00
+-- url     : https://prove2.me/submissions/b3260452-89b3-4d91-95ee-4d9d9b350226
+
+import Mathlib
+import Definitions.hex_cb.hex_0f.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_FormulaCOf
+import Definitions.hex_f4.hex_28.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_LocalFormIntegralOnLattice
+import Definitions.hex_c9.hex_43.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_AbsNormSmallFinite
+import Definitions.hex_d3.hex_f1.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_DensJordanL
+import Definitions.hex_d5.hex_e5.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_LocGlobInt
+import Definitions.hex_29.hex_e9.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_RowLatEx
+import Definitions.hex_4a.hex_3a.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_OrbitFinR
+import Definitions.hex_ac.hex_fa.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_FormulaCHolds
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_77.hex_24.Thm_Formalism_L2_SG_Pf_Cnt_DualityBasisChange_gaPlusDiag_of
+import Theorems.hex_b1.hex_02.Thm_Formalism_L2_SG_Pf_Cnt_DualityBasisChange_locGlobIntE
+import Theorems.hex_89.hex_c2.Thm_Formalism_L2_SG_Pf_Cnt_DualityBasisChange_notIntDens_of_steps
+import Theorems.hex_a5.hex_88.Thm_Formalism_L2_SG_Pf_Cnt_densProdVal_of
+import Theorems.hex_23.hex_3b.Thm_Formalism_L2_SG_Pf_Cnt_jordan_decomposition_holds
+import Theorems.hex_54.hex_b0.Thm_Formalism_L2_SG_Pf_Cnt_local_self_dual_holds
+import Theorems.hex_9e.hex_7b.Thm_P2M_Formalism_L2_SG_Pf_Cnt_densAll_of__327d29c17f2f
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.Pf Formalism.L2.SG.Pf.Cnt
+namespace Formalism.L2.SG.Pf.Cnt
+theorem _root_.solution (hF : DualityBasisChange.FrameBasisL) (hη : EtaLocD) : DensAll :=
+  densAll_of' local_self_dual_holds (DualityBasisChange.gaPlusDiag_of hF jordan_decomposition_holds)
+    (DualityBasisChange.notIntDens_of_steps local_self_dual_holds hF DualityBasisChange.locGlobIntE) (densProdVal_of hη)
+end Formalism.L2.SG.Pf.Cnt

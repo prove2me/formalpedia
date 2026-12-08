@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_0f.Thm_GlobalTheory_BoundedFundDomain_exists_bound
 -- name    : GlobalTheory.BoundedFundDomain.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:02:46.122868+00:00
 -- url     : https://prove2.me/theorems/850f47bc-d139-56bc-8b61-14639fe9365c

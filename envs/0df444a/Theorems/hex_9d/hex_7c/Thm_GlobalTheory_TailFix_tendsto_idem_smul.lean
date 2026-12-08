@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_7c.Thm_GlobalTheory_TailFix_tendsto_idem_smul
 -- name    : GlobalTheory.TailFix.tendsto_idem_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:54:28.984981+00:00
 -- url     : https://prove2.me/theorems/9d7ce525-fe64-52db-bf68-0e16ed265517

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_35.Thm_GlobalTheory_Core_Rk_RegKill_foldr_ops_zero
 -- name    : GlobalTheory.Core.Rk.RegKill.foldr_ops_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:41:54.393482+00:00
 -- url     : https://prove2.me/theorems/9a35f734-11c5-55d9-8ea7-8ec9ddb5dc53

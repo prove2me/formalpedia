@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_7c.Thm_GlobalTheory_FinPl_FrameLat_pairing_csec
 -- name    : GlobalTheory.FinPl.FrameLat.pairing_csec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:34:08.923679+00:00
 -- url     : https://prove2.me/theorems/d97c00ac-2916-54a2-a0c1-85248147df80

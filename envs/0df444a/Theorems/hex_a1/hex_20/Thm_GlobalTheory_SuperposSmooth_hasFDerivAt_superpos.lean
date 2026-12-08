@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_20.Thm_GlobalTheory_SuperposSmooth_hasFDerivAt_superpos
 -- name    : GlobalTheory.SuperposSmooth.hasFDerivAt_superpos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:45:49.638563+00:00
 -- url     : https://prove2.me/theorems/a12088ef-a2f6-5f96-9467-2ff4070dfba5

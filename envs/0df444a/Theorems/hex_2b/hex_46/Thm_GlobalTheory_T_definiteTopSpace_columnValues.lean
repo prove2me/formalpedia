@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_46.Thm_GlobalTheory_T_definiteTopSpace_columnValues
 -- name    : GlobalTheory.T.definiteTopSpace_columnValues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:04:37.65478+00:00
 -- url     : https://prove2.me/theorems/2b46e02e-181d-557d-9e6e-68c6114f73cb

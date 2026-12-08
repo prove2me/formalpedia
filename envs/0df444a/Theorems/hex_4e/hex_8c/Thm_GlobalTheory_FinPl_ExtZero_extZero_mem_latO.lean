@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_8c.Thm_GlobalTheory_FinPl_ExtZero_extZero_mem_latO
 -- name    : GlobalTheory.FinPl.ExtZero.extZero_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:32:14.704214+00:00
 -- url     : https://prove2.me/theorems/4e8c1bda-b626-5caf-ab52-7b28b2698b77

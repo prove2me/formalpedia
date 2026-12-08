@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_8b.Thm_GlobalTheory_PoinCount_sum_sep_le
 -- name    : GlobalTheory.PoinCount.sum_sep_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:02:52.458295+00:00
 -- url     : https://prove2.me/theorems/788bfd96-4e61-53f6-9450-2c6e09a039b6

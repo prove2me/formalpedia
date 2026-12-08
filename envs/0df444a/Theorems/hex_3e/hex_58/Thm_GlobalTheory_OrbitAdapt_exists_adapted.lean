@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_58.Thm_GlobalTheory_OrbitAdapt_exists_adapted
 -- name    : GlobalTheory.OrbitAdapt.exists_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:53:09.111472+00:00
 -- url     : https://prove2.me/theorems/3e58516c-3891-55be-b440-d1c89b1ff167

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_32.Thm_GlobalTheory_CuspRep_SplitDeriv_hasDerivAt_splitCentre
 -- name    : GlobalTheory.CuspRep.SplitDeriv.hasDerivAt_splitCentre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:44:33.006421+00:00
 -- url     : https://prove2.me/theorems/02324fd1-54be-516f-a095-dc82b0b6c429

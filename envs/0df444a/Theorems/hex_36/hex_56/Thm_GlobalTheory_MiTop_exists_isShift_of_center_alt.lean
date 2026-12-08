@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_56.Thm_GlobalTheory_MiTop_exists_isShift_of_center_alt
 -- name    : GlobalTheory.MiTop.exists_isShift_of_center_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:34:36.691391+00:00
 -- url     : https://prove2.me/theorems/3656fe4c-1d78-5bbd-8a67-32813c5bd53f

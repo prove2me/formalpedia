@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_77.Thm_GlobalTheory_T_compositeIntertwiner_eq_thetaLift_goodProjector
 -- name    : GlobalTheory.T.compositeIntertwiner_eq_thetaLift_goodProjector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:10:02.463674+00:00
 -- url     : https://prove2.me/theorems/60775905-0bff-5449-a082-f2cf4468977d

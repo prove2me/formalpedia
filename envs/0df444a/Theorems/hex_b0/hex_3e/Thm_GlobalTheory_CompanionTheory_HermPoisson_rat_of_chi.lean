@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_3e.Thm_GlobalTheory_CompanionTheory_HermPoisson_rat_of_chi
 -- name    : GlobalTheory.CompanionTheory.HermPoisson.rat_of_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:49:41.363318+00:00
 -- url     : https://prove2.me/theorems/b03ed16e-32e6-5b55-83ca-5efaff16ea0a

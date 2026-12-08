@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_db.Thm_GlobalTheory_T_index_integralMatrices_in_substitution_image
 -- name    : GlobalTheory.T.index_integralMatrices_in_substitution_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:47:54.383567+00:00
 -- url     : https://prove2.me/theorems/5bdbaabc-9dee-5bed-8427-4928568c5b43

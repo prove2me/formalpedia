@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_f7.Thm_Formalism_L2_SG_Pf_Cnt_unitary_discriminant_model
 -- name    : Formalism.L2.SG.Pf.Cnt.unitary_discriminant_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:06:56.472129+00:00
 -- url     : https://prove2.me/theorems/3bf7cd0f-cdfe-5c2c-82d9-07a9b167210b

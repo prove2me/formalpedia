@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_85.Thm_GlobalTheory_FinPl_Comm_contAut_hand0
 -- name    : GlobalTheory.FinPl.Comm.contAut_hand0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:36:18.459165+00:00
 -- url     : https://prove2.me/theorems/c7852dc2-849a-5d64-92cc-d8a143134039

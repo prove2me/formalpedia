@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_21.Thm_GlobalTheory_CompanionTheory_SplitIso_split_iso
 -- name    : GlobalTheory.CompanionTheory.SplitIso.split_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:38:39.255238+00:00
 -- url     : https://prove2.me/theorems/972114dc-fd02-59ac-af3c-eb9d9d7c19a1

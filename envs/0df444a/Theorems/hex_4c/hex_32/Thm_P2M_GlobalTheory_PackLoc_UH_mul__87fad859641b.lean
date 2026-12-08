@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_32.Thm_P2M_GlobalTheory_PackLoc_UH_mul__87fad859641b
 -- name    : P2M_GlobalTheory_PackLoc_UH_mul__87fad859641b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:10:10.730485+00:00
 -- url     : https://prove2.me/theorems/4c32dd23-092c-5a2f-afba-3e0558a011ec

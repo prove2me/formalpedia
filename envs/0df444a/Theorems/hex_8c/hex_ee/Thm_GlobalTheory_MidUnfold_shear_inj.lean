@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ee.Thm_GlobalTheory_MidUnfold_shear_inj
 -- name    : GlobalTheory.MidUnfold.shear_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:30:31.81721+00:00
 -- url     : https://prove2.me/theorems/8cee2074-6dc3-501b-9620-e5c18b94cca9

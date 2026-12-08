@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_58.Thm_GlobalTheory_T_skewAdjointSimilitude_exchanges_halves
 -- name    : GlobalTheory.T.skewAdjointSimilitude_exchanges_halves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:52:19.242412+00:00
 -- url     : https://prove2.me/theorems/c958cdb2-b7a8-5154-ba7b-2f656076cc0b

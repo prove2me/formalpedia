@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_6d.Thm_GlobalTheory_ConeInfMeasB_continuous_coneInfInt
 -- name    : GlobalTheory.ConeInfMeasB.continuous_coneInfInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:24:17.060488+00:00
 -- url     : https://prove2.me/theorems/f96dc68e-0180-5265-af4f-5b7fb7d9b8fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_fb.Thm_GlobalTheory_SliceForm_weil_slice_isSobForm
 -- name    : GlobalTheory.SliceForm.weil_slice_isSobForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:30:43.505936+00:00
 -- url     : https://prove2.me/theorems/fcfb3a6e-096e-5e91-8ba7-0c8e52a949e8

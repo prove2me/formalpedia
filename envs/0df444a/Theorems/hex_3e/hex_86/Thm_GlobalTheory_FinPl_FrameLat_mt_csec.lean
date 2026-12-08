@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_86.Thm_GlobalTheory_FinPl_FrameLat_mt_csec
 -- name    : GlobalTheory.FinPl.FrameLat.mt_csec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:36:50.180483+00:00
 -- url     : https://prove2.me/theorems/3e86974f-83e3-528c-8a50-303080ddce37

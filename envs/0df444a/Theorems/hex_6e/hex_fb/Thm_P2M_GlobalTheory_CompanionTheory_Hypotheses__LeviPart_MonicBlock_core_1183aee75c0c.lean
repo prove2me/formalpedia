@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_fb.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_MonicBlock_core_1183aee75c0c
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_MonicBlock_core_1183aee75c0c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:43:09.161316+00:00
 -- url     : https://prove2.me/theorems/6efb2da2-3fd9-5cb0-9c71-8c638eed0437

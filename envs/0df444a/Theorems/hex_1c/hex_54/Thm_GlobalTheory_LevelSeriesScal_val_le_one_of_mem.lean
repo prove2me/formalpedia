@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_54.Thm_GlobalTheory_LevelSeriesScal_val_le_one_of_mem
 -- name    : GlobalTheory.LevelSeriesScal.val_le_one_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:07:27.021499+00:00
 -- url     : https://prove2.me/theorems/1c54faa6-7bf5-58d5-84e9-50de96c0b5da

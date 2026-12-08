@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_98.Thm_GlobalTheory_T_weil_datum_conjugation_dictionary_row_grid
 -- name    : GlobalTheory.T.weil_datum_conjugation_dictionary_row_grid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:31:38.22362+00:00
 -- url     : https://prove2.me/theorems/2898ed81-1a4f-5f7e-8dee-e17c83f6dac5

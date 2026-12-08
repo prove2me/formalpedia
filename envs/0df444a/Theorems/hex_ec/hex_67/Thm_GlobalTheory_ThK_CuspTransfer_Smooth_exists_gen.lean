@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_67.Thm_GlobalTheory_ThK_CuspTransfer_Smooth_exists_gen
 -- name    : GlobalTheory.ThK.CuspTransfer.Smooth.exists_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:32:28.654785+00:00
 -- url     : https://prove2.me/theorems/ec670bd4-849e-5eab-9909-586b59cc7e56

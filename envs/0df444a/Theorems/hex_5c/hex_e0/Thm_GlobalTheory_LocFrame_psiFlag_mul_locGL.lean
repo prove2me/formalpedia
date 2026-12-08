@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_e0.Thm_GlobalTheory_LocFrame_psiFlag_mul_locGL
 -- name    : GlobalTheory.LocFrame.psiFlag_mul_locGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T20:54:17.477007+00:00
 -- url     : https://prove2.me/theorems/5ce0ed3e-1c94-5f93-8db9-36bbb3e4015f

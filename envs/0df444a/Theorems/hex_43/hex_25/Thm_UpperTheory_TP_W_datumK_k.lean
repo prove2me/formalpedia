@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_25.Thm_UpperTheory_TP_W_datumK_k
 -- name    : UpperTheory.TP.W.datumK_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:14:46.387287+00:00
 -- url     : https://prove2.me/theorems/4325e697-b467-55a2-aec4-d42014395ba7

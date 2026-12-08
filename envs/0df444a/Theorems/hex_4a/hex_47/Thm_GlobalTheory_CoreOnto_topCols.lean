@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_47.Thm_GlobalTheory_CoreOnto_topCols
 -- name    : GlobalTheory.CoreOnto.topCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:02:14.475362+00:00
 -- url     : https://prove2.me/theorems/4a4798a2-e898-5676-afb8-0aae2114360a

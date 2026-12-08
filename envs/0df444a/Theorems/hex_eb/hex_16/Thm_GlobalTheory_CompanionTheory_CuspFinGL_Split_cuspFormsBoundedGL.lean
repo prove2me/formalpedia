@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_16.Thm_GlobalTheory_CompanionTheory_CuspFinGL_Split_cuspFormsBoundedGL
 -- name    : GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFormsBoundedGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:03:24.001338+00:00
 -- url     : https://prove2.me/theorems/eb161b9e-7afa-5519-b1dc-f91493e0bb6e

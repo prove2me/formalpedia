@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_b5.Thm_GlobalTheory_SWLink_formula_unip
 -- name    : GlobalTheory.SWLink.formula_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:03:18.812108+00:00
 -- url     : https://prove2.me/theorems/81b575f0-8737-5210-9ee9-97934a01135b

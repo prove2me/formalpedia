@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_82.Thm_GlobalTheory_PlaneLeviUnit_levi_unit_at
 -- name    : GlobalTheory.PlaneLeviUnit.levi_unit_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:37:29.023259+00:00
 -- url     : https://prove2.me/theorems/37827430-01cd-5b31-897f-84abf544923c

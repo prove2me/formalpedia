@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_6f.Thm_GlobalTheory_ContrComb_gram_of_lineMap
 -- name    : GlobalTheory.ContrComb.gram_of_lineMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:39:51.205788+00:00
 -- url     : https://prove2.me/theorems/ba6fba27-5a04-515d-b733-26f4577efb72

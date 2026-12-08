@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_f5.Thm_GlobalTheory_ThetaTransformF_phase_add
 -- name    : GlobalTheory.ThetaTransformF.phase_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:07:04.461488+00:00
 -- url     : https://prove2.me/theorems/81f5908e-c382-5da1-81ee-bf9bd6251155

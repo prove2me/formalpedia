@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_14.Thm_GlobalTheory_Core_SBesFlagTie_mem_flagN_iff
 -- name    : GlobalTheory.Core.SBesFlagTie.mem_flagN_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:10:16.399327+00:00
 -- url     : https://prove2.me/theorems/f9141a39-e112-5478-8f94-b08e4e3ecafc

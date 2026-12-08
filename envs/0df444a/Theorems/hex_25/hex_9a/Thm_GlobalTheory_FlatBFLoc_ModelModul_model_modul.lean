@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_9a.Thm_GlobalTheory_FlatBFLoc_ModelModul_model_modul
 -- name    : GlobalTheory.FlatBFLoc.ModelModul.model_modul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:27:20.047673+00:00
 -- url     : https://prove2.me/theorems/259a9045-a2b9-5628-b40f-14a84a43e8c3

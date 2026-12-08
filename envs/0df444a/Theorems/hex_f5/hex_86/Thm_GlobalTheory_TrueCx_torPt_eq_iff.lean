@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_86.Thm_GlobalTheory_TrueCx_torPt_eq_iff
 -- name    : GlobalTheory.TrueCx.torPt_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:08:05.187498+00:00
 -- url     : https://prove2.me/theorems/f586b1ac-216e-5e1d-9cad-7eda8323335e

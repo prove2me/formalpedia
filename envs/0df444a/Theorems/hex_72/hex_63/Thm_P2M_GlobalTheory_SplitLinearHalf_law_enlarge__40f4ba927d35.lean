@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_63.Thm_P2M_GlobalTheory_SplitLinearHalf_law_enlarge__40f4ba927d35
 -- name    : P2M_GlobalTheory_SplitLinearHalf_law_enlarge__40f4ba927d35
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:30:27.131488+00:00
 -- url     : https://prove2.me/theorems/7263145e-0be1-5735-bc77-6c8745d2b461

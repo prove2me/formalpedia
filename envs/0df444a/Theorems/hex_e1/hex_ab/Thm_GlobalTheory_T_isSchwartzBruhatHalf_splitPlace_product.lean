@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ab.Thm_GlobalTheory_T_isSchwartzBruhatHalf_splitPlace_product
 -- name    : GlobalTheory.T.isSchwartzBruhatHalf_splitPlace_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:43:15.367502+00:00
 -- url     : https://prove2.me/theorems/e1ab8ed4-6d7d-5cf5-94ec-f29275f7b221

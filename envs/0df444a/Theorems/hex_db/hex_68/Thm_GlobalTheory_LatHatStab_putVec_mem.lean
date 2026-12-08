@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_68.Thm_GlobalTheory_LatHatStab_putVec_mem
 -- name    : GlobalTheory.LatHatStab.putVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:25:13.938153+00:00
 -- url     : https://prove2.me/theorems/db68c1dc-e9af-5493-bd4b-45a1772862d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_9f.Thm_P2M_GlobalTheory_T_discreteSeries_coefficient_expansion_bound_ball__27913f82d2bf
 -- name    : P2M_GlobalTheory_T_discreteSeries_coefficient_expansion_bound_ball__27913f82d2bf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:43:39.428905+00:00
 -- url     : https://prove2.me/theorems/099f10a7-27c6-56c6-a019-0db57fff4135

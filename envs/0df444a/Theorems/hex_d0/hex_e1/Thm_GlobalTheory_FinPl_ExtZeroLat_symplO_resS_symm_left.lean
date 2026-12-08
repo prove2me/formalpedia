@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_e1.Thm_GlobalTheory_FinPl_ExtZeroLat_symplO_resS_symm_left
 -- name    : GlobalTheory.FinPl.ExtZeroLat.symplO_resS_symm_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:32:29.790758+00:00
 -- url     : https://prove2.me/theorems/d0e1a43b-3826-5fe6-8322-2e777fc14cac

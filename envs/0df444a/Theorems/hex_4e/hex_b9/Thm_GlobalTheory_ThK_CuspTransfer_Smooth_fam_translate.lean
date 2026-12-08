@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_b9.Thm_GlobalTheory_ThK_CuspTransfer_Smooth_fam_translate
 -- name    : GlobalTheory.ThK.CuspTransfer.Smooth.fam_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:32:05.280047+00:00
 -- url     : https://prove2.me/theorems/4eb9dfca-0434-5714-a8d5-fc142c8fd583

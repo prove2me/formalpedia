@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_c3.Thm_P2M_GlobalTheory_SliceModel_rat_mul_map___c5160f232b11
 -- name    : P2M_GlobalTheory_SliceModel_rat_mul_map___c5160f232b11
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:21:16.608835+00:00
 -- url     : https://prove2.me/theorems/97c34616-3848-5839-8fa2-8dfcacfa78a1

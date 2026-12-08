@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_04.Thm_GlobalTheory_FinPl_FrameLat_sigR_mem_intAE
 -- name    : GlobalTheory.FinPl.FrameLat.sigR_mem_intAE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:36:10.190354+00:00
 -- url     : https://prove2.me/theorems/b804ea75-1521-5e3b-8a0d-9ec71b925107

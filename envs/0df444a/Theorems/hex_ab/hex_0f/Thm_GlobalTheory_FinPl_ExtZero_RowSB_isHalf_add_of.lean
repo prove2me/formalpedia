@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_0f.Thm_GlobalTheory_FinPl_ExtZero_RowSB_isHalf_add_of
 -- name    : GlobalTheory.FinPl.ExtZero.RowSB.isHalf_add_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:32:47.764365+00:00
 -- url     : https://prove2.me/theorems/ab0fecfa-4942-5fa5-a78e-ab8e3f3da1d1

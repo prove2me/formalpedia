@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_51.Thm_GlobalTheory_FockScal_pureTensorO_scal
 -- name    : GlobalTheory.FockScal.pureTensorO_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:23:31.568426+00:00
 -- url     : https://prove2.me/theorems/1b51b32f-9589-56d5-84c5-548e75b8ce51

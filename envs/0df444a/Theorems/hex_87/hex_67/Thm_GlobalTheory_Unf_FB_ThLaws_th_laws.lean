@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_67.Thm_GlobalTheory_Unf_FB_ThLaws_th_laws
 -- name    : GlobalTheory.Unf.FB.ThLaws.th_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:19:49.317897+00:00
 -- url     : https://prove2.me/theorems/876736fb-09ba-54f9-b2ea-ae2b12883798

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_69.Thm_PI_UnitaryGroupMassFormula_CntFormula_RowsMassW_GluedLatticeMass_orthK_span
 -- name    : PI.UnitaryGroupMassFormula.CntFormula.RowsMassW.GluedLatticeMass.orthK_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:36:20.377993+00:00
 -- url     : https://prove2.me/theorems/3c69bf16-c836-5bc7-8037-4f1ecb4e4ce3

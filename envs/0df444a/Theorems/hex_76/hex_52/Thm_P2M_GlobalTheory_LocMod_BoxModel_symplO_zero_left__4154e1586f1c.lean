@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_52.Thm_P2M_GlobalTheory_LocMod_BoxModel_symplO_zero_left__4154e1586f1c
 -- name    : P2M_GlobalTheory_LocMod_BoxModel_symplO_zero_left__4154e1586f1c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:19:53.456775+00:00
 -- url     : https://prove2.me/theorems/765277a0-4f6b-5c44-a755-4fcc9efcda67

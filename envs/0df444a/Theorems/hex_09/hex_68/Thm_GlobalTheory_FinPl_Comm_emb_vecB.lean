@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_68.Thm_GlobalTheory_FinPl_Comm_emb_vecB
 -- name    : GlobalTheory.FinPl.Comm.emb_vecB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:34:01.684529+00:00
 -- url     : https://prove2.me/theorems/09684813-1096-5851-ac2e-f0302778915e

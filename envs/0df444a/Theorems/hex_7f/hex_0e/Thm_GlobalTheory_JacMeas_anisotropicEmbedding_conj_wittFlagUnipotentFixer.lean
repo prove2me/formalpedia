@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_0e.Thm_GlobalTheory_JacMeas_anisotropicEmbedding_conj_wittFlagUnipotentFixer
 -- name    : GlobalTheory.JacMeas.anisotropicEmbedding_conj_wittFlagUnipotentFixer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:13:38.717151+00:00
 -- url     : https://prove2.me/theorems/7f0e383b-0438-571e-8387-b0efa7702b98

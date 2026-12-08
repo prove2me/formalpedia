@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_67.Thm_GlobalTheory_AbsThetaSemi_absThetaInt_le_contSeminorm
 -- name    : GlobalTheory.AbsThetaSemi.absThetaInt_le_contSeminorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:20:45.566719+00:00
 -- url     : https://prove2.me/theorems/8c67473d-17a9-5c44-8045-4972075736ed

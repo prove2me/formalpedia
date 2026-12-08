@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_5c.Thm_GlobalTheory_PlaceProducts_finite_place_products
 -- name    : GlobalTheory.PlaceProducts.finite_place_products
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:14:36.34457+00:00
 -- url     : https://prove2.me/theorems/255ce3b7-56ca-51f0-9474-3d8a038822b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_b8.Thm_GlobalTheory_T_exists_mem_orb_rat_eq_x0
 -- name    : GlobalTheory.T.exists_mem_orb_rat_eq_x0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:34:17.572146+00:00
 -- url     : https://prove2.me/theorems/44b87c29-a726-5c8e-b501-b5a7128cea7d

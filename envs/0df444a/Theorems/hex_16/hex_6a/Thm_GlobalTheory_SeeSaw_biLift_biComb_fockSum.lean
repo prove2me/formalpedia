@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_6a.Thm_GlobalTheory_SeeSaw_biLift_biComb_fockSum
 -- name    : GlobalTheory.SeeSaw.biLift_biComb_fockSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:37:53.594786+00:00
 -- url     : https://prove2.me/theorems/166ad639-6d91-5337-bf40-262236c0f0ea

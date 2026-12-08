@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_50.Thm_PositivityTheory_Rg_Rsw_L_LResCore_isLaw_sw
 -- name    : PositivityTheory.Rg.Rsw.L.LResCore.isLaw_sw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:04:55.010548+00:00
 -- url     : https://prove2.me/theorems/f150d925-839d-5aee-976d-96fdfc3ad93b

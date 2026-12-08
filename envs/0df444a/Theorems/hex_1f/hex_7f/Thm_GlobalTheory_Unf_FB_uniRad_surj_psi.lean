@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_7f.Thm_GlobalTheory_Unf_FB_uniRad_surj_psi
 -- name    : GlobalTheory.Unf.FB.uniRad_surj_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:16:26.58798+00:00
 -- url     : https://prove2.me/theorems/1f7fe061-7c1c-583f-ba13-3705af88117d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_07.Thm_GlobalTheory_T_adapted_frame_orthogonal_subspace
 -- name    : GlobalTheory.T.adapted_frame_orthogonal_subspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:39:55.564484+00:00
 -- url     : https://prove2.me/theorems/7707b8d6-a802-512a-b465-65a8ad0ac6f7

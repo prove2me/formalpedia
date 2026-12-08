@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_41.Thm_GlobalTheory_T_finite_sum_fiber_decomposition
 -- name    : GlobalTheory.T.finite_sum_fiber_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:08:33.919512+00:00
 -- url     : https://prove2.me/theorems/c4419177-d353-5cb1-97e3-47b27be64f38

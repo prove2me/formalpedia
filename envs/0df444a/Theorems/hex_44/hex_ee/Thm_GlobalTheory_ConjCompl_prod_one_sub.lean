@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ee.Thm_GlobalTheory_ConjCompl_prod_one_sub
 -- name    : GlobalTheory.ConjCompl.prod_one_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:34:00.32451+00:00
 -- url     : https://prove2.me/theorems/44eec732-4712-5a89-a2ac-e799cb232c90

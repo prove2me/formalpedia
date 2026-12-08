@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_b3.Thm_GlobalTheory_CompanionTheory_IwJac_iwahori_mul_tor_mul_iwahori
 -- name    : GlobalTheory.CompanionTheory.IwJac.iwahori_mul_tor_mul_iwahori
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:33:48.998539+00:00
 -- url     : https://prove2.me/theorems/19b317de-c840-5474-a77a-fcf1c5a2db8c

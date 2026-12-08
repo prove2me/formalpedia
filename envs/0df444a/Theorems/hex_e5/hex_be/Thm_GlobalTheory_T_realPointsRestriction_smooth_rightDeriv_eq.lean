@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_be.Thm_GlobalTheory_T_realPointsRestriction_smooth_rightDeriv_eq
 -- name    : GlobalTheory.T.realPointsRestriction_smooth_rightDeriv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:32:53.29692+00:00
 -- url     : https://prove2.me/theorems/e5be0ecb-287e-5919-b1df-f44918892639

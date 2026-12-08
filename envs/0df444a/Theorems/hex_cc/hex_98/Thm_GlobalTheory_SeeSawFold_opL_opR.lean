@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_98.Thm_GlobalTheory_SeeSawFold_opL_opR
 -- name    : GlobalTheory.SeeSawFold.opL_opR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:31:15.239994+00:00
 -- url     : https://prove2.me/theorems/cc98b3e7-3f9c-5fb0-ab37-5cabe65b575a

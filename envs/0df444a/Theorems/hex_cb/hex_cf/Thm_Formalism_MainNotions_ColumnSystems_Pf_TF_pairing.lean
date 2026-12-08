@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_cf.Thm_Formalism_MainNotions_ColumnSystems_Pf_TF_pairing
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.TF.pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:21:42.351162+00:00
 -- url     : https://prove2.me/theorems/cbcf22c6-a18a-531b-975b-b3e0930a6801

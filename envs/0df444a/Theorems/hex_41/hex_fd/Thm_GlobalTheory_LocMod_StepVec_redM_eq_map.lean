@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_fd.Thm_GlobalTheory_LocMod_StepVec_redM_eq_map
 -- name    : GlobalTheory.LocMod.StepVec.redM_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:09:57.668665+00:00
 -- url     : https://prove2.me/theorems/41fd43d0-bd48-57f8-83c8-032c095cd68b

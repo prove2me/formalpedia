@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_af.Thm_GlobalTheory_Unf_CutChar_psi_qS_eq_one
 -- name    : GlobalTheory.Unf.CutChar.psi_qS_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:05:20.727361+00:00
 -- url     : https://prove2.me/theorems/ddafd742-389c-5816-beba-1f76e5292757

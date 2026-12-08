@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_84.Thm_GlobalTheory_FinPl_LatIndHalf_mem_latO_iff_rd
 -- name    : GlobalTheory.FinPl.LatIndHalf.mem_latO_iff_rd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:05:40.687707+00:00
 -- url     : https://prove2.me/theorems/0184a155-52cb-5669-b0db-82476c879bbc

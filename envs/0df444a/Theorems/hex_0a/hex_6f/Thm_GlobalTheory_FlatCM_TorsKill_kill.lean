@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_6f.Thm_GlobalTheory_FlatCM_TorsKill_kill
 -- name    : GlobalTheory.FlatCM.TorsKill.kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:46:38.235385+00:00
 -- url     : https://prove2.me/theorems/0a6fa770-f9ae-5168-bb37-ab02d7e4449e

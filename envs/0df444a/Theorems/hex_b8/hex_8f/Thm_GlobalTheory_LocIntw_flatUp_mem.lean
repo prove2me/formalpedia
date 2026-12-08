@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_8f.Thm_GlobalTheory_LocIntw_flatUp_mem
 -- name    : GlobalTheory.LocIntw.flatUp_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:43:38.084318+00:00
 -- url     : https://prove2.me/theorems/b88ff133-98d9-57fa-9e04-f7dbe724a43c

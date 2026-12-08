@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_f0.Thm_GlobalTheory_FinPl_ExtZero_restrModel_isPlaceModel
 -- name    : GlobalTheory.FinPl.ExtZero.restrModel_isPlaceModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:33:04.365768+00:00
 -- url     : https://prove2.me/theorems/a6f0305d-c3c0-5935-9ad1-bb5d95f9211e

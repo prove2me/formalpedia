@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_5a.Thm_GlobalTheory_Unf_MajLoc_inv_pow_le
 -- name    : GlobalTheory.Unf.MajLoc.inv_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:39:07.500762+00:00
 -- url     : https://prove2.me/theorems/af5a3de5-ac90-547c-9cad-27b5ef3db379

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_46.Thm_GlobalTheory_Core_Rk_regRes_linear
 -- name    : GlobalTheory.Core.Rk.regRes_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:49:46.447269+00:00
 -- url     : https://prove2.me/theorems/9946404b-985b-52b2-b44d-023484892fa7

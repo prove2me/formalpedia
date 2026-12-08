@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_5b.Thm_GlobalTheory_SWTrans_exists_isTrans
 -- name    : GlobalTheory.SWTrans.exists_isTrans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:39:38.382592+00:00
 -- url     : https://prove2.me/theorems/9a5b9e66-b375-5520-b127-fba9a7f65bdb

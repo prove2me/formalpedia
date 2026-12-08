@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_9b.Thm_GlobalTheory_ThK_CuspTransfer_Smooth_line_fam
 -- name    : GlobalTheory.ThK.CuspTransfer.Smooth.line_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:32:26.803351+00:00
 -- url     : https://prove2.me/theorems/d69bb601-c9cb-537a-94e7-cecc32f9c7c3

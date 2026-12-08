@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ce.Thm_GlobalTheory_CasCentre_coeff_pS_top
 -- name    : GlobalTheory.CasCentre.coeff_pS_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:43:44.521265+00:00
 -- url     : https://prove2.me/theorems/48cee2e7-d104-5f90-a1d4-7d4e0a3185bf

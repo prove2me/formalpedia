@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_81.Thm_UpperTheory_Lit_Rallis_T_exists_common_level_sobolev_bound_weil_compact
 -- name    : UpperTheory.Lit.Rallis.T.exists_common_level_sobolev_bound_weil_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:52:24.579158+00:00
 -- url     : https://prove2.me/theorems/9081661d-7f16-5598-9b09-5a402e7f2654

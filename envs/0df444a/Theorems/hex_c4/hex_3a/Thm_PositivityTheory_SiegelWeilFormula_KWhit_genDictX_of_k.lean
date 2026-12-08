@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_3a.Thm_PositivityTheory_SiegelWeilFormula_KWhit_genDictX_of_k
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.genDictX_of_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:01:53.474776+00:00
 -- url     : https://prove2.me/theorems/c43a47c4-df7c-504c-8ca9-f057fa7591f1

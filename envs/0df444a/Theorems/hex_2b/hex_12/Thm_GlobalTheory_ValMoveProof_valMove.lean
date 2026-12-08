@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_12.Thm_GlobalTheory_ValMoveProof_valMove
 -- name    : GlobalTheory.ValMoveProof.valMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:06:53.608599+00:00
 -- url     : https://prove2.me/theorems/2b127a51-03bc-5fc5-a495-05d7d9289869

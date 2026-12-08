@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_7b.Thm_GlobalTheory_ThetaSeriesLaw_law_and_level
 -- name    : GlobalTheory.ThetaSeriesLaw.law_and_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:10:10.110577+00:00
 -- url     : https://prove2.me/theorems/3d7b9452-8fa6-5185-9d25-f806f930da7c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_18.Thm_GlobalTheory_LapSplit_lap_summand
 -- name    : GlobalTheory.LapSplit.lap_summand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:03:21.863183+00:00
 -- url     : https://prove2.me/theorems/9e188a6c-87bb-5546-9c7b-5fbcfc72ec0f

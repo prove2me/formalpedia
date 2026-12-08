@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_2e.Thm_GlobalTheory_LatSandwich_sandwich_latO
 -- name    : GlobalTheory.LatSandwich.sandwich_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:55:33.883427+00:00
 -- url     : https://prove2.me/theorems/772e9a4f-65f1-5e84-8b35-1f4ccef1292d

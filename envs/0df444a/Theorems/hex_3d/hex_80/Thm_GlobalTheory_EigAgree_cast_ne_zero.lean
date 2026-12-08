@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_80.Thm_GlobalTheory_EigAgree_cast_ne_zero
 -- name    : GlobalTheory.EigAgree.cast_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:42:05.077581+00:00
 -- url     : https://prove2.me/theorems/3d80ad28-1693-579f-965a-2099ecc2ace4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_fb.Thm_GlobalTheory_T_exists_rational_fullRank_besselBasePoint
 -- name    : GlobalTheory.T.exists_rational_fullRank_besselBasePoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:05:44.182641+00:00
 -- url     : https://prove2.me/theorems/d1fb24f7-8bcc-5655-b4f6-ba79314ee6fc

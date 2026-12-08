@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e1.Thm_GlobalTheory_Unf_BesInt_absConv_of_invariant
 -- name    : GlobalTheory.Unf.BesInt.absConv_of_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:49:43.460582+00:00
 -- url     : https://prove2.me/theorems/e8e15858-216d-585d-97c8-c6b0c4b22a41

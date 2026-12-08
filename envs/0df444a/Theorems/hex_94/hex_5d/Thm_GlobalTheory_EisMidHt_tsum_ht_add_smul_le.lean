@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_5d.Thm_GlobalTheory_EisMidHt_tsum_ht_add_smul_le
 -- name    : GlobalTheory.EisMidHt.tsum_ht_add_smul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:11:16.319955+00:00
 -- url     : https://prove2.me/theorems/945d8ee3-92f8-521f-acc4-9bfa1cf4ad09

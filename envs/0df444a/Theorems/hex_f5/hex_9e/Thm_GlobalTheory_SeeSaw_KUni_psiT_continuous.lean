@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_9e.Thm_GlobalTheory_SeeSaw_KUni_psiT_continuous
 -- name    : GlobalTheory.SeeSaw.KUni.psiT_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:27:00.411476+00:00
 -- url     : https://prove2.me/theorems/f59e6c35-837f-5947-8700-061675f2be70

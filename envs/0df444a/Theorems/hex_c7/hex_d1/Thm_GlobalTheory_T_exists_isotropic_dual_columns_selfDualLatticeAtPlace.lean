@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_d1.Thm_GlobalTheory_T_exists_isotropic_dual_columns_selfDualLatticeAtPlace
 -- name    : GlobalTheory.T.exists_isotropic_dual_columns_selfDualLatticeAtPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:41:59.67166+00:00
 -- url     : https://prove2.me/theorems/c7d1d556-d98f-513b-892e-0c7dbd563f55

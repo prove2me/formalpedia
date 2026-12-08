@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_b0.Thm_GlobalTheory_LocMod_DblInhab_exists_dbl
 -- name    : GlobalTheory.LocMod.DblInhab.exists_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:11:29.864637+00:00
 -- url     : https://prove2.me/theorems/71b06927-59db-5cdf-aebe-8965b7d4d505

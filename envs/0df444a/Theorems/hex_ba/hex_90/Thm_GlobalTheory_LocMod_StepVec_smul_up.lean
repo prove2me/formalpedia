@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_90.Thm_GlobalTheory_LocMod_StepVec_smul_up
 -- name    : GlobalTheory.LocMod.StepVec.smul_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:07:07.846732+00:00
 -- url     : https://prove2.me/theorems/ba90300f-e1d1-5200-9839-f475577c9c42

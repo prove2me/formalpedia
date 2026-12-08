@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_d3.Thm_GlobalTheory_Unf_FB_mem_besGrp_of_actUni
 -- name    : GlobalTheory.Unf.FB.mem_besGrp_of_actUni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:11:42.850987+00:00
 -- url     : https://prove2.me/theorems/d5d3ab4a-34bd-5574-9809-1f9e2916eec1

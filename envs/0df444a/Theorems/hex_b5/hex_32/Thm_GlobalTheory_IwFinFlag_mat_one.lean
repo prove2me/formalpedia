@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_32.Thm_GlobalTheory_IwFinFlag_mat_one
 -- name    : GlobalTheory.IwFinFlag.mat_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:42:59.236664+00:00
 -- url     : https://prove2.me/theorems/b5320b58-7ff5-50a2-8d14-291da48b2909

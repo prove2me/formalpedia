@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_7a.Thm_Formalism_L2_Col_recPerC_lower_fam
 -- name    : Formalism.L2.Col.recPerC_lower_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:43:16.133596+00:00
 -- url     : https://prove2.me/theorems/807a1ebe-7373-553a-82f0-ff946646ab21

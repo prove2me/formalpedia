@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_10.Thm_GlobalTheory_T_besselStep_diagonalCoordinates_mem_complementIdeal
 -- name    : GlobalTheory.T.besselStep_diagonalCoordinates_mem_complementIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:04:47.918746+00:00
 -- url     : https://prove2.me/theorems/f210eead-fa58-5fc7-a940-f11c95a5a071

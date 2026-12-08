@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_05.Thm_GlobalTheory_IwaIdeals_ideals_at_place
 -- name    : GlobalTheory.IwaIdeals.ideals_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:31:30.767779+00:00
 -- url     : https://prove2.me/theorems/b9052c57-2d11-5e21-b024-86853e15db3a

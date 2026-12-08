@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_76.Thm_GlobalTheory_T_regularised_integral_linear_properties
 -- name    : GlobalTheory.T.regularised_integral_linear_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:25:21.412808+00:00
 -- url     : https://prove2.me/theorems/a9763e74-f935-54c3-bc38-42a676635be8

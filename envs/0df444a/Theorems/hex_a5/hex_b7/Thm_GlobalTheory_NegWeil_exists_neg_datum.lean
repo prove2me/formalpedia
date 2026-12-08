@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_b7.Thm_GlobalTheory_NegWeil_exists_neg_datum
 -- name    : GlobalTheory.NegWeil.exists_neg_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:19:44.712056+00:00
 -- url     : https://prove2.me/theorems/a5b74ce2-d1da-56ea-a06f-b2b443b107f4

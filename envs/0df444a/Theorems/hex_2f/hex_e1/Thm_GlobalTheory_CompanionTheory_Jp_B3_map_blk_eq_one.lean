@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_e1.Thm_GlobalTheory_CompanionTheory_Jp_B3_map_blk_eq_one
 -- name    : GlobalTheory.CompanionTheory.Jp.B3.map_blk_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:44:28.086247+00:00
 -- url     : https://prove2.me/theorems/2fe191a1-13d5-58a2-86f4-cf8aa86271ba

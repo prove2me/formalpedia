@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b9.Thm_GlobalTheory_T_thetaClassSum_dominant_weight_isCuspForm
 -- name    : GlobalTheory.T.thetaClassSum_dominant_weight_isCuspForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:58:00.625573+00:00
 -- url     : https://prove2.me/theorems/cbb9fdb0-b4f6-5403-9d46-6feabbd46d2f

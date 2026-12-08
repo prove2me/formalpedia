@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_df.Thm_GlobalTheory_T_scalarBlend_projection_mem_stabilizer_and_commutes
 -- name    : GlobalTheory.T.scalarBlend_projection_mem_stabilizer_and_commutes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:27:45.596555+00:00
 -- url     : https://prove2.me/theorems/eddfde7a-49c3-5726-a836-2366bb8ae452

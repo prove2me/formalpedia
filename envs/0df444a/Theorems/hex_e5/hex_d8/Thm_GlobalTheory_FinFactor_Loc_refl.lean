@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d8.Thm_GlobalTheory_FinFactor_Loc_refl
 -- name    : GlobalTheory.FinFactor.Loc.refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:41:05.940181+00:00
 -- url     : https://prove2.me/theorems/e5d8333a-b656-5f59-bfbf-d6259a3e1ae0

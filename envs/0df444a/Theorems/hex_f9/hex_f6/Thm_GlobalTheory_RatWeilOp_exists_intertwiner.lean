@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_f6.Thm_GlobalTheory_RatWeilOp_exists_intertwiner
 -- name    : GlobalTheory.RatWeilOp.exists_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:06:35.077811+00:00
 -- url     : https://prove2.me/theorems/f9f639b3-1747-5f9d-ad34-986fffef08e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_09.Thm_GlobalTheory_T_configuration_b_triples_reconfiguration
 -- name    : GlobalTheory.T.configuration_b_triples_reconfiguration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:58:28.882864+00:00
 -- url     : https://prove2.me/theorems/4f092c25-06f7-54a5-98cc-617b3ad75939

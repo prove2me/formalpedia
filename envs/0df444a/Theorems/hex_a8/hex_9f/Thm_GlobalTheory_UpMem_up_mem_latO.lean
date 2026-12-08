@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_9f.Thm_GlobalTheory_UpMem_up_mem_latO
 -- name    : GlobalTheory.UpMem.up_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:08:04.983147+00:00
 -- url     : https://prove2.me/theorems/a89f40bf-58bc-5888-bae4-f23c33a2b3f9

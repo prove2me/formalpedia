@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_6a.Thm_GlobalTheory_ResUnr_exists_int_div
 -- name    : GlobalTheory.ResUnr.exists_int_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:37:36.53867+00:00
 -- url     : https://prove2.me/theorems/cb6a3b59-402d-57ef-8a90-ee72f3bc3865

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_3a.Thm_GlobalTheory_T_carriesLatticeCompletion_of_trivialAtPlaces
 -- name    : GlobalTheory.T.carriesLatticeCompletion_of_trivialAtPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:06:22.501897+00:00
 -- url     : https://prove2.me/theorems/5f3a8d7c-077d-5858-9bec-9eabd0c9d1d2

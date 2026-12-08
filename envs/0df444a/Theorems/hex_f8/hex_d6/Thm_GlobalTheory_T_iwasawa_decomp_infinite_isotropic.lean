@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_d6.Thm_GlobalTheory_T_iwasawa_decomp_infinite_isotropic
 -- name    : GlobalTheory.T.iwasawa_decomp_infinite_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:18:13.64403+00:00
 -- url     : https://prove2.me/theorems/f8d6fd4c-f3c6-5e28-be05-8b775348076d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_c0.Thm_GlobalTheory_LocMod_Exist_exists_injective_model
 -- name    : GlobalTheory.LocMod.Exist.exists_injective_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:07:56.221211+00:00
 -- url     : https://prove2.me/theorems/73c05f21-3346-55fc-9680-56ac5fac707c

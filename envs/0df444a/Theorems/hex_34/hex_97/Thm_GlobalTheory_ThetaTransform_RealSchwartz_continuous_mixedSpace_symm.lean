@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_97.Thm_GlobalTheory_ThetaTransform_RealSchwartz_continuous_mixedSpace_symm
 -- name    : GlobalTheory.ThetaTransform.RealSchwartz.continuous_mixedSpace_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:43:18.757061+00:00
 -- url     : https://prove2.me/theorems/349744b6-feb3-570d-bb19-58aee99c5707

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_97.Thm_GlobalTheory_T_exists_unitary_scalarBlend_selfAdjoint_idempotent
 -- name    : GlobalTheory.T.exists_unitary_scalarBlend_selfAdjoint_idempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:38:41.574528+00:00
 -- url     : https://prove2.me/theorems/1397a59e-a3d1-5860-97cc-3cfc3709b74e

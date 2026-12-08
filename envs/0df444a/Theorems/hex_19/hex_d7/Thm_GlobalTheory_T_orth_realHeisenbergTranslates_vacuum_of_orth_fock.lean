@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d7.Thm_GlobalTheory_T_orth_realHeisenbergTranslates_vacuum_of_orth_fock
 -- name    : GlobalTheory.T.orth_realHeisenbergTranslates_vacuum_of_orth_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:59:05.324859+00:00
 -- url     : https://prove2.me/theorems/19d75357-9ac4-58e8-b89c-438557c269e1

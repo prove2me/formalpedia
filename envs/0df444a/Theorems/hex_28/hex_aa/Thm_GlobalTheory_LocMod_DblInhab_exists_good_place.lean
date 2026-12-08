@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_aa.Thm_GlobalTheory_LocMod_DblInhab_exists_good_place
 -- name    : GlobalTheory.LocMod.DblInhab.exists_good_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:33:05.423484+00:00
 -- url     : https://prove2.me/theorems/28aa746d-cd0c-52f0-a3ad-5247f55a7dd7

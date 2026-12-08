@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_8d.Thm_GlobalTheory_T_splitPlaceCharacter_conductor_integers
 -- name    : GlobalTheory.T.splitPlaceCharacter_conductor_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:24:12.090542+00:00
 -- url     : https://prove2.me/theorems/c28d99c5-acdf-5ffd-bd11-7eb6d387623c

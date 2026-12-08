@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_23.Thm_GlobalTheory_T_symplecticForm_fockMatrix_eq_neg_sum_im_real_places
 -- name    : GlobalTheory.T.symplecticForm_fockMatrix_eq_neg_sum_im_real_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:55:39.001812+00:00
 -- url     : https://prove2.me/theorems/6d23b1e2-c737-5020-a48c-b0e63e12c3a4

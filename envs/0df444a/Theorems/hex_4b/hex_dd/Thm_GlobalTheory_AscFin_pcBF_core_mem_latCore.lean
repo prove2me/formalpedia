@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_dd.Thm_GlobalTheory_AscFin_pcBF_core_mem_latCore
 -- name    : GlobalTheory.AscFin.pcBF_core_mem_latCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:55:56.411085+00:00
 -- url     : https://prove2.me/theorems/4bdd27c3-1f0d-5530-af49-3f3c0cddfc5a

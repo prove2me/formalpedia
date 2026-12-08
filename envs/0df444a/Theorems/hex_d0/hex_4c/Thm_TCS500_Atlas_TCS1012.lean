@@ -1,0 +1,63 @@
+-- Prove2me | Theorems.hex_d0.hex_4c.Thm_TCS500_Atlas_TCS1012
+-- name    : TCS500.Atlas.TCS1012
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:44:25.490789+00:00
+-- url     : https://prove2.me/theorems/d04ce1ab-b6fc-50e7-8424-62f5572869c3
+-- title:
+--   Explicit binary codes with efficient list decoding up to capacity (TCS-1012)
+-- statement:
+--   Is the following proposition true? For every pair of rational constants $\delta,R$ satisfying
+--
+--
+--   $$
+--
+--    0<\delta<\frac12,\qquad 0<R<1-H_2(\delta),
+--    \qquad H_2(t)=-t\log_2t-(1-t)\log_2(1-t),
+--
+--   $$
+--
+--
+--   there are uniform deterministic polynomial-time encoding and list-decoding algorithms for binary codes
+--
+--
+--   $$
+--
+--    E_m:\{0,1\}^{m}\longrightarrow\{0,1\}^{N(m)}
+--    \quad(m\ge1),\qquad \frac{m}{N(m)}\ge R,
+--
+--   $$
+--
+--
+--   such that every $E_m$ is injective and the decoder, on every received word $y\in\{0,1\}^{N(m)}$, outputs exactly
+--
+--
+--   $$
+--
+--    \{x\in\{0,1\}^{m}:d_H(E_m(x),y)\le\lfloor\delta N(m)\rfloor\}?
+--
+--   $$
+--
+--
+--   The binary alphabet is fixed even as the gap to capacity tends to zero. The algorithms may depend on the two fixed constants but must handle all message lengths.
+--
+--   A binary word is a finite sequence of zeros and ones. Hamming distance $d_H(u,v)$ counts the coordinates at which equal-length words differ. A code here is an injective encoding of every $m$-bit message into a word of a common length $N(m)\ge m$; it need not be linear or systematic. Its rate is the number of message bits divided by the number of encoded bits.
+--
+--   For each fixed admissible pair $(\delta,R)$, the claimed construction consists of finite deterministic classical multitape Turing programs for an encoder and decoder, constants $K>0$ and integer $b\ge1$, and an integer length function $N(m)$. On an input message $x$ of length $m$, the encoder outputs $E_m(x)$ in at most $K(m+1)^b$ steps; the output length depends only on $m$. Thus the length and code construction are effective. On input $(1^m,y)$, where $y$ has length $N(m)$, the decoder halts in at most $K(N(m)+1)^b$ steps. It explicitly lists all qualifying messages, once each, and no others; an empty list is allowed. All reading, code construction, arithmetic, auxiliary computation and output are charged. There is no nonuniform advice, free block-length-dependent code table, external oracle or uncharged preprocessing.
+--
+--   The polynomial output-time bound also bounds the list size polynomially in the block length. No constant list-size bound is imposed. Requiring an exact list is equivalent to allowing additional candidates that can be removed within polynomial time using the encoder and a distance check, provided every qualifying message is included.
+--
+--   The decoder must work for every received word, so the errors may be adversarial. The task is global list decoding, not unique decoding, local decoding, erasure correction or reliable communication only under a random-noise distribution. The code must be binary; a larger alphabet whose size grows as the capacity gap shrinks is insufficient.
+--
+--   The constants, programs and polynomial exponent may depend arbitrarily on the fixed pair $(\delta,R)$. No polynomial dependence on the inverse capacity gap and no single algorithm taking these constants as variable input is requested. Rational constants give a precise countable formulation without changing the strict-slack capacity target: any real pair strictly inside the region is dominated by rational parameters with a slightly larger permitted error fraction and a slightly larger rate. A family is supplied for every message length; it need not attain every possible block length.
+--
+--   Give a complete mathematically correct proof checked in Lean of the displayed proposition or its logical negation. A positive answer must supply the uniform algorithms, encoding injectivity, rate bound, exhaustive decoding correctness and polynomial running-time bounds for every fixed admissible parameter pair. A negative answer must refute this quantified existence assertion; an unproved hardness assumption establishes only a conditional obstruction.
+--
+--   A randomized code construction, inefficient exhaustive decoding, capacity over a variable alphabet, success only on randomly corrupted words, or a construction for only one rate/radius pair does not meet the target. The goal approaches the binary capacity from below; it does not ask to exceed that information-theoretic limit. No numerical tolerance is applied to this existence question.
+-- source:
+--   TCS-1012, Explicit binary codes with efficient list decoding up to capacity, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-1012. Salil P. Vadhan Pseudorandomness, Open Problem 5.26, printed p. 151/PDF p. 154; preceding fixed-alphabet capacity discussion and printed inequality caveat https://people.seas.harvard.edu/~salil/pseudorandomness/pseudorandomness-published-Dec12.pdf#page=154. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupA/Finite.lean (AtlasA.TCS1012).
+
+import Definitions.hex_59.hex_d0.Def_TCS500_A_Foundations
+
+theorem TCS500.Atlas.TCS1012 :
+    AtlasA.TCS1012 := by sorry

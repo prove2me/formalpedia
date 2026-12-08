@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_a8.Thm_GlobalTheory_T_exists_central_realPoint_unit_scalar_single_place
 -- name    : GlobalTheory.T.exists_central_realPoint_unit_scalar_single_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:52:52.488594+00:00
 -- url     : https://prove2.me/theorems/91a8cb2d-a875-5712-be57-0ba38b534b1b

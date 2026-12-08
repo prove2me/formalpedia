@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_8d.Thm_Formalism_L2_Col_GSD_Ev_toFam_ipCl
 -- name    : Formalism.L2.Col.GSD.Ev.toFam_ipCl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:38:47.848217+00:00
 -- url     : https://prove2.me/theorems/dc8def57-fadb-5911-94df-69efea803b46

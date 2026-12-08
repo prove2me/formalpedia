@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_85.Thm_GlobalTheory_T_abs_splitCentre_exponent_le_of_conj_mem_compact
 -- name    : GlobalTheory.T.abs_splitCentre_exponent_le_of_conj_mem_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:29:09.526236+00:00
 -- url     : https://prove2.me/theorems/c9859902-0ae0-5614-a3ce-ff1b7a5c0e9d

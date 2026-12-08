@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_2c.Thm_GlobalTheory_SepPer_KFinPer_mult_bound
 -- name    : GlobalTheory.SepPer.KFinPer.mult_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:25:27.915355+00:00
 -- url     : https://prove2.me/theorems/572c2c7e-cf69-585d-af1e-9b61923d5100

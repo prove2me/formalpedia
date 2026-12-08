@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_33.Thm_PositivityTheory_Rg_Rs_SliceClasses_ctSm_act
 -- name    : PositivityTheory.Rg.Rs.SliceClasses.ctSm_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:46:40.192973+00:00
 -- url     : https://prove2.me/theorems/57339a41-b273-5cdd-a14b-0e2052722875

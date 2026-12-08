@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_59.Thm_GlobalTheory_FinPl_HeisExchange_quasi_resT
 -- name    : GlobalTheory.FinPl.HeisExchange.quasi_resT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:25:31.978544+00:00
 -- url     : https://prove2.me/theorems/465909fb-77ef-5714-b6bf-edc7a72cd8ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_06.Thm_GlobalTheory_Core_Mi_FinFrame_embA_cols
 -- name    : GlobalTheory.Core.Mi.FinFrame.embA_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T22:14:11.406188+00:00
 -- url     : https://prove2.me/theorems/0906ef28-fcfe-5555-a9c7-e58f02f78d0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_08.Thm_GlobalTheory_QPl_Model_isOneComb_two
 -- name    : GlobalTheory.QPl.Model.isOneComb_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:43:31.107784+00:00
 -- url     : https://prove2.me/theorems/3508b53d-6daa-527f-8742-88e1609d52d6

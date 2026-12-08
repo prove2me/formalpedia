@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ee.Thm_GlobalTheory_LocFrame_IsBesFrame_exists_scale
 -- name    : GlobalTheory.LocFrame.IsBesFrame.exists_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T20:54:28.03412+00:00
 -- url     : https://prove2.me/theorems/0beea301-73fa-5d36-b3e4-cf78edb7c87d

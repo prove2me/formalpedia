@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_5d.Thm_GlobalTheory_HessForm_sesq_herm
 -- name    : GlobalTheory.HessForm.sesq_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:03:21.98403+00:00
 -- url     : https://prove2.me/theorems/125d556b-7f93-5318-a1c8-eae7cfb02657

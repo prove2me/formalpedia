@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_bb.Thm_GlobalTheory_FinPl_ExtZero_RowSB_rowFun_dualInd_ne_zero
 -- name    : GlobalTheory.FinPl.ExtZero.RowSB.rowFun_dualInd_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:32:42.572582+00:00
 -- url     : https://prove2.me/theorems/46bbd39a-131b-51ca-b3c6-69642574fbaf

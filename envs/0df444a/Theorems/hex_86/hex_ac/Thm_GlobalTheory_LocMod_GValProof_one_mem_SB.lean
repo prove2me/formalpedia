@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_ac.Thm_GlobalTheory_LocMod_GValProof_one_mem_SB
 -- name    : GlobalTheory.LocMod.GValProof.one_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:23:20.549334+00:00
 -- url     : https://prove2.me/theorems/86acdc3e-6e6d-5a98-962d-09a0227f1601

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_4b.Thm_GlobalTheory_Shares_margins_of_gaps
 -- name    : GlobalTheory.Shares.margins_of_gaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:35:42.649992+00:00
 -- url     : https://prove2.me/theorems/294b7a9c-292d-538f-bbba-5b72e840175e

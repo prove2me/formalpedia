@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_11.Thm_Formalism_L2_Col_pc_G_notMem
 -- name    : Formalism.L2.Col.pc_G_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:29:49.865859+00:00
 -- url     : https://prove2.me/theorems/cb11886e-adf2-51db-831e-4890b78229ce

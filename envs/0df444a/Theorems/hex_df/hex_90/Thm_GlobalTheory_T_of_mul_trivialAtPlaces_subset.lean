@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_90.Thm_GlobalTheory_T_of_mul_trivialAtPlaces_subset
 -- name    : GlobalTheory.T.of_mul_trivialAtPlaces_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:39:58.099837+00:00
 -- url     : https://prove2.me/theorems/df90214e-f1b5-5660-ab3e-ae41538035cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_02.Thm_GlobalTheory_FinDecomp_qCharM_mk
 -- name    : GlobalTheory.FinDecomp.qCharM_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:33:00.337619+00:00
 -- url     : https://prove2.me/theorems/bb026ba5-cff2-5a02-b2a7-7d13042eb091

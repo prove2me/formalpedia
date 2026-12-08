@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_50.Thm_GlobalTheory_Mem_R3_DTheta_composite_eq_lift
 -- name    : GlobalTheory.Mem.R3.DTheta.composite_eq_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:30:18.076375+00:00
 -- url     : https://prove2.me/theorems/0650a2ae-173d-50b9-9166-585603c7c4df

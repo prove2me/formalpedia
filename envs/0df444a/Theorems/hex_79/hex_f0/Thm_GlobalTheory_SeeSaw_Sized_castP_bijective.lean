@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f0.Thm_GlobalTheory_SeeSaw_Sized_castP_bijective
 -- name    : GlobalTheory.SeeSaw.Sized.castP_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:26:08.417295+00:00
 -- url     : https://prove2.me/theorems/79f00707-ad03-52d7-8f11-f080e90f310f

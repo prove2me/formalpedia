@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_a5.Thm_GlobalTheory_ThetaTransformInj_linear_injective
 -- name    : GlobalTheory.ThetaTransformInj.linear_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:58:04.678431+00:00
 -- url     : https://prove2.me/theorems/8da5643e-9aa1-550d-9998-97e999b2ce95

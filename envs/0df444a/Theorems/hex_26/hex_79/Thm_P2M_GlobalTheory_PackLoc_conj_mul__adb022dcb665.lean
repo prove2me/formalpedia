@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_79.Thm_P2M_GlobalTheory_PackLoc_conj_mul__adb022dcb665
 -- name    : P2M_GlobalTheory_PackLoc_conj_mul__adb022dcb665
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:10:11.946836+00:00
 -- url     : https://prove2.me/theorems/2679e598-f39a-5c7b-a568-d2cc41f91105

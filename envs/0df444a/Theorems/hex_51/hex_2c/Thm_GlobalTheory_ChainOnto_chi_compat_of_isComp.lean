@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_2c.Thm_GlobalTheory_ChainOnto_chi_compat_of_isComp
 -- name    : GlobalTheory.ChainOnto.chi_compat_of_isComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T22:32:46.775862+00:00
 -- url     : https://prove2.me/theorems/512c5fb4-48c2-504e-9cae-629ad28b3de6

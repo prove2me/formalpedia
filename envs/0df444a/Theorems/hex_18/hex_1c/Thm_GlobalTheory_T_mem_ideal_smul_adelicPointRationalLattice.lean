@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_1c.Thm_GlobalTheory_T_mem_ideal_smul_adelicPointRationalLattice
 -- name    : GlobalTheory.T.mem_ideal_smul_adelicPointRationalLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:29:40.855008+00:00
 -- url     : https://prove2.me/theorems/181c1025-260a-5563-9984-3354de60c16c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_74.Thm_GlobalTheory_PerQ_RowIntModel_span_mtildeL
 -- name    : GlobalTheory.PerQ.RowIntModel.span_mtildeL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:26:32.032707+00:00
 -- url     : https://prove2.me/theorems/3f74e3c2-4fe5-53e9-b5d7-eb13caeb358f

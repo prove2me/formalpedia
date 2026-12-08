@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_a9.Thm_GlobalTheory_T_conj_splitLocalModel_by_supported_pair
 -- name    : GlobalTheory.T.conj_splitLocalModel_by_supported_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:41:58.145272+00:00
 -- url     : https://prove2.me/theorems/aba98dad-5f88-5d5a-af52-ef0da0bfb5c8

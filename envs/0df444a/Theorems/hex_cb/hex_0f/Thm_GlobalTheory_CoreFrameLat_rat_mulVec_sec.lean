@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_0f.Thm_GlobalTheory_CoreFrameLat_rat_mulVec_sec
 -- name    : GlobalTheory.CoreFrameLat.rat_mulVec_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:50:33.658609+00:00
 -- url     : https://prove2.me/theorems/cb0f40df-ef0e-5917-92a9-bc495c58bacb

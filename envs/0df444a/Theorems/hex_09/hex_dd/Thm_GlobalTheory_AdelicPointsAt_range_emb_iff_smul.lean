@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_dd.Thm_GlobalTheory_AdelicPointsAt_range_emb_iff_smul
 -- name    : GlobalTheory.AdelicPointsAt.range_emb_iff_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:21:52.414969+00:00
 -- url     : https://prove2.me/theorems/09dddbb1-f41a-53f9-9bc3-f99404445d5f

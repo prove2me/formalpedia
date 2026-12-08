@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_8d.Thm_StabExtentRank_lemma_2_7
 -- name    : StabExtentRank.lemma_2_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:42:53.95738+00:00
 -- url     : https://prove2.me/theorems/678d2ff9-9ef2-5156-8b2e-c0381df28c6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_dd.Thm_GlobalTheory_LocMod_Witness_ext_sb
 -- name    : GlobalTheory.LocMod.Witness.ext_sb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:28:58.324015+00:00
 -- url     : https://prove2.me/theorems/26ddd4b1-7535-5cc6-babe-4cf90143332d

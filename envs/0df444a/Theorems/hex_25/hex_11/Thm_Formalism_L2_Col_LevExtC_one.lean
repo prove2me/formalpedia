@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_11.Thm_Formalism_L2_Col_LevExtC_one
 -- name    : Formalism.L2.Col.LevExtC_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:42:55.446849+00:00
 -- url     : https://prove2.me/theorems/2511124e-45c8-51c8-8a86-11febf22378d

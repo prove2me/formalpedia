@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_8d.Thm_GlobalTheory_T_character_along_one_parameter_path
 -- name    : GlobalTheory.T.character_along_one_parameter_path
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:42:12.543792+00:00
 -- url     : https://prove2.me/theorems/bd8dee11-9118-5dc8-b016-e27ee2b9ea5f

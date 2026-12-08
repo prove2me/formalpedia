@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_c7.Thm_Formalism_L2_Col_DecoSet_sameOn_diagonalTwist
 -- name    : Formalism.L2.Col.DecoSet.sameOn_diagonalTwist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:34:03.700877+00:00
 -- url     : https://prove2.me/theorems/a9c75768-53e7-571e-a2c0-c7a74879880b

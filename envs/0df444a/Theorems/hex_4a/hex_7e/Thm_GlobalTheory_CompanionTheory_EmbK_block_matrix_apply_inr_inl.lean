@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_7e.Thm_GlobalTheory_CompanionTheory_EmbK_block_matrix_apply_inr_inl
 -- name    : GlobalTheory.CompanionTheory.EmbK.block_matrix_apply_inr_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:43:47.962118+00:00
 -- url     : https://prove2.me/theorems/4a7e545a-47d0-58ab-b133-ad4de100b66a

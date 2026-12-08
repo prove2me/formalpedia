@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_16.Thm_GlobalTheory_EqCovol_exists_isotropic_of_isSelfDualTr
 -- name    : GlobalTheory.EqCovol.exists_isotropic_of_isSelfDualTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:53:34.087944+00:00
 -- url     : https://prove2.me/theorems/651671ec-699c-5855-a667-5aa5e6401eda

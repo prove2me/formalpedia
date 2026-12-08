@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_69.Thm_GlobalTheory_ThetaMixInj_source
 -- name    : GlobalTheory.ThetaMixInj.source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:47:38.228113+00:00
 -- url     : https://prove2.me/theorems/97692167-399d-5bf0-9f4d-769bac7bd457

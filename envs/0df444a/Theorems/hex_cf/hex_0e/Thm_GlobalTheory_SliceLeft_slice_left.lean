@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_0e.Thm_GlobalTheory_SliceLeft_slice_left
 -- name    : GlobalTheory.SliceLeft.slice_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:37:00.217472+00:00
 -- url     : https://prove2.me/theorems/cf0eb5fb-d695-5854-bb7c-5d23b829404e

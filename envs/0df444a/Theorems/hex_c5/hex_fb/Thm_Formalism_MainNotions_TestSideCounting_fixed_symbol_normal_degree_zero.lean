@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_fb.Thm_Formalism_MainNotions_TestSideCounting_fixed_symbol_normal_degree_zero
 -- name    : Formalism.MainNotions.TestSideCounting.fixed_symbol_normal_degree_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:19:31.36894+00:00
 -- url     : https://prove2.me/theorems/c5fbc3d3-8c46-56a4-83e4-f664f9ef906f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_b6.Thm_GlobalTheory_Core_Rk_IwIso_mem_stab_of_arch
 -- name    : GlobalTheory.Core.Rk.IwIso.mem_stab_of_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:20:34.007951+00:00
 -- url     : https://prove2.me/theorems/97b6f76f-d584-55d7-99db-066d29ff547f

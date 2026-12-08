@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_7d.Thm_GlobalTheory_T_hasDerivAt_mixedModelSource_dualLine_linearForm
 -- name    : GlobalTheory.T.hasDerivAt_mixedModelSource_dualLine_linearForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:55:25.472002+00:00
 -- url     : https://prove2.me/theorems/9a7df2ce-6f91-5265-8199-af05c0f6059f

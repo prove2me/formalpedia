@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_24.Thm_GlobalTheory_ContrComb_extL_mem_latO
 -- name    : GlobalTheory.ContrComb.extL_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:42:28.502817+00:00
 -- url     : https://prove2.me/theorems/c82443ff-36a4-59d9-b0b3-634077dda38c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_2c.Thm_GlobalTheory_ChainOnto_conj_stage_val_mem_A0_and_cartan_frame
 -- name    : GlobalTheory.ChainOnto.conj_stage_val_mem_A0_and_cartan_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:29:12.019401+00:00
 -- url     : https://prove2.me/theorems/c12c72d4-a33d-5d94-bea6-e36fb1176ff6

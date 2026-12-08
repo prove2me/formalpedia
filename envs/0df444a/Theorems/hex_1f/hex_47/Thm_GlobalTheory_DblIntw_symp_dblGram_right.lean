@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_47.Thm_GlobalTheory_DblIntw_symp_dblGram_right
 -- name    : GlobalTheory.DblIntw.symp_dblGram_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:06:06.053187+00:00
 -- url     : https://prove2.me/theorems/1f47cdf3-22d9-5731-84b2-a74971f11783

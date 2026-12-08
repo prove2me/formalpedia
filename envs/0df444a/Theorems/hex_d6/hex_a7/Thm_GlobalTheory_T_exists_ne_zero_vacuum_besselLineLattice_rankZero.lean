@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_a7.Thm_GlobalTheory_T_exists_ne_zero_vacuum_besselLineLattice_rankZero
 -- name    : GlobalTheory.T.exists_ne_zero_vacuum_besselLineLattice_rankZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:40:16.476465+00:00
 -- url     : https://prove2.me/theorems/d6a77ed6-f21b-525a-ad66-f7ab4e11653d

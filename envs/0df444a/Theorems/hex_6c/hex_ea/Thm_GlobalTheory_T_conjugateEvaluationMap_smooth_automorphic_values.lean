@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ea.Thm_GlobalTheory_T_conjugateEvaluationMap_smooth_automorphic_values
 -- name    : GlobalTheory.T.conjugateEvaluationMap_smooth_automorphic_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:29:21.408244+00:00
 -- url     : https://prove2.me/theorems/6cea4b91-8d09-5b06-a1aa-5db9641e91fa

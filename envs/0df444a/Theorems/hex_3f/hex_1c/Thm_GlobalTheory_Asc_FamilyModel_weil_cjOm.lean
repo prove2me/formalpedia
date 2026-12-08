@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_1c.Thm_GlobalTheory_Asc_FamilyModel_weil_cjOm
 -- name    : GlobalTheory.Asc.FamilyModel.weil_cjOm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:46:56.180489+00:00
 -- url     : https://prove2.me/theorems/3f1cb927-616e-59e1-b836-f0910a3641aa

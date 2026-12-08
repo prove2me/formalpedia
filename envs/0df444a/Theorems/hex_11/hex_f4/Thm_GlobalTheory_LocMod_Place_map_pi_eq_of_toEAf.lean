@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f4.Thm_GlobalTheory_LocMod_Place_map_pi_eq_of_toEAf
 -- name    : GlobalTheory.LocMod.Place.map_pi_eq_of_toEAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:07:23.327484+00:00
 -- url     : https://prove2.me/theorems/11f4a7ca-6705-5f18-99dc-709e0633c55e

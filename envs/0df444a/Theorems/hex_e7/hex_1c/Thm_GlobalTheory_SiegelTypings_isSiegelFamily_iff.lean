@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_1c.Thm_GlobalTheory_SiegelTypings_isSiegelFamily_iff
 -- name    : GlobalTheory.SiegelTypings.isSiegelFamily_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T20:54:51.785652+00:00
 -- url     : https://prove2.me/theorems/e71cda13-dce8-5aba-8085-e8b3f9ec7337

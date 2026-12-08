@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f7.Thm_PositivityTheory_Rg_Rsw_L_LMajor_cutSupp
 -- name    : PositivityTheory.Rg.Rsw.L.LMajor.cutSupp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:05:01.364407+00:00
 -- url     : https://prove2.me/theorems/88f7b5d2-4c69-58c3-b058-acecafbb37d7

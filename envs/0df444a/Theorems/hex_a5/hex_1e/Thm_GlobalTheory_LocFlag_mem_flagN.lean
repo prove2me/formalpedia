@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_1e.Thm_GlobalTheory_LocFlag_mem_flagN
 -- name    : GlobalTheory.LocFlag.mem_flagN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:58:04.776481+00:00
 -- url     : https://prove2.me/theorems/a51e19bf-2aa7-5763-a5a9-f0549f52e9e1

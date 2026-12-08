@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_cd.Thm_GlobalTheory_CuspQuot_isStable_weakIn
 -- name    : GlobalTheory.CuspQuot.isStable_weakIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:21:53.772676+00:00
 -- url     : https://prove2.me/theorems/9bcd1037-0b68-515e-b817-fc9d83377be9

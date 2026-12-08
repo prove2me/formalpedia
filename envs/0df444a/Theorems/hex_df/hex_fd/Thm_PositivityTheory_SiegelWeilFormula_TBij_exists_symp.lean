@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_fd.Thm_PositivityTheory_SiegelWeilFormula_TBij_exists_symp
 -- name    : PositivityTheory.SiegelWeilFormula.TBij.exists_symp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:09:06.933328+00:00
 -- url     : https://prove2.me/theorems/dffd4c59-f122-5cd6-9641-88a899d5973e

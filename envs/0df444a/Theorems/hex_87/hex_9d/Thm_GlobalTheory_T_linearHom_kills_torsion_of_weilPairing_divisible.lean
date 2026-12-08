@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_9d.Thm_GlobalTheory_T_linearHom_kills_torsion_of_weilPairing_divisible
 -- name    : GlobalTheory.T.linearHom_kills_torsion_of_weilPairing_divisible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:24:14.768645+00:00
 -- url     : https://prove2.me/theorems/879dc04f-5a42-56bc-820b-965226f7558a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_77.Thm_GlobalTheory_CompanionTheory_CutOff_inf_ft
 -- name    : GlobalTheory.CompanionTheory.CutOff.inf_ft
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:25:05.724884+00:00
 -- url     : https://prove2.me/theorems/9f77ff58-a252-5d55-8916-5a45b9a37661

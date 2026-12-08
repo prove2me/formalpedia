@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_16.Thm_GlobalTheory_SquareAgree_DatA_datum_lieDer
 -- name    : GlobalTheory.SquareAgree.DatA.datum_lieDer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:11:51.058325+00:00
 -- url     : https://prove2.me/theorems/df1606fc-3855-5af9-b7a9-b58c5c3a1c4d

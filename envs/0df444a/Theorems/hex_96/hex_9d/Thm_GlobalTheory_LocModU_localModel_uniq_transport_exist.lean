@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_9d.Thm_GlobalTheory_LocModU_localModel_uniq_transport_exist
 -- name    : GlobalTheory.LocModU.localModel_uniq_transport_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:05:41.194231+00:00
 -- url     : https://prove2.me/theorems/969d78ff-44fd-54b7-8c70-115e1e637f97

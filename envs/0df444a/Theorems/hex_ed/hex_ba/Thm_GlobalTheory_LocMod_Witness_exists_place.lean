@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ba.Thm_GlobalTheory_LocMod_Witness_exists_place
 -- name    : GlobalTheory.LocMod.Witness.exists_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T21:28:42.573737+00:00
 -- url     : https://prove2.me/theorems/edba8d49-a24d-5910-9252-486669a53413

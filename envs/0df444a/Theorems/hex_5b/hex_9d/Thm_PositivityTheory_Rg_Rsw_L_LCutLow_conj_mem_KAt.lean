@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_9d.Thm_PositivityTheory_Rg_Rsw_L_LCutLow_conj_mem_KAt
 -- name    : PositivityTheory.Rg.Rsw.L.LCutLow.conj_mem_KAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:45:11.53875+00:00
 -- url     : https://prove2.me/theorems/5b9d5b2f-c54f-5eaa-9f9a-7349bd6bf093

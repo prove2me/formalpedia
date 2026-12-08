@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_fd.Thm_GlobalTheory_T_exists_integralCoordinates_twistedTrueChain
 -- name    : GlobalTheory.T.exists_integralCoordinates_twistedTrueChain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:23:55.257472+00:00
 -- url     : https://prove2.me/theorems/08fdb5aa-2870-5e91-99df-e7e4edc485a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_94.Thm_GlobalTheory_SWLink_unramified_host
 -- name    : GlobalTheory.SWLink.unramified_host
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:27:24.129603+00:00
 -- url     : https://prove2.me/theorems/0f9461a9-2635-59a7-bd72-d8983eb9363c

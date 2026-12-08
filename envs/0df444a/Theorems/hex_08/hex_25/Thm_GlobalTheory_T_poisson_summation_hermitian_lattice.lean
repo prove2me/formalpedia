@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_25.Thm_GlobalTheory_T_poisson_summation_hermitian_lattice
 -- name    : GlobalTheory.T.poisson_summation_hermitian_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:10:07.971885+00:00
 -- url     : https://prove2.me/theorems/0825a18d-6db8-55bc-b1db-a41780c3b53b

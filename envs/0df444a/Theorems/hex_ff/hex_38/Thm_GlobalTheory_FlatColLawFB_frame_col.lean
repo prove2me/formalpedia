@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_38.Thm_GlobalTheory_FlatColLawFB_frame_col
 -- name    : GlobalTheory.FlatColLawFB.frame_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:29:17.895487+00:00
 -- url     : https://prove2.me/theorems/ff3882e5-3480-5f89-8989-92d968bb1648

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_4c.Thm_GlobalTheory_FlatRow_isHalf_xiPt
 -- name    : GlobalTheory.FlatRow.isHalf_xiPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:26:28.732699+00:00
 -- url     : https://prove2.me/theorems/b64c59f8-b5ec-553a-8cb5-6faa58e3fb6b

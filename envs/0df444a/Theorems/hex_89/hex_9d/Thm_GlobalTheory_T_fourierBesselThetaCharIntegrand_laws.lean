@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_9d.Thm_GlobalTheory_T_fourierBesselThetaCharIntegrand_laws
 -- name    : GlobalTheory.T.fourierBesselThetaCharIntegrand_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:47:19.834195+00:00
 -- url     : https://prove2.me/theorems/899dcc54-6ff5-55d7-9570-949b0be61ef7

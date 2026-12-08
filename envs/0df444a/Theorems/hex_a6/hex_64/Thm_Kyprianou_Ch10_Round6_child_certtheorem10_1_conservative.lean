@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_64.Thm_Kyprianou_Ch10_Round6_child_certtheorem10_1_conservative
 -- name    : Kyprianou.Ch10.Round6.child_certtheorem10_1_conservative
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-06T11:24:46.950293+00:00
 -- url     : https://prove2.me/theorems/a6642908-b8f3-58ec-982d-0ab17c07dc5c

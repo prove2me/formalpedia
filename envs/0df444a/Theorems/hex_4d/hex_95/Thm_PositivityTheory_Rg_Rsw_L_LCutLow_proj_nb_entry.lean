@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_95.Thm_PositivityTheory_Rg_Rsw_L_LCutLow_proj_nb_entry
 -- name    : PositivityTheory.Rg.Rsw.L.LCutLow.proj_nb_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:44:50.567497+00:00
 -- url     : https://prove2.me/theorems/4d95de19-dbd6-5f55-b850-df0a1e4baa25

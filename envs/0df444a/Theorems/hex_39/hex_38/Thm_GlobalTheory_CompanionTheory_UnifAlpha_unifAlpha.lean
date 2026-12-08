@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_38.Thm_GlobalTheory_CompanionTheory_UnifAlpha_unifAlpha
 -- name    : GlobalTheory.CompanionTheory.UnifAlpha.unifAlpha
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:05:10.367487+00:00
 -- url     : https://prove2.me/theorems/39383454-381c-5003-a986-767a13f2ecdd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_13.Thm_GlobalTheory_FlatTransLaw_uInv_up
 -- name    : GlobalTheory.FlatTransLaw.uInv_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:58:47.460968+00:00
 -- url     : https://prove2.me/theorems/bc1364b8-f994-5b28-a3e0-fc840fba19a2

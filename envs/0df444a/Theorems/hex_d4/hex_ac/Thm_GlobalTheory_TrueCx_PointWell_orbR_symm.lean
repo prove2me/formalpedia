@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ac.Thm_GlobalTheory_TrueCx_PointWell_orbR_symm
 -- name    : GlobalTheory.TrueCx.PointWell.orbR_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:44:15.934565+00:00
 -- url     : https://prove2.me/theorems/d4ace127-50e6-5bf5-8286-58bba0ac0e4f
