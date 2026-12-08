@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_fe.Thm_PositivityTheory_SiegelWeilFormula_TBij_k_Adp_sy_add_right
 -- name    : PositivityTheory.SiegelWeilFormula.TBij_k.Adp.sy_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:08:15.099689+00:00
 -- url     : https://prove2.me/theorems/47fe73fa-b931-5155-b461-c196d90cc966

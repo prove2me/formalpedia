@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_52.Thm_GlobalTheory_ConjLine_conj_line
 -- name    : GlobalTheory.ConjLine.conj_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:10:03.910089+00:00
 -- url     : https://prove2.me/theorems/6f52f4df-fa26-54fe-874a-60a7b13b3934

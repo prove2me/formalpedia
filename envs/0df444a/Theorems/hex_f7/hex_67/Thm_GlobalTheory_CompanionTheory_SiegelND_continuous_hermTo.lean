@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_67.Thm_GlobalTheory_CompanionTheory_SiegelND_continuous_hermTo
 -- name    : GlobalTheory.CompanionTheory.SiegelND.continuous_hermTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:07:07.66983+00:00
 -- url     : https://prove2.me/theorems/f7673a80-df89-575a-8863-0e289d75fe09

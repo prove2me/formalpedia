@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f5.Thm_GlobalTheory_CompactOpenIntegers_level
 -- name    : GlobalTheory.CompactOpenIntegers.level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:24:33.653519+00:00
 -- url     : https://prove2.me/theorems/14f52be3-3021-5420-9685-c4a247d3db68

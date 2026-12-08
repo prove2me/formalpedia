@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_3a.Thm_PositivityTheory_Rg_Rs_JInitBnd_height_dg
 -- name    : PositivityTheory.Rg.Rs.JInitBnd.height_dg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:03:45.605846+00:00
 -- url     : https://prove2.me/theorems/753a993e-7ddf-5903-8d5f-c2002406de11

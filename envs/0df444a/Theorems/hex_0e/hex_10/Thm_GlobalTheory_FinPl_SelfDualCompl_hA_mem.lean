@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_10.Thm_GlobalTheory_FinPl_SelfDualCompl_hA_mem
 -- name    : GlobalTheory.FinPl.SelfDualCompl.hA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:57:02.014564+00:00
 -- url     : https://prove2.me/theorems/0e106b32-eecf-5c68-b329-46d0a4dc8617

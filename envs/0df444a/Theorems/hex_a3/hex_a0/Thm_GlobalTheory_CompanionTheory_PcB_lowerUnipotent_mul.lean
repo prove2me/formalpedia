@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_a0.Thm_GlobalTheory_CompanionTheory_PcB_lowerUnipotent_mul
 -- name    : GlobalTheory.CompanionTheory.PcB.lowerUnipotent_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:09:39.035602+00:00
 -- url     : https://prove2.me/theorems/a3a0b5f8-5b19-51a1-a22e-180a397c5b3d

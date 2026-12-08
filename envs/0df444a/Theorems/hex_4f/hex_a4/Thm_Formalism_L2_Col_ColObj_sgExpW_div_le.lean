@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_a4.Thm_Formalism_L2_Col_ColObj_sgExpW_div_le
 -- name    : Formalism.L2.Col.ColObj.sgExpW_div_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:26:25.593465+00:00
 -- url     : https://prove2.me/theorems/4fa4a0ea-b8bf-5ec6-bcf5-0d39913279ef

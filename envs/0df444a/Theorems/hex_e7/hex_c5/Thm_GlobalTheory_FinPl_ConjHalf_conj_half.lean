@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_c5.Thm_GlobalTheory_FinPl_ConjHalf_conj_half
 -- name    : GlobalTheory.FinPl.ConjHalf.conj_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:57:07.764786+00:00
 -- url     : https://prove2.me/theorems/e7c50bd7-15d7-593a-9313-6454ae8e25c5

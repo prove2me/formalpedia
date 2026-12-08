@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_b7.Thm_GlobalTheory_CompanionTheory_SiegelND_pairing_one
 -- name    : GlobalTheory.CompanionTheory.SiegelND.pairing_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:23:47.877277+00:00
 -- url     : https://prove2.me/theorems/92b7398e-60cb-5940-85ab-4157ff582b51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_c9.Thm_PositivityTheory_Rg_Rs_StrStepB_eq_zero_of_iso_twist
 -- name    : PositivityTheory.Rg.Rs.StrStepB.eq_zero_of_iso_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:16:08.522018+00:00
 -- url     : https://prove2.me/theorems/c3c93a67-640c-5718-b864-f48cf149df35

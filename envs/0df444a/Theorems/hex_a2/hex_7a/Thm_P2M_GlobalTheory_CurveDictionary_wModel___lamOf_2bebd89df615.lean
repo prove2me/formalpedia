@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_7a.Thm_P2M_GlobalTheory_CurveDictionary_wModel___lamOf_2bebd89df615
 -- name    : P2M_GlobalTheory_CurveDictionary_wModel___lamOf_2bebd89df615
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:27:12.047115+00:00
 -- url     : https://prove2.me/theorems/a27a74dd-3053-5531-b9bf-092405f7d5f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_69.Thm_GlobalTheory_BoundedFundDomain_exists_isFD
 -- name    : GlobalTheory.BoundedFundDomain.exists_isFD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:00:44.689169+00:00
 -- url     : https://prove2.me/theorems/3c69ca4e-4e1d-5865-8a47-615bfd86ad97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_30.Thm_Formalism_L2_Col_att_seenP
 -- name    : Formalism.L2.Col.att_seenP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:30:26.768863+00:00
 -- url     : https://prove2.me/theorems/f4304cd2-b5d0-5ed7-8e8e-d46e347f49bf

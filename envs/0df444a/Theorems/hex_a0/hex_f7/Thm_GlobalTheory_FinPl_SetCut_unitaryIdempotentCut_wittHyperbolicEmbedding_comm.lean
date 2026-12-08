@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_f7.Thm_GlobalTheory_FinPl_SetCut_unitaryIdempotentCut_wittHyperbolicEmbedding_comm
 -- name    : GlobalTheory.FinPl.SetCut.unitaryIdempotentCut_wittHyperbolicEmbedding_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:02:14.778144+00:00
 -- url     : https://prove2.me/theorems/a0f7cf48-f411-5cef-8d3f-4a785bd8f7ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_ac.Thm_GlobalTheory_T_rootExchangeUnipotentHaar_integralPoints_eq_one
 -- name    : GlobalTheory.T.rootExchangeUnipotentHaar_integralPoints_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:09:43.824684+00:00
 -- url     : https://prove2.me/theorems/86ac61b5-67d1-5469-b048-7015accb5a98

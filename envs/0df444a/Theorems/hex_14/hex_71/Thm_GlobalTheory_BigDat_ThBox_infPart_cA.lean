@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_71.Thm_GlobalTheory_BigDat_ThBox_infPart_cA
 -- name    : GlobalTheory.BigDat.ThBox.infPart_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:05:39.235718+00:00
 -- url     : https://prove2.me/theorems/14716713-13dd-5f03-bc50-b34a6f382525

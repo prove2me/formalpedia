@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_f2.Thm_GlobalTheory_CompanionTheory_DlBridgeAt_val_eq_uniformizer_of_ord
 -- name    : GlobalTheory.CompanionTheory.DlBridgeAt.val_eq_uniformizer_of_ord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:05:06.280971+00:00
 -- url     : https://prove2.me/theorems/ecf27edf-6d7f-5bda-9435-19a83a56e358

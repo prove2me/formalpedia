@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_2c.Thm_GlobalTheory_QPl_Model_infinite_qstep
 -- name    : GlobalTheory.QPl.Model.infinite_qstep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:43:13.667531+00:00
 -- url     : https://prove2.me/theorems/942c4f9c-5f58-5f88-87a5-117b8d8a52fb

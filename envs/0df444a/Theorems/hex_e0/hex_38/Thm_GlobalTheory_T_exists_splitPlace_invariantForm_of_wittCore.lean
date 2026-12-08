@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_38.Thm_GlobalTheory_T_exists_splitPlace_invariantForm_of_wittCore
 -- name    : GlobalTheory.T.exists_splitPlace_invariantForm_of_wittCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:10:55.202242+00:00
 -- url     : https://prove2.me/theorems/e038897f-9193-59af-b274-de9f6b8605e1

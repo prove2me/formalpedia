@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_69.Thm_GlobalTheory_poincare_sum_bound
 -- name    : GlobalTheory.poincare_sum_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:54:02.271921+00:00
 -- url     : https://prove2.me/theorems/d3691c21-8a6b-5299-aba3-89cb57cc9e79

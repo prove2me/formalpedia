@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_35.Thm_GlobalTheory_T_definiteBottom_stage_transport_same_constants
 -- name    : GlobalTheory.T.definiteBottom_stage_transport_same_constants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:30:05.113832+00:00
 -- url     : https://prove2.me/theorems/ff358cce-0915-57d9-bd87-a13499f0485d

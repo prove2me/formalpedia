@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_4e.Thm_Formalism_MainNotions_TestSideWords_onePos_of_OB
 -- name    : Formalism.MainNotions.TestSideWords.onePos_of_OB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:48:45.183852+00:00
 -- url     : https://prove2.me/theorems/da4e38b9-6273-577a-96f9-8a7a0fbc3131

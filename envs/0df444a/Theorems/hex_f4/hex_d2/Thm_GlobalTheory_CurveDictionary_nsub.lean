@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_d2.Thm_GlobalTheory_CurveDictionary_nsub
 -- name    : GlobalTheory.CurveDictionary.nsub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:22:49.42002+00:00
 -- url     : https://prove2.me/theorems/f4d24019-b216-56b7-bb60-d99bd279fae5

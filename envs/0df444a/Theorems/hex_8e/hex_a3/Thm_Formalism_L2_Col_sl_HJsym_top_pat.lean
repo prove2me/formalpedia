@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_a3.Thm_Formalism_L2_Col_sl_HJsym_top_pat
 -- name    : Formalism.L2.Col.sl_HJsym_top_pat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:18:54.032186+00:00
 -- url     : https://prove2.me/theorems/8ea3018c-ed19-528c-b332-d6fac15d7ea5

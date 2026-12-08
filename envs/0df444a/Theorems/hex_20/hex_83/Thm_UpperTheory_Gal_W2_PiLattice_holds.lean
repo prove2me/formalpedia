@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_83.Thm_UpperTheory_Gal_W2_PiLattice_holds
 -- name    : UpperTheory.Gal.W2.PiLattice_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:29:57.935192+00:00
 -- url     : https://prove2.me/theorems/20832def-27e7-54fd-a994-eb442af90ee8

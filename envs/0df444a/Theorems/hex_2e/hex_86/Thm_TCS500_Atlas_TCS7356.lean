@@ -1,0 +1,70 @@
+-- Prove2me | Theorems.hex_2e.hex_86.Thm_TCS500_Atlas_TCS7356
+-- name    : TCS500.Atlas.TCS7356
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:52:35.665045+00:00
+-- url     : https://prove2.me/theorems/2e86ddbc-2739-579e-8679-6da3f1daf54a
+-- title:
+--   Four-thirds approximation for metric TSP (TCS-7356)
+-- statement:
+--   Does there exist one uniform classical randomized polynomial-bit-time algorithm that, on every symmetric rational metric TSP instance $I$ defined below, always returns a feasible tour and satisfies
+--
+--   $$
+--   \mathbb E[\operatorname{cost}_I(A(I))]\le\frac43\operatorname{OPT}(I)?
+--   $$
+--
+--    Running time must be polynomial in the full distance-matrix encoding length on every random execution. The guarantee is against the optimum integral tour, with no restriction to a particular linear relaxation or rounding method.
+--
+--   An input $I$ consists of an integer $n\ge3$ and the full explicitly listed matrix $d\in\mathbb Q^{n\times n}$, with
+--
+--
+--   $$
+--
+--    d(i,i)=0,\qquad d(i,j)=d(j,i)>0\quad(i\ne j),\qquad
+--    d(i,k)\le d(i,j)+d(j,k)\quad(i,j,k\in\{1,\ldots,n\}).
+--
+--   $$
+--
+--
+--   Integers are binary encoded, and a rational entry is given by a binary numerator and positive binary denominator. Let $L(I)$ be the full binary encoding length, including all entries and their delimiters. There is no promise of an embedding, a graph representation, bounded aspect ratio or a restricted metric family.
+--
+--   A feasible output is a permutation $\pi$ of $\{1,\ldots,n\}$. Its tour cost includes the closing edge:
+--
+--
+--   $$
+--
+--    \operatorname{cost}_I(\pi)=\sum_{i=1}^{n}d(\pi(i),\pi(i+1)),
+--    \qquad \pi(n+1)=\pi(1).
+--
+--   $$
+--
+--
+--   The positive number $\operatorname{OPT}(I)$ is the minimum of this cost over all permutations.
+--
+--   An algorithm is one uniform classical randomized Turing machine with independent fair random bits. For some polynomial $p$, on every valid input and every random tape it halts within $p(L(I))$ steps and outputs a feasible tour. Its program is finite and independent of the input length; no input-length advice, external oracle or uncharged real arithmetic is available. The runtime bound is worst-case over the coins, although approximation quality is measured in expectation over those coins. Deterministic algorithms are included.
+--
+--   A real number $r\ge1$ is achievable if there exist such an algorithm $A$ and polynomial bound $p$ with
+--
+--
+--   $$
+--
+--    \mathbb E[\operatorname{cost}_I(A(I))]\le r\operatorname{OPT}(I)
+--    \quad\text{for every valid }I.
+--
+--   $$
+--
+--
+--   The algorithm and its polynomial may depend on the fixed value $r$, but not on the particular input or its unknown optimal tour. There is no requirement of an effective procedure that takes $r$ and produces the algorithm. The set $\mathcal R$ is nonempty by known constant-factor algorithms, so its infimum is a finite number at least one. The infimum need not itself be achievable.
+--
+--   This quantity compares efficient algorithms with the integral tour optimum. It is distinct from the supremum of the integral optimum divided by the optimum of the subtour linear program. An integrality-gap example is not by itself a lower bound against every algorithm. A result for one rounding method, a bounded number of vertices, graph metrics, Euclidean metrics or a special class of fractional solutions does not determine this unrestricted algorithmic infimum.
+--
+--   For the context, put $\rho_{\mathrm{TSP}}=\inf\mathcal R$, where $\mathcal R$ is the set of achievable factors defined above. No complexity assumption is imposed. A hardness argument conditional on an unproved assumption does not by itself refute the algorithmic assertion.
+--
+--   Prove in Lean that one randomized polynomial-bit-time algorithm always outputs a feasible tour and has expected cost at most $4\operatorname{OPT}/3$ on each input, or refute the existence of such an algorithm.
+-- source:
+--   TCS-7356, Four-thirds approximation for metric TSP, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7356. Anna R. Karlin; Nathan Klein; Shayan Oveis Gharan A (Slightly) Improved Approximation Algorithm for Metric TSP, STOC 2021 result; checked version 6, 25 October 2023, §1 Theorem 1.1 p. 1 https://arxiv.org/abs/2007.01409v6. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Algorithms.lean (Atlas500.GroupC.TCS7356).
+
+import Definitions.hex_30.hex_ef.Def_TCS500_C_Machines
+
+theorem TCS500.Atlas.TCS7356 :
+    Atlas500.GroupC.TCS7356 := by sorry

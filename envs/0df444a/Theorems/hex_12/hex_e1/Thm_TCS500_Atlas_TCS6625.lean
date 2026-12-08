@@ -1,0 +1,51 @@
+-- Prove2me | Theorems.hex_12.hex_e1.Thm_TCS500_Atlas_TCS6625
+-- name    : TCS500.Atlas.TCS6625
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:54:41.168944+00:00
+-- url     : https://prove2.me/theorems/12e17380-2b88-527b-8f36-f4daf914fab2
+-- title:
+--   Deterministic fully dynamic connectivity with polylogarithmic worst-case updates (TCS-6625)
+-- statement:
+--   Does there exist a finite deterministic word-RAM program $A$, with fixed positive integer constants $C,c,d,a$, such that for every integer $n\ge2$ it maintains an initially empty simple undirected graph on $[n]=\{1,\ldots,n\}$ under every finite valid online sequence of edge insertions, edge deletions and pairwise connectivity queries, with all the following guarantees?
+--
+--
+--   $$
+--   \begin{aligned}
+--    \text{initialization time}&\le Cn^d,\\
+--    \text{total stored words at every time}&\le Cn^d,\\
+--    \text{time of each individual operation}&\le C(\log_2 n)^c.
+--   \end{aligned}
+--   $$
+--
+--
+--   Every query must return the exact connectivity bit. Initialization receives only $n$; the word size is $w=\lceil a\log_2 n\rceil$, and computation uses the machine conventions below. All constants and the same finite program are chosen before $n$ or the operation sequence. Give a complete Lean proof of this existence proposition or its logical negation.
+--
+--   A graph state is a set $E\subseteq\{\{u,v\}:u,v\in[n],\ u\ne v\}$, initially empty. An operation has a tag and two vertex labels, each supplied as one word. A valid $\operatorname{insert}(u,v)$ requires distinct endpoints and an absent edge, and adds that edge. A valid $\operatorname{delete}(u,v)$ requires a present edge and removes it. A query $\operatorname{connected}(u,v)$ is valid for any $u,v\in[n]$ and outputs one bit. Its answer is one exactly when there is a finite sequence $u=x_0,x_1,\ldots,x_k=v$, with $k\ge0$, whose consecutive pairs are edges of the current graph. In particular, a vertex is connected to itself. The graph has no additional promise on density, planarity, degree or expansion.
+--
+--   The machine must finish the current operation before the next is supplied. No operation count, future sequence, or complete input graph is available during initialization. The guarantee applies to every finite valid sequence of arbitrary length, including sequences selected using all previously observable states and answers. Persistent memory is bounded in terms of $n$ alone, independently of the elapsed number of operations. Past output is write-only and cannot serve as free external storage.
+--
+--   Fix a word RAM with a finite instruction list and a fixed finite number of word registers. Words are unsigned integers in $\{0,\ldots,2^w-1\}$; memory addresses are also words. Each indirect load or store, register copy, comparison, conditional branch, Boolean bitwise operation, shift, and arithmetic operation on at most two words costs one step. Arithmetic primitives are addition, subtraction, multiplication, integer quotient and remainder. Addition, subtraction and multiplication return their result modulo $2^w$; quotient and remainder use unsigned integer division and a zero divisor causes failure. A left shift discards bits outside the word; a right shift fills with zeros; either returns zero when the shift amount is at least $w$. Reading an input word and writing the query bit also cost one step. The finite program can contain fixed integer constants, interpreted modulo $2^w$, but has no oracle, random instruction, advice string or input-size-dependent instruction table. Any longer arithmetic computation pays for all constituent instructions.
+--
+--   Mutable registers and allocated memory, including every table and representation of the graph, count toward the stated space bound. Initially they contain only zeros except for the input $n$; data-dependent initialization, allocation and zeroing of allocated words are charged. Every addressed location must be allocated and have a representable address. The fixed coefficient $a$ may be chosen sufficiently large for the program's polynomial space; it cannot depend on $n$ or sequence length. Polynomial preprocessing may depend only on $n$, and all its computation and stored output count toward the initialization and space bounds. The program and its fixed finite control are independent of $n$.
+--
+--   Time includes all graph maintenance, rebuilding, memory management, query computation and response output performed during that operation. No background work between operations is free. The operation bound is a worst-case bound for each individual call, not an average over a sequence or an expectation. Using positive integer constants is a normalization of the original polynomial-space and polylogarithmic-time bounds: enlarging constants or exponents absorbs fixed factors and small input sizes. It imposes no graph restriction.
+--
+--   Give a complete, mathematically correct Lean proof of either
+--
+--
+--   $$
+--   \exists A\ \exists C,c,d,a\in\mathbb N_{\ge1}\ \forall n\ge2\ \forall s\in\mathcal S_n,\quad \operatorname{Guarantees}(A,C,c,d,a,n,s),
+--   $$
+--
+--
+--   or its logical negation. Here $A$ ranges over the finite deterministic programs just defined, $\mathcal S_n$ is the set of all finite valid operation sequences, and $\operatorname{Guarantees}$ includes initialization, termination, exact answers, memory use and the per-operation bounds in the statement. A positive answer must establish all guarantees for one program and constants that work for every $n,s$. A negative answer must rule out every such program and every constant choice, equivalently show that each candidate fails a required guarantee for some size and finite valid sequence, with the empty sequence also testing initialization. Failure to terminate is a failure of the applicable time bound.
+--
+--   All memory and running-time statements must refer to the specified machine semantics. A lower bound for a restricted family of implementations, a single counterexample to one proposed algorithm, or a theorem requiring an unproved complexity assumption does not negate the full proposition. An amortized, randomized, expected-time, restricted-graph or offline guarantee does not prove it. This is an existence question, with no numerical tolerance or weaker intermediate target.
+-- source:
+--   TCS-6625, Deterministic fully dynamic connectivity with polylogarithmic worst-case updates, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6625. Jacob Holm; Kristian de Lichtenberg; Mikkel Thorup Poly-Logarithmic Deterministic Fully-Dynamic Algorithms for Connectivity, Minimum Spanning Tree, 2-Edge, and Biconnectivity, Journal of the ACM 48(4):723–760, DOI 10.1145/502090.502095; full journal PDF, introduction pp. 723–724: online model, initially empty graph, connectivity update and query bounds; STOC 1998 precursor https://u.cs.biu.ac.il/~rodittl/p723-holm.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/Online.lean (TCS500.Full.D.dynamicConnectivity).
+
+import Definitions.hex_23.hex_24.Def_TCS500_D_Strings
+
+theorem TCS500.Atlas.TCS6625 :
+    TCS500.Full.D.dynamicConnectivity := by sorry

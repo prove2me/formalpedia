@@ -1,0 +1,127 @@
+-- Prove2me | Definitions.hex_b0.hex_21.Def_TCS500_Check_5407
+-- name    : TCS500_Check_5407
+-- status  : Definition
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:51:48.377483+00:00
+-- url     : https://prove2.me/theorems/b021c47a-6221-503e-9c83-f54241eb2d2d
+-- title:
+--   TCS-5407 · Optimal approximation for nonmonotone submodular maximization over a matroid
+-- statement:
+--   Determine the optimal expected approximation ratio for maximizing a nonnegative, not necessarily monotone submodular set function subject to one matroid independence constraint, in the polynomial-time oracle model specified below.
+--
+--   For an instance $J=(n,f,\mathcal I)$, write
+--
+--   $$
+--
+--   \operatorname{OPT}(J)=\max\{f(S):S\in\mathcal I\}.
+--
+--   $$
+--
+--   Let $\mathscr A$ be the class of uniform randomized oracle algorithms defined below: each always outputs an independent set and has a polynomial bound on its total number of elementary operations, on every valid instance and every random tape. Define
+--
+--   $$
+--
+--   \mathcal R=\left\{\alpha\in[0,1]:
+--    \exists A\in\mathscr A\ \forall J\
+--    \mathbb E_{\omega}\!\left[f\!\left(A^{f,\mathcal I}(n;\omega)\right)\right]
+--    \ge \alpha\,\operatorname{OPT}(J)\right\},
+--   \qquad
+--   \rho_{\mathrm{mat}}=\sup\mathcal R.
+--
+--   $$
+--
+--   The universal quantifier ranges over every finite ground-set size, every nonnegative submodular function on that ground set, and every matroid on it. The approximation constant and algorithm are chosen before the instance. The target is the real number $\rho_{\mathrm{mat}}$; it is not assumed that an algorithm attains the supremum. Supply a real answer $a$ with a Lean-checked proof that
+--
+--   $$
+--
+--   |a-\rho_{\mathrm{mat}}|\le \frac{1}{100}.
+--
+--   $$
+--
+--   ### Definitions and conventions
+--
+--   For $n\in\mathbb N_{0}$, the ground set is $[n]=\{1,\ldots,n\}$, with $[0]=\varnothing$, and $2^{[n]}$ denotes its power set. The objective is a function $f:2^{[n]}\to\mathbb R_{\ge0}$ satisfying
+--
+--   $$
+--
+--   f(S)+f(T)\ge f(S\cup T)+f(S\cap T)
+--   \quad\text{for all }S,T\subseteq[n].
+--
+--   $$
+--
+--   This is submodularity. Monotonicity would additionally require $f(S)\le f(T)$ whenever $S\subseteq T$; no such requirement is imposed. Nonnegativity applies to every subset, including infeasible ones. No normalization $f(\varnothing)=0$ is required.
+--
+--   A matroid independence family $\mathcal I\subseteq2^{[n]}$ satisfies three axioms: $\varnothing\in\mathcal I$; every subset of an element of $\mathcal I$ belongs to $\mathcal I$; and if $S,T\in\mathcal I$ with $|S|<|T|$, then some $t\in T\setminus S$ satisfies $S\cup\{t\}\in\mathcal I$. An output is any set in $\mathcal I$, and need not be maximal. The rank, defined as $\max_{S\in\mathcal I}|S|$, is unrestricted. A cardinality constraint is the special case $\mathcal I=\{S:|S|\le k\}$.
+--
+--   The input explicitly supplies the integer $n$ in binary, with zero represented by the single bit zero. Sets supplied to or returned by an oracle are represented by their $n$-bit incidence vectors. Two exact oracles are available: a value oracle returns the real number $f(S)$, and an independence oracle returns the bit indicating whether $S\in\mathcal I$. The oracles remain fixed throughout a run. Neither the full table of $f$ nor a list of all independent sets is supplied, and there is no oracle for a continuous extension, its derivatives, or an optimum.
+--
+--   Fix the following exact-real oracle computation convention. An algorithm is one finite program with finite control, finitely many ordinary bit tapes and finitely many tapes of exact real cells. It may contain finitely many rational constants, each specified by a signed integer numerator and a positive integer denominator. Initially work tapes are blank or zero. Elementary instructions are ordinary bit-tape read/write and one-cell head moves; one-cell real-tape head moves; copying or loading a real cell; addition, subtraction, multiplication or division of a fixed finite number of currently addressed real cells; exact comparison of two such cells; obtaining one independent fair random bit; or one of the two oracle calls. Each instruction costs one operation. Division must have a nonzero divisor on every valid run. The query incidence vector must already have been written on the query tape; reading and writing its bits are charged by the bit-tape instructions. An oracle answer is deposited in a designated real cell or bit cell in one operation. Outputting the final incidence vector is also charged. Real cells have no instruction for inspecting a binary expansion or converting an arbitrary real directly into an integer.
+--
+--   This is a unit-cost exact-arithmetic oracle model: the size parameter is $n$, and real answers are not charged by a bit length. All computation between queries is counted. Programs have no advice depending on $n$ or the instance, no arbitrary real constants, and no other oracles. This explicit convention completes the source's polynomial-time/value-oracle formulation; it does not assert equivalence to a bit-complexity model for rational objectives.
+--
+--   Formally, $A\in\mathscr A$ means that there are integers $C\ge1$ and $q\ge0$, fixed for that program, such that for every valid $J=(n,f,\mathcal I)$ and every random tape $\omega$, the program makes only valid operations and queries, halts within $C(n+1)^q$ elementary operations, and outputs an $n$-bit vector encoding a member of $\mathcal I$. Thus both its number of oracle queries and its other work are polynomially bounded. No feasibility error is allowed. The expectation in the guarantee concerns objective value, not feasibility or running time.
+--
+--   The random tape consists of independent fair bits, so each specified prefix of length $r$ has probability $2^{-r}$. For a program with the above clock, at most $C(n+1)^q$ bits are read; its expected value is consequently a finite average over that many fair bits, with unused bits ignored. If $\operatorname{OPT}(J)=0$, the multiplicative guarantee is automatically satisfied; no quotient by zero is used. Always returning the empty set guarantees factor zero, so $\mathcal R$ is nonempty and its supremum is well-defined in $[0,1]$.
+--
+--   Shared definitions for this card include [Approximation ratios and rounding](https://vaclavrozhon.github.io/atlas/definitions.html#approximation), [Certified numerical answers and infimum exponents](https://vaclavrozhon.github.io/atlas/definitions.html#numerical-answers).
+--
+--   ### Answer criterion
+--
+--   Supply a specified real number $a$, or an unambiguous expression defining it, and a complete mathematically correct proof checked in Lean of
+--
+--   $$
+--
+--   |a-\rho_{\mathrm{mat}}|\le \frac{1}{100}
+--
+--   $$
+--
+--   for exactly the instance class and algorithm class above. Merely restating the supremum that defines $\rho_{\mathrm{mat}}$ is not a determination.
+--
+--   A certified interval is sufficient: give $l,u\in[0,1]$, prove
+--
+--   $$
+--
+--   l\le\rho_{\mathrm{mat}}\le u,\qquad u-l\le\frac{1}{50},
+--
+--   $$
+--
+--   and use $a=(l+u)/2$. To make explicit what both sides mean, the lower bound can be certified by proving
+--
+--   $$
+--
+--   \forall\varepsilon>0\ \exists A\in\mathscr A\
+--   \forall J\
+--   \mathbb E_{\omega}[f(A^{f,\mathcal I}(n;\omega))]
+--   \ge(l-\varepsilon)\operatorname{OPT}(J).
+--
+--   $$
+--
+--   The upper bound can be certified by proving
+--
+--   $$
+--
+--   \forall\varepsilon>0\ \forall A\in\mathscr A\
+--   \exists J\
+--   \mathbb E_{\omega}[f(A^{f,\mathcal I}(n;\omega))]
+--   <(u+\varepsilon)\operatorname{OPT}(J).
+--
+--   $$
+--
+--   Membership in $\mathscr A$ includes the full program, uniform polynomial clock and unconditional feasibility requirements from the definitions. In the lower statement the program and its polynomial constants may depend on $\varepsilon$, but not on $J$; the upper statement ranges over every such program and all possible polynomial degrees. This permits approaching a supremum without attaining it.
+--
+--   Exact determination is welcome but is not mandatory. A guarantee for a subclass of matroids or objectives, for deterministic algorithms alone, or for polynomially many queries with unrestricted computation does not by itself determine this target. Nor does an upper bound assuming an unproved complexity separation constitute the unconditional upper certificate above.
+--
+--   ### Using the answer checker
+--
+--   Specify your candidate separately and follow the mathematical answer criterion above. The Lean argument is `answer : ℝ`. Import `Definitions.Def_TCS500_Check_5407` and use `TCS500_Check_5407 answer` with your actual answer in each argument position as the statement of a new theorem. Include the candidate's definition in a separately importable module if needed. A positive proof of that instantiated statement certifies the formal condition for the stated answer. Prove2Me accepts this proof on the candidate-specific theorem page. [Atlas answer submission instructions](https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/PLATFORM.md#admitting-a-proposed-answer)
+-- source:
+--   TCS-5407, Optimal approximation for nonmonotone submodular maximization over a matroid. https://vaclavrozhon.github.io/atlas/index.html#TCS-5407
+--   Lean: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/MatroidOracle.lean
+--   Reference: On Maximizing Sums of Non-Monotone Submodular and Linear Functions Published 14 December 2022, LIPIcs ISAAC 2022, Article 41. Printed p. 41:2: definition of CSM, expected approximation, polynomial time in ground-set size and the explicit open optimal-approximation question. Section 2, printed pp. 41:5–41:6: submodularity, nonnegativity, value-oracle access and matroid feasibility. Theorem 3, p. 41:4, and Section 3: cardinality-constraint hardness. This is the original saved 16-page proceedings version. https://doi.org/10.4230/LIPIcs.ISAAC.2022.41
+
+import Definitions.hex_85.hex_75.Def_TCS500_B_OracleGeometry
+
+def TCS500_Check_5407 (answer : ℝ) : Prop :=
+  Atlas500.B.MatroidOracle.approximation answer
+
+

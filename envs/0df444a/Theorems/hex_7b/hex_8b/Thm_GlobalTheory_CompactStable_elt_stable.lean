@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_8b.Thm_GlobalTheory_CompactStable_elt_stable
 -- name    : GlobalTheory.CompactStable.elt_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:06:23.086703+00:00
 -- url     : https://prove2.me/theorems/7b8b06ed-3700-50c0-b27b-351d30efacba

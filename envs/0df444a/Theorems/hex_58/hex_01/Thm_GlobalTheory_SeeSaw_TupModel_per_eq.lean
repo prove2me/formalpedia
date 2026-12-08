@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_01.Thm_GlobalTheory_SeeSaw_TupModel_per_eq
 -- name    : GlobalTheory.SeeSaw.TupModel.per_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:22:38.468872+00:00
 -- url     : https://prove2.me/theorems/5801c3c2-fcf1-5327-ab07-2c362bf88ba6

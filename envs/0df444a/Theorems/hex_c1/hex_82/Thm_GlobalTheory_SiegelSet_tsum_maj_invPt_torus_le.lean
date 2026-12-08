@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_82.Thm_GlobalTheory_SiegelSet_tsum_maj_invPt_torus_le
 -- name    : GlobalTheory.SiegelSet.tsum_maj_invPt_torus_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:46:14.436405+00:00
 -- url     : https://prove2.me/theorems/c182a9b4-332e-5150-90be-37ed69f7a642

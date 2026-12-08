@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_dc.Thm_P2M_Formalism_L2_Col_ifz_b__le_a_ab50586b9e62
 -- name    : P2M_Formalism_L2_Col_ifz_b__le_a_ab50586b9e62
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:25:01.772891+00:00
 -- url     : https://prove2.me/theorems/03dc78f7-30e4-55aa-992c-dce34b7e2d45

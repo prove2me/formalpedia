@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e9.Thm_P2M_GlobalTheory_CompanionTheory_PcB_rat_zero__dde3632efe78
 -- name    : P2M_GlobalTheory_CompanionTheory_PcB_rat_zero__dde3632efe78
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:04:46.700676+00:00
 -- url     : https://prove2.me/theorems/04e9dba4-348c-5206-a613-e4660d330f93

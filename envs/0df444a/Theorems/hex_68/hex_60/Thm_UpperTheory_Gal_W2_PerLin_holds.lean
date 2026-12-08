@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_60.Thm_UpperTheory_Gal_W2_PerLin_holds
 -- name    : UpperTheory.Gal.W2.PerLin_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:08:41.557875+00:00
 -- url     : https://prove2.me/theorems/68606ef9-18f1-5c31-85ad-ef59158cfc97

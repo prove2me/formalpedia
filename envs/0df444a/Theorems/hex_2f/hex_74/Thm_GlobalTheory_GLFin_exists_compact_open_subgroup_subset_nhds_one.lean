@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_74.Thm_GlobalTheory_GLFin_exists_compact_open_subgroup_subset_nhds_one
 -- name    : GlobalTheory.GLFin.exists_compact_open_subgroup_subset_nhds_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:14:49.781402+00:00
 -- url     : https://prove2.me/theorems/2f7470af-d1a8-5b05-b61b-3a767a63b0b5

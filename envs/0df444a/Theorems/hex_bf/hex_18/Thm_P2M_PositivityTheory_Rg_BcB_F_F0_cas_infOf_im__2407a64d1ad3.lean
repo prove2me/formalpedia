@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_18.Thm_P2M_PositivityTheory_Rg_BcB_F_F0_cas_infOf_im__2407a64d1ad3
 -- name    : P2M_PositivityTheory_Rg_BcB_F_F0_cas_infOf_im__2407a64d1ad3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:28:27.569795+00:00
 -- url     : https://prove2.me/theorems/bf18b181-e95c-536a-9d30-0b3b87d9e76f

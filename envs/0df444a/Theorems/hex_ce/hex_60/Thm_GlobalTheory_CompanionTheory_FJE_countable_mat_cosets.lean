@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_60.Thm_GlobalTheory_CompanionTheory_FJE_countable_mat_cosets
 -- name    : GlobalTheory.CompanionTheory.FJE.countable_mat_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:24:45.94785+00:00
 -- url     : https://prove2.me/theorems/ce6087da-02f8-58c9-a0e6-607d015610ac

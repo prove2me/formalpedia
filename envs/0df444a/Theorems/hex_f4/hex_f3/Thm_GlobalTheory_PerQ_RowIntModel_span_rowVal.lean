@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_f3.Thm_GlobalTheory_PerQ_RowIntModel_span_rowVal
 -- name    : GlobalTheory.PerQ.RowIntModel.span_rowVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:25:53.450602+00:00
 -- url     : https://prove2.me/theorems/f4f3f72e-bc2e-5084-bd38-c27a4978d79e

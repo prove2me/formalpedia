@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_c7.Thm_GlobalTheory_ShFam_nonempty_src_of_sig
 -- name    : GlobalTheory.ShFam.nonempty_src_of_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:10:30.631248+00:00
 -- url     : https://prove2.me/theorems/13c7c045-7f0c-5748-806c-7cc703472bcc

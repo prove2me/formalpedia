@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d4.Thm_GlobalTheory_CharSumHalf_charSum_detects_multiple
 -- name    : GlobalTheory.CharSumHalf.charSum_detects_multiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:06:21.929698+00:00
 -- url     : https://prove2.me/theorems/e8d41c44-570b-59ee-91a9-e4bc9a13aeff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_5f.Thm_GlobalTheory_FinPl_Inhab_ratCols_xLast
 -- name    : GlobalTheory.FinPl.Inhab.ratCols_xLast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:25:14.025464+00:00
 -- url     : https://prove2.me/theorems/2e5f9a09-bbf3-5942-b135-bfa14395763a

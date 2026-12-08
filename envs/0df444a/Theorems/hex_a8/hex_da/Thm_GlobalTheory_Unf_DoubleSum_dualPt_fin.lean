@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_da.Thm_GlobalTheory_Unf_DoubleSum_dualPt_fin
 -- name    : GlobalTheory.Unf.DoubleSum.dualPt_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:29:33.4138+00:00
 -- url     : https://prove2.me/theorems/a8dad08e-2734-5aef-8aa1-57ecc979c87b

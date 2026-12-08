@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_37.Thm_GlobalTheory_QPl_Inhab_exists_spherical_at
 -- name    : GlobalTheory.QPl.Inhab.exists_spherical_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:36:19.60326+00:00
 -- url     : https://prove2.me/theorems/a6372ead-33ab-5f53-83ae-9d86ebbd6cb2

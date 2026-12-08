@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_46.Thm_GlobalTheory_Asc_FromBes_conjBessel_isTh
 -- name    : GlobalTheory.Asc.FromBes.conjBessel_isTh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:03:25.674099+00:00
 -- url     : https://prove2.me/theorems/b346a230-412c-55a4-b12c-2c6019847e73

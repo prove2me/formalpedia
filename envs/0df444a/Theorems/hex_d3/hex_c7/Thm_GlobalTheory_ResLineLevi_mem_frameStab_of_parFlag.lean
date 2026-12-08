@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_c7.Thm_GlobalTheory_ResLineLevi_mem_frameStab_of_parFlag
 -- name    : GlobalTheory.ResLineLevi.mem_frameStab_of_parFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:05:09.497489+00:00
 -- url     : https://prove2.me/theorems/d3c73280-c6d9-528a-aebe-cfab0dd6f467

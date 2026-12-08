@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_0a.Thm_GlobalTheory_JSW_MirPatch_Cover_NA_mul_mem_cell
 -- name    : GlobalTheory.JSW.MirPatch.Cover.NA_mul_mem_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:50:43.54443+00:00
 -- url     : https://prove2.me/theorems/030a956c-b5ed-566e-95da-b4b9fc95837b

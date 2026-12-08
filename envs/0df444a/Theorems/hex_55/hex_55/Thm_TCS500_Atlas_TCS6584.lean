@@ -1,0 +1,67 @@
+-- Prove2me | Theorems.hex_55.hex_55.Thm_TCS500_Atlas_TCS6584
+-- name    : TCS500.Atlas.TCS6584
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:51:59.961111+00:00
+-- url     : https://prove2.me/theorems/55550c60-2139-5317-b9b5-f688de9d1fc9
+-- title:
+--   Li–Li conjecture (TCS-6584)
+-- statement:
+--   For every network instance $I$ defined below, is
+--
+--
+--   $$
+--   \mathcal C(I)=\mathcal R(I)?
+--   $$
+--
+--
+--   Here $\mathcal C(I)$ is the closure of the rate vectors supported by finite deterministic causal zero-error network codes, with an entropy capacity shared between the two directions of every undirected edge. The region $\mathcal R(I)$ consists of all rates supported by fractional multicommodity routing. The quantification includes every finite network size, every positive rational capacity vector, every finite list of independent unicast sessions, every finite message and symbol alphabet, every causal schedule and every nonlinear local encoding function.
+--
+--   Network and sessions. An instance is $I=(G,c,((s_i,t_i))_{i=1}^k)$. The supply graph $G=(V,E)$ is finite, connected, simple and undirected, with at least two vertices; an edge is an unordered pair of distinct vertices. Each edge $e$ has a capacity $c_e\in\mathbb Q_{>0}$. The number of sessions $k$ is a positive integer, and $s_i,t_i\in V$ with $s_i\ne t_i$. Different sessions may share either endpoint, have opposite directions, or have the same ordered endpoint pair. Such sessions still carry independent messages, each required at its own single destination.
+--
+--   Messages and initial knowledge. Choose a nonempty finite alphabet $A_i$ for each session. The random variables $M_i$ are independent and uniformly distributed on $A_i$; singleton alphabets are allowed. Initially, a vertex $v$ knows exactly the tuple of messages with $s_i=v$, along with the fixed instance and code. Thus a destination can also know messages of other sessions for which it is itself a source. There is no additional message-dependent initial information and no private or shared random seed. Local computation and storage have no resource bound.
+--
+--   Causal finite code. Before messages are sampled, fix a nonnegative integer $L$, a schedule $(u_\ell,v_\ell)_{\ell=1}^L$ with $\{u_\ell,v_\ell\}\in E$, and nonempty finite transmitted-symbol alphabets $\Sigma_\ell$. At step $\ell$, the sender $u_\ell$ sends $Z_\ell\in\Sigma_\ell$ to $v_\ell$. Its encoding function is an arbitrary deterministic function of all messages initially at $u_\ell$ and the tuple of symbols received there at steps strictly less than $\ell$. Previously sent symbols are already functions of that information. The schedule and alphabets do not depend on the messages; timing and unrecorded silence carry no extra information. For each $i$, a deterministic decoder at $t_i$, applied to its initially known messages and all symbols received there, must output $M_i$ for every tuple in $\prod_{j=1}^k A_j$. This is exact recovery with zero error. Linear encoding is not required.
+--
+--   Entropy and supported rates. All probabilities come from the uniform product distribution of the messages. For a finite random variable $Z$, write
+--
+--
+--   $$
+--   H(Z)=-\sum_{z:\Pr[Z=z]>0}\Pr[Z=z]\log_2\Pr[Z=z].
+--   $$
+--
+--
+--   Entropy is measured in bits, so $H(M_i)=\log_2|A_i|$. For each orientation $u\to v$ of an edge, let $X_{u\to v}$ be the ordered tuple of all symbols sent in that direction during the whole schedule; the empty tuple has entropy zero. For a real scale $b>0$, a code supports $r\in\mathbb R_{\ge0}^k$ if
+--
+--
+--   $$
+--   H(M_i)\ge b r_i\quad(1\le i\le k),\qquad H(X_{u\to v})+H(X_{v\to u})\le b c_{\{u,v\}}\quad(\{u,v\}\in E).
+--   $$
+--
+--
+--   Each directional transcript is measured jointly across its uses, and the two directional entropies are then added. This is not the entropy of their combined bidirectional tuple, nor a separate full-capacity allowance in each direction. The positive scale normalizes messages and edge budgets together. It may depend on the code and need not be an integer. No bound on the schedule length or on the alphabets is imposed in terms of this scale.
+--
+--   Coding region. Let $\mathcal C_0(I)$ be the set of supported rate vectors over all such finite codes, alphabets and positive scales, and let $\mathcal C(I)=\overline{\mathcal C_0(I)}$ in the ordinary topology of $\mathbb R^k$. Explicitly, $r\in\mathcal C(I)$ means $r\in\mathbb R_{\ge0}^k$ and, for every $\varepsilon>0$, there is $r'\in\mathcal C_0(I)$ with $\max_i|r_i-r'_i|<\varepsilon$. The closure allows limiting rates; it does not allow decoding errors. This card fixes the inherited entropy-capacity model. Equivalence with a fixed-length bit-budget or vanishing-error definition is not assumed.
+--
+--   Routing region. Let $\mathcal P_i$ be the finite set of simple paths from $s_i$ to $t_i$ in $G$. A vector $r\in\mathbb R_{\ge0}^k$ belongs to $\mathcal R(I)$ exactly when there are real numbers $f_{i,P}\ge0$, one for every $i$ and $P\in\mathcal P_i$, such that
+--
+--
+--   $$
+--   \sum_{P\in\mathcal P_i}f_{i,P}\ge r_i\quad(1\le i\le k),\qquad \sum_{i=1}^k\sum_{\substack{P\in\mathcal P_i\\e\in P}}f_{i,P}\le c_e\quad(e\in E).
+--   $$
+--
+--
+--   A unit of flow consumes one unit of capacity on every edge of its path, regardless of the traversal direction. Each commodity may split among arbitrarily many of these paths. Flows need not be integral. The region is a closed bounded polytope, since the graph, path lists and capacities are finite and every source differs from its destination. Multicast delivery of one common message to several receivers and recovery of functions instead of messages are different tasks.
+--
+--   Give a complete mathematically correct proof checked in Lean of the universal equality or its negation. An affirmative proof must cover all the specified instances, independent finite messages, deterministic causal nonlinear codes and positive scales, and must justify passage to the closure. The familiar inclusion $\mathcal R(I)\subseteq\mathcal C(I)$ is also part of the checked equality; the substantive conjecture is the reverse inclusion.
+--
+--   A negative answer may give one finite instance, a finite code, a positive scale and a supported rate vector outside $\mathcal R(I)$. The checked proof must establish every encoder's causality, exact decoding on every message tuple, the transcript-entropy capacity inequalities, and infeasibility of the fractional routing constraints at that rate. This finite-code form loses no possible counterexample: a point of the coding closure outside the closed routing region has a neighborhood disjoint from that region and hence contains a supported finite-code rate.
+--
+--   Beating a particular routing algorithm, integral paths, or a cut bound does not establish a separation from the optimal fractional region. A result for directed edges, correlated messages or multicast does not refute this statement. An impossibility result only for linear encoders does not prove it. Any use of a different error or capacity convention requires a checked implication to the model above. There is no additive numerical tolerance on this exact yes-or-no equality.
+-- source:
+--   TCS-6584, Li–Li conjecture, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6584. Kamal Jain; Vijay V. Vazirani; Raymond Yeung; Gideon Yuval On the Capacity of Multiple Unicast Sessions in Undirected Graphs, ISIT 2005 primary PDF, full introduction and §§II–III checked; unit-capacity K_{3,2}, sessions (a,b),(b,c),(c,a),(d,e), concurrent routing and coding rate 3/4; DOI 10.1109/ISIT.2005.1523398 https://ics.uci.edu/~vazirani/isit.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/NetworkCode.lean (TCS500.Full.D.liLi).
+
+import Definitions.hex_56.hex_7b.Def_TCS500_D_Graphs
+
+theorem TCS500.Atlas.TCS6584 :
+    TCS500.Full.D.liLi := by sorry

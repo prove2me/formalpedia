@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_49.Thm_GlobalTheory_T_capacity_equivalence
 -- name    : GlobalTheory.T.capacity_equivalence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:28:11.433892+00:00
 -- url     : https://prove2.me/theorems/ea499f43-865b-5a39-8a9d-f490d9b40615

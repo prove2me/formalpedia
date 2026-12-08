@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b3.Thm_GlobalTheory_T_sobolevBoundedThetaForm_matrixCoeff_smooth
 -- name    : GlobalTheory.T.sobolevBoundedThetaForm_matrixCoeff_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:45:37.981398+00:00
 -- url     : https://prove2.me/theorems/f0b3cb50-a804-5769-acc3-8dfda3a841c2

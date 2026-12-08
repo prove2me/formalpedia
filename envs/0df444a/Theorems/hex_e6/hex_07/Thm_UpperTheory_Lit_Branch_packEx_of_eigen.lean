@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_07.Thm_UpperTheory_Lit_Branch_packEx_of_eigen
 -- name    : UpperTheory.Lit.Branch.packEx_of_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:53:58.626789+00:00
 -- url     : https://prove2.me/theorems/e607a0b7-ba60-5008-b764-888a066a2a72

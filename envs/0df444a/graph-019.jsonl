@@ -51510,7 +51510,7 @@
 {"parent": "LSWCuttingPlane.ChasingZero.union_bound_sum", "child": "LSWCuttingPlane_ChasingZero_Setting", "via": ["solution", "statement"]}
 {"parent": "LSWCuttingPlane.SFMArcs.eq_15_2", "child": "LSWCuttingPlane_SFMArcs_Setting", "via": ["statement"]}
 {"parent": "LSWCuttingPlane.SFMArcs.eq_15_3", "child": "LSWCuttingPlane_SFMArcs_Setting", "via": ["statement"]}
-{"parent": "LSWCuttingPlane.SFMArcs.lemma_65", "child": "LSWCuttingPlane_SFMArcs_Setting", "via": ["statement"]}
+{"parent": "LSWCuttingPlane.SFMArcs.lemma_65", "child": "LSWCuttingPlane_SFMArcs_Setting", "via": ["solution", "statement"]}
 {"parent": "LSWCuttingPlane.SFMArcs.lemma_77", "child": "LSWCuttingPlane_SFMArcs_Setting", "via": ["statement"]}
 {"parent": "LSWCuttingPlane.SFMArcs.lemma_79", "child": "LSWCuttingPlane_SFMArcs_Setting", "via": ["solution", "statement"]}
 {"parent": "LSWCuttingPlane.SFMArcs.restriction_claim", "child": "LSWCuttingPlane_SFMArcs_Setting", "via": ["statement"]}

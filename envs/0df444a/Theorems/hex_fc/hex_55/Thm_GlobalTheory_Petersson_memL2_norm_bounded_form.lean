@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_55.Thm_GlobalTheory_Petersson_memL2_norm_bounded_form
 -- name    : GlobalTheory.Petersson.memL2_norm_bounded_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:44:31.015906+00:00
 -- url     : https://prove2.me/theorems/fc556589-300e-5bf6-9392-2c0cbb688585

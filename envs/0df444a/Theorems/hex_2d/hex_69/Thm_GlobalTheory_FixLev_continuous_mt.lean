@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_69.Thm_GlobalTheory_FixLev_continuous_mt
 -- name    : GlobalTheory.FixLev.continuous_mt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:21:13.486585+00:00
 -- url     : https://prove2.me/theorems/2d69d706-55c9-5014-aa86-f53b3f693655

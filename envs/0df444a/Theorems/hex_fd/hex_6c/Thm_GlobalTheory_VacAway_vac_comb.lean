@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_6c.Thm_GlobalTheory_VacAway_vac_comb
 -- name    : GlobalTheory.VacAway.vac_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:59:32.754923+00:00
 -- url     : https://prove2.me/theorems/fd6c0050-ed44-5690-a1df-e2b0d86130a1

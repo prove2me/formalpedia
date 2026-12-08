@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_27.Thm_GlobalTheory_FockTransl_integral_bargmann_eq_zero_of_moments
 -- name    : GlobalTheory.FockTransl.integral_bargmann_eq_zero_of_moments
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:34:37.251698+00:00
 -- url     : https://prove2.me/theorems/4427ff80-a809-5915-ace7-15fc093bc163

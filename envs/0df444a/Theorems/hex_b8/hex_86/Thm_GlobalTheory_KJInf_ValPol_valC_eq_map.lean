@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_86.Thm_GlobalTheory_KJInf_ValPol_valC_eq_map
 -- name    : GlobalTheory.KJInf.ValPol.valC_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:27:17.612876+00:00
 -- url     : https://prove2.me/theorems/b886b88d-1f1c-5f3a-87dd-0eeed7b457ce

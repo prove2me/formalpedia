@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_4c.Thm_GlobalTheory_QPl_CoupStab_finite_image_box
 -- name    : GlobalTheory.QPl.CoupStab.finite_image_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:15:02.084592+00:00
 -- url     : https://prove2.me/theorems/de4ce755-b787-5165-a65d-7d2d743715f2

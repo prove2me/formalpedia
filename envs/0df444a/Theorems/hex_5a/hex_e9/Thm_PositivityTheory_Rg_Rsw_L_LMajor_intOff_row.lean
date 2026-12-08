@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e9.Thm_PositivityTheory_Rg_Rsw_L_LMajor_intOff_row
 -- name    : PositivityTheory.Rg.Rsw.L.LMajor.intOff_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:30:01.189538+00:00
 -- url     : https://prove2.me/theorems/5ae943e0-94c4-5816-bed0-8028a2e10cb9

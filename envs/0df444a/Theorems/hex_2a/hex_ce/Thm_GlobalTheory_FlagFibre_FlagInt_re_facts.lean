@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_ce.Thm_GlobalTheory_FlagFibre_FlagInt_re_facts
 -- name    : GlobalTheory.FlagFibre.FlagInt.re_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:07:19.769594+00:00
 -- url     : https://prove2.me/theorems/2ace077d-1823-5649-88b8-09719a9dd233

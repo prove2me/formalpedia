@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a3.Thm_P2M_GlobalTheory_CompanionTheory_PcB_rat_bl__77afe23a87df
 -- name    : P2M_GlobalTheory_CompanionTheory_PcB_rat_bl__77afe23a87df
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:06:02.985474+00:00
 -- url     : https://prove2.me/theorems/43a3b157-0a39-54f0-9350-6374cb718e61

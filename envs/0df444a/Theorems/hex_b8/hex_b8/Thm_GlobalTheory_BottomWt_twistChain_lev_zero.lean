@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_b8.Thm_GlobalTheory_BottomWt_twistChain_lev_zero
 -- name    : GlobalTheory.BottomWt.twistChain_lev_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:57:53.064864+00:00
 -- url     : https://prove2.me/theorems/b8b8ec59-2942-5f96-ae0f-56654940ec03

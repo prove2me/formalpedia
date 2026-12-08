@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_40.Thm_GlobalTheory_FinPl_KSplit_mem_latV_iff_parts
 -- name    : GlobalTheory.FinPl.KSplit.mem_latV_iff_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:57:48.253373+00:00
 -- url     : https://prove2.me/theorems/c840265b-0be8-54af-bb87-c4b11c2a3ac7

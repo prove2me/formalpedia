@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_d3.Thm_GlobalTheory_SuperposS_superpos_isTheta
 -- name    : GlobalTheory.SuperposS.superpos_isTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:06:19.877811+00:00
 -- url     : https://prove2.me/theorems/c1d366bf-460e-5f49-8f39-322a93516c62

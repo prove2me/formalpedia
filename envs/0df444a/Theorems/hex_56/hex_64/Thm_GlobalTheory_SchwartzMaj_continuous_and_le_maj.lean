@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_64.Thm_GlobalTheory_SchwartzMaj_continuous_and_le_maj
 -- name    : GlobalTheory.SchwartzMaj.continuous_and_le_maj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:03:37.78693+00:00
 -- url     : https://prove2.me/theorems/56642665-d815-5a19-b9d6-dad2d331a76c

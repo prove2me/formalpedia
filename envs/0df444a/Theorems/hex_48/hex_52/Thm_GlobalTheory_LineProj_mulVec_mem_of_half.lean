@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_52.Thm_GlobalTheory_LineProj_mulVec_mem_of_half
 -- name    : GlobalTheory.LineProj.mulVec_mem_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:00:34.808352+00:00
 -- url     : https://prove2.me/theorems/4852bd9c-b571-5f01-b8e4-06797d7f3af6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_b0.Thm_GlobalTheory_T_realIntertwiner_downArrow_transport_adjoint
 -- name    : GlobalTheory.T.realIntertwiner_downArrow_transport_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:09:06.224945+00:00
 -- url     : https://prove2.me/theorems/e6b05ebd-2359-5eff-a50c-26e5ba57bc20

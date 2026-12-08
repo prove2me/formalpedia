@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_27.Thm_GlobalTheory_FinPl_Inhab_ae_orthAt
 -- name    : GlobalTheory.FinPl.Inhab.ae_orthAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:24:45.954968+00:00
 -- url     : https://prove2.me/theorems/3f277029-705d-5536-9e12-c2edfd5c7bb9

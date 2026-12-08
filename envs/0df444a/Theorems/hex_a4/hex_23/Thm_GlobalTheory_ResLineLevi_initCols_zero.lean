@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_23.Thm_GlobalTheory_ResLineLevi_initCols_zero
 -- name    : GlobalTheory.ResLineLevi.initCols_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:28:27.041119+00:00
 -- url     : https://prove2.me/theorems/a42311cc-b0a1-5370-892b-fa3cb5c6d84d

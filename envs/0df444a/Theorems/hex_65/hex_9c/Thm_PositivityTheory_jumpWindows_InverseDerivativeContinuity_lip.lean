@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_9c.Thm_PositivityTheory_jumpWindows_InverseDerivativeContinuity_lip
 -- name    : PositivityTheory.jumpWindows.InverseDerivativeContinuity.lip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:12:35.367579+00:00
 -- url     : https://prove2.me/theorems/659c4a63-6a74-5ece-bb8c-f2ee9c982bb2

@@ -1,0 +1,70 @@
+-- Prove2me | Theorems.hex_d5.hex_5a.Thm_TCS500_Atlas_TCS7228
+-- name    : TCS500.Atlas.TCS7228
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:54:35.945236+00:00
+-- url     : https://prove2.me/theorems/d55a576a-307d-5aec-b48d-caea09968938
+-- title:
+--   Exact directed maximum flow in \(O((m+n) \operatorname{polylog} n)\) time (TCS-7228)
+-- statement:
+--   For every fixed integer $a\ge1$, do there exist a uniform randomized word-RAM algorithm $A_a$, integers $B_a\ge a+3$, $k_a\ge0$ and $C_a\ge1$ with the following property? On every explicitly represented directed graph $G$ with $n\ge2$ vertices, $m$ arcs, distinct terminals $s,t$, and integer arc capacities
+--
+--
+--   $$
+--   0\le u_e\le n^a,
+--   $$
+--
+--
+--   the algorithm uses words of $w=B_a\lceil\log_2(n+2)\rceil$ bits, halts on every random execution within
+--
+--
+--   $$
+--   C_a(m+n)\lceil\log_2(n+2)\rceil^{k_a}
+--   $$
+--
+--
+--   word operations, and outputs an exact integral maximum $s$-$t$ flow with probability at least $2/3$?
+--   The output must give a flow value on every original arc. The algorithm, constants and logarithmic exponent may depend on $a$, but not on the graph, its capacities, its terminal choices or its input ordering. The complete graph, flow and machine conventions are specified below.
+--
+--   Graph and representation. The vertex set is $[n]=\{1,\ldots,n\}$. An ordered arc list $(e_1,\ldots,e_m)$ consists of distinct ordered pairs $e_j=(x_j,y_j)\in[n]^2$ with $x_j\ne y_j$, so $0\le m\le n(n-1)$. Opposite arcs may both occur and have independent capacities; parallel copies of the same ordered pair and loops are excluded. The graph may be disconnected and may contain isolated vertices and zero-capacity arcs. The terminals $s,t\in[n]$ are distinct. The input is an array of machine words containing the header $(n,m,s,t)$, the list $1,\ldots,n$ of vertices, and the triples $(x_j,y_j,u_{e_j})$ in the given arc order. Correctness and time bounds hold for every ordering. Capacities and labels are unsigned integers, each in one word. The explicit vertex list fixes the $m+n$ convention even when $m=0$. There is no succinct representation, adjacency oracle or precomputed index.
+--
+--   Feasible flow and optimum. A flow is a list $f=(f_{e_1},\ldots,f_{e_m})$ of integers with $0\le f_e\le u_e$ on every arc and
+--
+--
+--   $$
+--   \sum_{e=(x,v)}f_e=\sum_{e=(v,y)}f_e\qquad\text{for every }v\in[n]\setminus\{s,t\}.
+--   $$
+--
+--
+--   Each sum ranges over the arcs actually present. Its value is the net flow leaving the source,
+--
+--
+--   $$
+--   \operatorname{val}(f)=\sum_{e=(s,y)}f_e-\sum_{e=(x,s)}f_e.
+--   $$
+--
+--
+--   Incoming arcs at $s$, outgoing arcs at $t$, and circulations are allowed. Conservation implies that this equals the net flow entering $t$. Define $F(G,u,s,t)$ as the largest value among the feasible integral flows. The set of such flows is finite and nonempty because the all-zero list is feasible, so the maximum is attained and nonnegative. Also $F\le(n-1)n^a$. The usual integral-flow theorem identifies this optimum with the real-valued maximum flow for integral capacities. A successful output is the list of exactly $m$ integers in original arc order that forms a feasible flow with value $F$. No prescribed tie-breaking between different optimal flows is required. If $m=0$, the empty list is the correct output.
+--
+--   Machine model. Put $L_n=\lceil\log_2(n+2)\rceil$, so each word contains $w=B_aL_n$ bits. A word stores an integer in $\{0,\ldots,2^w-1\}$. The random-access machine has a fixed finite program, a fixed finite set of registers and word-addressed memory; input words occupy the initial array and other memory is initially zero. Each executed instruction costs one operation. Allowed instructions are word reads and writes, moves, conditional branches, comparisons, bitwise Boolean operations, logical shifts, addition, subtraction and multiplication modulo $2^w$, and unsigned integer division with a nonzero divisor. A logical shift by at least $w$ returns zero. A memory address must fit in one word. Input, output and all memory used must fit within the address space, with $B_a$ chosen as part of the algorithm's fixed constants. Arithmetic on more than one word must be implemented using these operations and charged accordingly. Exact real arithmetic is not a unit-cost instruction.
+--
+--   Randomness and resources. A random-word instruction returns a fresh independent uniform element of $\{0,\ldots,2^w-1\}$ at cost one; equivalently its bits are independent fair bits. The success probability is over this sequence for each fixed valid input. A run outside the successful event may return a failure marker or an incorrect result, but must obey the same time bound. All graph preprocessing, memory accesses, random generation and writing of output words are charged. The bound is on the total running time of every run of this one static computation, not merely on expected time or on typical executions. An amortized analysis of internal operations is permitted if it establishes this total bound. There are no oracles, quantum operations, input-dependent advice or free preprocessing. Behavior outside the stated input promises is unrestricted.
+--
+--   Uniformity and quantifiers. For each fixed $a$, one finite program works for all $n,m,G,u,s,t$; it cannot contain a table or different advice indexed by $n$. The quantifier order is
+--
+--
+--   $$
+--   \forall a\ge1\ \exists A_a,B_a,k_a,C_a\ \forall(G,u,s,t).
+--   $$
+--
+--
+--   The selected target does not additionally require an effective procedure that constructs $A_a$ from $a$, a common logarithmic exponent for all $a$, or a bound polynomial in $a$. For each fixed $a$, however, $k_a$ is a single integer independent of input size. The explicit running-time expression is precisely the meaning of the title's $O((m+n)\operatorname{polylog}n)$.
+--
+--   Provide a complete, mathematically correct Lean-checked proof of the existence proposition or its logical negation. An affirmative proof must establish, for each fixed capacity exponent $a$, one program and fixed constants satisfying both the every-run time bound and the per-input success probability, including exact integral feasibility and optimality of all output arc values. A deterministic algorithm with that bound also qualifies. A negative proof must establish a fixed $a\ge1$ for which every uniform randomized word-RAM algorithm in this model having any such fixed-polylogarithmic worst-case bound has some valid instance with success probability strictly below $2/3$. A lower bound for one flow framework, an oracle-only algorithm, or a conditional conjecture does not prove that universal negation. A $(1-\varepsilon)$-approximate flow, the optimum value alone, an algorithm for a restricted graph class, or a bound of $(m+n)^{1+o(1)}$ without the required fixed logarithmic overhead is insufficient. The algorithmic exact-flow requirement is retained; numerical benchmark tolerance does not replace its output specification.
+-- source:
+--   TCS-7228, Exact directed maximum flow in \(O((m+n) \operatorname{polylog} n)\) time, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7228. Li Chen; Rasmus Kyng; Yang P. Liu; Richard Peng; Maximilian Probst Gutenberg; Sushant Sachdeva Maximum Flow and Minimum-Cost Flow in Almost-Linear Time, Revision 2,22 April2022: Theorem1.1, Corollary1.2 and §3 model of computation. FOCS2022; later JACM72(3),2025. The checked proof statements are from the arXiv version. https://arxiv.org/abs/2203.00671. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/WordGraphs.lean (Atlas500.GroupC.TCS7228).
+
+import Definitions.hex_f9.hex_6c.Def_TCS500_C_Word
+
+theorem TCS500.Atlas.TCS7228 :
+    Atlas500.GroupC.TCS7228 := by sorry

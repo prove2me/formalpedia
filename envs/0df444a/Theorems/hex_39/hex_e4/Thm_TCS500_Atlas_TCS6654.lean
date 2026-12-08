@@ -1,0 +1,68 @@
+-- Prove2me | Theorems.hex_39.hex_e4.Thm_TCS500_Atlas_TCS6654
+-- name    : TCS500.Atlas.TCS6654
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:56:35.204756+00:00
+-- url     : https://prove2.me/theorems/39e4e135-b676-531c-a9a2-84561d6cf6e6
+-- title:
+--   Seese’s conjecture (TCS-6654)
+-- statement:
+--   For every isomorphism-closed class $\mathcal C$ of finite simple undirected graphs, does
+--
+--
+--   $$
+--
+--   \operatorname{Sat}_{\mathrm{MSO}_1}(\mathcal C)\ \text{decidable}
+--   \quad\Longrightarrow\quad
+--   \exists k\ge1\ \forall G\in\mathcal C,\quad\operatorname{cw}(G)\le k
+--
+--   $$
+--
+--
+--   hold?
+--
+--   The language $\operatorname{Sat}_{\mathrm{MSO}_1}(\mathcal C)$ contains exactly the encoded vertex-set monadic second-order sentences satisfied by at least one graph in $\mathcal C$. The bound $k$ may depend on the whole class but must hold for every graph in it.
+--
+--   A finite simple undirected graph $G=(V,E)$ has a finite vertex set and an edge set consisting of unordered pairs of distinct vertices. There are no loops, multiple edges, labels or additional relations in the logical vocabulary. The empty graph is allowed. A graph class $\mathcal C$ contains only such graphs and is closed under isomorphism: renaming vertices does not change membership. It may be empty, finite or infinite, and no hereditary, degree, minor or forbidden-subgraph restriction is imposed. Equivalently, classes can be viewed as arbitrary collections of finite graph isomorphism types.
+--
+--   The logic $\mathrm{MSO}_1$ has individual variables $x,y,\ldots$ and vertex-set variables $X,Y,\ldots$. Its atomic formulas are $x=y$, $E(x,y)$ and $x\in X$. Formulas are finite expressions built from these atoms using Boolean connectives and existential or universal quantification over either sort. Set equality, when used, is shorthand for equality of membership at every vertex. A sentence has no free variables. On a finite graph, individual quantifiers range over $V$ and set quantifiers over all subsets of $V$, with the ordinary truth conditions. There is no vertex order, arithmetic relation, edge-set quantifier, cardinality predicate or modular counting extension.
+--
+--   Fix an effective, uniquely parsed finite-string encoding of this syntax, with binary variable indices and symbols for the finitely many logical operations. Define
+--
+--
+--   $$
+--
+--   \operatorname{Sat}_{\mathrm{MSO}_1}(\mathcal C)
+--   =\{\operatorname{enc}(\varphi):
+--   \varphi\text{ is an }\mathrm{MSO}_1\text{ sentence and }
+--   \exists G\in\mathcal C\ (G\models\varphi)\}.
+--
+--   $$
+--
+--
+--   Decidable means that some deterministic Turing machine halts on every string, rejects malformed encodings and answers membership in this language correctly. That machine may depend on $\mathcal C$; its only input is the sentence encoding. The class is not supplied as another input or as an oracle, and no running-time bound is imposed. No effective presentation of the class is assumed separately from this decidability premise. By negation of sentences, the premise is equivalent to decidability of the theory consisting of sentences true in every graph of $\mathcal C$. It is not the model-checking problem in which a particular finite graph is also supplied.
+--
+--   For a positive integer $k$, a $k$-expression is a finite term constructing a graph with temporary vertex labels in $\{1,\ldots,k\}$. Its permitted operations are creation of a single vertex with any one label; disjoint union of two previously constructed labelled graphs; relabelling every vertex with label $i$ to label $j$; and, for distinct labels $i,j$, adding every missing edge between a vertex labelled $i$ and a vertex labelled $j$. Vertices and existing edges are never deleted. Repeated edge additions have no further effect. The labels are forgotten in the final graph and are not extra relations available to the logic.
+--
+--   For a nonempty graph $G$, the clique-width $\operatorname{cw}(G)$ is the minimum positive $k$ for which a $k$-expression yields a graph isomorphic to $G$. Set $\operatorname{cw}(\varnothing)=0$. Every finite graph has finite clique-width, but bounded clique-width of a class requires a single $k$ independent of its members and their orders. For the empty class the conclusion is vacuous.
+--
+--   The quantifier order is: for every class, if some class-specific sentence decider exists, then some class-specific finite width bound exists. The proposition does not demand one decider for all classes, a method to extract $k$ from machine code, or an algorithm producing clique-width expressions. It is an exact universal implication, not a request for a numerical estimate of a width.
+--
+--   Supply a complete Lean-checked proof of the implication for every stated graph class. Alternatively, specify one isomorphism-closed class $\mathcal C$, a total sentence-deciding machine, and complete Lean-checked proofs of its correctness and of
+--
+--
+--   $$
+--
+--   \forall k\ge1\ \exists G\in\mathcal C,\qquad\operatorname{cw}(G)>k.
+--
+--   $$
+--
+--
+--   A single finite graph cannot refute a class-wide boundedness claim. Decidability for a restricted set of sentences, model checking on a given graph, a theorem with parity or edge-set quantification in the premise, or a result for only specially restricted graph classes does not establish the full target.
+-- source:
+--   TCS-6654, Seese’s conjecture, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6654. Nikolas Mählmann Forbidden Induced Subgraphs for Bounded Shrub-Depth and the Expressive Power of MSO, ICALP 2025, LIPIcs 334, 167:1–167:18; published 30 June 2025; concluding MSO-Dependence discussion and Conjecture 40, p. 167:16 https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ICALP.2025.167. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Structure.lean (Atlas500.GroupC.TCS6654).
+
+import Definitions.hex_7b.hex_22.Def_TCS500_C_Algorithms
+
+theorem TCS500.Atlas.TCS6654 :
+    Atlas500.GroupC.TCS6654 := by sorry

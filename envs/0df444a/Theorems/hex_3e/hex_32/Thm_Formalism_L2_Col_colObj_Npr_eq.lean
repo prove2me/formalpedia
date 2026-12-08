@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_32.Thm_Formalism_L2_Col_colObj_Npr_eq
 -- name    : Formalism.L2.Col.colObj_Npr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:29:35.186605+00:00
 -- url     : https://prove2.me/theorems/3e32eac3-f761-5de5-b7e4-aec83a4ad064

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_d4.Thm_GlobalTheory_T_negative_parabolic_theta_third
 -- name    : GlobalTheory.T.negative_parabolic_theta_third
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:42:56.457828+00:00
 -- url     : https://prove2.me/theorems/8ad41be5-8d95-5319-a1a2-429da7736d37

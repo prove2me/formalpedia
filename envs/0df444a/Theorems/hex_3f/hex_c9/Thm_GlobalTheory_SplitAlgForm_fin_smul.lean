@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_c9.Thm_GlobalTheory_SplitAlgForm_fin_smul
 -- name    : GlobalTheory.SplitAlgForm.fin_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:30:47.896367+00:00
 -- url     : https://prove2.me/theorems/3fc9db71-8726-5a1f-9fc5-71f7d31593d2

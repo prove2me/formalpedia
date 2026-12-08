@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_71.Thm_GlobalTheory_CompanionTheory_Ar_Fl_InfPlace_hasInfNorm_value
 -- name    : GlobalTheory.CompanionTheory.Ar.Fl.InfPlace.hasInfNorm_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:38:48.657223+00:00
 -- url     : https://prove2.me/theorems/4c712f1e-1c8b-58ee-9dbe-a772775172e5

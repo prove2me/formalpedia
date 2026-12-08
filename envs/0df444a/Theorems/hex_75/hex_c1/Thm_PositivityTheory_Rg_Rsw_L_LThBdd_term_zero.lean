@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c1.Thm_PositivityTheory_Rg_Rsw_L_LThBdd_term_zero
 -- name    : PositivityTheory.Rg.Rsw.L.LThBdd.term_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:18:32.982376+00:00
 -- url     : https://prove2.me/theorems/75c10c56-888e-5e80-938a-cb62eaeba4c8

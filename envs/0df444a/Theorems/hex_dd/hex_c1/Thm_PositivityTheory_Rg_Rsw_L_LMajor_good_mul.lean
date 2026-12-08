@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_c1.Thm_PositivityTheory_Rg_Rsw_L_LMajor_good_mul
 -- name    : PositivityTheory.Rg.Rsw.L.LMajor.good_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:18:53.220522+00:00
 -- url     : https://prove2.me/theorems/ddc1f65c-402f-5367-a2c1-d68a54a02c46

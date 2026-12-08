@@ -1,0 +1,53 @@
+-- Prove2me | Theorems.hex_c5.hex_33.Thm_TCS500_Atlas_TCS7232
+-- name    : TCS500.Atlas.TCS7232
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:49:54.949068+00:00
+-- url     : https://prove2.me/theorems/c533220f-41ad-55fd-ba98-9d8275196e7d
+-- title:
+--   Asser’s problem (TCS-7232)
+-- statement:
+--   Is the class of finite first-order spectra closed under complement within the positive integers?
+--
+--   For every finite relational vocabulary $\tau$ and every first-order sentence $\varphi$ over $\tau$, does there exist a finite relational vocabulary $\sigma$ and a first-order sentence $\psi$ over $\sigma$ such that
+--
+--
+--   $$
+--   \forall n\in\mathbb Z_{>0}:\quad \bigl(\exists\text{ an }n\text{-element }\sigma\text{-structure satisfying }\psi\bigr)\ \Longleftrightarrow\ \neg\bigl(\exists\text{ an }n\text{-element }\tau\text{-structure satisfying }\varphi\bigr)?
+--   $$
+--
+--
+--   The vocabulary and sentence $(\sigma,\psi)$ may depend on $(\tau,\varphi)$, but must work simultaneously for every positive size $n$. They need not use the original vocabulary. No effective procedure for obtaining $\psi$, or bound on its length, is required.
+--
+--   Vocabulary and syntax. A finite relational vocabulary is a finite, possibly empty list $R_1,\ldots,R_m$ of distinct relation symbols with specified positive integer arities $a_1,\ldots,a_m$. There are no function or constant symbols. Equality is a logical symbol and is always available. Variables are drawn from a countable supply. Formulas are finite expressions built from equality atoms $x=y$, relation atoms $R_i(x_1,\ldots,x_{a_i})$, negation, conjunction, and first-order existential quantification; other Boolean connectives and universal quantification have their usual equivalent definitions. Variables in an atom may repeat. A sentence has no free variables. Neither the number of symbols, their arities, the number of variables nor quantifier depth has a fixed global bound.
+--
+--   Structures and semantics. A structure over $\tau$ consists of a nonempty finite domain $A$ and, for each symbol $R_i$, an arbitrary interpretation $R_i^A\subseteq A^{a_i}$. Equality is actual equality of elements. A relation atom holds under a variable assignment exactly when the assigned tuple belongs to its interpreted relation; equality, Boolean operations and existential quantification are evaluated in the usual way, with quantified variables ranging over elements of $A$. Write $\mathcal A\models\varphi$ when a sentence is true in this structure. There is no built-in order, arithmetic, graph condition or fixed interpretation of a relation. A sentence may itself require such properties.
+--
+--   Spectrum. Define
+--
+--
+--   $$
+--   \operatorname{Spec}(\varphi)=\{n\in\mathbb Z_{>0}:\exists\mathcal A,\ |A|=n\text{ and }\mathcal A\models\varphi\}.
+--   $$
+--
+--
+--   The existence quantifier ranges over all interpretations of all symbols at that size. One may fix the domain to $\{1,\ldots,n\}$, since relabeling does not affect truth. The target is
+--
+--
+--   $$
+--   \operatorname{Spec}(\psi)=\mathbb Z_{>0}\setminus\operatorname{Spec}(\varphi).
+--   $$
+--
+--
+--   Only cardinalities are retained; the spectrum does not count how many models or isomorphism types exist at a size. Empty and infinite structures are outside this definition, and the complement does not include zero.
+--
+--   Scope. The restriction to relational vocabularies preserves the ordinary class of first-order spectra: finite-arity functions and constants can instead be represented by relations, together with first-order conditions enforcing their graph or unique-value interpretation on the same domain. No second-order quantifiers over relations or arbitrary external numerical predicates are added to the representing sentence. The target is an existence statement about finite formulas and their entire sets of model sizes. It imposes no computational model, sentence-construction resource bound or model-search algorithm requirement.
+--
+--   Provide a complete mathematically correct proof checked in Lean of the displayed universal complement-closure statement or its full logical negation. A positive proof must establish a single representing first-order sentence for the whole positive-integer complement of each input spectrum; the new vocabulary is unrestricted except for finiteness and the stated relational syntax. A negative proof must establish a first-order spectrum whose complement is not the spectrum of any first-order sentence over any permitted finite vocabulary. Equivalently, for that input sentence, every candidate representing sentence must fail at some positive size, which may depend on the candidate. Checking finitely many sizes, ruling out a fixed vocabulary or variable bound, or showing that literal sentence negation fails is insufficient. The theorem must be unconditional unless it also proves every additional assumption used.
+-- source:
+--   TCS-7232, Asser’s problem, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7232. Arnaud Durand; Neil D. Jones; Johann A. Makowsky; Malika More Fifty Years of the Spectrum Problem: Survey and New Results, Bulletin of Symbolic Logic 18(4), pp.505–553. Full author manuscript DJMMbsl11.pdf inspected: §2.2 Definition 2.2 and Proposition 2.4; Open Question 2; §5.1 encoding/classes, Theorem 5.5 and Corollary 5.6; §6.1 unary-relational spectra. Author-version page numbers differ from the first arXiv draft. https://arxiv.org/abs/0907.5495. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupA/Logic.lean (AtlasA.TCS7232).
+
+import Definitions.hex_ec.hex_7f.Def_TCS500_A_Automata
+
+theorem TCS500.Atlas.TCS7232 :
+    AtlasA.TCS7232 := by sorry

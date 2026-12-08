@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_eb.Thm_GlobalTheory_CapKilled_mem_space
 -- name    : GlobalTheory.CapKilled.mem_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:47:05.849679+00:00
 -- url     : https://prove2.me/theorems/53eb729f-2cca-549c-94f0-b70c7f14786d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_52.Thm_PositivityTheory_RgUd_T_Nil_Four_Phi2_E_smul
 -- name    : PositivityTheory.RgUd.T.Nil.Four.Phi2.E_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:04:42.06019+00:00
 -- url     : https://prove2.me/theorems/2852f6a9-88e0-5a61-89fb-1ac6a8a89428

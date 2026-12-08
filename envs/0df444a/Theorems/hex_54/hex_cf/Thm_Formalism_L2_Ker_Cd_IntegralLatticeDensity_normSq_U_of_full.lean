@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_cf.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_normSq_U_of_full
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.normSq_U_of_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:27:52.343958+00:00
 -- url     : https://prove2.me/theorems/54cf6dbc-9260-556d-827a-4ce32e0d375f

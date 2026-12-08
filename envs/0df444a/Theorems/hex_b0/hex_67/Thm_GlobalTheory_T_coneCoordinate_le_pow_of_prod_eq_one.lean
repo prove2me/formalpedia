@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_67.Thm_GlobalTheory_T_coneCoordinate_le_pow_of_prod_eq_one
 -- name    : GlobalTheory.T.coneCoordinate_le_pow_of_prod_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:46:21.147567+00:00
 -- url     : https://prove2.me/theorems/b0674640-3cd1-5b77-b0c5-d38c23709b12

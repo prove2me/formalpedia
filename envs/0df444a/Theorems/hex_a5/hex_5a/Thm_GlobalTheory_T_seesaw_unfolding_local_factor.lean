@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_5a.Thm_GlobalTheory_T_seesaw_unfolding_local_factor
 -- name    : GlobalTheory.T.seesaw_unfolding_local_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:03:02.366802+00:00
 -- url     : https://prove2.me/theorems/a55ad382-83c1-5c2a-b413-2db85d8f57b7

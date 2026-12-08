@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_40.Thm_GlobalTheory_BotFourierSnd_isAlgComb_of_isThetaAt
 -- name    : GlobalTheory.BotFourierSnd.isAlgComb_of_isThetaAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:05:41.996951+00:00
 -- url     : https://prove2.me/theorems/4d401071-66ef-538f-ae15-92e90648791a

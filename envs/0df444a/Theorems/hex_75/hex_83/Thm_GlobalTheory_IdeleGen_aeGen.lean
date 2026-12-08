@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_83.Thm_GlobalTheory_IdeleGen_aeGen
 -- name    : GlobalTheory.IdeleGen.aeGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:57:30.491602+00:00
 -- url     : https://prove2.me/theorems/7583a199-448d-5f89-8e91-e1aa67260c0b

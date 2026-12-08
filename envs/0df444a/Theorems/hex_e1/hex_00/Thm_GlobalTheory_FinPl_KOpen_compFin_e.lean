@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_00.Thm_GlobalTheory_FinPl_KOpen_compFin_e
 -- name    : GlobalTheory.FinPl.KOpen.compFin_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:57:33.359317+00:00
 -- url     : https://prove2.me/theorems/e1002878-bad0-58e2-bbe4-6b4490232c1d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_34.Thm_GlobalTheory_CurveDictionary_sgSer_eq
 -- name    : GlobalTheory.CurveDictionary.sgSer_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:20:00.339603+00:00
 -- url     : https://prove2.me/theorems/c8346e4e-7430-5091-92bc-0f39805d043b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_b4.Thm_GlobalTheory_T_config_A_theta_integral_equal
 -- name    : GlobalTheory.T.config_A_theta_integral_equal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:30:29.436124+00:00
 -- url     : https://prove2.me/theorems/78b4879c-3b4b-5093-9010-6e3b29e52543

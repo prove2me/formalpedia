@@ -1,0 +1,54 @@
+-- Prove2me | Theorems.hex_1c.hex_ea.Thm_TCS500_Atlas_TCS7225
+-- name    : TCS500.Atlas.TCS7225
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:56:28.868985+00:00
+-- url     : https://prove2.me/theorems/1cead8e0-8cf8-58e4-b29a-bdfb885253ae
+-- title:
+--   PZK versus SZK (TCS-7225)
+-- statement:
+--   Is $\mathrm{PZK}=\mathrm{SZK}$ for classical single-prover interactive proofs of promise problems in the precise input-only simulation model below? Both classes use uniform polynomial-time verifiers and simulators, negligible completeness and soundness errors, and zero knowledge against every uniform probabilistic polynomial-time verifier. Perfect simulation may output a failure symbol with probability at most $1/2$; conditioned on success its distribution must be exactly correct. Statistical simulation permits negligible total variation distance.
+--
+--   A promise problem is a pair $L=(Y,N)$ of disjoint subsets of $\{0,1\}^*$. An interactive proof has a single computationally unbounded honest prover $P$ and a uniform probabilistic Turing verifier $V$, both receiving the common input $x$. They exchange binary messages over an ordinary interactive channel. The verifier uses at most polynomially many random bits, computational steps and communicated bits, with a fixed polynomial in $|x|$; its bound holds on every random tape and against every prover. A message or interaction exceeding the verifier's prescribed length or turn limit can be rejected. The prover has arbitrary computation and private randomness, but sees only the input and communicated history, not the verifier's private random tape.
+--
+--   Use the [negligible-function convention](https://vaclavrozhon.github.io/atlas/definitions.html#crypto) in $n$. There must be one negligible error bound with honest acceptance probability at least $1-\varepsilon(|x|)$ for every $x\in Y$, and acceptance probability at most $\varepsilon(|x|)$ for every $x\in N$ and every possibly unbounded cheating prover strategy. Soundness thus concerns proofs, not arguments secure only against computationally bounded provers. No correctness or simulation condition is imposed outside the promise. Completeness is not required to be perfect.
+--
+--   A malicious verifier $V^*$ is any fixed uniform probabilistic polynomial-time interactive Turing machine, with polynomial worst-case bounds on its computation, random bits and communication on every interaction. The honest prover has a specified behavior on every received history, including malformed messages or early halting. The view $\operatorname{View}_{P,V^*}(x)$ is the resulting finite record of $x$, the verifier's random bits and all exchanged messages with their order and delimiters. Its output and final state are determined by this record and its program. Random tapes can be padded to the verifier's fixed polynomial bound. This fixes one finite binary encoding of views; the special simulator failure symbol $\bot$ is not a view.
+--
+--   The promise problem belongs to SZK if it has such a proof $(P,V)$ and, for every $V^*$, a uniform probabilistic polynomial-time simulator $S^*$ and a negligible function $\mu_{V^*}$ such that for every $x\in Y$,
+--
+--
+--   $$
+--
+--   \operatorname{TV}\bigl(S^*(x),\operatorname{View}_{P,V^*}(x)\bigr)\le\mu_{V^*}(|x|).
+--
+--   $$
+--
+--
+--   For distributions on finite binary records, $\operatorname{TV}(D,E)=\tfrac12\sum_z|\Pr[D=z]-\Pr[E=z]|$; the sum may include records given zero probability by one distribution. Any simulator output not encoding a real view counts in that distance.
+--
+--   PZK uses the same requirements on the proof but replaces the last simulation condition by
+--
+--
+--   $$
+--
+--   \Pr[S^*(x)=\bot]\le\tfrac12,\qquad
+--   \mathcal L(S^*(x)\mid S^*(x)\ne\bot)=\mathcal L(\operatorname{View}_{P,V^*}(x))
+--
+--   $$
+--
+--
+--   for every $x\in Y$. Here $\mathcal L$ denotes the probability distribution, and equality requires equality of each record's probability. Nonfailure has positive probability, so conditioning is defined.
+--
+--   Every simulator has a strict polynomial bound on every input and random tape, rather than an expected-time bound. Its polynomial and description may depend on the fixed verifier $V^*$, but not on $x$. It receives $x$ alone, with no witness, prover interaction, nonuniform advice or separate auxiliary input. It may use the fixed verifier's description internally; no black-box simulation requirement is imposed. There is no common random string, oracle, computational assumption or multiprover resource. This retains the saved input-only convention; an auxiliary-input or expected-time variant is not substituted.
+--
+--   Class equality quantifies over all promise problems and permits the perfect proof system to differ completely from the statistical one. PZK is contained in SZK under these conventions: repeat a perfect simulator independently polynomially many times, retain the first nonfailure output and use any fixed record if all runs fail. The latter event can be made negligible while preserving a strict polynomial bound.
+--
+--   Give a complete mathematically correct Lean-checked proof that every promise problem in the stated SZK class also belongs to the stated PZK class, or exhibit a promise problem in SZK and prove that it admits no PZK proof in this model. The positive direction need not be a uniform compiler from protocol descriptions. An oracle separation, a failure of one proposed compiler, a perfect-zero-knowledge PCP or multiprover protocol, or an honest-verifier-only result without a matching transformation does not resolve the unrelativized equality.
+-- source:
+--   TCS-7225, PZK versus SZK, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7225. Oded Goldreich Foundations of Cryptography, Volume 1: Basic Tools, Sections 4.3.1.5–4.3.1.6, printed p. 205; Definition 4.3.1 for bounded-failure perfect simulation https://www.wisdom.weizmann.ac.il/~oded/foc-vol1.html. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/ExtendedZeroKnowledge.lean (Atlas500.B.Extended.pzkSzk).
+
+import Definitions.hex_db.hex_52.Def_TCS500_B_Interactive
+
+theorem TCS500.Atlas.TCS7225 :
+    Atlas500.B.Extended.pzkSzk := by sorry

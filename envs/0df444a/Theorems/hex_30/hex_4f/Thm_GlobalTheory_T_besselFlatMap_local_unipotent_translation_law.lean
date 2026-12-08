@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_4f.Thm_GlobalTheory_T_besselFlatMap_local_unipotent_translation_law
 -- name    : GlobalTheory.T.besselFlatMap_local_unipotent_translation_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:40:23.738557+00:00
 -- url     : https://prove2.me/theorems/304f2ec1-9f25-5d1f-b359-8a7f2c85c7d8

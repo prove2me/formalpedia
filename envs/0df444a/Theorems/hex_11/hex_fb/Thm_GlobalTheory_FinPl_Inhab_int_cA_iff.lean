@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_fb.Thm_GlobalTheory_FinPl_Inhab_int_cA_iff
 -- name    : GlobalTheory.FinPl.Inhab.int_cA_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:23:34.447797+00:00
 -- url     : https://prove2.me/theorems/11fb2ff9-1430-535b-954f-6615f9b72979

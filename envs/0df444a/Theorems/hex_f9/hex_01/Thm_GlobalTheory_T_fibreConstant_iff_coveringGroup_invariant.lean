@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_01.Thm_GlobalTheory_T_fibreConstant_iff_coveringGroup_invariant
 -- name    : GlobalTheory.T.fibreConstant_iff_coveringGroup_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:55:34.250704+00:00
 -- url     : https://prove2.me/theorems/f901fcb6-017d-5e96-b44a-6bf7ebb5be96

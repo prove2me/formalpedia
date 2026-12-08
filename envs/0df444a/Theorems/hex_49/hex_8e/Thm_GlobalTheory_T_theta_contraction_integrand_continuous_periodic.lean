@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_8e.Thm_GlobalTheory_T_theta_contraction_integrand_continuous_periodic
 -- name    : GlobalTheory.T.theta_contraction_integrand_continuous_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:12:41.921041+00:00
 -- url     : https://prove2.me/theorems/498ed72c-7b52-5ea5-9793-f3f61546e3fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_9d.Thm_GlobalTheory_T_twistPlace_normalisedCombinations_preserve_thetaFunctions
 -- name    : GlobalTheory.T.twistPlace_normalisedCombinations_preserve_thetaFunctions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:51:56.670486+00:00
 -- url     : https://prove2.me/theorems/9f9d73c3-dae1-57a6-aafd-8c1488399d0b

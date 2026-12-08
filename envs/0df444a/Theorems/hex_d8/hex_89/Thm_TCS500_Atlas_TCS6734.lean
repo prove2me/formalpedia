@@ -1,0 +1,94 @@
+-- Prove2me | Theorems.hex_d8.hex_89.Thm_TCS500_Atlas_TCS6734
+-- name    : TCS500.Atlas.TCS6734
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:52:29.095558+00:00
+-- url     : https://prove2.me/theorems/d889b197-264f-5340-bc6d-53ce1ecbf93f
+-- title:
+--   Polynomial compression versus polynomial kernelization (TCS-6734)
+-- statement:
+--   Does there exist a fixed parameterized language $Q\subseteq\{0,1\}^*\times\mathbb N$ such that its unary-parameter encoding $\widetilde Q$ is NP-complete and
+--
+--   $$
+--   \operatorname{PC}(Q)\ \land\ \bigl(\operatorname{PK}(Q)\ \Longrightarrow\ \mathrm{NP}\subseteq\mathrm{coNP}/\mathrm{poly}\bigr)?
+--   $$
+--
+--    Here $\operatorname{PC}$ means deterministic polynomial compression to an arbitrary fixed language, and $\operatorname{PK}$ means deterministic polynomial kernelization back to $Q$, with the exact definitions below. Thus the requested compression is unconditional, while its separation from kernels uses the explicitly stated hypothesis $\mathrm{NP}\nsubseteq\mathrm{coNP}/\mathrm{poly}$.
+--
+--   The parameter $k$ is a nonnegative integer supplied in unary. Encode a pair $(x,k)$ by
+--
+--
+--   $$
+--
+--   \langle x,k\rangle=1^{|x|}0\,x\,1^k,
+--   \qquad
+--   \widetilde Q=\{\langle x,k\rangle:(x,k)\in Q\}.
+--
+--   $$
+--
+--
+--   The prefix determines the end of the binary string $x$; the remaining symbols must all be one. Strings that fail this syntax are outside $\widetilde Q$. Input length is $2|x|+k+1$, equivalent within fixed constants to $|x|+k+1$.
+--
+--   The property $\operatorname{PC}(Q)$ holds when there exist a fixed language $R\subseteq\{0,1\}^*$, one deterministic multitape Turing machine $A$, a constant $C\ge1$, and integers $a,b\ge1$, such that for every binary string $x$ and every $k\ge0$, $A$ on $\langle x,k\rangle$ halts within $C(|x|+k+2)^a$ bit steps and outputs a binary string $y$ satisfying
+--
+--
+--   $$
+--
+--   |y|\le C(k+1)^b,\qquad
+--   (x,k)\in Q\ \longleftrightarrow\ y\in R.
+--
+--   $$
+--
+--
+--   The target language $R$ is fixed across all inputs and parameters. No decidability or NP-membership condition is imposed on $R$. The compressor has no membership oracle for $R$; it only computes the string. The machine, exponents and constants may depend on the selected $Q$ and compression scheme, never on $x,k$.
+--
+--   The property $\operatorname{PK}(Q)$ holds when there exist one deterministic multitape Turing machine $B$, a constant $D\ge1$, and integers $c,d\ge1$, such that, for every $(x,k)$, $B$ outputs an encoded pair $\langle x',k'\rangle$ within $D(|x|+k+2)^c$ bit steps, with
+--
+--
+--   $$
+--
+--   |x'|+k'\le D(k+1)^d,\qquad
+--   (x,k)\in Q\ \longleftrightarrow\ (x',k')\in Q.
+--
+--   $$
+--
+--
+--   The output language is the same $Q$, and the bound includes the new parameter in unary. In both definitions all input reading, computation and output writing count. Algorithms have finite fixed programs, no advice, no oracle and no randomness. They must be correct on every valid pair, without a promise on $x$ beyond the language membership being decided.
+--
+--   For completeness, a binary language $L$ is in NP if there are a deterministic polynomial-time verifier $V$ and a polynomial bound $p$ such that
+--
+--
+--   $$
+--
+--   x\in L\ \longleftrightarrow\
+--   \exists z\in\{0,1\}^{\le p(|x|)}\ V(x,z)=1.
+--
+--   $$
+--
+--
+--   The notation $\{0,1\}^{\le r}$ denotes all binary strings of length at most $r$. A language $L$ is in $\mathrm{coNP}/\mathrm{poly}$ if there are a deterministic polynomial-time verifier $W$, a polynomial bound $p$, and a sequence of advice strings $(\alpha_n)_{n\ge0}$ with $|\alpha_n|\le p(n)$, such that
+--
+--
+--   $$
+--
+--   x\in L\ \longleftrightarrow\
+--   \forall z\in\{0,1\}^{\le p(|x|)}
+--   \ W(x,\alpha_{|x|},z)=1.
+--
+--   $$
+--
+--
+--   Advice may depend on input length but not on the particular input, and need not be computable. It belongs only to this comparison class, not to the compression or kernel algorithms. Each language may have its own verifier, polynomial and advice sequence. The inclusion $\mathrm{NP}\subseteq\mathrm{coNP}/\mathrm{poly}$ means every NP language belongs to that advice class.
+--
+--   A language is NP-complete when it belongs to NP and every NP language reduces to it by one deterministic polynomial-time many-one map preserving membership. This is ordinary polynomial-time completeness of the unary-encoded language $\widetilde Q$, not parameterized hardness of $Q$.
+--
+--   The main proposition quantifies over a single fixed $Q$, with an unconditional compression scheme and the displayed implication for every possible polynomial kernel. It does not require proving the hypothesis that NP is not contained in the advice class. It also does not assert unconditional nonexistence of a kernel. The informal adjective “natural” is not a further uncheckable requirement.
+--
+--   Give a complete mathematically correct Lean proof of the displayed existence proposition or its logical negation. A positive answer must specify the language and encoding, prove NP-completeness of its unary form, establish an unconditional deterministic compression with all size and running-time guarantees, and prove that any deterministic polynomial kernel would imply the displayed complexity-class inclusion. Absence of a known kernel, a randomized compression alone, or an output language merely not known to belong to NP does not establish the proposition. The lower-bound implication must be proved; the assumed noninclusion itself need not be proved.
+-- source:
+--   TCS-6734, Polynomial compression versus polynomial kernelization, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6734. Marek Cygan; Fedor V. Fomin; Łukasz Kowalik; Daniel Lokshtanov; Dániel Marx; Marcin Pilipczuk; Michał Pilipczuk; Saket Saurabh Parameterized Algorithms, Published book 2015; author manuscript 30 May 2016; Definition 2.1, printed pages 18–19; Definition 15.8, page 531; Section 15.1.2 question, page 533 (PDF page 549) https://parameterized-algorithms.mimuw.edu.pl/parameterized-algorithms.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Reductions.lean (Atlas500.GroupC.TCS6734).
+
+import Definitions.hex_fe.hex_80.Def_TCS500_C_Proofs
+
+theorem TCS500.Atlas.TCS6734 :
+    Atlas500.GroupC.TCS6734 := by sorry

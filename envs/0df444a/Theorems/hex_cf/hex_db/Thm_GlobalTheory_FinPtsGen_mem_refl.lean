@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_db.Thm_GlobalTheory_FinPtsGen_mem_refl
 -- name    : GlobalTheory.FinPtsGen.mem_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:42:24.796717+00:00
 -- url     : https://prove2.me/theorems/cfdbcda4-024b-5f5e-bd75-256b734a5384

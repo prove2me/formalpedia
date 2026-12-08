@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_25.Thm_GlobalTheory_AscFinBumpAdj_exists_bump_adj
 -- name    : GlobalTheory.AscFinBumpAdj.exists_bump_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:21:48.01034+00:00
 -- url     : https://prove2.me/theorems/43250074-1e3c-517b-b75c-9202f6ec308a

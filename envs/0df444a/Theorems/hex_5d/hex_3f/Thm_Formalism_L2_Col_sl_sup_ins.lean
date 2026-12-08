@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_3f.Thm_Formalism_L2_Col_sl_sup_ins
 -- name    : Formalism.L2.Col.sl_sup_ins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:16:05.778693+00:00
 -- url     : https://prove2.me/theorems/5d3fd3ff-2e24-559d-88ca-6448026e2c4a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_e9.Thm_GlobalTheory_CurveDictionary_rescale_alg
 -- name    : GlobalTheory.CurveDictionary.rescale_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:19:14.276039+00:00
 -- url     : https://prove2.me/theorems/71e964d5-743b-5201-be13-3a4b9df9d101

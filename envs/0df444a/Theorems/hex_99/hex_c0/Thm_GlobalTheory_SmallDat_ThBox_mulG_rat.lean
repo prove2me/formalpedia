@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_c0.Thm_GlobalTheory_SmallDat_ThBox_mulG_rat
 -- name    : GlobalTheory.SmallDat.ThBox.mulG_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:05:15.825485+00:00
 -- url     : https://prove2.me/theorems/99c0eb98-a786-5ece-9b3e-7bdb258036e6

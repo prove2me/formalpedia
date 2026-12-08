@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_f8.Thm_GlobalTheory_CplDead_full_finset_inf
 -- name    : GlobalTheory.CplDead.full_finset_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:20:44.194481+00:00
 -- url     : https://prove2.me/theorems/dcf8de74-38fb-5acc-9d5d-ec9b9c9e2960

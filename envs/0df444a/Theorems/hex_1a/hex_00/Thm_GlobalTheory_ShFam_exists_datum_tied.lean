@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_00.Thm_GlobalTheory_ShFam_exists_datum_tied
 -- name    : GlobalTheory.ShFam.exists_datum_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:09:05.612486+00:00
 -- url     : https://prove2.me/theorems/1a005b55-c995-56d3-b3c1-53b63ae2ed70

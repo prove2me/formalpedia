@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_66.Thm_GlobalTheory_CurveDictionary_nmul
 -- name    : GlobalTheory.CurveDictionary.nmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:21:06.030426+00:00
 -- url     : https://prove2.me/theorems/c366d90b-11e4-5a39-be03-7bc15c29c325

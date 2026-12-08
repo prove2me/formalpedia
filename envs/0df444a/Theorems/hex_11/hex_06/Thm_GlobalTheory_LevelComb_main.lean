@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_06.Thm_GlobalTheory_LevelComb_main
 -- name    : GlobalTheory.LevelComb.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:22:59.753092+00:00
 -- url     : https://prove2.me/theorems/1106d605-72ca-5c28-8ac4-b1597226c38d

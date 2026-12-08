@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_8c.Thm_PositivityTheory_RgUd_T_Nil_Four_Phi2_sub_pi_mem
 -- name    : PositivityTheory.RgUd.T.Nil.Four.Phi2.sub_pi_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:04:15.15954+00:00
 -- url     : https://prove2.me/theorems/ca8cf010-d01f-5c90-9daf-7e02ae062d7b

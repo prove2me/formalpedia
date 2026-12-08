@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ff.Thm_GlobalTheory_IwaPlace_SDBound_exists_mul_mem_intAt
 -- name    : GlobalTheory.IwaPlace.SDBound.exists_mul_mem_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:42:30.21348+00:00
 -- url     : https://prove2.me/theorems/cdffe17f-f118-52aa-b66e-95fd874ca80e

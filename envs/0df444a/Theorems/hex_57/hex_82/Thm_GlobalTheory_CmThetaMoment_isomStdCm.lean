@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_82.Thm_GlobalTheory_CmThetaMoment_isomStdCm
 -- name    : GlobalTheory.CmThetaMoment.isomStdCm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:28:33.884022+00:00
 -- url     : https://prove2.me/theorems/5782d1b0-16e6-59b9-bc9c-9764d3e6ff26

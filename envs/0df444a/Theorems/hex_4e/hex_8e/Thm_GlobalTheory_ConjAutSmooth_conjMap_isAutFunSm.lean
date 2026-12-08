@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_8e.Thm_GlobalTheory_ConjAutSmooth_conjMap_isAutFunSm
 -- name    : GlobalTheory.ConjAutSmooth.conjMap_isAutFunSm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:22:33.901168+00:00
 -- url     : https://prove2.me/theorems/4e8e3e00-95c7-54bf-916f-d8bb2968a6e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_a1.Thm_GlobalTheory_CompanionTheory_PcB_zc_cont
 -- name    : GlobalTheory.CompanionTheory.PcB.zc_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:23:27.212518+00:00
 -- url     : https://prove2.me/theorems/6da11270-6ef5-586e-8299-745a2276c01c

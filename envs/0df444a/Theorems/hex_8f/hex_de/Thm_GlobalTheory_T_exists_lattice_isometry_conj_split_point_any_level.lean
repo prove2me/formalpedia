@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_de.Thm_GlobalTheory_T_exists_lattice_isometry_conj_split_point_any_level
 -- name    : GlobalTheory.T.exists_lattice_isometry_conj_split_point_any_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:24:37.094624+00:00
 -- url     : https://prove2.me/theorems/8fdea03f-e1c9-5954-b1e2-6164725d7d44

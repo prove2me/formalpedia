@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_9e.Thm_GlobalTheory_UnitaryClasses_ExistForm_main
 -- name    : GlobalTheory.UnitaryClasses.ExistForm.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:18:19.986114+00:00
 -- url     : https://prove2.me/theorems/fd9ecdb8-48ae-51a5-af66-c7512365eb05

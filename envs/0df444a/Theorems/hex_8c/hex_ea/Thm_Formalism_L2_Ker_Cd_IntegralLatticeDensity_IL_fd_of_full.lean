@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ea.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IL_fd_of_full
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IL.fd_of_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:02:19.730764+00:00
 -- url     : https://prove2.me/theorems/8cea6eda-e5cb-5b4c-bcf3-f43559405fd4

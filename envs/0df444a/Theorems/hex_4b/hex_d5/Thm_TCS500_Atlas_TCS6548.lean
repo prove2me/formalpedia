@@ -1,0 +1,84 @@
+-- Prove2me | Theorems.hex_4b.hex_d5.Thm_TCS500_Atlas_TCS6548
+-- name    : TCS500.Atlas.TCS6548
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:56:35.176485+00:00
+-- url     : https://prove2.me/theorems/4bd58b88-dddc-5e7b-b259-06123b3a9712
+-- title:
+--   Chosen-ciphertext security from ordinary public-key encryption (TCS-6548)
+-- statement:
+--   Does the existence of an IND-CPA-secure public-key encryption scheme imply the existence of an IND-CCA2-secure public-key encryption scheme in the plain model, with correctness and classical security as defined below, against all nonuniform polynomial-size adversaries? The sole premise is ordinary chosen-plaintext-secure public-key encryption, and the conclusion is full adaptive chosen-ciphertext security with no fixed bound on an attacker's polynomial number of decryption queries.
+--
+--   A public-key encryption scheme consists of one fixed triple of uniform classical algorithms
+--
+--
+--   $$
+--
+--    \operatorname{Gen}(1^n)\to(pk,sk),\qquad
+--    \operatorname{Enc}(pk,m)\to c,\qquad
+--    \operatorname{Dec}(sk,c)\to m\text{ or }\bot .
+--
+--   $$
+--
+--
+--   Here $n\ge1$ is a security parameter, and keys, messages and ciphertexts are finite binary strings. The symbol $\bot$ is distinct from every message. Gen and Enc use independent fair random bits; Dec is deterministic. Each algorithm is a finite Turing program with worst-case time polynomial in its full input length, including $n$, which may be included in the keys. In particular, Gen has polynomially bounded output length. Encryption supports arbitrary binary messages; decryption is defined and halts on every ciphertext string, with malformed encodings rejected. The algorithms use no external oracle or advice.
+--
+--   Use the [negligible-function convention](https://vaclavrozhon.github.io/atlas/definitions.html#crypto) in $n$. Correctness requires that, for every polynomial length bound $p$, some negligible function $\mu_p$ satisfies
+--
+--
+--   $$
+--
+--    \max_{|m|\le p(n)}
+--    \Pr_{(pk,sk)\leftarrow\operatorname{Gen}(1^n),\ \operatorname{Enc}}
+--    [\operatorname{Dec}(sk,\operatorname{Enc}(pk,m))\ne m]
+--    \le\mu_p(n).
+--
+--   $$
+--
+--
+--   The maximum includes the empty message. Neither perfect correctness nor recovery of the encryption randomness is required.
+--
+--   An adversary is a nonuniform family of classical polynomial-size computations with polynomially many fair random bits and polynomial-size advice. Advice can depend on $n$, but not on the independently sampled keys, challenge bit or honest encryption coins. Total running time, state, message lengths, oracle-query lengths and number of queries are bounded by some polynomial in $n$ that may depend on the adversary. Equivalently, these are polynomial-size Boolean circuits with the specified adaptive oracle interfaces. Arbitrary polynomial-size auxiliary information independent of the fresh experiment is included in the advice.
+--
+--   In the IND-CPA experiment, generate $(pk,sk)$, give $(1^n,pk)$ to the first stage $A_1$, and let it output two equal-length messages $m_0,m_1$ and a state $\sigma$. Choose an independent uniform bit $b$, form $c^*=\operatorname{Enc}(pk,m_b)$ with fresh coins, and give $(1^n,pk,\sigma,c^*)$ to $A_2$, which outputs a bit $\widehat b$. Its advantage is
+--
+--
+--   $$
+--
+--    \left|\Pr[\widehat b=b]-\frac12\right|.
+--
+--   $$
+--
+--
+--   The probability includes all key-generation, challenge-encryption, challenge-bit and adversary randomness. The quantification is over adversaries obeying the equal-length challenge rule and producing a bit; failures to follow this syntax may instead be defined to yield an independent fair guess. Both stages can compute arbitrary encryptions themselves using the public algorithm, so a separate encryption oracle is unnecessary. The scheme is IND-CPA secure if this advantage is negligible for every adversary just defined.
+--
+--   The IND-CCA2 experiment is the same except for adaptive decryption access. Before the challenge, $A_1$ may query any ciphertext $c$, receiving $\operatorname{Dec}(sk,c)$. After it chooses the messages and receives $c^*$, $A_2$ has the oracle
+--
+--
+--   $$
+--
+--    \mathcal D_{sk,c^*}(c)=
+--    \begin{cases}
+--    \bot,&c=c^*\text{ as binary strings},\\
+--    \operatorname{Dec}(sk,c),&c\ne c^*.
+--    \end{cases}
+--
+--   $$
+--
+--
+--   Every later query may depend on the challenge and all earlier answers. The exclusion applies only after the challenge is issued; it does not retroactively invalidate a pre-challenge query. Any different string is permitted, even if it encodes related data or decrypts to the challenge plaintext. The scheme is IND-CCA2 secure if the same advantage is negligible for every such two-stage adversary.
+--
+--   For each security notion, one fixed scheme must satisfy the definition for every polynomially bounded adversary. The scheme cannot be chosen after fixing a maximum number of decryption queries. Its negligible bound may depend on the adversary. All security is classical; no quantum adversary is requested.
+--
+--   The plain model provides no ideal random oracle, externally supplied common reference string, trusted hardware or separate setup. The recipient's own random key generation is allowed. The question is an implication between existence statements. A resulting scheme may use the descriptions of the starting algorithms, change all formats and incur any fixed polynomial overhead. No particular compiler, black-box access discipline or preservation of the starting efficiency is required.
+--
+--   Give a complete Lean-checked proof that an IND-CPA scheme implies an IND-CCA2 scheme satisfying the precise definitions, with proofs of uniform implementation, polynomial running time, correctness and security; or give a complete Lean-checked proof of the negation of this existence implication in the ordinary computational model.
+--
+--   Breaking a particular CPA scheme under chosen-ciphertext attack does not disprove the existence of a different secure scheme. A separation restricted to black-box constructions, or relative to an oracle, is not a negative resolution here. Additional trapdoor, proof-system, pseudorandomness or setup assumptions must themselves follow from the sole premise. Security only before the challenge, only against an a priori bounded number of decryption queries, or only against ciphertext modification without the stated decryption access is insufficient. No numerical approximation tolerance applies.
+-- source:
+--   TCS-6548, Chosen-ciphertext security from ordinary public-key encryption, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6548. Luca Trevisan CS 276 — Projects, Undated course page; Impossibility Results item asking CCA from CPA by black-box or arbitrary methods https://theory.stanford.edu/~trevisan/cs276/projects.html. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/ProtocolExtensions.lean (Atlas500.B.ProtocolExtensions.tcs6548).
+
+import Definitions.hex_db.hex_52.Def_TCS500_B_Interactive
+
+theorem TCS500.Atlas.TCS6548 :
+    Atlas500.B.ProtocolExtensions.tcs6548 := by sorry

@@ -97073,7 +97073,6 @@
 {"parent": "UpperTheory.Gal.Seam.isAdmD_of_isAdmP", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_FockModels_TiltedDrinfeld_Bridge", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Gal.Seam.isAdmD_of_isAdmP", "child": "Development_WeilBound_CoreStatements_CrystallinePeriodRings_AinfMapSurjective", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Gal.Seam.isAdmD_of_isAdmP", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_SemistableModelSemistable", "via": ["solution", "statement"]}
-{"parent": "BoundedPrimeGap.sieving_epsilon_simplex", "child": "BoundedPrimeGap_definitions", "via": ["statement"]}
 {"parent": "GlobalTheory.T.adjoint_pairing_unfolding_downward_lift", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.adjoint_pairing_unfolding_downward_lift", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AdjointPairingUnfoldingDownwardLift", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.adjoint_pairing_unfolding_downward_lift", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_AdjFormula", "via": ["solution", "statement"]}

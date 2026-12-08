@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_9e.Thm_GlobalTheory_EqCovol_SameSpace_det_mul_det
 -- name    : GlobalTheory.EqCovol.SameSpace.det_mul_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:28:02.44156+00:00
 -- url     : https://prove2.me/theorems/c59e8e45-a9cd-58b5-bb0f-1d88c79ca6e1

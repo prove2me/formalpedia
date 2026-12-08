@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_c2.Thm_GlobalTheory_FinPl_KSplit_one_sub_mul_eq
 -- name    : GlobalTheory.FinPl.KSplit.one_sub_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:01:09.404466+00:00
 -- url     : https://prove2.me/theorems/51c2edb1-ba54-5c88-9b30-f7249a33ff92

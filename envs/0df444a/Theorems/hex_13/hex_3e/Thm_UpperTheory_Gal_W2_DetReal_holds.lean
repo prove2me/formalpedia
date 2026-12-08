@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_3e.Thm_UpperTheory_Gal_W2_DetReal_holds
 -- name    : UpperTheory.Gal.W2.DetReal_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:32:39.113582+00:00
 -- url     : https://prove2.me/theorems/133e730b-73ef-5c7a-8ec7-05efb26d7a68

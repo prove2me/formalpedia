@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_24.Thm_PositivityTheory_Rg_BcB_F_F0_multiplier_function_continuous_compact
 -- name    : PositivityTheory.Rg.BcB.F.F0.multiplier_function_continuous_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:31:26.124408+00:00
 -- url     : https://prove2.me/theorems/88247ca1-9eff-5f02-a788-9a7fd22b8ae0

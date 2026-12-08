@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_cf.Thm_GlobalTheory_CurveDictionary_wp_sub_kur
 -- name    : GlobalTheory.CurveDictionary.wp_sub_kur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:07:52.37385+00:00
 -- url     : https://prove2.me/theorems/3dcf3644-51af-5a70-8666-58e06d4b655b

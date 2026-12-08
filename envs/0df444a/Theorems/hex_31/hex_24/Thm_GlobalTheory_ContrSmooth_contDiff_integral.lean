@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_24.Thm_GlobalTheory_ContrSmooth_contDiff_integral
 -- name    : GlobalTheory.ContrSmooth.contDiff_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:41:19.657359+00:00
 -- url     : https://prove2.me/theorems/3124ab05-85e0-5274-b36f-dc59e293d8dd

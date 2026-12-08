@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a4.Thm_GlobalTheory_IndicatorVac_cases
 -- name    : GlobalTheory.IndicatorVac.cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:24:51.392004+00:00
 -- url     : https://prove2.me/theorems/35a420a3-aad3-569f-a531-989f4bd8912f

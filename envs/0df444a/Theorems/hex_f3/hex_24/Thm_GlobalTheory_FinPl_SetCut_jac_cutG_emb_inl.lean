@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_24.Thm_GlobalTheory_FinPl_SetCut_jac_cutG_emb_inl
 -- name    : GlobalTheory.FinPl.SetCut.jac_cutG_emb_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:02:19.881745+00:00
 -- url     : https://prove2.me/theorems/f3245e6a-e66b-59a4-8e51-7e8dfc869594

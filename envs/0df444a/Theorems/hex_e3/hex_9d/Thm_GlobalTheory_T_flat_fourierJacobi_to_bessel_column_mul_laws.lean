@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_9d.Thm_GlobalTheory_T_flat_fourierJacobi_to_bessel_column_mul_laws
 -- name    : GlobalTheory.T.flat_fourierJacobi_to_bessel_column_mul_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:01:20.904169+00:00
 -- url     : https://prove2.me/theorems/e39df056-8e8a-55a0-aca1-3e2d304b1211

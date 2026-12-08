@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_50.Thm_GlobalTheory_FinValAlg_finPart_incA
 -- name    : GlobalTheory.FinValAlg.finPart_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:22:51.042941+00:00
 -- url     : https://prove2.me/theorems/a750119f-fab8-5a35-a96b-ac123f4e5789

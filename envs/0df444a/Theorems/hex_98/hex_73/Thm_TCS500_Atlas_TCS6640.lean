@@ -1,0 +1,56 @@
+-- Prove2me | Theorems.hex_98.hex_73.Thm_TCS500_Atlas_TCS6640
+-- name    : TCS500.Atlas.TCS6640
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:49:57.380665+00:00
+-- url     : https://prove2.me/theorems/98733394-abe2-537f-bb0e-1fa72c789c0d
+-- title:
+--   Constant additive error for one-dimensional bin packing (TCS-6640)
+-- statement:
+--   Do there exist an integer $C\ge0$, a uniform randomized algorithm $A$, and absolute integers $K,d\ge1$ such that every explicitly listed one-dimensional bin-packing instance $I$, of binary input length $N$, satisfies all three conditions below?
+--
+--   Every execution of $A(I)$ takes at most $K(N+1)^d$ bit operations and outputs a feasible packing into bins of capacity one; and, writing $B_A(I)$ for its number of nonempty bins,
+--
+--
+--   $$
+--
+--   \Pr[B_A(I)\le\operatorname{OPT}(I)+C]\ge\frac23.
+--
+--   $$
+--
+--
+--   The constants do not depend on the number of items, their sizes or precision, the number of distinct sizes, or the optimum. The entire input is available before any packing decisions are made.
+--
+--   The sharper one-extra-bin question fixes $C=1$ in the same model. Such a guarantee would also settle the constant-additive question. A guarantee with a larger constant would leave the one-extra-bin question open.
+--
+--   An instance is a finite list $I=(s_1,\ldots,s_n)$, with $n\ge1$ and rational sizes $0<s_i\le1$. Write each size as $s_i=a_i/b_i$, where $1\le a_i\le b_i$ are positive integers given in canonical binary. The numerator and denominator need not be relatively prime. A fixed unambiguous encoding includes $n$ and every pair $(a_i,b_i)$; $N$ is its full bit length, including boundaries. Repeated items are separate entries. Binary multiplicities, an oracle, a circuit or a program generating a larger item list are not alternative input encodings. Malformed strings may be rejected in polynomial time.
+--
+--   A packing assigns each item to exactly one bin, without splitting or discarding any item. It is output as a list $b(1),\ldots,b(n)$ of labels in $\{1,\ldots,n\}$. Its nonempty-bin count is $B=|\{b(i):1\le i\le n\}|$; unused labels do not count. It is feasible if
+--
+--
+--   $$
+--
+--   \forall j\in\{1,\ldots,n\},\qquad
+--   \sum_{i:b(i)=j}s_i\le1.
+--
+--   $$
+--
+--
+--   All these inequalities use the exact rational input values. Define $\operatorname{OPT}(I)$ as the minimum of $B$ over all feasible assignments. A singleton bin for each item is feasible, so $1\le\operatorname{OPT}(I)\le n$.
+--
+--   The algorithm is a single classical multitape Turing machine that may read independent fair random bits. Reading random bits, reading the input, arithmetic on binary integers and rationals, preprocessing and writing every output label count toward bit time. The polynomial time bound must hold on every random tape for every valid input. Feasibility must also hold on every tape. Only the additive-quality bound is probabilistic, and its probability must be at least $2/3$ separately for every fixed input, not merely on average over an input distribution. On unsuccessful tapes the algorithm may use more than $\operatorname{OPT}(I)+C$ bins, but must still produce a feasible assignment.
+--
+--   The algorithm is offline and can inspect all sizes before assigning any item. Bins all have exactly capacity one; there is no augmentation of capacity, additional cardinality constraint, packing order requirement, restriction on the number of item types or lower bound on item size beyond positivity. It cannot call an optimum oracle or use uncharged instance-dependent advice. A deterministic algorithm is allowed as a special case.
+--
+--   The additive constant $C$ is existentially chosen once for all instances. The question does not require $C=1$, a prescribed value of $C$, or finding the smallest possible constant. The benchmark $\operatorname{OPT}$ is the integral packing optimum, not the value of a fractional relaxation. This is an exact algorithm-existence proposition; the numerical tolerance for a separate value-estimation problem does not alter the displayed approximation guarantee.
+--
+--   Supply $A,C,K,d$ and complete Lean-checked proofs of worst-case bit time, feasibility on every random tape and the per-input probability bound. Alternatively, supply a complete Lean-checked proof that no choices of a uniform randomized algorithm and such absolute constants meet these conditions.
+--
+--   An additive loss growing with the instance or optimum, a fixed multiplicative approximation ratio, increased bin capacity, a guarantee only for a restricted family, or an existential fractional integrality-gap bound without the required algorithm does not settle the question. Impossibility of one rounding method is not impossibility of all algorithms. A negative answer restricted to deterministic algorithms would not exclude the permitted randomized algorithms. The benchmark scores the existence of some absolute constant. The one-extra-bin guarantee is recorded as a stronger milestone.
+-- source:
+--   TCS-6640, Constant additive error for one-dimensional bin packing, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6640. Nikhil Bansal New Developments in Iterated Rounding (Invited Talk), FSTTCS 2014, 1–10; published 12 December 2014; §2.3 p. 5, constant-additive algorithm question https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FSTTCS.2014.1. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Online.lean (Atlas500.GroupC.TCS6640).
+
+import Definitions.hex_36.hex_f5.Def_TCS500_C_Circuits
+
+theorem TCS500.Atlas.TCS6640 :
+    Atlas500.GroupC.TCS6640 := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ac.Thm_GlobalTheory_CasCentre_cas_Eop_mem_Zalg
 -- name    : GlobalTheory.CasCentre.cas_Eop_mem_Zalg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:41:21.980352+00:00
 -- url     : https://prove2.me/theorems/47ac04db-6d26-51aa-8483-c5342d95fb32

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_e5.Thm_Formalism_L2_Col_ColObj_sgExp_of_mem
 -- name    : Formalism.L2.Col.ColObj.sgExp_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:29:20.006585+00:00
 -- url     : https://prove2.me/theorems/f3e52d04-6543-5079-a5d1-e56082d28b4b

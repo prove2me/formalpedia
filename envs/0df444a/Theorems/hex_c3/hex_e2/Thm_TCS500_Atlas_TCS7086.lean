@@ -1,0 +1,31 @@
+-- Prove2me | Theorems.hex_c3.hex_e2.Thm_TCS500_Atlas_TCS7086
+-- name    : TCS500.Atlas.TCS7086
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:56:57.113168+00:00
+-- url     : https://prove2.me/theorems/c3e24322-bf6a-5783-8285-0107ff635ea0
+-- title:
+--   Incremental polynomial-time binary-matroid circuit enumeration (TCS-7086)
+-- statement:
+--   Is there a deterministic algorithm that, for every explicitly given binary matrix $A\in\mathbb F_2^{r\times m}$, enumerates all circuits of its column matroid exactly once in incremental polynomial time while using space polynomial only in the input length? Equivalently, does binary-matroid circuit enumeration belong to $\mathrm{IncP}^{\mathrm{poly}}$ under the source’s conventions? The target permits any fixed polynomial exponent in the number of outputs; retaining the known quadratic incremental exponent is a stronger variant distinguished in the later source.
+--
+--   The field $\mathbb F_2=\{0,1\}$ has addition and multiplication modulo two. The input matrix has nonnegative dimensions $r,m$, represented by unary dimension headers followed by its $rm$ entries in row order. Its encoded length $L$ is of order $r+m+rm+1$, including isolated zero columns and zero-dimensional cases. Malformed encodings are rejected in polynomial time. Column indices are distinct ground-set elements, even if their vectors coincide.
+--
+--   The column matroid has ground set $[m]=\{1,\ldots,m\}$. A subset is independent exactly when its columns are linearly independent over $\mathbb F_2$. A circuit is a nonempty inclusion-minimal dependent subset: $C\subseteq[m]$ is a circuit if $\operatorname{rank}(A_C)<|C|$ and every proper subset of $C$ is independent. Equivalently over this field, the columns in $C$ sum to zero and no nonempty proper subset has zero sum. A zero column gives a singleton circuit; two equal nonzero columns give a two-element circuit. A circuit is not required to have globally minimum cardinality.
+--
+--   The output for each circuit is its $m$-bit characteristic vector. Every circuit must occur once, no other set may be output, the order is unrestricted, and enumeration must halt. Let $N(A)$ be the number of circuits, which can be exponential in $L$. If there are no circuits, the algorithm must halt in polynomial time. The output stream is write-only and cannot be read back as free external memory. Registers or buffers retaining previously emitted vectors count toward working space.
+--
+--   Use the source’s deterministic random-access machine convention: finite programs, integer registers, basic arithmetic consisting of addition, subtraction and multiplication, with arithmetic cost proportional to operand bit lengths and unit-cost register access and other basic instructions. Working space counts the bits in all stored integers, including retained outputs and register addresses needed to access them. Output uses designated registers; its polynomial-length encoding may be charged explicitly without changing the class. There is no advice or randomness. The matrix is read-only input and contributes polynomially many bits even if copied into memory.
+--
+--   Incremental polynomial time means that there are fixed positive integers $C,a,b$ such that, on every valid $A$ and for every $1\leq k\leq N(A)$, the time from the start through the $k$-th distinct output is at most $C(L+1)^b(k+1)^a$. Preprocessing is included. Total time through termination is at most $C(L+1)^b(N(A)+1)^a$, enlarging constants or exponents if necessary. Polynomial working space means that fixed positive integers $D,c$ bound space at every moment by $D(L+1)^c$, independently of $k$ and $N(A)$. All constants are uniform over matrices and dimensions. These are class-membership bounds, not a prescribed delay exponent or an order requirement.
+--
+--   The cited original circuit-enumeration algorithm also accepts a matroid through an independence oracle. On the promise that the matroid is binary, that representation and an explicit binary matrix are interchangeable with polynomial overhead: greedily find a basis $B$, make its columns unit vectors, and for every $e\notin B$ set its coordinate at $b\in B$ to one exactly when $(B\setminus\{b\})\cup\{e\}$ is independent. In a binary matroid these are the unique fundamental-circuit coordinates and give a representing matrix with at most $m$ rows. This uses polynomially many queries and polynomial space. Conversely, Gaussian elimination simulates independence queries from a matrix. Oracle queries are exact, and writing their $m$-bit sets is charged; the equivalence uses the binary promise and does not apply to arbitrary matroids.
+--
+--   Give a complete mathematically correct proof checked in Lean that such an algorithm exists, or that no such algorithm exists. A positive proof must establish completeness, absence of duplicate outputs, termination, one uniform incremental polynomial bound and one simultaneous polynomial working-space bound for every binary matrix. A negative proof must rule out all algorithms meeting these bounds, not merely show that the known saturation algorithm stores exponentially many circuits. Polynomial total time without the prefix guarantees, unrestricted output-sized memory, enumeration with repeated circuits, or bounds only for graphic matroids do not settle the target. A conditional lower bound under an unproved complexity assumption is partial progress on this unconditional question.
+-- source:
+--   TCS-7086, Incremental polynomial-time binary-matroid circuit enumeration, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7086. Yann Strozecki Enumeration Complexity: Incremental Time, Delay and Space, 2021 habilitation deposited 29 September 2023; §4.3, Open problem 4.3, printed p. 27 / PDF p. 33; §§2.1 and 3.2 fix the machine and incremental-time conventions. https://arxiv.org/abs/2309.17042v1. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Streams.lean (Atlas500.GroupC.TCS7086).
+
+import Definitions.hex_7b.hex_22.Def_TCS500_C_Algorithms
+
+theorem TCS500.Atlas.TCS7086 :
+    Atlas500.GroupC.TCS7086 := by sorry

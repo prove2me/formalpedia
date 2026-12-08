@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f7.Thm_GlobalTheory_CompanionTheory_QKAvg_isClosed_radN
 -- name    : GlobalTheory.CompanionTheory.QKAvg.isClosed_radN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:21:45.36671+00:00
 -- url     : https://prove2.me/theorems/c7f7944d-48e2-550c-aa7d-f897251ff8a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_47.Thm_GlobalTheory_FlatIndep_flatAt_indep
 -- name    : GlobalTheory.FlatIndep.flatAt_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:18:40.342352+00:00
 -- url     : https://prove2.me/theorems/864724d9-b0b2-593e-9824-600287beecc1

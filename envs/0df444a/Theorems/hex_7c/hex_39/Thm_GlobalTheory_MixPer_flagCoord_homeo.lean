@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_39.Thm_GlobalTheory_MixPer_flagCoord_homeo
 -- name    : GlobalTheory.MixPer.flagCoord_homeo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:22:30.748216+00:00
 -- url     : https://prove2.me/theorems/7c391293-7b11-5e19-899c-0ac020db450b

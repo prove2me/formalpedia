@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_9b.Thm_GlobalTheory_LocSW_isKFinite_of_mem_secLoc
 -- name    : GlobalTheory.LocSW.isKFinite_of_mem_secLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:10:27.002499+00:00
 -- url     : https://prove2.me/theorems/619ba868-1176-5b38-bf6f-b51dce772c19

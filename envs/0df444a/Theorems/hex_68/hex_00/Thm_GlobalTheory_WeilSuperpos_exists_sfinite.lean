@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_00.Thm_GlobalTheory_WeilSuperpos_exists_sfinite
 -- name    : GlobalTheory.WeilSuperpos.exists_sfinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:27:11.488861+00:00
 -- url     : https://prove2.me/theorems/6800c2c2-dc4a-5795-90a8-0593edb2c1c2

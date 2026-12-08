@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ff.Thm_GlobalTheory_T_realLieSmoothing_mem_smoothAdelicFunctions
 -- name    : GlobalTheory.T.realLieSmoothing_mem_smoothAdelicFunctions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:44:52.665121+00:00
 -- url     : https://prove2.me/theorems/0aff14df-1b8c-50ad-b857-05390f76b047

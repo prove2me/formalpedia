@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_be.Thm_GlobalTheory_Fam_unitRatio_mul
 -- name    : GlobalTheory.Fam.unitRatio_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:01:03.51881+00:00
 -- url     : https://prove2.me/theorems/35be368f-fea6-5569-ba78-9458dc16fe52

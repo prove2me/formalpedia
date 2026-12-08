@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_e4.Thm_GlobalTheory_Unf_DoubleSum_mixT_smul
 -- name    : GlobalTheory.Unf.DoubleSum.mixT_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:05:00.62384+00:00
 -- url     : https://prove2.me/theorems/3ee4d526-1b26-5c62-8f91-1164122b21f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_31.Thm_PositivityTheory_Rg_BcB_CG_tensTest
 -- name    : PositivityTheory.Rg.BcB.CG.tensTest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:04:45.986494+00:00
 -- url     : https://prove2.me/theorems/da31f84c-a1a2-5538-9974-29426321c733

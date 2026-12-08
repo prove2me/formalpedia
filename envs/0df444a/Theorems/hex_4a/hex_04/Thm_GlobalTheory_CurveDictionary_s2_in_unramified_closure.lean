@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_04.Thm_GlobalTheory_CurveDictionary_s2_in_unramified_closure
 -- name    : GlobalTheory.CurveDictionary.s2_in_unramified_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:19:53.125884+00:00
 -- url     : https://prove2.me/theorems/4a043ea3-ccb4-5897-a219-756da685631d

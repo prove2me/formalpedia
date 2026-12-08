@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_d8.Thm_GlobalTheory_OrbAct_action_transitive_stabiliser
 -- name    : GlobalTheory.OrbAct.action_transitive_stabiliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:24:38.695661+00:00
 -- url     : https://prove2.me/theorems/d4d80ea4-8b4c-5a89-9467-61e28d7dc39f

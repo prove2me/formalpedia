@@ -94751,19 +94751,19 @@
 {"parent": "GlobalTheory.Hk3.SplitChain.step_match", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SplittingCharactersUnramifiedOffLevelsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.SplitChain.step_match", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaLiftLevelsGoodPrimesPropertiesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.SplitChain.step_match", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaVacuaMatchingConjugatePrimeStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Hk3.SplitChain.step_match", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
+{"parent": "GlobalTheory.Hk3.SplitChain.step_match", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.SplitChain.step_match", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.SplitChain.step_match", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaVacuumHeckeIdentitySplitPlaceStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.SplitChain.step_match", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinPartConjMem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.SplitChain.step_match", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsSplitPrimeHeckeTransferCompositeLift", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.SplitChain.step_match", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.SplitChain.step_match", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUnitaryGroupCharacterOfHeckeChar", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Hk3.SplitChain.step_match", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["statement"]}
+{"parent": "GlobalTheory.Hk3.SplitChain.step_match", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.SplitChain.step_match", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaAtOfIsEtaConj", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.SplitChain.step_match", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_CardKerSubspacesAndHeckePolyOfConvolution", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.SplitChain.step_match", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_PeterssonFormProportionalClassSumAllLevelsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.SplitChain.step_match", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsStepWeil", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Hk3.SplitChain.step_match", "child": "Formalism.UG.Final.KpqSubgroupCompact", "via": ["statement"]}
+{"parent": "GlobalTheory.Hk3.SplitChain.step_match", "child": "Formalism.UG.Final.KpqSubgroupCompact", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.SplitChain.step_match", "child": "Formalism_SatakeDualWeyl_KpqSubgroupCompact", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.Br.extLoc", "child": "Formalism.ThetaLiftIndependence.ChainScalarLemmas.mem", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.Br.extLoc", "child": "Formalism_LocalToGlobal_GlobalTheory_BlockActions_StabFunGen", "via": ["solution", "statement"]}

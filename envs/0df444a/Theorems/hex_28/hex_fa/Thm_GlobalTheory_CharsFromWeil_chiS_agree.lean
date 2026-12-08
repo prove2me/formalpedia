@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_fa.Thm_GlobalTheory_CharsFromWeil_chiS_agree
 -- name    : GlobalTheory.CharsFromWeil.chiS_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:55:02.772168+00:00
 -- url     : https://prove2.me/theorems/28fa2db1-c74b-55c4-92e2-f66cafb3721c

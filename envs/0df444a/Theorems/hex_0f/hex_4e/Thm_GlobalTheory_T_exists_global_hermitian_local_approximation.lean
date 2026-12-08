@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_4e.Thm_GlobalTheory_T_exists_global_hermitian_local_approximation
 -- name    : GlobalTheory.T.exists_global_hermitian_local_approximation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:10:05.168073+00:00
 -- url     : https://prove2.me/theorems/0f4e9b52-acff-5fdf-b4c7-eaf94e1959d9

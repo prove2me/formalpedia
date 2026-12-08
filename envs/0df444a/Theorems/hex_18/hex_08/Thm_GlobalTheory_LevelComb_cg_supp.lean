@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_08.Thm_GlobalTheory_LevelComb_cg_supp
 -- name    : GlobalTheory.LevelComb.cg_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:08:35.448553+00:00
 -- url     : https://prove2.me/theorems/18080ecc-3aa1-56e6-8bd6-9cf880793811

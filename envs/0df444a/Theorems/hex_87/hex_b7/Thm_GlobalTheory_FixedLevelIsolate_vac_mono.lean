@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_b7.Thm_GlobalTheory_FixedLevelIsolate_vac_mono
 -- name    : GlobalTheory.FixedLevelIsolate.vac_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:01:19.659562+00:00
 -- url     : https://prove2.me/theorems/87b70736-0d7a-57d2-a684-a1990ec038c5

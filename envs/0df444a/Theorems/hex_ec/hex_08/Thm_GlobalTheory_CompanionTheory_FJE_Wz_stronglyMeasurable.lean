@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_08.Thm_GlobalTheory_CompanionTheory_FJE_Wz_stronglyMeasurable
 -- name    : GlobalTheory.CompanionTheory.FJE.Wz_stronglyMeasurable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:24:07.404763+00:00
 -- url     : https://prove2.me/theorems/ec0880c4-6432-574e-be3a-73cec69de2fe

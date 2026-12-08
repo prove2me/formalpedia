@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_45.Thm_GlobalTheory_ThK_LemF_QuotInv_IwasawaAt_iwasawa_at
 -- name    : GlobalTheory.ThK.LemF.QuotInv.IwasawaAt.iwasawa_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:35:29.626159+00:00
 -- url     : https://prove2.me/theorems/db452e12-0fb1-50f3-b0ed-3ca2132be0db

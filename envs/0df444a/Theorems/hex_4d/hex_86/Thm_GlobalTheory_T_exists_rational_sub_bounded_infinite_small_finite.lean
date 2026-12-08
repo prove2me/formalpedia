@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_86.Thm_GlobalTheory_T_exists_rational_sub_bounded_infinite_small_finite
 -- name    : GlobalTheory.T.exists_rational_sub_bounded_infinite_small_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:45:19.263623+00:00
 -- url     : https://prove2.me/theorems/4d86a6f4-632b-5d14-9aa7-899e08a6a3db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_39.Thm_GlobalTheory_SeeSaw_MoveZero_S_sum
 -- name    : GlobalTheory.SeeSaw.MoveZero.S_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:56:14.154816+00:00
 -- url     : https://prove2.me/theorems/b739108f-5bfb-5cb9-bf9c-123adbb092cd

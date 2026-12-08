@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_cf.Thm_UpperTheory_Gal_W2_PbFlat_holds
 -- name    : UpperTheory.Gal.W2.PbFlat_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:28:08.320493+00:00
 -- url     : https://prove2.me/theorems/13cfd30e-5079-5405-9286-21216631d8c5

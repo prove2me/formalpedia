@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_21.Thm_GlobalTheory_ResLine_RightUnfold_isMulRightInvariant_of_lattice
 -- name    : GlobalTheory.ResLine.RightUnfold.isMulRightInvariant_of_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:04:07.565466+00:00
 -- url     : https://prove2.me/theorems/3521cfbb-9cc2-5f2c-92d0-9fc68ef84ef3

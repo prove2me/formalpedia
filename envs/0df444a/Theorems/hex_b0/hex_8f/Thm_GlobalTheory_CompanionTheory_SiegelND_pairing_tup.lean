@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_8f.Thm_GlobalTheory_CompanionTheory_SiegelND_pairing_tup
 -- name    : GlobalTheory.CompanionTheory.SiegelND.pairing_tup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:23:53.621292+00:00
 -- url     : https://prove2.me/theorems/b08f32ac-97b7-5855-b7d3-c60e53c70e09

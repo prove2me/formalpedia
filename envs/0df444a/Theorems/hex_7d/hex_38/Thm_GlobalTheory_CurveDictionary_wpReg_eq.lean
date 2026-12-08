@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_38.Thm_GlobalTheory_CurveDictionary_wpReg_eq
 -- name    : GlobalTheory.CurveDictionary.wpReg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:06:52.798573+00:00
 -- url     : https://prove2.me/theorems/7d387bee-4b62-5962-a786-eec51d8ad1b4

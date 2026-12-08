@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_8d.Thm_GlobalTheory_CurveDictionary_scale_weierstrass_a6
 -- name    : GlobalTheory.CurveDictionary.scale_weierstrass_a6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:04:46.918401+00:00
 -- url     : https://prove2.me/theorems/1a8deed5-1f69-52ec-8554-10917dc49de8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_d0.Thm_GlobalTheory_MixPer_flagCoord_b
 -- name    : GlobalTheory.MixPer.flagCoord_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:22:38.929472+00:00
 -- url     : https://prove2.me/theorems/e0d0cdca-3bac-5f0e-83b7-b4a0c4117711

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_ad.Thm_GlobalTheory_T_thetaLiftUpwards_ne_zero_of_lValue
 -- name    : GlobalTheory.T.thetaLiftUpwards_ne_zero_of_lValue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:40:40.332145+00:00
 -- url     : https://prove2.me/theorems/0fad0916-d85c-510b-89de-0fb40e588cdd

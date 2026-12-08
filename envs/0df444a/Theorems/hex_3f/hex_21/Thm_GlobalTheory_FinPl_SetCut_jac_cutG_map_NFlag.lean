@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_21.Thm_GlobalTheory_FinPl_SetCut_jac_cutG_map_NFlag
 -- name    : GlobalTheory.FinPl.SetCut.jac_cutG_map_NFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:02:49.333656+00:00
 -- url     : https://prove2.me/theorems/3f21456f-5021-5776-b2d9-2b1447ec441c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_28.Thm_GlobalTheory_Unf_DoubleSum_mixT_add
 -- name    : GlobalTheory.Unf.DoubleSum.mixT_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:24:46.047984+00:00
 -- url     : https://prove2.me/theorems/01285a44-ce3b-53fe-88a6-196562bb24e9

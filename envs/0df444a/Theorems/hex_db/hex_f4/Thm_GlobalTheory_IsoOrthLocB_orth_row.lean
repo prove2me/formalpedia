@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_f4.Thm_GlobalTheory_IsoOrthLocB_orth_row
 -- name    : GlobalTheory.IsoOrthLocB.orth_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:21:40.437554+00:00
 -- url     : https://prove2.me/theorems/dbf4d80f-5c9b-5e40-9661-840f099a61df

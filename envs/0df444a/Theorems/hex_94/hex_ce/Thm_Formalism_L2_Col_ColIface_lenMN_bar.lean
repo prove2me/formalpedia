@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ce.Thm_Formalism_L2_Col_ColIface_lenMN_bar
 -- name    : Formalism.L2.Col.ColIface.lenMN_bar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:27:26.737325+00:00
 -- url     : https://prove2.me/theorems/94ce2b42-134c-5bd2-997e-dc962076f42d

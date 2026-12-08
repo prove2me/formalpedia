@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_9d.Thm_GlobalTheory_ScalarPoin_exists_cusp_ne
 -- name    : GlobalTheory.ScalarPoin.exists_cusp_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:12:52.573677+00:00
 -- url     : https://prove2.me/theorems/3a9d29d7-9726-5c7a-baf9-e1c4cad32abe

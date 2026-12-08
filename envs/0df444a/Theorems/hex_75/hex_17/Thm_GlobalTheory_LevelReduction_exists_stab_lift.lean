@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_17.Thm_GlobalTheory_LevelReduction_exists_stab_lift
 -- name    : GlobalTheory.LevelReduction.exists_stab_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:23:51.235213+00:00
 -- url     : https://prove2.me/theorems/75170809-4def-5114-a607-09aa886ba090

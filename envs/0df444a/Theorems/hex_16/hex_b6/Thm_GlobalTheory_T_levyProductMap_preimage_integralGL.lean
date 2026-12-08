@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_b6.Thm_GlobalTheory_T_levyProductMap_preimage_integralGL
 -- name    : GlobalTheory.T.levyProductMap_preimage_integralGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:26:56.488747+00:00
 -- url     : https://prove2.me/theorems/16b63238-492b-5b33-8a2f-9c44da8d9e91

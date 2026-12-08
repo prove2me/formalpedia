@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_cb.Thm_GlobalTheory_CompanionTheory_Jp_thU_bijective
 -- name    : GlobalTheory.CompanionTheory.Jp.thU_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:30:30.527528+00:00
 -- url     : https://prove2.me/theorems/57cb0725-75f0-5d37-9365-8079b2bf28ff

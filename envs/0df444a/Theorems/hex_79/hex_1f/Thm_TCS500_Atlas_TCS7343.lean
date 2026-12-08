@@ -1,0 +1,54 @@
+-- Prove2me | Theorems.hex_79.hex_1f.Thm_TCS500_Atlas_TCS7343
+-- name    : TCS500.Atlas.TCS7343
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:52:37.363405+00:00
+-- url     : https://prove2.me/theorems/791fb19b-b3ee-5c7b-b7a8-3ff6e29283fa
+-- title:
+--   Deterministic almost-linear vertex connectivity (TCS-7343)
+-- statement:
+--   Do there exist one uniform deterministic word-RAM algorithm $A$, a real constant $K>0$, an integer word-size constant $d\ge4$, and a function $h:\{2,3,\ldots\}\to[1,\infty)$ satisfying
+--
+--
+--   $$
+--
+--    \lim_{N\to\infty}\frac{\log h(N)}{\log N}=0
+--
+--   $$
+--
+--
+--   such that, for every explicitly given simple unweighted undirected graph $G=(V,E)$ with $V=[n]$, $n\ge2$, $m=|E|$ and $N=n+m$, the algorithm uses at most $KNh(N)$ instructions and outputs both
+--
+--
+--   $$
+--
+--    \kappa(G)=\min\bigl\{|S|:S\subseteq V,
+--    G[V\setminus S]\text{ is disconnected or }|V\setminus S|\le1\bigr\}
+--
+--   $$
+--
+--
+--   and a set $S$ attaining this minimum?
+--
+--   The machine has word length $w=d\lceil\log_2(n+2)\rceil$ and the operations and charged costs below. No randomness is allowed.
+--
+--   An edge is an unordered pair of distinct labelled vertices. Loops, parallel edges, edge weights and vertex weights are absent. The input explicitly lists all $n$ vertices, including isolated ones, and the $m$ edges as pairs of endpoint labels, with length headers. It occupies $\Theta(n+m)$ words; a small binary header cannot stand for an unlisted exponentially large set of vertices. Edge order is arbitrary.
+--
+--   The induced graph $G[V\setminus S]$ deletes every vertex of $S$ and all its incident edges. A graph with at least two vertices is disconnected when some two of them have no path between them. The separate at-most-one-vertex clause defines the degenerate endpoint. In particular, $\kappa(G)=0$ for an initially disconnected graph and $\kappa(K_n)=n-1$ for a complete graph. There is always an attaining set. The requested output lists its vertices explicitly without repetitions, together with its integer size. Any minimum set is allowed; no canonical choice is prescribed.
+--
+--   This is global vertex connectivity: no distinguished source or sink is part of the input. The measure counts deleted vertices, not deleted edges. Every graph is allowed, including disconnected, dense and complete graphs, with connectivity possibly growing linearly in $n$. A fixed-parameter running time whose hidden coefficient depends on $\kappa(G)$ does not automatically give the stated uniform bound.
+--
+--   The uniform sequential word RAM is a fixed finite program with unsigned $w$-bit words, word-sized addresses and no advice, external oracle or free lookup table. Unit-cost operations are reads, writes, copies, comparisons, branching, Boolean operations, logical shifts, addition, subtraction and multiplication modulo $2^w$, and integer quotient and remainder with nonzero divisor. Shifts by at least $w$ return zero. Computation involving multiple words pays for each constituent instruction. All initialization, input access, preprocessing, constructed tables, auxiliary computation and output writes are charged. Both correctness and the instruction bound hold on every input, without random choices or error.
+--
+--   The function $h$ depends only on $N$, not on the graph or its connectivity, and is only a bound rather than an oracle supplied to the program. The same algorithm has running time $N^{1+o(1)}$: for every real $\eta>0$, it runs in $O(N^{1+\eta})$ for all sufficiently large $N$, with the constant and threshold allowed to depend on $\eta$. A different program for each fixed $\eta$ is not the one-program assertion here. No separate space bound is imposed beyond the stated machine and charged time.
+--
+--   Give a complete Lean-checked proof of the existence of the stated algorithm, constants and bound, or a complete Lean-checked proof of their logical nonexistence in this model.
+--
+--   A positive answer must compute the exact value and an attaining vertex set on every allowed graph within the common worst-case time bound. A randomized algorithm, an approximation, a result for bounded connectivity or a conditional lower bound does not decide the full proposition. No numerical approximation tolerance applies to this algorithm-existence target.
+-- source:
+--   TCS-7343, Deterministic almost-linear vertex connectivity, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7343. Yonggang Jiang; Chaitanya Nalam; Thatchaphol Saranurak; Sorrachai Yingchareonthawornchai Deterministic Vertex Connectivity via Common-Neighborhood Clustering and Pseudorandomness, 26 March 2025 version; Introduction and Theorem 1.2 pp. 1–3; STOC 2025 https://arxiv.org/abs/2503.20985v1. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/GraphTargets.lean (TCS500.Full.D.vertexConnectivity).
+
+import Definitions.hex_56.hex_7b.Def_TCS500_D_Graphs
+
+theorem TCS500.Atlas.TCS7343 :
+    TCS500.Full.D.vertexConnectivity := by sorry

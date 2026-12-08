@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_8b.Thm_GlobalTheory_Unf_DoubleSum_ext_zero_incX_finite_part_zero
 -- name    : GlobalTheory.Unf.DoubleSum.ext_zero_incX_finite_part_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:27:11.503422+00:00
 -- url     : https://prove2.me/theorems/9b8bc183-eabc-59c4-a173-3ce768393f01

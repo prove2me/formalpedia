@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_c2.Thm_GlobalTheory_SplitOnto_prod_ofFn_single
 -- name    : GlobalTheory.SplitOnto.prod_ofFn_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:30:09.562396+00:00
 -- url     : https://prove2.me/theorems/34c22855-33f3-5d24-b0fc-dcd9656650ba

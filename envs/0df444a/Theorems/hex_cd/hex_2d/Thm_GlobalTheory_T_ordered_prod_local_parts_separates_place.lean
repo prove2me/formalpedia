@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_2d.Thm_GlobalTheory_T_ordered_prod_local_parts_separates_place
 -- name    : GlobalTheory.T.ordered_prod_local_parts_separates_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:03:03.211473+00:00
 -- url     : https://prove2.me/theorems/cd2dece4-c375-5f9c-8fb3-7b807a50c083

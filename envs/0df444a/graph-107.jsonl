@@ -50263,52 +50263,52 @@
 {"parent": "GlobalTheory.SymCocycleMV.eq_zero_of_le", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_EqZeroOfForallPowDvd", "via": ["solution", "statement"]}
 {"parent": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ValuationLocalVolumes_VolULeaf", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ValuationLocalVolumes_VolUHaar", "via": ["statement"]}
 {"parent": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ValuationLocalVolumes_VolULeaf", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ValuationLocalVolumes_VolTProd", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.TUniq.Compat.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.TUniq.Compat.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsThetaLevelAbelianSchemePullbackStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.RepUniq.Frame.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.RepUniq.Frame.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ThetaLevelShapePrimitivityPullbackDescent", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ThetaLevelIsoUniqueOfDenseCommonFibresStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ThetaLevelShapeOfGenericPointStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.ZM.TMap.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.ZM.TMap.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_RelAmpleOfAmpleGeometricFibresAbelianSchemeStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.PureType.IsHomFamily.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.PureType.IsHomFamily.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.ThetaCocycle.PullsBack.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.ThetaCocycle.PullsBack.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ThetaLevelPullbackIdCompCancelStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SectionCoordinateVectorExistsLocallyStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ThetaCosetNonvanishingOfHasThStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_VeryDenseClosedPointObjectsOfMinimalPrimesStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_FiniteHomogeneousInf", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.RepUniq.Same.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.RepUniq.Same.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsThetaLevelAbelianSchemeGlueAffineCoverStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsIdealOfLocally", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_HasThetaConstantsIffOfThetaLevelPullbackStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SecCoordBcScaleUnique", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsThetaFamilyOverThetaPointScheme", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_HasThetaConstantsRingBaseChangeStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.ThetaAffineGlue.IsMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.ThetaAffineGlue.IsMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsSectionCoordinateVectorOfLocallyOnRingStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsThetaFamilyFromVeryDensePointsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsGenericObjectMinimalPrimeModuliChartStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZM.exists_family_over_MMPre", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AbProj", "via": ["solution", "statement"]}

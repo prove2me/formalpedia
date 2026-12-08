@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_71.Thm_GlobalTheory_ConjCompl_finPart_one_sub_cA_mem
 -- name    : GlobalTheory.ConjCompl.finPart_one_sub_cA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:33:45.14175+00:00
 -- url     : https://prove2.me/theorems/0b71ec31-7b3e-51ad-a3fc-d944a18e0183

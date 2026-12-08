@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_35.Thm_Formalism_MainNotions_ColumnSystems_Pf_liftSubst_one_hh
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.liftSubst_one_hh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:08:14.181242+00:00
 -- url     : https://prove2.me/theorems/7f355017-1ed5-58d9-b4ab-77c3ff03c691

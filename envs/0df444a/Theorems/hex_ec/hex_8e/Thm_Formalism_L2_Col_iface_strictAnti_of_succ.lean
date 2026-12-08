@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_8e.Thm_Formalism_L2_Col_iface_strictAnti_of_succ
 -- name    : Formalism.L2.Col.iface_strictAnti_of_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:03:21.44684+00:00
 -- url     : https://prove2.me/theorems/ec8edb17-3449-5cbf-8492-bc0d31a32753

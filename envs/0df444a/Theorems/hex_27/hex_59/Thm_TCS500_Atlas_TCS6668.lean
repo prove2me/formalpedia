@@ -1,0 +1,67 @@
+-- Prove2me | Theorems.hex_27.hex_59.Thm_TCS500_Atlas_TCS6668
+-- name    : TCS500.Atlas.TCS6668
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:56:29.448548+00:00
+-- url     : https://prove2.me/theorems/27596396-e9ea-5f9c-8710-23230d8e5569
+-- title:
+--   Polynomial mixing of critical three-dimensional Ising dynamics (TCS-6668)
+-- statement:
+--   For the zero-field nearest-neighbor ferromagnetic Ising model on the three-dimensional box $V_L=\{1,\ldots,L\}^{3}$ with free boundary conditions, at the infinite-lattice critical inverse temperature $\beta_c(\mathbb Z^3)$ defined below, is the worst-initial-state total-variation mixing time of random-site heat-bath dynamics polynomial in $L$? Precisely, do there exist constants $C,a>0$ such that
+--
+--
+--   $$
+--   \forall L\in\mathbb N,\ L\ge1,\qquad t_{\mathrm{mix}}(L,1/4)\le C(L+1)^a?
+--   $$
+--
+--
+--   Time is counted in individual site-update attempts. The critical parameter is fixed independently of $L$, and the target is the exact critical point, not a subcritical parameter approaching it at an unspecified rate.
+--
+--   Let $E_L$ contain each unordered pair of vertices of $V_L$ at lattice distance $\|u-v\|_1=\sum_{i=1}^{3}|u_i-v_i|=1$, once. A configuration is $\sigma\in\Omega_L=\{-1,+1\}^{V_L}$. At inverse temperature $\beta\ge0$, the Gibbs probability is
+--
+--
+--   $$
+--   \pi_{L,\beta}(\sigma)=Z_{L,\beta}^{-1}\exp\!\left(\beta\sum_{\{u,v\}\in E_L}\sigma_u\sigma_v\right),
+--   $$
+--
+--
+--   where $Z_{L,\beta}$ is the sum of the displayed weight over all configurations. Each interaction strength is one, there is no external magnetic field, and free boundary means there are no interactions with vertices outside $V_L$. Boundary vertices inside the box are updated just like other vertices.
+--
+--   To specify the critical inverse temperature without a numerical approximation, let $B_R=\{-R,\ldots,R\}^{3}\subset\mathbb Z^3$, for integers $R\ge1$. Define $\mu^+_{R,\beta}$ on spins in $B_R$ by fixing all neighboring exterior spins to $+1$: its weight is proportional to
+--
+--
+--   $$
+--   \exp\!\left(\beta\left[\sum_{\substack{\{u,v\}\subset B_R\\\|u-v\|_1=1}}\sigma_u\sigma_v+\sum_{\substack{u\in B_R,\ v\notin B_R\\\|u-v\|_1=1}}\sigma_u\right]\right).
+--   $$
+--
+--
+--   Internal unordered edges and crossing edges are each counted once. Set
+--
+--
+--   $$
+--   m_+(\beta)=\inf_{R\ge1}\mathbb E_{\mu^+_{R,\beta}}[\sigma_0],\qquad\beta_c(\mathbb Z^3)=\inf\{\beta\ge0:m_+(\beta)>0\}.
+--   $$
+--
+--
+--   The monotone limit of finite-volume plus-boundary magnetizations gives this standard infinite-lattice critical value, which is finite and positive. Plus boundaries are used only in defining the infinite-volume threshold; the finite chain being tested has free boundaries.
+--
+--   In one discrete step, choose a vertex $v$ uniformly from the $L^3$ sites, independently of previous choices. With $h_v(\sigma)=\sum_{u:\{u,v\}\in E_L}\sigma_u$, redraw its spin as $+1$ with probability
+--
+--
+--   $$
+--   \frac{\exp(\beta h_v(\sigma))}{\exp(\beta h_v(\sigma))+\exp(-\beta h_v(\sigma))},
+--   $$
+--
+--
+--   and as $-1$ otherwise, leaving all other spins unchanged. Choosing its existing value still counts as one step. Set $\beta=\beta_c(\mathbb Z^3)$ and denote the resulting transition matrix by $P_L$. This finite chain is irreducible and aperiodic and has stationary measure $\pi_L=\pi_{L,\beta_c}$.
+--
+--   Use [worst-start total variation mixing time](https://vaclavrozhon.github.io/atlas/definitions.html#probability-distance) at tolerance $1/4$ for $P_L$ with law $\pi_L$, from every initial spin configuration. One step is one site update. A continuous-time clock of rate one per site has a different normalization. The target concerns the defined transition law with its exact probabilities.
+--
+--   Give a complete mathematically correct Lean-checked proof of the polynomial mixing bound or its negation for this exact model. A positive proof must establish finite constants independent of $L$, with the critical parameter, free boundaries, update rule, worst initial state and distance threshold specified here. A negative proof must show that no fixed polynomial bounds this sequence of mixing times. Results at a tree threshold, in another lattice dimension, below criticality, with different boundaries or from a restricted initialization do not meet the criterion.
+-- source:
+--   TCS-6668, Polynomial mixing of critical three-dimensional Ising dynamics, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6668. Roland Bauerschmidt; Benoit Dagallier Log-Sobolev inequality for near critical Ising models, Communications on Pure and Applied Mathematics 77, 2568–2576; checked arXiv:2202.02301v2, 23 November 2022, Theorem 1.1, Corollary 1.2 and the discussion of free-boundary boxes in dimensions at least five. https://doi.org/10.1002/cpa.22172. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Lattice.lean (Atlas500.GroupC.TCS6668).
+
+import Definitions.hex_7b.hex_22.Def_TCS500_C_Algorithms
+
+theorem TCS500.Atlas.TCS6668 :
+    Atlas500.GroupC.TCS6668 := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_7c.Thm_GlobalTheory_CompanionTheory_PcB_continuous_chz
 -- name    : GlobalTheory.CompanionTheory.PcB.continuous_chz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:09:34.530873+00:00
 -- url     : https://prove2.me/theorems/967c985e-621f-51c2-b2c8-f628f769f18f

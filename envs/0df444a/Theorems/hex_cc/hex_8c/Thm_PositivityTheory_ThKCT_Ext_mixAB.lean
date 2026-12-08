@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_8c.Thm_PositivityTheory_ThKCT_Ext_mixAB
 -- name    : PositivityTheory.ThKCT.Ext.mixAB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:03:27.833459+00:00
 -- url     : https://prove2.me/theorems/cc8c2517-6205-5aa4-ae49-2cfe70cda7d0

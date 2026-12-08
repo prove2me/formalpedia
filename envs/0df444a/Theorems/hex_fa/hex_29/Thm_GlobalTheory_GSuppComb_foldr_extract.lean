@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_29.Thm_GlobalTheory_GSuppComb_foldr_extract
 -- name    : GlobalTheory.GSuppComb.foldr_extract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:04:32.816355+00:00
 -- url     : https://prove2.me/theorems/fa29e268-7668-5cd5-aa67-1ac59d90d590

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_67.Thm_GlobalTheory_EisMaxCompare_keeps_one
 -- name    : GlobalTheory.EisMaxCompare.keeps_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:20:55.427328+00:00
 -- url     : https://prove2.me/theorems/a66714ef-d899-59ce-8184-ee57f69d1508

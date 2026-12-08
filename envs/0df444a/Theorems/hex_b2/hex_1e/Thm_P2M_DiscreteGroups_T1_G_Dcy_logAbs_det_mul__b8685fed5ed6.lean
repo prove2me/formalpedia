@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_1e.Thm_P2M_DiscreteGroups_T1_G_Dcy_logAbs_det_mul__b8685fed5ed6
 -- name    : P2M_DiscreteGroups_T1_G_Dcy_logAbs_det_mul__b8685fed5ed6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:06:09.202537+00:00
 -- url     : https://prove2.me/theorems/b21e0f38-7754-50fe-859d-827e94ec6ca6

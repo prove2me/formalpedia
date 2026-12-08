@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_23.Thm_GlobalTheory_T_jacobiActionUnipotent_laws
 -- name    : GlobalTheory.T.jacobiActionUnipotent_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:41:22.048352+00:00
 -- url     : https://prove2.me/theorems/1c2311a3-6c30-58f1-86d1-428617e7ce06

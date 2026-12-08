@@ -1,0 +1,57 @@
+-- Prove2me | Theorems.hex_1b.hex_f8.Thm_TCS500_Atlas_TCS6536
+-- name    : TCS500.Atlas.TCS6536
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:54:24.468481+00:00
+-- url     : https://prove2.me/theorems/1bf8ebe1-efc2-5568-90be-4ab3eb7a2754
+-- title:
+--   Deterministic linear-time minimum spanning tree (TCS-6536)
+-- statement:
+--   Does there exist one uniform deterministic comparison-RAM algorithm that, for every finite connected simple undirected graph $G=(V,E)$ with arbitrary real weights $w:E\to\mathbb R$, outputs a minimum spanning tree in $O(n+m)$ worst-case total time, where $n=|V|$ and $m=|E|$? The graph is explicitly listed, and weights are opaque keys that may only be copied and compared. The machine, output and quantifier conventions are fixed below; the bound counts all computation, not only weight comparisons.
+--
+--   Instance and objective. Let $n\in\mathbb N_{>0}$, $V=\{1,\ldots,n\}$, and let $E$ be a set of distinct unordered pairs of distinct vertices, with $G=(V,E)$ connected. Write $m=|E|$ and $N=n+m+2$. Each $e\in E$ has a weight $w(e)\in\mathbb R$, with no integrality, magnitude, distinctness or sign promise. A spanning tree is a set $T\subseteq E$ for which $(V,T)$ is connected and has no cycle; necessarily $|T|=n-1$. Its weight is the finite real sum $W(T)=\sum_{e\in T}w(e)$. A minimum spanning tree satisfies
+--
+--
+--   $$
+--   \forall T'\subseteq E\text{ that is a spanning tree}:\quad W(T)\le W(T').
+--   $$
+--
+--
+--   Connectedness ensures a spanning tree exists, and the finite collection of trees has a minimum. For $n=1$, the graph has no edges and the required output is the empty tree. Equal or negative edge weights are allowed, and any minimizing tree is accepted. The algorithm need not output the numerical sum.
+--
+--   Explicit input and output. Input records give $n,m$, the list of vertex labels, and an ordered list of $m$ edge records. Edge $j$, for $1\le j\le m$, has endpoints $1\le u_j<v_j\le n$ and a handle for its opaque weight key. Pairs are not repeated, but their list order is arbitrary. The index $j$ is the edge's distinct identifier. The input occupies $\Theta(n+m)$ constant-size records. It is a full graph description rather than a circuit or oracle generating a larger graph. A weight key is supplied as an abstract atom, not a finite precision approximation or a binary expansion of its real value. The output lists exactly $n-1$ distinct valid edge identifiers forming a minimum tree, in any order. No behavior is required on malformed or disconnected inputs.
+--
+--   Weight access. A weight handle can be stored, copied or retrieved in constant time. An instruction given two such handles returns their exact three-way real comparison: less, equal or greater. That instruction costs one operation independently of the real numbers. These are the only observations of weight values available to the algorithm. Weight handles identify their edge records; their numerical identifiers encode no information about the values. The program cannot inspect a weight's bits, add or subtract weights, multiply them, convert them to integers, hash their numerical representations, or compare arithmetic expressions involving weights. Copying a handle does not manufacture a new numerical key. The sum $W(T)$ defines mathematical correctness, not an allowed machine instruction.
+--
+--   Nonweight machine operations. The algorithm fixes an integer $b\ge2$, and for input parameter $N$ uses unsigned words of
+--
+--
+--   $$
+--   \ell=b\lceil\log_2N\rceil
+--   $$
+--
+--
+--   bits for vertex labels, edge identifiers, counters and memory addresses. A word represents an integer from zero to $2^\ell-1$. The machine has a fixed finite program, a constant number of registers and random-access work memory addressed by one word, initially zero; weight-key storage can equivalently keep the corresponding input handles. The input is read-only, and output is a sequential list of words. Each instruction touches a constant number of words or handles. Reading, writing, copying, comparing nonweight words and conditional branching cost one operation. Addition, subtraction and multiplication modulo $2^\ell$, integer quotient and remainder with a nonzero divisor, and bitwise AND/OR/XOR/NOT are also unit-cost. Logical shifts by fewer than $\ell$ positions discard bits outside the word and fill with zeros; a shift by at least $\ell$ returns zero. Larger integer calculations require multiple words and their operations are charged. The program may use $\ell$ as the machine word length. Word arithmetic is not arithmetic on the represented real weights.
+--
+--   Uniformity and time. There is no random input, random instruction, input-size advice, free preprocessing table or external computational oracle. The same finite program and word constant are used on every instance and edge-list order. All initialization it performs, comparisons, ordinary computation, generated tables and writing every output identifier count. Let $T_A(G,w)$ be the number of these operations, with the edge-list representation understood as part of the input. The algorithm must halt with a correct tree on every valid instance. The time requirement is
+--
+--
+--   $$
+--   \exists C>0\ \exists N_0\in\mathbb N_{>0}\ \forall(G,w)\text{ with }n+m\ge N_0:\quad T_A(G,w)\le C(n+m).
+--   $$
+--
+--
+--   The constants are independent of the graph, weights, density and representation order. This is deterministic worst-case sequential time. It is not an expectation over random graphs or over random choices, and an unbounded slowly growing extra factor does not count as linear.
+--
+--   Give a complete mathematically correct proof checked in Lean of the existence claim or its logical negation. A positive answer must specify a uniform deterministic program and fixed word constant and prove termination, spanning-tree feasibility, exact minimum total weight and the displayed total-time bound for every connected simple graph and all real weight assignments. The proof must cover repeated and negative weights and the single-vertex case. If it uses decision trees or lookup tables, all work needed to produce and use them must be included.
+--
+--   A negative answer must rule out every correct deterministic program in the specified comparison-RAM model. Equivalently, for every word constant and every program that halts with a minimum tree on every valid input, prove that for each $C>0$ and each $N_0$ there is a valid instance and edge-list order with $n+m\ge N_0$ on which the time exceeds $C(n+m)$. A lower bound for one particular algorithm, one data structure, or a stricter pointer-only model does not establish this negation. A conditional lower bound must identify its unproved assumption and is not an unconditional resolution.
+--
+--   Expected-linear randomized algorithms, deterministic integer-weight algorithms that inspect weight bits, restricted graph classes and a linear number of comparisons with superlinear control overhead do not alone meet the target. Optimality relative to an unknown decision-tree complexity must include a linear bound on that complexity and the necessary implementation overhead to establish an affirmative answer. This card requires an exact minimum tree and an actual linear bound, with no numerical approximation tolerance.
+-- source:
+--   TCS-6536, Deterministic linear-time minimum spanning tree, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6536. David R. Karger; Philip N. Klein; Robert E. Tarjan A Randomized Linear-Time Algorithm to Find Minimum Spanning Trees, JACM 42(2),321–328,1995; author manuscript dated 7 July 1994; full abstract, introduction and §1.1 checked; binary-comparison RAM, randomized linear time, tie handling and forest convention https://people.csail.mit.edu/karger/Papers/mst.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/RealMachines.lean (Atlas500.GroupC.TCS6536).
+
+import Definitions.hex_f9.hex_6c.Def_TCS500_C_Word
+
+theorem TCS500.Atlas.TCS6536 :
+    Atlas500.GroupC.TCS6536 := by sorry

@@ -1,0 +1,59 @@
+-- Prove2me | Theorems.hex_40.hex_dc.Thm_TCS500_Atlas_TCS6684
+-- name    : TCS500.Atlas.TCS6684
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:52:29.037845+00:00
+-- url     : https://prove2.me/theorems/40dc6d0f-fbf2-5e45-8d29-ee5b821f5772
+-- title:
+--   Computational Kesten–Stigum threshold (TCS-6684)
+-- statement:
+--   Do there exist a fixed integer $q\ge5$, fixed rational numbers $a>b>0$, a fixed real $\delta>0$, and one uniform randomized polynomial-time algorithm $A$ such that
+--
+--
+--   $$
+--   (a-b)^2<q\bigl(a+(q-1)b\bigr)
+--   $$
+--
+--
+--   and, for every sufficiently large integer $n$, the symmetric stochastic block model defined below satisfies
+--
+--
+--   $$
+--   \mathbb E\bigl[\operatorname{ov}(A(G),\sigma)\bigr]\ge\frac1q+\delta?
+--   $$
+--
+--
+--   All model parameters and the algorithm are chosen once, independently of $n$. The expectation is over the planted labels, the graph and the algorithm's random bits.
+--
+--   For $[n]=\{1,\ldots,n\}$, draw the hidden labels $\sigma_1,\ldots,\sigma_n$ independently and uniformly from $[q]$. Conditional on these labels, independently include each unordered pair $\{i,j\}$, $i\ne j$, as an edge with probability $a/n$ when $\sigma_i=\sigma_j$, and with probability $b/n$ otherwise. The graph is simple and undirected. Take integer $n\ge\max\{1,\lceil a\rceil\}$, so these probabilities are valid. Groups have equal prior probabilities; their sizes are not conditioned to be exactly equal.
+--
+--   The input to $A$ is this single graph on the named vertices $[n]$, encoded by its explicit binary adjacency matrix together with $n$. The constants $q,a,b$ are known to the algorithm and may be incorporated into its finite description. No hidden labels, correlated side information or auxiliary sample graphs are supplied. On every graph input and every random tape, the algorithm halts within $K(n+1)^k$ ordinary Turing-machine bit steps for some fixed constants $K,k$, and outputs a vector $\widehat\sigma\in[q]^n$. Randomness consists of independent unbiased bits. Uniform means one finite program for all input lengths, with no length-dependent advice. The program, runtime constants and recovery advantage may depend on the chosen $q,a,b$, but not on $n$.
+--
+--   For label vectors $u,v\in[q]^n$, set
+--
+--
+--   $$
+--   \operatorname{ov}(u,v)=\max_{\pi\in S_q}\frac1n\sum_{i=1}^n\mathbf 1\{u_i=\pi(v_i)\},
+--   $$
+--
+--
+--   where $S_q$ is the finite set of all permutations of $[q]$ and the indicator is one exactly when its condition holds. Relabelling communities does not change their quality. Output labels may be unused. The maximum is part of the mathematical performance measure; the algorithm does not know $\sigma$ and is not asked to compute this maximum. The chance baseline $1/q$ is the limiting baseline for fixed $q$, not a claim that the finite-sample expectation of a maximized random overlap equals exactly $1/q$.
+--
+--   Write
+--
+--
+--   $$
+--   d=\frac{a+(q-1)b}{q},\qquad \theta=\frac{a-b}{a+(q-1)b}.
+--   $$
+--
+--
+--   Here $d$ is the limiting expected degree; the finite graph has expected degree $(1-1/n)d$. The Kesten–Stigum threshold is $d\theta^2=1$, and the required strict inequality is $d\theta^2<1$. The case $a>b$ is assortative: edges are more likely within a group. The card asks for a fixed positive expected recovery advantage for all $n\ge n_0$, for one finite $n_0$; it does not replace that requirement by a probability tending to one, a statement only on a subsequence, or a community count growing with $n$. There is no separate promise of information-theoretic recoverability: a successful algorithmic example would itself prove it.
+--
+--   Supply a complete Lean-checked proof or refutation of the exact existential proposition. A positive answer must give one fixed eligible $q,a,b,\delta,A$, a uniform worst-case polynomial runtime bound, and a finite $n_0$ for which the expected-overlap inequality holds for every eligible $n\ge n_0$. A negative answer must exclude every such choice: for every eligible fixed parameter triple, uniform polynomial-time randomized algorithm and positive $\delta$, and every proposed $n_0$, some eligible $n\ge n_0$ must violate that expected-overlap inequality. Information-theoretic recovery with unlimited computation, conditional computational hardness, lower bounds for a restricted estimator class, and results with growing $q$ do not settle the proposition. This is exact yes/no acceptance, with no numerical tolerance applied to the threshold or the quantifiers.
+-- source:
+--   TCS-6684, Computational Kesten–Stigum threshold, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6684. Emmanuel Abbe; Colin Sandon Detection in the stochastic block model with multiple clusters: proof of the achievability conjectures, acyclic BP, and the information-computation gap, Checked v4, 15 September 2016: Definitions 1–5, Lemma 1, Theorem 1 and Corollary 1. The symmetric-model detection criteria agree; the formal overlap definition here uses expected advantage. https://arxiv.org/abs/1512.09080. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Average.lean (Atlas500.GroupC.TCS6684).
+
+import Definitions.hex_fe.hex_80.Def_TCS500_C_Proofs
+
+theorem TCS500.Atlas.TCS6684 :
+    Atlas500.GroupC.TCS6684 := by sorry

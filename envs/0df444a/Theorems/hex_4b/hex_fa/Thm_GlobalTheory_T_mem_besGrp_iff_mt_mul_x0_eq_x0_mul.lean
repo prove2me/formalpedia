@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_fa.Thm_GlobalTheory_T_mem_besGrp_iff_mt_mul_x0_eq_x0_mul
 -- name    : GlobalTheory.T.mem_besGrp_iff_mt_mul_x0_eq_x0_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:06:23.953777+00:00
 -- url     : https://prove2.me/theorems/4bfa3483-1372-53ac-9647-1be31ee62117

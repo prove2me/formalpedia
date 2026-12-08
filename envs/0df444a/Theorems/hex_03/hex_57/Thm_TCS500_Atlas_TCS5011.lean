@@ -1,0 +1,75 @@
+-- Prove2me | Theorems.hex_03.hex_57.Thm_TCS500_Atlas_TCS5011
+-- name    : TCS500.Atlas.TCS5011
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:49:39.79358+00:00
+-- url     : https://prove2.me/theorems/035781f9-5eaf-5515-bf7f-b7a2b1971502
+-- title:
+--   Algorithmic threshold for the symmetric binary perceptron (TCS-5011)
+-- statement:
+--   Does the Gaussian symmetric binary perceptron's polynomial-time search threshold satisfy
+--
+--
+--   $$
+--   \alpha_{\mathrm{alg}}(\kappa)=\widetilde\Theta(\kappa^2)\qquad\text{as }\kappa\downarrow0?
+--   $$
+--
+--
+--   Precisely, are there constants $C\ge1$, an integer $a\ge0$, and $\kappa_0\in(0,1/2]$ such that for every rational $\kappa\in(0,\kappa_0]$,
+--
+--
+--   $$
+--   \frac{\kappa^2}{C(\log(1/\kappa))^a}\ \le\ \alpha_{\mathrm{alg}}(\kappa)\ \le\ C\kappa^2(\log(1/\kappa))^a?
+--   $$
+--
+--
+--   For fixed margin $\kappa>0$ and density $\alpha>0$, an instance is an $\lfloor\alpha n\rfloor$-by-$n$ matrix $G$ with independent standard Gaussian entries. A successful search returns $\sigma\in\{-1,1\}^n$ with
+--
+--
+--   $$
+--   \max_{1\le i\le\lfloor\alpha n\rfloor}\left|\sum_{j=1}^{n}G_{ij}\sigma_j\right|\le\kappa\sqrt n.
+--   $$
+--
+--
+--   The threshold is the supremum of fixed rational densities at which a uniform polynomial-time algorithm succeeds with probability tending to one as $n\to\infty$, in the real-arithmetic model specified below.
+--
+--   The polylogarithmic tolerance restores the tilde lost in the imported excerpt. To make the source's informal efficient-algorithm class definite on exact Gaussian inputs, this card explicitly selects rational-constant randomized real-arithmetic computation. It does not assert equivalence with every discretized or machine-specific version of the conjecture.
+--
+--   The dimension $n$ ranges over positive integers. Margin $\kappa$ and density $\alpha$ are positive rational constants held fixed while $n$ tends to infinity; write $M=\lfloor\alpha n\rfloor$. The $Mn$ entries of $G\in\mathbb R^{M\times n}$ are mutually independent with probability density $(2\pi)^{-1/2}\exp(-t^2/2)$ on $\mathbb R$. A feasible output is a full vector of $n$ signs satisfying every displayed two-sided constraint. When $M=0$, every sign vector is feasible. A failure symbol, a malformed vector or an infeasible vector counts as failure. No conditioning on satisfiability or planting of a hidden solution is performed.
+--
+--   The normalization is by $\sqrt n$, the square root of the number of variables, and the density is constraints divided by variables. The symbol $\kappa$ denotes the allowed absolute margin. All constraints are symmetric around zero; there is no one-sided inequality in place of the absolute value. This is the Gaussian version, not a matrix of independently uniform signs. For a nonzero row count the maximum is the usual infinity norm; the empty maximum is taken to be zero.
+--
+--   A permitted algorithm has a finite program with rational numerical constants and finite discrete control, real registers with exact arithmetic, and integer registers for array addresses and loop counters. It can read the supplied matrix, copy values, apply addition, subtraction, multiplication and division, and branch on equality or order comparisons. Integer-address arithmetic is addition, subtraction and comparison; addresses used must be valid nonnegative integers. Each such instruction, register access, input access, output instruction and branch costs one operation. There is no floor, bit-extraction operation on a real register, arbitrary function oracle or infinite program-specific real constant. Division by zero must be handled by an explicit branch, not a source of extra computational power.
+--
+--   For internal randomness, the program may request independent fair bits or independent standard Gaussian real samples, each in one operation. These samples are independent of the input matrix and of all prior samples. The algorithm can be deterministic by making no random requests. There must be constants $D>0$, $d\in\mathbb Z_{\ge1}$ such that it halts after at most $D(n+1)^d$ operations on every real input matrix of the required dimensions and every sequence of random choices, returning either a sign vector or failure. Space and all input inspection count through these operations. The finite program and constants may depend on the fixed rational pair $(\alpha,\kappa)$, but not on $n$ or on the sampled matrix. No advice string depending on $n$ is provided. Exact real arithmetic is a declared computational convention; operation count is not a bound on finite-precision bit complexity.
+--
+--   Let $\mathcal D_\kappa\subseteq\mathbb Q_{>0}$ be the set of densities $\alpha$ for which such an algorithm $A$ exists with
+--
+--
+--   $$
+--   \lim_{n\to\infty}\Pr_{G,R}\bigl[A(G;R)\text{ returns a feasible sign vector}\bigr]=1.
+--   $$
+--
+--
+--   Here the probability is over both the independent Gaussian entries and the algorithm's permitted internal randomness. The convergence need not have a supplied rate. The algorithm must be one uniform program for the full sequence of dimensions at the fixed parameter pair, rather than a different program at every dimension. Define
+--
+--
+--   $$
+--   \alpha_{\mathrm{alg}}(\kappa)=\sup\bigl(\mathcal D_\kappa\cup\{0\}\bigr)\in[0,+\infty].
+--   $$
+--
+--
+--   The supremum need not be attained; this definition does not assume an algorithm at the threshold or an all-input guarantee. The main conjecture includes a finite upper bound for sufficiently small margins. Showing algorithms whose densities approach a claimed lower endpoint can establish a lower bound on the supremum even if no endpoint algorithm exists.
+--
+--   In the displayed asymptotic claim, $\log$ is the natural logarithm and $\kappa$ approaches zero through positive rationals. The constants $C,a,\kappa_0$ are chosen once before all those margins. The limit in $n$ defining the threshold is taken first, separately for each fixed pair. No polynomial dependence of the running-time coefficient or exponent on $1/\kappa$ is imposed. A statement for a shrinking margin $\kappa(n)$, or for one fixed value such as $\kappa=1$, is a different quantifier regime.
+--
+--   The two sides have different meanings: the lower side concerns the existence of successful algorithms at enough densities; the upper side bounds the success densities of every permitted polynomial-time algorithm. A geometric obstruction proved only for algorithms satisfying an additional stability property is not an upper bound for this unrestricted class. Failure to achieve success tending to one does not require success to tend to zero; there may be nonvanishing success or different subsequential behavior.
+--
+--   Supply a complete mathematically correct Lean-checked proof or refutation of the displayed two-sided polylogarithmic envelope for the defined threshold. A positive answer must establish both inequalities with one set of fixed constants in the declared computational, input-distribution and order-of-limits conventions. A refutation must exclude every permitted choice of those constants, rather than only a selected logarithmic exponent or the stronger claim with no logarithmic loss. Bounds restricted to stable algorithms, experiments, existence of solutions without efficient search, or a result conditional on an unproved lattice hardness assumption do not alone settle the statement. The benchmark target is the asymptotic conjecture, so the numerical 1/100 tolerance does not replace its logarithmic-factor precision.
+-- source:
+--   TCS-5011, Algorithmic threshold for the symmetric binary perceptron, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-5011. David Gamarnik; Eren C. Kızıldağ; Will Perkins; Changji Xu Algorithms and Barriers in the Symmetric Binary Perceptron Model, FOCS 2022, Conjecture 1 and Section I.D. Full version arXiv:2203.15667v1, 29 March 2022: Sections 1.1.2 and 1.4, Conjecture 1.6, Section 3.3, Corollary 3.6 and the following Rademacher-versus-Gaussian qualification. The tilde in the conjectured scale hides polylogarithms in reciprocal margin. https://doi.org/10.1109/FOCS54457.2022.00061. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Gaussian.lean (Atlas500.B.tcs5011).
+
+import Definitions.hex_b0.hex_77.Def_TCS500_B_Numerical
+
+theorem TCS500.Atlas.TCS5011 :
+    Atlas500.B.tcs5011 := by sorry

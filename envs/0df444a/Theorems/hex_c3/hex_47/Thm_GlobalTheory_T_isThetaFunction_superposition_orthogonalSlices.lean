@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_47.Thm_GlobalTheory_T_isThetaFunction_superposition_orthogonalSlices
 -- name    : GlobalTheory.T.isThetaFunction_superposition_orthogonalSlices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:47:49.337485+00:00
 -- url     : https://prove2.me/theorems/c347daf1-eb42-5e2e-8bf8-2b326ebe3375

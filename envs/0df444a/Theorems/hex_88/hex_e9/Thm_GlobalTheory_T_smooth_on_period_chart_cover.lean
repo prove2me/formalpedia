@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_e9.Thm_GlobalTheory_T_smooth_on_period_chart_cover
 -- name    : GlobalTheory.T.smooth_on_period_chart_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:09:28.193945+00:00
 -- url     : https://prove2.me/theorems/88e9f762-7f85-50d8-92b5-7951edc04e2c

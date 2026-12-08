@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_6f.Thm_GlobalTheory_FinPtsGen_mem_of_suppSplit
 -- name    : GlobalTheory.FinPtsGen.mem_of_suppSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:42:15.932536+00:00
 -- url     : https://prove2.me/theorems/d06fb1c7-8511-5852-96b3-4dc6dc5802b5

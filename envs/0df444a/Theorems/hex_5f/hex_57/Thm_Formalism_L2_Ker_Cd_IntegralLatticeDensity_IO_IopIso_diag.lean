@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_57.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IO_IopIso_diag
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IO.IopIso_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:06:00.389717+00:00
 -- url     : https://prove2.me/theorems/5f578fb0-13cc-59fa-9afd-a53faddcdcb8

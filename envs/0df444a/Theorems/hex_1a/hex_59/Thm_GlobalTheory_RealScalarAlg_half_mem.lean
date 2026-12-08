@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_59.Thm_GlobalTheory_RealScalarAlg_half_mem
 -- name    : GlobalTheory.RealScalarAlg.half_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:26:24.997827+00:00
 -- url     : https://prove2.me/theorems/1a594bc7-5493-5dc3-99de-e551f177a39c

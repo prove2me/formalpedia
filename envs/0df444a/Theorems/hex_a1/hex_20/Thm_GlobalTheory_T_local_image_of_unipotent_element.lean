@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_20.Thm_GlobalTheory_T_local_image_of_unipotent_element
 -- name    : GlobalTheory.T.local_image_of_unipotent_element
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:10:15.975075+00:00
 -- url     : https://prove2.me/theorems/a120c7b8-d416-5204-a669-3cdb76d29c31

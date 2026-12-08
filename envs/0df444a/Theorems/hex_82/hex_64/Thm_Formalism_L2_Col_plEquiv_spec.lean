@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_64.Thm_Formalism_L2_Col_plEquiv_spec
 -- name    : Formalism.L2.Col.plEquiv_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:30:33.908632+00:00
 -- url     : https://prove2.me/theorems/826451f2-1443-5a6d-937a-c5dd92ee2f60

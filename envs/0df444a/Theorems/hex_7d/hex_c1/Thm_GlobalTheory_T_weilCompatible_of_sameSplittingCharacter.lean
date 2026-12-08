@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c1.Thm_GlobalTheory_T_weilCompatible_of_sameSplittingCharacter
 -- name    : GlobalTheory.T.weilCompatible_of_sameSplittingCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:26:19.49649+00:00
 -- url     : https://prove2.me/theorems/7dc1953f-d012-505b-a672-b07a0e1a369c

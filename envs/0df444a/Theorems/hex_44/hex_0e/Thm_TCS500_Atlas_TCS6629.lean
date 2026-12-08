@@ -1,0 +1,51 @@
+-- Prove2me | Theorems.hex_44.hex_0e.Thm_TCS500_Atlas_TCS6629
+-- name    : TCS500.Atlas.TCS6629
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:47:28.368646+00:00
+-- url     : https://prove2.me/theorems/440e0570-cdc3-5644-a1b1-6092ead3aa8b
+-- title:
+--   Deterministic FPTAS for the nonnegative permanent (TCS-6629)
+-- statement:
+--   Does there exist one finite deterministic algorithm $D$ and integers $C,k\ge1$ such that, for every $n\ge1$, every explicitly encoded matrix $A\in\mathbb Q_{\ge0}^{n\times n}$, and every rational $\varepsilon\in(0,1)$, $D(A,\varepsilon)$ halts within
+--
+--
+--   $$
+--   C\bigl(N+\lceil1/\varepsilon\rceil+1\bigr)^{k}
+--   $$
+--
+--
+--   Turing-machine steps and returns a nonnegative rational $z$ satisfying
+--
+--
+--   $$
+--   (1-\varepsilon)\operatorname{per}(A)\le z\le(1+\varepsilon)\operatorname{per}(A)?
+--   $$
+--
+--
+--   Here $N$ is the full binary input length, and the permanent is defined below. The guarantee must hold on every input without randomness.
+--
+--   Let $[n]=\{0,\ldots,n-1\}$ and let $S_{n}$ be the set of bijections from $[n]$ to itself. For a nonnegative rational matrix define
+--
+--
+--   $$
+--   \operatorname{per}(A)=\sum_{\pi\in S_{n}}\prod_{i=0}^{n-1}A_{i,\pi(i)}.
+--   $$
+--
+--
+--   Zero entries, zero rows, reducible matrices and arbitrarily large or small positive rational entries are permitted. There is no density, expansion, degree, rank, stochastic-scaling, or positive-entry lower-bound promise. This is the usual unsigned permutation sum, not the determinant or the hafnian. For a zero–one matrix it counts perfect matchings in the bipartite graph having one vertex for each row and each column, with an edge exactly where the entry is one. For a weighted matrix, each matching contributes the product of its edge weights.
+--
+--   For an integer $t\ge0$, let $b(t)$ be its ordinary binary expansion, with $b(0)=0$, and set $E(t)=1^{|b(t)|}0b(t)$. Encode $n$ as $E(n)$, then encode all $n^{2}$ entries in row-major order. Each entry is a reduced pair $u/v$, with integers $u\ge0,v\ge1$, encoded by $E(u)E(v)$. Encode $\varepsilon=r/s$ in lowest terms, $0<r<s$, by appending $E(r)E(s)$. The length of this complete string is $N$. It is not a succinct circuit or oracle description of a larger matrix. Output $E(p)E(q)$, with $p\ge0,q\ge1$, represents $z=p/q$; the output need not be reduced.
+--
+--   Computation uses one finite deterministic multitape Turing machine, a read-only input tape, finitely many work tapes over fixed finite alphabets and an output tape. Each transition costs one step, including all arithmetic, reading, writing, storage and output costs. There are no random bits, advice strings, oracles or unit-cost exact-real operations. The machine and the two clock constants are independent of the dimension, entries and requested accuracy. The exponent is fixed independently of $\varepsilon$; polynomial dependence on the numerical value of $1/\varepsilon$ is permitted in addition to dependence on its encoding length. No guarantee is required on malformed inputs.
+--
+--   The approximation is relative to the permanent itself, not additive relative to $n!$, a matrix norm, or a rescaled quantity. Nonnegativity makes the permanent positive precisely when the positive-entry bipartite support graph has a perfect matching. Thus the zero case is deterministically recognizable in polynomial time, and the displayed inequality requires $z=0$ exactly in that case. Arbitrarily small positive permanents must still receive the same relative guarantee. This is a genuine algorithm-existence question, not a numerical-value target at the catalogue’s absolute $1/100$ tolerance.
+--
+--   Provide a complete, mathematically correct proof checked in Lean of the proposition or its logical negation. A positive answer must specify the finite deterministic machine and constants $C,k$, and prove termination, the full bit-cost bound, the rational output and both inequalities for every valid nonnegative rational matrix and every valid accuracy. A negative answer must rule out every such machine and clock, rather than just one approximation formula or family of algorithms. A conditional lower bound remains conditional unless its hypothesis is also proved. A randomized FPRAS, a scheme restricted to positive dense matrices, a fixed dimension-dependent approximation factor, or running time $n^{h(1/\varepsilon)}$ with an unbounded accuracy-dependent exponent does not qualify. Exact #P-hardness alone is not a negative answer: an exponentially small requested error may legitimately require exponential time under an FPTAS clock.
+-- source:
+--   TCS-6629, Deterministic FPTAS for the nonnegative permanent, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6629. Mark Jerrum; Alistair Sinclair; Eric Vigoda A Polynomial-Time Approximation Algorithm for the Permanent of a Matrix with Nonnegative Entries, Author-hosted STOC 2001 version: §1 definition and Theorem 1, §2 FPRAS model; journal metadata on Jerrum’s author list: JACM 51(4):671–697, DOI 10.1145/1008731.1008738 https://people.eecs.berkeley.edu/~sinclair/perm2.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Algorithms.lean (Atlas500.GroupC.TCS6629).
+
+import Definitions.hex_30.hex_ef.Def_TCS500_C_Machines
+
+theorem TCS500.Atlas.TCS6629 :
+    Atlas500.GroupC.TCS6629 := by sorry

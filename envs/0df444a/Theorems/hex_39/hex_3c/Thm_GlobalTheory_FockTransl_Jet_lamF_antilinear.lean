@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_3c.Thm_GlobalTheory_FockTransl_Jet_lamF_antilinear
 -- name    : GlobalTheory.FockTransl.Jet.lamF_antilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:33:42.09066+00:00
 -- url     : https://prove2.me/theorems/393c2ee8-436f-5326-bab9-1d0da5daeca9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_8c.Thm_GlobalTheory_FinPl_SelfDualCompl_smul_mem
 -- name    : GlobalTheory.FinPl.SelfDualCompl.smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:54:02.246932+00:00
 -- url     : https://prove2.me/theorems/6f8ca288-8dda-54f1-8ef0-f6f0b1a15290

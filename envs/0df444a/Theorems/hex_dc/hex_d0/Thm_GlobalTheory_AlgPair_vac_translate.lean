@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_d0.Thm_GlobalTheory_AlgPair_vac_translate
 -- name    : GlobalTheory.AlgPair.vac_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:09:40.18215+00:00
 -- url     : https://prove2.me/theorems/dcd00e65-14e5-59c9-b26e-a80938da63ff

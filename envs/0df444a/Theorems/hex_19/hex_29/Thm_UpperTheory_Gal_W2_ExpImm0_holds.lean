@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_29.Thm_UpperTheory_Gal_W2_ExpImm0_holds
 -- name    : UpperTheory.Gal.W2.ExpImm0_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:33:14.042511+00:00
 -- url     : https://prove2.me/theorems/19292b74-3165-524d-b0c2-497f8353aa77

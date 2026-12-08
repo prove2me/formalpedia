@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_20.Thm_GlobalTheory_SeeSaw_TupModel_vol_ext
 -- name    : GlobalTheory.SeeSaw.TupModel.vol_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:25:50.250041+00:00
 -- url     : https://prove2.me/theorems/972065ef-2309-554b-9844-10c3f47f1307

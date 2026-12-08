@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_83.Thm_Formalism_L2_KerInert_GenusOneDatumExistence_datum_of_short
 -- name    : Formalism.L2.KerInert.GenusOneDatumExistence.datum_of_short
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:10:31.642545+00:00
 -- url     : https://prove2.me/theorems/0583f7e7-4989-5ab2-97f7-14b9b5780522

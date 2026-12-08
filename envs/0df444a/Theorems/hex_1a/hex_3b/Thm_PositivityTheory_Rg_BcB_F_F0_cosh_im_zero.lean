@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_3b.Thm_PositivityTheory_Rg_BcB_F_F0_cosh_im_zero
 -- name    : PositivityTheory.Rg.BcB.F.F0.cosh_im_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:29:05.132839+00:00
 -- url     : https://prove2.me/theorems/1a3b56d9-f0dc-5b87-bba6-9cd6f6b386db

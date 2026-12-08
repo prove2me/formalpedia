@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_cc.Thm_GlobalTheory_SeeSaw_TupModel_comm_is
 -- name    : GlobalTheory.SeeSaw.TupModel.comm_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:25:41.963751+00:00
 -- url     : https://prove2.me/theorems/eecc4d8b-3b1d-5af2-b7f4-9e0fa6a6cc42

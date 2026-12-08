@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c4.Thm_GlobalTheory_CompanionTheory_Jp_SplitPair_pch_rat_split
 -- name    : GlobalTheory.CompanionTheory.Jp.SplitPair.pch_rat_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:29:43.607352+00:00
 -- url     : https://prove2.me/theorems/bcc476e1-99e9-5599-b143-ad74943babda

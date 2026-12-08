@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_67.Thm_GlobalTheory_SeeSaw_Assemble_doubleStep_tuple
 -- name    : GlobalTheory.SeeSaw.Assemble.doubleStep_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:05:00.679372+00:00
 -- url     : https://prove2.me/theorems/70674243-005b-5b7a-9d02-80f1cc77e5cb

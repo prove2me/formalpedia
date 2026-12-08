@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_5b.Thm_GlobalTheory_LevDesc_coe_tr_pullSecOn
 -- name    : GlobalTheory.LevDesc.coe_tr_pullSecOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:44:23.575473+00:00
 -- url     : https://prove2.me/theorems/3b5b1122-a77c-544f-b68c-210a2dcdda5a

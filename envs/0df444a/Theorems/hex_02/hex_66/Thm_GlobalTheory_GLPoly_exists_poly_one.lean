@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_66.Thm_GlobalTheory_GLPoly_exists_poly_one
 -- name    : GlobalTheory.GLPoly.exists_poly_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:10:59.362927+00:00
 -- url     : https://prove2.me/theorems/02661d08-e289-5e40-b517-e986a8e0f65a

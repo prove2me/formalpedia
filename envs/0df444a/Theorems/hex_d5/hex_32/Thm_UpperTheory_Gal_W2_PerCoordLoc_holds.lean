@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_32.Thm_UpperTheory_Gal_W2_PerCoordLoc_holds
 -- name    : UpperTheory.Gal.W2.PerCoordLoc_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:31:18.762725+00:00
 -- url     : https://prove2.me/theorems/d532ad1c-8878-5059-b9a2-69c330a51151

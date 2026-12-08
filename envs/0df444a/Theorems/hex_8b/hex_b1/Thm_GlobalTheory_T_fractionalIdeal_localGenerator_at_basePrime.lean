@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b1.Thm_GlobalTheory_T_fractionalIdeal_localGenerator_at_basePrime
 -- name    : GlobalTheory.T.fractionalIdeal_localGenerator_at_basePrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:23:22.062285+00:00
 -- url     : https://prove2.me/theorems/8bb16012-e153-5cfe-8528-834749f60127

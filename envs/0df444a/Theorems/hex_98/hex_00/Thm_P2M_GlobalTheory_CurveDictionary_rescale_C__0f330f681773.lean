@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_00.Thm_P2M_GlobalTheory_CurveDictionary_rescale_C__0f330f681773
 -- name    : P2M_GlobalTheory_CurveDictionary_rescale_C__0f330f681773
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:05:23.178865+00:00
 -- url     : https://prove2.me/theorems/98005b93-636c-52aa-8e60-de40645ddae5

@@ -1,0 +1,80 @@
+-- Prove2me | Theorems.hex_94.hex_f5.Thm_TCS500_Atlas_TCS6572
+-- name    : TCS500.Atlas.TCS6572
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:49:47.596977+00:00
+-- url     : https://prove2.me/theorems/94f5ce2d-d2b1-5f16-b7d4-8fd61630c590
+-- title:
+--   Polynomial-time simplex pivot rule (TCS-6572)
+-- statement:
+--   Does there exist one deterministic primal-simplex algorithm and fixed positive integers $C,d$ such that the following holds for every promised rational input $(A,b,c,B_0)$? The linear program is
+--
+--
+--   $$
+--   \max\{c^{\mathsf T}x:Ax=b,\ x\in\mathbb R^n,\ x\ge0\},
+--   $$
+--
+--
+--   where $A\in\mathbb Q^{m\times n}$ has full row rank, $1\le m\le n$, the maximum is finite, and $B_0$ is any supplied feasible basis. Starting at exactly $B_0$, the algorithm must reach and output a feasible basis $B_t$ whose nonbasic reduced costs are all nonpositive, using only the legal improving pivots below, in at most $C(N+1)^d$ total bit operations. Here $N$ is the binary length of the complete input, including $B_0$.
+--
+--   The input explicitly lists $m,n$, every entry of $A,b,c$, and the $m$ distinct column indices of $B_0$. Rationals are encoded by signed binary numerators and positive binary denominators; $N$ includes all entries, signs, dimensions, basis indices and delimiters. The feasible set may be unbounded, but its objective is promised to have a finite maximum. The supplied basis makes it nonempty. There is no nondegeneracy, small-coefficient or conditioning promise. No guarantee is required for inputs violating these promises.
+--
+--   Write $[n]=\{1,\ldots,n\}$. A basis $B\subseteq[n]$ has size $m$ and invertible submatrix $A_B$, whose columns are ordered by increasing index. Coordinates of $x_B$, $c_B$, and vectors indexed by $B$ use this same order. Its basic solution $x(B)\in\mathbb Q^n$ is
+--
+--
+--   $$
+--   x(B)_B=A_B^{-1}b,\qquad x(B)_j=0\quad(j\notin B).
+--   $$
+--
+--
+--   The basis is feasible exactly when $x(B)_B\ge0$ coordinatewise. For a nonbasic index $j\notin B$, its reduced cost is
+--
+--
+--   $$
+--   r_j(B)=c_j-c_B^{\mathsf T}A_B^{-1}A_j,
+--   $$
+--
+--
+--   where $A_j$ is column $j$ of the original matrix.
+--
+--   A legal pivot chooses an entering index $j\notin B$ with $r_j(B)>0$. Set $a=A_B^{-1}A_j$, with coordinates $a_k$ indexed by $k\in B$, and set
+--
+--
+--   $$
+--   I=\{k\in B:a_k>0\},\qquad
+--   \theta=\min_{k\in I}\frac{x(B)_k}{a_k}.
+--   $$
+--
+--
+--   The finite-maximum promise ensures $I\ne\varnothing$ for such an entering index. Choose any leaving index $i\in I$ attaining this minimum and replace the current basis by
+--
+--
+--   $$
+--   B'=(B\setminus\{i\})\cup\{j\}.
+--   $$
+--
+--
+--   This is one pivot. Ties in the ratio test are decided by the algorithm. The new basic solution has coordinate $\theta$ at $j$, coordinates $x(B)_k-\theta a_k$ at the old basic indices, and zero at the other nonbasic indices. If $\theta=0$, the pivot is degenerate: it changes the basis while keeping the represented point and objective value unchanged. Such pivots are permitted and count in full. A positive step increases the objective by $\theta r_j(B)$. An exchange with zero or negative entering reduced cost is not a legal pivot here.
+--
+--   The computation is one finite deterministic multitape Turing-machine program over fixed finite tape alphabets. Every tape transition counts toward the bit-time bound. There is no advice, oracle or randomization. All arithmetic is exact; arithmetic on long integers or fractions, basis updates, comparisons, preprocessing, helper computations, memory access and output are charged at their bit cost. The program may inspect the entire numerical input and keep any history that fits within its total time bound. In particular, it is not restricted to a local or memoryless choice rule or to ordinal rankings of the entering variables.
+--
+--   At designated pivot events the program maintains a current feasible basis, initially exactly $B_0$. Its entire sequence $B_0,B_1,\ldots,B_t$ must follow the exchanges just defined on the supplied $A,b,c$. Other computations cannot reset this current basis, skip intermediate pivots, alter the objective or constraints, or substitute an extended formulation. The rule may perform charged computations about other bases or auxiliary problems, but they do not themselves move the current basis. The terminal condition is
+--
+--
+--   $$
+--   r_j(B_t)\le0\quad\text{for every }j\in[n]\setminus B_t.
+--   $$
+--
+--
+--   Together with feasibility this certifies that $x(B_t)$ is an exact maximizer. Reaching a vertex with optimal objective value is not a substitute for this basis condition. If $B_0$ already satisfies it, zero pivots are allowed; when $m=n$, the condition is vacuous. The question concerns optimization from a supplied feasible basis, not phase-I construction of that basis. One program and one pair of constants must serve all inputs and all permitted starting bases.
+--
+--   Give a complete, mathematically correct proof checked in Lean of the existence of such a program, or of its logical negation. A positive proof must verify legality of every basis exchange, feasibility throughout, exact terminal reduced costs and a single worst-case polynomial bound on the complete bit computation, including pivot selection and degenerate steps, for every promised input and initial basis.
+--
+--   A negative proof must rule out every finite deterministic program and every fixed polynomial bound in this model. It may establish unavoidable long paths or unavoidable computation needed to choose pivots, but a lower bound restricted to particular rankings, memory restrictions, one pivot rule, or a nonlinear objective does not establish that universal negation. Merely proving that some short path exists without an efficient uniform algorithm is insufficient for a positive answer. Expected or smoothed time, approximate optimality, and a polynomial number of pivots with unbounded selection cost also do not meet the target. No numerical approximation tolerance applies to this yes/no statement.
+-- source:
+--   TCS-6572, Polynomial-time simplex pivot rule, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6572. Daniel A. Spielman; Shang-Hua Teng Smoothed Analysis of Algorithms: Why the Simplex Algorithm Usually Takes Polynomial Time, JACM 51(3), 385–463, DOI 10.1145/990308.990310; author page and linked arXiv:cs/0111050v7 full PDF read at abstract, introduction pp. 6–7 and Section 1.3 smoothed-complexity definition. ArXiv and journal theorem numbering differ; no current-year result inferred from the regenerated PDF date https://www.cs.yale.edu/homes/spielman/simplex/. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Numerical.lean (Atlas500.B.tcs6572).
+
+import Definitions.hex_b0.hex_77.Def_TCS500_B_Numerical
+
+theorem TCS500.Atlas.TCS6572 :
+    Atlas500.B.tcs6572 := by sorry

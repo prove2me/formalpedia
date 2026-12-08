@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_43.Thm_GlobalTheory_CompanionTheory_EGlue_capEquiv
 -- name    : GlobalTheory.CompanionTheory.EGlue.capEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:48:01.623891+00:00
 -- url     : https://prove2.me/theorems/3e431b4f-c0a0-59a1-bf09-a3a1129cb719

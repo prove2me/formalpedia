@@ -1,0 +1,65 @@
+-- Prove2me | Theorems.hex_0e.hex_62.Thm_TCS500_Atlas_TCS6503
+-- name    : TCS500.Atlas.TCS6503
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:56:07.56069+00:00
+-- url     : https://prove2.me/theorems/0e623fc1-35df-5b74-87cd-ceeefd51891e
+-- title:
+--   Online matrix–vector multiplication conjecture (TCS-6503)
+-- statement:
+--   Do there exist a real constant $\varepsilon\in(0,1)$, a constant $K>0$, an integer word-size constant $B\ge3$, and one uniform classical randomized algorithm $A$ with the following property? For every integer $n\ge2$, every Boolean matrix $M\in\{0,1\}^{n\times n}$, and every sequence $v_1,\ldots,v_n\in\{0,1\}^n$ supplied online, the algorithm outputs each $Mv_t$ before receiving $v_{t+1}$, and outputs $Mv_n$ at the end, using at most
+--
+--
+--   $$
+--
+--    K n^{3-\varepsilon}
+--
+--   $$
+--
+--
+--   word-RAM instructions in total on every execution, including preprocessing of $M$, with probability at least $2/3$ that all $n$ output vectors are correct? Products are over the Boolean semiring:
+--
+--
+--   $$
+--
+--    (Mv_t)_i=\bigvee_{j=1}^{n}\bigl(M_{ij}\wedge(v_t)_j\bigr).
+--
+--   $$
+--
+--
+--   The OMv conjecture asserts a negative answer.
+--
+--   The input initially supplies $n$ and all $n^2$ entries of the fixed matrix $M$, in row-major order. After the algorithm's initial preprocessing, vectors arrive one at a time in the order $v_1,\ldots,v_n$. Each vector is an arbitrary length-$n$ bit string. The next vector is unavailable until the algorithm has finished returning the current vector's complete answer. The algorithm may preserve its computed state and earlier vectors, but cannot postpone an output to use future inputs. There is no per-query time bound beyond the total bound and these deadlines.
+--
+--   Both the matrix bit string and each input vector are explicitly packed into consecutive words with known zero padding. An output vector contains its $n$ bits in coordinate order; an explicit array with one Boolean value per word is an allowed canonical output representation. Returning an implicit circuit, a pointer to uncomputed answers, a count of nonzero entries or just one queried coordinate is insufficient. All input access and output writes are charged. The matrix never changes. The operations $\wedge$ and $\vee$ mean Boolean AND and OR; this is neither arithmetic multiplication over the reals nor multiplication over the field of two elements.
+--
+--   The computation is a sequential word RAM with
+--
+--
+--   $$
+--
+--    w=B\lceil\log_2(n+2)\rceil
+--
+--   $$
+--
+--
+--   bits per word and one fixed finite program for all $n$. Memory cells, registers and addresses are word-sized. Unit-cost instructions are reads, writes, copies, comparisons, branches, bitwise Boolean operations, logical shifts, addition, subtraction and multiplication modulo $2^w$, and unsigned quotient and remainder with nonzero divisor. Shifts by at least $w$ positions return zero. Multiword computations cost their component instructions. An independent uniform random $w$-bit word can be generated in one instruction. This permits deterministic algorithms as a special case. There are no quantum instructions, nonuniform advice, free precomputed tables or input-dependent oracles. Unused memory initially contains zero.
+--
+--   All instructions are counted, including construction of auxiliary tables, allocation or initialization performed by the program, preprocessing before the first vector, work between vectors, generation of random words, copying and output. There is no separate allowance for an arbitrary polynomial preprocessing phase. Space has no additional sublinear or near-linear restriction, but every address must fit in a word and writing any used state costs instructions. Only the currently supplied input is made available by the online interface; it supplies no information about a future vector.
+--
+--   For the success guarantee, the matrix and complete vector sequence are fixed independently of the algorithm's randomness. The probability is over the program's random words, and the successful event requires every bit of every output to be correct. A separate success probability of $2/3$ for each individual query is not the specified joint guarantee. The time bound holds for every random execution, including erroneous executions. Every output deadline and eventual termination must likewise be met on every execution.
+--
+--   The constants $\varepsilon,K,B$ and the program are chosen once, independently of the input dimension and contents. Any fixed $\varepsilon\in(0,1)$ suffices. A merely logarithmic or subpolynomial improvement in total time is not a fixed exponent saving. No restriction to combinatorial algorithms is imposed: every algorithm implementable by the specified word-RAM instructions is allowed.
+--
+--   Give a complete Lean-checked proof that the stated algorithm exists, or a complete Lean-checked proof that no such algorithm and constants exist.
+--
+--   A positive answer must establish the fixed exponent saving after charging preprocessing and all input/output work, the online deadlines, and joint success for every fixed input. It refutes the OMv conjecture in this model. A negative answer must exclude every admissible uniform randomized program, every fixed word-size constant and every positive exponent saving. It proves the conjecture in this model and cannot assume the conjecture itself or another unproved hardness hypothesis.
+--
+--   An algorithm for structured matrices, an offline matrix product, a query bound after uncharged preprocessing, or a cell-probe bound with free computation does not meet the target without a proved extension. Neither does a speedup of the form $n^3/2^{\Omega(\sqrt{\log n})}$, which supplies no fixed positive saving in the exponent.
+-- source:
+--   TCS-6503, Online matrix–vector multiplication conjecture, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6503. Monika Henzinger; Sebastian Krinninger; Danupon Nanongkai; Thatchaphol Saranurak Unifying and Strengthening Hardness for Dynamic Problems via the Online Matrix-Vector Multiplication Conjecture, 20 November 2015 version, STOC 2015; §1 Conjecture 1.1 p. 3 and dynamic consequences in §1.1; §2.1 treats a separate preprocessing formulation https://arxiv.org/abs/1511.06773v1. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Interactive.lean (Atlas500.GroupC.TCS6503).
+
+import Definitions.hex_7b.hex_22.Def_TCS500_C_Algorithms
+
+theorem TCS500.Atlas.TCS6503 :
+    Atlas500.GroupC.TCS6503 := by sorry

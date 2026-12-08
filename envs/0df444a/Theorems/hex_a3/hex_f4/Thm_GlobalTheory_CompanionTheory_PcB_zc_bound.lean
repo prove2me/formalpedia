@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_f4.Thm_GlobalTheory_CompanionTheory_PcB_zc_bound
 -- name    : GlobalTheory.CompanionTheory.PcB.zc_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:21:51.533821+00:00
 -- url     : https://prove2.me/theorems/a3f4b031-6349-5e84-b6cc-7d099f421488

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_48.Thm_GlobalTheory_DownLift_Sat_partner_split
 -- name    : GlobalTheory.DownLift.Sat.partner_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T15:12:52.836786+00:00
 -- url     : https://prove2.me/theorems/3a48b00c-89d1-5bc7-9608-d7609898f143

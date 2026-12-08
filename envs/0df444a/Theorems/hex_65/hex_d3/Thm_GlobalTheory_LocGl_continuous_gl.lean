@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_d3.Thm_GlobalTheory_LocGl_continuous_gl
 -- name    : GlobalTheory.LocGl.continuous_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:50:21.572929+00:00
 -- url     : https://prove2.me/theorems/65d3d5bf-738c-5bd5-a547-ff04ae279127

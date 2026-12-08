@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ed.Thm_GlobalTheory_SplitLinearHalf_law_half
 -- name    : GlobalTheory.SplitLinearHalf.law_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:30:18.242408+00:00
 -- url     : https://prove2.me/theorems/f7edaa2f-01a8-5230-abfc-5bbd16dceaeb

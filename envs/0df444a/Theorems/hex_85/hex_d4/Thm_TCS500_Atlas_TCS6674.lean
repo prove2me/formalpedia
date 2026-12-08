@@ -1,0 +1,79 @@
+-- Prove2me | Theorems.hex_85.hex_d4.Thm_TCS500_Atlas_TCS6674
+-- name    : TCS500.Atlas.TCS6674
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:55:13.690103+00:00
+-- url     : https://prove2.me/theorems/85d4f217-8ae0-5eb0-bce1-f7162c805415
+-- title:
+--   Constant-factor truthful-in-expectation scheduling (TCS-6674)
+-- statement:
+--   Does there exist a universal constant $K\ge1$ such that, for every machine count $m\ge2$, some family of truthful-in-expectation mechanisms handles every finite job count $n\ge1$ and every finite nonnegative real processing-time matrix $t$ with
+--
+--   $$
+--   \mathbb E[C(M_{m,n}(t),t)]\le K\operatorname{OPT}(t)?
+--   $$
+--
+--    Here $C(\sigma,t)$ is the makespan of assignment $\sigma$, as defined below. The factor is independent of $m,n,t$; arbitrary correlated random assignments and payments are allowed, and computation is unrestricted.
+--
+--   $$
+--   R(m)=\inf_{M\in\mathcal M_m}\ \sup_{\substack{n\ge1,\ t\in\mathbb R_{\ge0}^{m\times n}\\\operatorname{OPT}(t)>0}}
+--   \frac{\mathbb E[C(M_{m,n}(t),t)]}{\operatorname{OPT}(t)}.
+--   $$
+--
+--
+--   Here $\mathcal M_m$ consists of the families satisfying the incentive and zero-optimum conditions below.
+--
+--   Jobs, machines and private costs. Write $[k]=\{1,\ldots,k\}$. There are $m\ge2$ machines and $n\ge1$ indivisible jobs. Machine $i$ has a private type $t_i=(t_{i1},\ldots,t_{in})\in\mathbb R_{\ge0}^n$. Executing a set $S\subseteq[n]$ costs it $\sum_{j\in S}t_{ij}$. All entries are finite; zero is allowed. The times on different machines and jobs have no promised relation. Every job is assigned exactly once, and all jobs assigned to one machine are executed sequentially. There are no release times, precedences, eligibility restrictions, migration, preemption or interactions between different jobs' costs.
+--
+--   Direct mechanisms. Reports have the same domain as types. For each report matrix $b\in\mathbb R_{\ge0}^{m\times n}$, a mechanism specifies numbers
+--
+--
+--   $$
+--   q_\sigma(b)\ge0\quad(\sigma:[n]\to[m]),\qquad\sum_\sigma q_\sigma(b)=1,
+--   $$
+--
+--
+--   and a finite real expected payment $p_i(b)\in\mathbb R$ to each machine. Thus the outcome at each fixed report is a distribution on the finite set of $m^n$ assignments. Define the marginal assignment probability
+--
+--
+--   $$
+--   x_{ij}(b)=\sum_{\sigma:\sigma(j)=i}q_\sigma(b).
+--   $$
+--
+--
+--   The numbers $q_\sigma(b)$ may be arbitrary reals, and assignments of different jobs need not be independent. Payments can be deterministic amounts $p_i(b)$: allowing random payments with finite expectations makes no difference to the risk-neutral utility or objective here. Positive payments are received by the machine. No individual rationality, budget balance, sign restriction, transfer bound, anonymity or task-independence condition is imposed.
+--
+--   Truthfulness in expectation. For every machine $i$, true type $t_i$, alternative report $b_i$, and fixed reports $b_{-i}$ of all other machines, require
+--
+--
+--   $$
+--   p_i(t_i,b_{-i})-\sum_{j=1}^n t_{ij}x_{ij}(t_i,b_{-i})
+--   \ \ge\ p_i(b_i,b_{-i})-\sum_{j=1}^n t_{ij}x_{ij}(b_i,b_{-i}).
+--   $$
+--
+--
+--   This is the dominant-strategy condition for expected payment minus true processing cost. Only one agent's report changes in this comparison. There is no prior distribution on types, expectation over other players' reports, or assumption that those reports are honest. The expectation is over the mechanism's own allocation randomness. Truthfulness of each deterministic rule obtained by fixing a random seed is not required.
+--
+--   Performance. When the report matrix equals the true matrix $t$, an assignment has makespan
+--
+--
+--   $$
+--   C(\sigma,t)=\max_{i\in[m]}\sum_{j:\sigma(j)=i}t_{ij},\qquad
+--   \operatorname{OPT}(t)=\min_{\sigma:[n]\to[m]}C(\sigma,t).
+--   $$
+--
+--
+--   The expectation in the formal statement is the finite sum $\sum_\sigma q_\sigma(t)C(\sigma,t)$. It is the expected maximum load, not the maximum of the expected loads. Payments do not enter the makespan. The optimum uses the same machines and jobs with full knowledge of the true processing times. For every $t$ with $\operatorname{OPT}(t)=0$, an admissible mechanism must have expected makespan zero; division by zero is omitted from the displayed supremum. All positive-optimum instances and all job counts are included, with no additive error term.
+--
+--   Optimization over mechanisms. For a fixed $m$, a family $M=(M_{m,n})_{n\ge1}$ belongs to $\mathcal M_m$ precisely when each member has the stated domain and satisfies truthfulness and the zero-optimum condition at every report profile. Its supremum ratio may be infinite. The infimum is finite because a truthful minimum-total-cost allocation has ratio at most $m$, so $1\le R(m)\le m$. A single family must meet its ratio simultaneously for every $n$ and $t$; it cannot be chosen after the true instance is known. Different job counts and machine counts may have different rules, and no uniform finite program, computability, representation or time bound is required. The selected problem is an incentive-theoretic extremum over mathematical rules on real reports. A bit encoding or efficient sampling requirement would change that class.
+--
+--   Attainment and asymptotics. The infimum need not be attained. To establish $R(m)\le u$, it is enough to have admissible families with ratios at most $u+\varepsilon$ for every $\varepsilon>0$. The constants in the requested asymptotic comparison must be independent of $m$, $n$, and all processing times. The finite distribution on assignments at each individual report must not be confused with a report-independent finite or countable distribution over entire deterministic truthful mechanisms; the latter is an additional restriction.
+--
+--   Prove in Lean that one finite approximation factor works for every machine count through truthful-in-expectation mechanisms satisfying the stated bound on expected makespan. A refutation must rule out every finite universal factor.
+-- source:
+--   TCS-6674, Constant-factor truthful-in-expectation scheduling, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6674. George Christodoulou; Elias Koutsoupias; Annamária Kovács A proof of the Nisan–Ronen conjecture, v1, 27 January 2023; Theorem 1 and §1.1; source uses n machines and m jobs, the reverse of this card; same work as the inherited Oxford repository reference https://arxiv.org/abs/2301.11905. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/Games.lean (TCS500.Full.D.scheduleTruth).
+
+import Definitions.hex_be.hex_0b.Def_TCS500_D_Interaction
+
+theorem TCS500.Atlas.TCS6674 :
+    TCS500.Full.D.scheduleTruth := by sorry

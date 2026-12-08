@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_0c.Thm_GlobalTheory_T_eq_const_of_fourier_coefficients_zero
 -- name    : GlobalTheory.T.eq_const_of_fourier_coefficients_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:38:26.870639+00:00
 -- url     : https://prove2.me/theorems/ac0c477f-6126-5234-86cc-d579281b8e33

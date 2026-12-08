@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_9c.Thm_GlobalTheory_Core_SeeOnto_see_onto
 -- name    : GlobalTheory.Core.SeeOnto.see_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:24:17.63601+00:00
 -- url     : https://prove2.me/theorems/a19cfbf6-3948-5728-a5a6-ef29f69e18db

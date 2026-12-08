@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_fb.Thm_GlobalTheory_ThetaTransform_thetaTr_eq
 -- name    : GlobalTheory.ThetaTransform.thetaTr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:55:53.761609+00:00
 -- url     : https://prove2.me/theorems/47fba90d-fb64-5b54-9e79-393844b2a239

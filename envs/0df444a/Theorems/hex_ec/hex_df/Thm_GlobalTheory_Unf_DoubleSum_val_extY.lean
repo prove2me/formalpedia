@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_df.Thm_GlobalTheory_Unf_DoubleSum_val_extY
 -- name    : GlobalTheory.Unf.DoubleSum.val_extY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:29:36.417841+00:00
 -- url     : https://prove2.me/theorems/ecdf6cbb-249b-5918-891c-b8a9be3200fc

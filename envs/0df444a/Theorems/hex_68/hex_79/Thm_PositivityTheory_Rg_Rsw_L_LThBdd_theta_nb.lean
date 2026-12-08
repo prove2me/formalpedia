@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_79.Thm_PositivityTheory_Rg_Rsw_L_LThBdd_theta_nb
 -- name    : PositivityTheory.Rg.Rsw.L.LThBdd.theta_nb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:19:48.712557+00:00
 -- url     : https://prove2.me/theorems/6879e18a-b690-5cc3-a780-d4a33eff1857

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b5.Thm_GlobalTheory_T_convolution_smooth_lie_derivative
 -- name    : GlobalTheory.T.convolution_smooth_lie_derivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:18:02.596491+00:00
 -- url     : https://prove2.me/theorems/3db52f99-b7eb-5637-ab4e-03f8e9ea13e8

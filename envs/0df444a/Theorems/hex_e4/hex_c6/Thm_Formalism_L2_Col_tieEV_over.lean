@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_c6.Thm_Formalism_L2_Col_tieEV_over
 -- name    : Formalism.L2.Col.tieEV_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:06:59.883618+00:00
 -- url     : https://prove2.me/theorems/e4c6b5bc-dfd6-5752-85bc-d1f3722aa110

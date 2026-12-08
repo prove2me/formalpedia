@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_38.Thm_ThetaInjectivity_GlobalTheory_CompanionTheory_ThetaInj_thetaSum_reindex
 -- name    : ThetaInjectivity.GlobalTheory.CompanionTheory.ThetaInj.thetaSum_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:26:42.740642+00:00
 -- url     : https://prove2.me/theorems/a2383434-f99c-5fad-a0b7-18a25a458114

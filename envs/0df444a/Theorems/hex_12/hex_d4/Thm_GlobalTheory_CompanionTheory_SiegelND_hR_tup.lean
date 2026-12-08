@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d4.Thm_GlobalTheory_CompanionTheory_SiegelND_hR_tup
 -- name    : GlobalTheory.CompanionTheory.SiegelND.hR_tup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:05:08.543576+00:00
 -- url     : https://prove2.me/theorems/12d49a7f-71a8-50ec-b798-3abf81bc4e2e

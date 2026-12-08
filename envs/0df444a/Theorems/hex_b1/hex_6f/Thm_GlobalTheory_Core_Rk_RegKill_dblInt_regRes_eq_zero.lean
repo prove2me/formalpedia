@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_6f.Thm_GlobalTheory_Core_Rk_RegKill_dblInt_regRes_eq_zero
 -- name    : GlobalTheory.Core.Rk.RegKill.dblInt_regRes_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:42:35.186347+00:00
 -- url     : https://prove2.me/theorems/b16fd4d4-b6ff-5267-b72d-fa7d3d6fca20

@@ -1,0 +1,27 @@
+-- Prove2me | Theorems.hex_c9.hex_f3.Thm_TCS500_Atlas_TCS4949
+-- name    : TCS500.Atlas.TCS4949
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:55:21.579712+00:00
+-- url     : https://prove2.me/theorems/c9f37c49-5b77-514e-b541-bd5ad164506c
+-- title:
+--   Tensor decomposition at Kruskal’s uniqueness threshold (TCS-4949)
+-- statement:
+--   Does there exist one uniform randomized algorithm that, for every real third-order tensor having a decomposition satisfying Kruskal’s condition, recovers its rank decomposition in polynomial time in the exact algebraic model specified below? More precisely, are there constants $C,c>0$ and one finite program whose cost is at most $C(N+1)^c$ on every run and whose probability of outputting a correct decomposition is at least $2/3$ on every promised input, where $N=n_1n_2n_3$ is the number of input entries? The number of components and all Kruskal ranks may grow with the dimensions and are not supplied to the program.
+--
+--   An input consists of positive integers $n_1,n_2,n_3$ in binary and the explicitly listed real entries of an array $T\in\mathbb R^{n_1\times n_2\times n_3}$, held in exact real registers. It is promised that, for some integer $R\ge2$, there exist nonzero vectors $a_j\in\mathbb R^{n_1}$, $b_j\in\mathbb R^{n_2}$, $c_j\in\mathbb R^{n_3}$, $1\le j\le R$, such that $T_{uvw}=\sum_{j=1}^{R}(a_j)_u(b_j)_v(c_j)_w$. Write $A=[a_1|\cdots|a_R]$, and likewise $B,C$. The Kruskal rank $k_A$ is the largest integer $k\in\{0,\ldots,R\}$ for which every choice of $k$ distinct columns of $A$ is linearly independent over $\mathbb R$; the empty choice is independent. The promise is $k_A+k_B+k_C\ge2R+2$. No hidden vectors, rank values, decomposition certificate, conditioning bound or generic-position assumption beyond this promise are provided.
+--
+--   Tensor rank is the minimum number of nonzero rank-one terms in any such sum over $\mathbb R$. Kruskal’s theorem states that the promised $R$ is the tensor rank and that its decomposition is unique up to reordering and componentwise nonzero rescaling. A valid output is $R$ and three explicitly listed real factor matrices giving exactly $T$. Permuting their columns together, or multiplying the three columns of component $j$ by nonzero scalars whose product is $1$, gives an equivalent output. Exact equality of all tensor entries is required; an approximation or a decomposition with more terms is not the specified output.
+--
+--   The computational model is an exact algebraic random-access machine with real registers and finite binary control. Copying, reading or writing a real register, addition, subtraction, multiplication, division by a nonzero real, and comparison of two reals each cost one operation. The only built-in real constants are $0$ and $1$. Integer arithmetic and control use ordinary binary bit operations, which also count. The model additionally has a real-root operation: given an explicitly listed coefficient vector $(u_0,\ldots,u_m)$ of a nonzero univariate polynomial, it returns all distinct real roots in increasing order, at cost $m+1$; the coefficient-list construction and output storage count separately. This degree-cost convention is equivalent for polynomial-time existence to charging any fixed polynomial in the degree. An identically zero polynomial, or a division by zero, must be detected and handled without an undefined operation.
+--
+--   Each random instruction draws one independent real uniformly from $[0,1]$, at unit cost. Probability is taken over the product of these draws; the total running-time bound must hold on every run, including exceptional draws, on which the program may return failure. The finite program is independent of dimensions and input entries and has no advice, arbitrary input-dependent constants, multivariate-system oracle, floor operation or transcendental primitive. All reads, output writes, root calls and integer work are charged. The guarantee is a worst-case input bound with bounded failure probability, not an average over input tensors. This is an algebraic operation bound: it does not assert a bit-complexity or numerical-conditioning guarantee for approximations to the real entries.
+--
+--   The historical benchmark asks for a complete mathematically correct Lean proof of an algorithm with the stated polynomial cost and success guarantee for every promised tensor, or a complete Lean proof that no such algorithm exists in this precise model. A bound whose exponent depends on $R$ or on a Kruskal rank does not establish a uniform polynomial bound. This record is archived after checking an affirmative algebraic-model result; the editorial verification does not itself supply a Lean formalization.
+-- source:
+--   TCS-4949, Tensor decomposition at Kruskal’s uniqueness threshold, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-4949. Aditya Bhaskara; Moses Charikar; Ankur Moitra; Aravindan Vijayaraghavan Open Problem: Tensor Decompositions: Algorithms up to the Uniqueness Threshold?, PMLR 35, pages 1280–1282; Definition 2, Theorem 3 and Open Problem 4 on PDF page 2; robustness discussion on PDF page 3 https://proceedings.mlr.press/v35/bhaskara14b.html. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/RealExtra.lean (TCS500.Full.D.RealExtra.kruskalTensor).
+
+import Definitions.hex_93.hex_6b.Def_TCS500_D_Analysis
+
+theorem TCS500.Atlas.TCS4949 :
+    TCS500.Full.D.RealExtra.kruskalTensor := by sorry

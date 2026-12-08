@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_eb.Thm_Formalism_L2_Col_ScNum_CY_nonneg
 -- name    : Formalism.L2.Col.ScNum.CY_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:29:22.152508+00:00
 -- url     : https://prove2.me/theorems/91ebfe4f-684c-5deb-be43-19cda4d9d250

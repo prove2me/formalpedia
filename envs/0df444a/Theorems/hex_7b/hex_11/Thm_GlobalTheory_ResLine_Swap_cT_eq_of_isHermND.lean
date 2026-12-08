@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_11.Thm_GlobalTheory_ResLine_Swap_cT_eq_of_isHermND
 -- name    : GlobalTheory.ResLine.Swap.cT_eq_of_isHermND
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:27:50.481112+00:00
 -- url     : https://prove2.me/theorems/7b11ed56-368d-5dd5-94be-dfefdb184a4d

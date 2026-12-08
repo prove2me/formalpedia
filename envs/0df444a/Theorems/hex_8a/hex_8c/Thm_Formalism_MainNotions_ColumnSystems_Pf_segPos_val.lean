@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_8c.Thm_Formalism_MainNotions_ColumnSystems_Pf_segPos_val
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.segPos_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:02:25.855781+00:00
 -- url     : https://prove2.me/theorems/8a8c7295-9981-5d64-8840-5b88ac920188

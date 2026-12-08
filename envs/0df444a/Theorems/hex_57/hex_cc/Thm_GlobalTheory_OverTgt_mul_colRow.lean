@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_cc.Thm_GlobalTheory_OverTgt_mul_colRow
 -- name    : GlobalTheory.OverTgt.mul_colRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:25:46.058662+00:00
 -- url     : https://prove2.me/theorems/57ccb1c9-5ee9-51de-b318-fed7fae5c0c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_5d.Thm_GlobalTheory_VReal_latVac_add
 -- name    : GlobalTheory.VReal.latVac_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:31:07.808281+00:00
 -- url     : https://prove2.me/theorems/fa5dddda-f449-56a9-b09a-59f4f3eeed20

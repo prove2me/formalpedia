@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_88.Thm_GlobalTheory_T_weyl_element_operator_bijective
 -- name    : GlobalTheory.T.weyl_element_operator_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:49:16.605013+00:00
 -- url     : https://prove2.me/theorems/8d88fa53-5b8d-5382-a4c2-df3a07ec65cf

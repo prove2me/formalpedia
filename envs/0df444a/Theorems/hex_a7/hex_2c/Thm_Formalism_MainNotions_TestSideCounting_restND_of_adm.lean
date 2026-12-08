@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_2c.Thm_Formalism_MainNotions_TestSideCounting_restND_of_adm
 -- name    : Formalism.MainNotions.TestSideCounting.restND_of_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:05:03.287471+00:00
 -- url     : https://prove2.me/theorems/a72cbb6b-7801-5ec5-be13-383ed9baf801

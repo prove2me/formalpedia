@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_b6.Thm_GlobalTheory_ThetaTransformF_contDiff_phase_deriv
 -- name    : GlobalTheory.ThetaTransformF.contDiff_phase_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:07:14.233247+00:00
 -- url     : https://prove2.me/theorems/beb63920-06fe-5465-a752-6aebf142ba72

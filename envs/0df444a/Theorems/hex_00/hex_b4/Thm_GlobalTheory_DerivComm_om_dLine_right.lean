@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_b4.Thm_GlobalTheory_DerivComm_om_dLine_right
 -- name    : GlobalTheory.DerivComm.om_dLine_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:14:00.614587+00:00
 -- url     : https://prove2.me/theorems/00b42625-8cea-552f-b5bc-79ca1ac6bde4

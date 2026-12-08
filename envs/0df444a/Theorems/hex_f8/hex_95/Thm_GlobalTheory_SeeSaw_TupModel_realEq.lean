@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_95.Thm_GlobalTheory_SeeSaw_TupModel_realEq
 -- name    : GlobalTheory.SeeSaw.TupModel.realEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:27:11.05056+00:00
 -- url     : https://prove2.me/theorems/f895b28c-2d97-5369-b862-331102cfa2fb

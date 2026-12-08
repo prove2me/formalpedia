@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_50.Thm_GlobalTheory_T_weilConjugationAdjointRule_standard_char
 -- name    : GlobalTheory.T.weilConjugationAdjointRule_standard_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:10:34.236126+00:00
 -- url     : https://prove2.me/theorems/e950a59a-8740-52a3-9e68-ea587212c089

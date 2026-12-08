@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_41.Thm_GlobalTheory_VReal_heisO_zero
 -- name    : GlobalTheory.VReal.heisO_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:30:12.143693+00:00
 -- url     : https://prove2.me/theorems/1841e404-8751-51f4-a1fc-1e74ea8e36b0

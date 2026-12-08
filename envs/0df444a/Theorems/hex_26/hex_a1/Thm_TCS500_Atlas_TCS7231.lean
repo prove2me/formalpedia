@@ -1,0 +1,61 @@
+-- Prove2me | Theorems.hex_26.hex_a1.Thm_TCS500_Atlas_TCS7231
+-- name    : TCS500.Atlas.TCS7231
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:50:02.077557+00:00
+-- url     : https://prove2.me/theorems/26a1ef5f-f1ef-56cd-8098-93e2d6d9e63d
+-- title:
+--   P-matrix linear complementarity in polynomial time (TCS-7231)
+-- statement:
+--   Does there exist one uniform deterministic algorithm that solves every rational P-matrix linear complementarity problem in polynomial bit time? More precisely, are there a deterministic multitape Turing machine $A$ and integers $B,k\ge1$ such that, on every explicitly encoded rational input
+--
+--
+--   $$
+--   n\in\mathbb N_{>0},\qquad M\in\mathbb Q^{n\times n},\qquad q\in\mathbb Q^n,
+--   $$
+--
+--
+--   the machine halts within $B(N+1)^k$ steps, where $N$ is the full input length defined below, and whenever $M$ is a P-matrix it outputs $z,w\in\mathbb Q^n$ satisfying
+--
+--
+--   $$
+--   w=Mz+q,\qquad z_i\ge0,\quad w_i\ge0,\quad z_iw_i=0\quad(1\le i\le n)?
+--   $$
+--
+--
+--   A P-matrix has strictly positive determinant for every nonempty principal submatrix. No certificate of this promise is supplied, and the algorithm need not recognize it. The constants $B,k$ and the program are shared by all dimensions and all rational coefficients.
+--
+--   Matrix promise. Write $[n]=\{1,\ldots,n\}$. For a nonempty subset $S\subseteq[n]$, the principal submatrix $M[S,S]$ consists of the rows and columns with indices in $S$, both in increasing order. Thus the promise is
+--
+--
+--   $$
+--   \operatorname{Pmat}(M)\quad\Longleftrightarrow\quad\forall\varnothing\ne S\subseteq[n],\ \det M[S,S]>0.
+--   $$
+--
+--
+--   Here the determinant is the usual alternating sum of products, evaluated exactly over $\mathbb Q$. Strict positivity is essential. There is no symmetry, sparsity, triangularity, positive-semidefiniteness or nondegeneracy assumption. In particular, a valid solution may have both $z_i=w_i=0$ in some coordinate.
+--
+--   Equations and output. The matrix product is $(Mz)_i=\sum_{j=1}^nM_{ij}z_j$, and all inequalities use the ordinary rational order. With $z,w\ge0$, coordinatewise complementarity is equivalent to $z^Tw=\sum_{i=1}^n z_iw_i=0$. A solution is the complete pair of vectors, with exact rational coordinates. An interval, floating-point vector or small residual is not an exact solution under this task. The guarantee is a search guarantee: returning only a yes/no answer about existence is insufficient.
+--
+--   Binary encoding. To make the bit model definite, encode a nonnegative integer $t$ by
+--
+--
+--   $$
+--   u(t)=1^{b(t)}0\,\operatorname{bin}(t+1),\qquad b(t)=\lfloor\log_2(t+1)\rfloor+1,
+--   $$
+--
+--
+--   where $\operatorname{bin}(t+1)$ is its binary expansion without leading zeroes, of length $b(t)$. The initial run of ones specifies that length. A rational number is written uniquely as $p/d$, with $p\in\mathbb Z$, $d\in\mathbb N_{>0}$ and $\gcd(|p|,d)=1$, and is encoded by a sign bit, then $u(|p|)$, then $u(d)$. The sign bit is zero for nonnegative $p$, including zero, and one for negative $p$. Thus zero uses numerator zero and denominator one. The input concatenates $u(n)$, all $n^2$ entries of $M$ in row-major order, and the $n$ entries of $q$. Every entry, including a zero entry, is explicitly present. A syntactically valid input has exactly this form and no trailing bits. Its total binary length is $N$. The output concatenates the $n$ rational encodings of $z$, followed by those of $w$, in index order; $n$ is already known from the input. Other usual explicit binary rational encodings are polynomially equivalent to this convention.
+--
+--   Computation. The same finite deterministic multitape Turing-machine program is used for every input. One transition costs one step. Reading input, rational arithmetic, comparisons, intermediate representations and writing the entire output are all charged. There are no oracles, real-number unit-cost operations, randomness, nonuniform advice or free preprocessing. The polynomial time bound applies to every syntactically valid rational input, including matrices that fail the P-matrix promise. On those nonpromised inputs any halting output is allowed; detecting a violated principal minor is not required. Behavior on malformed input strings is unrestricted. A polynomial bound only on promised inputs is equivalent for this existence question, since a known polynomial bound can be enforced with a clock and arbitrary output after timeout. The bound may depend polynomially on coefficient bit lengths through $N$; this is not a demand for a strongly polynomial number of arithmetic operations independent of those lengths.
+--
+--   Quantifier order. The question is $\exists A\,\exists B,k\,\forall(n,M,q)$ with the time guarantee above and correctness whenever $\operatorname{Pmat}(M)$. Coefficient magnitudes, dimension, degeneracy and numerical conditioning may vary without restriction; they do not permit selecting a different program or polynomial for each input.
+--
+--   Provide a complete, mathematically correct Lean-checked proof of this algorithm-existence proposition or its logical negation. A positive answer must establish one program, one polynomial bit-time bound and exact correctness on every promised input, including degenerate instances. Any internal approximation procedure must be proved to recover and output the exact rational solution within that bound. A negative answer must show that every uniform deterministic machine with a polynomial time bound on all syntactically valid rational inputs fails to output the required solution on some P-matrix instance. Exponential examples for one pivot rule, hardness of recognizing P-matrices, a lower bound in a restricted oracle model, or a conditional complexity-theoretic barrier alone do not prove that negation. An algorithm for a proper matrix subclass or with an uncontrolled condition-parameter factor does not establish the positive answer.
+-- source:
+--   TCS-7231, P-matrix linear complementarity in polynomial time, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7231. Katta G. Murty On the number of solutions to the complementarity problem and spanning properties of complementary cones, Linear Algebra and its Applications 5(1),65–108. Publisher abstract states the all-right-hand-sides uniqueness characterization; also restated in Gärtner–Sprecher §1. Original full proof not audited in this review. https://doi.org/10.1016/0024-3795(72)90019-5. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Optimization.lean (Atlas500.B.tcs7231).
+
+import Definitions.hex_11.hex_60.Def_TCS500_B_Geometry
+
+theorem TCS500.Atlas.TCS7231 :
+    Atlas500.B.tcs7231 := by sorry

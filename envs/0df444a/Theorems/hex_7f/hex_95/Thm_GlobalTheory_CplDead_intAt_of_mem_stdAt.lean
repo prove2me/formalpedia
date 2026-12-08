@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_95.Thm_GlobalTheory_CplDead_intAt_of_mem_stdAt
 -- name    : GlobalTheory.CplDead.intAt_of_mem_stdAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:05:55.852429+00:00
 -- url     : https://prove2.me/theorems/7f95674f-d87f-5d63-8dc8-521086b95b32

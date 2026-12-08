@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ec.Thm_GlobalTheory_SeeSawRhs_comb_comm2
 -- name    : GlobalTheory.SeeSawRhs.comb_comm2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:08:04.25251+00:00
 -- url     : https://prove2.me/theorems/c6ec175c-81c6-51fc-bf3f-90856848f4c7

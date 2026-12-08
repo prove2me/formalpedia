@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_92.Thm_GlobalTheory_T_schwartz_inverse_theta_transform_on_real_translates
 -- name    : GlobalTheory.T.schwartz_inverse_theta_transform_on_real_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:14:19.6895+00:00
 -- url     : https://prove2.me/theorems/ea924d30-4e1a-5712-ac4d-b40e4160cc1f

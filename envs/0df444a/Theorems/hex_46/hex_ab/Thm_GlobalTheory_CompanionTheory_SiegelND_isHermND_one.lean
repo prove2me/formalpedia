@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ab.Thm_GlobalTheory_CompanionTheory_SiegelND_isHermND_one
 -- name    : GlobalTheory.CompanionTheory.SiegelND.isHermND_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:22:52.624581+00:00
 -- url     : https://prove2.me/theorems/46abc001-b6db-5d7a-852a-2d2603e98a26

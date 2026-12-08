@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_96.Thm_GlobalTheory_ContrModL_contr_isModel
 -- name    : GlobalTheory.ContrModL.contr_isModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:04:52.42062+00:00
 -- url     : https://prove2.me/theorems/ed96205b-defe-5145-b25e-3fa3739a4be0

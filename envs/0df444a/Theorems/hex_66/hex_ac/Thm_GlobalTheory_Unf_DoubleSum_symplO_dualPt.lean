@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ac.Thm_GlobalTheory_Unf_DoubleSum_symplO_dualPt
 -- name    : GlobalTheory.Unf.DoubleSum.symplO_dualPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:02:44.40695+00:00
 -- url     : https://prove2.me/theorems/66ac72dc-73a7-5159-b9f5-60f9fac61d2f

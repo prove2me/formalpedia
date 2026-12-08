@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_c9.Thm_GlobalTheory_FinPl_PlacesTest_lastBi_heis
 -- name    : GlobalTheory.FinPl.PlacesTest.lastBi_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:56:39.666193+00:00
 -- url     : https://prove2.me/theorems/aac909b2-9e62-510b-8553-4cea4ca57fd0

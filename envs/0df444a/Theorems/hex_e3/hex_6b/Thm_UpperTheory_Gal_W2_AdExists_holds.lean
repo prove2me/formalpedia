@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_6b.Thm_UpperTheory_Gal_W2_AdExists_holds
 -- name    : UpperTheory.Gal.W2.AdExists_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:06:49.005731+00:00
 -- url     : https://prove2.me/theorems/e36bb777-fb03-57df-a14c-8dbf3a48eda5

@@ -1,0 +1,51 @@
+-- Prove2me | Theorems.hex_c6.hex_57.Thm_TCS500_Atlas_TCS6626
+-- name    : TCS500.Atlas.TCS6626
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:54:41.299383+00:00
+-- url     : https://prove2.me/theorems/c65756a1-4066-5fe7-b245-a903675d06dd
+-- title:
+--   Polylogarithmic worst-case updates for exact dynamic minimum spanning forests (TCS-6626)
+-- statement:
+--   For every fixed pair of integers $a,b\ge1$, does there exist a uniform randomized data structure that maintains the exact canonical minimum spanning forest of the graph below, with polynomial preprocessing and space and polylogarithmic worst-case time for each edge insertion or deletion? For every valid update sequence $\sigma$ of length $T\le n^a$ fixed independently of its randomness, require
+--
+--
+--   $$
+--   \Pr_R\bigl[\widehat F_t=F(G_t)\text{ for every }0\le t\le T\bigr]\ge1-n^{-b}.
+--   $$
+--
+--
+--   The event also requires every edge-change report to be valid as defined below. Here $G_t$ is the graph after update $t$, $F(G_t)$ is its specified exact forest, and $\widehat F_t$ is reconstructed from the reported edge changes. Each update must finish within its time bound on every execution, including executions on which the answer is wrong. The data structure receives no future updates in advance.
+--
+--   Graph and updates. Fix an integer $n\ge2$, with labelled vertices $[n]=\{1,\ldots,n\}$. The graph is simple and undirected: no loops or parallel edges. Initially $G_0$ has no edges. An insertion supplies distinct endpoints $u,v$ of an absent edge and an integer weight $w\in\{1,\ldots,n^4\}$; a deletion supplies the endpoints of a present edge. A weight stays fixed until its edge is deleted. Reinsertion may assign a different weight. A valid sequence respects these rules at every prefix; disconnected graphs, isolated vertices and repeated insertions after deletions are allowed. Vertices are never inserted or deleted. The exponent four is the retained concrete choice of polynomial weight range.
+--
+--   Exact target and ties. A spanning forest has one spanning tree in each connected component, with an isolated vertex contributing no edges. Its cost is the sum of its edge weights, and a minimum spanning forest minimizes that sum. To specify one answer when several forests have the same cost, order edges by the triple $(w,\min(u,v),\max(u,v))$, in increasing lexicographic order. Define $F(G)$ by starting with no edges, scanning the present edges in this order, and retaining an edge exactly when adding it does not create a cycle. This is the canonical minimum spanning forest; the scan defines the target and is not a required implementation. In particular $F(G_0)=\varnothing$.
+--
+--   Required output. After each update, before receiving the next one, report a list $D_t$ of forest edges removed and a list $A_t$ of forest edges added, using unordered endpoint pairs represented with their smaller endpoint first. Starting from $\widehat F_0=\varnothing$, the reported forest is $\widehat F_t=(\widehat F_{t-1}\setminus D_t)\cup A_t$. On a correct execution these lists must be exactly $F(G_{t-1})\setminus F(G_t)$ and $F(G_t)\setminus F(G_{t-1})$, respectively. Each contains at most one edge for a single valid update. Printing all current tree edges is not required. Duplicate or invalid reports count as a correctness failure; they never excuse exceeding the time or space bound. No later query or background computation may postpone completing the report.
+--
+--   Machine and costs. Use a classical sequential word RAM, with word length $w_n=\lambda\lceil\log_2(n+2)\rceil$ for some fixed positive integer $\lambda$ chosen with the data structure. Unit-cost operations are direct or indirect word reads and writes; word comparisons, branches and copies; addition, subtraction and multiplication modulo $2^{w_n}$; integer quotient and remainder with nonzero divisor; bitwise Boolean operations; and shifts with zero fill and truncation to one word. A shift by at least the word length produces zero. One instruction may generate one independent uniformly random word. Larger integers require multiple words and their actual operations are charged. Endpoints and allowed weights occupy a constant number of words. Addressable memory cells contain words and have word-sized addresses. Input reading, output writing, random generation, memory access and all computation count. There is no rank oracle, free query to another graph algorithm, arbitrary-precision unit-cost arithmetic, parallel computation or uncharged lookup table.
+--
+--   Uniformity and resource bounds. For each fixed $a,b$, choose one finite program, constants $K\ge1$, integers $C,D\ge1$, and $\lambda$. These choices are independent of $n$ and of the sequence. On input $n$, initialization of the empty graph finishes within $Kn^D$ steps and uses at most $Kn^D$ words; all later memory use has the same bound. Initialized tables must be computed within this preprocessing budget. There is no advice or precomputed table varying with $n$. For every valid sequence in the stated horizon and every realization of all random choices, update $t$ finishes in at most
+--
+--
+--   $$
+--   K\bigl(\log_2(n+2)\bigr)^C
+--   $$
+--
+--
+--   steps, including its report. Choose the word-length constant large enough to address the permitted memory. Randomness may be used in preprocessing and updates. The parameters $a,b$ tune the allowable polynomial horizon and failure probability; the program and constants may depend on them. No uniform bound on that dependence is requested.
+--
+--   Probability convention. The entire input sequence is fixed before the data structure draws any random bits, so it is an oblivious sequence. The probability is over all random words $R$, including initialization, and covers simultaneous correctness of every report throughout the sequence. Separate per-update probability bounds without a simultaneous bound are insufficient. The time and memory bounds themselves have no exceptional random outcomes. This is the retained Monte Carlo formulation: a small probability of a wrong answer is permitted, whereas an always-correct deterministic data structure would be a stronger positive answer.
+--
+--   Give a complete mathematically correct proof checked in Lean of the quantified existence claim or its negation. For a positive answer, specify the programs for every fixed $a,b$, their resource constants and randomization. Prove initialization, exact canonical forest maintenance, online reporting, worst-case time and space on every random execution, and the simultaneous probability bound for every valid oblivious sequence of length at most $n^a$.
+--
+--   A negative answer must refute the stated quantified claim: for some fixed $a,b$, no allowed uniform program and constants meet all requirements. It must cover randomized data structures with polynomial preprocessing and space in this word-RAM model. Failure of one technique or one logarithmic exponent, a deterministic-only lower bound, or an impossibility limited to a more restrictive access model does not suffice. A conditional lower bound must retain its assumptions and does not by itself refute this unconditional proposition.
+--
+--   Amortized polylogarithmic time, subpolynomial worst-case time, an expected-time bound alone, an approximate forest or a deferred expensive query does not meet the criterion. A result with probabilistic time bounds needs an explicit conversion satisfying the stated hard time cap and simultaneous correctness guarantee. A rank-query count or parallel span is not the sequential running time specified here.
+-- source:
+--   TCS-6626, Polylogarithmic worst-case updates for exact dynamic minimum spanning forests, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6626. Jacob Holm; Kristian de Lichtenberg; Mikkel Thorup Poly-Logarithmic Deterministic Fully-Dynamic Algorithms for Connectivity, Minimum Spanning Tree, 2-Edge, and Biconnectivity, Journal of the ACM 48(4), 723–760; STOC 1998 precursor; deterministic amortized minimum-spanning-tree bound https://u.cs.biu.ac.il/~rodittl/p723-holm.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/RandomUpdates.lean (TCS500.Full.D.dynamicForest).
+
+import Definitions.hex_23.hex_24.Def_TCS500_D_Strings
+
+theorem TCS500.Atlas.TCS6626 :
+    TCS500.Full.D.dynamicForest := by sorry

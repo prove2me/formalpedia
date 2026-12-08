@@ -11725,20 +11725,20 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EvIOneSubEInf", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_ExistsFinsetOfEventually", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EvIOneSubEInf", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsCompactIsOpenUnitsAt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EvIOneSubEInf", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IdemSmulUnitary", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Formalism.BranchingDeterminantCap.VacLev.sharp", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_SameForm", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsNonnegShaOK", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NonemptyNStageProvisional", "via": ["statement"]}
+{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Formalism.BranchingDeterminantCap.VacLev.sharp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_SameForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsNonnegShaOK", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NonemptyNStageProvisional", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "GlobalTheory.Mem.Col2.TrueColsTest.exists_all", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsPrimeWindow", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ExistsOkPins", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFiniteDetermining", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Formalism_LocalToGlobal_Columns_ToHLatLemmas", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ResCharConj", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Formalism_LocalToGlobal_Columns_RowFormsNZ", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DefiniteBaseDataAdmissible", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_NontrivialReferenceForms", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LevOkTwists", "via": ["statement"]}
+{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsPrimeWindow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ExistsOkPins", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFiniteDetermining", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Formalism_LocalToGlobal_Columns_ToHLatLemmas", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ResCharConj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Formalism_LocalToGlobal_Columns_RowFormsNZ", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DefiniteBaseDataAdmissible", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_NontrivialReferenceForms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Df.Model.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LevOkTwists", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MovedWeights.exists_io_poly", "child": "GlobalTheory.HeckeParts.CentralRel.symm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MovedWeights.exists_io_poly", "child": "GlobalTheory.RealWeil.Good.sm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MovedWeights.exists_io_poly", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefficientConjugateThetaForm", "via": ["solution", "statement"]}

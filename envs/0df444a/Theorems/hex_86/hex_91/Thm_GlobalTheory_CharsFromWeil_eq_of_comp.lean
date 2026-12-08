@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_91.Thm_GlobalTheory_CharsFromWeil_eq_of_comp
 -- name    : GlobalTheory.CharsFromWeil.eq_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:55:25.455773+00:00
 -- url     : https://prove2.me/theorems/86914d10-d2d6-58f9-be71-43a7368df381

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_81.Thm_UpperTheory_Gal_W2_TorusCount_holds
 -- name    : UpperTheory.Gal.W2.TorusCount_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:27:17.275604+00:00
 -- url     : https://prove2.me/theorems/6081ca67-8c98-597c-bde3-8b63f0cd1a45

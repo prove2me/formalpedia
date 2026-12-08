@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_0b.Thm_GlobalTheory_CompanionTheory_PcB_blockMatrix_multiply
 -- name    : GlobalTheory.CompanionTheory.PcB.blockMatrix_multiply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:09:03.741277+00:00
 -- url     : https://prove2.me/theorems/120b2596-a39e-5a4c-8566-be7673cf6fa3

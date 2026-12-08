@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_22.Thm_GlobalTheory_AutGrowth_isContRep_sub_cptRep
 -- name    : GlobalTheory.AutGrowth.isContRep_sub_cptRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:44:35.358671+00:00
 -- url     : https://prove2.me/theorems/68220bb8-2bfe-572b-816d-6a96447b8ed8

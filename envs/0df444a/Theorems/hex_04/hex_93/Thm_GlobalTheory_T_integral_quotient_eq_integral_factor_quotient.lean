@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_93.Thm_GlobalTheory_T_integral_quotient_eq_integral_factor_quotient
 -- name    : GlobalTheory.T.integral_quotient_eq_integral_factor_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:01:14.2521+00:00
 -- url     : https://prove2.me/theorems/04936a13-0f93-5b5c-99e6-405212ccd2f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_fc.Thm_GlobalTheory_T_matrix_proj_eq_one_of_suppAt_distinct_finitePlace
 -- name    : GlobalTheory.T.matrix_proj_eq_one_of_suppAt_distinct_finitePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:07:59.944226+00:00
 -- url     : https://prove2.me/theorems/85fcc4d9-b580-5c99-9bb8-fde92652fd36

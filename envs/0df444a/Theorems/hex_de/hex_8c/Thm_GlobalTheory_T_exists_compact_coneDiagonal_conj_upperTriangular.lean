@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_8c.Thm_GlobalTheory_T_exists_compact_coneDiagonal_conj_upperTriangular
 -- name    : GlobalTheory.T.exists_compact_coneDiagonal_conj_upperTriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:25:56.771479+00:00
 -- url     : https://prove2.me/theorems/de8c50e0-1d13-596d-b841-270df84c5a3b

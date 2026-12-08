@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d7.Thm_Formalism_L2_KerInert_FrRat_order_ideal_smul_mem
 -- name    : Formalism.L2.KerInert.FrRat.order_ideal_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:12:49.723488+00:00
 -- url     : https://prove2.me/theorems/13d7b37c-e7e7-5925-9eb7-7d620dea461f

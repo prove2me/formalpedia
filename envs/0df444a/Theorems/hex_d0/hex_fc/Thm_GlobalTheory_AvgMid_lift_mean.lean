@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_fc.Thm_GlobalTheory_AvgMid_lift_mean
 -- name    : GlobalTheory.AvgMid.lift_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:01:34.873083+00:00
 -- url     : https://prove2.me/theorems/d0fcce4d-dfc9-52ce-94d5-e990c2660764

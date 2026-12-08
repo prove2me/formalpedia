@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_11.Thm_GlobalTheory_CompanionTheory_EmbK_emb_mem_KOff
 -- name    : GlobalTheory.CompanionTheory.EmbK.emb_mem_KOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:44:01.739903+00:00
 -- url     : https://prove2.me/theorems/2211a185-1c2c-57bd-9824-6b5ca63282d9

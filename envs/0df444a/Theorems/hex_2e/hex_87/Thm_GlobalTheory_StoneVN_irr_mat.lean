@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_87.Thm_GlobalTheory_StoneVN_irr_mat
 -- name    : GlobalTheory.StoneVN.irr_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:19:48.845117+00:00
 -- url     : https://prove2.me/theorems/2e876a83-ffb5-5dd9-afc9-6bd054096da1

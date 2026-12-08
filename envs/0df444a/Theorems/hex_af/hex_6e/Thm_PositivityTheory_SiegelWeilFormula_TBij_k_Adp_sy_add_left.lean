@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_6e.Thm_PositivityTheory_SiegelWeilFormula_TBij_k_Adp_sy_add_left
 -- name    : PositivityTheory.SiegelWeilFormula.TBij_k.Adp.sy_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:30:58.158468+00:00
 -- url     : https://prove2.me/theorems/af6eaca6-54eb-590e-a943-4499e34593ec

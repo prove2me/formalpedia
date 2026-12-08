@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_fb.Thm_GlobalTheory_T_latticeVacuum_iff_placewise
 -- name    : GlobalTheory.T.latticeVacuum_iff_placewise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:52:26.295166+00:00
 -- url     : https://prove2.me/theorems/37fbe86c-6f69-5a04-87b0-55ba3ecc90b4

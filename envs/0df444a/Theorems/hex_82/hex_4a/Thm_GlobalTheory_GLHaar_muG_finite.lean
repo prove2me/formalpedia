@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_4a.Thm_GlobalTheory_GLHaar_muG_finite
 -- name    : GlobalTheory.GLHaar.muG_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:43:24.042142+00:00
 -- url     : https://prove2.me/theorems/824a3a42-af0f-54a8-b35a-5f394f9f4472

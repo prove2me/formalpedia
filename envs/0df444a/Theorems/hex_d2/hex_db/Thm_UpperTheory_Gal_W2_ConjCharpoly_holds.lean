@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_db.Thm_UpperTheory_Gal_W2_ConjCharpoly_holds
 -- name    : UpperTheory.Gal.W2.ConjCharpoly_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:34:39.471602+00:00
 -- url     : https://prove2.me/theorems/d2db6ce5-e27f-5f7b-8496-cdb6ae7db6c5

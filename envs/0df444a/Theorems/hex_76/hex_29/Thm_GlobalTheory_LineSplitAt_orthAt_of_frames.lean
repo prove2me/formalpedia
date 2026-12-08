@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_29.Thm_GlobalTheory_LineSplitAt_orthAt_of_frames
 -- name    : GlobalTheory.LineSplitAt.orthAt_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:05:28.858125+00:00
 -- url     : https://prove2.me/theorems/7629c920-5f3f-541b-9e89-dc17f93cec7b

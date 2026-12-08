@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_77.Thm_GlobalTheory_T_exists_fundamentalDomain_rationalBlockUnipotentGL
 -- name    : GlobalTheory.T.exists_fundamentalDomain_rationalBlockUnipotentGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:46:59.106551+00:00
 -- url     : https://prove2.me/theorems/8377ef4d-76d9-5b61-86b1-9096d6c3112c

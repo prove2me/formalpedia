@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_5c.Thm_GlobalTheory_T_rowSide_definition_both_levels
 -- name    : GlobalTheory.T.rowSide_definition_both_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:22:43.028785+00:00
 -- url     : https://prove2.me/theorems/955c7453-4ed6-5d31-86c3-ed844c8d76dd

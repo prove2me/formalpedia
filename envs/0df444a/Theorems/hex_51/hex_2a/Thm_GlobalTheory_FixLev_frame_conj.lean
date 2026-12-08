@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_2a.Thm_GlobalTheory_FixLev_frame_conj
 -- name    : GlobalTheory.FixLev.frame_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:24:24.263413+00:00
 -- url     : https://prove2.me/theorems/512aee47-af72-5f30-8344-4577a0e96ab4

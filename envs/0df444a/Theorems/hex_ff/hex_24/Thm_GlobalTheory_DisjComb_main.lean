@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_24.Thm_GlobalTheory_DisjComb_main
 -- name    : GlobalTheory.DisjComb.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:22:29.445931+00:00
 -- url     : https://prove2.me/theorems/ff24ab9e-7508-5037-8059-5210991bef2d

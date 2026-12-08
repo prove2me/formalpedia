@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_e1.Thm_GlobalTheory_FinPl_KSplit_eQ_mul_of_in
 -- name    : GlobalTheory.FinPl.KSplit.eQ_mul_of_in
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:58:32.782974+00:00
 -- url     : https://prove2.me/theorems/6de1ce52-e240-5c66-a001-1b31242e0417

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_0b.Thm_GlobalTheory_BigDat_ThBox_mulG_map_zero
 -- name    : GlobalTheory.BigDat.ThBox.mulG_map_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:05:44.998564+00:00
 -- url     : https://prove2.me/theorems/b60b96da-8a48-53cf-a432-caf8675e99d5

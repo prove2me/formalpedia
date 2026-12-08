@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_01.Thm_GlobalTheory_T_heisenbergComb_awayFromPlace_keeps_vacuum
 -- name    : GlobalTheory.T.heisenbergComb_awayFromPlace_keeps_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:27:43.319118+00:00
 -- url     : https://prove2.me/theorems/da01d7ba-9c87-558b-b6d4-bf1ac3909132

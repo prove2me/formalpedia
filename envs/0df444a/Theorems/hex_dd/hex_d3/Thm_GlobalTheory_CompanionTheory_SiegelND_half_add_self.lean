@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_d3.Thm_GlobalTheory_CompanionTheory_SiegelND_half_add_self
 -- name    : GlobalTheory.CompanionTheory.SiegelND.half_add_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:20:04.762604+00:00
 -- url     : https://prove2.me/theorems/ddd38c87-02fd-538d-b6eb-98ba6e202d9c

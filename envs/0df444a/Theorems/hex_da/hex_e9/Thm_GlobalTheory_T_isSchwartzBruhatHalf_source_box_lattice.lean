@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_e9.Thm_GlobalTheory_T_isSchwartzBruhatHalf_source_box_lattice
 -- name    : GlobalTheory.T.isSchwartzBruhatHalf_source_box_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:02:32.608485+00:00
 -- url     : https://prove2.me/theorems/dae91ea0-5496-5543-b9b6-88c0f34aca28

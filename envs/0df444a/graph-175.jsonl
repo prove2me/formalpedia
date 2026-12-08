@@ -96389,36 +96389,36 @@
 {"parent": "P2M_GlobalTheory_FockKStab_locFin_fock2__84e4d100b491", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KStab", "via": ["solution", "statement"]}
 {"parent": "SscWordFold", "child": "SscWordTabulation", "via": ["statement"]}
 {"parent": "SscWordFold", "child": "SscWordIteration", "via": ["statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "Formalism.L2.Col.HiRel.symm", "via": ["statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "Formalism.L2.Col.HiRel.symm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.ZM.TMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.ZM.TMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LatticeVacuumHeckeIdentitySplitPlaceCharts", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.SmGL.Segment.Linked.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.SmGL.Segment.Linked.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsPairingSingleNe", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.Published.HasseNorm.cm", "via": ["statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.Published.HasseNorm.cm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LatticeVacuumHeckeIdentitySplitPlaceChartsStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.HeckeParts.CentralRel.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.AdelicU.IsModerate.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "Formalism.HermitianLatticeCounting.P.GoodMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.QuadSymbol.NormIndex.Nm.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.SmGL.IsSmoothChar.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.HeckeParts.CentralRel.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.AdelicU.IsModerate.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "Formalism.HermitianLatticeCounting.P.GoodMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.QuadSymbol.NormIndex.Nm.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "GlobalTheory.SmGL.IsSmoothChar.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_TransferOn", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FockPolyInj.isONBasis_one", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FockPolynomialVectorTestThetaZeroEqThetaSeries", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FockPolyInj.isONBasis_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockPolynomialVectorInjectiveNonzeroVacuum", "via": ["solution", "statement"]}
@@ -99897,9 +99897,9 @@
 {"parent": "GlobalTheory.DetTranslate.conj_translates_det", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_MarkingConjugateComponentAdelicStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DetTranslate.conj_translates_det", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DetTranslate.conj_translates_det", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ConjugationActsOnCmTorsionByMultiplicationStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.DetTranslate.conj_translates_det", "child": "GlobalTheory.LocalQuad.HermClass.Congr.det", "via": ["statement"]}
+{"parent": "GlobalTheory.DetTranslate.conj_translates_det", "child": "GlobalTheory.LocalQuad.HermClass.Congr.det", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DetTranslate.conj_translates_det", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FinitePartPreservesFormDetNormOne", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.DetTranslate.conj_translates_det", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "GlobalTheory.DetTranslate.conj_translates_det", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DetTranslate.conj_translates_det", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ThClassPins", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DetTranslate.conj_translates_det", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CramerMemAdelicCompletionOfElementSet", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsPerfectPairingCoefficientSpaceTensorModelStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsPerfectPairingCoefficientSpaceTensorModel", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_bd.Thm_GlobalTheory_StepVecSum_stepVec_eq_sum
 -- name    : GlobalTheory.StepVecSum.stepVec_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:27:09.529182+00:00
 -- url     : https://prove2.me/theorems/b1bda14c-6ca6-537d-82dc-b75fd7e9a4cd

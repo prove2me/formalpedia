@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_63.Thm_GlobalTheory_BigDat_ThBox_mapW_rat
 -- name    : GlobalTheory.BigDat.ThBox.mapW_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:11:39.678455+00:00
 -- url     : https://prove2.me/theorems/a563ba6c-3246-578a-9f4b-30599900694e

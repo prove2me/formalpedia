@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_42.Thm_GlobalTheory_AlgPair_fin_neg
 -- name    : GlobalTheory.AlgPair.fin_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:04:00.76272+00:00
 -- url     : https://prove2.me/theorems/29429f86-7d3b-5e73-a425-295099b46510

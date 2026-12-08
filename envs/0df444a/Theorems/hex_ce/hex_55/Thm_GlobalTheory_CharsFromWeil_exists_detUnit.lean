@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_55.Thm_GlobalTheory_CharsFromWeil_exists_detUnit
 -- name    : GlobalTheory.CharsFromWeil.exists_detUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:59:29.225483+00:00
 -- url     : https://prove2.me/theorems/ce554e57-8a80-54b5-a09a-deec58f99eaf

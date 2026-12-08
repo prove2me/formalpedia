@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_99.Thm_GlobalTheory_HeckeVacuum_omega_vacuum_hecke
 -- name    : GlobalTheory.HeckeVacuum.omega_vacuum_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:18:36.086867+00:00
 -- url     : https://prove2.me/theorems/0b993713-f5e3-5aa5-9dd0-557c477e6410

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_c5.Thm_PositivityTheory_Rg_BcB_CG_smoothOf_holds
 -- name    : PositivityTheory.Rg.BcB.CG.smoothOf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:43:44.089666+00:00
 -- url     : https://prove2.me/theorems/c8c557b5-8ff7-505e-aabb-6fc3b57fddb6

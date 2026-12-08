@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_86.Thm_GlobalTheory_ThK_CuspTransfer_Growth_datum_deriv
 -- name    : GlobalTheory.ThK.CuspTransfer.Growth.datum_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:50:28.180781+00:00
 -- url     : https://prove2.me/theorems/6e86f06b-cb65-5d00-934c-ba7e0cc936f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_d3.Thm_GlobalTheory_LatCoordRed_exists_of_coords
 -- name    : GlobalTheory.LatCoordRed.exists_of_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:21:32.129111+00:00
 -- url     : https://prove2.me/theorems/a2d31bfa-dfae-5bb0-8faf-98f1f134e4a0

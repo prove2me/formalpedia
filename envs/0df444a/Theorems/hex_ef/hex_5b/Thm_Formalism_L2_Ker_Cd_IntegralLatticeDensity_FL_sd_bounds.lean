@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_5b.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_FL_sd_bounds
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.FL.sd_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:28:11.09017+00:00
 -- url     : https://prove2.me/theorems/ef5b7710-f541-532b-8fe2-d529fb8c822b

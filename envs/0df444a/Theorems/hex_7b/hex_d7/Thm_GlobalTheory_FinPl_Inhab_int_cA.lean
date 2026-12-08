@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d7.Thm_GlobalTheory_FinPl_Inhab_int_cA
 -- name    : GlobalTheory.FinPl.Inhab.int_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:24:10.207482+00:00
 -- url     : https://prove2.me/theorems/7bd788a0-e9bf-5f41-ab5f-40d7851070bf

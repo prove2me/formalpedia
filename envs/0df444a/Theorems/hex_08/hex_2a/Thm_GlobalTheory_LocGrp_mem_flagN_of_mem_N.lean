@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_2a.Thm_GlobalTheory_LocGrp_mem_flagN_of_mem_N
 -- name    : GlobalTheory.LocGrp.mem_flagN_of_mem_N
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:54:31.476426+00:00
 -- url     : https://prove2.me/theorems/082a4db0-3ce0-5cfc-8784-3c3556c5d357

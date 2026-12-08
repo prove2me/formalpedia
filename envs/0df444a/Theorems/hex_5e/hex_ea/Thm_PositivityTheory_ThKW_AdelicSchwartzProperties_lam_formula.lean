@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_ea.Thm_PositivityTheory_ThKW_AdelicSchwartzProperties_lam_formula
 -- name    : PositivityTheory.ThKW.AdelicSchwartzProperties.lam_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:28:14.716485+00:00
 -- url     : https://prove2.me/theorems/5eea7968-b38d-5518-9a91-336ef9d6ccec

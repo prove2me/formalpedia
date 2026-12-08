@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_44.Thm_GlobalTheory_HalfGen_sum_splitIdem_eq
 -- name    : GlobalTheory.HalfGen.sum_splitIdem_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:54:28.570739+00:00
 -- url     : https://prove2.me/theorems/f044de5f-6383-597a-b4a0-3680f3f0d4e6

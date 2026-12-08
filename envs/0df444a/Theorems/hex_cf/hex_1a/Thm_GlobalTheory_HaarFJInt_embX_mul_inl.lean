@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_1a.Thm_GlobalTheory_HaarFJInt_embX_mul_inl
 -- name    : GlobalTheory.HaarFJInt.embX_mul_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:04:37.447855+00:00
 -- url     : https://prove2.me/theorems/cf1a0071-70ae-5204-84b8-458982c8dbd4

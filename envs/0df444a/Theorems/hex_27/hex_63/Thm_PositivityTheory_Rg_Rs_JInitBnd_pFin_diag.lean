@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_63.Thm_PositivityTheory_Rg_Rs_JInitBnd_pFin_diag
 -- name    : PositivityTheory.Rg.Rs.JInitBnd.pFin_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:02:31.102701+00:00
 -- url     : https://prove2.me/theorems/2763eb88-268d-5693-8571-71d27c0fa1d3

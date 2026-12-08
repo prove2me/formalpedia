@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_18.Thm_GlobalTheory_VanCore_vanish
 -- name    : GlobalTheory.VanCore.vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:22:53.058945+00:00
 -- url     : https://prove2.me/theorems/1d186530-973c-5a9b-9651-20ab624bcd19

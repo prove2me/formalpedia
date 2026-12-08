@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_56.Thm_GlobalTheory_UnitaryRestr_projArch_idemU_apply
 -- name    : GlobalTheory.UnitaryRestr.projArch_idemU_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:18:27.980314+00:00
 -- url     : https://prove2.me/theorems/0b56b059-ca50-5bb0-aab5-f3882461931d

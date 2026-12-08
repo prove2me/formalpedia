@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_7c.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IL_Hf_cont_left
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IL.Hf_cont_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:05:42.501486+00:00
 -- url     : https://prove2.me/theorems/c27c9f4d-bf0f-5f81-8ed3-b48c5a774003

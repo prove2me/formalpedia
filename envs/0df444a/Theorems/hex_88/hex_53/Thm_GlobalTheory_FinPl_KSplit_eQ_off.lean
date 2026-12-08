@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_53.Thm_GlobalTheory_FinPl_KSplit_eQ_off
 -- name    : GlobalTheory.FinPl.KSplit.eQ_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:01:51.693152+00:00
 -- url     : https://prove2.me/theorems/885331c3-7ab2-52ff-acf1-5db1f2c6893f

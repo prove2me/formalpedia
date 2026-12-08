@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_20.Thm_GlobalTheory_FinPl_ratio_of_colsAt
 -- name    : GlobalTheory.FinPl.ratio_of_colsAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:45:12.040698+00:00
 -- url     : https://prove2.me/theorems/cc20d717-6975-51b0-9d70-e9173d239b6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_37.Thm_GlobalTheory_CurveDictionary_wModel_g
 -- name    : GlobalTheory.CurveDictionary.wModel_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:20:09.475174+00:00
 -- url     : https://prove2.me/theorems/ce3708ed-67ba-5c48-be25-af5e6e34f496

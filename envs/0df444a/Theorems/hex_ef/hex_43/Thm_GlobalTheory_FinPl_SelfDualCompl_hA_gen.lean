@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_43.Thm_GlobalTheory_FinPl_SelfDualCompl_hA_gen
 -- name    : GlobalTheory.FinPl.SelfDualCompl.hA_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:00:43.179089+00:00
 -- url     : https://prove2.me/theorems/ef43f885-4d80-5aec-ab05-d2671a06ac65

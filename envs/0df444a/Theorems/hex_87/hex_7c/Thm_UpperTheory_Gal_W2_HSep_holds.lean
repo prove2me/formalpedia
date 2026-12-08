@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7c.Thm_UpperTheory_Gal_W2_HSep_holds
 -- name    : UpperTheory.Gal.W2.HSep_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:30:04.704341+00:00
 -- url     : https://prove2.me/theorems/877c7a78-1868-57a5-bf82-37615a080a3e

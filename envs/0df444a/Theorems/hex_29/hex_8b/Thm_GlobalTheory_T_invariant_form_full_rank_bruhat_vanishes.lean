@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_8b.Thm_GlobalTheory_T_invariant_form_full_rank_bruhat_vanishes
 -- name    : GlobalTheory.T.invariant_form_full_rank_bruhat_vanishes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:33:46.039353+00:00
 -- url     : https://prove2.me/theorems/298b5900-fc5f-5ed5-bdd4-12ccc46226b5

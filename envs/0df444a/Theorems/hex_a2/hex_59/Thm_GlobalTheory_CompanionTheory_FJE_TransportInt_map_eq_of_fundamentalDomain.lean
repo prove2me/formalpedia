@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_59.Thm_GlobalTheory_CompanionTheory_FJE_TransportInt_map_eq_of_fundamentalDomain
 -- name    : GlobalTheory.CompanionTheory.FJE.TransportInt.map_eq_of_fundamentalDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:20:32.399224+00:00
 -- url     : https://prove2.me/theorems/a2598bf9-259b-53a3-9866-06cd0c5a3a7c

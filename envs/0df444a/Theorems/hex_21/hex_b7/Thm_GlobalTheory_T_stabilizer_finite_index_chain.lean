@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_b7.Thm_GlobalTheory_T_stabilizer_finite_index_chain
 -- name    : GlobalTheory.T.stabilizer_finite_index_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:15:47.34456+00:00
 -- url     : https://prove2.me/theorems/21b711a6-5473-5f64-8345-c74c301417ed

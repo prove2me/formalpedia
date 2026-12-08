@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_bb.Thm_GlobalTheory_VReal_vac_of_true
 -- name    : GlobalTheory.VReal.vac_of_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:30:03.685699+00:00
 -- url     : https://prove2.me/theorems/67bb1e39-30a7-5462-a946-6c764541a0ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_03.Thm_GlobalTheory_RapCover_unip_eq_rat_mul_inf_mul_fin
 -- name    : GlobalTheory.RapCover.unip_eq_rat_mul_inf_mul_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:23:37.483156+00:00
 -- url     : https://prove2.me/theorems/6e03d9b8-0a38-5fa5-880f-5785dbe476f6

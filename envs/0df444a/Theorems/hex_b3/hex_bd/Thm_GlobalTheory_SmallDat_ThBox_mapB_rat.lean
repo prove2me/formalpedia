@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_bd.Thm_GlobalTheory_SmallDat_ThBox_mapB_rat
 -- name    : GlobalTheory.SmallDat.ThBox.mapB_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:24:10.13962+00:00
 -- url     : https://prove2.me/theorems/b3bdaf55-93b1-5c5c-8ec6-d8fbe33044bd

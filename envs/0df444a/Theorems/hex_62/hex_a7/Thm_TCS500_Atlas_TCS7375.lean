@@ -1,0 +1,71 @@
+-- Prove2me | Theorems.hex_62.hex_a7.Thm_TCS500_Atlas_TCS7375
+-- name    : TCS500.Atlas.TCS7375
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:56:34.192697+00:00
+-- url     : https://prove2.me/theorems/62a772f3-4945-5280-afed-e1d62610ed71
+-- title:
+--   Fully functional suffix trees in BWT-run-linear total space (TCS-7375)
+-- statement:
+--   Do there exist constants $C,K>0$, integers $c\ge0$, $p\ge1$, $B\ge8$, and one uniform deterministic static data structure such that, for every $n\ge2$ and every explicitly given text
+--
+--
+--   $$
+--
+--   T\in\{0,1\}^{n-1}\#,
+--
+--   $$
+--
+--
+--   it constructs a representation of the compact suffix tree in at most $Kn^p$ word-RAM instructions, retains at most $Cr$ words, and answers each operation specified below exactly in at most
+--
+--
+--   $$
+--
+--   K\bigl(\log_2(n+2)\bigr)^c
+--
+--   $$
+--
+--
+--   worst-case instructions, while the retained representation together with all temporary query work uses at most $Cr$ words? Here $r$ is the number of runs in the Burrows–Wheeler transform of $T$, including its unique sentinel, and the word length is $B\lceil\log_2(n+2)\rceil$. All constants and programs are chosen once, independently of the text and its length.
+--
+--   Text positions and suffix ranks are zero-based. The alphabet is ordered $\#<0<1$; the sentinel $\#$ occurs only at position $n-1$. For $0\le i<n$, the suffix beginning at $i$ is $T[i]\cdots T[n-1]$. The suffix array $\operatorname{SA}[j]$ is the starting position of the suffix of lexicographic rank $j$, and $\operatorname{ISA}[i]$ is the unique rank $j$ with $\operatorname{SA}[j]=i$. Define
+--
+--
+--   $$
+--
+--   \operatorname{BWT}[j]=T[(\operatorname{SA}[j]-1)\bmod n].
+--
+--   $$
+--
+--
+--   The residue lies in $\{0,\ldots,n-1\}$. A run is a maximal nonempty interval of equal symbols in this BWT array; $r$ is its number of runs. The sentinel is counted in both $n$ and $r$.
+--
+--   The suffix trie contains the paths spelling all $n$ suffixes, with the empty string at its root. Contract maximal paths whose intermediate vertices have just one child, concatenating their edge labels. The resulting compact suffix tree retains the root, branching vertices and leaves. Every edge has a nonempty string label. A node's path label is the concatenation of edge labels from the root to that node. Leaves are ordered by suffix rank. Every node is represented externally by the pair $[l,h]$ of smallest and largest ranks among its descendant leaves. These intervals uniquely identify explicit nodes; an interior point of an edge is not an additional queryable node. In particular, the root is $[0,n-1]$ and leaf rank $j$ is $[j,j]$.
+--
+--   The complete required interface consists of the following operations. Node arguments are valid node intervals of the indexed text; ranks and positions lie in $\{0,\ldots,n-1\}$.
+--
+--   - Return the root, or return the leaf of a supplied suffix rank.
+--   - Given a node, return its parent, its lexicographically first child, or its next sibling in its parent's child order. Children are ordered by the first symbols of their edge labels. Return a distinguished marker $\bot$ when the requested parent, child or sibling does not exist; in particular the root has no parent or sibling.
+--   - Given a node and a symbol $a\in\{\#,0,1\}$, return its child whose edge label begins with $a$, or $\bot$ if there is no such child.
+--   - Given any node, return its tree depth, the number of edges from the root, or its string depth, the number of symbols in its path label. Both root depths are zero. A leaf for suffix position $i$ has string depth $n-i$.
+--   - Given two nodes, return their lowest common ancestor, namely their common ancestor of maximum tree depth. A node is its own ancestor.
+--   - Given a nonroot internal node with path label $aU$, return its suffix link: the explicit node whose path label is $U$. This node exists in this suffix tree; $U$ may be empty, in which case the answer is the root. No suffix-link query on a leaf or on the root is required.
+--   - Given $j$, return $\operatorname{SA}[j]$; given $i$, return $\operatorname{ISA}[i]$ or $T[i]$.
+--
+--   Every query returns only a constant number of words. Arbitrary valid node intervals can be supplied directly; handles are not required to originate from a preceding traversal. Every operation must work after construction with no access to an uncounted input copy or external text-access service. All retained text, suffix samples, lookup tables, oracle implementations and internally retained handles count toward the space bound. Temporary query memory, including registers, also counts. Externally supplied arguments and the constant-size returned result may be excluded. Construction starts from the explicitly supplied text, one symbol per word, and may use additional temporary memory; construction instructions and initialization are charged to its polynomial time bound. That temporary memory is discarded before queries begin.
+--
+--   The machine is a sequential word RAM with a fixed finite program and the stated word length. Unit-cost instructions are word reads and writes, copying, comparisons, branching, Boolean operations, logical shifts, addition, subtraction and multiplication modulo $2^w$, and integer quotient and remainder for a nonzero divisor. A shift by at least $w$ returns zero. Values and addresses fit in words, and multiword operations pay for their constituent instructions. There is no randomness, nonuniform advice, uncharged preprocessing, free size-dependent table or input-dependent oracle. A static query starts without input-dependent private state outside the counted representation. The bounds hold for every text and every valid query, without amortization over a query sequence.
+--
+--   The binary alphabet and this explicitly enumerated interface are the retained editorial specialization of the broader suffix-tree question. “Fully functional” here means exactly these operations; no unlisted operation is silently required.
+--
+--   Give a complete mathematically correct proof checked in Lean of the stated existence proposition or its logical negation. A positive answer must provide the uniform construction and all query algorithms, prove their exact behavior, and prove the simultaneous polynomial construction, run-linear total space and polylogarithmic worst-case query bounds.
+--
+--   A structure supporting only pattern counting, occurrence reporting or a proper subset of the required interface is insufficient. Space charged in addition to a separately stored text or access oracle does not establish the total-space target unless that additional representation is also included in the proved $Cr$ bound. An extra logarithmic space factor does not meet the target. A conditional lower bound establishes only its conditional conclusion. There is no additive numerical tolerance on this existence question.
+-- source:
+--   TCS-7375, Fully functional suffix trees in BWT-run-linear total space, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7375. Travis Gagie; Gonzalo Navarro; Nicola Prezza Fully-Functional Suffix Trees and Optimal Text Searching in BWT-runs Bounded Space, 4 July 2019 revision; Sections 5–6, Theorem 9, Tables 3–4, p.44 concluding questions; JACM 67(1), Article 2 (2020), DOI 10.1145/3375890 https://arxiv.org/abs/1809.02792v2. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/StructuresExtra.lean (TCS500.Full.D.Extra.suffixTree).
+
+import Definitions.hex_68.hex_d0.Def_TCS500_D_Structures
+
+theorem TCS500.Atlas.TCS7375 :
+    TCS500.Full.D.Extra.suffixTree := by sorry

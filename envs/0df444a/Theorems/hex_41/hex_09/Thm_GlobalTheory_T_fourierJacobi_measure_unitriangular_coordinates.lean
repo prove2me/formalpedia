@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_09.Thm_GlobalTheory_T_fourierJacobi_measure_unitriangular_coordinates
 -- name    : GlobalTheory.T.fourierJacobi_measure_unitriangular_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:35:46.013552+00:00
 -- url     : https://prove2.me/theorems/4109957e-693b-5cb9-afe1-b3ed3069c48b

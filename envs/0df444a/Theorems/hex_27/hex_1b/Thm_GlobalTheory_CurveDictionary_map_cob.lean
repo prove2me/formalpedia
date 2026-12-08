@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_1b.Thm_GlobalTheory_CurveDictionary_map_cob
 -- name    : GlobalTheory.CurveDictionary.map_cob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:06:28.199108+00:00
 -- url     : https://prove2.me/theorems/271bd749-85a2-507e-b0d0-d9e47eae8075

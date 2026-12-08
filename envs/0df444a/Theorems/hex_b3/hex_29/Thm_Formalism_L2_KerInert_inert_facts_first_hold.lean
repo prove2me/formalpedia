@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_29.Thm_Formalism_L2_KerInert_inert_facts_first_hold
 -- name    : Formalism.L2.KerInert.inert_facts_first_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:03:01.335714+00:00
 -- url     : https://prove2.me/theorems/b3293b8f-be62-5be8-a6b2-4c83362ab973

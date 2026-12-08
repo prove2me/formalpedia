@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_a4.Thm_GlobalTheory_JSW_MirPatch_Cover_exists_NA_of_mem_Zset
 -- name    : GlobalTheory.JSW.MirPatch.Cover.exists_NA_of_mem_Zset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:50:28.558238+00:00
 -- url     : https://prove2.me/theorems/ada450f8-2cd5-52bc-9018-76db43ada631

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_5a.Thm_GlobalTheory_CompanionTheory_SmoothRep_convR_tst_mem_Sm
 -- name    : GlobalTheory.CompanionTheory.SmoothRep.convR_tst_mem_Sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:46:03.17759+00:00
 -- url     : https://prove2.me/theorems/885a67fd-edc5-595a-a902-498b08cf3144

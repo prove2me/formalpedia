@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_41.Thm_GlobalTheory_ResLine_LeviFacts_dual_eq
 -- name    : GlobalTheory.ResLine.LeviFacts.dual_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:03:47.672226+00:00
 -- url     : https://prove2.me/theorems/59417cbc-017a-5368-ab14-ea3a39e61831

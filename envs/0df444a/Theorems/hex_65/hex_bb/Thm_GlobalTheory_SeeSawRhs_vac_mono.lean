@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_bb.Thm_GlobalTheory_SeeSawRhs_vac_mono
 -- name    : GlobalTheory.SeeSawRhs.vac_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:04:56.683191+00:00
 -- url     : https://prove2.me/theorems/65bb9805-012a-5a4b-a216-a480a08d2fd7

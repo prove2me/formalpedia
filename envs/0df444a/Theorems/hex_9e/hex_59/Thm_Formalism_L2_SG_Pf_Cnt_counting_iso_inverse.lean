@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_59.Thm_Formalism_L2_SG_Pf_Cnt_counting_iso_inverse
 -- name    : Formalism.L2.SG.Pf.Cnt.counting_iso_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:51:58.178132+00:00
 -- url     : https://prove2.me/theorems/9e590016-4a21-5ee1-86c3-705cad48c7b0

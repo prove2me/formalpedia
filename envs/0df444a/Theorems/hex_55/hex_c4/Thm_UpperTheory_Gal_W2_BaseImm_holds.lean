@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_c4.Thm_UpperTheory_Gal_W2_BaseImm_holds
 -- name    : UpperTheory.Gal.W2.BaseImm_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:28:42.081061+00:00
 -- url     : https://prove2.me/theorems/55c4cc88-a5ef-5544-8cff-476b2f5e2454

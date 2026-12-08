@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ac.Thm_GlobalTheory_Unf_MajLoc_summable_bound
 -- name    : GlobalTheory.Unf.MajLoc.summable_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:38:55.803983+00:00
 -- url     : https://prove2.me/theorems/20ac7840-8e83-514e-bc52-972137ad748b

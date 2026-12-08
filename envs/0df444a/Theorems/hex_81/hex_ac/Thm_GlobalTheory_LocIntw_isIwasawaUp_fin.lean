@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ac.Thm_GlobalTheory_LocIntw_isIwasawaUp_fin
 -- name    : GlobalTheory.LocIntw.isIwasawaUp_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:07:11.926424+00:00
 -- url     : https://prove2.me/theorems/81ac02c4-b068-588a-b86f-5f8332f4bf93

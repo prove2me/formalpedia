@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_d6.Thm_GlobalTheory_BumpMult_exists_multiplier
 -- name    : GlobalTheory.BumpMult.exists_multiplier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:54:53.113097+00:00
 -- url     : https://prove2.me/theorems/1ad64c13-115e-5d60-947d-beacdc06324e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_e7.Thm_GlobalTheory_CompanionTheory_Jp_UpTri_upperParabolic_height
 -- name    : GlobalTheory.CompanionTheory.Jp.UpTri.upperParabolic_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:28:57.056977+00:00
 -- url     : https://prove2.me/theorems/aee7cb0c-89a5-5a5a-bc37-6b987c68888f

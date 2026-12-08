@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_86.Thm_GlobalTheory_EisReduce_h_pos
 -- name    : GlobalTheory.EisReduce.h_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:19:34.322749+00:00
 -- url     : https://prove2.me/theorems/4086e3f5-f3e3-518c-adb6-5b76f7ed1b7e

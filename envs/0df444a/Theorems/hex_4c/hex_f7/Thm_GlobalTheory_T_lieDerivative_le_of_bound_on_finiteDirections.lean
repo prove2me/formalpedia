@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f7.Thm_GlobalTheory_T_lieDerivative_le_of_bound_on_finiteDirections
 -- name    : GlobalTheory.T.lieDerivative_le_of_bound_on_finiteDirections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:47:24.322147+00:00
 -- url     : https://prove2.me/theorems/4cf7793e-ba0c-55d1-8151-c2c2cf3a6889

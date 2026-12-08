@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_70.Thm_UpperTheory_Gal_W2_FlatAffine_holds
 -- name    : UpperTheory.Gal.W2.FlatAffine_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:04:01.733033+00:00
 -- url     : https://prove2.me/theorems/1b703a37-a6d1-5b06-98d6-1d848fe230b3

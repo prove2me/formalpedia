@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_95.Thm_Formalism_L2_KerInert_GenusOneDatumExistence_genus_one_datum_exists
 -- name    : Formalism.L2.KerInert.GenusOneDatumExistence.genus_one_datum_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:10:12.871841+00:00
 -- url     : https://prove2.me/theorems/f895d2cd-b3a7-5ca0-8c6f-406f8ab658ab

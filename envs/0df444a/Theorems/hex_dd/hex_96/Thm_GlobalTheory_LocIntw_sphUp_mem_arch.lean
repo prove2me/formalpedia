@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_96.Thm_GlobalTheory_LocIntw_sphUp_mem_arch
 -- name    : GlobalTheory.LocIntw.sphUp_mem_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:41:05.842324+00:00
 -- url     : https://prove2.me/theorems/dd9617d8-4471-513b-b0e6-629ff1e94c3d

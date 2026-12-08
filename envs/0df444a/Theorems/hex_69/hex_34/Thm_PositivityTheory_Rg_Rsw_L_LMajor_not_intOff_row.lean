@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_34.Thm_PositivityTheory_Rg_Rsw_L_LMajor_not_intOff_row
 -- name    : PositivityTheory.Rg.Rsw.L.LMajor.not_intOff_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:25:01.551255+00:00
 -- url     : https://prove2.me/theorems/69344a77-809d-50b2-9c70-01c78c1c9f87

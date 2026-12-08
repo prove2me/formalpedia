@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_0a.Thm_GlobalTheory_CmThetaMoment_stable_lamM
 -- name    : GlobalTheory.CmThetaMoment.stable_lamM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:29:35.986943+00:00
 -- url     : https://prove2.me/theorems/730ac613-374d-5b23-a6e2-ca9d2f8f6378

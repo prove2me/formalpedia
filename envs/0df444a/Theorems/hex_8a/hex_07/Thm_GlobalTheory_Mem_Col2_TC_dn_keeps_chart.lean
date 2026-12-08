@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_07.Thm_GlobalTheory_Mem_Col2_TC_dn_keeps_chart
 -- name    : GlobalTheory.Mem.Col2.TC.dn_keeps_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:06:30.438478+00:00
 -- url     : https://prove2.me/theorems/8a079ee8-1298-5eee-b7ac-0d2d4e93c108

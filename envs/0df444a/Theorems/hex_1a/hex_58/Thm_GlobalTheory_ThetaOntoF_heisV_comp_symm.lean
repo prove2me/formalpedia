@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_58.Thm_GlobalTheory_ThetaOntoF_heisV_comp_symm
 -- name    : GlobalTheory.ThetaOntoF.heisV_comp_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:57:55.919579+00:00
 -- url     : https://prove2.me/theorems/1a580309-e2f5-5955-adc3-a059710134b0

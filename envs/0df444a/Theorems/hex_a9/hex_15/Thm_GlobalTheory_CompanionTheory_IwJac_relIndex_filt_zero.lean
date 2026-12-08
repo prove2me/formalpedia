@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_15.Thm_GlobalTheory_CompanionTheory_IwJac_relIndex_filt_zero
 -- name    : GlobalTheory.CompanionTheory.IwJac.relIndex_filt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:47:26.358937+00:00
 -- url     : https://prove2.me/theorems/a9153352-d6d4-5e5e-8a87-a6fa4099f616

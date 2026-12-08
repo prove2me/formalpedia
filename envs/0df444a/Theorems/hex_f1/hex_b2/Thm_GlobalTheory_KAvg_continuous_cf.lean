@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_b2.Thm_GlobalTheory_KAvg_continuous_cf
 -- name    : GlobalTheory.KAvg.continuous_cf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:16:10.593735+00:00
 -- url     : https://prove2.me/theorems/f1b2abfc-8147-5822-8199-7a96b60c11eb

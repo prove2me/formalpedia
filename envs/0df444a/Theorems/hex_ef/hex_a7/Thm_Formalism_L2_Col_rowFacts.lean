@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_a7.Thm_Formalism_L2_Col_rowFacts
 -- name    : Formalism.L2.Col.rowFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:30:04.578584+00:00
 -- url     : https://prove2.me/theorems/efa79fa2-ce85-5784-894a-f1fa2978c602

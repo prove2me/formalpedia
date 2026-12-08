@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_3a.Thm_GlobalTheory_JSW_MirPatch_Cover_mem_Zset_of
 -- name    : GlobalTheory.JSW.MirPatch.Cover.mem_Zset_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:49:36.870504+00:00
 -- url     : https://prove2.me/theorems/bd3a426b-291e-5c4c-9eff-f96c048c067b

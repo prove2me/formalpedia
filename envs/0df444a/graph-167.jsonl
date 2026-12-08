@@ -96839,7 +96839,7 @@
 {"parent": "GlobalTheory.DownLift.GenFinite.Inert.step_inert", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_HoweUnramifiedAllVacua", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DownLift.GenFinite.Inert.step_inert", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SplittingCharactersUnramifiedOffLevels", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DownLift.GenFinite.Inert.step_inert", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsUnramifiedLocalPairOfInertWeilDatum", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.DownLift.GenFinite.Inert.step_inert", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "GlobalTheory.DownLift.GenFinite.Inert.step_inert", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HeisenbergRealPointFockVacuumPairingScalar", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HeisenbergRealPointFockVacuumPairingScalar", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVacuaLocalFactorsStableHeisenbergAway", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HeisenbergRealPointFockVacuumPairingScalar", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_AdjFormula", "via": ["statement"]}

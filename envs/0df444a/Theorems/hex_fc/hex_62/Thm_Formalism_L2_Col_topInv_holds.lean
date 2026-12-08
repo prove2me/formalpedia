@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_62.Thm_Formalism_L2_Col_topInv_holds
 -- name    : Formalism.L2.Col.topInv_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:18:20.322434+00:00
 -- url     : https://prove2.me/theorems/fc623b0d-41ff-51df-bbea-9ecf8e6dea44

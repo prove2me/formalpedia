@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_67.Thm_GlobalTheory_T_fourierJacobi_flatMap_support_finite_cells
 -- name    : GlobalTheory.T.fourierJacobi_flatMap_support_finite_cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:56:09.655245+00:00
 -- url     : https://prove2.me/theorems/7b67d2e0-0a6d-5473-8bf1-a9b0e4606388

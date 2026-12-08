@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_75.Thm_GlobalTheory_CompanionTheory_GLUnimod_hom_eq_one_reduced
 -- name    : GlobalTheory.CompanionTheory.GLUnimod.hom_eq_one_reduced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:17:23.938878+00:00
 -- url     : https://prove2.me/theorems/0b757684-110e-59f4-adf3-3de5b488479d

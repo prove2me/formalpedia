@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_32.Thm_PositivityTheory_ThKCT_Ext_kernel
 -- name    : PositivityTheory.ThKCT.Ext.kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:05:03.319097+00:00
 -- url     : https://prove2.me/theorems/47323fd0-fa67-5238-90d5-643527f3ce6a

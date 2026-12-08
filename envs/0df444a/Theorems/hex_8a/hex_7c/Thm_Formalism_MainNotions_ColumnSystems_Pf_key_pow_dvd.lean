@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_7c.Thm_Formalism_MainNotions_ColumnSystems_Pf_key_pow_dvd
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.key_pow_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:02:10.775361+00:00
 -- url     : https://prove2.me/theorems/8a7c89bf-c457-5154-bbf1-ea77599aa00b

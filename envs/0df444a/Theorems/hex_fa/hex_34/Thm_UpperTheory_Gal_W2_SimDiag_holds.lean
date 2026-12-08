@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_34.Thm_UpperTheory_Gal_W2_SimDiag_holds
 -- name    : UpperTheory.Gal.W2.SimDiag_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:07:22.982936+00:00
 -- url     : https://prove2.me/theorems/fa34f185-7309-5525-bc65-21541bdab867

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_1c.Thm_GlobalTheory_GLParametrix_continuous_absDet
 -- name    : GlobalTheory.GLParametrix.continuous_absDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:08:01.945373+00:00
 -- url     : https://prove2.me/theorems/181c110a-5ad5-5593-bc9c-16c8056423c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_5a.Thm_GlobalTheory_NormalFramePeriod_per_flagN
 -- name    : GlobalTheory.NormalFramePeriod.per_flagN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:18:43.296303+00:00
 -- url     : https://prove2.me/theorems/625a751b-d6b4-5ed9-b562-3ef1c789a9cc

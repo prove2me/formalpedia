@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_93.Thm_GlobalTheory_T_twisted_chain_chart_parahoric_eq_level
 -- name    : GlobalTheory.T.twisted_chain_chart_parahoric_eq_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:09:59.437993+00:00
 -- url     : https://prove2.me/theorems/0693f82d-2baf-54fc-b328-84c3f93d2ffa

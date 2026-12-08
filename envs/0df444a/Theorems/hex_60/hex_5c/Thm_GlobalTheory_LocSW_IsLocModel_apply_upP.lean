@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_5c.Thm_GlobalTheory_LocSW_IsLocModel_apply_upP
 -- name    : GlobalTheory.LocSW.IsLocModel.apply_upP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:11:40.951595+00:00
 -- url     : https://prove2.me/theorems/605c7ebc-a076-5823-b122-0022df87262f

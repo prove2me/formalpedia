@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_4a.Thm_GlobalTheory_CompanionTheory_ColSlice_realSize_le
 -- name    : GlobalTheory.CompanionTheory.ColSlice.realSize_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:24:40.756295+00:00
 -- url     : https://prove2.me/theorems/bf4ae930-2719-5ffd-9fd1-a45f5846b042

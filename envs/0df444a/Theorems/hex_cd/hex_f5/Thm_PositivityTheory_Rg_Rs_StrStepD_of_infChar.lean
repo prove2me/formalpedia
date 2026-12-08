@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_f5.Thm_PositivityTheory_Rg_Rs_StrStepD_of_infChar
 -- name    : PositivityTheory.Rg.Rs.StrStepD.of_infChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:28:45.610721+00:00
 -- url     : https://prove2.me/theorems/cdf533d3-c09f-529d-81eb-27d7110cf521

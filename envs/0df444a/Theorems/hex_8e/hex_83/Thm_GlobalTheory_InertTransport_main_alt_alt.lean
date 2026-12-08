@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_83.Thm_GlobalTheory_InertTransport_main_alt_alt
 -- name    : GlobalTheory.InertTransport.main_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:12:11.017976+00:00
 -- url     : https://prove2.me/theorems/8e837e29-f4db-5702-901e-7775f5778dfd

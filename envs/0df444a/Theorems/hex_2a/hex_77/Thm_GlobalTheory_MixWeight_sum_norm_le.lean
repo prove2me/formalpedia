@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_77.Thm_GlobalTheory_MixWeight_sum_norm_le
 -- name    : GlobalTheory.MixWeight.sum_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:07:18.579667+00:00
 -- url     : https://prove2.me/theorems/2a774b05-0959-514e-93b4-f36f8b7ffca4

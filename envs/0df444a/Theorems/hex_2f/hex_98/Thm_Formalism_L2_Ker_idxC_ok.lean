@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_98.Thm_Formalism_L2_Ker_idxC_ok
 -- name    : Formalism.L2.Ker.idxC_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:14:34.232055+00:00
 -- url     : https://prove2.me/theorems/2f980ca2-4282-5178-b250-80a7fd65bd45

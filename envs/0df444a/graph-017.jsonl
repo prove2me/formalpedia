@@ -11771,18 +11771,18 @@
 {"parent": "HOTrap.lemma_4_2", "child": "HOTrap_LineRule_IsMeasurable", "via": ["statement"]}
 {"parent": "HOTrap.lemma_4_2", "child": "HOTrap_LineRule_estimate", "via": ["statement"]}
 {"parent": "HOTrap.lemma_4_2", "child": "HOTrap_seedLaw", "via": ["statement"]}
-{"parent": "HOTrap.lemma_A_3", "child": "HOTrap_HolderNear", "via": ["statement"]}
-{"parent": "HOTrap.lemma_A_3", "child": "HOTrap_taylorConst", "via": ["statement"]}
-{"parent": "HOTrap.lemma_A_3", "child": "HOTrap_taylorPoly", "via": ["statement"]}
-{"parent": "HOTrap.lemma_A_4", "child": "HOTrap_CkNear", "via": ["statement"]}
-{"parent": "HOTrap.lemma_A_4", "child": "HOTrap_HolderNear", "via": ["statement"]}
-{"parent": "HOTrap.lemma_A_4", "child": "HOTrap_IsLagrangeBasis", "via": ["statement"]}
-{"parent": "HOTrap.lemma_A_4", "child": "HOTrap_IsPolyMap", "via": ["statement"]}
-{"parent": "HOTrap.lemma_A_4", "child": "HOTrap_IsUnisolvent", "via": ["statement"]}
-{"parent": "HOTrap.lemma_A_4", "child": "HOTrap_PolyLE", "via": ["statement"]}
-{"parent": "HOTrap.lemma_A_4", "child": "HOTrap_interpolant", "via": ["statement"]}
-{"parent": "HOTrap.lemma_A_4", "child": "HOTrap_polyEval", "via": ["statement"]}
-{"parent": "HOTrap.lemma_A_4", "child": "HOTrap_taylorConst", "via": ["statement"]}
+{"parent": "HOTrap.lemma_A_3", "child": "HOTrap_HolderNear", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_A_3", "child": "HOTrap_taylorConst", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_A_3", "child": "HOTrap_taylorPoly", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_A_4", "child": "HOTrap_CkNear", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_A_4", "child": "HOTrap_HolderNear", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_A_4", "child": "HOTrap_IsLagrangeBasis", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_A_4", "child": "HOTrap_IsPolyMap", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_A_4", "child": "HOTrap_IsUnisolvent", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_A_4", "child": "HOTrap_PolyLE", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_A_4", "child": "HOTrap_interpolant", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_A_4", "child": "HOTrap_polyEval", "via": ["solution", "statement"]}
+{"parent": "HOTrap.lemma_A_4", "child": "HOTrap_taylorConst", "via": ["solution", "statement"]}
 {"parent": "HOTrap.lemma_A_7", "child": "HOTrap_CkNear", "via": ["statement"]}
 {"parent": "HOTrap.lemma_A_7", "child": "HOTrap_PolyLE", "via": ["statement"]}
 {"parent": "HOTrap.lemma_A_7", "child": "HOTrap_lineIntegralModel", "via": ["statement"]}

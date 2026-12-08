@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_6b.Thm_Formalism_MainNotions_ColumnSystems_Pf_key_lift_identity_lower
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.key_lift_identity_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:06:43.132579+00:00
 -- url     : https://prove2.me/theorems/be6b3b8d-9d58-56ea-8e41-622f47242cf9

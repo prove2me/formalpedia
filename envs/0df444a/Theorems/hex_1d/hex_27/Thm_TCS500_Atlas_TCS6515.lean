@@ -1,0 +1,53 @@
+-- Prove2me | Theorems.hex_1d.hex_27.Thm_TCS500_Atlas_TCS6515
+-- name    : TCS500.Atlas.TCS6515
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:52:06.488423+00:00
+-- url     : https://prove2.me/theorems/1d27827c-8ef7-59a9-b794-f15c17c703b8
+-- title:
+--   Asymptotically good quantum locally testable stabilizer codes (TCS-6515)
+-- statement:
+--   Do there exist real constants $r,\delta,s>0$ and positive integers $w,b$ such that, for every integer $N\ge1$, some stabilizer code on $n\ge N$ qubits has an admissible list of checks as defined below and satisfies
+--
+--   $$
+--   k\ge rn,\qquad d\ge\delta n,\qquad H\succeq\frac{s}{n}D_Q?
+--   $$
+--
+--    Here $k$ is its number of logical qubits, $d$ its code distance, each listed check acts on at most $w$ qubits, and each qubit occurs in at most $b$ listed checks. All five constants are fixed for the unbounded family. This is the bounded-degree stabilizer version of asymptotically good quantum local testability.
+--
+--   The physical Hilbert space is $\mathcal H_n=(\mathbb C^2)^{\otimes n}$. In the standard one-qubit basis, $X|0\rangle=|1\rangle$, $X|1\rangle=|0\rangle$, $Z|0\rangle=|0\rangle$, $Z|1\rangle=-|1\rangle$, and $Y=iXZ$, where $i^2=-1$. The Pauli group consists of tensor products of $I,X,Y,Z$, multiplied by phases from $\{1,-1,i,-i\}$. A Pauli's support is the set of positions with a nonidentity tensor factor, and its weight is the cardinality of that set; the scalar phase does not affect support.
+--
+--   An admissible stabilizer presentation is a finite nonempty list $S_1,\ldots,S_m$ of Hermitian Pauli checks of positive weight. Hermitian means $S_j=S_j^\dagger$, with dagger denoting conjugate transpose. The checks commute pairwise, and the group they generate does not contain $-I$. Its code space is
+--
+--   $$
+--   Q=\{\psi\in\mathcal H_n:S_j\psi=\psi\text{ for every }j\}.
+--   $$
+--
+--    This nonzero space has dimension $2^k$; the target requires $k\ge1$. The distance $d$ is the minimum weight of a Pauli $P$ that preserves $Q$, meaning $P(Q)=Q$, but whose restriction to $Q$ is not a scalar multiple of identity. For a stabilizer code with $k\ge1$, such logical Paulis exist. This distance concerns undetectable changes to encoded information. The rate is $k/n$ and the relative distance is $d/n$.
+--
+--   The checks need not be independent, and a list may contain repetitions. The bounds refer to that actual list: $\operatorname{wt}(S_j)\le w$ for every $j$, and each qubit belongs to the supports of at most $b$ checks, counting repetitions separately. Both are maximum bounds, not average bounds. Define the normalized check Hamiltonian
+--
+--   $$
+--   H=\frac1m\sum_{j=1}^m\frac{I-S_j}{2}.
+--   $$
+--
+--    Each summand is the orthogonal projection onto the failing eigenspace of one check. If a check is selected uniformly, the rejection probability on a unit vector $\phi$ is $\langle\phi,H\phi\rangle$; on a density matrix $\rho$ it is $\operatorname{Tr}(H\rho)$. A density matrix is Hermitian, positive semidefinite and of trace one.
+--
+--   For $0\le t\le n$, let $Q_t$ be the complex linear span of vectors $E\psi$, where $\psi\in Q$ and $E$ ranges over Pauli errors of weight at most $t$. Let $\Pi_t$ be the orthogonal projection onto $Q_t$. These spaces are nested, with $Q_0=Q$ and $Q_n=\mathcal H_n$. Define
+--
+--   $$
+--   D_Q=\sum_{t=0}^{n-1}(I-\Pi_t)=\sum_{t=1}^n t(\Pi_t-\Pi_{t-1}).
+--   $$
+--
+--    The two expressions agree by telescoping. The eigenvalue $t$ measures the error radius of the corresponding orthogonal layer. Using Pauli errors in the span is equivalent to using arbitrary operators supported on at most $t$ qubits, since local Pauli products span all such operators. This is not trace distance between density matrices.
+--
+--   The inequality $H\succeq(s/n)D_Q$ means its difference is positive semidefinite: $\langle\phi,[H-(s/n)D_Q]\phi\rangle\ge0$ for every vector $\phi\in\mathcal H_n$, where $\langle u,v\rangle=u^\dagger v$. Equivalently it holds in expectation for every density matrix. The number $s$ is normalized soundness. The family may use an arbitrary unbounded sequence of lengths rather than every integer length. Checks may connect any qubits, without geometric locality. No CSS restriction, efficient construction, decoding algorithm or transversal-gate property is required.
+--
+--   Provide a complete Lean-checked proof that fixed constants and an unbounded family satisfying all conditions exist, or a complete Lean-checked proof of the logical negation: for every $r,\delta,s>0$ and positive integers $w,b$, there is a finite length bound beyond which no admissible presentation satisfies all the conditions simultaneously. An existence proof need not provide a polynomial-time construction. A failure for one proposed family, one subclass such as CSS codes, or one geometry does not prove nonexistence. Inverse-polylogarithmic soundness or relative distance, a growing maximum check weight or incidence, and a soundness guarantee confined to selected error weights do not meet the target. The operator inequality must cover the entire physical Hilbert space. This is an exact existence question, not a numerical approximation task.
+-- source:
+--   TCS-6515, Asymptotically good quantum locally testable stabilizer codes, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6515. Andrew Cross; Zhiyang He; Anand Natarajan; Mario Szegedy; Guanyu Zhu Quantum Locally Testable Code with Constant Soundness, Quantum 8, 1501, 18 October 2024. Full Definition 2.4 and surrounding distance-operator definition, Theorems 1.2–1.3 and parameter discussion checked. https://quantum-journal.org/papers/q-2024-10-18-1501/. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Hamiltonians.lean (Atlas500.B.tcs6515).
+
+import Definitions.hex_55.hex_1d.Def_TCS500_B_Crypto
+
+theorem TCS500.Atlas.TCS6515 :
+    Atlas500.B.tcs6515 := by sorry

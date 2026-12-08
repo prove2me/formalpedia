@@ -1,0 +1,103 @@
+-- Prove2me | Theorems.hex_4d.hex_9a.Thm_TCS500_Atlas_TCS0651
+-- name    : TCS500.Atlas.TCS0651
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:56:09.261301+00:00
+-- url     : https://prove2.me/theorems/4d9a6237-de2f-50ac-83a7-e4e12fb86491
+-- title:
+--   Deterministic NP-hardness reductions for Euclidean SVP (TCS-0651)
+-- statement:
+--   Is the exact decision version of the Euclidean shortest vector problem NP-hard under a uniform deterministic polynomial-time many-one reduction?
+--
+--   An instance consists of a positive integer $n$, a nonsingular rational matrix $B\in\mathbb Q^{n\times n}$, and a positive rational squared-radius threshold $b$, all explicitly encoded in binary as specified below. Its lattice and Euclidean minimum are
+--
+--
+--   $$
+--
+--   L(B)=\{Bz:z\in\mathbb Z^{n}\},\qquad
+--   \lambda_{1}(L(B))=\min_{z\in\mathbb Z^{n}\setminus\{0\}}\|Bz\|_{2},
+--   \qquad \|x\|_{2}=\left(\sum_{i=1}^{n}x_{i}^{2}\right)^{1/2}.
+--
+--   $$
+--
+--
+--   The answer is YES if $\lambda_{1}(L(B))^{2}\le b$, and NO if $\lambda_{1}(L(B))^{2}>b$. Thus the geometric radius is $\sqrt{b}$, represented exactly by its rational square.
+--
+--   Precisely, does there exist one deterministic Turing machine $M$ and integers $a,k\ge1$ such that, on every encoded 3-CNF formula $\varphi$, it outputs a valid instance $(B_{\varphi},b_{\varphi})$ within $a(|\varphi|+1)^{k}$ steps and
+--
+--
+--   $$
+--
+--   \varphi\text{ is satisfiable}
+--   \quad\Longleftrightarrow\quad
+--   \exists z\in\mathbb Z^{n_{\varphi}}\setminus\{0\}\quad
+--   \sum_{i=1}^{n_{\varphi}}(B_{\varphi}z)_{i}^{2}\le b_{\varphi}?
+--
+--   $$
+--
+--
+--   The same machine and constants must work for every input length. It must have the same time bound on malformed input strings, mapping them to valid NO instances.
+--
+--   This is the exact endpoint $\gamma=1$ expressly allowed by the source's request for hardness of exact or approximate GapSVP under a deterministic Karp reduction. No approximation factor greater than one is required; a valid stronger gap reduction would also settle this endpoint.
+--
+--   A 3-CNF formula is a conjunction of clauses, each a disjunction of exactly three literals; a literal is a Boolean variable or its negation. Variables have positive integer labels, and labels or literals may repeat. An assignment maps the finitely many labels occurring in the formula to $\{0,1\}$; a positive literal is true when its variable is one, and a negative literal when its variable is zero. A clause is true if at least one literal is true, and the formula is true if every clause is true. The conjunction of zero clauses is true.
+--
+--   Fix the finite input alphabet $\Sigma=\{0,1,+,-,(,),\texttt{,}\}$. A literal is a sign followed by the usual binary representation of a positive integer, without leading zeros. A clause consists of an opening parenthesis, three such literals separated by commas, and a closing parenthesis. An encoded formula is a concatenation of zero or more clauses; no whitespace is used. The empty string encodes the empty conjunction. All other strings over $\Sigma$ are malformed. Let $\mathrm{SAT}_{3}(s)$ mean that $s$ is a well-formed formula with a satisfying assignment, and let this predicate be false for malformed strings. The input length $|s|$ is the number of symbols in this encoding; integer labels are represented explicitly, not by unit-cost integers or a separate count of unused variables.
+--
+--   For lattice output, an integer is represented by a sign and its binary magnitude, without leading zeros; zero has the representation $+0$. A rational is represented by a numerator and a strictly positive denominator in lowest terms, separated by $\texttt{/}$; its zero numerator is therefore paired with denominator one. The output is the binary dimension $n\ge1$, followed by the $n^{2}$ entries of $B$ in row-major order, followed by $b$, with consecutive fields separated by $\texttt{;}$. The dimension has no leading zeros. The numerator uses the signed integer encoding, and denominators use unsigned positive binary encoding. The complete output contains exactly the indicated number of fields. Validity requires $\det B\ne0$ and $b>0$. This provides a finite exact representation of every allowed rational full-rank basis and squared-radius threshold; the reduction must print the whole representation.
+--
+--   The rational basis vectors are the columns of $B$, and their integer span defines $L(B)$. Nonsingularity ensures that $Bz\ne0$ exactly when $z\ne0$, and that the lattice has a positive attained minimum. The input basis need not be reduced, orthogonal, triangular, or short. There is no uniqueness promise for a shortest vector and no restriction on the determinant, entries, or dimension beyond their explicit encoding and the reduction's polynomial output bound. The norm is the ordinary Euclidean norm of the specified coordinates. All comparisons in the decision predicate use the rational number $b$ and squared rational coordinates; no rounding or unit-cost real arithmetic is allowed. Storing a rational square permits an irrational geometric radius, such as the square root of an integer, without any ambiguity.
+--
+--   A deterministic machine is an ordinary multitape Turing machine with a finite control, a fixed finite tape alphabet containing the encoding symbols, a read-only input tape, finitely many work tapes, and an output tape. Every transition reads and writes at most one symbol per tape and moves each head by at most one cell. The initial state, blank symbol and initial head positions are fixed in its finite description. Input inspection, arithmetic on binary integers and fractions, and writing every output symbol count toward runtime. There are no random bits, advice strings, nondeterministic choices, oracle calls, quantum operations, or unit-cost operations on arbitrarily large numbers. The resource bound is worst-case total running time on every string. In particular, the output dimension and total bit length are automatically polynomially bounded in input length. Polynomial exponents and leading constants may depend on the single chosen machine, but not on the input length or formula.
+--
+--   A Karp reduction is a many-one reduction: the machine produces one instance, whose one YES/NO answer decides the original membership question. It does not make adaptive queries to a shortest-vector oracle and need not compute a shortest vector or a satisfying assignment. Using the fixed NP-complete source language $\mathrm{SAT}_{3}$ is equivalent to NP-hardness under this reduction type. Use the shared definition of [NP](https://vaclavrozhon.github.io/atlas/definitions.html#p-np). NP-hardness is the unconditional reduction assertion; the target does not assume $\mathrm{P}\ne\mathrm{NP}$, an exponential-time hypothesis, or a circuit lower bound.
+--
+--   For completeness, the source defines $\gamma$-GapSVP, for $\gamma\ge1$, by the promise that either $\lambda_{1}(L(B))\le r$ or $\lambda_{1}(L(B))>\gamma r$. In this card's encoding $r=\sqrt{b}$, so these conditions become $\lambda_{1}(L(B))^{2}\le b$ and $\lambda_{1}(L(B))^{2}>\gamma^{2}b$. At $\gamma=1$, every valid instance meets exactly one of the two conditions, so the selected problem is an ordinary decision problem with no missing interval. The word Gap in the source's name distinguishes decision from search and does not itself impose a gap larger than one. The card keeps the source's Euclidean norm and exact endpoint. Storing the squared radius is an explicit finite-encoding convention, polynomial-time equivalent for rational-basis exact SVP to a rational-radius encoding; it does not impose a stronger approximation theorem or a numerical tolerance.
+--
+--   An accepted answer is a complete, mathematically correct Lean proof of the existence assertion in the formal statement or of its logical negation.
+--
+--   For a finite deterministic machine description $M$, positive integers $a,k$, and a string $s\in\Sigma^{*}$, define $\mathrm{Good}(M,a,k,s)$ to mean that the run halts within $a(|s|+1)^{k}$ steps, prints exactly one valid encoded rational full-rank lattice instance $(B,b)$, and satisfies
+--
+--
+--   $$
+--
+--   \mathrm{SAT}_{3}(s)
+--   \quad\Longleftrightarrow\quad
+--   \exists z\in\mathbb Z^{n}\setminus\{0\}\quad
+--   \sum_{i=1}^{n}(Bz)_{i}^{2}\le b.
+--
+--   $$
+--
+--
+--   Thus the affirmative theorem is
+--
+--
+--   $$
+--
+--   \exists M\;\exists a,k\in\mathbb Z_{\ge1}\;\forall s\in\Sigma^{*},
+--   \quad\mathrm{Good}(M,a,k,s).
+--
+--   $$
+--
+--
+--   A positive solution must prove deterministic uniform construction, the total bit-cost runtime bound, output validity, and both the satisfiable and unsatisfiable cases, for all strings. No separate assumption about $\mathrm{P}$, $\mathrm{NP}$, randomness, or cryptographic hardness is allowed.
+--
+--   The negative theorem is the full negation
+--
+--
+--   $$
+--
+--   \forall M\;\forall a,k\in\mathbb Z_{\ge1}\;\exists s\in\Sigma^{*},
+--   \quad\neg\mathrm{Good}(M,a,k,s).
+--
+--   $$
+--
+--
+--   It must rule out every deterministic polynomial-time many-one reduction in the stated model, allowing the failed input to depend on the machine and its proposed time bound. A failure of one construction, an oracle separation, or a limitation on a special reduction framework does not establish this negation. A randomized reduction, a nonuniform family, a deterministic superpolynomial-time reduction, hardness only in a different norm, or a conditional hardness theorem does not establish the positive assertion. There is no numerical tolerance on the exact YES/NO equivalence or the polynomial-time guarantee.
+-- source:
+--   TCS-0651, Deterministic NP-hardness reductions for Euclidean SVP, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-0651. Huck Bennett; column edited by William Gasarch The Complexity of the Shortest Vector Problem, Author full version dated 24 January 2023; ACM SIGACT News 54(1), pp. 37–61. File has 25 PDF pages including column cover. Definitions 1.1–1.2: printed p. 2 / PDF 4; exact-case convention and footnote 3: printed p. 3 / PDF 5; Open Problem 2.1 and immediate discussion: printed p. 4 / PDF 6. The source specifically requests a deterministic Karp reduction and allows the exact endpoint. https://www.cs.umd.edu/~gasarch/open/svp-color.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/Lattices.lean (TCS500.Full.D.svpHard).
+
+import Definitions.hex_68.hex_d0.Def_TCS500_D_Structures
+
+theorem TCS500.Atlas.TCS0651 :
+    TCS500.Full.D.svpHard := by sorry

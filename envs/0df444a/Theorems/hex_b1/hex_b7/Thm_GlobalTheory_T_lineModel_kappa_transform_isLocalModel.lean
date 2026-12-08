@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_b7.Thm_GlobalTheory_T_lineModel_kappa_transform_isLocalModel
 -- name    : GlobalTheory.T.lineModel_kappa_transform_isLocalModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:04:54.614252+00:00
 -- url     : https://prove2.me/theorems/b1b78010-89f4-518c-866a-7cd6dd04bc8c

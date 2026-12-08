@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_83.Thm_GlobalTheory_LocFlat_CellsContr_opEFJ_const_mul
 -- name    : GlobalTheory.LocFlat.CellsContr.opEFJ_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:02:58.063183+00:00
 -- url     : https://prove2.me/theorems/7683f1d4-539f-518b-b164-b2cc4d94e275

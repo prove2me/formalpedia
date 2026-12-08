@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_21.Thm_GlobalTheory_CurveDictionary_nnat
 -- name    : GlobalTheory.CurveDictionary.nnat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:20:02.042408+00:00
 -- url     : https://prove2.me/theorems/1b212cbc-65c2-555d-836f-28ab173a5190

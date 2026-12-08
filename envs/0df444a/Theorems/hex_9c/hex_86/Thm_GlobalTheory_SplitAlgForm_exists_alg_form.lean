@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_86.Thm_GlobalTheory_SplitAlgForm_exists_alg_form
 -- name    : GlobalTheory.SplitAlgForm.exists_alg_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:25:26.068195+00:00
 -- url     : https://prove2.me/theorems/9c868588-64f7-5ff8-a1a5-c223412677a3

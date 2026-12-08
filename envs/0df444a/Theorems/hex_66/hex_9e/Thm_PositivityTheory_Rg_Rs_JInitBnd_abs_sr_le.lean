@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_9e.Thm_PositivityTheory_Rg_Rs_JInitBnd_abs_sr_le
 -- name    : PositivityTheory.Rg.Rs.JInitBnd.abs_sr_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:29:02.426546+00:00
 -- url     : https://prove2.me/theorems/669e92e8-0d5a-5a91-bd5f-69a00c577480

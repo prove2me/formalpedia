@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_98.Thm_GlobalTheory_FixLev_frame_cancel
 -- name    : GlobalTheory.FixLev.frame_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:08:48.310239+00:00
 -- url     : https://prove2.me/theorems/11980012-33b1-59fc-8b90-df073beedff1

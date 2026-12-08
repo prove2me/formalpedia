@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_72.Thm_GlobalTheory_T_polar_part_identity
 -- name    : GlobalTheory.T.polar_part_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:05:49.261308+00:00
 -- url     : https://prove2.me/theorems/ac724c5f-7f2b-5505-b91f-43526d2f4895

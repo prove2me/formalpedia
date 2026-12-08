@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_9f.Thm_GlobalTheory_CurveDictionary_nofNat
 -- name    : GlobalTheory.CurveDictionary.nofNat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:22:38.745974+00:00
 -- url     : https://prove2.me/theorems/e39fbd33-ccb8-518f-8642-62ff2ff53a50

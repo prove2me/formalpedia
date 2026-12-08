@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_e3.Thm_GlobalTheory_CompanionTheory_Ar_Fl_ConstAlg_const_algebraic
 -- name    : GlobalTheory.CompanionTheory.Ar.Fl.ConstAlg.const_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:38:13.776504+00:00
 -- url     : https://prove2.me/theorems/1fe3c246-65f3-59fa-944e-c05fa6230128

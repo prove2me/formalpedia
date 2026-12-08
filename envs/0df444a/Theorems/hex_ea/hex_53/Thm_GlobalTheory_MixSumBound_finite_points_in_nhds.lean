@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_53.Thm_GlobalTheory_MixSumBound_finite_points_in_nhds
 -- name    : GlobalTheory.MixSumBound.finite_points_in_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:05:44.5606+00:00
 -- url     : https://prove2.me/theorems/ea53bf96-f5f8-5254-b63b-f5df52b964ee

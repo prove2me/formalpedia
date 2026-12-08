@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_f0.Thm_GlobalTheory_MomN_norm_sqrt_inv
 -- name    : GlobalTheory.MomN.norm_sqrt_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:23:10.117073+00:00
 -- url     : https://prove2.me/theorems/1af06974-0a29-5e0a-ad1a-2af0c820efb9

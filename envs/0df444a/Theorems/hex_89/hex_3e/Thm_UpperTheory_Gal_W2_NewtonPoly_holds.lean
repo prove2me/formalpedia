@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_3e.Thm_UpperTheory_Gal_W2_NewtonPoly_holds
 -- name    : UpperTheory.Gal.W2.NewtonPoly_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:32:24.084747+00:00
 -- url     : https://prove2.me/theorems/893ee658-26fd-5085-a2e4-be116e8fad5f

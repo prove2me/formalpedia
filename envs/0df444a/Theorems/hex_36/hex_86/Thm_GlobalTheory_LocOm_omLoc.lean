@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_86.Thm_GlobalTheory_LocOm_omLoc
 -- name    : GlobalTheory.LocOm.omLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:36:25.275579+00:00
 -- url     : https://prove2.me/theorems/36867239-8ebf-5a5f-8d03-e45cd975f1bb

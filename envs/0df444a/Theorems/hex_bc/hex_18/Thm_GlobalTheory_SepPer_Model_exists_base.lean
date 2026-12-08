@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_18.Thm_GlobalTheory_SepPer_Model_exists_base
 -- name    : GlobalTheory.SepPer.Model.exists_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:52:51.724186+00:00
 -- url     : https://prove2.me/theorems/bc182bb9-3327-56b4-986f-dc7bcce0eea5

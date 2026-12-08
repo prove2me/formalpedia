@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c1.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IL_Hf_cont_diag
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IL.Hf_cont_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:05:44.112582+00:00
 -- url     : https://prove2.me/theorems/e3c1e37c-f8d1-5009-9b1a-bc9bb47185a1

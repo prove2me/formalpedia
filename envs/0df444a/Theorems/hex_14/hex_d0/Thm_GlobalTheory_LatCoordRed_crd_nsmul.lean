@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_d0.Thm_GlobalTheory_LatCoordRed_crd_nsmul
 -- name    : GlobalTheory.LatCoordRed.crd_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:22:05.495289+00:00
 -- url     : https://prove2.me/theorems/14d0412b-d475-5059-8712-84212bf4fc47

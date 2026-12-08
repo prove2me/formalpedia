@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_5b.Thm_GlobalTheory_T_isAlgebraic_stdChar_halfSymplectic_realPart_zero
 -- name    : GlobalTheory.T.isAlgebraic_stdChar_halfSymplectic_realPart_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:06:50.357076+00:00
 -- url     : https://prove2.me/theorems/b35b604a-0978-5529-b654-993c06640c5c

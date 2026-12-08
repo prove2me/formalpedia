@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_b4.Thm_GlobalTheory_T_realCentre_acts_by_character_on_isotypic_slices
 -- name    : GlobalTheory.T.realCentre_acts_by_character_on_isotypic_slices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:47:35.033596+00:00
 -- url     : https://prove2.me/theorems/f5b4eb08-e3f8-5a3c-bbc7-39eb206e62d7

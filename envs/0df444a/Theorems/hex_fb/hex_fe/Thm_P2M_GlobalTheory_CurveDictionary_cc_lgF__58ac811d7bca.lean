@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_fe.Thm_P2M_GlobalTheory_CurveDictionary_cc_lgF__58ac811d7bca
 -- name    : P2M_GlobalTheory_CurveDictionary_cc_lgF__58ac811d7bca
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:05:33.620331+00:00
 -- url     : https://prove2.me/theorems/fbfef1ef-4331-56e3-a53a-74de5da345c5

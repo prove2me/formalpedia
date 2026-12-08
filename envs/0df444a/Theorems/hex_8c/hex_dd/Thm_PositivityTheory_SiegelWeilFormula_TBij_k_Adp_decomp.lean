@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_dd.Thm_PositivityTheory_SiegelWeilFormula_TBij_k_Adp_decomp
 -- name    : PositivityTheory.SiegelWeilFormula.TBij_k.Adp.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:04:34.479255+00:00
 -- url     : https://prove2.me/theorems/8cdd5844-2cba-59e3-89e5-18a73d243c89

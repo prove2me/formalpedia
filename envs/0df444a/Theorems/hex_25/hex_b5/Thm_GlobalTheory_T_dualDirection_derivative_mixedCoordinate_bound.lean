@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_b5.Thm_GlobalTheory_T_dualDirection_derivative_mixedCoordinate_bound
 -- name    : GlobalTheory.T.dualDirection_derivative_mixedCoordinate_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:08:41.856807+00:00
 -- url     : https://prove2.me/theorems/25b5aabd-8691-5799-82b9-a885cde30400

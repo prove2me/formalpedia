@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_3f.Thm_GlobalTheory_TwBridge_LevOrb_sameOrb_iff_level
 -- name    : GlobalTheory.TwBridge.LevOrb.sameOrb_iff_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:23:48.034462+00:00
 -- url     : https://prove2.me/theorems/0c3f0ef4-15c9-552c-9830-ac9fc569a907

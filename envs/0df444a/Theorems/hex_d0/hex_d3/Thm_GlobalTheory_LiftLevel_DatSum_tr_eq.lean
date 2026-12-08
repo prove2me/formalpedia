@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d3.Thm_GlobalTheory_LiftLevel_DatSum_tr_eq
 -- name    : GlobalTheory.LiftLevel.DatSum.tr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:39:24.8848+00:00
 -- url     : https://prove2.me/theorems/d0d3a0e9-a4ff-5934-aca6-034ffefd9d14

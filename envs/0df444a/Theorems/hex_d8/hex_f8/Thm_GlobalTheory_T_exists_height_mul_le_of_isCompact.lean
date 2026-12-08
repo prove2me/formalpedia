@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_f8.Thm_GlobalTheory_T_exists_height_mul_le_of_isCompact
 -- name    : GlobalTheory.T.exists_height_mul_le_of_isCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:05:36.2149+00:00
 -- url     : https://prove2.me/theorems/d8f818fd-f228-561a-ad82-20ff52326cc5

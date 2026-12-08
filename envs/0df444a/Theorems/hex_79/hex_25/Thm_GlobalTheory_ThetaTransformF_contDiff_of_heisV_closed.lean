@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_25.Thm_GlobalTheory_ThetaTransformF_contDiff_of_heisV_closed
 -- name    : GlobalTheory.ThetaTransformF.contDiff_of_heisV_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:08:18.079267+00:00
 -- url     : https://prove2.me/theorems/7925c913-b186-5aa6-b328-d648ee658847

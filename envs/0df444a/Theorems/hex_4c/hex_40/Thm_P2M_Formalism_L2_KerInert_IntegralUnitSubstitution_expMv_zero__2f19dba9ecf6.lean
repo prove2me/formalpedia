@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_40.Thm_P2M_Formalism_L2_KerInert_IntegralUnitSubstitution_expMv_zero__2f19dba9ecf6
 -- name    : P2M_Formalism_L2_KerInert_IntegralUnitSubstitution_expMv_zero__2f19dba9ecf6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:07:44.682889+00:00
 -- url     : https://prove2.me/theorems/4c40c40b-426f-56df-b832-35008d06a040

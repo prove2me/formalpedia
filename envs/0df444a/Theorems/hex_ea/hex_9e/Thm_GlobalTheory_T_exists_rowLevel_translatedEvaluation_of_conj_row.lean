@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_9e.Thm_GlobalTheory_T_exists_rowLevel_translatedEvaluation_of_conj_row
 -- name    : GlobalTheory.T.exists_rowLevel_translatedEvaluation_of_conj_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:42:47.337429+00:00
 -- url     : https://prove2.me/theorems/ea9e583c-76b1-56f6-89c5-9a22068c45e7

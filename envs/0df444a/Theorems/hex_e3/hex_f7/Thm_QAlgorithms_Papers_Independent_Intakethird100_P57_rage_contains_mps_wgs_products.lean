@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_f7.Thm_QAlgorithms_Papers_Independent_Intakethird100_P57_rage_contains_mps_wgs_products
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P57.rage_contains_mps_wgs_products
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T06:08:03.945434+00:00
 -- url     : https://prove2.me/theorems/e3f763b3-cfb8-4fcb-b584-6f1f774a263c

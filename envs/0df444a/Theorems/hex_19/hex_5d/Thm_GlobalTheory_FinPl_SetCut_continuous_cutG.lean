@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_5d.Thm_GlobalTheory_FinPl_SetCut_continuous_cutG
 -- name    : GlobalTheory.FinPl.SetCut.continuous_cutG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:59:50.866939+00:00
 -- url     : https://prove2.me/theorems/195d5a96-68f1-53fd-95d9-dfa1268f1834

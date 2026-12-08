@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_db.Thm_GlobalTheory_Mean4O_isBd_fsPot
 -- name    : GlobalTheory.Mean4O.isBd_fsPot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:30:35.628493+00:00
 -- url     : https://prove2.me/theorems/82db161c-8b39-5fe7-8cab-13fc40bd05e5

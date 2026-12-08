@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_1d.Thm_ThetaInjectivity_GlobalTheory_CompanionTheory_ThetaInj_schr_reindex
 -- name    : ThetaInjectivity.GlobalTheory.CompanionTheory.ThetaInj.schr_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:30:20.762277+00:00
 -- url     : https://prove2.me/theorems/391decdf-7e09-5198-99ad-b554b1d1cf49

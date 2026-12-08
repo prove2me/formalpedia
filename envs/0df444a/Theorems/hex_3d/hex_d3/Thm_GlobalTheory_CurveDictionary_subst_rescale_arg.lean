@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_d3.Thm_GlobalTheory_CurveDictionary_subst_rescale_arg
 -- name    : GlobalTheory.CurveDictionary.subst_rescale_arg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:19:57.423393+00:00
 -- url     : https://prove2.me/theorems/3dd3c3bc-94bd-5011-8441-35e484fb4d09

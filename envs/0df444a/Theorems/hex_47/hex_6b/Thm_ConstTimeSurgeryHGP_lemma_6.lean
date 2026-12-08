@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_6b.Thm_ConstTimeSurgeryHGP_lemma_6
 -- name    : ConstTimeSurgeryHGP.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:10:04.400488+00:00
 -- url     : https://prove2.me/theorems/476baa2f-8fe3-592a-8812-9a47e00a2acb

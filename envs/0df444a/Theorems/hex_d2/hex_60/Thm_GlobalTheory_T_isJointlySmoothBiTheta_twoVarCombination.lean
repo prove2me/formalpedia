@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_60.Thm_GlobalTheory_T_isJointlySmoothBiTheta_twoVarCombination
 -- name    : GlobalTheory.T.isJointlySmoothBiTheta_twoVarCombination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:28:49.546387+00:00
 -- url     : https://prove2.me/theorems/d2605934-949b-5a18-bfe9-0fb93ce9099b

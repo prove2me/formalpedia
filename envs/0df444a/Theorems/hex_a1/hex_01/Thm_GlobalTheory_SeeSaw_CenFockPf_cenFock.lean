@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_01.Thm_GlobalTheory_SeeSaw_CenFockPf_cenFock
 -- name    : GlobalTheory.SeeSaw.CenFockPf.cenFock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:56:20.302481+00:00
 -- url     : https://prove2.me/theorems/a1011c2b-9a2f-5856-a9c4-34a2cc5602d9

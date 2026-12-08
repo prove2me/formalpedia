@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_c8.Thm_GlobalTheory_SeeSawRhs_idAt_mono
 -- name    : GlobalTheory.SeeSawRhs.idAt_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:24:49.041553+00:00
 -- url     : https://prove2.me/theorems/4ac8f568-af4e-56ca-b517-2391ab608e1c

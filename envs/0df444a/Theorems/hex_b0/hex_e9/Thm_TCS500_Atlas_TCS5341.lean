@@ -1,0 +1,82 @@
+-- Prove2me | Theorems.hex_b0.hex_e9.Thm_TCS500_Atlas_TCS5341
+-- name    : TCS500.Atlas.TCS5341
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:49:45.661375+00:00
+-- url     : https://prove2.me/theorems/b0e99783-46a1-554a-bf59-6c3c0b361f1f
+-- title:
+--   Pseudorandom generators from hitting-set generators (TCS-5341)
+-- statement:
+--   Does the existence of a polynomial-time hitting-set generator secure against all polynomial-size Boolean circuits imply the existence of a polynomial-time pseudorandom generator secure against all such circuits, in the cryptographic regime defined below? In symbols, decide
+--
+--
+--   $$
+--
+--   \bigl(\exists H\;\operatorname{HSG}(H)\bigr)
+--   \quad\Longrightarrow\quad
+--   \bigl(\exists G\;\operatorname{PRG}(G)\bigr).
+--
+--   $$
+--
+--
+--   Both generators must be uniform, have a seed shorter than their output, and meet their respective security conditions with negligible error. Their seed lengths, negligible functions and polynomial running-time bounds may differ. This is an implication between existence statements; it does not require an algorithm that compiles a given hitting-set generator into a pseudorandom generator.
+--
+--   For an integer $m\ge 0$, let $U_m$ denote the uniform distribution on the $2^m$ binary strings of length $m$. Output lengths are integers $N\ge 2$. An admissible generator family $F=(F_N)_{N\ge 2}$ has a seed-length function $s:\{2,3,\ldots\}\to\mathbb N$ with $1\le s(N)<N$ and maps $F_N:\{0,1\}^{s(N)}\to\{0,1\}^{N}$. One deterministic multitape Turing machine computes $s(N)$ from $1^N$, and another computes $F_N(z)$ from $(1^N,z)$ for every seed $z$. Here $1^N$ is the unary encoding of $N$. There are constants $A,b\ge 1$, depending only on the family, such that each computation takes at most $A(N+1)^b$ steps. In particular, time is polynomial in the output length. A machine has finite control, one read-only input tape and a fixed finite number of initially blank work tapes with a fixed finite alphabet. In one step each head reads and may move by at most one cell, each work head may write one symbol, and at most one output bit may be appended. All tapes start at their first cell and are indexed by nonnegative integers; a left move at zero stays at zero. The generator input is the literal string $1^N\#z$, and the seed-length output is the binary encoding of $s(N)$. The machine programs and tape counts are independent of $N$. These machines receive no advice, oracle or randomness. The output need not contain the seed, and different seeds may have the same output.
+--
+--   A test at length $N$ is an arbitrary deterministic Boolean circuit $C:\{0,1\}^{N}\to\{0,1\}$, with AND and OR gates of fan-in two, NOT gates of fan-in one, constant gates, unrestricted fan-out and unrestricted depth. Its size is its number of gates, excluding the input nodes. There is no uniformity requirement on tests at different lengths. Security against polynomial-size circuits means the quantifier $\forall c\in\mathbb N_{\ge 1}$ followed by a threshold length that may depend on $c$, and then a guarantee for every circuit of size at most $N^c$ at every larger length.
+--
+--   Use the [negligible-function convention](https://vaclavrozhon.github.io/atlas/definitions.html#crypto) in $N$. The functions here take values in $(0,1]$ for $N\ge2$. No computability assumption is imposed on a security-bound function.
+--
+--   For an admissible family $H$ with seed length $s$, the property $\operatorname{HSG}(H)$ means that there exists a negligible function $\varepsilon$ such that
+--
+--
+--   $$
+--
+--   \forall c\in\mathbb N_{\ge 1}\ \exists N_c\ge 2\ \forall N\ge N_c\ \forall C\text{ of size at most }N^c,
+--
+--   $$
+--
+--
+--
+--
+--   $$
+--
+--   \Pr_{x\sim U_N}[C(x)=1]\ge\varepsilon(N)
+--   \quad\Longrightarrow\quad
+--   \exists z\in\{0,1\}^{s(N)}\; C(H_N(z))=1.
+--
+--   $$
+--
+--
+--   The hit is an existence guarantee; it need not occur with any specified fraction of seeds.
+--
+--   For an admissible family $G$ with its own seed length $t$, the property $\operatorname{PRG}(G)$ means that there exists a negligible function $\eta$ such that
+--
+--
+--   $$
+--
+--   \forall c\in\mathbb N_{\ge 1}\ \exists M_c\ge 2\ \forall N\ge M_c\ \forall C\text{ of size at most }N^c,
+--
+--   $$
+--
+--
+--
+--
+--   $$
+--
+--   \left|\Pr_{z\sim U_{t(N)}}[C(G_N(z))=1]
+--   -\Pr_{x\sim U_N}[C(x)=1]\right|\le\eta(N).
+--
+--   $$
+--
+--
+--   Thus generated outputs are sampled by a uniform seed, with multiplicity when seeds collide. The same generator and the same negligible function must serve every circuit-size exponent. In the implication, all generator, seed-length, time-bound and security-bound witnesses are existentially quantified separately on the two sides.
+--
+--   An accepted answer is a complete, mathematically correct Lean proof of the stated existence implication or of its negation. A positive answer must establish the existence of a generator satisfying the full PRG definition whenever a generator satisfying the HSG definition exists. A negative answer must establish that an HSG as defined exists while no PRG as defined exists, in the stated ordinary model. A theorem restricted to a smaller test class, additional hardness assumptions, infinitely many lengths, or the impossibility of a particular conversion method does not decide this implication.
+-- source:
+--   TCS-5341, Pseudorandom generators from hitting-set generators, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-5341. Shuichi Hirahara; Rahul Santhanam Errorless Versus Error-Prone Average-Case Complexity, ITCS 2022, article 84, published 25 January 2022. Introduction and footnote 2 on PDF page 2 (84:2), continuing on page 3; Definition 26 on PDF page 20 gives uniformity and generator definitions; Theorem 28 on PDF page 21, also stated in the introduction on page 4, treats seed-extending generators against NC1/poly. https://doi.org/10.4230/LIPIcs.ITCS.2022.84. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Derandomization.lean (Atlas500.GroupC.TCS5341).
+
+import Definitions.hex_36.hex_f5.Def_TCS500_C_Circuits
+
+theorem TCS500.Atlas.TCS5341 :
+    Atlas500.GroupC.TCS5341 := by sorry

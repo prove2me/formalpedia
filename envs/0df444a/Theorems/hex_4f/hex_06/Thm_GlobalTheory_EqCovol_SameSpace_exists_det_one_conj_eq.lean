@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_06.Thm_GlobalTheory_EqCovol_SameSpace_exists_det_one_conj_eq
 -- name    : GlobalTheory.EqCovol.SameSpace.exists_det_one_conj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:28:19.941618+00:00
 -- url     : https://prove2.me/theorems/4f06ec8e-7f73-58a3-8b3a-da57e8f100c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_62.Thm_Formalism_L2_Col_sl_insGL_pat
 -- name    : Formalism.L2.Col.sl_insGL_pat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:17:04.752159+00:00
 -- url     : https://prove2.me/theorems/0962191f-b739-5688-87c8-7caf822aa47c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_c3.Thm_GlobalTheory_T_config_b_local_eigen_unfolding
 -- name    : GlobalTheory.T.config_b_local_eigen_unfolding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:03:39.336041+00:00
 -- url     : https://prove2.me/theorems/7cc3c9f8-3e4d-58a2-a34e-9b905e475abf

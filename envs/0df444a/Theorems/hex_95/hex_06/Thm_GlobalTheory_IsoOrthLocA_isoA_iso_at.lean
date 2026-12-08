@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_06.Thm_GlobalTheory_IsoOrthLocA_isoA_iso_at
 -- name    : GlobalTheory.IsoOrthLocA.isoA_iso_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:17:19.03625+00:00
 -- url     : https://prove2.me/theorems/95065ced-4616-590c-b51d-ad9ea4021902

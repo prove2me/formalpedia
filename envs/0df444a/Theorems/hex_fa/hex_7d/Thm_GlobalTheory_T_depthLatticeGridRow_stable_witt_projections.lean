@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_7d.Thm_GlobalTheory_T_depthLatticeGridRow_stable_witt_projections
 -- name    : GlobalTheory.T.depthLatticeGridRow_stable_witt_projections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:47:30.753663+00:00
 -- url     : https://prove2.me/theorems/fa7db0e9-9fa6-5da9-b0f3-8b7bc7e54f04

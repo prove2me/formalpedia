@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_bc.Thm_GlobalTheory_MixedVec_hasOpB_of_isSymp
 -- name    : GlobalTheory.MixedVec.hasOpB_of_isSymp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:12:54.414931+00:00
 -- url     : https://prove2.me/theorems/01bca99a-3df3-5e13-9296-05a4f04ed6a8

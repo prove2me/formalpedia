@@ -1,0 +1,53 @@
+-- Prove2me | Theorems.hex_92.hex_70.Thm_TCS500_Atlas_TCS6657
+-- name    : TCS500.Atlas.TCS6657
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:54:36.406011+00:00
+-- url     : https://prove2.me/theorems/9270b9dc-3d98-58ba-a7b4-ce65ba77c95b
+-- title:
+--   Computational threshold for tensor PCA (TCS-6657)
+-- statement:
+--   Is the following computational impossibility statement true? For every fixed integer $k\ge3$, rational $0<\varepsilon<(k-2)/4$, and rational $0<c<1$, no uniform randomized polynomial-time classical algorithm can, for all sufficiently large $n$, recover a vector with absolute correlation at least $c$ with a uniformly random hidden unit direction from the single rounded tensor observation
+--
+--   $$
+--   Y=\lambda_n v^{\otimes k}+Z,\qquad \lambda_n=n^{k/4-\varepsilon},\qquad v\sim\operatorname{Unif}(S^{n-1}),
+--   $$
+--
+--    where all $n^k$ ordered entries of $Z$ are independent $N(0,1)$ variables. Recovery must succeed with probability at least $2/3$, averaged over the hidden direction, noise and algorithm coins. Rounding, output normalization and the uniform bit-cost model are defined below. The fixed power saving $n^\varepsilon$ and the spherical prior are parts of the existing target, not replaced by a threshold for one algorithm family.
+--
+--   $S^{n-1}=\{v\in\mathbb R^n:\sum_i v_i^2=1\}$, with its rotation-invariant probability measure. A tensor is an array indexed by all ordered tuples $(i_1,\ldots,i_k)\in[n]^k$, including repeated indices. Its rank-one signal has entry $\lambda_n v_{i_1}\cdots v_{i_k}$. The Gaussian noise entries, the direction and learner coins are independent. In particular the noise is not symmetrized: entries indexed by different permutations remain independent. The learner has exactly one tensor observation, with no labeled coordinates, informative starting vector, auxiliary graph or additional independent noise samples. The fixed constants $k,\varepsilon,c$ are known to its program, but $v$ and $Z$ are hidden.
+--
+--   For $n\ge2$, put
+--
+--   $$
+--   b_n=\lceil10k\log_2 n\rceil,\qquad Q_b(x)=2^{-b}\left\lfloor2^b\max\{-2^b,\min\{x,2^b\}\}\right\rfloor.
+--   $$
+--
+--    The actual input is $n$ and the complete list $(Q_{b_n}(Y_{i_1,\ldots,i_k}))_{[n]^k}$ in lexicographic tuple order. Each entry is encoded by its signed integer numerator with the common denominator $2^{b_n}$; the numerator has at most $2b_n+2$ bits. The clipping interval and rounding direction are fixed, not chosen adaptively by the algorithm. The exact real tensor exists only in the sampling experiment; the machine receives no oracle for its discarded digits. The input length is $O(n^k\log n)$ at fixed $k$. This is the previously adopted explicit finite-precision version of the Gaussian question, not a theorem asserting equivalence to every exact-real formulation.
+--
+--   An allowed algorithm is a probabilistic multitape Turing machine with independent fair random bits. There exist constants $B,a\ge1$, possibly depending on the fixed triple, such that it terminates within $Bn^a$ bit operations on every encoded input of this dimension and every random tape. Reading, storage operations, arithmetic, writing the output and its rational encodings are included. The single program and polynomial work for all $n$, with no advice depending on dimension. Since $k$ is fixed, this is polynomial in the complete input length. There are no exact-real or quantum operations.
+--
+--   The output is a list of $n$ rational coordinates $w_i$, each a signed binary numerator and positive binary denominator. A malformed vector or $w=0$ fails. Otherwise interpret $u=w/\|w\|_2$, where $\langle w,v\rangle=\sum_i w_i v_i$ and $\|w\|_2=(\sum_i w_i^2)^{1/2}$. The success event is the mathematically defined inequality
+--
+--   $$
+--   |\langle w,v\rangle|\ge c\|w\|_2.
+--   $$
+--
+--    The learner need not compute that event, since it does not know the planted direction. Absolute correlation permits a global sign flip, including the inherent even-order ambiguity. The output need not encode the irrational normalized vector exactly; its rational representative determines the direction.
+--
+--   Write $p_A(n;k,\varepsilon,c)$ for the probability of this event in the specified experiment. The target is
+--
+--   $$
+--   \forall(k,\varepsilon,c)\ \forall A\text{ of polynomial bit cost}\ \forall N\ge2\ \exists n\ge N:\quad p_A(n;k,\varepsilon,c)<2/3.
+--   $$
+--
+--    Thus the conjecture rules out eventual success on all dimensions; it does not claim that every algorithm fails at every large dimension, or that its success probability must tend to zero. Conversely, a refutation needs one fixed triple and one machine with eventual success at least $2/3$. The range of $\varepsilon$ ensures $\lambda_n/\sqrt n=n^{(k-2)/4-\varepsilon}\to\infty$, placing the signal above the usual statistical scale in the unrounded model.
+--
+--   Provide a Lean proof of the full quantified impossibility statement, or a Lean-verified counterexample consisting of one fixed triple, a single algorithm, polynomial worst-case bit/output bounds and an $N$ for which $p_A(n)\ge2/3$ for every $n\ge N$. A lower bound against low-degree estimators, one iterative method, or a different prior is not the universal statement. Detection and recovery must not be interchanged without a proved reduction. Any normalization, symmetrization, multiple-sample or precision transfer must be justified in the same success and resource model. A conditional hardness reduction is partial progress until its premise is proved. Logarithmic threshold improvements or a constant-prefactor improvement at $n^{k/4}$ do not supply the fixed exponent saving. The desired output quality is a fixed absolute correlation, not coordinatewise numerical recovery.
+-- source:
+--   TCS-6657, Computational threshold for tensor PCA, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6657. Andrea Montanari; Emile Richard A statistical model for tensor PCA, NeurIPS 2014; expanded preprint 4 November 2014; statistical threshold and unfolding, power-iteration and message-passing guarantees; convert its noise normalization before comparing exponents https://arxiv.org/abs/1411.1076. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Continuous.lean (Atlas500.GroupC.TCS6657).
+
+import Definitions.hex_f9.hex_6c.Def_TCS500_C_Word
+
+theorem TCS500.Atlas.TCS6657 :
+    Atlas500.GroupC.TCS6657 := by sorry

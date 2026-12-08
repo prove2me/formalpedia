@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_69.Thm_GlobalTheory_RealScalarAlg_EIn_mul
 -- name    : GlobalTheory.RealScalarAlg.EIn.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:27:21.670195+00:00
 -- url     : https://prove2.me/theorems/ab6901d6-8840-59c8-879e-8553a7c2664d

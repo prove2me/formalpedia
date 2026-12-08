@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_84.Thm_GlobalTheory_IwaPlace_FreeAt_exists_basis
 -- name    : GlobalTheory.IwaPlace.FreeAt.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:07:39.371304+00:00
 -- url     : https://prove2.me/theorems/bb843ac3-6bbb-52dc-9c99-ef31c9c8b7df

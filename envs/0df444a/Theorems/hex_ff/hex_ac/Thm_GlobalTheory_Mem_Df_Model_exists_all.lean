@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ac.Thm_GlobalTheory_Mem_Df_Model_exists_all
 -- name    : GlobalTheory.Mem.Df.Model.exists_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T22:16:50.80729+00:00
 -- url     : https://prove2.me/theorems/ffac722d-b24c-5ecc-82ed-de78325ce38e

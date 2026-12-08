@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_83.Thm_GlobalTheory_FlatCM_HomLat_mem_lat_of_dual
 -- name    : GlobalTheory.FlatCM.HomLat.mem_lat_of_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:57:33.39148+00:00
 -- url     : https://prove2.me/theorems/1c83ad80-709c-5dfa-b847-564534884c57

@@ -1,0 +1,61 @@
+-- Prove2me | Theorems.hex_b7.hex_23.Thm_TCS500_Atlas_TCS7268
+-- name    : TCS500.Atlas.TCS7268
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:52:28.395002+00:00
+-- url     : https://prove2.me/theorems/b723727a-49cb-56d9-966a-9efedadf25b5
+-- title:
+--   Sliding-scale PCP conjecture (TCS-7268)
+-- statement:
+--   Do there exist positive integers $a,b,d,q$, real constants $c>0$ and $K>0$, and one uniform deterministic oracle Turing machine $V$ satisfying the following conditions? For every encoded 3-CNF formula $F$ of bit length $N$, set
+--
+--
+--   $$
+--
+--    r_N=\left\lceil a\log_2(N+2)\right\rceil,\qquad
+--    M_N=(N+2)^b,\qquad \Sigma_N=\{0,1,\ldots,M_N-1\}.
+--
+--   $$
+--
+--
+--   Given $F$, a uniformly random string $R\in\{0,1\}^{r_N}$, and oracle access to a fixed proof $\pi\in\Sigma_N^{M_N}$, the verifier makes at most $q$ symbol queries, halts in at most $K(N+2)^d$ bit operations, and accepts or rejects. It must have perfect completeness and inverse-polynomial soundness:
+--
+--
+--   $$
+--
+--   \begin{aligned}
+--    F\text{ satisfiable}&\ \Longrightarrow\
+--      \exists\pi\ \forall R:\ V^\pi(F,R)=1,\\
+--    F\text{ unsatisfiable}&\ \Longrightarrow\
+--      \forall\pi:\ \Pr_R[V^\pi(F,R)=1]\le (N+2)^{-c}.
+--   \end{aligned}
+--
+--   $$
+--
+--
+--   All constants and the verifier are independent of $F$ and $N$.
+--
+--   A Boolean literal is a variable or its negation. A 3-CNF formula is a finite conjunction of clauses, each a disjunction of at most three literals. Satisfiability means that some assignment of Boolean values to all variables appearing in the formula makes every clause true. The empty conjunction is true and an empty clause is false; repeated literals and repeated clauses are allowed.
+--
+--   Fix the following explicit encoding. For a nonnegative integer $z$, let $\operatorname{bin}(z)$ be its binary expansion, with $\operatorname{bin}(0)=0$, and encode it by $1^t0\operatorname{bin}(z)$, where $t$ is the expansion length. Encode a formula by its clause count, then for each clause its length in $\{0,1,2,3\}$, then its literals. A literal is one sign bit followed by the code of its positive integer variable index. There is no additional declared variable count and no trailing data. The parameter $N$ is the length of this entire binary representation, including indices and delimiters. Invalid encodings may simply be rejected and are not part of the completeness and soundness requirements.
+--
+--   The proof has $M_N$ addressable locations, each containing one symbol from $\Sigma_N$. A query specifies one index in $\{1,\ldots,M_N\}$ and returns that symbol encoded in $\lceil\log_2 M_N\rceil$ bits. The same index always gives the same answer. A query reads one whole symbol, not one arbitrary subset of the proof or an unbounded-length answer. Repeated requests count again toward the query limit. The verifier has no other access to the proof; it may not scan the proof without paying queries. Forming addresses and reading or processing the returned bits count toward its bit running time.
+--
+--   The proof is chosen before $R$ and is fixed throughout the verification. On a satisfiable formula, the same witnessing proof must be accepted for every random string. On an unsatisfiable formula the error bound holds for every possible proof, including proofs produced with unlimited computation and proofs unrelated to any satisfying assignment. No proof may depend on the subsequently sampled verifier randomness. The verifier may choose later query addresses using earlier answers, as allowed by the existing card; it is otherwise deterministic once the input, random string and oracle are fixed. A standard nonadaptive verifier satisfying these guarantees would in particular meet the target, but nonadaptivity is not an additional requirement here.
+--
+--   Using exactly the displayed proof length, alphabet and random-tape length is a padding convention. Shorter proofs and smaller alphabets can be embedded in these bounds and unused random bits can be ignored. Positive integer exponents absorb constant polynomial factors and logarithmic ceiling effects. The common exponent $b$ bounds both proof length and alphabet size; it need not be optimal. There is no required relation between $a,b,c$ beyond positivity. The query bound $q$ is a fixed integer, while each queried symbol contains $O(\log(N+2))$ bits. Thus the target permits more than a constant number of proof bits, but not a growing number of queried symbols.
+--
+--   The verifier is a single finite classical program, with no advice, cryptographic assumption, trusted setup, interaction or quantum operations. All of its computation, including parsing, computing the displayed parameters, reading randomness, generating query addresses and computing the decision, must satisfy the polynomial bit-time bound for every valid formula, proof and random string. The construction of a witnessing proof need not be efficient; the assertion is its existence. There is no separate honest prover participating during verification.
+--
+--   Only some fixed positive exponent $c$ is requested. The question does not demand an optimal exponent, a two-query verifier, an alphabet of constant size, or proof length linear in the formula size. The near-linear-size constant-error PCP problem is a different parameter target.
+--
+--   Give a complete Lean-checked proof of the existence of the constants and uniform verifier, including the two proof/randomness quantifier orders, the resource bounds on every execution, perfect completeness and the stated information-theoretic soundness; or give a complete Lean-checked proof of the logical negation.
+--
+--   A positive result must achieve polynomial length, polynomial alphabet, logarithmic randomness, constant symbol-query complexity and inverse-polynomial error simultaneously. A constant-error construction, an error exponent tending to zero, a superconstant query bound, or a superpolynomial-size proof is insufficient without an additional proved transformation establishing every required bound. A negative answer must exclude every choice of the fixed constants and every permitted verifier, including adaptive verifiers. Conditional implications under unproved assumptions do not unconditionally decide the target.
+-- source:
+--   TCS-7268, Sliding-scale PCP conjecture, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7268. Irit Dinur; Prahladh Harsha; Guy Kindler Polynomially Low Error PCPs with polyloglog n Queries via Modular Composition, Submission 23 May 2015; downloaded PDF title page dated 18 August 2018; Definition 1.1 p. 1, Conjecture 1.3 and Main Theorem 1.4 p. 2 https://arxiv.org/abs/1505.06362v1. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupA/More.lean (AtlasA.TCS7268).
+
+import Definitions.hex_5e.hex_8f.Def_TCS500_A_Streams
+
+theorem TCS500.Atlas.TCS7268 :
+    AtlasA.TCS7268 := by sorry

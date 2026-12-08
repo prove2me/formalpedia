@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_83.Thm_GlobalTheory_TwBridge_LevOrb_mem_prX_JQ
 -- name    : GlobalTheory.TwBridge.LevOrb.mem_prX_JQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:22:59.320347+00:00
 -- url     : https://prove2.me/theorems/898311da-6079-5419-9db3-aa6aa360f292

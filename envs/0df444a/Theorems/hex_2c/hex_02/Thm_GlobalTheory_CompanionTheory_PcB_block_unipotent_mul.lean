@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_02.Thm_GlobalTheory_CompanionTheory_PcB_block_unipotent_mul
 -- name    : GlobalTheory.CompanionTheory.PcB.block_unipotent_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:02:32.811941+00:00
 -- url     : https://prove2.me/theorems/2c026bef-cf33-5251-99b2-072aa93aa11a

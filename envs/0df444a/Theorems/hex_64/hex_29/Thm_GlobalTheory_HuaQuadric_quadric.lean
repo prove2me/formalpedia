@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_29.Thm_GlobalTheory_HuaQuadric_quadric
 -- name    : GlobalTheory.HuaQuadric.quadric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:54:50.252333+00:00
 -- url     : https://prove2.me/theorems/64297b8c-640e-55f2-9592-7507a033ae90

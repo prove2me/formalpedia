@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_c0.Thm_GlobalTheory_T_symmetricDoubleIntegral_finite_combination
 -- name    : GlobalTheory.T.symmetricDoubleIntegral_finite_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:01:51.723392+00:00
 -- url     : https://prove2.me/theorems/89c02abd-4bf1-5f7b-a8c0-203a5b0c7f88

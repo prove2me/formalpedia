@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_72.Thm_GlobalTheory_FinPl_Inhab_exists_splitPt_unit
 -- name    : GlobalTheory.FinPl.Inhab.exists_splitPt_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:23:43.909607+00:00
 -- url     : https://prove2.me/theorems/8a72ee34-1660-5a52-8890-43cb09c282c1

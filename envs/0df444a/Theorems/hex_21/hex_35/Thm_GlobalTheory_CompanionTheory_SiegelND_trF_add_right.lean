@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_35.Thm_GlobalTheory_CompanionTheory_SiegelND_trF_add_right
 -- name    : GlobalTheory.CompanionTheory.SiegelND.trF_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:08:15.8143+00:00
 -- url     : https://prove2.me/theorems/21354ebf-c7c1-5039-a087-1f98302dafc9

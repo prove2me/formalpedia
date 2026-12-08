@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_3c.Thm_UpperTheory_Gal_W2_FibW_holds
 -- name    : UpperTheory.Gal.W2.FibW_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:29:43.156494+00:00
 -- url     : https://prove2.me/theorems/1c3c023a-8492-5bf3-a1d6-4611259b7b50

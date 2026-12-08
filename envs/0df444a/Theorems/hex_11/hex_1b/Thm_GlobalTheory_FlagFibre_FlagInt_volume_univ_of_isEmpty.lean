@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_1b.Thm_GlobalTheory_FlagFibre_FlagInt_volume_univ_of_isEmpty
 -- name    : GlobalTheory.FlagFibre.FlagInt.volume_univ_of_isEmpty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:21:58.630855+00:00
 -- url     : https://prove2.me/theorems/111b0613-f75b-5a14-b574-bf637372e247

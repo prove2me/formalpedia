@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_70.Thm_GlobalTheory_BigDat_ThBox_continuous_mulG
 -- name    : GlobalTheory.BigDat.ThBox.continuous_mulG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:07:41.146602+00:00
 -- url     : https://prove2.me/theorems/5a70810e-4cab-5b13-b175-7b8378f8030d

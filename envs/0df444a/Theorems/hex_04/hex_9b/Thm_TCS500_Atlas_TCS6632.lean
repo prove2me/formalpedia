@@ -1,0 +1,77 @@
+-- Prove2me | Theorems.hex_04.hex_9b.Thm_TCS500_Atlas_TCS6632
+-- name    : TCS500.Atlas.TCS6632
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:54:36.040709+00:00
+-- url     : https://prove2.me/theorems/049bd702-af0a-555b-b4fc-71e0e7ec8682
+-- title:
+--   Constant-factor universally truthful auctions for submodular bidders (TCS-6632)
+-- statement:
+--   Does there exist a universal constant $C\ge1$ and one uniform randomized combinatorial-auction mechanism with polynomial worst-case communication which is universally truthful and, for every number $n\ge1$ of bidders, number $m\ge1$ of items, public precision bound $B\ge1$, and admissible normalized monotone submodular valuation profile $v$, satisfies
+--
+--
+--   $$
+--   \mathbb E_r\!\left[\sum_{i=1}^n v_i(S_i(v;r))\right]
+--   \ \ge\ \frac{\operatorname{OPT}(v)}{C}?
+--   $$
+--
+--
+--   The constant is independent of $n,m,B$. The expectation is over report-independent mechanism randomness. For each fixed random realization the allocation and payment rule must satisfy the dominant-strategy inequality below. Communication is measured in bits, with unlimited terminating local computation and arbitrary interactive messages, including demand queries.
+--
+--   Items and types. Let $[m]=\{1,\ldots,m\}$. Bidder $i$ privately holds the entire function $v_i:2^{[m]}\to\mathbb Q_{\ge0}$. It is normalized, monotone and submodular: for all subsets $S,T\subseteq[m]$,
+--
+--
+--   $$
+--   v_i(\varnothing)=0,\qquad S\subseteq T\Longrightarrow v_i(S)\le v_i(T),
+--   $$
+--
+--
+--
+--
+--   $$
+--   v_i(S)+v_i(T)\ge v_i(S\cup T)+v_i(S\cap T).
+--   $$
+--
+--
+--   The public integer $B\ge1$ bounds each value separately: every value admits a representation $p/q$ with integers $0\le p<2^B$, $1\le q<2^B$. Write $\mathcal V_{m,B}$ for this domain. Different bidders may have completely different functions in the domain. Their full tables have $2^m$ entries each and are private local inputs, not publicly supplied data. There is no oracle promise, common valuation, eligibility graph, prior distribution, budget or succinct representation requirement on the types. The domain of an alternative reported valuation is also $\mathcal V_{m,B}$, with the same public parameters.
+--
+--   Outcomes and utilities. A feasible allocation is $a:[m]\to\{0,1,\ldots,n\}$, with zero meaning unallocated. Bidder $i$ receives $S_i=\{j:a(j)=i\}$; bundles are pairwise disjoint and no item is split. Each bidder has a finite rational payment $p_i\in\mathbb Q$, with positive sign meaning money paid to the auctioneer. Its utility is $v_i(S_i)-p_i$. No individual-rationality, budget-balance or transfer-sign condition is added. For a true profile $v=(v_1,\ldots,v_n)$, define
+--
+--
+--   $$
+--   W_v(a)=\sum_{i=1}^n v_i(S_i),\qquad
+--   \operatorname{OPT}(v)=\max_{a:[m]\to\{0,\ldots,n\}}W_v(a).
+--   $$
+--
+--
+--   The finite maximum exists. Welfare measures bidder values only; it excludes payments and auctioneer revenue. Zero valuations and zero optimum are allowed. All bidders are evaluated using their true values at the final allocation.
+--
+--   Communication model. The auctioneer and bidders run a common uniform protocol on distributed reported types. Local algorithms are ordinary finite programs, with unrestricted computation on their private tables; all local computations and protocol executions must terminate. The auctioneer initially knows only $n,m,B$. A public blackboard holds the transcript; each transmitted bit counts once. The next speaker and the decision to halt are determined by the public transcript, public parameters and fixed random tape. Private computation time and silent delays are not messages or additional information channels. The output allocation and all payments are written to the transcript and count toward its length. Any use of private channels can instead be specified with sender and recipient information and charged in the transcript.
+--
+--   Rational values, prices and payments are communicated exactly as finite binary numerator/positive-denominator pairs, with a sign bit when needed and self-delimiting integer encodings. For example, for $z\ge0$, use $1^\ell0\operatorname{bin}(z+1)$, where $\ell$ is the bit length of $z+1$. Subsets can be transmitted by their $m$-bit incidence vectors. Every query description, price, reply, routing description and final output is charged. A value query specifies a bidder and a bundle and receives its value. A demand query specifies rational item prices $(\pi_j)_{j\in[m]}$ and receives a bundle maximizing $v_i(S)-\sum_{j\in S}\pi_j$. Any deterministic tie rule needed to define the mechanism is part of the protocol. Solving that finite optimization locally has no time charge, but sending its prices and answer does. These are examples of allowed messages, not an exhaustive query restriction.
+--
+--   Polynomial communication and randomness. There must exist constants $K>0$ and $d\in\mathbb N$ such that the total number of transmitted bits is at most $K(n+m+B+1)^d$ for every valid reported profile and every realization of the mechanism’s random bits. This is worst-case communication, not expected communication and not merely a query count. Randomness is a public tape of independent fair bits, independent of all types and reports; its use and local computation are uncharged, although execution still terminates. The uniform protocol describes how those bits are used. Fixing the tape $r$ defines a deterministic allocation and payment rule $(S(v;r),p(v;r))$.
+--
+--   Universal truthfulness. For every public parameter triple, every fixed $r$, bidder $i$, true and alternative reported types $v_i,w_i\in\mathcal V_{m,B}$, and other reported profile $b_{-i}\in\mathcal V_{m,B}^{n-1}$, require
+--
+--
+--   $$
+--   v_i(S_i(v_i,b_{-i};r))-p_i(v_i,b_{-i};r)
+--   \ \ge\ v_i(S_i(w_i,b_{-i};r))-p_i(w_i,b_{-i};r).
+--   $$
+--
+--
+--   Both sides use the same true valuation and random tape. The protocol implements this direct-report outcome rule without transmitting the full reported tables. There is no averaging in the incentive condition; averaging is used only in the welfare guarantee. No assumption that other bidders are honest, no prior over their values, and no weakening to Bayesian or truthful-in-expectation incentives is permitted.
+--
+--   Give a complete mathematically correct proof checked in Lean of the existence claim or its negation. A positive answer must specify the uniform protocol, payment rule and randomization, a fixed approximation constant and a fixed polynomial communication bound. Prove feasibility, termination, all-bit accounting, the incentive inequality for every fixed random tape, and the expected welfare bound for every admissible profile.
+--
+--   A negative answer must rule out every fixed constant and every protocol in the full model, including arbitrary interactive messages, demand queries and unlimited local computation. Failure of one mechanism or one prescribed approximation constant does not refute existence of another. A lower bound restricted to value queries, deterministic mechanisms, a particular family of allocation rules, or polynomial local time alone is insufficient.
+--
+--   Truthfulness in expectation alone, approximate incentives, a factor growing with $m$, an uncharged exponential price description, or a constant guarantee with extra valuation promises does not meet the target. Conditional impossibility results must keep their hypotheses explicit and do not by themselves refute this unconditional communication claim. The target is expected welfare; a stronger high-probability guarantee is welcome but not required.
+-- source:
+--   TCS-6632, Constant-factor universally truthful auctions for submodular bidders, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6632. Sepehr Assadi; Sahil Singla Improved Truthful Mechanisms for Combinatorial Auctions with Submodular Bidders, FOCS 2019 result; journal online 14 February 2023, collected in SIAM Journal on Computing 54(4), August 2025; O((log log m)³) universal guarantee; inherited source; full arXiv:1911.02716, final Theorem 2, inspected; FOCS19-253–FOCS19-275 in the journal https://epubs.siam.org/doi/10.1137/20M1316068. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/AuctionsExtra.lean (TCS500.Full.D.Auction.universallyTruthful).
+
+import Definitions.hex_be.hex_0b.Def_TCS500_D_Interaction
+
+theorem TCS500.Atlas.TCS6632 :
+    TCS500.Full.D.Auction.universallyTruthful := by sorry

@@ -1,0 +1,67 @@
+-- Prove2me | Theorems.hex_77.hex_06.Thm_TCS500_Atlas_TCS6446
+-- name    : TCS500.Atlas.TCS6446
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:52:06.637613+00:00
+-- url     : https://prove2.me/theorems/7706e496-488f-5cda-ab05-ffef0c2419b5
+-- title:
+--   Quantum PCP conjecture with classical reductions (TCS-6446)
+-- statement:
+--   Do there exist fixed positive integers $k,d$ and a rational constant $0<\varepsilon<1$ for which the following promise problem $\mathrm{LH}_{k,d,\varepsilon}$ is QMA-hard under deterministic classical polynomial-time many-one reductions? An instance specifies $n\geq1$ qubits, $1\leq m\leq(n+1)^d$ local terms $H_1,\ldots,H_m$, and rational thresholds $0\leq a<b\leq1$ with $b-a\geq\varepsilon$. Each term acts on at most $k$ qubits, has rational real and imaginary matrix entries, and satisfies $0\preceq H_i\preceq I$. For the normalized Hamiltonian
+--
+--
+--   $$
+--   H=\frac1m\sum_{i=1}^m H_i,
+--   $$
+--
+--
+--   distinguish $\lambda_{\min}(H)\leq a$ from $\lambda_{\min}(H)\geq b$. The classical reduction requirement preserves the saved card’s variant; the cited survey’s standard formulation permits quantum reductions.
+--
+--   A qubit has state space $\mathbb C^2$, with basis $|0\rangle=(1,0)$ and $|1\rangle=(0,1)$. The $n$-qubit state space is $\mathcal H_n=(\mathbb C^2)^{\otimes n}$. A pure state is a vector of norm one; a general state is a positive semidefinite Hermitian operator $\rho$ of trace one on that space. The adjoint $M^*$ is the conjugate transpose, and $M$ is Hermitian when $M=M^*$. The order $M\preceq N$ means that $N-M$ is Hermitian and $z^*(N-M)z\geq0$ for every complex vector $z$. The symbol $I$ denotes the identity on the relevant space.
+--
+--   A local term is specified by an increasing list of $\ell$ distinct qubit indices, with $0\leq\ell\leq\min(k,n)$, and the complete $2^\ell$-by-$2^\ell$ matrix in lexicographic computational-basis order on these indices. It acts as that matrix on the listed tensor factors and as identity on all other factors. A zero-qubit matrix is a scalar multiple of the identity. The bounds $0\preceq H_i\preceq I$ concern the embedded operator, equivalently its supplied local matrix. Different terms may overlap and need not commute. Repeated terms are allowed and counted in $m$. No spatial geometry, bound on the number of terms touching one qubit, or common zero-energy state is required.
+--
+--   The ground energy is
+--
+--
+--   $$
+--   \lambda_{\min}(H)=\min_{\|\psi\|=1}\langle\psi,H\psi\rangle
+--   =\min_{\rho\succeq0,\,\operatorname{tr}\rho=1}\operatorname{tr}(H\rho).
+--   $$
+--
+--
+--   Both minima range over all global states, including entangled ones; no circuit preparation or classical description bound is imposed on a state. The promise gap $b-a$ separates the two input cases. It is not a gap between the first and second eigenvalues of one Hamiltonian. The normalization and the per-term bound fix the energy scale, so $0\leq\lambda_{\min}(H)\leq1$.
+--
+--   The input is an explicit finite bit string. To fix an encoding, for a natural number $u$ let $w(u)$ be its binary expansion without leading zeros, with $w(0)=0$, and write $E(u)=1^{|w(u)|}0w(u)$. Encode an integer by a sign bit followed by $E$ of its absolute value: sign 0 is nonnegative and sign 1 is negative, with sign 0 for zero. Encode a rational by its integer numerator and its positive denominator in lowest terms. A complex entry is its real rational part followed by its imaginary rational part. The instance consists of $1^n0$, then $E(m)$, then the rationals $a,b$, then the $m$ terms. A term consists of $E(\ell)$, its $\ell$ indices encoded by $E$, and its matrix entries in row-major order. There are no trailing bits. The entire length $N$ counts every numerator, denominator, index and matrix entry. Matrix precision is part of $N$, not a unit-cost real input. Strings failing these syntactic conditions or any stated matrix or threshold condition are outside the promise, as are valid instances with $a<\lambda_{\min}(H)<b$.
+--
+--   Here QMA is the following class of promise pairs $\Pi=(Y,N_0)$ of disjoint subsets of $\{0,1\}^*$. A verifier has one deterministic classical Turing machine that, given $x$, outputs a quantum circuit $V_x$ and its register sizes in time polynomial in $|x|+1$. The circuit has polynomially many qubits and gates, with a designated witness register of $w(|x|)$ qubits and all other qubits initialized to $|0\rangle$. The function $w$ is polynomial-time computable and polynomially bounded. The generator and all resource bounds are fixed for $\Pi$, valid on all inputs, and have no advice or oracle. The witness may be any density operator on its register and need not have an efficient description.
+--
+--   Circuits use the fixed gate set consisting of the Hadamard gate
+--
+--
+--   $$
+--   W=\frac1{\sqrt2}\begin{pmatrix}1&1\\1&-1\end{pmatrix},
+--   $$
+--
+--
+--   the phase gate $T=\operatorname{diag}(1,e^{i\pi/4})$, and controlled-NOT, which sends $|u,v\rangle$ to $|u,u\mathbin{\oplus}v\rangle$ for bits $u,v$, where $\oplus$ is addition modulo two. Gates are specified by their names and qubit indices. At the end a designated output qubit is measured in the computational basis; outcome 1 is acceptance. Probabilities are given by the Born rule applied to the witness and zero ancillas after the circuit. For every $x\in Y$, some witness is accepted with probability at least $2/3$; for every $x\in N_0$, every witness is accepted with probability at most $1/3$. There is no acceptance requirement outside $Y\cup N_0$.
+--
+--   QMA-hardness under the required reductions means that for every such pair $\Pi$, there is one deterministic classical multitape Turing machine $R_\Pi$ that halts on every input $x$ within $C(|x|+1)^r$ bit steps for some fixed positive integers $C,r$, outputs a classical binary string, and satisfies
+--
+--
+--   $$
+--   x\in Y\Rightarrow R_\Pi(x)\in(\mathrm{LH}_{k,d,\varepsilon})_{\rm yes},\qquad
+--   x\in N_0\Rightarrow R_\Pi(x)\in(\mathrm{LH}_{k,d,\varepsilon})_{\rm no}.
+--   $$
+--
+--
+--   Output writing is included in the time bound. On promised source inputs the output must obey every target condition, including the common locality and term-count bounds. Off the source promise no output guarantee is required, but the runtime bound still holds. The reduction may depend on $\Pi$; $k,d,\varepsilon$ must be chosen once before quantifying over $\Pi$. Thus the order is $\exists k,d,\varepsilon\;\forall\Pi\in\mathrm{QMA}\;\exists R_\Pi$. No random or quantum computation is allowed in $R_\Pi$.
+--
+--   Give a complete, mathematically correct proof checked in Lean of the full stated existence of constants and classical QMA-hardness, or of its logical negation. A positive answer must prove the reduction guarantees and their uniform polynomial resource bounds for all QMA promise pairs with one fixed target triple $(k,d,\varepsilon)$. A negative answer must establish that for every allowed triple there is a QMA promise pair admitting no qualifying classical reduction to that target problem. The source pair may depend on the triple. A lower bound on one proposed reduction, a counterexample only to a particular construction, an oracle separation, or an algorithm for a restricted Hamiltonian family is not this negation. A proof allowing only quantum reductions does not by itself prove the saved classical-reduction variant; conversely, refuting the latter need not refute the weaker standard formulation. Constant-gap hardness with growing locality, a theorem solely about preparation depth of low-energy states, or an interactive verification theorem does not meet this answer criterion.
+-- source:
+--   TCS-6446, Quantum PCP conjecture with classical reductions, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6446. Dorit Aharonov; Itai Arad; Thomas Vidick The Quantum PCP Conjecture, Version 1, 28 September 2013; sole revision on 14 September 2026. Full §1.2, Conjectures 1.3–1.4 and footnote 5 (p. 6), and §4 NLTS discussion checked. Enhanced version of ACM SIGACT News 44(2), pp. 47–79. Its hardness reductions are explicitly quantum. https://arxiv.org/abs/1309.7495v1. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Hamiltonians.lean (Atlas500.B.tcs6446).
+
+import Definitions.hex_55.hex_1d.Def_TCS500_B_Crypto
+
+theorem TCS500.Atlas.TCS6446 :
+    Atlas500.B.tcs6446 := by sorry

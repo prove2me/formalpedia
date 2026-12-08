@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_19.Thm_GlobalTheory_SplitInt_mem_latV_iff_at
 -- name    : GlobalTheory.SplitInt.mem_latV_iff_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:27:24.108559+00:00
 -- url     : https://prove2.me/theorems/7719c2be-dbe4-5ae1-8171-820844ee27a8

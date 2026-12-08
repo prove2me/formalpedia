@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_23.Thm_GlobalTheory_CompanionTheory_SiegelND_integral_map_addEquiv
 -- name    : GlobalTheory.CompanionTheory.SiegelND.integral_map_addEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:08:48.765785+00:00
 -- url     : https://prove2.me/theorems/20234b64-ef7c-5e80-957e-02d4ae74a982

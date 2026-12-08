@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_46.Thm_GlobalTheory_FinPl_Inhab_heisLaws_id
 -- name    : GlobalTheory.FinPl.Inhab.heisLaws_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:24:47.869455+00:00
 -- url     : https://prove2.me/theorems/b246e967-c815-5bf8-b326-f8eb91cf409b

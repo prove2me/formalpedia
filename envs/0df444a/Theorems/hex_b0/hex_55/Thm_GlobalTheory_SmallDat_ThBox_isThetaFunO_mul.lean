@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_55.Thm_GlobalTheory_SmallDat_ThBox_isThetaFunO_mul
 -- name    : GlobalTheory.SmallDat.ThBox.isThetaFunO_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:23:31.077978+00:00
 -- url     : https://prove2.me/theorems/b055faeb-bca1-5f57-8da0-eb73b13fe348

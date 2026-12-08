@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_7a.Thm_GlobalTheory_RapidDecayReal_height_le
 -- name    : GlobalTheory.RapidDecayReal.height_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:24:47.085554+00:00
 -- url     : https://prove2.me/theorems/837a1f61-5027-52a2-b68f-e8d0e9912ae0

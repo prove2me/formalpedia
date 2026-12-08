@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_0b.Thm_GlobalTheory_MixSumBound_inv_pow_le
 -- name    : GlobalTheory.MixSumBound.inv_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:22:44.14509+00:00
 -- url     : https://prove2.me/theorems/d50b6ca3-080d-5163-8124-adde5cc603a8

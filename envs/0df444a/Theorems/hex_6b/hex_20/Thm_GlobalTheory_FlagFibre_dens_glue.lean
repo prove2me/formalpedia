@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_20.Thm_GlobalTheory_FlagFibre_dens_glue
 -- name    : GlobalTheory.FlagFibre.dens_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:05:06.734576+00:00
 -- url     : https://prove2.me/theorems/6b20b169-6db9-55f3-bf26-e94b2c825579

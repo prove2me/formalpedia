@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_8f.Thm_Formalism_L2_SG_Pf_Cnt_etaLocAt_of_tied
 -- name    : Formalism.L2.SG.Pf.Cnt.etaLocAt_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:03:17.966828+00:00
 -- url     : https://prove2.me/theorems/f18f2ffc-a562-5dcf-bfd4-f6dea5f744e9

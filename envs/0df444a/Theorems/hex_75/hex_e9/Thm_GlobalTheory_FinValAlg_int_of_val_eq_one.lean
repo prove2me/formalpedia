@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_e9.Thm_GlobalTheory_FinValAlg_int_of_val_eq_one
 -- name    : GlobalTheory.FinValAlg.int_of_val_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:23:58.340873+00:00
 -- url     : https://prove2.me/theorems/75e9e23d-2bc1-5439-ae8b-4fa9899858e6

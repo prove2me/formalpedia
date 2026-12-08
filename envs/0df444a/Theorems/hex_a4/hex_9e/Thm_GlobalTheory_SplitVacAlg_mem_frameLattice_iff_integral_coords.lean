@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_9e.Thm_GlobalTheory_SplitVacAlg_mem_frameLattice_iff_integral_coords
 -- name    : GlobalTheory.SplitVacAlg.mem_frameLattice_iff_integral_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:07:20.561739+00:00
 -- url     : https://prove2.me/theorems/a49e0878-fda7-5f3a-b67f-cc08e71c00f7

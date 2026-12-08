@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_36.Thm_GlobalTheory_ThK_CuspTransfer_Growth_abstract_bound
 -- name    : GlobalTheory.ThK.CuspTransfer.Growth.abstract_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:48:48.877723+00:00
 -- url     : https://prove2.me/theorems/9e36bef7-19d6-5f89-a648-65a5492a72fb

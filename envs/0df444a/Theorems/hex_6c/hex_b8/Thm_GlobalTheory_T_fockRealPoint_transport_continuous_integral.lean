@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b8.Thm_GlobalTheory_T_fockRealPoint_transport_continuous_integral
 -- name    : GlobalTheory.T.fockRealPoint_transport_continuous_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:42:17.71249+00:00
 -- url     : https://prove2.me/theorems/6cb87cb9-4de7-5649-b109-32fcaeb125aa

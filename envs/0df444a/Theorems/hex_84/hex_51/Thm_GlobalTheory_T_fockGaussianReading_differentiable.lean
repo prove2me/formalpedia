@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_51.Thm_GlobalTheory_T_fockGaussianReading_differentiable
 -- name    : GlobalTheory.T.fockGaussianReading_differentiable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:04:32.276694+00:00
 -- url     : https://prove2.me/theorems/8451e121-3492-5cb7-87a8-2868c9c310e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_bf.Thm_GlobalTheory_FinPl_MovesSplit_idem_eq_algebraMap
 -- name    : GlobalTheory.FinPl.MovesSplit.idem_eq_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:18:54.880662+00:00
 -- url     : https://prove2.me/theorems/4dbf6ce9-f85b-57f0-9cdc-8779ce77b691

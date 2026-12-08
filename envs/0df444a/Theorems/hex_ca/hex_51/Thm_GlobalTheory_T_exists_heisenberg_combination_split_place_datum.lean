@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_51.Thm_GlobalTheory_T_exists_heisenberg_combination_split_place_datum
 -- name    : GlobalTheory.T.exists_heisenberg_combination_split_place_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:00:43.273165+00:00
 -- url     : https://prove2.me/theorems/ca515d72-7396-502f-801b-6d87c2823bea

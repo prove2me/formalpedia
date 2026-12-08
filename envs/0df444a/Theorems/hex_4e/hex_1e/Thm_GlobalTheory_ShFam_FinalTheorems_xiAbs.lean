@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_1e.Thm_GlobalTheory_ShFam_FinalTheorems_xiAbs
 -- name    : GlobalTheory.ShFam.FinalTheorems.xiAbs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:10:36.601868+00:00
 -- url     : https://prove2.me/theorems/4e1e298c-6522-53ba-806f-8299249202d9

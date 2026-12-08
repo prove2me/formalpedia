@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_6a.Thm_PositivityTheory_AdelicQuotientData_FundamentalDomainCentre_fundamental_domain_tsum
 -- name    : PositivityTheory.AdelicQuotientData.FundamentalDomainCentre.fundamental_domain_tsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:43:12.811656+00:00
 -- url     : https://prove2.me/theorems/6d6a2aee-c9d1-5e9f-8dae-d5c308b08a6e

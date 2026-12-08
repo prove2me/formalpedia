@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_62.Thm_GlobalTheory_JSW_MirPatch_Cover_exists_base
 -- name    : GlobalTheory.JSW.MirPatch.Cover.exists_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:48:11.774911+00:00
 -- url     : https://prove2.me/theorems/6462ec0b-9f4a-5a09-8b7f-8df53962900e

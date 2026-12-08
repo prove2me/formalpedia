@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_97.Thm_GlobalTheory_CompanionTheory_WSum_Level_diff_eq
 -- name    : GlobalTheory.CompanionTheory.WSum.Level.diff_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:40:38.975575+00:00
 -- url     : https://prove2.me/theorems/4397c40b-4230-50c1-8bf5-ef607f026098

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_3e.Thm_GlobalTheory_SWLagTerms_classes
 -- name    : GlobalTheory.SWLagTerms.classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:47:31.236519+00:00
 -- url     : https://prove2.me/theorems/ab3e30be-34c3-51b5-bee8-4accb54c4f68

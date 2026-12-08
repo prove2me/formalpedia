@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_63.Thm_GlobalTheory_Mem_Col2_UpChart_cosetIn_upP
 -- name    : GlobalTheory.Mem.Col2.UpChart.cosetIn_upP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:23:43.658837+00:00
 -- url     : https://prove2.me/theorems/936332d2-9eee-5cb9-b320-c2a2d43c8f10

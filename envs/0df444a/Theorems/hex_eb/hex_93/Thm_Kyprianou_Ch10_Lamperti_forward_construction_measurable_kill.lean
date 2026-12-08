@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_93.Thm_Kyprianou_Ch10_Lamperti_forward_construction_measurable_kill
 -- name    : Kyprianou.Ch10.Lamperti.forward_construction_measurable_kill
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-08T03:02:17.068003+00:00
 -- url     : https://prove2.me/theorems/eb938d88-a1c7-53ab-9bbb-0a81b419fbd0

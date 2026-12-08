@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_cc.Thm_GlobalTheory_SeeSaw_GModel_withMu_same
 -- name    : GlobalTheory.SeeSaw.GModel.withMu_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:25:32.928825+00:00
 -- url     : https://prove2.me/theorems/53cccdde-7c9c-5e30-9621-2b6a84f86e4c

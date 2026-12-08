@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a9.Thm_UpperTheory_Gal_W2_MarkDiag_holds
 -- name    : UpperTheory.Gal.W2.MarkDiag_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:08:14.198709+00:00
 -- url     : https://prove2.me/theorems/a8a97108-f9da-5d6b-8dda-48af901c40be

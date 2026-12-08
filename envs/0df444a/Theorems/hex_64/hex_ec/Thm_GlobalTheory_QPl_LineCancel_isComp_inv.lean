@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ec.Thm_GlobalTheory_QPl_LineCancel_isComp_inv
 -- name    : GlobalTheory.QPl.LineCancel.isComp_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:26:03.529472+00:00
 -- url     : https://prove2.me/theorems/64ec8cf6-b558-5b6c-b196-7f27c4510290

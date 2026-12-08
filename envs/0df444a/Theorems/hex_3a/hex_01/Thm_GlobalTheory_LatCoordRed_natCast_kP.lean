@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_01.Thm_GlobalTheory_LatCoordRed_natCast_kP
 -- name    : GlobalTheory.LatCoordRed.natCast_kP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:04:39.153582+00:00
 -- url     : https://prove2.me/theorems/3a01e6f4-f04f-5d67-ad18-6e65c80f1cd0

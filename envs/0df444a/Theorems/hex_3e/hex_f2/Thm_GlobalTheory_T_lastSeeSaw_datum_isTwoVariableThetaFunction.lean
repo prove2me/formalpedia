@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_f2.Thm_GlobalTheory_T_lastSeeSaw_datum_isTwoVariableThetaFunction
 -- name    : GlobalTheory.T.lastSeeSaw_datum_isTwoVariableThetaFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:07:32.651036+00:00
 -- url     : https://prove2.me/theorems/3ef23b0d-a371-523e-9f73-89d1417d8ccc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_b3.Thm_GlobalTheory_CompanionTheory_SiegelND_tupInv_add
 -- name    : GlobalTheory.CompanionTheory.SiegelND.tupInv_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:06:45.514018+00:00
 -- url     : https://prove2.me/theorems/a0b38410-f8d3-54e9-aa35-a29acb6a6eb8

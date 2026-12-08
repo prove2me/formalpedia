@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_28.Thm_GlobalTheory_SameCharCompat_compatibleOfSameChar
 -- name    : GlobalTheory.SameCharCompat.compatibleOfSameChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:24:41.500258+00:00
 -- url     : https://prove2.me/theorems/6b287c79-6e52-5bbf-b750-c2370024eecf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_a9.Thm_GlobalTheory_GLParametrix_det_lmul_ne_zero
 -- name    : GlobalTheory.GLParametrix.det_lmul_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:20:03.708483+00:00
 -- url     : https://prove2.me/theorems/03a99028-ff9f-5a85-a270-ff1971d5aa91

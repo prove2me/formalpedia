@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_d0.Thm_GlobalTheory_UnipThetaMean_mean_constTerm
 -- name    : GlobalTheory.UnipThetaMean.mean_constTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:32:27.519993+00:00
 -- url     : https://prove2.me/theorems/4fd0af33-51b0-5654-849b-4b4b70ee000d

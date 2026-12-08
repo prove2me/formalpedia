@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ConstOverheadCompile.Main.Supplement.lemma_12
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Robin Kothari
 -- created : 2026-12-08T03:36:53.424547+00:00
 -- url     : https://prove2.me/submissions/abf30e35-8ee9-4058-918e-693cffbd2793
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_c1.hex_43.Def_ConstOverheadCompile_Main_Supplement_LCU

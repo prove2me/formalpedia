@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f3.Thm_GlobalTheory_T_config_A_evaluation_kernel
 -- name    : GlobalTheory.T.config_A_evaluation_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:45:42.027517+00:00
 -- url     : https://prove2.me/theorems/93f3751b-322e-5930-b589-6a0dd6b4088b

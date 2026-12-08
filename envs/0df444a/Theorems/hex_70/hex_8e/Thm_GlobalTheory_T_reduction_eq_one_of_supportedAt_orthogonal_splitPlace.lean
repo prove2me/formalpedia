@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_8e.Thm_GlobalTheory_T_reduction_eq_one_of_supportedAt_orthogonal_splitPlace
 -- name    : GlobalTheory.T.reduction_eq_one_of_supportedAt_orthogonal_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:02:24.470803+00:00
 -- url     : https://prove2.me/theorems/708e381c-7578-5e19-b5d0-d7bcf03ad7dd

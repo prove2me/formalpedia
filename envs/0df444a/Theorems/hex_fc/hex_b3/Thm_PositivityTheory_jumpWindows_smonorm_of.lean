@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_b3.Thm_PositivityTheory_jumpWindows_smonorm_of
 -- name    : PositivityTheory.jumpWindows.smonorm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:42:51.40706+00:00
 -- url     : https://prove2.me/theorems/fcb3f132-8fb0-578d-95f2-7c03dae333f6

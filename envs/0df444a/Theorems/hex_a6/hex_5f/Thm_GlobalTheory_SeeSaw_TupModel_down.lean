@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_5f.Thm_GlobalTheory_SeeSaw_TupModel_down
 -- name    : GlobalTheory.SeeSaw.TupModel.down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:06:10.396277+00:00
 -- url     : https://prove2.me/theorems/a65f76e0-bd13-5b10-bd4f-f533ada8f066

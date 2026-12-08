@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_ab.Thm_GlobalTheory_ResLine_Swap_cT_cT_of_isCMExt
 -- name    : GlobalTheory.ResLine.Swap.cT_cT_of_isCMExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:27:51.522842+00:00
 -- url     : https://prove2.me/theorems/e2ab4406-4b4e-5f68-a592-04609c36055d

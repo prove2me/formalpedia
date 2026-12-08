@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_48.Thm_GlobalTheory_SplitInt_mul_sec
 -- name    : GlobalTheory.SplitInt.mul_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:08:32.500909+00:00
 -- url     : https://prove2.me/theorems/5148d799-7703-5fd5-97a9-7e6d38827ef5

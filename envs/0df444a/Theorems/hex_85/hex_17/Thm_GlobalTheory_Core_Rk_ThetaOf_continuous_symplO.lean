@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_17.Thm_GlobalTheory_Core_Rk_ThetaOf_continuous_symplO
 -- name    : GlobalTheory.Core.Rk.ThetaOf.continuous_symplO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:19:45.332046+00:00
 -- url     : https://prove2.me/theorems/85174835-b63c-58d8-aa84-ef153a057052

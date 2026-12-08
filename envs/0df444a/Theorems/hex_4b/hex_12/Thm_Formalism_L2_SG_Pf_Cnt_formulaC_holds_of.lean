@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_12.Thm_Formalism_L2_SG_Pf_Cnt_formulaC_holds_of
 -- name    : Formalism.L2.SG.Pf.Cnt.formulaC_holds_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:48:44.709698+00:00
 -- url     : https://prove2.me/theorems/4b12b875-09f3-52e6-8313-d41400017229

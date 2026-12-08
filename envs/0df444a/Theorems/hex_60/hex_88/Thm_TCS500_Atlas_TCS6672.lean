@@ -1,0 +1,60 @@
+-- Prove2me | Theorems.hex_60.hex_88.Thm_TCS500_Atlas_TCS6672
+-- name    : TCS500.Atlas.TCS6672
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:54:36.479814+00:00
+-- url     : https://prove2.me/theorems/60886500-c0bd-54a7-abfc-772bb2432b37
+-- title:
+--   Sublinear testing of bounded-degree graph isomorphism (TCS-6672)
+-- statement:
+--   Can isomorphism between two arbitrary bounded-degree graphs be tested with a sublinear number of adjacency-list queries? Precisely, does there exist a uniform randomized tester $A$, with explicit inputs $n\ge1$, a degree bound $d\ge1$, and an integer $q\ge2$, satisfying the following guarantees for every pair of allowed $n$-vertex input graphs $G_1,G_2$?
+--
+--
+--   $$
+--   G_1\cong G_2\ \Longrightarrow\ \Pr[A\text{ accepts}]\ge2/3,
+--   $$
+--
+--
+--
+--
+--   $$
+--   \operatorname{dist}_{\mathrm{iso}}(G_1,G_2)\ge1/q\ \Longrightarrow\ \Pr[A\text{ rejects}]\ge2/3.
+--   $$
+--
+--
+--   For each fixed $d,q$, its worst-case query bound $Q(n,d,q)$ must satisfy
+--
+--
+--   $$
+--   \lim_{n\to\infty}\frac{Q(n,d,q)}n=0.
+--   $$
+--
+--
+--   Both graphs are given only through oracles. The graph model, distance and query accounting are specified below.
+--
+--   The graphs $G_i=([n],E_i)$, where $[n]=\{1,\ldots,n\}$, are undirected and simple, with maximum degree at most $d$. Disconnected graphs and isolated vertices are allowed. There is no expansion, hyperfiniteness, component-size or randomness promise on their structure.
+--
+--   Graph $G_i$ is represented by an incidence oracle $g_i:[n]\times[d]\to[n]\cup\{\bot\}$. Its first $\deg_{G_i}(v)$ entries at vertex $v$ list the distinct neighbors of $v$ in an arbitrary fixed order, and the remaining entries are $\bot$. The oracles are promised consistent with undirected simple graphs. One adjacency query chooses $i\in\{1,2\}$, $v\in[n]$, and $j\in[d]$, and receives $g_i(v,j)$. Queries may depend on earlier answers. Correctness must hold for every permitted neighbor ordering.
+--
+--   For a permutation $\sigma$ of $[n]$, put $\sigma(E_2)=\{\{\sigma(u),\sigma(v)\}:\{u,v\}\in E_2\}$. Define
+--
+--
+--   $$
+--   \operatorname{dist}_{\mathrm{iso}}(G_1,G_2)=\frac1{dn}\min_{\sigma\in S_n}|E_1\mathbin{\triangle}\sigma(E_2)|,
+--   $$
+--
+--
+--   where $S_n$ is the set of all permutations and $\triangle$ denotes symmetric difference. Each deleted or added undirected edge counts once. Thus distance zero means graph isomorphism, and the rejection promise means at least $dn/q$ edge edits are needed after the best vertex relabelling. Neighbor-list positions do not affect this distance. For nonisomorphic pairs at distance strictly below $1/q$, either output is allowed.
+--
+--   The tester is a probabilistic oracle Turing algorithm given binary $n,d,q$, access to both incidence oracles, independent fair random bits and a primitive returning an independent uniformly sampled vertex label in $[n]$. Count every incidence-oracle call and every such vertex-sampling call as one query. All other finite local computation is unrestricted, and the tester must halt. The bound $Q(n,d,q)$ holds on every allowed pair, every representation and every sequence of random outcomes. Success probabilities include all internal randomness and vertex samples. No graph-dependent advice or full description of either graph is provided; any preprocessing uses only $n,d,q$.
+--
+--   The degree and reciprocal proximity are fixed when taking the sublinear limit. There is no requirement for one bound uniform in growing $d$ or $q$, and no polynomial runtime requirement beyond the query guarantee. Using reciprocal integer accuracies covers all fixed positive proximities by choosing a smaller reciprocal threshold. The edge-edit normalization follows the saved card; the source also uses a convention with a factor of two in the edge threshold. That constant rescaling does not change the all-fixed-proximities existence question.
+--
+--   Give a complete mathematically correct Lean-checked proof of existence of a tester with the stated correctness, access and sublinear-query guarantees, or a Lean-checked refutation of that existence statement. A positive answer must cover every pair of bounded-degree input graphs and every fixed proximity, with two-sided error at most $1/3$. A near-linear bound that is not $o(n)$, a guarantee for almost all graphs, a known-target tester, or a result only for small connected components is insufficient. A lower bound of order $n^{2/3}$ up to logarithmic factors alone does not rule out sublinear testing.
+-- source:
+--   TCS-6672, Sublinear testing of bounded-degree graph isomorphism, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6672. Oded Goldreich Open Problems in Property Testing of Graphs, TR21-088, original 23 June 2021 manuscript; Section 2, Definition 2.1 and Open Problem 2.4, printed pages 6–7. Revision 1 corrects a separate Section 3.2 typo. https://eccc.weizmann.ac.il/report/2021/088/. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/Interactive.lean (TCS500.Full.D.isoTesting).
+
+import Definitions.hex_be.hex_0b.Def_TCS500_D_Interaction
+
+theorem TCS500.Atlas.TCS6672 :
+    TCS500.Full.D.isoTesting := by sorry

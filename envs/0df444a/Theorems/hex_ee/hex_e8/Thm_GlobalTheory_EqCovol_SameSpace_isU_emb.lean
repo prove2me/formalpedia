@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_e8.Thm_GlobalTheory_EqCovol_SameSpace_isU_emb
 -- name    : GlobalTheory.EqCovol.SameSpace.isU_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:26:49.374784+00:00
 -- url     : https://prove2.me/theorems/eee859e0-4aab-5980-b2c9-0e4fe3db0f5d

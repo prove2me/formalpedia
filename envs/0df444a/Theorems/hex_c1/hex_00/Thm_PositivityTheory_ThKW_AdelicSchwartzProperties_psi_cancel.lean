@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_00.Thm_PositivityTheory_ThKW_AdelicSchwartzProperties_psi_cancel
 -- name    : PositivityTheory.ThKW.AdelicSchwartzProperties.psi_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:08:14.026244+00:00
 -- url     : https://prove2.me/theorems/c100de1c-0edf-5b64-9ceb-9efb183341c9

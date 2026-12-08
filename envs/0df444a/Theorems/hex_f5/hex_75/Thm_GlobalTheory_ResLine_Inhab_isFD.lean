@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_75.Thm_GlobalTheory_ResLine_Inhab_isFD
 -- name    : GlobalTheory.ResLine.Inhab.isFD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:14:11.91216+00:00
 -- url     : https://prove2.me/theorems/f57558ba-2fea-58d2-a959-9683def408da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_58.Thm_GlobalTheory_LastVacPf_isHalf_resT
 -- name    : GlobalTheory.LastVacPf.isHalf_resT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:58:51.921781+00:00
 -- url     : https://prove2.me/theorems/d7588d61-8720-5edf-8087-3d8b4e938ea1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_16.Thm_GlobalTheory_Mem_R3_pairing_eq_colPairing
 -- name    : GlobalTheory.Mem.R3.pairing_eq_colPairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:04:30.003159+00:00
 -- url     : https://prove2.me/theorems/8a164ef8-25dc-5500-977f-828d52716b9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_f0.Thm_GlobalTheory_CompanionTheory_PcB_block_diagonal_mul
 -- name    : GlobalTheory.CompanionTheory.PcB.block_diagonal_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:06:22.623047+00:00
 -- url     : https://prove2.me/theorems/b0f0f635-9a5b-5802-be2e-14f354bc4519

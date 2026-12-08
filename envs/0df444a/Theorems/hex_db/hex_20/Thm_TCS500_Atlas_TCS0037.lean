@@ -1,0 +1,82 @@
+-- Prove2me | Theorems.hex_db.hex_20.Thm_TCS500_Atlas_TCS0037
+-- name    : TCS500.Atlas.TCS0037
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:48:51.783368+00:00
+-- url     : https://prove2.me/theorems/db20515b-2403-592e-a3b8-db34bfda407d
+-- title:
+--   NP outside BQP (TCS-0037)
+-- statement:
+--   Is $\mathrm{NP}\not\subseteq\mathrm{BQP}$? That is, does there exist a total decision language
+--
+--
+--   $$
+--   L\subseteq\{0,1\}^{*}\quad\text{with}\quad L\in\mathrm{NP}\ \text{and}\ L\notin\mathrm{BQP}?
+--   $$
+--
+--
+--   Equivalently, is the total language $3\text{-}\mathrm{SAT}$ defined below outside $\mathrm{BQP}$? The negation is that every language with polynomially bounded classical certificates and a polynomial-time classical verifier has a uniform bounded-error quantum polynomial-time decider. This is noncontainment, not merely inequality of two classes.
+--
+--   A language is a set of finite binary strings. Put $n=|x|$ and write $\mathbf1_L(x)$ for its membership bit, allowing $n=0$. The condition $L\in\mathrm{NP}$ means that there exist a finite deterministic classical multitape Turing-machine verifier $V$ and fixed positive integers $C,d,K,e$ such that
+--
+--
+--   $$
+--   x\in L\quad\Longleftrightarrow\quad
+--   \exists y\in\{0,1\}^{*},\quad |y|\le C(n+1)^d\ \land\ V(x,y)=1.
+--   $$
+--
+--
+--   For every pair of binary strings $(x,y)$, the verifier halts with a bit output within $K(|x|+|y|+1)^e$ ordinary tape steps. The existentially quantified certificate is classical. It defines membership but is not supplied to the quantum decider, which receives only $x$. All programs and exponents are fixed independently of the input length.
+--
+--   The condition $L\in\mathrm{BQP}$ is defined using circuits over the fixed gates $H,T,\mathrm{CNOT}$. In the ordered one-qubit basis $(|0\rangle,|1\rangle)$,
+--
+--
+--   $$
+--   H=\frac{1}{\sqrt2}\begin{pmatrix}1&1\\1&-1\end{pmatrix},\qquad
+--   T=\begin{pmatrix}1&0\\0&(1+i)/\sqrt2\end{pmatrix},\qquad i^2=-1.
+--   $$
+--
+--
+--   On two distinct addressed qubits, $\mathrm{CNOT}|a,b\rangle=|a,a\mathbin{\oplus}b\rangle$ for bits $a,b$, where $\oplus$ is addition modulo two. Gates act as the identity on all other qubits. They may address any qubits; there is no geometric locality restriction.
+--
+--   There must exist one deterministic classical multitape Turing machine $G$ and fixed positive integers $K,e$ such that, on unary input $1^n$, including the empty unary string at $n=0$, $G$ prints within $K(n+1)^e$ bit steps a complete circuit description. The description specifies a register size $q(n)\ge n+1$, an ordered list of $m(n)$ gates with binary qubit addresses, and one designated output qubit $j(n)$. Both $q(n)$ and $m(n)$ are at most $K(n+1)^e$. Every listed address must be valid, and the list depends only on $n$, not on the particular $x$. The circuit may have unrestricted depth subject to this polynomial gate bound.
+--
+--   For $x\in\{0,1\}^n$, initialize the register to the computational basis state $|x\rangle\otimes|0^{q(n)-n}\rangle$. A computational basis state $|y\rangle$ is the unit coordinate vector indexed by $y\in\{0,1\}^{q(n)}$ in $\mathbb C^{2^{q(n)}}$. Apply the listed unitary matrices in order, obtaining
+--
+--
+--   $$
+--   |\psi_x\rangle=\sum_{y\in\{0,1\}^{q(n)}}\alpha_y|y\rangle,
+--   \qquad \sum_y|\alpha_y|^2=1.
+--   $$
+--
+--
+--   Measure only qubit $j(n)$ at the end. The probability of output $b\in\{0,1\}$ is exactly $\sum_{y:y_{j(n)}=b}|\alpha_y|^2$. For every $x$, this probability must be at least $2/3$ when $b=\mathbf1_L(x)$. These equations specify the mathematical semantics; the machine is not asked to write down the exponentially long state vector or its amplitudes.
+--
+--   There is no advice, oracle gate, postselection, supplied quantum state or freely chosen real parameter. All auxiliary qubits start at zero. Only the stated finite gate set is primitive; gate descriptions and uniform generation are finite classical data. Quantum computation is ideal; hardware noise is outside the model. Constants and exponents may depend on the fixed language's algorithms, but not on $n$ or $x$.
+--
+--   For a concrete satisfiability language, a formula has variables $z_1,\ldots,z_N$ and $M$ explicitly listed clauses. Each clause has zero to three literals, each a variable or its negation. A truth assignment is a vector in $\{0,1\}^{N}$; it satisfies a clause when at least one literal is true and satisfies the formula when every clause is satisfied. The empty conjunction is true and an empty clause is false; repeated variables, repeated clauses and tautologies are allowed.
+--
+--   Here is one explicit binary representation. For an integer $u\ge0$, let $b(u)$ be its binary expansion without leading zeros, with $b(0)=0$, and put $B(u)=1^{|b(u)|}0b(u)$. Begin with $1^N0B(M)$. For each of the $M$ clauses, write $B(k)$ for its length $0\le k\le3$, followed by its $k$ literals. A literal is a sign bit and $B(j)$ for $1\le j\le N$; sign zero denotes $z_j$, sign one denotes $\neg z_j$. There are no trailing bits. The language $3\text{-}\mathrm{SAT}$ consists of the valid encodings with a satisfying assignment. Every malformed string is a no-instance. Input length counts every encoding bit, rather than only $N$, and the unary variable-count field ensures that the full assignment has polynomial length in the encoding.
+--
+--   This encoding is polynomially equivalent to the usual explicit 3-CNF satisfiability problem, with variables relabeled consecutively when necessary. By NP-completeness and closure of BQP under deterministic polynomial-time many-one reductions, $3\text{-}\mathrm{SAT}\in\mathrm{BQP}$ is equivalent to $\mathrm{NP}\subseteq\mathrm{BQP}$. A many-one reduction here is one deterministic polynomial-time map $f$ with $x\in L$ exactly when $f(x)$ is a satisfiable valid encoding. This equivalence concerns total languages, with the required bounded error on every yes- and no-instance.
+--
+--   Give a complete, mathematically correct proof checked in Lean of either
+--
+--
+--   $$
+--   \exists L\subseteq\{0,1\}^{*},\quad L\in\mathrm{NP}\land L\notin\mathrm{BQP},
+--   $$
+--
+--
+--   or its full negation $\mathrm{NP}\subseteq\mathrm{BQP}$.
+--
+--   A separation must establish the classical verifier and polynomial certificate bound for one fixed language and exclude every polynomial-time-uniform quantum circuit family with any fixed polynomial size/register bounds in the stated finite-gate model. Equivalently, it may prove that the full encoded 3-SAT language is outside BQP. A containment proof may instead give a uniform quantum decider for this 3-SAT language, including rejection of malformed encodings, and establish its complete resource and pointwise success guarantees together with the NP-completeness implication.
+--
+--   An oracle or unstructured-search lower bound does not exclude algorithms that inspect the explicit input. Neither a restriction to selected formula families nor a lower bound for one quantum architecture answers the full question. Merely proving $\mathrm{NP}\ne\mathrm{BQP}$ is insufficient if the argument only places a language in BQP outside NP. A proposed SAT algorithm must count all elementary operations and qubits, including state preparation and any subroutine implementation. Nonlinear dynamics, postselection, supplied witnesses or uncharged exponential resources are outside this BQP definition. There is no unproved hardness assumption or numerical approximation tolerance in the target.
+-- source:
+--   TCS-0037, NP outside BQP, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-0037. Avi Wigderson Mathematics and Computation, Draft dated 6 August 2019, Chapter 11 Definition 11.1, Theorem 11.2 and Conjecture 11.4, printed pp. 114–116; Conjecture 11.5 in this edition concerns BPP versus BQP https://www.math.ias.edu/files/Book-online-Aug0619.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Quantum.lean (Atlas500.B.tcs0037).
+
+import Definitions.hex_d0.hex_d0.Def_TCS500_B_Quantum
+
+theorem TCS500.Atlas.TCS0037 :
+    Atlas500.B.tcs0037 := by sorry

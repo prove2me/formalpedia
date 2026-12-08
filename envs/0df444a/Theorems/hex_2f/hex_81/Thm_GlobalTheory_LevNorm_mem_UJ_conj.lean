@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_81.Thm_GlobalTheory_LevNorm_mem_UJ_conj
 -- name    : GlobalTheory.LevNorm.mem_UJ_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:26:00.119849+00:00
 -- url     : https://prove2.me/theorems/2f817539-6324-5c65-91f0-c3cba3f0b5c7

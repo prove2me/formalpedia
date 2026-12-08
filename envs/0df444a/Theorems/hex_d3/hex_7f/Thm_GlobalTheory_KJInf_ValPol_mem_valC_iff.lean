@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_7f.Thm_GlobalTheory_KJInf_ValPol_mem_valC_iff
 -- name    : GlobalTheory.KJInf.ValPol.mem_valC_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:25:44.093667+00:00
 -- url     : https://prove2.me/theorems/d37fc12b-b136-514b-9f8c-e4ef5244eb17

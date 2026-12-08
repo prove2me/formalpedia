@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_4f.Thm_GlobalTheory_QVal_InnerSupp_idem_sq
 -- name    : GlobalTheory.QVal.InnerSupp.idem_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:01:42.275486+00:00
 -- url     : https://prove2.me/theorems/264f8cb6-3b3e-520c-bd19-451ecb341dfd

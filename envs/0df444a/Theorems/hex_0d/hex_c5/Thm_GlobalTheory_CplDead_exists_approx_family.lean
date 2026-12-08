@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_c5.Thm_GlobalTheory_CplDead_exists_approx_family
 -- name    : GlobalTheory.CplDead.exists_approx_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:20:15.445625+00:00
 -- url     : https://prove2.me/theorems/0dc5ca66-6215-554f-a945-f2dc25ec3679

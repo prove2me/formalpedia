@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_e6.Thm_GlobalTheory_ThK_DescB_FinKMatch_archimedean
 -- name    : GlobalTheory.ThK.DescB.FinKMatch.archimedean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:28:44.583626+00:00
 -- url     : https://prove2.me/theorems/ace67c2b-6b9e-5162-82eb-8a203c44d164

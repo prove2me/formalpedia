@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_da.Thm_SubdivisionSNFCore_lap_prefix_equiv
 -- name    : SubdivisionSNFCore.lap_prefix_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T04:42:50.638299+00:00
 -- url     : https://prove2.me/theorems/18daab25-ac5a-5df3-a97f-db473ce66a1d

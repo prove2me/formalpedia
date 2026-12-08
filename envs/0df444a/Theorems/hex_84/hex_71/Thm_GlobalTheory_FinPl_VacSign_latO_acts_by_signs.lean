@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_71.Thm_GlobalTheory_FinPl_VacSign_latO_acts_by_signs
 -- name    : GlobalTheory.FinPl.VacSign.latO_acts_by_signs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:50:05.366796+00:00
 -- url     : https://prove2.me/theorems/8471bc9a-9b4b-5691-8c63-f8550ef92e10

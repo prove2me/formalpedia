@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_e2.Thm_GlobalTheory_UU_SchurConst_main
 -- name    : GlobalTheory.UU.SchurConst.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:12:42.414796+00:00
 -- url     : https://prove2.me/theorems/e0e26189-389d-5e92-9c63-9c342e96d0b7

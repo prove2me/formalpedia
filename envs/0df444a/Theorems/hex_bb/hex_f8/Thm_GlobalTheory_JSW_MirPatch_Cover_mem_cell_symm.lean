@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_f8.Thm_GlobalTheory_JSW_MirPatch_Cover_mem_cell_symm
 -- name    : GlobalTheory.JSW.MirPatch.Cover.mem_cell_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:49:52.652129+00:00
 -- url     : https://prove2.me/theorems/bbf8cdd8-0c1b-5550-b1d7-0a45ce8d535f

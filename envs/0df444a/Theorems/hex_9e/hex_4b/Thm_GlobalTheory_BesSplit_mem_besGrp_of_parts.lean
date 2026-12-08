@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_4b.Thm_GlobalTheory_BesSplit_mem_besGrp_of_parts
 -- name    : GlobalTheory.BesSplit.mem_besGrp_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:05:13.8155+00:00
 -- url     : https://prove2.me/theorems/9e4b5b6e-ec19-5cb6-8f27-c104500a9b3b

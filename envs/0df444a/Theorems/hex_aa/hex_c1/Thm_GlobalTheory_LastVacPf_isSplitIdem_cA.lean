@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_c1.Thm_GlobalTheory_LastVacPf_isSplitIdem_cA
 -- name    : GlobalTheory.LastVacPf.isSplitIdem_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:01:19.793625+00:00
 -- url     : https://prove2.me/theorems/aac107ce-5569-57e0-a530-a7dedf61f3fa

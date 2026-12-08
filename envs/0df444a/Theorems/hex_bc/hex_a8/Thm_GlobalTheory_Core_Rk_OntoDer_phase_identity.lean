@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a8.Thm_GlobalTheory_Core_Rk_OntoDer_phase_identity
 -- name    : GlobalTheory.Core.Rk.OntoDer.phase_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:20:10.803079+00:00
 -- url     : https://prove2.me/theorems/bca8d677-bec2-5eb2-bb66-cbcbb9d75be6

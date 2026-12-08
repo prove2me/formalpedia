@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_93.Thm_GlobalTheory_ColonInt_colon_int
 -- name    : GlobalTheory.ColonInt.colon_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:43:47.594208+00:00
 -- url     : https://prove2.me/theorems/3793e29b-b31e-5998-a67b-715730ea84a5

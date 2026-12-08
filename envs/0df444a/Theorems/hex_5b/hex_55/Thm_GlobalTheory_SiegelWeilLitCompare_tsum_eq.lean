@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_55.Thm_GlobalTheory_SiegelWeilLitCompare_tsum_eq
 -- name    : GlobalTheory.SiegelWeilLitCompare.tsum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:21:48.066519+00:00
 -- url     : https://prove2.me/theorems/5b556fc6-5165-55a6-b943-18f8d84c9a8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_76.Thm_GlobalTheory_SeeSawRhs_theta_comb_left
 -- name    : GlobalTheory.SeeSawRhs.theta_comb_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:06:22.017957+00:00
 -- url     : https://prove2.me/theorems/f4765ce4-ad3c-5a43-a471-aef9e1d3a2a0

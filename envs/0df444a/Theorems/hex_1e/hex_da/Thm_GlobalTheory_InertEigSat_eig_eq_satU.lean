@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_da.Thm_GlobalTheory_InertEigSat_eig_eq_satU
 -- name    : GlobalTheory.InertEigSat.eig_eq_satU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:15:09.595135+00:00
 -- url     : https://prove2.me/theorems/1eda6e92-8b35-5660-a753-ff91b11ad72c

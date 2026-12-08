@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_41.Thm_GlobalTheory_T_hermitian_form_local_global
 -- name    : GlobalTheory.T.hermitian_form_local_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:23:24.686486+00:00
 -- url     : https://prove2.me/theorems/8c41e1c8-5b75-5d70-9fbe-644ca698b410

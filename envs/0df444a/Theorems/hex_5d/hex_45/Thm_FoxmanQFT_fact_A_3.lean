@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_45.Thm_FoxmanQFT_fact_A_3
 -- name    : FoxmanQFT.fact_A_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:58.184508+00:00
 -- url     : https://prove2.me/theorems/5d4539a6-9add-55c3-94ed-fdb6dad519fb

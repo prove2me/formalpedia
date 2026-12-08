@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_dd.Thm_GlobalTheory_FlagFibre_FlagInt_dens_one
 -- name    : GlobalTheory.FlagFibre.FlagInt.dens_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:26:56.364165+00:00
 -- url     : https://prove2.me/theorems/79dd210a-5ecc-5874-a068-2f94d4dd0ee4

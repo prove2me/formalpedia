@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_34.Thm_GlobalTheory_PoinAut_poin_aut
 -- name    : GlobalTheory.PoinAut.poin_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:58:41.275332+00:00
 -- url     : https://prove2.me/theorems/3a34d9e5-101a-501b-8ad2-da67d20df149

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_83.Thm_GlobalTheory_QPl_Inhab_infinite_spherical
 -- name    : GlobalTheory.QPl.Inhab.infinite_spherical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:39:11.168866+00:00
 -- url     : https://prove2.me/theorems/3b831da8-28b8-55fa-b4f9-4d4cd8e2d71e

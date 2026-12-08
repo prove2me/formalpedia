@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_da.Thm_GlobalTheory_ResW_HeckeCT_blk_mem
 -- name    : GlobalTheory.ResW.HeckeCT.blk_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:48:37.787922+00:00
 -- url     : https://prove2.me/theorems/5fdaa5c5-bdc5-5a41-be6d-26d8425842ed

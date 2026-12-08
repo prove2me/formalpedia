@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_a0.Thm_Formalism_L2_Col_vC_pos
 -- name    : Formalism.L2.Col.vC_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:06:20.571136+00:00
 -- url     : https://prove2.me/theorems/e3a02738-8b81-54bb-b382-3d8c5c391dee

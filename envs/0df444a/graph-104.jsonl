@@ -18430,11 +18430,11 @@
 {"parent": "Formalism.L2.G.LocGood.away_off", "child": "Formalism_LocalToGlobal_GroupLattices_ComparisonMaps_CastGLSymmApply", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.LocGood.away_off", "child": "Formalism_SatakeDualWeyl_AdelicIwasawaHecke_Afsplit", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.LocGood.away_off", "child": "Formalism_LocalToGlobal_GroupLattices_TiedFamilies_EqOneOfPh", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.DIV.linkDIV_L2R3_col", "child": "Formalism.L2.Col.Fields.Ok.core", "via": ["statement"]}
+{"parent": "Formalism.L2.DIV.linkDIV_L2R3_col", "child": "Formalism.L2.Col.Fields.Ok.core", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.DIV.linkDIV_L2R3_col", "child": "Formalism_LocalToGlobal_Divisibility_LinkDIVL2R3Col", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.DIV.linkDIV_L2R3_col", "child": "Formalism_LocalToGlobal_Divisibility_HeckeCSDICommTrRep", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.DIV.linkDIV_L2R3_col", "child": "Formalism_LocalToGlobal_IndefiniteReal_FaceOf3", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.DIV.linkDIV_L2R3_col", "child": "Formalism.ThetaLiftIndependence.GaussOperatorLemmas.core", "via": ["statement"]}
+{"parent": "Formalism.L2.DIV.linkDIV_L2R3_col", "child": "Formalism.ThetaLiftIndependence.GaussOperatorLemmas.core", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.DIV.linkDIV_L2R3_col", "child": "Formalism_LocalToGlobal_Divisibility_ConstantGeTwentyEight", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.jALocAdj_of_adjComm", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJALocToolsAgree", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.jALocAdj_of_adjComm", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJALocOpAdj", "via": ["solution", "statement"]}
@@ -78015,10 +78015,10 @@
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.SA.ipA_add_right", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAStarOp2", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.SA.ipA_add_right", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_SquareIntegrableGammaZetabarInv", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.SA.ipA_add_right", "child": "Formalism.FourierDecayAlt.P.MAx3.Z.ipA_add_right", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.CutMP.hsVec_smul", "child": "Formalism.FourierDecayAlt.P.BetaSesquilinearity.hsVec_smul", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.CutMP.hsVec_smul", "child": "Formalism.FourierDecayAlt.P.BetaSesquilinearity.hsVec_smul", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.hsVec_smul", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutMP2", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.hsVec_smul", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutAsm", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.CutMP.hsVec_smul", "child": "Formalism.FourierDecayAlt.P.TBBx2.Tri.hsVec_smul", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.CutMP.hsVec_smul", "child": "Formalism.FourierDecayAlt.P.TBBx2.Tri.hsVec_smul", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.hsVec_smul", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LevelSystemAdmissibleSize", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.hsVec_smul", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutRegFF", "via": ["solution", "statement"]}
 {"parent": "CatalanHashing_Dynamic_WindowCharges", "child": "CatalanHashing_Dynamic_Static", "via": ["statement"]}

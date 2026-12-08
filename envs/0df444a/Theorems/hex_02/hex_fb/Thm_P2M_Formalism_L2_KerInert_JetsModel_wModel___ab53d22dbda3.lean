@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_fb.Thm_P2M_Formalism_L2_KerInert_JetsModel_wModel___ab53d22dbda3
 -- name    : P2M_Formalism_L2_KerInert_JetsModel_wModel___ab53d22dbda3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:03:34.908346+00:00
 -- url     : https://prove2.me/theorems/02fb1f2e-7e6c-5534-a7e6-e68d57c11236

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_1f.Thm_GlobalTheory_LineProj_proj_half
 -- name    : GlobalTheory.LineProj.proj_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:55:14.308392+00:00
 -- url     : https://prove2.me/theorems/741f23fc-4abe-5498-a688-dbd9f8aa565e

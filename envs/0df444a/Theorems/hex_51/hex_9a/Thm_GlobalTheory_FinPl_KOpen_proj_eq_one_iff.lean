@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_9a.Thm_GlobalTheory_FinPl_KOpen_proj_eq_one_iff
 -- name    : GlobalTheory.FinPl.KOpen.proj_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:58:11.502249+00:00
 -- url     : https://prove2.me/theorems/519a407a-d3fb-5c24-abfb-38202477e010

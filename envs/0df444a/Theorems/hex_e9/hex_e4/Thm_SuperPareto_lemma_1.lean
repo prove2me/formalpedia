@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_e4.Thm_SuperPareto_lemma_1
 -- name    : SuperPareto.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-30T21:16:23.242086+00:00
 -- url     : https://prove2.me/theorems/e9e4d53b-bb6e-4c3e-ab00-db73fc63e87e

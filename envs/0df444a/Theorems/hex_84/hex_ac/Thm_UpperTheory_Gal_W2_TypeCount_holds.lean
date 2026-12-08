@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ac.Thm_UpperTheory_Gal_W2_TypeCount_holds
 -- name    : UpperTheory.Gal.W2.TypeCount_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:04:36.786219+00:00
 -- url     : https://prove2.me/theorems/84ac4d46-7f14-5afb-a3f2-31a012167d01

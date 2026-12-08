@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_70.Thm_GlobalTheory_T_is_split_of_hk3_good_at_split_place
 -- name    : GlobalTheory.T.is_split_of_hk3_good_at_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:42:25.081273+00:00
 -- url     : https://prove2.me/theorems/9f7008af-eb3e-50e1-833f-61f8a6f451b9

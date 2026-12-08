@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_35.Thm_TargetedClosure_Stability_Vinv_eq
 -- name    : TargetedClosure.Stability.Vinv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:17:12.04945+00:00
 -- url     : https://prove2.me/theorems/3035bca5-de92-4d22-a923-ff9a49e3123a

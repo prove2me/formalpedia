@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_e2.Thm_GlobalTheory_Published_SiegelSectionIwasawa_selfDual_lat
 -- name    : GlobalTheory.Published.SiegelSectionIwasawa.selfDual_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:41:44.648507+00:00
 -- url     : https://prove2.me/theorems/05e27dad-988a-5037-b0da-8ffcbe80ddd4

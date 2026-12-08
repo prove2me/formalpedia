@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_72.Thm_PositivityTheory_Rg_Rs_JInitBnd_pInf_infId
 -- name    : PositivityTheory.Rg.Rs.JInitBnd.pInf_infId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:26:29.336434+00:00
 -- url     : https://prove2.me/theorems/0b7207ab-f437-5459-b95c-63dd4f8c0033

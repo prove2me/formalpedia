@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_eb.Thm_UpperTheory_Gal_W2_PerNear_holds
 -- name    : UpperTheory.Gal.W2.PerNear_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:06:46.279761+00:00
 -- url     : https://prove2.me/theorems/36ebf8c4-8d1c-503d-ba82-42547371823c

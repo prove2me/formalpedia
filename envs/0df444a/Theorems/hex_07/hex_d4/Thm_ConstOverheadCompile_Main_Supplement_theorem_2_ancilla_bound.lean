@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_d4.Thm_ConstOverheadCompile_Main_Supplement_theorem_2_ancilla_bound
 -- name    : ConstOverheadCompile.Main.Supplement.theorem_2_ancilla_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Robin Kothari
 -- created : 2026-12-06T20:39:21.144007+00:00
 -- url     : https://prove2.me/theorems/07d4e72c-5ea2-5e32-b38d-64c134dd33a2

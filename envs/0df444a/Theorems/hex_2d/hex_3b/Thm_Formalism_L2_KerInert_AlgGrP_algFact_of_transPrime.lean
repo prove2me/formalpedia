@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_3b.Thm_Formalism_L2_KerInert_AlgGrP_algFact_of_transPrime
 -- name    : Formalism.L2.KerInert.AlgGrP.algFact_of_transPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:07:12.393179+00:00
 -- url     : https://prove2.me/theorems/2d3bb1c3-6cf9-56a3-96cb-4667551070e6

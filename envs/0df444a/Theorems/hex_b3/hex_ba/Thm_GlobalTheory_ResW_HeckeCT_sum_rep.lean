@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ba.Thm_GlobalTheory_ResW_HeckeCT_sum_rep
 -- name    : GlobalTheory.ResW.HeckeCT.sum_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:47:39.670794+00:00
 -- url     : https://prove2.me/theorems/b3ba5497-6734-50f3-a901-9378bfd79aa7

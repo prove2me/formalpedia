@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_41.Thm_GlobalTheory_EqCovol_SameSpace_exists_inv_mul_mem_cong
 -- name    : GlobalTheory.EqCovol.SameSpace.exists_inv_mul_mem_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:26:57.266481+00:00
 -- url     : https://prove2.me/theorems/2e41e871-9524-5fef-911c-aeb5d405868d

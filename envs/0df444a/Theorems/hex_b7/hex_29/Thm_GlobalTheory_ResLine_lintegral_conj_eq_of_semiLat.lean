@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_29.Thm_GlobalTheory_ResLine_lintegral_conj_eq_of_semiLat
 -- name    : GlobalTheory.ResLine.lintegral_conj_eq_of_semiLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:23:20.691907+00:00
 -- url     : https://prove2.me/theorems/b7290bc8-9710-5621-b525-d798cb7cba10

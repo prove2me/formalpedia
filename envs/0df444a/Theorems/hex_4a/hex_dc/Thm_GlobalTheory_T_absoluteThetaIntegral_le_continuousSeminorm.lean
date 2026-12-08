@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_dc.Thm_GlobalTheory_T_absoluteThetaIntegral_le_continuousSeminorm
 -- name    : GlobalTheory.T.absoluteThetaIntegral_le_continuousSeminorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:08:12.725475+00:00
 -- url     : https://prove2.me/theorems/4adc4ee9-1be7-5b33-b6c6-a46f3c7995ee

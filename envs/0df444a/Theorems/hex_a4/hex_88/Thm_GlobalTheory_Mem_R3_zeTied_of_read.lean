@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_88.Thm_GlobalTheory_Mem_R3_zeTied_of_read
 -- name    : GlobalTheory.Mem.R3.zeTied_of_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:08:59.488475+00:00
 -- url     : https://prove2.me/theorems/a488e708-c96c-594a-a36c-20240cf8aeda

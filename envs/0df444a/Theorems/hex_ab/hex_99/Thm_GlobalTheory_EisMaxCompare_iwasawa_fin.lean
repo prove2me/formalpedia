@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_99.Thm_GlobalTheory_EisMaxCompare_iwasawa_fin
 -- name    : GlobalTheory.EisMaxCompare.iwasawa_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:23:24.069477+00:00
 -- url     : https://prove2.me/theorems/ab994c66-900f-5a3e-b4b8-3c2905133ff7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_56.Thm_GlobalTheory_ResW_HeckeCT_tri_blk
 -- name    : GlobalTheory.ResW.HeckeCT.tri_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:47:05.836172+00:00
 -- url     : https://prove2.me/theorems/ec56868d-4ad9-5e01-bfb1-2a0b5c52815b

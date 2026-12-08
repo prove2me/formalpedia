@@ -1,0 +1,83 @@
+-- Prove2me | Theorems.hex_a7.hex_70.Thm_TCS500_Atlas_TCS7281
+-- name    : TCS500.Atlas.TCS7281
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:52:33.681718+00:00
+-- url     : https://prove2.me/theorems/a770accf-dfde-50ca-a25b-4ddcdf0f4095
+-- title:
+--   Unconditional NP-hardness at the Goemans–Williamson Max-Cut threshold (TCS-7281)
+-- statement:
+--   Let
+--
+--
+--   $$
+--
+--    \alpha_{\mathrm{GW}}=
+--    \min_{0<\theta\le\pi}\frac{2\theta}{\pi(1-\cos\theta)}.
+--
+--   $$
+--
+--
+--   Is the following statement true? For every rational $\varepsilon$ with $0<\varepsilon<1-\alpha_{\mathrm{GW}}$, there exist rational constants $0<b<a\le1$, with
+--
+--
+--   $$
+--
+--    \frac ba<\alpha_{\mathrm{GW}}+\varepsilon,
+--
+--   $$
+--
+--
+--   and a deterministic polynomial-time many-one reduction $R_\varepsilon$ from 3-SAT to simple unweighted Max-Cut such that, for every 3-CNF formula $\varphi$, its output graph has at least one edge and satisfies
+--
+--
+--   $$
+--
+--    \varphi\text{ satisfiable}\ \Longrightarrow
+--          \operatorname{val}(R_\varepsilon(\varphi))\ge a,
+--    \qquad
+--    \varphi\text{ unsatisfiable}\ \Longrightarrow
+--          \operatorname{val}(R_\varepsilon(\varphi))\le b?
+--
+--   $$
+--
+--
+--   The statement assumes no hardness conjecture.
+--
+--   A graph $G=(V,E)$ is finite, simple and undirected: there are no loops, parallel edges or edge weights. Write $V=\{1,\ldots,n\}$, with $n\ge2$, and $m=|E|\ge1$. A cut is a subset $S\subseteq V$, representing the bipartition $(S,V\setminus S)$. Its size is the number of edges with exactly one endpoint in $S$. Define the normalized optimum by
+--
+--
+--   $$
+--
+--    \operatorname{val}(G)=\frac1m\max_{S\subseteq V}
+--          |\{\{u,v\}\in E:|\{u,v\}\cap S|=1\}|.
+--
+--   $$
+--
+--
+--   The constants $a$ and $b$ are fractions of all edges, not numbers of edges. The gap promise consists of YES graphs with value at least $a$ and NO graphs with value at most $b$. A procedure distinguishing these cases has no required behavior on graphs with value strictly between $b$ and $a$. The reduction must map every input formula into one of the two promised cases according to its satisfiability.
+--
+--   A 3-CNF formula is an explicit finite conjunction of clauses, each a disjunction of at most three Boolean literals, with each literal a variable or its negation. Satisfiability means that some assignment of Boolean values makes every clause true. Empty clauses are false and an empty conjunction is true. Variables and signs are listed in a standard binary encoding; let $N$ be the full encoding length. Equivalent explicit encodings related by polynomial-time translations give the same reduction notion.
+--
+--   For each fixed $\varepsilon$, the reduction is one finite deterministic Turing-machine program, uniform over all input lengths. There must exist constants $K\ge1$ and an integer $d\ge1$ such that it halts within $K(N+1)^d$ bit operations on every valid formula. It outputs the graph explicitly, for example by its vertex count and binary adjacency matrix. Thus its output size is also polynomial in $N$. A single output graph is required; oracle calls, a randomized reduction and a succinct implicit graph do not meet this definition.
+--
+--   The rationals $a,b$, the program and its polynomial bound may depend on the fixed $\varepsilon$, but not on $\varphi$ or $N$. The question does not require one reduction with polynomial dependence on the bit length of $\varepsilon$, or an algorithm that constructs the reduction from $\varepsilon$. Once chosen, each reduction itself is uniform and efficient in its formula input.
+--
+--   The constant $\alpha_{\mathrm{GW}}$ is defined by the exact real expression above, with angles in radians and the usual constants $\pi$ and cosine. Its approximate value $0.878567$ is only explanatory; substituting a rounded decimal does not define the target. A multiplicative retained-fraction guarantee $r$ for this maximization problem means a cut of size at least $r$ times the optimal size. A gap with $b/a<r$ separates satisfiable and unsatisfiable reductions for such a guaranteed approximation.
+--
+--   Here NP-hardness means precisely the displayed reduction from 3-SAT. It is a claim about the existence of polynomial-time reductions, not an assumed inequality between complexity classes. Proving those reductions does not itself prove $\mathrm{P}\ne\mathrm{NP}$. The Unique Games Conjecture, Gap-ETH and other unproved hardness assumptions are not premises of the proposition.
+--
+--   Give a complete Lean-checked proof of the proposition or of its logical negation.
+--
+--   A positive answer must establish the reduction for every specified rational $\varepsilon$, with rational thresholds, polynomial output size, deterministic polynomial bit complexity, and both correctness implications for all formulas. If an intermediate construction uses weighted graphs, parallel edges or a different constraint problem, its conversion to the required simple unweighted graph must be included with the required gap bound.
+--
+--   A negative answer must prove that some rational $\varepsilon$ in the stated interval admits no pair of thresholds and deterministic polynomial-time reduction satisfying all the conditions. It is not enough to refute one proposed reduction or one conjecture used by a known construction.
+--
+--   An implication conditional on an unproved Unique Games assumption does not settle the unconditional proposition. An integrality gap for a particular relaxation, or an approximation algorithm without the further theorem needed to exclude NP-hardness, likewise does not alone establish either answer. No fixed additive numerical tolerance replaces the universal epsilon quantifier.
+-- source:
+--   TCS-7281, Unconditional NP-hardness at the Goemans–Williamson Max-Cut threshold, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7281. Subhash Khot; Guy Kindler; Elchanan Mossel; Ryan O’Donnell Optimal Inapproximability Results for MAX-CUT and Other 2-Variable CSPs?, Author manuscript dated 7 February 2007; §2 pp. 3–4 and §6.1 Theorem 1 pp. 11–12, explicit Unique Games premise https://www.stat.berkeley.edu/~mossel/publications/max_cut_final.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Reductions.lean (Atlas500.GroupC.TCS7281).
+
+import Definitions.hex_fe.hex_80.Def_TCS500_C_Proofs
+
+theorem TCS500.Atlas.TCS7281 :
+    Atlas500.GroupC.TCS7281 := by sorry

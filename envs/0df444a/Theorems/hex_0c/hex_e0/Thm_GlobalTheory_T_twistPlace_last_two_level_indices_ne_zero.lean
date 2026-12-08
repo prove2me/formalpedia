@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e0.Thm_GlobalTheory_T_twistPlace_last_two_level_indices_ne_zero
 -- name    : GlobalTheory.T.twistPlace_last_two_level_indices_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:55:39.597913+00:00
 -- url     : https://prove2.me/theorems/0ce0c79f-cf13-5f4e-8bb6-0cc9361c3c27

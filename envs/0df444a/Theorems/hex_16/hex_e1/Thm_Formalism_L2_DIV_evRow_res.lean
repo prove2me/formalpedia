@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_e1.Thm_Formalism_L2_DIV_evRow_res
 -- name    : Formalism.L2.DIV.evRow_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:06:33.807544+00:00
 -- url     : https://prove2.me/theorems/16e1510c-7499-5aa4-803c-2f68ed12422d

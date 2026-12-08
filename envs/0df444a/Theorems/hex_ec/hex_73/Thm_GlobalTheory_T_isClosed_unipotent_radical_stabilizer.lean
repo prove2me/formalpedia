@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_73.Thm_GlobalTheory_T_isClosed_unipotent_radical_stabilizer
 -- name    : GlobalTheory.T.isClosed_unipotent_radical_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:59:21.958067+00:00
 -- url     : https://prove2.me/theorems/ec738882-2088-50cc-9752-e541dac9c007

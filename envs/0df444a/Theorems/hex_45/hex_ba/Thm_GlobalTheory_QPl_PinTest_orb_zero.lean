@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ba.Thm_GlobalTheory_QPl_PinTest_orb_zero
 -- name    : GlobalTheory.QPl.PinTest.orb_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:33:54.269084+00:00
 -- url     : https://prove2.me/theorems/45ba3e41-1dc7-5c61-b238-71a25fa1ddc8

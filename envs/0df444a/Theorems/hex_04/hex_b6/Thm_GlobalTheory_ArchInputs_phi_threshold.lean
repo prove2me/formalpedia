@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_b6.Thm_GlobalTheory_ArchInputs_phi_threshold
 -- name    : GlobalTheory.ArchInputs.phi_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:10:38.681923+00:00
 -- url     : https://prove2.me/theorems/04b6affb-d5ff-551a-b960-8abc66cb585f

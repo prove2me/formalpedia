@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a9.Thm_GlobalTheory_QPl_LineCancel_scal_one
 -- name    : GlobalTheory.QPl.LineCancel.scal_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:23:21.283789+00:00
 -- url     : https://prove2.me/theorems/12a9cf02-6c98-54a0-b8fb-42273a40451c

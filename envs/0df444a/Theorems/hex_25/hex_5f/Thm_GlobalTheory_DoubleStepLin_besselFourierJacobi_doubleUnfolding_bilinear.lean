@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_5f.Thm_GlobalTheory_DoubleStepLin_besselFourierJacobi_doubleUnfolding_bilinear
 -- name    : GlobalTheory.DoubleStepLin.besselFourierJacobi_doubleUnfolding_bilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:07:53.051479+00:00
 -- url     : https://prove2.me/theorems/255fef51-a458-5ec9-b36a-2ce14c680e71

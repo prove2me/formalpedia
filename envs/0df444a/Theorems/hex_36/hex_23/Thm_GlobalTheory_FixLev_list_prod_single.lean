@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_23.Thm_GlobalTheory_FixLev_list_prod_single
 -- name    : GlobalTheory.FixLev.list_prod_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:03:52.049422+00:00
 -- url     : https://prove2.me/theorems/3623f71b-3745-52e8-b043-b96358d810cc

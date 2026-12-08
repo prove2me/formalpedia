@@ -1,0 +1,53 @@
+-- Prove2me | Theorems.hex_5e.hex_6a.Thm_TCS500_Atlas_TCS7367
+-- name    : TCS500.Atlas.TCS7367
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:54:49.198658+00:00
+-- url     : https://prove2.me/theorems/5e6abf4d-4a8c-52b4-9851-4342f82de7d4
+-- title:
+--   Text-to-pattern Hamming distances below the square-root barrier (TCS-7367)
+-- statement:
+--   Do there exist absolute constants $\varepsilon\in(0,1/2)$, $K>0$, an integer $B\ge8$, and one uniform classical Las Vegas word-RAM algorithm $A$ such that, for all integers $n\ge2$, $1\le m\le n$, every text $T\in\{0,\ldots,n^2-1\}^{n}$ and pattern $P\in\{0,\ldots,n^2-1\}^{m}$, it outputs every exact distance
+--
+--
+--   $$
+--
+--    h_i=|\{j\in\{0,\ldots,m-1\}:T[i+j]\ne P[j]\}|
+--    \quad (i=0,\ldots,n-m)
+--
+--   $$
+--
+--
+--   and satisfies
+--
+--
+--   $$
+--
+--    \mathbb E[\operatorname{time}_A(T,P)]
+--    \le Knm^{1/2-\varepsilon}?
+--
+--   $$
+--
+--
+--   The expectation is over internal randomness for each fixed input. The word length is $w=B\lceil\log_2(n+2)\rceil$, and correctness is required on every terminating execution.
+--
+--   The text and pattern are explicit arrays with one integer symbol per word. Hamming distance between equal-length strings counts unequal coordinates; only substitutions matter, and there are no insertions, deletions, wildcards or symbol weights. Alignment $i$ compares the entire pattern to the consecutive length-$m$ substring of the text starting at zero-based position $i$. Every permitted alignment is included, even if its distance is large.
+--
+--   The output is the array $(h_0,\ldots,h_{n-m})$, in increasing alignment order, with one integer in $\{0,\ldots,m\}$ per word. It is not enough to identify zero distances, report only alignments below a threshold, return one best alignment or approximate the distances. No text index or auxiliary preprocessing is supplied for free. Both strings may be accessed throughout the computation, and the time includes reading, initialization, preprocessing, all intermediate work and output writes.
+--
+--   The sequential word RAM has a fixed finite program. Allowed unit-cost instructions are word reads and writes, copying, comparison, branching, Boolean operations, logical shifts, addition, subtraction and multiplication modulo $2^w$, integer quotient and remainder with a nonzero divisor, and generation of an independent uniformly random $w$-bit word. Shifts by at least $w$ return zero. Values and addresses fit in words, and multiword operations are charged by their constituent instructions. There are no arbitrary-precision unit-cost arithmetic operations, advice, external oracles or free size-dependent lookup tables. Workspace is limited by this address model but has no separate linear-space requirement.
+--
+--   Las Vegas means that every execution which terminates has the correct entire output, and termination occurs with probability one on every fixed valid input. The expected instruction count has the displayed bound; no worst-case cap on every random tape is required. A Monte Carlo algorithm with a small chance of incorrect output is not sufficient. A deterministic algorithm is allowed as a special case. There is no restriction to methods described informally as combinatorial; algebraic computation and fast matrix multiplication are permitted if implemented in the stated model and charged for their actual instructions.
+--
+--   The same $\varepsilon,K,B$ and program work for all lengths and strings. The saving is chosen once and may be arbitrarily small but positive. It may not tend to zero with the input size, depend on the ratio of the two lengths, or apply only to a selected length regime. The target has no additional hidden logarithmic factor in $n$; all costs must fit the explicit bound. Restricting to a fixed-size alphabet changes the problem because it enables faster special-case algorithms.
+--
+--   Give a complete mathematically correct proof checked in Lean of the stated existence proposition or its logical negation. A positive answer must establish exact Las Vegas correctness, almost-sure termination and the uniform expected bound for some fixed positive $\varepsilon$, over the full input domain.
+--
+--   Removing logarithmic factors while retaining $m^{1/2}$, a saving that vanishes with input size, approximate distances, or a faster algorithm on a constant alphabet does not meet this target. Conditional hardness under a matrix-multiplication or arithmetic conjecture establishes only a conditional conclusion. A restriction to combinatorial algorithms cannot refute existence in the unrestricted RAM class. No minimum saving such as $1/100$ is imposed.
+-- source:
+--   TCS-7367, Text-to-pattern Hamming distances below the square-root barrier, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7367. Timothy M. Chan; Ce Jin; Virginia Vassilevska Williams; Yinzhan Xu Faster Algorithms for Text-to-Pattern Hamming Distances, 19 December 2024 revision of the FOCS 2023 paper; Introduction, Theorems 1.1–1.3, Problems 1–2 and Theorem 1.6 https://arxiv.org/abs/2310.13174v3. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/WordStrings.lean (TCS500.Full.D.hammingAlign).
+
+import Definitions.hex_23.hex_24.Def_TCS500_D_Strings
+
+theorem TCS500.Atlas.TCS7367 :
+    TCS500.Full.D.hammingAlign := by sorry

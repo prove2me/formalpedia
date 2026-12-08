@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_99.Thm_GlobalTheory_SympChangeBij_hasOpB_levi
 -- name    : GlobalTheory.SympChangeBij.hasOpB_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:29:55.686535+00:00
 -- url     : https://prove2.me/theorems/3499e705-c299-51bd-b658-2c0192762438

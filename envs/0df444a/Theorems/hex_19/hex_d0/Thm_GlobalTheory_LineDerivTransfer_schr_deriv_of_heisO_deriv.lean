@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d0.Thm_GlobalTheory_LineDerivTransfer_schr_deriv_of_heisO_deriv
 -- name    : GlobalTheory.LineDerivTransfer.schr_deriv_of_heisO_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:28:19.979423+00:00
 -- url     : https://prove2.me/theorems/19d09f35-eeed-566d-899e-86cabfe5d928

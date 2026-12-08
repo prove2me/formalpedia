@@ -1764,7 +1764,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P41.rationalCanonicalForm", "child": "QAlgorithms_Papers_Independent_Intakenext100_P41", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P41.resolventInversion", "child": "QAlgorithms_Papers_Independent_Intakenext100_P41", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P41.resolventProduct", "child": "QAlgorithms_Papers_Independent_Intakenext100_P41", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P41.selfAdjointRealPartStandard", "child": "QAlgorithms_Papers_Independent_Intakenext100_P41", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P41.selfAdjointRealPartStandard", "child": "QAlgorithms_Papers_Independent_Intakenext100_P41", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P41.spectralTrace", "child": "QAlgorithms_Papers_Independent_Intakenext100_P41", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P42.bell_diagonal_strict_comparison", "child": "QAlgorithms_Papers_Independent_Intakenext100_P42", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P42.branch_contractivity", "child": "QAlgorithms_Papers_Independent_Intakenext100_P42", "via": ["statement"]}
@@ -2996,7 +2996,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P57.local_gate_variational_update", "child": "QAlgorithms_Papers_Independent_Intakethird100_P57", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P57.one_site_energy_minimum", "child": "QAlgorithms_Papers_Independent_Intakethird100_P57", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P57.parameter_description", "child": "QAlgorithms_Papers_Independent_Intakethird100_P57", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P57.rage_contains_mps_wgs_products", "child": "QAlgorithms_Papers_Independent_Intakethird100_P57", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P57.rage_contains_mps_wgs_products", "child": "QAlgorithms_Papers_Independent_Intakethird100_P57", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P57.reduced_state_transfer", "child": "QAlgorithms_Papers_Independent_Intakethird100_P57", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P57.single_edge_energy", "child": "QAlgorithms_Papers_Independent_Intakethird100_P57", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P58.appendix_annuli", "child": "QAlgorithms_Papers_Independent_Intakethird100_P58", "via": ["statement"]}

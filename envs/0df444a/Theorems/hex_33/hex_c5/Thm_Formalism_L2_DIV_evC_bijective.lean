@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c5.Thm_Formalism_L2_DIV_evC_bijective
 -- name    : Formalism.L2.DIV.evC_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:05:54.657551+00:00
 -- url     : https://prove2.me/theorems/33c5751b-a747-5b74-a031-4f434dbaaae1

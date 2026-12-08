@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_7d.Thm_GlobalTheory_JSW_MirPatch_Cover_cell_subset_of_mem
 -- name    : GlobalTheory.JSW.MirPatch.Cover.cell_subset_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:50:35.741062+00:00
 -- url     : https://prove2.me/theorems/3b7d2a95-162e-5a54-97bc-f77d10bd16dc

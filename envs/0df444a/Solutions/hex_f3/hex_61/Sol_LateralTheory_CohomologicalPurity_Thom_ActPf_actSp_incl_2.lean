@@ -1,0 +1,25 @@
+-- Prove2me | solution 2 for LateralTheory.CohomologicalPurity.Thom.ActPf.actSp_incl
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-08T05:14:55.0109+00:00
+-- url     : https://prove2.me/submissions/bf8612d4-636e-48e3-8af3-32a19fc7b71e
+
+import Definitions.hex_a2.hex_d6.Def_Development_EtaleCohomology_CohomologicalPurity_LeafThomCut
+import Definitions.hex_a5.hex_6a.Def_Development_EtaleCohomology_CohomologicalPurity_LeafActPf
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory Limits AlgebraicGeometry Opposite GlobalTheory.EtC
+open LateralTheory LateralTheory.CohomologicalPurity LateralTheory.CohomologicalPurity.Thom
+open LateralTheory.CohomologicalPurity.Thom.ActPf
+variable {d : ℕ} {A : Type} [CommRing A]
+theorem solution (M : Matrix (Fin d) (Fin d) A) (hM : IsUnit M.det) {E : Spc}
+    (a : E ⟶ Pj (d + 1) 1) (b : E ⟶ sp A) :
+    actSp M hM le_rfl a b ≫ Pj.incl (d + 1) = actSp M hM (Nat.zero_le 1) (a ≫ Pj.incl (d + 1)) b := by 
+  first | rfl | exact Iff.rfl | (ext; rfl)

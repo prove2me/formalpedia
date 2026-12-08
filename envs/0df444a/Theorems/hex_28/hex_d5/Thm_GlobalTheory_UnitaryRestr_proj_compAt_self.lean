@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_d5.Thm_GlobalTheory_UnitaryRestr_proj_compAt_self
 -- name    : GlobalTheory.UnitaryRestr.proj_compAt_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:18:14.541807+00:00
 -- url     : https://prove2.me/theorems/28d52fb7-ca3e-531b-a078-d21ec1ecec20

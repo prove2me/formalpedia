@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_51.Thm_GlobalTheory_T_poincareSeries_partialSums_bounded_compact
 -- name    : GlobalTheory.T.poincareSeries_partialSums_bounded_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:10:29.830486+00:00
 -- url     : https://prove2.me/theorems/c9510ed3-99d3-5777-b723-22a2347c3d76

@@ -99690,7 +99690,7 @@
 {"parent": "GlobalTheory.MixedSignature.val_toGL", "child": "GlobalTheory.UnitaryFrames.hermC_mulVec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixedSignature.val_toGL", "child": "GlobalTheory.UnitaryFrames.locallyCompact_GL", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixedSignature.val_toGL", "child": "GlobalTheory.UnitaryFrames.secondCountable_GL", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.MixedSignature.val_toGL", "child": "GlobalTheory.UnitaryFrames.val_toGL", "via": ["statement"]}
+{"parent": "GlobalTheory.MixedSignature.val_toGL", "child": "GlobalTheory.UnitaryFrames.val_toGL", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixedSignature.val_toGL", "child": "GlobalTheory.UnitaryLift.det_ne_zero_of_diag", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixedSignature.val_toGL", "child": "P2M_GlobalTheory_UnitaryFrames_col_mul__08ccc1f94cd1", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixedSignature.val_toGL", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}

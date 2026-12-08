@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_18.Thm_GlobalTheory_FinPl_SetCut_jac_subOne_cutG
 -- name    : GlobalTheory.FinPl.SetCut.jac_subOne_cutG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:58:48.414083+00:00
 -- url     : https://prove2.me/theorems/c018d28b-0bbf-5667-8542-dda0a031279c

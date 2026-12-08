@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_70.Thm_GlobalTheory_IsoOrthLoc_isotropic_orbit_orthogonal_at_place
 -- name    : GlobalTheory.IsoOrthLoc.isotropic_orbit_orthogonal_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:36:15.027515+00:00
 -- url     : https://prove2.me/theorems/6c70837a-7ffa-5665-9368-bbc9f720613e

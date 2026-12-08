@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_fd.Thm_GlobalTheory_T_compactUnitaryAverage_fockPolynomial_jetFunctional
 -- name    : GlobalTheory.T.compactUnitaryAverage_fockPolynomial_jetFunctional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:14:32.642105+00:00
 -- url     : https://prove2.me/theorems/5cfd578b-ecae-5ffc-adc7-4bd83dfe25aa

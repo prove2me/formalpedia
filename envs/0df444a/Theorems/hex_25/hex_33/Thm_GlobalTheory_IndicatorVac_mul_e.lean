@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_33.Thm_GlobalTheory_IndicatorVac_mul_e
 -- name    : GlobalTheory.IndicatorVac.mul_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:24:09.455955+00:00
 -- url     : https://prove2.me/theorems/2533394f-015b-5598-bd30-5602aa060f55

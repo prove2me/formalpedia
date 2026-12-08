@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_71.Thm_GlobalTheory_LocGl_gl_mem
 -- name    : GlobalTheory.LocGl.gl_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:49:09.378795+00:00
 -- url     : https://prove2.me/theorems/e1717554-b197-5077-99f8-0e3fe7890667

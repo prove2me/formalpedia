@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_be.Thm_GlobalTheory_Mem_Col2_TC_up_keeps_chart
 -- name    : GlobalTheory.Mem.Col2.TC.up_keeps_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:43:23.770126+00:00
 -- url     : https://prove2.me/theorems/d4bed1ae-64ad-589f-8cab-769a8bc681de

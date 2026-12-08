@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_16.Thm_GlobalTheory_SplitOnto_moves_one
 -- name    : GlobalTheory.SplitOnto.moves_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:32:19.214317+00:00
 -- url     : https://prove2.me/theorems/1a16991e-08c9-5b7c-bad5-28b5a71dc65d

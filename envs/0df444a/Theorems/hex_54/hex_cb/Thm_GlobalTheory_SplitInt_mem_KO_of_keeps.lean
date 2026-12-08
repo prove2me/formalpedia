@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_cb.Thm_GlobalTheory_SplitInt_mem_KO_of_keeps
 -- name    : GlobalTheory.SplitInt.mem_KO_of_keeps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:23:04.811887+00:00
 -- url     : https://prove2.me/theorems/54cb28ba-7bb6-5106-9b96-b3b00bc4621a

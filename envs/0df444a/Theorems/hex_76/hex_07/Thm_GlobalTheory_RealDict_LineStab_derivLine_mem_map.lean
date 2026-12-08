@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_07.Thm_GlobalTheory_RealDict_LineStab_derivLine_mem_map
 -- name    : GlobalTheory.RealDict.LineStab.derivLine_mem_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:11:19.371069+00:00
 -- url     : https://prove2.me/theorems/76073b26-48bb-5010-8636-e1b1b49d30d7

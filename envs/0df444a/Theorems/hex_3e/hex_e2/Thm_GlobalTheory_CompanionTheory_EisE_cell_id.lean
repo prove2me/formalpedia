@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_e2.Thm_GlobalTheory_CompanionTheory_EisE_cell_id
 -- name    : GlobalTheory.CompanionTheory.EisE.cell_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:24:21.236164+00:00
 -- url     : https://prove2.me/theorems/3ee27942-3bdc-5cb7-8f47-7b6fed1c808f

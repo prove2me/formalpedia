@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c6.Thm_GlobalTheory_ShFam_FinalTheorems_xi_eq
 -- name    : GlobalTheory.ShFam.FinalTheorems.xi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:10:48.781169+00:00
 -- url     : https://prove2.me/theorems/d8c619bd-5820-5e07-83cd-5df2a92d7dfd

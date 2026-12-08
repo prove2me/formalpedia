@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e2.Thm_GlobalTheory_Petersson_lie_mem_withSmoothings
 -- name    : GlobalTheory.Petersson.lie_mem_withSmoothings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:45:53.849848+00:00
 -- url     : https://prove2.me/theorems/03e2f758-7ec2-5ef9-983b-f0ce7af013e6

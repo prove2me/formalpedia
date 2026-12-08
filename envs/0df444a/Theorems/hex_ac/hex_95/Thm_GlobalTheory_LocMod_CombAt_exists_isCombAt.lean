@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_95.Thm_GlobalTheory_LocMod_CombAt_exists_isCombAt
 -- name    : GlobalTheory.LocMod.CombAt.exists_isCombAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:59:15.973563+00:00
 -- url     : https://prove2.me/theorems/ac958cda-6e4f-5a6d-9f5d-ab51eb94eb15

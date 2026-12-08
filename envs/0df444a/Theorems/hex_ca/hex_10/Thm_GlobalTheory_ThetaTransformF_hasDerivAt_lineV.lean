@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_10.Thm_GlobalTheory_ThetaTransformF_hasDerivAt_lineV
 -- name    : GlobalTheory.ThetaTransformF.hasDerivAt_lineV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:08:29.16556+00:00
 -- url     : https://prove2.me/theorems/ca1030e9-9a75-5a47-a362-c6984ce154c9

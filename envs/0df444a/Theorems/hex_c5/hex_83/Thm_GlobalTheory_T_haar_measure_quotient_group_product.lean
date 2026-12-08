@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_83.Thm_GlobalTheory_T_haar_measure_quotient_group_product
 -- name    : GlobalTheory.T.haar_measure_quotient_group_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:58:07.204671+00:00
 -- url     : https://prove2.me/theorems/c583ee84-ddf1-5dc2-8f79-46fd0566ff2b

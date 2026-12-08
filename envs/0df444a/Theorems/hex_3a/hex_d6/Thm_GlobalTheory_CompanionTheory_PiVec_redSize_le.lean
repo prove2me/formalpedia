@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_d6.Thm_GlobalTheory_CompanionTheory_PiVec_redSize_le
 -- name    : GlobalTheory.CompanionTheory.PiVec.redSize_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:17:59.791871+00:00
 -- url     : https://prove2.me/theorems/3ad6e13d-e837-5ec1-9804-8f6658e11a2d

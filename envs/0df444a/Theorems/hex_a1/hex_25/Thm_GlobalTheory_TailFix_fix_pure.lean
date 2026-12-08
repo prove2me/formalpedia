@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_25.Thm_GlobalTheory_TailFix_fix_pure
 -- name    : GlobalTheory.TailFix.fix_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:45:51.254465+00:00
 -- url     : https://prove2.me/theorems/a1252fe0-d8ab-5dde-9e0c-2c97f4c9c117

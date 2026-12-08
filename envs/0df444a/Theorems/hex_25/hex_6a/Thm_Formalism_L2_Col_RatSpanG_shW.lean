@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_6a.Thm_Formalism_L2_Col_RatSpanG_shW
 -- name    : Formalism.L2.Col.RatSpanG_shW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:41:14.00627+00:00
 -- url     : https://prove2.me/theorems/256a8e82-a01b-5d6f-8903-7bc1e2ae4c9b

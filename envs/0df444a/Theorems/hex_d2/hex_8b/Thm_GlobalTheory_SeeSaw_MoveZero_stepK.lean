@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_8b.Thm_GlobalTheory_SeeSaw_MoveZero_stepK
 -- name    : GlobalTheory.SeeSaw.MoveZero.stepK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:57:23.114139+00:00
 -- url     : https://prove2.me/theorems/d28be7f9-edd3-5a76-9c38-7eadbed38063

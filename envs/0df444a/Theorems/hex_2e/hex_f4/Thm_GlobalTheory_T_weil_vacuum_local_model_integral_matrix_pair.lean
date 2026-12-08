@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f4.Thm_GlobalTheory_T_weil_vacuum_local_model_integral_matrix_pair
 -- name    : GlobalTheory.T.weil_vacuum_local_model_integral_matrix_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:00:39.277941+00:00
 -- url     : https://prove2.me/theorems/2ef49488-2547-5273-8ad7-0c2228455cc6

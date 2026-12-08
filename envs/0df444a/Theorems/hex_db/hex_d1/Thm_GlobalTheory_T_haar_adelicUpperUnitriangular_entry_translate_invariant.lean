@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_d1.Thm_GlobalTheory_T_haar_adelicUpperUnitriangular_entry_translate_invariant
 -- name    : GlobalTheory.T.haar_adelicUpperUnitriangular_entry_translate_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:07:17.287242+00:00
 -- url     : https://prove2.me/theorems/dbd14381-48f4-53ea-95d9-330d5334ad95

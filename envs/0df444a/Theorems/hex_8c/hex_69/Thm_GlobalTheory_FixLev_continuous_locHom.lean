@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_69.Thm_GlobalTheory_FixLev_continuous_locHom
 -- name    : GlobalTheory.FixLev.continuous_locHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:09:34.349756+00:00
 -- url     : https://prove2.me/theorems/8c694339-86cb-5178-8e37-1b4e7a0ac1f4

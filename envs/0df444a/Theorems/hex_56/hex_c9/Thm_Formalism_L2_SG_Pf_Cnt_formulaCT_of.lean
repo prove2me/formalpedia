@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_c9.Thm_Formalism_L2_SG_Pf_Cnt_formulaCT_of
 -- name    : Formalism.L2.SG.Pf.Cnt.formulaCT_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:03:40.255373+00:00
 -- url     : https://prove2.me/theorems/56c9cc3b-093b-50aa-92dd-76ba76317254

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_32.Thm_GlobalTheory_T_filtration_relIndex_eq_residue_card_pow
 -- name    : GlobalTheory.T.filtration_relIndex_eq_residue_card_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:07:20.030857+00:00
 -- url     : https://prove2.me/theorems/0d3245b1-2a8a-5899-ab45-3bf5e0b0a23f

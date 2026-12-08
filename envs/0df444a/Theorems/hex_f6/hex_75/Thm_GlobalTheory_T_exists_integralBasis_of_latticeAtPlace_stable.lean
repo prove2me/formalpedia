@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_75.Thm_GlobalTheory_T_exists_integralBasis_of_latticeAtPlace_stable
 -- name    : GlobalTheory.T.exists_integralBasis_of_latticeAtPlace_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:42:24.498178+00:00
 -- url     : https://prove2.me/theorems/f675d7df-457c-5368-8473-ae7feb7eb9e4

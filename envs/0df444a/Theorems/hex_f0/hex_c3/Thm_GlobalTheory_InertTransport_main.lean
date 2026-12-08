@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_c3.Thm_GlobalTheory_InertTransport_main
 -- name    : GlobalTheory.InertTransport.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:07:08.418363+00:00
 -- url     : https://prove2.me/theorems/f0c3bbb9-cbaa-5824-af53-47c12a70ce1f

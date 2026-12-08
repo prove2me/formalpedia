@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_da.Thm_P2M_PositivityTheory_Rg_BcB_F_F0_bump_one__6bb5cb6c10cf
 -- name    : P2M_PositivityTheory_Rg_BcB_F_F0_bump_one__6bb5cb6c10cf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:32:11.925259+00:00
 -- url     : https://prove2.me/theorems/32daaa98-497f-5023-8ece-62c9b24097ec

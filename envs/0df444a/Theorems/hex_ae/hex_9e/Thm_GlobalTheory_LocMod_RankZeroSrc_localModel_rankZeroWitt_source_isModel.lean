@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_9e.Thm_GlobalTheory_LocMod_RankZeroSrc_localModel_rankZeroWitt_source_isModel
 -- name    : GlobalTheory.LocMod.RankZeroSrc.localModel_rankZeroWitt_source_isModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:33:40.826367+00:00
 -- url     : https://prove2.me/theorems/ae9ecb38-6b60-5c76-8924-2fd93220dbb3

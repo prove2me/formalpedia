@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a0.Thm_StabExtentRank_section_4_1_eq_4_3
 -- name    : StabExtentRank.section_4_1_eq_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:44:20.271705+00:00
 -- url     : https://prove2.me/theorems/1fa0f7d6-592c-5b45-98c3-75a0a0146db9

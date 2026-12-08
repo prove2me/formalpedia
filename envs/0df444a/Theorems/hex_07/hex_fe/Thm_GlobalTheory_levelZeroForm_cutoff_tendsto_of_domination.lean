@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_fe.Thm_GlobalTheory_levelZeroForm_cutoff_tendsto_of_domination
 -- name    : GlobalTheory.levelZeroForm_cutoff_tendsto_of_domination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T15:10:26.912489+00:00
 -- url     : https://prove2.me/theorems/07fed6f1-1591-58fe-9104-1596fa70835d

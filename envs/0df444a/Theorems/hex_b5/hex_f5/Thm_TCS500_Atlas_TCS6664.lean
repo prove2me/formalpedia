@@ -1,0 +1,56 @@
+-- Prove2me | Theorems.hex_b5.hex_f5.Thm_TCS500_Atlas_TCS6664
+-- name    : TCS500.Atlas.TCS6664
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:47:35.626198+00:00
+-- url     : https://prove2.me/theorems/b5f51dd2-e80f-5c11-8469-941980e0cbe5
+-- title:
+--   Asymptotic Gotsman–Linial conjecture (TCS-6664)
+-- statement:
+--   Does there exist a universal constant $C>0$ such that, for every integer $n\ge1$, every $1\le d\le n$, and every Boolean function $f:\{-1,1\}^n\to\{-1,1\}$ represented as the sign of a real polynomial of degree at most $d$,
+--
+--   $$
+--   I(f)\le C d\sqrt n?
+--   $$
+--
+--    Here $I(f)$ is total influence, the expected number of input coordinates whose flip changes the output at a uniformly random input. The precise polynomial and tie conventions are defined below. The same constant must work for growing degrees as well as fixed degrees.
+--
+--   Let $\mathcal F_{n,d}$ denote the polynomial threshold functions specified below, and let $M(n,d)=\max_{f\in\mathcal F_{n,d}}I(f)$.
+--
+--   Write $[n]=\{1,\ldots,n\}$. A real multilinear polynomial of degree at most $d$ has the form
+--
+--
+--   $$
+--   p(x)=\sum_{\substack{S\subseteq[n]\\|S|\le d}}a_S\prod_{i\in S}x_i,\qquad a_S\in\mathbb R,
+--   $$
+--
+--
+--   with empty product $1$. All coefficients are unrestricted reals; there is no bound on their magnitude, bit length, the number of nonzero monomials, or the minimum nonzero value of $|p|$ on the cube. Require $p(x)\ne0$ at every $x\in\{-1,1\}^n$. Its threshold function is $f(x)=+1$ when $p(x)>0$, and $f(x)=-1$ when $p(x)<0$. The class $\mathcal F_{n,d}$ contains every function with at least one such representation, not just those whose least possible threshold degree is exactly $d$. Starting with arbitrary real polynomials gives the same class: reducing powers using $x_i^2=1$ preserves the cube values and does not increase degree. Excluding zeros fixes the tie convention; any representation using one fixed value of sign at zero can be perturbed by a sufficiently small constant to remove its cube zeros without changing the function.
+--
+--   Choose $x$ uniformly from all $2^n$ cube points, with independent equally likely coordinates. For $i\in[n]$, let $x^{\oplus i}$ have coordinate $-x_i$ at $i$ and agree with $x$ elsewhere. Define
+--
+--
+--   $$
+--   \operatorname{Inf}_i(f)=2^{-n}|\{x:f(x)\ne f(x^{\oplus i})\}|,\quad s_f(x)=|\{i\in[n]:f(x)\ne f(x^{\oplus i})\}|,
+--   $$
+--
+--
+--
+--
+--   $$
+--   I(f)=\sum_{i=1}^n\operatorname{Inf}_i(f)=2^{-n}\sum_{x\in\{-1,1\}^n}s_f(x).
+--   $$
+--
+--
+--   Thus total influence is average sensitivity, not maximum pointwise sensitivity and not influence divided by $n$. There is no biased input distribution or additional probability over polynomials. The maximization is over Boolean functions; different coefficient choices representing the same function have the same influence. It is a maximum rather than merely a supremum because only finitely many Boolean functions exist on a fixed cube, and $\mathcal F_{n,d}$ is nonempty. Constants belong to the class with influence zero, while a dictator $f(x)=x_1$ has influence one; hence $1\le M(n,d)\le n$ on the stated domain.
+--
+--   The constants in the answer must be absolute: they cannot depend on degree, dimension, a representation, or an asymptotic path through the parameter pairs. The estimates must hold throughout the domain, including small dimensions and growing degrees; finite exceptional cases must be covered by the proved constants. This is a mathematical extremal-growth problem, with no evaluation-time requirement or finite encoding assumption for real coefficients. The omitted degree-zero case has value zero, and degrees larger than $n$ give no additional Boolean functions, so the displayed domain covers all nontrivial regimes.
+--
+--   Prove in Lean that $I(f)/(d\sqrt n)$ is bounded by one universal constant on the stated class of polynomial threshold functions, or show that this ratio is unbounded when $n$ and $d$ may vary.
+-- source:
+--   TCS-6664, Asymptotic Gotsman–Linial conjecture, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6664. Brynmor Chapman The Gotsman–Linial Conjecture is False, SODA 2018, 692–699; arXiv:2108.02288v1 uploaded 4 August 2021, manuscript dated 1 April 2017; Definitions 1.1–1.2, Conjectures 1.1–1.3 and Theorems 1.1–1.2 https://arxiv.org/abs/2108.02288. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Cube.lean (Atlas500.GroupC.TCS6664).
+
+import Definitions.hex_30.hex_ef.Def_TCS500_C_Machines
+
+theorem TCS500.Atlas.TCS6664 :
+    Atlas500.GroupC.TCS6664 := by sorry

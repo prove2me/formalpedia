@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_96.Thm_DiscreteGroups_T1_G_Dcy_splitCentre_mul_tor
 -- name    : DiscreteGroups.T1.G.Dcy.splitCentre_mul_tor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:07:39.804581+00:00
 -- url     : https://prove2.me/theorems/6596fed9-eeef-508e-b6d0-c2c42f86e704

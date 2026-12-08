@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_78.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IL_normSq_eq
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IL.normSq_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:02:16.929612+00:00
 -- url     : https://prove2.me/theorems/927824ae-81d9-57a8-8b00-8db406b8c51b

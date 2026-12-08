@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_50.Thm_GlobalTheory_RealScalarAlg_compAt_mt_mul
 -- name    : GlobalTheory.RealScalarAlg.compAt_mt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:26:06.948479+00:00
 -- url     : https://prove2.me/theorems/14507879-b7ab-5ce5-882c-a74dcc1c85bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_29.Thm_Formalism_MainNotions_TestSideCounting_xiAtP_of_NS
 -- name    : Formalism.MainNotions.TestSideCounting.xiAtP_of_NS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:05:54.348344+00:00
 -- url     : https://prove2.me/theorems/26296907-f671-58de-a14b-ec181d5cb1f5

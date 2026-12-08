@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_15.Thm_Formalism_L2_Col_smul_mem_RatSpanG
 -- name    : Formalism.L2.Col.smul_mem_RatSpanG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:39:29.205478+00:00
 -- url     : https://prove2.me/theorems/68150011-e08a-5290-b7d2-4e5cc27c8207

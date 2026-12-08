@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_35.Thm_GlobalTheory_FockOrder_exists_sortPerm
 -- name    : GlobalTheory.FockOrder.exists_sortPerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:22:08.656497+00:00
 -- url     : https://prove2.me/theorems/9035f4a4-3393-5206-b1a8-730b99441f87

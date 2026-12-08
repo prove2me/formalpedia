@@ -1,0 +1,71 @@
+-- Prove2me | Theorems.hex_5f.hex_34.Thm_TCS500_Atlas_TCS6517
+-- name    : TCS500.Atlas.TCS6517
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:56:26.845572+00:00
+-- url     : https://prove2.me/theorems/5f34fe64-7340-5b65-a99a-8e630730c191
+-- title:
+--   Passive quantum memory in three dimensions (TCS-6517)
+-- statement:
+--   Do there exist constants $B,R>0$, a fixed finite inverse temperature $\beta>0$, strictly increasing qubit counts $n_j\to\infty$, local three-dimensional stabilizer Hamiltonians $H_{n_j}$, and fixed encoding maps $\operatorname{Enc}_{n_j}$, all satisfying the definitions below, for which
+--
+--   $$
+--   \tau_{n_j}(\beta)\longrightarrow\infty?
+--   $$
+--
+--    The dynamics couple every single-qubit Pauli error to the same specified positive-temperature bath, with no intervention during storage. This card retains a claimed affirmative resolution from May2026; the complete preprint proof has not been independently verified here.
+--
+--   Place the $n$ qubits at points in $\mathbb R^3$, with at most $B$ qubits in every closed unit ball. Each Hamiltonian is
+--
+--   $$
+--   H_n=\sum_{a=1}^{M_n}\frac{I-S_a}{2}.
+--   $$
+--
+--    The operators $S_a$ are commuting, nonidentity Hermitian Pauli checks. Each has support contained in a ball of radius $R$, and each qubit belongs to at most $B$ checks. Support is the set of wires where a tensor factor is not identity. The common $+1$ eigenspace of all checks must have dimension exactly two, so the Hamiltonian has a single encoded ground-space qubit. A check is a signed tensor product of
+--
+--   $$
+--   I=\begin{pmatrix}1&0\\0&1\end{pmatrix},\quad X=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad Y=\begin{pmatrix}0&-i\\i&0\end{pmatrix},\quad Z=\begin{pmatrix}1&0\\0&-1\end{pmatrix},
+--   $$
+--
+--    with overall sign $+1$ or $-1$. The coefficient of each term is fixed as displayed, so local energy penalties cannot grow with $n$. The geometry need not be translation invariant, a regular lattice, or connected. The constants $B,R$ work for the entire sequence. No efficient construction of the sequence is required.
+--
+--   All states live in finite-dimensional complex Hilbert spaces. A density matrix $\rho$ is Hermitian, positive semidefinite and of trace one: $\rho=\rho^\dagger$, $v^\dagger\rho v\ge0$ for every vector $v$, and $\operatorname{Tr}\rho=1$. A quantum channel is a complex-linear map on matrices that preserves trace and is completely positive, meaning that its tensor product with the identity on every auxiliary register preserves positive semidefiniteness. Such channels model encoding, noise and recovery. Use units $\hbar=k_B=1$, so physical temperature is $1/\beta$. The same finite positive $\beta$ is used for all sizes.
+--
+--   Here is the complete bath convention. Let $\Pi_E$ denote the spectral projector of $H_n$ at energy $E$. For every site $u$, every $P\in\{X,Y,Z\}$, and every energy difference $\omega$ for which the following operator is nonzero, define
+--
+--   $$
+--   A_{u,P,\omega}=\sum_{E'-E=\omega}\Pi_{E'}P_u\Pi_E,\qquad g_\beta(\omega)=\min\{1,e^{-\beta\omega}\}.
+--   $$
+--
+--    Thus positive $\omega$ means an increase in system energy; its rate is suppressed by the Boltzmann factor. The generator on density matrices is
+--
+--   $$
+--   \mathcal L_{n,\beta}(\rho)=-i[H_n,\rho]+\sum_{u,P,\omega}g_\beta(\omega)\left(A_{u,P,\omega}\rho A_{u,P,\omega}^\dagger-\frac{A_{u,P,\omega}^\dagger A_{u,P,\omega}\rho+\rho A_{u,P,\omega}^\dagger A_{u,P,\omega}}2\right).
+--   $$
+--
+--    The commutator is $[H,\rho]=H\rho-\rho H$. The evolution for real $t\ge0$ is the channel $\Phi_{n,\beta,t}=\exp(t\mathcal L_{n,\beta})$, the finite-dimensional linear-map exponential. All single-site $X,Y,Z$ couplings are included; no symmetry forbids one of them. Rates for allowed transitions are positive, and their attempt-rate normalization does not depend on size. The opposite-frequency ratio ensures the Gibbs state $e^{-\beta H_n}/\operatorname{Tr}(e^{-\beta H_n})$ is stationary. Although the spectral formula uses global energy projectors, commuting finite-range checks make these frequency components local: only checks meeting the site can affect its energy change. With the fixed range and density bounds, their support and possible energy changes are bounded independently of $n$.
+--
+--   For each size choose one completely positive trace-preserving encoding $\operatorname{Enc}_n$ from one qubit to the $n$-qubit system. It must have a completely positive trace-preserving left inverse $D_{n,0}$, so $D_{n,0}\circ\operatorname{Enc}_n$ is exactly the identity channel. This encoding may depend on the chosen temperature, and may initialize a thermal auxiliary state; it need not map entirely into the ground space or be efficiently preparable. It is chosen once for the device, independently of storage time and the unknown logical input. This retains the previous card’s thermal-encoding convention rather than adding a ground-state-only initialization requirement.
+--
+--   Let $\|A\|_1=\operatorname{Tr}\sqrt{A^\dagger A}$ be the trace norm. For this fixed encoding define
+--
+--   $$
+--   \varepsilon_{n,\beta}(t)=\inf_{D}\ \sup_{\rho}\left\|D\circ\Phi_{n,\beta,t}\circ\operatorname{Enc}_n(\rho)-\rho\right\|_1.
+--   $$
+--
+--    The supremum ranges over every one-qubit density matrix; the infimum ranges over recovery channels $D$ from $n$ qubits to one. One recovery channel must work for every logical input at the given time. It may depend on $n,\beta,t$, but cannot depend on the unknown input $\rho$. Recovery is not required to be efficient. Define
+--
+--   $$
+--   \tau_n(\beta)=\inf\{t\ge0:\varepsilon_{n,\beta}(t)>1/10\},\qquad \inf\varnothing=+\infty.
+--   $$
+--
+--    The trace norm here has no factor of one half. Encoding occurs before storage and recovery only at readout; no syndrome measurements, feedback, cooling procedure or active corrections are allowed during the evolution. Divergence means that for every finite $T>0$ there is an index $j_0$ such that $\tau_{n_j}(\beta)>T$ for all $j\ge j_0$, at the same fixed temperature and local parameter bounds.
+--
+--   Give a complete Lean-checked proof of existence of the family, fixed temperature and encoding maps in the displayed statement, including the lifetime bound for this generator, or a complete Lean-checked proof of its logical negation. The affirmative side need only prove divergence; a lower bound $\exp(c n^\eta)$ for fixed $c,\eta>0$ is stronger than required. The negative side must cover every admissible sequence and encoding, including thermal encodings, rather than a particular candidate geometry. The May2026 preprint claims a stronger affirmative bound, but this review has not independently verified its full construction or supplied its Lean formalization. A finite-size numerical trend or lifetime growth only up to a temperature-dependent crossover does not establish the fixed-temperature limit. Changing the bath with size, increasing local energy scales, forbidding local errors, adding corrections during storage, or demanding ground-state-only initialization changes the target.
+-- source:
+--   TCS-6517, Passive quantum memory in three dimensions, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6517. Stefano Chesi; Daniel Loss; Sergey Bravyi; Barbara M. Terhal Thermodynamic stability criteria for a quantum memory based on stabilizer and subsystem codes, New Journal of Physics12,025013; full Theorem1 and its trace-norm encoding/decoding bound, plus the Davies discussion in §6, checked in author v2. The sign convention for bath frequencies is opposite to the card’s energy-increase convention. https://arxiv.org/abs/0907.2807. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Memory.lean (Atlas500.B.tcs6517).
+
+import Definitions.hex_db.hex_52.Def_TCS500_B_Interactive
+
+theorem TCS500.Atlas.TCS6517 :
+    Atlas500.B.tcs6517 := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_43.Thm_GlobalTheory_T_besselToJacobiFlatSchwartz_linear
 -- name    : GlobalTheory.T.besselToJacobiFlatSchwartz_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:25:49.626205+00:00
 -- url     : https://prove2.me/theorems/1e432cac-e591-5f6e-950e-28a1946c0b14

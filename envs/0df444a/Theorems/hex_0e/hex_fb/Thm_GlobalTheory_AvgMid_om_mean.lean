@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_fb.Thm_GlobalTheory_AvgMid_om_mean
 -- name    : GlobalTheory.AvgMid.om_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:01:07.822791+00:00
 -- url     : https://prove2.me/theorems/0efbdb25-6a84-5220-a05b-77710af308f8

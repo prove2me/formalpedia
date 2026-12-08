@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e2.Thm_GlobalTheory_Core_Rk_ThetaOf_symplO_add_right
 -- name    : GlobalTheory.Core.Rk.ThetaOf.symplO_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:19:53.133555+00:00
 -- url     : https://prove2.me/theorems/a5e2e7a5-723e-5106-927a-df7b2ee6e438

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ca.Thm_GlobalTheory_CurveDictionary_taylor_sgStar_map
 -- name    : GlobalTheory.CurveDictionary.taylor_sgStar_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:20:18.960881+00:00
 -- url     : https://prove2.me/theorems/e1ca99fa-c571-5e63-999a-f1bda73ca09f

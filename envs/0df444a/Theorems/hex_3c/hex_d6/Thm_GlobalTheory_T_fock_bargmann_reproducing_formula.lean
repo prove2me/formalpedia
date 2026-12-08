@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d6.Thm_GlobalTheory_T_fock_bargmann_reproducing_formula
 -- name    : GlobalTheory.T.fock_bargmann_reproducing_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:09:06.790716+00:00
 -- url     : https://prove2.me/theorems/3cd6c6b1-0c0c-5636-893a-2585e6893e27

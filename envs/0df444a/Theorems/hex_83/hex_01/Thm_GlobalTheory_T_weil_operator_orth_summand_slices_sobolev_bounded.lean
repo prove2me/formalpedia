@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_01.Thm_GlobalTheory_T_weil_operator_orth_summand_slices_sobolev_bounded
 -- name    : GlobalTheory.T.weil_operator_orth_summand_slices_sobolev_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:57:30.73542+00:00
 -- url     : https://prove2.me/theorems/830114f5-ab4a-590d-964b-5145c7d75266

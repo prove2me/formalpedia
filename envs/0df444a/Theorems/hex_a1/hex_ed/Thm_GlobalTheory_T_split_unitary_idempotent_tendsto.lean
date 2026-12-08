@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ed.Thm_GlobalTheory_T_split_unitary_idempotent_tendsto
 -- name    : GlobalTheory.T.split_unitary_idempotent_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T22:19:27.142509+00:00
 -- url     : https://prove2.me/theorems/a1ed7f65-03ba-58b9-ac0f-733bc9f10ddb

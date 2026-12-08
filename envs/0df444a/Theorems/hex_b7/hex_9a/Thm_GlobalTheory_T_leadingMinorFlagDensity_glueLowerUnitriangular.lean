@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_9a.Thm_GlobalTheory_T_leadingMinorFlagDensity_glueLowerUnitriangular
 -- name    : GlobalTheory.T.leadingMinorFlagDensity_glueLowerUnitriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:44:47.479633+00:00
 -- url     : https://prove2.me/theorems/b79af700-85c4-5cbd-a7b7-0797ccd788ba

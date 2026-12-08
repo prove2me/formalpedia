@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_a5.Thm_Formalism_MainNotions_TestSideCounting_opFAt_of_ten
 -- name    : Formalism.MainNotions.TestSideCounting.opFAt_of_ten
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:12:17.499668+00:00
 -- url     : https://prove2.me/theorems/d9a5ecc0-a2b4-53bd-bd8c-c7628a3b0ff1

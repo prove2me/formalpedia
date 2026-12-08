@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ff.Thm_GlobalTheory_FinEig_fd_of_finset
 -- name    : GlobalTheory.FinEig.fd_of_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:09:04.685743+00:00
 -- url     : https://prove2.me/theorems/0eff514a-2461-506b-a28b-33747d2b8a9b

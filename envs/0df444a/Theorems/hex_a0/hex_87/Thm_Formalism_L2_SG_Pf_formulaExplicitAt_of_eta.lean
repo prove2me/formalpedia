@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_87.Thm_Formalism_L2_SG_Pf_formulaExplicitAt_of_eta
 -- name    : Formalism.L2.SG.Pf.formulaExplicitAt_of_eta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:39:13.045795+00:00
 -- url     : https://prove2.me/theorems/a087a2cd-c212-524e-b66d-c33607257197

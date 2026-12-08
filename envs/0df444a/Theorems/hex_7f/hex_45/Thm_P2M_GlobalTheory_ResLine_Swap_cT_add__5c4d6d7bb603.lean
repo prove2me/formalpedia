@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_45.Thm_P2M_GlobalTheory_ResLine_Swap_cT_add__5c4d6d7bb603
 -- name    : P2M_GlobalTheory_ResLine_Swap_cT_add__5c4d6d7bb603
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:27:13.639609+00:00
 -- url     : https://prove2.me/theorems/7f454490-5803-51e6-b6a8-4110823f6a9c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_d8.Thm_GlobalTheory_T_seesaw_unfolding_exchange
 -- name    : GlobalTheory.T.seesaw_unfolding_exchange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:51:33.742466+00:00
 -- url     : https://prove2.me/theorems/a8d850f3-0958-5265-9e95-4fed8b9f3202

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_fc.Thm_GlobalTheory_LocMod_FullLatFrame_pr_mem_span
 -- name    : GlobalTheory.LocMod.FullLatFrame.pr_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:25:08.01837+00:00
 -- url     : https://prove2.me/theorems/11fc1726-5ea4-53fd-a86e-af41ca517d22

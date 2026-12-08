@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_1c.Thm_Formalism_L2_Col_xt_N_top
 -- name    : Formalism.L2.Col.xt_N_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:07:01.252504+00:00
 -- url     : https://prove2.me/theorems/851cb6e4-ddf6-588c-9e5c-646b9ca40d82

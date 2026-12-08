@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_f0.Thm_GlobalTheory_FrameAt_mem_grpAt_iff
 -- name    : GlobalTheory.FrameAt.mem_grpAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:08:46.742861+00:00
 -- url     : https://prove2.me/theorems/9df0c4d8-ec9d-5f33-a86b-dfc87d5340f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_02.Thm_GlobalTheory_FinPl_Inhab_exists_splitPt_of_ae
 -- name    : GlobalTheory.FinPl.Inhab.exists_splitPt_of_ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:24:31.67049+00:00
 -- url     : https://prove2.me/theorems/fb027c46-7ddd-5855-8407-69afcb8daaee

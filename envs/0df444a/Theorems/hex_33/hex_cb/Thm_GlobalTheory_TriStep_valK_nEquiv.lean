@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_cb.Thm_GlobalTheory_TriStep_valK_nEquiv
 -- name    : GlobalTheory.TriStep.valK_nEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:59:36.106839+00:00
 -- url     : https://prove2.me/theorems/33cb5185-f59b-5e27-80a7-a539ed480e02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_49.Thm_DiscreteGroups_T1_G_Dcy_tor_eq
 -- name    : DiscreteGroups.T1.G.Dcy.tor_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:04:53.333399+00:00
 -- url     : https://prove2.me/theorems/74492784-6d88-5cd6-bfec-08cb30708f64

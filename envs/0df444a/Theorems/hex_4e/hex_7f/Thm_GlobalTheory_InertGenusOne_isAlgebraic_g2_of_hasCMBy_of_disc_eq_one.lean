@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_7f.Thm_GlobalTheory_InertGenusOne_isAlgebraic_g2_of_hasCMBy_of_disc_eq_one
 -- name    : GlobalTheory.InertGenusOne.isAlgebraic_g2_of_hasCMBy_of_disc_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:12:39.364117+00:00
 -- url     : https://prove2.me/theorems/4e7fb2d2-8807-58b6-a91e-29abe7df8813

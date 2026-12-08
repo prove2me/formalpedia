@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_a4.Thm_GlobalTheory_CurveSigmaAlg_secondEisensteinAlgebraic_of_invAlg
 -- name    : GlobalTheory.CurveSigmaAlg.secondEisensteinAlgebraic_of_invAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:20:38.646575+00:00
 -- url     : https://prove2.me/theorems/82a45ef8-70cb-56a2-bbfd-43805f04e0b7

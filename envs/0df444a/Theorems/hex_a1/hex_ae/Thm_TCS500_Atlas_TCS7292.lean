@@ -1,0 +1,131 @@
+-- Prove2me | Theorems.hex_a1.hex_ae.Thm_TCS500_Atlas_TCS7292
+-- name    : TCS500.Atlas.TCS7292
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:50:06.348924+00:00
+-- url     : https://prove2.me/theorems/a1ae7be8-7821-5bf1-96ff-c9a88db91120
+-- title:
+--   Polynomial-time recognition of the 3-sphere (TCS-7292)
+-- statement:
+--   Is there a deterministic polynomial-time algorithm deciding whether a finite simplicial triangulation of a closed connected piecewise-linear $3$-manifold is piecewise-linearly homeomorphic to the standard $3$-sphere?
+--
+--   Precisely, let $\mathcal P\subseteq\{0,1\}^{*}$ be the promised encodings below, and let $S(x)$ assert that the encoded complex is PL-homeomorphic to $\partial\Delta^{4}$. Does there exist one uniform deterministic Turing machine $M$, an integer $C\ge1$, and an integer $d\ge0$ such that
+--
+--
+--   $$
+--
+--   \forall x\in\{0,1\}^{*}\ \exists b\in\{0,1\}\
+--   \left[
+--   H_{M}\bigl(x,C(|x|+1)^{d},b\bigr)
+--   \ \land\
+--   \bigl(x\in\mathcal P\ \Rightarrow\ (b=1\Longleftrightarrow S(x))\bigr)
+--   \right]?
+--
+--   $$
+--
+--
+--   Here $H_{M}(x,t,b)$ means that $M$ halts within $t$ transitions with output bit $b$. The running-time bound holds on every binary string, including malformed encodings and inputs outside the manifold promise; correctness is required on $\mathcal P$. The machine and both polynomial constants are fixed before the input is chosen.
+--
+--   A finite abstract simplicial complex on $[m]=\{1,\ldots,m\}$ is a collection $K$ of subsets of $[m]$, closed under taking subsets and containing every singleton. Its elements are simplices; a simplex with $r+1$ vertices has dimension $r$. A tetrahedron is a simplex with four vertices.
+--
+--   An input complex is given by integers $m\ge4$ and $N\ge1$, and $N$ distinct tetrahedra
+--   $\tau_{j}=\{v_{j1},v_{j2},v_{j3},v_{j4}\}$, where
+--
+--
+--   $$
+--
+--   1\le v_{j1}<v_{j2}<v_{j3}<v_{j4}\le m.
+--
+--   $$
+--
+--
+--   The quadruples are listed in strictly increasing lexicographic order, and every vertex in $[m]$ occurs. Define
+--
+--
+--   $$
+--
+--   K_{x}=\{\sigma\subseteq[m]:\ \sigma\subseteq\tau_{j}
+--   \text{ for some }j\in\{1,\ldots,N\}\}.
+--
+--   $$
+--
+--
+--   All lower-dimensional faces are implicit. Thus the listed tetrahedra are exactly the maximal simplices. There are no coordinates, edge lengths or geometric drawings in the input.
+--
+--   Fix a binary encoding as follows. For a nonnegative integer $r$, let $b(r)$ be the ordinary binary representation of $r+1$, with no leading zero, and let $\ell=|b(r)|$. Encode $r$ by $1^{\ell}0b(r)$. The input string is the concatenation of the codes of $m,N$, followed by the codes of $v_{11},v_{12},v_{13},v_{14},v_{21},\ldots,v_{N4}$ in that order, with no trailing bits. A syntactically valid string parses uniquely and obeys the preceding inequalities, ordering and vertex-coverage conditions. Set $L=|x|$, the total number of input bits. Since every vertex occurs, $m\le4N$; these explicit encodings have length $O(N\log(N+2))$.
+--
+--   The geometric realization is the polyhedron
+--
+--
+--   $$
+--
+--   |K|=\left\{(a_{1},\ldots,a_{m})\in\mathbb R_{\ge0}^{m}:
+--   \sum_{i=1}^{m}a_{i}=1,\
+--   \{i:a_{i}>0\}\in K\right\}.
+--
+--   $$
+--
+--
+--   Each abstract simplex is realized as the convex hull of its coordinate unit vectors. A finite geometric simplicial complex is a finite collection of convex hulls of affinely independent finite point sets, containing all their faces, with the intersection of any two simplices empty or a common face. A subdivision of a realization $|K|$ is such a geometric complex with underlying set $|K|$, each of whose simplices is contained in an original simplex, and for which every original simplex is the union of simplices of the subdivision. New vertices may be arbitrary real points; they are not additional input data.
+--
+--   Two finite complexes are PL-homeomorphic if they have finite subdivisions whose abstract simplicial complexes are isomorphic. An isomorphism is a bijection of their vertices carrying simplices to simplices in both directions; its affine extension on each simplex supplies the piecewise-linear homeomorphism. There is no required bound on the size of these subdivisions in the definition of the topological property. For $r\ge1$, $\Delta^{r}$ is the full simplex on $r+1$ vertices and $\partial\Delta^{r}$ consists of all its proper faces. The standard PL $3$-sphere is $|\partial\Delta^{4}|$; the standard PL $2$-sphere is $|\partial\Delta^{3}|$.
+--
+--   For a vertex $v$ define its link by
+--
+--
+--   $$
+--
+--   \operatorname{lk}_{K}(v)=
+--   \{\sigma\in K:v\notin\sigma,\ \sigma\cup\{v\}\in K\}.
+--
+--   $$
+--
+--
+--   A link has as its vertex set the union of its simplices; when realizing it, use those vertices as the coordinate indices. The same definitions apply to any finite vertex set by replacing $[m]$ with that set. The promise set $\mathcal P$ consists of syntactically valid strings such that the graph with vertex set $[m]$ and edges the two-element simplices of $K_{x}$ is connected, and every vertex link is PL-homeomorphic to $\partial\Delta^{3}$. This is the simplicial formulation of a closed connected PL $3$-manifold: finite realization gives compactness, and the spherical-link condition gives the local manifold condition without boundary. No orientation, homology calculation, fundamental-group presentation or certificate of the promise is supplied. Nonorientable manifolds are permitted by the promise. For every binary string $x$, define $S(x)$ to be false if $x$ is not syntactically valid, and otherwise to mean that $K_{x}$ is PL-homeomorphic to $\partial\Delta^{4}$.
+--
+--   The machine model is a deterministic multitape Turing machine with finite control, one read-only input tape and a fixed finite number of initially blank work tapes. Its tape alphabet is $\{0,1,\#,\square\}$, with $\square$ blank. Tape cells have nonnegative integer indices and every head initially scans cell zero. The input tape initially holds exactly $x$ followed by blanks. One transition reads the symbols under the heads, changes the state, writes at most one symbol on each work tape and moves each head by at most one cell; a left move at cell zero stays there. The two halting states output zero and one, respectively. Each transition costs one unit, so all parsing and arithmetic are charged at the bit level. The number of tapes, state set and transition table are independent of $L$. There is no advice, randomness, oracle or unit-cost operation on unbounded integers.
+--
+--   An answer of one is required for every promised triangulation of the standard PL sphere, and an answer of zero for every other promised manifold. For all other binary strings either bit is permitted, but the same uniform polynomial time bound is mandatory. Neither efficient performance on sampled inputs nor an algorithm restricted to a proper subclass of the promised manifolds meets this definition.
+--
+--   Give a complete mathematically correct Lean proof of the displayed existence proposition, including one machine, its uniform polynomial clock on all binary strings and both correctness directions on $\mathcal P$, or a complete Lean proof of its full logical negation.
+--
+--   Explicitly, the negative answer must prove
+--
+--
+--   $$
+--
+--   \forall M\ \forall C\in\mathbb N_{\ge1}\ \forall d\in\mathbb N_{0}\
+--   \exists x\in\{0,1\}^{*}
+--
+--   $$
+--
+--
+--   such that, writing $t=C(|x|+1)^{d}$,
+--
+--
+--   $$
+--
+--   \begin{aligned}
+--   &\bigl(\neg H_{M}(x,t,0)\land\neg H_{M}(x,t,1)\bigr)\\
+--   &\quad\lor\
+--   \left[
+--   x\in\mathcal P\ \land\
+--   \left(
+--   \bigl(H_{M}(x,t,1)\land\neg S(x)\bigr)
+--   \lor
+--   \bigl(H_{M}(x,t,0)\land S(x)\bigr)
+--   \right)
+--   \right].
+--   \end{aligned}
+--
+--   $$
+--
+--
+--   Thus every candidate machine and polynomial clock must fail either the total time bound or correctness on a promised input. The witness input may depend on the candidate and clock. A lower bound for one algorithm, a conditional complexity implication, NP or coNP membership, or a proof of decidability alone does not decide this unconditional target.
+-- source:
+--   TCS-7292, Polynomial-time recognition of the 3-sphere, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7292. Saul Schleimer Sphere recognition lies in NP, Publisher offprint, Proceedings of Symposia in Pure Mathematics 82, pp. 183–213, DOI 10.1090/pspum/082/2768660. Section 3 pp. 186–188 (PDF pp. 4–6): Turing computation, binary input size, face-pairing triangulations, links and Theorems 3.4–3.5. Theorem 15.1 and its proof pp. 211–212 (PDF pp. 29–30). Initial arXiv:math/0407047v1 submitted 5 July 2004 has different numbering; its displayed PDF date is not a new arXiv revision. https://sschleimer.warwick.ac.uk/Maths/2011sphere_recog_NP.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Complexes.lean (Atlas500.B.tcs7292).
+
+import Definitions.hex_11.hex_60.Def_TCS500_B_Geometry
+
+theorem TCS500.Atlas.TCS7292 :
+    Atlas500.B.tcs7292 := by sorry

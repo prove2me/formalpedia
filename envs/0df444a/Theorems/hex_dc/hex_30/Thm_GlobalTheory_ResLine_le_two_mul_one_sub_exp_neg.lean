@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_30.Thm_GlobalTheory_ResLine_le_two_mul_one_sub_exp_neg
 -- name    : GlobalTheory.ResLine.le_two_mul_one_sub_exp_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:29:44.393713+00:00
 -- url     : https://prove2.me/theorems/dc30c301-3f23-5462-8522-d3dfebecb275

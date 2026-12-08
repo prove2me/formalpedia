@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_17.Thm_GlobalTheory_FinValAlg_pairE_mul_eq_one
 -- name    : GlobalTheory.FinValAlg.pairE_mul_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:24:31.915685+00:00
 -- url     : https://prove2.me/theorems/6117a263-8e52-519f-8d5c-1f8ebc3664ba

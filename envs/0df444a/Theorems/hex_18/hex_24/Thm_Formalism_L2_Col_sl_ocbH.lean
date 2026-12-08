@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_24.Thm_Formalism_L2_Col_sl_ocbH
 -- name    : Formalism.L2.Col.sl_ocbH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:16:15.852392+00:00
 -- url     : https://prove2.me/theorems/1824ee0c-f54c-5457-aa3e-dce12b5eca7d

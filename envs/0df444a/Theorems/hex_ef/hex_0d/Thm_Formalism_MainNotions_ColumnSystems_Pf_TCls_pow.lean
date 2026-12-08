@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_0d.Thm_Formalism_MainNotions_ColumnSystems_Pf_TCls_pow
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.TCls.pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:09:15.011519+00:00
 -- url     : https://prove2.me/theorems/ef0d4c6e-325f-5aa8-8a55-356defbd9183

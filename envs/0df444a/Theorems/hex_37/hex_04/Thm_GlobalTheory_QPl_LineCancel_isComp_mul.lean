@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_04.Thm_GlobalTheory_QPl_LineCancel_isComp_mul
 -- name    : GlobalTheory.QPl.LineCancel.isComp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:25:55.014796+00:00
 -- url     : https://prove2.me/theorems/37041747-2603-517b-ae9c-822d912126da

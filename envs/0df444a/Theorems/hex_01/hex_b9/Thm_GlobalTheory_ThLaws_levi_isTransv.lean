@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_b9.Thm_GlobalTheory_ThLaws_levi_isTransv
 -- name    : GlobalTheory.ThLaws.levi_isTransv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:08:39.970978+00:00
 -- url     : https://prove2.me/theorems/01b9de36-0da7-57eb-8be5-0c0e2d6624cb

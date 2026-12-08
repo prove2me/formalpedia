@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_72.Thm_GlobalTheory_LocGl_hermAt_unitary
 -- name    : GlobalTheory.LocGl.hermAt_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:46:33.999667+00:00
 -- url     : https://prove2.me/theorems/2972172c-b617-527d-9924-5cc35d456615

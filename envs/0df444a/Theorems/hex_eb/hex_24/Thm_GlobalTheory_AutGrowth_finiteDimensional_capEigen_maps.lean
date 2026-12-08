@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_24.Thm_GlobalTheory_AutGrowth_finiteDimensional_capEigen_maps
 -- name    : GlobalTheory.AutGrowth.finiteDimensional_capEigen_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:44:23.689343+00:00
 -- url     : https://prove2.me/theorems/eb249246-3d6c-52b8-b2d3-0542a66ab57c

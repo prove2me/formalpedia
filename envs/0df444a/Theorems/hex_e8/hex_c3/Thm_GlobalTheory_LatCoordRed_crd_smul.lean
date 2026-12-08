@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_c3.Thm_GlobalTheory_LatCoordRed_crd_smul
 -- name    : GlobalTheory.LatCoordRed.crd_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:05:45.385568+00:00
 -- url     : https://prove2.me/theorems/e8c32da1-05a7-5387-a130-70b87ac4a030

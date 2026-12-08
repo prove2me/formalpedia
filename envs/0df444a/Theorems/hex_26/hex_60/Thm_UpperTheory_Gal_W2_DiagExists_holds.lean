@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_60.Thm_UpperTheory_Gal_W2_DiagExists_holds
 -- name    : UpperTheory.Gal.W2.DiagExists_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:27:19.571487+00:00
 -- url     : https://prove2.me/theorems/26609520-ea6d-5283-8cfc-baccf91154c8

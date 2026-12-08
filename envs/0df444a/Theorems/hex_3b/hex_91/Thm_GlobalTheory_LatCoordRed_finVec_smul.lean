@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_91.Thm_GlobalTheory_LatCoordRed_finVec_smul
 -- name    : GlobalTheory.LatCoordRed.finVec_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:21:00.077356+00:00
 -- url     : https://prove2.me/theorems/3b91673d-b0e3-5585-86dc-312a3a52c22a

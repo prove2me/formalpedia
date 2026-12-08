@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_b9.Thm_GlobalTheory_CompanionTheory_LocHypProof_unitConds_split
 -- name    : GlobalTheory.CompanionTheory.LocHypProof.unitConds_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:23:48.349495+00:00
 -- url     : https://prove2.me/theorems/d4b95a15-bb52-535e-818f-ad655ad3d9bd

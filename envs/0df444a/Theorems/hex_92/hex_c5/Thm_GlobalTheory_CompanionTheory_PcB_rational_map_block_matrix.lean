@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_c5.Thm_GlobalTheory_CompanionTheory_PcB_rational_map_block_matrix
 -- name    : GlobalTheory.CompanionTheory.PcB.rational_map_block_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:03:19.284103+00:00
 -- url     : https://prove2.me/theorems/92c530d5-e597-5603-bd6c-c61f5b1d9571

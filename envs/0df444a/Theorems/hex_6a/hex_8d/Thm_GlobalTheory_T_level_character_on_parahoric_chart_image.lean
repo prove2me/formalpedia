@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_8d.Thm_GlobalTheory_T_level_character_on_parahoric_chart_image
 -- name    : GlobalTheory.T.level_character_on_parahoric_chart_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:47:14.229157+00:00
 -- url     : https://prove2.me/theorems/6a8da1d7-83f4-53cf-a19d-adb37b769b55

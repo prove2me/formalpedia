@@ -1,0 +1,100 @@
+-- Prove2me | Theorems.hex_6a.hex_a3.Thm_TCS500_Atlas_TCS6549
+-- name    : TCS500.Atlas.TCS6549
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:51:57.711009+00:00
+-- url     : https://prove2.me/theorems/6aa33faa-09a0-566a-ab81-1c0f21255920
+-- title:
+--   Oblivious transfer from public-key encryption (TCS-6549)
+-- statement:
+--   In the classical plain model, does the existence of public-key encryption secure against chosen-plaintext attacks imply the existence of 1-out-of-2 bit oblivious transfer secure against static semi-honest corruption of either party?
+--
+--   Let $E$ assert the existence of the bit-encryption scheme defined below, and let $T$ assert the existence of the two-party protocol and simulators defined below. The target is the unrelativized implication
+--
+--
+--   $$
+--   E\ \Longrightarrow\ T.
+--   $$
+--
+--
+--   All honest algorithms and simulators are uniform probabilistic polynomial-time classical machines; security is against arbitrary nonuniform polynomial-size classical circuit families. The implication may use the full code of the encryption algorithms, non-black-box reasoning and polynomially many messages. It must not assume an additional property of encryption unless that property is proved to follow from the stated premise.
+--
+--   Common conventions. The security parameter $\lambda\ge1$ is provided as the unary string $1^\lambda$. Use the [negligible-function convention](https://vaclavrozhon.github.io/atlas/definitions.html#crypto) in $\lambda$. An algorithm is uniform probabilistic polynomial time if it has one fixed finite multitape Turing-machine program and a bound $K(L+1)^d$ on its bit steps for every input of total length $L$ and every sequence of independent fair random bits, for some fixed positive integers $K,d$. Reading, arithmetic, coin generation and all output bits are charged. Malformed inputs may be rejected but must satisfy the clock. There is no advice, ideal oracle, quantum resource or uncharged preprocessing.
+--
+--   For polynomial-length random bit strings $X_\lambda,Y_\lambda$, write $X_\lambda\approx_c Y_\lambda$ when for every Boolean circuit family $(D_\lambda)$ of polynomially bounded description length,
+--
+--
+--   $$
+--   \left|\Pr[D_\lambda(X_\lambda)=1]-\Pr[D_\lambda(Y_\lambda)=1]\right|
+--   $$
+--
+--
+--   is negligible in $\lambda$. Such a family need not be uniformly generated. It may hardwire polynomial-length auxiliary information, including the input sequence under consideration. Deterministic circuits with binary AND/OR gates, unary NOT gates and constants suffice; private random coins could equivalently be allowed. Encodings expose actual string lengths, with zero padding to a common polynomial bound for the distinguisher. Tuples and messages are encoded by their number of components and each component's length followed by its bits. Nonnegative lengths use $U(t)=1^\ell0s$, where $s$ is the canonical binary expansion of $t$, $\ell=|s|$, and zero uses $s=0$.
+--
+--   Public-key encryption. A scheme consists of three uniform probabilistic polynomial-time algorithms, with public code:
+--
+--
+--   $$
+--   (pk,sk)\leftarrow\mathrm{KeyGen}(1^\lambda),\quad z\leftarrow\mathrm{Enc}(1^\lambda,pk,m),\quad \widehat m\leftarrow\mathrm{Dec}(1^\lambda,sk,z).
+--   $$
+--
+--
+--   Keys and ciphertexts are ordinary finite bit strings; $m\in\{0,1\}$, and decryption returns a bit or a failure symbol $\bot$. All invocations use fresh independent coins. Keys generated at parameter $\lambda$, honest ciphertexts and their encodings have polynomial length in $\lambda$. Correctness requires one negligible function $\mu_E$ such that for every $\lambda$ and both message bits,
+--
+--
+--   $$
+--   \Pr[\mathrm{Dec}(1^\lambda,sk,\mathrm{Enc}(1^\lambda,pk,m))\ne m]\le\mu_E(\lambda),
+--   $$
+--
+--
+--   where the probability includes fresh key-generation, encryption and any decryption randomness.
+--
+--   IND-CPA security for bits means
+--
+--
+--   $$
+--   (pk,\mathrm{Enc}(1^\lambda,pk,0))\ \approx_c\ (pk,\mathrm{Enc}(1^\lambda,pk,1)),
+--   $$
+--
+--
+--   with fresh keys and encryption coins in each experiment. The secret key is not given to the distinguisher. The encryption algorithm is public, so polynomially many encryptions chosen by an attacker can be computed locally. No decryption oracle is available. For this bit-message case the two displayed challenge distributions specify the chosen-plaintext confidentiality requirement. The assertion $E$ is existence of any scheme satisfying this correctness and security, without algebraic, rerandomization, key-sampling or ciphertext-sampling promises.
+--
+--   Oblivious transfer. The sender $S$ receives private bits $(m_0,m_1)$, and the receiver $R$ receives a private choice bit $c$. Both receive $1^\lambda$, have independent private fair coins, and exchange a finite ordered sequence of classical messages directly. There is one fixed protocol, with polynomially many bit steps per party, messages and communicated bits on every honest execution and every random-tape choice. Equivalently, all these quantities are bounded by some $B(\lambda)=K(\lambda+1)^d$ independent of the inputs. The receiver outputs $y\in\{0,1,\bot\}$; the sender has no output. Correctness requires a negligible $\mu_T$ such that
+--
+--
+--   $$
+--   \forall\lambda\ \forall(m_0,m_1,c)\in\{0,1\}^3:\quad\Pr[y=m_c]\ge1-\mu_T(\lambda).
+--   $$
+--
+--
+--   The failure symbol counts as an error. There is no requirement of two rounds or constant rounds.
+--
+--   Static semi-honest corruption means that at most one party is designated corrupted before execution, then follows the prescribed algorithm with the prescribed coin distribution while retaining all information it sees. It may afterwards apply any polynomial-size computation to this information. It does not modify messages, bias its randomness, change its input during the protocol or erase data to satisfy a security condition. The real view $\operatorname{View}_S$ includes the sender's input, its complete random tape and all sent/received messages. The real view $\operatorname{View}_R$ includes the receiver's input, its complete random tape, all messages and its final output. A fixed polynomial number of fair bits may be sampled at the start and unused bits retained. Internal computation is determined by the input, coins and messages and is thus recoverable from the view.
+--
+--   Privacy requires two fixed uniform probabilistic polynomial-time simulators $\operatorname{Sim}_S,\operatorname{Sim}_R$. For every sequence of input triples $(m_{0,\lambda},m_{1,\lambda},c_\lambda)$, the following ensemble pairs must be computationally indistinguishable:
+--
+--
+--   $$
+--   \operatorname{View}_S(1^\lambda,m_{0,\lambda},m_{1,\lambda},c_\lambda)\ \approx_c\ \operatorname{Sim}_S(1^\lambda,m_{0,\lambda},m_{1,\lambda}),
+--   $$
+--
+--
+--
+--
+--   $$
+--   \operatorname{View}_R(1^\lambda,m_{0,\lambda},m_{1,\lambda},c_\lambda)\ \approx_c\ \operatorname{Sim}_R(1^\lambda,c_\lambda,m_{c_\lambda,\lambda}).
+--   $$
+--
+--
+--   The source of randomness on the left is an honest interaction of both parties; each right-hand experiment uses the simulator's own fresh coins. Input sequences need not be efficiently computable. The sender simulator receives no choice bit; the receiver simulator receives no unchosen message. The simulators precede the quantifiers over sequences and distinguishers, and have worst-case polynomial clocks rather than merely expected polynomial time. The assertion $T$ is existence of a protocol and simulators satisfying these requirements.
+--
+--   The plain model supplies no common reference string, random oracle, trusted third party or hardware, and no pre-shared correlated randomness or secret. It permits only the independent randomness and communication just described. The security task is one standalone execution with static passive corruption; malicious deviation, adaptive corruption, fairness, guaranteed delivery against abort and universal composability are not additional requirements.
+--
+--   Provide a complete mathematically correct proof checked in Lean of $E\Rightarrow T$ or its full logical negation. A positive proof must obtain the specified uniform protocol and simulators, establish all polynomial clocks and communication bounds, and prove correctness and both privacy ensembles from the encryption premise alone. Non-black-box use of encryption code and non-black-box security arguments are permitted. The literal negative answer is $E\land\neg T$ in the ordinary, unrelativized model. An oracle world with encryption but no OT, a lower bound on black-box reductions, an attack on one protocol or a failure at a prescribed round count does not prove that negation. Any extra sampling or rerandomization property used by a proposed construction must also be derived from the premise.
+-- source:
+--   TCS-6549, Oblivious transfer from public-key encryption, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6549. Yael Gertner; Sampath Kannan; Tal Malkin; Omer Reingold; Mahesh Viswanathan The Relationship between Public Key Encryption and Oblivious Transfer, FOCS 2000, pp.325–335; author manuscript dated 26 November 2000. Full PDF §1.2 Question 2 and Theorems 3–4; p.5 uniform-adversary qualification; §2.1 OT views and §2.2 types of black-box reductions inspected. https://vmahesh.cs.illinois.edu/papers/focs00.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Protocols.lean (Atlas500.B.tcs6549).
+
+import Definitions.hex_55.hex_1d.Def_TCS500_B_Crypto
+
+theorem TCS500.Atlas.TCS6549 :
+    Atlas500.B.tcs6549 := by sorry

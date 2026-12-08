@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_f6.Thm_UpperTheory_Gal_W2_DetOfCharpoly_holds
 -- name    : UpperTheory.Gal.W2.DetOfCharpoly_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:30:26.460502+00:00
 -- url     : https://prove2.me/theorems/a0f6ede4-f646-56c1-a3b0-b61ef6a18e44

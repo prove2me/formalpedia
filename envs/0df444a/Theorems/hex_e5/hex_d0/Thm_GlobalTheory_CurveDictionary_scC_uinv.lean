@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d0.Thm_GlobalTheory_CurveDictionary_scC_uinv
 -- name    : GlobalTheory.CurveDictionary.scC_uinv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:05:19.796618+00:00
 -- url     : https://prove2.me/theorems/e5d0b4d7-5626-51a1-8c02-9483d3190313

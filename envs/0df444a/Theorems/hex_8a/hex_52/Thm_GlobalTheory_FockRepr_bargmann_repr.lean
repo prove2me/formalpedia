@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_52.Thm_GlobalTheory_FockRepr_bargmann_repr
 -- name    : GlobalTheory.FockRepr.bargmann_repr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:37:44.791681+00:00
 -- url     : https://prove2.me/theorems/8a52af17-3b80-57e7-84e2-b1cf33da7111

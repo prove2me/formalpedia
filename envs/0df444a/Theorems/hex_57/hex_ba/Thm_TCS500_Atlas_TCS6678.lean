@@ -1,0 +1,55 @@
+-- Prove2me | Theorems.hex_57.hex_ba.Thm_TCS500_Atlas_TCS6678
+-- name    : TCS500.Atlas.TCS6678
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:54:35.309693+00:00
+-- url     : https://prove2.me/theorems/57ba494d-5375-57dc-80b7-601e0e1e86e7
+-- title:
+--   FO model checking on hereditary monadically dependent graph classes (TCS-6678)
+-- statement:
+--   For every hereditary effectively monadically dependent class $\mathcal C$ of finite simple undirected graphs, is first-order model checking fixed-parameter tractable with a computable parameter dependence?
+--
+--   Precisely, does every such $\mathcal C$ admit a single deterministic algorithm $A_{\mathcal C}$, a total computable function $f_{\mathcal C}:\mathbb N\to\mathbb N_{\ge1}$, and a constant integer $d_{\mathcal C}\ge0$ such that, for every $G\in\mathcal C$ and every first-order graph sentence $\varphi$, the algorithm outputs whether $G\models\varphi$ within
+--
+--
+--   $$
+--   f_{\mathcal C}(|\varphi|)\,(|V(G)|+1)^{d_{\mathcal C}}
+--   $$
+--
+--
+--   steps? The algorithm receives only the graph and the sentence, in the encodings below, and must halt on every input. The exponent may depend on the class but not on the sentence. The effective structural hypothesis is the computable powerset-obstruction bound defined below.
+--
+--   Graph class and promise. A finite simple undirected graph has a finite vertex set and a symmetric irreflexive adjacency relation $E$; the empty graph is permitted. A class $\mathcal C$ is closed under graph isomorphism. It is hereditary if $G[S]\in\mathcal C$ for every $G\in\mathcal C$ and every $S\subseteq V(G)$, where $G[S]$ retains exactly the edges with both endpoints in $S$. The class is fixed before the algorithm is chosen, not given as part of an instance. No decision procedure for membership in the class is assumed. Correctness and the displayed time bound are required only when the input graph belongs to the class. On other inputs the algorithm may return either answer, but must halt.
+--
+--   First-order syntax and truth. The graph signature has equality and a binary adjacency symbol, with variables $x_i$ indexed by $i\in\mathbb N$. Formulas are built from atoms $x_i=x_j$, $E(x_i,x_j)$, negation, binary conjunction, and existential quantification $\exists x_i$; other connectives and universal quantification are abbreviations expanded into this syntax. A sentence has no free variables. Atoms are interpreted using actual equality and graph adjacency; Boolean operations have their usual truth tables, and quantifiers range over all vertices. On the empty graph an existential statement is false and a universal statement is true. The query language has no unary predicates, vertex order, arithmetic, function symbols or set quantification. Write $G\models\varphi$ for truth of the sentence.
+--
+--   Encoding and computation. For a nonnegative integer $i$, let $\ell$ be the binary length of $i+1$, and encode it as $U(i)=1^\ell0\operatorname{bin}(i+1)$, where the last part has exactly $\ell$ bits. Encode $G$ with labeled vertex set $\{0,\ldots,n-1\}$ as $U(n)$ followed by its upper-triangular adjacency bits, in lexicographic order of pairs $i<j$. All these bits are supplied explicitly. Formulas use prefix syntax: tags 000, 001, 010, 011, 100 respectively stand for equality, adjacency, negation, conjunction and existential quantification. An atom tag is followed by $U(i)U(j)$, negation by one encoded subformula, conjunction by two in order, and the existential tag by $U(i)$ and one subformula. The parameter $|\varphi|$ is this binary length, including variable indices. A valid input concatenates the graph code and one sentence code; invalid inputs may be rejected. An algorithm is a finite deterministic multitape Turing machine with a fixed finite tape alphabet and no oracle, advice or randomness; time counts its transitions. Polynomial simulation overhead between the usual explicit graph representations and finite-word computational models can be absorbed in the class-dependent exponent and parameter function.
+--
+--   Unary expansions for the structural condition. For this purpose only, allow additional unary symbols $P_j$, $j\in\mathbb N$, with atom $P_j(x_i)$ encoded by tag 101 followed by $U(j)U(i)$. Each formula uses finitely many such symbols. They are interpreted independently as arbitrary vertex subsets; they may overlap. Their names and variable indices are included in formula length. There are no additional parameters or constant symbols.
+--
+--   Transduction. Let $\theta(x_0,x_1)$ be any formula in this expanded syntax whose only possible free variables are $x_0,x_1$. Given $G$, choose arbitrary interpretations of all unary symbols used in $\theta$. On the same vertex set, form an undirected graph by putting an edge between distinct $u,v$ exactly when $\theta(u,v)\lor\theta(v,u)$ holds in that expansion of $G$. Finally keep any subset of vertices and take the induced graph on it. Denote by $T_\theta(G)$ the set of all graphs obtainable in this way, up to isomorphism. Colors are discarded in the output. There is no copying of vertices or tuple-valued output domain in this definition.
+--
+--   Monadic dependence and its effective version. A class is monadically dependent when no single formula $\theta$ produces every finite simple graph among the outputs $T_\theta(G)$ as $G$ ranges over the class. To state the quantitative promise, for an integer $s\ge1$ let $P_s$ be the bipartite powerset graph with disjoint vertex sets $\{a_1,\ldots,a_s\}$ and $\{b_S:S\subseteq\{1,\ldots,s\}\}$, and edges exactly $a_i b_S$ with $i\in S$. It has $s+2^s$ vertices and no edges within either part.
+--
+--   The class $\mathcal C$ is effectively monadically dependent if there is a total computable function $b:\mathbb N\to\mathbb N_{\ge1}$ such that
+--
+--
+--   $$
+--   \forall\theta\ \forall G\in\mathcal C:\quad P_{b(|\theta|)}\notin T_\theta(G).
+--   $$
+--
+--
+--   Absence means that no choice of unary predicates and retained vertex subset yields a graph isomorphic to that powerset graph. The bound is uniform over all formulas of the given length, all graphs in the class, and all their colorings. It is the effective dependence-function convention of Mählmann’s Definition 12.24, which in particular implies monadic dependence. The finite program computing $b$ may depend on $\mathcal C$.
+--
+--   Uniformity of the requested algorithm. For each class, one finite program $A_{\mathcal C}$ must handle all input sentence lengths. It may depend on the class and its effective dependence witness, but receives neither a class-membership certificate nor a graph decomposition on an instance. The quantifiers are class-wise existence of the algorithm, computable function and exponent; no single procedure that accepts arbitrary descriptions of classes and constructs their algorithms is required. There is no prescribed growth rate for $f_{\mathcal C}$, beyond total computability.
+--
+--   Provide a complete mathematically correct proof checked in Lean of the stated proposition or its logical negation. A positive answer must establish, for every class satisfying the hereditary and effective-dependence promises, one total deterministic algorithm and one computable parameter bound with a sentence-independent polynomial exponent, for the specified graph-and-sentence input model.
+--
+--   A negative answer must establish a particular hereditary effectively monadically dependent class for which no such algorithm, computable parameter function and fixed exponent work. In particular, every candidate total deterministic algorithm and bound must fail on some graph in that class and some sentence, either in correctness or in running time. An obstruction applying only to one proposed algorithm, an ineffective class, or a restricted decomposition method is insufficient. A conditional hardness result alone does not refute this unconditional target unless its additional assumption is also proved. Structural existence theorems, a different algorithm for each sentence length, randomized algorithms, or algorithms supplied with extra decompositions do not by themselves meet the criterion.
+-- source:
+--   TCS-6678, FO model checking on hereditary monadically dependent graph classes, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6678. Michał Pilipczuk Graph classes through the lens of logic, Full paper inspected: §2.2 on model checking, footnote2 on computability conventions, §2.3 transductions and Conjecture 2 with its surrounding discussion. The survey explicitly suppresses effective parameter-dependence issues. https://arxiv.org/abs/2501.04166. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupA/Models.lean (AtlasA.TCS6678).
+
+import Definitions.hex_f6.hex_e0.Def_TCS500_A_Transducers
+
+theorem TCS500.Atlas.TCS6678 :
+    AtlasA.TCS6678 := by sorry

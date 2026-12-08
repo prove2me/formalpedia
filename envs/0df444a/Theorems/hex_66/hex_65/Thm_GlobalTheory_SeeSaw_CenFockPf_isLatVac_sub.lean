@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_65.Thm_GlobalTheory_SeeSaw_CenFockPf_isLatVac_sub
 -- name    : GlobalTheory.SeeSaw.CenFockPf.isLatVac_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:55:20.653293+00:00
 -- url     : https://prove2.me/theorems/6665c860-9b1a-5b53-999e-18ddfce20b9f

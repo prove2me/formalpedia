@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_01.Thm_Formalism_L2_Col_GSD_Ev_ev_injective
 -- name    : Formalism.L2.Col.GSD.Ev.ev_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:39:13.366997+00:00
 -- url     : https://prove2.me/theorems/a901806b-0752-550c-8f3c-a1382469b7fe

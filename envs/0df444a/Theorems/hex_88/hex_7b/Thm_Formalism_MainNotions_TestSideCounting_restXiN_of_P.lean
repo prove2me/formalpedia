@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_7b.Thm_Formalism_MainNotions_TestSideCounting_restXiN_of_P
 -- name    : Formalism.MainNotions.TestSideCounting.restXiN_of_P
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:14:12.564734+00:00
 -- url     : https://prove2.me/theorems/887b64f8-1f7f-555e-89ad-3a6be85117e6

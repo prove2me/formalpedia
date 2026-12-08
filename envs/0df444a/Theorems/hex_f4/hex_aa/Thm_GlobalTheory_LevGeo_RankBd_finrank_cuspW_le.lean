@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_aa.Thm_GlobalTheory_LevGeo_RankBd_finrank_cuspW_le
 -- name    : GlobalTheory.LevGeo.RankBd.finrank_cuspW_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:08:58.297935+00:00
 -- url     : https://prove2.me/theorems/f4aa3ed0-cb83-521f-b8ba-c552644f1d39

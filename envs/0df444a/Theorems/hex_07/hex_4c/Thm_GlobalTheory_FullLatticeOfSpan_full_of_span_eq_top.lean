@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_4c.Thm_GlobalTheory_FullLatticeOfSpan_full_of_span_eq_top
 -- name    : GlobalTheory.FullLatticeOfSpan.full_of_span_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:51:03.951121+00:00
 -- url     : https://prove2.me/theorems/074c9c59-bd81-58f9-89ef-48de4bf222ff

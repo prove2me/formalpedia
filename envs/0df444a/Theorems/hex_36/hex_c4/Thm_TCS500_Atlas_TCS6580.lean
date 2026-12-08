@@ -1,0 +1,72 @@
+-- Prove2me | Theorems.hex_36.hex_c4.Thm_TCS500_Atlas_TCS6580
+-- name    : TCS500.Atlas.TCS6580
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:56:24.684663+00:00
+-- url     : https://prove2.me/theorems/36c4d606-d404-5d8a-8795-95c8e7c3cb88
+-- title:
+--   Information-theoretic classical verification of quantum computation (TCS-6580)
+-- statement:
+--   Can a completely classical verifier check arbitrary efficient quantum computation by interacting with one efficient quantum prover, with soundness against every computationally unbounded cheating prover?
+--
+--   The common input is an explicitly encoded quantum circuit $C$ over $\{H,T,\mathrm{CNOT}\}$, with all qubits initially zero and a designated output qubit. Write $N$ for its description length and $p(C)$ for the probability that measuring that output in the computational basis gives one. The promise is
+--
+--
+--   $$
+--   C\in\mathrm{YES}\iff p(C)\ge 2/3,\qquad C\in\mathrm{NO}\iff p(C)\le 1/3.
+--   $$
+--
+--
+--   Does there exist one uniform interactive protocol $(P,V)$ and positive integer constants $a,d$ with the following properties? The verifier $V$ is a classical probabilistic machine; the honest prover $P$ is a quantum machine with classical control. They exchange only classical messages with no setup or extra prover. Both honest computations, the verifier against every cheating strategy, the number of messages and total communication have the polynomial bounds specified below. For every promised circuit,
+--
+--
+--   $$
+--   C\in\mathrm{YES}\ \Longrightarrow\ \Pr[V\text{ accepts in interaction with }P\text{ on }C]\ge2/3,
+--   $$
+--
+--
+--
+--
+--   $$
+--   C\in\mathrm{NO}\ \Longrightarrow\ \forall P^*\quad\Pr[V\text{ accepts in interaction with }P^*\text{ on }C]\le1/3.
+--   $$
+--
+--
+--   Here $P^*$ ranges over all adaptive response strategies, without any computational bound. The protocol and the constants precede the quantifiers over inputs and cheating strategies.
+--
+--   A circuit consists of $q\ge1$ labelled qubits, an ordered list $g_1,\ldots,g_m$ of gates with $m\ge0$, and an output index $o\in\{1,\ldots,q\}$. The one-qubit matrices and two-qubit action are
+--
+--
+--   $$
+--   H=\frac1{\sqrt2}\begin{pmatrix}1&1\\1&-1\end{pmatrix},\qquad T=\begin{pmatrix}1&0\\0&e^{i\pi/4}\end{pmatrix},\qquad \mathrm{CNOT}|x,y\rangle=|x,x\mathbin\oplus y\rangle.
+--   $$
+--
+--
+--   Here $x,y\in\{0,1\}$ and $\oplus$ is addition modulo two. Each gate acts on its indicated qubit or ordered pair of distinct qubits and as the identity on the rest. Let $U_C=g_m\cdots g_1$, with identity for an empty list. In the vector space $(\mathbb C^2)^{\otimes q}$, set
+--
+--
+--   $$
+--   p(C)=\sum_{\substack{z\in\{0,1\}^q\\z_o=1}}|\langle z|U_C|0^q\rangle|^2.
+--   $$
+--
+--
+--   These gate entries and probabilities are exact mathematical quantities, not floating-point input data. No correctness condition is imposed when $1/3<p(C)<2/3$.
+--
+--   For a concrete bit encoding, write $q$ as $1^q0$, followed by $U(m),U(o)$ and every gate in sequence. The length-delimited integer code is $U(b)=1^\ell0s$, where $s$ is the canonical binary expansion of $b\ge0$, $\ell=|s|$, and zero has expansion 0. A gate uses a two-bit tag for H, T or CNOT, followed by the $U$-encoded target indices; the fourth tag is invalid. All indices must be within the declared range and CNOT indices must be distinct. No trailing bits are allowed. Thus $q\le N$ and all gates are explicitly listed. Both parties receive the same classical description; neither receives an additional quantum input or witness. Malformed descriptions are rejected by the verifier.
+--
+--   The two algorithms have fixed finite classical control programs, independent of $N$ and $C$. The verifier has ordinary classical work tapes, private independent fair random bits, and a classical message interface. It has no quantum register, quantum channel or ability to prepare, transform or measure qubits. The honest prover starts with zero qubits, may create zero ancillas, apply H, T and CNOT gates, measure qubits in the computational basis, and use outcomes in subsequent classical computation. Measurements follow the squared-amplitude rule; a measured qubit may be discarded. Its classical controller may also toss fair coins. Gate addresses, classical arithmetic and generation of the next instruction are computed and charged. There is no input-dependent or length-dependent advice, precomputed advice state or uncharged oracle for either honest party.
+--
+--   Put $R(N)=a(N+1)^d$. On every input and every branch of its private randomness, the verifier uses at most $R(N)$ classical bit steps, reads at most that many received bits, and halts with accept or reject. This clock holds against every possible sequence of replies. In an honest execution, the prover uses at most $R(N)$ classical bit steps and elementary quantum operations in total, on every randomness and measurement branch. One elementary quantum operation acts on at most two addressed qubits; all classical bit operations and all written or read message bits are charged. The honest prover holds at most $R(N)$ qubits. These bounds also apply to well-formed circuits outside the promise. The protocol allows at most $R(N)$ messages and $R(N)$ communicated bits in total; the verifier enforces the declared message lengths and aborts on a violation. A missing reply or an explicit abort is rejection. There is no constant-round requirement or uncharged preprocessing phase.
+--
+--   For soundness, an arbitrary prover strategy can be described by a conditional distribution on its next classical reply for each input and history of messages it has seen. It can have unlimited private memory and arbitrary input-dependent information, but cannot see the verifier's private coins except through sent messages. This description includes the observable behaviour of any quantum cheating prover through the classical interface; no bound on its computation, circuit size or internal state is assumed. Acceptance probabilities include all private randomness and measurement outcomes. There is no initial shared secret, correlated setup state, trusted third party, random oracle or enforced separation inside the single prover.
+--
+--   Completeness concerns the one fixed honest algorithm on all YES instances. Soundness concerns every strategy on each NO instance. The task is verification of this decision promise problem; it imposes no separate blindness, sampling-output or witness-preservation requirement. Fixed error constants are part of the specification, rather than a numerical approximation tolerance for the final answer.
+--
+--   Provide a complete mathematically correct proof checked in Lean of the existence of such a protocol or its full logical negation. A positive answer must give uniform algorithms and universal polynomial resource bounds, prove completeness on every YES circuit, and prove the stated bound against all unbounded response strategies on every NO circuit. A negative answer must rule out every protocol in this model: for each resource-bounded pair, some YES input violates completeness or some NO input and cheating strategy violate soundness. A cryptographic argument sound only against efficient attackers, a quantum verifier, extra isolated provers, an inefficient honest prover or an impossibility theorem restricted to particular protocols does not settle this proposition.
+-- source:
+--   TCS-6580, Information-theoretic classical verification of quantum computation, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6580. Alexandru Gheorghiu; Theodoros Kapourniotis; Elham Kashefi Verification of quantum computation: An overview of existing approaches, Version 2, 9 July 2018; Theory of Computing Systems, DOI 10.1007/s00224-018-9872-3. Full PDF concluding open-problem list and Appendix A Definitions 10–11 checked. Its QPIP definition restricts dishonest provers; the present stronger unbounded soundness is supported explicitly by the original protocol paper. https://arxiv.org/abs/1709.06984. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/ExtendedInteractive.lean (Atlas500.B.Extended.classicalQuantumVerification).
+
+import Definitions.hex_db.hex_52.Def_TCS500_B_Interactive
+
+theorem TCS500.Atlas.TCS6580 :
+    Atlas500.B.Extended.classicalQuantumVerification := by sorry

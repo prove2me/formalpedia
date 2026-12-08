@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_a9.Thm_Formalism_L2_Col_logAvC_eq
 -- name    : Formalism.L2.Col.logAvC_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:05:15.959484+00:00
 -- url     : https://prove2.me/theorems/4aa9c8f4-c3b1-5878-b39b-697d4ed1f3fc

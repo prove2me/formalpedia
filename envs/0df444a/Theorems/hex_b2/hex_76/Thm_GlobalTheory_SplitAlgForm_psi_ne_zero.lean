@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_76.Thm_GlobalTheory_SplitAlgForm_psi_ne_zero
 -- name    : GlobalTheory.SplitAlgForm.psi_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:26:42.535838+00:00
 -- url     : https://prove2.me/theorems/b27650d2-9d5e-5a55-a033-965b22c6d5a2

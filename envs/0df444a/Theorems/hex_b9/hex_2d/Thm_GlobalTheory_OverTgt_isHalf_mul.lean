@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_2d.Thm_GlobalTheory_OverTgt_isHalf_mul
 -- name    : GlobalTheory.OverTgt.isHalf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:28:36.288659+00:00
 -- url     : https://prove2.me/theorems/b92d73e1-d287-596b-a324-c3aa8fc8b531

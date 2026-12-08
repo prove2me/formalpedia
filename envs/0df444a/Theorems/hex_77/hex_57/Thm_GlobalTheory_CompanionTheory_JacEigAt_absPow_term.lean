@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_57.Thm_GlobalTheory_CompanionTheory_JacEigAt_absPow_term
 -- name    : GlobalTheory.CompanionTheory.JacEigAt.absPow_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:03:31.325191+00:00
 -- url     : https://prove2.me/theorems/7757b577-ceb5-52f8-9204-65aa95cc85c2

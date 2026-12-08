@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_d0.Thm_GlobalTheory_QPl_Inhab_exists_isCombAt
 -- name    : GlobalTheory.QPl.Inhab.exists_isCombAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:38:01.733833+00:00
 -- url     : https://prove2.me/theorems/dfd03260-81da-560d-85cc-3955f18c18f2

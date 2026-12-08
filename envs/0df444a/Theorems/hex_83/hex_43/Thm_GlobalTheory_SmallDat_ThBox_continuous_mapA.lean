@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_43.Thm_GlobalTheory_SmallDat_ThBox_continuous_mapA
 -- name    : GlobalTheory.SmallDat.ThBox.continuous_mapA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:31:28.318367+00:00
 -- url     : https://prove2.me/theorems/8343d6bc-a0d1-5963-9a58-be60bd513167

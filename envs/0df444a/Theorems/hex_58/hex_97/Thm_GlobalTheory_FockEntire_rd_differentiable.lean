@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_97.Thm_GlobalTheory_FockEntire_rd_differentiable
 -- name    : GlobalTheory.FockEntire.rd_differentiable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:32:36.907613+00:00
 -- url     : https://prove2.me/theorems/5897a91c-b288-5b0f-a305-3f357d3a70b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_46.Thm_GlobalTheory_CompanionTheory_QKAvg_radN_disj_levM
 -- name    : GlobalTheory.CompanionTheory.QKAvg.radN_disj_levM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:17:11.609655+00:00
 -- url     : https://prove2.me/theorems/3846d700-2b63-54c5-8592-036528324349

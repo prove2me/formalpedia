@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_01.Thm_GlobalTheory_LevelCut_prod_local_parts
 -- name    : GlobalTheory.LevelCut.prod_local_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:18:23.015673+00:00
 -- url     : https://prove2.me/theorems/450116f4-e12c-5adb-84bc-19900f9fbc49

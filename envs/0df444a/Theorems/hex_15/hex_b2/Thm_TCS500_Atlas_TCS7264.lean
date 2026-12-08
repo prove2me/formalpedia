@@ -1,0 +1,70 @@
+-- Prove2me | Theorems.hex_15.hex_b2.Thm_TCS500_Atlas_TCS7264
+-- name    : TCS500.Atlas.TCS7264
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:50:01.677483+00:00
+-- url     : https://prove2.me/theorems/15b2165b-aedd-53e7-afda-5412ef6a0025
+-- title:
+--   Single-exponential dependence on dimension for integer programming (TCS-7264)
+-- statement:
+--   Do there exist a real constant $C>0$, an integer constant $c\ge1$, and one uniform classical deterministic Turing machine $A$ such that, for every pair of integers $m,n\ge0$, every explicitly given rational matrix $Q\in\mathbb Q^{m\times n}$ and every rational vector $b\in\mathbb Q^m$, the machine correctly decides whether
+--
+--
+--   $$
+--
+--    \exists x\in\mathbb Z^n\quad Qx\le b
+--
+--   $$
+--
+--
+--   within at most
+--
+--
+--   $$
+--
+--    2^{Cn}(N+1)^c
+--
+--   $$
+--
+--
+--   bit operations, where $N$ is the total binary encoding length of the input? The inequalities are componentwise, and there is no boundedness or coefficient-size promise beyond the finite explicit encoding.
+--
+--   The dimension parameter $n$ is the number of integer variables, and $m$ is the number of inequalities. Both are supplied with the input. The matrix entries and right-hand-side entries are given exactly as signed binary numerators and positive binary denominators, with explicit lengths or delimiters; entries need not be reduced to lowest terms. The entire matrix is listed in row-major order, followed by $b$. The encoding length $N$ includes all coefficients, dimensions, signs, denominators and delimiters. There is no succinct circuit or oracle representation of the inequalities.
+--
+--   The inequality $Qx\le b$ means
+--
+--
+--   $$
+--
+--    \sum_{j=1}^{n}Q_{ij}x_j\le b_i
+--    \quad\text{for every }i\in\{1,\ldots,m\}.
+--
+--   $$
+--
+--
+--   Every coordinate of $x$ must be an integer, with no a priori bound on its magnitude or sign. Nonnegativity restrictions are present only if encoded among the inequalities. The underlying real polyhedron may be empty, unbounded, lower dimensional, or contain lines; the matrix may be rank deficient. No bound is imposed on the number of inequalities, determinant magnitudes or width of the feasible region. There is no objective function.
+--
+--   For $n=0$, $\mathbb Z^0$ contains the single empty vector, and feasibility means $0\le b_i$ for every row. For $m=0$, the conjunction of inequalities is empty and the instance is feasible. These conventions also cover the completely empty system.
+--
+--   The output is one exact Boolean answer: YES if an integer solution exists, and NO otherwise. Producing a feasible point or a separate infeasibility certificate is not required by this decision target. A positive answer cannot be based solely on real feasibility or on satisfying relaxed or numerically perturbed inequalities.
+--
+--   The computation uses a fixed finite deterministic multitape Turing-machine program, independent of $m,n,N,Q,b$. Time is the number of bit-level machine steps. All reading, parsing, exact integer or rational arithmetic, storage operations and output are charged. Arithmetic on an arbitrarily large number is not one operation. Randomness, nonuniform advice, real-number primitives and uncharged optimization or separation oracles are not available.
+--
+--   The constants $C$ and $c$ are universal for that one program. In particular, the polynomial exponent on $N$ may not depend on $n$, and the exponential base may not grow with $n$, coefficient magnitude or the number of rows. A polynomial factor in numerical coefficient or determinant magnitude can be exponential in its binary encoding length and therefore is not automatically permitted. Any implementation that uses such a factor must prove that its full bit cost nevertheless meets the displayed bound on every input.
+--
+--   The phrase single-exponential dependence on dimension refers to the factor $2^{Cn}$. Bounds of the form $(\log(n+2))^{Dn}$ with a fixed $D>0$ have a growing base and do not meet that dependence as stated. A family of unrelated algorithms, one for each fixed dimension, also does not suffice without one uniform machine and the required universal bounds.
+--
+--   Give a complete Lean-checked proof of the stated deterministic algorithm's existence or a complete Lean-checked proof of its logical negation.
+--
+--   A positive answer must establish exact feasibility decisions and the total bit-operation bound for every encoded rational system, including unbounded and lower-dimensional cases. If the method first converts the input to another formulation, its cost, encoding growth and dependence on the number of integer variables must all be accounted for. An optimization algorithm is sufficient only if its proved guarantees include this feasibility task and the specified bound.
+--
+--   A negative answer must rule out every admissible uniform deterministic program and all fixed constants $C,c$ in the statement. A lower bound conditional on ETH, $\mathrm{P}\ne\mathrm{NP}$ or another unproved assumption does not establish this unconditional negation. Excluding subexponential time $2^{o(n)}$ does not exclude the requested single-exponential bound.
+--
+--   A randomized algorithm, an algorithm restricted to bounded coefficients or a special block structure, an approximate integer-feasibility procedure, or a bound exponential in a different parameter does not decide the selected target without a proved extension.
+-- source:
+--   TCS-7264, Single-exponential dependence on dimension for integer programming, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7264. Martin Koutecký A Brief History of Parameterized Algorithms for Block-Structured Integer Programs, §1 introduction, paragraph on a small number of variables and the explicit 2^{O(n)} poly(L) open question https://drops.dagstuhl.de/storage/00lipics/lipics-vol358-ipec2025/html/LIPIcs.IPEC.2025.1/LIPIcs.IPEC.2025.1.html. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Optimization.lean (Atlas500.B.tcs7264).
+
+import Definitions.hex_11.hex_60.Def_TCS500_B_Geometry
+
+theorem TCS500.Atlas.TCS7264 :
+    Atlas500.B.tcs7264 := by sorry

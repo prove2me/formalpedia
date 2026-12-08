@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_4c.Thm_SubdivisionSNFCore_double_subdiv_counts
 -- name    : SubdivisionSNFCore.double_subdiv_counts
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T04:20:07.213187+00:00
 -- url     : https://prove2.me/theorems/4b4cc5ea-5cb7-553b-89a2-aa18c9e100f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_0b.Thm_GlobalTheory_GeoTie_exists_intMul_mem_MK
 -- name    : GlobalTheory.GeoTie.exists_intMul_mem_MK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:05:11.49836+00:00
 -- url     : https://prove2.me/theorems/980b6329-aff9-5038-89b3-2cf9bee5beba

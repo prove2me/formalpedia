@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_ba.Thm_PositivityTheory_PRW_GKD_memL2_normalised_cusp_form
 -- name    : PositivityTheory.PRW.GKD.memL2_normalised_cusp_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:44:43.901677+00:00
 -- url     : https://prove2.me/theorems/b4baca4d-616b-5c2e-8c9f-5692723d53e5

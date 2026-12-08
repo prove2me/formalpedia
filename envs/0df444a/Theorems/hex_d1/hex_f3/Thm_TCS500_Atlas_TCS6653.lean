@@ -1,0 +1,60 @@
+-- Prove2me | Theorems.hex_d1.hex_f3.Thm_TCS500_Atlas_TCS6653
+-- name    : TCS500.Atlas.TCS6653
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:47:35.692652+00:00
+-- url     : https://prove2.me/theorems/d1f37496-acac-5d1f-ae0e-7990b9f7d51f
+-- title:
+--   Gyárfás–Sumner conjecture (TCS-6653)
+-- statement:
+--   Is the following proposition true? For every finite nonempty tree $T$ and every integer $r\ge1$, there exists an integer $B\ge0$ such that every finite simple undirected graph $G$ satisfies
+--
+--
+--   $$
+--   \bigl(\omega(G)\le r\ \land\ G\text{ has no induced copy of }T\bigr)
+--   \ \Longrightarrow\ \chi(G)\le B.
+--   $$
+--
+--
+--   The quantifier order is $\forall T\,\forall r\,\exists B\,\forall G$. The bound may depend on the entire tree $T$ and on $r$, but must be independent of the number of vertices and every other parameter of $G$. No rate of growth or computational requirement on $B$ is prescribed.
+--
+--   Graphs and trees. A finite simple undirected graph $G=(V,E)$ consists of a finite vertex set and a set of unordered pairs of distinct vertices. There are no loops or multiple edges. A path has distinct vertices, with adjacent consecutive vertices; a cycle has at least three distinct vertices with consecutive and last-to-first adjacency. A tree is a nonempty connected graph containing no cycle. Connected means that each pair of vertices is joined by a path. The one-vertex tree is allowed. Host graphs need not be connected and may have no vertices. Equivalently, one may quantify over graphs with vertex set $[n]=\{1,\ldots,n\}$ for every integer $n\ge0$, with $[0]=\varnothing$; labels have no mathematical significance.
+--
+--   Induced exclusion. For $S\subseteq V(G)$, the graph $G[S]$ has vertex set $S$ and exactly the edges of $G$ with both ends in $S$. An induced copy of $T$ is an injective map $\varphi:V(T)\to V(G)$ such that for all distinct $u,v\in V(T)$,
+--
+--
+--   $$
+--   \{u,v\}\in E(T)\quad\Longleftrightarrow\quad
+--   \{\varphi(u),\varphi(v)\}\in E(G).
+--   $$
+--
+--
+--   A graph is $T$-free when no such map exists. The requirement preserves nonedges as well as edges. It is different from excluding an ordinary subgraph, a minor or a subdivision of $T$. Edges from the image to vertices outside it are unrestricted.
+--
+--   Clique and chromatic numbers. A clique is a vertex subset whose distinct vertices are pairwise adjacent. Its maximum possible size is $\omega(G)$. A proper $k$-colouring is a map $c:V(G)\to[k]$ with $c(u)\ne c(v)$ for every edge $\{u,v\}$. The least nonnegative integer $k$ admitting such a map is $\chi(G)$. Thus both parameters are zero for the empty graph, and every nonempty edgeless graph has both equal to one. The bound $\omega(G)\le r$ is equivalent to excluding a clique on $r+1$ vertices. Colour classes are independent sets, meaning subsets with no adjacent pair. Colouring here is ordinary vertex colouring, without lists, weights, fractional assignments or edge orientations.
+--
+--   Scope of the bound. Both the tree and the clique bound are fixed before the host graph varies. There is no maximum-degree, girth, geometric-representation, size or other promise on the host. The integer $B=B(T,r)$ may grow arbitrarily quickly with its two allowed parameters. The target asks for existence of a finite bound, not its minimum value, a polynomial in $r$, a computable function, or a procedure finding a colouring. There is consequently no input encoding, algorithmic running time or random-error parameter in the proposition.
+--
+--   Equivalent terminology. A class of graphs is hereditary if it is closed under taking induced subgraphs. The $T$-free graphs form such a class. Saying it is $\chi$-bounded means that there is a function $f_T:\mathbb N\to\mathbb N$ such that $\chi(G)\le f_T(\omega(G))$ for every graph in the class. The conjecture asserts this for every nonempty tree; there is no requirement that the same function work for all trees. A negative answer means there are one fixed tree $T$ and one fixed integer $r\ge1$ for which chromatic numbers of the permitted hosts have no finite upper bound.
+--
+--   Give a complete mathematically correct proof checked in Lean of the proposition or its negation. A positive answer must establish a finite $B(T,r)$ for every permitted pair and prove the bound for every finite host graph. A nonconstructive existence proof is sufficient; neither a sharp formula nor an efficient colouring algorithm is required.
+--
+--   A negative answer must specify a single finite tree $T$ and a single integer $r\ge1$ and prove
+--
+--
+--   $$
+--   \forall k\ge1\ \exists G:\quad G\text{ is finite and }T\text{-free},\qquad
+--   \omega(G)\le r,\qquad\chi(G)\ge k.
+--   $$
+--
+--
+--   Equivalently, supply such a family $(G_k)_{k\ge1}$ with verified unbounded chromatic number. Changing the excluded tree or clique bound as $k$ grows does not refute the proposition. One finite example can invalidate a proposed numerical bound but cannot rule out a larger bound.
+--
+--   Bounds depending on host size, special tree families, additional host promises, path-induced copies, or a different colouring parameter do not resolve the full statement. Nor does disproving only a polynomial or computable strengthening refute the unrestricted finite-bound target.
+-- source:
+--   TCS-6653, Gyárfás–Sumner conjecture, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6653. Tung Nguyen; Alex Scott; Paul Seymour A Note on the Gyárfás–Sumner Conjecture, Preprint 17 February 2023; Graphs and Combinatorics 40, Article 33, published 8 March 2024; Theorem 1.2 forces a path-induced copy, not a fully induced tree; inherited source https://arxiv.org/abs/2302.08922. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Graphs.lean (Atlas500.GroupC.TCS6653).
+
+import Definitions.hex_30.hex_ef.Def_TCS500_C_Machines
+
+theorem TCS500.Atlas.TCS6653 :
+    Atlas500.GroupC.TCS6653 := by sorry

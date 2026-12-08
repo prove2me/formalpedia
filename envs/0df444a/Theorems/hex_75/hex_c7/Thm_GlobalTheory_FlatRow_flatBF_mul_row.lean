@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c7.Thm_GlobalTheory_FlatRow_flatBF_mul_row
 -- name    : GlobalTheory.FlatRow.flatBF_mul_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:27:07.906485+00:00
 -- url     : https://prove2.me/theorems/75c75b56-c562-5091-a308-fc08766b626f

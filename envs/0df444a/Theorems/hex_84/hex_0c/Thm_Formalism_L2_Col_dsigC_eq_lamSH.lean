@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_0c.Thm_Formalism_L2_Col_dsigC_eq_lamSH
 -- name    : Formalism.L2.Col.dsigC_eq_lamSH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:02:30.312234+00:00
 -- url     : https://prove2.me/theorems/840c07c9-45ed-50d5-92fc-8e30155fd582

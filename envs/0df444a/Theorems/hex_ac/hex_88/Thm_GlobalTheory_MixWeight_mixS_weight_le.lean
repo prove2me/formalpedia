@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_88.Thm_GlobalTheory_MixWeight_mixS_weight_le
 -- name    : GlobalTheory.MixWeight.mixS_weight_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:06:28.802218+00:00
 -- url     : https://prove2.me/theorems/ac88a78b-a61d-50a0-8afd-19a93e24be44

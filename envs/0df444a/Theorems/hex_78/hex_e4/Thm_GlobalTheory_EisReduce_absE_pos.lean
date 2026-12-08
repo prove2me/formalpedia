@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_e4.Thm_GlobalTheory_EisReduce_absE_pos
 -- name    : GlobalTheory.EisReduce.absE_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:21:40.742734+00:00
 -- url     : https://prove2.me/theorems/78e481e1-4078-5970-a133-0fd604f1b8c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e0.Thm_GlobalTheory_FinPl_KOpen_indicatorAdele_integral
 -- name    : GlobalTheory.FinPl.KOpen.indicatorAdele_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:59:00.523322+00:00
 -- url     : https://prove2.me/theorems/68e0bec9-c04a-553c-81f4-602dca648543

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_61.Thm_GlobalTheory_LengthTie_ila_le
 -- name    : GlobalTheory.LengthTie.ila_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:13:42.918278+00:00
 -- url     : https://prove2.me/theorems/d861408a-ffd9-58f4-b3a1-265219bb3652

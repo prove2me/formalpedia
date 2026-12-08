@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_43.Thm_P2M_GlobalTheory_GLPoly_commute_cas__8a1f32694d3a
 -- name    : P2M_GlobalTheory_GLPoly_commute_cas__8a1f32694d3a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:12:55.489489+00:00
 -- url     : https://prove2.me/theorems/eb434b3d-39fa-5e92-9ac0-9bcbcce414aa

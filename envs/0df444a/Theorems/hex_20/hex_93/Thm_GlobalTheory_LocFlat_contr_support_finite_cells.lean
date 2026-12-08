@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_93.Thm_GlobalTheory_LocFlat_contr_support_finite_cells
 -- name    : GlobalTheory.LocFlat.contr_support_finite_cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:59:14.366505+00:00
 -- url     : https://prove2.me/theorems/209308a6-d553-5e46-873f-33b439646a2e

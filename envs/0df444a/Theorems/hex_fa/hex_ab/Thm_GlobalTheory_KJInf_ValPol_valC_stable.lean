@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ab.Thm_GlobalTheory_KJInf_ValPol_valC_stable
 -- name    : GlobalTheory.KJInf.ValPol.valC_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:28:38.069981+00:00
 -- url     : https://prove2.me/theorems/faab70cb-1668-5d03-b1df-1334802d8be5

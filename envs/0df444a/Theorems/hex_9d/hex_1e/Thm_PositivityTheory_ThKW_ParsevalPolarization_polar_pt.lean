@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_1e.Thm_PositivityTheory_ThKW_ParsevalPolarization_polar_pt
 -- name    : PositivityTheory.ThKW.ParsevalPolarization.polar_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:29:20.043931+00:00
 -- url     : https://prove2.me/theorems/9d1e6bed-3fa5-50f9-b5f6-1d6fb29b4e5e

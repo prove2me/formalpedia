@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_36.Thm_GlobalTheory_ResLine_exists_real_idele_flow
 -- name    : GlobalTheory.ResLine.exists_real_idele_flow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:28:48.593751+00:00
 -- url     : https://prove2.me/theorems/f636aef4-1c4d-571e-bc32-d2e382275201

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_3d.Thm_Formalism_L2_Col_lenUW_eq_lenAt_div
 -- name    : Formalism.L2.Col.lenUW_eq_lenAt_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:29:24.801329+00:00
 -- url     : https://prove2.me/theorems/713dc1a7-af95-544b-956c-98208a477803

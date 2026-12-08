@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_95.Thm_GlobalTheory_T_homLatticeCompletion_splitPlaces_acts_by_signs
 -- name    : GlobalTheory.T.homLatticeCompletion_splitPlaces_acts_by_signs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:28:22.021588+00:00
 -- url     : https://prove2.me/theorems/1195f59c-13a5-5e7d-8eee-d621df443a14

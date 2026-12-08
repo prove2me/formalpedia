@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_37.Thm_ConstOverheadCompile_Main_Supplement_remark_4
 -- name    : ConstOverheadCompile.Main.Supplement.remark_4
--- status  : Open
+-- status  : Proved
 -- author  : @Robin Kothari
 -- created : 2026-12-06T20:40:45.20201+00:00
 -- url     : https://prove2.me/theorems/f73756db-44d7-51a0-b4e3-749f658eead1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_6c.Thm_GlobalTheory_FinPl_GlobImage_glob
 -- name    : GlobalTheory.FinPl.GlobImage.glob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:07:52.991061+00:00
 -- url     : https://prove2.me/theorems/cf6cbfc8-de43-5c78-bea6-1427e487bc43

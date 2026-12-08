@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_dd.Thm_GlobalTheory_CompanionTheory_EisE_xiP_cond
 -- name    : GlobalTheory.CompanionTheory.EisE.xiP_cond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:24:35.898638+00:00
 -- url     : https://prove2.me/theorems/aedddde1-bd8f-5576-a67f-bf8f090953c0

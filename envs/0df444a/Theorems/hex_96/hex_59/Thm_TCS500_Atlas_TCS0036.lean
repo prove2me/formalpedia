@@ -1,0 +1,87 @@
+-- Prove2me | Theorems.hex_96.hex_59.Thm_TCS500_Atlas_TCS0036
+-- name    : TCS500.Atlas.TCS0036
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:48:54.330621+00:00
+-- url     : https://prove2.me/theorems/965925c8-12a2-5896-be2d-44afc8344810
+-- title:
+--   BPP versus BQP (TCS-0036)
+-- statement:
+--   Is $\mathrm{BPP}\subsetneq\mathrm{BQP}$? Equivalently, does there exist one total decision language
+--
+--
+--   $$
+--   L\subseteq\{0,1\}^{*}\quad\text{such that}\quad L\in\mathrm{BQP}\ \text{and}\ L\notin\mathrm{BPP}?
+--   $$
+--
+--
+--   Both classes require a correct membership bit with probability at least $2/3$ separately on every input. The quantum and classical models are uniform and have fixed polynomial resource bounds as defined below. The established containment $\mathrm{BPP}\subseteq\mathrm{BQP}$ makes equality the other possible answer.
+--
+--   A language $L$ is a set of finite binary strings, with membership bit $\mathbf1_L(x)$; put $n=|x|$, including $n=0$. There are no excluded inputs or external promise.
+--
+--   The condition $L\in\mathrm{BPP}$ means that one finite classical probabilistic multitape Turing-machine program $R$ and fixed positive integers $C,d$ satisfy the following for every input $x$: every coin sequence makes $R(x)$ halt within $p(n)=C(n+1)^d$ steps with a bit output, and
+--
+--
+--   $$
+--   \Pr[R(x)=\mathbf1_L(x)]\ge 2/3.
+--   $$
+--
+--
+--   Each transition costs one bit step and can read at most one fresh independent fair bit. Equivalently, feed a uniform $z\in\{0,1\}^{p(n)}$ and ignore unused bits; the probability condition is exactly
+--
+--
+--   $$
+--   3\bigl|\{z:R(x;z)=\mathbf1_L(x)\}\bigr|\ge 2\cdot2^{p(n)}.
+--   $$
+--
+--
+--   The time bound is worst case over all coin sequences, not expected time. The same program and constants work for all input lengths and all inputs of a length.
+--
+--   The condition $L\in\mathrm{BQP}$ is defined using circuits over the fixed gates $H,T,\mathrm{CNOT}$. In the ordered one-qubit basis $(|0\rangle,|1\rangle)$,
+--
+--
+--   $$
+--   H=\frac{1}{\sqrt2}\begin{pmatrix}1&1\\1&-1\end{pmatrix},\qquad
+--   T=\begin{pmatrix}1&0\\0&(1+i)/\sqrt2\end{pmatrix},\qquad i^2=-1.
+--   $$
+--
+--
+--   On two distinct addressed qubits, $\mathrm{CNOT}|a,b\rangle=|a,a\mathbin{\oplus}b\rangle$ for bits $a,b$, where $\oplus$ is addition modulo two. Gates act as the identity on all other qubits. They may address any qubits; there is no geometric locality restriction.
+--
+--   There must exist one deterministic classical multitape Turing machine $G$ and fixed positive integers $K,e$ such that, on unary input $1^n$, including the empty unary string at $n=0$, $G$ prints within $K(n+1)^e$ bit steps a complete circuit description. The description specifies a register size $q(n)\ge n+1$, an ordered list of $m(n)$ gates with binary qubit addresses, and one designated output qubit $j(n)$. Both $q(n)$ and $m(n)$ are at most $K(n+1)^e$. Every listed address must be valid, and the list depends only on $n$, not on the particular $x$. The circuit may have unrestricted depth subject to this polynomial gate bound.
+--
+--   For $x\in\{0,1\}^n$, initialize the register to the computational basis state $|x\rangle\otimes|0^{q(n)-n}\rangle$. A computational basis state $|y\rangle$ is the unit coordinate vector indexed by $y\in\{0,1\}^{q(n)}$ in $\mathbb C^{2^{q(n)}}$. Apply the listed unitary matrices in order, obtaining
+--
+--
+--   $$
+--   |\psi_x\rangle=\sum_{y\in\{0,1\}^{q(n)}}\alpha_y|y\rangle,
+--   \qquad \sum_y|\alpha_y|^2=1.
+--   $$
+--
+--
+--   Measure only qubit $j(n)$ at the end. The probability of output $b\in\{0,1\}$ is exactly $\sum_{y:y_{j(n)}=b}|\alpha_y|^2$. For every $x$, this probability must be at least $2/3$ when $b=\mathbf1_L(x)$. These equations specify the mathematical semantics; the machine is not asked to write down the exponentially long state vector or its amplitudes.
+--
+--   There is no advice, oracle gate, postselection, supplied quantum state or freely chosen real parameter. All auxiliary qubits start at zero. Only the stated finite gate set is primitive; gate descriptions and uniform generation are finite classical data. Both models are ideal; hardware noise is outside the model. Constants and exponents may depend on the fixed language's algorithms, but not on $n$ or $x$.
+--
+--   The target compares existence of a decider for each total language. It does not require a compiler transforming quantum circuit generators into classical programs, preservation of a particular polynomial exponent, sampling an entire quantum output distribution, or computing amplitudes. Correctness on an average input distribution is insufficient.
+--
+--   Give a complete, mathematically correct proof checked in Lean of either
+--
+--
+--   $$
+--   \exists L\subseteq\{0,1\}^{*},\quad L\in\mathrm{BQP}\land L\notin\mathrm{BPP},
+--   $$
+--
+--
+--   or its logical negation, equivalently $\mathrm{BQP}\subseteq\mathrm{BPP}$ and hence $\mathrm{BPP}=\mathrm{BQP}$.
+--
+--   For strict containment, establish the uniform circuit family, its polynomial generation/size/register bounds and pointwise bounded-error correctness for one fixed language, then exclude every classical probabilistic program with any fixed polynomial worst-case bound and the stated correctness guarantee. A lower bound only against deterministic algorithms does not exclude BPP. For equality, prove that every total language satisfying the quantum definition has a classical decider satisfying the full BPP definition; reproducing its circuit amplitudes or output distribution is not required.
+--
+--   Conditional hardness, an oracle or query separation, a promise or sampling separation, and a lower bound against shallow or otherwise restricted classical circuits do not establish strict containment of these total-language classes. A faster quantum algorithm for a task without a matching classical lower bound is also insufficient. The error thresholds specify exact probabilities, not numerical acceptance tolerances.
+-- source:
+--   TCS-0036, BPP versus BQP, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-0036. Avi Wigderson Mathematics and Computation, Draft dated 6 August 2019, Chapter 11 Definition 11.1, Theorem 11.2, measurement discussion and Conjecture 11.5, printed pp. 114–116; the conjecture number is edition-specific https://www.math.ias.edu/files/Book-online-Aug0619.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Quantum.lean (Atlas500.B.tcs0036).
+
+import Definitions.hex_d0.hex_d0.Def_TCS500_B_Quantum
+
+theorem TCS500.Atlas.TCS0036 :
+    Atlas500.B.tcs0036 := by sorry

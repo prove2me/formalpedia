@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_7c.Thm_GlobalTheory_AutGrowth_word_eq_smoothing_of_reproduced
 -- name    : GlobalTheory.AutGrowth.word_eq_smoothing_of_reproduced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:46:08.973489+00:00
 -- url     : https://prove2.me/theorems/137c3094-5874-52a0-bf7c-067d6ecf2a6d

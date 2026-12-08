@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_3a.Thm_GlobalTheory_LatCoordRed_crd_mulVec
 -- name    : GlobalTheory.LatCoordRed.crd_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:19:45.2029+00:00
 -- url     : https://prove2.me/theorems/c83a9eae-7e75-59bc-9d9a-c546ef58ae36

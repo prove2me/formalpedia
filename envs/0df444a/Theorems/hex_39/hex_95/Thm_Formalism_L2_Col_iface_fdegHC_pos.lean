@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_95.Thm_Formalism_L2_Col_iface_fdegHC_pos
 -- name    : Formalism.L2.Col.iface_fdegHC_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:05:14.128452+00:00
 -- url     : https://prove2.me/theorems/3995629d-fb47-5b59-b27e-ea692985e03d

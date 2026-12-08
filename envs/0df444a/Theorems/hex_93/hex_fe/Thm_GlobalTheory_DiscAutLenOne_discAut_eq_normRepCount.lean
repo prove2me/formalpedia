@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_fe.Thm_GlobalTheory_DiscAutLenOne_discAut_eq_normRepCount
 -- name    : GlobalTheory.DiscAutLenOne.discAut_eq_normRepCount
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:58:56.778313+00:00
 -- url     : https://prove2.me/theorems/93fe3eca-dcd1-506f-b487-49c4ecda9d34

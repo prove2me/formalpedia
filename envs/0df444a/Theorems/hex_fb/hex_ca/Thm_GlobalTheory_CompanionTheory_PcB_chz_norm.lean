@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_ca.Thm_GlobalTheory_CompanionTheory_PcB_chz_norm
 -- name    : GlobalTheory.CompanionTheory.PcB.chz_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:03:34.106549+00:00
 -- url     : https://prove2.me/theorems/fbca3331-748c-574c-9911-c3c5446b23a8

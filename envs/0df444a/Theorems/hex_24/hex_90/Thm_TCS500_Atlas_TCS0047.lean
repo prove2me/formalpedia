@@ -1,0 +1,62 @@
+-- Prove2me | Theorems.hex_24.hex_90.Thm_TCS500_Atlas_TCS0047
+-- name    : TCS500.Atlas.TCS0047
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:55:29.293273+00:00
+-- url     : https://prove2.me/theorems/249037c0-24b5-55eb-b45c-9bcf7fda4f55
+-- title:
+--   Exact Kronecker-polytope membership in polynomial time (TCS-0047)
+-- statement:
+--   Does there exist a deterministic polynomial-bit-time algorithm which, given three partitions $\lambda,\mu,\nu$ of the same positive integer $k$, each as a list of $n$ nonnegative binary integers, decides whether
+--
+--
+--   $$
+--
+--   \left(\frac{\lambda}{k},\frac{\mu}{k},\frac{\nu}{k}\right)\in\Delta_n,
+--
+--   $$
+--
+--
+--   where $\Delta_n$ is the Kronecker polytope defined below? The dimension $n$ is part of the input, and membership is exact, including points on the boundary.
+--
+--   A partition in this representation is a list $\lambda_1\ge\cdots\ge\lambda_n\ge0$ of integers with $\sum_i\lambda_i=k$. Trailing zeros are allowed. The lists $\mu$ and $\nu$ obey the same conditions and have the same sum. Division by $k$ is coordinatewise. All entries and list lengths use binary encoding with fixed length delimiters; the complete lists are given explicitly. Let $N$ be the total input bit length. In particular the number of parts grows with the input, while $k$ may be exponentially large relative to its bit length.
+--
+--   Here is a self-contained spectral definition of $\Delta_n$. For an array $z=(z_{abc})_{a,b,c=1}^n\in\mathbb C^{n\times n\times n}$ satisfying $\sum_{a,b,c}|z_{abc}|^2=1$, form three $n\times n$ matrices
+--
+--
+--   $$
+--
+--   R^{(1)}_{aa'}=\sum_{b,c}z_{abc}\overline{z_{a'bc}},\quad
+--   R^{(2)}_{bb'}=\sum_{a,c}z_{abc}\overline{z_{ab'c}},\quad
+--   R^{(3)}_{cc'}=\sum_{a,b}z_{abc}\overline{z_{abc'}}.
+--
+--   $$
+--
+--
+--   The bar denotes complex conjugation. These matrices are Hermitian positive semidefinite and have trace 1. Write $\operatorname{spec}_{\downarrow}(R)$ for the length-$n$ list of real eigenvalues, with multiplicity, in nonincreasing order. Define
+--
+--
+--   $$
+--
+--   \Delta_n=\left\{
+--   \bigl(\operatorname{spec}_{\downarrow}(R^{(1)}),
+--   \operatorname{spec}_{\downarrow}(R^{(2)}),
+--   \operatorname{spec}_{\downarrow}(R^{(3)})\bigr):
+--   z\in\mathbb C^{n\times n\times n},\ \sum_{a,b,c}|z_{abc}|^2=1
+--   \right\}.
+--
+--   $$
+--
+--
+--   This is the usual rational convex Kronecker polytope. The spectral definition is equivalent to the representation-theoretic definition in the source and specifies the question without requiring a representation-theory oracle. The tensor $z$ is existentially quantified in the definition; it is not part of the input, need not have rational coordinates and need not be output by the algorithm.
+--
+--   The target algorithm is one deterministic multi-tape Turing machine $A$ with constants $K>0$, $d\in\mathbb N$, which halts on every valid input within $K(N+1)^d$ steps and returns the exact membership bit. There is no advice, randomness, supplied list of facets, or oracle. All integer and rational arithmetic has its actual bit cost. No positive distance from the boundary is promised and no additive tolerance is allowed. A different precomputed algorithm for each fixed $n$ is insufficient.
+--
+--   Give a complete mathematically correct Lean-checked proof that this exact membership language is in deterministic polynomial time, or a proof that it is not. A positive answer must establish the full variable-dimension bit bound and exact correctness on boundary points. An approximate tensor-scaling result polynomial in inverse error, a nondeterministic certificate bound, or a fixed-dimension polytope computation does not suffice.
+-- source:
+--   TCS-0047, Exact Kronecker-polytope membership in polynomial time, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-0047. Peter Bürgisser Complexity of Symbolic and Numerical Problems: Complexity of testing membership to Kronecker polytopes, Seminar 15242, §5.7, printed pp.45–46; combined issue PDF pp.47–48 https://doi.org/10.4230/DagRep.5.6.28. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/Algebra.lean (TCS500.Full.D.kroneckerPoly).
+
+import Definitions.hex_93.hex_6b.Def_TCS500_D_Analysis
+
+theorem TCS500.Atlas.TCS0047 :
+    TCS500.Full.D.kroneckerPoly := by sorry

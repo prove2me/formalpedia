@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_8d.Thm_GlobalTheory_VReal_latVac_zero
 -- name    : GlobalTheory.VReal.latVac_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:27:10.512939+00:00
 -- url     : https://prove2.me/theorems/078d7422-996f-59f9-8b19-d983e301e604

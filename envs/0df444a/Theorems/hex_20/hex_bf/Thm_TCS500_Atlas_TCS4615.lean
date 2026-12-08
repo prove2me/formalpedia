@@ -1,0 +1,57 @@
+-- Prove2me | Theorems.hex_20.hex_bf.Thm_TCS500_Atlas_TCS4615
+-- name    : TCS500.Atlas.TCS4615
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:48:54.272684+00:00
+-- url     : https://prove2.me/theorems/20bfba20-3a12-5179-958f-e78381323aa9
+-- title:
+--   Quantum entropy inequalities beyond strong subadditivity (TCS-4615)
+-- statement:
+--   Is there an unconditional homogeneous linear inequality for finite-dimensional quantum subsystem entropies that does not follow from the standard von Neumann inequalities? Precisely, do there exist an integer $n\ge4$, real coefficients $(c_J)_{\varnothing\ne J\subseteq[n]}$, and a vector $v\in\mathcal V_n$, as defined below, such that
+--
+--   $$
+--   \sum_{\varnothing\ne J\subseteq[n]}c_J S(\rho_J)\ge0
+--   $$
+--
+--    for every choice of finite local dimensions and every $n$-party density matrix $\rho$, while
+--
+--   $$
+--   \sum_{\varnothing\ne J\subseteq[n]}c_Jv_J<0?
+--   $$
+--
+--    The same coefficients must work in every local dimension. The party count is any one finite $n\ge4$; the target is not restricted to exactly four parties or to a special class of states.
+--
+--   Write $[n]=\{1,\ldots,n\}$. Choose arbitrary positive integers $d_1,\ldots,d_n$ and the Hilbert space $\mathcal H=\bigotimes_{i=1}^n\mathbb C^{d_i}$, with its standard product basis. A density matrix is a Hermitian matrix $\rho=\rho^\dagger$ that is positive semidefinite, meaning $z^\dagger\rho z\ge0$ for every complex vector $z$, and has trace one. Dagger denotes conjugate transpose and trace is the sum of diagonal entries. Arbitrary complex matrix entries and mixed states are allowed.
+--
+--   For a subset $J\subseteq[n]$, the marginal $\rho_J$ is obtained by tracing out its complement. In product-basis indices its entries are
+--
+--   $$
+--   (\rho_J)_{a,b}=\sum_z\rho_{(a,z),(b,z)},
+--   $$
+--
+--    where $a,b$ index the factors in $J$, $z$ ranges over all basis indices of the complementary factors, and the tuples are placed in the original order of the parties. If $\lambda_1,\ldots,\lambda_D$ are the eigenvalues of a density matrix, define its von Neumann entropy in bits by $S=-\sum_{j=1}^D\lambda_j\log_2\lambda_j$, with $0\log_2 0=0$. Define the empty-system entropy to be zero. The entropy vector $s(\rho)\in\mathbb R^{2^n-1}$ has coordinates $s(\rho)_J=S(\rho_J)$, indexed by the nonempty subsets.
+--
+--   The standard comparison cone $\mathcal V_n$ consists of all real vectors $v=(v_J)_{\varnothing\ne J\subseteq[n]}$, extended by $v_\varnothing=0$, that satisfy $v_J\ge0$ for every $J$, and, for every pair of subsets $A,B\subseteq[n]$, both
+--
+--   $$
+--   v_A+v_B\ge v_{A\cap B}+v_{A\cup B}\qquad\text{(strong subadditivity)}
+--   $$
+--
+--    and
+--
+--   $$
+--   v_A+v_B\ge v_{A\setminus B}+v_{B\setminus A}\qquad\text{(weak monotonicity)}.
+--   $$
+--
+--    Disjoint, overlapping, equal and empty subsets are all included. Thus familiar subadditivity and the Araki–Lieb inequalities are already among the consequences. Weak monotonicity follows from strong subadditivity after purifying a quantum state with an additional party; it is explicitly included here so it cannot be counted as a new inequality. Every actual quantum entropy vector lies in $\mathcal V_n$, but a vector in this cone is only a list of real numbers and is not promised to come from a state.
+--
+--   An inequality is homogeneous linear if its left side is the displayed linear combination with constant coefficients and zero right side. It is unconditional if it holds for all states and dimensions, without extra entropy equalities, independence assumptions or a restriction to stabilizer, classical or holographic states. Not following from the standard inequalities means exactly that it fails at some vector of $\mathcal V_n$, as required by the strict inequality in the target. This is semantic nonimplication; no choice of syntactic proof system is involved. Equivalently, since the closure of the set of quantum entropy vectors is a closed convex cone, the question asks whether this closure is strictly smaller than $\mathcal V_n$ for at least one finite $n\ge4$. Closure means approximation to arbitrary accuracy in the finite-dimensional real coordinate space; it is not exact realization by a single finite-dimensional state. No running-time or algorithmic discovery requirement is imposed.
+--
+--   Give a complete Lean-checked proof of the stated existence, including validity for every finite-dimensional state and an exact vector witnessing nonimplication by the standard cone, or a complete Lean-checked proof of its logical negation. The negative outcome must show that for every finite $n\ge4$, every universally valid homogeneous linear entropy inequality is nonnegative on every vector in $\mathcal V_n$. Equivalently it proves equality of the closed quantum entropy cone and $\mathcal V_n$ for every such $n$. A positive outcome needs only one party count, but a negative result for exactly four parties does not settle all larger counts. An inequality valid under additional constraints, a restriction to some states, or failure of exact realization of a boundary vector without excluding arbitrarily close realizations does not establish the requested separation. Numerical searches alone and approximate versions of the strict separation are insufficient.
+-- source:
+--   TCS-4615, Quantum entropy inequalities beyond strong subadditivity, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-4615. Linden, Noah; Matus, Frantisek; Ruskai, Mary Beth; Winter, Andreas The Quantum Entropy Cone of Stabiliser States, TQC 2013, pp. 270–284. Full §§1.2–1.3 and 2.1 define positivity, strong subadditivity, weak monotonicity and closed entropy cones; §6 retains the unrestricted question. Stabilizer results do not apply to every quantum state. https://doi.org/10.4230/LIPIcs.TQC.2013.270. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Channels.lean (Atlas500.B.tcs4615).
+
+import Definitions.hex_d0.hex_d0.Def_TCS500_B_Quantum
+
+theorem TCS500.Atlas.TCS4615 :
+    Atlas500.B.tcs4615 := by sorry

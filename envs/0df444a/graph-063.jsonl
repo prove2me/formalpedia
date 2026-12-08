@@ -67889,7 +67889,7 @@
 {"parent": "GlobalTheory.StabCompact.exists_compact_entries", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsInverseChart", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StabCompact.exists_compact_entries", "child": "Formalism_LocalToGlobal_GlobalTheory_GL5_FamilyMassVolumeIdentityOfClassDecomp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StabCompact.exists_compact_entries", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LcscAdelicUnitaryGroup", "via": ["solution", "statement"]}
-{"parent": "GRHLean.Data.exists_family_covolumeSq_le", "child": "GRHLeanT366", "via": ["statement"]}
+{"parent": "GRHLean.Data.exists_family_covolumeSq_le", "child": "GRHLeanT366", "via": ["solution", "statement"]}
 {"parent": "GRHLean.Data.exists_family_covolumeSq_le", "child": "GRHLeanT376", "via": ["statement"]}
 {"parent": "Formalism.MainNotions.flipTwoThree.lamCol_real", "child": "Formalism_SharpRestriction_ParamsHeightRankConstant", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.flipTwoThree.lamCol_real", "child": "Formalism_SharpRestriction_GlobalSchurBounds_FlipTwoThree", "via": ["solution", "statement"]}

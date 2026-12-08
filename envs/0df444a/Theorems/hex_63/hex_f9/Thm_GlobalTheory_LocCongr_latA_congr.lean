@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_f9.Thm_GlobalTheory_LocCongr_latA_congr
 -- name    : GlobalTheory.LocCongr.latA_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:53:53.098482+00:00
 -- url     : https://prove2.me/theorems/63f90954-aebe-5b93-ab7d-31415c1d6af0

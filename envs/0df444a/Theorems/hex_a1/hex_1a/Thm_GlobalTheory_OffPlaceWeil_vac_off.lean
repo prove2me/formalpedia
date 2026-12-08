@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_1a.Thm_GlobalTheory_OffPlaceWeil_vac_off
 -- name    : GlobalTheory.OffPlaceWeil.vac_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:55:35.385811+00:00
 -- url     : https://prove2.me/theorems/a11a6ffb-0c7f-53b7-90aa-c286f4f29881

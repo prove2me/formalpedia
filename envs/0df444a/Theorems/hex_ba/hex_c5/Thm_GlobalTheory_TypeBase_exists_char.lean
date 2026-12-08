@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_c5.Thm_GlobalTheory_TypeBase_exists_char
 -- name    : GlobalTheory.TypeBase.exists_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:27:04.745013+00:00
 -- url     : https://prove2.me/theorems/bac5acf8-dadf-5a61-aeab-bf5582909dba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_18.Thm_GlobalTheory_LocSW_isLagr_colY
 -- name    : GlobalTheory.LocSW.isLagr_colY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:09:13.616774+00:00
 -- url     : https://prove2.me/theorems/3518c68c-e433-508c-81d3-67e6eb15600e

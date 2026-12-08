@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_8a.Thm_GlobalTheory_Unf_levi_origin_scalar
 -- name    : GlobalTheory.Unf.levi_origin_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:08:12.817484+00:00
 -- url     : https://prove2.me/theorems/e58af99c-6096-5570-a349-0b2ed8e9a60e

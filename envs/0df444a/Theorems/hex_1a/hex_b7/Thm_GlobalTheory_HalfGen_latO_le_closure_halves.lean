@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_b7.Thm_GlobalTheory_HalfGen_latO_le_closure_halves
 -- name    : GlobalTheory.HalfGen.latO_le_closure_halves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:55:02.804286+00:00
 -- url     : https://prove2.me/theorems/1ab77067-1ce7-5a05-bcf4-015dbc653e77

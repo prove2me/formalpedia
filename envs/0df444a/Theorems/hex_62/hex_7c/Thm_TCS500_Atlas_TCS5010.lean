@@ -1,0 +1,65 @@
+-- Prove2me | Theorems.hex_62.hex_7c.Thm_TCS500_Atlas_TCS5010
+-- name    : TCS500.Atlas.TCS5010
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:52:25.43869+00:00
+-- url     : https://prove2.me/theorems/627c3830-dfa4-5a9d-971c-f88f64531302
+-- title:
+--   Unconditional coding theorem for randomized Kolmogorov complexity (TCS-5010)
+-- statement:
+--   Is the following coding statement true without a computational hardness or derandomization assumption?
+--
+--
+--   $$
+--
+--   \forall D\in\mathrm{PSamp}\ \exists c,d\in\mathbb N_{\ge1}\
+--   \forall n\ge2\ \forall x\in\operatorname{supp}(D_n):
+--   \quad
+--   \mathrm{rK}^{(n+2)^d}(x)
+--   \le
+--   \left\lceil\log_2\frac1{D_n(x)}\right\rceil
+--   +c\left\lceil\log_2(n+2)\right\rceil .
+--
+--   $$
+--
+--
+--   Here $D=\{D_n\}_{n\ge2}$ ranges over uniformly polynomial-time samplable distributions on $n$-bit strings, and $\mathrm{rK}^t$ uses private random bits and success probability at least $2/3$, as defined below. The constants $c,d$ may depend on the fixed sampler but must work for every length and every string in its support.
+--
+--   The target is existence of short polynomial-time randomized descriptions. No efficient algorithm for finding a description from $x$ is required.
+--
+--   Fix one standard efficiently universal probabilistic Turing machine $U$, with a binary program, a one-way tape of independent fair random bits and an output tape. Its simulation of any fixed machine has polynomial time overhead and a constant program-description overhead. The program receives no input string, length, advice, shared random tape or oracle for the sampler's distribution.
+--
+--   For $t\in\mathbb N$, define
+--
+--
+--   $$
+--
+--   \mathrm{rK}^{t}(x)=
+--   \min\left\{
+--    |p|:
+--    \Pr_{r\leftarrow\{0,1\}^{t}}
+--    [U(p;r)\text{ halts within }t\text{ steps with output exactly }x]
+--    \ge\frac23
+--   \right\}.
+--
+--   $$
+--
+--
+--   A computation uses at most $t$ random bits in $t$ steps; unused bits are ignored. Failure to halt in time or outputting another string is failure. The minimum is $+\infty$ if there is no such program. The same program $p$ must succeed for the indicated fraction of random tapes. It may depend on $D,n,x$, but it is chosen before the random tape. A description can encode the length and a sampler description within its counted program bits.
+--
+--   Membership $D\in\mathrm{PSamp}$ means that there is one deterministic algorithm $S$, a polynomially bounded, polynomial-time computable integer function $a(n)$, and a polynomial time bound, such that for every $n\ge2$ and every $r\in\{0,1\}^{a(n)}$, the computation $S(1^n,r)$ outputs exactly $n$ bits within that bound. The law of $S(1^n,R)$ for uniform $R$ is $D_n$. Thus $D_n(x)$ is an exact rational probability and $\operatorname{supp}(D_n)=\{x:D_n(x)>0\}$. The sampler is uniform and has no length-dependent advice.
+--
+--   The expression $\log_2(1/D_n(x))$ is the information content, in bits, of the particular string. The inequality is pointwise on the entire support, including very unlikely strings. It is not only an expected-length bound or a guarantee outside a small exceptional set. There is one polynomial decoding-time exponent and one logarithmic-overhead constant for the whole sampler family.
+--
+--   For comparison, probabilistic complexity $\mathrm{pK}^{t}(x)$ permits the short deterministic program to be chosen after seeing public random bits: its quantifiers have the form $\Pr_r[\exists p\text{ short}:U(p;r)=x]\ge2/3$. That is a different measure from the single-program private-randomness measure in the question. Likewise, an efficient coding theorem would additionally require an efficient encoder that finds a short description; this card does not impose that requirement.
+--
+--   No assumption about one-way functions, average-case hardness or circuit lower bounds is part of the statement. The fixed universal-machine convention is harmless for this existential polynomial-time and logarithmic-overhead target, since the constants and exponent may change.
+--
+--   Give a complete Lean-checked proof or refutation of the displayed universal coding statement. An affirmative answer must cover every uniformly polynomial-time sampler and every supported string with the stated quantifier order. A negative answer must establish a sampler family for which no pair of constants $c,d$ works. A conditional result, a coding theorem only for public-randomness complexity, an expected-length bound, or a theorem allowing exceptional strings does not suffice. This is a binary question; numerical $1/100$ tolerance does not relax the coding inequality or its universal quantifiers.
+-- source:
+--   TCS-5010, Unconditional coding theorem for randomized Kolmogorov complexity, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-5010. Shuichi Hirahara; Zhenjian Lu; Mikito Nanashima Optimal Coding for Randomized Kolmogorov Complexity and Its Applications, FOCS 2024, pp. 369–378; introduction pp. 369–370, Theorems I.1–I.2 and I.5–I.7; open passage p. 374 (PDF p. 6); full version ECCC TR24-155, posted 11 October 2024 https://doi.org/10.1109/FOCS61266.2024.00030. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Average.lean (Atlas500.GroupC.TCS5010).
+
+import Definitions.hex_fe.hex_80.Def_TCS500_C_Proofs
+
+theorem TCS500.Atlas.TCS5010 :
+    Atlas500.GroupC.TCS5010 := by sorry

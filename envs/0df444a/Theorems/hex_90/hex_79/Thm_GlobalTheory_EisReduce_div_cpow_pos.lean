@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_79.Thm_GlobalTheory_EisReduce_div_cpow_pos
 -- name    : GlobalTheory.EisReduce.div_cpow_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:19:19.731761+00:00
 -- url     : https://prove2.me/theorems/90795dcd-32da-5f7a-b29a-0bc83d08197c

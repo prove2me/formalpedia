@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_9c.Thm_GlobalTheory_CompanionTheory_FJE_trA_add
 -- name    : GlobalTheory.CompanionTheory.FJE.trA_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:09:38.040572+00:00
 -- url     : https://prove2.me/theorems/3d9cd365-0a66-5503-b344-ffd057c86caa

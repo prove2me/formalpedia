@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_15.Thm_GlobalTheory_AutGrowth_frobSq_conjKinf
 -- name    : GlobalTheory.AutGrowth.frobSq_conjKinf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:46:50.567098+00:00
 -- url     : https://prove2.me/theorems/1515c0b3-6709-5844-a257-e512f8d24f04

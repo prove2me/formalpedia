@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_d8.Thm_PositivityTheory_Sph_Tr_endAB_sph
 -- name    : PositivityTheory.Sph.Tr.endAB_sph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:44:53.439309+00:00
 -- url     : https://prove2.me/theorems/c0d81951-422e-5cde-a22f-620caa739d2f

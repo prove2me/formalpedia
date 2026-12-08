@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_30.Thm_GlobalTheory_IwKInt_compAt_levi
 -- name    : GlobalTheory.IwKInt.compAt_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:37:11.872583+00:00
 -- url     : https://prove2.me/theorems/c4305510-dbd1-516a-8916-40aad51b8b2a

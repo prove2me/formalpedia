@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_1f.Thm_GlobalTheory_HalfGenScalar_exists_scalar
 -- name    : GlobalTheory.HalfGenScalar.exists_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:56:48.451328+00:00
 -- url     : https://prove2.me/theorems/491f5586-c56f-5136-90ee-22a076ab2692

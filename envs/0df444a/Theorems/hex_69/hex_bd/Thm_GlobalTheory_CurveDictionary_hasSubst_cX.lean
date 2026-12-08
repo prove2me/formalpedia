@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_bd.Thm_GlobalTheory_CurveDictionary_hasSubst_cX
 -- name    : GlobalTheory.CurveDictionary.hasSubst_cX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:04:42.900563+00:00
 -- url     : https://prove2.me/theorems/69bd2e31-57dc-58d4-8587-5f0141e4cabe

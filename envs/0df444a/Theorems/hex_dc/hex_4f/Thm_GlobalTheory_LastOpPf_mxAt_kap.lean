@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_4f.Thm_GlobalTheory_LastOpPf_mxAt_kap
 -- name    : GlobalTheory.LastOpPf.mxAt_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:53:37.147198+00:00
 -- url     : https://prove2.me/theorems/dc4fa40e-dc03-5a00-961a-61d659602036

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_1e.Thm_PositivityTheory_Rg_Rsw_L_LThBdd_theta_full
 -- name    : PositivityTheory.Rg.Rsw.L.LThBdd.theta_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:22:36.853687+00:00
 -- url     : https://prove2.me/theorems/8e1e27cc-3a46-5e80-863c-a72fc919248c

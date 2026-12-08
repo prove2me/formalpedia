@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_8e.Thm_GlobalTheory_SplitOnto_pr_off
 -- name    : GlobalTheory.SplitOnto.pr_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:23:54.288422+00:00
 -- url     : https://prove2.me/theorems/308eeb18-bed4-5fe3-9079-665e9bc5361f

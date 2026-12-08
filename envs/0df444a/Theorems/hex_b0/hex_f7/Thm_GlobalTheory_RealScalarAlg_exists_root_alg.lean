@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_f7.Thm_GlobalTheory_RealScalarAlg_exists_root_alg
 -- name    : GlobalTheory.RealScalarAlg.exists_root_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:28:44.447594+00:00
 -- url     : https://prove2.me/theorems/b0f78992-00d9-51f5-9b12-e770ff0b8c32

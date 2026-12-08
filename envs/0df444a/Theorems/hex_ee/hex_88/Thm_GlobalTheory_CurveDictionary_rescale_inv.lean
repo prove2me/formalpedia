@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_88.Thm_GlobalTheory_CurveDictionary_rescale_inv
 -- name    : GlobalTheory.CurveDictionary.rescale_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:19:40.382489+00:00
 -- url     : https://prove2.me/theorems/ee88c58c-7a8e-5d93-85ce-4bcdec175fb7

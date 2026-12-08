@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_63.Thm_PositivityTheory_SiegelWeilFormula_TBij_k_Adp_sy_sum_left
 -- name    : PositivityTheory.SiegelWeilFormula.TBij_k.Adp.sy_sum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:33:36.650428+00:00
 -- url     : https://prove2.me/theorems/de637539-3098-5d60-afe6-07470960210e

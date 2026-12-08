@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ab.Thm_GlobalTheory_T_unramified_character_local_GL
 -- name    : GlobalTheory.T.unramified_character_local_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:26:28.952086+00:00
 -- url     : https://prove2.me/theorems/60abcbb8-c1b1-5cdb-8361-979a4dc4fc58

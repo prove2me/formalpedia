@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_e7.Thm_GlobalTheory_CenAvg_avg_fix_right
 -- name    : GlobalTheory.CenAvg.avg_fix_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:07:59.346964+00:00
 -- url     : https://prove2.me/theorems/6be717a4-af70-5b94-992e-6f299b470fd0

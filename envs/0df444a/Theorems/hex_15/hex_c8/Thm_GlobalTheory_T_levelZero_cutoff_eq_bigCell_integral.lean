@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c8.Thm_GlobalTheory_T_levelZero_cutoff_eq_bigCell_integral
 -- name    : GlobalTheory.T.levelZero_cutoff_eq_bigCell_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:36:21.92283+00:00
 -- url     : https://prove2.me/theorems/15c8c170-aae0-5aed-aed9-6d0e7c5b9bcb

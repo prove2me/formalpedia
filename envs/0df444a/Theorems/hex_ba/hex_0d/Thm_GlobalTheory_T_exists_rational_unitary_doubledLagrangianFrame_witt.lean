@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_0d.Thm_GlobalTheory_T_exists_rational_unitary_doubledLagrangianFrame_witt
 -- name    : GlobalTheory.T.exists_rational_unitary_doubledLagrangianFrame_witt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:42:59.611385+00:00
 -- url     : https://prove2.me/theorems/ba0deb76-f21a-5e75-9f97-8453d5a50d14

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_97.Thm_GlobalTheory_RealScalarAlg_eIn_rat
 -- name    : GlobalTheory.RealScalarAlg.eIn_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:26:02.640948+00:00
 -- url     : https://prove2.me/theorems/a997ca9e-b298-5cb9-9993-64f31b54d4e5

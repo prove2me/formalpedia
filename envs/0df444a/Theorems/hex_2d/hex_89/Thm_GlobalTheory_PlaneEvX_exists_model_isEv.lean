@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_89.Thm_GlobalTheory_PlaneEvX_exists_model_isEv
 -- name    : GlobalTheory.PlaneEvX.exists_model_isEv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:52:17.399173+00:00
 -- url     : https://prove2.me/theorems/2d890ffe-b948-5c4a-ac0f-80629419d192

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_33.Thm_GlobalTheory_Mem_R3_divisionPairing_rational_on_rationalPoints
 -- name    : GlobalTheory.Mem.R3.divisionPairing_rational_on_rationalPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:12:28.997685+00:00
 -- url     : https://prove2.me/theorems/2b330355-b1b3-590a-92d9-3d660706676a

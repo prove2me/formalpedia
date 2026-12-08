@@ -1,0 +1,58 @@
+-- Prove2me | Theorems.hex_77.hex_86.Thm_TCS500_Atlas_TCS6890
+-- name    : TCS500.Atlas.TCS6890
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:55:29.262005+00:00
+-- url     : https://prove2.me/theorems/77869c03-deb4-5d5f-981b-935b2f337f93
+-- title:
+--   Superpolynomial noncommutative circuit lower bounds (TCS-6890)
+-- statement:
+--   Does there exist a family
+--
+--
+--   $$
+--
+--   f_n\in\mathbb Q\langle x_1,\ldots,x_n\rangle\qquad(n\ge2)
+--
+--   $$
+--
+--
+--   of polynomial degree with uniformly polynomial-time computable word coefficients, such that
+--
+--
+--   $$
+--
+--   \forall k\ge1\ \forall N\ge2\ \exists n\ge N:
+--   \operatorname{NC}_{\mathbb C}(f_n)>n^k?
+--
+--   $$
+--
+--
+--   Here $k,N,n$ are integers and $\operatorname{NC}_{\mathbb C}$ is minimum size among unrestricted noncommutative arithmetic circuits with arbitrary complex constants. The family can be chosen freely subject to the explicitness and degree requirements below; it is not required to be a particular permanent or determinant family.
+--
+--   The free associative algebra $\mathbb C\langle x_1,\ldots,x_n\rangle$ consists of finite complex linear combinations of words in the symbols $x_1,\ldots,x_n$. Addition adds the coefficients of equal words. Multiplication concatenates words and distributes over sums; it is associative. Scalars commute with every word, but variable symbols do not commute. The empty word has value 1. Thus $x_1x_2$ and $x_2x_1$ are different monomials, and polynomial equality is exact equality of every word coefficient. This is not a problem about functions on scalar inputs or on matrices of one fixed dimension.
+--
+--   A circuit is a finite directed acyclic graph with one output. Input gates are variable symbols or arbitrary complex constants. An internal gate adds or multiplies two predecessor values. Each multiplication gate specifies a left and a right input; the same predecessor may occur in both positions. The size is the total number of gates, including inputs. There are no division gates, tests, approximation operations or limits. Fan-out, reuse of intermediate values and depth are unrestricted. Each scalar costs one input gate without a description-length restriction. Intermediate polynomials can have arbitrarily large degree and need not be homogeneous. $\operatorname{NC}_{\mathbb C}(f)$ is the minimum size of any such circuit whose formal output is $f$, with rational coefficients embedded in $\mathbb C$.
+--
+--   Polynomial degree and uniform explicitness mean that there are fixed integers $a,b\ge1$, a fixed real $K>0$, and one deterministic multi-tape Turing machine $M$ with the following properties. Every nonzero $f_n$ has degree at most $n^a$, where degree is the largest length of a word with nonzero coefficient; the zero polynomial is allowed. Given $1^n$ and any explicitly listed word $w$ of length $\ell$ over $\{1,\ldots,n\}$, $M$ outputs the exact coefficient $[w]f_n$ in at most
+--
+--
+--   $$
+--
+--   K\bigl(n+(\ell+1)\lceil\log_2(n+1)\rceil\bigr)^b
+--
+--   $$
+--
+--
+--   Turing steps. Word symbols are written as fixed-width binary indices. The output is a reduced fraction $p/q$ with binary integers $p$, $q>0$, and $\gcd(|p|,q)=1$; zero is $0/1$. Words of length greater than $n^a$ have coefficient zero. The empty word is included. The bound includes writing the output and thus also limits coefficient bit lengths. No advice depending on $n$ is supplied to $M$.
+--
+--   The explicitness requirement prevents choosing arbitrary hard coefficient tables by counting. It concerns an algorithm to compute any one coefficient, not an algorithm to list all coefficients or a small arithmetic circuit for the full polynomial. Conversely, the circuits being ruled out are nonuniform and may use complex constants even though the target family has efficiently computable rational coefficients. The lower-bound quantifiers mean absence of every polynomial family-size upper bound, witnessed at arbitrarily large indices; they do not require an eventual lower bound at every index.
+--
+--   Give a complete mathematically correct Lean-checked proof of this existence statement or its logical negation. A positive answer must define the family and its coefficient algorithm, prove the degree and uniform running-time bounds, and exclude every polynomial circuit-size upper bound in the stated unrestricted model. A negative answer must prove that every family meeting these requirements has a polynomial-size noncommutative circuit family over $\mathbb C$. An exponential formula or branching-program lower bound does not suffice. Nor does a circuit lower bound for bounded depth, homogeneity, restricted syntactic degree, or a fixed polynomial exponent.
+-- source:
+--   TCS-6890, Superpolynomial noncommutative circuit lower bounds, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6890. Amir Shpilka; Amir Yehudayoff Arithmetic Circuits: A Survey of Recent Results and Open Questions, §3.4, Theorem 3.6 and Open Problem 10, printed pp.29–30; Open Problem 10 on PDF p.35 https://www.cs.tau.ac.il/~shpilka/publications/SY10.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/Algebra.lean (TCS500.Full.D.ncLower).
+
+import Definitions.hex_93.hex_6b.Def_TCS500_D_Analysis
+
+theorem TCS500.Atlas.TCS6890 :
+    TCS500.Full.D.ncLower := by sorry

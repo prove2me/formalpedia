@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_22.Thm_SubdivisionSNFCore_path_adj_det_even
 -- name    : SubdivisionSNFCore.path_adj_det_even
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T04:44:37.170406+00:00
 -- url     : https://prove2.me/theorems/c42298f8-46c5-5a1a-a1dc-498beb30d2af

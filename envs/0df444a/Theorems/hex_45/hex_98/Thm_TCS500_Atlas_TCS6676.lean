@@ -1,0 +1,56 @@
+-- Prove2me | Theorems.hex_45.hex_98.Thm_TCS500_Atlas_TCS6676
+-- name    : TCS500.Atlas.TCS6676
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:50:13.154011+00:00
+-- url     : https://prove2.me/theorems/4598d046-d1d1-5373-8b77-9ab787b8cea3
+-- title:
+--   Breaking factor two for precedence-constrained makespan (TCS-6676)
+-- statement:
+--   Do there exist a fixed $\varepsilon\in(0,1)$ and one uniform deterministic polynomial-bit-time algorithm that, for every instance of nonpreemptive precedence-constrained scheduling on identical parallel machines, outputs a feasible schedule $S$ with
+--
+--   $$
+--   C_{\max}(S)\le(2-\varepsilon)\operatorname{OPT}?
+--   $$
+--
+--    Processing times are positive binary-encoded integers, the precedence graph is arbitrary and acyclic, and the number of machines is part of the input. The constant $\varepsilon$ cannot depend on the instance. No complexity assumption is imposed.
+--
+--   For context, let $\mathcal R$ be the real factors achieved by a uniform deterministic polynomial-bit-time algorithm on every valid instance, and let $\rho_{\mathrm{prec}}=\inf\mathcal R$.
+--
+--   Instance. There are jobs $J=\{1,\ldots,n\}$, with $n\ge1$, positive integer processing times $p_j$, a positive integer machine count $m$, and a directed acyclic graph $D=(J,F)$. An arc $(i,j)\in F$ requires job $i$ to finish before job $j$ starts. Every arc is a requirement; its transitive consequences also hold. There is no promise on the shape or depth of the directed acyclic graph, and the machine count is not fixed in advance. Every job may run on every machine, and every machine takes exactly $p_j$ units of time to process job $j$.
+--
+--   Schedule and feasibility. A schedule specifies for each job a machine $a_j\in\{1,\ldots,m\}$ and a nonnegative start time $s_j$. The job occupies precisely the half-open interval $[s_j,s_j+p_j)$ on that machine. Intervals on the same machine must be pairwise disjoint, and
+--
+--
+--   $$
+--   s_j\ge s_i+p_i\quad\text{for every }(i,j)\in F.
+--   $$
+--
+--
+--   Execution is continuous and uninterrupted: no job may be split, preempted or migrated. Finishing one job and starting another at the same instant is allowed. All jobs are available initially subject to their precedences. There are no release dates, deadlines, communication delays, setup times, machine eligibility restrictions or other resource constraints. The schedule uses the same number of unit-speed machines as the optimum; extra machines or speed are not allowed.
+--
+--   Objective. The makespan is the latest completion time,
+--
+--
+--   $$
+--   C_{\max}(S)=\max_{j\in J}(s_j+p_j),\qquad
+--   \operatorname{OPT}(I)=\min_{S\text{ feasible}}C_{\max}(S).
+--   $$
+--
+--
+--   This is elapsed time from zero, not the sum or average of completion times. The optimum is positive and at most $W=\sum_j p_j$. It is unchanged if start times are restricted to nonnegative integers: for any feasible schedule, retain its machine assignments and within-machine job orders and start each job as early as those orders and the precedences allow. Positive integer durations give an acyclic augmented order and integral earliest starts without increasing the makespan. Thus an optimal integer schedule exists. Having more than $n$ machines offers no advantage, although the full encoded value of $m$ is counted in the input length.
+--
+--   Encoding. For an integer $i\ge0$, let $\ell$ be the bit length of $i+1$ and set $U(i)=1^\ell0\operatorname{bin}(i+1)$, with exactly $\ell$ bits in the last part. Encode an instance as $U(n)U(m)U(p_1)\cdots U(p_n)$ followed by the $n^2$ adjacency bits of $D$ in row-major order. Valid inputs have the stated positivity and acyclicity properties. Encode an output schedule as the list $U(a_1)U(s_1)\cdots U(a_n)U(s_n)$, with integer starts. These are explicit binary data, not succinct circuits or value oracles. All output bits and arithmetic costs count.
+--
+--   Algorithms and ratios. Computation uses a finite deterministic multitape Turing machine with a fixed finite alphabet, no advice, oracle or random bits. Polynomial time is measured in the full bit length $N$, including all durations and the machine count, not in the numeric sum of processing times. Invalid encodings may be rejected. Each algorithm defining membership in $\mathcal R$ must halt within its fixed polynomial bound on all valid inputs and always output a feasible schedule. Its factor $r$ must hold simultaneously for every job count, machine count, positive duration vector and precedence graph. The program and polynomial may depend on the fixed factor $r$, but cannot be chosen separately for each instance size. No accuracy parameter is supplied to that program in this definition.
+--
+--   The infimum. Graham’s polynomial-time list-scheduling guarantee implies $2\in\mathcal R$, while feasibility forces all ratios to be at least one. Hence $1\le\rho_{\mathrm{prec}}\le2$. The real infimum is defined even if no algorithm attains it. In particular, proving $\rho_{\mathrm{prec}}\le u$ may establish algorithms with ratios arbitrarily close to $u$ from above; it need not exhibit an algorithm with ratio exactly $u$.
+--
+--   Prove in Lean that some fixed improvement $\varepsilon>0$ over factor two is attainable by one deterministic polynomial-bit-time algorithm on every allowed precedence instance, or refute this for every fixed improvement.
+-- source:
+--   TCS-6676, Breaking factor two for precedence-constrained makespan, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6676. Ronald L. Graham Bounds for Certain Multiprocessing Anomalies, Bell System Technical Journal 45(9), November 1966, pp.1563–1581. Publisher and Bell Labs metadata/model description checked; the exact 2−1/m scheduling guarantee is independently stated in the inspected Svensson introduction. The later digital-upload date is not the publication year. https://doi.org/10.1002/j.1538-7305.1966.tb01709.x. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Online.lean (Atlas500.GroupC.TCS6676).
+
+import Definitions.hex_36.hex_f5.Def_TCS500_C_Circuits
+
+theorem TCS500.Atlas.TCS6676 :
+    Atlas500.GroupC.TCS6676 := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_5e.Thm_GlobalTheory_LastVacPf_latA_orth
 -- name    : GlobalTheory.LastVacPf.latA_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:58:23.907829+00:00
 -- url     : https://prove2.me/theorems/b25eb820-d5c8-5022-b982-489f9fd63994

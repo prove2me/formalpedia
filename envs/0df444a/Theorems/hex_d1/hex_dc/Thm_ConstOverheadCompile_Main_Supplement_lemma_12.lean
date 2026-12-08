@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_dc.Thm_ConstOverheadCompile_Main_Supplement_lemma_12
 -- name    : ConstOverheadCompile.Main.Supplement.lemma_12
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:30:48.730318+00:00
 -- url     : https://prove2.me/theorems/d1dc6eba-bfa2-438e-841c-721bbb8f0360

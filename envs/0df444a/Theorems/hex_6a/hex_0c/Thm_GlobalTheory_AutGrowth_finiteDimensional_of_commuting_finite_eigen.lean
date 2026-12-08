@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_0c.Thm_GlobalTheory_AutGrowth_finiteDimensional_of_commuting_finite_eigen
 -- name    : GlobalTheory.AutGrowth.finiteDimensional_of_commuting_finite_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:09:37.102694+00:00
 -- url     : https://prove2.me/theorems/6a0cafee-1d31-5b59-987d-9a8aaa5d7953

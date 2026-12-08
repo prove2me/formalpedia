@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_55.Thm_GlobalTheory_ShFam_FinalTheorems_geo
 -- name    : GlobalTheory.ShFam.FinalTheorems.geo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:09:56.589293+00:00
 -- url     : https://prove2.me/theorems/cb553cc7-4477-5296-8076-de28da4a967e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_d1.Thm_GlobalTheory_Core_Mi_colDict_rd_eq_colForm
 -- name    : GlobalTheory.Core.Mi.colDict_rd_eq_colForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:05:46.234059+00:00
 -- url     : https://prove2.me/theorems/2ad12978-1313-5d8d-a65c-2c64fb6dd55f

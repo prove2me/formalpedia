@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_3e.Thm_GlobalTheory_AlgPair_translates
 -- name    : GlobalTheory.AlgPair.translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:08:38.548146+00:00
 -- url     : https://prove2.me/theorems/fc3e97a7-2906-53fa-a538-2ab56d76fdf2

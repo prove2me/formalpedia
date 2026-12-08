@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_2d.Thm_GlobalTheory_WeilSuperpos_pair_swap
 -- name    : GlobalTheory.WeilSuperpos.pair_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:28:20.154913+00:00
 -- url     : https://prove2.me/theorems/2c2dee8a-3bd4-59fa-80c1-40d720e5d893

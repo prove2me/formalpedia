@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_16.Thm_GlobalTheory_JSW_MirPatch_Cover_isOpen_cell
 -- name    : GlobalTheory.JSW.MirPatch.Cover.isOpen_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:50:09.333294+00:00
 -- url     : https://prove2.me/theorems/061662ee-38ca-59c9-bf8a-124dd645a9b7

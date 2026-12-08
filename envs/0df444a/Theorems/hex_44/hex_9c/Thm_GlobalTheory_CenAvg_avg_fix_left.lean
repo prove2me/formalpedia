@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_9c.Thm_GlobalTheory_CenAvg_avg_fix_left
 -- name    : GlobalTheory.CenAvg.avg_fix_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:06:11.279907+00:00
 -- url     : https://prove2.me/theorems/449cf165-1971-53e0-9894-a9faf2e84f53

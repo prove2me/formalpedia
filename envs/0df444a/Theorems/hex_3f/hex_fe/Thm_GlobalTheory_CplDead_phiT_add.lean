@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_fe.Thm_GlobalTheory_CplDead_phiT_add
 -- name    : GlobalTheory.CplDead.phiT_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:22:35.41349+00:00
 -- url     : https://prove2.me/theorems/3ffea155-07c5-5f52-84cc-1abbec0aa694

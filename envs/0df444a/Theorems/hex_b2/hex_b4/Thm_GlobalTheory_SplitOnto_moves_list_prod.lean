@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_b4.Thm_GlobalTheory_SplitOnto_moves_list_prod
 -- name    : GlobalTheory.SplitOnto.moves_list_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:31:47.554157+00:00
 -- url     : https://prove2.me/theorems/b2b46e39-db95-582c-b39d-5279ec74ee91

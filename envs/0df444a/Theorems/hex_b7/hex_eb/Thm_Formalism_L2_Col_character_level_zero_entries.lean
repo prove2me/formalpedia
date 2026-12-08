@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_eb.Thm_Formalism_L2_Col_character_level_zero_entries
 -- name    : Formalism.L2.Col.character_level_zero_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:17:01.143902+00:00
 -- url     : https://prove2.me/theorems/b7eb6d8e-81ea-53b7-a895-ca45e48851fd

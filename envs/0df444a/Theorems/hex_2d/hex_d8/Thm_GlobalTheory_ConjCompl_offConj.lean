@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d8.Thm_GlobalTheory_ConjCompl_offConj
 -- name    : GlobalTheory.ConjCompl.offConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:34:31.950584+00:00
 -- url     : https://prove2.me/theorems/2dd86b1a-50cb-56ff-93c3-ff34135df6b1

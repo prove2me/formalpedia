@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_55.Thm_Formalism_L2_Col_ColIface_Nu_span
 -- name    : Formalism.L2.Col.ColIface.Nu_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:04:41.946214+00:00
 -- url     : https://prove2.me/theorems/a055d8ad-0b36-5613-bdd5-402d0b963764

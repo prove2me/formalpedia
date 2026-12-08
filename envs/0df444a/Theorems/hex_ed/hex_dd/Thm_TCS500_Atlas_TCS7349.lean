@@ -1,0 +1,82 @@
+-- Prove2me | Theorems.hex_ed.hex_dd.Thm_TCS500_Atlas_TCS7349
+-- name    : TCS500.Atlas.TCS7349
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:52:38.770103+00:00
+-- url     : https://prove2.me/theorems/eddd9dc6-4bb8-52ae-be41-b8bf4cfd5cdb
+-- title:
+--   Almost-linear-work parallel exact maximum flow (TCS-7349)
+-- statement:
+--   For every fixed integer $a\ge1$, do there exist one uniform randomized priority-CRCW PRAM algorithm $A_a$, constants $C_a\ge1$ and $B_a\in\mathbb Z_{\ge a+3}$, and a function $h_a:\mathbb Z_{\ge2}\to[1,\infty)$ with
+--
+--
+--   $$
+--
+--    \lim_{N\to\infty}\frac{\log h_a(N)}{\log N}=0,
+--
+--   $$
+--
+--
+--   such that the following holds? On every explicitly given directed graph with $n\ge2$ vertices, $m$ arcs, distinct terminals $s,t$, and integral capacities $0\le u_e\le n^a$, the algorithm outputs an exact integral maximum flow with probability at least $2/3$, and every execution satisfies
+--
+--
+--   $$
+--
+--    W\le C_a(m+n)h_a(m+n),\qquad
+--    D\le C_a h_a(m+n).
+--
+--   $$
+--
+--
+--   Here $W$ is total work and $D$ is parallel depth in the word model below. In asymptotic notation the requested simultaneous bounds are $(m+n)^{1+o(1)}$ work and $(m+n)^{o(1)}$ depth.
+--
+--   The vertex set is $V=\{1,\ldots,n\}$. Input memory contains $n,m,s,t$ and an explicit ordered array of arcs $E$, each with its two endpoint labels and integer capacity. There are no loops and at most one arc per ordered pair; opposite arcs are allowed. The range is $0\le m\le n(n-1)$, and isolated vertices, disconnected graphs and zero capacities are permitted. No planarity, acyclicity, density or expansion promise is assumed. The fixed integer $a$ specifies the admitted capacity regime and may be built into the program.
+--
+--   A feasible output is an integer $f_e$ for every original arc, in input order, such that $0\le f_e\le u_e$ and
+--
+--
+--   $$
+--
+--    \sum_{(v,z)\in E}f_{(v,z)}=
+--    \sum_{(z,v)\in E}f_{(z,v)}
+--    \quad(v\in V\setminus\{s,t\}).
+--
+--   $$
+--
+--
+--   Its value is outgoing flow minus incoming flow at $s$. It must maximize that value over all feasible flows. Integral capacities admit an integral maximum flow. Any maximizing flow is acceptable, but the entire arc vector must be output explicitly. A maximum-flow value, a cut or an implicit flow alone is not the required output. If no positive flow is possible, the exact optimum is zero.
+--
+--   The computational model is a synchronous parallel random-access machine with shared memory and priority concurrent reads and writes (priority CRCW PRAM). Simultaneous reads of one cell are allowed. If multiple processors try to write one cell in a round, the lowest-index writer succeeds. Each active processor executes at most one word-RAM instruction per round, using its own local registers and the shared memory. Processor identifiers and memory addresses are word values. Processors follow one finite program with their identifiers available; there is no input-length advice or precomputed table. Processor activation and all program-controlled initialization count as work; a hidden computation cannot be assigned to an uncharged processor. Initially only the explicit input and fixed machine constants are present, and unused memory and registers are zero.
+--
+--   Words have length
+--
+--
+--   $$
+--
+--    w=B_a\lceil\log_2(n+2)\rceil.
+--
+--   $$
+--
+--
+--   Unit-cost instructions are reads and writes, copying, comparisons, branches, bitwise Boolean operations, logical shifts, addition, subtraction and multiplication modulo $2^w$, and unsigned integer quotient and remainder with nonzero divisor. A shift by at least $w$ positions returns zero. Each processor may generate a fresh independent uniform $w$-bit word in one instruction; all such random words are mutually independent. Operations on longer integers are implemented by multiple charged instructions. There are no unit-cost arbitrary-precision arithmetic operations or real-number oracles. The chosen $B_a$ must accommodate every processor identifier and address used by the algorithm.
+--
+--   Work $W$ is the sum of all executed processor instructions, including activation, input access, preprocessing, random generation and output writes. Depth $D$ is the number of synchronous rounds until the complete output is available. Both resource bounds must hold on every execution, including executions returning an incorrect answer. Correctness means that the whole vector is feasible and exactly optimal, with probability at least $2/3$ over the machine's coins for each fixed input. The success probability is not averaged over graphs, and resources are not merely bounded in expectation. Deterministic algorithms are allowed as a special case.
+--
+--   The program, word constant, multiplicative constant and overhead function may depend on $a$, but not on the graph, its input ordering or its capacities. One algorithm for the fixed $a$ must achieve the asymptotic bounds over all sizes. In particular, for every $\delta>0$, its work is eventually at most $(m+n)^{1+\delta}$ and its depth at most $(m+n)^\delta$, after increasing a size threshold depending only on $a,\delta$. Allowing a different algorithm for each $\delta$ would be a different claim. The overhead function is an analytic bound, not advice supplied to the machine.
+--
+--   Subpolynomial depth is the requested target; polylogarithmic depth would suffice but is not required. The same computation must have almost-linear total work. An algorithm with small depth and polynomially more work, or with almost-linear work and a fixed positive power of $n$ in its depth, does not meet the simultaneous endpoint. Using $m+n$ accounts explicitly for the vertex set even when the graph contains few arcs.
+--
+--   Initially processor zero is active at program entry, at a cost of one work unit. A spawn instruction names an idle processor by its word-sized identifier and an entry label in the program. It becomes active in the next round with its identifier in register zero and all other registers zero. The issuing processor spends that round on the instruction; simultaneous requests for the same idle identifier take the lowest-index issuer. An activation request for an already active processor has no effect. On termination every processor has stopped and the flow vector has been written to consecutive cells immediately after the input.
+--
+--   Give a complete Lean-checked proof of the stated existence claim or its logical negation.
+--
+--   A positive answer must cover every fixed capacity exponent $a$, with a uniform algorithm for that exponent, the simultaneous worst-case work and depth bounds, and the per-input probability of an exact explicit integral maximum flow. A result with stronger bounds also qualifies if it supplies this full output and model guarantee.
+--
+--   A negative answer must prove that for at least one fixed $a$ no admissible algorithm and constants satisfy the target. A conditional obstruction, a lower bound for one algorithmic framework, or a difficulty confined to a more demanding capacity model does not establish the unconditional negation. An approximation algorithm, a restricted graph-family result, or a reduction to another task alone is insufficient unless the remaining task is also solved with the required resources.
+-- source:
+--   TCS-7349, Almost-linear-work parallel exact maximum flow, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7349. Bernhard Haeupler; Yonggang Jiang; Thatchaphol Saranurak DAG Projections: Reducing Distance and Flow Problems to DAGs, 6 April 2026; STOC 2026. §1.1 Theorem 1.3 and §1.2 p. 3; Figure 1 p. 4; §3 graph conventions p. 11; §4.5 Lemma 4.18 p. 20 https://arxiv.org/abs/2604.04752v1. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupA/Parallel.lean (AtlasA.PRAM.TCS7349).
+
+import Definitions.hex_2f.hex_55.Def_TCS500_A_Network
+
+theorem TCS500.Atlas.TCS7349 :
+    AtlasA.PRAM.TCS7349 := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_4a.Thm_GlobalTheory_HtWittLow_quotHeight_le_of_height_le
 -- name    : GlobalTheory.HtWittLow.quotHeight_le_of_height_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:01:34.505925+00:00
 -- url     : https://prove2.me/theorems/ce4ab4f9-ca32-5ad6-9f30-d108e6e3c21f

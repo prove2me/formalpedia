@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_aa.Thm_GlobalTheory_LiftLevel_DatSum_tr_neg
 -- name    : GlobalTheory.LiftLevel.DatSum.tr_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:41:09.044812+00:00
 -- url     : https://prove2.me/theorems/87aaead4-890d-57b1-961f-313a363c2a88

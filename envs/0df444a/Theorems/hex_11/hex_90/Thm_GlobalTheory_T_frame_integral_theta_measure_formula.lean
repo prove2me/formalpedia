@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_90.Thm_GlobalTheory_T_frame_integral_theta_measure_formula
 -- name    : GlobalTheory.T.frame_integral_theta_measure_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:58:01.199322+00:00
 -- url     : https://prove2.me/theorems/11900851-f32c-58bb-aa30-25527cbb6521

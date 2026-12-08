@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_93.Thm_Formalism_MainNotions_ColumnSystems_Pf_kS_ord
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.kS_ord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:01:57.496756+00:00
 -- url     : https://prove2.me/theorems/a593ebe6-3c27-5927-89ff-5d7a246e87fd

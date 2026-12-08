@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_18.Thm_PositivityTheory_RgUd_T_Nil_Four_Phi2_Pr_of_D
 -- name    : PositivityTheory.RgUd.T.Nil.Four.Phi2.Pr_of_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:04:19.314133+00:00
 -- url     : https://prove2.me/theorems/5b18f895-59ec-5cda-aabd-392d2191a30c

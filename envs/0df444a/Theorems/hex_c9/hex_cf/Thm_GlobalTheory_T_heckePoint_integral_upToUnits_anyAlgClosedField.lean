@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_cf.Thm_GlobalTheory_T_heckePoint_integral_upToUnits_anyAlgClosedField
 -- name    : GlobalTheory.T.heckePoint_integral_upToUnits_anyAlgClosedField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T23:06:49.651599+00:00
 -- url     : https://prove2.me/theorems/c9cf01e1-7bf2-5d64-9c03-24b01eb17a17

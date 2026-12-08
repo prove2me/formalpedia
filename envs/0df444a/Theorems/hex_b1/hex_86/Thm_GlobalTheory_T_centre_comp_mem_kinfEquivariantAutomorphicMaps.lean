@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_86.Thm_GlobalTheory_T_centre_comp_mem_kinfEquivariantAutomorphicMaps
 -- name    : GlobalTheory.T.centre_comp_mem_kinfEquivariantAutomorphicMaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:48:51.752328+00:00
 -- url     : https://prove2.me/theorems/b186408d-fa91-5c4b-9fa2-9104b4e98742

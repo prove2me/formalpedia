@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ee.Thm_GlobalTheory_KAvg_prH_mem_KAt
 -- name    : GlobalTheory.KAvg.prH_mem_KAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:17:11.471949+00:00
 -- url     : https://prove2.me/theorems/00ee0a55-64f4-5b3d-9891-beffdedb740f

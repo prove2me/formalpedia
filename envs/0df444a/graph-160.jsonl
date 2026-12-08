@@ -50119,7 +50119,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp12_k2408", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp12_k2423", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GRHLean.Data.short_forms", "child": "GRHLeanT376", "via": ["statement"]}
-{"parent": "GRHLean.Data.short_forms", "child": "GRHLeanT366", "via": ["statement"]}
+{"parent": "GRHLean.Data.short_forms", "child": "GRHLeanT366", "via": ["solution", "statement"]}
 {"parent": "GRHLean.Data.short_forms", "child": "GRHLeanT379", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp12_k1552", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp12_k3945", "child": "GoldbachSieve", "via": ["solution", "statement"]}

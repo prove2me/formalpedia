@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_c0.Thm_GlobalTheory_PerQ_RowIntModel_eq_top_of_rowEmb_mem
 -- name    : GlobalTheory.PerQ.RowIntModel.eq_top_of_rowEmb_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:27:56.430872+00:00
 -- url     : https://prove2.me/theorems/3cc0ce3a-ea01-521c-9e1d-06a406e25fed

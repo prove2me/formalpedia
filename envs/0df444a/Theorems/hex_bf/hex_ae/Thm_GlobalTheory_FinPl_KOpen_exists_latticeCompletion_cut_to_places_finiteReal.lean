@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ae.Thm_GlobalTheory_FinPl_KOpen_exists_latticeCompletion_cut_to_places_finiteReal
 -- name    : GlobalTheory.FinPl.KOpen.exists_latticeCompletion_cut_to_places_finiteReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:54:45.594536+00:00
 -- url     : https://prove2.me/theorems/bfaef1fa-c29f-5290-9133-a5d235b9eeb0

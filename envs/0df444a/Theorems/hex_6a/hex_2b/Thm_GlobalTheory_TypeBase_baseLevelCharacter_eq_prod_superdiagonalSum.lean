@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_2b.Thm_GlobalTheory_TypeBase_baseLevelCharacter_eq_prod_superdiagonalSum
 -- name    : GlobalTheory.TypeBase.baseLevelCharacter_eq_prod_superdiagonalSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:07:46.929285+00:00
 -- url     : https://prove2.me/theorems/6a2b8658-449d-5b8d-96c7-46a8ab0b5fad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_c6.Thm_GlobalTheory_FinPl_SelfDualCompl_cA_test
 -- name    : GlobalTheory.FinPl.SelfDualCompl.cA_test
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:54:13.639333+00:00
 -- url     : https://prove2.me/theorems/34c631d3-d71e-5597-b491-510b5c4bfe38

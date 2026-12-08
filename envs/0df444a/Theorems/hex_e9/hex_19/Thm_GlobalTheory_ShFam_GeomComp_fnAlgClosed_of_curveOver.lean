@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_19.Thm_GlobalTheory_ShFam_GeomComp_fnAlgClosed_of_curveOver
 -- name    : GlobalTheory.ShFam.GeomComp.fnAlgClosed_of_curveOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:31:22.01417+00:00
 -- url     : https://prove2.me/theorems/e91982bd-436f-509d-ae8b-c56870d6a434

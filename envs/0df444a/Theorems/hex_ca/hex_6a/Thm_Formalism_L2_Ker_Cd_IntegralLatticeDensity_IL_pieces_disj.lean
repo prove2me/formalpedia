@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_6a.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IL_pieces_disj
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IL.pieces_disj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:06:48.240274+00:00
 -- url     : https://prove2.me/theorems/ca6a7e77-5c52-511c-b33b-202d64e248b4

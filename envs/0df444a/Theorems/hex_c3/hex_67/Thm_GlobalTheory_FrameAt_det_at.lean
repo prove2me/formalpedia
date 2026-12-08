@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_67.Thm_GlobalTheory_FrameAt_det_at
 -- name    : GlobalTheory.FrameAt.det_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:26:15.187626+00:00
 -- url     : https://prove2.me/theorems/c367397f-8f61-5a80-9d60-5ea47adccc3c

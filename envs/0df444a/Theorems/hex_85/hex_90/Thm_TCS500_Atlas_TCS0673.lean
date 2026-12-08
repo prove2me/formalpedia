@@ -1,0 +1,89 @@
+-- Prove2me | Theorems.hex_85.hex_90.Thm_TCS500_Atlas_TCS0673
+-- name    : TCS500.Atlas.TCS0673
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:51:59.995377+00:00
+-- url     : https://prove2.me/theorems/8590de5e-e305-55b5-b1d0-34ef72443c77
+-- title:
+--   First-order convergence to local minimax optima (TCS-0673)
+-- statement:
+--   Consider sequential minimax optimization $\min_{x\in\mathbb R^p}\max_{y\in\mathbb R^q} f(x,y)$, with $p,q\ge1$, $f\in C^2(\mathbb R^{p+q},\mathbb R)$, and a supplied constant $L>0$ satisfying
+--
+--
+--   $$
+--   \|\nabla f(z)-\nabla f(w)\|_2\le L\|z-w\|_2\qquad\text{for all }z,w\in\mathbb R^{p+q}.
+--   $$
+--
+--
+--   Does there exist one uniform deterministic first-order oracle method, in the model below, that produces iterates $z_k=(x_k,y_k)$ from every initial point and has both of these properties for every such $p,q,f,L$?
+--
+--   First, for Lebesgue-almost every initial point $z_0$, whenever the complete sequence $(z_k)_{k\ge0}$ converges to a finite point $z^*$, that point is a local minimax point in the neighborhood definition below. Second, every strict local minimax point has an open neighborhood of initial points from which the method converges to that point. The second requirement excludes a method that satisfies the first merely by never converging.
+--
+--   The order of play is fixed: $x$ is the minimization variable and $y$ is the maximization variable. All norms are Euclidean. A point $z^*=(x^*,y^*)$ is a local minimax point if there exist $\delta_0>0$ and a function $h:(0,\delta_0]\to[0,\infty)$, with $\lim_{\delta\downarrow0}h(\delta)=0$, such that for every $0<\delta\le\delta_0$ and all $x,y$ with $\|x-x^*\|_2\le\delta$ and $\|y-y^*\|_2\le\delta$,
+--
+--
+--   $$
+--   f(x^*,y)\le f(x^*,y^*)\le
+--    \max_{\|y'-y^*\|_2\le h(\delta)} f(x,y').
+--   $$
+--
+--
+--   The closed maximization ball is nonempty and compact, so the maximum exists. The radius function may depend on $f,z^*$. There is no additional bound on $h(\delta)/\delta$, no restriction to a Hessian range, and no assumption of concavity in $y$. In particular, local minimax does not mean a simultaneous local Nash equilibrium or a global minimax solution.
+--
+--   A stationary point satisfies $\nabla f(z^*)=0$. Define its Hessian blocks
+--
+--
+--   $$
+--   A=\nabla^2_{xx}f(z^*)\in\mathbb R^{p\times p},\quad
+--    B=\nabla^2_{yy}f(z^*)\in\mathbb R^{q\times q},\quad
+--    C=\nabla^2_{xy}f(z^*)\in\mathbb R^{p\times q}.
+--   $$
+--
+--
+--   A strict local minimax point here means a stationary point satisfying
+--
+--
+--   $$
+--   B\prec0,\qquad A-CB^{-1}C^{\mathsf T}\succ0.
+--   $$
+--
+--
+--   For a symmetric matrix, positive definiteness means that its quadratic form is positive on every nonzero vector; negative definiteness is defined with a negative sign. These sufficient conditions imply the neighborhood definition above. They define the points at which attraction is required, not a promise on every stationary point or every local minimax point of the input. Degenerate and non-strict points remain subject to the first, limit-selection requirement.
+--
+--   A first-order oracle queried at $z\in\mathbb R^{p+q}$ returns the exact pair $(f(z),\nabla f(z))$. The function is available only through this oracle, not through its formula, a Hessian oracle, a maximization oracle or a best-response oracle. A method is one fixed finite real-arithmetic program supplied with $p,q,L,z_0$, initialized with empty history and fixed rational constants. It uses scalar addition, subtraction, multiplication, division by nonzero numbers, exact comparisons, branching, copying, and integer loop/address operations. Real registers cannot be inspected digit by digit. Oracle calls may be adaptive, at points computed from the supplied data and earlier replies. Finite differences or other numerical quantities computed from finitely many permitted replies are allowed; direct derivative queries above first order are not.
+--
+--   The program may retain finite history and use iteration-dependent or adaptively chosen parameters. On every permitted input and after every finite iteration count it must finish the finite work needed to produce the next iterate, using finitely many elementary operations, stored values and oracle calls. No infinite inner loop, exact limit operation, uncharged auxiliary oracle, function-dependent advice or external randomization is allowed. Auxiliary storage is finite at each finite stage but need not have a fixed bound over the infinite run. This is an asymptotic convergence question: no polynomial iteration bound, oracle-complexity rate or bit-complexity bound is requested. The real oracle and exact arithmetic are part of the model, not claims about finite-precision implementation.
+--
+--   For precision, let $z_k^{f,L}(u)$ be the sequence produced from initial point $u$, with dimensions understood and $z_0^{f,L}(u)=u$. The first guarantee means that, for each $p,q,f,L$, there exists a set $E_{f,L}\subseteq\mathbb R^{p+q}$ of Lebesgue outer measure zero such that
+--
+--
+--   $$
+--   \forall u\notin E_{f,L}\ \forall z^*,\quad
+--    \lim_{k\to\infty}z_k^{f,L}(u)=z^*
+--    \ \Longrightarrow\ z^*\text{ is a local minimax point of }f.
+--   $$
+--
+--
+--   The one exceptional set must cover all possible bad limits, not a separate uncountable union of exceptions for individual points. Equivalently, the same implication must hold almost surely for every initialization distribution with a density with respect to Lebesgue measure. The algorithm itself is deterministic.
+--
+--   The second guarantee means that for every strict local minimax point $z^*$, there exists $r>0$, depending on $f,L,z^*$, such that
+--
+--
+--   $$
+--   \forall u\in\mathbb R^{p+q},\quad
+--    \|u-z^*\|_2<r\ \Longrightarrow\ \lim_{k\to\infty}z_k^{f,L}(u)=z^*.
+--   $$
+--
+--
+--   Every start uses the same program initialization; no target point or attracting radius is supplied to it. The requirements permit divergent or nonconvergent runs outside these local basins. They concern limits of the full sequence, not every subsequential accumulation point, and do not require global convergence or attraction to every non-strict local minimax point.
+--
+--   Give a complete, mathematically correct proof checked in Lean of the existence of a method meeting both guarantees, or of its logical negation. A positive proof must specify one finite oracle program, establish that it produces every next iterate after finite work, prove the common measure-zero exception statement for every permitted objective and every valid supplied $L$, and prove local attraction at every point satisfying the strict Hessian conditions.
+--
+--   A negative proof must exclude every method in this specified oracle model from satisfying the conjunction. Counterexamples only to gradient descent-ascent, extragradient or another named update do not exclude every method. A method that never converges, convergence only to stationary points or second-order necessary-condition points, local linear stability without the stated limit guarantees, or a theorem assuming additional curvature or neighborhood-radius restrictions does not meet this target. No finite iteration rate is demanded, and the benchmark's numerical tolerance does not replace exact convergence or exact local minimaxity.
+-- source:
+--   TCS-0673, First-order convergence to local minimax optima, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-0673. Jiseok Chae; Kyuwon Kim; Donghwan Kim Open Problem: Is There a First-Order Method that Only Converges to Local Minimax Optima?, COLT 2023, PMLR 195:5957–5964; full eight-page PDF read, especially Definition 1, Proposition 2, Theorem 3 and Sections 2.1–2.2. The source allows discussion of alternative optimality notions; this card explicitly fixes its selected variant https://proceedings.mlr.press/v195/chae23a.html. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/MinimaxDynamics.lean (Atlas500.B.MinimaxDynamics.selectsMinimax).
+
+import Definitions.hex_d0.hex_5e.Def_TCS500_B_Arithmetic
+
+theorem TCS500.Atlas.TCS0673 :
+    Atlas500.B.MinimaxDynamics.selectsMinimax := by sorry

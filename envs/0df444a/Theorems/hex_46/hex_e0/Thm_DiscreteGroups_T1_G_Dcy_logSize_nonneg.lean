@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_e0.Thm_DiscreteGroups_T1_G_Dcy_logSize_nonneg
 -- name    : DiscreteGroups.T1.G.Dcy.logSize_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:07:13.742425+00:00
 -- url     : https://prove2.me/theorems/46e07368-310d-57a1-ac6a-c5ac2a3f8e59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_b1.Thm_GlobalTheory_SliceTwo_Growth_height_inv
 -- name    : GlobalTheory.SliceTwo.Growth.height_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:03:31.448487+00:00
 -- url     : https://prove2.me/theorems/53b1a5ca-be32-5ae0-9c9e-ceedef57390b

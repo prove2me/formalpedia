@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_3c.Thm_GlobalTheory_T_range_besselAnisotropicEmbedding_eq_secondModelSubgroup
 -- name    : GlobalTheory.T.range_besselAnisotropicEmbedding_eq_secondModelSubgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:16:41.886006+00:00
 -- url     : https://prove2.me/theorems/273c3da0-1822-59c9-b404-7033fafb9692

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_b0.Thm_PositivityTheory_Rg_Rsw_L_LMajor_re_im_prod
 -- name    : PositivityTheory.Rg.Rsw.L.LMajor.re_im_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:17:08.619036+00:00
 -- url     : https://prove2.me/theorems/f7b0955a-aa57-5ee2-bdd9-e62c37001566

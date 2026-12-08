@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_fc.Thm_PositivityTheory_Rg_Rsw_L_LCutLow_fc_cutR
 -- name    : PositivityTheory.Rg.Rsw.L.LCutLow.fc_cutR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:38:01.219434+00:00
 -- url     : https://prove2.me/theorems/fbfc1cd4-e565-5294-9ba8-2165828274a4

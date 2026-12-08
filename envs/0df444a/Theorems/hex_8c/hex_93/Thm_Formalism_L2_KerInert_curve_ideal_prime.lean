@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_93.Thm_Formalism_L2_KerInert_curve_ideal_prime
 -- name    : Formalism.L2.KerInert.curve_ideal_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:29:23.046948+00:00
 -- url     : https://prove2.me/theorems/8c936324-b0cf-5355-8c6b-0aed6d74fb82

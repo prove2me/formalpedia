@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_28.Thm_Formalism_L2_Col_ifz_log_x_le
 -- name    : Formalism.L2.Col.ifz_log_x_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:05:46.760989+00:00
 -- url     : https://prove2.me/theorems/1228d78a-9bbc-5306-a3a8-926fe1f2e3fe

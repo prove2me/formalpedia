@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_e8.Thm_GlobalTheory_T_exists_runData_generating_scaled_thetaLattice_weight
 -- name    : GlobalTheory.T.exists_runData_generating_scaled_thetaLattice_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:29:50.33746+00:00
 -- url     : https://prove2.me/theorems/b7e82a3f-3b7b-5222-a500-b761700fdacf

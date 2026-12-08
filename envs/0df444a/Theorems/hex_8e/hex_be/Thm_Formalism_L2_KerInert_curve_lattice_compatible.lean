@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_be.Thm_Formalism_L2_KerInert_curve_lattice_compatible
 -- name    : Formalism.L2.KerInert.curve_lattice_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:57:04.893279+00:00
 -- url     : https://prove2.me/theorems/8ebede36-2ae9-5e1b-b292-7979cc78c872

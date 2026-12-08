@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_aa.Thm_GlobalTheory_ScalW_scalar_diag_mod_g
 -- name    : GlobalTheory.ScalW.scalar_diag_mod_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:27:35.649658+00:00
 -- url     : https://prove2.me/theorems/2daa6888-86db-525a-bfca-490a05c957a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_54.Thm_GlobalTheory_Published_SiegelSectionIwasawa_isLattice_lat
 -- name    : GlobalTheory.Published.SiegelSectionIwasawa.isLattice_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:44:36.468465+00:00
 -- url     : https://prove2.me/theorems/e854427b-3d47-5736-bd2f-0c355f864544

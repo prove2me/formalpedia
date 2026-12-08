@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_77.Thm_GlobalTheory_SeeSaw_TupModel_rdX
 -- name    : GlobalTheory.SeeSaw.TupModel.rdX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:23:09.904484+00:00
 -- url     : https://prove2.me/theorems/3277dd77-7f4c-5863-a5c2-e5d2b10ce24d

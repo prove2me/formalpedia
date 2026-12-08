@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_0d.Thm_GlobalTheory_LocSW_isKFinite_of_mem_secOf
 -- name    : GlobalTheory.LocSW.isKFinite_of_mem_secOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:10:25.184536+00:00
 -- url     : https://prove2.me/theorems/d00dd747-6019-5447-a8a8-e153d57de17b

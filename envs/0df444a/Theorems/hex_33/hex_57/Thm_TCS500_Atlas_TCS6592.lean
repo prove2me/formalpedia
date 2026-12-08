@@ -1,0 +1,21 @@
+-- Prove2me | Theorems.hex_33.hex_57.Thm_TCS500_Atlas_TCS6592
+-- name    : TCS500.Atlas.TCS6592
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:47:22.83333+00:00
+-- url     : https://prove2.me/theorems/3357eba4-3319-506d-ad37-5b30ebeaafe1
+-- title:
+--   FPT versus \(\mathrm{W}[1]\) (TCS-6592)
+-- statement:
+--   Does there exist one deterministic algorithm A, a total computable function $f:\mathbb N\to\mathbb N_{\ge1}$, and an integer $c\ge0$, such that A decides whether G contains a k-clique and uses at most $f(k)(N+2)^c$ steps for every encoded pair (G,k) of total bit length N? The exponent c is independent of both k and G. Equivalently, is $\mathrm{FPT}=\mathrm{W}[1]$ under parameterized many-one reductions?
+--
+--   A graph G is finite, simple and undirected, with vertex set $[n]=\{1,\ldots,n\}$, including n=0. A k-clique is a subset of exactly k vertices with an edge between each pair of distinct vertices. The empty subset is a 0-clique; no k-clique exists when k>n. For a fixed binary encoding, write $1^n0$, then the n by n adjacency matrix in row order, then the ordinary binary representation of the nonnegative integer k (0 is written as 0, and otherwise there are no leading zeroes). A valid matrix is symmetric with zero diagonal, and the entire remaining suffix is the representation of k. N counts all bits, including k. A rejects any malformed string in time polynomial in its bit length. The bound in the statement applies to every valid pair, including k>n. The parameter is k alone; there is no promise on density, degree, clique number or any other graph property. A is one uniform deterministic multitape Turing machine with a finite program and fixed finite tape alphabets, a read-only input and initially blank work tapes; each transition reads or writes only at the heads and moves each head by at most one cell. The runtime includes parsing, input access and all internal work. Correctness is exact, and no advice, randomness, oracle or quantum operations are supplied. The same A, f and c work for every pair; f must be computable by a machine that halts on every nonnegative integer input, but its growth and the time needed to compute it have no prescribed bound. Constant multiplicative overhead can be absorbed into f. Using full input length rather than n gives the usual FPT question: for k at most n the two lengths are polynomially related, and k>n is rejected after parsing. Use [FPT and FPT many-one reductions](https://vaclavrozhon.github.io/atlas/definitions.html#parameterized). Here the parameter is the requested clique size $k$. The languages reducible to this parameterized Clique problem form $\mathrm{W}[1]$. Hence an FPT algorithm for Clique is equivalent to $\mathrm{FPT}=\mathrm{W}[1]$.
+--
+--   Give a complete Lean-checked proof of the existence of the single algorithm, computable multiplier and constant exponent in the statement, or prove their joint nonexistence. In the affirmative case, prove correctness and the uniform worst-case bound on all pairs, together with the malformed-input convention. In the negative case, exclude every such algorithm, computable f and exponent c; a conditional lower bound, a bound for a restricted algorithm model, or failure at one proposed multiplier and exponent does not settle this target. An algorithm whose polynomial exponent depends on k also does not satisfy the displayed quantifiers.
+-- source:
+--   TCS-6592, FPT versus \(\mathrm{W}[1]\), formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6592. Marek Cygan; Fedor V. Fomin; Łukasz Kowalik; Daniel Lokshtanov; Dániel Marx; Marcin Pilipczuk; Michał Pilipczuk; Saket Saurabh Parameterized Algorithms, Definition 13.1 and Theorem 13.2, pp. 424–425 (parameterized many-one reductions); Proposition 13.5 and Theorem 13.18 (Clique/Independent Set and W[1]-completeness); Theorem 14.21 (ETH lower bound for Clique). DOI 10.1007/978-3-319-21275-3. https://www.mimuw.edu.pl/~malcin/book/parameterized-algorithms.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Machines.lean (Atlas500.GroupC.TCS6592).
+
+import Definitions.hex_30.hex_ef.Def_TCS500_C_Machines
+
+theorem TCS500.Atlas.TCS6592 :
+    Atlas500.GroupC.TCS6592 := by sorry

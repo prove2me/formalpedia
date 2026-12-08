@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ce.Thm_GlobalTheory_DefDoubling_exists_finite_doubleCosets
 -- name    : GlobalTheory.DefDoubling.exists_finite_doubleCosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:43:21.524327+00:00
 -- url     : https://prove2.me/theorems/53ce3edd-96bb-5dde-b20a-33ca9c842110

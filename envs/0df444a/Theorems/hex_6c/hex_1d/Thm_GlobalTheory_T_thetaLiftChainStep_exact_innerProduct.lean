@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_1d.Thm_GlobalTheory_T_thetaLiftChainStep_exact_innerProduct
 -- name    : GlobalTheory.T.thetaLiftChainStep_exact_innerProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:06:26.65952+00:00
 -- url     : https://prove2.me/theorems/6c1db480-534f-5cc1-8d15-37fd04908cf8

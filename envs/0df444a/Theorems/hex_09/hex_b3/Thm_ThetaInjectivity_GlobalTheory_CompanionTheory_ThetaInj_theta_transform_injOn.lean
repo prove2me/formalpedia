@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b3.Thm_ThetaInjectivity_GlobalTheory_CompanionTheory_ThetaInj_theta_transform_injOn
 -- name    : ThetaInjectivity.GlobalTheory.CompanionTheory.ThetaInj.theta_transform_injOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:30:46.962532+00:00
 -- url     : https://prove2.me/theorems/09b3765b-4c97-5292-8d93-5861ac774a2b

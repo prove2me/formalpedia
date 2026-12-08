@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_6d.Thm_GlobalTheory_ResLineLevi_scales_inv
 -- name    : GlobalTheory.ResLineLevi.scales_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:29:02.46065+00:00
 -- url     : https://prove2.me/theorems/446d319a-5561-5cfc-bdcd-3b1397ae043b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_71.Thm_GlobalTheory_LineSplitAt_mulVec_mem_of_parts
 -- name    : GlobalTheory.LineSplitAt.mulVec_mem_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:05:09.502384+00:00
 -- url     : https://prove2.me/theorems/c571f402-fd23-5af1-9ac2-214e4db6c36b

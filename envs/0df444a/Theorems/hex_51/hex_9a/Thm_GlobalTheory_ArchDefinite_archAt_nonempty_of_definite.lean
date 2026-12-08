@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_9a.Thm_GlobalTheory_ArchDefinite_archAt_nonempty_of_definite
 -- name    : GlobalTheory.ArchDefinite.archAt_nonempty_of_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:50:00.085486+00:00
 -- url     : https://prove2.me/theorems/519a3c93-8d4c-5dfd-9cff-db837ab5a76c

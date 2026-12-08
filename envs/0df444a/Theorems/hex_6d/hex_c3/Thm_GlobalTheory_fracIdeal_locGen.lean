@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_c3.Thm_GlobalTheory_fracIdeal_locGen
 -- name    : GlobalTheory.fracIdeal_locGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:59:12.703218+00:00
 -- url     : https://prove2.me/theorems/6dc3b9e2-b0b3-5edf-ac59-4370efa894f0

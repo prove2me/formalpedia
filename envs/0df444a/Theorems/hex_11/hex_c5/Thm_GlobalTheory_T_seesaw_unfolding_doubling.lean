@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c5.Thm_GlobalTheory_T_seesaw_unfolding_doubling
 -- name    : GlobalTheory.T.seesaw_unfolding_doubling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:55:59.09255+00:00
 -- url     : https://prove2.me/theorems/11c55ce5-df74-5249-bb17-e8982df16b79

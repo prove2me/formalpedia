@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_8d.Thm_GlobalTheory_T_exists_splitPoint_frame_character
 -- name    : GlobalTheory.T.exists_splitPoint_frame_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:28:49.521353+00:00
 -- url     : https://prove2.me/theorems/b28d9255-fefd-51db-b92c-d3eb3b051ee3

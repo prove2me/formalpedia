@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_16.Thm_PositivityTheory_Rg_Rs_JInitBnd_sum_bound
 -- name    : PositivityTheory.Rg.Rs.JInitBnd.sum_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:05:58.189059+00:00
 -- url     : https://prove2.me/theorems/a0160e7d-15e7-51f7-81c9-ca0885400fb7

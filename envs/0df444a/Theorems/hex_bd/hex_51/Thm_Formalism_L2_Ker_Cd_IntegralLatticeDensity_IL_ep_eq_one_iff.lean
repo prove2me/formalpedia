@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_51.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IL_ep_eq_one_iff
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IL.ep_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:05:44.813822+00:00
 -- url     : https://prove2.me/theorems/bd51251b-5211-501a-9a9b-41f3f4973563

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_39.Thm_GlobalTheory_BigDat_ThBox_continuous_mapV
 -- name    : GlobalTheory.BigDat.ThBox.continuous_mapV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:07:01.329622+00:00
 -- url     : https://prove2.me/theorems/45397d31-8616-5ca8-b630-7bd5fb99efda

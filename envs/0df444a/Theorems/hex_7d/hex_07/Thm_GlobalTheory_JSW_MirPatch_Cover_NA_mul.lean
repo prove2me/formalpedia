@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_07.Thm_GlobalTheory_JSW_MirPatch_Cover_NA_mul
 -- name    : GlobalTheory.JSW.MirPatch.Cover.NA_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:48:10.206257+00:00
 -- url     : https://prove2.me/theorems/7d0799c3-6654-5ebf-b6fd-191b3f5166ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_54.Thm_PositivityTheory_AdelicQuotientData_last_row_cutoff_of
 -- name    : PositivityTheory.AdelicQuotientData.last_row_cutoff_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:43:42.154478+00:00
 -- url     : https://prove2.me/theorems/0354df62-b86d-506c-9a15-d72ee856d299

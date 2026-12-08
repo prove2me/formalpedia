@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_60.Thm_GlobalTheory_EisMaxCompare_tens_ext
 -- name    : GlobalTheory.EisMaxCompare.tens_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:20:47.383479+00:00
 -- url     : https://prove2.me/theorems/df60a7f5-9e40-5a9e-857b-4f81ae36fb6c

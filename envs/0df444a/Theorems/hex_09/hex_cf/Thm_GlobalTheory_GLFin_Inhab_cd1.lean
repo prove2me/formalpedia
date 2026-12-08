@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_cf.Thm_GlobalTheory_GLFin_Inhab_cd1
 -- name    : GlobalTheory.GLFin.Inhab.cd1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:44:05.412689+00:00
 -- url     : https://prove2.me/theorems/09cf7cc5-5ef6-57f2-af15-b3983a6dee81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_2b.Thm_GlobalTheory_ResLine_LeviFacts_mul_one_by_one
 -- name    : GlobalTheory.ResLine.LeviFacts.mul_one_by_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:26:04.755426+00:00
 -- url     : https://prove2.me/theorems/752bb1ee-cb28-5b39-8ee3-b884f8d0317b

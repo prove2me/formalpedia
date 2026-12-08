@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_5d.Thm_GlobalTheory_FinPl_Inhab_RatInt_mulVec
 -- name    : GlobalTheory.FinPl.Inhab.RatInt.mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:24:34.999307+00:00
 -- url     : https://prove2.me/theorems/4c5d0069-94ca-5b61-8f97-138289138033

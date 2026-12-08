@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_71.Thm_GlobalTheory_T_rootExchange_entries_mem_schwartzBruhat
 -- name    : GlobalTheory.T.rootExchange_entries_mem_schwartzBruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:55:07.545176+00:00
 -- url     : https://prove2.me/theorems/0071e47c-8753-5f28-a561-816ded9ce4dc

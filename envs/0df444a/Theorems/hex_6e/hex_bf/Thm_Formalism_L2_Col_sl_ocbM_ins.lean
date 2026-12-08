@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_bf.Thm_Formalism_L2_Col_sl_ocbM_ins
 -- name    : Formalism.L2.Col.sl_ocbM_ins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:19:12.128951+00:00
 -- url     : https://prove2.me/theorems/6ebf4b0e-b853-52da-bf27-ac9bbab76fa2

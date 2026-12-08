@@ -1,0 +1,48 @@
+-- Prove2me | solution 1 for Formalism.L2.SG.Pf.Cnt.formulaC_holds_of
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-08T05:42:30.351269+00:00
+-- url     : https://prove2.me/submissions/a1471139-f711-426b-966a-36fe55a32783
+
+import Mathlib
+import Definitions.hex_cb.hex_0f.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_FormulaCOf
+import Definitions.hex_f4.hex_28.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_LocalFormIntegralOnLattice
+import Definitions.hex_c9.hex_43.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_AbsNormSmallFinite
+import Definitions.hex_d3.hex_f1.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_DensJordanL
+import Definitions.hex_d5.hex_e5.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_LocGlobInt
+import Definitions.hex_29.hex_e9.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_RowLatEx
+import Definitions.hex_4a.hex_3a.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_OrbitFinR
+import Definitions.hex_ac.hex_fa.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_FormulaCHolds
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_a7.hex_7a.Thm_Formalism_FourierDecayAlt_P_LEx1_L3
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_2b.hex_f5.Thm_Formalism_FourierDecayAlt_P_LEx2_L3
+import Theorems.hex_77.hex_24.Thm_Formalism_L2_SG_Pf_Cnt_DualityBasisChange_gaPlusDiag_of
+import Theorems.hex_b1.hex_02.Thm_Formalism_L2_SG_Pf_Cnt_DualityBasisChange_locGlobIntE
+import Theorems.hex_89.hex_c2.Thm_Formalism_L2_SG_Pf_Cnt_DualityBasisChange_notIntDens_of_steps
+import Theorems.hex_b1.hex_14.Thm_Formalism_L2_SG_Pf_Cnt_densMultInt_of
+import Theorems.hex_a5.hex_88.Thm_Formalism_L2_SG_Pf_Cnt_densProdVal_of
+import Theorems.hex_10.hex_91.Thm_Formalism_L2_SG_Pf_Cnt_formulaC_of
+import Theorems.hex_23.hex_3b.Thm_Formalism_L2_SG_Pf_Cnt_jordan_decomposition_holds
+import Theorems.hex_3b.hex_c0.Thm_Formalism_L2_SG_Pf_Cnt_lattice_exists_holds
+import Theorems.hex_54.hex_b0.Thm_Formalism_L2_SG_Pf_Cnt_local_self_dual_holds
+import Theorems.hex_79.hex_7d.Thm_Formalism_L2_SG_Pf_Cnt_orbitFiniteR_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.Pf Formalism.L2.SG.Pf.Cnt
+variable [Fact Formalism.HermitianLattices.Ext.L3.HermRepUnram]
+namespace Formalism.L2.SG.Pf.Cnt
+theorem _root_.solution (hF : DualityBasisChange.FrameBasisL) (hη : EtaLocD) (hI : CntIsoInv) : Formalism.L2.SG.PoincareAmplitudeLowerBounds.FormulaC :=
+  formulaC_of local_self_dual_holds (DualityBasisChange.gaPlusDiag_of hF jordan_decomposition_holds)
+    (DualityBasisChange.notIntDens_of_steps local_self_dual_holds hF DualityBasisChange.locGlobIntE) (densProdVal_of hη)
+    (densMultInt_of local_self_dual_holds (DualityBasisChange.gaPlusDiag_of hF jordan_decomposition_holds) (densProdVal_of hη))
+    (orbitFiniteR_of hI) lattice_exists_holds
+end Formalism.L2.SG.Pf.Cnt

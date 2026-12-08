@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_cf.Thm_GlobalTheory_T_conj_row_eq_translated_evaluation_cusp_form_map
 -- name    : GlobalTheory.T.conj_row_eq_translated_evaluation_cusp_form_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:58:55.90211+00:00
 -- url     : https://prove2.me/theorems/e0cfa0cc-621a-5a43-ab01-8ec93c5dadfe

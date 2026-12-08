@@ -1,0 +1,51 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.QKAvg.mem_levM_of_pX
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-08T05:41:14.667054+00:00
+-- url     : https://prove2.me/submissions/13eec56a-09f7-492b-b60d-65aad342b390
+
+import Definitions.hex_cf.hex_a4.Def_Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_SingularNullSets_WeakApproximationFinitePlace
+import Definitions.hex_76.hex_6d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsRadNMulLevM
+import Definitions.hex_e7.hex_6a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnipotentRadicalStabilizerProperty
+import Theorems.hex_15.hex_bc.Thm_GlobalTheory_CompanionTheory_QKAvg_coordB_eq_zero
+import Theorems.hex_4b.hex_d6.Thm_GlobalTheory_CompanionTheory_QKAvg_coordC_eq_zero
+import Theorems.hex_e1.hex_30.Thm_Formalism_L2_Pj_IsCoreIso_trans
+import Theorems.hex_1c.hex_18.Thm_Formalism_MainNotions_Lnk_Mod_hm
+import Theorems.hex_dd.hex_45.Thm_GlobalTheory_CompanionTheory_QKAvg_mem_levM
+import Theorems.hex_a0.hex_59.Thm_GlobalTheory_MixModel_HypDec_nB_zero
+import Theorems.hex_a6.hex_07.Thm_GlobalTheory_MixModel_HypDec_nC_zero
+import Theorems.hex_cb.hex_c2.Thm_GlobalTheory_SmGL_IsSubquotient_trans
+import Theorems.hex_02.hex_ef.Thm_ReciprocityTheory_L2DbarEstimates_Ck_d
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped Matrix NNReal ENNReal TensorProduct
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.L2.Theta Formalism.L2.Pj Formalism.IndefR.Datum MeasureTheory Filter
+open GlobalTheory.AutomorphicL2Unitary GlobalTheory.AdelicU GlobalTheory.Doubling GlobalTheory.Cont GlobalTheory.MixModel
+open GlobalTheory.CompanionTheory.QKAvg
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.QKAvg
+variable {D : D7} {B W : HSp D} {t : ℕ} (d : HypDec B W t)
+namespace GlobalTheory.CompanionTheory.QKAvg
+theorem _root_.solution {q : GlobalTheory.RegSW.stab d} (h₀ : d.pX ⬝ mt B (q : GA D B) ⬝ d.j0 = 0)
+    (hY : d.pX ⬝ mt B (q : GA D B) ⬝ d.jY = 0) : q ∈ levM d := by
+  obtain ⟨n, ⟨c, b, hn⟩, m, ⟨g, a, hm⟩, e⟩ := exists_radN_mul_levM d q
+  have hq : (q : GA D B) = d.nC c * d.nB b * (d.emb0 g * d.levi a) := by
+    rw [e, Subgroup.coe_mul, hn, hm]
+  rw [hq] at h₀ hY
+  have hb := coordB_eq_zero d c b g a h₀
+  subst hb
+  rw [d.nB_zero, mul_one] at hY
+  have hc := coordC_eq_zero d c g a hY
+  subst hc
+  refine (mem_levM d).2 ⟨g, a, hq.trans ?_⟩
+  rw [d.nC_zero, d.nB_zero, one_mul, one_mul]
+end GlobalTheory.CompanionTheory.QKAvg

@@ -1,0 +1,61 @@
+-- Prove2me | Theorems.hex_1a.hex_6d.Thm_TCS500_Atlas_TCS7525
+-- name    : TCS500.Atlas.TCS7525
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:56:52.905594+00:00
+-- url     : https://prove2.me/theorems/1a6df98e-f0f0-5165-9cad-4a873cfc6904
+-- title:
+--   Near-linear-time short cycle decomposition (TCS-7525)
+-- statement:
+--   Can short cycle decomposition be computed in near-linear time with only polylogarithmic losses in cycle length and the number of uncovered edges?
+--
+--   Precisely, put $h(n)=\lceil\log_2(n+2)\rceil$. Do there exist one uniform randomized word-RAM algorithm $A$ and fixed positive integers $C,a,b,c,q$, with $q\ge2$, such that the following holds for every finite simple undirected unweighted graph $G=(V,E)$, with $V=\{1,\ldots,n\}$, $n\ge1$, and $m=|E|$?
+--
+--   On the explicit input defined below, using words of $q h(n)$ bits, every execution of $A$ halts within
+--
+--
+--   $$
+--
+--   C(n+m)h(n)^a
+--
+--   $$
+--
+--
+--   operations. With probability at least $2/3$, it outputs simple cycles $Q_1,\ldots,Q_t$ and an edge set $R$ satisfying
+--
+--
+--   $$
+--
+--   E=R\;\dot\cup\; E(Q_1)\;\dot\cup\;\cdots\;\dot\cup\; E(Q_t),
+--   \qquad
+--   |R|\le C n h(n)^c,
+--   \qquad
+--   |E(Q_i)|\le C h(n)^b\quad(1\le i\le t)?
+--
+--   $$
+--
+--
+--   Here $\dot\cup$ denotes disjoint union: no edge may appear in two output pieces. Distinct cycles may share vertices. All constants, logarithmic exponents, and the program are chosen before the input graph.
+--
+--   The graph has no loops or parallel edges. Disconnected graphs and isolated vertices are allowed. The input gives $n,m$ and an array of $m$ distinct unordered pairs of different vertex labels, with each pair written in increasing order. These array positions identify the edges; their order is arbitrary. Input entries are binary integers stored in machine words. The algorithm must handle every valid such representation. The additive $n$ in the time bound includes the cost of processing the vertex set, even when $m<n$.
+--
+--   A simple cycle is a cyclic list $(v_0,\ldots,v_{\ell-1})$ of $\ell\ge3$ distinct vertices such that every consecutive pair, including $\{v_{\ell-1},v_0\}$, is an input edge. Its length is its number $\ell$ of edges. Each output cycle is written explicitly as this vertex list. The remainder $R$ is written as a list of input edge indices. The number $t$ of cycles may be zero. The displayed partition covers every input edge exactly once; the remainder has no additional structural requirement. Every listed cycle must use only edges of the original graph, without adding shortcut edges, contracting vertices, or reusing an edge in multiple cycles.
+--
+--   The word RAM is a sequential random-access machine with one finite program independent of $n$. Its word length is $w=q h(n)$ bits. It has a fixed finite number of registers and a word-addressed memory with $2^w$ cells. Each register and memory cell holds a word-sized unsigned integer; addresses occupy one word, and work memory is initially zero. Reading or writing one word, copying, comparison, conditional branching, bitwise Boolean operations, and shifts by fewer than $w$ positions each cost one operation. Addition, subtraction and multiplication modulo $2^w$, and unsigned integer quotient and remainder with nonzero divisor, also cost one operation. Shifts discard bits outside the word. Fresh independent unbiased random bits are available at unit cost per bit. Input access, workspace operations, and writing every output word count toward running time. There is no oracle, nonuniform advice, unbounded-precision arithmetic, or free graph preprocessing.
+--
+--   Probability is over the algorithm's independent random bits for a fixed input. The entire output must simultaneously satisfy all the stated conditions with probability at least $2/3$. On other runs it may report failure or produce an invalid output, but the same worst-case time bound still applies. A deterministic algorithm is allowed as a special case.
+--
+--   In this card, a polylogarithmic factor means at most a fixed power of $h(n)$, up to a fixed multiplier. The three exponents may differ but cannot grow with $n$. Near-linear time means the displayed $(n+m)$-times-polylogarithmic bound, rather than a bound allowing an arbitrary subpolynomial factor.
+--
+--   Number input-array positions from zero. Write the number of cycles, each cycle length and its one-based vertex labels, then the number of remainder edges and their array indices. Each item in this output sequence occupies one word.
+--
+--   Give a complete mathematically correct proof checked in Lean of the existence statement above or its logical negation. A positive result must specify one uniform algorithm and fixed constants, prove the running-time bound on every random tape, and establish the joint success probability for every valid input graph. A negative result must rule out every choice of program and fixed constants in this model; an explicitly conditional lower bound alone does not establish the unconditional negation.
+--
+--   Existence of the decomposition without the required construction time is insufficient. An almost-linear-time result, or a near-linear algorithm whose cycle length or uncovered-edge bound has an arbitrary $n^{o(1)}$ loss, qualifies only if its actual bounds meet the fixed logarithmic powers required here. This is a binary algorithm-existence target, not a request to approximate a running-time exponent numerically.
+-- source:
+--   TCS-7525, Near-linear-time short cycle decomposition, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7525. Timothy Chu; Yu Gao; Richard Peng; Sushant Sachdeva; Saurabh Sawlani; Junxing Wang Graph Sparsification, Spectral Sketches, and Faster Resistance Computation, via Short Cycle Decompositions, Abstract and short-cycle-decomposition framework; existence and O(mn)-time baseline, and applications. FOCS 2018. https://arxiv.org/abs/1805.12051. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/WordGraphs.lean (Atlas500.GroupC.TCS7525).
+
+import Definitions.hex_f9.hex_6c.Def_TCS500_C_Word
+
+theorem TCS500.Atlas.TCS7525 :
+    Atlas500.GroupC.TCS7525 := by sorry

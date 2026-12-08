@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_0b.Thm_Formalism_L2_SG_Pf_Cnt_densAllAt_of_steps
 -- name    : Formalism.L2.SG.Pf.Cnt.densAllAt_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:05:10.524456+00:00
 -- url     : https://prove2.me/theorems/5f0bb42e-3288-52a0-b6bf-9781e2cda543

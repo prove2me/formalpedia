@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_1c.Thm_GlobalTheory_LevNorm_conj_of_idem
 -- name    : GlobalTheory.LevNorm.conj_of_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:23:15.735482+00:00
 -- url     : https://prove2.me/theorems/d11cea46-1ac6-5aaf-8f15-bddd66953721

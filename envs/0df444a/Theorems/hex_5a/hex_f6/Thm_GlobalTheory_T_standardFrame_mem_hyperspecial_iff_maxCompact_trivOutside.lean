@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_f6.Thm_GlobalTheory_T_standardFrame_mem_hyperspecial_iff_maxCompact_trivOutside
 -- name    : GlobalTheory.T.standardFrame_mem_hyperspecial_iff_maxCompact_trivOutside
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:35:42.642194+00:00
 -- url     : https://prove2.me/theorems/5af6caa4-755a-54cd-9864-47b13b8ee154

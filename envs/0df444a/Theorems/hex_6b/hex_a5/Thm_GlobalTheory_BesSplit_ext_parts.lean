@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_a5.Thm_GlobalTheory_BesSplit_ext_parts
 -- name    : GlobalTheory.BesSplit.ext_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:02:27.157339+00:00
 -- url     : https://prove2.me/theorems/6ba506b1-10b6-53b9-94b8-39a15ba2e6f9

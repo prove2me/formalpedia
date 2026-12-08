@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ce.Thm_GlobalTheory_VReal_biTheta_app
 -- name    : GlobalTheory.VReal.biTheta_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:29:40.409862+00:00
 -- url     : https://prove2.me/theorems/88ce14d9-da9e-5aee-ba59-0587ca5b940d

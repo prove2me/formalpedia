@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ab.Thm_GlobalTheory_CompanionTheory_WSum_Level_level
 -- name    : GlobalTheory.CompanionTheory.WSum.Level.level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:38:53.117634+00:00
 -- url     : https://prove2.me/theorems/90ab1c5b-2a73-5102-aae9-58acea21cfe6

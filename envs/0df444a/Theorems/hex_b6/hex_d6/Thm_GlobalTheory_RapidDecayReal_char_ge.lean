@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d6.Thm_GlobalTheory_RapidDecayReal_char_ge
 -- name    : GlobalTheory.RapidDecayReal.char_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:25:57.045882+00:00
 -- url     : https://prove2.me/theorems/b6d653a2-4001-55e9-b578-34adf42608f2

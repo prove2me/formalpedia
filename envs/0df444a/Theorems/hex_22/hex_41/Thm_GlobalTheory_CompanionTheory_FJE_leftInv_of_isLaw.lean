@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_41.Thm_GlobalTheory_CompanionTheory_FJE_leftInv_of_isLaw
 -- name    : GlobalTheory.CompanionTheory.FJE.leftInv_of_isLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:06:42.705789+00:00
 -- url     : https://prove2.me/theorems/22419c62-efde-51f8-90cd-e3bd2d5d5e7e

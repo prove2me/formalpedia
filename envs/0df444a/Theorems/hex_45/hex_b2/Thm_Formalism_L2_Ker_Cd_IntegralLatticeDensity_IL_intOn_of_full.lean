@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b2.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IL_intOn_of_full
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IL.intOn_of_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:04:04.023081+00:00
 -- url     : https://prove2.me/theorems/45b28c67-e142-506a-92e1-5a14381c5d4c

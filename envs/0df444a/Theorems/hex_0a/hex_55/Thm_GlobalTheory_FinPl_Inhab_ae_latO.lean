@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_55.Thm_GlobalTheory_FinPl_Inhab_ae_latO
 -- name    : GlobalTheory.FinPl.Inhab.ae_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:24:41.029064+00:00
 -- url     : https://prove2.me/theorems/0a55eb13-d508-5a72-b5e8-08f8843cdf25

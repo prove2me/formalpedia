@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e9.Thm_GlobalTheory_T_exists_coprime_multiplier_hyperbolic_terms_near_reference
 -- name    : GlobalTheory.T.exists_coprime_multiplier_hyperbolic_terms_near_reference
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:43:13.07758+00:00
 -- url     : https://prove2.me/theorems/d9e981e2-008e-5a08-9464-2c8b3e91d1ea

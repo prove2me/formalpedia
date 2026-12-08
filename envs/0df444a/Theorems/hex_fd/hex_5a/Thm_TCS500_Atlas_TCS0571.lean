@@ -1,0 +1,59 @@
+-- Prove2me | Theorems.hex_fd.hex_5a.Thm_TCS500_Atlas_TCS0571
+-- name    : TCS500.Atlas.TCS0571
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:53:41.980112+00:00
+-- url     : https://prove2.me/theorems/fd5afb9f-9f9b-513b-a312-0fcce4840cab
+-- title:
+--   Pure positional Nash equilibria in reachability games (TCS-0571)
+-- statement:
+--   Does every finite deterministic turn-based multiplayer game with a designated initial vertex and a reachability objective for each player admit a pure positional Nash equilibrium?
+--
+--   The equilibrium is evaluated from that one initial vertex. A unilateral deviating strategy may depend on the complete finite history, even though every strategy in the proposed equilibrium must depend only on the current vertex.
+--
+--   Fix any integer $k\ge1$. An arena consists of a nonempty finite vertex set $V$, a directed edge relation $E\subseteq V\times V$, a partition $V=V_1\mathbin{\dot\cup}\cdots\mathbin{\dot\cup}V_k$, and an initial vertex $v_0\in V$. Empty parts are allowed. Every vertex has at least one outgoing edge; self-loops are allowed. At a vertex in $V_i$, player $i$ chooses the next vertex along one outgoing edge. All players observe the full history. There are no simultaneous moves, random transitions or hidden information.
+--
+--   Player $i$ has any target set $T_i\subseteq V$, which may be empty or overlap other targets. Targets are not required to be absorbing: play may leave a target after reaching it. An infinite play $\rho=v_0v_1v_2\cdots$ follows edges of $E$. Its payoff to player $i$ is
+--
+--
+--   $$
+--
+--   u_i(\rho)=
+--   \begin{cases}
+--   1,&\text{if }v_t\in T_i\text{ for some integer }t\ge0,\\
+--   0,&\text{otherwise.}
+--   \end{cases}
+--
+--   $$
+--
+--
+--   Thus a visit at time zero counts, and visiting a target once suffices forever. No player has a safety, recurrence or parity objective.
+--
+--   A pure strategy for player $i$ assigns a legal successor to each finite path whose last vertex lies in $V_i$. It can use the entire path and has no memory or computability restriction. A pure positional strategy is a function $\sigma_i:V_i\to V$ satisfying $(v,\sigma_i(v))\in E$ for every $v\in V_i$; at every occurrence of that vertex it makes the same choice.
+--
+--   A profile $\sigma=(\sigma_1,\ldots,\sigma_k)$ determines one infinite play $\operatorname{Out}(v_0,\sigma)$. It is a Nash equilibrium from $v_0$ when, for every player $i$ and every pure history-dependent strategy $\tau_i$,
+--
+--
+--   $$
+--
+--   u_i\bigl(\operatorname{Out}(v_0,\sigma)\bigr)
+--   \ge
+--   u_i\bigl(\operatorname{Out}(v_0,\sigma_{-i},\tau_i)\bigr).
+--
+--   $$
+--
+--
+--   Here $(\sigma_{-i},\tau_i)$ replaces only player $i$'s strategy; every other player keeps the originally specified strategy, including at vertices not reached by the original play. A player already winning cannot improve. A losing player must have no unilateral way to reach its target.
+--
+--   The question quantifies over all finite arenas, all target sets, all player counts and every designated start, and asks for the existence of a positional profile for each such instance. The profile may depend on the start. It need not be an equilibrium from every vertex simultaneously or following every history, and no particular payoff vector is prescribed. No running-time bound or algorithm to find the profile is required. Randomized positional profiles do not meet the pure-strategy requirement. Allowing randomized deviations with expected binary payoffs would give the same equilibrium condition against a fixed pure profile: a positive probability of reaching a target entails a finite legal reaching history that can be followed by a pure deviation.
+--
+--   Give a complete Lean-checked proof that every instance in the stated class has such a pure positional equilibrium, or a complete Lean-checked refutation. A refutation may provide one finite arena, target sets and initial vertex together with a proof that every pure positional profile has a profitable unilateral deviation.
+--
+--   A counterexample using other objective types, stochastic transitions, a required payoff vector, or equilibrium simultaneously from every vertex does not settle this proposition. Existence of randomized memoryless profiles or pure profiles with memory does not prove it. Positive results restricted to absorbing targets do not cover the full target.
+-- source:
+--   TCS-0571, Pure positional Nash equilibria in reachability games, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-0571. Antonio Casares 24.2 Positional Nash Equilibria, Complete short entry, dated 1 July 2024; the reachability branch is selected here https://automata.exchange/24.02-positional-nash-equilibria/. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/Games.lean (TCS500.Full.D.positional).
+
+import Definitions.hex_be.hex_0b.Def_TCS500_D_Interaction
+
+theorem TCS500.Atlas.TCS0571 :
+    TCS500.Full.D.positional := by sorry

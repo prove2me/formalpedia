@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_e7.Thm_GlobalTheory_CompanionTheory_PiVec_wt_facts
 -- name    : GlobalTheory.CompanionTheory.PiVec.wt_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:18:28.800181+00:00
 -- url     : https://prove2.me/theorems/56e7e7bc-b19b-5a2a-b4a5-862c708cb87e

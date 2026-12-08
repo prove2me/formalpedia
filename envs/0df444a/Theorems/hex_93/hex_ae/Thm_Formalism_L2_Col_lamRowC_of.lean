@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_ae.Thm_Formalism_L2_Col_lamRowC_of
 -- name    : Formalism.L2.Col.lamRowC_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:04:04.219342+00:00
 -- url     : https://prove2.me/theorems/93aedaa2-6f85-561a-baf3-9507077939f7

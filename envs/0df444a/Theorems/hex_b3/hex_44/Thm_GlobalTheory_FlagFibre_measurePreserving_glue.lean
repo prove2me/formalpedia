@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_44.Thm_GlobalTheory_FlagFibre_measurePreserving_glue
 -- name    : GlobalTheory.FlagFibre.measurePreserving_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:19:07.59334+00:00
 -- url     : https://prove2.me/theorems/b344b391-5332-5511-a407-a1e2ccbabb7b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ce.Thm_GlobalTheory_RealScalarAlg_compAt_mt_fin
 -- name    : GlobalTheory.RealScalarAlg.compAt_mt_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:28:35.331577+00:00
 -- url     : https://prove2.me/theorems/69ce378b-82ce-5e67-ae87-e5a0563e93e1

@@ -68207,7 +68207,7 @@
 {"parent": "SuperBAE.Restriction.reduced_system", "child": "SuperBAE_Restriction_Model", "via": ["statement"]}
 {"parent": "SuperBAE.Restriction.specialization", "child": "SuperBAE_Restriction_Model", "via": ["solution", "statement"]}
 {"parent": "SuperPareto.indep_isWNA", "child": "SuperPareto_IsWNA", "via": ["solution", "statement"]}
-{"parent": "SuperPareto.lemma_1", "child": "SuperPareto_IsWNA", "via": ["statement"]}
+{"parent": "SuperPareto.lemma_1", "child": "SuperPareto_IsWNA", "via": ["solution", "statement"]}
 {"parent": "SuperPareto.proposition_1", "child": "SuperPareto_IsRegularSuperPareto", "via": ["statement"]}
 {"parent": "SuperPareto.proposition_1", "child": "SuperPareto_IsSuperPareto", "via": ["statement"]}
 {"parent": "SuperPareto.proposition_1", "child": "SuperPareto_invSurv", "via": ["statement"]}
@@ -85600,7 +85600,7 @@
 {"parent": "TargetSupplyChain_CVaRSatisficing", "child": "RiskFunctionals_StochDominance_QuantileFunction", "via": ["statement"]}
 {"parent": "TargetSupplyChain_ClosedForms", "child": "TargetSupplyChain_Model", "via": ["statement"]}
 {"parent": "TargetSupplyChain_Model", "child": "TargetSupplyChain_CVaRSatisficing", "via": ["statement"]}
-{"parent": "TargetedClosure.Stability.Vinv_eq", "child": "TargetedClosure_Stability_Model", "via": ["statement"]}
+{"parent": "TargetedClosure.Stability.Vinv_eq", "child": "TargetedClosure_Stability_Model", "via": ["solution", "statement"]}
 {"parent": "TargetedClosure.Stability.lemma_2_1", "child": "TargetedClosure_Stability_Model", "via": ["solution", "statement"]}
 {"parent": "TargetedClosure.Stability.loewner_form", "child": "TargetedClosure_Stability_Model", "via": ["statement"]}
 {"parent": "TargetedClosure.Stability.matrix_seven", "child": "TargetedClosure_Stability_Model", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_e0.Thm_GlobalTheory_FinPl_SetCut_one_sub_idemQ_mul_self
 -- name    : GlobalTheory.FinPl.SetCut.one_sub_idemQ_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:15:50.031029+00:00
 -- url     : https://prove2.me/theorems/9ae06901-de6d-59eb-bbe0-69c0f7c09b50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_c3.Thm_Formalism_L2_Col_ColIface_Nu_rank
 -- name    : Formalism.L2.Col.ColIface.Nu_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:28:23.124793+00:00
 -- url     : https://prove2.me/theorems/1cc336fd-6b91-5385-b3b6-a3046b2a25a2

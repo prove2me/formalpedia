@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_dc.Thm_PositivityTheory_ThKG_Loc_unramifiedDeterminedBySpherical_holds
 -- name    : PositivityTheory.ThKG.Loc.unramifiedDeterminedBySpherical_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:30:34.69501+00:00
 -- url     : https://prove2.me/theorems/e3dc1cb4-0457-5694-b9de-ada8a0486022

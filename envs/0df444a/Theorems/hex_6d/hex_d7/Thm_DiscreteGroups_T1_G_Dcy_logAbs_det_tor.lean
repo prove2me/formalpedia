@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_d7.Thm_DiscreteGroups_T1_G_Dcy_logAbs_det_tor
 -- name    : DiscreteGroups.T1.G.Dcy.logAbs_det_tor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:09:15.593541+00:00
 -- url     : https://prove2.me/theorems/6dd74de0-b317-5cb4-b499-feafbb3500a6

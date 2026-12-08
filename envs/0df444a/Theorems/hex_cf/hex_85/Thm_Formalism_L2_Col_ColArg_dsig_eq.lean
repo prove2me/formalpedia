@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_85.Thm_Formalism_L2_Col_ColArg_dsig_eq
 -- name    : Formalism.L2.Col.ColArg.dsig_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:04:01.312111+00:00
 -- url     : https://prove2.me/theorems/cf85fa01-3f0f-5828-baaa-6fb82ee9f21e

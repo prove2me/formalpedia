@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_de.Thm_Formalism_L2_SG_Pf_ZsVolFin_fin0
 -- name    : Formalism.L2.SG.Pf.ZsVolFin.fin0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:04:00.033684+00:00
 -- url     : https://prove2.me/theorems/dbded9c3-16f5-54c8-bdd7-2bf2abc052f5

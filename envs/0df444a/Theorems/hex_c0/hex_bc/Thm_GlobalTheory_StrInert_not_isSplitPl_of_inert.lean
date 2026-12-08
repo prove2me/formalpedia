@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_bc.Thm_GlobalTheory_StrInert_not_isSplitPl_of_inert
 -- name    : GlobalTheory.StrInert.not_isSplitPl_of_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:08:47.361933+00:00
 -- url     : https://prove2.me/theorems/c0bc7192-fe35-5ed4-971d-f76a051ee72d

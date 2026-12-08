@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a5.Thm_Formalism_MainNotions_ColumnSystems_Pf_TCls_prod
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.TCls.prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:08:26.721381+00:00
 -- url     : https://prove2.me/theorems/78a50c6b-2364-5102-b5dd-03380bb79a4e

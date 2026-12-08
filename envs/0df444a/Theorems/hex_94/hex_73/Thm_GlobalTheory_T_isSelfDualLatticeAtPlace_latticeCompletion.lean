@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_73.Thm_GlobalTheory_T_isSelfDualLatticeAtPlace_latticeCompletion
 -- name    : GlobalTheory.T.isSelfDualLatticeAtPlace_latticeCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:42:29.841494+00:00
 -- url     : https://prove2.me/theorems/947357b7-ce25-5caa-a157-6f6bad7ba3fd

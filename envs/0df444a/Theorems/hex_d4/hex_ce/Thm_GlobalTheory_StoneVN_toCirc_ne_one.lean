@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ce.Thm_GlobalTheory_StoneVN_toCirc_ne_one
 -- name    : GlobalTheory.StoneVN.toCirc_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:21:28.497407+00:00
 -- url     : https://prove2.me/theorems/d4ce0bf8-9ec7-5deb-8b0f-c2a4b1f4297e

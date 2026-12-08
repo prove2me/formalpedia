@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_07.Thm_GlobalTheory_CompanionTheory_SmoothRep_Inj_exists_isTest_Rop_injective
 -- name    : GlobalTheory.CompanionTheory.SmoothRep.Inj.exists_isTest_Rop_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:18:38.948511+00:00
 -- url     : https://prove2.me/theorems/ce077286-d5f8-5de1-bd74-fbe8335ab6bb

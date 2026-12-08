@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_8e.Thm_DiscreteGroups_T1_G_norm_absC_val
 -- name    : DiscreteGroups.T1.G.norm_absC_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:59:27.974387+00:00
 -- url     : https://prove2.me/theorems/4f8e9980-7bef-58be-8985-33637dba9ac4

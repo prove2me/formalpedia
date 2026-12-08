@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_c5.Thm_GlobalTheory_InertTransport_transport_succ
 -- name    : GlobalTheory.InertTransport.transport_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:08:44.182477+00:00
 -- url     : https://prove2.me/theorems/f7c5465e-420a-5736-924a-c4d0428f33a6

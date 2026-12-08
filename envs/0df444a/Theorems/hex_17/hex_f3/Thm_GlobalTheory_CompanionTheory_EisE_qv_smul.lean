@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f3.Thm_GlobalTheory_CompanionTheory_EisE_qv_smul
 -- name    : GlobalTheory.CompanionTheory.EisE.qv_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:46:56.875496+00:00
 -- url     : https://prove2.me/theorems/17f3d2eb-ca1e-5384-b10c-71eee09c7675

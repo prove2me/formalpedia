@@ -1,0 +1,53 @@
+-- Prove2me | Theorems.hex_f8.hex_df.Thm_TCS500_Atlas_TCS6728
+-- name    : TCS500.Atlas.TCS6728
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:47:29.862405+00:00
+-- url     : https://prove2.me/theorems/f8df26bd-c98d-51a5-86c3-4c12db15d596
+-- title:
+--   Chromatic number in \(2^{n}\) time and polynomial space (TCS-6728)
+-- statement:
+--   Is there one uniform deterministic algorithm that computes the chromatic number of every $n$-vertex finite simple undirected graph in time $O^{*}(2^n)$ and polynomial space?
+--
+--   Precisely, do there exist a deterministic machine $A$ and fixed integers $K\ge1,c,d\ge0$ such that, for every such graph $G$, the machine outputs $\chi(G)$, halts after at most
+--
+--
+--   $$
+--
+--   K\,2^n(n+1)^c
+--
+--   $$
+--
+--
+--   transitions, and uses at most
+--
+--
+--   $$
+--
+--   K(n+1)^d
+--
+--   $$
+--
+--
+--   work-tape cells throughout its computation? The graph encoding and computation model are defined below. Both bounds must hold for the same algorithm on the same input.
+--
+--   The input graph has vertex set $[n]=\{1,\ldots,n\}$, with $n\ge0$, and an edge set consisting of unordered pairs of distinct vertices. There are no loops, parallel edges, weights or promises about the graph class. The input consists of $1^n0$, followed by one adjacency bit for each pair $(i,j)$ with $1\le i<j\le n$, in lexicographic order. Thus it has $n+1+\binom n2$ bits. There are no trailing bits.
+--
+--   A proper $q$-coloring is a map $h:[n]\to[q]$ such that $h(i)\ne h(j)$ whenever $\{i,j\}$ is an edge. The chromatic number is the least integer $q\ge0$ for which such a map exists. In particular, $\chi(G)=0$ for the empty graph and $1\le\chi(G)\le n$ for a nonempty graph. The output is the ordinary binary encoding of this integer, using the string $0$ for zero. A coloring itself is not required as output.
+--
+--   The computation model is a deterministic multitape Turing machine with a fixed finite program and finitely many tapes over fixed finite alphabets. It has a read-only input tape, initially blank work tapes and a write-only output tape. Heads start at cell zero; a transition reads or writes only the cells under the heads and moves each head by at most one cell. Tapes have nonnegative cell indices, with left moves at zero staying there. The time bound counts all transitions, including parsing, input access, arithmetic and output writing. Work space counts the total number of work-tape cells visited; the finite alphabets make this equivalent to bits up to a constant factor. The output tape is append-only and cannot serve as extra readable memory. The read-only input has polynomial length and does not affect the polynomial-space requirement.
+--
+--   There is no random source, advice depending on input length, oracle, unbounded-integer unit-cost operation or uncharged preprocessing. Malformed encodings must be rejected in time polynomial in their length. Constants and the machine are fixed once for all graphs and all $n$. The bounds are worst-case bounds, not expected or average-case guarantees.
+--
+--   The notation $O^{*}(2^n)$ suppresses only a factor polynomial in $n$. A factor $2^{o(n)}$ is not automatically permitted: for example, $2^{n+\sqrt n}$ does not meet the displayed bound. A smaller exponential base does qualify if the same algorithm uses polynomial space.
+--
+--   The task is to determine the unrestricted chromatic number, so the number of colors may grow with $n$. Separate algorithms for every fixed color count, with resources or advice depending on that count, do not by themselves give the required uniform bound. A procedure outputting a rational approximation to $\chi(G)$ with proved absolute error at most $1/100$ also yields an exact integer output by rounding; if it meets the stated resource bounds, this conversion incurs only polynomial overhead.
+--
+--   Supply a complete Lean-checked algorithm and proofs of exact correctness, the $K2^n(n+1)^c$ time bound and the $K(n+1)^d$ space bound, or a complete Lean-checked proof that no such machine exists. Correctness must cover every finite simple graph, including inputs whose chromatic number grows with their size. A fixed-color algorithm, a randomized algorithm with possible error, an exponential-space construction, or a result conditional on an unproved hypothesis does not meet the target. The question asks for the existence of an algorithm with simultaneous resource bounds; approximate experimental running times or sampled graph tests are insufficient.
+-- source:
+--   TCS-6728, Chromatic number in \(2^{n}\) time and polynomial space, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6728. Marek Cygan; Fedor V. Fomin; Łukasz Kowalik; Daniel Lokshtanov; Dániel Marx; Marcin Pilipczuk; Michał Pilipczuk; Saket Saurabh Parameterized Algorithms, Author manuscript dated 30 May 2016; §10.1.3, Theorem 10.8 and following question, printed p. 327/PDF p. 343; published book 2015 https://parameterized-algorithms.mimuw.edu.pl/parameterized-algorithms.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Machines.lean (Atlas500.GroupC.TCS6728).
+
+import Definitions.hex_30.hex_ef.Def_TCS500_C_Machines
+
+theorem TCS500.Atlas.TCS6728 :
+    Atlas500.GroupC.TCS6728 := by sorry

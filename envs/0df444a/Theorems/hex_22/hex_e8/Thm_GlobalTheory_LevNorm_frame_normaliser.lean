@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e8.Thm_GlobalTheory_LevNorm_frame_normaliser
 -- name    : GlobalTheory.LevNorm.frame_normaliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:27:36.32264+00:00
 -- url     : https://prove2.me/theorems/22e801af-c543-5cf5-8ff1-5215b405a4d3

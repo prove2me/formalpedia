@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_6c.Thm_GlobalTheory_CompanionTheory_SiegelND_borel_tup
 -- name    : GlobalTheory.CompanionTheory.SiegelND.borel_tup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:03:57.896104+00:00
 -- url     : https://prove2.me/theorems/596cd817-9d55-5f50-ad22-567f6710fb9f

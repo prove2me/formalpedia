@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_b1.Thm_Formalism_MainNotions_ColumnSystems_Pf_key3One_S
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.key3One_S
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:08:14.316763+00:00
 -- url     : https://prove2.me/theorems/a0b1e9b3-babb-58bf-9931-d64c31791826

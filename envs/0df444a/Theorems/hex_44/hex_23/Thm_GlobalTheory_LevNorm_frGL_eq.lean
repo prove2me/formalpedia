@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_23.Thm_GlobalTheory_LevNorm_frGL_eq
 -- name    : GlobalTheory.LevNorm.frGL_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:23:58.404655+00:00
 -- url     : https://prove2.me/theorems/44236f47-4a39-51db-af0e-cd560c8c6f73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_33.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_CU_cS_pow
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.CU.cS_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:26:54.396267+00:00
 -- url     : https://prove2.me/theorems/de330e17-54fe-5efa-b365-48544494b2e7

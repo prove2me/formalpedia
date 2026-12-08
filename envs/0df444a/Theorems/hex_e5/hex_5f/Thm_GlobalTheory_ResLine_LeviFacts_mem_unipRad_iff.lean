@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_5f.Thm_GlobalTheory_ResLine_LeviFacts_mem_unipRad_iff
 -- name    : GlobalTheory.ResLine.LeviFacts.mem_unipRad_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:05:25.498595+00:00
 -- url     : https://prove2.me/theorems/e55f8c00-c525-5cb6-915d-e6fae32d3f6b

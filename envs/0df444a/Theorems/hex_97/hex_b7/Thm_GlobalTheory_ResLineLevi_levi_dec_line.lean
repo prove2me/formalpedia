@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_b7.Thm_GlobalTheory_ResLineLevi_levi_dec_line
 -- name    : GlobalTheory.ResLineLevi.levi_dec_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:26:13.410184+00:00
 -- url     : https://prove2.me/theorems/97b78706-858d-5f1b-9f6b-407acdb934b0

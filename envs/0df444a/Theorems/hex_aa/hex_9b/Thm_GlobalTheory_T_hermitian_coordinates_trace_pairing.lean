@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_9b.Thm_GlobalTheory_T_hermitian_coordinates_trace_pairing
 -- name    : GlobalTheory.T.hermitian_coordinates_trace_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:01:08.510132+00:00
 -- url     : https://prove2.me/theorems/aa9bfb16-743b-5a1e-9eed-c120229eda00

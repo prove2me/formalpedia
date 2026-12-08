@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ed.Thm_GlobalTheory_BesClosed_besGrp_isClosed
 -- name    : GlobalTheory.BesClosed.besGrp_isClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:21:35.770732+00:00
 -- url     : https://prove2.me/theorems/25edb1a0-6ff0-5cd5-bc8b-f8bc5ebbb4bf

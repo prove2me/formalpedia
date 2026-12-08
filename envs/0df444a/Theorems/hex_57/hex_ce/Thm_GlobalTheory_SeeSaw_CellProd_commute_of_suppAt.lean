@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ce.Thm_GlobalTheory_SeeSaw_CellProd_commute_of_suppAt
 -- name    : GlobalTheory.SeeSaw.CellProd.commute_of_suppAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:22:48.150173+00:00
 -- url     : https://prove2.me/theorems/57ce1f1c-1422-534b-8608-192e1aa67a96

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_88.Thm_GlobalTheory_AlgPair_thetaInner_zero_left
 -- name    : GlobalTheory.AlgPair.thetaInner_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:09:59.574555+00:00
 -- url     : https://prove2.me/theorems/2d88e123-eca2-5a79-b1c1-e511a1886090

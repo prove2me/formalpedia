@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_90.Thm_GlobalTheory_T_cmFamilyFunctionals_detect_lowCoefficients
 -- name    : GlobalTheory.T.cmFamilyFunctionals_detect_lowCoefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:51:42.077235+00:00
 -- url     : https://prove2.me/theorems/4290fd0b-2242-54c8-ae7d-d3dc984506c0

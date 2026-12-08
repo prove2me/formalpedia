@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_54.Thm_GlobalTheory_T_character_pairing_local_hermitian
 -- name    : GlobalTheory.T.character_pairing_local_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:15:07.259867+00:00
 -- url     : https://prove2.me/theorems/4a54463e-8cec-5a79-bbe9-4815aaaebf95

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e5.Thm_GlobalTheory_MovedAlg_IsAlgComb_finsum
 -- name    : GlobalTheory.MovedAlg.IsAlgComb.finsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:07:58.036484+00:00
 -- url     : https://prove2.me/theorems/5ae534d1-7c62-56e0-894a-191d7a77dab1

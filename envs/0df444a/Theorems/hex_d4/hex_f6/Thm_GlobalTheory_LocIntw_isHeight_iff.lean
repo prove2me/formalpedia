@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f6.Thm_GlobalTheory_LocIntw_isHeight_iff
 -- name    : GlobalTheory.LocIntw.isHeight_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:28:11.478845+00:00
 -- url     : https://prove2.me/theorems/d4f6052c-073e-53ce-b82f-fd56ccbca388

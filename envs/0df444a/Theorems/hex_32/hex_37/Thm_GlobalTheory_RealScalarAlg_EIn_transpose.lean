@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_37.Thm_GlobalTheory_RealScalarAlg_EIn_transpose
 -- name    : GlobalTheory.RealScalarAlg.EIn.transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:28:05.376023+00:00
 -- url     : https://prove2.me/theorems/32370044-2f52-53bf-9736-07f99d3ebc64

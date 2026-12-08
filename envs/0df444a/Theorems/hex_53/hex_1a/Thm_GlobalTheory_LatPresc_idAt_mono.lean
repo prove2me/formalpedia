@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_1a.Thm_GlobalTheory_LatPresc_idAt_mono
 -- name    : GlobalTheory.LatPresc.idAt_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:20:27.4307+00:00
 -- url     : https://prove2.me/theorems/531a1eda-70a7-5fb5-a563-b22f1c7869e1

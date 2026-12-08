@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_4c.Thm_P2M_PositivityTheory_Rg_BcB_CG_PAut_slice__aut_4c76fd8bae48
 -- name    : P2M_PositivityTheory_Rg_BcB_CG_PAut_slice__aut_4c76fd8bae48
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:48:47.285592+00:00
 -- url     : https://prove2.me/theorems/f54cddf5-43c3-530b-9a1e-f19eca6acf12

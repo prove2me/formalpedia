@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_63.Thm_GlobalTheory_T_gridConjugation_weilData_inverseCharacter
 -- name    : GlobalTheory.T.gridConjugation_weilData_inverseCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:00:53.14809+00:00
 -- url     : https://prove2.me/theorems/1d6334d6-2cf5-5689-954f-ae880cc659e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_1a.Thm_GlobalTheory_ThK_DescB_FinKMatch_det_ne_zero_of_hasSig
 -- name    : GlobalTheory.ThK.DescB.FinKMatch.det_ne_zero_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:30:42.709492+00:00
 -- url     : https://prove2.me/theorems/811abcd5-a98e-59de-8c48-3e06d37283aa

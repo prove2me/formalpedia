@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_55.Thm_GlobalTheory_ConjScalar_LiftPart_loc_split
 -- name    : GlobalTheory.ConjScalar.LiftPart.loc_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:41.960671+00:00
 -- url     : https://prove2.me/theorems/1555fd32-4cd5-5ae7-a6f9-f69c0985b8a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_3a.Thm_GlobalTheory_T_coefficientPoincareSeries_summable_majorant
 -- name    : GlobalTheory.T.coefficientPoincareSeries_summable_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:30:02.332723+00:00
 -- url     : https://prove2.me/theorems/4d3ac81f-e12f-5853-9b74-aaea97eded89

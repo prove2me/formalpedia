@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_dd.Thm_GlobalTheory_SmallDat_ThBox_mulG_map_zero
 -- name    : GlobalTheory.SmallDat.ThBox.mulG_map_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:29:30.951371+00:00
 -- url     : https://prove2.me/theorems/b5ddf120-d01c-530a-9fee-dd31d24e58f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_a7.Thm_GlobalTheory_T_exists_test_word_eq_smoothing
 -- name    : GlobalTheory.T.exists_test_word_eq_smoothing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:28:12.191534+00:00
 -- url     : https://prove2.me/theorems/5aa718c8-bad2-5aeb-9058-8780fa5d9894

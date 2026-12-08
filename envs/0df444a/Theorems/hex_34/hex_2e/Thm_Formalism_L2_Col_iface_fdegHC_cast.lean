@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_2e.Thm_Formalism_L2_Col_iface_fdegHC_cast
 -- name    : Formalism.L2.Col.iface_fdegHC_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:03:25.394218+00:00
 -- url     : https://prove2.me/theorems/342ef08d-e278-5dd6-8256-499e7e4aabcb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_5f.Thm_GlobalTheory_FinPl_Inhab_opA_zero
 -- name    : GlobalTheory.FinPl.Inhab.opA_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:25:11.750372+00:00
 -- url     : https://prove2.me/theorems/fd5fa952-66c2-5cb7-8d4d-870209bd9684

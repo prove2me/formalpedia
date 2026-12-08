@@ -41075,7 +41075,7 @@
 {"parent": "P2M_SplitProperties_AuxEqualities_e__df5b1ff79cbc", "child": "Lean4_fraction_equalities", "via": ["solution", "statement"]}
 {"parent": "P2M_SplitProperties_AuxEqualities_e__df5b1ff79cbc", "child": "Lean4_SplitPath_split_properties", "via": ["solution", "statement"]}
 {"parent": "P2M_SplitProperties_AuxEqualities_e__df5b1ff79cbc", "child": "Lean4_SplitPath_split_dipath", "via": ["solution", "statement"]}
-{"parent": "LoeffenRenaud2010.main_results", "child": "LoeffenRenaud2010_Model", "via": ["statement"]}
+{"parent": "LoeffenRenaud2010.main_results", "child": "LoeffenRenaud2010_Model", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Base.Asm.unreal_continuous", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceFoundations_UnipotentExpHaarSqrtBound", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Base.Asm.unreal_continuous", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_ExpInPPosDef", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Base.Asm.unreal_continuous", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceFoundations_Assembly", "via": ["solution", "statement"]}

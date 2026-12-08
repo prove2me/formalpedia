@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_24.Thm_GlobalTheory_FinPl_RootKeep_inK_levi_transv
 -- name    : GlobalTheory.FinPl.RootKeep.inK_levi_transv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:45:25.291561+00:00
 -- url     : https://prove2.me/theorems/0f249081-2898-5bf7-969f-fa36ae9028c5

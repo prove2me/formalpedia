@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_bf.Thm_GlobalTheory_IsoOrthLocB_iota_vanish
 -- name    : GlobalTheory.IsoOrthLocB.iota_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:16:11.755483+00:00
 -- url     : https://prove2.me/theorems/e4bfb281-4caa-5eba-986b-ccba0890a1a5

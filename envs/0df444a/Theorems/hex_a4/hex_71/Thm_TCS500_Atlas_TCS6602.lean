@@ -1,0 +1,80 @@
+-- Prove2me | Theorems.hex_a4.hex_71.Thm_TCS500_Atlas_TCS6602
+-- name    : TCS500.Atlas.TCS6602
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:52:05.126014+00:00
+-- url     : https://prove2.me/theorems/a471b08e-c87a-5156-9760-c32d5762542e
+-- title:
+--   Superpolynomial \(\mathrm{AC}^{0}[p]\)-Frege lower bounds (TCS-6602)
+-- statement:
+--   For every prime integer $p$, does there exist a single polynomial-time constructible family of DNF tautologies $(\tau_{p,n})_{n\ge1}$ of length polynomially related to $n$, such that its proofs in the fixed modular Frege calculus below exceed every polynomial size bound at every fixed line depth? Precisely, require for each $p$ a finite deterministic machine $M_p$ and integers $C_p,k_p\ge1$ such that, for every $n\ge1$, on input $1^n$ the machine outputs a DNF $\tau_{p,n}$ within $C_p(n+2)^{k_p}$ bit steps, this formula is a tautology, and
+--
+--
+--   $$
+--   n\le |\tau_{p,n}|\le C_p(n+2)^{k_p}.
+--   $$
+--
+--
+--   The required lower bound is
+--
+--
+--   $$
+--   \forall d,r,N\in\mathbb{N}_{\ge1}\ \exists n\ge N\ \forall\pi\;\bigl(\operatorname{Proof}_{p,d}(\pi,\tau_{p,n})\Rightarrow |\pi|>n^r\bigr).
+--   $$
+--
+--
+--   The machine and the family may depend on $p$ but not on $d,r,N$; the witness $n$ may depend on all three. No effective procedure producing $M_p$ from $p$ is required. The family consists of genuine tautologies, not formulas whose lack of short proofs might be due to falsity. The lower bound is infinitely often, not necessarily eventually for every $n$.
+--
+--   Fix a prime $p\ge2$. Formulas are finite ordered syntax trees built from constants $0,1$, variables $x_i$ for $i\in\mathbb{N}=\{0,1,\ldots\}$, unary $\neg$, binary $\land,\lor$, and gates $\operatorname{MOD}_{p,j}(A_1,\ldots,A_t)$ for $0\le j<p$ and any finite arity $t\ge0$. Under an assignment of Boolean values to the variables, the usual connectives have their ordinary truth tables, and a modular gate is true exactly when the number of its true arguments is congruent to $j$ modulo $p$. A tautology is true under every assignment. A literal is a variable or its negation. A DNF is a finite disjunction of finite conjunctions of literals, written as a binary formula with any parenthesization; an empty conjunction is $1$, an empty disjunction is $0$, and a singleton conjunction or disjunction is its sole member. Target DNFs contain no modular gates.
+--
+--   The notation $A\Rightarrow B$ is an abbreviation for $\neg A\lor B$, and $A\Leftrightarrow B$ abbreviates $(A\Rightarrow B)\land(B\Rightarrow A)$. Both are expanded fully before checking syntax, depth or size. Fix the following finite ordinary Frege axiom schemes, in the order displayed:
+--
+--
+--   $$
+--   \begin{gathered}
+--    A\Rightarrow(B\Rightarrow A),\\
+--    (A\Rightarrow(B\Rightarrow C))\Rightarrow((A\Rightarrow B)\Rightarrow(A\Rightarrow C)),\\
+--    (\neg B\Rightarrow\neg A)\Rightarrow(A\Rightarrow B),\\
+--    (A\land B)\Rightarrow A,\qquad (A\land B)\Rightarrow B,\\
+--    A\Rightarrow(B\Rightarrow(A\land B)),\\
+--    A\Rightarrow(A\lor B),\qquad B\Rightarrow(A\lor B),\\
+--    (A\Rightarrow C)\Rightarrow((B\Rightarrow C)\Rightarrow((A\lor B)\Rightarrow C)),\\
+--    1,\qquad \neg0.
+--   \end{gathered}
+--   $$
+--
+--
+--   The metavariables $A,B,C$ may be replaced consistently by arbitrary formulas of the full modular language. The sole inference rule is modus ponens: from earlier lines $A$ and $A\Rightarrow B$, infer $B$. There are no hypotheses. Besides these eleven schemes, allow the modular axioms
+--
+--
+--   $$
+--   \operatorname{MOD}_{p,0}(),\qquad \neg\operatorname{MOD}_{p,j}()\quad(1\le j<p),
+--   $$
+--
+--
+--   and every instance of
+--
+--
+--   $$
+--   \operatorname{MOD}_{p,j}(\Gamma,A)\Leftrightarrow
+--    \bigl((\operatorname{MOD}_{p,j}(\Gamma)\land\neg A)\lor
+--    (\operatorname{MOD}_{p,j-1}(\Gamma)\land A)\bigr),
+--   $$
+--
+--
+--   where $\Gamma$ is any finite ordered list of formulas, including the empty list, and $j-1$ is reduced modulo $p$ to $\{0,\ldots,p-1\}$. These are the modular schemes of the cited source, attached to the specified finite complete classical Frege basis. An axiom line must match its indicated scheme syntactically after expansion, using the same substituted formula at each occurrence of a metavariable. A proof is a nonempty finite sequence of axiom or modus-ponens lines ending with the claimed formula. Earlier lines may be reused without restriction. There are no extension-variable definition axioms, no separate substitution rule for previously derived lines, and no restrictions of regularity or tree shape.
+--
+--   Define the logical depth $\delta$ of constants and variables to be zero. Negation has depth $1+\delta(A)$, and a modular gate has depth $1+\max(0,\delta(A_1),\ldots,\delta(A_t))$. For a conjunction, flatten its maximal connected subtree of conjunction nodes and collect the boundary subformulas whose roots are not conjunctions; its depth is one plus the maximum depth of those subformulas. Use the same rule for disjunctions. Flattening does not cross a negation, modular gate or different Boolean connective. It defines the depth measure only: the actual binary syntax tree is still written and counted in full. A depth-at-most-$d$ proof must have $\delta\le d$ for every line, including instantiated axioms and the conclusion. This bounds individual formulas, not the length of an inference path in the proof graph. Such paths and the total number of lines are unrestricted.
+--
+--   All sizes are bits in a fixed prefix encoding. For $t\ge0$, let $b(t)$ be its binary expansion without leading zeros, with $b(0)=0$, and let $E(t)=1^{|b(t)|}0b(t)$, using concatenation. Formula tags 000 and 001 encode constants $0$ and $1$; 010 followed by $E(i)$ encodes $x_i$; 011 followed by the child encodes negation; 100 and 101 followed by both child encodings encode conjunction and disjunction. Tag 110 followed by $E(j)E(t)$ and all $t$ ordered child encodings represents $\operatorname{MOD}_{p,j}$. Tag 111 is invalid. The prime is fixed by the system, not supplied as an oracle. A proof starts with $E(m)$, its positive number of lines. Each line contains $E(q)$ followed by its complete formula encoding. Rule labels $q=1,\ldots,11$ refer to the ordinary schemes in their displayed order; labels 12, 13 and 14 refer respectively to the empty-zero-residue, empty-nonzero-residue and recursive modular schemes. Label 15 denotes modus ponens and is followed, after the formula, by $E(a)E(b)$: on line $j$, require $1\le a,b<j$, line $a=A$ and line $b=A\Rightarrow B$, with the current line exactly $B$. Other rule labels and malformed strings are invalid. The length $|\pi|$ includes every variable index, gate, repeated formula occurrence, line count and inference reference. Formula length uses the same formula encoding. Nothing is given by a compressed circuit, advice or a program for generating a larger proof.
+--
+--   The predicate $\operatorname{Proof}_{p,d}(\pi,\tau)$ means validity under all these rules, conclusion $\tau$, and line depth at most $d$. Construction time for the target family is measured on a standard deterministic Turing machine with a fixed finite number of tapes and a finite alphabet containing input/output bits and blank. A transition reads and writes at most one cell per tape and moves each head by at most one cell; all transitions and output writes count. Each $M_p$ is one finite program, with no oracle or length-dependent advice. Its constants $C_p,k_p$ may depend on that program and the fixed prime. The formula-size lower bound $|\tau_{p,n}|\ge n$ and polynomial upper bound make size in $n$ polynomially comparable with size in the conclusion. Quantifying over positive integer exponents $r$ is equivalent to exceeding every polynomial bound, including bounds with arbitrary fixed multiplicative constants.
+--
+--   Supply the stated families, their construction machines and bounds, together with a complete mathematically correct proof checked in Lean that all outputs are DNF tautologies and that the displayed lower-bound quantifiers hold for every prime and every fixed line depth. Alternatively, give a complete Lean proof of the logical negation: some prime $p$ has no family satisfying all the stated requirements. Equivalently, for that prime, every polynomial-time constructible DNF tautology family of the prescribed length scale has some fixed depth $d$, exponent $r$ and threshold $N$ for which every $n\ge N$ admits a valid depth-$d$ proof of size at most $n^r$. A negative answer does not require an efficient proof-finding algorithm. Unproved tautologicity, one fixed polynomial lower bound, a bound only at restricted derivation depth, or a result for only one prime does not establish the full positive claim. All assumptions, construction bounds, depth and size conventions must match the card. This binary asymptotic claim retains its polynomial precision; the numerical 1/100 tolerance is not a replacement for a proof-size lower bound.
+-- source:
+--   TCS-6602, Superpolynomial \(\mathrm{AC}^{0}[p]\)-Frege lower bounds, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6602. Jan Krajíček Extended Nullstellensatz proof systems, Proceedings of the AMS 152(11):4881–4892, November 2024, DOI 10.1090/proc/16709; checked full arXiv:2301.10617v3, 27 September 2023, §5 p. 12: modular axioms and logical-depth definition https://www.karlin.mff.cuni.cz/~krajicek/finitary.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/ModFrege.lean (Atlas500.GroupC.TCS6602).
+
+import Definitions.hex_fe.hex_80.Def_TCS500_C_Proofs
+
+theorem TCS500.Atlas.TCS6602 :
+    Atlas500.GroupC.TCS6602 := by sorry

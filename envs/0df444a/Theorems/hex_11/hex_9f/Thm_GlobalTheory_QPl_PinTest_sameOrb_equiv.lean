@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_9f.Thm_GlobalTheory_QPl_PinTest_sameOrb_equiv
 -- name    : GlobalTheory.QPl.PinTest.sameOrb_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:37:15.584305+00:00
 -- url     : https://prove2.me/theorems/119f29fd-c5c1-5a3b-bd5f-0bf7a41a908a

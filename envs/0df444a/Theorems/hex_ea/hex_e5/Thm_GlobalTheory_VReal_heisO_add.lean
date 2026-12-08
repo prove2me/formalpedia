@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_e5.Thm_GlobalTheory_VReal_heisO_add
 -- name    : GlobalTheory.VReal.heisO_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:26:47.092906+00:00
 -- url     : https://prove2.me/theorems/eae52cdc-8b7b-5303-aeb7-2ddb25c3ed59

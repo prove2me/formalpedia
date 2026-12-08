@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_1b.Thm_PositivityTheory_Rg_Rs_StrStepD_mem_sat
 -- name    : PositivityTheory.Rg.Rs.StrStepD.mem_sat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:28:08.89479+00:00
 -- url     : https://prove2.me/theorems/af1bd0b1-60cb-5595-b6d3-b52e95a903de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e2.Thm_GlobalTheory_CompanionTheory_Jp_RhoSplit_isOpen_ideal
 -- name    : GlobalTheory.CompanionTheory.Jp.RhoSplit.isOpen_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:23:19.597673+00:00
 -- url     : https://prove2.me/theorems/1ce22d60-9abd-5939-a560-ff6f80021083

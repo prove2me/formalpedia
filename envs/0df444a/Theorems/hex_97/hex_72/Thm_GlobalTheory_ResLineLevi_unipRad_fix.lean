@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_72.Thm_GlobalTheory_ResLineLevi_unipRad_fix
 -- name    : GlobalTheory.ResLineLevi.unipRad_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:07:39.923481+00:00
 -- url     : https://prove2.me/theorems/9772c417-ae14-58d1-9887-2d284260ac5e

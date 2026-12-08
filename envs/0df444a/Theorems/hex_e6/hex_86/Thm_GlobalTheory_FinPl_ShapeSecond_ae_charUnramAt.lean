@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_86.Thm_GlobalTheory_FinPl_ShapeSecond_ae_charUnramAt
 -- name    : GlobalTheory.FinPl.ShapeSecond.ae_charUnramAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:07:54.609023+00:00
 -- url     : https://prove2.me/theorems/e686fedd-584b-5a5b-8a26-4954e13e1359

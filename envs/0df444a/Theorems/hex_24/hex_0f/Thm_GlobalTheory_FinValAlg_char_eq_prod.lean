@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_0f.Thm_GlobalTheory_FinValAlg_char_eq_prod
 -- name    : GlobalTheory.FinValAlg.char_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:21:40.603122+00:00
 -- url     : https://prove2.me/theorems/240ff768-09a7-5c59-b536-a9da8dccd354

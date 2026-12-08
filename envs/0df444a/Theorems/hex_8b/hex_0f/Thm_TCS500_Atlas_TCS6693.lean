@@ -1,0 +1,74 @@
+-- Prove2me | Theorems.hex_8b.hex_0f.Thm_TCS500_Atlas_TCS6693
+-- name    : TCS500.Atlas.TCS6693
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:56:29.025092+00:00
+-- url     : https://prove2.me/theorems/8b0f1a7f-11c6-540f-9b8f-81436105607a
+-- title:
+--   Subpolynomial-seed pseudorandom generators for \(\mathrm{AC}^{0}[2]\) (TCS-6693)
+-- statement:
+--   For every fixed integer $k\ge1$, is there an unconditional, mildly explicit generator family
+--
+--
+--   $$
+--
+--   G_{k,m}:\{0,1\}^{d_k(m)}\longrightarrow\{0,1\}^{m}\qquad(m\ge1)
+--
+--   $$
+--
+--
+--   whose integer seed length satisfies $d_k(m)=m^{o(1)}$, and which fools every depth-at-most-$k$, size-at-most-$m$ $\mathrm{AC}^{0}[2]$ circuit on $m$ input bits with error at most $1/4$?
+--
+--   Precisely, for every such circuit $C$,
+--
+--
+--   $$
+--
+--   \left|\Pr_{s\sim U_{d_k(m)}}[C(G_{k,m}(s))=1]
+--   -\Pr_{x\sim U_m}[C(x)=1]\right|\le1/4.
+--
+--   $$
+--
+--
+--   The generator for a given $k,m$ must work simultaneously for all the indicated circuits and cannot depend on $C$. “Mildly explicit” means uniform deterministic evaluation in time polynomial in $m$ and $2^{d_k(m)}$, with the polynomial permitted to depend on $k$.
+--
+--   A circuit is a finite directed acyclic graph with one output bit. Input nodes carry literals $x_i$, their negations $\neg x_i$, or constants $0,1$, for $1\le i\le m$. Every computation node is an AND, OR or parity gate with arbitrarily many predecessors. AND is one exactly when all its input bits are one; OR is one exactly when at least one is one; parity is the sum of its inputs modulo two. For no predecessors, AND is one and OR and parity are zero. Fan-out is unrestricted. Gates may be used at any depth, and parity gates may feed other parity gates or either Boolean gate type.
+--
+--   Size counts computation nodes only. Input literals and constants are free input nodes. Depth is the maximum number of computation nodes along a directed path from an input to the output; a literal or constant output has depth zero. There is no restriction on wires beyond a finite circuit description, and no requirement that the testing circuit descriptions be generated uniformly over lengths. Negations are available at inputs as in the source definition. Allowing complemented parity outputs or internal NOT gates gives the same all-fixed-depth target after routine constant changes in resources, but the formal statement uses the specified basis.
+--
+--   For an integer $\ell\ge0$, $U_\ell$ is the uniform distribution on all $\ell$-bit strings; $U_0$ is concentrated on the empty string. Randomness consists only of the uniformly chosen seed. The generator is a deterministic map, may have collisions and outputs exactly $m$ bits. The two probabilities use independent draws from the stated uniform domains.
+--
+--   For each fixed $k$, a single function $d_k:\mathbb N_{\ge1}\to\mathbb N_{\ge0}$ must satisfy
+--
+--
+--   $$
+--
+--   \forall a>0\ \exists M_{k,a}\ \forall m\ge M_{k,a}:\ d_k(m)\le m^a.
+--
+--   $$
+--
+--
+--   This defines the subpolynomial seed requirement. It does not ask merely for one fixed sublinear power, nor permit choosing a different generator family separately for each $a$.
+--
+--   Uniform mild explicitness requires deterministic algorithms for computing $d_k(m)$ and evaluating $G_{k,m}(s)$. There are constants $A_k\ge1,b_k\ge1$ such that on input $1^m$ the first algorithm outputs the binary encoding of $d_k(m)$, and on input $(1^m,s)$, with $|s|=d_k(m)$, the second outputs $G_{k,m}(s)$, each within
+--
+--
+--   $$
+--
+--   A_k\bigl(m+2^{d_k(m)}+1\bigr)^{b_k}
+--
+--   $$
+--
+--
+--   steps. Use the ordinary uniform deterministic multitape Turing model: finitely many tapes and finite alphabets, initially blank work tapes, and one-cell head moves per transition. Input access and output writing are charged. There is no advice, random construction, oracle, unbounded unit-cost arithmetic or assumed computational hardness. The programs and constants may depend on the fixed $k$; no efficient procedure producing them from $k$ is required. A fully explicit polynomial-in-$m$ evaluation algorithm also qualifies, but is not required.
+--
+--   The size parameter is the source's number of computation gates and is set equal to the output length. The requested error bound is the absolute difference of acceptance probabilities, with no averaging over circuits. It must hold at every positive $m$; only the seed-length estimate is asymptotic.
+--
+--   Supply a complete Lean-checked construction or a proof that the asserted family cannot exist. A positive answer must prove the uniform evaluation bound, the subpolynomial seed condition and the $1/4$ fooling guarantee for every fixed depth and every circuit in the stated class. A construction using a hardness assumption, treating only one depth, restricting the locations or number of parity gates, or providing only a fixed sublinear seed exponent does not suffice. This is an existence question with its own exact error threshold; numerical $1/100$ answer tolerance does not replace the $1/4$ pseudorandomness condition.
+-- source:
+--   TCS-6693, Subpolynomial-seed pseudorandom generators for \(\mathrm{AC}^{0}[2]\), formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6693. Salil P. Vadhan Pseudorandomness, December 2012 published PDF; Definition 7.7 p. 217, Definition 7.26 p. 236, Open Problem 7.33 p. 239/PDF p. 242 https://people.seas.harvard.edu/~salil/pseudorandomness/pseudorandomness-published-Dec12.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/MoreCircuits.lean (Atlas500.GroupC.TCS6693).
+
+import Definitions.hex_7b.hex_22.Def_TCS500_C_Algorithms
+
+theorem TCS500.Atlas.TCS6693 :
+    Atlas500.GroupC.TCS6693 := by sorry

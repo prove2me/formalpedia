@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_c2.Thm_UpperTheory_Gal_W2_KillsMat_holds
 -- name    : UpperTheory.Gal.W2.KillsMat_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:09:24.235704+00:00
 -- url     : https://prove2.me/theorems/fac2dce6-d501-5588-a0c0-51a8fe61262d

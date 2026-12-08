@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_c9.Thm_PositivityTheory_Rg_Sw_Glob_wittLBlt
 -- name    : PositivityTheory.Rg.Sw.Glob.wittLBlt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:24:39.43098+00:00
 -- url     : https://prove2.me/theorems/6bc94b1b-d09f-5190-a35f-e0dafaf53ee3

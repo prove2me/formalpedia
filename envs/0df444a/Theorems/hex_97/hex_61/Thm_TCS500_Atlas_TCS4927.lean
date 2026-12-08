@@ -1,0 +1,83 @@
+-- Prove2me | Theorems.hex_97.hex_61.Thm_TCS500_Atlas_TCS4927
+-- name    : TCS500.Atlas.TCS4927
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:54:24.523556+00:00
+-- url     : https://prove2.me/theorems/9761f9d9-70a1-56e5-88da-dc2c501cc862
+-- title:
+--   A finite quantum gate set with decision power strictly between P and BQP (TCS-4927)
+-- statement:
+--   Does there exist a finite set $G$ of constant-arity unitary quantum gates with algebraic complex matrix entries such that
+--
+--
+--   $$
+--
+--   \mathrm{P}\subsetneq Q_G\subsetneq\mathrm{BQP},
+--
+--   $$
+--
+--
+--   and $G$ is not contained in any common one-qubit conjugate of the Clifford gates? The bounded-error decision class $Q_G$, the circuit interface, and the conjugation exclusion are defined below. Both strict containments are unconditional parts of the assertion.
+--
+--   A $k$-qubit gate is a $2^k$-by-$2^k$ complex unitary matrix, for an integer $k\ge1$. The set $G$ is finite and independent of input length; its maximum arity is therefore a constant. Each matrix entry is algebraic over $\mathbb Q$, and each gate can be specified exactly by its minimal polynomials and isolating data for the real and imaginary parts. These fixed descriptions are not input-dependent advice. Algebraicity is an explicit editorial finite-description convention.
+--
+--   A language $L\subseteq\{0,1\}^*$ is in $Q_G$ if one deterministic polynomial-time Turing machine, on each input $x$, produces a polynomial-size circuit description $C_x$ with polynomially many qubits, a computational-basis initial string $b_x$, and one designated output qubit. Initialize the state to $|b_x\rangle$. A gate from $G$ may be applied to any ordered tuple of distinct qubits of the correct arity, with identity on all other qubits. There are no geometry or depth restrictions beyond the polynomial size bound. At the end, measure only the designated output qubit in the computational basis. Require
+--
+--
+--   $$
+--
+--   x\in L\Longrightarrow\Pr[C_x\text{ outputs }1]\ge2/3,
+--   \qquad
+--   x\notin L\Longrightarrow\Pr[C_x\text{ outputs }1]\le1/3.
+--
+--   $$
+--
+--
+--   The generator and polynomial bound may depend on $L$ and $G$, but not nonuniformly on input length. They count all classical bit operations. The generator may prepare additional $|0\rangle$ and $|1\rangle$ qubits by specifying them in $b_x$, but no other initial states. Wires may be named arbitrarily. Only gates listed in $G$ are available: inverses, controlled variants, and arbitrary one-qubit gates are not free. Intermediate measurements, postselection, classically controlled quantum branches, quantum advice, and joint-output sampling followed by unrestricted classical postprocessing are not part of this interface. The final single-bit output convention makes the selected decision target precise.
+--
+--   Use the shared definition of [P](https://vaclavrozhon.github.io/atlas/definitions.html#p-np). Define $\mathrm{BQP}$ by the same uniform bounded-error circuit convention using the universal gates
+--
+--
+--   $$
+--
+--   H=\frac1{\sqrt2}\begin{pmatrix}1&1\\1&-1\end{pmatrix},\quad
+--   T=\begin{pmatrix}1&0\\0&e^{i\pi/4}\end{pmatrix},\quad
+--   \operatorname{CNOT}|a,b\rangle=|a,a\mathbin{\oplus}b\rangle.
+--
+--   $$
+--
+--
+--   Classical preprocessing and basis preparation imply $\mathrm{P}\subseteq Q_G$. Fixed algebraic gates are efficiently approximable, so $Q_G\subseteq\mathrm{BQP}$. The strictness requirements mean that some language in $Q_G$ is not in $\mathrm{P}$, and some language in $\mathrm{BQP}$ is not in $Q_G$. Merely failing to densely generate every unitary is insufficient, since encoded computation can still give full BQP power.
+--
+--   For the Clifford exclusion, let
+--
+--
+--   $$
+--
+--   X=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad
+--   Y=\begin{pmatrix}0&-i\\i&0\end{pmatrix},\quad
+--   Z=\begin{pmatrix}1&0\\0&-1\end{pmatrix},
+--
+--   $$
+--
+--
+--   and let $\mathcal P_k=\{i^j P_1\otimes\cdots\otimes P_k:j\in\{0,1,2,3\},\ P_i\in\{I,X,Y,Z\}\}$ be the Pauli group. The Clifford group consists of the unitaries $V$ satisfying $V\mathcal P_kV^\dagger=\mathcal P_k$; global phase is immaterial. Require that there is no one-qubit unitary $U$ such that, for every $g\in G$ of arity $k$,
+--
+--
+--   $$
+--
+--   U^{\otimes k}g(U^\dagger)^{\otimes k}
+--
+--   $$
+--
+--
+--   is Clifford. The same $U$ must be tested for all gates, but it may be any complex unitary, not only an algebraic one. The condition is a structural exclusion, not an additional allowed operation.
+--
+--   Give a complete mathematically correct Lean-checked proof or refutation of existence of a finite algebraic gate set satisfying both strict decision-class containments and the common-conjugate Clifford exclusion. Conditional sampling hardness, universality only after postselection, a separation for nonuniform circuits, or physical nonuniversality alone does not settle the statement. A positive proof must establish both strictness assertions in the specified uniform single-output model.
+-- source:
+--   TCS-4927, A finite quantum gate set with decision power strictly between P and BQP, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-4927. Scott Aaronson; Daniel Grier; Luke Schaeffer The Classification of Reversible Bit Operations, Introduction pp.23:2–23:3 and footnote 3 https://doi.org/10.4230/LIPIcs.ITCS.2017.23. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Measurements.lean (Atlas500.B.tcs4927).
+
+import Definitions.hex_a5.hex_52.Def_TCS500_B_Query
+
+theorem TCS500.Atlas.TCS4927 :
+    Atlas500.B.tcs4927 := by sorry

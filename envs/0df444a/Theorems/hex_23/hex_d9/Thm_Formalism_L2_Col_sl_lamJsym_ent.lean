@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d9.Thm_Formalism_L2_Col_sl_lamJsym_ent
 -- name    : Formalism.L2.Col.sl_lamJsym_ent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:17:07.836836+00:00
 -- url     : https://prove2.me/theorems/23d9c250-c230-50fc-bf09-1eaaa526138b

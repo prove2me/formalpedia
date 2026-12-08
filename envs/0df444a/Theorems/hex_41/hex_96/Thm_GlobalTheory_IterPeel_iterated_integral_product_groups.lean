@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_96.Thm_GlobalTheory_IterPeel_iterated_integral_product_groups
 -- name    : GlobalTheory.IterPeel.iterated_integral_product_groups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:21:26.188796+00:00
 -- url     : https://prove2.me/theorems/4196357b-dd79-5f6e-8c81-d2aaa9ffcffa

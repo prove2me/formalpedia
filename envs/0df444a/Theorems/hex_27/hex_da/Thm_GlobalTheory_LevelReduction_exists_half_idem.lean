@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_da.Thm_GlobalTheory_LevelReduction_exists_half_idem
 -- name    : GlobalTheory.LevelReduction.exists_half_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:24:09.000095+00:00
 -- url     : https://prove2.me/theorems/27da0f96-23c1-52a8-86c3-ab6011ffda62

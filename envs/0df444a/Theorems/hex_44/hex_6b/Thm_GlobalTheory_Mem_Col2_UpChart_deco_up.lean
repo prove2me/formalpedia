@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_6b.Thm_GlobalTheory_Mem_Col2_UpChart_deco_up
 -- name    : GlobalTheory.Mem.Col2.UpChart.deco_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:20:19.728958+00:00
 -- url     : https://prove2.me/theorems/446bc02b-d482-50fa-a81d-ada479edc992

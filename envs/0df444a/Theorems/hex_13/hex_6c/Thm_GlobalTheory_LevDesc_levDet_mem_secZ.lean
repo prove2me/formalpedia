@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_6c.Thm_GlobalTheory_LevDesc_levDet_mem_secZ
 -- name    : GlobalTheory.LevDesc.levDet_mem_secZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:45:07.918848+00:00
 -- url     : https://prove2.me/theorems/136cdced-1a77-5b7a-a4ab-63de1d76acf2

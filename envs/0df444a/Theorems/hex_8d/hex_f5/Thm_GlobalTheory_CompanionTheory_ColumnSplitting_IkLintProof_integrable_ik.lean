@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_f5.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_IkLintProof_integrable_ik
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.IkLintProof.integrable_ik
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:08:05.837581+00:00
 -- url     : https://prove2.me/theorems/8df5c61b-31f3-57a7-bccd-c7ae09f4b9d9

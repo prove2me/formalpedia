@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_85.Thm_GlobalTheory_OrbAct_stab_right
 -- name    : GlobalTheory.OrbAct.stab_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:24:55.256794+00:00
 -- url     : https://prove2.me/theorems/8c8543a8-90cf-5453-b0bb-84f3e21d3772

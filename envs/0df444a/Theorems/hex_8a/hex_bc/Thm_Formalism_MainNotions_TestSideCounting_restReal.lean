@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_bc.Thm_Formalism_MainNotions_TestSideCounting_restReal
 -- name    : Formalism.MainNotions.TestSideCounting.restReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:39:30.445655+00:00
 -- url     : https://prove2.me/theorems/8abc249e-7bf3-58be-9446-08c56746b4b3

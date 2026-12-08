@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_d4.Thm_GlobalTheory_FinPtsGen_mem_rat
 -- name    : GlobalTheory.FinPtsGen.mem_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:42:23.596319+00:00
 -- url     : https://prove2.me/theorems/a7d45c03-d918-58c0-a9f3-e3f9a0378490

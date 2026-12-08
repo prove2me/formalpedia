@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ca.Thm_GlobalTheory_T_exists_cm_period_embedding
 -- name    : GlobalTheory.T.exists_cm_period_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T18:37:13.890272+00:00
 -- url     : https://prove2.me/theorems/8ccad987-b6d4-511b-b07b-b08fe093f26c

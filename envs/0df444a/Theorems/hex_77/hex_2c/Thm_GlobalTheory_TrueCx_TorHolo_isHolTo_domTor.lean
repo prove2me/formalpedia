@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_2c.Thm_GlobalTheory_TrueCx_TorHolo_isHolTo_domTor
 -- name    : GlobalTheory.TrueCx.TorHolo.isHolTo_domTor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:51:37.810472+00:00
 -- url     : https://prove2.me/theorems/772c0268-2bf9-59ed-9f5e-9981e683115f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_94.Thm_GlobalTheory_FinPl_Inhab_RatCols_ae
 -- name    : GlobalTheory.FinPl.Inhab.RatCols.ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:24:39.606345+00:00
 -- url     : https://prove2.me/theorems/19944f5a-4799-579d-a42d-ab4b1f4c4cfb

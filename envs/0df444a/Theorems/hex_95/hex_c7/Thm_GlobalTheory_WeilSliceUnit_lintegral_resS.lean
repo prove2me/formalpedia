@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_c7.Thm_GlobalTheory_WeilSliceUnit_lintegral_resS
 -- name    : GlobalTheory.WeilSliceUnit.lintegral_resS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:29:41.927527+00:00
 -- url     : https://prove2.me/theorems/95c741ce-961b-588f-ba63-f2b39149ed69

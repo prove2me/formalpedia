@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_10.Thm_GlobalTheory_CurveDictionary_lgF_eq_logF
 -- name    : GlobalTheory.CurveDictionary.lgF_eq_logF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:05:18.243864+00:00
 -- url     : https://prove2.me/theorems/6f106d94-d575-5d06-8ea1-76e5110a963b

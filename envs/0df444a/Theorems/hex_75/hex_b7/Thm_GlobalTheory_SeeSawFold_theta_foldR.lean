@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b7.Thm_GlobalTheory_SeeSawFold_theta_foldR
 -- name    : GlobalTheory.SeeSawFold.theta_foldR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:30:43.484893+00:00
 -- url     : https://prove2.me/theorems/75b7fab5-ce8b-517d-8078-05129e863d5b

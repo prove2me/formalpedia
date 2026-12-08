@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_78.Thm_GlobalTheory_T_iwasawa_height_adapted_lattice
 -- name    : GlobalTheory.T.iwasawa_height_adapted_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:14:06.789535+00:00
 -- url     : https://prove2.me/theorems/fc78f62f-7d3a-5d32-a0be-e94b7ebc2877

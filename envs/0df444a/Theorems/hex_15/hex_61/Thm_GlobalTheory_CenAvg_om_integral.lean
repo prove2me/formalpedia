@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_61.Thm_GlobalTheory_CenAvg_om_integral
 -- name    : GlobalTheory.CenAvg.om_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:09:17.167749+00:00
 -- url     : https://prove2.me/theorems/156105f2-e560-5a43-95b8-b800d40ffb8d

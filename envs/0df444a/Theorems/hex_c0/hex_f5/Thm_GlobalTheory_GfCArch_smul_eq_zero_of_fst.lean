@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_f5.Thm_GlobalTheory_GfCArch_smul_eq_zero_of_fst
 -- name    : GlobalTheory.GfCArch.smul_eq_zero_of_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:20:28.649785+00:00
 -- url     : https://prove2.me/theorems/c0f53771-c040-579c-8980-50eba91b9921

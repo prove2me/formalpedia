@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_3e.Thm_GlobalTheory_T_weil_line_good_model
 -- name    : GlobalTheory.T.weil_line_good_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:03:50.570489+00:00
 -- url     : https://prove2.me/theorems/4d3e307d-51a7-5256-b409-79574dae6f0c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_8e.Thm_GlobalTheory_IwDecompAdapted_iwasawa_decomp
 -- name    : GlobalTheory.IwDecompAdapted.iwasawa_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:34:51.583969+00:00
 -- url     : https://prove2.me/theorems/f78e5e09-2309-547e-b518-8d7678d8821a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_77.Thm_GlobalTheory_InertGenusOne_datum_exists_coprime
 -- name    : GlobalTheory.InertGenusOne.datum_exists_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:10:11.431056+00:00
 -- url     : https://prove2.me/theorems/277780b7-788c-5a10-8017-f1d0e775de63

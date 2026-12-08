@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_2c.Thm_GlobalTheory_FixLev_locHom_val
 -- name    : GlobalTheory.FixLev.locHom_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:04:46.159551+00:00
 -- url     : https://prove2.me/theorems/2e2c0a81-19f9-5d24-b7c9-a6189561f68b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ff.Thm_GlobalTheory_T_realLieSmoothing_mem_slowlyIncreasing
 -- name    : GlobalTheory.T.realLieSmoothing_mem_slowlyIncreasing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:47:58.814954+00:00
 -- url     : https://prove2.me/theorems/9cff9fe0-3397-5958-bd51-8fc1a325cc33

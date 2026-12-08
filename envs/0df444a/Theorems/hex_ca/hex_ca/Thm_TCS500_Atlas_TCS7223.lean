@@ -1,0 +1,55 @@
+-- Prove2me | Theorems.hex_ca.hex_ca.Thm_TCS500_Atlas_TCS7223
+-- name    : TCS500.Atlas.TCS7223
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:52:27.347934+00:00
+-- url     : https://prove2.me/theorems/caca0b0a-d381-5015-9e62-273f544106ca
+-- title:
+--   Linear-size circuits for integer multiplication (TCS-7223)
+-- statement:
+--   Do there exist a real constant $C>0$ and an integer $n_0\ge1$ such that, for every integer $n\ge n_0$, some Boolean circuit with at most $Cn$ gates computes the exact product of every pair of unsigned $n$-bit integers, outputting all $2n$ product bits? The gates are binary AND and OR and unary NOT; fan-out and depth are unrestricted, and the circuit family need not be uniform.
+--
+--   The $2n$ inputs are bits $a_0,\ldots,a_{n-1},b_0,\ldots,b_{n-1}$, representing
+--
+--
+--   $$
+--
+--   a=\sum_{i=0}^{n-1}a_i2^i,\qquad b=\sum_{i=0}^{n-1}b_i2^i.
+--
+--   $$
+--
+--
+--   The ordered output bits $c_0,\ldots,c_{2n-1}$ must satisfy
+--
+--
+--   $$
+--
+--   \sum_{j=0}^{2n-1}c_j2^j=ab
+--
+--   $$
+--
+--
+--   on every input, including inputs with leading zeros. A circuit is a finite directed acyclic graph whose internal gates apply the stated Boolean operations. Constant sources 0 and 1 are available. Size counts operation gates, excluding input nodes, constant sources and output wires. Wires may copy a bit to arbitrarily many gates or outputs without an additional charge. There is no randomness, approximation or restriction on depth.
+--
+--   Let $\operatorname{Mult}_n:\{0,1\}^{2n}\to\{0,1\}^{2n}$ be the multiplication function just defined. Its minimum gate count is $\operatorname{CC}_{\mathrm{DM}}(\operatorname{Mult}_n)$, using the shared [DM convention](https://vaclavrozhon.github.io/atlas/definitions.html#boolean-circuits). The proposition is $\operatorname{CC}_{\mathrm{DM}}(\operatorname{Mult}_n)=O(n)$. The same $C$ bounds all sufficiently large widths, but each width may use a different circuit, with no requirement to compute the family’s descriptions. A machine instruction multiplying entire words is not one Boolean gate. Any other fixed functionally complete bounded-fan-in Boolean basis changes this linear-size question only by constant factors.
+--
+--   Give a complete mathematically correct Lean-checked proof of the displayed proposition or its logical negation. A positive proof must establish one constant $C$, a threshold $n_0$, and the existence of correct circuits at every $n\ge n_0$. It need not give a uniform algorithm constructing their descriptions.
+--
+--   A negative proof must establish
+--
+--
+--   $$
+--
+--   \forall C>0\;\forall n_0\ge1\;\exists n\ge n_0:\ \operatorname{CC}_{\mathrm{DM}}(\operatorname{Mult}_n)>Cn.
+--
+--   $$
+--
+--
+--   It may give a stronger asymptotic lower bound, but such a stronger bound at every sufficiently large length is not required. A fixed linear lower bound, a bound only for restricted depth or wiring, or the failure of one multiplication construction does not settle the target. A conditional lower bound proves only its conditional statement.
+-- source:
+--   TCS-7223, Linear-size circuits for integer multiplication, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7223. Oded Goldreich Computational Complexity: A Conceptual Perspective (May 2007 author draft), Appendix B.2.1, printed p.521, multiplication question immediately following Open Problem B.2; published book 2008 https://www.wisdom.weizmann.ac.il/~oded/CC/r6.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/GraphTargets.lean (TCS500.Full.D.linearProduct).
+
+import Definitions.hex_56.hex_7b.Def_TCS500_D_Graphs
+
+theorem TCS500.Atlas.TCS7223 :
+    TCS500.Full.D.linearProduct := by sorry

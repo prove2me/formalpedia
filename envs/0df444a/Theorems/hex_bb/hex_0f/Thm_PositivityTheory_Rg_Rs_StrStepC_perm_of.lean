@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_0f.Thm_PositivityTheory_Rg_Rs_StrStepC_perm_of
 -- name    : PositivityTheory.Rg.Rs.StrStepC.perm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:53:25.69296+00:00
 -- url     : https://prove2.me/theorems/bb0fea0c-bb13-5554-ac54-d191f2cf50ec

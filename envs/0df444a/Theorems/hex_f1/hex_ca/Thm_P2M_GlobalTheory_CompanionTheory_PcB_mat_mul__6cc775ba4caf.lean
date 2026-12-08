@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ca.Thm_P2M_GlobalTheory_CompanionTheory_PcB_mat_mul__6cc775ba4caf
 -- name    : P2M_GlobalTheory_CompanionTheory_PcB_mat_mul__6cc775ba4caf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:09:22.245776+00:00
 -- url     : https://prove2.me/theorems/f1ca7cd1-2b15-572b-a2cb-67d8e776a69d

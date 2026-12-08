@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_4b.Thm_GlobalTheory_T_torusInverse_latticeCount_stacked_eigenprojections
 -- name    : GlobalTheory.T.torusInverse_latticeCount_stacked_eigenprojections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:04:54.038631+00:00
 -- url     : https://prove2.me/theorems/d14b80ea-a8c4-5fcb-899e-1af70832192e

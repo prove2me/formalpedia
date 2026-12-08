@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_1c.Thm_GlobalTheory_ThK_LemF_QuotInv_IwasawaAt_exists_kAt_line
 -- name    : GlobalTheory.ThK.LemF.QuotInv.IwasawaAt.exists_kAt_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:35:44.651287+00:00
 -- url     : https://prove2.me/theorems/e61c474f-1c94-5611-ad0e-0545de13c5df

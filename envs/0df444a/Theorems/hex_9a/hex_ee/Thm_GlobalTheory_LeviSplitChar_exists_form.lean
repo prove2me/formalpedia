@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ee.Thm_GlobalTheory_LeviSplitChar_exists_form
 -- name    : GlobalTheory.LeviSplitChar.exists_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:52:22.680618+00:00
 -- url     : https://prove2.me/theorems/9aee6153-1df6-5d46-9f32-6a0e5e2ae195

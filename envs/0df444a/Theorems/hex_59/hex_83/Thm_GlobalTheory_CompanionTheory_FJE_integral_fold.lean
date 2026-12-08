@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_83.Thm_GlobalTheory_CompanionTheory_FJE_integral_fold
 -- name    : GlobalTheory.CompanionTheory.FJE.integral_fold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:10:46.39808+00:00
 -- url     : https://prove2.me/theorems/598339b2-4a3d-5342-9f74-a47798f43c0d

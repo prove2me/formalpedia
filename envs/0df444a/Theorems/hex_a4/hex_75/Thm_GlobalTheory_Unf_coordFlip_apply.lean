@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_75.Thm_GlobalTheory_Unf_coordFlip_apply
 -- name    : GlobalTheory.Unf.coordFlip_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:31:18.130869+00:00
 -- url     : https://prove2.me/theorems/a4753791-2c8a-5b38-8c7d-ee955016c786

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_e7.Thm_GlobalTheory_SliceTwo_Growth_height_blkGL_one_le
 -- name    : GlobalTheory.SliceTwo.Growth.height_blkGL_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:26:15.811053+00:00
 -- url     : https://prove2.me/theorems/6ee737d9-2d0c-5c8e-b47c-283b2bda5ad0

@@ -1,0 +1,52 @@
+-- Prove2me | Theorems.hex_de.hex_71.Thm_TCS500_Atlas_TCS0006
+-- name    : TCS500.Atlas.TCS0006
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:51:52.600664+00:00
+-- url     : https://prove2.me/theorems/de710bb9-e24e-57b9-9859-d67a31775989
+-- title:
+--   Unique Games Conjecture (TCS-0006)
+-- statement:
+--   Is the following proposition true? For every pair of rational constants $\varepsilon,\delta>0$ with $\varepsilon+\delta<1$, there exists an integer $q\ge2$ such that it is NP-hard to distinguish the following two classes of explicitly listed Unique Games instances over the alphabet $[q]=\{1,\ldots,q\}$:
+--
+--
+--   $$
+--   \text{YES: }\operatorname{val}(G)\ge1-\varepsilon,\qquad \text{NO: }\operatorname{val}(G)\le\delta.
+--   $$
+--
+--
+--   NP-hardness here means a deterministic polynomial-time many-one reduction from 3SAT with the completeness and soundness guarantees defined below. The alphabet size and the reduction may depend on the two constants but must be fixed before the input size grows. The target is this hardness proposition itself, without assuming $\mathrm{P}\ne\mathrm{NP}$.
+--
+--   Instance and value. An instance has a finite vertex set $V=[n]$ with $n\ge2$, an ordered nonempty list of $m\ge1$ directed edges $(u_j,v_j)$ with distinct endpoints in $V$, and a permutation $\pi_j:[q]\to[q]$ for each edge index $j\in[m]$. Repeated directed edges, including repeated constraints or different constraints on the same ordered pair, are allowed and counted separately. There is no restriction on degree, expansion, connectedness or bipartiteness, and isolated vertices are allowed. A permutation is a bijection: each label occurs exactly once among its $q$ images. A labeling is one map $\ell:V\to[q]$, with no probabilistic or quantum strategy. Edge $j$ is satisfied when $\pi_j(\ell(u_j))=\ell(v_j)$. Define
+--
+--
+--   $$
+--   \operatorname{val}(G)=\max_{\ell:V\to[q]}\frac{|\{j\in[m]:\pi_j(\ell(u_j))=\ell(v_j)\}|}{m}.
+--   $$
+--
+--
+--   The finite maximum is attained and lies in $[0,1]$. All edge occurrences have equal weight. Reversing an edge would require using the inverse permutation; its stored direction fixes the equation used here. The two promised classes are disjoint because $\delta<1-\varepsilon$. Instances with $\delta<\operatorname{val}(G)<1-\varepsilon$ are outside the promise.
+--
+--   Explicit encoding. Vertex labels and all integers are written in binary with length prefixes. Concretely, a nonnegative integer $z$ may be encoded by $1^b0$ followed by the $b$-bit binary expansion of $z+1$, where $b=\lfloor\log_2(z+1)\rfloor+1$. A game encoding lists $q,n,m$, all $n$ vertex labels in order, and for each edge its two endpoints followed by the entire table $\pi_j(1),\ldots,\pi_j(q)$. Tables are not circuits or oracles representing longer objects. Input and output lengths count every listed bit. This convention fixes a finite-string model; polynomially interconvertible standard explicit encodings give the same hardness question.
+--
+--   Reduction and source problem. A 3CNF formula $\varphi$ is an explicitly listed conjunction of clauses, each an ordered disjunction of three literals, where a literal is a Boolean variable $x_i$ or its negation. Repeated literals are allowed. List the variables $x_1,\ldots,x_s$ and the clauses, recording literal signs as bits and indices and list lengths with the integer encoding above. The empty conjunction is allowed and is true. A satisfying assignment is a map from these variables to $\{0,1\}$ making every clause true. Let $|\varphi|$ be the full bit length of this encoding. For fixed $\varepsilon,\delta,q$, the required reduction is a single deterministic Turing-machine program $F$ for which some constants $C\ge1$ and integer $k\ge1$ bound its time by $C(|\varphi|+1)^k$ on every valid formula. Time includes writing the output. On each such formula it must output one valid game $G=F(\varphi)$ over exactly $[q]$, satisfying
+--
+--
+--   $$
+--   \varphi\text{ satisfiable}\Rightarrow\operatorname{val}(F(\varphi))\ge1-\varepsilon,\qquad
+--   \varphi\text{ unsatisfiable}\Rightarrow\operatorname{val}(F(\varphi))\le\delta.
+--   $$
+--
+--
+--   Thus both kinds of formulas map into the promise. A multi-tape deterministic Turing machine with a fixed finite alphabet and a fixed finite number of tapes suffices as the computation model; each transition reads and writes one symbol per tape and moves each head by at most one cell. No advice, randomness or oracle is allowed. Behavior on malformed formula strings is immaterial. Since 3SAT is NP-complete, this reduction is the meaning of NP-hardness used here; no decision algorithm for the game is part of the requested reduction.
+--
+--   Parameter quantifiers. The order is $\forall(\varepsilon,\delta)\ \exists q\ \exists F,C,k\ \forall\varphi$. The machine, alphabet, time exponent and constant may depend on the fixed gap parameters, but not on the formula. The parameters are not growing input variables, and no common polynomial exponent or effective procedure selecting reductions for all parameters is additionally required. Restricting the gap parameters to positive rationals loses none of the usual real-parameter conjecture: smaller rational errors give the required inclusions of the real-parameter YES and NO classes. The usual one-error formulation is equivalent by taking the smaller of the two errors.
+--
+--   Give a complete, mathematically correct Lean-checked proof of the entire quantified hardness proposition, including the deterministic reductions, polynomial output/time bounds, valid permutation constraints, and both implications for every formula, or prove its logical negation. A negative answer must identify fixed rational $\varepsilon,\delta>0$ with $\varepsilon+\delta<1$ such that no alphabet $q\ge2$ admits the required reduction. Equivalently, for each $q$ and every deterministic polynomial-time candidate program, some valid 3CNF formula has an invalid output or violates its applicable YES/NO guarantee. This is a statement about all reductions, not just a failed construction or a particular alphabet. No unproved complexity assumption may replace the requested conclusion. A polynomial-time distinguishing algorithm alone does not logically refute the NP-hardness proposition without an appropriate separation such as $\mathrm{P}\ne\mathrm{NP}$. Hardness with completeness bounded away from one, perfect satisfiability testing, a restricted graph class, or a result for many-to-one constraints does not by itself settle this target.
+-- source:
+--   TCS-0006, Unique Games Conjecture, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-0006. Subhash Khot On the Unique Games Conjecture, CCC 2010 invited survey; §2.4 Definition 2.4 and Conjecture 2.5, printed pp.5–6; fixed alphabet, unweighted equivalence and perfect-satisfiability discussion https://cs.nyu.edu/~khot/papers/UGCSurvey.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Reductions.lean (Atlas500.GroupC.TCS0006).
+
+import Definitions.hex_fe.hex_80.Def_TCS500_C_Proofs
+
+theorem TCS500.Atlas.TCS0006 :
+    Atlas500.GroupC.TCS0006 := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_37.Thm_GlobalTheory_RapidDecayReal_key
 -- name    : GlobalTheory.RapidDecayReal.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:03:31.006983+00:00
 -- url     : https://prove2.me/theorems/cb3767cf-3b95-5b21-93c6-782f59b33c71

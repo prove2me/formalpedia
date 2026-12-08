@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_f9.Thm_GlobalTheory_FinPl_Inhab_ae_monoAt
 -- name    : GlobalTheory.FinPl.Inhab.ae_monoAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:24:22.531209+00:00
 -- url     : https://prove2.me/theorems/20f96067-409a-5ca8-bf2d-6575663eb99d

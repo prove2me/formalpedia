@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c0.Thm_GlobalTheory_FockLineJ_fock_line_J
 -- name    : GlobalTheory.FockLineJ.fock_line_J
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:48:08.214355+00:00
 -- url     : https://prove2.me/theorems/4fc002a0-cd4c-5425-b3fd-a67c89657e94

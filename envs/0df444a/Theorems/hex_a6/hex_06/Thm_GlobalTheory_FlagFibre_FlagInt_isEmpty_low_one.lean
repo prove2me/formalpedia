@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_06.Thm_GlobalTheory_FlagFibre_FlagInt_isEmpty_low_one
 -- name    : GlobalTheory.FlagFibre.FlagInt.isEmpty_low_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:26:06.035973+00:00
 -- url     : https://prove2.me/theorems/a6065628-3855-58ea-8a1b-bbe8257bd7d6

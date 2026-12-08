@@ -1,0 +1,98 @@
+-- Prove2me | Theorems.hex_f8.hex_f6.Thm_TCS500_Atlas_TCS7350
+-- name    : TCS500.Atlas.TCS7350
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:52:39.326689+00:00
+-- url     : https://prove2.me/theorems/f8f629eb-a7ba-593f-ac69-b5e808dc2451
+-- title:
+--   Near-linear output-sensitive Subset Sum (TCS-7350)
+-- statement:
+--   Is there a uniform classical randomized word-RAM algorithm that lists all attainable subset sums up to a given threshold in time near-linear in the explicit input size plus the number of distinct output values?
+--
+--   More precisely, for integers $n,t\ge1$ and an input list $X=(x_1,\ldots,x_n)\in\{1,\ldots,t\}^{n}$, put
+--
+--
+--   $$
+--
+--   S(X,t)=\left\{\sum_{i\in I}x_i:I\subseteq\{1,\ldots,n\}\right\}
+--   \cap\{0,\ldots,t\},\qquad q(X,t)=|S(X,t)|.
+--
+--   $$
+--
+--
+--   Does there exist one finite program $A$, a fixed integer $d\ge1$, a constant $C>0$, and an integer $b\ge0$, chosen independently of every input, such that on the word RAM defined below, with
+--
+--
+--   $$
+--
+--   w=d\left\lceil\log_2(n+t+2)\right\rceil,
+--
+--   $$
+--
+--
+--   both of the following hold for every valid $n,t,X$?
+--
+--
+--   $$
+--
+--   \forall r\quad T_{A,d}(X,t;r)
+--   \le C\bigl(n+q(X,t)\bigr)\bigl(\log_2(n+t+2)\bigr)^b,
+--
+--   $$
+--
+--
+--
+--
+--   $$
+--
+--   \Pr_r\!\left[\operatorname{Success}_{A,d}(X,t;r)\right]\ge \frac23.
+--
+--   $$
+--
+--
+--   Here success means that the complete output lists every element of $S(X,t)$ exactly once and no other value. The time bound applies to every random execution, including unsuccessful executions. The algorithm is not given $q(X,t)$ or any subset-sum information as additional input.
+--
+--   This card retains the previously selected bounded-error, worst-case word-RAM formulation of the source's near-linear output-sensitive question. Its explicit instruction set and requirement on every random execution are editorial model conventions; the source's expected-time or high-probability bounds are reported separately below.
+--
+--   The input is a list of $n$ positive integers and an integer threshold $t$, with $1\le x_i\le t$. Repeated values represent distinct available items, and each index may be selected at most once. Thus the input is an explicitly listed multiset, not a binary encoding of item multiplicities. The empty subset contributes zero. The set $S(X,t)$ contains distinct integer sums, not a count of subsets. The required output is a finite sequence of $q(X,t)$ integers in arbitrary order, containing each element of $S(X,t)$ once. There is no requirement to output witnessing subsets. The threshold is inclusive.
+--
+--   For each fixed choice of $d$, a word holds an unsigned integer in $\{0,\ldots,2^w-1\}$. The input occupies a read-only word array containing $n,t,x_1,\ldots,x_n$ at addresses $0,1,\ldots,n+1$, one integer per cell; these values fit in a word. Reading that array at a larger address returns zero. The machine starts at its designated first instruction, with register zero containing $w$ and all other registers zero. Its separate writable memory consists of word-addressed cells with addresses in the same range, initially zero. Initially zero memory is a machine convention, not an instruction that scans the entire address space. Every initialization performed by the program, and every subsequent memory access, is charged. A computation has a fixed finite control and a fixed finite number of word registers; additional storage uses the charged memory instructions.
+--
+--   Each of the following is a unit-cost instruction on a fixed number of words: copying; reading one addressed input word; loading or storing one addressed writable word; comparing unsigned words and conditional branching; bitwise Boolean operations; logical left or right shifts; addition, subtraction and multiplication modulo $2^w$; integer quotient or remainder with a nonzero divisor; generating one independent uniform random word; and appending one word to the output. A shift by an amount at least $w$ returns zero. Arithmetic on larger integers must be implemented using these instructions and is charged accordingly. The program may use fixed integer constants encoded in its finite description, interpreted modulo $2^w$ when placed in a word. It has no advice, input-dependent tables, or additional oracle instructions. Tables constructed during a run are allowed and all their construction costs count. A halt instruction ends the output sequence and costs one step; an invalid operation, such as division by zero, halts with failure. Output words already appended cannot be withdrawn.
+--
+--   One finite program and one constant $d$ must serve all $n,t,X$; neither the program nor its constants may vary with the input parameters. This is the uniformity requirement. All input reads, preprocessing, random-word generation, internal computation and output writes count toward running time. The memory bound comes only from word addressing; no further space restriction is imposed.
+--
+--   For a fixed input and $d$, let $r=(r_1,r_2,\ldots)$ be an infinite sequence of independent uniform words from $\{0,\ldots,2^w-1\}$, consumed in order by random-word instructions. This product distribution defines $\Pr_r$. A deterministic program is permitted as a special case that ignores $r$. Let $T_{A,d}(X,t;r)$ be the number of executed instructions, or $+\infty$ for a nonhalting run. The event $\operatorname{Success}_{A,d}(X,t;r)$ means that the run halts normally and its output sequence has exactly the required distinct values. Failure includes a missing sum, an extra value, a duplicate, an invalid operation or nontermination. The probability guarantee concerns this single event for the entire output, rather than a separate probability for each attainable value. The condition on time includes even random sequences having probability zero as individual infinite sequences.
+--
+--   The logarithm is base two, and $b$ is any fixed nonnegative integer. Allowing an arbitrary fixed real exponent $b\ge0$ would give the same existence question, since rounding that exponent up only enlarges this bound. The notation $\widetilde O$ used in the context suppresses fixed powers of logarithms in the specified parameters; the displayed bound itself is the exact target. In particular, dependence polynomial in the numerical threshold $t$, or in $q(X,t)$ beyond its first power, is not hidden in the target's logarithmic factor.
+--
+--   Give a complete mathematically correct proof checked in Lean of the formal existence assertion or its full logical negation, using exactly the input, machine, randomness, output and cost conventions above.
+--
+--   A positive answer must specify one finite program $A$ and constants $d\ge1$, $C>0$, and $b\ge0$, with $d,b$ integers, and prove for every valid input both the running-time bound on every random execution and probability at least $2/3$ of the complete correct output. The constants may depend on the program but not on $n,t,X$. An expected-time estimate or a bound that holds only with high probability does not by itself prove the required bound on every execution.
+--
+--   A negative answer must prove the following full negation. For every finite program $A$ in the defined model, every integer $d\ge1$, every constant $C>0$, and every integer $b\ge0$, there exist integers $n,t\ge1$ and a list $X\in\{1,\ldots,t\}^{n}$ such that
+--
+--
+--   $$
+--
+--   \left[
+--   \exists r\quad
+--   T_{A,d}(X,t;r)>
+--   C\bigl(n+q(X,t)\bigr)\bigl(\log_2(n+t+2)\bigr)^b
+--   \right]
+--   \quad\lor\quad
+--   \left[
+--   \Pr_r\!\left[\operatorname{Success}_{A,d}(X,t;r)\right]<\frac23
+--   \right].
+--
+--   $$
+--
+--
+--   The defeating input may depend on $A,d,C,b$, so no single fixed instance must defeat all algorithms. A lower bound only for a restricted class of algorithms does not establish this negation. A conditional lower bound proves only its conditional conclusion unless its hypothesis is also established. The target is an exact existence question about an asymptotic resource bound; numerical $1/100$ approximation does not replace either required proof.
+-- source:
+--   TCS-7350, Near-linear output-sensitive Subset Sum, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7350. Karl Bringmann; Vasileios Nakos Top-k-Convolution and the Quest for Near-Linear Output-Sensitive Subset Sum, Full version of the STOC 2020 paper, DOI 10.1145/3357713.3384308; inspected actual 40-page arXiv v2 submitted 23 April 2023 (initial arXiv submission 28 July 2021). Question 1.1, printed p. 1/PDF p. 3; soft-O convention in its footnote and §2.1; Definition 2.3, printed p. 3/PDF p. 5, uses sums <=t. Theorem 2.11, printed p. 5/PDF p. 7, gives the Subset Sum bound with high probability; nearby Corollary 2.10 gives expected-time convolution bounds. §9.4, printed pp. 33–34/PDF pp. 35–36, concerns the complete subset-sum output. https://arxiv.org/abs/2107.13206v2. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupA/RAM.lean (AtlasA.RAM.TCS7350).
+
+import Definitions.hex_2f.hex_55.Def_TCS500_A_Network
+
+theorem TCS500.Atlas.TCS7350 :
+    AtlasA.RAM.TCS7350 := by sorry

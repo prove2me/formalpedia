@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_07.Thm_GlobalTheory_LatCoordRed_finVec_add
 -- name    : GlobalTheory.LatCoordRed.finVec_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:05:22.717038+00:00
 -- url     : https://prove2.me/theorems/ac07ff82-a9ed-5541-bf2b-2ff1ac354e7c

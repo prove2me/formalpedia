@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_d6.Thm_GlobalTheory_RowEx_baseEx_of
 -- name    : GlobalTheory.RowEx.baseEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:59:02.901386+00:00
 -- url     : https://prove2.me/theorems/b1d6c7d4-102b-534c-9a6a-3c47e8f2f6b2

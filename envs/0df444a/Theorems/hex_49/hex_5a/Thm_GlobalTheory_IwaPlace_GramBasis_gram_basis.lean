@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_5a.Thm_GlobalTheory_IwaPlace_GramBasis_gram_basis
 -- name    : GlobalTheory.IwaPlace.GramBasis.gram_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:43:15.34348+00:00
 -- url     : https://prove2.me/theorems/495a3e1e-41b8-5332-9efa-2be650dfe999

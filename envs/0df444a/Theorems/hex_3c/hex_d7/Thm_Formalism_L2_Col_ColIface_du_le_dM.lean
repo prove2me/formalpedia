@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d7.Thm_Formalism_L2_Col_ColIface_du_le_dM
 -- name    : Formalism.L2.Col.ColIface.du_le_dM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:26:24.698948+00:00
 -- url     : https://prove2.me/theorems/3cd7dc5e-fc9c-5886-b005-3ffbd0bf8ff7

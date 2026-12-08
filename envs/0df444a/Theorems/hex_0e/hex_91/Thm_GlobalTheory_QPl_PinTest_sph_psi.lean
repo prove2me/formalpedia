@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_91.Thm_GlobalTheory_QPl_PinTest_sph_psi
 -- name    : GlobalTheory.QPl.PinTest.sph_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:36:22.270536+00:00
 -- url     : https://prove2.me/theorems/0e9161f9-89d2-5358-b531-e66652a1c6d0

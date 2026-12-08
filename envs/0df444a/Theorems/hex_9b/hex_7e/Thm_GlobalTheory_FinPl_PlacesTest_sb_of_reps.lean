@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_7e.Thm_GlobalTheory_FinPl_PlacesTest_sb_of_reps
 -- name    : GlobalTheory.FinPl.PlacesTest.sb_of_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:54:33.491437+00:00
 -- url     : https://prove2.me/theorems/9b7e0081-c067-579c-9064-5508c84061b5

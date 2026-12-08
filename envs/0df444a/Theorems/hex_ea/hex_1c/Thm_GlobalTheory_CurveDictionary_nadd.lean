@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_1c.Thm_GlobalTheory_CurveDictionary_nadd
 -- name    : GlobalTheory.CurveDictionary.nadd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:07:16.074101+00:00
 -- url     : https://prove2.me/theorems/ea1caaac-3aab-5050-8754-476e029b9178

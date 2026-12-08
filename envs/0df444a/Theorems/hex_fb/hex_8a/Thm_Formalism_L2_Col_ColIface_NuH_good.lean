@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_8a.Thm_Formalism_L2_Col_ColIface_NuH_good
 -- name    : Formalism.L2.Col.ColIface.NuH_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:28:12.187169+00:00
 -- url     : https://prove2.me/theorems/fb8a2b2f-3674-511c-9556-b113af1b52a5

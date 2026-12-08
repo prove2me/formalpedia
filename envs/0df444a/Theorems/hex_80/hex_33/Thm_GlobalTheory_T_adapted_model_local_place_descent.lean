@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_33.Thm_GlobalTheory_T_adapted_model_local_place_descent
 -- name    : GlobalTheory.T.adapted_model_local_place_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:26:34.619906+00:00
 -- url     : https://prove2.me/theorems/80336ac8-a91a-5260-a511-09383222949b

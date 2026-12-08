@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_fe.Thm_GlobalTheory_FinPl_RootKeep_levi_maps
 -- name    : GlobalTheory.FinPl.RootKeep.levi_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:45:26.499401+00:00
 -- url     : https://prove2.me/theorems/c3fe3700-ea69-5947-9a62-740b03fedddc

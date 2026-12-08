@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_c4.Thm_FoxmanQFT_fact_A_1
 -- name    : FoxmanQFT.fact_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:18:03.307662+00:00
 -- url     : https://prove2.me/theorems/b1c4c2d4-21b1-53c1-81a9-1533581b93c4

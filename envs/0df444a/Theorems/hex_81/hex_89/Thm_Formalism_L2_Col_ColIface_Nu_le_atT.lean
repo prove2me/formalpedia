@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_89.Thm_Formalism_L2_Col_ColIface_Nu_le_atT
 -- name    : Formalism.L2.Col.ColIface.Nu_le_atT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:27:53.452707+00:00
 -- url     : https://prove2.me/theorems/8189bd04-4a4b-592a-9f4c-e11b1c0b9df3

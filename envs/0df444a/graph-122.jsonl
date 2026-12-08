@@ -4012,10 +4012,10 @@
 {"parent": "GlobalTheory.T.local_absorption_length_bound_of_blochKato", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalAbsorptionLengthBoundOfBlochKato", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_uniformisation_data_before_choice", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_ExistsInKNeOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_uniformisation_data_before_choice", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_ExistsUniqueTorusCompat", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_uniformisation_data_before_choice", "child": "GlobalTheory.SmallExtLift.Rel.gen", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_uniformisation_data_before_choice", "child": "GlobalTheory.SmallExtLift.Rel.gen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_uniformisation_data_before_choice", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_IsNsmul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_uniformisation_data_before_choice", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsUniformisationDataBeforeChoiceStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_uniformisation_data_before_choice", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.gen", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_uniformisation_data_before_choice", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.gen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_uniformisation_data_before_choice", "child": "Development_AbelianVarietyTheory_Definitions_AbelianSchemeLaws_FirstCohomologyVanishesSpecOfIsLocalRing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_uniformisation_data_before_choice", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_WCompat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_uniformisation_data_before_choice", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_IsCPPullback", "via": ["solution", "statement"]}

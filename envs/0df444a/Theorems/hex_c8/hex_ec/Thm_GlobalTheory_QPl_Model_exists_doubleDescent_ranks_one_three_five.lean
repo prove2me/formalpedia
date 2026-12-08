@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ec.Thm_GlobalTheory_QPl_Model_exists_doubleDescent_ranks_one_three_five
 -- name    : GlobalTheory.QPl.Model.exists_doubleDescent_ranks_one_three_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:39:15.565197+00:00
 -- url     : https://prove2.me/theorems/c8ecf2dd-dec2-5382-be2d-0749d95d65c1

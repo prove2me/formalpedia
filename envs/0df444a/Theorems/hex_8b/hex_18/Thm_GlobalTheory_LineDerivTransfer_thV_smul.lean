@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_18.Thm_GlobalTheory_LineDerivTransfer_thV_smul
 -- name    : GlobalTheory.LineDerivTransfer.thV_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:28:02.477964+00:00
 -- url     : https://prove2.me/theorems/8b18f7cb-e838-550a-8156-de9445893f3f

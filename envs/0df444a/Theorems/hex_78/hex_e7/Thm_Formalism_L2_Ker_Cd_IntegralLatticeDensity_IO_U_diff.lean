@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_e7.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IO_U_diff
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IO.U_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:06:00.719777+00:00
 -- url     : https://prove2.me/theorems/78e79bfa-db6f-50f6-9686-04f4d19043e2

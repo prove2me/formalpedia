@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_9f.Thm_GlobalTheory_CompanionTheory_QKAvg_isClosed_levM
 -- name    : GlobalTheory.CompanionTheory.QKAvg.isClosed_levM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:17:45.855687+00:00
 -- url     : https://prove2.me/theorems/7d9f0542-b220-52cf-9381-36c115ab125b

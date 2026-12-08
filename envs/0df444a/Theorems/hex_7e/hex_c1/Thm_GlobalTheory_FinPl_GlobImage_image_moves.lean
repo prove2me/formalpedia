@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_c1.Thm_GlobalTheory_FinPl_GlobImage_image_moves
 -- name    : GlobalTheory.FinPl.GlobImage.image_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:10:33.375782+00:00
 -- url     : https://prove2.me/theorems/7ec1237a-af24-5e2d-9712-c4fc9ab8c3b6

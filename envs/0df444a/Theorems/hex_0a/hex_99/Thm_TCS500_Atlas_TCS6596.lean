@@ -1,0 +1,65 @@
+-- Prove2me | Theorems.hex_0a.hex_99.Thm_TCS500_Atlas_TCS6596
+-- name    : TCS500.Atlas.TCS6596
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:54:33.153483+00:00
+-- url     : https://prove2.me/theorems/0a999f62-50e0-50e2-a131-c75ae2eed7f6
+-- title:
+--   Orthogonal Vectors Hypothesis (TCS-6596)
+-- statement:
+--   Is it true that
+--
+--
+--   $$
+--   \forall\varepsilon\in(0,1)\ \exists c\in\mathbb N_{>0}:\ \text{no allowed algorithm solves bichromatic Orthogonal Vectors in }O(n^{2-\varepsilon})\text{ time}
+--   $$
+--
+--
+--   for all integers $n\ge2$ on two lists of $n$ vectors in $\{0,1\}^{d}$, where $d=\lceil c\log_2n\rceil$? An allowed algorithm is a uniform randomized classical word-RAM program in the model below. Its running-time bound is worst-case over both inputs and random choices, and its answer must be correct with probability at least $2/3$ on every input. The dimension constant $c$ may depend on the proposed exponent saving $\varepsilon$, but is fixed as $n$ grows.
+--
+--   Decision problem. For $n\ge2$, the input consists of ordered lists $A=(a^{(1)},\ldots,a^{(n)})$ and $B=(b^{(1)},\ldots,b^{(n)})$ of binary vectors of common dimension $d=\lceil c\log_2n\rceil$. Repeated vectors, zero vectors and overlap between the lists are allowed. Output YES exactly when
+--
+--
+--   $$
+--   \exists r,s\in\{1,\ldots,n\}:\quad\sum_{j=1}^{d}a^{(r)}_j b^{(s)}_j=0.
+--   $$
+--
+--
+--   The sum is an ordinary nonnegative integer sum. Equivalently, the two supports are disjoint. Orthogonality modulo two is a different predicate. The selected pair must come from opposite lists, but the task only asks for a decision bit, not for a witness. There is no promise on Hamming weights, intersections, number of solutions or input distribution.
+--
+--   Words and encoding. A machine fixes an integer $\lambda\ge2$ and uses unsigned words of
+--
+--
+--   $$
+--   w=\lambda\lceil\log_2(n+d+2)\rceil
+--   $$
+--
+--
+--   bits. Input headers supply $n,d$, followed by the two lists in order. Each vector occupies $\lceil d/w\rceil$ consecutive words, with its coordinates packed from least to most significant bit and unused final bits zero. Thus for fixed $c$ one vector occupies a constant number of words as $n$ grows. The input is explicit, not supplied by a membership or inner-product oracle. Changing between ordinary explicit bit arrays and this packing costs at most a logarithmic factor; the stated acceptance bound itself uses the packed model.
+--
+--   Instruction set and cost. The program is finite and independent of $n$. It has word registers and random-access memory addressed by single words. One step may read or write a constant number of addressed words; perform addition, subtraction or multiplication modulo $2^w$; perform unsigned integer quotient or remainder with a nonzero divisor; apply bitwise AND, OR, XOR or NOT; shift logically left or right; compare words; or branch using a comparison. Shifts discard overflow and give zero when their shift count is at least $w$. A fresh uniform random $w$-bit word costs one step and is independent of all previous random words. A compound operation on several words must be built from these instructions and charged accordingly. There is no unit-cost arbitrary-precision arithmetic, real arithmetic, vector instruction of input-dependent width, or additional oracle.
+--
+--   Uniformity, memory and preprocessing. Outside the explicit input, memory initially contains only zeros. Programs may contain fixed finite constants, but receive no advice, precomputed tables or extra data depending on $n$. Any such tables must be produced during the charged computation. The program and $\lambda$ may depend on the fixed $c$ and $\varepsilon$, as may constants in the running-time bound; none may vary with $n$. Single-word addressing bounds available memory by $2^w$ words. Reading input, constructing tables, preprocessing either list, generating randomness and producing the answer are all charged. There is no separate free preprocessing phase.
+--
+--   Time and error. To solve the problem, the program must halt with a decision bit on every allowed input and random execution. For each fixed input, over its independent internal random words, the bit must equal the predicate above with probability at least $2/3$. Either type of error is allowed within this bound. The claim $O(n^{2-\varepsilon})$ means that there exist a real $K>0$ and an integer $n_0\ge2$ such that every input of every size $n\ge n_0$, and every sequence of random choices, takes at most $K n^{2-\varepsilon}$ steps. An expected-time or average-input bound is not itself this worst-case guarantee. Deterministic programs are included by ignoring the random instruction.
+--
+--   Give a complete mathematically correct proof checked in Lean of this lower-bound proposition or its logical negation. A positive answer must cover every allowed uniform randomized program in the specified instruction model, with the quantifier order $\forall\varepsilon\,\exists c$ and the per-input success requirement. A proof conditional on an unproved version of the Strong Exponential Time Hypothesis is evidence for the conjecture, not an unconditional resolution.
+--
+--   A refutation must establish
+--
+--
+--   $$
+--   \exists\varepsilon\in(0,1)\ \forall c\in\mathbb N_{>0}\ \exists A_c,\lambda_c,K_c,n_{0,c}:\quad A_c\text{ meets the stated time and correctness conditions}.
+--   $$
+--
+--
+--   The same positive saving $\varepsilon$ must work for every fixed $c$. The programs, word-size constants, multiplicative constants and asymptotic thresholds may depend on $c$. Each $A_c$ must be uniform in $n$; no additional uniform algorithm taking $c$ as input is demanded. A deterministic family would also refute the randomized hypothesis.
+--
+--   An exponent saving $\varepsilon_c>0$ that shrinks with $c$, a bound for a fixed small dimension, logarithmic improvements over quadratic time, success only on random instances, or a lower bound restricted to monotone circuits, formulas or branching programs does not settle the full proposition. A fast online query bound with separate preprocessing must satisfy the total charged offline time before it qualifies. This is an asymptotic yes-or-no claim, with no additive numerical approximation tolerance.
+-- source:
+--   TCS-6596, Orthogonal Vectors Hypothesis, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6596. Amir Abboud; Ryan Williams; Huacheng Yu More Applications of the Polynomial Method to Algorithm Design, SODA 2015, 218–230; primary full introduction and Theorem 1.1 checked; Monte Carlo n^{2−1/O(log c)} bound for d=c log n, with correctness with high probability https://theory.stanford.edu/~yuhch123/files/faster-orthog-soda.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Word.lean (Atlas500.GroupC.WordRAM.TCS6596).
+
+import Definitions.hex_f9.hex_6c.Def_TCS500_C_Word
+
+theorem TCS500.Atlas.TCS6596 :
+    Atlas500.GroupC.WordRAM.TCS6596 := by sorry

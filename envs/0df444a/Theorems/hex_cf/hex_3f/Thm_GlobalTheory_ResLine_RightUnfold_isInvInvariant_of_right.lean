@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_3f.Thm_GlobalTheory_ResLine_RightUnfold_isInvInvariant_of_right
 -- name    : GlobalTheory.ResLine.RightUnfold.isInvInvariant_of_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:26:06.549519+00:00
 -- url     : https://prove2.me/theorems/cf3f4ece-19ca-5fc3-a523-0a0d2f46cda6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_c1.Thm_GlobalTheory_GLHaar_muG_leftInv
 -- name    : GlobalTheory.GLHaar.muG_leftInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:44:00.941553+00:00
 -- url     : https://prove2.me/theorems/dec16efd-f35c-5637-b32a-60dc708dc9fb

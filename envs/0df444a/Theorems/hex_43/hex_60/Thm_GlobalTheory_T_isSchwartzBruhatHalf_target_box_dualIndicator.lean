@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_60.Thm_GlobalTheory_T_isSchwartzBruhatHalf_target_box_dualIndicator
 -- name    : GlobalTheory.T.isSchwartzBruhatHalf_target_box_dualIndicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:04:59.291368+00:00
 -- url     : https://prove2.me/theorems/4360316b-39d7-5b8d-b90f-c2c0207798da

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ConstOverheadCompile.Main.Supplement.theorem_10
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Robin Kothari
 -- created : 2026-12-07T13:06:31.923679+00:00
 -- url     : https://prove2.me/submissions/c1ac4b69-b0b8-4d1a-a67c-b78d33813bc6
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_c1.hex_43.Def_ConstOverheadCompile_Main_Supplement_LCU

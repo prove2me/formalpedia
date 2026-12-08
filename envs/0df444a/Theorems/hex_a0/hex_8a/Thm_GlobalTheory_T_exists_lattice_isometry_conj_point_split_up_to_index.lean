@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_8a.Thm_GlobalTheory_T_exists_lattice_isometry_conj_point_split_up_to_index
 -- name    : GlobalTheory.T.exists_lattice_isometry_conj_point_split_up_to_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:02:36.311485+00:00
 -- url     : https://prove2.me/theorems/a08adf62-0986-5441-888b-d5f90ac8ad64

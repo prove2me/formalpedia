@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_ed.Thm_GlobalTheory_StepData_xi_mem_SB
 -- name    : GlobalTheory.StepData.xi_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:16:39.593857+00:00
 -- url     : https://prove2.me/theorems/f4ed9493-8e72-5d80-a6c9-a087d5761b3e

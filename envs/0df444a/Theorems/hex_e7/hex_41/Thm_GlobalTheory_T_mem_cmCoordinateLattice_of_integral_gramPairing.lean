@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_41.Thm_GlobalTheory_T_mem_cmCoordinateLattice_of_integral_gramPairing
 -- name    : GlobalTheory.T.mem_cmCoordinateLattice_of_integral_gramPairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:31:06.871654+00:00
 -- url     : https://prove2.me/theorems/e7410539-564d-5615-bbb5-c8491b29b432

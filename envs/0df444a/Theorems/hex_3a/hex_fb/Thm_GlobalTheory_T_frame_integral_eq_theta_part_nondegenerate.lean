@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_fb.Thm_GlobalTheory_T_frame_integral_eq_theta_part_nondegenerate
 -- name    : GlobalTheory.T.frame_integral_eq_theta_part_nondegenerate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:51:51.938733+00:00
 -- url     : https://prove2.me/theorems/3afb7765-d460-52e1-92c6-b439751cb419

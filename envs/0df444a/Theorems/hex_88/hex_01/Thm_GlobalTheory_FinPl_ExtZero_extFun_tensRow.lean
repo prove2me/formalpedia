@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_01.Thm_GlobalTheory_FinPl_ExtZero_extFun_tensRow
 -- name    : GlobalTheory.FinPl.ExtZero.extFun_tensRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:33:01.332419+00:00
 -- url     : https://prove2.me/theorems/88019ac1-0079-597c-95b5-0383d2614b73

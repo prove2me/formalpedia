@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_56.Thm_GlobalTheory_ContrSmooth_contr_isBiSmooth
 -- name    : GlobalTheory.ContrSmooth.contr_isBiSmooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:41:43.471365+00:00
 -- url     : https://prove2.me/theorems/ea56d955-7642-5783-af45-14a1f8e44457

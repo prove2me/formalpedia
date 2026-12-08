@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_d4.Thm_GlobalTheory_ResLine_HtCont_exists_col_ne
 -- name    : GlobalTheory.ResLine.HtCont.exists_col_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:23:13.996855+00:00
 -- url     : https://prove2.me/theorems/2fd47a96-5567-5e1f-acf7-fb839a9a916d

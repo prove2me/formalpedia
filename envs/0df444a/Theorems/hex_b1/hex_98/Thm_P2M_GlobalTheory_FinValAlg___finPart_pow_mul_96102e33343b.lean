@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_98.Thm_P2M_GlobalTheory_FinValAlg___finPart_pow_mul_96102e33343b
 -- name    : P2M_GlobalTheory_FinValAlg___finPart_pow_mul_96102e33343b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:27:09.569876+00:00
 -- url     : https://prove2.me/theorems/b19861a8-978a-5da4-a159-efa242713175

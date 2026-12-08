@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_16.Thm_GlobalTheory_CurveDictionary_padicNorm_twoHundredSixteen_eq_one_of_five_le
 -- name    : GlobalTheory.CurveDictionary.padicNorm_twoHundredSixteen_eq_one_of_five_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:23:25.801007+00:00
 -- url     : https://prove2.me/theorems/4c162917-b1b1-5a70-8c57-01066d7f576a

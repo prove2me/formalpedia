@@ -1,0 +1,63 @@
+-- Prove2me | Theorems.hex_2a.hex_94.Thm_TCS500_Atlas_TCS0381
+-- name    : TCS500.Atlas.TCS0381
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:51:51.822582+00:00
+-- url     : https://prove2.me/theorems/2a94b0b2-c5df-5374-b147-3d7fa9a8cdee
+-- title:
+--   Flip graph connectivity in three dimensions (TCS-0381)
+-- statement:
+--   For every finite point set $P\subset\mathbb R^3$ with $|P|\ge4$ and no four points coplanar, is the graph of all geometric tetrahedralizations of $P$ connected under $2\leftrightarrow3$ bistellar flips?
+--
+--   A tetrahedralization must use exactly the vertices $P$, consist of straight, nondegenerate tetrahedra meeting along common faces, and cover $\operatorname{conv}(P)$. A legal flip replaces two tetrahedra filling a convex triangular bipyramid by the three tetrahedra with the same five vertices and the same union, or performs the reverse replacement. Every intermediate tetrahedralization must retain all points of $P$ as vertices.
+--
+--   Equivalently, for every such $P$ and every pair $T,T'$ of its tetrahedralizations, must there exist a finite sequence $T=T_0,T_1,\ldots,T_m=T'$ in which each consecutive pair differs by one legal flip?
+--
+--   The set $P$ is finite and consists of distinct points with arbitrary real coordinates in ordinary three-dimensional Euclidean space. General position here means that every four distinct points are affinely independent, equivalently that no four lie in a common plane. Together with $|P|\ge4$, this ensures a three-dimensional convex hull and nonzero volume for every tetrahedron with four vertices in $P$. Points may lie in the interior of $\operatorname{conv}(P)$; they are not assumed to be in convex position. No additional condition on cospherical points is imposed.
+--
+--   For a finite set of points $A$, its convex hull $\operatorname{conv}(A)$ is the set of all convex combinations of points of $A$, with $\operatorname{conv}(\varnothing)=\varnothing$. A geometric tetrahedron with vertex set $A\subset P$, $|A|=4$, is the closed set $\operatorname{conv}(A)$. Its faces are the convex hulls of subsets of its vertices, including vertices, edges, triangles, the tetrahedron itself and the empty face.
+--
+--   A tetrahedralization is a collection $T$ of four-element subsets of $P$ satisfying all of the following conditions. Every point of $P$ belongs to some member of $T$. The union of the corresponding closed tetrahedra is $\operatorname{conv}(P)$. For every $A,B\in T$,
+--
+--
+--   $$
+--   \operatorname{conv}(A)\cap\operatorname{conv}(B)=\operatorname{conv}(A\cap B).
+--   $$
+--
+--
+--   Thus different tetrahedra have disjoint interiors and any intersection is their common face; overlaps, crossing faces and hanging vertices inside another tetrahedron are excluded. All faces of the tetrahedra are understood to belong to the resulting simplicial complex. This is a full geometric triangulation, not merely an abstract complex homeomorphic to a ball. No extra vertices, curved faces or gaps in the convex hull are allowed.
+--
+--   The local replacement can be specified by five distinct points $a,b,c,d,e\in P$. They must all be vertices of their convex hull, and that hull must be the convex triangular bipyramid formed by the two tetrahedra $\{a,b,c,d\}$ and $\{a,b,c,e\}$ sharing triangle $abc$. In particular, $d$ and $e$ are on opposite sides of the plane of $a,b,c$. Write
+--
+--
+--   $$
+--   U_2=\bigl\{\{a,b,c,d\},\{a,b,c,e\}\bigr\},\qquad U_3=\bigl\{\{a,b,d,e\},\{b,c,d,e\},\{c,a,d,e\}\bigr\}.
+--   $$
+--
+--
+--   These are the two tetrahedralizations of this bipyramid: $U_2$ uses the interior triangle $abc$, while $U_3$ uses the interior edge $de$. A $2$-to-$3$ flip is allowed when $U_2\subseteq T$ and
+--
+--
+--   $$
+--   T'=(T\setminus U_2)\cup U_3
+--   $$
+--
+--
+--   is a tetrahedralization of the same $P$, with the replaced tetrahedra and the new tetrahedra having exactly the same geometric union. A $3$-to-$2$ flip is the inverse operation under the same conditions. Requiring both configurations to be valid tetrahedralizations makes the local move compatible with all tetrahedra outside the replaced region.
+--
+--   The flip graph $\mathcal F(P)$ is the finite undirected graph whose vertices are these tetrahedralizations and whose edges join pairs related by one such flip. Reversing a legal move is legal. Connectivity means that every pair of graph vertices can be joined by a finite path. The path may have length zero when the two tetrahedralizations coincide. No polynomial bound, sharp diameter, monotonicity condition or prescribed target triangulation is part of the proposition.
+--
+--   Only $2$-to-$3$ and $3$-to-$2$ moves are permitted. A $1$-to-$4$ move inserts an interior vertex into a tetrahedron, and a $4$-to-$1$ move removes a vertex; neither is allowed, even if the point is restored later. Points cannot be moved or perturbed along a path. Allowing such operations changes the graph under study.
+--
+--   The quantifier order is $\forall P\;\forall T,T'\;\exists m\ge0\;\exists(T_i)_{i=0}^m$. All tetrahedralizations and all intermediate coordinates refer to the same fixed geometric point set. A negative answer consists of a set meeting the general-position hypothesis and two valid tetrahedralizations in different components, with a proof that no finite legal path joins them. Merely showing that one particular greedy rule gets stuck, or displaying an abstract nonrealizable tetrahedral complex, is insufficient.
+--
+--   Regular tetrahedralizations are a special class mentioned in the known results. A tetrahedralization $T$ is regular if there is a height assignment $w:P\to\mathbb R$ such that, for each $A\in T$, an affine function $\ell_A:\mathbb R^3\to\mathbb R$ equals $w$ on the four points of $A$ and is strictly below $w$ at every point of $P\setminus A$. These are the tetrahedralizations obtained by projecting the simplicial lower hull of the lifted points. The target includes nonregular tetrahedralizations as well. It is an exact geometric existence question; there is no coordinate encoding, running-time or approximation tolerance to optimize.
+--
+--   Give a complete Lean-checked proof or refutation of connectivity for every finite point set in the stated general position. A positive proof must establish a finite legal $2\leftrightarrow3$ path between every pair of full geometric tetrahedralizations, with all intermediate complexes using the same point coordinates and vertex set. No efficient path-finding algorithm or polynomial path length is required. A negative proof must establish the general position and geometric validity of a counterexample and prove that two tetrahedralizations lie in different components of its full flip graph. A result only for regular triangulations, higher-dimensional point sets, abstract complexes, or paths that remove or add vertices does not settle the target. Numerical experiments and approximate coordinate pictures alone are insufficient.
+-- source:
+--   TCS-0381, Flip graph connectivity in three dimensions, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-0381. Erik D. Demaine; Joseph S. B. Mitchell; Joseph O’Rourke (editors) The Open Problems Project, Problem 28: Flip Graph Connectivity in 3D, Statement and Partial and Related Results; entry history through 22 December 2008. The target explicitly fixes general-position points and 2-to-3/3-to-2 flips. https://topp.openproblem.net/p28. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Polyhedra.lean (Atlas500.B.tcs0381).
+
+import Definitions.hex_85.hex_75.Def_TCS500_B_OracleGeometry
+
+theorem TCS500.Atlas.TCS0381 :
+    Atlas500.B.tcs0381 := by sorry

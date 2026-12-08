@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_df.Thm_GlobalTheory_QVal_InnerSupp_side
 -- name    : GlobalTheory.QVal.InnerSupp.side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:55:51.962473+00:00
 -- url     : https://prove2.me/theorems/c8df3532-5924-5766-ad9d-efbd6fe2b2a9

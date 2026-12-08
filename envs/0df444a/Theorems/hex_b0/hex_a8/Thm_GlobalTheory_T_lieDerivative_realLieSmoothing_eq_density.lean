@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a8.Thm_GlobalTheory_T_lieDerivative_realLieSmoothing_eq_density
 -- name    : GlobalTheory.T.lieDerivative_realLieSmoothing_eq_density
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:47:52.265029+00:00
 -- url     : https://prove2.me/theorems/b0a8b787-23d4-51ff-8d8e-ab9b0a10f047

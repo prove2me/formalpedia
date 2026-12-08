@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_66.Thm_UpperTheory_Gal_W2_RootSumW_holds
 -- name    : UpperTheory.Gal.W2.RootSumW_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:27:46.893493+00:00
 -- url     : https://prove2.me/theorems/e9662128-792b-5898-a720-7412cad91906

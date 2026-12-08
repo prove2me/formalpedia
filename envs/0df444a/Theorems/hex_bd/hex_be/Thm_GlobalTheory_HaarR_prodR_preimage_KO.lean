@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_be.Thm_GlobalTheory_HaarR_prodR_preimage_KO
 -- name    : GlobalTheory.HaarR.prodR_preimage_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:04:40.507695+00:00
 -- url     : https://prove2.me/theorems/bdbe2273-cd7a-5058-aef1-562d90ce86a1

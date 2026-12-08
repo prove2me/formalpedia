@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_af.Thm_GlobalTheory_SplitOnto_eq_zero_at_off
 -- name    : GlobalTheory.SplitOnto.eq_zero_at_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:10:34.352204+00:00
 -- url     : https://prove2.me/theorems/2fafb56c-91d7-5d92-abfd-60577d03e5f8

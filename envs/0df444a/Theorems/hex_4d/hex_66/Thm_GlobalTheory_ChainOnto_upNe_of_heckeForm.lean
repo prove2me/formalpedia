@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_66.Thm_GlobalTheory_ChainOnto_upNe_of_heckeForm
 -- name    : GlobalTheory.ChainOnto.upNe_of_heckeForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:00:05.919622+00:00
 -- url     : https://prove2.me/theorems/4d66f4a6-4ea2-58a3-9a51-44a52632d34c

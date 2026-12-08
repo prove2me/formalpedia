@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ae.Thm_Formalism_L2_Col_ColObj_sgFin_eq_sgExp
 -- name    : Formalism.L2.Col.ColObj.sgFin_eq_sgExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:02:28.482153+00:00
 -- url     : https://prove2.me/theorems/60ae8ad8-dc80-5994-8eb8-ce474779f4b7

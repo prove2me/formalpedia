@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_f3.Thm_GlobalTheory_SiegelWeilLitCompare_summable_iff
 -- name    : GlobalTheory.SiegelWeilLitCompare.summable_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:24:55.790155+00:00
 -- url     : https://prove2.me/theorems/5df381ae-25c5-5957-a02a-d69aa46df293

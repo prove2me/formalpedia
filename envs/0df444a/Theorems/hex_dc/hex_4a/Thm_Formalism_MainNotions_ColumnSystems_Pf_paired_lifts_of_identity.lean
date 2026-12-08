@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_4a.Thm_Formalism_MainNotions_ColumnSystems_Pf_paired_lifts_of_identity
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.paired_lifts_of_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:55:25.168513+00:00
 -- url     : https://prove2.me/theorems/dc4a7067-a745-57aa-b286-848cfebf956a

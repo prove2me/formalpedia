@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_bf.Thm_PositivityTheory_Rg_BcB_F_F0_isCompact_entries
 -- name    : PositivityTheory.Rg.BcB.F.F0.isCompact_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:33:03.224639+00:00
 -- url     : https://prove2.me/theorems/10bf5486-80eb-5000-be3f-254321658dbe

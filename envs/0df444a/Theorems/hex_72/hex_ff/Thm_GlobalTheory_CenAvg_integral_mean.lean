@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ff.Thm_GlobalTheory_CenAvg_integral_mean
 -- name    : GlobalTheory.CenAvg.integral_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:05:55.377278+00:00
 -- url     : https://prove2.me/theorems/72ffc9ab-0ee3-5a2e-8a40-4919c7fba311

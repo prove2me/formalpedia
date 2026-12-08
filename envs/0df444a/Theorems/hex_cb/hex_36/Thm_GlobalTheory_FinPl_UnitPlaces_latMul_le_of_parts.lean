@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_36.Thm_GlobalTheory_FinPl_UnitPlaces_latMul_le_of_parts
 -- name    : GlobalTheory.FinPl.UnitPlaces.latMul_le_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:58:24.519042+00:00
 -- url     : https://prove2.me/theorems/cb36a1c3-f66a-5211-92de-359b5ae3c586

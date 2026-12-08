@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ea.Thm_GlobalTheory_QPl_Inhab_exists_vac
 -- name    : GlobalTheory.QPl.Inhab.exists_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:39:43.160024+00:00
 -- url     : https://prove2.me/theorems/39eab1cf-d600-56bb-b638-2fcbd812e9e5

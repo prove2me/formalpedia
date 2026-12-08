@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_18.Thm_GlobalTheory_ConstTermGrowth_continuous_mapInf
 -- name    : GlobalTheory.ConstTermGrowth.continuous_mapInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:47:47.251351+00:00
 -- url     : https://prove2.me/theorems/1018673c-11ac-56d6-b1da-38b18168d499

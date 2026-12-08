@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_e8.Thm_GlobalTheory_RealScalarAlg_EIn_kron
 -- name    : GlobalTheory.RealScalarAlg.EIn.kron
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:23:28.899076+00:00
 -- url     : https://prove2.me/theorems/86e8a6d2-2086-5e63-afd9-c709b218eb20

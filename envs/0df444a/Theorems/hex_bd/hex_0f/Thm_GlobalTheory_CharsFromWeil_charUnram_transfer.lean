@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_0f.Thm_GlobalTheory_CharsFromWeil_charUnram_transfer
 -- name    : GlobalTheory.CharsFromWeil.charUnram_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:51:48.664281+00:00
 -- url     : https://prove2.me/theorems/bd0f2625-6d60-5cb4-a606-896757b4ed95

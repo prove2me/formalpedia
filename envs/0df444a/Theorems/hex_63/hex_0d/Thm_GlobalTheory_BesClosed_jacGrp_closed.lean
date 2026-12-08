@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_0d.Thm_GlobalTheory_BesClosed_jacGrp_closed
 -- name    : GlobalTheory.BesClosed.jacGrp_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:20:13.646182+00:00
 -- url     : https://prove2.me/theorems/630d421d-61c5-599a-90e5-7e9c67400ac2

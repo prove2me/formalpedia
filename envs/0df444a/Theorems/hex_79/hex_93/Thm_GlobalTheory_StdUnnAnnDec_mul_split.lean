@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_93.Thm_GlobalTheory_StdUnnAnnDec_mul_split
 -- name    : GlobalTheory.StdUnnAnnDec.mul_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:24:27.843395+00:00
 -- url     : https://prove2.me/theorems/7993e687-225c-5c21-ad60-cf1f5a33e461

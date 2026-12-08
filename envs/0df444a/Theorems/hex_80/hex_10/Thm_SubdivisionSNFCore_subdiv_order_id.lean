@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_10.Thm_SubdivisionSNFCore_subdiv_order_id
 -- name    : SubdivisionSNFCore.subdiv_order_id
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T03:57:10.895344+00:00
 -- url     : https://prove2.me/theorems/801036ed-f5ad-5c3d-96e3-053cd818ccee

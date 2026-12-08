@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_60.Thm_UpperTheory_Gal_W2_TanDeriv_holds
 -- name    : UpperTheory.Gal.W2.TanDeriv_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:30:16.059789+00:00
 -- url     : https://prove2.me/theorems/5b60531a-fe2b-59f7-830d-9f6f4e26dc0b

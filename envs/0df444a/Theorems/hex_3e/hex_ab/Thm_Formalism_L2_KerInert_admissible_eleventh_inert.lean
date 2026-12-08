@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ab.Thm_Formalism_L2_KerInert_admissible_eleventh_inert
 -- name    : Formalism.L2.KerInert.admissible_eleventh_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:04:14.079338+00:00
 -- url     : https://prove2.me/theorems/3eabf483-00ce-5880-a9c7-f4586e234afe

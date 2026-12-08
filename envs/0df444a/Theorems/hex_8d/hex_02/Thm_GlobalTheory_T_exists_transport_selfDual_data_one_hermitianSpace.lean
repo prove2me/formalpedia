@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_02.Thm_GlobalTheory_T_exists_transport_selfDual_data_one_hermitianSpace
 -- name    : GlobalTheory.T.exists_transport_selfDual_data_one_hermitianSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:51:55.294023+00:00
 -- url     : https://prove2.me/theorems/8d020008-d6e8-598c-857a-3b8b244b2c6e

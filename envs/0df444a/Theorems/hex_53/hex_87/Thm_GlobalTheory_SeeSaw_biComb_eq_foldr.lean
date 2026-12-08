@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_87.Thm_GlobalTheory_SeeSaw_biComb_eq_foldr
 -- name    : GlobalTheory.SeeSaw.biComb_eq_foldr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:31:16.880584+00:00
 -- url     : https://prove2.me/theorems/538740bc-3001-5945-9f22-8fbb32413342

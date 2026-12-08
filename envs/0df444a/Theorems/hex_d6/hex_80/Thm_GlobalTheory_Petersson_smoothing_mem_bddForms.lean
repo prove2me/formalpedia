@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_80.Thm_GlobalTheory_Petersson_smoothing_mem_bddForms
 -- name    : GlobalTheory.Petersson.smoothing_mem_bddForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:44:51.217978+00:00
 -- url     : https://prove2.me/theorems/d680c1b3-3468-5cf0-a9b5-29850f3d15eb

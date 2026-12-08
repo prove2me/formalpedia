@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_87.Thm_GlobalTheory_CurveDictionary_not_dvd_23
 -- name    : GlobalTheory.CurveDictionary.not_dvd_23
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:07:20.18113+00:00
 -- url     : https://prove2.me/theorems/fb875268-fbd5-590b-9e20-cc938cb041f0

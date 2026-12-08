@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_c6.Thm_UpperTheory_Gal_W2_TriCharpoly_holds
 -- name    : UpperTheory.Gal.W2.TriCharpoly_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:32:57.707132+00:00
 -- url     : https://prove2.me/theorems/21c62f2b-e4f9-5148-a2ab-f31f4eaafd22

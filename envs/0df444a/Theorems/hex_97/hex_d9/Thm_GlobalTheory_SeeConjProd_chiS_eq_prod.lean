@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_d9.Thm_GlobalTheory_SeeConjProd_chiS_eq_prod
 -- name    : GlobalTheory.SeeConjProd.chiS_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:40:24.962054+00:00
 -- url     : https://prove2.me/theorems/97d94bd2-a66e-5572-808d-f994e7394f69

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_69.Thm_Formalism_L2_DIV_evRow_res_lvl
 -- name    : Formalism.L2.DIV.evRow_res_lvl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:05:28.589073+00:00
 -- url     : https://prove2.me/theorems/3f69be4b-0347-5a9d-a9b7-d8eb635a03f4

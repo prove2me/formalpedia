@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_fb.Thm_P2M_GlobalTheory_CompanionTheory_PcB_blockMatrix_add__fe23357eb903
 -- name    : P2M_GlobalTheory_CompanionTheory_PcB_blockMatrix_add__fe23357eb903
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:08:17.884213+00:00
 -- url     : https://prove2.me/theorems/5cfb7939-e77c-556e-955f-07a4111a7862

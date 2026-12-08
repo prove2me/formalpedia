@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_02.Thm_P2M_GlobalTheory_ThetaTransform_exists_transport__28bbe1febf36
 -- name    : P2M_GlobalTheory_ThetaTransform_exists_transport__28bbe1febf36
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:55:50.818312+00:00
 -- url     : https://prove2.me/theorems/180207ed-58cb-529b-9537-9b1c93dd6cdc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_7e.Thm_GlobalTheory_EisReduce_cpow_bound
 -- name    : GlobalTheory.EisReduce.cpow_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:21:47.721226+00:00
 -- url     : https://prove2.me/theorems/567e3aa6-70f4-58a6-9f3b-0e5ee8af3fab

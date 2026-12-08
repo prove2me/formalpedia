@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_d0.Thm_GlobalTheory_SmallDat_ThBox_continuous_mulG
 -- name    : GlobalTheory.SmallDat.ThBox.continuous_mulG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:07:07.17225+00:00
 -- url     : https://prove2.me/theorems/96d0081c-5da7-5bd0-83d5-6a953da694a4

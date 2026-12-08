@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_85.Thm_GlobalTheory_CompactOpenIntegers_mem_grpAt
 -- name    : GlobalTheory.CompactOpenIntegers.mem_grpAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:24:00.558587+00:00
 -- url     : https://prove2.me/theorems/68855a99-7308-5dfe-9672-1b17b961b07c

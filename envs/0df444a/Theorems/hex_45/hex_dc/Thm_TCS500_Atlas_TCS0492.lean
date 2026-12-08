@@ -1,0 +1,76 @@
+-- Prove2me | Theorems.hex_45.hex_dc.Thm_TCS500_Atlas_TCS0492
+-- name    : TCS500.Atlas.TCS0492
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:47:05.190836+00:00
+-- url     : https://prove2.me/theorems/45dc582a-4938-5a50-bd64-2e88176d088d
+-- title:
+--   Conjunctive-query containment under bag semantics (TCS-0492)
+-- statement:
+--   Does there exist one deterministic Turing machine that halts on every pair $(q_1,q_2)$ of finite conjunctive queries with the same output arity and correctly decides whether
+--
+--
+--   $$
+--
+--    \forall\text{ finite bag databases }D\quad
+--    \forall a\in U_D^r:\qquad q_1(D)(a)\le q_2(D)(a),
+--
+--   $$
+--
+--
+--   with the unrestricted syntax and natural-number sum-product semantics defined below? Both input relations and query answers retain multiplicities.
+--
+--   A relational signature $\tau$ is a finite list of relation symbols, each with a specified nonnegative integer arity. It is part of the query input, with no fixed bound on the number of symbols or their arities. Both queries use a common signature; unused relation symbols have no effect. They also use a finite set $C$ of named constants. A finite bag database $D$ consists of a finite domain $U_D$, an injective interpretation $\iota_D:C\to U_D$ of the constant names, and a function
+--
+--
+--   $$
+--
+--    D_R:U_D^{\operatorname{arity}(R)}\to\mathbb N
+--    \quad\text{for every }R\in\tau,
+--
+--   $$
+--
+--
+--   where $\mathbb N=\{0,1,2,\ldots\}$. The value is the tuple's multiplicity; zero means absence. All natural multiplicities and all finite domain sizes are allowed, without a bound determined in advance. No key, dependency or other integrity constraint is imposed. The domain may be empty when there are no constants. A nullary relation has one possible tuple, the empty tuple.
+--
+--   A conjunctive query has syntax
+--
+--
+--   $$
+--
+--    q(x_1,\ldots,x_r)\;:\!-\;A_1,\ldots,A_m,
+--
+--   $$
+--
+--
+--   where each $A_j$ is a positive relational atom $R_j(t_{j,1},\ldots,t_{j,a_j})$, $a_j$ is the arity of $R_j$, and each term is a variable or a named constant. Every variable occurs in at least one body atom. The head $(x_1,\ldots,x_r)$ is a list of variables from the body; variables may repeat in the head. Body variables not in the head are existentially quantified. Distinct variable names may be assigned the same domain element, and a variable may be assigned the value of a constant. Different named constants denote distinct elements. The body is a list of atom occurrences: relation names, variables and entire atoms may repeat. There is no disjunction, negation, inequality, built-in comparison, aggregation syntax, recursion or duplicate-elimination operation. Identifying variables can enforce equality, but no additional predicate is interpreted specially.
+--
+--   Write $\operatorname{Var}(q)$ for the finite set of variables in $q$. For an assignment $h:\operatorname{Var}(q)\to U_D$, extend $h$ to constants by $h(c)=\iota_D(c)$, and write $D(A_j[h])$ for $D_{R_j}$ evaluated at the instantiated tuple. For every output tuple $a\in U_D^r$, define
+--
+--
+--   $$
+--
+--    q(D)(a)=
+--    \sum_{\substack{h:\operatorname{Var}(q)\to U_D\\
+--                     (h(x_1),\ldots,h(x_r))=a}}
+--          \prod_{j=1}^{m}D(A_j[h]).
+--
+--   $$
+--
+--
+--   The arithmetic is ordinary exact addition and multiplication of nonnegative integers. The sum is finite; an empty sum is zero and an empty product is one. Each repeated occurrence contributes its own factor. For example, the bodies $R(x)$ and $R(x),R(x)$ give multiplicities $D_R(a)$ and $D_R(a)^2$, respectively. Output tuples that violate equalities forced by repeated head variables receive zero.
+--
+--   A Boolean query has $r=0$ and returns a natural multiplicity at the unique empty tuple; it does not merely report whether a witness exists. An empty body is permitted only with no variables, hence has empty head and returns one. These conventions also define evaluation on empty domains.
+--
+--   Input queries, signatures, variable names and constant names have finite, effectively parseable binary encodings, for example length-prefixed symbol lists and atom lists. The machine receives only these two queries and their signature, not a database or a database-size bound. It must accept exactly when the displayed inequality holds for every database and every output tuple and reject otherwise. It can reject ill-formed encodings immediately. There is no required bound on its running time beyond halting on every input, and there is no noncomputable advice or external oracle. The inequality is exact and one-sided, with no input scale factor or additive slack.
+--
+--   Give a complete Lean-checked proof that such a total decision algorithm exists, with an implementation and proofs of termination and correctness on every input, or a complete Lean-checked proof that no such algorithm exists.
+--
+--   Enumerating finite counterexample databases only semidecides noncontainment and does not establish decidability. A decision procedure for equivalence, set semantics, or a proper query subclass is insufficient on its own. A theorem about bag-set inputs may be used only together with a proved effective reduction covering the bag-valued input model here. Undecidability after adding unions, inequalities, integrity constraints or a numerical transformation of the query count must likewise be reduced to this exact plain-CQ problem. No approximation tolerance or complexity-class upper bound is requested.
+-- source:
+--   TCS-0492, Conjunctive-query containment under bag semantics, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-0492. Antoine Amarilli List of open questions: Decidability of conjunctive query containment under bag semantics, Maintained question list; exact section, accessed 17 September 2026 https://a3nm.net/work/research/questions/#decidability-of-conjunctive-query-containment-under-bag-semantics. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/Databases.lean (TCS500.Full.D.bagContainment).
+
+import Definitions.hex_37.hex_3c.Def_TCS500_D_Logic
+
+theorem TCS500.Atlas.TCS0492 :
+    TCS500.Full.D.bagContainment := by sorry

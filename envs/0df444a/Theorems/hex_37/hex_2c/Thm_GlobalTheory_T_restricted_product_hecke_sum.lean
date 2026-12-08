@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_2c.Thm_GlobalTheory_T_restricted_product_hecke_sum
 -- name    : GlobalTheory.T.restricted_product_hecke_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:25:10.837789+00:00
 -- url     : https://prove2.me/theorems/372c4712-97b4-56a4-bcd5-d1b79a2f440b

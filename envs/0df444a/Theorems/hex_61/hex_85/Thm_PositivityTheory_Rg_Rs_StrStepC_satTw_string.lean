@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_85.Thm_PositivityTheory_Rg_Rs_StrStepC_satTw_string
 -- name    : PositivityTheory.Rg.Rs.StrStepC.satTw_string
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:52:45.645161+00:00
 -- url     : https://prove2.me/theorems/618571f7-93c8-5c8c-b329-d038008c942c

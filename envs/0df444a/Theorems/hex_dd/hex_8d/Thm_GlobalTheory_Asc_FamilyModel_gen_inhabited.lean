@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_8d.Thm_GlobalTheory_Asc_FamilyModel_gen_inhabited
 -- name    : GlobalTheory.Asc.FamilyModel.gen_inhabited
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:49:38.006482+00:00
 -- url     : https://prove2.me/theorems/dd8d5058-16cb-5c77-8e89-2bad4e2013cd

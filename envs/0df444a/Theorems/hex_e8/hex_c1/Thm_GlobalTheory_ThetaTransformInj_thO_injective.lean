@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_c1.Thm_GlobalTheory_ThetaTransformInj_thO_injective
 -- name    : GlobalTheory.ThetaTransformInj.thO_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:37:39.701355+00:00
 -- url     : https://prove2.me/theorems/e8c1ef7d-31f3-549b-ae41-6bfa126e1cad

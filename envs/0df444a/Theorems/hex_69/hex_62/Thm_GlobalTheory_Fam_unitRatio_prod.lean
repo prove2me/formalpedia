@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_62.Thm_GlobalTheory_Fam_unitRatio_prod
 -- name    : GlobalTheory.Fam.unitRatio_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:05:24.381151+00:00
 -- url     : https://prove2.me/theorems/6962fec7-af82-5803-a8d6-0703c84b8bbb

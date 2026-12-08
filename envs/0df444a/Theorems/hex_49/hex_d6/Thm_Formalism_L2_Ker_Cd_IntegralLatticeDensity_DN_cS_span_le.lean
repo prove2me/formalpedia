@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_d6.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_DN_cS_span_le
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.DN.cS_span_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:05:27.28409+00:00
 -- url     : https://prove2.me/theorems/49d64def-37f8-5e29-bafa-34b6342f21eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_56.Thm_GlobalTheory_CompanionTheory_FJE_chv_norm
 -- name    : GlobalTheory.CompanionTheory.FJE.chv_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:07:14.443791+00:00
 -- url     : https://prove2.me/theorems/d75654d0-0a48-572f-b542-7f6999c818fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_d3.Thm_GlobalTheory_SeeConjRead_read_fin
 -- name    : GlobalTheory.SeeConjRead.read_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:07:48.470463+00:00
 -- url     : https://prove2.me/theorems/bcd3e11d-4767-57ce-aa8e-9cbcf8bbdb33

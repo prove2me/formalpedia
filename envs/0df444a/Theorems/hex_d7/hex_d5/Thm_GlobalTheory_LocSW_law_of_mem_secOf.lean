@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_d5.Thm_GlobalTheory_LocSW_law_of_mem_secOf
 -- name    : GlobalTheory.LocSW.law_of_mem_secOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:10:30.340484+00:00
 -- url     : https://prove2.me/theorems/d7d592af-a011-5319-8031-95942655d6c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_df.Thm_GlobalTheory_CompanionTheory_Jp_splitHom_surjective_skew
 -- name    : GlobalTheory.CompanionTheory.Jp.splitHom_surjective_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:28:27.207942+00:00
 -- url     : https://prove2.me/theorems/5cdf4a83-28a3-5179-95b5-e174b9b7dd6f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_b6.Thm_GlobalTheory_FinPl_Inhab_exists_isFlatBF
 -- name    : GlobalTheory.FinPl.Inhab.exists_isFlatBF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:25:10.466853+00:00
 -- url     : https://prove2.me/theorems/8ab6fce0-4a68-5252-be98-07e035eaa8bb

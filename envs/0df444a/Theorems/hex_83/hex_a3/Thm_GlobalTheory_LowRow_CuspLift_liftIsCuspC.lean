@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_a3.Thm_GlobalTheory_LowRow_CuspLift_liftIsCuspC
 -- name    : GlobalTheory.LowRow.CuspLift.liftIsCuspC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:14:44.57317+00:00
 -- url     : https://prove2.me/theorems/83a30615-d537-5ec6-9ce4-1e6360964c6b

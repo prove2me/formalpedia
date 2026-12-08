@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_29.Thm_ConstOverheadCompile_Main_Supplement_theorem_3
 -- name    : ConstOverheadCompile.Main.Supplement.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:32:41.133451+00:00
 -- url     : https://prove2.me/theorems/7a2981d9-8c18-4a49-9a1e-c42d14ebc481

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_c0.Thm_GlobalTheory_SiegelWeilLitCompare_wittIdx_eq
 -- name    : GlobalTheory.SiegelWeilLitCompare.wittIdx_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:22:45.208715+00:00
 -- url     : https://prove2.me/theorems/43c08c45-c561-52a5-8f13-cdd79164b144

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_5a.Thm_GlobalTheory_ResLine_HtCont_inv_eigen
 -- name    : GlobalTheory.ResLine.HtCont.inv_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:25:51.901875+00:00
 -- url     : https://prove2.me/theorems/b75aba0f-c824-577a-89e2-2bdb40bfcd06

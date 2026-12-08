@@ -1,0 +1,85 @@
+-- Prove2me | Theorems.hex_ab.hex_3f.Thm_TCS500_Atlas_TCS6551
+-- name    : TCS500.Atlas.TCS6551
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:52:05.828777+00:00
+-- url     : https://prove2.me/theorems/ab3f1493-0b9f-5a61-9cbf-2859ad8ff45b
+-- title:
+--   Unleveled fully homomorphic encryption from LWE alone (TCS-6551)
+-- statement:
+--   Does the ordinary polynomial-modulus decisional Learning With Errors assumption specified below imply the existence of a classical compact fully homomorphic public-key encryption scheme whose keys are generated without a bound on the size or depth of the circuits subsequently evaluated?
+--
+--   The scheme must be secure against nonuniform polynomial-size classical adversaries given both its encryption and evaluation keys. Its only hardness assumption may be the stated ordinary LWE assumption; no independent circular-security or key-dependent-message assumption is allowed.
+--
+--   Fix the following precise LWE hypothesis. For every integer $c\ge3$, let $q_c(d)$ be the least prime at least $d^c$. For every positive integer-valued polynomially bounded sample-count function $M(d)$, sample independently
+--
+--
+--   $$
+--
+--    A\leftarrow\mathbb Z_{q_c(d)}^{M(d)\times d},\qquad
+--    s\leftarrow\mathbb Z_{q_c(d)}^d,\qquad
+--    u\leftarrow\mathbb Z_{q_c(d)}^{M(d)}
+--
+--   $$
+--
+--
+--   uniformly, and let the coordinates of $e$ be independent integers with probability proportional to $\exp(-\pi z^2/(4d))$, reduced modulo $q_c(d)$. Here $\mathbb Z_q$ is the ring of integers modulo $q$. The hypothesis is that the distributions
+--
+--
+--   $$
+--
+--    (A,As+e\bmod q_c(d))\quad\text{and}\quad(A,u)
+--
+--   $$
+--
+--
+--   are computationally indistinguishable against every family of nonuniform classical randomized circuits of size polynomial in $d$. That is, the absolute difference of their acceptance probabilities is negligible in $d$. The integer $c$ and the polynomial sample bound are fixed before $d$ grows. A distinguisher may know them and $d$. The noise is the discrete Gaussian $D_{\mathbb Z,2\sqrt d}$; no encryptions of secrets, correlated auxiliary hints or circular-security statements are included in this assumption.
+--
+--   Use the [negligible-function convention](https://vaclavrozhon.github.io/atlas/definitions.html#crypto) in the security parameter of each experiment. Circuit size counts gates, input bits and private random bits, using fan-in-two Boolean gates and unary negation. Nonuniform means that each circuit may be chosen independently at each parameter value, with no efficient procedure producing the family. These are classical adversaries, not quantum ones.
+--
+--   The requested scheme has one fixed tuple of uniform classical algorithms
+--
+--
+--   $$
+--
+--    \operatorname{Gen}(1^\lambda)\to(pk,evk,sk),\quad
+--    \operatorname{Enc}(pk,b)\to c,\quad
+--    \operatorname{Eval}(evk,F,c_1,\ldots,c_t)\to c_F,\quad
+--    \operatorname{Dec}(sk,c)\to b.
+--
+--   $$
+--
+--
+--   All algorithms may also receive $1^\lambda$ implicitly. Generation, encryption and evaluation may use fresh independent fair random bits; decryption is deterministic. Generation and bit encryption have polynomial worst-case bit running time in $\lambda$. Evaluation runs in time polynomial in $\lambda$ and its complete input length. The model is an ordinary multitape Turing machine; no ideal cryptographic oracle is available.
+--
+--   Plaintexts are bits. The circuit $F$ is explicitly given by its gate list, has $t$ inputs and one output, and uses fan-in-two AND and OR and unary NOT. The generation algorithm receives no circuit, circuit-size bound or depth bound. There is one fixed polynomial $P$ bounding the lengths of $pk,evk,sk$, fresh bit ciphertexts and evaluated one-bit ciphertexts, as well as the time for decrypting these ciphertexts, by $P(\lambda)$. This bound is independent of $F$, its input count and its depth. All auxiliary public material is included in $pk,evk$.
+--
+--   For every fixed polynomial $p$, there must be a negligible function $\mu_p(\lambda)$ such that, for every circuit $F$ with size and input count at most $p(\lambda)$ and every vector of input bits, independently encrypting those bits, evaluating $F$, and decrypting yields $F(b_1,\ldots,b_t)$ with probability at least $1-\mu_p(\lambda)$. The probability includes all coins of generation, encryption and evaluation. Fresh bit decryption has negligible error as well. The algorithms and $P$ are fixed before choosing $p$. Thus one key-generation algorithm supports every polynomial circuit bound; choosing a large fixed polynomial depth during setup does not meet the quantifiers.
+--
+--   Security means that for every nonuniform polynomial-size classical circuit family $T_\lambda$,
+--
+--
+--   $$
+--
+--    \left|\Pr[T_\lambda(pk,evk,\operatorname{Enc}(pk,0))=1]
+--          -\Pr[T_\lambda(pk,evk,\operatorname{Enc}(pk,1))=1]\right|
+--
+--   $$
+--
+--
+--   is negligible in $\lambda$. Each experiment generates a fresh key tuple and fresh encryption and adversary randomness. Since the public key allows arbitrary further encryptions, this is bit-message chosen-plaintext indistinguishability. The requested theorem must derive this security from the precise LWE hypothesis above. It is not a request to prove LWE hardness unconditionally.
+--
+--   There is no external trusted setup, subsequent secret-key assistance, random oracle or additional hardness premise. Bootstrapping and public encryptions involving secret-key bits are permitted if their security is proved from ordinary LWE. In particular, the absence of a circular-security assumption is a requirement on the proof, not a ban on a syntactic form of evaluation key. Polynomial hardness of LWE is the assumption: subexponential hardness, functional encryption and obfuscation may not simply be assumed independently.
+--
+--   The correctness condition is evaluation of one arbitrary polynomial-size circuit on fresh ciphertexts. A stronger guarantee for indefinitely composing new evaluations on already evaluated ciphertexts is not an extra requirement here. The related TCS-6871 instead asks for an operational reduction from worst-case polynomial-factor GapSVP, allowing quantum computation in that reduction; it has a different stated foundation.
+--
+--   Give a complete Lean-checked construction of one scheme, its uniform running-time and compactness bounds, the correctness guarantee for every polynomial circuit-size bound, and a proof of its security from exactly the specified LWE hypothesis; or give a complete Lean-checked refutation of that implication.
+--
+--   An additional circular-security, functional-encryption, obfuscation or stronger-hardness assumption does not meet the positive target. A construction with depth-dependent setup, a quantum evaluator or noncompact decryption also does not qualify. Breaking one proposed scheme, or separating one restricted class of black-box reductions, does not refute the general existence implication. A negative answer must refute the implication from the stated LWE assumption to existence of the scheme. Any further premise used for that refutation must also be established. Numerical approximation tolerance does not weaken these asymptotic security, correctness and resource requirements.
+-- source:
+--   TCS-6551, Unleveled fully homomorphic encryption from LWE alone, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6551. Nir Bitansky; Tomer Solomon Bootstrapping Homomorphic Encryption via Functional Encryption, ITCS 2023 Article 17; §1.1 Theorem 1 and nonuniform-adversary qualification pp. 17:1–17:2; FHE syntax §1.2 p. 17:3 https://doi.org/10.4230/LIPIcs.ITCS.2023.17. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Crypto.lean (Atlas500.B.tcs6551).
+
+import Definitions.hex_55.hex_1d.Def_TCS500_B_Crypto
+
+theorem TCS500.Atlas.TCS6551 :
+    Atlas500.B.tcs6551 := by sorry

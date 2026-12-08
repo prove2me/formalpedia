@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_71.Thm_GlobalTheory_T_residue_cmFieldFiniteAdeleTensorEquiv_eq_natCast
 -- name    : GlobalTheory.T.residue_cmFieldFiniteAdeleTensorEquiv_eq_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:48:24.946017+00:00
 -- url     : https://prove2.me/theorems/0d710636-769f-5c61-b4c1-6a8830b32059

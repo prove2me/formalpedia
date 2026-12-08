@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_85.Thm_GlobalTheory_T_wittLeviDiagonal_mem_latticeStabilizer_of_units
 -- name    : GlobalTheory.T.wittLeviDiagonal_mem_latticeStabilizer_of_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:38:42.387451+00:00
 -- url     : https://prove2.me/theorems/fd85d32c-fca2-587c-9e83-6551e4e004f5

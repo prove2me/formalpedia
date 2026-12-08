@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_d1.Thm_UpperTheory_Gal_W2_TraceLat_holds
 -- name    : UpperTheory.Gal.W2.TraceLat_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:32:36.569686+00:00
 -- url     : https://prove2.me/theorems/62d1b856-03cf-5d3c-8acd-69084858e320

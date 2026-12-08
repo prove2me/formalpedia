@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_84.Thm_Formalism_L2_Col_log_av_logAvC
 -- name    : Formalism.L2.Col.log_av_logAvC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:05:54.083754+00:00
 -- url     : https://prove2.me/theorems/3b84701e-af18-5066-97e9-9a06ecf2aff1

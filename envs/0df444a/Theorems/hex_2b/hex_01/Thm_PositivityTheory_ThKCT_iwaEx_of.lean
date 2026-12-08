@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_01.Thm_PositivityTheory_ThKCT_iwaEx_of
 -- name    : PositivityTheory.ThKCT.iwaEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:29:05.894577+00:00
 -- url     : https://prove2.me/theorems/2b01c40c-2fd3-5378-847b-7550f3b6c0f5

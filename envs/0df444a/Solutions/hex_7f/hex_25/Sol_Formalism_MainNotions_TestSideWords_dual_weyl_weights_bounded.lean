@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.TestSideWords.dual_weyl_weights_bounded
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-08T05:41:12.839434+00:00
+-- url     : https://prove2.me/submissions/0b4a4f4b-3c86-4668-ae6d-b386592b8185
+
+import Definitions.hex_ca.hex_76.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_RowWtSpan
+import Definitions.hex_b5.hex_2d.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_RowLetter
+import Definitions.hex_12.hex_2a.Def_Formalism_SharpRestriction_GrowthBounds_DualFockLinear_OnePos
+import Definitions.hex_c3.hex_5a.Def_Formalism_GradedWeylDivisibility_DualWeylDominanceOf
+import Definitions.hex_b4.hex_73.Def_Formalism_GradedWeylDivisibility_FinalD
+import Definitions.hex_b4.hex_d5.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_AdjointTensorOfSingleValid
+import Definitions.hex_4b.hex_c4.Def_Formalism_SharpRestriction_GrowthBounds_DualFockLinear_FirstWeightLeConductor
+import Definitions.hex_75.hex_d4.Def_Formalism_LocalToGlobal_GroupLattices_FockModels_TransposeWords_FormCoreSK
+import Definitions.hex_82.hex_2c.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_OpWords
+import Definitions.hex_0c.hex_cf.Def_Formalism_SharpRestriction_GrowthBounds_DualFockLinear_OpBound
+import Definitions.hex_37.hex_d1.Def_Formalism_SharpRestriction_GrowthBounds_TwistedSubstitution_OperatorWeightBoundHolds
+import Theorems.hex_62.hex_8e.Thm_Formalism_MainNotions_TestSideWords_bideterminant_span_holds
+import Theorems.hex_f5.hex_c3.Thm_Formalism_GradedWeylDivisibility_bidetMem
+import Theorems.hex_b1.hex_cc.Thm_rowWtSpan_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.TestSideWords
+open Formalism.GradedWeylDivisibility
+namespace Formalism.MainNotions.TestSideWords
+theorem _root_.solution : Formalism.MainNotions.TestSideCounting.RestWt := rowWtSpan_of bidetMem bideterminant_span_holds
+end Formalism.MainNotions.TestSideWords

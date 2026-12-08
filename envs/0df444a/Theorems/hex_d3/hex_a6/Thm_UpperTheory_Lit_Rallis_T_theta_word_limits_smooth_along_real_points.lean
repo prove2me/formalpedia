@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a6.Thm_UpperTheory_Lit_Rallis_T_theta_word_limits_smooth_along_real_points
 -- name    : UpperTheory.Lit.Rallis.T.theta_word_limits_smooth_along_real_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:52:44.223481+00:00
 -- url     : https://prove2.me/theorems/d3a698a3-51c1-508c-9fe6-dee3322a055a

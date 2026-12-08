@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_5f.Thm_GlobalTheory_SeeSaw_CellProd_sub_mul_sub
 -- name    : GlobalTheory.SeeSaw.CellProd.sub_mul_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:24:21.678325+00:00
 -- url     : https://prove2.me/theorems/265f824c-652f-5420-bbcc-3f35032bd7b6

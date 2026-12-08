@@ -1,0 +1,57 @@
+-- Prove2me | Theorems.hex_9e.hex_6b.Thm_TCS500_Atlas_TCS7374
+-- name    : TCS500.Atlas.TCS7374
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:54:43.246706+00:00
+-- url     : https://prove2.me/theorems/9e6bebbf-1b13-5988-9f16-66eacb302c2d
+-- title:
+--   Almost-quadratic unweighted tree edit distance (TCS-7374)
+-- statement:
+--   Is there one uniform deterministic algorithm $A$, an integer word-size constant $B\ge8$, a constant $K>0$, and a function $g:\{2,3,\ldots\}\to[1,\infty)$ satisfying
+--
+--
+--   $$
+--
+--    \lim_{n\to\infty}\frac{\log g(n)}{\log n}=0,
+--
+--   $$
+--
+--
+--   such that, for every two nonempty rooted ordered labelled trees with a total of $n\ge2$ vertices, $A$ outputs their exact unit-cost tree edit distance using at most
+--
+--
+--   $$
+--
+--    Kn^2g(n)
+--
+--   $$
+--
+--
+--   word-RAM instructions in the worst case? Each vertex label is an integer in $\{0,\ldots,n^2-1\}$, both trees are explicitly supplied, and the word length is $B\lceil\log_2(n+2)\rceil$.
+--
+--   A rooted ordered tree has one designated root and a left-to-right order on the children of every vertex. It is supplied by explicitly listed vertex labels and ordered child lists. The parameter $n$ is the sum of the numbers of ordinary vertices in the two input trees, not a bound on each tree separately. Vertex identifiers, labels and pointers each fit in one word. No balance, degree, depth, leaf-count, similarity or constant-alphabet promise is imposed.
+--
+--   To specify root edits without ambiguity, attach a permanent unlabelled super-root above each input root. It contributes no vertex to $n$, cannot be edited, and is preserved in the final object. An intermediate object is an ordered forest of ordinary vertices below this super-root, possibly empty. Each of the following operations costs one:
+--
+--   1. Delete an ordinary vertex, replacing it in its parent's ordered child list by its own children in their existing order.
+--   2. Insert one new labelled vertex as a child of an existing vertex or the super-root, placing beneath it a consecutive block of that parent's children. The block may be empty, in which case a leaf is inserted in a specified position.
+--   3. Change the label of one ordinary vertex to another label from the input alphabet.
+--
+--   Insertion is the inverse of deletion. Deleting a vertex does not delete its descendants as a single operation. Moving or reordering a subtree is not a unit-cost operation. Intermediate ordinary labels belong to $\{0,\ldots,n^2-1\}$. The final forest below the super-root must be a single rooted ordered labelled tree isomorphic to the second input, preserving all labels and sibling orders. Ordinary vertex identifiers themselves need not be preserved.
+--
+--   The distance $\operatorname{TED}(T_1,T_2)$ is the minimum length of such an edit sequence. It is an integer between zero and $n$: deleting every ordinary vertex and then inserting the target tree is always permitted. The output is this integer alone. No edit script, intermediate forest, alignment or approximate value is requested. This is a static computation on one pair of input trees, with no index or preprocessed dynamic state provided for free.
+--
+--   The algorithm is one finite sequential word-RAM program independent of the input size and trees. Unit-cost instructions are word reads and writes, copying, comparisons, branching, Boolean operations, logical shifts, addition, subtraction and multiplication modulo $2^w$, and integer quotient and remainder with a nonzero divisor. Shifts by at least $w$ return zero. All addresses and values fit in words; multiword computation pays for its constituent instructions. Every initialization, preprocessing step, table construction, arithmetic operation and output write is charged. There are no random instructions, advice, external oracles or free tables depending on size. There is no additional space restriction beyond this model and the charged running time.
+--
+--   The function $g$ describes a subpolynomial overhead, not advice available to the program. Equivalently, the same algorithm has, for every fixed real $\eta>0$, constants $K_\eta,n_\eta$ such that its running time is at most $K_\eta n^{2+\eta}$ whenever $n\ge n_\eta$. A collection of unrelated algorithms, each with one chosen positive exponent slack, does not by itself establish this one-program assertion. The guarantee must hold on every valid input; it is not an average-case or expected-time bound.
+--
+--   Give a complete mathematically correct proof checked in Lean of the displayed proposition or its logical negation. A positive answer must provide one uniform deterministic program and prove that it returns the exact edit distance and satisfies the stated worst-case $n^{2+o(1)}$ guarantee over all input trees.
+--
+--   A fixed exponent above two, merely subcubic time, an approximation, a small-distance promise, a restriction to paths or bounded-depth trees, or a dynamic amortized bound does not suffice. A lower bound relying on an additional complexity assumption settles the negative answer only together with a proof of that assumption. A conditional barrier for weighted costs or combinatorial dynamic algorithms is not an unconditional refutation of this unweighted static proposition. No additive numerical tolerance is applied.
+-- source:
+--   TCS-7374, Almost-quadratic unweighted tree edit distance, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7374. Jakob Nogler; Adam Polak; Barna Saha; Virginia Vassilevska Williams; Yinzhan Xu; Christopher Ye Faster Weighted and Unweighted Tree Edit Distance and APSP Equivalence, 31 March 2025 revision; Introduction, Main Theorem 2 and Corollary 1.2; STOC 2025 https://arxiv.org/abs/2411.06502v3. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/WordStrings.lean (TCS500.Full.D.treeEdits).
+
+import Definitions.hex_23.hex_24.Def_TCS500_D_Strings
+
+theorem TCS500.Atlas.TCS7374 :
+    TCS500.Full.D.treeEdits := by sorry

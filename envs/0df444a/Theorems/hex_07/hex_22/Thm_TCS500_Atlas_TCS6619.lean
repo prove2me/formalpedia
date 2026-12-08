@@ -1,0 +1,77 @@
+-- Prove2me | Theorems.hex_07.hex_22.Thm_TCS500_Atlas_TCS6619
+-- name    : TCS500.Atlas.TCS6619
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:56:25.948549+00:00
+-- url     : https://prove2.me/theorems/0722885d-4da7-5851-be7d-66f6e5f580c0
+-- title:
+--   Exact Euclidean SVP in single-exponential time and polynomial space (TCS-6619)
+-- statement:
+--   Do there exist one randomized classical algorithm $A$ and absolute integers $C,d\ge1$ such that, for every rational lattice basis $B\in\mathbb Q^{m\times n}$ with linearly independent columns and total binary encoding length $N$, the algorithm finds an exact shortest nonzero vector of $\Lambda(B)$ with probability at least $2/3$, while using simultaneously at most
+--
+--
+--   $$
+--
+--   2^{Cn}N^d\quad\text{bit operations}
+--   \qquad\text{and}\qquad
+--   N^d\quad\text{bits of working space}?
+--
+--   $$
+--
+--
+--   Both bounds must hold on every random tape. The exponent parameter $n$ is lattice rank, and every $m\ge n\ge1$ and every valid coefficient encoding are included.
+--
+--   The input explicitly gives $m,n$ and every entry of $B$, in column or row order fixed by the encoding. A rational entry is a signed binary numerator divided by a positive binary denominator, using canonical integer encodings and unambiguous boundaries. Reduction to lowest terms is not required. The bit length $N$ includes all entries and dimension data; the input is not a generating circuit or an oracle. Full column rank and $m\ge n\ge1$ are promises. No behavior on unpromised inputs is required for the target.
+--
+--   The rank-$n$ lattice is
+--
+--
+--   $$
+--
+--   \Lambda(B)=\{Bz:z\in\mathbb Z^n\}\subseteq\mathbb R^m.
+--
+--   $$
+--
+--
+--   The columns are linearly independent over the rationals, equivalently over the reals, so $Bz\ne0$ for every nonzero integer coordinate vector $z$. With the Euclidean norm $\|v\|_2=(\sum_{i=1}^m v_i^2)^{1/2}$, define
+--
+--
+--   $$
+--
+--   \lambda_1(\Lambda(B))=
+--   \min_{z\in\mathbb Z^n\setminus\{0\}}\|Bz\|_2.
+--
+--   $$
+--
+--
+--   Full rank makes this a discrete lattice in its linear span, so the positive minimum is attained.
+--
+--   Successful output is a finite binary encoding of a nonzero integer vector $z\in\mathbb Z^n$ with $\|Bz\|_2=\lambda_1(\Lambda(B))$. Equivalently, it satisfies the exact rational inequalities
+--
+--
+--   $$
+--
+--   \forall u\in\mathbb Z^n\setminus\{0\},\qquad
+--   \sum_{i=1}^m(Bz)_i^2\le\sum_{i=1}^m(Bu)_i^2.
+--
+--   $$
+--
+--
+--   Any minimizer is acceptable, including either sign and any of several shortest vectors. The integer coordinates refer to the input basis. An approximate length, a short vector with a factor greater than one, or a real-valued coordinate approximation is not this output. The algorithm may report failure or return a nonoptimal vector on unsuccessful executions; all executions remain subject to both resource bounds.
+--
+--   Use a uniform probabilistic multitape Turing machine with read-only input, write-only output and a one-way stream of independent fair random bits. Working space counts every used work-tape bit, including saved random bits, counters, intermediate vectors, basis transformations and precision data. The random source cannot be revisited as free writable storage. No external writable memory, preprocessing oracle or nonuniform advice is available. Input and final output tapes are not counted as working storage, but every operation reading or writing them counts toward time. All arithmetic is charged in bit operations; arbitrary-precision arithmetic is not a unit-cost instruction.
+--
+--   The success probability is at least $2/3$ separately for every fixed valid input, over the machine’s internal random bits. The time and space bounds are worst-case over those bits, including unsuccessful executions, and include preprocessing and all precision management. The same constants $C,d$ apply to all ranks, ambient dimensions and coefficient lengths. Different fixed polynomial exponents for time and space can be absorbed into one $d$. A deterministic algorithm qualifies as a special case.
+--
+--   No uniqueness, reduced-basis, random-lattice or special-lattice promise is imposed. The desired exponential base is any absolute constant $2^C$; no particular base such as two is required. The task is an exact search-algorithm existence proposition, not a separate numerical approximation of $\lambda_1$.
+--
+--   Supply an algorithm and complete Lean-checked proofs of both simultaneous resource bounds and its exact success probability on every valid rational basis. Alternatively, supply a complete Lean-checked proof that no algorithm and absolute constants $C,d$ satisfy the displayed requirements.
+--
+--   A single-exponential algorithm using exponential space, a polynomial-space algorithm with $2^{\Theta(n\log n)}$ time, a heuristic or average-case guarantee, or an approximation algorithm does not settle the question. A counterexample to one enumeration or sieving procedure does not rule out all algorithms. A lower bound conditional on an unproved lattice-hardness assumption is not an unconditional negative resolution.
+-- source:
+--   TCS-6619, Exact Euclidean SVP in single-exponential time and polynomial space, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6619. Daniele Micciancio; Panagiotis Voulgaris A Deterministic Single Exponential Time Algorithm for Most Lattice Problems based on Voronoi Cell Computations, ECCC TR10-014 revision 1, 3 March 2012; §2 precision convention and §6 p. 22; SIAM Journal on Computing 42(3), 1364–1391 (2013), DOI 10.1137/100811970; STOC 2010 precursor https://eccc.weizmann.ac.il/report/2010/014/revision/1/. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/Lattices.lean (TCS500.Full.D.shortSpaceSVP).
+
+import Definitions.hex_68.hex_d0.Def_TCS500_D_Structures
+
+theorem TCS500.Atlas.TCS6619 :
+    TCS500.Full.D.shortSpaceSVP := by sorry

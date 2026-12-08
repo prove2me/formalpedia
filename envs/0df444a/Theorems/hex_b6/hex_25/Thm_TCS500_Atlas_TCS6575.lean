@@ -1,0 +1,60 @@
+-- Prove2me | Theorems.hex_b6.hex_25.Thm_TCS500_Atlas_TCS6575
+-- name    : TCS500.Atlas.TCS6575
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:49:46.173484+00:00
+-- url     : https://prove2.me/theorems/b625384a-0f0f-551a-bf53-c8eda07280d9
+-- title:
+--   Deterministic k-server conjecture (TCS-6575)
+-- statement:
+--   For every integer $k\ge1$, every finite or infinite metric space $(M,d)$ with at least $k+1$ points, and every initial configuration $C_0\in M^k$, do there exist a deterministic online rule $A$ and a finite $\beta\ge0$ such that
+--
+--   $$
+--   \operatorname{cost}_A(\sigma;C_0)\le k\operatorname{OPT}(\sigma;C_0)+\beta
+--   $$
+--
+--    for every finite request sequence $\sigma$? Both parties have exactly $k$ servers and start at $C_0$; movement cost is the sum of distances in the model below. The rule and additive constant may depend on the metric and initial placement, but not on the future requests.
+--
+--   For every integer $k\ge1$, define the universal deterministic competitive-ratio infimum
+--
+--
+--   $$
+--   R_{\mathrm{det}}(k)=\inf\mathcal R_k,
+--   $$
+--
+--
+--   where
+--
+--
+--   $$
+--   \mathcal R_k=\Bigl\{r\in[1,\infty):\ \forall(M,d)\in\mathcal M_k\ \forall C_0\in M^k\ \exists A\ \exists\beta\in\mathbb R_{\ge0}\ \forall\sigma\in M^{<\omega},\quad
+--   \operatorname{cost}_{A}(\sigma;C_0)\le r\operatorname{OPT}(\sigma;C_0)+\beta\Bigr\}.
+--   $$
+--
+--
+--   Here $\mathcal M_k$ consists of all finite or infinite metric spaces having at least $k+1$ points, $A$ is a deterministic online rule in the serving model below, and $M^{<\omega}$ is the set of all finite request sequences, including the empty sequence.
+--
+--   A metric space here consists of a set $M$ and a function $d:M\times M\to\mathbb R_{\ge0}$ with finite values, satisfying $d(x,y)=0$ exactly when $x=y$, symmetry, and $d(x,z)\le d(x,y)+d(y,z)$. The space is known to the rule. It need not be finite, bounded, discrete, complete, compact, or given by computable distances. The quantifier ranges over ordinary set-based metric spaces.
+--
+--   There are exactly $k$ servers with equal movement costs. For precise bookkeeping label them by $[k]=\{1,\ldots,k\}$ and write a configuration as a tuple $C=(x_1,\ldots,x_k)\in M^k$. Several servers may occupy the same point. Labels only identify which server moves and confer no different costs or service capabilities; the physical configuration is a multiset. The initial tuple $C_0$ is specified before the first request and is identical for the online rule and the offline comparator.
+--
+--   For a request sequence $\sigma=(q_1,\ldots,q_T)$, request $q_t$ must be served before $q_{t+1}$ is revealed. If a server already occupies $q_t$, all servers stay put and the cost of that step is zero. Otherwise the rule chooses one index $i_t\in[k]$, moves that server from its current position $x_{i_t,t-1}$ to $q_t$, and pays $d(x_{i_t,t-1},q_t)$. All other positions remain unchanged. Let $\delta_t$ denote this step cost. The total cost is $\sum_{t=1}^{T}\delta_t$. These are lazy moves; for the ordinary sum-of-movement-distances objective, the classical laziness lemma shows that this restriction does not worsen the attainable competitive guarantees.
+--
+--   A deterministic online rule is a function assigning a legal next move to each nonempty revealed request prefix, with the current configuration determined recursively from earlier moves. On two sequences with the same prefix it must make the same decisions through that prefix. It may use the known metric, $k$, the initial tuple, and the whole revealed history. No random bits, future-dependent advice, request horizon or next request are provided. All finite sequences are included, of arbitrary length; the definition also covers requests chosen adaptively from the rule's past moves. Covered requests may remain in the remembered history.
+--
+--   This is a question about existence of online decision rules, without any time, space, computability, finite-program or finite-precision restriction. In particular, a rule on a specified real metric is an abstract function; no unmentioned representation of all real distances is required. The ratio $r$ depends only on $k$. The chosen rule and finite constant $\beta$ may depend on $k,r,(M,d),C_0$, but neither may be chosen after seeing the future sequence. The same $A,\beta$ must satisfy the inequality for all sequence lengths and contents on that metric and initial placement.
+--
+--   The quantity $\operatorname{OPT}(\sigma;C_0)$ is the minimum total cost of all legal lazy move sequences serving $\sigma$ from $C_0$, with all requests known in advance. There are at most $k^T$ choices of server indices, so the minimum is attained and finite even when $M$ is infinite. Both costs are zero for the empty sequence. There is no final return requirement and no prescribed terminal configuration. The competitive inequality is used directly, including when $\operatorname{OPT}=0$; it is not a quotient by a possibly zero cost.
+--
+--   Movement costs and $\beta$ have the same distance units, while $r$ and $R_{\mathrm{det}}(k)$ are dimensionless. Multiplying all distances by a positive constant rescales costs and the allowed additive constant, but does not change the competitive ratio. No normalization of metric diameter is imposed.
+--
+--   The known universal upper bound gives $2k-1\in\mathcal R_k$, so this set is nonempty and its real infimum exists; the deterministic lower bound gives $k\le R_{\mathrm{det}}(k)\le2k-1$. The infimum need not be attained. For $u\ge1$, an upper bound $R_{\mathrm{det}}(k)\le u$ means that for every $\eta>0$, the ratio $u+\eta$ belongs to $\mathcal R_k$. The selected rules and additive constants may depend on $\eta$. A lower bound $\ell\ge1$ means that for every $r\in[1,\ell)$ there exist a metric and initial placement such that every online rule and every finite additive constant fail the competitive inequality on some finite sequence. The obstructing metric may depend on $r$; no single metric witnessing attainment of a supremum is required.
+--
+--   Prove in Lean that for each $k$, metric and initial configuration, a deterministic online rule and a finite additive constant give the stated $k$-competitive bound on every sequence. To refute it, fix one such setting and defeat every rule and additive constant.
+-- source:
+--   TCS-6575, Deterministic k-server conjecture, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6575. Mark S. Manasse; Lyle A. McGeoch; Daniel D. Sleator Competitive Algorithms for Server Problems, Journal of Algorithms 11:208–230, DOI 10.1016/0196-6774(90)90003-W; Section 2 Lemma 1 pp. 211–212, Theorem 5 in Section 4, Theorem 6 and Corollary 7 pp. 220–222; same-start additive-cost discussion read https://www.cs.cmu.edu/~sleator/papers/server-problems.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Online.lean (Atlas500.GroupC.TCS6575).
+
+import Definitions.hex_36.hex_f5.Def_TCS500_C_Circuits
+
+theorem TCS500.Atlas.TCS6575 :
+    Atlas500.GroupC.TCS6575 := by sorry

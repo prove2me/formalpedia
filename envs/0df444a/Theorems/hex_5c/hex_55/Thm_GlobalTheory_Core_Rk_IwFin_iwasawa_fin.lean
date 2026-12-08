@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_55.Thm_GlobalTheory_Core_Rk_IwFin_iwasawa_fin
 -- name    : GlobalTheory.Core.Rk.IwFin.iwasawa_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:52:14.008711+00:00
 -- url     : https://prove2.me/theorems/5c55bf5d-1a5a-53c7-88c7-fc76b70100f3

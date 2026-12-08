@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_3b.Thm_GlobalTheory_CompanionTheory_Jp_RhoSplit_mem_level_square_congruence_iff
 -- name    : GlobalTheory.CompanionTheory.Jp.RhoSplit.mem_level_square_congruence_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:24:12.984673+00:00
 -- url     : https://prove2.me/theorems/2f3b456e-7c97-5a67-8c39-2a5cde439f20

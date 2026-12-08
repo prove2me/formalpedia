@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_35.Thm_GlobalTheory_T_exists_local_model_slice_source_line
 -- name    : GlobalTheory.T.exists_local_model_slice_source_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:40:21.770567+00:00
 -- url     : https://prove2.me/theorems/5f35e8c3-cb3e-5b7e-b3dc-7298d5e34a89

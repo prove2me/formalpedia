@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_12.Thm_Formalism_L2_Col_ScNum_idx_step
 -- name    : Formalism.L2.Col.ScNum.idx_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:28:01.017109+00:00
 -- url     : https://prove2.me/theorems/6e12274e-6c29-51b2-9ba9-3525bd03cde0

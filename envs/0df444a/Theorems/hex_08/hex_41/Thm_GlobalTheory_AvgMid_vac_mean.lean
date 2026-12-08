@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_41.Thm_GlobalTheory_AvgMid_vac_mean
 -- name    : GlobalTheory.AvgMid.vac_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:01:29.478703+00:00
 -- url     : https://prove2.me/theorems/08414f14-ea52-5f32-9ae6-c196e1a81de1

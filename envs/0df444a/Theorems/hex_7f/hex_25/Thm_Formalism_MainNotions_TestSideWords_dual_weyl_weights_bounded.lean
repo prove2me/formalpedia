@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_25.Thm_Formalism_MainNotions_TestSideWords_dual_weyl_weights_bounded
 -- name    : Formalism.MainNotions.TestSideWords.dual_weyl_weights_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:48:54.073299+00:00
 -- url     : https://prove2.me/theorems/7f254428-2c60-560c-a38a-ccb019547033

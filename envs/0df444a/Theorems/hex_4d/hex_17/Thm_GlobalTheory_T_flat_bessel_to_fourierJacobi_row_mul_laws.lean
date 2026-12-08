@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_17.Thm_GlobalTheory_T_flat_bessel_to_fourierJacobi_row_mul_laws
 -- name    : GlobalTheory.T.flat_bessel_to_fourierJacobi_row_mul_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:01:36.252999+00:00
 -- url     : https://prove2.me/theorems/4d1703ce-eb69-5211-8ec9-db9cbf9c5ab0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_5b.Thm_GlobalTheory_T_casimir_glFactor_embedding_mem_capelliAlgebra
 -- name    : GlobalTheory.T.casimir_glFactor_embedding_mem_capelliAlgebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:14:38.911478+00:00
 -- url     : https://prove2.me/theorems/e95b9186-c9e7-558a-afdf-5db086e31530

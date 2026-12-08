@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_81.Thm_GlobalTheory_FinPl_UnitPlaces_latA_eq_latV
 -- name    : GlobalTheory.FinPl.UnitPlaces.latA_eq_latV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:58:52.890243+00:00
 -- url     : https://prove2.me/theorems/d08144d6-d777-5c32-ae61-00cd0579591f

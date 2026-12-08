@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_6f.Thm_GlobalTheory_StoneVN_modul_mem
 -- name    : GlobalTheory.StoneVN.modul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:20:34.991359+00:00
 -- url     : https://prove2.me/theorems/6a6fad34-cb23-55df-a119-b8a8eae6200f

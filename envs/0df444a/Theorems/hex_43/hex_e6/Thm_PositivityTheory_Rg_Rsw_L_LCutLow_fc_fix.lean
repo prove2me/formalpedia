@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_e6.Thm_PositivityTheory_Rg_Rsw_L_LCutLow_fc_fix
 -- name    : PositivityTheory.Rg.Rsw.L.LCutLow.fc_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:38:31.347481+00:00
 -- url     : https://prove2.me/theorems/43e62df2-0aa7-57d0-8eae-3747783be550

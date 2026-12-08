@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_e9.Thm_GlobalTheory_T_orthProjHyperbolicNegativeSpan_fixes_basis_and_idempotent
 -- name    : GlobalTheory.T.orthProjHyperbolicNegativeSpan_fixes_basis_and_idempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:40:45.014716+00:00
 -- url     : https://prove2.me/theorems/01e9acf8-b1d9-5cbc-b0cf-388170d27ef8

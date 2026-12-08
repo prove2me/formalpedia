@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_32.Thm_StabExtentRank_corollary_6_5
 -- name    : StabExtentRank.corollary_6_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:45:10.069022+00:00
 -- url     : https://prove2.me/theorems/cc326267-13c5-5836-a2a9-d6bd46db3e71

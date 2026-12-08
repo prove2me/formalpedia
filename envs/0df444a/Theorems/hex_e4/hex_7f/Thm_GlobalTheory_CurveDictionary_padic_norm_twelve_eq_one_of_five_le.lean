@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_7f.Thm_GlobalTheory_CurveDictionary_padic_norm_twelve_eq_one_of_five_le
 -- name    : GlobalTheory.CurveDictionary.padic_norm_twelve_eq_one_of_five_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:22:27.646607+00:00
 -- url     : https://prove2.me/theorems/e47fd0dc-36e8-52a4-984b-d376f17e862b

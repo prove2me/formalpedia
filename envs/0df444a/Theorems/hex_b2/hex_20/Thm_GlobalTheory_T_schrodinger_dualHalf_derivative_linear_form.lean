@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_20.Thm_GlobalTheory_T_schrodinger_dualHalf_derivative_linear_form
 -- name    : GlobalTheory.T.schrodinger_dualHalf_derivative_linear_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:44:01.957215+00:00
 -- url     : https://prove2.me/theorems/b2202736-c967-5c64-893a-ba5260f11d5c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_36.Thm_GlobalTheory_TypeBase_bc_apply
 -- name    : GlobalTheory.TypeBase.bc_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:05:55.528708+00:00
 -- url     : https://prove2.me/theorems/df36aaf6-f3e2-5df9-8627-6531c9e69bca

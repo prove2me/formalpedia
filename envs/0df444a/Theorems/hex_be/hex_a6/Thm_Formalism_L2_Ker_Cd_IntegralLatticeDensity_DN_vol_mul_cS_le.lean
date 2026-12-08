@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_a6.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_DN_vol_mul_cS_le
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.DN.vol_mul_cS_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:05:44.998732+00:00
 -- url     : https://prove2.me/theorems/bea604b1-ed9f-58e2-9e9b-e08ffc6209bc

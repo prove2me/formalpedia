@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_58.Thm_GlobalTheory_CompactOpenIntegers_open_compact_hat
 -- name    : GlobalTheory.CompactOpenIntegers.open_compact_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:23:45.767314+00:00
 -- url     : https://prove2.me/theorems/6a585c4a-ae59-5f06-bf34-380e1caed333

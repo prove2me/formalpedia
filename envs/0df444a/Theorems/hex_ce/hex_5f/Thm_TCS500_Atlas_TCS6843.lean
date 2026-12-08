@@ -1,0 +1,51 @@
+-- Prove2me | Theorems.hex_ce.hex_5f.Thm_TCS500_Atlas_TCS6843
+-- name    : TCS500.Atlas.TCS6843
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:49:51.443382+00:00
+-- url     : https://prove2.me/theorems/ce5f6d58-5314-5a14-a5ae-4f3aad67f7b7
+-- title:
+--   Cutoff for bounded-degree transitive expanders (TCS-6843)
+-- statement:
+--   Does every sequence of bounded-degree vertex-transitive expander graphs exhibit total-variation cutoff for lazy simple random walk? More precisely, consider any sequence $(G_k)_{k\ge1}$ of finite connected undirected simple graphs, with $N_k=|V(G_k)|\to\infty$. Assume each $G_k$ is vertex-transitive, that there is a fixed integer $D\ge3$ with $3\le d_k\le D$ for its vertex degree $d_k$, and that the lazy-walk spectral gaps satisfy $\gamma_k\ge\delta$ for some constant $\delta>0$ independent of $k$. Must
+--
+--
+--   $$
+--   \forall\varepsilon\in(0,1/2),\qquad\lim_{k\to\infty}\frac{t_k(\varepsilon)}{t_k(1-\varepsilon)}=1?
+--   $$
+--
+--
+--   The transition rule and worst-start mixing times $t_k$ are defined below. The constants $D$ and $\delta$ may depend on the sequence. No quantitative cutoff window or common leading constant for different sequences is demanded.
+--
+--   A simple graph has no loops or parallel edges. Vertex-transitive means that for any vertices $x,y$ there is a bijection of the vertex set preserving adjacency in both directions and mapping $x$ to $y$. Consequently all its vertices have the same degree $d_k$. The graph sequence is deterministic and need not come from a particular construction or a random-graph model.
+--
+--   One lazy-walk step stays at the current vertex with probability $1/2$, and otherwise chooses a neighbor uniformly and moves there. Its transition matrix is
+--
+--
+--   $$
+--   P_k(x,y)=\begin{cases}1/2&y=x,\\1/(2d_k)&\{x,y\}\in E(G_k),\\0&\text{otherwise}.\end{cases}
+--   $$
+--
+--
+--   The stationary probability is $\pi_k(y)=1/N_k$. List the real eigenvalues in decreasing order as $1=\lambda_{1,k}>\lambda_{2,k}\ge\cdots\ge\lambda_{N_k,k}\ge0$, and set $\gamma_k=1-\lambda_{2,k}$. A uniformly positive lower bound on $\gamma_k$, together with bounded degree, is the expander assumption used here. Laziness includes bipartite graphs without periodicity problems.
+--
+--   At an integer time $t\ge0$, let
+--
+--
+--   $$
+--   d_k(t)=\max_{x\in V(G_k)}\frac12\sum_{y\in V(G_k)}\left|P_k^t(x,y)-\frac1{N_k}\right|,\qquad t_k(\eta)=\min\{t\in\mathbb N_0:d_k(t)\le\eta\}\quad(0<\eta<1).
+--   $$
+--
+--
+--   The maximum is over every starting vertex. Times count discrete lazy steps, including steps that stay put. For a fixed $\varepsilon\in(0,1/2)$, the denominator $t_k(1-\varepsilon)$ is positive for all sufficiently large $k$; the limit uses this eventual tail. The displayed ratio condition defines total-variation cutoff. It asks that the transition between distance near one and distance near zero occupy a vanishing fraction of the mixing time.
+--
+--   The source first states the question with one fixed degree. Allowing degree to vary in a fixed finite range is equivalent at the level of this universal conjecture: each degree occurring infinitely often gives a fixed-degree subsequence. Neither degrees growing without bound nor expansion constants tending to zero are admitted.
+--
+--   Give a complete mathematically correct Lean-checked proof that every sequence satisfying the hypotheses has the displayed cutoff property, or a Lean-checked refutation. A negative answer must establish a sequence satisfying every hypothesis for which the ratio limit fails for at least one fixed $\varepsilon\in(0,1/2)$. A single finite graph cannot refute an asymptotic cutoff statement. Logarithmic mixing-time bounds alone, cutoff in a different distance, or a result only for a special class of expanders do not meet the criterion.
+-- source:
+--   TCS-6843, Cutoff for bounded-degree transitive expanders, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6843. David A. Levin; Yuval Peres; with contributions by Elizabeth L. Wilmer Markov Chains and Mixing Times, Second Edition, Chapter 26, Question 5, printed page 360 (PDF page 376); Chapter 18 for total-variation cutoff. https://pages.uoregon.edu/dlevin/MARKOV/mcmt2e.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Chains.lean (Atlas500.GroupC.TCS6843).
+
+import Definitions.hex_36.hex_f5.Def_TCS500_C_Circuits
+
+theorem TCS500.Atlas.TCS6843 :
+    Atlas500.GroupC.TCS6843 := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_23.Thm_Formalism_L2_KerInert_IntegralUnitSubstitution_subst_lg
 -- name    : Formalism.L2.KerInert.IntegralUnitSubstitution.subst_lg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:10:20.55221+00:00
 -- url     : https://prove2.me/theorems/fb2331cb-77f6-5e6a-861c-91f496716ea3

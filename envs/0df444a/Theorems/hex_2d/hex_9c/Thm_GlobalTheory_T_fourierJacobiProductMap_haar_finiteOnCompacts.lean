@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_9c.Thm_GlobalTheory_T_fourierJacobiProductMap_haar_finiteOnCompacts
 -- name    : GlobalTheory.T.fourierJacobiProductMap_haar_finiteOnCompacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:31:24.235524+00:00
 -- url     : https://prove2.me/theorems/2d9c8448-bd2d-5913-9361-12a81c0ef48e

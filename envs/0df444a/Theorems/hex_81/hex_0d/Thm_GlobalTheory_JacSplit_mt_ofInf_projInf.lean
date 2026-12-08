@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_0d.Thm_GlobalTheory_JacSplit_mt_ofInf_projInf
 -- name    : GlobalTheory.JacSplit.mt_ofInf_projInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:02:15.640839+00:00
 -- url     : https://prove2.me/theorems/810d0f7d-7e33-5b68-8dde-173b987fcd25

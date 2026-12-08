@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_fe.Thm_GlobalTheory_AlgPair_sum_left
 -- name    : GlobalTheory.AlgPair.sum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:08:01.124016+00:00
 -- url     : https://prove2.me/theorems/16fe48ff-98b7-547b-8f97-fdc4705a5a98

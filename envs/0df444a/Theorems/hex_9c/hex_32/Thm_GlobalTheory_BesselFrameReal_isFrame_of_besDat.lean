@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_32.Thm_GlobalTheory_BesselFrameReal_isFrame_of_besDat
 -- name    : GlobalTheory.BesselFrameReal.isFrame_of_besDat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:07:48.469627+00:00
 -- url     : https://prove2.me/theorems/9c32dd42-8fef-57f2-9702-74e8d9475210

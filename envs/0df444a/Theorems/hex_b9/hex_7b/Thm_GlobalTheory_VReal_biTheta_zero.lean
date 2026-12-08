@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_7b.Thm_GlobalTheory_VReal_biTheta_zero
 -- name    : GlobalTheory.VReal.biTheta_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:29:30.896196+00:00
 -- url     : https://prove2.me/theorems/b97bf0da-005c-5306-a3da-21b32b312e60

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_27.Thm_GlobalTheory_ResLine_setLIntegral_tsum_unfold
 -- name    : GlobalTheory.ResLine.setLIntegral_tsum_unfold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:27:25.818934+00:00
 -- url     : https://prove2.me/theorems/86276615-88f7-5640-a4dc-cfe35e05467d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_e9.Thm_GlobalTheory_UnipThetaMean_thetaSum_op
 -- name    : GlobalTheory.UnipThetaMean.thetaSum_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:29:18.003864+00:00
 -- url     : https://prove2.me/theorems/ace9aace-63f5-5e54-863a-f9363a72a31e

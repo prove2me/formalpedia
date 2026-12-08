@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_18.Thm_GlobalTheory_CompanionTheory_ResMu_resA_n_inv
 -- name    : GlobalTheory.CompanionTheory.ResMu.resA_n_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:54:25.940062+00:00
 -- url     : https://prove2.me/theorems/fe18bc1f-73de-527c-a51e-22edc0dc5115

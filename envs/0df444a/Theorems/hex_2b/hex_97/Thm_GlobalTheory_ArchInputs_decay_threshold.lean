@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_97.Thm_GlobalTheory_ArchInputs_decay_threshold
 -- name    : GlobalTheory.ArchInputs.decay_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:10:31.783966+00:00
 -- url     : https://prove2.me/theorems/2b97a160-5413-54b7-af51-6b218de54cb4

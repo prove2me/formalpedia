@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_77.Thm_SubdivisionSNFCore_subdiv_signless_dim_gt
 -- name    : SubdivisionSNFCore.subdiv_signless_dim_gt
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T04:40:48.392002+00:00
 -- url     : https://prove2.me/theorems/ac77658c-5ce9-524a-b6a2-0c57c1747e3a

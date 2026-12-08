@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_b1.Thm_GlobalTheory_T_bigCell_integral_topDensity_eq_levelZero
 -- name    : GlobalTheory.T.bigCell_integral_topDensity_eq_levelZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T13:38:24.707822+00:00
 -- url     : https://prove2.me/theorems/cdb10eb2-1b91-5684-b1f5-66c9d4f440bd

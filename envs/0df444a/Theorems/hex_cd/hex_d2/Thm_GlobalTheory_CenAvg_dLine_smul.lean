@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_d2.Thm_GlobalTheory_CenAvg_dLine_smul
 -- name    : GlobalTheory.CenAvg.dLine_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:06:38.399118+00:00
 -- url     : https://prove2.me/theorems/cdd29377-e40d-5faf-aaf8-603dc57ce54c

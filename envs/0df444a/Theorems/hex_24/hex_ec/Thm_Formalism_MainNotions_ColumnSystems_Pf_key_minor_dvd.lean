@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ec.Thm_Formalism_MainNotions_ColumnSystems_Pf_key_minor_dvd
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.key_minor_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:02:10.307475+00:00
 -- url     : https://prove2.me/theorems/24eca1c7-9257-5582-ba73-bdb4f7c30c44

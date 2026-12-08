@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_e0.Thm_GlobalTheory_KAvg_continuous_prH
 -- name    : GlobalTheory.KAvg.continuous_prH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:16:55.11157+00:00
 -- url     : https://prove2.me/theorems/62e05d1d-6c95-5a01-871b-3604cc883ca6

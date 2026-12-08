@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d8.Thm_GlobalTheory_SeeSaw_Model_exists_dat_not_comm
 -- name    : GlobalTheory.SeeSaw.Model.exists_dat_not_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:46:51.884489+00:00
 -- url     : https://prove2.me/theorems/13d8768a-bb81-579d-add8-0e1c1851322f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_71.Thm_LSWCuttingPlane_SFMArcs_lemma_65
 -- name    : LSWCuttingPlane.SFMArcs.lemma_65
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T22:59:41.489843+00:00
 -- url     : https://prove2.me/theorems/817132aa-7b78-4b0c-a7fb-d10ef50a2fce

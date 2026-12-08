@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_71.Thm_GlobalTheory_ThK_DescB_FinKMatch_one_mem_UAt
 -- name    : GlobalTheory.ThK.DescB.FinKMatch.one_mem_UAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:06:55.325028+00:00
 -- url     : https://prove2.me/theorems/76719e7f-87ce-5dc0-b337-b170928ad66f

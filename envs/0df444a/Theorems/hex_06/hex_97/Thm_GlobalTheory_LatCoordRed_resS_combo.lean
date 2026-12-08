@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_97.Thm_GlobalTheory_LatCoordRed_resS_combo
 -- name    : GlobalTheory.LatCoordRed.resS_combo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:18:38.918897+00:00
 -- url     : https://prove2.me/theorems/06979122-064e-574d-8f04-683b774174b1

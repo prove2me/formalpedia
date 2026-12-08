@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_05.Thm_GlobalTheory_DisjComb_split_latO
 -- name    : GlobalTheory.DisjComb.split_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:19:01.14401+00:00
 -- url     : https://prove2.me/theorems/f60511ee-f372-578a-8b46-03f452732101

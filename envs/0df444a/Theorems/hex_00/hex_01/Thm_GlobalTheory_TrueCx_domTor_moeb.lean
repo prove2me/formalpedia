@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_01.Thm_GlobalTheory_TrueCx_domTor_moeb
 -- name    : GlobalTheory.TrueCx.domTor_moeb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:08:09.864711+00:00
 -- url     : https://prove2.me/theorems/000117f4-b869-5cc9-89d0-4c35072b9288

@@ -1,0 +1,73 @@
+-- Prove2me | Theorems.hex_eb.hex_40.Thm_TCS500_Atlas_TCS0954
+-- name    : TCS500.Atlas.TCS0954
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:50:55.687936+00:00
+-- url     : https://prove2.me/theorems/eb407925-bf9a-5d13-a013-1477fbbf04e5
+-- title:
+--   Subquadratic metric TSP cost estimation below factor two (TCS-0954)
+-- statement:
+--   Do there exist an absolute constant $\delta\in(0,1)$ and a classical randomized distance-query algorithm that estimates the minimum traveling-salesperson tour cost of every $n$-point metric within a factor $2-\delta$, using $o(n^2)$ distance queries?
+--
+--   For a metric $d$ on $[n]=\{1,\ldots,n\}$, with $n\ge3$, define
+--
+--
+--   $$
+--   \operatorname{TSP}(d)=\min_{\pi\in\mathfrak S_n}\sum_{j=1}^{n}d\bigl(\pi(j),\pi(j+1)\bigr),\qquad \pi(n+1)=\pi(1).
+--   $$
+--
+--
+--   The algorithm knows $n$ and can request $d(i,j)$ for any chosen pair of labels. Its output $Z$ must satisfy
+--
+--
+--   $$
+--   \Pr\!\left[\operatorname{TSP}(d)\le Z\le(2-\delta)\operatorname{TSP}(d)\right]\ge\frac23
+--   $$
+--
+--
+--   for every input metric. Only the number of oracle calls is bounded; the output is a cost estimate and need not describe a tour.
+--
+--   The input consists of a known integer $n\ge3$, the labels $[n]$, and an oracle for a function $d:[n]\times[n]\to\mathbb R_{\ge0}$. It is promised that $d(i,j)=0$ exactly when $i=j$, that $d(i,j)=d(j,i)$, and that
+--
+--
+--   $$
+--   d(i,k)\le d(i,j)+d(j,k)\quad\text{for all }i,j,k\in[n].
+--   $$
+--
+--
+--   Thus all off-diagonal distances are finite positive real numbers. The triangle inequality and symmetry are input promises, not properties that the algorithm must verify. Metrics are arbitrary: no Euclidean embedding, dimension bound, integer-distance restriction, bounded aspect ratio or distribution on inputs is supplied.
+--
+--   One query consists of specifying labels $i,j\in[n]$ and receiving the exact real distance $d(i,j)$. It costs one oracle call. Queries may depend on earlier replies and on the algorithm’s private randomness. Repeated calls are charged again. Diagonal values are known to be zero; allowing a paid diagonal call gives no additional information. The metric remains fixed throughout the execution and is chosen independently of the random bits.
+--
+--   The algorithm is uniform: a single finite program works for every $n$. To specify computation with exact real oracle replies, use a classical real-register machine with rational program constants, ordinary finite control, integer counters, and exact real arithmetic and comparisons. Allowed real operations are addition, subtraction, multiplication and division by a nonzero value; registers may store queried distances and calculated real values. Randomness consists of independent fair bits, which may be used to select labels. Integer computation, local arithmetic, storage and random-bit generation are not charged to the query budget. They must define an algorithm that halts with probability one on each input. No advice depending on the metric or on $n$, quantum queries, further metric oracle, precomputed spanning tree or access to unqueried matrix entries is available.
+--
+--   This is a query-complexity question, so there is no polynomial-time or subquadratic-time requirement on the computation between calls. In particular, the original source’s suggestion of subquadratic total time is a stronger aspiration, not an additional condition for answering its primary query question. A positive solution with such a time bound would also solve this card, provided it meets all the stated guarantees.
+--
+--   The output $Z$ is one real value. On a successful execution it is an upper estimate at most $2-\delta$ times the optimum. An equivalent lower-estimate convention would require $\operatorname{TSP}(d)/(2-\delta)\le Z'\le\operatorname{TSP}(d)$; multiplication by the fixed approximation factor converts between the conventions without oracle calls. The algorithm may fail to meet the interval on at most one third of its random executions. Success is required for each metric individually, not merely on average over an input distribution.
+--
+--   The query bound is worst case over inputs and random executions, apart from null-probability exceptional executions. Formally, there must exist $q:\mathbb N\to\mathbb N$ such that every $n$-point input uses at most $q(n)$ oracle calls with probability one, and
+--
+--
+--   $$
+--   \lim_{n\to\infty}\frac{q(n)}{n^2}=0.
+--   $$
+--
+--
+--   The constant $\delta$, the program and this bound are independent of all distance values. There is no hidden dependence on the ratio of the largest to the smallest positive distance. For finitely many small $n$, all pair distances may be queried without affecting the limit. The little-o condition is weaker than demanding $O(n^{2-\gamma})$ for some fixed $\gamma>0$; both a fixed polynomial saving and a genuine slower asymptotic saving would qualify.
+--
+--   The quantifier order is $\exists\delta\;\exists A\;\exists q\;\forall n\ge3\;\forall d$, followed by probability over the execution of $A$. The improvement $\delta$ must be a positive constant; an approximation factor approaching two from below as $n$ grows is insufficient. The card asks whether any such constant improvement exists, not for the largest possible improvement or a full approximation-query tradeoff.
+--
+--   A tour is a cyclic ordering of all labels, using each exactly once before returning to the start. The cost includes that closing edge. The oracle describes the complete metric, so each tour edge costs the queried distance itself; no separate underlying graph path needs to be output. $\mathfrak S_n$ is the set of all permutations of $[n]$. The finite minimum in the definition of $\operatorname{TSP}(d)$ is attained and is strictly positive.
+--
+--   For background, a spanning tree is a connected acyclic graph on all labels, and $\operatorname{MST}(d)$ is the minimum sum of its edge distances. The familiar inequalities $\operatorname{MST}(d)\le\operatorname{TSP}(d)\le2\operatorname{MST}(d)$ explain the factor-two threshold. Estimating the weight of an MST does not give its edges. A graphic metric is the shortest-path distance metric of a connected unweighted undirected graph. A $(1,2)$-metric has every off-diagonal distance equal to one or two. Both are special classes of the general metric inputs here.
+--
+--   This is not a streaming task: a stream reveals entries in an imposed order, whereas the algorithm here chooses each pair it queries. A result that is given a minimum spanning tree as additional input, or promises a spanning tree of unit-distance edges, concerns additional information or structure absent from the target. Full-input approximation algorithms may also use quadratically many distance entries, regardless of their approximation ratio.
+--
+--   Supply a complete Lean-checked proof or refutation of the existence of an absolute $\delta>0$, a uniform classical randomized algorithm and a worst-case query bound $q(n)=o(n^2)$ with the stated success probability for every metric. A positive answer must prove the cost guarantee, the uniform little-o bound independent of the metric’s scale and aspect ratio, and almost-sure halting in the specified oracle model. It need not output a tour or run in subquadratic total time. A negative answer must refute this quantified existence statement for randomized adaptive algorithms; a lower bound only for deterministic algorithms, near-exact approximation, or a specific algorithm is insufficient. Positive results restricted to graphic or $(1,2)$-metrics, or assuming an MST is supplied, do not resolve the arbitrary-metric target. Experimental success rates, conditional computational hardness and an improvement that vanishes with $n$ do not establish the required result.
+-- source:
+--   TCS-0954, Subquadratic metric TSP cost estimation below factor two, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-0954. Krzysztof Onak Open Problems in Sublinear Algorithms, Problem 71: Metric TSP Cost Approximation, Baltimore 2016; page last edited 18 January 2016, revision 956. The primary request is fewer than quadratic distance queries; a subquadratic total running time is presented as an additional stronger goal. https://sublinear.info/index.php?title=Open_Problems:71. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupA/Arithmetic.lean (AtlasA.Arith.TCS0954).
+
+import Definitions.hex_5e.hex_8f.Def_TCS500_A_Streams
+
+theorem TCS500.Atlas.TCS0954 :
+    AtlasA.Arith.TCS0954 := by sorry

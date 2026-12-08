@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_9a.Thm_GlobalTheory_LastOpPf_heisO_split
 -- name    : GlobalTheory.LastOpPf.heisO_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:55:21.214363+00:00
 -- url     : https://prove2.me/theorems/6b9a2a15-116b-56cc-b7e1-e66a4de8a590

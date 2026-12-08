@@ -1,0 +1,85 @@
+-- Prove2me | Theorems.hex_4f.hex_44.Thm_TCS500_Atlas_TCS6105
+-- name    : TCS500.Atlas.TCS6105
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:47:20.883724+00:00
+-- url     : https://prove2.me/theorems/4f44d4bd-f253-512f-8be4-063c6e072582
+-- title:
+--   Computability of the Mandelbrot set (TCS-6105)
+-- statement:
+--   Is the Mandelbrot set a computable compact subset of the plane?
+--
+--   Precisely, does there exist a single deterministic Turing machine $A$ such that for every integer $k\ge0$, $A(k)$ halts and outputs a finite nonempty set $S_k$ of points with dyadic rational coordinates satisfying
+--
+--
+--   $$
+--
+--   d_H(S_k,M)\le 2^{-k},
+--
+--   $$
+--
+--
+--   where
+--
+--
+--   $$
+--
+--   M=\{c\in\mathbb C:\ (z_j(c))_{j\ge0}\text{ is bounded}\},\qquad
+--   z_0(c)=0,\quad z_{j+1}(c)=z_j(c)^2+c?
+--
+--   $$
+--
+--
+--   The assertion is unconditional and places no complexity bound on $A$.
+--
+--   Identify $\mathbb C$ with $\mathbb R^2$ and use the Euclidean norm $|\cdot|$. Boundedness of the orbit means that there exists a finite real $R\ge0$, depending on $c$, such that $|z_j(c)|\le R$ for every integer $j\ge0$. For this family, equivalently,
+--
+--
+--   $$
+--
+--   M=\{c:\ \forall j\ge0,\ |z_j(c)|\le2\}.
+--
+--   $$
+--
+--
+--   The set $M$ is nonempty, closed and contained in the closed disk of radius two, hence compact.
+--
+--   A dyadic rational is an integer divided by a nonnegative integer power of two, encoded by signed binary integers for numerator and exponent. The output $S_k$ is an explicit finite list of pairs of such numbers; repetitions may be removed. No bound on the list length is imposed. The accuracy input $k$ has its ordinary finite binary encoding.
+--
+--   For two nonempty compact subsets $X,Y$ of the plane, their Hausdorff distance is
+--
+--
+--   $$
+--
+--   d_H(X,Y)=\max\left\{
+--   \sup_{x\in X}\inf_{y\in Y}|x-y|,
+--   \sup_{y\in Y}\inf_{x\in X}|x-y|
+--   \right\}.
+--
+--   $$
+--
+--
+--   Thus every reported point must be within the stated accuracy of $M$, and every point of $M$ must be within that accuracy of a reported point. A close picture on a selected finite grid without a proved global error guarantee is insufficient.
+--
+--   The machine is an ordinary algorithm operating on finite strings. It receives only $k$; it has no oracle for complex numbers, set membership, the halting problem or a dynamical conjecture. One finite program must work at every precision, rather than a separately chosen program or advice string for each $k$.
+--
+--   This is the standard computable-analysis notion for a fixed compact set. Equivalently, its distance function
+--
+--
+--   $$
+--
+--   \operatorname{dist}(q,M)=\inf_{c\in M}|q-c|
+--
+--   $$
+--
+--
+--   must be uniformly computable: a machine, given any rational point $q\in\mathbb Q^2$ and $k\ge0$, returns a rational number within $2^{-k}$ of this distance. The equivalence uses the fixed compact bound on $M$. The question does not ask for a total exact membership decision on arbitrary real inputs, for a polynomial running time, for the area of $M$, or for its boundary alone.
+--
+--   Give a complete Lean-checked proof or refutation of the existence of $A$ with the stated all-precision Hausdorff guarantee. A positive answer must prove both termination and the approximation bound for every $k$. A negative answer must rule out all ordinary Turing programs with this behavior. An implication from an additional unproved conjecture or an undecidability result for exact real membership does not settle the assertion. This is a binary computability question: a fixed numerical tolerance such as $1/100$ does not replace the requirement to handle every $2^{-k}$.
+-- source:
+--   TCS-6105, Computability of the Mandelbrot set, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6105. Mathieu Hoyrup; Diego Nava Saucedo; Don M. Stull Semicomputable Geometry, ICALP 2018, Article 129; introduction pp. 129:1–129:2 and §1.1 pp. 129:2–129:3 https://doi.org/10.4230/LIPIcs.ICALP.2018.129. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Machines.lean (Atlas500.GroupC.TCS6105).
+
+import Definitions.hex_30.hex_ef.Def_TCS500_C_Machines
+
+theorem TCS500.Atlas.TCS6105 :
+    Atlas500.GroupC.TCS6105 := by sorry

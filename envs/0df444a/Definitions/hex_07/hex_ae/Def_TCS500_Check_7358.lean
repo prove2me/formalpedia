@@ -1,0 +1,113 @@
+-- Prove2me | Definitions.hex_07.hex_ae.Def_TCS500_Check_7358
+-- name    : TCS500_Check_7358
+-- status  : Definition
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:50:50.893155+00:00
+-- url     : https://prove2.me/theorems/07ae97f6-2834-5402-8213-90ae4ca7510c
+-- title:
+--   TCS-7358 · Optimal polynomial-time approximation ratio for Steiner Tree
+-- statement:
+--   Determine the real constant $\rho_{\mathrm{ST}}$, the infimum of achievable expected-cost approximation ratios for undirected weighted Steiner Tree under worst-case polynomial running time. For the valid instances $\mathcal I$ and the uniform randomized, always-feasible algorithms $\mathcal A$ defined below, put
+--
+--   $$
+--
+--   \mathcal R_{\mathrm{ST}}=
+--   \left\{r\in\mathbb R:
+--   r\ge1\ \land\
+--   \exists A\in\mathcal A\ \forall I\in\mathcal I,\
+--   \mathbb E_{\omega}\!\left[\operatorname{cost}_I(A(I;\omega))\right]
+--   \le r\,\operatorname{OPT}(I)\right\},
+--   \qquad
+--   \rho_{\mathrm{ST}}=\inf\mathcal R_{\mathrm{ST}}.
+--
+--   $$
+--
+--   Supply an unambiguous real value $a$ and a complete Lean proof that
+--
+--   $$
+--
+--   \left|a-\rho_{\mathrm{ST}}\right|\le\frac1{100}.
+--
+--   $$
+--
+--   The algorithm and its polynomial time bound may depend on $r$, but must work for every valid instance. The expectation concerns output cost, not running time. No complexity assumption is part of the definition. The requested error is additive in this dimensionless approximation ratio.
+--
+--   ### Definitions and conventions
+--
+--   For an integer $n\ge2$, let $[n]=\{1,\ldots,n\}$. A valid instance $I=(n,E,R,w)$ consists of a connected simple undirected graph $G=([n],E)$, a set of terminals $R\subseteq[n]$ with $2\le |R|\le n$, and nonnegative rational weights $w:E\to\mathbb Q_{\ge0}$. An edge is an unordered pair of distinct vertices; each pair occurs at most once. Connected means every two vertices are joined by a finite path. The whole graph, terminal list and all weights are explicitly given. There is no restriction on the topology, number of terminals, weight magnitudes, or ratio between positive weights.
+--
+--   A feasible solution is an edge set $F\subseteq E$ such that the graph on vertex set
+--
+--   $$
+--
+--   W=R\cup\bigcup_{\{u,v\}\in F}\{u,v\}
+--
+--   $$
+--
+--   with edge set $F$ is connected and has no cycle. Thus the output is one tree containing all terminals; its other vertices may be any subset of the available nonterminals. Its cost and the optimum are
+--
+--   $$
+--
+--   \operatorname{cost}_I(F)=\sum_{e\in F}w(e),
+--   \qquad
+--   \operatorname{OPT}(I)=
+--   \min\{\operatorname{cost}_I(F):F\text{ is a feasible solution of }I\}.
+--
+--   $$
+--
+--   Every valid instance has a feasible solution, so the minimum is over a nonempty finite set and is attained. Output edges must be original input edges. Neither new Steiner points outside $[n]$, a separate cost for selected vertices, a set of pairwise connection demands, nor directed edges are part of this problem.
+--
+--   The following encoding fixes the full bit cost. Write each weight uniquely as $p_e/q_e$, where $p_e\ge0$, $q_e\ge1$, and the integers are relatively prime, so a zero weight is encoded as $0/1$. Order edges lexicographically by their endpoints $u<v$, obtaining $e_1,\ldots,e_m$, and order terminal labels increasingly, obtaining $r_1,\ldots,r_h$. Form one list of integers consisting of $n$, the explicit vertex list $1,\ldots,n$, $m$, the four entries $u,v,p_{e_j},q_{e_j}$ for each edge $e_j=\{u,v\}$ in order, then $h,r_1,\ldots,r_h$. Encode each integer in ordinary binary without leading zeros, with $0$ represented by one zero. Put a separator $\#$ between consecutive integers and no trailing separator. Finally encode the three symbols by $0\mapsto00$, $1\mapsto01$, $\#\mapsto10$. The length of the resulting binary string is $L(I)$. A valid output is the list consisting of $|F|$ followed by the strictly increasing indices of the selected edges in $e_1,\ldots,e_m$, using the same integer, separator and binary-symbol encoding. All numerator, denominator, endpoint and output bits count; arithmetic on rational numbers is not a unit-cost operation.
+--
+--   An algorithm is a single probabilistic multitape Turing machine with a finite program, a fixed finite tape alphabet, a read-only input tape, a fixed finite number of initially blank work tapes, and a sequential output tape. The input is delimited by end markers. Each transition reads the scanned symbols, can write one symbol per writable tape, and moves each head by at most one cell; it counts as one step. A transition may additionally read at most one fresh independent fair random bit. The program and tape count do not depend on the input length. There is no advice, oracle, real-arithmetic instruction or uncharged preprocessing. A deterministic algorithm is included by ignoring the random bits.
+--
+--   The set $\mathcal A$ contains exactly the machines $A$ for which there exist integers $C,k\ge1$ such that, on every binary input $z$ and every random sequence $\omega\in\{0,1\}^{\mathbb N}$, the machine halts within $C(|z|+1)^k$ steps, and on every valid instance and every such sequence its output encodes a feasible solution. Invalid inputs may receive any output within that same bound. The constants $C,k$ may depend on $A$, but not on the instance or the random bits. This is a bound on every execution, not merely an expected-time bound.
+--
+--   The random sequence $\omega$ has the product distribution of independent fair bits; there is no probability distribution on inputs. Since at most $C(L(I)+1)^k$ bits can be read, the expected cost is the finite average over all bit strings of that length, each with equal probability, disregarding unused bits. Infeasibility has no permitted error probability. The multiplicative bound must hold on every valid instance, with no additive cost term or exception for small inputs. Instances with $\operatorname{OPT}(I)=0$ are included: their expected output cost must be zero. As every finite random execution has positive probability and costs are nonnegative, this requires zero output cost on every execution of such an instance.
+--
+--   Known polynomial-time approximations make $\mathcal R_{\mathrm{ST}}$ nonempty; it is bounded below by $1$, so its infimum is a finite real number. An algorithm attaining exactly $\rho_{\mathrm{ST}}$ need not exist. In particular, $\rho_{\mathrm{ST}}=1$ would mean that for every $\varepsilon>0$ some eligible algorithm achieves ratio at most $1+\varepsilon$, without requiring an exact algorithm or one program that takes $\varepsilon$ as an additional input.
+--
+--   For the conditional results in the context, use [P and NP](https://vaclavrozhon.github.io/atlas/definitions.html#p-np) and [RP](https://vaclavrozhon.github.io/atlas/definitions.html#randomization) as defined in the shared glossary. No equality or separation among these classes is assumed in $\rho_{\mathrm{ST}}$.
+--
+--   Shared definitions for this card include [Asymptotic bounds and quantifiers](https://vaclavrozhon.github.io/atlas/definitions.html#asymptotics), [Uniform computation and bit cost](https://vaclavrozhon.github.io/atlas/definitions.html#bit-model), [Languages, P, NP and coNP](https://vaclavrozhon.github.io/atlas/definitions.html#p-np), [BPP, RP and randomized guarantees](https://vaclavrozhon.github.io/atlas/definitions.html#randomization), [Approximation ratios and rounding](https://vaclavrozhon.github.io/atlas/definitions.html#approximation), [Certified numerical answers and infimum exponents](https://vaclavrozhon.github.io/atlas/definitions.html#numerical-answers).
+--
+--   ### Answer criterion
+--
+--   An accepted answer supplies an unambiguous real value $a$ and a complete, mathematically correct Lean proof of
+--
+--   $$
+--
+--   \left|a-\rho_{\mathrm{ST}}\right|\le\frac1{100}
+--
+--   $$
+--
+--   for precisely the instance class and machine model above. A certified interval $[\ell,u]$ with
+--
+--   $$
+--
+--   \ell\le\rho_{\mathrm{ST}}\le u,\qquad u-\ell\le\frac1{50}
+--
+--   $$
+--
+--   qualifies through $a=(\ell+u)/2$. The value need not be an integer, rational number or decimal expansion; exact determination is welcome but is not required. Merely renaming the defining infimum does not specify an answer.
+--
+--   The proof must respect the infimum's endpoint convention. To establish an upper bound $\rho_{\mathrm{ST}}\le u$, achievable ratios approaching $u$ from above suffice; an algorithm achieving $u$ itself is not required. Equivalently, one may prove that for every $\varepsilon>0$ there is an eligible algorithm whose expected cost on every instance is at most $(u+\varepsilon)\operatorname{OPT}$. A lower bound $\ell\le\rho_{\mathrm{ST}}$ must exclude every eligible algorithm from achieving each ratio $r$ with $1\le r<\ell$. For every such $r$ and algorithm, this requires some valid instance with expected cost strictly greater than $r\operatorname{OPT}$.
+--
+--   A hardness bound under an unproved complexity assumption proves only the corresponding conditional statement. It does not by itself certify the unconditional constant requested here. A gap for a particular linear-programming relaxation, the worst case of one selected algorithm, a guarantee only for a restricted graph family, or computations on finitely many input sizes do not determine this infimum over all eligible algorithms and all valid instances.
+--
+--   Submit the proposed value or interval endpoints with an independent mathematical specification before the proof of the tolerance bound. The proof must refer to that same submitted value or its stated midpoint.
+--
+--   ### Using the answer checker
+--
+--   Specify your candidate separately and follow the mathematical answer criterion above. The Lean argument is `answer : ℝ`. Import `Definitions.Def_TCS500_Check_7358` and use `TCS500_Check_7358 answer` with your actual answer in each argument position as the statement of a new theorem. Include the candidate's definition in a separately importable module if needed. A positive proof of that instantiated statement certifies the formal condition for the stated answer. Prove2Me accepts this proof on the candidate-specific theorem page. [Atlas answer submission instructions](https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/PLATFORM.md#admitting-a-proposed-answer)
+-- source:
+--   TCS-7358, Optimal polynomial-time approximation ratio for Steiner Tree. https://vaclavrozhon.github.io/atlas/index.html#TCS-7358
+--   Lean: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupA/More.lean
+--   Reference: Steiner Tree Approximation via Iterative Randomized Rounding JACM 60(1), Article 6, 2013, following STOC 2010. Inspected the actual 35-page author journal manuscript at people.idsia.ch/~grandoni/Pubblicazioni/BGRS12jacm.pdf, PDF metadata dated 4 November 2012, with placeholder publication headers. Model and metric closure pp. 1–2; Theorem 3 p. 4; Section 5.2 and concluding proof of Theorem 3 p. 25 establish derandomization. These are manuscript/PDF locators, not asserted to be final journal pagination. https://doi.org/10.1145/2432622.2432628
+
+import Definitions.hex_5e.hex_8f.Def_TCS500_A_Streams
+
+def TCS500_Check_7358 (answer : ℝ) : Prop :=
+  AtlasA.TCS7358 answer
+
+

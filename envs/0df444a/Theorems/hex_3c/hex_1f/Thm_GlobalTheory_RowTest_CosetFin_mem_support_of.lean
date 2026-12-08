@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_1f.Thm_GlobalTheory_RowTest_CosetFin_mem_support_of
 -- name    : GlobalTheory.RowTest.CosetFin.mem_support_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:13:09.403521+00:00
 -- url     : https://prove2.me/theorems/3c1f3c67-9dcc-539e-bd50-afbaebb534aa

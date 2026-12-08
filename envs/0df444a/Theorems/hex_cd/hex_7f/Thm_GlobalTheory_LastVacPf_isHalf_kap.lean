@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_7f.Thm_GlobalTheory_LastVacPf_isHalf_kap
 -- name    : GlobalTheory.LastVacPf.isHalf_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:02:19.9737+00:00
 -- url     : https://prove2.me/theorems/cd7f0984-edf3-5b77-ae6c-d5c4c0c5b561

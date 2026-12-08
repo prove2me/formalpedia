@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_2a.Thm_GlobalTheory_T_levyProductMap_haar_finiteOnCompacts
 -- name    : GlobalTheory.T.levyProductMap_haar_finiteOnCompacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:26:54.986683+00:00
 -- url     : https://prove2.me/theorems/232a46c1-baa5-5aa5-a4f1-e21618244c14

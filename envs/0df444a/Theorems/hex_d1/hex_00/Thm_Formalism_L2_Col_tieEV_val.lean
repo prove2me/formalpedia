@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_00.Thm_Formalism_L2_Col_tieEV_val
 -- name    : Formalism.L2.Col.tieEV_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:32:31.165514+00:00
 -- url     : https://prove2.me/theorems/d10015b2-a4cb-5a9c-892e-5480163f0953

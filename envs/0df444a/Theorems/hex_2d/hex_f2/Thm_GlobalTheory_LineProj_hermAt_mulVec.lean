@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_f2.Thm_GlobalTheory_LineProj_hermAt_mulVec
 -- name    : GlobalTheory.LineProj.hermAt_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:55:05.372601+00:00
 -- url     : https://prove2.me/theorems/2df2bbac-52de-524b-9cf5-2ff8d5774347

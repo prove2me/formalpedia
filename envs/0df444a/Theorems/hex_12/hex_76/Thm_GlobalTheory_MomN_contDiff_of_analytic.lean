@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_76.Thm_GlobalTheory_MomN_contDiff_of_analytic
 -- name    : GlobalTheory.MomN.contDiff_of_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:23:42.849365+00:00
 -- url     : https://prove2.me/theorems/1276f25e-41c8-512f-ae5b-0149ee4df07b

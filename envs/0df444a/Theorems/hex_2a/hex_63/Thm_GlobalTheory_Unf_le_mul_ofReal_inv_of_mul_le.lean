@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_63.Thm_GlobalTheory_Unf_le_mul_ofReal_inv_of_mul_le
 -- name    : GlobalTheory.Unf.le_mul_ofReal_inv_of_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:26:28.922903+00:00
 -- url     : https://prove2.me/theorems/2a6386b7-beb7-5527-bba2-372a5f2e20d1

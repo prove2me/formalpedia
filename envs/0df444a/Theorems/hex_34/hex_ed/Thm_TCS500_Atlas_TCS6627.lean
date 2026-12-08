@@ -1,0 +1,57 @@
+-- Prove2me | Theorems.hex_34.hex_ed.Thm_TCS500_Atlas_TCS6627
+-- name    : TCS500.Atlas.TCS6627
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:54:34.111228+00:00
+-- url     : https://prove2.me/theorems/34eda1df-706d-5aa7-ace4-99b2d296e6f3
+-- title:
+--   Fully dynamic near-optimal matching with polylogarithmic updates (TCS-6627)
+-- statement:
+--   For every fixed rational $\varepsilon\in(0,1)$ and every fixed integer $a\ge1$, do there exist a uniform randomized fully dynamic algorithm $A_{\varepsilon,a}$ and constants $K,d,B\ge1$ with the following guarantees?
+--
+--   For every $n\ge2$ and every valid oblivious sequence of $T\le n^a$ edge insertions and deletions starting from the empty graph on $[n]$, the expected total initialization and update cost is at most
+--
+--
+--   $$
+--
+--   K\left[n+T\bigl(\log_2(n+2)\bigr)^d\right].
+--
+--   $$
+--
+--
+--   With probability at least $1-n^{-3}$, after every update the algorithm maintains an explicit matching $M$ in the current graph $G$ such that
+--
+--
+--   $$
+--
+--   |M|\ge\frac{\nu(G)}{1+\varepsilon},
+--
+--   $$
+--
+--
+--   where $\nu(G)$ is the maximum matching cardinality. The same constants apply to every $n,T$ and sequence for the fixed $\varepsilon,a$.
+--
+--   At all times the graph is simple, undirected and unweighted, with the fixed vertex set $[n]=\{1,\ldots,n\}$. An edge is an unordered pair of distinct vertices. Initially there are no edges. One update inserts an absent edge or deletes a present edge; only valid update sequences are required to be handled. The graph need not be bipartite or have bounded degree.
+--
+--   A matching is a subset of the current edges in which no vertex belongs to more than one edge. The integer $\nu(G)$ is the maximum possible number of edges in a matching, and it is zero for an edgeless graph. The algorithm stores a mate array $\operatorname{mate}[1..n]$: zero means unmatched, while a nonzero value $\operatorname{mate}[v]=u$ must have $u\ne v$, $\operatorname{mate}[u]=v$ and $\{u,v\}\in E(G)$. Together with its stored cardinality, this explicitly represents $M$. A size estimate or a fractional assignment to edges is not this representation.
+--
+--   After each completed update, reading the mate of any specified vertex or reading $|M|$ takes at most a fixed constant number of word operations. Listing the full matching may scan the array in $O(n)$ time, and need not be performed after every update. All work needed to modify the representation, including every changed array entry and the cardinality, counts toward update cost. External requests to read or list the maintained matching are charged their stated query costs separately; they do not excuse extra update work.
+--
+--   The update sequence is oblivious: for each guarantee it is any fixed sequence independent of the algorithm’s random bits. Updates are delivered one at a time, and the algorithm must finish processing one before seeing the next. It knows $n$ and has the fixed parameters $\varepsilon,a$, but the future sequence and its actual length are not supplied in advance. This is distinct from a computation receiving all updates at once, and it makes no guarantee against an adversary choosing updates from observed random-dependent outputs.
+--
+--   Use a word-RAM with word length $w=B\lceil\log_2(n+2)\rceil$ bits, with $B$ a fixed positive integer for the algorithm. Memory cells have word addresses and initially contain zero; every access or write costs an operation, and untouched cells require no initialization work. The instruction set consists of word reads and writes, indirect addressing, comparisons, conditional branches, addition, subtraction and multiplication modulo $2^w$, integer quotient and remainder with a nonzero divisor, bitwise Boolean operations and shifts. A shift by at least $w$ returns zero. A fresh independent uniform $w$-bit random word costs one operation. Stored random words and intermediate values use ordinary memory. Larger integers must use multiple words, with all operations charged; no arbitrary-precision operation, graph oracle or precomputed instance advice is available. No additional linear-space restriction is imposed.
+--
+--   Expectation is over the algorithm’s private randomness on each fixed sequence and includes the entire initialization and all $T$ updates. The bound is amortized over that sequence, not a worst-case bound on each individual update. The required finite expectation includes termination with probability one. Separately, one event of probability at least $1-n^{-3}$ must ensure the valid mate representation and approximation inequality after every update in the sequence simultaneously. A separate probability bound at each time without this joint guarantee is insufficient.
+--
+--   The parameters $\varepsilon$ and $a$ are fixed independently of $n$. The machine and constants may depend on both; no polynomial dependence on $1/\varepsilon$ and no uniform compiler taking $\varepsilon,a$ as inputs is required. Integer $a$ covers every polynomial sequence-length regime. There is no demand for an infinite update sequence with one global success event. This is an exact existence proposition for the stated approximation scheme and resources, not a numerical question about $\nu(G)$.
+--
+--   Supply algorithms and a complete Lean-checked proof covering every fixed rational $\varepsilon$, every fixed polynomial horizon, every $n$, and every valid oblivious sequence, including the expected total cost, representation-access costs and simultaneous success event. Alternatively, give a complete Lean-checked refutation of these quantified guarantees; failure for one fixed accuracy and one fixed horizon exponent, for every admissible algorithm and constants, suffices.
+--
+--   An estimator without explicit matching edges, a fixed approximation factor bounded away from one, a partially dynamic algorithm, an algorithm receiving future updates, or an update bound larger than every fixed power of $\log n$ does not prove the proposition. A lower bound requiring accuracy to shrink with $n$, polynomial dependence on $1/\varepsilon$, or an adaptive adversary does not by itself refute this weaker stated target. Conditional lower bounds require their hypotheses and are not unconditional negative answers.
+-- source:
+--   TCS-6627, Fully dynamic near-optimal matching with polylogarithmic updates, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6627. Max Planck Institute for Informatics Sixteenth Biennial Scientific Report: March 2021–March 2023, §27.5.1, Dynamic Matching, printed p. 123; repository REST download verified during this review https://pure.mpg.de/rest/items/item_3527212_4/component/file_3527885/content. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/RandomUpdates.lean (TCS500.Full.D.dynamicMatching).
+
+import Definitions.hex_23.hex_24.Def_TCS500_D_Strings
+
+theorem TCS500.Atlas.TCS6627 :
+    TCS500.Full.D.dynamicMatching := by sorry

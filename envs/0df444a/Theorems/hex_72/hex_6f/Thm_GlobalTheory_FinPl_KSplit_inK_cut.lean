@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_6f.Thm_GlobalTheory_FinPl_KSplit_inK_cut
 -- name    : GlobalTheory.FinPl.KSplit.inK_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:02:32.723052+00:00
 -- url     : https://prove2.me/theorems/726f3395-ad1e-5b03-806d-6c764bf762af

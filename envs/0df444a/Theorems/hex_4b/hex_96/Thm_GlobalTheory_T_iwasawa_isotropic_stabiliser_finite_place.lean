@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_96.Thm_GlobalTheory_T_iwasawa_isotropic_stabiliser_finite_place
 -- name    : GlobalTheory.T.iwasawa_isotropic_stabiliser_finite_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:30:05.519401+00:00
 -- url     : https://prove2.me/theorems/4b9635ae-4937-5f3f-999a-8104cebb26ed

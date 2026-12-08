@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_25.Thm_GlobalTheory_BesselFrameReal_map_cT_gram_mulVec
 -- name    : GlobalTheory.BesselFrameReal.map_cT_gram_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:09:57.157413+00:00
 -- url     : https://prove2.me/theorems/1425f3a3-ed73-58c8-88d0-c061da095f66

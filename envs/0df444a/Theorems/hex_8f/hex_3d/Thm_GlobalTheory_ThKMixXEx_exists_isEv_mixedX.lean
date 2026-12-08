@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_3d.Thm_GlobalTheory_ThKMixXEx_exists_isEv_mixedX
 -- name    : GlobalTheory.ThKMixXEx.exists_isEv_mixedX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:52:03.055911+00:00
 -- url     : https://prove2.me/theorems/8f3d48b1-5254-5a12-965f-0b5d062015b6

@@ -1,0 +1,78 @@
+-- Prove2me | Definitions.hex_a5.hex_aa.Def_TCS500_Check_0318
+-- name    : TCS500_Check_0318
+-- status  : Definition
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:46:18.707566+00:00
+-- url     : https://prove2.me/theorems/a5aabe7f-a6ca-5727-b7d9-3d25b9f0cb3b
+-- title:
+--   TCS-0318 · Planar k-set growth exponent
+-- statement:
+--   Determine to absolute error at most $1/100$ the exponent
+--
+--   $$
+--   x_{\mathrm{kset}}=\inf\{a\ge0:\exists C>0\ \forall n\ge2\ \forall 1\le k\le\lfloor n/2\rfloor,\ K_2(n,k)\le Cn(k+1)^a\}.
+--   $$
+--
+--    Here $K_2(n,k)$ is the largest number of distinct $k$-point subsets strictly separable by a line in an $n$-point planar set with no three collinear points. Its full definition is below. The bound must be uniform in both integer parameters. Logarithmic factors and exact extremal counts are not requested.
+--
+--   ### Definitions and conventions
+--
+--   For a finite set $P\subseteq\mathbb R^2$, let
+--
+--   $$
+--
+--   \mathcal S_k(P)=\bigl\{S\subseteq P:\ |S|=k,\
+--   \exists(a,b)\in\mathbb R^2\setminus\{(0,0)\}\
+--   \exists t\in\mathbb R:\
+--   a x+b y<t\ \forall(x,y)\in S,\
+--   a x+b y>t\ \forall(x,y)\in P\setminus S\bigr\}.
+--
+--   $$
+--
+--   For integers $n\ge2$ and $1\le k\le\lfloor n/2\rfloor$, define
+--
+--   $$
+--
+--   K_2(n,k)=
+--   \max_{\substack{P\subseteq\mathbb R^2,\ |P|=n\\
+--                    \text{no three points of }P\text{ are collinear}}}
+--   |\mathcal S_k(P)|.
+--
+--   $$
+--
+--   The plane $\mathbb R^2$ has arbitrary real coordinates. A point set contains distinct points. General position here means exactly that no three points lie on one affine line; there is no grid, precision, distribution or convex-position restriction.
+--
+--   The affine line $a x+b y=t$ has nonzero normal vector $(a,b)$. The strict inequalities in the definition place all points of $S$ on one side and all other points on the opposite side. In particular the separating line contains no input point. A member of $\mathcal S_k(P)$ is a k-set. Each subset is counted once, regardless of how many lines separate it.
+--
+--   The maximum is well-defined: every count is an integer between zero and $\binom nk$, and there are general-position point sets of each permitted size. Thus the set of attained counts is a nonempty finite set of integers even though coordinates range over infinitely many possibilities.
+--
+--   Complementing subsets gives the same count for $k$ and $n-k$. Sizes zero and $n$ each give one subset, so the stated domain captures the nontrivial range. The target is a combinatorial extremal function, not the time complexity of listing k-sets.
+--
+--   In the context, a directed j-edge joins two input points and has exactly $j$ other points strictly to its left. For even $n$, an undirected halving edge has $(n-2)/2$ other points on each side of its supporting line. The line through this edge is not a strict separator, since it passes through two points. The requested exponent is
+--
+--   $$
+--   x_{\mathrm{kset}}=\inf\{a\in\mathbb R_{\ge0}:\exists C>0\ \forall n\ge2\ \forall 1\le k\le\lfloor n/2\rfloor,\ K_2(n,k)\le C n(k+1)^a\}.
+--   $$
+--
+--    The integer parameter domain is the same as above. The coefficient $C$ may depend on $a$, but not on either parameter or the point configuration. The cited upper bound ensures $0\le x_{\mathrm{kset}}\le1/3$. The infimum need not be attained. Thus a value zero permits subpolynomial dependence on $k$ and does not assert a linear bound $O(n)$. This records the exponent of the dependence on subset size after factoring out the linear dependence on the number of points; it does not assert a two-sided power-law asymptotic.
+--
+--   Shared definitions for this card include [Asymptotic bounds and quantifiers](https://vaclavrozhon.github.io/atlas/definitions.html#asymptotics), [Certified numerical answers and infimum exponents](https://vaclavrozhon.github.io/atlas/definitions.html#numerical-answers).
+--
+--   ### Answer criterion
+--
+--   Supply $a$ and prove $|a-x_{\mathrm{kset}}|\le1/100$ in Lean. For each feasible exponent, one coefficient $C$ must work for every legal pair $(n,k)$. To exclude an exponent, show that every proposed $C>0$ fails at some such pair. The infimum need not be attained. A [certified enclosing interval](https://vaclavrozhon.github.io/atlas/definitions.html#numerical-answers) of width at most $1/50$ also suffices via its midpoint.
+--
+--   ### Using the answer checker
+--
+--   Specify your candidate separately and follow the mathematical answer criterion above. The Lean argument is `guess : ℝ`. Import `Definitions.Def_TCS500_Check_0318` and use `TCS500_Check_0318 guess` with your actual answer in each argument position as the statement of a new theorem. Include the candidate's definition in a separately importable module if needed. A positive proof of that instantiated statement certifies the formal condition for the stated answer. Prove2Me accepts this proof on the candidate-specific theorem page. [Atlas answer submission instructions](https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/PLATFORM.md#admitting-a-proposed-answer)
+-- source:
+--   TCS-0318, Planar k-set growth exponent. https://vaclavrozhon.github.io/atlas/index.html#TCS-0318
+--   Lean: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Geometry.lean
+--   Reference: The Open Problems Project: Problem 7, k-sets Entry revised 14 June 2025; original question allows higher dimensions https://topp.openproblem.net/p7
+
+import Definitions.hex_11.hex_60.Def_TCS500_B_Geometry
+
+def TCS500_Check_0318 (guess : ℝ) : Prop :=
+  Atlas500.B.tcs0318 guess
+
+

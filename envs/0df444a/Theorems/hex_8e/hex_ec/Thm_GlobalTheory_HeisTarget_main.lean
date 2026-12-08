@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ec.Thm_GlobalTheory_HeisTarget_main
 -- name    : GlobalTheory.HeisTarget.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:07:36.067483+00:00
 -- url     : https://prove2.me/theorems/8eec94f2-7958-5a0b-8e0a-2f199cb11660

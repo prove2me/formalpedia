@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_bc.Thm_GlobalTheory_ThLaws_mt_levi_tv
 -- name    : GlobalTheory.ThLaws.mt_levi_tv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:09:53.533275+00:00
 -- url     : https://prove2.me/theorems/32bc2856-adcf-5164-b301-b2205f244087

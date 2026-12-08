@@ -1,0 +1,217 @@
+-- Prove2me | Theorems.hex_2c.hex_24.Thm_TCS500_Atlas_TCS1098
+-- name    : TCS500.Atlas.TCS1098
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:49:39.28895+00:00
+-- url     : https://prove2.me/theorems/2c24438f-14da-5ea1-9613-25e78680dc2d
+-- title:
+--   \(PV_1\) nonprovability of polynomial-time SAT solvers (TCS-1098)
+-- statement:
+--   Is it true that, for every unary function symbol $g$ in the syntactically generated language $L_{PV}$ below,
+--
+--   $$
+--   PV_1\not\vdash\Phi_g,\qquad \Phi_g=\forall F\,\forall a\bigl(\operatorname{Sat}(F,a)\to\operatorname{Sat}(F,g(F))\bigr)?
+--   $$
+--
+--    The theory, admissible symbols and arithmetic formula $\operatorname{Sat}$ are fixed in the definitions. This is an unconditional assertion about finite first-order proofs.
+--
+--   The theory is one-sorted classical first-order arithmetic with equality. We use Jeřábek's explicit presentation of $PV_1$, cited as an alternative axiomatization by the source survey. Its base language is
+--
+--
+--   $$
+--
+--   L=\{0,S,+,\cdot,\le,\#,\operatorname{len},M\}.
+--
+--   $$
+--
+--
+--   In the intended structure on the nonnegative integers, $S(x)=x+1$, $\operatorname{len}(x)=\lceil\log_2(x+1)\rceil$, $M(x,y)=\lfloor x/2^y\rfloor$, and $x\#y=2^{\operatorname{len}(x)\operatorname{len}(y)}$. In particular $\operatorname{len}(0)=0$. Write $1=S(0)$, $2=S(S(0))$, $H(x)=M(x,1)$, and $x<y$ for $x\le y\land x\ne y$. These intended interpretations do not supply additional axioms.
+--
+--   The base theory has the universal closures of the following arithmetic axioms:
+--
+--
+--   $$
+--
+--   \begin{aligned}
+--   x+0&=x,& x+S(y)&=S(x+y),\\
+--   x\cdot0&=0,&x\cdot S(y)&=x\cdot y+x,\\
+--   0&\le x,& S(y)\le x&\ \longleftrightarrow\ y<x,\\
+--   M(x,0)&=x,&
+--   M(x,y)&=2M(x,S(y))\ \lor\ M(x,y)=S(2M(x,S(y))),\\
+--   \operatorname{len}(0)&=0,&
+--   x\ne0&\ \longrightarrow\ \operatorname{len}(x)=S(\operatorname{len}(H(x))),\\
+--   0\#1&=1,&
+--   x\ne0&\ \longrightarrow\
+--   \bigl(x\#1=2(H(x)\#1)\ \land\
+--   y\#x=(y\#1)(y\#H(x))\bigr).
+--   \end{aligned}
+--
+--   $$
+--
+--
+--   It also has ordinary induction
+--
+--
+--   $$
+--
+--   [A(0,\vec z)\land\forall x(A(x,\vec z)\to A(S(x),\vec z))]
+--   \to\forall x\,A(x,\vec z)
+--
+--   $$
+--
+--
+--   for every base-language formula $A$ all of whose quantifiers are sharply bounded. A sharply bounded quantifier is $\forall v\le\operatorname{len}(t)$ or $\exists v\le\operatorname{len}(t)$, where $t$ has no free occurrence of $v$. A bounded universal quantifier expands to an implication, and a bounded existential quantifier to a conjunction. All induction parameters $\vec z$ are universally closed.
+--
+--   Generate $L_{PV}$ syntactically from $L$ by finitely iterating two rules. For every existing term $t$ with free variables among $x_1,\ldots,x_r$, add an $r$-ary symbol $f_t$. For every tuple of existing symbols $g(\vec x),h_0(\vec x,y,z),h_1(\vec x,y,z),b(\vec x,y)$, add a new symbol $R_{g,h_0,h_1,b}(\vec x,y)$. Arity is finite, the parameter tuple may be empty, and distinct construction trees are distinct symbols even when their intended functions agree. Include the universal closure of $f_t(\vec x)=t(\vec x)$. For each recursion symbol, abbreviating it by $R$, include exactly
+--
+--
+--   $$
+--
+--   \begin{aligned}
+--   R(\vec x,y)&\le b(\vec x,y),\\
+--   g(\vec x)\le b(\vec x,0)&\to R(\vec x,0)=g(\vec x),\\
+--   y\ne0\land h_0(\vec x,y,R(\vec x,y))\le b(\vec x,2y)
+--   &\to R(\vec x,2y)=h_0(\vec x,y,R(\vec x,y)),\\
+--   h_1(\vec x,y,R(\vec x,y))\le b(\vec x,S(2y))
+--   &\to R(\vec x,S(2y))=h_1(\vec x,y,R(\vec x,y)).
+--   \end{aligned}
+--
+--   $$
+--
+--
+--   These are bounded-recursion constraints; no unconditional recursion equation is added when its bounding test fails.
+--
+--   Finally include polynomial induction
+--
+--
+--   $$
+--
+--   [A(0,\vec z)\land\forall x(A(H(x),\vec z)\to A(x,\vec z))]
+--   \to\forall x\,A(x,\vec z)
+--
+--   $$
+--
+--
+--   for every quantifier-free $L_{PV}$-formula $A$. Together with the base theory and the symbol axioms, these schemes define $PV_1$ here. A proof is a finite derivation in classical first-order logic with equality from finitely many instances of these schemes. No true-universal arithmetic sentences, consistency assumptions, or external correctness axioms are added. The outer quantifier over unary symbols $g$ ranges over their finite syntactic construction trees, not over an oracle for deciding which arbitrary programs run in polynomial time.
+--
+--   The SAT relation is fixed arithmetically, rather than by selecting an unspecified polynomial-time evaluator symbol. All abbreviations in this paragraph and below expand into formulas of the base language $L$. Set $\ell=\operatorname{len}(F)$, and define
+--
+--
+--   $$
+--
+--   \operatorname{Bit}(x,i)\ \longleftrightarrow\
+--   M(x,i)=2M(x,S(i))+1.
+--
+--   $$
+--
+--
+--   Every auxiliary quantifier over a node, field, index or width is bounded by $\ell$, with any smaller displayed bound imposed as a guard. Thus these quantifiers are sharply bounded. The one truth-table witness below has a separate bound.
+--
+--   The natural number $F$ encodes an ordinary propositional formula tree whose nodes are numbered $0,\ldots,m-1$, with children before their parents. Its variables are $x_0,\ldots,x_{m-1}$, with unused variables allowed. To define $\operatorname{Form}(F,w,d,m)$, require $w,d,m\le\ell$, $w\ge2$, $m\ge1$, $w+d=\ell$, and
+--
+--
+--   $$
+--
+--   \ell=w+2+(1+3m)w.
+--
+--   $$
+--
+--
+--   The least significant $w$ bits of $F$ are all one and bit $w$ is zero. Starting at bit $w+1$ are $1+3m$ fields of $w$ bits, followed by the high sentinel bit one; the exact bit-length equality enforces that sentinel and forbids further bits. Put $P=M(1\#F,d)$, whose intended value is $2^w$. Field $j$ has value $r$ exactly when
+--
+--
+--   $$
+--
+--   D(F,w,d,j,r)\ \longleftrightarrow\
+--   r<P\ \land\
+--   M(F,w+1+jw)=P\,M(F,w+1+(j+1)w)+r.
+--
+--   $$
+--
+--
+--   Require field zero to have value $m$. For each node $i<m$, its fields $1+3i,2+3i,3+3i$ have values $\tau_i,u_i,v_i$, respectively. This notation abbreviates existentially quantified numbers at most $\ell$ satisfying their three $D$ relations, not new function symbols. Every record must satisfy exactly the relevant one of these four cases:
+--
+--
+--   $$
+--
+--   \begin{array}{c|c|c}
+--   \tau_i & \text{record restrictions} & \text{meaning}\\
+--   0 & u_i<m,\ v_i=0 & x_{u_i}\\
+--   1 & u_i<i,\ v_i=0 & \neg\text{ child }u_i\\
+--   2 & u_i<i,\ v_i<i & \text{child }u_i\land\text{child }v_i\\
+--   3 & u_i<i,\ v_i<i & \text{child }u_i\lor\text{child }v_i .
+--   \end{array}
+--
+--   $$
+--
+--
+--   Every node $i$ with $S(i)<m$ must occur in exactly one child slot of all records, and the node $r$ with $S(r)=m$ in no child slot. Specifically, slot $(j,0)$ contains $i$ when $j<m,\tau_j\in\{1,2,3\},u_j=i$; slot $(j,1)$ contains $i$ when $j<m,\tau_j\in\{2,3\},v_j=i$. Denote this relation by $C(j,s,i)$, with other slot values false. Exactly one means
+--
+--
+--   $$
+--
+--   \exists j,s\le\ell\
+--   [C(j,s,i)\land
+--   \forall k,t\le\ell\,(C(k,t,i)\to(k=j\land t=s))].
+--
+--   $$
+--
+--
+--   Together the record restrictions, field conditions and child-slot conditions define $\operatorname{Form}$. In particular this encodes a tree, with no shared subtrees or circuit gates.
+--
+--   Define $\operatorname{Eval}(F,a,v,w,d,m)$ by requiring, at every node $i<m$, the following biconditional for the indicated record type:
+--
+--
+--   $$
+--
+--   \begin{array}{c|c}
+--   \tau_i & \operatorname{Bit}(v,i)\text{ is equivalent to}\\
+--   0 & \operatorname{Bit}(a,u_i)\\
+--   1 & \neg\operatorname{Bit}(v,u_i)\\
+--   2 & \operatorname{Bit}(v,u_i)\land\operatorname{Bit}(v,v_i)\\
+--   3 & \operatorname{Bit}(v,u_i)\lor\operatorname{Bit}(v,v_i).
+--   \end{array}
+--
+--   $$
+--
+--
+--   Here $v$ is the numeric table witness and $v_i$ the second child field; their names designate different bound variables when the abbreviations are expanded. Now set
+--
+--
+--   $$
+--
+--   \begin{aligned}
+--   \operatorname{Sat}(F,a)\ \longleftrightarrow\
+--   \exists w,d,m,e\le\ell\ \exists v<1\#F\
+--   [&\operatorname{Form}(F,w,d,m)\land e+m=\ell\\
+--    &\land a<M(1\#F,e)
+--    \land\operatorname{Eval}(F,a,v,w,d,m)\\
+--    &\land\exists r\le\ell\,(S(r)=m\land\operatorname{Bit}(v,r))].
+--   \end{aligned}
+--
+--   $$
+--
+--
+--   Thus $a$ is an assignment of $m$ bits, allowing leading zeroes, and the first $m$ bits of $v$ are the values of the formula nodes with true root. The bound $1\#F$ is $2^\ell$, so the table has only linearly many bits in the input bit length. Malformed formula codes make $\operatorname{Sat}$ false. No unrestricted exponentiation symbol or semantic SAT predicate is added to the theory.
+--
+--   For each syntactically generated unary symbol $g$, let
+--
+--
+--   $$
+--
+--   \Phi_g=\forall F\,\forall a\,
+--   (\operatorname{Sat}(F,a)\to\operatorname{Sat}(F,g(F))).
+--
+--   $$
+--
+--
+--   It asserts search correctness on every satisfiable formula. It imposes no required output on an unsatisfiable formula. The claim concerns absence of finite $PV_1$ proofs of these sentences, not absence of semantically correct polynomial-time solvers as a separate assumption.
+--
+--   Give a complete mathematically correct Lean proof that no generated unary symbol has a finite first-order derivation of its displayed SAT-search correctness sentence from the stated PV1 axioms, or a complete Lean proof of the negation, exhibiting a particular symbol and a valid finite derivation. The formalization must implement the stated syntactic theory and arithmetic SAT relation; any substitute SAT encoding or axiomatization must be proved to preserve the relevant provability claim. Neither assuming P differs from NP, adding all true universal arithmetic axioms, checking finitely many proofs, nor proving only a conditional statement settles this target.
+-- source:
+--   TCS-1098, \(PV_1\) nonprovability of polynomial-time SAT solvers, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-1098. Igor C. Oliveira Meta-Mathematics of Computational Complexity Theory, Posted 6 April 2025; Section 2.2.1, page 4; Section 5.1.2, equation (4) and Open Problem 5.3, pages 17–18 https://arxiv.org/abs/2504.04416v1. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/PV.lean (Atlas500.GroupC.TCS1098).
+
+import Definitions.hex_f0.hex_16.Def_TCS500_C_ArithmeticLogic
+
+theorem TCS500.Atlas.TCS1098 :
+    Atlas500.GroupC.TCS1098 := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_3b.Thm_GlobalTheory_CompanionTheory_Jp_B3_chi_one
 -- name    : GlobalTheory.CompanionTheory.Jp.B3.chi_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:42:26.894984+00:00
 -- url     : https://prove2.me/theorems/e63bdb44-c15c-506e-97b4-798967d0d124

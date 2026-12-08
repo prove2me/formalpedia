@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_85.Thm_GlobalTheory_XCharBF_HatCoord_coord_mem_AAbar
 -- name    : GlobalTheory.XCharBF.HatCoord.coord_mem_AAbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:58:33.37429+00:00
 -- url     : https://prove2.me/theorems/9d856ead-4e08-5cb0-8634-07b74498992a

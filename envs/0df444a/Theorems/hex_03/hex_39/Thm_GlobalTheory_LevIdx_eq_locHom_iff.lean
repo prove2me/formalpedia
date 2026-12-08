@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_39.Thm_GlobalTheory_LevIdx_eq_locHom_iff
 -- name    : GlobalTheory.LevIdx.eq_locHom_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:03:51.970058+00:00
 -- url     : https://prove2.me/theorems/0339194b-2359-5357-a88d-ca68ebc7a883

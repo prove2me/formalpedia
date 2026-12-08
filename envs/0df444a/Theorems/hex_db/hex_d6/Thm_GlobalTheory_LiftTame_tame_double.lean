@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_d6.Thm_GlobalTheory_LiftTame_tame_double
 -- name    : GlobalTheory.LiftTame.tame_double
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:01:20.303299+00:00
 -- url     : https://prove2.me/theorems/dbd67557-1d4f-5c72-8dee-57a94e946aab

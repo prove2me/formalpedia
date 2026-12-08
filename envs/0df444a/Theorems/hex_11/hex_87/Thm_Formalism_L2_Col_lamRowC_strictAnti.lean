@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_87.Thm_Formalism_L2_Col_lamRowC_strictAnti
 -- name    : Formalism.L2.Col.lamRowC_strictAnti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:04:24.830881+00:00
 -- url     : https://prove2.me/theorems/11876da1-d4b9-564a-95c5-481aeb6ca563

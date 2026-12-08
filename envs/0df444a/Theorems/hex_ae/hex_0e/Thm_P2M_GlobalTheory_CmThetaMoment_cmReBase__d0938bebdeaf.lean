@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_0e.Thm_P2M_GlobalTheory_CmThetaMoment_cmReBase__d0938bebdeaf
 -- name    : P2M_GlobalTheory_CmThetaMoment_cmReBase__d0938bebdeaf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:28:46.324624+00:00
 -- url     : https://prove2.me/theorems/ae0e9535-3c9a-50b4-8341-eec8766ee9d2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e8.Thm_GlobalTheory_ArchLineModulus_map_mul_right_lineStab
 -- name    : GlobalTheory.ArchLineModulus.map_mul_right_lineStab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:19:52.872941+00:00
 -- url     : https://prove2.me/theorems/68e8b772-f7d3-5945-8bb6-ee44d311dc53

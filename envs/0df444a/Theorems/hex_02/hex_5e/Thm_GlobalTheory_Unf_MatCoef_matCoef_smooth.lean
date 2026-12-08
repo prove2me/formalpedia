@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_5e.Thm_GlobalTheory_Unf_MatCoef_matCoef_smooth
 -- name    : GlobalTheory.Unf.MatCoef.matCoef_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:41:02.395581+00:00
 -- url     : https://prove2.me/theorems/025e522f-45ce-540a-8372-96686810e06a

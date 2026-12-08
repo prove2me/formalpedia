@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_6b.Thm_GlobalTheory_LocMod_Witness_hyp_contr
 -- name    : GlobalTheory.LocMod.Witness.hyp_contr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:27:50.074908+00:00
 -- url     : https://prove2.me/theorems/db6baf9a-d38e-5ef2-9073-55377f03de3a

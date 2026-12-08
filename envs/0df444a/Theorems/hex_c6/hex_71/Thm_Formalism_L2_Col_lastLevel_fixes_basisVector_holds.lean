@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_71.Thm_Formalism_L2_Col_lastLevel_fixes_basisVector_holds
 -- name    : Formalism.L2.Col.lastLevel_fixes_basisVector_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:17:00.206497+00:00
 -- url     : https://prove2.me/theorems/c6714824-5359-5f5b-bcbc-eb5d2e3fc040

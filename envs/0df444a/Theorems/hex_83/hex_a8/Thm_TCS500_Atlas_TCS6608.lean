@@ -1,0 +1,64 @@
+-- Prove2me | Theorems.hex_83.hex_a8.Thm_TCS500_Atlas_TCS6608
+-- name    : TCS500.Atlas.TCS6608
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:54:37.891489+00:00
+-- url     : https://prove2.me/theorems/83a8e157-c421-5ef4-8fa6-44d5cf600b89
+-- title:
+--   Decidability of unconditional entropy inequalities (TCS-6608)
+-- statement:
+--   Does one deterministic Turing algorithm exist that always halts and decides the following problem? Its input is an integer $n\ge1$ and rational coefficients $a_S$ for the nonempty subsets $S\subseteq[n]$. It must answer YES exactly when
+--
+--
+--   $$
+--
+--    \sum_{\varnothing\ne S\subseteq[n]}a_S H(X_S)\ge0
+--
+--   $$
+--
+--
+--   holds for every joint distribution of $n$ finite-valued discrete random variables. The finite alphabet sizes are unrestricted, and the inequality has no premises or affine constant.
+--
+--   Let $[n]=\{1,\ldots,n\}$. The input gives $n$ in binary and a finite list of pairs $(S,a_S)$ with distinct nonempty subsets of $[n]$. A subset is encoded as an increasing list of its binary indices, and a coefficient as a signed binary integer numerator and a positive binary integer denominator. Missing subsets have coefficient zero. Zero coefficients and an empty coefficient list are allowed. All delimiters and list lengths are explicitly encoded; malformed inputs may be rejected. This is a finite rational input, with no real-number oracle or distribution description.
+--
+--   For the semantic validity test, independently quantify over every choice of positive integers $r_1,\ldots,r_n$ and every joint probability mass function
+--
+--
+--   $$
+--
+--    p:\prod_{i=1}^n\{1,\ldots,r_i\}\longrightarrow[0,1],
+--    \qquad \sum_x p(x)=1.
+--
+--   $$
+--
+--
+--   The probability values may be arbitrary real numbers. Let $X_i$ be coordinate $i$ of a tuple sampled from $p$. For a nonempty $S\subseteq[n]$, $X_S$ is the tuple of coordinates with indices in $S$, in increasing order. Its marginal mass function $p_S$ is obtained by summing over the other coordinates. Define Shannon entropy in bits by
+--
+--
+--   $$
+--
+--    H(X_S)=-\sum_z p_S(z)\log_2 p_S(z),\qquad 0\log_2 0=0.
+--
+--   $$
+--
+--
+--   All these sums are finite. An alphabet size may be one, and zero-probability outcomes are allowed. The integers $r_i$ are quantified over, not bounded by the input or supplied to the deciding algorithm.
+--
+--   Validity means the displayed non-strict inequality holds for every such distribution. Invalidity means that at least one finite-alphabet distribution gives a strictly negative value. No numerical separation from zero is promised. In particular, valid inequalities can achieve equality, and a total decider must handle those boundary cases.
+--
+--   There are no assumptions of independence, conditional independence, functional dependence, prescribed marginals, bounded support or bounded alphabet size. Coefficients of either sign are allowed. The input expresses one homogeneous linear inequality with right-hand side zero. It does not express an implication with entropy constraints as premises, a Boolean combination of inequalities, a nonzero affine term or a nonlinear function of entropies.
+--
+--   The term entropy inequality here includes all universal linear inequalities in Shannon entropies. It is not restricted to the class often called Shannon-type inequalities, meaning those deducible by nonnegative combinations of the elementary conditional-entropy and conditional-mutual-information inequalities. Deciding membership in that narrower class is a different problem.
+--
+--   A decision algorithm is a single finite deterministic Turing program returning the correct YES or NO answer after finitely many steps on every valid finite encoding, for every input value of $n$. No polynomial or other prescribed running-time or space bound is requested. Separate procedures for only finitely many values of $n$, a semidecision procedure that may fail to halt, or an oracle for a noncomputable real quantity do not meet this definition.
+--
+--   Give a complete Lean-checked construction of a total decision algorithm and a proof of its termination and exact semantic correctness for every input; or give a complete Lean-checked proof that the set of valid input inequalities is undecidable.
+--
+--   A new valid inequality, a counterexample to one candidate inequality, or an incomplete proof-generation procedure answers only individual instances. A procedure requiring a promised numerical gap, a fixed alphabet bound or a fixed number of variables is insufficient unless a proved effective reduction covers the full unrestricted problem. Undecidability for conditional inequalities or a richer input language does not settle this question without a valid reduction to this exact homogeneous unconditional form. There is no numerical approximation tolerance on the validity decision.
+-- source:
+--   TCS-6608, Decidability of unconditional entropy inequalities, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6608. Miika Hannula Information Inequality Problem over Set Functions, ICDT 2024 Article 19; introduction p. 19:2, finite-valued entropy §2.2, exact validity and sparse rational input representation §2.3 https://doi.org/10.4230/LIPIcs.ICDT.2024.19. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/Information.lean (TCS500.Full.D.entropyDecision).
+
+import Definitions.hex_be.hex_0b.Def_TCS500_D_Interaction
+
+theorem TCS500.Atlas.TCS6608 :
+    TCS500.Full.D.entropyDecision := by sorry

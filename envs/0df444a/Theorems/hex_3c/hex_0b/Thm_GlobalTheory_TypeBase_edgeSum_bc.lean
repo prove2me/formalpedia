@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_0b.Thm_GlobalTheory_TypeBase_edgeSum_bc
 -- name    : GlobalTheory.TypeBase.edgeSum_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:08:39.472224+00:00
 -- url     : https://prove2.me/theorems/3c0b1961-8133-59eb-bd1d-734c7252c25e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_0d.Thm_GlobalTheory_T_lastPeriodClasses_give_tailReading
 -- name    : GlobalTheory.T.lastPeriodClasses_give_tailReading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:27:23.004937+00:00
 -- url     : https://prove2.me/theorems/010d9a37-7bb4-50b2-b30b-314fb43b6641

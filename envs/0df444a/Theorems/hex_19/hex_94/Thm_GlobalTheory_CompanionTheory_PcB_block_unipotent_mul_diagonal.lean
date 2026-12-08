@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_94.Thm_GlobalTheory_CompanionTheory_PcB_block_unipotent_mul_diagonal
 -- name    : GlobalTheory.CompanionTheory.PcB.block_unipotent_mul_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:22:45.733426+00:00
 -- url     : https://prove2.me/theorems/1994da90-a24e-5c78-9c84-daa5a14fbd09

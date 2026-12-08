@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_f7.Thm_GlobalTheory_T_standardFrame_sphericalDoubleCoset_reps_local
 -- name    : GlobalTheory.T.standardFrame_sphericalDoubleCoset_reps_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:57:22.596664+00:00
 -- url     : https://prove2.me/theorems/22f79a2d-7c28-5aa3-9552-f790d710b0c2

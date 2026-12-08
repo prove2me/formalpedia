@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d7.Thm_GlobalTheory_LastVacPf_heis_left
 -- name    : GlobalTheory.LastVacPf.heis_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:01:48.05358+00:00
 -- url     : https://prove2.me/theorems/19d7802e-0b00-5262-8f44-58376cfd6320

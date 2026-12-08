@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_18.Thm_PositivityTheory_Rg_Rsw_L_LCutId_nb_comm
 -- name    : PositivityTheory.Rg.Rsw.L.LCutId.nb_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:40:31.661548+00:00
 -- url     : https://prove2.me/theorems/1a18e5c4-2113-5f4e-b438-7b5a90477926

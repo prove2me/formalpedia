@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_10.Thm_GlobalTheory_T_exists_split_rescaled_lattice_and_dual
 -- name    : GlobalTheory.T.exists_split_rescaled_lattice_and_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:11:15.342482+00:00
 -- url     : https://prove2.me/theorems/2110ea64-10ea-5d30-8d19-ac844e39a8b9

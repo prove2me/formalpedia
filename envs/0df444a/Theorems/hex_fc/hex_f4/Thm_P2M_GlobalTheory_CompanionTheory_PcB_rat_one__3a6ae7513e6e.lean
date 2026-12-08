@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_f4.Thm_P2M_GlobalTheory_CompanionTheory_PcB_rat_one__3a6ae7513e6e
 -- name    : P2M_GlobalTheory_CompanionTheory_PcB_rat_one__3a6ae7513e6e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:05:03.370177+00:00
 -- url     : https://prove2.me/theorems/fcf46ba6-f88a-5ae7-98f2-6fca54528317

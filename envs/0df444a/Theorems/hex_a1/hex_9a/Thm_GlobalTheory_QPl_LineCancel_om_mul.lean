@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_9a.Thm_GlobalTheory_QPl_LineCancel_om_mul
 -- name    : GlobalTheory.QPl.LineCancel.om_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:26:21.163911+00:00
 -- url     : https://prove2.me/theorems/a19a80f4-5339-5dda-a444-3403559c3ce3

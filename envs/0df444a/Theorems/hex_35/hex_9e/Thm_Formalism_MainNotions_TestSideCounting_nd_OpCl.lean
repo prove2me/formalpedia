@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_9e.Thm_Formalism_MainNotions_TestSideCounting_nd_OpCl
 -- name    : Formalism.MainNotions.TestSideCounting.nd_OpCl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:17:38.765858+00:00
 -- url     : https://prove2.me/theorems/359e74fd-7298-5a77-b592-aa77e3a5866b

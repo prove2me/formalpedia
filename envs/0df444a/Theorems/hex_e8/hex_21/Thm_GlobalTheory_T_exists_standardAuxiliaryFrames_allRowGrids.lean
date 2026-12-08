@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_21.Thm_GlobalTheory_T_exists_standardAuxiliaryFrames_allRowGrids
 -- name    : GlobalTheory.T.exists_standardAuxiliaryFrames_allRowGrids
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:09:17.747431+00:00
 -- url     : https://prove2.me/theorems/e8211481-727d-5331-81be-8ef58ba77b2d

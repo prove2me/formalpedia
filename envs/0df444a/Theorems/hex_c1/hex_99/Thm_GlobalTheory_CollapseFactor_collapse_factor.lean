@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_99.Thm_GlobalTheory_CollapseFactor_collapse_factor
 -- name    : GlobalTheory.CollapseFactor.collapse_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:17:10.643814+00:00
 -- url     : https://prove2.me/theorems/c199ecfb-7e81-5f7c-9b82-b839ca0381e6

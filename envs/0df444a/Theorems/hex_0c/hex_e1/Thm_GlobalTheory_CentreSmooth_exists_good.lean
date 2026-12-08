@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e1.Thm_GlobalTheory_CentreSmooth_exists_good
 -- name    : GlobalTheory.CentreSmooth.exists_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:10:36.020603+00:00
 -- url     : https://prove2.me/theorems/0ce183fe-14be-5af3-8ec1-0e4ec4c3dca6

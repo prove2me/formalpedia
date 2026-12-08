@@ -1,0 +1,59 @@
+-- Prove2me | Theorems.hex_92.hex_20.Thm_TCS500_Atlas_TCS7297
+-- name    : TCS500.Atlas.TCS7297
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:52:30.62827+00:00
+-- url     : https://prove2.me/theorems/92207dea-a66b-52b2-b567-d88689680596
+-- title:
+--   \(2^{\Omega(\sqrt{\log n})}\) lower bound for binary edit distance in \(\ell_1\) (TCS-7297)
+-- statement:
+--   For each integer $n\ge2$, let $D_{\mathrm{ED}}(n)$ be the infimum distortion of embeddings of all length-$n$ binary strings, with unit-cost edit distance, into finite-dimensional $\ell_1$. Distortion measures the worst multiplicative change in any distance after a common rescaling; its precise all-pairs definition is below.
+--
+--   Do there exist an absolute real constant $c>0$ and an integer $n_0\ge2$ such that
+--
+--
+--   $$
+--
+--   D_{\mathrm{ED}}(n)\ge 2^{c\sqrt{\log_2 n}}
+--   \qquad\text{for every integer }n\ge n_0?
+--
+--   $$
+--
+--
+--   This is the assertion that binary edit distance requires $\ell_1$ distortion at least $2^{\Omega(\sqrt{\log n})}$.
+--
+--   Let $X_n=\{0,1\}^n$, the set of all $2^n$ binary strings of length $n$. The distance $\mathrm{ED}(x,y)$ is the minimum number of single-character insertions, deletions and substitutions needed to transform $x$ into $y$, each at cost one. Inserted and substituted characters are binary, and intermediate strings may have any finite length. For $v\in\mathbb R^m$, the $\ell_1$ norm is $\|v\|_1=\sum_{i=1}^m|v_i|$.
+--
+--   Define the optimal distortion by
+--
+--
+--   $$
+--
+--   D_{\mathrm{ED}}(n)=\inf\bigl\{D\in[1,\infty):\ \exists m\in\mathbb N_{\ge1},\ \exists f:X_n\to\mathbb R^m,\ \exists a>0,\ \forall x,y\in X_n,\ a\,\mathrm{ED}(x,y)\le\|f(x)-f(y)\|_1\le D a\,\mathrm{ED}(x,y)\bigr\}.
+--
+--   $$
+--
+--
+--   The dimension $m$ is any finite positive integer, coordinates are arbitrary real numbers, and the map need not have an efficient or computable description. There is no bound on dimension or construction/evaluation time, and no requirement for a uniform algorithm across different $n$. The same map $f$ and positive scale $a$ must satisfy both inequalities simultaneously for all pairs in $X_n$; $f,m,a$ may depend on $n$. The infimum ranges over all such choices and need not be attained. Every finite metric space has a finite-distortion embedding into some finite-dimensional $\ell_1$, so $1\le D_{\mathrm{ED}}(n)<\infty$.
+--
+--   All logarithms in the target are to base two. The constants $c$ and $n_0$ in the proposed lower bound must be independent of $n$, the dimension and the embedding. The assertion concerns every sufficiently large string length, not just an infinite subsequence. Its exponent contains $\sqrt{\log_2 n}$, with no additional $\log\log n$ factor.
+--
+--   Give a complete mathematically correct proof checked in Lean of the displayed lower-bound assertion or its logical negation. A positive answer must establish constants $c>0$ and $n_0\ge2$ for which the lower bound holds for every integer $n\ge n_0$, against all unrestricted finite-dimensional $\ell_1$ embeddings in the definition. A negative answer must prove
+--
+--
+--   $$
+--
+--   \forall c>0\;\forall N\in\mathbb N_{\ge2}\;\exists n\in\mathbb N_{\ge N}:\quad
+--   D_{\mathrm{ED}}(n)<2^{c\sqrt{\log_2 n}}.
+--
+--   $$
+--
+--
+--   A single exceptional length does not refute the asymptotic assertion. This is an exact yes/no target; neither a matching upper bound nor optimization of the constant $c$ is required. A lower bound restricted to a chosen dimension or family of maps does not establish the claim for unrestricted embeddings.
+-- source:
+--   TCS-7297, \(2^{\Omega(\sqrt{\log n})}\) lower bound for binary edit distance in \(\ell_1\), formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7297. Rafail Ostrovsky; Yuval Rabani Low Distortion Embeddings for Edit Distance, Author-hosted draft dated 19 August 2005. Section 2, PDF p. 4: insert/delete/substitute convention. Section 3, Theorem 7, PDF p. 7: unrestricted geometric embedding and distortion upper bound; Section 4, Theorem 10, PDF p. 13, separately treats efficient randomized evaluation. Preliminary STOC 2005 publication DOI 10.1145/1060590.1060623; later Journal of the ACM 54(5), article 23 (2007). The cited theorem numbers refer to this draft. https://web.cs.ucla.edu/~rafail/PUBLIC/68.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Geometry.lean (Atlas500.B.tcs7297).
+
+import Definitions.hex_11.hex_60.Def_TCS500_B_Geometry
+
+theorem TCS500.Atlas.TCS7297 :
+    Atlas500.B.tcs7297 := by sorry

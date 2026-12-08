@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_30.Thm_UpperTheory_Gal_W2_RootSumWOff_holds
 -- name    : UpperTheory.Gal.W2.RootSumWOff_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:33:28.514287+00:00
 -- url     : https://prove2.me/theorems/3930f7e3-4411-54b4-82c1-39b2b6e5842a

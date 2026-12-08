@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_ed.Thm_GlobalTheory_Mem_SRe_exists_multR_eval_of_star_mem
 -- name    : GlobalTheory.Mem.SRe.exists_multR_eval_of_star_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:04:23.964496+00:00
 -- url     : https://prove2.me/theorems/3aedd12c-c516-50d2-b08f-adbb7e2d8e84

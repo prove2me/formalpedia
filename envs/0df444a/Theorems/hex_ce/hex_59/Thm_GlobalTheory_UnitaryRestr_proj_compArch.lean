@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_59.Thm_GlobalTheory_UnitaryRestr_proj_compArch
 -- name    : GlobalTheory.UnitaryRestr.proj_compArch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:15:00.227929+00:00
 -- url     : https://prove2.me/theorems/ce598950-2bf5-59dc-b3f1-c0866f4dde61

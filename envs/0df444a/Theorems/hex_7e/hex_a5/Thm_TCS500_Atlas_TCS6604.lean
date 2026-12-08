@@ -1,0 +1,51 @@
+-- Prove2me | Theorems.hex_7e.hex_a5.Thm_TCS500_Atlas_TCS6604
+-- name    : TCS500.Atlas.TCS6604
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:47:27.757244+00:00
+-- url     : https://prove2.me/theorems/7ea5f315-3160-5d11-8e2f-956f717802ab
+-- title:
+--   Fourier Entropy–Influence conjecture (TCS-6604)
+-- statement:
+--   Does there exist one finite real constant $C>0$ such that, for every positive integer $n$ and every function $f:\{-1,1\}^{n}\to\{-1,1\}$,
+--
+--   $$
+--   H(f)\le C I(f),
+--   $$
+--
+--    where $H(f)$ is the Shannon entropy in bits of the squared Fourier spectrum and $I(f)$ is total influence for uniformly distributed inputs? The same $C$ must work for all dimensions and all Boolean functions.
+--
+--   Let $[n]=\{1,\ldots,n\}$ and give each $x\in\{-1,1\}^n$ probability $2^{-n}$. For $S\subseteq[n]$, define $\chi_S(x)=\prod_{i\in S}x_i$, with empty product one, and
+--
+--   $$
+--   \widehat f(S)=2^{-n}\sum_{x\in\{-1,1\}^n}f(x)\chi_S(x),\qquad q_S=\widehat f(S)^2.
+--   $$
+--
+--    These are real coefficients and $\sum_{S\subseteq[n]}q_S=1$. Define $\eta(0)=0$ and $\eta(t)=t\log_2(1/t)$ for $0<t\le1$, where $\log_2 t=\ln t/\ln2$. Then
+--
+--   $$
+--   H(f)=\sum_{S\subseteq[n]}\eta(q_S).
+--   $$
+--
+--    The sum includes the empty set and is not conditioned on nonempty spectral subsets or divided by the variance. For each $i\in[n]$, let $x^{\oplus i}$ negate coordinate $i$ and retain all other coordinates. Set
+--
+--   $$
+--   I_i(f)=2^{-n}\bigl|\{x\in\{-1,1\}^n:f(x)\ne f(x^{\oplus i})\}\bigr|,\qquad I(f)=\sum_{i=1}^n I_i(f)=\sum_{S\subseteq[n]}|S|q_S.
+--   $$
+--
+--    Influence uses an actual bit flip, with no additional probability of leaving that coordinate unchanged. All scalar Boolean functions are allowed; no balance, monotonicity, circuit-size, degree or efficient-computability promise is imposed. Constant functions satisfy $H(f)=I(f)=0$. The inequality is non-strict, so it includes them.
+--
+--   Provide a complete mathematically correct proof checked in Lean of the universal inequality for some positive finite constant, or of its logical negation. A positive proof must use the specified uniform measure, full squared spectrum, base-two Shannon entropy and total bit-flip influence for every $n$ and every scalar Boolean function. A negative proof must establish
+--
+--   $$
+--   \forall C>0\ \exists n\ge1\ \exists f:\{-1,1\}^n\to\{-1,1\},\quad H(f)>C I(f).
+--   $$
+--
+--    The dimension and function may depend on $C$; equivalently, the entropy-to-influence ratios of nonconstant Boolean functions must be unbounded. Defeating one numerical constant or checking finitely many truth tables is insufficient. No optimal value of $C$, algorithm for finding counterexamples or numerical approximation is required.
+-- source:
+--   TCS-6604, Fourier Entropy–Influence conjecture, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6604. Ryan O’Donnell; John Wright; Yuan Zhou The Fourier Entropy–Influence Conjecture for certain classes of Boolean functions, ICALP 2011, pp. 330–341; full author PDF §1.1 applications and the accuracy dependence of Mansour concentration, §1.3 Theorems 1–3, §2.1 Fourier/influence definitions and the read-once decision-tree definition. https://www.cs.cmu.edu/~jswright/papers/fei.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Cube.lean (Atlas500.GroupC.TCS6604).
+
+import Definitions.hex_30.hex_ef.Def_TCS500_C_Machines
+
+theorem TCS500.Atlas.TCS6604 :
+    Atlas500.GroupC.TCS6604 := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_4a.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_IkLintProof_integral_nonneg_real
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.IkLintProof.integral_nonneg_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:08:29.069934+00:00
 -- url     : https://prove2.me/theorems/334ad907-8f3f-5b20-9e71-4d642f1a517c

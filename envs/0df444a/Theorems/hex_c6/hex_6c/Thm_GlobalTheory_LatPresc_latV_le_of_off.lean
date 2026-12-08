@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_6c.Thm_GlobalTheory_LatPresc_latV_le_of_off
 -- name    : GlobalTheory.LatPresc.latV_le_of_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:29:41.560439+00:00
 -- url     : https://prove2.me/theorems/c66c505e-2781-5d4e-bb07-125fc0a92e30

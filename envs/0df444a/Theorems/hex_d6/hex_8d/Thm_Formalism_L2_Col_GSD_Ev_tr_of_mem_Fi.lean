@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_8d.Thm_Formalism_L2_Col_GSD_Ev_tr_of_mem_Fi
 -- name    : Formalism.L2.Col.GSD.Ev.tr_of_mem_Fi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:39:15.975543+00:00
 -- url     : https://prove2.me/theorems/d68dd823-c3ba-51d8-8d4c-bf7a732eb5ac

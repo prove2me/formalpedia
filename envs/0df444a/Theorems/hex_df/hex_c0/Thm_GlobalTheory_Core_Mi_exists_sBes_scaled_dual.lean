@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_c0.Thm_GlobalTheory_Core_Mi_exists_sBes_scaled_dual
 -- name    : GlobalTheory.Core.Mi.exists_sBes_scaled_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:59:07.387096+00:00
 -- url     : https://prove2.me/theorems/dfc04726-3699-592e-8981-c8839c0b8f3e

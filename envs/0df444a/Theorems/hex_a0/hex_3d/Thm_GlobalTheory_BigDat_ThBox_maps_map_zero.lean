@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_3d.Thm_GlobalTheory_BigDat_ThBox_maps_map_zero
 -- name    : GlobalTheory.BigDat.ThBox.maps_map_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:11:09.353679+00:00
 -- url     : https://prove2.me/theorems/a03dc217-1af7-5524-8d3a-c9420d900288

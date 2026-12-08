@@ -1,0 +1,59 @@
+-- Prove2me | Theorems.hex_87.hex_e9.Thm_TCS500_Atlas_TCS7251
+-- name    : TCS500.Atlas.TCS7251
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:49:58.71549+00:00
+-- url     : https://prove2.me/theorems/87e991ea-be13-5664-94b8-ac0c16651c7a
+-- title:
+--   Caccetta–Häggkvist conjecture (TCS-7251)
+-- statement:
+--   For every integer $n\ge2$, every integer $r$ with $1\le r\le n-1$, and every simple loopless digraph $D=(V,A)$ on $n$ vertices, does
+--
+--
+--   $$
+--   \bigl(\forall v\in V:\ d_D^+(v)\ge r\bigr)\quad\Longrightarrow\quad\bigl(\exists\text{ a directed cycle of length }\ell\le\lceil n/r\rceil\bigr)
+--   $$
+--
+--
+--   hold? Opposite arcs are allowed, and a pair of opposite arcs counts as a directed cycle of length two. The bound is exact, for every permitted pair $(n,r)$, with no additive error.
+--
+--   A simple loopless digraph consists of a finite set $V$, with $|V|=n$, and an arc set
+--
+--
+--   $$
+--   A\subseteq\{(u,v)\in V\times V:u\ne v\}.
+--   $$
+--
+--
+--   There is at most one copy of each ordered pair; both $(u,v)$ and $(v,u)$ may occur. Relabeling the vertices by $\{1,\ldots,n\}$ changes no requirement. The out-neighborhood and outdegree of a vertex are
+--
+--
+--   $$
+--   N_D^+(v)=\{w\in V:(v,w)\in A\},\qquad d_D^+(v)=|N_D^+(v)|.
+--   $$
+--
+--
+--   The minimum outdegree is $\delta^+(D)=\min_{v\in V}d_D^+(v)$. Every vertex must meet the lower bound; an average-degree bound or a condition on only some vertices is not the hypothesis.
+--
+--   A directed cycle of length $\ell$ is a sequence of pairwise distinct vertices $v_0,\ldots,v_{\ell-1}$, where $2\le\ell\le n$, such that $(v_i,v_{i+1})\in A$ for $0\le i<\ell-1$ and $(v_{\ell-1},v_0)\in A$. It need not be induced: additional arcs among these vertices are allowed. Length counts arcs, equivalently the number of distinct vertices on the cycle. The closing return to $v_0$ is not counted as an additional vertex. A repeated-vertex closed walk is not the cycle witness specified here.
+--
+--   The directed girth $g(D)$ is the minimum length of a directed cycle, with value $+\infty$ if there is none. Under the positive minimum-outdegree hypothesis it is finite. The ceiling is the least integer at least the real quotient $n/r$; equivalently, $\lceil n/r\rceil=\lfloor(n+r-1)/r\rfloor$ for the positive integers used here. Thus the target can also be written
+--
+--
+--   $$
+--   g(D)\le\lceil n/r\rceil,\quad\text{or equivalently}\quad n\ge r(g(D)-1)+1.
+--   $$
+--
+--
+--   It does not assert $g(D)\le n/r$ without rounding.
+--
+--   No lower bound on indegree is imposed. In particular, a graph need not be regular, strongly connected, vertex-transitive, planar or randomly generated. An oriented graph is the restricted case with no opposite pair of arcs. The target includes oriented graphs and all the other simple loopless digraphs above. This is a finite extremal existence statement, with no construction, search-algorithm, encoding or computational resource requirement.
+--
+--   Provide a complete mathematically correct proof checked in Lean of the universal proposition or its logical negation. A positive answer must cover all integers $n,r$ in the stated ranges and all eligible digraphs, producing a cycle with the exact ceiling bound. A negative answer may specify finite $n,r$ and a finite arc set, but must prove in Lean both the minimum-outdegree condition and the absence of every directed cycle of lengths $2,\ldots,\lceil n/r\rceil$. A proof of the full logical negation without an explicitly listed counterexample also qualifies. An asymptotic estimate, an additive-constant relaxation, a special degree value, or an extra regularity, indegree or forbidden-subgraph hypothesis settles only a restricted statement.
+-- source:
+--   TCS-7251, Caccetta–Häggkvist conjecture, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7251. Melvyn B. Nathanson The Caccetta–Haggkvist conjecture and additive number theory, Version 1, 20 March 2006. Full primary expository paper inspected: §1 conjecture and known degree cases; Theorem 2 sharp examples; §2 triangle formulation; Theorems 7–8 on Cayley and vertex-transitive digraphs. Records results of Caccetta–Häggkvist, Hoàng–Reed, Shen and Hamidoune. https://arxiv.org/abs/math/0603469. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Graphs.lean (Atlas500.GroupC.TCS7251).
+
+import Definitions.hex_30.hex_ef.Def_TCS500_C_Machines
+
+theorem TCS500.Atlas.TCS7251 :
+    Atlas500.GroupC.TCS7251 := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_86.Thm_GlobalTheory_ThetaTransform_schwartz_invV_realTranslate
 -- name    : GlobalTheory.ThetaTransform.schwartz_invV_realTranslate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:44:11.987517+00:00
 -- url     : https://prove2.me/theorems/35868748-8520-5ce6-893d-73c93beb6707

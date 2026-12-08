@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_35.Thm_GlobalTheory_PlaceCompare_Spherical_exists_unram_char
 -- name    : GlobalTheory.PlaceCompare.Spherical.exists_unram_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:28:04.457651+00:00
 -- url     : https://prove2.me/theorems/173526d4-2f3a-5913-a1d3-a38a4d5f7964

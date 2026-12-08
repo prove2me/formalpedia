@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_5e.Thm_GlobalTheory_CompanionTheory_FJE_pr_rt
 -- name    : GlobalTheory.CompanionTheory.FJE.pr_rt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:19:33.687616+00:00
 -- url     : https://prove2.me/theorems/b65ee09f-3206-5e24-a670-25ee3c1efdaf

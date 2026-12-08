@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_c4.Thm_GlobalTheory_FlatColLawFB_flatFB_mulcol
 -- name    : GlobalTheory.FlatColLawFB.flatFB_mulcol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:29:21.92649+00:00
 -- url     : https://prove2.me/theorems/2bc4e3cb-d00d-5a14-8796-5d22cc14b756

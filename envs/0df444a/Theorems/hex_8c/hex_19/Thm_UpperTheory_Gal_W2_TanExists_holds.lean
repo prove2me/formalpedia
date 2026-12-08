@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_19.Thm_UpperTheory_Gal_W2_TanExists_holds
 -- name    : UpperTheory.Gal.W2.TanExists_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:30:40.721484+00:00
 -- url     : https://prove2.me/theorems/8c19018b-f281-5546-bf4a-61fa0bc66d22

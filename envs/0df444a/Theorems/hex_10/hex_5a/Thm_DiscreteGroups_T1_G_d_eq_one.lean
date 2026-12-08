@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_5a.Thm_DiscreteGroups_T1_G_d_eq_one
 -- name    : DiscreteGroups.T1.G.d_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:59:06.533855+00:00
 -- url     : https://prove2.me/theorems/105af4ea-148d-50c6-bc6b-61dcff6814e3

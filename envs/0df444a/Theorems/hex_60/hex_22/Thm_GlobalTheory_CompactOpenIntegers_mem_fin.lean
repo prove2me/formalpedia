@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_22.Thm_GlobalTheory_CompactOpenIntegers_mem_fin
 -- name    : GlobalTheory.CompactOpenIntegers.mem_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:23:51.168795+00:00
 -- url     : https://prove2.me/theorems/60229ac9-b523-5500-9e42-875f456f74c1

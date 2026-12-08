@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_81.Thm_PositivityTheory_ThKG_Loc_unramifiedProportional_holds
 -- name    : PositivityTheory.ThKG.Loc.unramifiedProportional_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:29:18.557978+00:00
 -- url     : https://prove2.me/theorems/0981fd76-fb64-56a2-a3e1-e24d4d8437c6

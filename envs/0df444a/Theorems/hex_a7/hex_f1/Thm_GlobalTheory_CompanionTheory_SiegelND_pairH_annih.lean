@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_f1.Thm_GlobalTheory_CompanionTheory_SiegelND_pairH_annih
 -- name    : GlobalTheory.CompanionTheory.SiegelND.pairH_annih
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:05:40.232657+00:00
 -- url     : https://prove2.me/theorems/a7f10d5f-03a8-5f42-9a73-ac5b818a5a85

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_a7.Thm_GlobalTheory_IwFinFlag_iwasawa_minPar_fin
 -- name    : GlobalTheory.IwFinFlag.iwasawa_minPar_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:44:24.231493+00:00
 -- url     : https://prove2.me/theorems/fca7fea6-2745-57f6-bc57-cbaa41367865

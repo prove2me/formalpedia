@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_7d.Thm_GlobalTheory_CompanionTheory_QKAvg_RadHaar_exists_coord
 -- name    : GlobalTheory.CompanionTheory.QKAvg.RadHaar.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:25:41.378871+00:00
 -- url     : https://prove2.me/theorems/077db772-b8a1-50e1-baa8-5518eb831f9a

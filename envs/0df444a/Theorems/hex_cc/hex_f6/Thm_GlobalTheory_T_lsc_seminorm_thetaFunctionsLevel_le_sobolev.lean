@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_f6.Thm_GlobalTheory_T_lsc_seminorm_thetaFunctionsLevel_le_sobolev
 -- name    : GlobalTheory.T.lsc_seminorm_thetaFunctionsLevel_le_sobolev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:00:22.0056+00:00
 -- url     : https://prove2.me/theorems/ccf6fae9-15d9-5a26-ac02-cca8c6fe13ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_12.Thm_GlobalTheory_FockTransl_Jet_lamF_I
 -- name    : GlobalTheory.FockTransl.Jet.lamF_I
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:27:12.637412+00:00
 -- url     : https://prove2.me/theorems/e2125df5-5f2b-5814-9dbd-5216ef7114cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_07.Thm_GlobalTheory_T_pullback_schwartz_linear_independent
 -- name    : GlobalTheory.T.pullback_schwartz_linear_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:05:22.833484+00:00
 -- url     : https://prove2.me/theorems/d707101e-1ba7-56bb-b46a-e03208a9186f

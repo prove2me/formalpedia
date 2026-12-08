@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_0e.Thm_GlobalTheory_HkAnyFieldOf_heckeFrameInt_anyField_of
 -- name    : GlobalTheory.HkAnyFieldOf.heckeFrameInt_anyField_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T22:32:01.570497+00:00
 -- url     : https://prove2.me/theorems/aa0e2aa1-91f0-52fd-ac9d-9c756e6053df

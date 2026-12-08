@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_30.Thm_GlobalTheory_Unf_DoubleSum_rearrange
 -- name    : GlobalTheory.Unf.DoubleSum.rearrange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:28:26.611545+00:00
 -- url     : https://prove2.me/theorems/44308633-c7e2-5fdd-b3d1-d05310e790d2

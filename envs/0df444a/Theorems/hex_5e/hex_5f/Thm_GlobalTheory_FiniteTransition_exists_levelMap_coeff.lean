@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_5f.Thm_GlobalTheory_FiniteTransition_exists_levelMap_coeff
 -- name    : GlobalTheory.FiniteTransition.exists_levelMap_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:44:15.144432+00:00
 -- url     : https://prove2.me/theorems/5e5fb50b-c723-58e3-b4c0-96c070bea3c2

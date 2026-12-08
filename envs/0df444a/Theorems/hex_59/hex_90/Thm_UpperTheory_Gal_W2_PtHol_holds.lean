@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_90.Thm_UpperTheory_Gal_W2_PtHol_holds
 -- name    : UpperTheory.Gal.W2.PtHol_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:32:26.994021+00:00
 -- url     : https://prove2.me/theorems/5990352f-8d96-5f49-8777-88eb03816088

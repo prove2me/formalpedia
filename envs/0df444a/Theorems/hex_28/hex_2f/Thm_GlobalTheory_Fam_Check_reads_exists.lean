@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_2f.Thm_GlobalTheory_Fam_Check_reads_exists
 -- name    : GlobalTheory.Fam.Check.reads_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:28:31.288788+00:00
 -- url     : https://prove2.me/theorems/282fc787-ea7c-5fdc-9e40-4ccc89c65604

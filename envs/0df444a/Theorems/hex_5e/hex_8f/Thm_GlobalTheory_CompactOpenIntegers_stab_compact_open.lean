@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_8f.Thm_GlobalTheory_CompactOpenIntegers_stab_compact_open
 -- name    : GlobalTheory.CompactOpenIntegers.stab_compact_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:21:04.790585+00:00
 -- url     : https://prove2.me/theorems/5e8f1a8e-b7ac-596c-a039-d87a7c5d8d5b

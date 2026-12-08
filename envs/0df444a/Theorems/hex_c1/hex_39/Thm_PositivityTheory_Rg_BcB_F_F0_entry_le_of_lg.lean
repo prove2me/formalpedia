@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_39.Thm_PositivityTheory_Rg_BcB_F_F0_entry_le_of_lg
 -- name    : PositivityTheory.Rg.BcB.F.F0.entry_le_of_lg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:25:57.698387+00:00
 -- url     : https://prove2.me/theorems/c139be8f-8387-5192-9737-76e187c29985

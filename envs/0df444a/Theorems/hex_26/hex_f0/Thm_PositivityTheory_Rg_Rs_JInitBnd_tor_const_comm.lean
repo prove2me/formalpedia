@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f0.Thm_PositivityTheory_Rg_Rs_JInitBnd_tor_const_comm
 -- name    : PositivityTheory.Rg.Rs.JInitBnd.tor_const_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:24:56.598139+00:00
 -- url     : https://prove2.me/theorems/26f0634c-48c5-530e-9dbc-b5a8ae7230a7

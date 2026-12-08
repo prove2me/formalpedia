@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_50.Thm_GlobalTheory_FinPl_Inhab_exists_frame
 -- name    : GlobalTheory.FinPl.Inhab.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:23:36.59214+00:00
 -- url     : https://prove2.me/theorems/7550f1a6-77ce-52c0-a5b8-5731284d7e90

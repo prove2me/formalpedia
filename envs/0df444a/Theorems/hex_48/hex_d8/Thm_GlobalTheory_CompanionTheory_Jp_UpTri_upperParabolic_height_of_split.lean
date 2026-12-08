@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_d8.Thm_GlobalTheory_CompanionTheory_Jp_UpTri_upperParabolic_height_of_split
 -- name    : GlobalTheory.CompanionTheory.Jp.UpTri.upperParabolic_height_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:24:54.548321+00:00
 -- url     : https://prove2.me/theorems/48d8d170-cb41-50e9-b77a-be4be314b66a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_4d.Thm_GlobalTheory_LinkKapInv_isHalf_mul_l
 -- name    : GlobalTheory.LinkKapInv.isHalf_mul_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:27:15.365847+00:00
 -- url     : https://prove2.me/theorems/b64d71b1-8e5d-5d9c-992d-6baffab8ef0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_7d.Thm_Formalism_L2_Col_ColIface_lenMN_off
 -- name    : Formalism.L2.Col.ColIface.lenMN_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:28:33.523853+00:00
 -- url     : https://prove2.me/theorems/c87d40aa-a17d-57e3-a686-0f416e0da696

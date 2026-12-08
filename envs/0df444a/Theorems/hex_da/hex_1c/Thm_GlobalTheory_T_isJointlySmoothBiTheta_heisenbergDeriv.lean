@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_1c.Thm_GlobalTheory_T_isJointlySmoothBiTheta_heisenbergDeriv
 -- name    : GlobalTheory.T.isJointlySmoothBiTheta_heisenbergDeriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:36:58.68759+00:00
 -- url     : https://prove2.me/theorems/da1cb5d2-2056-55c0-a282-d429a79da371

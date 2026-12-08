@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_e7.Thm_GlobalTheory_Core_Rk_Aniso_dblInt_thetaInt_eq_zero
 -- name    : GlobalTheory.Core.Rk.Aniso.dblInt_thetaInt_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:41:22.882218+00:00
 -- url     : https://prove2.me/theorems/54e77111-265d-5f09-b08b-df500df7a6fe

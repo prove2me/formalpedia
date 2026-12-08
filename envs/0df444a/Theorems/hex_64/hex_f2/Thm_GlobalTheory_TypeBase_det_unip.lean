@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_f2.Thm_GlobalTheory_TypeBase_det_unip
 -- name    : GlobalTheory.TypeBase.det_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:23:31.993485+00:00
 -- url     : https://prove2.me/theorems/64f2532a-30b5-5aa5-93a6-17d3e6e6c28b

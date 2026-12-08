@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_45.Thm_GlobalTheory_FinPl_OffFix_actO_eq_of_grpOff
 -- name    : GlobalTheory.FinPl.OffFix.actO_eq_of_grpOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:01:39.781487+00:00
 -- url     : https://prove2.me/theorems/df4522ed-9247-5bb6-ae9b-4aaf9f8c4042

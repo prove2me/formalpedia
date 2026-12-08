@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_d7.Thm_GlobalTheory_T_unipotent_radical_inf_levi_trivial
 -- name    : GlobalTheory.T.unipotent_radical_inf_levi_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:01:01.029542+00:00
 -- url     : https://prove2.me/theorems/a4d7fe1f-0d35-5657-9d04-5ac175366587

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_34.Thm_GlobalTheory_QVal_inner_supp
 -- name    : GlobalTheory.QVal.inner_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:56:22.066476+00:00
 -- url     : https://prove2.me/theorems/993456c5-0662-5ce3-97a8-126d1eb7ea7a

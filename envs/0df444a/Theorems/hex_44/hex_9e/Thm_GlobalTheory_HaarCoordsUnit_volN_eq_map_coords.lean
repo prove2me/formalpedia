@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_9e.Thm_GlobalTheory_HaarCoordsUnit_volN_eq_map_coords
 -- name    : GlobalTheory.HaarCoordsUnit.volN_eq_map_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:48:03.406481+00:00
 -- url     : https://prove2.me/theorems/449e99e6-1b56-5592-a3ca-a84139973b04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_3f.Thm_Formalism_L2_KerInert_frameONB_of
 -- name    : Formalism.L2.KerInert.frameONB_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:08:09.204051+00:00
 -- url     : https://prove2.me/theorems/2e3f3f78-c217-590b-94cb-632b5627685b

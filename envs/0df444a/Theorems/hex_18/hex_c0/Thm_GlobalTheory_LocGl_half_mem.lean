@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_c0.Thm_GlobalTheory_LocGl_half_mem
 -- name    : GlobalTheory.LocGl.half_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:49:06.441956+00:00
 -- url     : https://prove2.me/theorems/18c08e36-40bd-55b8-b6f2-27f961446cab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_4b.Thm_GlobalTheory_JacMeas_jac_measure
 -- name    : GlobalTheory.JacMeas.jac_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:14:02.296521+00:00
 -- url     : https://prove2.me/theorems/654b2546-afda-5e4f-a44d-b3d12351709f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_c6.Thm_GlobalTheory_LinBarChar_unif_pow_ne_real
 -- name    : GlobalTheory.LinBarChar.unif_pow_ne_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T23:57:52.047171+00:00
 -- url     : https://prove2.me/theorems/02c6b7f0-8bc5-5064-98a3-01fdc7713aa5

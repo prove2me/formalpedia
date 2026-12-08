@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ca.Thm_Formalism_L2_KerInert_IntegralUnitSubstitution_mulBy_eq_subst
 -- name    : Formalism.L2.KerInert.IntegralUnitSubstitution.mulBy_eq_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:09:42.45584+00:00
 -- url     : https://prove2.me/theorems/98cadf03-d3e6-54c2-a9d1-f386974d23c1

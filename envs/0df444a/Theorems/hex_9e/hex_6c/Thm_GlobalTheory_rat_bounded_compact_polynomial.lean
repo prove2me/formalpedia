@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_6c.Thm_GlobalTheory_rat_bounded_compact_polynomial
 -- name    : GlobalTheory.rat_bounded_compact_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:15:45.484253+00:00
 -- url     : https://prove2.me/theorems/9e6c1806-033a-5e64-b7c1-4714493a2059

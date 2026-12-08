@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a6.Thm_GlobalTheory_T_theta_kill_witt_decomposition
 -- name    : GlobalTheory.T.theta_kill_witt_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:15:03.647728+00:00
 -- url     : https://prove2.me/theorems/35a62b9c-cc69-54f4-a278-5359c19987e5

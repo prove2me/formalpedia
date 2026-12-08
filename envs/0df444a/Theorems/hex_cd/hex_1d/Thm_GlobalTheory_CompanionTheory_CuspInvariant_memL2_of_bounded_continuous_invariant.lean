@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_1d.Thm_GlobalTheory_CompanionTheory_CuspInvariant_memL2_of_bounded_continuous_invariant
 -- name    : GlobalTheory.CompanionTheory.CuspInvariant.memL2_of_bounded_continuous_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:08:51.105469+00:00
 -- url     : https://prove2.me/theorems/cd1dfe30-301c-5b68-b727-4fc1145af9f2

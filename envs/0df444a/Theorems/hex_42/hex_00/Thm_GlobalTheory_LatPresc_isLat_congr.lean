@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_00.Thm_GlobalTheory_LatPresc_isLat_congr
 -- name    : GlobalTheory.LatPresc.isLat_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:24:24.929545+00:00
 -- url     : https://prove2.me/theorems/4200e1ab-c097-54c6-bbea-62c56b74d67f

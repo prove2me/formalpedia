@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_df.Thm_GlobalTheory_T_exists_unitary_embedding_stabilizer
 -- name    : GlobalTheory.T.exists_unitary_embedding_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T21:41:00.371552+00:00
 -- url     : https://prove2.me/theorems/66df136e-0a0f-5f60-b939-7dd9d42efbc6

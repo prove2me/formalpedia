@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_84.Thm_PositivityTheory_Rg_Rs_JInitBnd_uniform_growth0
 -- name    : PositivityTheory.Rg.Rs.JInitBnd.uniform_growth0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:02:00.452524+00:00
 -- url     : https://prove2.me/theorems/53849a1d-316e-5d4b-bbb7-24e8f642418b

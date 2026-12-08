@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_8f.Thm_GlobalTheory_PeriodChartOnto_exists_frame_cot
 -- name    : GlobalTheory.PeriodChartOnto.exists_frame_cot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:07:39.101904+00:00
 -- url     : https://prove2.me/theorems/548f896b-cdf9-51e4-860d-eece7100b19a

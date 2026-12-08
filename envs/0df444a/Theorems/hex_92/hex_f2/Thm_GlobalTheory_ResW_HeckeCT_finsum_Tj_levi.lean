@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_f2.Thm_GlobalTheory_ResW_HeckeCT_finsum_Tj_levi
 -- name    : GlobalTheory.ResW.HeckeCT.finsum_Tj_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:47:47.507901+00:00
 -- url     : https://prove2.me/theorems/92f21da2-f6ef-5694-ba33-9a8ed7488061

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_6a.Thm_GlobalTheory_PoinAut_partialSum_bdd
 -- name    : GlobalTheory.PoinAut.partialSum_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:38:18.597686+00:00
 -- url     : https://prove2.me/theorems/726a6533-95b5-5cf0-b56a-46943f79cb51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_c0.Thm_GlobalTheory_CurveDictionary_dict_core
 -- name    : GlobalTheory.CurveDictionary.dict_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:20:53.112023+00:00
 -- url     : https://prove2.me/theorems/25c0fde5-491d-56e7-9ac5-61c8bb4c5cf0

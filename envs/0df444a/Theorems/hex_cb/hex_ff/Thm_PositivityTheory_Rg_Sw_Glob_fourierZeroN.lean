@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ff.Thm_PositivityTheory_Rg_Sw_Glob_fourierZeroN
 -- name    : PositivityTheory.Rg.Sw.Glob.fourierZeroN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:52:59.726792+00:00
 -- url     : https://prove2.me/theorems/cbff7acd-9a7d-55e3-ba86-cf5e96fbdb39

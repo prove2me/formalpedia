@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_8f.Thm_GlobalTheory_FinPl_Inhab_gl_smul_eq
 -- name    : GlobalTheory.FinPl.Inhab.gl_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:23:29.877262+00:00
 -- url     : https://prove2.me/theorems/a98fb40a-e501-58fc-b320-663df437b39b

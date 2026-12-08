@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_cf.Thm_PositivityTheory_RgUd_T_Nil_Four_Phi2_E_injective
 -- name    : PositivityTheory.RgUd.T.Nil.Four.Phi2.E_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:03:21.053215+00:00
 -- url     : https://prove2.me/theorems/b5cf3755-59a8-528a-9763-ffcf76e0e038

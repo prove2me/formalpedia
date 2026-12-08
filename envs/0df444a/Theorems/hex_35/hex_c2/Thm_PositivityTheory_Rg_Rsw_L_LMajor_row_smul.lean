@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c2.Thm_PositivityTheory_Rg_Rsw_L_LMajor_row_smul
 -- name    : PositivityTheory.Rg.Rsw.L.LMajor.row_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:25:22.494596+00:00
 -- url     : https://prove2.me/theorems/35c26495-3f30-51ca-9cfc-2efcdd41806d

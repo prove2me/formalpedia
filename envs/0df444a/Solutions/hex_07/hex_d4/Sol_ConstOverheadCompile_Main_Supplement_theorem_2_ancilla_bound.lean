@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ConstOverheadCompile.Main.Supplement.theorem_2_ancilla_bound
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Robin Kothari
 -- created : 2026-12-07T21:08:12.308153+00:00
 -- url     : https://prove2.me/submissions/821eb472-09d5-4b55-9d13-451d0e495cd6
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_a2.hex_9e.Def_ConstOverheadCompile_Main_GateSets

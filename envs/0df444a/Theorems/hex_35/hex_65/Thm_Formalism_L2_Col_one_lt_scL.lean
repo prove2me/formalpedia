@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_65.Thm_Formalism_L2_Col_one_lt_scL
 -- name    : Formalism.L2.Col.one_lt_scL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:05:43.621777+00:00
 -- url     : https://prove2.me/theorems/3565675b-853c-57be-8a61-822adaf17913

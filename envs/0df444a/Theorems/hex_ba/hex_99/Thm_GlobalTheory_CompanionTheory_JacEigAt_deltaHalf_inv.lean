@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_99.Thm_GlobalTheory_CompanionTheory_JacEigAt_deltaHalf_inv
 -- name    : GlobalTheory.CompanionTheory.JacEigAt.deltaHalf_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:03:15.90892+00:00
 -- url     : https://prove2.me/theorems/ba9955d5-c2cf-54cb-ae72-213d16380286

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_71.Thm_Formalism_L2_Col_lastRow_colLevSym
 -- name    : Formalism.L2.Col.lastRow_colLevSym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:08:45.416987+00:00
 -- url     : https://prove2.me/theorems/fa7153b3-7a19-5669-949a-4a148bf94c7f

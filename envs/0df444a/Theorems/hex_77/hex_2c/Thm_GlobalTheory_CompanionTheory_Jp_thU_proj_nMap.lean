@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_2c.Thm_GlobalTheory_CompanionTheory_Jp_thU_proj_nMap
 -- name    : GlobalTheory.CompanionTheory.Jp.thU_proj_nMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:24:54.901034+00:00
 -- url     : https://prove2.me/theorems/772cebc2-b23f-5a47-9f1a-d7979b838a08

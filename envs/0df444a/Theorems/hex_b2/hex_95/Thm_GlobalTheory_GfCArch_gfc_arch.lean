@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_95.Thm_GlobalTheory_GfCArch_gfc_arch
 -- name    : GlobalTheory.GfCArch.gfc_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:23:25.506786+00:00
 -- url     : https://prove2.me/theorems/b295610d-14f2-5493-8f62-2a25c6f25f27

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_d8.Thm_GlobalTheory_SeeSaw_CellProd_map_eq_one
 -- name    : GlobalTheory.SeeSaw.CellProd.map_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:23:22.588914+00:00
 -- url     : https://prove2.me/theorems/27d84df8-cf57-5432-8fe8-dc878f815f36

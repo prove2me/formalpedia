@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_49.Thm_GlobalTheory_SeeSaw_LocPlInhab_exists_latInd
 -- name    : GlobalTheory.SeeSaw.LocPlInhab.exists_latInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:05:41.448291+00:00
 -- url     : https://prove2.me/theorems/26493d68-c52d-56a1-aa5d-17b89c136a0b

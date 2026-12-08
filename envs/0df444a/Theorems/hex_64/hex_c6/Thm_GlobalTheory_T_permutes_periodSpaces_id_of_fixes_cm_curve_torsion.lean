@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_c6.Thm_GlobalTheory_T_permutes_periodSpaces_id_of_fixes_cm_curve_torsion
 -- name    : GlobalTheory.T.permutes_periodSpaces_id_of_fixes_cm_curve_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T12:15:48.241325+00:00
 -- url     : https://prove2.me/theorems/64c69872-b6f9-56fb-9839-d77103fc632c

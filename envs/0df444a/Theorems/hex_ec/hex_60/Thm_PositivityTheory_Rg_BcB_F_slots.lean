@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_60.Thm_PositivityTheory_Rg_BcB_F_slots
 -- name    : PositivityTheory.Rg.BcB.F.slots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:36:40.201824+00:00
 -- url     : https://prove2.me/theorems/ec609f74-1692-5890-a1ac-5598691c3329

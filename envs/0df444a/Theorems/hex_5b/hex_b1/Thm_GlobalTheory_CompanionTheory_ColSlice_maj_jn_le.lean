@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_b1.Thm_GlobalTheory_CompanionTheory_ColSlice_maj_jn_le
 -- name    : GlobalTheory.CompanionTheory.ColSlice.maj_jn_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:21:53.107483+00:00
 -- url     : https://prove2.me/theorems/5bb1441a-45e5-55f7-aef9-5db09570bc3b

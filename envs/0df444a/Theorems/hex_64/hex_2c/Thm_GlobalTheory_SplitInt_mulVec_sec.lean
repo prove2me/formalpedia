@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_2c.Thm_GlobalTheory_SplitInt_mulVec_sec
 -- name    : GlobalTheory.SplitInt.mulVec_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:27:19.279487+00:00
 -- url     : https://prove2.me/theorems/642c986e-35cc-587d-b1af-244d2c0d61a0

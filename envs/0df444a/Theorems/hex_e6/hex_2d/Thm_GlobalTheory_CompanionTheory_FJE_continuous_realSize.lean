@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_2d.Thm_GlobalTheory_CompanionTheory_FJE_continuous_realSize
 -- name    : GlobalTheory.CompanionTheory.FJE.continuous_realSize
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:25:13.726755+00:00
 -- url     : https://prove2.me/theorems/e62da05c-b4b3-5e3e-bfb5-c9798ed5ea63

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a1.Thm_GlobalTheory_upperCone_conj_compact
 -- name    : GlobalTheory.upperCone_conj_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:48:45.805456+00:00
 -- url     : https://prove2.me/theorems/0ea163d5-bd85-5721-9ac7-e9aefe315753

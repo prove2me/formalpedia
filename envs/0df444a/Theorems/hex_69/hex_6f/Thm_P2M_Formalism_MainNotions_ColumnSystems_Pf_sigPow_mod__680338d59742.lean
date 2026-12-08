@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_6f.Thm_P2M_Formalism_MainNotions_ColumnSystems_Pf_sigPow_mod__680338d59742
 -- name    : P2M_Formalism_MainNotions_ColumnSystems_Pf_sigPow_mod__680338d59742
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:06:08.553915+00:00
 -- url     : https://prove2.me/theorems/696f4917-b69b-5cdf-ab7f-bd4ebcd90515

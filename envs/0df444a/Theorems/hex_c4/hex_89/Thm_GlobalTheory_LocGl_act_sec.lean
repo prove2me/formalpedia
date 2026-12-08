@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_89.Thm_GlobalTheory_LocGl_act_sec
 -- name    : GlobalTheory.LocGl.act_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:47:46.911622+00:00
 -- url     : https://prove2.me/theorems/c489627f-d312-5e41-b829-818f63a8f7bc

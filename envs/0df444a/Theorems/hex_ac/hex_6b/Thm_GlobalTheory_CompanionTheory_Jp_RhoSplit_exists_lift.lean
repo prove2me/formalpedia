@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_6b.Thm_GlobalTheory_CompanionTheory_Jp_RhoSplit_exists_lift
 -- name    : GlobalTheory.CompanionTheory.Jp.RhoSplit.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:24:12.584959+00:00
 -- url     : https://prove2.me/theorems/ac6b76b3-8da3-54c9-844b-05496f3d526a

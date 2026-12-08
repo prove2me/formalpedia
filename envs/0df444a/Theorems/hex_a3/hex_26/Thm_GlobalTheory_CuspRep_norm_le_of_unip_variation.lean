@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_26.Thm_GlobalTheory_CuspRep_norm_le_of_unip_variation
 -- name    : GlobalTheory.CuspRep.norm_le_of_unip_variation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:21:19.430039+00:00
 -- url     : https://prove2.me/theorems/a3268cf8-f528-5861-938f-175759f11c8c

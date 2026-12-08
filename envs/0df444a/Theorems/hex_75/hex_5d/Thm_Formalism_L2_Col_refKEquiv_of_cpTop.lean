@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_5d.Thm_Formalism_L2_Col_refKEquiv_of_cpTop
 -- name    : Formalism.L2.Col.refKEquiv_of_cpTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:37:54.965737+00:00
 -- url     : https://prove2.me/theorems/755d1e72-84a9-51a1-9e21-719d340e73f4

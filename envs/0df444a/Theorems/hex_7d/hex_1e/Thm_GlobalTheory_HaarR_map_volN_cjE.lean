@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_1e.Thm_GlobalTheory_HaarR_map_volN_cjE
 -- name    : GlobalTheory.HaarR.map_volN_cjE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:05:40.490438+00:00
 -- url     : https://prove2.me/theorems/7d1ebe56-2046-555d-bc83-fc05aebac7a4

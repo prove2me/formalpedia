@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_47.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IL_int_zero_of_char
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IL.int_zero_of_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:04:11.047317+00:00
 -- url     : https://prove2.me/theorems/ba47aca8-feaf-5d39-b94d-0d7a2f0007af

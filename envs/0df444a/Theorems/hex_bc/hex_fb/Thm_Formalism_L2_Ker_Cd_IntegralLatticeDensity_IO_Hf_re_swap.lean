@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_fb.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IO_Hf_re_swap
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IO.Hf_re_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:04:58.329744+00:00
 -- url     : https://prove2.me/theorems/bcfb7c05-0092-578b-89af-49ae86830d6f

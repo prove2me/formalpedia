@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_d2.Thm_GlobalTheory_VReal_biTheta_add
 -- name    : GlobalTheory.VReal.biTheta_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:28:42.464971+00:00
 -- url     : https://prove2.me/theorems/47d22075-4bd2-5e18-9938-87aac1245a61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_82.Thm_UpperTheory_Gal_W2_HolPi_holds
 -- name    : UpperTheory.Gal.W2.HolPi_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:30:58.273489+00:00
 -- url     : https://prove2.me/theorems/c182e52b-7e04-548e-866a-fe9b08e6e45f

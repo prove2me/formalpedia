@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ff.Thm_GlobalTheory_T_isThetaFun_superposition_target_orthSummand
 -- name    : GlobalTheory.T.isThetaFun_superposition_target_orthSummand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:09:31.326074+00:00
 -- url     : https://prove2.me/theorems/09ff6a70-67e8-53f4-9dab-ca9808095020

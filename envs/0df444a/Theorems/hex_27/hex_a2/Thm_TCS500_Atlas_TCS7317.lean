@@ -1,0 +1,57 @@
+-- Prove2me | Theorems.hex_27.hex_a2.Thm_TCS500_Atlas_TCS7317
+-- name    : TCS500.Atlas.TCS7317
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:52:39.048638+00:00
+-- url     : https://prove2.me/theorems/27a24d10-4409-5014-beab-3c91ce49806c
+-- title:
+--   Squared-logarithmic randomized k-server competitiveness (TCS-7317)
+-- statement:
+--   Does there exist a universal constant $C>0$ such that, for every $k\ge2$, every finite metric $(X,d)$ with at least $k+1$ points, and every initial configuration $C_0$, there are a randomized online strategy $\mathcal A$ and a finite $\beta\ge0$ with
+--
+--   $$
+--   \mathbb E[\operatorname{cost}_{\mathcal A}(\sigma;C_0)]\le C\bigl(\log_2(k+1)\bigr)^2\operatorname{OPT}(\sigma;C_0)+\beta
+--   $$
+--
+--    for every finite request sequence fixed independently of the strategy’s randomness? The strategy and $\beta$ may depend on the metric and initial placement; $C$ may not. The number of metric points is unbounded relative to $k$.
+--
+--   For each integer $k\ge2$, define
+--
+--
+--   $$
+--   R_{\mathrm{rand}}(k)=\inf\mathcal R_k,
+--   $$
+--
+--
+--   where $\mathcal R_k$ is the set of real $r\ge1$ such that
+--
+--
+--   $$
+--   \forall (X,d)\in\mathcal M_k\;\forall C_0\in X^k\;\exists\mathcal A\;\exists\beta\in\mathbb R_{\ge0}\;\forall\sigma\in X^{<\omega},\qquad
+--   \mathbb E_U[\operatorname{cost}_{\mathcal A}(\sigma;C_0,U)]
+--   \le r\operatorname{OPT}(\sigma;C_0)+\beta.
+--   $$
+--
+--
+--   Here $\mathcal M_k$ consists of all finite metric spaces with at least $k+1$ points, and $\mathcal A$ is an online randomized strategy as defined below.
+--
+--   A metric on a finite set $X$ is a finite-valued function $d:X\times X\to\mathbb R_{\ge0}$ with $d(x,y)=0$ exactly when $x=y$, symmetry and the triangle inequality. The number $n=|X|$ is unbounded relative to $k$. The strategy knows the full metric and initial configuration before any request. Distances may be arbitrary real numbers: no rational encoding, finite-precision cost or computability restriction is imposed on this information-theoretic question.
+--
+--   Exactly $k$ identical servers serve the requests. For bookkeeping write a configuration as a tuple $(x_1,\ldots,x_k)\in X^k$; repeated locations are allowed and the labels confer no different costs. A finite sequence $\sigma=(q_1,\ldots,q_T)$ is revealed one request at a time. If a server already occupies $q_t$, all servers stay and this step costs zero. Otherwise the strategy chooses one server, moves it from its current position $x_i$ to $q_t$, and pays $d(x_i,q_t)$. All other servers stay. The total cost is the sum over the $T$ steps. This lazy convention has the same attainable competitive guarantees as the ordinary sum-of-movement-distances model. It is not a simultaneous maximum-movement objective.
+--
+--   An online strategy is a measurable rule whose move depends on the known metric, $k,C_0$, the revealed request prefix, its past choices and its private randomness. One may model the randomness by a uniform seed $U\in[0,1]$. It must make a legal move for every prefix and seed, and serve the current request before observing the next. No future request, request horizon, prediction or advice depending on the sequence is supplied. There is no time, space, number-of-random-bits or finite-program bound. The same seed law and nonanticipating rule serve all finite sequences on the chosen instance.
+--
+--   The adversary is oblivious: each sequence $\sigma$ in the guarantee is fixed independently of $U$. It may know the strategy and its distribution, but may not choose the next request from observed random moves. Expectation is over $U$, for that fixed sequence. Every finite-sequence cost is bounded by $T$ times the finite metric diameter, so the expectation is finite. The offline comparator starts at the identical tuple $C_0$, knows all of $\sigma$, and minimizes total movement under the same serving convention. This minimum exists because there are finitely many possible server choices for a finite sequence. The empty sequence has online and offline cost zero.
+--
+--   For fixed $k,r$, the strategy and finite additive term $\beta$ may depend on the metric and initial tuple, but neither may depend on the future sequence or its length. The ratio $r$, and ultimately the comparison constants $a,b$, cannot depend on $n$, distances or initial placement. The same chosen strategy and $\beta$ must satisfy the inequality for all lengths and contents. Classical deterministic bounds imply $1\le R_{\mathrm{rand}}(k)\le2k-1$, so the infimum is a finite dimensionless number. No strategy attaining the infimum is presumed to exist.
+--
+--   An upper bound on this infimum need not give an algorithm attaining its endpoint: for every positive slack, strategies with ratios at most the proposed upper bound plus that slack suffice on every metric and initial placement. A lower bound must exclude every smaller universal ratio; for such a smaller ratio some metric and initial placement must defeat every eligible strategy and every fixed additive constant on a sequence independent of the realized seed.
+--
+--   Prove in Lean that one constant $C$ bounds the expected competitive ratio by $C(\log_2(k+1))^2$ under the stated additive allowance for all fixed request sequences. A refutation must address randomized strategies against that same oblivious adversary.
+-- source:
+--   TCS-7317, Squared-logarithmic randomized k-server competitiveness, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7317. Christian Coester; Romain Cosson Randomized k-Server in Polynomial Time, ICALP 2026, article 65, published 1 July; model and competitive-cost definitions pp.65:2–3; §1.1 explicit arbitrary-metric o(k) question p.65:4; §1.4 Theorem 1 and Corollaries 2–3. Preprint arXiv:2605.01497v1, 2 May. https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ICALP.2026.65. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Online.lean (Atlas500.GroupC.TCS7317).
+
+import Definitions.hex_36.hex_f5.Def_TCS500_C_Circuits
+
+theorem TCS500.Atlas.TCS7317 :
+    Atlas500.GroupC.TCS7317 := by sorry

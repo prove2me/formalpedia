@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_5c.Thm_P2M_GlobalTheory_FinPl_SetCut_smul_add_one_sub_smul_block__ee711dfa5297
 -- name    : P2M_GlobalTheory_FinPl_SetCut_smul_add_one_sub_smul_block__ee711dfa5297
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:01:55.897753+00:00
 -- url     : https://prove2.me/theorems/195cfa78-2829-5b51-8740-277ea59ed853

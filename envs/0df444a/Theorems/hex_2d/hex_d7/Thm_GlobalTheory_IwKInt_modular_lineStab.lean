@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d7.Thm_GlobalTheory_IwKInt_modular_lineStab
 -- name    : GlobalTheory.IwKInt.modular_lineStab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:37:36.901995+00:00
 -- url     : https://prove2.me/theorems/2dd7f756-ef2c-5f17-a3e9-cb70bf476f49

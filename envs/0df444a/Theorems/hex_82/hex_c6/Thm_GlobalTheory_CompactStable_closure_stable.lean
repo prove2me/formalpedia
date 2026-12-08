@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_c6.Thm_GlobalTheory_CompactStable_closure_stable
 -- name    : GlobalTheory.CompactStable.closure_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:06:33.220653+00:00
 -- url     : https://prove2.me/theorems/82c6b6b7-0a98-5d7c-9445-fc6f7ceb10ee

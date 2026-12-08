@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_64.Thm_GlobalTheory_JSW_MirPatch_Cover_NA_inv
 -- name    : GlobalTheory.JSW.MirPatch.Cover.NA_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:48:11.776351+00:00
 -- url     : https://prove2.me/theorems/f5648480-0b53-528d-8bbf-c87db076b402

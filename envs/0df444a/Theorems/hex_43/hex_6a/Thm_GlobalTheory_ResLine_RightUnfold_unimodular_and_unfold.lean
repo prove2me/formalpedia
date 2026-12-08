@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_6a.Thm_GlobalTheory_ResLine_RightUnfold_unimodular_and_unfold
 -- name    : GlobalTheory.ResLine.RightUnfold.unimodular_and_unfold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:26:33.008482+00:00
 -- url     : https://prove2.me/theorems/436a4bf6-853d-54f3-a071-2e297e21787e

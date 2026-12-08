@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_15.Thm_GlobalTheory_LocMod_RankZeroSrc_splitLocalPlace_up_wittExtendByZero_rankZero
 -- name    : GlobalTheory.LocMod.RankZeroSrc.splitLocalPlace_up_wittExtendByZero_rankZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:33:37.775104+00:00
 -- url     : https://prove2.me/theorems/8415dda4-b6af-5f66-9ed7-5daaa0d98851

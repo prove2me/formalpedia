@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_9e.Thm_GlobalTheory_LinkKapInv_mul_tauPlus
 -- name    : GlobalTheory.LinkKapInv.mul_tauPlus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:25:37.040302+00:00
 -- url     : https://prove2.me/theorems/899e7189-2bcd-5db1-a172-5680047c18e9

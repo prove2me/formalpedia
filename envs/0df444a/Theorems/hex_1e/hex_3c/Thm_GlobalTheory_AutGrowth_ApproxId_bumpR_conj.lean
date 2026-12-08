@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_3c.Thm_GlobalTheory_AutGrowth_ApproxId_bumpR_conj
 -- name    : GlobalTheory.AutGrowth.ApproxId.bumpR_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:09:45.877662+00:00
 -- url     : https://prove2.me/theorems/1e3cfda8-406c-5cb1-8682-f80183a264f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_2f.Thm_GlobalTheory_LocMod_FullLatFrame_splitPointComponent_mem_span_of_lattice_generators
 -- name    : GlobalTheory.LocMod.FullLatFrame.splitPointComponent_mem_span_of_lattice_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:25:21.604819+00:00
 -- url     : https://prove2.me/theorems/6d2fd388-4c47-5b5e-9833-37e83be7555d

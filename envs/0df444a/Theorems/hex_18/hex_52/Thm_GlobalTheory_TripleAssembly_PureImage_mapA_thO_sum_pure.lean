@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_52.Thm_GlobalTheory_TripleAssembly_PureImage_mapA_thO_sum_pure
 -- name    : GlobalTheory.TripleAssembly.PureImage.mapA_thO_sum_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:08:50.446565+00:00
 -- url     : https://prove2.me/theorems/1852ada8-e60d-51c8-b023-842046949b1f

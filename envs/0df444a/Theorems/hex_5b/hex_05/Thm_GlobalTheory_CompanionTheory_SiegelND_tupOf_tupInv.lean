@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_05.Thm_GlobalTheory_CompanionTheory_SiegelND_tupOf_tupInv
 -- name    : GlobalTheory.CompanionTheory.SiegelND.tupOf_tupInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:08:53.407356+00:00
 -- url     : https://prove2.me/theorems/5b058851-3b91-5bbd-a944-d06cbeddc2a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_23.Thm_GlobalTheory_LastVacPf_resLat
 -- name    : GlobalTheory.LastVacPf.resLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:01:40.683732+00:00
 -- url     : https://prove2.me/theorems/8f23390b-92a8-52d3-8ea4-537c32819e30

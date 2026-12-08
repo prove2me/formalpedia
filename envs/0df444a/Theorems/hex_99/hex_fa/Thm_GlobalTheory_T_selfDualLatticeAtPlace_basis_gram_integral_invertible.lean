@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_fa.Thm_GlobalTheory_T_selfDualLatticeAtPlace_basis_gram_integral_invertible
 -- name    : GlobalTheory.T.selfDualLatticeAtPlace_basis_gram_integral_invertible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:21:52.274385+00:00
 -- url     : https://prove2.me/theorems/99fa1f77-713e-5e36-ab82-4907b7546e64

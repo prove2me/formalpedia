@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_b7.Thm_GlobalTheory_CompactOpenIntegers_compact_intOn
 -- name    : GlobalTheory.CompactOpenIntegers.compact_intOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:25:05.369203+00:00
 -- url     : https://prove2.me/theorems/93b7ba20-e135-5910-9de2-89365933222b

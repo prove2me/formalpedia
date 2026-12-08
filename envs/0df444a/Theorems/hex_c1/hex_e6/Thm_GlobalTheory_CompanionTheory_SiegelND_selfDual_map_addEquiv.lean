@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_e6.Thm_GlobalTheory_CompanionTheory_SiegelND_selfDual_map_addEquiv
 -- name    : GlobalTheory.CompanionTheory.SiegelND.selfDual_map_addEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:23:08.083219+00:00
 -- url     : https://prove2.me/theorems/c1e63ca8-bb6f-5e28-bc8b-80351a3271fa

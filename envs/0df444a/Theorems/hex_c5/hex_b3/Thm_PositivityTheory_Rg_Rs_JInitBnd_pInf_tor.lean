@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_b3.Thm_PositivityTheory_Rg_Rs_JInitBnd_pInf_tor
 -- name    : PositivityTheory.Rg.Rs.JInitBnd.pInf_tor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:04:15.224723+00:00
 -- url     : https://prove2.me/theorems/c5b311bf-e1ea-5420-b12c-83b7e977446d

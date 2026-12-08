@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_0b.Thm_GlobalTheory_VacLoc_vac_loc
 -- name    : GlobalTheory.VacLoc.vac_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:39:45.762576+00:00
 -- url     : https://prove2.me/theorems/7d0bd08b-ce1f-52b2-a8d0-925dca0bf534

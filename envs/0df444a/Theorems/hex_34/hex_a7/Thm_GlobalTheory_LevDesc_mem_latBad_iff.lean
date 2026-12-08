@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a7.Thm_GlobalTheory_LevDesc_mem_latBad_iff
 -- name    : GlobalTheory.LevDesc.mem_latBad_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:44:26.019485+00:00
 -- url     : https://prove2.me/theorems/34a7c6d9-47f7-51c9-a52c-f746f8f8d082

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_75.Thm_GlobalTheory_T_symplectic_change_of_good_models_intertwines
 -- name    : GlobalTheory.T.symplectic_change_of_good_models_intertwines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:58:36.830482+00:00
 -- url     : https://prove2.me/theorems/b7755658-f630-57f9-9184-4c1696707c1a

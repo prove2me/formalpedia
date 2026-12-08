@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_d8.Thm_GlobalTheory_IsoOrthLoc_vanish_of_orth
 -- name    : GlobalTheory.IsoOrthLoc.vanish_of_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:35:25.344852+00:00
 -- url     : https://prove2.me/theorems/11d823b8-04eb-5adf-9750-9b668b8bdb98

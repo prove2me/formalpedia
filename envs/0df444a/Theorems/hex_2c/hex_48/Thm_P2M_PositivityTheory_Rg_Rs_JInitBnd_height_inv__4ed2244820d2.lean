@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_48.Thm_P2M_PositivityTheory_Rg_Rs_JInitBnd_height_inv__4ed2244820d2
 -- name    : P2M_PositivityTheory_Rg_Rs_JInitBnd_height_inv__4ed2244820d2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:04:56.287487+00:00
 -- url     : https://prove2.me/theorems/2c489b58-006d-591d-920f-56600c4caa4c

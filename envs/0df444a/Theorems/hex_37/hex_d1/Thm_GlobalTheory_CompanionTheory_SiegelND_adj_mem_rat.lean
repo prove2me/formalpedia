@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d1.Thm_GlobalTheory_CompanionTheory_SiegelND_adj_mem_rat
 -- name    : GlobalTheory.CompanionTheory.SiegelND.adj_mem_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:19:32.119485+00:00
 -- url     : https://prove2.me/theorems/37d1b695-f00c-5f2a-a119-a614dc4accdd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_08.Thm_PositivityTheory_Rg_Rs_JInitBnd_sr_eq
 -- name    : PositivityTheory.Rg.Rs.JInitBnd.sr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:03:15.091689+00:00
 -- url     : https://prove2.me/theorems/cc086729-e979-57ed-badc-bf07a369ff68

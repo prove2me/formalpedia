@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_e2.Thm_GlobalTheory_BiComb_source_slice_model
 -- name    : GlobalTheory.BiComb.source_slice_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:46:15.143373+00:00
 -- url     : https://prove2.me/theorems/e0e2c1ca-facb-56d7-9290-0833af22a2eb

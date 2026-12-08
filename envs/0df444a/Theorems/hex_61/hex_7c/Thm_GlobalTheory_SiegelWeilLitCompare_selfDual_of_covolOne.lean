@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_7c.Thm_GlobalTheory_SiegelWeilLitCompare_selfDual_of_covolOne
 -- name    : GlobalTheory.SiegelWeilLitCompare.selfDual_of_covolOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:23:07.006675+00:00
 -- url     : https://prove2.me/theorems/617c07f5-525f-51e2-975a-82996696a64f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_a0.Thm_GlobalTheory_EisReduce_line_iff
 -- name    : GlobalTheory.EisReduce.line_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:19:47.242649+00:00
 -- url     : https://prove2.me/theorems/3fa0d7e8-a2b9-5be3-b03b-76544ffc7c18

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_95.Thm_GlobalTheory_LatCoordRed_crd_mem
 -- name    : GlobalTheory.LatCoordRed.crd_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:22:40.718183+00:00
 -- url     : https://prove2.me/theorems/7395ff8a-95db-5289-9cc3-4ca6947653d3

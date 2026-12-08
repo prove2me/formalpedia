@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_37.Thm_GlobalTheory_CompanionTheory_SiegelND_continuous_tupInv
 -- name    : GlobalTheory.CompanionTheory.SiegelND.continuous_tupInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:09:21.836603+00:00
 -- url     : https://prove2.me/theorems/053776c4-9f44-53e8-8286-093c66827863

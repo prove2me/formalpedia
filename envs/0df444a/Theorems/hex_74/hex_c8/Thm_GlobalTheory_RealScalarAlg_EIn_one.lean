@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_c8.Thm_GlobalTheory_RealScalarAlg_EIn_one
 -- name    : GlobalTheory.RealScalarAlg.EIn.one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:06:58.292489+00:00
 -- url     : https://prove2.me/theorems/74c8bdbd-3952-58b3-9b5d-9eeac35a128b

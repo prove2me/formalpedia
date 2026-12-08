@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_1a.Thm_GlobalTheory_IsoOrthLocB_at_vecMulVec_right
 -- name    : GlobalTheory.IsoOrthLocB.at_vecMulVec_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:20:29.674009+00:00
 -- url     : https://prove2.me/theorems/6f1a327c-a1be-57d8-9058-5eca4d1b6621

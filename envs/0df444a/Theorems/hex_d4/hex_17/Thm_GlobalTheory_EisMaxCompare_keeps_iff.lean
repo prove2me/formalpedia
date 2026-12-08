@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_17.Thm_GlobalTheory_EisMaxCompare_keeps_iff
 -- name    : GlobalTheory.EisMaxCompare.keeps_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:22:20.966978+00:00
 -- url     : https://prove2.me/theorems/d4176810-1c04-5ac5-b32e-d20fcf61c5bc

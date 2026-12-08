@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_c1.Thm_GlobalTheory_GoodTransfer_coeff_neg_eq_zero
 -- name    : GlobalTheory.GoodTransfer.coeff_neg_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:10:22.598516+00:00
 -- url     : https://prove2.me/theorems/6fc1f79d-db20-5b8f-956e-bcc5e140f793

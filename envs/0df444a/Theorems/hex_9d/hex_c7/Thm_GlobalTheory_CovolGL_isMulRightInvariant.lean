@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_c7.Thm_GlobalTheory_CovolGL_isMulRightInvariant
 -- name    : GlobalTheory.CovolGL.isMulRightInvariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:18:21.092019+00:00
 -- url     : https://prove2.me/theorems/9dc7d21b-259e-5fc2-b9b8-0773701eb71e

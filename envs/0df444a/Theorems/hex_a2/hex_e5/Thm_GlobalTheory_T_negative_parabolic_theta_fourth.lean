@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_e5.Thm_GlobalTheory_T_negative_parabolic_theta_fourth
 -- name    : GlobalTheory.T.negative_parabolic_theta_fourth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:03:34.801769+00:00
 -- url     : https://prove2.me/theorems/a2e56fee-dd11-56fb-bd6a-bf5e72bb0d10

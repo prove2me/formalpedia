@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_41.Thm_GlobalTheory_SeeSaw_MoveZero_S_smul
 -- name    : GlobalTheory.SeeSaw.MoveZero.S_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:58:58.691068+00:00
 -- url     : https://prove2.me/theorems/df4124b6-2ef4-5d73-974f-e4588d6f801d

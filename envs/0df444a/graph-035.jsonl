@@ -65262,7 +65262,7 @@
 {"parent": "PostTradeFees.Welfare.equation_1", "child": "PostTradeFees_Welfare_Model", "via": ["statement"]}
 {"parent": "PostTradeFees.Welfare.equation_5", "child": "PostTradeFees_Welfare_Model", "via": ["solution", "statement"]}
 {"parent": "PostTradeFees.Welfare.equation_7", "child": "PostTradeFees_Welfare_Model", "via": ["statement"]}
-{"parent": "PostTradeFees.Welfare.equation_8", "child": "PostTradeFees_Welfare_Model", "via": ["statement"]}
+{"parent": "PostTradeFees.Welfare.equation_8", "child": "PostTradeFees_Welfare_Model", "via": ["solution", "statement"]}
 {"parent": "PostTradeFees.Welfare.proposition_1", "child": "PostTradeFees_Welfare_Model", "via": ["statement"]}
 {"parent": "PostTradeFees.Welfare.proposition_2", "child": "PostTradeFees_Welfare_Model", "via": ["statement"]}
 {"parent": "PostTradeFees_Welfare_Model", "child": "MarkovChain", "via": ["statement"]}
@@ -83139,7 +83139,7 @@
 {"parent": "ProRataUC.Sustain.Supplement.theorem_4", "child": "ProRataUC_Sustain_Supplement_CoalitionValue", "via": ["solution", "statement"]}
 {"parent": "ProRataUC.Sustain.Supplement.theorem_4", "child": "ProRataUC_Sustain_Supplement_Core", "via": ["solution", "statement"]}
 {"parent": "ProRataUC.Sustain.eq_10", "child": "ProRataUC_Sustain_Setting", "via": ["statement"]}
-{"parent": "ProRataUC.Sustain.eq_11", "child": "ProRataUC_Sustain_Setting", "via": ["statement"]}
+{"parent": "ProRataUC.Sustain.eq_11", "child": "ProRataUC_Sustain_Setting", "via": ["solution", "statement"]}
 {"parent": "ProRataUC.Sustain.lemma_1", "child": "ProRataUC_Sustain_Setting", "via": ["statement"]}
 {"parent": "ProRataUC.Sustain.lemma_6", "child": "ProRataUC_Sustain_Setting", "via": ["statement"]}
 {"parent": "ProRataUC.Sustain.lemma_7", "child": "ProRataUC_Sustain_Setting", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ad.Thm_GlobalTheory_FinLikeClosure_closure
 -- name    : GlobalTheory.FinLikeClosure.closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:41:03.485292+00:00
 -- url     : https://prove2.me/theorems/c2ad5600-354d-5bde-ae0d-312e54ef3b01

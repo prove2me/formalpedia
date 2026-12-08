@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_cf.Thm_GlobalTheory_SliceTwo_Growth_height_mul_right_le
 -- name    : GlobalTheory.SliceTwo.Growth.height_mul_right_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:25:21.878327+00:00
 -- url     : https://prove2.me/theorems/65cf8674-1eaf-5c06-85f4-c6a72c78fd53

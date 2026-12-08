@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_78.Thm_PositivityTheory_jumpWindows_bounded_invariant_functions_in_L2
 -- name    : PositivityTheory.jumpWindows.bounded_invariant_functions_in_L2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:41:50.007862+00:00
 -- url     : https://prove2.me/theorems/7378167e-3fa4-54c2-9439-a6e0c4e96193

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_7a.Thm_GlobalTheory_ResLine_Inhab_exists_isFlow
 -- name    : GlobalTheory.ResLine.Inhab.exists_isFlow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:14:19.926703+00:00
 -- url     : https://prove2.me/theorems/107a0963-1096-518a-9c27-8ae0f97034f2

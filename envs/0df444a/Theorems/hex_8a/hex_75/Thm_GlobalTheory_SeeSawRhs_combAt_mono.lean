@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_75.Thm_GlobalTheory_SeeSawRhs_combAt_mono
 -- name    : GlobalTheory.SeeSawRhs.combAt_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:08:01.165422+00:00
 -- url     : https://prove2.me/theorems/8a7599e7-5887-5cef-b76b-df41913cf696

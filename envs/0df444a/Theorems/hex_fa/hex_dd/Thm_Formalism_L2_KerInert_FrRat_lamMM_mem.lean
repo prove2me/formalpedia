@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_dd.Thm_Formalism_L2_KerInert_FrRat_lamMM_mem
 -- name    : Formalism.L2.KerInert.FrRat.lamMM_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:11:14.010793+00:00
 -- url     : https://prove2.me/theorems/faddd8d6-9ce7-5907-8aba-f8dde56bee95

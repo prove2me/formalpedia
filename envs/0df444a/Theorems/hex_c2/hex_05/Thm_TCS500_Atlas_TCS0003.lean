@@ -1,0 +1,64 @@
+-- Prove2me | Theorems.hex_c2.hex_05.Thm_TCS500_Atlas_TCS0003
+-- name    : TCS500.Atlas.TCS0003
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:47:05.545428+00:00
+-- url     : https://prove2.me/theorems/c2055211-21ec-5c14-9cdd-fbf8b7fea672
+-- title:
+--   P versus BPP (TCS-0003)
+-- statement:
+--   Does $\mathrm{P}=\mathrm{BPP}$? Equivalently, is the following statement true?
+--
+--
+--   $$
+--   \forall L\subseteq\{0,1\}^{*},\qquad L\in\mathrm{BPP}\ \Longrightarrow\ L\in\mathrm{P}.
+--   $$
+--
+--
+--   Here $\mathrm{BPP}$ requires one randomized polynomial-time machine whose probability of a correct answer is at least $2/3$ separately on every input, including both members and nonmembers of $L$. The proposed deterministic machine must decide the same total language correctly on every input in polynomial time.
+--
+--   A language $L$ is a set of finite binary strings; its membership bit is $\mathbf1_L(x)\in\{0,1\}$. Put $n=|x|$, allowing $n=0$. Computation uses finite multitape Turing-machine programs over fixed finite tape alphabets. Each ordinary tape transition costs one step. A randomized transition may read at most one fresh independent unbiased bit. There is no oracle, advice, quantum operation, input distribution or promise excluding some inputs.
+--
+--   The condition $L\in\mathrm{BPP}$ means that there exist one randomized program $R$ and fixed positive integers $C,d$ such that, with $p(n)=C(n+1)^d$, both of the following hold for every $x$:
+--
+--
+--   $$
+--   \begin{gathered}
+--    R(x)\text{ halts within }p(n)\text{ steps on every random tape and outputs a bit},\\
+--    \Pr[R(x)=\mathbf1_L(x)]\ge 2/3.
+--   \end{gathered}
+--   $$
+--
+--
+--   The probability is only over the internal fair bits. An exact finite interpretation is to supply a uniformly distributed string $z\in\{0,1\}^{p(n)}$, ignoring its unused suffix. The probability condition is then the integer inequality
+--
+--
+--   $$
+--   3\bigl|\{z\in\{0,1\}^{p(n)}:R(x;z)=\mathbf1_L(x)\}\bigr|\ \ge\ 2\cdot 2^{p(n)}.
+--   $$
+--
+--
+--   The time bound is worst case over both the input and every random tape, rather than an expectation. The error bound is pointwise: success on almost all inputs of a length does not suffice. The same constants apply at every length; an input-dependent exponent is not polynomial time in this definition.
+--
+--   Use the shared definition of [P](https://vaclavrozhon.github.io/atlas/definitions.html#p-np). The deterministic program and its fixed time bound may depend on the language and its randomized decider, but not on the particular input or length. All input access, arithmetic and output count in the [bit model](https://vaclavrozhon.github.io/atlas/definitions.html#bit-model).
+--
+--   The requested deterministic computation may use a different algorithm and a different polynomial exponent. The target does not require an effective compiler taking descriptions of randomized machines to deterministic ones. It asks for existence of a polynomial-time deterministic decider for each language in the class. Deterministic programs are also randomized programs that ignore their coins, so $\mathrm{P}\subseteq\mathrm{BPP}$ holds directly. Sampling a distribution, returning a valid witness, and answering only promised inputs are different tasks from deciding this total membership bit.
+--
+--   Give a complete, mathematically correct proof checked in Lean of the stated inclusion, or of its logical negation
+--
+--
+--   $$
+--   \exists L\subseteq\{0,1\}^{*},\qquad L\in\mathrm{BPP}\ \land\ L\notin\mathrm{P}.
+--   $$
+--
+--
+--   A positive proof must establish existence, correctness and a uniform polynomial time bound for a deterministic decider of every language satisfying the randomized definition. A negative proof must give one fixed language with a single randomized decider meeting the full pointwise error and worst-case polynomial time guarantees, and prove that no deterministic program with any fixed polynomial time bound decides that language.
+--
+--   A result conditional on an unproved hardness assumption, a nonuniform circuit simulation, an oracle separation, a promise-problem separation, or a simulation valid only at some lengths does not settle the target. A lower bound for one simulation rule or one generator family does not exclude every deterministic decider. The probability threshold is exact; this is a yes/no question with no numerical approximation tolerance.
+-- source:
+--   TCS-0003, P versus BPP, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-0003. Avi Wigderson Mathematics and Computation, Draft dated 6 August 2019, Chapter 7: Definition 7.3, Remark 7.4, Theorem 7.5, Open Problem 7.6 and Theorem 7.7, printed pp. 71–72; full PDF retrieved and these passages read https://www.math.ias.edu/files/Book-online-Aug0619.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Machines.lean (Atlas500.GroupC.TCS0003).
+
+import Definitions.hex_30.hex_ef.Def_TCS500_C_Machines
+
+theorem TCS500.Atlas.TCS0003 :
+    Atlas500.GroupC.TCS0003 := by sorry

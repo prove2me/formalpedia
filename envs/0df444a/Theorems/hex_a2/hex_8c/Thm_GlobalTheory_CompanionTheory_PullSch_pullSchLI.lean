@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_8c.Thm_GlobalTheory_CompanionTheory_PullSch_pullSchLI
 -- name    : GlobalTheory.CompanionTheory.PullSch.pullSchLI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:33:50.516763+00:00
 -- url     : https://prove2.me/theorems/a28c14c6-0c0b-55ed-84dc-71b737753a46

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_6b.Thm_GlobalTheory_CompanionTheory_SiegelND_hermFrom_hermTo
 -- name    : GlobalTheory.CompanionTheory.SiegelND.hermFrom_hermTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:07:43.006393+00:00
 -- url     : https://prove2.me/theorems/396ba4b7-dca4-58b0-89e1-8e9fcc81398a

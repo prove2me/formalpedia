@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_07.Thm_UpperTheory_Gal_W2_FlatComp_holds
 -- name    : UpperTheory.Gal.W2.FlatComp_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:04:38.097564+00:00
 -- url     : https://prove2.me/theorems/9507fdac-3d9e-5459-af67-f09f0502ddc8

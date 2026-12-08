@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_22.Thm_GlobalTheory_T_thetaContraction_isLocalModel_secondVariable
 -- name    : GlobalTheory.T.thetaContraction_isLocalModel_secondVariable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:22:28.47706+00:00
 -- url     : https://prove2.me/theorems/bb223ab9-8738-52a0-87c4-594fed4ce6eb

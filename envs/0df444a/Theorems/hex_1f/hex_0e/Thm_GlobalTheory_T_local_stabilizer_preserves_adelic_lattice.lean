@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_0e.Thm_GlobalTheory_T_local_stabilizer_preserves_adelic_lattice
 -- name    : GlobalTheory.T.local_stabilizer_preserves_adelic_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:07:16.596026+00:00
 -- url     : https://prove2.me/theorems/1f0e2bac-0805-5d62-8bae-cef6552bfbf3

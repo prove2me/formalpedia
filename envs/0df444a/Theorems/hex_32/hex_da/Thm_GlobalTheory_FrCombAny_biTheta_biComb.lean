@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_da.Thm_GlobalTheory_FrCombAny_biTheta_biComb
 -- name    : GlobalTheory.FrCombAny.biTheta_biComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T00:52:21.573566+00:00
 -- url     : https://prove2.me/theorems/32dafcb4-1fd2-52fe-8b1e-16b426bc5d14

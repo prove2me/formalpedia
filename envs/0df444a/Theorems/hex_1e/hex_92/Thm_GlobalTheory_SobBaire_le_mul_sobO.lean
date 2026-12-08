@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_92.Thm_GlobalTheory_SobBaire_le_mul_sobO
 -- name    : GlobalTheory.SobBaire.le_mul_sobO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:13:44.646082+00:00
 -- url     : https://prove2.me/theorems/1e928748-3a5a-56af-b22e-19b871473574

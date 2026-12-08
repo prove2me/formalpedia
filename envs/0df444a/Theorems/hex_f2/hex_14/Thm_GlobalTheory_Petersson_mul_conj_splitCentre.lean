@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_14.Thm_GlobalTheory_Petersson_mul_conj_splitCentre
 -- name    : GlobalTheory.Petersson.mul_conj_splitCentre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:44:56.963481+00:00
 -- url     : https://prove2.me/theorems/f2140a11-18b9-5f5d-8fab-aa89765537a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_41.Thm_GlobalTheory_QPl_Inhab_exists_model_of_fixed
 -- name    : GlobalTheory.QPl.Inhab.exists_model_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:40:02.583069+00:00
 -- url     : https://prove2.me/theorems/1241d08c-6d34-55ed-989e-ba10f0d4cd32

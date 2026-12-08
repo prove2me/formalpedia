@@ -57960,22 +57960,22 @@
 {"parent": "GlobalTheory.PullHaarW.mem_Hset_iff", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_NinfGClosed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PullHaarW.mem_Hset_iff", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ConstC", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PullHaarW.mem_Hset_iff", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_BaseOfCore", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "ReciprocityTheory.ChartRestriction.G.DVR.NuGe.add", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "GlobalTheory.HasQExpansion.add", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "GlobalTheory.GeomPointSections.PullRel.add", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.add", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "ReciprocityTheory.ChartRestriction.G.DVR.NuGe.add", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "GlobalTheory.HasQExpansion.add", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "GlobalTheory.GeomPointSections.PullRel.add", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.add", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_IsProperOfSubsingleton", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "GlobalTheory.AffineThickening.IsCoboundary.add", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "GlobalTheory.AffineThickening.IsCoboundary.add", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "GlobalTheory.MultiplicativeReduction.isSemiAbelian_and_specialFibre", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "GlobalTheory.SecRingIso.FnCorresp.add", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "GlobalTheory.SqZero.IsAway.lift", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "GlobalTheory.SecRingIso.FnCorresp.add", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "GlobalTheory.SqZero.IsAway.lift", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsDegenerationDataUniformisationUnconditiona", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsSemiAbelianAndSpecialFibre", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "GlobalTheory.AffineThickening.Lifts.add", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "GlobalTheory.SecRingIso.IsQuot.add", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "ReciprocityTheory.ChartRestriction.G.DVR.VGe.add", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "GlobalTheory.UU.IsWt.add", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "GlobalTheory.AffineThickening.Lifts.add", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "GlobalTheory.SecRingIso.IsQuot.add", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "ReciprocityTheory.ChartRestriction.G.DVR.VGe.add", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "GlobalTheory.UU.IsWt.add", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsRankOneNonproperPowerSeries", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PdvKm.gdet_pow_dvd_dualWeyl", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_KerEntHyp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PdvKm.gdet_pow_dvd_dualWeyl", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_JetsRationalOfKernelRationality", "via": ["solution", "statement"]}

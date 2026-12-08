@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_64.Thm_GlobalTheory_MajSum_tsum_maj_ne_top
 -- name    : GlobalTheory.MajSum.tsum_maj_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:00:35.140594+00:00
 -- url     : https://prove2.me/theorems/e164c3cf-ed75-56d4-ad23-45489664d5fc

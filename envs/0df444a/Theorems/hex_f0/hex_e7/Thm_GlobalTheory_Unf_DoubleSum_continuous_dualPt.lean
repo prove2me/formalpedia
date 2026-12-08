@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_e7.Thm_GlobalTheory_Unf_DoubleSum_continuous_dualPt
 -- name    : GlobalTheory.Unf.DoubleSum.continuous_dualPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:29:14.291666+00:00
 -- url     : https://prove2.me/theorems/f0e7307b-dbde-50ca-9e44-99885eed05c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_51.Thm_GlobalTheory_LinkKapInv_isHalf_adj
 -- name    : GlobalTheory.LinkKapInv.isHalf_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:27:34.985207+00:00
 -- url     : https://prove2.me/theorems/cb51c5a2-a965-5b5f-893c-bcabbce88e2b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_c9.Thm_MainStatements_WeightKernel_RegInt_inv_pow_le_prod
 -- name    : MainStatements.WeightKernel.RegInt.inv_pow_le_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:20:03.492837+00:00
 -- url     : https://prove2.me/theorems/b7c93cad-ab19-5c60-a802-fd5d511372bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_f3.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IL_countable_of_full
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IL.countable_of_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:06:25.910279+00:00
 -- url     : https://prove2.me/theorems/02f34d34-38ff-5a10-b42c-473e0b359ee4

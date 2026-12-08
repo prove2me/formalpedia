@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_20.Thm_GlobalTheory_FinPl_Inhab_exists_sumFrame
 -- name    : GlobalTheory.FinPl.Inhab.exists_sumFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:24:08.952589+00:00
 -- url     : https://prove2.me/theorems/7e203857-ff46-51f9-b9e7-0a5fa7875605

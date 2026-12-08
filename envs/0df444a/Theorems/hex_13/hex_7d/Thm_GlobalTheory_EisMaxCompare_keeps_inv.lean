@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_7d.Thm_GlobalTheory_EisMaxCompare_keeps_inv
 -- name    : GlobalTheory.EisMaxCompare.keeps_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:22:23.16197+00:00
 -- url     : https://prove2.me/theorems/137d7cdf-41dc-5a7a-a07a-1df7464be93d

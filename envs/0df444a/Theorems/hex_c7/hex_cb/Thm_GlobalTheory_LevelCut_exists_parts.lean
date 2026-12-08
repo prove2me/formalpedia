@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_cb.Thm_GlobalTheory_LevelCut_exists_parts
 -- name    : GlobalTheory.LevelCut.exists_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:18:03.751874+00:00
 -- url     : https://prove2.me/theorems/c7cb48ff-e181-5891-ad51-b3013ed4344e

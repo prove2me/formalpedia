@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_2a.Thm_GlobalTheory_Unf_Model_chain_inhabited
 -- name    : GlobalTheory.Unf.Model.chain_inhabited
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T20:56:35.867543+00:00
 -- url     : https://prove2.me/theorems/1b2ae6ca-1ef7-58fa-8a04-db1598892989

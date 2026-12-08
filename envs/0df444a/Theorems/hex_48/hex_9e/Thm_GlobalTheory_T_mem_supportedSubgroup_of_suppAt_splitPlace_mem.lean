@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_9e.Thm_GlobalTheory_T_mem_supportedSubgroup_of_suppAt_splitPlace_mem
 -- name    : GlobalTheory.T.mem_supportedSubgroup_of_suppAt_splitPlace_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:02:23.542345+00:00
 -- url     : https://prove2.me/theorems/489e8425-cf75-5849-bb32-a6b2f471e4b9

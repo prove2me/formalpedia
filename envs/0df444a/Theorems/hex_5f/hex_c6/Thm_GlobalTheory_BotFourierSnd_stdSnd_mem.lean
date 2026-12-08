@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_c6.Thm_GlobalTheory_BotFourierSnd_stdSnd_mem
 -- name    : GlobalTheory.BotFourierSnd.stdSnd_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:03:22.194308+00:00
 -- url     : https://prove2.me/theorems/5fc62dd8-d17f-5f25-91a3-f49077d9dde1

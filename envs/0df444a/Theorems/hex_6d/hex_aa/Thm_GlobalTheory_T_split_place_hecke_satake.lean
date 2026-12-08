@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_aa.Thm_GlobalTheory_T_split_place_hecke_satake
 -- name    : GlobalTheory.T.split_place_hecke_satake
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:59:39.574344+00:00
 -- url     : https://prove2.me/theorems/6daadf01-cd6c-5c2b-92a4-a7ad4dbbc78a

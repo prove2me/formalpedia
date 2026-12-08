@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c1.Thm_GlobalTheory_BotFourierSnd_unitChar_mem
 -- name    : GlobalTheory.BotFourierSnd.unitChar_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:05:15.022488+00:00
 -- url     : https://prove2.me/theorems/cfc1dd87-18fc-5d32-9d8e-48f542ae79a0

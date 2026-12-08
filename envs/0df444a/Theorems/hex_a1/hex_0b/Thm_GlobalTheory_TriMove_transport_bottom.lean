@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_0b.Thm_GlobalTheory_TriMove_transport_bottom
 -- name    : GlobalTheory.TriMove.transport_bottom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:50:11.03488+00:00
 -- url     : https://prove2.me/theorems/a10b35ef-708f-5380-bf7e-8c31b6e2f9d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_f1.Thm_PositivityTheory_Rg_BcB_CG_gelOf_of
 -- name    : PositivityTheory.Rg.BcB.CG.gelOf_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:28:22.110861+00:00
 -- url     : https://prove2.me/theorems/f3f139e8-aea6-537d-aee6-bb3f9ce5e253

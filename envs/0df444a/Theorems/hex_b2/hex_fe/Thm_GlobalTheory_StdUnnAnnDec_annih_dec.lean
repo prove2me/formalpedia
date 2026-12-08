@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_fe.Thm_GlobalTheory_StdUnnAnnDec_annih_dec
 -- name    : GlobalTheory.StdUnnAnnDec.annih_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:27:44.846087+00:00
 -- url     : https://prove2.me/theorems/b2fe8c78-8038-5a75-8ae6-d4480c070d05

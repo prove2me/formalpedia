@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ac.Thm_GlobalTheory_SquareAgree_LieDat_datum_der_B
 -- name    : GlobalTheory.SquareAgree.LieDat.datum_der_B
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:29:24.823489+00:00
 -- url     : https://prove2.me/theorems/b3acb7ad-72b3-5571-9402-8146586699b0

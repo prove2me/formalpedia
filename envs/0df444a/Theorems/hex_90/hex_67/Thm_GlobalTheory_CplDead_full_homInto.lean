@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_67.Thm_GlobalTheory_CplDead_full_homInto
 -- name    : GlobalTheory.CplDead.full_homInto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:22:19.19927+00:00
 -- url     : https://prove2.me/theorems/9067928a-ec01-5ffc-ab68-2857e7070289

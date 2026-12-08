@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_3f.Thm_GlobalTheory_DistRel_xi_rel
 -- name    : GlobalTheory.DistRel.xi_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:31:40.22427+00:00
 -- url     : https://prove2.me/theorems/833f35a0-dd1c-578a-89b7-aeb6b3144ca9

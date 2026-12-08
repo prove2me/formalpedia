@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_1d.Thm_GlobalTheory_ResLine_mul_lintegral_rpow_le_of_shell_bound
 -- name    : GlobalTheory.ResLine.mul_lintegral_rpow_le_of_shell_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:27:12.698342+00:00
 -- url     : https://prove2.me/theorems/fd1db462-7968-55ad-a40d-7ba9633bf648

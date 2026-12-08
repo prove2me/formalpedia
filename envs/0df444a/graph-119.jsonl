@@ -2302,23 +2302,23 @@
 {"parent": "GlobalTheory.Mem.Col2.GStep.fi_finiteDimensional", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.GStep.fi_finiteDimensional", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ComplexFormsFiniteDimensional", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RigidSys", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "GlobalTheory.SecRingIso.IsQuot.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.pull", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "GlobalTheory.SecRingIso.IsQuot.pull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "Development_AbelianVarietyTheory_Statements_SemistableTorsion_ArcFamSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_HomExtSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ThetaUnifAV", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsModelTripleAmpleFramesComponentStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "GlobalTheory.MulSplit.IsG.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "GlobalTheory.AmpleSpan.EmbedsBy.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "GlobalTheory.FormalPoint.IsPointOf.pull", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "GlobalTheory.MulSplit.IsG.pull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "GlobalTheory.AmpleSpan.EmbedsBy.pull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "GlobalTheory.FormalPoint.IsPointOf.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_FiniteHomogeneousInf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SemistableReduction__SemistableReductionSt_184d2c70c106979e", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "GlobalTheory.MulPull.HasGen.pull", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "GlobalTheory.MulPull.HasGen.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_TopAmpExists", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GtBaseChangeSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "Development_AbelianVarietyTheory_Statements_SemistableTorsion_ImmersedBy", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "GlobalTheory.TorusCoord.IsPointOf.pull", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "GlobalTheory.TorusCoord.IsPointOf.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsModelTripleAmpleFramesComponent", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_Splits", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_model_triple_ampleFrames_component", "child": "Development_AbelianVarietyTheory_Statements_SemistableTorsion_UTorsSt", "via": ["solution", "statement"]}
@@ -56313,7 +56313,7 @@
 {"parent": "GlobalTheory.OnTies.exists_tied_record", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_ThetaSeriesTies", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OnTies.exists_tied_record", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_TiedRecordExistsOfActionPin", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OnTies.exists_tied_record", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ExistsRepIsLevAct", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.OnTies.exists_tied_record", "child": "GlobalTheory.Harm.IsPerp.act", "via": ["statement"]}
+{"parent": "GlobalTheory.OnTies.exists_tied_record", "child": "GlobalTheory.Harm.IsPerp.act", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.StdK.isClosed_finInt", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsCompactStandardMaximal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.StdK.isClosed_finInt", "child": "Development_WeilBound_ThetaLifts_LatticeBasics_HypothesesE", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.StdK.isClosed_finInt", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ModerateGrowthOfHasCompactSupport", "via": ["solution", "statement"]}

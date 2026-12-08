@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_d9.Thm_GlobalTheory_CenAvg_exists_bound_fam
 -- name    : GlobalTheory.CenAvg.exists_bound_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:05:34.647093+00:00
 -- url     : https://prove2.me/theorems/58d91c33-354e-52bd-8411-b0097aca25f1

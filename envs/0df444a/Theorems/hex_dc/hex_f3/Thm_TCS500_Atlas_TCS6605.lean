@@ -1,0 +1,81 @@
+-- Prove2me | Theorems.hex_dc.hex_f3.Thm_TCS500_Atlas_TCS6605
+-- name    : TCS500.Atlas.TCS6605
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:47:27.953295+00:00
+-- url     : https://prove2.me/theorems/dcf35069-a135-530e-9ba5-34c74997acbd
+-- title:
+--   Aaronson–Ambainis conjecture (TCS-6605)
+-- statement:
+--   Does there exist a positive integer $C$ such that for every integer $n\ge1$, every integer $1\le d\le n$, and every real multilinear polynomial $f$ in $n$ variables of degree at most $d$,
+--
+--
+--   $$
+--   \bigl[\forall x\in\{-1,1\}^n,\ 0\le f(x)\le1\bigr]\quad\Longrightarrow\quad\exists i\in[n]:\ \operatorname{Inf}_i(f)\ge\left(\frac{\operatorname{Var}(f)}d\right)^C?
+--   $$
+--
+--
+--   Variance and squared $L_2$ influence use the uniform distribution on the entire Boolean cube, with the normalization below. The same exponent $C$ must work for all dimensions, degrees, coefficients and variances.
+--
+--   Polynomials and domain. Write $[n]=\{1,\ldots,n\}$ and $\chi_S(x)=\prod_{j\in S}x_j$ for $S\subseteq[n]$, with $\chi_{\varnothing}=1$. A real multilinear polynomial is a finite sum
+--
+--
+--   $$
+--   f(x)=\sum_{S\subseteq[n]}a_S\chi_S(x),\qquad a_S\in\mathbb R.
+--   $$
+--
+--
+--   Multilinear means that each variable has exponent at most one in each monomial. Degree at most $d$ means $a_S=0$ whenever $|S|>d$. The range restriction $0\le f(x)\le1$ is required at every one of the $2^n$ sign vectors. No range condition away from this cube is imposed.
+--
+--   Uniform averages and Fourier coefficients. For any real-valued function $h$ on the cube, define $\mathbb E h=2^{-n}\sum_{x\in\{-1,1\}^n}h(x)$. The characters $\chi_S$ give the unique multilinear representation on the cube, with
+--
+--
+--   $$
+--   \widehat f(S)=\mathbb E[f(x)\chi_S(x)]=a_S.
+--   $$
+--
+--
+--   In particular $\widehat f(\varnothing)=\mathbb Ef$. Variance is
+--
+--
+--   $$
+--   \operatorname{Var}(f)=\mathbb E[(f-\mathbb Ef)^2]=\sum_{\varnothing\ne S\subseteq[n]}\widehat f(S)^2.
+--   $$
+--
+--
+--   For the stated range, $0\le\operatorname{Var}(f)\le1/4$.
+--
+--   Influence. Let $x^{\oplus i}$ be obtained from $x$ by negating its $i$-th coordinate and leaving all others fixed. Set
+--
+--
+--   $$
+--   D_if(x)=\frac{f(x)-f(x^{\oplus i})}{2},\qquad \operatorname{Inf}_i(f)=\mathbb E[(D_if)^2]=\frac14\mathbb E[(f(x)-f(x^{\oplus i}))^2]=\sum_{S\ni i}\widehat f(S)^2.
+--   $$
+--
+--
+--   This is a mean squared difference, not the probability that the two function values differ, their mean absolute difference, or the maximum change over inputs. All sums and expectations in the target use this same uniform measure.
+--
+--   Scope and quantifiers. Coefficients are arbitrary real numbers, without a rationality, description-length or computability restriction. The statement is an existence inequality, not a demand for an algorithm finding the coordinate. The coordinate may depend on the whole polynomial. No sparsity, block decomposition, common coefficient magnitude, Boolean-output, nonnegativity-of-coefficients or realizability-by-quantum-algorithms promise is present. There is no positive lower threshold on variance. Constant polynomials have zero variance and all influences zero, so every coordinate satisfies the inequality for them. The degree parameter is a positive upper bound, so division by zero never occurs.
+--
+--   Normalization of the exponent. Allowing any real $C\ge1$ gives an equivalent assertion: for $0\le v/d\le1/4$, increasing the exponent to a positive integer only decreases the right-hand side. A bound of the usual form $c\,\operatorname{Var}(f)^a/d^b$, with fixed positive constants $c,a,b$, also yields this formulation after increasing $C$. Thus the one-exponent statement records polynomial dependence without selecting a particular best exponent or a hidden constant depending on $n$.
+--
+--   Give a complete mathematically correct proof checked in Lean of the universal existence claim or its negation. A positive answer must prove one exponent works simultaneously for every allowed $n,d,f$, including arbitrarily small positive variance. No optimal exponent or algorithm for computing an influential coordinate is required.
+--
+--   A negative answer must prove that for every positive integer $C$ there exist integers $n\ge1$, $1\le d\le n$, and an admissible polynomial of positive variance such that
+--
+--
+--   $$
+--   \forall i\in[n],\quad\operatorname{Inf}_i(f)<\left(\frac{\operatorname{Var}(f)}d\right)^C.
+--   $$
+--
+--
+--   The dimension, degree and polynomial may depend on $C$. A rigorously specified family with those properties qualifies; a counterexample to just one proposed exponent does not negate the existence of another universal exponent. Numerical estimates must be certified strongly enough to establish the exact pointwise range and strict influence inequalities they assert.
+--
+--   A theorem only for Boolean-valued outputs, completely bounded forms, boundedly many quantum-query rounds, or a positive fraction of randomly restricted functions does not by itself cover the full polynomial class. An exponential dependence on degree is also weaker than the requested polynomial bound. This is a yes-or-no conjecture with an exact inequality, not a numerical target subject to additive 1/100 tolerance.
+-- source:
+--   TCS-6605, Aaronson–Ambainis conjecture, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6605. Scott Aaronson; Andris Ambainis The Need for Structure in Quantum Speedups, arXiv:0911.0996v3, 6 February 2014; full introductory Conjecture 6, Theorems 7–9 and §3.1, Theorem 22 simulation theorem checked; original bit-cube influence has no factor 1/4; first preprint 2009, Theory of Computing publication 2014 https://arxiv.org/abs/0911.0996. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Cube.lean (Atlas500.GroupC.TCS6605).
+
+import Definitions.hex_30.hex_ef.Def_TCS500_C_Machines
+
+theorem TCS500.Atlas.TCS6605 :
+    Atlas500.GroupC.TCS6605 := by sorry

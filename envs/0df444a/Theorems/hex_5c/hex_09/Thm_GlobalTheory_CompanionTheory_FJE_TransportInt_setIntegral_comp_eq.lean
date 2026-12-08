@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_09.Thm_GlobalTheory_CompanionTheory_FJE_TransportInt_setIntegral_comp_eq
 -- name    : GlobalTheory.CompanionTheory.FJE.TransportInt.setIntegral_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:24:25.779574+00:00
 -- url     : https://prove2.me/theorems/5c096cf3-6080-5166-93fa-22194d640b73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_50.Thm_GlobalTheory_CompanionTheory_EisZero_pairing_zero_left
 -- name    : GlobalTheory.CompanionTheory.EisZero.pairing_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:09:23.057886+00:00
 -- url     : https://prove2.me/theorems/b550d9d3-6e9a-555f-9a66-b386c60d6645

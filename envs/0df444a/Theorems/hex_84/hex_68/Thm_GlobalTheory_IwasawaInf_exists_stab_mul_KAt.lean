@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_68.Thm_GlobalTheory_IwasawaInf_exists_stab_mul_KAt
 -- name    : GlobalTheory.IwasawaInf.exists_stab_mul_KAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:22:59.585165+00:00
 -- url     : https://prove2.me/theorems/84686a02-6638-5397-8d6c-dec9d6fc1196

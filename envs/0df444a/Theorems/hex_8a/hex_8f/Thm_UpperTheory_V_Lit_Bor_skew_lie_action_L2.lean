@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_8f.Thm_UpperTheory_V_Lit_Bor_skew_lie_action_L2
 -- name    : UpperTheory.V.Lit.Bor.skew_lie_action_L2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:05:24.426041+00:00
 -- url     : https://prove2.me/theorems/8a8fd9a2-97a4-5c2b-a795-af08875a9c05

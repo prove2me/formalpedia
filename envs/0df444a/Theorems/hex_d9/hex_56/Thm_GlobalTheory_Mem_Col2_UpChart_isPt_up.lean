@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_56.Thm_GlobalTheory_Mem_Col2_UpChart_isPt_up
 -- name    : GlobalTheory.Mem.Col2.UpChart.isPt_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:20:38.026226+00:00
 -- url     : https://prove2.me/theorems/d95631e9-2dde-5056-8cca-adecae3eb3a9

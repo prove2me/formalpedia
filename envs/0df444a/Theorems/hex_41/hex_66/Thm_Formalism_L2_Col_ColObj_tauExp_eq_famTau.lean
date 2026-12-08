@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_66.Thm_Formalism_L2_Col_ColObj_tauExp_eq_famTau
 -- name    : Formalism.L2.Col.ColObj.tauExp_eq_famTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:29:25.816032+00:00
 -- url     : https://prove2.me/theorems/4166e2a9-1d55-5bcc-bc47-6a7096e888f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_6a.Thm_GlobalTheory_EisReduce_line_mul
 -- name    : GlobalTheory.EisReduce.line_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:06:21.698566+00:00
 -- url     : https://prove2.me/theorems/f36a0813-da7c-5704-ac56-c3a96c9f1bae

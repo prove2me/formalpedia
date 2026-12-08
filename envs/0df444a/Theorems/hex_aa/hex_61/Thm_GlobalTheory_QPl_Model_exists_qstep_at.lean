@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_61.Thm_GlobalTheory_QPl_Model_exists_qstep_at
 -- name    : GlobalTheory.QPl.Model.exists_qstep_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:40:59.596501+00:00
 -- url     : https://prove2.me/theorems/aa61548a-f8ed-56ff-be71-179bfb1e0b00

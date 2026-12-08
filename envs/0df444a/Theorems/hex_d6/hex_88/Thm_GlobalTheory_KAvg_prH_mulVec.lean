@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_88.Thm_GlobalTheory_KAvg_prH_mulVec
 -- name    : GlobalTheory.KAvg.prH_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:19:13.775148+00:00
 -- url     : https://prove2.me/theorems/d688b778-b445-587e-adb5-a8e8b1d2f35b

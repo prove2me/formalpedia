@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_61.Thm_GlobalTheory_T_exists_smoothing_norm_le_height_pow
 -- name    : GlobalTheory.T.exists_smoothing_norm_le_height_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:27:23.762109+00:00
 -- url     : https://prove2.me/theorems/f4612052-71cd-5fbc-864d-3f803460a658

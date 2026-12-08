@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_6a.Thm_Formalism_MainNotions_TestSideCounting_xiStepN_of_P
 -- name    : Formalism.MainNotions.TestSideCounting.xiStepN_of_P
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:14:10.904431+00:00
 -- url     : https://prove2.me/theorems/8d6a5f47-7216-5969-89de-0c507b57baa5

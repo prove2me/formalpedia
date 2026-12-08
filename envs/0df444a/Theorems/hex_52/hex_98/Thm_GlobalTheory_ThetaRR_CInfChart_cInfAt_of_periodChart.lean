@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_98.Thm_GlobalTheory_ThetaRR_CInfChart_cInfAt_of_periodChart
 -- name    : GlobalTheory.ThetaRR.CInfChart.cInfAt_of_periodChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:23:03.769214+00:00
 -- url     : https://prove2.me/theorems/52981176-adff-5063-a765-8da78f7872b5

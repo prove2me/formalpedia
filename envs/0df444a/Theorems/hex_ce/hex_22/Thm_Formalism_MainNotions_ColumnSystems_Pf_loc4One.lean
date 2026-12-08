@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_22.Thm_Formalism_MainNotions_ColumnSystems_Pf_loc4One
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.loc4One
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:09:11.22675+00:00
 -- url     : https://prove2.me/theorems/ce227d3b-b3a7-5704-8d1a-52a506adc4fa

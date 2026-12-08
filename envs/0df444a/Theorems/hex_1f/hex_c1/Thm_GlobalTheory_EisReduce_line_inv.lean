@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_c1.Thm_GlobalTheory_EisReduce_line_inv
 -- name    : GlobalTheory.EisReduce.line_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:22:30.91892+00:00
 -- url     : https://prove2.me/theorems/1fc1fb2f-c7a2-5200-aa5b-8190c54fa1f4

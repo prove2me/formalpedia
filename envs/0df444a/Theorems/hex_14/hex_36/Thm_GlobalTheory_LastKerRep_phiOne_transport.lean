@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_36.Thm_GlobalTheory_LastKerRep_phiOne_transport
 -- name    : GlobalTheory.LastKerRep.phiOne_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:58:31.8226+00:00
 -- url     : https://prove2.me/theorems/1436ba62-faf3-5362-9bcd-8ae7eeb99827

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_04.Thm_GlobalTheory_UnitaryRestr_projArch_compArch
 -- name    : GlobalTheory.UnitaryRestr.projArch_compArch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:17:23.156041+00:00
 -- url     : https://prove2.me/theorems/3604340a-6d09-5d38-89f2-3b5fffba768f

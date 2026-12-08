@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_8b.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_IkLintProof_lintegral_enorm_eq
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.IkLintProof.lintegral_enorm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:05:13.009483+00:00
 -- url     : https://prove2.me/theorems/c68b7e41-6a03-56b2-acd9-61087f18a0e1

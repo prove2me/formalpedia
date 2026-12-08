@@ -1,0 +1,56 @@
+-- Prove2me | Theorems.hex_32.hex_58.Thm_TCS500_Atlas_TCS7242
+-- name    : TCS500.Atlas.TCS7242
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:49:58.80499+00:00
+-- url     : https://prove2.me/theorems/3258de97-5dd4-55de-bf15-6e282944bb8a
+-- title:
+--   Decidability of PL four-sphere recognition (TCS-7242)
+-- statement:
+--   Does there exist one deterministic Turing machine $M$ with the following property? For every finite abstract simplicial complex $K$, encoded by its facets as below and promised to be a nonempty closed combinatorial $4$-manifold, $M$ halts and outputs a bit satisfying
+--
+--
+--   $$
+--
+--   M(\operatorname{enc}(K))=1
+--   \quad\Longleftrightarrow\quad
+--   K\cong_{\mathrm{PL}}\partial\Delta^5.
+--
+--   $$
+--
+--
+--   Here $\partial\Delta^5$ is the standard PL $4$-sphere. Output zero is required on every promised input that is not PL homeomorphic to it. There is no running-time or space bound, and connectedness is not part of the promise.
+--
+--   A finite abstract simplicial complex $K$ is a finite family of finite subsets of a finite vertex set $V$, containing the empty set and closed under taking subsets. Its members are faces; inclusion-maximal faces are facets. The dimension of a nonempty face $\sigma$ is $|\sigma|-1$. Pure dimension four means that all facets have exactly five vertices.
+--
+--   Vertex labels are distinct nonnegative integers. The input lists each facet once, sorting labels increasingly within facets and sorting the facet lists lexicographically. Each label is written in binary with no leading zero except for the label zero itself. A fixed separator between labels and a second separator between facets make this a finite string over a fixed alphabet. The full complex is the family of all subsets of the listed facets, and its vertex set is their union. Renaming vertices does not affect the correct answer.
+--
+--   The geometric realization $|K|$ is the subset of $\mathbb R^V$ consisting of vectors $(t_v)_{v\in V}$ with $t_v\ge0$, $\sum_vt_v=1$, and $\{v:t_v>0\}\in K$. Each face is realized as the convex hull of its coordinate unit vectors. A finite simplicial subdivision is a finite triangulation of this realization by simplices contained in old simplices, whose union on each old simplex equals that simplex.
+--
+--   Two finite complexes are piecewise-linearly homeomorphic, written $K\cong_{\mathrm{PL}}L$, when they admit finite subdivisions that are simplicially isomorphic. A simplicial isomorphism is a bijection on vertices taking faces to faces in both directions. Equivalently, their realizations have a homeomorphism that is affine on the simplices of suitable finite subdivisions.
+--
+--   The simplex $\Delta^q$ is the complex of all subsets of a set of $q+1$ vertices. Its boundary $\partial\Delta^q$ consists of all proper subsets of that vertex set. The standard PL $j$-sphere is $\partial\Delta^{j+1}$, up to PL homeomorphism.
+--
+--   The link of a vertex $v$ is
+--
+--
+--   $$
+--
+--   \operatorname{lk}_K(v)=
+--   \{\sigma\in K:v\notin\sigma,\ \sigma\cup\{v\}\in K\}.
+--
+--   $$
+--
+--
+--   In this card, a nonempty closed combinatorial $4$-manifold means a finite pure four-dimensional complex for which every vertex link is PL homeomorphic to $\partial\Delta^4$. Multiple connected components are allowed. No orientation, simple-connectivity, homology-sphere or prior topological-sphere promise is imposed.
+--
+--   A deterministic Turing machine has a finite transition rule, finite tape alphabet and finitely many tapes; it starts with the encoded complex on its input tape. Halting with output one means acceptance, and halting with output zero means rejection. Termination and correctness are required on all and only promised inputs; behavior on malformed strings or complexes outside the promise is unrestricted. The same finite machine must work for complexes of every size.
+--
+--   Supply a complete mathematically correct proof checked in Lean of existence of the stated machine or its logical negation. A positive answer must establish termination and the exact PL classification on every promised input, without additional unproved hypotheses. A negative answer must establish that every deterministic Turing machine has a promised input on which it either fails to halt with a bit or gives the wrong bit. A lower bound ruling out only polynomial time, a procedure that can return “unknown,” or a classifier proved correct only on a finite census does not settle this target. This is a binary decidability statement with no numerical approximation tolerance.
+-- source:
+--   TCS-7242, Decidability of PL four-sphere recognition, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7242. Michael Joswig; Davide Lofano; Frank H. Lutz; Mimi Tsuruga Frontiers of sphere recognition in practice, Journal of Applied and Computational Topology 6, 503–527; published 19 May 2022; §1, §2.1 and §2.5 Theorem 6, and §3.2 https://link.springer.com/article/10.1007/s41468-022-00092-8. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Complexes.lean (Atlas500.B.tcs7242).
+
+import Definitions.hex_11.hex_60.Def_TCS500_B_Geometry
+
+theorem TCS500.Atlas.TCS7242 :
+    Atlas500.B.tcs7242 := by sorry

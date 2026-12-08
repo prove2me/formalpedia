@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_4a.Thm_GlobalTheory_LocFlat_ContrSum_contr_flat_eq_sum
 -- name    : GlobalTheory.LocFlat.ContrSum.contr_flat_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:20:27.240049+00:00
 -- url     : https://prove2.me/theorems/aa4a418f-9290-5def-85a6-0ca30ff4676b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_f1.Thm_GlobalTheory_DetIdeleUnit_absFin_detAt_conj_eq_one
 -- name    : GlobalTheory.DetIdeleUnit.absFin_detAt_conj_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:42:41.327319+00:00
 -- url     : https://prove2.me/theorems/1df13995-e340-5b98-a464-2d5cca3ba1f6

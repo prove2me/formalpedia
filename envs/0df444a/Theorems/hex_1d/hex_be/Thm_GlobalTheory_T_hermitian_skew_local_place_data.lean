@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_be.Thm_GlobalTheory_T_hermitian_skew_local_place_data
 -- name    : GlobalTheory.T.hermitian_skew_local_place_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:30:25.060903+00:00
 -- url     : https://prove2.me/theorems/1dbe6d5e-ee0b-5a78-b3bd-4858c4abc28c

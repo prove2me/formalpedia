@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_fa.Thm_GlobalTheory_LevNorm_exists_res_ne
 -- name    : GlobalTheory.LevNorm.exists_res_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:27:24.3554+00:00
 -- url     : https://prove2.me/theorems/1ffa4137-aaf4-5ee4-8ad7-edd70d3ef0d5

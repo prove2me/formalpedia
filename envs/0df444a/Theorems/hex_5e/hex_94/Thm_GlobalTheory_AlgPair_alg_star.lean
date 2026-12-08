@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_94.Thm_GlobalTheory_AlgPair_alg_star
 -- name    : GlobalTheory.AlgPair.alg_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:06:42.133779+00:00
 -- url     : https://prove2.me/theorems/5e94d10e-3bcc-532f-b30d-2b53606d3c65

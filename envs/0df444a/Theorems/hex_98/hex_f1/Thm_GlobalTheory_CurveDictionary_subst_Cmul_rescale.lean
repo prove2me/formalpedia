@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f1.Thm_GlobalTheory_CurveDictionary_subst_Cmul_rescale
 -- name    : GlobalTheory.CurveDictionary.subst_Cmul_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:19:55.240484+00:00
 -- url     : https://prove2.me/theorems/98f180f6-365d-5704-8476-36ff9993355c

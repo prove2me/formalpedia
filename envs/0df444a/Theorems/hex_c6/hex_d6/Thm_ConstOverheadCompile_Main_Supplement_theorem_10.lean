@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_d6.Thm_ConstOverheadCompile_Main_Supplement_theorem_10
 -- name    : ConstOverheadCompile.Main.Supplement.theorem_10
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:31:54.199574+00:00
 -- url     : https://prove2.me/theorems/c6d69e8e-fcc8-4fbf-8a73-30c718a8afd6

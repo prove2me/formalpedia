@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_f4.Thm_GlobalTheory_SeeSaw_TupModel_vol_F
 -- name    : GlobalTheory.SeeSaw.TupModel.vol_F
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:04:52.818574+00:00
 -- url     : https://prove2.me/theorems/9cf439b6-3027-529c-802e-f23212e07c7a

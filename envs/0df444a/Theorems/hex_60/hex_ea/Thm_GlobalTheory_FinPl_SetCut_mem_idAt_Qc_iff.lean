@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ea.Thm_GlobalTheory_FinPl_SetCut_mem_idAt_Qc_iff
 -- name    : GlobalTheory.FinPl.SetCut.mem_idAt_Qc_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:17:42.805058+00:00
 -- url     : https://prove2.me/theorems/60ea34c2-3daa-5a27-beb4-ea7a8f772c3c

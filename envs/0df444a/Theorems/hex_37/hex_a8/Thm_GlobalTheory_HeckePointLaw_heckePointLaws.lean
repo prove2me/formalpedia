@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_a8.Thm_GlobalTheory_HeckePointLaw_heckePointLaws
 -- name    : GlobalTheory.HeckePointLaw.heckePointLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:05:06.225701+00:00
 -- url     : https://prove2.me/theorems/37a87607-406a-5b96-b745-826979cce529

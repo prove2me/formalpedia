@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_0a.Thm_GlobalTheory_GSuppComb_latO_mono
 -- name    : GlobalTheory.GSuppComb.latO_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:07:49.253515+00:00
 -- url     : https://prove2.me/theorems/f50a39e8-71b8-58ad-b59f-eabf6380e9f1

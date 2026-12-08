@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_b2.Thm_GlobalTheory_T_blockUnipotent_conj_coneDiagonal_bound
 -- name    : GlobalTheory.T.blockUnipotent_conj_coneDiagonal_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:27:42.251495+00:00
 -- url     : https://prove2.me/theorems/f8b2d87b-0d58-5261-9791-9db43d96a5cd

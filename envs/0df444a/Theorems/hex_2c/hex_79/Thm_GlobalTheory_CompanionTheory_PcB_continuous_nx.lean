@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_79.Thm_GlobalTheory_CompanionTheory_PcB_continuous_nx
 -- name    : GlobalTheory.CompanionTheory.PcB.continuous_nx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:10:16.763162+00:00
 -- url     : https://prove2.me/theorems/2c7955c1-4c12-5e05-b1bf-d21c6ca4bd9b

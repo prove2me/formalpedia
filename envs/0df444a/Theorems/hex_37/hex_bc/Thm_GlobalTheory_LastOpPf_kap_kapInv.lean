@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_bc.Thm_GlobalTheory_LastOpPf_kap_kapInv
 -- name    : GlobalTheory.LastOpPf.kap_kapInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:51:42.67306+00:00
 -- url     : https://prove2.me/theorems/37bca476-6b7e-5878-bd33-e66de40b35be

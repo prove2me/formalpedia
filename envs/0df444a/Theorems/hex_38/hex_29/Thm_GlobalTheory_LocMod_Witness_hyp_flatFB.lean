@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_29.Thm_GlobalTheory_LocMod_Witness_hyp_flatFB
 -- name    : GlobalTheory.LocMod.Witness.hyp_flatFB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:27:52.895499+00:00
 -- url     : https://prove2.me/theorems/3829b035-9da7-5c5e-869f-9079617bce0f

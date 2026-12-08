@@ -1,0 +1,53 @@
+-- Prove2me | Theorems.hex_3d.hex_7c.Thm_TCS500_Atlas_TCS6585
+-- name    : TCS500.Atlas.TCS6585
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:49:50.82571+00:00
+-- url     : https://prove2.me/theorems/3d7cf5e1-0bde-554b-b99d-48df2999fae2
+-- title:
+--   Nearly linear-time solution of general sparse linear systems (TCS-6585)
+-- statement:
+--   For every fixed integer $c\ge1$, do there exist a uniform randomized classical algorithm $A_c$ and constants $C_c,K_c\ge1$, $d_c\ge0$, all integers, with the following guarantee? Every promised input consists of $n\ge2$, a nonsingular rational matrix $A\in\mathbb Q^{n\times n}$ with $m$ nonzero entries, a nonzero vector $b\in\mathbb Q^n$, and an integer $1\le p\le c\lceil\log_2 n\rceil$. Every input numerator magnitude and positive denominator has at most $c\lceil\log_2 n\rceil$ binary digits, and
+--
+--
+--   $$
+--   \kappa_2(A)\le n^c.
+--   $$
+--
+--
+--   On every run, $A_c$ must halt within
+--
+--
+--   $$
+--   C_c m\lceil\log_2(n+2)\rceil^{d_c}
+--   $$
+--
+--
+--   word operations in the model below, with word length $w=K_c\lceil\log_2(n+2)\rceil$. With probability at least $2/3$, its explicit rational output $\widehat x\in\mathbb Q^n$ must satisfy
+--
+--
+--   $$
+--   \|A\widehat x-b\|_2\le2^{-p}\|b\|_2.
+--   $$
+--
+--
+--   The constants and the finite program may depend on $c$, but must work for all promised dimensions, matrices, right-hand sides and accuracies. Matrices may be nonsymmetric and indefinite.
+--
+--   The input explicitly gives $n,m,p$ in binary, followed by an unordered list of $m$ triples consisting of a row index, a column index and a nonzero rational value, with distinct positions in $\{1,\ldots,n\}^2$, and then all $n$ entries of $b$. Unlisted matrix entries are zero. Rational numbers are signed binary integer numerators and positive binary integer denominators; reduced fractions are not required. The binary length of zero is one, and a sign is stored separately. Fixed separators specify the list boundaries and integer lengths. Nonsingularity implies $n\le m\le n^2$, so the total encoding has $O_c(m\log n)$ bits. The parameter $c$ specifies the family of promises, rather than an additional runtime input. The algorithm need not verify the promises; guarantees are required only on inputs satisfying them.
+--
+--   For a real vector $z$, $\|z\|_2=(\sum_i z_i^2)^{1/2}$. Define $\sigma_{\max}(A)=\max_{\|z\|_2=1}\|Az\|_2$, $\sigma_{\min}(A)=\min_{\|z\|_2=1}\|Az\|_2$, and $\kappa_2(A)=\sigma_{\max}(A)/\sigma_{\min}(A)$. The minimum is positive for nonsingular $A$. The requested error is relative residual error for this exact rational input, with $\varepsilon=2^{-p}$. It is not a promise that the approximate vector has the same relative forward error as the residual.
+--
+--   The word RAM has a fixed finite program and a fixed finite number of registers, each holding an unsigned $w$-bit word. Input is stored as an explicit binary string packed into a read-only word array. Working memory consists of $w$-bit cells addressed by $w$-bit words and initially zero; no input-dependent advice or precomputed table is supplied. A step performs one read or write, comparison, conditional branch, addition, subtraction or multiplication modulo $2^w$, unsigned quotient or remainder with a nonzero divisor, bitwise Boolean operation, or logical shift of a word. A shift by at least $w$ positions returns zero. Address computations use the same instructions. One fresh independent uniform $w$-bit word costs one step. Longer integers occupy multiple cells and use multiple operations. No instruction acts on an arbitrary real number or arbitrary-length integer at unit cost.
+--
+--   The output is a length-delimited explicit list of $n$ signed binary numerators and positive binary denominators. Every output word must be written, and all its bits occupy the output encoding. Input processing, preprocessing, any auxiliary matrices, numerical precision, randomness and output cost are included in the stated time bound. The clock is a worst-case bound on every choice of random words, not an expected bound. Probability refers only to the algorithm's independent randomness for each fixed input. An invalid output counts as failure. Uniformity means one program for each fixed $c$, without dependence on $n$ or on the particular input; no extra effective procedure generating programs from $c$ is requested.
+--
+--   For each nonnegative integer z, write U(z) as a unary header for the bit length, a zero delimiter and its ordinary binary expansion, most significant bit first (zero uses one digit). Encode each rational by one sign bit (one for a negative numerator), U of the numerator magnitude and U of the given denominator. The input fields are U(n), U(m), U(p), followed by the triples with U-coded one-based indices, then the n rational right-hand-side entries. Output U(n) followed by n rationals. Both arrays pack from the most significant bit of word zero and pad the last word with zeros. Register zero initially contains the input bit length.
+--
+--   Give a complete mathematically correct proof checked in Lean of the displayed proposition, or of its full logical negation, in this word-RAM model. An affirmative proof must establish the algorithm, its worst-case clock and its success guarantee for every fixed $c$ and every input in the associated promise family. A negative proof must establish that for some fixed $c$, no finite program and constants satisfy all these guarantees. It must exclude all algorithms in the stated model, rather than only a chosen iterative method or preconditioner. A result restricted to one structured matrix family, a different output representation or an uncharged real-arithmetic model does not meet the target.
+-- source:
+--   TCS-6585, Nearly linear-time solution of general sparse linear systems, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6585. Richard Peng; Santosh Vempala Solving Sparse Linear Systems Faster than Matrix Multiplication, SODA 2021, Theorem 1.1 and Corollary 1.2; arXiv v2, 7 January 2021. JACM 2025, DOI 10.1145/3767721 (publication confirmed by author bibliography; journal full text not inspected). https://arxiv.org/abs/2007.10254. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupA/RAM.lean (AtlasA.RAM.TCS6585).
+
+import Definitions.hex_2f.hex_55.Def_TCS500_A_Network
+
+theorem TCS500.Atlas.TCS6585 :
+    AtlasA.RAM.TCS6585 := by sorry

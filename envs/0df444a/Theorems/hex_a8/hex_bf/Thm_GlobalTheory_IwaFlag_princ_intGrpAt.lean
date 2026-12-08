@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_bf.Thm_GlobalTheory_IwaFlag_princ_intGrpAt
 -- name    : GlobalTheory.IwaFlag.princ_intGrpAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:43:17.072491+00:00
 -- url     : https://prove2.me/theorems/a8bfe897-8b31-5f44-8129-8782d86f5271

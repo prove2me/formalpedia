@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_b4.Thm_GlobalTheory_AutGrowth_smoothing_mem_Sm
 -- name    : GlobalTheory.AutGrowth.smoothing_mem_Sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:08:51.930918+00:00
 -- url     : https://prove2.me/theorems/e0b4a8c5-c372-5814-90d2-209c55f74766

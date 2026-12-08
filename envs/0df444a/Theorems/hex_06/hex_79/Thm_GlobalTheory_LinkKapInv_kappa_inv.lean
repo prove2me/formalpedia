@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_79.Thm_GlobalTheory_LinkKapInv_kappa_inv
 -- name    : GlobalTheory.LinkKapInv.kappa_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:26:01.532246+00:00
 -- url     : https://prove2.me/theorems/06798b14-ea2c-5a94-88bc-d7554e016406

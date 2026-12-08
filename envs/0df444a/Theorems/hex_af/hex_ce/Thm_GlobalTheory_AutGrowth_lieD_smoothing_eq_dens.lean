@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ce.Thm_GlobalTheory_AutGrowth_lieD_smoothing_eq_dens
 -- name    : GlobalTheory.AutGrowth.lieD_smoothing_eq_dens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:08:23.972003+00:00
 -- url     : https://prove2.me/theorems/afce91af-637f-5aa6-8fc1-4c18ab5e46c0

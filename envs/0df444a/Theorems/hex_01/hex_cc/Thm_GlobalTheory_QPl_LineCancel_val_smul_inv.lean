@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_cc.Thm_GlobalTheory_QPl_LineCancel_val_smul_inv
 -- name    : GlobalTheory.QPl.LineCancel.val_smul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:27:24.196859+00:00
 -- url     : https://prove2.me/theorems/01cc54d6-ac97-516d-87c8-648f3470aa0b

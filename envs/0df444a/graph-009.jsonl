@@ -31253,7 +31253,7 @@
 {"parent": "Formalism.HN.PlaceOperatorNorms.opNormAt_smul", "child": "Formalism_HarderNarasimhan_HarderNarasimhanProofs_TwistFinrankEq", "via": ["solution", "statement"]}
 {"parent": "Formalism.HN.PlaceOperatorNorms.opNormAt_smul", "child": "Formalism_HarderNarasimhan_StatementPl", "via": ["solution", "statement"]}
 {"parent": "Formalism.HN.PlaceOperatorNorms.opNormAt_smul", "child": "Formalism_LatticeSlopes_ExistsSaturatedSlopeEqMuMax", "via": ["solution", "statement"]}
-{"parent": "Formalism.HN.PlaceOperatorNorms.realize_apply0", "child": "Formalism.HN.PlaceLattice.realize_apply0", "via": ["statement"]}
+{"parent": "Formalism.HN.PlaceOperatorNorms.realize_apply0", "child": "Formalism.HN.PlaceLattice.realize_apply0", "via": ["solution", "statement"]}
 {"parent": "Formalism.HN.PlaceOperatorNorms.realize_apply0", "child": "Formalism_HarderNarasimhan_HarderNarasimhanProofs_DiscreteSpanOfLinIndep", "via": ["solution", "statement"]}
 {"parent": "Formalism.HN.PlaceOperatorNorms.realize_apply0", "child": "Formalism_HarderNarasimhan_HarderNarasimhanProofs_HNSlopes", "via": ["solution", "statement"]}
 {"parent": "Formalism.HN.PlaceOperatorNorms.realize_apply0", "child": "Formalism_HarderNarasimhan_HarderNarasimhanProofs_MuChar", "via": ["solution", "statement"]}
@@ -31264,7 +31264,7 @@
 {"parent": "Formalism.HN.PlaceOperatorNorms.realize_apply0", "child": "Formalism_HarderNarasimhan_HarderNarasimhanProofs_TwistFinrankEq", "via": ["solution", "statement"]}
 {"parent": "Formalism.HN.PlaceOperatorNorms.realize_apply0", "child": "Formalism_HarderNarasimhan_StatementPl", "via": ["solution", "statement"]}
 {"parent": "Formalism.HN.PlaceOperatorNorms.realize_apply0", "child": "Formalism_LatticeSlopes_ExistsSaturatedSlopeEqMuMax", "via": ["solution", "statement"]}
-{"parent": "Formalism.HN.PlaceOperatorNorms.realize_apply1", "child": "Formalism.HN.PlaceLattice.realize_apply1", "via": ["statement"]}
+{"parent": "Formalism.HN.PlaceOperatorNorms.realize_apply1", "child": "Formalism.HN.PlaceLattice.realize_apply1", "via": ["solution", "statement"]}
 {"parent": "Formalism.HN.PlaceOperatorNorms.realize_apply1", "child": "Formalism_HarderNarasimhan_HarderNarasimhanProofs_DiscreteSpanOfLinIndep", "via": ["solution", "statement"]}
 {"parent": "Formalism.HN.PlaceOperatorNorms.realize_apply1", "child": "Formalism_HarderNarasimhan_HarderNarasimhanProofs_HNSlopes", "via": ["solution", "statement"]}
 {"parent": "Formalism.HN.PlaceOperatorNorms.realize_apply1", "child": "Formalism_HarderNarasimhan_HarderNarasimhanProofs_MuChar", "via": ["solution", "statement"]}

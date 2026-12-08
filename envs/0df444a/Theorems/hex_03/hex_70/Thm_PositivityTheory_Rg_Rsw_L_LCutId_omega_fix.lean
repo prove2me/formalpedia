@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_70.Thm_PositivityTheory_Rg_Rsw_L_LCutId_omega_fix
 -- name    : PositivityTheory.Rg.Rsw.L.LCutId.omega_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:13:54.646622+00:00
 -- url     : https://prove2.me/theorems/0370ee54-ec26-56f4-bfed-a06d0e3c2f51

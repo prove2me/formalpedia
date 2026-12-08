@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_2f.Thm_GlobalTheory_CompanionTheory_SiegelND_tupInv_tupOf
 -- name    : GlobalTheory.CompanionTheory.SiegelND.tupInv_tupOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:09:59.850325+00:00
 -- url     : https://prove2.me/theorems/ea2fdae7-215d-5250-acbb-1dd97df7cd86

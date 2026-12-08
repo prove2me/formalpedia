@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_a0.Thm_GlobalTheory_T_fourierJacobi_bessel_flatMap_factor_isLocalModel
 -- name    : GlobalTheory.T.fourierJacobi_bessel_flatMap_factor_isLocalModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:52:52.321565+00:00
 -- url     : https://prove2.me/theorems/93a0afb5-16ed-54dd-bf53-400a8666882f

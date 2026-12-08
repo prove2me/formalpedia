@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_44.Thm_GlobalTheory_LatCoordRed_exists_approx
 -- name    : GlobalTheory.LatCoordRed.exists_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:22:26.443529+00:00
 -- url     : https://prove2.me/theorems/1844a8a6-efc2-5406-9f28-416a34469286

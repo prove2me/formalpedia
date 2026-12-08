@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_23.Thm_GlobalTheory_LocGrp_mem_besGrp
 -- name    : GlobalTheory.LocGrp.mem_besGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T21:54:00.614256+00:00
 -- url     : https://prove2.me/theorems/f323861f-b365-53c0-8c3f-279bc4d5f83f

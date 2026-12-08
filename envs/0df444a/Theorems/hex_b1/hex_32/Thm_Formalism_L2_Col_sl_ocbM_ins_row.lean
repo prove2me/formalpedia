@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_32.Thm_Formalism_L2_Col_sl_ocbM_ins_row
 -- name    : Formalism.L2.Col.sl_ocbM_ins_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:17:11.481539+00:00
 -- url     : https://prove2.me/theorems/b132bc3c-f6bd-57af-a870-2b94bd273e80

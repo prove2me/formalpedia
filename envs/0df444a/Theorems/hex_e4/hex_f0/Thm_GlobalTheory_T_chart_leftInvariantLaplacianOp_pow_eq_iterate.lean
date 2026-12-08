@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_f0.Thm_GlobalTheory_T_chart_leftInvariantLaplacianOp_pow_eq_iterate
 -- name    : GlobalTheory.T.chart_leftInvariantLaplacianOp_pow_eq_iterate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:32:12.972484+00:00
 -- url     : https://prove2.me/theorems/e4f0265d-357f-5edb-bf19-b666535bba25

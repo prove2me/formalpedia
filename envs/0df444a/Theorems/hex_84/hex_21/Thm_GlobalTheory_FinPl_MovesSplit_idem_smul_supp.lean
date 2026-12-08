@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_21.Thm_GlobalTheory_FinPl_MovesSplit_idem_smul_supp
 -- name    : GlobalTheory.FinPl.MovesSplit.idem_smul_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:23:22.265186+00:00
 -- url     : https://prove2.me/theorems/8421c35f-1b41-5ebb-99b7-dd554288d953

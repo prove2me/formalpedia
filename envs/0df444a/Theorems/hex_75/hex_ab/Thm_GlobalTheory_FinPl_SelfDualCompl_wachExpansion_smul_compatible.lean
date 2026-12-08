@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ab.Thm_GlobalTheory_FinPl_SelfDualCompl_wachExpansion_smul_compatible
 -- name    : GlobalTheory.FinPl.SelfDualCompl.wachExpansion_smul_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:57:27.092142+00:00
 -- url     : https://prove2.me/theorems/75abb186-ff89-536b-b7bd-17f604b7a802

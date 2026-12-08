@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_6d.Thm_GlobalTheory_T_heckeCharUnramifiedAt_quotient_same_residual
 -- name    : GlobalTheory.T.heckeCharUnramifiedAt_quotient_same_residual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:06:07.558522+00:00
 -- url     : https://prove2.me/theorems/d76de5fa-dd46-5339-a079-e4fdb60a3627

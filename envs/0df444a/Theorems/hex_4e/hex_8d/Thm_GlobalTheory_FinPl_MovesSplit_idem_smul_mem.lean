@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_8d.Thm_GlobalTheory_FinPl_MovesSplit_idem_smul_mem
 -- name    : GlobalTheory.FinPl.MovesSplit.idem_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:05:23.433393+00:00
 -- url     : https://prove2.me/theorems/4e8d4d20-2d18-59d4-af51-2deeb6e85afe

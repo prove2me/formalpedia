@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_13.Thm_GlobalTheory_FinPl_MovesSplit_idem_add_idem
 -- name    : GlobalTheory.FinPl.MovesSplit.idem_add_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:21:06.802583+00:00
 -- url     : https://prove2.me/theorems/2b130339-08ed-57f9-8715-f6ea7522b24d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_e2.Thm_GlobalTheory_T_local_unipotent_embeddings_exist
 -- name    : GlobalTheory.T.local_unipotent_embeddings_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:10:08.781202+00:00
 -- url     : https://prove2.me/theorems/9ae2ee97-c0de-5562-857e-f4b7d7a1a56a

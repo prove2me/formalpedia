@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_48.Thm_GlobalTheory_SliceTarget_pA_giA
 -- name    : GlobalTheory.SliceTarget.pA_giA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:25:49.941824+00:00
 -- url     : https://prove2.me/theorems/fa484d0b-4467-5075-a263-b297a8aff99b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_7c.Thm_GlobalTheory_T_thetaFunction_fixedFinitePart_sobolevLimit_fockVectors
 -- name    : GlobalTheory.T.thetaFunction_fixedFinitePart_sobolevLimit_fockVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:15:02.322831+00:00
 -- url     : https://prove2.me/theorems/a67c392d-ff79-574c-be3e-db043608a696

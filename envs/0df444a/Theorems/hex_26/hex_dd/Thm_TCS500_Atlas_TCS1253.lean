@@ -1,0 +1,76 @@
+-- Prove2me | Theorems.hex_26.hex_dd.Thm_TCS500_Atlas_TCS1253
+-- name    : TCS500.Atlas.TCS1253
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:51:57.958201+00:00
+-- url     : https://prove2.me/theorems/26dd2312-931e-5627-b167-ef49c4fd3390
+-- title:
+--   Superpolynomial \(\mathrm{Res}(\oplus)\) lower bounds (TCS-1253)
+-- statement:
+--   Is resolution over parities not polynomially bounded on unsatisfiable Boolean CNF formulas? Precisely, is the following proposition true?
+--
+--
+--   $$
+--
+--   \forall C,k\in\mathbb N_{\ge1}\ \exists F\quad
+--   \bigl[F\text{ is an unsatisfiable CNF}\ \land\
+--   L_{\oplus}(F)>C\bigl(N(F)+1\bigr)^k\bigr].
+--
+--   $$
+--
+--
+--   Here $L_{\oplus}(F)$ is the minimum number of lines in any unrestricted $\mathrm{Res}(\oplus)$ refutation of $F$, with the rules below, and $N(F)$ is its full combinatorial input size. Earlier proof lines may be reused arbitrarily. There is no restriction on depth, width, regularity or space.
+--
+--   The field $\mathbb F_2=\{0,1\}$ has addition and multiplication modulo two. A Boolean assignment to $x_1,\ldots,x_n$ is an element of $\mathbb F_2^n$. A literal is $x_i$ or $\neg x_i$; a clause is a finite set of literals interpreted as their disjunction, with the empty clause false. A CNF formula $F$ is a finite conjunction of clauses. It is unsatisfiable if no assignment makes every clause true. Relabel its distinct occurring variables consecutively as $x_1,\ldots,x_n$; no unused declared variables are counted. Put
+--
+--
+--   $$
+--
+--   N(F)=n+\#\{\text{clauses of }F\}+
+--          \sum_{D\text{ a clause of }F}|D|.
+--
+--   $$
+--
+--
+--   The empty conjunction and empty clauses are allowed. Clauses are listed explicitly, with signs and binary variable indices. This input measure is polynomially equivalent to the length of this ordinary explicit binary encoding, so the existence of a polynomial bound does not depend on that encoding choice.
+--
+--   A linear form is $f(x)=\sum_{i=1}^n a_i x_i$, with $a_i\in\mathbb F_2$, including the zero form. A linear equation is $f=b$, for $b\in\mathbb F_2$. A linear clause is a finite disjunction of these equations, again allowing the empty disjunction. Its truth value is given by evaluating all equations over $\mathbb F_2$. Ordinary positive and negative literals are represented respectively by $x_i=1$ and $x_i=0$.
+--
+--   A refutation is a finite sequence of linear clauses ending with the empty clause. Each line is either an input clause of $F$, translated as above, or follows from earlier lines by one of exactly these rules:
+--
+--   Parity resolution:
+--
+--
+--   $$
+--
+--   \frac{A\vee(f=0)\qquad B\vee(f=1)}{A\vee B},
+--
+--   $$
+--
+--
+--   where $A,B$ are linear clauses and $f$ is any linear form in the input variables. Disjunction is taken modulo order and repeated identical disjuncts.
+--
+--   Semantic weakening: from a linear clause $A$, infer any linear clause $B$ such that
+--
+--
+--   $$
+--
+--   \forall x\in\mathbb F_2^n,\quad A(x)=1\Longrightarrow B(x)=1.
+--
+--   $$
+--
+--
+--   This rule is implication from one previous line, not arbitrary implication from all input clauses jointly.
+--
+--   All equations use only the variables of $F$; there are no extension variables, additional axiom schemes or unlisted inference rules. A previous line can serve as a premise arbitrarily many times, giving a directed acyclic proof graph. Size is the total number of lines, including occurrences of input clauses and weakening steps. It is not the sum of the lengths of the equations. Define $L_{\oplus}(F)$ as the minimum such size. Every unsatisfiable CNF has a refutation since the system contains ordinary resolution.
+--
+--   The constants $C,k$ are proposed universal bounds; the witnessing formula may depend on both. The question imposes no separate running-time condition on constructing these witnesses and fixes no particular family of formulas. It asks for unconditional non-polynomial boundedness of this fixed proof system, not for a conditional statement assuming a complexity separation.
+--
+--   Supply a complete mathematically correct Lean-checked proof of the displayed proposition or its negation. An affirmative answer must rule out every uniform polynomial line-count upper bound for unrestricted refutations. A negative answer must prove that there are fixed $C,k\ge1$ such that every unsatisfiable CNF $F$ has a refutation of at most $C(N(F)+1)^k$ lines; no efficient proof-finding algorithm is additionally required. Lower bounds confined to tree-like, regular, reversible or bounded-depth proofs do not meet the affirmative target, and a conditional lower bound does not settle the unconditional proposition. No additive numerical tolerance changes this binary asymptotic claim.
+-- source:
+--   TCS-1253, Superpolynomial \(\mathrm{Res}(\oplus)\) lower bounds, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-1253. Ren, Hanlin; Wang, Yichuan; Zhong, Yan Hardness of Range Avoidance and Proof Complexity Generators from Demi-Bits, ITCS 2026 proceedings, §3.2, printed p. 111:17 / PDF p. 17, paragraph immediately after Theorem 5 https://doi.org/10.4230/LIPIcs.ITCS.2026.111. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/ProofSystems.lean (Atlas500.GroupC.TCS1253).
+
+import Definitions.hex_fe.hex_80.Def_TCS500_C_Proofs
+
+theorem TCS500.Atlas.TCS1253 :
+    Atlas500.GroupC.TCS1253 := by sorry

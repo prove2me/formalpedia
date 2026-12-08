@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_60.Thm_GlobalTheory_CompactStable_exists_of_mem_KInf
 -- name    : GlobalTheory.CompactStable.exists_of_mem_KInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:04:53.758581+00:00
 -- url     : https://prove2.me/theorems/3360c41b-34b0-5ace-884f-135a90f0674f

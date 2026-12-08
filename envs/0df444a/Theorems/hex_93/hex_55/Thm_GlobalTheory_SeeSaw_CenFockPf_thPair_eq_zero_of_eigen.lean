@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_55.Thm_GlobalTheory_SeeSaw_CenFockPf_thPair_eq_zero_of_eigen
 -- name    : GlobalTheory.SeeSaw.CenFockPf.thPair_eq_zero_of_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:55:30.632928+00:00
 -- url     : https://prove2.me/theorems/9355d760-87a2-58df-83b9-56a93b772b57

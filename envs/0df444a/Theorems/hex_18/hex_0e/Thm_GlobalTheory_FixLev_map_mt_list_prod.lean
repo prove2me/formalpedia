@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_0e.Thm_GlobalTheory_FixLev_map_mt_list_prod
 -- name    : GlobalTheory.FixLev.map_mt_list_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:04:02.001715+00:00
 -- url     : https://prove2.me/theorems/180e461b-c45d-5069-b1d2-cf72e4321f6f

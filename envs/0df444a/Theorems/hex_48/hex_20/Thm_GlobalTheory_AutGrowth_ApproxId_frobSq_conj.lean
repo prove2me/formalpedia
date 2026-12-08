@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_20.Thm_GlobalTheory_AutGrowth_ApproxId_frobSq_conj
 -- name    : GlobalTheory.AutGrowth.ApproxId.frobSq_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:09:17.288512+00:00
 -- url     : https://prove2.me/theorems/482022c1-d360-56b9-aed5-52dcb4afe6f8

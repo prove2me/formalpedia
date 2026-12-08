@@ -1,0 +1,85 @@
+-- Prove2me | Theorems.hex_e7.hex_b4.Thm_TCS500_Atlas_TCS7271
+-- name    : TCS500.Atlas.TCS7271
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:50:03.824209+00:00
+-- url     : https://prove2.me/theorems/e7b433af-48ca-55bf-b9c4-6d5e0631c5a7
+-- title:
+--   Two-source extraction at log n plus constant entropy (TCS-7271)
+-- statement:
+--   Does there exist an integer $C\ge0$ and one uniform deterministic polynomial-time algorithm $A$ defining functions
+--
+--
+--   $$
+--
+--   E_n:\{0,1\}^n\times\{0,1\}^n\longrightarrow\{0,1\}\qquad(n\ge1)
+--
+--   $$
+--
+--
+--   such that, for every $n$ and every two independent probability distributions $X,Y$ on $\{0,1\}^n$ with
+--
+--
+--   $$
+--
+--   H_\infty(X),H_\infty(Y)\ge\log_2 n+C,
+--
+--   $$
+--
+--
+--   we have
+--
+--
+--   $$
+--
+--   \left|\Pr[E_n(X,Y)=1]-\frac12\right|\le\frac1{100}?
+--
+--   $$
+--
+--
+--   The algorithm receives only $n$ and the two strings. The same additive constant, finite program and polynomial running-time bound must work for all lengths and all eligible distributions.
+--
+--   Write $S_n=\{0,1\}^n$ for all binary strings of length $n$. A probability distribution on this finite set is any function $p:S_n\to[0,1]$ with real values and $\sum_xp(x)=1$. Its min-entropy is
+--
+--
+--   $$
+--
+--   H_\infty(p)=-\log_2\!\left(\max_{x\in S_n}p(x)\right).
+--
+--   $$
+--
+--
+--   Thus the required entropy condition means $p(x)\le 1/(2^C n)$ for every string $x$. Distributions need not be uniform on their support, rational, computable or efficiently samplable. Independence means that the joint distribution is $\Pr[X=x,Y=y]=p(x)q(y)$. The output probability in the question is the finite sum
+--
+--
+--   $$
+--
+--   \Pr[E_n(X,Y)=1]=\sum_{x,y\in S_n}p(x)q(y)\,\mathbf1_{\{E_n(x,y)=1\}}.
+--
+--   $$
+--
+--
+--   The indicator is one when its subscripted condition holds and zero otherwise. For a single output bit, the displayed bias is its statistical distance from the uniform bit, where statistical distance between distributions $r,s$ on a finite set is $\frac12\sum_z|r(z)-s(z)|$. There is no conditioning on either source in this guarantee.
+--
+--   Computation uses a deterministic multitape Turing machine with a fixed finite program and fixed finite tape alphabet. Its read-only input is $1^n\#x\#y$, where $|x|=|y|=n$, and its work tapes initially contain blanks. One transition reads and writes at most one symbol on each tape and moves each tape head by at most one cell, costing one step. There are no random coins, oracle calls, auxiliary seed, advice or length-dependent precomputed tables. The machine must halt and output exactly one bit on every such input. There must be integers $K,d\ge1$ such that this takes at most $K(n+1)^d$ transitions for all $n,x,y$, including inputs at lengths with no eligible sources. The input contains no distribution description or samples other than $x,y$; $C,K,d$ and the machine are fixed existential choices, independent of both distributions and of $n$. Let $\mathcal A$ be the class of all machines meeting this total polynomial-time evaluation condition, and write $E^A_n$ for the function computed by a member $A$.
+--
+--   Only the probability bound concerns the random choice of the two input strings; the evaluator itself is deterministic. When $\log_2n+C>n$, no eligible distribution exists, so the extraction requirement at that length is vacuous. Using a nonnegative integer for the existential additive constant fixes a harmless convention: any fixed real constant can be increased to such an integer. The task has one output bit and fixed error $1/100$; it does not demand arbitrarily small error, more output bits or resilience to tampering.
+--
+--   Give a complete mathematically correct Lean proof of the existence proposition, including one finite machine, its uniform polynomial-time bound and the probability guarantee for all eligible distributions. Alternatively, give a complete Lean proof of its logical negation: for every integer $C\ge0$ and every $A\in\mathcal A$, there exist $n\ge1$ and distributions $p,q$ on $S_n$, each having min-entropy at least $\log_2n+C$, for which
+--
+--
+--   $$
+--
+--   \left|\sum_{x,y\in S_n}p(x)q(y)\mathbf1_{\{E^A_n(x,y)=1\}}-\frac12\right|>\frac1{100}.
+--
+--   $$
+--
+--
+--   In this negation the length and distributions may depend on the machine and additive constant. A construction requiring $c\log_2n$ entropy for an unspecified constant $c>1$, nonuniform existence alone, or a conditional implication does not establish the displayed unconditional target.
+-- source:
+--   TCS-7271, Two-source extraction at log n plus constant entropy, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7271. Xin Li Two Source Extractors for Asymptotically Optimal Entropy, and (Many) More, Version 2, revised 30 May 2023; first posted 13 March 2023. Definition 1.1 and the additive-threshold discussion, printed p. 1 / PDF p. 3; Theorem 1.6 and Corollary 1.9, printed p. 6 / PDF p. 8; Section 2.1, Definition 2.1, printed p. 13 / PDF p. 15; Section 8, printed p. 38 / PDF p. 40, explicitly asks for entropy log n + O(1). The author lists the work as FOCS 2023; these locators refer to the inspected full preprint. https://arxiv.org/abs/2303.06802v2. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Derandomization.lean (Atlas500.GroupC.TCS7271).
+
+import Definitions.hex_36.hex_f5.Def_TCS500_C_Circuits
+
+theorem TCS500.Atlas.TCS7271 :
+    Atlas500.GroupC.TCS7271 := by sorry

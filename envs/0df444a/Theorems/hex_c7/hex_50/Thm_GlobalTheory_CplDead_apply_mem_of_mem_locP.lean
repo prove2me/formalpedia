@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_50.Thm_GlobalTheory_CplDead_apply_mem_of_mem_locP
 -- name    : GlobalTheory.CplDead.apply_mem_of_mem_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:22:30.344089+00:00
 -- url     : https://prove2.me/theorems/c750097d-fe11-50c9-b346-0ebd18adcc9e

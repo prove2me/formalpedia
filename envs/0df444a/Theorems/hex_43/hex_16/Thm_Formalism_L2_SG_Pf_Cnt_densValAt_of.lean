@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_16.Thm_Formalism_L2_SG_Pf_Cnt_densValAt_of
 -- name    : Formalism.L2.SG.Pf.Cnt.densValAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:07:35.143842+00:00
 -- url     : https://prove2.me/theorems/43166f33-d436-5acc-b11d-effc2d06d507

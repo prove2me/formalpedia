@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_29.Thm_GlobalTheory_T_theta_eigen_compatibility_ninth
 -- name    : GlobalTheory.T.theta_eigen_compatibility_ninth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:01:40.253041+00:00
 -- url     : https://prove2.me/theorems/f32905ac-d541-592b-9eeb-fc86c126f994

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f2.Thm_GlobalTheory_FinPl_KOpen_mem_GfC_iff
 -- name    : GlobalTheory.FinPl.KOpen.mem_GfC_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:03:18.135633+00:00
 -- url     : https://prove2.me/theorems/1cf29cbf-4d4e-5d65-976d-d9a419eb41a8

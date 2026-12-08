@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_8c.Thm_Formalism_L2_Col_mem_level_zero_iff_pattern
 -- name    : Formalism.L2.Col.mem_level_zero_iff_pattern
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:18:50.676797+00:00
 -- url     : https://prove2.me/theorems/178c0761-c5a6-5b1d-98d5-3414f1b4e45d

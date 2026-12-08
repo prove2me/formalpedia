@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_cd.Thm_GlobalTheory_CompanionTheory_Jp_B3_term_eq
 -- name    : GlobalTheory.CompanionTheory.Jp.B3.term_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:20:17.340104+00:00
 -- url     : https://prove2.me/theorems/4dcddc97-8d49-53d8-8284-6da0bc746272

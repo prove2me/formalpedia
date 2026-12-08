@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_64.Thm_GlobalTheory_Mem_Col2_UpChart_loc_sup_le
 -- name    : GlobalTheory.Mem.Col2.UpChart.loc_sup_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:23:46.349719+00:00
 -- url     : https://prove2.me/theorems/5f645571-c461-5c47-a920-dc2c53bcaf19

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_0a.Thm_GlobalTheory_FinPl_GlobImage_wittEmbedding_carries_latticeCompletion
 -- name    : GlobalTheory.FinPl.GlobImage.wittEmbedding_carries_latticeCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:24:51.519996+00:00
 -- url     : https://prove2.me/theorems/8e0a1c18-71fd-544e-93e0-232e0688e2ce

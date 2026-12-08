@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_6f.Thm_GlobalTheory_T_fractionalIdeal_generated_by_one_almostEverywhere
 -- name    : GlobalTheory.T.fractionalIdeal_generated_by_one_almostEverywhere
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:23:04.446481+00:00
 -- url     : https://prove2.me/theorems/dc6fa48b-e6b7-51cc-bdd6-0b2d9e7f3a7e

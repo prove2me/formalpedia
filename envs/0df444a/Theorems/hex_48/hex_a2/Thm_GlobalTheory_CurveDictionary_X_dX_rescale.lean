@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_a2.Thm_GlobalTheory_CurveDictionary_X_dX_rescale
 -- name    : GlobalTheory.CurveDictionary.X_dX_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:18:31.374223+00:00
 -- url     : https://prove2.me/theorems/48a2fe11-e0b0-525d-84ae-5cb5c3a26eb1

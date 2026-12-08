@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_85.Thm_GlobalTheory_CompanionTheory_QKAvg_mem_levM_of_pX
 -- name    : GlobalTheory.CompanionTheory.QKAvg.mem_levM_of_pX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:21:00.575783+00:00
 -- url     : https://prove2.me/theorems/32850a7b-d13c-59b7-8c4f-952c9d76da5e

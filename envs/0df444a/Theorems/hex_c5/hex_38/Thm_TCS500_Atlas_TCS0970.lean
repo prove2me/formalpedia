@@ -1,0 +1,64 @@
+-- Prove2me | Theorems.hex_c5.hex_38.Thm_TCS500_Atlas_TCS0970
+-- name    : TCS500.Atlas.TCS0970
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:52:24.34498+00:00
+-- url     : https://prove2.me/theorems/c538fd1b-9e0b-562d-974b-b4033ae1afe5
+-- title:
+--   Fast Johnson–Lindenstrauss transforms for sparse vectors (TCS-0970)
+-- statement:
+--   Do there exist absolute constants $C_1,C_2>0$, an integer $q\ge0$, and uniform sampling and application algorithms with the following property? For every integer $d\ge1$ and every $0<\varepsilon,\delta<1/2$, the sampling algorithm produces an input-independent representation of a random linear map $A:\mathbb R^d\to\mathbb R^k$, where
+--
+--
+--   $$
+--
+--   1\le k\le\min\{d,\lceil C_1\varepsilon^{-2}\log_2(1/\delta)\rceil\}.
+--
+--   $$
+--
+--
+--   For every fixed $x\in\mathbb R^d$, its distribution satisfies
+--
+--
+--   $$
+--
+--   \Pr_A\bigl[(1-\varepsilon)\|x\|_2\le\|Ax\|_2
+--                    \le(1+\varepsilon)\|x\|_2\bigr]\ge1-\delta.
+--
+--   $$
+--
+--
+--   Given a sampled representation and the list of the $s$ nonzero coordinates of any $x$, the application algorithm must return all coordinates of $Ax$ in at most
+--
+--
+--   $$
+--
+--   C_2(s+k)\bigl(\log_2(d+2)\bigr)^q
+--
+--   $$
+--
+--
+--   operations in the arithmetic model below, for every sampled representation and input. The same constants and algorithms must work for all parameters. The matrix distribution is independent of $x$, including its support.
+--
+--   The Euclidean norm is $\|x\|_2=(\sum_{i=1}^d x_i^2)^{1/2}$, and $s=\|x\|_0=|\{i:x_i\ne0\}|$ is input sparsity. The input is an arbitrary-order list of distinct indices in $\{1,\ldots,d\}$ and their nonzero real values, together with $d$. Coordinates absent from the list are zero. Reading this list and writing the dense length-$k$ output count toward application time. The zero vector is included, with $s=0$.
+--
+--   A sampled object represents one genuine linear map on all of $\mathbb R^d$, not a map chosen after seeing the support or magnitudes of the input. The application algorithm must evaluate that map exactly in real arithmetic. The approximation concerns preservation of length, not numerical evaluation of the matrix product. The probability statement is for each vector fixed independently of the sampled map; it does not claim that one dimension-reducing map preserves every vector simultaneously. No promise bounds the ratio of the largest coordinate to the norm.
+--
+--   Use an arithmetic RAM: a real value occupies one cell, and addition, subtraction, multiplication, division by a nonzero value, square root of a nonnegative value, and comparison each cost one operation. Memory access and operations on integer indices of logarithmic size in the allocated storage also cost one. There is no floor operation on arbitrary real values, arbitrary real-to-integer decoding, or oracle for matrix-vector multiplication. The programs are finite and uniform, with rational built-in constants; $\varepsilon,\delta$ are real parameter inputs. This is an arithmetic-operation question, not a bound on the bit complexity of arbitrarily precise real coordinates.
+--
+--   The distribution and its representation may be prepared before the input vector is provided. To fix the construction convention, the sampler uses independent fair bits, has expected time and storage bounded by a fixed polynomial in $d+\varepsilon^{-1}+\lceil\log_2(1/\delta)\rceil$, and terminates with probability one. It outputs a finite read-only representation used by the application algorithm. Setup work is independent of the input vector and is not included in per-vector application time; any subsequent work on the vector, including an input-dependent transformation or preprocessing, is included. Application time is a worst-case bound, not an amortized bound over a favorable collection of vectors. All sampler outcomes with positive probability must define an evaluable map. No logarithmic bound on the number of random bits is requested.
+--
+--   The output dimension $k$ is selected from the parameters and is fixed before drawing the map. The ceiling handles integer dimensions, and the cap at $d$ allows the identity when the usual dimension bound would exceed the ambient dimension. The phrase optimal dimension refers to the order of the displayed upper bound, not its best leading constant. The exponent $q$ and time constant are independent of error and failure probability. In particular, an extra factor depending on $\varepsilon^{-1}$ or $\log(1/\delta)$ cannot be hidden in the input-sparsity term unless it is absorbed by the displayed bound.
+--
+--   The source has a separate question about generating the map with $O(\log(d/\delta))$ random bits. The formulation omits that additional objective. The setup convention above makes the retained application question precise without reinstating the short-seed target.
+--
+--   An index word is wide enough to name any of the $d$ coordinates. With $L$ input and representation cells and $t$ elapsed operations, its width may be a fixed positive multiple of $1+\lfloor\log_2(d+L+t+2)\rfloor$. A program can reserve one scratch cell per step, so this convention also describes logarithmic words in the storage it can allocate. Integer addition, subtraction, multiplication, quotient, remainder, comparisons, bitwise Boolean operations and shifts on these words are charged individually.
+--
+--   Supply a complete Lean-checked proof or refutation of the uniform existence assertion, including the distribution, dimension bound, pointwise probability guarantee and worst-case sparse-input application bound in the stated model. An affirmative answer must cover every parameter choice and arbitrary real input vector; a result only for constant distortion, constant failure probability, dense inputs, or special coordinate distributions is insufficient. A negative answer is the full negation and must cover every allowed construction and application algorithm, rather than one chosen sparse-matrix family. A proof about the omitted seed-length objective does not answer this card. The benchmark's numerical-value tolerance does not weaken the prescribed asymptotic guarantees.
+-- source:
+--   TCS-0970, Fast Johnson–Lindenstrauss transforms for sparse vectors, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-0970. Jelani Nelson Sublinear.info, Problem 46 https://sublinear.info/index.php?title=Open_Problems:46. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/ExtendedEmbedding.lean (Atlas500.B.Extended.jlFull).
+
+import Definitions.hex_d0.hex_5e.Def_TCS500_B_Arithmetic
+
+theorem TCS500.Atlas.TCS0970 :
+    Atlas500.B.Extended.jlFull := by sorry

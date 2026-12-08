@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f2.Thm_GlobalTheory_T_conjugatedIntertwiner_values_smoothAutomorphic
 -- name    : GlobalTheory.T.conjugatedIntertwiner_values_smoothAutomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:11:49.389055+00:00
 -- url     : https://prove2.me/theorems/14f20b71-37bf-5beb-9d67-b3e4c59d5d90

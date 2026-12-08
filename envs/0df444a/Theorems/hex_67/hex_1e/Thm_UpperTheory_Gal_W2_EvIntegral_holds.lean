@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_1e.Thm_UpperTheory_Gal_W2_EvIntegral_holds
 -- name    : UpperTheory.Gal.W2.EvIntegral_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:34:23.402973+00:00
 -- url     : https://prove2.me/theorems/671ea9ce-3596-54c0-a581-13072b99ecf3

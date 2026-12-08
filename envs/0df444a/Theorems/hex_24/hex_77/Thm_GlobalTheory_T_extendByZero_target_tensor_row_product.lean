@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_77.Thm_GlobalTheory_T_extendByZero_target_tensor_row_product
 -- name    : GlobalTheory.T.extendByZero_target_tensor_row_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:02:48.251981+00:00
 -- url     : https://prove2.me/theorems/247748f8-d4d3-5aaf-a3cd-b11e29a5fe29

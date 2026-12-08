@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_27.Thm_PositivityTheory_Rg_Rs_JInitBnd_key
 -- name    : PositivityTheory.Rg.Rs.JInitBnd.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:05:46.850607+00:00
 -- url     : https://prove2.me/theorems/f927db4a-d723-580e-bcc0-9a6e92ac22f3

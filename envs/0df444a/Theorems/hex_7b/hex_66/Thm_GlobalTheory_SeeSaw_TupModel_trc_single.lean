@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_66.Thm_GlobalTheory_SeeSaw_TupModel_trc_single
 -- name    : GlobalTheory.SeeSaw.TupModel.trc_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:09:52.680581+00:00
 -- url     : https://prove2.me/theorems/7b66de10-5b7b-564e-9427-e331a6217fad

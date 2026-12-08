@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ce.Thm_GlobalTheory_ProjLat_latRow_proj
 -- name    : GlobalTheory.ProjLat.latRow_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:05:45.913871+00:00
 -- url     : https://prove2.me/theorems/eacee864-111e-5009-8d3b-dce199f526df

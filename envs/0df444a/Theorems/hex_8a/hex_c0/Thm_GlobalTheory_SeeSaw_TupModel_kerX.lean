@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_c0.Thm_GlobalTheory_SeeSaw_TupModel_kerX
 -- name    : GlobalTheory.SeeSaw.TupModel.kerX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:24:55.014317+00:00
 -- url     : https://prove2.me/theorems/8ac0ed81-6fc9-5441-be75-b5354e15cc73

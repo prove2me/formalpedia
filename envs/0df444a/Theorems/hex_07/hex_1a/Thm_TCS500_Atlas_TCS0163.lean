@@ -1,0 +1,60 @@
+-- Prove2me | Theorems.hex_07.hex_1a.Thm_TCS500_Atlas_TCS0163
+-- name    : TCS500.Atlas.TCS0163
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:46:30.082633+00:00
+-- url     : https://prove2.me/theorems/071a2c87-4a66-59cc-bf71-2a9295601ceb
+-- title:
+--   NP membership of word-equation satisfiability (TCS-0163)
+-- statement:
+--   Let $\mathrm{WE}$ be the language of encodings of satisfiable word equations $u=v$ over finite free monoids, as defined below. Is
+--
+--
+--   $$
+--
+--   \mathrm{WE}\in\mathrm{NP}?
+--
+--   $$
+--
+--
+--   Explicitly, do there exist a deterministic Turing machine $V$, a constant $C\ge1$ and an integer $k\ge1$ such that $V$ halts on every pair of bit strings $(e,w)$ within $C(|e|+|w|+1)^k$ steps and, for every valid equation encoding $e$ of length $N$,
+--
+--
+--   $$
+--
+--   e\in\mathrm{WE}
+--   \quad\Longleftrightarrow\quad
+--   \exists w\in\{0,1\}^{*}\
+--   \bigl(|w|\le C(N+1)^k\ \text{and}\ V(e,w)=1\bigr)?
+--
+--   $$
+--
+--
+--   The verifier rejects invalid equation encodings. The same machine and constants work for all alphabets, equations and variable sets.
+--
+--   For an integer $a\ge1$, the constant alphabet is $\Sigma=\{a_1,\ldots,a_a\}$. Its free monoid $\Sigma^*$ is the set of finite words, including the empty word $\varepsilon$, with concatenation as the operation. Concatenation is associative and $\varepsilon$ is its identity; distinct letters do not commute by assumption.
+--
+--   The variable set is $\mathcal X=\{X_1,\ldots,X_r\}$, disjoint from $\Sigma$, where $r\ge0$. An equation is a pair $u,v\in(\Sigma\cup\mathcal X)^*$. Both sides are explicitly written token sequences. A solution assigns one word $\sigma(X_i)\in\Sigma^*$ to each variable, fixes every constant letter, and extends by concatenation. The equation is satisfiable exactly when $\sigma(u)=\sigma(v)$ for some assignment. All occurrences of a variable receive the same word. Empty words, repeated variables, variables on both sides, and equations with empty sides are allowed. There are no length constraints, regular-language restrictions, inverse symbols or inequalities.
+--
+--   One precise binary encoding is as follows. Write $1^a0\,1^r0\,1^{\ell_u}0\,1^{\ell_v}0$, where $\ell_u=|u|$ and $\ell_v=|v|$ count tokens. Follow this header by all tokens of $u$ and then all tokens of $v$. Each token is encoded in $b=\lceil\log_2(a+r+1)\rceil$ bits: code $i$ for $a_i$ and code $a+j$ for $X_j$. Codes outside $1,\ldots,a+r$ are invalid. There must be exactly $\ell_u+\ell_v$ token blocks and no trailing data. Thus
+--
+--
+--   $$
+--
+--   N=a+r+\ell_u+\ell_v+4+b(\ell_u+\ell_v).
+--
+--   $$
+--
+--
+--   This explicit encoding fixes bit complexity without allowing compressed input equations.
+--
+--   Use [NP](https://vaclavrozhon.github.io/atlas/definitions.html#p-np), with precisely the soundness and completeness quantified above. A certificate is any finite binary string. It need not contain the substituted words explicitly, and no particular compressed representation is prescribed. A satisfiable input must have some short accepting certificate; an unsatisfiable input must have none.
+--
+--   Give a complete Lean-checked proof or refutation of $\mathrm{WE}\in\mathrm{NP}$. A positive answer must specify the verifier and prove the polynomial time and certificate bounds together with soundness and completeness for every input. A negative answer must prove that no such verifier exists; failure of one certificate format or long explicit solutions is insufficient. This binary target has no numerical $1/100$ tolerance. Results only for boundedly many variables, bounded occurrences, or added constraints do not decide the full statement.
+-- source:
+--   TCS-0163, NP membership of word-equation satisfiability, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-0163. Antoine Amarilli Antoine Amarilli: research questions, complexity-of-word-equation-satisfiability https://a3nm.net/work/research/questions/#complexity-of-word-equation-satisfiability. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupA/Logic.lean (AtlasA.TCS0163).
+
+import Definitions.hex_ec.hex_7f.Def_TCS500_A_Automata
+
+theorem TCS500.Atlas.TCS0163 :
+    AtlasA.TCS0163 := by sorry

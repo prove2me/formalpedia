@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_f2.Thm_GlobalTheory_UnipThetaMean_det_compl
 -- name    : GlobalTheory.UnipThetaMean.det_compl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:29:36.214658+00:00
 -- url     : https://prove2.me/theorems/46f21a3d-a540-5552-a0bb-293cecebaa53

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_98.Thm_GlobalTheory_CompanionTheory_EisZero_heis_zy
 -- name    : GlobalTheory.CompanionTheory.EisZero.heis_zy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:06:59.703302+00:00
 -- url     : https://prove2.me/theorems/eb984c2d-56a7-54cb-82da-b881b3f31b15

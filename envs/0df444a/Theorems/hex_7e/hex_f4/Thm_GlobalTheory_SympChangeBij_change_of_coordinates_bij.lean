@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_f4.Thm_GlobalTheory_SympChangeBij_change_of_coordinates_bij
 -- name    : GlobalTheory.SympChangeBij.change_of_coordinates_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:32:04.208484+00:00
 -- url     : https://prove2.me/theorems/7ef4a408-e73a-5bd0-a77e-5f000546b419

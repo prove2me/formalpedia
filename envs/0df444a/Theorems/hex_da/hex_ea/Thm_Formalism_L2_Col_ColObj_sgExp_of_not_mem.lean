@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ea.Thm_Formalism_L2_Col_ColObj_sgExp_of_not_mem
 -- name    : Formalism.L2.Col.ColObj.sgExp_of_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:28:24.024398+00:00
 -- url     : https://prove2.me/theorems/daea40f3-6154-5e05-ace9-44b4486cfa41

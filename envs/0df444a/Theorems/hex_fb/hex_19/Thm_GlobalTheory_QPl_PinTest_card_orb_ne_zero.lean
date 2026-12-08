@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_19.Thm_GlobalTheory_QPl_PinTest_card_orb_ne_zero
 -- name    : GlobalTheory.QPl.PinTest.card_orb_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:35:14.416188+00:00
 -- url     : https://prove2.me/theorems/fb19c27c-4fca-5638-8f16-7477df9cb18d

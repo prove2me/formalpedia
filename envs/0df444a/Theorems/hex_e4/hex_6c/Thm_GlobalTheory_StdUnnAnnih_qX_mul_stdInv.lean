@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_6c.Thm_GlobalTheory_StdUnnAnnih_qX_mul_stdInv
 -- name    : GlobalTheory.StdUnnAnnih.qX_mul_stdInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:24:35.01226+00:00
 -- url     : https://prove2.me/theorems/e46ca1d9-48b9-59f1-8b63-64a7243b21bf

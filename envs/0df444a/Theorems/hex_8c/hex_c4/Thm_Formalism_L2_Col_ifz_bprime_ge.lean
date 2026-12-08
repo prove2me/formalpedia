@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c4.Thm_Formalism_L2_Col_ifz_bprime_ge
 -- name    : Formalism.L2.Col.ifz_bprime_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:04:09.501498+00:00
 -- url     : https://prove2.me/theorems/8cc464ad-e8e3-5a51-a249-7cdfa7678879

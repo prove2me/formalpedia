@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_5f.Thm_GlobalTheory_T_levyProductMap_haar_isMulLeftInvariant
 -- name    : GlobalTheory.T.levyProductMap_haar_isMulLeftInvariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:30:39.248506+00:00
 -- url     : https://prove2.me/theorems/705fdf7f-e382-58a9-87b3-93f916f085d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_08.Thm_P2M_GlobalTheory_CompanionTheory_PcB_blockMatrix_map__3f3ba3480985
 -- name    : P2M_GlobalTheory_CompanionTheory_PcB_blockMatrix_map__3f3ba3480985
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:03:33.174046+00:00
 -- url     : https://prove2.me/theorems/ba082f6c-aef1-5bd1-ad31-bbcfc323f45c

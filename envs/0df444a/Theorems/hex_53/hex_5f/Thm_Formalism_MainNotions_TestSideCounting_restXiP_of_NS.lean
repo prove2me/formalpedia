@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_5f.Thm_Formalism_MainNotions_TestSideCounting_restXiP_of_NS
 -- name    : Formalism.MainNotions.TestSideCounting.restXiP_of_NS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:02:17.33886+00:00
 -- url     : https://prove2.me/theorems/535fe5d7-c45c-5fed-b5fc-3fbe8de9fba1

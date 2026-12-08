@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_dd.Thm_GlobalTheory_SliceTwo_Growth_norm_toL_blkGL_one_le
 -- name    : GlobalTheory.SliceTwo.Growth.norm_toL_blkGL_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:27:25.931334+00:00
 -- url     : https://prove2.me/theorems/67dd4abe-07a4-502d-8e72-f12380c5022b

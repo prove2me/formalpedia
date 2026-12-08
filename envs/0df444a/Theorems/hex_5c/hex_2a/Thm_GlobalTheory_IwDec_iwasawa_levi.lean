@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_2a.Thm_GlobalTheory_IwDec_iwasawa_levi
 -- name    : GlobalTheory.IwDec.iwasawa_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:35:32.582639+00:00
 -- url     : https://prove2.me/theorems/5c2a53e1-b8dc-5749-9ef0-04317bf1412d

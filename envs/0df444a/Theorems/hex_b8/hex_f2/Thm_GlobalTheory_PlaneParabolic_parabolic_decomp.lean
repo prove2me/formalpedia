@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_f2.Thm_GlobalTheory_PlaneParabolic_parabolic_decomp
 -- name    : GlobalTheory.PlaneParabolic.parabolic_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:47:10.855169+00:00
 -- url     : https://prove2.me/theorems/b8f2f1cb-5a00-5dd6-a8dd-e7a548799b90

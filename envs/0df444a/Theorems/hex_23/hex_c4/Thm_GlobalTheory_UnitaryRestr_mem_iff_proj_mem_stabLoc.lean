@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_c4.Thm_GlobalTheory_UnitaryRestr_mem_iff_proj_mem_stabLoc
 -- name    : GlobalTheory.UnitaryRestr.mem_iff_proj_mem_stabLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:15:47.317945+00:00
 -- url     : https://prove2.me/theorems/23c4d503-b5e7-594e-a906-811763649096

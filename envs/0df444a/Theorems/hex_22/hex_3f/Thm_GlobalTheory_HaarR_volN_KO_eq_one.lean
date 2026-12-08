@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_3f.Thm_GlobalTheory_HaarR_volN_KO_eq_one
 -- name    : GlobalTheory.HaarR.volN_KO_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:01:15.068308+00:00
 -- url     : https://prove2.me/theorems/223f19dc-cd6f-5119-a035-ec500fd91632

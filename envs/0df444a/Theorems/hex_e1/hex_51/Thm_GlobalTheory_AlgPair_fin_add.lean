@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_51.Thm_GlobalTheory_AlgPair_fin_add
 -- name    : GlobalTheory.AlgPair.fin_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:09:29.162071+00:00
 -- url     : https://prove2.me/theorems/e1517aca-3540-506a-8a0a-661f14832deb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_d9.Thm_P2M_DiscreteGroups_T1_G_Dcy_logAbs_ratGL__19e8574c11eb
 -- name    : P2M_DiscreteGroups_T1_G_Dcy_logAbs_ratGL__19e8574c11eb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:06:24.687713+00:00
 -- url     : https://prove2.me/theorems/b0d91f43-edb5-52e9-a56f-1438f5984af3

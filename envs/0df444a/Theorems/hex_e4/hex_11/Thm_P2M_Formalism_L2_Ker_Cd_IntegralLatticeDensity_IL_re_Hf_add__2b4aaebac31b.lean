@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_11.Thm_P2M_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IL_re_Hf_add__2b4aaebac31b
 -- name    : P2M_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IL_re_Hf_add__2b4aaebac31b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:27:06.5055+00:00
 -- url     : https://prove2.me/theorems/e4110940-0ee2-57ba-95bc-98bce2f23457

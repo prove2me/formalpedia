@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_cd.Thm_GlobalTheory_Unf_DoubleSum_enorm_mixS_le
 -- name    : GlobalTheory.Unf.DoubleSum.enorm_mixS_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:30:00.01928+00:00
 -- url     : https://prove2.me/theorems/56cdd55d-39d2-5b72-8e79-c607ad898c51

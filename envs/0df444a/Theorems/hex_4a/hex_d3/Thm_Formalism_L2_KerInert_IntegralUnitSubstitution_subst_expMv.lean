@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_d3.Thm_Formalism_L2_KerInert_IntegralUnitSubstitution_subst_expMv
 -- name    : Formalism.L2.KerInert.IntegralUnitSubstitution.subst_expMv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:07:05.522718+00:00
 -- url     : https://prove2.me/theorems/4ad3305e-3cac-5bce-895f-352756cfa6de

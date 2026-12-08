@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_31.Thm_GlobalTheory_T_exists_unit_weight_real_center_action_fock_monomial
 -- name    : GlobalTheory.T.exists_unit_weight_real_center_action_fock_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:16:47.73697+00:00
 -- url     : https://prove2.me/theorems/d531f466-b0fc-5c39-8b91-57cab4ddeafe

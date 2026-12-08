@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ab.Thm_GlobalTheory_CenAvg_continuous_fam
 -- name    : GlobalTheory.CenAvg.continuous_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:03:38.843421+00:00
 -- url     : https://prove2.me/theorems/6cab6dfd-cde3-5b32-9012-1b41d83920ce

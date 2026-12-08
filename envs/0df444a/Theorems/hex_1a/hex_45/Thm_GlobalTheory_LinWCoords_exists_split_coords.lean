@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_45.Thm_GlobalTheory_LinWCoords_exists_split_coords
 -- name    : GlobalTheory.LinWCoords.exists_split_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:31:56.421426+00:00
 -- url     : https://prove2.me/theorems/1a457d84-dbdd-5f3f-ab6e-ac82cec352bf

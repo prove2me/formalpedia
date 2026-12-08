@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_70.Thm_GlobalTheory_SplitVacAnnih_annihilator_mem_latO
 -- name    : GlobalTheory.SplitVacAnnih.annihilator_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:08:55.662783+00:00
 -- url     : https://prove2.me/theorems/3e70b684-92e1-5e4d-a45e-5abbef97d2cf

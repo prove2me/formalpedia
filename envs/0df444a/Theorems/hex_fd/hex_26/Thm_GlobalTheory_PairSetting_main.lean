@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_26.Thm_GlobalTheory_PairSetting_main
 -- name    : GlobalTheory.PairSetting.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:29:54.58389+00:00
 -- url     : https://prove2.me/theorems/fd26c849-de69-5ab2-b312-404e9b1b816d

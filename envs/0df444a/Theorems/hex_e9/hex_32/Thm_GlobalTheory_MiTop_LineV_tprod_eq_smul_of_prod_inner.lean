@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_32.Thm_GlobalTheory_MiTop_LineV_tprod_eq_smul_of_prod_inner
 -- name    : GlobalTheory.MiTop.LineV.tprod_eq_smul_of_prod_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:28:37.849434+00:00
 -- url     : https://prove2.me/theorems/e9326422-7e86-5bf7-8fdd-00e4e369ba10

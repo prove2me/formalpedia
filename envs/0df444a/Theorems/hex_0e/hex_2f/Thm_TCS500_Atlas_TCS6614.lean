@@ -1,0 +1,53 @@
+-- Prove2me | Theorems.hex_0e.hex_2f.Thm_TCS500_Atlas_TCS6614
+-- name    : TCS500.Atlas.TCS6614
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:52:02.670946+00:00
+-- url     : https://prove2.me/theorems/0e2f38aa-a3b5-59b4-893a-690c2069b681
+-- title:
+--   Deterministic polynomial-time factorization over finite fields (TCS-6614)
+-- statement:
+--   Does there exist one deterministic Turing algorithm $A$ and absolute integers $K,d\ge1$ such that, for every valid explicit field representation $\mathbb F_q=\mathbb F_p[t]/(h(t))$ and every dense polynomial $f\in\mathbb F_q[x]$ of degree $n\ge1$, the algorithm outputs the complete irreducible factorization of $f$ in at most
+--
+--
+--   $$
+--
+--   K\bigl(n+\lceil\log_2q\rceil+1\bigr)^d
+--
+--   $$
+--
+--
+--   bit operations?
+--
+--   The input includes the prime $p$, the supplied monic irreducible field modulus $h$, and every coefficient of $f$. The algorithm and the constants are independent of $n,p,h$ and $f$, and no unproved number-theoretic assumption is allowed.
+--
+--   Let $p\ge2$ be a prime, let $e\ge1$, and let $h(t)\in\mathbb F_p[t]$ be a monic irreducible polynomial of degree $e$. The field $\mathbb F_p$ is the integers modulo $p$, and $\mathbb F_q=\mathbb F_p[t]/(h(t))$, where $q=p^e$, is the field of residue classes modulo $h$. Its elements are represented uniquely by polynomials of degree less than $e$, with each coefficient in $\{0,\ldots,p-1\}$. Addition and multiplication mean polynomial addition and multiplication followed by reduction modulo $p$ and $h$.
+--
+--   The input writes $p,e,n$ in binary, all coefficients of $h$, and all $n+1$ coefficients of $f(x)=\sum_{j=0}^n a_jx^j$, with $a_n\ne0$. Each field coefficient uses its full $e$-tuple of residues, each residue occupying $\lceil\log_2p\rceil$ bits. Integer and array boundaries use a fixed unambiguous encoding. In particular, the polynomial is dense: zero coefficients are present, and neither a circuit nor an evaluation oracle substitutes for the coefficient list. The field representation is also part of the counted input, rather than fixed advice. Primality of $p$ and irreducibility and degree of $h$ are promises; constructing $h$ from $p,e$ is not an additional output task. No correctness condition is imposed on malformed or unpromised inputs.
+--
+--   A nonconstant polynomial $g\in\mathbb F_q[x]$ is irreducible if it cannot be written as the product of two polynomials of positive degree over this same field. Monic means that its leading coefficient is one. A complete factorization consists of a nonzero field element $u$, a list of pairwise distinct monic irreducible polynomials $g_1,\ldots,g_r$ of positive degree, and positive binary integers $m_1,\ldots,m_r$, satisfying the exact polynomial identity
+--
+--
+--   $$
+--
+--   f=u\prod_{i=1}^r g_i^{m_i}.
+--
+--   $$
+--
+--
+--   All factors are written as dense coefficient lists in the supplied field representation. The order of factors is irrelevant. Multiplicities are required, including for repeated factors in positive characteristic; there is no square-free or separability promise. Merely deciding irreducibility, returning a proper factor, or finding roots when they exist is not the specified output.
+--
+--   Time is worst-case deterministic bit time on a standard multitape Turing machine. Reading, arithmetic, conversions, preprocessing and writing the factorization all count. The full input length is polynomially related to $n+\lceil\log_2q\rceil+1$, so the displayed bound is equivalent to a single polynomial bound in that length. It is not polynomial dependence on the numerical value of $p$ or $q$. There is no random tape, oracle, uncharged field operation or family of field-specific algorithms. Extension degree and characteristic may both grow with the input.
+--
+--   The target is an existence proposition about an exact symbolic factorization algorithm. Absolute numerical approximation does not replace the polynomial identity or irreducibility conditions.
+--
+--   Supply an algorithm and a complete Lean-checked proof that it terminates with the specified complete factorization on every valid input and obeys one bound of the displayed form. Alternatively, supply a complete Lean-checked proof that no deterministic algorithm with any such absolute polynomial bound exists.
+--
+--   An expected-time randomized algorithm, an average over inputs or primes, polynomial dependence on the field cardinality or characteristic, a restriction on degree or Galois group, or a bound conditional on an unproved hypothesis does not settle this proposition. The failure of a particular method is not a proof of the negative answer.
+-- source:
+--   TCS-6614, Deterministic polynomial-time factorization over finite fields, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6614. Daniel Altman Deterministic polynomial factorisation modulo many primes, Version 1, 16 September 2025; §1 pp. 1–3, input-size convention, Theorem 1.1 and comparison with deterministic GRH-based algorithms https://arxiv.org/abs/2509.12705v1. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/FieldFactors.lean (TCS500.Full.D.fieldFactor).
+
+import Definitions.hex_56.hex_7b.Def_TCS500_D_Graphs
+
+theorem TCS500.Atlas.TCS6614 :
+    TCS500.Full.D.fieldFactor := by sorry

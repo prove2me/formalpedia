@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_31.Thm_GlobalTheory_T_local_level_zero_stabilizer_mem
 -- name    : GlobalTheory.T.local_level_zero_stabilizer_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:59:27.275673+00:00
 -- url     : https://prove2.me/theorems/3b31c301-4a17-5d97-9734-8a48507117b5

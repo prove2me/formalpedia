@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_eb.Thm_GlobalTheory_AvgMid_eigen_mean
 -- name    : GlobalTheory.AvgMid.eigen_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:01:34.058718+00:00
 -- url     : https://prove2.me/theorems/a6ebc0e0-cc61-5846-9b3a-75514a227c70

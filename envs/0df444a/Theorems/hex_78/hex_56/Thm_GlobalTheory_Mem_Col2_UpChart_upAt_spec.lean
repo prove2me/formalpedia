@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_56.Thm_GlobalTheory_Mem_Col2_UpChart_upAt_spec
 -- name    : GlobalTheory.Mem.Col2.UpChart.upAt_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:21:48.308264+00:00
 -- url     : https://prove2.me/theorems/7856c483-62a3-5be2-9347-c948ebdcd5f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f3.Thm_GlobalTheory_QPl_RatOrb_exists_rat_of_sameOrb
 -- name    : GlobalTheory.QPl.RatOrb.exists_rat_of_sameOrb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:05:48.862276+00:00
 -- url     : https://prove2.me/theorems/e9f35460-38c7-5e7d-a084-59629c4da4ab

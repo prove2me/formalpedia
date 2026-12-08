@@ -1,0 +1,45 @@
+-- Prove2me | Theorems.hex_0b.hex_74.Thm_QAdvOpNorm_lemma_4_6
+-- name    : QAdvOpNorm.lemma_4_6
+-- status  : Open
+-- author  : @Iris Ye
+-- created : 2026-12-08T06:33:57.972309+00:00
+-- url     : https://prove2.me/theorems/0b748c3b-3e6a-5658-a21b-5af45cdc0d23
+-- title:
+--   Lemma 4.6: a linear size-cutoff bound makes a search game (1, ∆)-diffuse with τ′ = 2(τ_T + κ(r − 1)/∆), κ′ = 2κ
+-- statement:
+--   Fix an integer $T\ge0$. For a search game $G$ (QROM or QRPM) put $r:=\max\{1,2(T_{\mathrm{Sample}}+T+T_{\mathrm{Verify}})\}$. Suppose $\tau_T\ge0$, $\kappa>0$ and $\Delta>0$ are such that for every $T$-query online algorithm and every integer $P\ge0$, $\|\Pi_{\le P}M_E\Pi_{\le P}\|_{op}\le\tau_T+\kappa P/\Delta$ (20). Then $G$ is $(1,\Delta)$-diffuse at query budget $T$ with parameters $\tau'_T:=2(\tau_T+\kappa(r-1)/\Delta)$ and $\kappa':=2\kappa$.
+--
+--   Differences from the source:
+--   - encoding: oracle queries of Sample, Query, Verify, the online and offline algorithms (standard or phase form) → phase-oracle queries |z⟩ ↦ ω_m^{u H(x)}|z⟩ whose query (x, u) is read off the basis state by a label map; an oracle value is written into a register by a phase query on a Fourier-prepared register followed by the inverse QFT; reason: the paper works with phase oracles throughout (p. 10, "From now on, O denotes the phase-oracle query", Lemma 2.1); a label-map query is one query (compute the labels, query, uncompute); same experiments
+--   - encoding: a game G = (Sample, Query, Verify) run on registers initialized to |0⟩ with randomness and measurements purified (pp. 13, 15) → Game: challenger register C and public register Pub (challenge, answer, Query registers) started in a unit vector init (purified coins), Sample and Verify circuits with exactly T_Sample and T_Verify queries, one Query call = one query (response label 0 for a call that makes no query), the verification bit V as a predicate win of the final basis state; G.WF = unit init and unitary circuits; reason: the purified form of the paper's operational game (p. 15); the predicate is the bit Verify writes to V, Π = |1⟩⟨1|_V
+--   - reading: an online algorithm making at most T queries through Query^H → OnlineAlg: t ≤ T Query calls interleaved with unitaries on Pub ⊗ A ⊗ W (any finite workspace W), each call optionally controlled on a classical predicate of A ⊗ W; reason: Lemma 4.3 (p. 21) simulates a salted call by "at most one controlled query to Query^{H_s}", so the paper's base-game adversaries include controlled calls; for the concrete games (Query = phase oracle, and Yao's box) a controlled call is a call with response label 0 on the off branch
+--   - encoding: δ/ε^QAI and δ/ε^BF as suprema of Pr[A wins] or |Pr[A wins] − 1/2| over adversaries (p. 14) → advQAI / advBF: sSup of advOf kind (winning probability computed by running the purified experiment) over well-formed adversaries; S-qubit advice = density matrices ρ_H on (ℂ²)^{⊗S}; BF: any finite A, Z, flag B = Bool, at most P offline queries, postselection on B = 0 with positive probability; reason: the sets are nonempty (an adversary with no queries exists) and bounded by 1, so sSup is the supremum; the winning probability is defined by the experiment, not through E^H
+--   - encoding: Λ = Σ_{j=1}^{N} jΠ_{=j} (functions), Λ^perm = Σ_{j=1}^{N−1} jΠ^perm_{=j} → BaseModel.Lam = Σ_{j=0}^{N} j Π_{=j}; reason: the j = 0 term vanishes and Π^perm_{=N} = 0 because L^perm_{N−1} is the whole space; same operator
+--   - reading: "a universal constant κ > 0, and a constant ∆ > 0 determined by G" → κ > 0 and Δ > 0 arbitrary reals (universally quantified); reason: the qualifiers name where the constants come from; the implication holds for every such κ, Δ
+-- source:
+--   Hhan, Jo, Liu, arXiv:2609.37467v1, Lemma 4.6, p. 24
+
+import Mathlib
+import Definitions.hex_da.hex_49.Def_QAdvOpNorm_Basic
+import Definitions.hex_2f.hex_07.Def_QAdvOpNorm_Oracle
+import Definitions.hex_24.hex_87.Def_QAdvOpNorm_Game
+
+set_option autoImplicit false
+
+open Matrix
+open scoped ComplexOrder
+
+namespace QAdvOpNorm
+
+/-- Lemma 4.6 (arXiv:2609.37467v1, p. 24). Fix an integer `T ≥ 0`. For a search game `G = (C)`
+(QROM or QRPM) put `r := max{1, 2(T_Sample + T + T_Verify)}`. Suppose `τ_T ≥ 0`, `κ > 0` and
+`∆ > 0` are such that for every `T`-query online algorithm and every integer `P ≥ 0`,
+`‖Π_{≤P} M_E Π_{≤P}‖_op ≤ τ_T + κP/∆` (20). Then `G` is `(1, ∆)`-diffuse at query budget `T` with
+parameters `τ′_T := 2(τ_T + κ(r − 1)/∆)`, `κ′ := 2κ`. -/
+theorem lemma_4_6 (Ω : BaseModel) (G : Game Ω.space) (hG : G.WF) (hs : G.kind = .search)
+    (T : ℕ) (τ κ Δ : ℝ) (hτ : 0 ≤ τ) (hκ : 0 < κ) (hΔ : 0 < Δ)
+    (h : ∀ (A : Type) [Fintype A] [DecidableEq A] (alg : OnlineAlg G.Pub T A), alg.WF →
+      ∀ P : ℕ, sizeNorm (Ω.projLe P) (purOp G alg) ≤ τ + κ * P / Δ) :
+    IsDiffuse Ω G T 1 Δ (2 * (τ + κ * (((max 1 (G.r T) : ℕ) : ℝ) - 1) / Δ)) (2 * κ) := by sorry
+
+end QAdvOpNorm

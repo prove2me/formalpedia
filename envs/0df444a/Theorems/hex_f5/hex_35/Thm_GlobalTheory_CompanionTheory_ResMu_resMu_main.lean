@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_35.Thm_GlobalTheory_CompanionTheory_ResMu_resMu_main
 -- name    : GlobalTheory.CompanionTheory.ResMu.resMu_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:53:13.678327+00:00
 -- url     : https://prove2.me/theorems/f5351f84-015f-5429-a5fc-cf12235a1233

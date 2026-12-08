@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_d8.Thm_GlobalTheory_CompanionTheory_FJE_chv_add_left
 -- name    : GlobalTheory.CompanionTheory.FJE.chv_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:25:04.854932+00:00
 -- url     : https://prove2.me/theorems/7cd8880e-af35-5867-8cca-1f0129063c66

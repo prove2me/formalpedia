@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_89.Thm_UpperTheory_Gal_W2_PtFibre_holds
 -- name    : UpperTheory.Gal.W2.PtFibre_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:07:51.723089+00:00
 -- url     : https://prove2.me/theorems/c3894b80-d87a-5835-a507-e5e5a9c9773a

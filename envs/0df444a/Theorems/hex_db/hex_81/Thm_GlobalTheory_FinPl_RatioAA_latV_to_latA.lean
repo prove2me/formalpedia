@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_81.Thm_GlobalTheory_FinPl_RatioAA_latV_to_latA
 -- name    : GlobalTheory.FinPl.RatioAA.latV_to_latA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:43:48.57166+00:00
 -- url     : https://prove2.me/theorems/db81464f-1257-5f6b-bbe2-31f85a302603

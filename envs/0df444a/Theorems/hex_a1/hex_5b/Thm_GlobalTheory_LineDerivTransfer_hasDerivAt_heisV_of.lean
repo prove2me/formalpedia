@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_5b.Thm_GlobalTheory_LineDerivTransfer_hasDerivAt_heisV_of
 -- name    : GlobalTheory.LineDerivTransfer.hasDerivAt_heisV_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:26:49.604594+00:00
 -- url     : https://prove2.me/theorems/a15bf4a6-c623-56b0-8aff-1075a2f16d8a

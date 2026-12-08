@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_9f.Thm_GlobalTheory_T_leviFactor_scalars_automorphicCharacters
 -- name    : GlobalTheory.T.leviFactor_scalars_automorphicCharacters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:40:54.719023+00:00
 -- url     : https://prove2.me/theorems/3a9f956c-1d1a-55d5-adde-8cb0d129c26d

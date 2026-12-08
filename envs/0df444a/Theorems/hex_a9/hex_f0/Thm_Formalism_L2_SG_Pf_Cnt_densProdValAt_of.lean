@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_f0.Thm_Formalism_L2_SG_Pf_Cnt_densProdValAt_of
 -- name    : Formalism.L2.SG.Pf.Cnt.densProdValAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:02:56.287486+00:00
 -- url     : https://prove2.me/theorems/a9f0e50a-cde7-5c16-87d3-465bbd7ceedf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a5.Thm_GlobalTheory_T_thetaChainStage_cartanFrame_conj_values_cuspForms
 -- name    : GlobalTheory.T.thetaChainStage_cartanFrame_conj_values_cuspForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:56:24.950899+00:00
 -- url     : https://prove2.me/theorems/0fa59fcd-ea75-55d0-9d74-8cfba77a2a67

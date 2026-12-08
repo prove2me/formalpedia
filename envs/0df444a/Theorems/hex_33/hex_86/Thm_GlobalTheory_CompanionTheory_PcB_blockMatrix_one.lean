@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_86.Thm_GlobalTheory_CompanionTheory_PcB_blockMatrix_one
 -- name    : GlobalTheory.CompanionTheory.PcB.blockMatrix_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:05:10.466744+00:00
 -- url     : https://prove2.me/theorems/33863e8f-cd58-5665-ab12-be9113ba5e46

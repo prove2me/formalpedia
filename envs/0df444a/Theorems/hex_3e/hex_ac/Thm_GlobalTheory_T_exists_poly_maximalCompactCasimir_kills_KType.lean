@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ac.Thm_GlobalTheory_T_exists_poly_maximalCompactCasimir_kills_KType
 -- name    : GlobalTheory.T.exists_poly_maximalCompactCasimir_kills_KType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:34:40.973812+00:00
 -- url     : https://prove2.me/theorems/3eac2501-39c6-5f4b-9669-d8656c6bc4a3

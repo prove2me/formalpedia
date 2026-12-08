@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_1b.Thm_GlobalTheory_CurveDictionary_g_change
 -- name    : GlobalTheory.CurveDictionary.g_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:19:20.82798+00:00
 -- url     : https://prove2.me/theorems/171b81d8-1c74-5e9b-9625-78fdaf36685a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ad.Thm_GlobalTheory_FinPl_SetCut_continuous_mt_cutG
 -- name    : GlobalTheory.FinPl.SetCut.continuous_mt_cutG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:58:38.797843+00:00
 -- url     : https://prove2.me/theorems/09adf4c6-6f71-5401-b5ce-eeee701d65f6

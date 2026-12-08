@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_a2.Thm_GlobalTheory_JacSplit_mem_jacGrp_of_mat
 -- name    : GlobalTheory.JacSplit.mem_jacGrp_of_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:02:12.925197+00:00
 -- url     : https://prove2.me/theorems/e9a22b95-e521-5d97-91a5-f87948ae85c0

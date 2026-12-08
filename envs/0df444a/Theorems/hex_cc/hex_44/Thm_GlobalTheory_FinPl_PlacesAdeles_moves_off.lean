@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_44.Thm_GlobalTheory_FinPl_PlacesAdeles_moves_off
 -- name    : GlobalTheory.FinPl.PlacesAdeles.moves_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:48:59.33951+00:00
 -- url     : https://prove2.me/theorems/cc4471ae-e597-599a-ab00-141e27def73a

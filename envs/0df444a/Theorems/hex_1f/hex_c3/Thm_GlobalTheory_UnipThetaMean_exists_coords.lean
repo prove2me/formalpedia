@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_c3.Thm_GlobalTheory_UnipThetaMean_exists_coords
 -- name    : GlobalTheory.UnipThetaMean.exists_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:30:49.816365+00:00
 -- url     : https://prove2.me/theorems/1fc31bdf-ff98-531b-9f47-e716be91828e

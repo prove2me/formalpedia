@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_da.Thm_GlobalTheory_FinPl_ConjHalf_sumFrame_dot
 -- name    : GlobalTheory.FinPl.ConjHalf.sumFrame_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:56:01.456797+00:00
 -- url     : https://prove2.me/theorems/0ddab9c7-b68f-50a7-8028-76b2670870bd

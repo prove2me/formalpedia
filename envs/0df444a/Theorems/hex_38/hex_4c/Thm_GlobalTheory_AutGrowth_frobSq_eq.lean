@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_4c.Thm_GlobalTheory_AutGrowth_frobSq_eq
 -- name    : GlobalTheory.AutGrowth.frobSq_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:47:43.591752+00:00
 -- url     : https://prove2.me/theorems/384c63f6-aa63-5079-a55c-da4ba7bd01fb

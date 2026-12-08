@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_bd.Thm_GlobalTheory_PosOne_SymComb_symDbl_comb
 -- name    : GlobalTheory.PosOne.SymComb.symDbl_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:20:37.282423+00:00
 -- url     : https://prove2.me/theorems/febd8b95-51b1-55a4-9454-f81b74455f5b

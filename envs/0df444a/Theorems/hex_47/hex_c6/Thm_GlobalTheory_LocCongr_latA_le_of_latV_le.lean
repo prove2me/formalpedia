@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_c6.Thm_GlobalTheory_LocCongr_latA_le_of_latV_le
 -- name    : GlobalTheory.LocCongr.latA_le_of_latV_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:53:53.580059+00:00
 -- url     : https://prove2.me/theorems/47c65c94-8720-590a-8acf-703e89996aec

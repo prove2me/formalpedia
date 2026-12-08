@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_88.Thm_GlobalTheory_StrInert_not_mem_badPl
 -- name    : GlobalTheory.StrInert.not_mem_badPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:08:29.873207+00:00
 -- url     : https://prove2.me/theorems/a1884663-9bc1-5dbf-87c5-6d022bdc4eb8

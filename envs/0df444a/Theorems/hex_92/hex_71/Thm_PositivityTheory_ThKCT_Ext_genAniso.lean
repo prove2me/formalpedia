@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_71.Thm_PositivityTheory_ThKCT_Ext_genAniso
 -- name    : PositivityTheory.ThKCT.Ext.genAniso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:03:05.139416+00:00
 -- url     : https://prove2.me/theorems/927167a6-83e9-5e1a-8c3e-6ca1dbb195cf

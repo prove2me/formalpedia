@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_2b.Thm_GlobalTheory_UnipThetaMean_ins0_eq_extend
 -- name    : GlobalTheory.UnipThetaMean.ins0_eq_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:31:43.560056+00:00
 -- url     : https://prove2.me/theorems/ea2b1330-308c-507e-b4b4-857568217d43

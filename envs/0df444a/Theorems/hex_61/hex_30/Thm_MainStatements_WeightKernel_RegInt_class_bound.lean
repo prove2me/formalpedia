@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_30.Thm_MainStatements_WeightKernel_RegInt_class_bound
 -- name    : MainStatements.WeightKernel.RegInt.class_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:21:10.070433+00:00
 -- url     : https://prove2.me/theorems/61302a8d-b1e7-5c89-9296-a79dc73c3467

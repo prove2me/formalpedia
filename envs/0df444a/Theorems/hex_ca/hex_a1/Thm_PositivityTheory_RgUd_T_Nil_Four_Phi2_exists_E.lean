@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a1.Thm_PositivityTheory_RgUd_T_Nil_Four_Phi2_exists_E
 -- name    : PositivityTheory.RgUd.T.Nil.Four.Phi2.exists_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:06:06.422485+00:00
 -- url     : https://prove2.me/theorems/caa1f110-151f-525a-87a4-1761d16a1358

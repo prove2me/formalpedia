@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_cd.Thm_GlobalTheory_JacSplit_mt_ofFin_projFin
 -- name    : GlobalTheory.JacSplit.mt_ofFin_projFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:06:03.274499+00:00
 -- url     : https://prove2.me/theorems/8acd8b98-ef8c-5e63-a4fb-0f777dc4873b

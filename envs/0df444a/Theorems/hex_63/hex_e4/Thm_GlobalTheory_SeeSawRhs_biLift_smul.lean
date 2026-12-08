@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_e4.Thm_GlobalTheory_SeeSawRhs_biLift_smul
 -- name    : GlobalTheory.SeeSawRhs.biLift_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:05:39.06409+00:00
 -- url     : https://prove2.me/theorems/63e48d7d-3045-52d2-8f2f-7cf0b6c2a43c

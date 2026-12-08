@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_39.Thm_GlobalTheory_T_meanLogSupNorm_lowerBound_cmFrame_nonvanishing
 -- name    : GlobalTheory.T.meanLogSupNorm_lowerBound_cmFrame_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:18:32.080781+00:00
 -- url     : https://prove2.me/theorems/7f39b530-0373-5a77-83ca-68737e32d786

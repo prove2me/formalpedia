@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_57.Thm_GlobalTheory_T_thetaTransform_darbouxModel_linear_injective
 -- name    : GlobalTheory.T.thetaTransform_darbouxModel_linear_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:36:04.276658+00:00
 -- url     : https://prove2.me/theorems/ce578768-63f5-566d-b5a9-2ca04d33d22f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_18.Thm_GlobalTheory_T_darboux_coordinates_good_model
 -- name    : GlobalTheory.T.darboux_coordinates_good_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:07:48.955321+00:00
 -- url     : https://prove2.me/theorems/7418112a-4c02-5c08-a9ae-9209d307d706

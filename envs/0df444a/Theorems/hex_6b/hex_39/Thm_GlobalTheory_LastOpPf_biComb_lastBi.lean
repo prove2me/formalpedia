@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_39.Thm_GlobalTheory_LastOpPf_biComb_lastBi
 -- name    : GlobalTheory.LastOpPf.biComb_lastBi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:59:44.594867+00:00
 -- url     : https://prove2.me/theorems/6b3933e3-891e-5e17-919e-30e33d710e4e

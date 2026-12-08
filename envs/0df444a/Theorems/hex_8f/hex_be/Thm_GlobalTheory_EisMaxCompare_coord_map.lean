@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_be.Thm_GlobalTheory_EisMaxCompare_coord_map
 -- name    : GlobalTheory.EisMaxCompare.coord_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:21:58.42866+00:00
 -- url     : https://prove2.me/theorems/8fbe9452-cfe8-58a2-8d54-2e757a16bf46

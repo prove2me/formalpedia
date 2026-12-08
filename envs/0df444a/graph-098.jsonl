@@ -28301,7 +28301,7 @@
 {"parent": "GlobalTheory.UU.Weight.gs_scal", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsPowEqOfBaseChange", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UU.Weight.gs_scal", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_ExistsUniqueSamePt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UU.Weight.gs_scal", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsConj", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.UU.Weight.gs_scal", "child": "GlobalTheory.IndivisibleSection.gs_scal", "via": ["statement"]}
+{"parent": "GlobalTheory.UU.Weight.gs_scal", "child": "GlobalTheory.IndivisibleSection.gs_scal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UU.Weight.gs_scal", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_QkToAkU", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UU.Weight.gs_scal", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UU.Weight.gs_scal", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}

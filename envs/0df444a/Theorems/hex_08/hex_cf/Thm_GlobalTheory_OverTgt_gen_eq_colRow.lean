@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_cf.Thm_GlobalTheory_OverTgt_gen_eq_colRow
 -- name    : GlobalTheory.OverTgt.gen_eq_colRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:05:41.598029+00:00
 -- url     : https://prove2.me/theorems/08cf9edf-73ff-59bd-961d-4d61ef3a0b68

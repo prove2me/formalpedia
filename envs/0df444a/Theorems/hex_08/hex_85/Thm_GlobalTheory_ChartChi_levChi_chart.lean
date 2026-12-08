@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_85.Thm_GlobalTheory_ChartChi_levChi_chart
 -- name    : GlobalTheory.ChartChi.levChi_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:11:48.986752+00:00
 -- url     : https://prove2.me/theorems/088570d4-1dbd-50d1-952c-d80defc005ee

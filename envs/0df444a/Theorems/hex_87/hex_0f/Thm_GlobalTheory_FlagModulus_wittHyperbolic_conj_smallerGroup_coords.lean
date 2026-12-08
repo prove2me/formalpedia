@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_0f.Thm_GlobalTheory_FlagModulus_wittHyperbolic_conj_smallerGroup_coords
 -- name    : GlobalTheory.FlagModulus.wittHyperbolic_conj_smallerGroup_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:23:38.909305+00:00
 -- url     : https://prove2.me/theorems/870fceb8-38c6-585f-9ad7-ad7199510731

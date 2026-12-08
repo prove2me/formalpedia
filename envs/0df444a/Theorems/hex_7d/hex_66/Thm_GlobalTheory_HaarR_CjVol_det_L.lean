@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_66.Thm_GlobalTheory_HaarR_CjVol_det_L
 -- name    : GlobalTheory.HaarR.CjVol.det_L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:06:13.395653+00:00
 -- url     : https://prove2.me/theorems/7d66b831-a24d-54f9-8ad8-97979b5bad39

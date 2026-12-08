@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ec.Thm_GlobalTheory_T_coefficientPoincareSeries_isAutomorphic
 -- name    : GlobalTheory.T.coefficientPoincareSeries_isAutomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:38:37.608048+00:00
 -- url     : https://prove2.me/theorems/8cec50f6-f458-51c6-8d20-4c3ce206f29e

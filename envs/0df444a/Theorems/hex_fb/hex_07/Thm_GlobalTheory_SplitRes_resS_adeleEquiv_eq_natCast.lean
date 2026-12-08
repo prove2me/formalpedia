@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_07.Thm_GlobalTheory_SplitRes_resS_adeleEquiv_eq_natCast
 -- name    : GlobalTheory.SplitRes.resS_adeleEquiv_eq_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:10:42.934641+00:00
 -- url     : https://prove2.me/theorems/fb072fc2-2c3f-5f92-b5f4-4b0e2cfbbb0c

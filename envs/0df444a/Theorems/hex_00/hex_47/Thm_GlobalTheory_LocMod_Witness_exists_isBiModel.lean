@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_47.Thm_GlobalTheory_LocMod_Witness_exists_isBiModel
 -- name    : GlobalTheory.LocMod.Witness.exists_isBiModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T21:27:10.396686+00:00
 -- url     : https://prove2.me/theorems/0047b44b-cb59-5dcb-b64f-3f9964eeea03

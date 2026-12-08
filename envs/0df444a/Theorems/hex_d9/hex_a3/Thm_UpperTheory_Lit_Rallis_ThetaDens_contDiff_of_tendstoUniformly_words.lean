@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_a3.Thm_UpperTheory_Lit_Rallis_ThetaDens_contDiff_of_tendstoUniformly_words
 -- name    : UpperTheory.Lit.Rallis.ThetaDens.contDiff_of_tendstoUniformly_words
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T21:52:20.115902+00:00
 -- url     : https://prove2.me/theorems/d9a315d3-af7d-52b9-8a44-c444363465dd

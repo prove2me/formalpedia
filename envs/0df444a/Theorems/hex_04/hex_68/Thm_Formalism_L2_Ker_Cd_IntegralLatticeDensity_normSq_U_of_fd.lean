@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_68.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_normSq_U_of_fd
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.normSq_U_of_fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:27:48.535436+00:00
 -- url     : https://prove2.me/theorems/046830a0-e4cb-5646-98f1-979beaf72334

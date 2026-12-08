@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_be.Thm_SubdivisionSNFCore_subdiv_signless_dim_le
 -- name    : SubdivisionSNFCore.subdiv_signless_dim_le
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T04:20:20.343467+00:00
 -- url     : https://prove2.me/theorems/88be234f-91ba-5f4f-9373-077e2470297c

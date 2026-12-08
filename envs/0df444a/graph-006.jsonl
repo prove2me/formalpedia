@@ -57937,7 +57937,7 @@
 {"parent": "EarlyStoppingEIG_Exact_Protocol", "child": "EarlyStoppingEIG_Exact_Cover", "via": ["statement"]}
 {"parent": "EarlyStoppingEIG_Exact_Protocol", "child": "EarlyStoppingEIG_Exact_Output", "via": ["statement"]}
 {"parent": "EarlyStoppingEIG_Exact_StatementContext", "child": "EarlyStoppingEIG_Exact_Execution", "via": ["statement"]}
-{"parent": "EastinKnill.Transversal.corollary_1", "child": "EastinKnill_Transversal_Setting", "via": ["statement"]}
+{"parent": "EastinKnill.Transversal.corollary_1", "child": "EastinKnill_Transversal_Setting", "via": ["solution", "statement"]}
 {"parent": "EastinKnill.Transversal.finitely_many_actions", "child": "EastinKnill_Transversal_Setting", "via": ["statement"]}
 {"parent": "EastinKnill.Transversal.identity_component_scalar", "child": "EastinKnill_Transversal_Setting", "via": ["statement"]}
 {"parent": "EastinKnill.Transversal.infinitesimal_logical", "child": "EastinKnill_Transversal_Setting", "via": ["solution", "statement"]}

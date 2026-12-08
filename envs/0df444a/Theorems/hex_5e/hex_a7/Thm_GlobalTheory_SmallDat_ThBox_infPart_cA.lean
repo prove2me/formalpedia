@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_a7.Thm_GlobalTheory_SmallDat_ThBox_infPart_cA
 -- name    : GlobalTheory.SmallDat.ThBox.infPart_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:32:05.191412+00:00
 -- url     : https://prove2.me/theorems/5ea7ac27-3068-5ec7-a9d7-558d38437348

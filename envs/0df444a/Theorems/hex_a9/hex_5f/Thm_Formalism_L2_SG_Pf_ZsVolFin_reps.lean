@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_5f.Thm_Formalism_L2_SG_Pf_ZsVolFin_reps
 -- name    : Formalism.L2.SG.Pf.ZsVolFin.reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:05:06.986491+00:00
 -- url     : https://prove2.me/theorems/a95fe2c5-e62c-5805-b56e-d3412724f501

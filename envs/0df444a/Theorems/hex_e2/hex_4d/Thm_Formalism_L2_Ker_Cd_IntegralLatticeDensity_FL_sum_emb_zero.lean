@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_4d.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_FL_sum_emb_zero
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.FL.sum_emb_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:28:23.913077+00:00
 -- url     : https://prove2.me/theorems/e24debaf-414c-52d2-8d24-f63c33f6d9b3

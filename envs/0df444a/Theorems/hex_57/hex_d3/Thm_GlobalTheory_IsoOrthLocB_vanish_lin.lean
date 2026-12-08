@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_d3.Thm_GlobalTheory_IsoOrthLocB_vanish_lin
 -- name    : GlobalTheory.IsoOrthLocB.vanish_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:17:03.514292+00:00
 -- url     : https://prove2.me/theorems/57d34c95-6024-5683-83e4-5883292c9c34

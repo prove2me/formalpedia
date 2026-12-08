@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_a5.Thm_GlobalTheory_T_halfGenerated_point_acts_scalar_on_latticeVacua
 -- name    : GlobalTheory.T.halfGenerated_point_acts_scalar_on_latticeVacua
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:27:27.922293+00:00
 -- url     : https://prove2.me/theorems/13a5ac2c-4e10-5e5a-bfc2-5c7233dabb29

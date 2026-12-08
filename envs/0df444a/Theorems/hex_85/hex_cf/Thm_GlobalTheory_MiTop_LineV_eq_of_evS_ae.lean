@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_cf.Thm_GlobalTheory_MiTop_LineV_eq_of_evS_ae
 -- name    : GlobalTheory.MiTop.LineV.eq_of_evS_ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:08:05.093598+00:00
 -- url     : https://prove2.me/theorems/85cf0076-7070-5f83-b05c-4764e89f72f4

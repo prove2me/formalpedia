@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b4.Thm_GlobalTheory_CentreSmooth_cap_smoothing
 -- name    : GlobalTheory.CentreSmooth.cap_smoothing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:10:07.364484+00:00
 -- url     : https://prove2.me/theorems/eeb40395-6769-5f4c-bd06-a83c7a1e4dfc

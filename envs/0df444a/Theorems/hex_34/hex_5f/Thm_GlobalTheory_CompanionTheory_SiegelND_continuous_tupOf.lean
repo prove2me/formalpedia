@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_5f.Thm_GlobalTheory_CompanionTheory_SiegelND_continuous_tupOf
 -- name    : GlobalTheory.CompanionTheory.SiegelND.continuous_tupOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:06:35.900497+00:00
 -- url     : https://prove2.me/theorems/345f7dfd-439b-5cc1-9f96-3b7e751ef83d

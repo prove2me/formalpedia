@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_4b.Thm_GlobalTheory_SeeSaw_MoveZero_col_mem
 -- name    : GlobalTheory.SeeSaw.MoveZero.col_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:00:40.294483+00:00
 -- url     : https://prove2.me/theorems/d54b6141-0cc0-5422-9b1f-b21b5387cbe8

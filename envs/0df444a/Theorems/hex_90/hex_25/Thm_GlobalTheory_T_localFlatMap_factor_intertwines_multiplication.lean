@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_25.Thm_GlobalTheory_T_localFlatMap_factor_intertwines_multiplication
 -- name    : GlobalTheory.T.localFlatMap_factor_intertwines_multiplication
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:00:35.59049+00:00
 -- url     : https://prove2.me/theorems/90256a22-d34d-5004-af88-1b2d5d6b8002

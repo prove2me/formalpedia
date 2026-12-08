@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_77.Thm_GlobalTheory_IwInt_intform
 -- name    : GlobalTheory.IwInt.intform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:34:12.412436+00:00
 -- url     : https://prove2.me/theorems/ab7739f1-c332-556c-9dfb-4c078a148e1d

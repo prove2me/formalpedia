@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ae.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_CU_cS_span
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.CU.cS_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:27:41.536937+00:00
 -- url     : https://prove2.me/theorems/e7ae3d01-80ed-5db9-8015-18cfa3c8222f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_99.Thm_GlobalTheory_T_finiteElements_act_fockVectors_through_datum
 -- name    : GlobalTheory.T.finiteElements_act_fockVectors_through_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:08:56.680409+00:00
 -- url     : https://prove2.me/theorems/97997438-6114-5f63-8297-9ebd210ffdae

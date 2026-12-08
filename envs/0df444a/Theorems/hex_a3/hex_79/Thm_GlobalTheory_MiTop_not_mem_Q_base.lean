@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_79.Thm_GlobalTheory_MiTop_not_mem_Q_base
 -- name    : GlobalTheory.MiTop.not_mem_Q_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:05:46.593674+00:00
 -- url     : https://prove2.me/theorems/a3795291-84c8-581a-9c04-e5ae13b46635

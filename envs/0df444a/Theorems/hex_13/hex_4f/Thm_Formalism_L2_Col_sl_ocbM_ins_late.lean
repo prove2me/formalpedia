@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_4f.Thm_Formalism_L2_Col_sl_ocbM_ins_late
 -- name    : Formalism.L2.Col.sl_ocbM_ins_late
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:19:03.883095+00:00
 -- url     : https://prove2.me/theorems/134f9bbe-9aa9-5e4b-a549-092b29bebb99

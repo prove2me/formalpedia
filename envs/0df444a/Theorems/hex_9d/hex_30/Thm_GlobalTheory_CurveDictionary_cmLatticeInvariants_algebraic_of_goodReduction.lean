@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_30.Thm_GlobalTheory_CurveDictionary_cmLatticeInvariants_algebraic_of_goodReduction
 -- name    : GlobalTheory.CurveDictionary.cmLatticeInvariants_algebraic_of_goodReduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:20:47.381581+00:00
 -- url     : https://prove2.me/theorems/9d30ee16-aa67-5c70-a425-ead99725fa03

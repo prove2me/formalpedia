@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_7c.Thm_DiscreteGroups_T1_G_Dcy_logAbs_prod_units
 -- name    : DiscreteGroups.T1.G.Dcy.logAbs_prod_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:07:09.500482+00:00
 -- url     : https://prove2.me/theorems/757cba0e-160c-574b-9257-c2a1b394b8ff

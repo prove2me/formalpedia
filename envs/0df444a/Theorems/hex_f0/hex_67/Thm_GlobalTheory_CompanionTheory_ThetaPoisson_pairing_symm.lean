@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_67.Thm_GlobalTheory_CompanionTheory_ThetaPoisson_pairing_symm
 -- name    : GlobalTheory.CompanionTheory.ThetaPoisson.pairing_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:09:19.157656+00:00
 -- url     : https://prove2.me/theorems/f067e9c1-8663-5b19-b2ea-e7e81e478114

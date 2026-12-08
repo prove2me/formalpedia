@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_46.Thm_GlobalTheory_LevNorm_sigInt_oToS
 -- name    : GlobalTheory.LevNorm.sigInt_oToS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:06:46.01212+00:00
 -- url     : https://prove2.me/theorems/f146ffb9-87c7-5aeb-a888-d8eeb22f59f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_7e.Thm_GlobalTheory_LocModMove_actO_eq_self
 -- name    : GlobalTheory.LocModMove.actO_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:19:07.66519+00:00
 -- url     : https://prove2.me/theorems/357e0e55-325d-51dd-9248-527b7f685a72

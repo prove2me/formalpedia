@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_13.Thm_GlobalTheory_IsoALoc_isoA_locCo_iso
 -- name    : GlobalTheory.IsoALoc.isoA_locCo_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:17:04.366783+00:00
 -- url     : https://prove2.me/theorems/d613fa15-61f5-57f6-b5bb-359ae45c1b21

@@ -1,0 +1,59 @@
+-- Prove2me | Theorems.hex_30.hex_b1.Thm_TCS500_Atlas_TCS7363
+-- name    : TCS500.Atlas.TCS7363
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:52:34.73774+00:00
+-- url     : https://prove2.me/theorems/30b1307c-c8ca-5e59-bf35-fa0169264f7d
+-- title:
+--   \(\exists\mathbb{R}\) versus \(\mathrm{NP}\) (TCS-7363)
+-- statement:
+--   Is $\exists\mathbb R=\mathrm{NP}$ in the ordinary bit-cost Turing model? Equivalently, is truth of every finitely encoded existential sentence over the ordered real field certifiable by a polynomial-length binary string checked in deterministic polynomial time?
+--
+--   For the language ETR defined below, the concrete target is the existence of one deterministic Turing verifier $V$ and polynomial bounds $p,q$ such that, for every binary string $u$,
+--
+--
+--   $$
+--   u\in\mathrm{ETR}\quad\Longleftrightarrow\quad\exists w\in\{0,1\}^{\le p(|u|)}:\ V(u,w)=1,
+--   $$
+--
+--
+--   with $V$ halting within $q(|u|)$ steps on every permitted pair. The question is unconditional and has no oracle or advice.
+--
+--   ETR is a language of finite binary strings describing sentences
+--
+--
+--   $$
+--   \exists x_1,\ldots,x_m\in\mathbb R:\ \Phi(x_1,\ldots,x_m).
+--   $$
+--
+--
+--   Here $m\ge0$, the entire list of quantified variables is written explicitly, and $\Phi$ is an explicitly listed finite Boolean formula, using $\land,\lor,\neg$ and parentheses, whose atomic predicates are $p=0$ or $p>0$. Boolean constants true and false are permitted. Each polynomial is a finite monomial list
+--
+--
+--   $$
+--   p(x_1,\ldots,x_m)=\sum_{j=1}^{s}c_j\prod_{i=1}^{m}x_i^{e_{ij}},\qquad c_j\in\mathbb Z,\quad e_{ij}\in\mathbb Z_{\ge0}.
+--   $$
+--
+--
+--   Every coefficient is a signed binary integer and every exponent is a nonnegative binary integer. Each monomial has its coefficient and its full exponent vector, explicitly delimited. Zero coefficients and repeated monomials are allowed with their usual algebraic meaning. The empty sum is zero and the empty product is one. The convention $x^0=1$ applies also at $x=0$. No degree bound is imposed.
+--
+--   Use a fixed finite-alphabet, explicitly delimited encoding of the variable declarations, formula tree, monomial lists, signs and binary integers, then a fixed binary encoding of its symbols. Variable names are indices from 1 through $m$; no implicit generation of an exponentially long formula is allowed. Let $L=|u|$ be the entire encoding length, counting every bit of every coefficient and exponent as well as all syntactic structure. Ill-formed strings, invalid indices and unmatched lengths are rejected. With no quantified variables, the sentence has its ordinary closed-form truth value. Inequalities such as $p\le0$ and comparisons between two polynomials can be expressed with the stated atoms and connectives.
+--
+--   A well-formed string is in ETR precisely when there exists an exact real tuple satisfying its sentence. There is no numerical tolerance or robustness promise. The reals occur as mathematical values of the quantified variables, not as infinite objects supplied to a Turing machine. Binary exponents and coefficients are counted by their bit lengths. This explicit sparse-polynomial representation is polynomially interreducible with the standard arithmetic-term definition of ETR; it does not encode an exponentially long formula by a separate succinct circuit description.
+--
+--   For languages $A,B\subseteq\{0,1\}^{*}$, a polynomial-time many-one reduction is one total function $f$ computed by a deterministic multitape Turing machine in time polynomial in $|u|$, such that $u\in A$ if and only if $f(u)\in B$. Define $\exists\mathbb R$ as all languages with such a reduction to ETR. A language is $\exists\mathbb R$-complete when it lies in that class and every language of the class reduces to it in this sense.
+--
+--   Use [NP](https://vaclavrozhon.github.io/atlas/definitions.html#p-np), with ordinary binary witnesses and a uniform bit-cost verifier. The program and polynomial bounds are fixed independently of the instance and its length. A verifier must reject every allowed witness on a no-instance and accept at least one on every yes-instance. Every finite-alphabet tape transition costs one; arithmetic on large integers and manipulation of algebraic descriptions are charged their actual bit cost. There is no randomness, oracle, nonuniform advice or exact-real primitive. A witness may encode any finite mathematical certificate with an efficiently checkable interpretation: it need not list a satisfying coordinate tuple or use rational coordinates.
+--
+--   The known inclusion $\mathrm{NP}\subseteq\exists\mathbb R$, and closure of NP under these reductions, make class equality equivalent to $\mathrm{ETR}\in\mathrm{NP}$. Its negation is $\mathrm{ETR}\notin\mathrm{NP}$. The other known upper bound uses PSPACE, the class decidable by deterministic Turing machines using polynomially many work-tape cells.
+--
+--   For comparison, a constant-free BSS verifier stores exact reals and performs field operations and order tests at unit cost, using only the fixed constants 0 and 1. Restricting its input to bits while allowing polynomially many real witness coordinates gives $\mathrm{BP}(\mathrm{NP}_{\mathbb R}^{0})=\exists\mathbb R$. In the full BSS class comparison, inputs and finitely many fixed machine constants may also be arbitrary reals. That is a different target. The present question asks whether ordinary binary certificates with a bit-cost verifier suffice.
+--
+--   Give a complete Lean-checked proof of $\mathrm{ETR}\in\mathrm{NP}$ or of $\mathrm{ETR}\notin\mathrm{NP}$ for the encoding and model above, equivalently proving or refuting $\exists\mathbb R=\mathrm{NP}$. A positive answer must supply a uniform binary-certificate verification scheme and prove completeness, soundness, a polynomial certificate-length bound and a polynomial bit-time bound for all instances. A negative answer must exclude every such scheme. Showing only that some solutions are irrational, that a chosen coordinate representation needs many bits, or that a particular geometric problem is NP-hard does not exclude other certificate encodings. An oracle separation or a theorem conditional on unequal classes does not settle this unrelativized comparison. The decision target is exact, without numerical approximation tolerance.
+-- source:
+--   TCS-7363, \(\exists\mathbb{R}\) versus \(\mathrm{NP}\), formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7363. Marcus Schaefer; Jean Cardinal; Tillmann Miltzow The Existential Theory of the Reals as a Complexity Class: A Compendium, arXiv v1, 25 July 2024; Part I, §§1.1–1.2, definition, machine characterization, containments and explicit unresolved NP comparison. https://arxiv.org/abs/2407.18006. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupA/Logic.lean (AtlasA.TCS7363).
+
+import Definitions.hex_ec.hex_7f.Def_TCS500_A_Automata
+
+theorem TCS500.Atlas.TCS7363 :
+    AtlasA.TCS7363 := by sorry

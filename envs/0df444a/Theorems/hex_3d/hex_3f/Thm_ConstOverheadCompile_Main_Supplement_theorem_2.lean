@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_3f.Thm_ConstOverheadCompile_Main_Supplement_theorem_2
 -- name    : ConstOverheadCompile.Main.Supplement.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:33:31.510404+00:00
 -- url     : https://prove2.me/theorems/3d3fb9db-3561-45f8-8e45-4adb00e94740

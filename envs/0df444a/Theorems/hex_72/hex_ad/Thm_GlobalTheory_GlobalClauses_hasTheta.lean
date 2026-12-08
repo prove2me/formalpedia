@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ad.Thm_GlobalTheory_GlobalClauses_hasTheta
 -- name    : GlobalTheory.GlobalClauses.hasTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:56:32.315838+00:00
 -- url     : https://prove2.me/theorems/72ad75eb-4b26-575a-a2cf-30101ecf902c

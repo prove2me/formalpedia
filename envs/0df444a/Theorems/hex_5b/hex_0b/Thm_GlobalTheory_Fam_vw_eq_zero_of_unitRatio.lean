@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_0b.Thm_GlobalTheory_Fam_vw_eq_zero_of_unitRatio
 -- name    : GlobalTheory.Fam.vw_eq_zero_of_unitRatio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:51:48.550552+00:00
 -- url     : https://prove2.me/theorems/5b0bd680-580c-517d-9d38-fef81c24f532

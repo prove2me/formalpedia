@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_3e.Thm_GlobalTheory_T_isFundamentalSet_chart_preimage_fundamentalDomain
 -- name    : GlobalTheory.T.isFundamentalSet_chart_preimage_fundamentalDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:45:57.40849+00:00
 -- url     : https://prove2.me/theorems/d83e65d0-b228-5361-8b61-0dc3cc81ed35

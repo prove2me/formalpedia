@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_f1.Thm_GlobalTheory_Unf_DoubleSum_infPart_cA
 -- name    : GlobalTheory.Unf.DoubleSum.infPart_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:04:20.206739+00:00
 -- url     : https://prove2.me/theorems/e5f1de1a-17e0-55a7-996d-970b525f9ab9

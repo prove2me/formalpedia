@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_fa.Thm_GlobalTheory_Unf_FB_basePoint_spec
 -- name    : GlobalTheory.Unf.FB.basePoint_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:58:03.353718+00:00
 -- url     : https://prove2.me/theorems/38fa4958-162e-5e0a-82cc-9628c49020e4

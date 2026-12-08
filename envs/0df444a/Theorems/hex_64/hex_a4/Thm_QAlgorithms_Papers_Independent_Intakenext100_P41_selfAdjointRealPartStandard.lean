@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_a4.Thm_QAlgorithms_Papers_Independent_Intakenext100_P41_selfAdjointRealPartStandard
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P41.selfAdjointRealPartStandard
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T05:31:21.195996+00:00
 -- url     : https://prove2.me/theorems/64a42bba-6d03-49b1-a6d1-6ff5f3b2c125

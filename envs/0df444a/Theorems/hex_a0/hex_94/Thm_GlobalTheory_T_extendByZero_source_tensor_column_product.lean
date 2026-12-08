@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_94.Thm_GlobalTheory_T_extendByZero_source_tensor_column_product
 -- name    : GlobalTheory.T.extendByZero_source_tensor_column_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:04:00.015356+00:00
 -- url     : https://prove2.me/theorems/a094ef96-30da-5774-ad5b-137ee7527d52

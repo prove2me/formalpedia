@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_7a.Thm_GlobalTheory_FinPl_LastInhab_eventually_charUnramAt
 -- name    : GlobalTheory.FinPl.LastInhab.eventually_charUnramAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:25:21.332336+00:00
 -- url     : https://prove2.me/theorems/a17aba98-8038-5715-833a-c9bbe29cb421

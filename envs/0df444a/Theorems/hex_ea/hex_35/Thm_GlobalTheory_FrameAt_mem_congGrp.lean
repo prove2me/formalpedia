@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_35.Thm_GlobalTheory_FrameAt_mem_congGrp
 -- name    : GlobalTheory.FrameAt.mem_congGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:10:06.098939+00:00
 -- url     : https://prove2.me/theorems/ea3569b8-2f56-5952-aa0f-71380ef5e03b

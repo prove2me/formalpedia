@@ -1,0 +1,53 @@
+-- Prove2me | Theorems.hex_8b.hex_ee.Thm_TCS500_Atlas_TCS6576
+-- name    : TCS500.Atlas.TCS6576
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:49:57.483289+00:00
+-- url     : https://prove2.me/theorems/8bee0c19-9ed4-55b4-8ee3-cbdbfcebe98f
+-- title:
+--   Square-root-dimensional Euclidean convex body chasing (TCS-6576)
+-- statement:
+--   Does there exist a universal constant $C>0$ such that, for every integer $d\ge1$, some deterministic online strategy $A_d$ for convex body chasing in $\mathbb R^d$ satisfies
+--
+--   $$
+--   \operatorname{cost}_{A_d}(K_1,\ldots,K_T)\le C\sqrt d\,\operatorname{OPT}(K_1,\ldots,K_T)
+--   $$
+--
+--    for every finite sequence of nonempty compact convex request sets? The strategy starts at the origin, sees each set before choosing its next point in that set, and pays Euclidean movement. The same strategy must work for every horizon; requests need not be nested, and no additive cost is allowed.
+--
+--   An online strategy starts at $x_0=0$, sees a nonempty compact convex set $K_t\subseteq\mathbb R^d$ at round $t$, and must immediately choose $x_t\in K_t$ using only $K_1,\ldots,K_t$. Its cost on a finite request sequence is $\sum_{t=1}^{T}\|x_t-x_{t-1}\|_2$. Let
+--
+--
+--   $$
+--   \operatorname{OPT}(K_1,\ldots,K_T)=\min_{y_t\in K_t,\ y_0=0}\sum_{t=1}^{T}\|y_t-y_{t-1}\|_2
+--   $$
+--
+--
+--   and define
+--
+--
+--   $$
+--   \mathcal C(d)=\inf\left\{c\ge1:\ \exists A\ \forall T\ge1\ \forall K_1,\ldots,K_T,\quad\operatorname{cost}_A(K_1,\ldots,K_T)\le c\,\operatorname{OPT}(K_1,\ldots,K_T)\right\}.
+--   $$
+--
+--
+--
+--
+--   The Euclidean norm is $\|v\|_2=(\sum_{j=1}^{d}v_j^2)^{1/2}$. A request set is nonempty, compact and convex: it is closed and bounded, and contains $(1-\lambda)u+\lambda v$ whenever $u,v$ lie in it and $0\le\lambda\le1$. Lower-dimensional sets, including points and faces of polytopes, are allowed. There is no common diameter bound, containment relation or promise that consecutive requests intersect. In particular, the sequence need not be nested.
+--
+--   A deterministic online strategy is a sequence of maps $A_t$, one for every positive integer $t$, taking every length-$t$ request history to a point in its final set. These maps jointly specify one causal strategy: two request sequences with the same prefix have the same choices on that prefix, irrespective of their eventual lengths or later requests. Its own previous locations are determined by that history. The full current set is available before choosing the current point; no future set, horizon, forecast, advice or random choice is supplied.
+--
+--   This is the information-theoretic model of competitive analysis used in the sources. Strategies are mathematical maps on convex sets, with unrestricted computation; a finite input encoding, polynomial-time evaluator or bounded number of membership queries is not an extra requirement. An answer must specify its strategy well enough to prove feasibility and cost, but the benchmark measures movement, not computational time.
+--
+--   The offline comparator starts at the same origin, knows the whole finite sequence, and may choose a different feasible point at every round. Compactness makes its displayed minimum attainable. There is no required return to the origin and no additional service cost or cost for reading a request. Competitiveness is a purely multiplicative guarantee on every finite sequence, with no additive constant. If OPT is zero, the online strategy must also incur zero cost; the definition uses an inequality to avoid division by zero. Requests may be selected adversarially after previous moves, since the guarantee covers every finite request history for a deterministic strategy.
+--
+--   The infimum is over all qualifying ratios and strategies in each dimension; it need not be attained. Its value is finite by the known dimension-dependent upper bound.
+--
+--   Prove in Lean that one constant $C$ bounds the competitive ratio by $C\sqrt d$ for a deterministic strategy in each dimension, starting at the origin, for every horizon. A refutation rules out every proposed $C$ on some dimension.
+-- source:
+--   TCS-6576, Square-root-dimensional Euclidean convex body chasing, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6576. Anupam Gupta Online Algos: Old and New — Lecture 4: Search Problems, EPFL Winter School 2025 slides: definition of convex body chasing, separate nested/general bounds, and final slide “wrap-up, and open questions”. https://theory.epfl.ch/WinterSchool2025/slides/2025/Gupta_lec4-chasing.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Games.lean (Atlas500.GroupC.TCS6576).
+
+import Definitions.hex_36.hex_f5.Def_TCS500_C_Circuits
+
+theorem TCS500.Atlas.TCS6576 :
+    Atlas500.GroupC.TCS6576 := by sorry

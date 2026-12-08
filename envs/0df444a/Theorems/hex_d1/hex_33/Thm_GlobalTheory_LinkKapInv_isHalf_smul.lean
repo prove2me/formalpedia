@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_33.Thm_GlobalTheory_LinkKapInv_isHalf_smul
 -- name    : GlobalTheory.LinkKapInv.isHalf_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:25:41.312218+00:00
 -- url     : https://prove2.me/theorems/d133553b-1536-5390-a641-6879af2eb2f3

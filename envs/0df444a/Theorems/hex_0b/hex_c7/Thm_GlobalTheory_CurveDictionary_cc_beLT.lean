@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_c7.Thm_GlobalTheory_CurveDictionary_cc_beLT
 -- name    : GlobalTheory.CurveDictionary.cc_beLT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:20:35.107488+00:00
 -- url     : https://prove2.me/theorems/0bc7171c-21af-5f79-af7e-717bd3ce6fb8

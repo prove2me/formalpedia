@@ -1,0 +1,87 @@
+-- Prove2me | Theorems.hex_6e.hex_6c.Thm_TCS500_Atlas_TCS6581
+-- name    : TCS500.Atlas.TCS6581
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:47:24.313411+00:00
+-- url     : https://prove2.me/theorems/6e6cb041-07be-55c3-8746-cdd8962afc94
+-- title:
+--   Mansour’s conjecture (TCS-6581)
+-- statement:
+--   Does there exist an absolute real constant $C>0$ such that, for every integer $n\ge1$, integer $s\ge2$, function $f:\{-1,1\}^n\to\{-1,1\}$ representable by a DNF with at most $s$ terms, and real $0<\varepsilon\le1/2$, there is a family $\mathcal F\subseteq 2^{[n]}$ for which
+--
+--
+--   $$
+--
+--    |\mathcal F|\le\left\lceil s^{C\log_2(1/\varepsilon)}\right\rceil,
+--    \qquad
+--    \sum_{S\subseteq[n],\ S\notin\mathcal F}\widehat f(S)^2\le\varepsilon?
+--
+--   $$
+--
+--
+--   The coefficients are the ordinary Walsh–Fourier coefficients under the uniform distribution. The same constant $C$ must work for every dimension, term count, formula and accuracy.
+--
+--   Write $[n]=\{1,\ldots,n\}$ and let $2^{[n]}$ be its set of subsets. A literal is either the condition $x_i=1$ or the condition $x_i=-1$. A term is a conjunction of literals; a disjunctive normal form (DNF) is an OR of terms. Its represented function has value $+1$ when at least one term is satisfied and $-1$ otherwise. The number of terms, rather than the total number of literal occurrences, is the size parameter $s$. Each term may contain any number of variables; variables may occur in arbitrarily many terms, and terms may overlap. Empty conjunctions and an empty disjunction have their usual constant meanings. The statement asks only for existence of some representation with at most $s$ terms.
+--
+--   For every $S\subseteq[n]$, define the parity character and its coefficient by
+--
+--
+--   $$
+--
+--    \chi_S(x)=\prod_{i\in S}x_i,\qquad \chi_{\varnothing}(x)=1,
+--    \qquad
+--    \widehat f(S)=2^{-n}\sum_{x\in\{-1,1\}^n}f(x)\chi_S(x).
+--
+--   $$
+--
+--
+--   These characters form an orthonormal basis for real functions on the uniform Boolean cube, with inner product $\mathbb E[g(X)h(X)]$ for uniform $X$. In particular,
+--
+--
+--   $$
+--
+--    f(x)=\sum_{S\subseteq[n]}\widehat f(S)\chi_S(x),
+--    \qquad \sum_{S\subseteq[n]}\widehat f(S)^2=1.
+--
+--   $$
+--
+--
+--   The empty-set coefficient is included in these sums and may belong to $\mathcal F$.
+--
+--   Keeping the coefficients indexed by $\mathcal F$ gives the real multilinear polynomial
+--
+--
+--   $$
+--
+--    g_{\mathcal F}(x)=\sum_{S\in\mathcal F}\widehat f(S)\chi_S(x),
+--
+--   $$
+--
+--
+--   whose mean squared error is exactly
+--
+--
+--   $$
+--
+--    \mathbb E[(f(X)-g_{\mathcal F}(X))^2]
+--      =\sum_{S\notin\mathcal F}\widehat f(S)^2.
+--
+--   $$
+--
+--
+--   Thus $\varepsilon$ measures discarded squared Fourier mass, without an additional normalization factor. The approximant need not be Boolean-valued. The bound concerns the number of retained characters, not their maximum degree, pointwise error or disagreement probability.
+--
+--   The family $\mathcal F$ may depend on the function and on $\varepsilon$. No efficient algorithm for discovering it, producing the coefficients or learning the function is required. There is no promise on a DNF’s read number, which is the maximum number of its terms containing any one variable, and no random distribution on formulas. The only input distribution in the approximation is uniform on $\{-1,1\}^n$.
+--
+--   This is the strong accuracy-dependent form of the conjecture. Allowing $s^{K(\varepsilon)}$ characters for an arbitrary function $K$ of the error would be a weaker target. Here that exponent must be bounded by one constant times $\log_2(1/\varepsilon)$, uniformly even when $\varepsilon$ decreases with $n$ or $s$.
+--
+--   Give a complete Lean-checked proof of the displayed statement with one universal $C$, or a complete Lean-checked proof of its negation.
+--
+--   A negative answer must show that for every $C>0$ there are admissible $n,s,\varepsilon,f$ for which every family of at most $\lceil s^{C\log_2(1/\varepsilon)}\rceil$ characters leaves discarded squared mass greater than $\varepsilon$. Defeating only one proposed constant does not refute existence of another. A theorem only for random DNFs, bounded-read formulas, fixed width or a different input distribution does not cover the target. A polynomial concentration bound with unspecified dependence of its exponent on $\varepsilon$ establishes only the weaker form. This is an exact universal proposition; the benchmark’s numerical $1/100$ tolerance is not a replacement for its full range of error parameters.
+-- source:
+--   TCS-6581, Mansour’s conjecture, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6581. Ryan O’Donnell; John Wright; Yuan Zhou The Fourier Entropy–Influence Conjecture for certain classes of Boolean functions, ICALP 2011, pp. 330–341; §1.1, PDF pp. 2–3; the Mansour paragraph distinguishes strong, weak and FEI-implied accuracy dependence https://www.cs.cmu.edu/~jswright/papers/fei.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Cube.lean (Atlas500.GroupC.TCS6581).
+
+import Definitions.hex_30.hex_ef.Def_TCS500_C_Machines
+
+theorem TCS500.Atlas.TCS6581 :
+    Atlas500.GroupC.TCS6581 := by sorry

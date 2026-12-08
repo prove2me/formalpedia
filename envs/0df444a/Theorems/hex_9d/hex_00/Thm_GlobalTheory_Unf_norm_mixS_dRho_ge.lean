@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_00.Thm_GlobalTheory_Unf_norm_mixS_dRho_ge
 -- name    : GlobalTheory.Unf.norm_mixS_dRho_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:34:09.042327+00:00
 -- url     : https://prove2.me/theorems/9d00a189-945b-5471-8866-bc670096de99

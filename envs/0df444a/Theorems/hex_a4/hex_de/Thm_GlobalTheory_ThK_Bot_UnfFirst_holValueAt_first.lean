@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_de.Thm_GlobalTheory_ThK_Bot_UnfFirst_holValueAt_first
 -- name    : GlobalTheory.ThK.Bot.UnfFirst.holValueAt_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:25:44.62893+00:00
 -- url     : https://prove2.me/theorems/a4dee371-d1e7-5273-9244-dbdd22c7b7e3

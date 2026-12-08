@@ -1,0 +1,55 @@
+-- Prove2me | Theorems.hex_46.hex_e4.Thm_TCS500_Atlas_TCS6638
+-- name    : TCS500.Atlas.TCS6638
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:49:48.394577+00:00
+-- url     : https://prove2.me/theorems/46e4cca7-db2a-5e1d-9332-04e561ea96e7
+-- title:
+--   Breaking factor two for unrelated-machine makespan (TCS-6638)
+-- statement:
+--   Do there exist a fixed real $\varepsilon\in(0,1)$ and one uniform deterministic polynomial-bit-time algorithm that, on every valid unrelated-machine scheduling instance $I$ defined below, outputs a feasible schedule $\sigma$ with
+--
+--   $$
+--   C_{\max}(\sigma)\le(2-\varepsilon)\operatorname{OPT}(I)?
+--   $$
+--
+--    The machine count is part of the input, and $\varepsilon$ is independent of it and of all processing times. No complexity assumption is included.
+--
+--   For offline makespan minimization on unrelated parallel machines, define the real number
+--
+--
+--   $$
+--   \rho_{\mathrm{unrel}}=\inf\mathcal R,\qquad \mathcal R=\Bigl\{r\in[1,\infty):\exists A\ \exists c,k\in\mathbb N_{\ge1}\ \forall I\in\mathcal I,\ \begin{array}{l} A(I)\text{ halts in at most }c(N(I)+2)^k\text{ bit steps,}\\ A(I)\text{ outputs a feasible schedule }\sigma_I,\\ C_{\max}(\sigma_I)\le r\operatorname{OPT}(I)\end{array}\Bigr\}.
+--   $$
+--
+--
+--   Here $\mathcal I$ is the full class of finite rational processing-time matrices defined below, $N(I)$ is the full binary input length, and $A$ ranges over finite deterministic Turing-machine programs.
+--
+--   An instance has integers $m\ge1$, $n\ge0$, machine set $[m]=\{1,\ldots,m\}$, job set $[n]=\{1,\ldots,n\}$, and a fully listed matrix $p\in(\mathbb Q_{\ge0}\cup\{\infty\})^{m\times n}$. Set $[0]=\varnothing$. Each job has at least one finite entry. The symbol $\infty$ forbids that machine–job assignment; it is not an arithmetic input with finite cost. Entries may differ arbitrarily between both machines and jobs. All processing times use the same time unit.
+--
+--   A feasible schedule is a function $\sigma:[n]\to[m]$ such that $p_{\sigma(j),j}<\infty$ for every job. Its load on machine $i$ is $\sum_{j:\sigma(j)=i}p_{ij}$, with an empty sum equal to zero. Define
+--
+--
+--   $$
+--   C_{\max}(\sigma)=\max_{i\in[m]}\sum_{j:\sigma(j)=i}p_{ij},\qquad \operatorname{OPT}(I)=\min_{\sigma\text{ feasible}}C_{\max}(\sigma).
+--   $$
+--
+--
+--   This minimum is finite and attained because the feasible set is finite and nonempty. Jobs are independent, available at time zero and indivisible. A machine executes its assigned jobs consecutively, one at a time, without preemption; their order does not affect the objective. There are no release dates, precedence constraints, setup times, communication costs or additional scheduling promises. For $n=0$, the unique empty assignment has makespan zero.
+--
+--   Fix the following concrete binary encoding. For an integer $u\ge0$, let $b(u)$ be its binary expansion without leading zeros, with $b(0)=0$, and put $E(u)=1^{|b(u)|}0b(u)$, where juxtaposition denotes concatenation. A finite entry $a/b$ is represented in lowest terms with $a\ge0$, $b\ge1$, as the tag bit $0$ followed by $E(a)E(b)$; $\infty$ is the single tag bit $1$. The input is $E(m)E(n)$ followed by the $mn$ entry encodings in row order. Its total bit length is $N(I)$. The output is $E(\sigma(1))\cdots E(\sigma(n))$ in job order; the empty schedule has an empty output. Equivalent ordinary encodings with polynomial-time translations give the same approximation-ratio infimum.
+--
+--   A program is a deterministic multitape Turing machine with no advice, random bits, optimization oracle or noncomputable constants. Input reading, work-tape computation and writing the full output count toward its bit running time. Arithmetic on the encoded rationals must be performed within that bound; an arbitrary-precision arithmetic operation is not a unit-cost primitive. Guarantees are required on every valid instance; invalid strings are outside $\mathcal I$. The algorithm receives the complete matrix in advance, regardless of the category’s historical online-algorithms label.
+--
+--   For each fixed achieved ratio $r$, the same program and constants $c,k$ must work for all $m,n,p$. They may depend on $r$, but $r$ is not additional advice or an input to the program. A different program for each input length is not allowed. The set $\mathcal R$ concerns an absolute multiplicative guarantee on each instance, with no additive slack and no asymptotic or average-case exception. If $\operatorname{OPT}(I)=0$, the output must also have makespan zero; no quotient by zero is used. All these conventions include empty instances.
+--
+--   The ratio is dimensionless. The established factor-two algorithm gives $2\in\mathcal R$, so $\mathcal R$ is nonempty and $1\le\rho_{\mathrm{unrel}}\le2$. The infimum need not be attained: $\rho_{\mathrm{unrel}}\le u$, for $u\ge1$, means that for every $\eta>0$ some program achieves a ratio at most $u+\eta$, without requiring one program to attain $u$ or one uniform procedure generating all these programs. A lower bound $\ell\ge1$ means that no program achieves any fixed $r\in[1,\ell)$ on every instance.
+--
+--   Prove in Lean that one deterministic polynomial-time algorithm attains factor $2-\varepsilon$ for one fixed $\varepsilon>0$ on all unrelated-machine instances, or refute the existence of every such algorithm and improvement.
+-- source:
+--   TCS-6638, Breaking factor two for unrelated-machine makespan, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6638. Jan Karel Lenstra; David B. Shmoys; Éva Tardos Approximation Algorithms for Scheduling Unrelated Parallel Machines, Mathematical Programming 46:259–271, DOI 10.1007/BF01585745; CWI final PDF visually inspected: model p. 260, Theorem 2 p. 265, Theorem 5 pp. 268–269 and Corollary 2 p. 269; FOCS 1987 precursor pp. 217–224 separately retrieved https://ir.cwi.nl/pub/18055. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Online.lean (Atlas500.GroupC.TCS6638).
+
+import Definitions.hex_36.hex_f5.Def_TCS500_C_Circuits
+
+theorem TCS500.Atlas.TCS6638 :
+    Atlas500.GroupC.TCS6638 := by sorry

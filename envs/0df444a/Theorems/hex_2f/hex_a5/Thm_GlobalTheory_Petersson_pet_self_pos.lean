@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a5.Thm_GlobalTheory_Petersson_pet_self_pos
 -- name    : GlobalTheory.Petersson.pet_self_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:44:50.038488+00:00
 -- url     : https://prove2.me/theorems/2fa58d6b-8097-5e9c-a8e3-23e05ee4f06f

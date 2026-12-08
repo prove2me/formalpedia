@@ -1,0 +1,90 @@
+-- Prove2me | Theorems.hex_1d.hex_dd.Thm_TCS500_Atlas_TCS6380
+-- name    : TCS500.Atlas.TCS6380
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:56:06.414287+00:00
+-- url     : https://prove2.me/theorems/1ddd3f14-dce0-5bad-bcf2-21d53d98b1be
+-- title:
+--   Fractional-edge-cover load for general-message parallel joins (TCS-6380)
+-- statement:
+--   For every fixed finite natural-join schema $Q$, is there a randomized MPC algorithm computing its full join in a constant number of communication rounds with load
+--
+--
+--   $$
+--
+--   \widetilde O_Q\!\left(\frac{m}{p^{1/\rho(Q)}}\right)
+--
+--   $$
+--
+--
+--   on every database instance of total input size $m$, using $p$ machines with $2\le p$ and $p^3\le m$?
+--
+--   Precisely, for every $Q$ and every fixed word-size multiplier $a\ge1$, must there exist one algorithm $A_{Q,a}$, constants $C_{Q,a}>0$, and integers $R_{Q,a},d_{Q,a}\ge1$, such that it halts within $R_{Q,a}$ rounds on every execution and, for each valid instance and initial distribution, with probability at least $1-p^{-2}$ both outputs exactly the join and has load at most
+--
+--
+--   $$
+--
+--   C_{Q,a}\frac{m}{p^{1/\rho(Q)}}
+--          \bigl(\log_2(m+2)\bigr)^{d_{Q,a}}?
+--
+--   $$
+--
+--
+--   Messages may encode arbitrary information; they are not restricted to complete input tuples. This broader model is the explicit user choice.
+--
+--   A schema is a finite nonempty attribute set $V$ and a finite indexed list of nonempty subsets $e_1,\ldots,e_r\subseteq V$ with union $V$. Attribute names, arities, relation names and $r$ are fixed independently of $m,p$. Schemas may have repeated subsets. An instance supplies a finite set $R_i$ of tuples on $e_i$ for each $i$. A tuple on $e_i$ assigns one domain value to each attribute in $e_i$. Relations have set semantics; duplicate copies within a relation do not contribute multiplicity. The total input size is $m=\sum_i|R_i|$. The output is the full relation
+--
+--
+--   $$
+--
+--   J_Q(R_1,\ldots,R_r)
+--   =\{t:V\to\mathrm{dom}:\ \forall i,\ t|_{e_i}\in R_i\}.
+--
+--   $$
+--
+--
+--   Every attribute is output; there is no projection, aggregation or bag multiplicity.
+--
+--   The fractional edge-cover number depends only on the schema:
+--
+--
+--   $$
+--
+--   \rho(Q)=\min\left\{\sum_{i=1}^r x_i:
+--   x_i\ge0,\quad
+--   \forall v\in V,\ \sum_{i:v\in e_i}x_i\ge1\right\}.
+--
+--   $$
+--
+--
+--   It is finite and at least one. The variables $x_i$ are real weights on relation schemas, not data values or relation sizes.
+--
+--   For a precise finite encoding, fix an integer $a\ge1$ and let a machine word contain $w=a\lceil\log_2(m+2)\rceil$ bits. Domain values are arbitrary $w$-bit strings, with equality of strings deciding attribute matches. A tuple occupies a constant number of words depending only on $Q$, including its relation tag. Quantification over every fixed $a$ gives the usual polynomial-size-domain word convention. A message word can contain any $w$-bit string computed by its sender; its interpretation is not restricted to a tuple, identifier, count or comparison result.
+--
+--   There are $p$ machines with distinct indices $1,\ldots,p$, each able to communicate directly with every other machine. The total input is initially partitioned without replication, with each machine holding at most $2\lceil m/p\rceil$ tagged tuples. The algorithm must work for every such partition. All machines know $Q,a,m,p$, the encoding and their own index, but receive no other instance-specific advice, preprocessing or statistics for free.
+--
+--   Each synchronous round consists of arbitrary finite local computation followed by message transmission. All messages in the transmission phase must have been prepared before receiving any message from that phase. A machine may send different messages to different recipients, and later rounds may depend on earlier messages. The load is
+--
+--
+--   $$
+--
+--   \max_{\text{round }j,\ \text{machine }u}
+--   \{\text{number of words received by }u\text{ in round }j\}.
+--
+--   $$
+--
+--
+--   Each addressed payload is one word and its sender identifier occupies one additional word at the recipient. Headers and transmitted metadata count; a word sent to several recipients is received separately by each. Local computation, local storage, outgoing traffic as a separate metric, and local output are uncharged. There is no additional memory cap or running-time requirement, but each local phase must terminate.
+--
+--   Output uses a local emission operation on an explicitly written full tuple. Every output tuple must appear on at least one machine, no non-result tuple may appear on any machine, and repeated emissions of a valid tuple are allowed. A factorized representation, tuple count or emptiness bit is not the required output. A machine may derive and emit a tuple from arbitrary received information; it need not have received all its witness input tuples as intact records.
+--
+--   The algorithm is a single finite effective program for each fixed $Q,a$, with independent private random bits and no advice depending on $m,p$ or the data. Its joint correctness/load event has probability at least $1-p^{-2}$ on every instance. All constants in the displayed bound may depend on $Q,a$, but not on relation contents, input size, machine count or initial partition. The one-machine case is trivial and does not affect the target. The source's polynomial slack condition $p^3\le m$ is retained rather than enlarged to all machine counts.
+--
+--   Give a complete Lean-checked proof or refutation of the quantified existence assertion. A positive answer must cover every fixed schema, arbitrary data skew and every valid initial distribution, with the required full output and simultaneous round/load guarantee. A negative answer must show that the target fails for at least one fixed schema in the general-message model. An impossibility restricted to transmitting whole tuples or to a single round is insufficient. This is a binary resource-existence question; no numerical $1/100$ approximation convention relaxes its bound or exact join output on successful runs.
+-- source:
+--   TCS-6380, Fractional-edge-cover load for general-message parallel joins, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6380. Yufei Tao A Simple Parallel Algorithm for Natural Joins on Binary Relations, ICDT 2020, Article 25, published 11 March 2020; §1.1 pp. 25:1–25:2 and §§1.2–1.3 p. 25:3 https://doi.org/10.4230/LIPIcs.ICDT.2020.25. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/ParallelExtra.lean (TCS500.Full.D.JoinMPC.fullJoin).
+
+import Definitions.hex_68.hex_d0.Def_TCS500_D_Structures
+
+theorem TCS500.Atlas.TCS6380 :
+    TCS500.Full.D.JoinMPC.fullJoin := by sorry

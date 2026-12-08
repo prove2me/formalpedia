@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_c7.Thm_GlobalTheory_T_besselPeriod_linear_and_translationCombination
 -- name    : GlobalTheory.T.besselPeriod_linear_and_translationCombination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:32:37.348871+00:00
 -- url     : https://prove2.me/theorems/aac7233a-e53f-5dd2-b481-635de2bf62df

@@ -1,0 +1,72 @@
+-- Prove2me | Theorems.hex_d0.hex_54.Thm_TCS500_Atlas_TCS0949
+-- name    : TCS500.Atlas.TCS0949
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:50:50.065941+00:00
+-- url     : https://prove2.me/theorems/d05423d2-c83e-50e8-a2d2-765b183f883f
+-- title:
+--   Superlinear cell-probe lower bounds for succinct Boolean matrix-vector products (TCS-0949)
+-- statement:
+--   For every family of deterministic exact static cell-probe data structures representing arbitrary matrices $M\in\{0,1\}^{n\times n}$ in $n^2+o(n^2)$ bits, with word length
+--
+--
+--   $$
+--   w_n=\left\lceil\log_2(n^2+1)\right\rceil,
+--   $$
+--
+--
+--   must its worst-case number $T(n)$ of word probes for answering a Boolean matrix-vector query satisfy
+--
+--
+--   $$
+--   T(n)=\omega(n)?
+--   $$
+--
+--
+--   The representation may encode the whole matrix arbitrarily; it need not retain the original matrix as a separately readable array. Computation between probes and preprocessing time are uncharged, as specified below.
+--
+--   For $M\in\{0,1\}^{n\times n}$ and a query $v\in\{0,1\}^n$, the required answer is the entire vector $y=Mv\in\{0,1\}^n$ over the Boolean semiring:
+--
+--
+--   $$
+--   y_i=\bigvee_{j=1}^n(M_{ij}\wedge v_j),\qquad i\in[n].
+--   $$
+--
+--
+--   Here $\wedge$ and $\vee$ are logical AND and OR. This is not multiplication over the two-element field, where addition would instead be parity. Every matrix and every query vector is allowed.
+--
+--   For each integer $n\ge2$, choose an integer number of memory cells $S_n$, with $1\le S_n\le2^{w_n}$, and an encoding map
+--
+--
+--   $$
+--   E_n:\{0,1\}^{n\times n}\longrightarrow(\{0,1\}^{w_n})^{S_n}.
+--   $$
+--
+--
+--   The stored memory on input $M$ is exactly $E_n(M)$. All persistent matrix-dependent information must be in these cells. The space bound includes padding to complete words: define $r_n=S_nw_n-n^2$, and require $r_n\ge0$ and $r_n/n^2\to0$. This is the meaning of succinct storage. No particular rate such as $r_n=n^{7/4}$, and no smaller fixed redundancy budget, is imposed.
+--
+--   The query gets $n$ and $v$ for free, plus access to the stored cells at addresses $0,\ldots,S_n-1$. One probe reads one entire $w_n$-bit word. The next address may depend on the query and all words previously read. Arbitrary finite computation and temporary workspace between probes cost nothing; reading the query vector and producing the output vector also cost nothing. Temporary state starts empty apart from the query and public size parameters, so there is no free matrix-dependent advice. The representation is static and read-only, and each query starts afresh; no state left by earlier queries is available.
+--
+--   Equivalently, for each $n$ and query $v$, the query rule is a finite decision tree whose internal nodes specify cell addresses, whose outgoing edges are indexed by possible word contents, and whose leaves specify an output vector. Its leaves must give the correct $Mv$ on every stored encoding. The trees and their computations may depend on $n$ and $v$, but not on $M$ except through the probed words. There is no restriction on their description size or on the encoding's preprocessing time. Thus the lower bound is in the usual permissive, nonuniform cell-probe model; restricting the query computation to an efficient word-RAM program would be a different target. The formulation fixes the deterministic exact version: no random coins or error probability are allowed in the data structures quantified over here.
+--
+--   For one such family $\mathcal D$, let
+--
+--
+--   $$
+--   T_{\mathcal D}(n)=\max_{M\in\{0,1\}^{n\times n},\ v\in\{0,1\}^n}
+--   \#\{\text{word probes on query }v\text{ after storing }M\}.
+--   $$
+--
+--
+--   Repeated reads count repeatedly. The assertion means that for every eligible family $\mathcal D$ and every real $C>0$, some $n_0$ satisfies $T_{\mathcal D}(n)>Cn$ for every $n\ge n_0$. The threshold may depend on the family and $C$. The fixed choice $w_n=\Theta(\log n)$ makes words large enough for cell addresses without allowing one word to hold the whole matrix.
+--
+--   A systematic representation stores the unchanged matrix and separate redundant bits. That is a restriction on $E_n$, not part of this general succinct target. The source page does not require that restriction; its example upper bound happens to have it. The distinction matters for applying later lower bounds.
+--
+--   Give a complete Lean-checked proof or refutation of the universal superlinear lower bound. An affirmative answer must cover every deterministic exact representation and adaptive query family with the stated $n^2+o(n^2)$ total storage. A negative answer must exhibit an eligible family, a constant $C>0$, and arbitrarily large $n$ with $T(n)\le Cn$; a bound holding at all sufficiently large sizes is sufficient but not necessary to negate the displayed limit. A lower bound only for systematic encodings, nonadaptive queries, smaller redundancy, individual matrix-entry probes, or charged word-RAM computation does not establish this statement without the needed conversion. This is exact asymptotic yes/no acceptance, not an approximation of a finite running time.
+-- source:
+--   TCS-0949, Superlinear cell-probe lower bounds for succinct Boolean matrix-vector products, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-0949. Kasper Green Larsen Sublinear.info, Problem 75, suggested by Kasper Green Larsen at Banff 2017; full source page, revision oldid=1060, last edited 28 April 2017. It asks for a superlinear query lower bound for succinct Boolean matrix-vector data structures. https://sublinear.info/index.php?title=Open_Problems:75. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/Probes.lean (TCS500.Full.D.matrixProbes).
+
+import Definitions.hex_56.hex_7b.Def_TCS500_D_Graphs
+
+theorem TCS500.Atlas.TCS0949 :
+    TCS500.Full.D.matrixProbes := by sorry

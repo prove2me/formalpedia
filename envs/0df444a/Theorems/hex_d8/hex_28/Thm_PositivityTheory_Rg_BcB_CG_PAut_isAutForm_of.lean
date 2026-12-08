@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_28.Thm_PositivityTheory_Rg_BcB_CG_PAut_isAutForm_of
 -- name    : PositivityTheory.Rg.BcB.CG.PAut.isAutForm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T21:48:45.289759+00:00
 -- url     : https://prove2.me/theorems/d82867d9-d2ea-5521-adbd-37b9caf0256b

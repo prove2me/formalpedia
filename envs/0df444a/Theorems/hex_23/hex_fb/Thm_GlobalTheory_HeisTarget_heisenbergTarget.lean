@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_fb.Thm_GlobalTheory_HeisTarget_heisenbergTarget
 -- name    : GlobalTheory.HeisTarget.heisenbergTarget
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:25:14.660483+00:00
 -- url     : https://prove2.me/theorems/23fb4967-48a8-59f1-97ee-325c720bab75

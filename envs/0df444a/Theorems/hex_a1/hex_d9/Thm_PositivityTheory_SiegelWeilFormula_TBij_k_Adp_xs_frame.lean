@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d9.Thm_PositivityTheory_SiegelWeilFormula_TBij_k_Adp_xs_frame
 -- name    : PositivityTheory.SiegelWeilFormula.TBij_k.Adp.xs_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:29:15.281204+00:00
 -- url     : https://prove2.me/theorems/a1d9d960-931e-5f68-b0b5-ee724648f667

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_c3.Thm_GlobalTheory_T_theta_killing_implies_vanishing
 -- name    : GlobalTheory.T.theta_killing_implies_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:15:29.207632+00:00
 -- url     : https://prove2.me/theorems/eac3c24f-e117-5637-9659-8c58a13004e2

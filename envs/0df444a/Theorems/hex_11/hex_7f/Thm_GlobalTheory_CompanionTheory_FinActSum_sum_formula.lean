@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_7f.Thm_GlobalTheory_CompanionTheory_FinActSum_sum_formula
 -- name    : GlobalTheory.CompanionTheory.FinActSum.sum_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:48:59.953805+00:00
 -- url     : https://prove2.me/theorems/117f9293-3d79-5716-9dad-af2768315d0b

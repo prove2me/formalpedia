@@ -1,0 +1,85 @@
+-- Prove2me | Theorems.hex_e5.hex_37.Thm_TCS500_Atlas_TCS6550
+-- name    : TCS500.Atlas.TCS6550
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:56:35.06638+00:00
+-- url     : https://prove2.me/theorems/e5372d9e-5d2e-5b4b-a34f-fcdf5ea144b4
+-- title:
+--   Circuit obfuscation from polynomial-hard LWE (TCS-6550)
+-- statement:
+--   Does ordinary polynomial-hard decisional Learning With Errors imply indistinguishability obfuscation for all polynomial-size Boolean circuits, with no additional hardness, circular-security or leakage-resilience hypothesis?
+--
+--   Precisely, let $H_{\mathrm{LWE}}$ be the fixed classical nonuniform decisional-LWE assumption below, with prime modulus $q(n)\ge n^4$ and Gaussian width $n$. Let $I_{\mathrm{circ}}$ assert the existence of the uniform classical probabilistic obfuscator defined below, with security against all classical polynomial-size circuit families. The proposition to establish or refute is the implication
+--
+--
+--   $$
+--   H_{\mathrm{LWE}}\ \Longrightarrow\ I_{\mathrm{circ}}.
+--   $$
+--
+--
+--   All modulus, error, sample, correctness and security quantifiers are fixed in the definitions. Neither subexponential hardness nor additional information supplied about the LWE secret or errors is part of the premise.
+--
+--   LWE assumption. For each integer $n\ge2$, let $q(n)$ be the least prime at least $n^4$, and let $\mathbb Z_q$ mean integers modulo $q=q(n)$. Define the probability distribution $\chi_n$ on the integers by
+--
+--
+--   $$
+--   \Pr_{e\leftarrow\chi_n}[e=t]=\frac{\exp(-\pi t^2/n^2)}{\sum_{j\in\mathbb Z}\exp(-\pi j^2/n^2)}\quad(t\in\mathbb Z).
+--   $$
+--
+--
+--   The positive normalizing sum converges. This specifies an exact mathematical distribution; it is not an input consisting of real-number samples or a unit-cost real-arithmetic oracle.
+--
+--   For every positive integer-valued polynomially bounded sample-count function $m=m(n)$, compare the following distributions:
+--
+--
+--   $$
+--   X_n=(A,As+e\bmod q),\qquad Y_n=(A,u),
+--   $$
+--
+--
+--   where $A$ is uniform in $\mathbb Z_q^{m\times n}$, $s$ is uniform in $\mathbb Z_q^n$, the $m$ entries of $e$ are independent samples of $\chi_n$, and $u$ is uniform in $\mathbb Z_q^m$. All these choices are mutually independent before forming $As+e$; the same secret $s$ is used in every row. Reduce each integer error modulo $q$. Each residue is encoded as its canonical representative in $\{0,\ldots,q-1\}$, using $\lceil\log_2q\rceil$ bits, and the matrix and vector are fully listed. Public parameters $n,m,q$ accompany the encoding. No leakage or other secret-dependent hint is given.
+--
+--   An ensemble pair is computationally indistinguishable if, for every family $(D_n)$ of classical Boolean circuits with description length bounded by some polynomial in $n$,
+--
+--
+--   $$
+--   \left|\Pr[D_n(X_n)=1]-\Pr[D_n(Y_n)=1]\right|
+--   $$
+--
+--
+--   is negligible in $n$. Use the [negligible-function convention](https://vaclavrozhon.github.io/atlas/definitions.html#crypto) in the security parameter of each experiment. Circuit families need not be uniformly computable and may hardwire polynomially many advice bits. Deterministic distinguishers suffice here; private random coins can equivalently be allowed. The assertion $H_{\mathrm{LWE}}$ is indistinguishability for every such sample count and every such distinguisher family. This is asymptotic polynomial security, not a bound on the cost of attacks at a single numerical parameter.
+--
+--   Circuit model. A circuit has $a\ge0$ labelled input bits, $g\ge0$ gates in topological order, and $b\ge1$ designated output wires. Gates are binary AND or OR, unary NOT, or constants 0 and 1. Wires may be reused. Gate predecessors must be inputs or earlier gates; each output names an existing input or gate. This defines a total deterministic function $C:\{0,1\}^a\to\{0,1\}^b$. Constant gates are allowed as part of the conventional Boolean basis.
+--
+--   Use the explicit encoding $1^a0$, then length-delimited counts $U(g),U(b)$, followed by every gate and every output index. Here $U(t)=1^\ell0s$, where $s$ is the canonical binary expansion of $t$, $\ell=|s|$, and zero uses $s=0$. Each gate has a fixed three-bit type tag and the appropriate zero, one or two $U$-encoded predecessor indices. Input nodes come first, then gate nodes; unused tags and out-of-range indices are invalid. Each output is a $U$-encoded index, and trailing bits are forbidden. Define $|C|$ to be the total description length. Thus every input, gate and output is explicitly counted; exponentially many undeclared inputs or succinctly generated gate lists are not allowed. Two circuits are equivalent when their input/output arities coincide and their outputs agree on every input, exactly.
+--
+--   Obfuscator. There is one classical probabilistic multitape Turing machine $O$ and positive integers $K,d$. On $(1^\lambda,C)$, for every integer $\lambda\ge2$, it halts within $K(\lambda+|C|+1)^d$ bit steps on every sequence of independent fair random bits. On a valid circuit it always returns a valid circuit with the same input/output arities, of description length at most the same polynomial bound. Malformed descriptions may be rejected, within the clock. All input reading, randomness, arithmetic and output writing are charged. There is no advice, quantum state, oracle, trusted setup or free preprocessing.
+--
+--   Functionality requires a uniform error bound over all circuits at each size scale. For every positive integer polynomial bound $p$, there exists a negligible function $\mu_p$ such that for every $\lambda\ge2$ and valid $|C|\le p(\lambda)$,
+--
+--
+--   $$
+--   \Pr_r[\forall x\in\{0,1\}^a:\ O(1^\lambda,C;r)(x)=C(x)]\ge1-\mu_p(\lambda).
+--   $$
+--
+--
+--   One successful output must be correct on all inputs simultaneously; a separate high success probability for each input is insufficient.
+--
+--   Indistinguishability requires that for every pair of circuit sequences $(C_{0,\lambda},C_{1,\lambda})$ of polynomially bounded description length, with equal description lengths, matching arities and equivalent functions for each $\lambda$, and every classical polynomial-size distinguisher family $(D_\lambda)$, the advantage
+--
+--
+--   $$
+--   \left|\Pr_r[D_\lambda(O(1^\lambda,C_{0,\lambda};r))=1]-\Pr_r[D_\lambda(O(1^\lambda,C_{1,\lambda};r))=1]\right|
+--   $$
+--
+--
+--   is negligible in $\lambda$. The sequences themselves need not be efficiently generated. Distinguishers can hardwire the circuit pair and arbitrary polynomial-length auxiliary information. Variable-length outputs are presented with their length and zero padding to a common polynomial bound determined by the pair's size bound and the clock; actual length remains visible. Probabilities use fresh independent obfuscator coins. No efficiently verifiable certificate of circuit equivalence is supplied or required. The assertion $I_{\mathrm{circ}}$ is existence of one machine and clock meeting both functionality and security for every polynomial size scale.
+--
+--   Provide a complete mathematically correct proof checked in Lean of $H_{\mathrm{LWE}}\Rightarrow I_{\mathrm{circ}}$, or of its full logical negation. A positive construction must prove the stated uniform efficiency, simultaneous all-input functionality, and security against all nonuniform polynomial-size classical distinguishers using only the specified LWE premise and proved mathematical facts. Any parameter changes used inside a construction must be justified from that premise. The literal negation is $H_{\mathrm{LWE}}\land\neg I_{\mathrm{circ}}$. Refuting one candidate, excluding only black-box reductions, or separating the notions in an oracle world does not establish this unrelativized negation. A construction needing stronger quantitative hardness, circular security or auxiliary-leakage resilience does not prove the specified implication unless those properties are themselves derived from the fixed premise.
+-- source:
+--   TCS-6550, Circuit obfuscation from polynomial-hard LWE, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6550. Boaz Barak; Oded Goldreich; Russell Impagliazzo; Steven Rudich; Amit Sahai; Salil Vadhan; Ke Yang On the (Im)possibility of Obfuscating Programs, CRYPTO 2001 origin. Inspected author-hosted revised full version dated 29 July 2010, abstract and §7 Definition 7.1 with its following comparison to unobfuscatability. Strong virtual-black-box impossibility differs from iO. https://www.wisdom.weizmann.ac.il/~oded/p_obfuscate.html. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/ExtendedComplexity.lean (Atlas500.B.Extended.lweObfuscation).
+
+import Definitions.hex_2e.hex_4f.Def_TCS500_B_Complexity
+
+theorem TCS500.Atlas.TCS6550 :
+    Atlas500.B.Extended.lweObfuscation := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_67.Thm_GlobalTheory_T_mixedCoordinates_of_thetaFunction_are_thetaFunctions
 -- name    : GlobalTheory.T.mixedCoordinates_of_thetaFunction_are_thetaFunctions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T22:12:13.293634+00:00
 -- url     : https://prove2.me/theorems/0a67c31d-0d04-5ac6-835d-a98edc0ddfcd

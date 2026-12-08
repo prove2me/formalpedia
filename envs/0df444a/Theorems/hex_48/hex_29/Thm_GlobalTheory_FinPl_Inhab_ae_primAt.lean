@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_29.Thm_GlobalTheory_FinPl_Inhab_ae_primAt
 -- name    : GlobalTheory.FinPl.Inhab.ae_primAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:23:07.364533+00:00
 -- url     : https://prove2.me/theorems/4829a5b9-d418-592c-9746-bceb37cc9836

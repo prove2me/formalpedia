@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_ab.Thm_GlobalTheory_CompanionTheory_PcB_blockMatrix_twist
 -- name    : GlobalTheory.CompanionTheory.PcB.blockMatrix_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:22:38.47718+00:00
 -- url     : https://prove2.me/theorems/59ab18d2-fe09-5e54-b702-14c03ab8ad45

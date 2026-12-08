@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_23.Thm_GlobalTheory_HodgeDomain_ActionDeriv_isOpen_and_fderiv_moebI
 -- name    : GlobalTheory.HodgeDomain.ActionDeriv.isOpen_and_fderiv_moebI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:08:03.498215+00:00
 -- url     : https://prove2.me/theorems/0023a759-9a73-58ba-bb56-952d9a0aa8e6

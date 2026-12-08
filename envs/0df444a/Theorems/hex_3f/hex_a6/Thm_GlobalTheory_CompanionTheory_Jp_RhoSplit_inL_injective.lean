@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_a6.Thm_GlobalTheory_CompanionTheory_Jp_RhoSplit_inL_injective
 -- name    : GlobalTheory.CompanionTheory.Jp.RhoSplit.inL_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:23:23.091852+00:00
 -- url     : https://prove2.me/theorems/3fa6d494-4acb-5fff-8ed3-f9398707d8aa

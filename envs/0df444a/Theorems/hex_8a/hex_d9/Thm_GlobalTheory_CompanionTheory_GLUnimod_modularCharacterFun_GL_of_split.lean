@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_d9.Thm_GlobalTheory_CompanionTheory_GLUnimod_modularCharacterFun_GL_of_split
 -- name    : GlobalTheory.CompanionTheory.GLUnimod.modularCharacterFun_GL_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:16:48.434749+00:00
 -- url     : https://prove2.me/theorems/8ad9c5bb-34cf-5842-8743-d5af41f099d3

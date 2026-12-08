@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_2a.Thm_GlobalTheory_LocIntw_hgtUp_ad_eq_of
 -- name    : GlobalTheory.LocIntw.hgtUp_ad_eq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:26:09.66035+00:00
 -- url     : https://prove2.me/theorems/292a7e00-2e15-5ac2-81a0-8b1a1bdd6fa7

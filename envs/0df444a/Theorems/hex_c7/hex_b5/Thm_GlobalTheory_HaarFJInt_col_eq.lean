@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b5.Thm_GlobalTheory_HaarFJInt_col_eq
 -- name    : GlobalTheory.HaarFJInt.col_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:04:36.226317+00:00
 -- url     : https://prove2.me/theorems/c7b58978-d4ef-50f3-87b3-499c3849522d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_ac.Thm_GlobalTheory_ResLine_LeviFacts_unipRad_fix
 -- name    : GlobalTheory.ResLine.LeviFacts.unipRad_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:06:11.248914+00:00
 -- url     : https://prove2.me/theorems/0daca700-06b6-5417-b00b-0ecd489a91c0

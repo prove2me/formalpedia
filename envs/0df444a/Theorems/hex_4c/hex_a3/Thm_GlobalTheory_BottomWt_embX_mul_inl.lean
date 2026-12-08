@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a3.Thm_GlobalTheory_BottomWt_embX_mul_inl
 -- name    : GlobalTheory.BottomWt.embX_mul_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:53:17.633189+00:00
 -- url     : https://prove2.me/theorems/4ca3b1ca-b93d-543b-ac67-e77511495cb3

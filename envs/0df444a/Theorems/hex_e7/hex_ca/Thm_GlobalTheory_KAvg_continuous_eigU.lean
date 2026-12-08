@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ca.Thm_GlobalTheory_KAvg_continuous_eigU
 -- name    : GlobalTheory.KAvg.continuous_eigU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:16:16.505593+00:00
 -- url     : https://prove2.me/theorems/e7ca3221-15c6-59fa-b925-e312771988c9

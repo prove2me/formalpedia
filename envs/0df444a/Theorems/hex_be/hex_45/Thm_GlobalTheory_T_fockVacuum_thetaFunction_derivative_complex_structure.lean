@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_45.Thm_GlobalTheory_T_fockVacuum_thetaFunction_derivative_complex_structure
 -- name    : GlobalTheory.T.fockVacuum_thetaFunction_derivative_complex_structure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:29:50.738275+00:00
 -- url     : https://prove2.me/theorems/be4502a6-cb47-5778-84e8-45fb3a62c19c

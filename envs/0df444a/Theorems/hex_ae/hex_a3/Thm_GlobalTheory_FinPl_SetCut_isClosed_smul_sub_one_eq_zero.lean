@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a3.Thm_GlobalTheory_FinPl_SetCut_isClosed_smul_sub_one_eq_zero
 -- name    : GlobalTheory.FinPl.SetCut.isClosed_smul_sub_one_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:00:25.09671+00:00
 -- url     : https://prove2.me/theorems/aea30cde-9a38-5997-a993-512ddb300d5b

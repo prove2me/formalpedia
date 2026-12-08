@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_07.Thm_Formalism_L2_Col_iface_fdegHC_eq_dimVN
 -- name    : Formalism.L2.Col.iface_fdegHC_eq_dimVN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:04:14.493252+00:00
 -- url     : https://prove2.me/theorems/1a07018b-6de9-51e4-8b85-cb863138ae0f

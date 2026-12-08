@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_b8.Thm_SubdivisionSNFCore_subdiv_lap_dim_balance
 -- name    : SubdivisionSNFCore.subdiv_lap_dim_balance
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T03:57:10.906927+00:00
 -- url     : https://prove2.me/theorems/e5b8f117-74e3-59f5-8691-c9fad2bbaa06

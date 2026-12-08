@@ -1,0 +1,74 @@
+-- Prove2me | Theorems.hex_04.hex_1e.Thm_TCS500_Atlas_TCS7233
+-- name    : TCS500.Atlas.TCS7233
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:49:59.288943+00:00
+-- url     : https://prove2.me/theorems/041e8c8e-3e64-5463-b438-b3f01f4c78dd
+-- title:
+--   Breaking the \(2^{n}\) barrier for weighted TSP (TCS-7233)
+-- statement:
+--   Does exact symmetric weighted travelling salesman admit a classical algorithm with a fixed exponential base below two, allowing bounded-error randomization and polynomial dependence on the input bit length?
+--
+--   Precisely, do there exist a real constant $0<\varepsilon<1$, positive integers $K,c,B$ with $B\ge2$, and one uniform classical randomized word-RAM algorithm $\mathcal A$ such that, for every $n\ge3$ and every complete undirected graph on vertices $\{1,\ldots,n\}$ with nonnegative integer edge weights encoded as below, both of the following hold?
+--
+--
+--   $$
+--   \Pr[\mathcal A\text{ outputs a minimum-weight Hamiltonian cycle}]\ge\frac23,
+--   $$
+--
+--
+--
+--
+--   $$
+--   \text{number of charged operations on every random execution}\ \le\ K(2-\varepsilon)^n(n+N)^c.
+--   $$
+--
+--
+--   Here $N$ is the total bit length of the explicit input, and the machine model is fixed below using $B$. All constants and the algorithm precede the quantifiers over the graph, its weights and its encoding length. A deterministic algorithm qualifies as a special case.
+--
+--   Instance and encoding. There is one weight $a_{ij}=a_{ji}\in\mathbb Z_{\ge0}$ for each unordered pair $1\le i<j\le n$, and no loops. Weights are exact integers of arbitrary finite bit length. Let $b(t)$ be the ordinary binary representation of a nonnegative integer $t$, without leading zeros, with $b(0)=0$. Define the self-delimiting code
+--
+--
+--   $$
+--   U(t)=1^{|b(t)|}0b(t).
+--   $$
+--
+--
+--   The input is $U(n)$ followed by $U(a_{ij})$ in lexicographic order of $(i,j)$, for all $1\le i<j\le n$. Its length in bits is $N$. No matrix entry is supplied implicitly by an oracle or by a succinct circuit.
+--
+--   Objective and output. A tour is any permutation $\pi$ of $\{1,\ldots,n\}$, interpreted cyclically. Set $\pi(n+1)=\pi(1)$. Its cost and the optimum are
+--
+--
+--   $$
+--   \operatorname{cost}_a(\pi)=\sum_{i=1}^n a_{\pi(i),\pi(i+1)},\qquad \operatorname{OPT}(a)=\min_{\pi\in S_n}\operatorname{cost}_a(\pi),
+--   $$
+--
+--
+--   where $S_n$ is the finite set of all such permutations. The graph is complete, so a tour always exists and the minimum is attained. The output is the explicit list of its $n$ vertex labels, each in $\lceil\log_2(n+1)\rceil$ bits. Any minimum-cost tour is accepted, including any rotation or reversal of one; no uniqueness is required. An invalid list, an explicit failure output, or a suboptimal tour counts as failure. Returning only the optimum value, a bound or an approximate tour is not the required output.
+--
+--   Machine and charges. Use a word RAM whose word length on this input is
+--
+--
+--   $$
+--   w=B\left\lceil n+\log_2(N+2)\right\rceil\text{ bits}.
+--   $$
+--
+--
+--   The algorithm has one finite program independent of $n,N$ and all weights. A word is an unsigned integer in $\{0,\ldots,2^w-1\}$; a memory address is one word. The input bits are packed in order into consecutive read-only words, padding the last word with zeros and exposing the true input length. Working memory is initially zero and contains no advice or precomputed tables. Reading or writing one addressed word, copying a word, comparing two words, branching, bitwise Boolean operations, and a left or right shift by a word-specified amount each cost one operation. A shift by at least $w$ gives zero. Addition, subtraction and multiplication are modulo $2^w$ and cost one operation; integer quotient and remainder by a nonzero word also cost one operation. Division by zero is not permitted. A fresh independent fair random bit costs one operation. Outputting a word, including the final partial word, costs one operation.
+--
+--   Integers longer than one word must be represented and processed using multiple charged operations; there is no unit-cost arithmetic on unbounded integers or exact real numbers. Reading and decoding the input, constructing tables, generating random bits, preprocessing, arithmetic and writing the entire tour are included in the clock. Addressing exponential-size subset tables is allowed by the linear-in-$n$ word length. There is no separate polynomial-space restriction, and no quantum memory, quantum query, advice string or ideal oracle. The fixed polynomial overhead permitted in $n+N$ accommodates the bit cost of operations on these finite-width words; this does not assert that sequential simulation of arbitrary random memory access has only polynomial overhead.
+--
+--   Probability and uniformity. For each fixed input the probability is over the machine’s independent fair coin stream. The same success guarantee holds on every input, not just on average over a distribution of weights. The running-time bound holds for every possible coin stream, including unsuccessful executions, so it is a worst-case clock rather than an expected-time bound. The constants $\varepsilon,K,c,B$ cannot depend on the weights, their range or any property of the instance.
+--
+--   Scope. There is no triangle inequality, Euclidean geometry, bounded-weight, small-doubling or other structural promise. Polynomial dependence on $N$ is allowed; polynomial dependence on the numerical maximum or sum of the weights is not automatically allowed. The fixed saving $\varepsilon>0$ cannot tend to zero with $n$.
+--
+--   Within an input or output word the first bit is the most significant. Word addresses start at zero, missing bits of the last word are zero, and register zero initially contains the true input bit length N.
+--
+--   Provide a complete mathematically correct proof checked in Lean of the algorithm-existence proposition or its full logical negation. A positive proof must specify one uniform classical algorithm and fixed constants, prove the worst-case clock including input and output costs, and prove per-instance success probability at least $2/3$ for an exactly optimal tour. A negative proof must exclude every such algorithm and every permitted choice of constants in the stated randomized word-RAM model. A conditional lower bound settles only that conditional assertion. A restriction on one dynamic-programming framework, a local-search rule or a polynomial-space algorithm does not exclude all allowed algorithms. Faster Hamiltonicity detection, pseudo-polynomial dependence on weight magnitudes, a restricted weight class, approximate optimization or a quantum algorithm does not meet the full positive target.
+-- source:
+--   TCS-7233, Breaking the \(2^{n}\) barrier for weighted TSP, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7233. Mihail Stoian TSP Escapes the \(O(2^n n^2)\) Curse, Version 2, 27 May 2024. Full paper inspected: §1 historical and restricted-model comparisons; §2 Theorem 1 and Corollary 2; §3 objective and algorithm statement. Its saving changes the prefactor, not the exponential base. https://arxiv.org/abs/2405.03018v2. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupA/RAM.lean (AtlasA.RAM.TCS7233).
+
+import Definitions.hex_2f.hex_55.Def_TCS500_A_Network
+
+theorem TCS500.Atlas.TCS7233 :
+    AtlasA.RAM.TCS7233 := by sorry

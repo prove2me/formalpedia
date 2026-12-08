@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_77.Thm_HKA_jacobi_is_lie_identity
 -- name    : HKA.jacobi_is_lie_identity
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-06T11:05:10.159065+00:00
 -- url     : https://prove2.me/theorems/05770502-d5d8-51f0-8a18-a3ffa5edcaff

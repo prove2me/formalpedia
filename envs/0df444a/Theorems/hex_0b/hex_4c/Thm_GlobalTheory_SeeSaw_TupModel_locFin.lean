@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_4c.Thm_GlobalTheory_SeeSaw_TupModel_locFin
 -- name    : GlobalTheory.SeeSaw.TupModel.locFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:28:34.908494+00:00
 -- url     : https://prove2.me/theorems/0b4c401e-a373-5ee3-8cca-56b75af4c9ee

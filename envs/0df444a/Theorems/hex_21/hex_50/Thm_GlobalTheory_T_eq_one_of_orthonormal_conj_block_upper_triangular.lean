@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_50.Thm_GlobalTheory_T_eq_one_of_orthonormal_conj_block_upper_triangular
 -- name    : GlobalTheory.T.eq_one_of_orthonormal_conj_block_upper_triangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:29:48.071205+00:00
 -- url     : https://prove2.me/theorems/215068ee-8516-5c72-b5dc-42f8a0bc5bd1

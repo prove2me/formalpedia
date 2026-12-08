@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_b5.Thm_GlobalTheory_ResLine_Inhab_semiLat_plane
 -- name    : GlobalTheory.ResLine.Inhab.semiLat_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:14:44.667727+00:00
 -- url     : https://prove2.me/theorems/5db5bc24-11ef-51ba-b001-9a8042426930

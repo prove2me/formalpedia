@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_2e.Thm_GlobalTheory_MixSumBound_realSize_nsmul
 -- name    : GlobalTheory.MixSumBound.realSize_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:26:09.507404+00:00
 -- url     : https://prove2.me/theorems/262e4f06-d2cf-5be0-ac50-26a4e09056e2

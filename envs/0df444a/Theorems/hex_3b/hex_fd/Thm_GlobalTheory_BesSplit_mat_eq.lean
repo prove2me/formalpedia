@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_fd.Thm_GlobalTheory_BesSplit_mat_eq
 -- name    : GlobalTheory.BesSplit.mat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:05:46.547638+00:00
 -- url     : https://prove2.me/theorems/3bfd064b-2806-5fe5-8a9b-f562bfb20de0

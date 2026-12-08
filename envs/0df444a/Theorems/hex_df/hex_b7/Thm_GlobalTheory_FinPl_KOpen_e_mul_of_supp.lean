@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_b7.Thm_GlobalTheory_FinPl_KOpen_e_mul_of_supp
 -- name    : GlobalTheory.FinPl.KOpen.e_mul_of_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:58:24.853261+00:00
 -- url     : https://prove2.me/theorems/dfb762a2-c37d-5c00-a55b-64f60ae5ec5e

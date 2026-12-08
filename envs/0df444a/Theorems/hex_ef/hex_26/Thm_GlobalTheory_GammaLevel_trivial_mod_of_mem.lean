@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_26.Thm_GlobalTheory_GammaLevel_trivial_mod_of_mem
 -- name    : GlobalTheory.GammaLevel.trivial_mod_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:49:24.510565+00:00
 -- url     : https://prove2.me/theorems/ef26bb46-6cbc-5687-bfad-473bd92f2275

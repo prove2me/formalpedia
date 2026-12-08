@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_88.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IO_Hf_herm
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IO.Hf_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:06:11.542178+00:00
 -- url     : https://prove2.me/theorems/c188b6f4-5f09-5884-87c0-1e8147094f99

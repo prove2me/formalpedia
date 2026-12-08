@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ea.Thm_GlobalTheory_CompanionTheory_EisZero_continuous_pairing
 -- name    : GlobalTheory.CompanionTheory.EisZero.continuous_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:05:56.085885+00:00
 -- url     : https://prove2.me/theorems/1fea36aa-941a-545c-87bd-f4e7f0eed279

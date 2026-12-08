@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_a0.Thm_GlobalTheory_T_weighted_frame_sum_positive
 -- name    : GlobalTheory.T.weighted_frame_sum_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:01:41.703485+00:00
 -- url     : https://prove2.me/theorems/bba00ff6-450f-54f4-8bdb-b6c80ba1d589

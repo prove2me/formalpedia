@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_70.Thm_P2M_GlobalTheory_FinValAlg_pairE_mul_eq_one__f211bfedd811
 -- name    : P2M_GlobalTheory_FinValAlg_pairE_mul_eq_one__f211bfedd811
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:26:58.876936+00:00
 -- url     : https://prove2.me/theorems/d270e14c-70b1-53ff-9239-d3533441abb5

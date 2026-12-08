@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_5a.Thm_GlobalTheory_T_theta_eigen_compatibility_ninth_alt
 -- name    : GlobalTheory.T.theta_eigen_compatibility_ninth_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:31:11.434439+00:00
 -- url     : https://prove2.me/theorems/975a6b0b-1957-52b2-be45-78f1295401eb

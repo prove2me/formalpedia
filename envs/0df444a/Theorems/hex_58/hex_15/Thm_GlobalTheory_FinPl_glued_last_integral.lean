@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_15.Thm_GlobalTheory_FinPl_glued_last_integral
 -- name    : GlobalTheory.FinPl.glued_last_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:03:27.458991+00:00
 -- url     : https://prove2.me/theorems/5815dc5d-5a8b-5560-981f-8abc59178b7a

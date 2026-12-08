@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_e0.Thm_PositivityTheory_Rg_Rs_StrStepB_match_twist
 -- name    : PositivityTheory.Rg.Rs.StrStepB.match_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:15:11.348608+00:00
 -- url     : https://prove2.me/theorems/ede0e573-e808-517b-bfd8-b6d5544d8354

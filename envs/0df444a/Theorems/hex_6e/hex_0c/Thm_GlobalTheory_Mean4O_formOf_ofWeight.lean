@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_0c.Thm_GlobalTheory_Mean4O_formOf_ofWeight
 -- name    : GlobalTheory.Mean4O.formOf_ofWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:30:33.889065+00:00
 -- url     : https://prove2.me/theorems/6e0c576b-6ea1-56aa-ba51-d47e3b34a159

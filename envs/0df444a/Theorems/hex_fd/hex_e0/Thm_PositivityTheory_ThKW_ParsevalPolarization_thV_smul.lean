@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_e0.Thm_PositivityTheory_ThKW_ParsevalPolarization_thV_smul
 -- name    : PositivityTheory.ThKW.ParsevalPolarization.thV_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:03:55.931996+00:00
 -- url     : https://prove2.me/theorems/fde0e477-3cc4-5e23-9f9c-ae34032e32cc

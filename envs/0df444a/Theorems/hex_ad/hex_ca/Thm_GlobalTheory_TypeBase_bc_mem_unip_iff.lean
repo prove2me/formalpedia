@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_ca.Thm_GlobalTheory_TypeBase_bc_mem_unip_iff
 -- name    : GlobalTheory.TypeBase.bc_mem_unip_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:02:43.33257+00:00
 -- url     : https://prove2.me/theorems/adca6b77-b18b-55bd-bfaa-311a8602dd14

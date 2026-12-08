@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c9.Thm_PostTradeFees_Welfare_equation_8
 -- name    : PostTradeFees.Welfare.equation_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:17:12.367715+00:00
 -- url     : https://prove2.me/theorems/afc99018-8bc3-4ae1-8cca-c4e3f60ae249

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_be.Thm_Formalism_MainNotions_ColumnSystems_Pf_tail_cls
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.tail_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:06:43.506896+00:00
 -- url     : https://prove2.me/theorems/f9be5892-bf31-579a-a62e-29e0c9f700ae

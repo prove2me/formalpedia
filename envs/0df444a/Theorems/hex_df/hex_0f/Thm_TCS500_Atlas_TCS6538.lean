@@ -1,0 +1,73 @@
+-- Prove2me | Theorems.hex_df.hex_0f.Thm_TCS500_Atlas_TCS6538
+-- name    : TCS500.Atlas.TCS6538
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:54:33.993478+00:00
+-- url     : https://prove2.me/theorems/df0f067a-779f-567f-a67a-40ac06a5a7cb
+-- title:
+--   Almost-linear-time exact maximum matching in general graphs (TCS-6538)
+-- statement:
+--   Does there exist one uniform randomized sequential word-RAM algorithm that, on every explicitly represented finite simple undirected graph $G$, terminates almost surely, always outputs a valid matching when it terminates, and outputs a maximum-cardinality matching with probability at least $2/3$, with expected running time
+--
+--
+--   $$
+--   (n+m+2)^{1+o(1)}?
+--   $$
+--
+--
+--   Here $n=|V(G)|$, $m=|E(G)|$, and the precise machine, input, probability and asymptotic conventions are below. In particular, the same program must meet every positive exponent slack; an algorithm chosen separately for each fixed slack is not the stated target.
+--
+--   Graph and optimum. Let $n\in\mathbb N_{\ge0}$, $V=\{1,\ldots,n\}$, and let $E$ be a set of distinct unordered pairs of distinct vertices. Disconnected graphs, isolated vertices, odd cycles, the empty graph and the edgeless graph are included. Put $m=|E|$ and $N=n+m+2$. A matching is a subset $M\subseteq E$ such that no vertex belongs to two selected edges. Its cardinality is $|M|$, and
+--
+--
+--   $$
+--   \nu(G)=\max\{|M|:M\subseteq E\text{ is a matching}\}.
+--   $$
+--
+--
+--   The empty matching is allowed, so this finite maximum exists on every input. The problem is unweighted. The algorithm must return the selected edges, not only the number $\nu(G)$, a fractional solution, or a certificate that a perfect matching exists. Any maximum matching is acceptable.
+--
+--   Explicit representation. Use an edge list with headers $n,m$, the vertex list $1,\ldots,n$, and then $m$ indexed pairs $(u_j,v_j)$ with $1\le u_j<v_j\le n$ and no repeated pair. Edge indices are $j=1,\ldots,m$; their order is arbitrary. Each integer occupies one machine word, so the entire input has $2+n+2m$ words. Isolated vertices count in $n$. The graph is a full list, not a succinct circuit or query oracle. The output consists of its cardinality $t$ and a list of $t$ distinct valid edge indices, in any order. Ordinary explicit adjacency lists can be converted to this form in $O(n+m)$ word operations, preserving the target time scale. No guarantee is required on malformed inputs.
+--
+--   Machine. The algorithm fixes an integer $b\ge2$ and, on inputs of size parameter $N$, uses words of exactly
+--
+--
+--   $$
+--   w=b\lceil\log_2N\rceil
+--   $$
+--
+--
+--   bits. A word represents an unsigned integer in $\{0,\ldots,2^w-1\}$. The machine has a fixed finite program, a constant number of word registers and random-access work memory addressed by one word, initially all zero. The input is read-only and the output is a sequential list of words. Each instruction operates on a constant number of words. Reading or writing an addressed word, copying, comparing, branching, bitwise AND/OR/XOR/NOT, and arithmetic addition, subtraction and multiplication modulo $2^w$ cost one operation. Integer quotient and remainder with a nonzero divisor also cost one operation. A left or right shift by fewer than $w$ positions discards bits outside the word and fills with zeros; a shift by at least $w$ returns zero. Larger exact integers use multiple words, and their processing is charged. A random instruction supplies one fresh uniform $w$-bit word, independent of all previous random words. There are no exact-real primitives, oracle calls, nonuniform advice, or precomputed tables supplied at no cost. The program may use $w$ as the machine word length. Preprocessing, input access, initialization it performs and writing every output word are included in time.
+--
+--   Randomness and correctness. For a fixed valid input, the probability space is the infinite sequence of independent uniform random words used by the machine. Let $T_A(G,R)$ count its operations, with value $+\infty$ on a nonterminating execution. For every input, termination must have probability one. On every terminating execution, including those outside the success event, the output indices must represent a matching. On each input separately,
+--
+--
+--   $$
+--   \Pr_R[\text{the output matching has cardinality }\nu(G)]\ge2/3.
+--   $$
+--
+--
+--   The output may be suboptimal on other executions, but it must remain feasible. No distribution over input graphs is assumed, and success is not merely an expectation bound on matching size. A single program is used for every graph and edge-list order.
+--
+--   Almost-linear expected time. The expectation is over the algorithm's random words, with the input fixed. The notation in the question means that this same algorithm and word constant satisfy
+--
+--
+--   $$
+--   \forall\varepsilon>0\ \exists C_\varepsilon>0\ \exists N_\varepsilon\in\mathbb N_{>0}\ \forall G\text{ with }N\ge N_\varepsilon:\quad \mathbb E_R[T_A(G,R)]\le C_\varepsilon N^{1+\varepsilon}.
+--   $$
+--
+--
+--   Constants and the threshold may depend on $\varepsilon$ and on the fixed algorithm, but not on the graph, its density, its edge order or its random choices. The slack $\varepsilon$ is not an input selecting a different program. This is a worst-case-over-inputs bound on expected time, not a bound on every individual random execution. The claim covers sparse and dense graphs simultaneously and allows subpolynomial overhead beyond polylogarithmic factors.
+--
+--   Give a complete mathematically correct proof checked in Lean of the existence statement or its logical negation. An affirmative proof must specify a uniform finite program and a fixed word constant, prove almost-sure termination and feasibility on every terminating execution, prove per-input success probability at least $2/3$, and establish the displayed expected-time bound for every positive exponent slack. All preprocessing, arithmetic and explicit output costs must fit that proof. A deterministic exact algorithm meeting the time bound is also a positive answer.
+--
+--   A negative answer must rule out all algorithms in the allowed randomized model. Equivalently, for every fixed word constant and program satisfying the termination, feasibility and success requirements, prove that there is some $\varepsilon>0$ such that, for every $C>0$ and every size threshold $N_0$, there is a valid graph encoding with $N\ge N_0$ and $\mathbb E[T_A]>C N^{1+\varepsilon}$. The exponent slack may depend on the program. A conditional running-time lower bound must name its unproved assumptions and does not alone establish this unconditional negation.
+--
+--   Algorithms only for bipartite graphs, a near-linear maximal matching, a fixed-accuracy approximation, the optimum size without an output matching, and average performance on random input graphs do not meet the full target. Bounds for pointer machines, parallel rounds, catalytic space or restricted algorithmic techniques must not be substituted for the permitted word-RAM expected time. No additive numerical tolerance applies to either exact optimality or the asymptotic exponent.
+-- source:
+--   TCS-6538, Almost-linear-time exact maximum matching in general graphs, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6538. Vijay V. Vazirani A Theory of Alternating Paths and Blossoms from the Perspective of Minimum Length, Mathematics of Operations Research 49(3),2009–2047, online 7 May 2024; publisher metadata and abstract checked; arXiv:2012.03582v1,7 December 2020, full introduction, §1.2 and Theorem 8.6 checked for RAM versus pointer-model time https://pubsonline.informs.org/doi/abs/10.1287/moor.2020.0388. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/WordGraphs.lean (Atlas500.GroupC.TCS6538).
+
+import Definitions.hex_f9.hex_6c.Def_TCS500_C_Word
+
+theorem TCS500.Atlas.TCS6538 :
+    Atlas500.GroupC.TCS6538 := by sorry

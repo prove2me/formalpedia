@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_94.Thm_GlobalTheory_Core_Rk_ThetaOf_symplO_add_left
 -- name    : GlobalTheory.Core.Rk.ThetaOf.symplO_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:20:25.612505+00:00
 -- url     : https://prove2.me/theorems/1994b2fa-c06e-5076-8bff-8943bd5340ce

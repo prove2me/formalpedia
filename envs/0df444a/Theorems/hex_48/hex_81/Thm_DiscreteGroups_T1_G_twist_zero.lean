@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_81.Thm_DiscreteGroups_T1_G_twist_zero
 -- name    : DiscreteGroups.T1.G.twist_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:00:07.498798+00:00
 -- url     : https://prove2.me/theorems/48814cab-1ffb-5a36-9c32-a0f55c132343

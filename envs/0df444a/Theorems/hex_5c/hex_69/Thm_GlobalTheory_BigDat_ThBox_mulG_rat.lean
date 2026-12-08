@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_69.Thm_GlobalTheory_BigDat_ThBox_mulG_rat
 -- name    : GlobalTheory.BigDat.ThBox.mulG_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:09:41.411565+00:00
 -- url     : https://prove2.me/theorems/5c69f508-1753-5e15-a2c4-192032e3ad54

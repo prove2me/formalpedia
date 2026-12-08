@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_be.Thm_GlobalTheory_Unf_pull_integrable
 -- name    : GlobalTheory.Unf.pull_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:06:58.657052+00:00
 -- url     : https://prove2.me/theorems/cebe967b-302e-5752-9321-e6c08d46daf9

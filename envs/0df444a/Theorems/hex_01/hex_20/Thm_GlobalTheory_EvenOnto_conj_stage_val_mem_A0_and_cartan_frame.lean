@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_20.Thm_GlobalTheory_EvenOnto_conj_stage_val_mem_A0_and_cartan_frame
 -- name    : GlobalTheory.EvenOnto.conj_stage_val_mem_A0_and_cartan_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:20:30.519779+00:00
 -- url     : https://prove2.me/theorems/01203dd8-2b13-5a43-b495-e46818c89819

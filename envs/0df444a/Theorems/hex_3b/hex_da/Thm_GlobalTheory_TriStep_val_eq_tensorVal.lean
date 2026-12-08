@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_da.Thm_GlobalTheory_TriStep_val_eq_tensorVal
 -- name    : GlobalTheory.TriStep.val_eq_tensorVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:58:50.713302+00:00
 -- url     : https://prove2.me/theorems/3bdab570-6b0f-53f0-82b0-3ba9a1fc3365

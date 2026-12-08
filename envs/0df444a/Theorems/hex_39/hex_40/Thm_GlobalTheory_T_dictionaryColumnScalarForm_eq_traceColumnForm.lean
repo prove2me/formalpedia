@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_40.Thm_GlobalTheory_T_dictionaryColumnScalarForm_eq_traceColumnForm
 -- name    : GlobalTheory.T.dictionaryColumnScalarForm_eq_traceColumnForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:48:01.561436+00:00
 -- url     : https://prove2.me/theorems/39407b30-dcb9-5695-96bf-1040316479c9

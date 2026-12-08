@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_97.Thm_GlobalTheory_CompanionTheory_FJE_chv_zero_right
 -- name    : GlobalTheory.CompanionTheory.FJE.chv_zero_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:20:32.153408+00:00
 -- url     : https://prove2.me/theorems/f5979fae-815d-56e6-9d2b-bc9a48e6963a

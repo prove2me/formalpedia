@@ -1,0 +1,73 @@
+-- Prove2me | Definitions.hex_21.hex_4a.Def_TCS500_Check_6683
+-- name    : TCS500_Check_6683
+-- status  : Definition
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:56:12.983479+00:00
+-- url     : https://prove2.me/theorems/214a97e9-4f20-5b24-98b1-9afd76be7366
+-- title:
+--   TCS-6683 · Excluded-grid treewidth exponent
+-- statement:
+--   Determine the excluded-grid exponent $x_{\mathrm{grid}}$ to absolute error at most $1/100$. For each integer $r\ge2$, let
+--
+--   $$
+--   f(r)=\min\{t\in\mathbb Z_{\ge0}:\forall G,\ \operatorname{tw}(G)\ge t\Longrightarrow Q_r\text{ is a minor of }G\},
+--   $$
+--
+--    where $G$ ranges over finite simple undirected graphs and $Q_r$ is the $r$-by-$r$ square grid. Define
+--
+--   $$
+--   x_{\mathrm{grid}}=\inf\{a\ge0:f(r)=O(r^a)\}.
+--   $$
+--
+--    The precise asymptotic quantifiers, treewidth and ordinary graph-minor model are given below. The parameter $r$ is grid side length, not its $r^2$ vertices. Logarithmic factors are outside the requested precision.
+--
+--   ### Definitions and conventions
+--
+--   Graphs and grids. A finite simple undirected graph $G=(V,E)$ has a finite vertex set and an edge set consisting of unordered pairs of distinct vertices; there are no loops or parallel edges. The vertex set of $Q_r$ is $\{1,\ldots,r\}^2$, and two vertices $(i,j)$ and $(i',j')$ are adjacent exactly when
+--
+--   $$
+--   |i-i'|+|j-j'|=1.
+--   $$
+--
+--   Thus $r$ counts the side length, while the grid has $r^2$ vertices. Host graphs may be disconnected and have arbitrary order, degree and genus.
+--
+--   Minor containment. A graph $H$ is a minor of $G$ if there are nonempty vertex subsets $(B_v)_{v\in V(H)}$ of $V(G)$ such that they are pairwise disjoint, each induced graph $G[B_v]$ is connected, and for every edge $uv\in E(H)$ an edge of $G$ joins $B_u$ to $B_v$. These subsets are called branch sets. Extra edges inside or between branch sets are allowed. Equivalently, one may delete vertices and edges and contract edges, then remove loops and merge parallel edges. This is ordinary minor containment, with no prescribed roots, induced-subgraph condition or topological-minor requirement.
+--
+--   Treewidth. A tree decomposition of $G$ consists of a finite nonempty tree $T$ and bags $X_t\subseteq V(G)$ for its nodes such that every vertex lies in a bag, both endpoints of every edge lie together in a bag, and for each vertex the nodes whose bags contain it form a nonempty connected subtree of $T$. A tree is a connected acyclic undirected graph. The decomposition width is $\max_{t\in V(T)}|X_t|-1$. The treewidth $\operatorname{tw}(G)$ is the minimum width over all such decompositions. In particular, the empty graph has treewidth $-1$ under this convention and has no effect on thresholds $t\ge0$.
+--
+--   Extremal threshold. The qualitative Grid-Minor Theorem ensures that the defining set of thresholds is nonempty. Since treewidth is integer valued,
+--
+--   $$
+--   f(r)=1+\max\{\operatorname{tw}(G):G\text{ is a finite simple undirected graph with no }Q_r\text{ minor}\}.
+--   $$
+--
+--   This maximum exists: its set of integer values is nonempty and bounded above by the qualitative theorem. It is a maximum of widths, not a bound on the number of vertices of a grid-excluding graph. Arbitrarily large trees, for example, do not contain $Q_r$ for $r\ge2$.
+--
+--   Exponent convention. Define
+--
+--   $$
+--   x_{\mathrm{grid}}=\inf\{a\in\mathbb R_{\ge0}:\exists C>0\ \exists r_0\ge2\ \forall r\in\mathbb Z_{\ge r_0},\ f(r)\le Cr^a\}.
+--   $$
+--
+--    The known polynomial Grid-Minor Theorem makes this set nonempty; the cited ninth-power bound with polylogarithmic overhead gives $x_{\mathrm{grid}}\le9$, and the quadratic-logarithmic lower bound gives $x_{\mathrm{grid}}\ge2$. The exponent is equivalently the limit superior of $\log f(r)/\log r$; no ordinary limit or attainment of the infimum is assumed. In particular, exponent two permits a growing logarithmic factor and does not assert $f(r)=O(r^2)$. Constants may depend on a chosen positive slack in the exponent, but not on the grid side length or host graph. This is a structural existence exponent, not a running-time exponent for finding a grid.
+--
+--   Shared definitions for this card include [Asymptotic bounds and quantifiers](https://vaclavrozhon.github.io/atlas/definitions.html#asymptotics), [Graphs and structural size](https://vaclavrozhon.github.io/atlas/definitions.html#graphs), [Certified numerical answers and infimum exponents](https://vaclavrozhon.github.io/atlas/definitions.html#numerical-answers).
+--
+--   ### Answer criterion
+--
+--   Supply $a$ and prove $|a-x_{\mathrm{grid}}|\le1/100$ in Lean. The growth parameter in both bounds is the side length $r$ of the grid minor. A [certified enclosing interval](https://vaclavrozhon.github.io/atlas/definitions.html#numerical-answers) of width at most $1/50$ also suffices via its midpoint.
+--
+--   ### Using the answer checker
+--
+--   Specify your candidate separately and follow the mathematical answer criterion above. The Lean argument is `answer : ℝ`. Import `Definitions.Def_TCS500_Check_6683` and use `TCS500_Check_6683 answer` with your actual answer in each argument position as the statement of a new theorem. Include the candidate's definition in a separately importable module if needed. A positive proof of that instantiated statement certifies the formal condition for the stated answer. Prove2Me accepts this proof on the candidate-specific theorem page. [Atlas answer submission instructions](https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/PLATFORM.md#admitting-a-proposed-answer)
+-- source:
+--   TCS-6683, Excluded-grid treewidth exponent. https://vaclavrozhon.github.io/atlas/index.html#TCS-6683
+--   Lean: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Structure.lean
+--   Reference: Graph minors. V. Excluding a planar graph Journal of Combinatorial Theory, Series B 41(1), pp.92–114. Historical theorem and metadata checked through the introductions and bibliographies of the full Chekuri–Chuzhoy and Chuzhoy–Tan papers; original full text was not independently reread. https://doi.org/10.1016/0095-8956(86)90030-4
+
+import Definitions.hex_7b.hex_22.Def_TCS500_C_Algorithms
+
+def TCS500_Check_6683 (answer : ℝ) : Prop :=
+  Atlas500.GroupC.TCS6683 answer
+
+

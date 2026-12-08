@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_b5.Thm_GlobalTheory_LastVacPf_isHalf_resS_symm
 -- name    : GlobalTheory.LastVacPf.isHalf_resS_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T03:03:52.649114+00:00
 -- url     : https://prove2.me/theorems/6fb5fb3f-354e-5ce3-821f-9f0a631aa72e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_0d.Thm_GlobalTheory_SeeSaw_TupModel_tup_is
 -- name    : GlobalTheory.SeeSaw.TupModel.tup_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:27:34.055698+00:00
 -- url     : https://prove2.me/theorems/540dc2ec-bd78-5a8b-81f9-0fbbf12b8215

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_db.Thm_PositivityTheory_Rg_Rs_StrStepC_sat_expand
 -- name    : PositivityTheory.Rg.Rs.StrStepC.sat_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:53:01.933824+00:00
 -- url     : https://prove2.me/theorems/61db36f2-83cd-561a-815e-5f538f79f5ef

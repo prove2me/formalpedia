@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_00.Thm_GlobalTheory_CurveSigmaAlg_hasCMBy_curve
 -- name    : GlobalTheory.CurveSigmaAlg.hasCMBy_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:21:13.068174+00:00
 -- url     : https://prove2.me/theorems/8700bdd4-2aa8-5510-bce1-b57ab7019203

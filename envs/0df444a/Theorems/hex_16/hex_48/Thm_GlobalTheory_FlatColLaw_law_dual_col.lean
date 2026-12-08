@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_48.Thm_GlobalTheory_FlatColLaw_law_dual_col
 -- name    : GlobalTheory.FlatColLaw.law_dual_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:52:48.333524+00:00
 -- url     : https://prove2.me/theorems/1648b351-d4e2-5fb2-91a3-a21a51e8397e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_06.Thm_GlobalTheory_LocMod_CombAt_exists_cg
 -- name    : GlobalTheory.LocMod.CombAt.exists_cg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:00:02.366258+00:00
 -- url     : https://prove2.me/theorems/6a064312-10e1-5b90-aee0-1a919dcce182

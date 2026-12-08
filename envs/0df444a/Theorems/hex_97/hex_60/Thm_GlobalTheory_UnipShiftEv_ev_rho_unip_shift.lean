@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_60.Thm_GlobalTheory_UnipShiftEv_ev_rho_unip_shift
 -- name    : GlobalTheory.UnipShiftEv.ev_rho_unip_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:27:27.714662+00:00
 -- url     : https://prove2.me/theorems/976035d3-4ef9-5ac0-be73-0b94f0ec2176

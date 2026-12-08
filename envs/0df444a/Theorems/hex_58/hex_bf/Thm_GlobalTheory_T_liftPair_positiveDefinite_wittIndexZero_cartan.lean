@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_bf.Thm_GlobalTheory_T_liftPair_positiveDefinite_wittIndexZero_cartan
 -- name    : GlobalTheory.T.liftPair_positiveDefinite_wittIndexZero_cartan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:01:38.577706+00:00
 -- url     : https://prove2.me/theorems/58bfbe27-b4bd-5f55-9d18-242f32e9adfa

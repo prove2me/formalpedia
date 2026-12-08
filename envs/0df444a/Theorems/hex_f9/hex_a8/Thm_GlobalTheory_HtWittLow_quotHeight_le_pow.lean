@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_a8.Thm_GlobalTheory_HtWittLow_quotHeight_le_pow
 -- name    : GlobalTheory.HtWittLow.quotHeight_le_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:01:54.694366+00:00
 -- url     : https://prove2.me/theorems/f9a883d5-c746-508c-98fa-5509a770773a

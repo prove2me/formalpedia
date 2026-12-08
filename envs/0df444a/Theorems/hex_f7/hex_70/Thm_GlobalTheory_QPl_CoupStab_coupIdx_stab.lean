@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_70.Thm_GlobalTheory_QPl_CoupStab_coupIdx_stab
 -- name    : GlobalTheory.QPl.CoupStab.coupIdx_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:14:33.114493+00:00
 -- url     : https://prove2.me/theorems/f7704e0c-9a59-5715-a704-202261069b62

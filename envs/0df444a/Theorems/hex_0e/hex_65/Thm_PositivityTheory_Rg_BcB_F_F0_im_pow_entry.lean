@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_65.Thm_PositivityTheory_Rg_BcB_F_F0_im_pow_entry
 -- name    : PositivityTheory.Rg.BcB.F.F0.im_pow_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:31:28.108174+00:00
 -- url     : https://prove2.me/theorems/0e65ccb5-e8ca-5ab2-a127-dfb404176c1d

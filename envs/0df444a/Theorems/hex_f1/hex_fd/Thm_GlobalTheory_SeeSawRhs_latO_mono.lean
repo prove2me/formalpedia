@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_fd.Thm_GlobalTheory_SeeSawRhs_latO_mono
 -- name    : GlobalTheory.SeeSawRhs.latO_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:28:52.943251+00:00
 -- url     : https://prove2.me/theorems/f1fd1cc4-6c11-5364-8fee-1233cdd3ca5c

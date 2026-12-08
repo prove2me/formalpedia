@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_a2.Thm_GlobalTheory_Asc_FBL_besGrp_le_actUni
 -- name    : GlobalTheory.Asc.FBL.besGrp_le_actUni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:05:54.295672+00:00
 -- url     : https://prove2.me/theorems/07a2df56-62c1-5315-89b7-6d2a0bd985d4

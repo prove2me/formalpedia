@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_29.Thm_GlobalTheory_SBFormInv_form_lact_right
 -- name    : GlobalTheory.SBFormInv.form_lact_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:11:05.373667+00:00
 -- url     : https://prove2.me/theorems/e129c86a-24cf-500e-b522-82193157c963

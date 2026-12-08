@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_58.Thm_GlobalTheory_OverTgt_colRow_mem_latO
 -- name    : GlobalTheory.OverTgt.colRow_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:27:04.802301+00:00
 -- url     : https://prove2.me/theorems/b458276c-4089-5a20-8fa2-a6a50b7ee243

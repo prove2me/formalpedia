@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_17.Thm_GlobalTheory_FinValAlg_infPart_pairE
 -- name    : GlobalTheory.FinValAlg.infPart_pairE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:09:22.867413+00:00
 -- url     : https://prove2.me/theorems/8f177d91-0f5f-5007-8ccf-0c419b5cf956

@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for ConstOverheadCompile.Main.Supplement.theorem_3
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Robin Kothari
 -- created : 2026-12-08T04:13:21.533002+00:00
 -- url     : https://prove2.me/submissions/3a8bf79f-ecda-4730-90a8-22f5890c5ba4
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_a2.hex_9e.Def_ConstOverheadCompile_Main_GateSets

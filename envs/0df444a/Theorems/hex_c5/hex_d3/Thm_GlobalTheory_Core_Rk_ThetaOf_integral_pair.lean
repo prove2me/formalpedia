@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_d3.Thm_GlobalTheory_Core_Rk_ThetaOf_integral_pair
 -- name    : GlobalTheory.Core.Rk.ThetaOf.integral_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:17:07.509624+00:00
 -- url     : https://prove2.me/theorems/c5d3b431-e75a-5b25-9f15-2546b4f22368

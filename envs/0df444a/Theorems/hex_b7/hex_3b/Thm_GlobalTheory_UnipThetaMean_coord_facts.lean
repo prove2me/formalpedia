@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_3b.Thm_GlobalTheory_UnipThetaMean_coord_facts
 -- name    : GlobalTheory.UnipThetaMean.coord_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:29:15.633748+00:00
 -- url     : https://prove2.me/theorems/b73be97b-e7fb-5f9e-a247-c77989894f49

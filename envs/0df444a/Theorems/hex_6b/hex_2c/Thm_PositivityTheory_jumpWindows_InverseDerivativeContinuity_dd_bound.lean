@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_2c.Thm_PositivityTheory_jumpWindows_InverseDerivativeContinuity_dd_bound
 -- name    : PositivityTheory.jumpWindows.InverseDerivativeContinuity.dd_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:14:03.530544+00:00
 -- url     : https://prove2.me/theorems/6b2cc8fc-dfaf-5c28-98fa-bba4eca6cf50

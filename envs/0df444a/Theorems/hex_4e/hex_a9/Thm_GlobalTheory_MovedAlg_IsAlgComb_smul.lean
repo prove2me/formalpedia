@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a9.Thm_GlobalTheory_MovedAlg_IsAlgComb_smul
 -- name    : GlobalTheory.MovedAlg.IsAlgComb.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:09:24.19548+00:00
 -- url     : https://prove2.me/theorems/4ea9d877-8149-58ef-821f-d1b350898669

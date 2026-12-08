@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_c7.Thm_GlobalTheory_FinPl_KOpen_mem_idAt_of_fin
 -- name    : GlobalTheory.FinPl.KOpen.mem_idAt_of_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:54:42.494788+00:00
 -- url     : https://prove2.me/theorems/70c7221f-1a7b-563f-8f12-2df72d7332d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_a3.Thm_GlobalTheory_T_besselLinkKappa_adjoint_tau_factor
 -- name    : GlobalTheory.T.besselLinkKappa_adjoint_tau_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:30:31.04419+00:00
 -- url     : https://prove2.me/theorems/80a3d2b6-24f6-5466-8476-a4560fa71def

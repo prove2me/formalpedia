@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_86.Thm_GlobalTheory_T_congruence_preimage_volume_finite
 -- name    : GlobalTheory.T.congruence_preimage_volume_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T22:23:46.765939+00:00
 -- url     : https://prove2.me/theorems/b886dd6b-c465-5eda-8c70-fb1b5bc1257f

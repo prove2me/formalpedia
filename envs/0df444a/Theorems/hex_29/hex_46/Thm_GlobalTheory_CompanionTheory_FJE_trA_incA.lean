@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_46.Thm_GlobalTheory_CompanionTheory_FJE_trA_incA
 -- name    : GlobalTheory.CompanionTheory.FJE.trA_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:24:08.496427+00:00
 -- url     : https://prove2.me/theorems/2946745a-3dc6-5375-83de-5cabdc4380a8

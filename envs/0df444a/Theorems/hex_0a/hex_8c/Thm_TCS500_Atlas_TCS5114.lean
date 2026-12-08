@@ -1,0 +1,66 @@
+-- Prove2me | Theorems.hex_0a.hex_8c.Thm_TCS500_Atlas_TCS5114
+-- name    : TCS500.Atlas.TCS5114
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:52:00.271848+00:00
+-- url     : https://prove2.me/theorems/0a8c70f7-5952-5f2a-9fe9-4f7d859678ae
+-- title:
+--   Lovász–Schrijver simulation of Cutting Planes (TCS-5114)
+-- statement:
+--   Does the basic Lovász–Schrijver system $\mathrm{LS}$ polynomially simulate Cutting Planes $\mathrm{CP}$ in the following real-coefficient, line-count sense?
+--
+--   There exist a real constant $C\ge1$ and an integer $k\ge1$ such that, for every $n\ge1$, every $m\ge0$, every finite initial system
+--
+--
+--   $$
+--
+--   \Phi=\left\{\sum_{j=1}^{n}a_{ij}x_j\ge b_i:1\le i\le m\right\},
+--   \qquad a_{ij},b_i\in\mathbb R,
+--
+--   $$
+--
+--
+--   and every CP refutation $\Pi$ of $\Phi$, there is an LS refutation $\Lambda$ of the same initial system satisfying
+--
+--
+--   $$
+--
+--   |\Lambda|\le C\bigl(n+m+|\Pi|+1\bigr)^k.
+--
+--   $$
+--
+--
+--   All variables are Boolean. The proof systems and the length measure are defined below. The constants are independent of the initial coefficients and both proofs.
+--
+--   A line is an inequality $f(x)\ge0$. Polynomials are over $\mathbb R$ in the original variables $x_1,\ldots,x_n$; algebraically identical polynomials are identified by collecting coefficients. The initial lines are the members of $\Phi$, written with the right-hand side moved to the left. Boolean axioms $x_j\ge0$ and $1-x_j\ge0$ are available. The harmless constant axioms $0\ge0$ and $1\ge0$ are also permitted; they can be derived from the Boolean axioms with constantly many steps.
+--
+--   Both systems permit nonnegative linear combination: from earlier lines $f\ge0$ and $g\ge0$, derive $\alpha f+\beta g\ge0$ for any $\alpha,\beta\in\mathbb R_{\ge0}$. Coefficients are exact real numbers. Combining any finite number of earlier lines instead of two changes length by at most a polynomial factor, so the binary version fixes a definite convention.
+--
+--   CP contains only affine-linear lines. Its additional rounding rule is
+--
+--
+--   $$
+--
+--   \frac{\sum_{j=1}^{n}c_jx_j\ge d}
+--   {\sum_{j=1}^{n}c_jx_j\ge\lceil d\rceil},
+--   \qquad c_1,\ldots,c_n\in\mathbb Z,\ d\in\mathbb R.
+--
+--   $$
+--
+--
+--   The rounding premise must have integer variable coefficients; the right side and intermediate combination coefficients may be real. Rounding is justified by the Boolean, hence integer, values of the variables.
+--
+--   Basic LS contains lines of degree at most two. In addition to the common rules and axioms it permits both $x_j^2-x_j\ge0$ and $x_j-x_j^2\ge0$. From an earlier affine-linear inequality $f\ge0$, it may derive $x_jf\ge0$, or $(1-x_j)f\ge0$, as one line each. Multiplication is permitted only for an affine-linear premise. Nonnegative combination may combine linear or quadratic lines. The source’s linear weakening rule $a\cdot x\ge d\Rightarrow a\cdot x\ge d'$ for $d'\le d$ is permitted; it is also obtainable by adding a nonnegative multiple of $1\ge0$. There is no unrestricted multiplication rule, no rule freely adding arbitrary squares, and no rounding rule in LS. Boolean reduction of quadratic monomials must be justified by the displayed axioms; equality merely on Boolean assignments is not free algebraic rewriting.
+--
+--   A refutation is a finite sequence of justified lines ending with $-1\ge0$, equivalently $0\ge1$. Any negative constant conclusion can be normalized by a positive scalar in one further step. An earlier line may be used any number of times: proofs are directed acyclic graphs, not necessarily trees. There are no auxiliary extension variables. Length $|\Pi|$ is the number of listed lines, counting each occurrence of an initial inequality or axiom that appears, and each derived line. Reuse adds no copy unless a new line is written.
+--
+--   No bound is imposed on the magnitude or bit representation of real coefficients, and no effective transformation from $\Pi$ to $\Lambda$ is requested. The statement quantifies mathematically over finite systems of real inequalities; its size parameters count variables, initial inequalities and proof lines. This is the convention, not a bit-size or polynomial-time simulation assertion.
+--
+--   Give a complete Lean-checked proof or refutation of the uniform polynomial line-count assertion. A positive answer must prove the existence of the LS refutation bound for every allowed CP refutation and initial system. A negative answer must show that every candidate polynomial bound fails for some allowed initial system and CP proof. A lower bound restricted to tree-like LS, a simulation only with restricted coefficients, or the already known separation in the opposite direction does not decide this statement. No numerical $1/100$ tolerance applies to this binary assertion.
+-- source:
+--   TCS-5114, Lovász–Schrijver simulation of Cutting Planes, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-5114. Mateus de Oliveira Oliveira; Pavel Pudlák Representations of Monotone Boolean Functions by Linear Programs, CCC 2017, 3:1–3:15; §4.1, pp. 3:6–3:7, and §4.4; the explicitly open direction is LS simulating CP https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CCC.2017.3. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/ProofSystems.lean (Atlas500.GroupC.TCS5114).
+
+import Definitions.hex_fe.hex_80.Def_TCS500_C_Proofs
+
+theorem TCS500.Atlas.TCS5114 :
+    Atlas500.GroupC.TCS5114 := by sorry

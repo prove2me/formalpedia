@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_10.Thm_GlobalTheory_T_leading_minor_signs_over_bounded_flag_domain
 -- name    : GlobalTheory.T.leading_minor_signs_over_bounded_flag_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:08:26.558883+00:00
 -- url     : https://prove2.me/theorems/4510bdde-71b1-511c-982f-d53ce1deff7c

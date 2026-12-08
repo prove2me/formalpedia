@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_fc.Thm_P2M_GlobalTheory_SeeSaw_TupModel_vol___1728df965507
 -- name    : P2M_GlobalTheory_SeeSaw_TupModel_vol___1728df965507
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:04:42.685306+00:00
 -- url     : https://prove2.me/theorems/7bfc0f36-2ca4-5f4f-8e66-efbe3a7bf418

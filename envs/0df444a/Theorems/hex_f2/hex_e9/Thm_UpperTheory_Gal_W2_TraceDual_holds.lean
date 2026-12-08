@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_e9.Thm_UpperTheory_Gal_W2_TraceDual_holds
 -- name    : UpperTheory.Gal.W2.TraceDual_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:27:33.448069+00:00
 -- url     : https://prove2.me/theorems/f2e94fc3-2d1f-5d27-8a13-9b754589f104

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_a9.Thm_GlobalTheory_CompanionTheory_PcB_pc_cont
 -- name    : GlobalTheory.CompanionTheory.PcB.pc_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:23:34.22205+00:00
 -- url     : https://prove2.me/theorems/11a9754f-80c0-5173-9e37-854bd2163e85

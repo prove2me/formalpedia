@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_c6.Thm_GlobalTheory_DownArrow_down_intertwiner_adj
 -- name    : GlobalTheory.DownArrow.down_intertwiner_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T01:43:14.775299+00:00
 -- url     : https://prove2.me/theorems/7bc67543-bb24-5928-82f3-7168b9ba3ac1

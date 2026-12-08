@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_af.Thm_PositivityTheory_Rg_BcB_F_adelRep
 -- name    : PositivityTheory.Rg.BcB.F.adelRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:42:28.393327+00:00
 -- url     : https://prove2.me/theorems/23afdc6d-7f46-54b0-bca1-48294da17e40

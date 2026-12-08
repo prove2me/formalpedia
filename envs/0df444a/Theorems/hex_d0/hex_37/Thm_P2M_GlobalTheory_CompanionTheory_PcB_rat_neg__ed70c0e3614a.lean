@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_37.Thm_P2M_GlobalTheory_CompanionTheory_PcB_rat_neg__ed70c0e3614a
 -- name    : P2M_GlobalTheory_CompanionTheory_PcB_rat_neg__ed70c0e3614a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:04:09.445008+00:00
 -- url     : https://prove2.me/theorems/d0373f0e-9701-5d69-8a4b-5e1ff56ac9e9

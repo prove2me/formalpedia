@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_12.Thm_GlobalTheory_WeilSliceUnit_enorm_sq_periodic
 -- name    : GlobalTheory.WeilSliceUnit.enorm_sq_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:29:52.404411+00:00
 -- url     : https://prove2.me/theorems/b9124f2a-d2f0-5398-858a-cee3c0dab733

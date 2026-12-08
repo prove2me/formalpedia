@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_49.Thm_GlobalTheory_Mem_Col2_TopCh_topU_le
 -- name    : GlobalTheory.Mem.Col2.TopCh.topU_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:04:52.8577+00:00
 -- url     : https://prove2.me/theorems/aa490b99-bbee-585b-9cc8-b327a0a1453d

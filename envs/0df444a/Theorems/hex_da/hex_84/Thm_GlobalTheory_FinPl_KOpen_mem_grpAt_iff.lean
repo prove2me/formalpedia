@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_84.Thm_GlobalTheory_FinPl_KOpen_mem_grpAt_iff
 -- name    : GlobalTheory.FinPl.KOpen.mem_grpAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:57:11.551508+00:00
 -- url     : https://prove2.me/theorems/da840eba-8c11-55b3-89b8-95732ea74b3b

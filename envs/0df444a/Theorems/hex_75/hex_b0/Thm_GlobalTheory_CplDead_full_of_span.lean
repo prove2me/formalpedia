@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b0.Thm_GlobalTheory_CplDead_full_of_span
 -- name    : GlobalTheory.CplDead.full_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:05:13.636497+00:00
 -- url     : https://prove2.me/theorems/75b0c7d2-eaa1-5a14-b1c6-b9353a8fe685

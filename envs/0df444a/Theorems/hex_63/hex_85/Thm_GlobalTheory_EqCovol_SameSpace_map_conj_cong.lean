@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_85.Thm_GlobalTheory_EqCovol_SameSpace_map_conj_cong
 -- name    : GlobalTheory.EqCovol.SameSpace.map_conj_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:26:50.412977+00:00
 -- url     : https://prove2.me/theorems/6385b451-6816-5a07-8c8e-d1c1fb20f4ec

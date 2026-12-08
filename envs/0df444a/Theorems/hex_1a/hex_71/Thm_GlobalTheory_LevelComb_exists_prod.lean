@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_71.Thm_GlobalTheory_LevelComb_exists_prod
 -- name    : GlobalTheory.LevelComb.exists_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:06:47.744473+00:00
 -- url     : https://prove2.me/theorems/1a7128db-2568-53af-ae58-a199a7bffd18

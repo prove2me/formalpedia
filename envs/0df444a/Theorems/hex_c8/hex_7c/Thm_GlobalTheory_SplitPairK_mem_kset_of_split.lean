@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_7c.Thm_GlobalTheory_SplitPairK_mem_kset_of_split
 -- name    : GlobalTheory.SplitPairK.mem_kset_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:05:36.787642+00:00
 -- url     : https://prove2.me/theorems/c87ca136-8203-55f7-b6d2-d24d754af118

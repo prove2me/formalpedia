@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_64.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IL_crD_U
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IL.crD_U
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:02:22.530787+00:00
 -- url     : https://prove2.me/theorems/b8644bb0-1036-5776-a361-1f84a67089ad

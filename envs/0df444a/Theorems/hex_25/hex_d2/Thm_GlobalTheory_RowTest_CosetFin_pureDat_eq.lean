@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_d2.Thm_GlobalTheory_RowTest_CosetFin_pureDat_eq
 -- name    : GlobalTheory.RowTest.CosetFin.pureDat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:14:29.660103+00:00
 -- url     : https://prove2.me/theorems/25d2c658-96a1-5a80-8860-962e14ec6167

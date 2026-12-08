@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_69.Thm_GlobalTheory_ProjPos_fubiniStudy_weight_pullback_closed_immersion_strictPos
 -- name    : GlobalTheory.ProjPos.fubiniStudy_weight_pullback_closed_immersion_strictPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:50:13.682627+00:00
 -- url     : https://prove2.me/theorems/586992c4-7deb-5299-9435-e191f478f32d

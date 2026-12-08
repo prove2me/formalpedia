@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_10.Thm_P2M_GlobalTheory_GLPoly_commute_casKOp__71d6a316bd5f
 -- name    : P2M_GlobalTheory_GLPoly_commute_casKOp__71d6a316bd5f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:12:59.610067+00:00
 -- url     : https://prove2.me/theorems/d410c836-892f-5be5-9215-75da6ba4c5c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_bb.Thm_GlobalTheory_T_unipotent_radical_haar_from_product
 -- name    : GlobalTheory.T.unipotent_radical_haar_from_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:06:01.312267+00:00
 -- url     : https://prove2.me/theorems/06bb45cc-99c4-5794-a579-c9216184069b

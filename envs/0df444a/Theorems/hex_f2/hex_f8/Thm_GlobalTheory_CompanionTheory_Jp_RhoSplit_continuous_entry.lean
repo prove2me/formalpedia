@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_f8.Thm_GlobalTheory_CompanionTheory_Jp_RhoSplit_continuous_entry
 -- name    : GlobalTheory.CompanionTheory.Jp.RhoSplit.continuous_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:23:13.479294+00:00
 -- url     : https://prove2.me/theorems/f2f89f89-1fb3-5ddd-8bc7-202a030375a7

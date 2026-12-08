@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_2e.Thm_GlobalTheory_MomN_contDiff_opU_one
 -- name    : GlobalTheory.MomN.contDiff_opU_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:22:31.357795+00:00
 -- url     : https://prove2.me/theorems/572eb5be-63d1-56f7-9f17-620904a96082

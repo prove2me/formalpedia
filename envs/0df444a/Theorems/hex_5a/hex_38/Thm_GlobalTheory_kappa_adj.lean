@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_38.Thm_GlobalTheory_kappa_adj
 -- name    : GlobalTheory.kappa_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:57:44.801636+00:00
 -- url     : https://prove2.me/theorems/5a38f5c5-8c5a-568d-a500-0908d862cfc5

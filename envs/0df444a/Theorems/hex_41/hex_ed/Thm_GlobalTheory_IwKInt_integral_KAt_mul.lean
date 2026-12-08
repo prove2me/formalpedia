@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_ed.Thm_GlobalTheory_IwKInt_integral_KAt_mul
 -- name    : GlobalTheory.IwKInt.integral_KAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:37:13.021715+00:00
 -- url     : https://prove2.me/theorems/41edcba9-e873-5954-b96a-bc347bd2e7d2

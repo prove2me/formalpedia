@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_21.Thm_PositivityTheory_Rg_Rsw_L_LMajor_bumpMaj
 -- name    : PositivityTheory.Rg.Rsw.L.LMajor.bumpMaj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:28:24.055046+00:00
 -- url     : https://prove2.me/theorems/1c21f49a-06cc-529a-8885-1d63374d8e23

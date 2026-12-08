@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_ae.Thm_Formalism_MainNotions_TestSideCounting_realStep
 -- name    : Formalism.MainNotions.TestSideCounting.realStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:37:49.173201+00:00
 -- url     : https://prove2.me/theorems/aaaec746-b866-5eb9-ae70-fa1311cb2feb

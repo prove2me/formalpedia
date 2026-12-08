@@ -1,0 +1,71 @@
+-- Prove2me | Theorems.hex_67.hex_a8.Thm_TCS500_Atlas_TCS0026
+-- name    : TCS500.Atlas.TCS0026
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:47:05.959312+00:00
+-- url     : https://prove2.me/theorems/67a8fc6d-7195-5446-8ade-6b44576184a9
+-- title:
+--   L versus BPL (TCS-0026)
+-- statement:
+--   Is $\mathrm{L}=\mathrm{BPL}$? Equivalently, is it true that
+--
+--
+--   $$
+--   \forall S\subseteq\{0,1\}^{*},\qquad S\in\mathrm{BPL}\ \Longrightarrow\ S\in\mathrm{L}?
+--   $$
+--
+--
+--   Here $\mathrm{BPL}$ consists of total decision languages recognized with two-sided error at most $1/3$ by one uniform randomized machine using logarithmic work space and polynomial time on every input and every random tape. The target is a uniform deterministic logarithmic-work-space decider for each such language.
+--
+--   A language $S$ is a set of finite binary strings; put $n=|x|$, including $n=0$. A machine has a finite program, one two-way read-only input tape bounded by endmarkers, and a fixed finite number of initially blank work tapes over fixed finite alphabets. The input head cannot move outside the endmarkers. Work tapes are semi-infinite; their heads move by at most one cell per step. Space is the sum of the numbers of distinct work-tape cells visited, including blank cells. The read-only input and finite control are excluded from this count; all stored counters, arithmetic operands, history and auxiliary data are included. Acceptance or rejection is a halting control state, not an additional readable output tape.
+--
+--   A randomized transition can obtain at most one fresh independent fair bit. Past bits cannot be revisited unless retained in counted work space. There is no random-tape address, free clock, oracle, advice, or additional uncounted storage. A deterministic machine has the same tape model and no coin transitions. One ordinary machine transition costs one time step.
+--
+--   Membership $S\in\mathrm{BPL}$ means that there exist one randomized program $R$ and positive integers $K,C,d$ such that for every input $x$ and every realization of its random choices, $R$ visits at most
+--
+--
+--   $$
+--   K\lceil\log_2(n+2)\rceil
+--   $$
+--
+--
+--   work cells and halts with a bit in at most $T(n)=C(n+2)^d$ steps. In addition, for every $x$,
+--
+--
+--   $$
+--   \Pr[R(x)=\mathbf 1_S(x)]\ge 2/3.
+--   $$
+--
+--
+--   The probability is only over internal coins. Exactly, supply a uniform string $u\in\{0,1\}^{T(n)}$, consuming one bit whenever requested and ignoring the unused suffix; the success requirement is
+--
+--
+--   $$
+--   3\bigl|\{u\in\{0,1\}^{T(n)}:R(x;u)=\mathbf1_S(x)\}\bigr|\ge 2\cdot2^{T(n)}.
+--   $$
+--
+--
+--   This finite counting formula defines the probability; it is not an extra operation available to the machine. The space and time bounds hold on every random string, not merely in expectation. Success is required separately on every member and nonmember, not only for a typical input distribution. No promise excludes inputs with intermediate acceptance probability: a valid decider for $S$ must meet the appropriate bound on every binary string.
+--
+--   Membership $S\in\mathrm{L}$ means that there exist one deterministic program $D$ and a positive integer $K'$ such that for every $x$, $D$ halts with $\mathbf1_S(x)$ and visits at most $K'\lceil\log_2(n+2)\rceil$ work cells. In this bounded-input-head model there are only polynomially many configurations at a fixed input length. A halting deterministic run cannot repeat a configuration, so a separate polynomial time guarantee follows. The program and its constants may depend on $S$, but not on the particular input or its length.
+--
+--   The deterministic machine may have a different space constant, time exponent and computation from the randomized decider. Uniformity means a single finite program serves all input lengths, without length-dependent advice. Deterministic machines are a special case of randomized machines, so $\mathrm{L}\subseteq\mathrm{BPL}$. The question asks for the reverse inclusion of languages; it does not prescribe a pseudorandom-generator construction or a compiler transforming arbitrary machine descriptions.
+--
+--   Give a complete, mathematically correct proof checked in Lean of the inclusion in the statement, or of its logical negation
+--
+--
+--   $$
+--   \exists S\subseteq\{0,1\}^{*},\qquad S\in\mathrm{BPL}\ \land\ S\notin\mathrm{L}.
+--   $$
+--
+--
+--   A positive proof must establish a uniform deterministic decider with one logarithmic work-space bound for every language satisfying the full randomized definition. A negative proof must establish one fixed total language with a valid bounded-error randomized decider and exclude every deterministic decider with every constant logarithmic space bound for that language.
+--
+--   Extra polylogarithmic space, a rereadable uncounted random tape, advice, an oracle, a promise-problem separation, or correctness only at selected lengths does not meet this target. A failed generator construction or a lower bound for a restricted family of simulations does not rule out all deterministic deciders. Unproved hardness assumptions yield conditional results only. This is a yes/no class-comparison question with an exact probability threshold, not a numerical approximation target.
+-- source:
+--   TCS-0026, L versus BPL, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-0026. Avi Wigderson Mathematics and Computation, Draft dated 6 August 2019, Chapter 14, printed pp. 154–156: space and one-way randomness conventions, Theorems 14.4–14.6 and Conjecture 14.7 read; do not infer current status from the textbook alone https://www.math.ias.edu/files/Book-online-Aug0619.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Machines.lean (Atlas500.GroupC.TCS0026).
+
+import Definitions.hex_30.hex_ef.Def_TCS500_C_Machines
+
+theorem TCS500.Atlas.TCS0026 :
+    Atlas500.GroupC.TCS0026 := by sorry

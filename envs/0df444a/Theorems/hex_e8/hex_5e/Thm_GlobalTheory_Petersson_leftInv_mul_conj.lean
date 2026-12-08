@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_5e.Thm_GlobalTheory_Petersson_leftInv_mul_conj
 -- name    : GlobalTheory.Petersson.leftInv_mul_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:45:59.269832+00:00
 -- url     : https://prove2.me/theorems/e85e59a2-f22e-5a05-9e99-192b43e93d84

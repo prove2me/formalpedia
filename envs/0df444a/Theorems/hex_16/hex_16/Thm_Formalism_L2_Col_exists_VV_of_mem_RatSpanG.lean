@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_16.Thm_Formalism_L2_Col_exists_VV_of_mem_RatSpanG
 -- name    : Formalism.L2.Col.exists_VV_of_mem_RatSpanG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:39:49.153483+00:00
 -- url     : https://prove2.me/theorems/16168e1f-17ab-5f1a-b27b-f797113f66d8

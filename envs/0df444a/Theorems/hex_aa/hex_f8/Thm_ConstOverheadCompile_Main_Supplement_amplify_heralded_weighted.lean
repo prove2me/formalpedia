@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_f8.Thm_ConstOverheadCompile_Main_Supplement_amplify_heralded_weighted
 -- name    : ConstOverheadCompile.Main.Supplement.amplify_heralded_weighted
--- status  : Open
+-- status  : Proved
 -- author  : @Robin Kothari
 -- created : 2026-12-08T03:23:30.981925+00:00
 -- url     : https://prove2.me/theorems/aaf89630-6248-5a80-ae65-6ddeb86492cc

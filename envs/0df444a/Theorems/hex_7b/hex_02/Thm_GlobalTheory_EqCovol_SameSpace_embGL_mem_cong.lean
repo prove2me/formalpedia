@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_02.Thm_GlobalTheory_EqCovol_SameSpace_embGL_mem_cong
 -- name    : GlobalTheory.EqCovol.SameSpace.embGL_mem_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:24:11.107967+00:00
 -- url     : https://prove2.me/theorems/7b02e3bc-ef2a-57eb-97f1-56a84de3736c

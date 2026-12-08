@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_01.Thm_GlobalTheory_KappaModel_kappa_model
 -- name    : GlobalTheory.KappaModel.kappa_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T01:33:18.05943+00:00
 -- url     : https://prove2.me/theorems/7101b934-8879-5eae-924a-c71c5ec2fe1c

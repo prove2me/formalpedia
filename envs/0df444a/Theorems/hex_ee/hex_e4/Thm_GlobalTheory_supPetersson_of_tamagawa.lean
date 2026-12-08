@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_e4.Thm_GlobalTheory_supPetersson_of_tamagawa
 -- name    : GlobalTheory.supPetersson_of_tamagawa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:08:13.562496+00:00
 -- url     : https://prove2.me/theorems/eee43875-2c87-5886-89d1-d1ed1a299cfe

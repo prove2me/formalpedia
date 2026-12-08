@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_74.Thm_GlobalTheory_EigAgree_eig_agree
 -- name    : GlobalTheory.EigAgree.eig_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:41:55.72783+00:00
 -- url     : https://prove2.me/theorems/b974f400-eef3-537a-b046-db78f9ac8f80

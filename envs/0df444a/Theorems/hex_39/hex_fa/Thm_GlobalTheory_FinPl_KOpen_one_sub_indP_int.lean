@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_fa.Thm_GlobalTheory_FinPl_KOpen_one_sub_indP_int
 -- name    : GlobalTheory.FinPl.KOpen.one_sub_indP_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:59:01.733478+00:00
 -- url     : https://prove2.me/theorems/39fac4dc-9680-5cb9-ac58-8f95e71d0327

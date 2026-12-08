@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_fa.Thm_GlobalTheory_IwHtLine_exists_isIwaHtG
 -- name    : GlobalTheory.IwHtLine.exists_isIwaHtG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:33:32.312243+00:00
 -- url     : https://prove2.me/theorems/21fada17-4ad1-512e-8f11-bfc307ff0569

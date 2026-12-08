@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_16.Thm_GlobalTheory_ResLine_HtCont_isCompact_and_continuous
 -- name    : GlobalTheory.ResLine.HtCont.isCompact_and_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:26:19.231172+00:00
 -- url     : https://prove2.me/theorems/1f1600cc-6f1e-5387-89fc-fa5234a17784

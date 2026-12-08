@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_9d.Thm_GlobalTheory_Asc_FBL_besGrp_act_xLast
 -- name    : GlobalTheory.Asc.FBL.besGrp_act_xLast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:51:19.876015+00:00
 -- url     : https://prove2.me/theorems/b19dc7cd-e47d-52ef-8d3b-42f79ae1bbc9

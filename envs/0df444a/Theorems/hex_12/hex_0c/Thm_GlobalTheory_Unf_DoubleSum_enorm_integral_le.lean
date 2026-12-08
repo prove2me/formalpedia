@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_0c.Thm_GlobalTheory_Unf_DoubleSum_enorm_integral_le
 -- name    : GlobalTheory.Unf.DoubleSum.enorm_integral_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:08:19.8349+00:00
 -- url     : https://prove2.me/theorems/120cdaef-0018-54ac-860f-ad322f901629

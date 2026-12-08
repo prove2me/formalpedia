@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_67.Thm_GlobalTheory_FinValAlg_isAlgebraic_unit_zpow
 -- name    : GlobalTheory.FinValAlg.isAlgebraic_unit_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:24:03.498496+00:00
 -- url     : https://prove2.me/theorems/5e67b36c-2d63-5242-87f0-13930dc0b1f4

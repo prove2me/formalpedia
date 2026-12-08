@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_62.Thm_GlobalTheory_T_extendByZero_right_mem_core_lattice
 -- name    : GlobalTheory.T.extendByZero_right_mem_core_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:13:33.415002+00:00
 -- url     : https://prove2.me/theorems/9c625d8e-2d63-5ea6-bb3f-cb35bd3da54e

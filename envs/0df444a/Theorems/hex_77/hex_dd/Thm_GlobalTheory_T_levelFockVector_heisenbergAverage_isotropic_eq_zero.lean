@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_dd.Thm_GlobalTheory_T_levelFockVector_heisenbergAverage_isotropic_eq_zero
 -- name    : GlobalTheory.T.levelFockVector_heisenbergAverage_isotropic_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:48.367263+00:00
 -- url     : https://prove2.me/theorems/77ddb050-1bbb-549e-af7b-5d5824a536d4

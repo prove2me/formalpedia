@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_08.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_FL_linInd_embP
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.FL.linInd_embP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:27:56.045502+00:00
 -- url     : https://prove2.me/theorems/580845f0-25b6-51aa-aeb1-ddd7d6cd383c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_70.Thm_UpperTheory_Gal_W2_TanChart_holds
 -- name    : UpperTheory.Gal.W2.TanChart_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:33:19.287516+00:00
 -- url     : https://prove2.me/theorems/6f70f229-2000-580b-8955-373044375b58

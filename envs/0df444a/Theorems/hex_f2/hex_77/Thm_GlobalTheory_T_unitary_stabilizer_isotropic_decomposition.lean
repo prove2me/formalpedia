@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_77.Thm_GlobalTheory_T_unitary_stabilizer_isotropic_decomposition
 -- name    : GlobalTheory.T.unitary_stabilizer_isotropic_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:24:01.04989+00:00
 -- url     : https://prove2.me/theorems/f277069f-94bc-5360-840f-835a60e5c23e

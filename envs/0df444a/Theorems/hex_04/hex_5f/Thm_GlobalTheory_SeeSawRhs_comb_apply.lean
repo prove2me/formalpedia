@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_5f.Thm_GlobalTheory_SeeSawRhs_comb_apply
 -- name    : GlobalTheory.SeeSawRhs.comb_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:08:26.556911+00:00
 -- url     : https://prove2.me/theorems/045f5012-d81e-59f9-9d31-32fd14390281

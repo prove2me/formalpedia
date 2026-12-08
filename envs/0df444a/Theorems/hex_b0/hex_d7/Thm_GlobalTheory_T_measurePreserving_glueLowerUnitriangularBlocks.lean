@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_d7.Thm_GlobalTheory_T_measurePreserving_glueLowerUnitriangularBlocks
 -- name    : GlobalTheory.T.measurePreserving_glueLowerUnitriangularBlocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:58:07.799097+00:00
 -- url     : https://prove2.me/theorems/b0d79653-29a3-5907-b464-86dbaeff0b81

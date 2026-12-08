@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_c7.Thm_GlobalTheory_T_tsum_adelicMatrixSchwartzMajorant_rational_ne_top
 -- name    : GlobalTheory.T.tsum_adelicMatrixSchwartzMajorant_rational_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:37:18.48653+00:00
 -- url     : https://prove2.me/theorems/0fc78a7c-e9c5-5c53-83ab-1aea243d6182

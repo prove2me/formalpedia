@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_4a.Thm_GlobalTheory_CompanionTheory_FJE_TransportInt_isAddFundamentalDomain_prod
 -- name    : GlobalTheory.CompanionTheory.FJE.TransportInt.isAddFundamentalDomain_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:20:30.434056+00:00
 -- url     : https://prove2.me/theorems/084a9daf-e93a-5e67-8917-9f08eb7e53c8

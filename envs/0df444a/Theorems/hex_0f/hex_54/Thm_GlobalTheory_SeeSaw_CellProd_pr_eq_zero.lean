@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_54.Thm_GlobalTheory_SeeSaw_CellProd_pr_eq_zero
 -- name    : GlobalTheory.SeeSaw.CellProd.pr_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:22:54.692577+00:00
 -- url     : https://prove2.me/theorems/0f546829-9aa7-51d2-b52b-0a55e3bab18e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_bd.Thm_GlobalTheory_T_exists_nat_mul_selfDualLatticeAtPlace_integral
 -- name    : GlobalTheory.T.exists_nat_mul_selfDualLatticeAtPlace_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T03:21:05.684027+00:00
 -- url     : https://prove2.me/theorems/b2bd0399-59fa-51d4-976c-d4c95012b6af

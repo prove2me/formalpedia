@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ad.Thm_Formalism_L2_Col_sl_insEquiv_of_val
 -- name    : Formalism.L2.Col.sl_insEquiv_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:16:49.817644+00:00
 -- url     : https://prove2.me/theorems/00ad023c-0db4-5548-ade8-7dce3649bcf2

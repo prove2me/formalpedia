@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_7b.Thm_GlobalTheory_WeilSliceUnit_isAddFundamentalDomain_prod
 -- name    : GlobalTheory.WeilSliceUnit.isAddFundamentalDomain_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:06:02.969433+00:00
 -- url     : https://prove2.me/theorems/797bf3ed-add3-5a37-987e-cf8f4ffada37

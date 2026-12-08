@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_d6.Thm_GlobalTheory_FinPl_KSplit_indQc_int
 -- name    : GlobalTheory.FinPl.KSplit.indQc_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:02:58.886632+00:00
 -- url     : https://prove2.me/theorems/8ad62f5c-2797-5d8a-9610-70e8eeaa1649

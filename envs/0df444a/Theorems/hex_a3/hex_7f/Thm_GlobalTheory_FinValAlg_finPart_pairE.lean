@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_7f.Thm_GlobalTheory_FinValAlg_finPart_pairE
 -- name    : GlobalTheory.FinValAlg.finPart_pairE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:08:21.707359+00:00
 -- url     : https://prove2.me/theorems/a37f12e4-d095-5ced-b9fd-db0a52cdd064

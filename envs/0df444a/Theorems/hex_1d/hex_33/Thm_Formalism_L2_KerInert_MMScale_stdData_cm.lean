@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_33.Thm_Formalism_L2_KerInert_MMScale_stdData_cm
 -- name    : Formalism.L2.KerInert.MMScale.stdData_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:07:23.31364+00:00
 -- url     : https://prove2.me/theorems/1d339e9f-58d5-54be-8e33-d63acf4f3cc9

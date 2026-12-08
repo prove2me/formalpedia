@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_6e.Thm_GlobalTheory_AvgJet_avg_jet
 -- name    : GlobalTheory.AvgJet.avg_jet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:34:10.906702+00:00
 -- url     : https://prove2.me/theorems/066e22e8-4782-58a2-9da1-c2ddddec5508

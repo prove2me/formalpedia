@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_12.Thm_Formalism_L2_Col_ColArg_ofTau_tau
 -- name    : Formalism.L2.Col.ColArg.ofTau_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:27:53.430412+00:00
 -- url     : https://prove2.me/theorems/1b12ad49-42c6-5afb-9711-ca8de8af1d5b

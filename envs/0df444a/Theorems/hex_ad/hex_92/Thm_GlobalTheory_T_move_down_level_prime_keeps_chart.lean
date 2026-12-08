@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_92.Thm_GlobalTheory_T_move_down_level_prime_keeps_chart
 -- name    : GlobalTheory.T.move_down_level_prime_keeps_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:43:59.029738+00:00
 -- url     : https://prove2.me/theorems/ad927fcb-84a5-508a-b725-70bbd9623477

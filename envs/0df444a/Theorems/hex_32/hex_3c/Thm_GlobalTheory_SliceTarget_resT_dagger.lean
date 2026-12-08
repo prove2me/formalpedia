@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_3c.Thm_GlobalTheory_SliceTarget_resT_dagger
 -- name    : GlobalTheory.SliceTarget.resT_dagger
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:06:09.730634+00:00
 -- url     : https://prove2.me/theorems/323ce007-e5a3-598a-aea8-821d222dc453

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_83.Thm_PositivityTheory_Rg_Rs_SmoothingSquareIntegrable_memL2_of_smoothing
 -- name    : PositivityTheory.Rg.Rs.SmoothingSquareIntegrable.memL2_of_smoothing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:47:42.70195+00:00
 -- url     : https://prove2.me/theorems/e18398e2-5d0b-5ea8-b238-5da6073b6ff0

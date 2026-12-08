@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_be.Thm_GlobalTheory_T_exists_common_denominator_compact_finiteAdeles
 -- name    : GlobalTheory.T.exists_common_denominator_compact_finiteAdeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:29:18.515641+00:00
 -- url     : https://prove2.me/theorems/5abeede4-115a-5c61-8313-4574bf53b748

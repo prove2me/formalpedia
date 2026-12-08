@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f8.Thm_Formalism_L2_Col_map_mem_RatSpanG
 -- name    : Formalism.L2.Col.map_mem_RatSpanG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:39:14.153133+00:00
 -- url     : https://prove2.me/theorems/57f8454b-5bbd-57a7-9562-7984e401e8f8

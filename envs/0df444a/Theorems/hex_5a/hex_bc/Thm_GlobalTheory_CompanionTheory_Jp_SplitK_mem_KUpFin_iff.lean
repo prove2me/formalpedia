@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_bc.Thm_GlobalTheory_CompanionTheory_Jp_SplitK_mem_KUpFin_iff
 -- name    : GlobalTheory.CompanionTheory.Jp.SplitK.mem_KUpFin_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:29:13.396894+00:00
 -- url     : https://prove2.me/theorems/5abc9f14-906b-5402-842e-e67bffddcde2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_c9.Thm_GlobalTheory_UpTypeLift_isTypeAt_up
 -- name    : GlobalTheory.UpTypeLift.isTypeAt_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T00:45:44.842637+00:00
 -- url     : https://prove2.me/theorems/cbc9446f-b5f0-5165-b4b8-a1d5567ade00

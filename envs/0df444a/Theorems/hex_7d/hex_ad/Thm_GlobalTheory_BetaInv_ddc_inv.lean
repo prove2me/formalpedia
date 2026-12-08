@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ad.Thm_GlobalTheory_BetaInv_ddc_inv
 -- name    : GlobalTheory.BetaInv.ddc_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:59:55.018481+00:00
 -- url     : https://prove2.me/theorems/7daddf4e-c9b5-53f5-8720-990b01c1293e

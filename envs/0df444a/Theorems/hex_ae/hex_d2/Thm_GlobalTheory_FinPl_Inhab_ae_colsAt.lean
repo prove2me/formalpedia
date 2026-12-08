@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_d2.Thm_GlobalTheory_FinPl_Inhab_ae_colsAt
 -- name    : GlobalTheory.FinPl.Inhab.ae_colsAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:23:17.24475+00:00
 -- url     : https://prove2.me/theorems/aed293bd-5427-544b-9148-407c2b60735c

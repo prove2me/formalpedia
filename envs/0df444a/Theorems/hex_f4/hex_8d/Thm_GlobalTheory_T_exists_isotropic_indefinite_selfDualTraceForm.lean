@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_8d.Thm_GlobalTheory_T_exists_isotropic_indefinite_selfDualTraceForm
 -- name    : GlobalTheory.T.exists_isotropic_indefinite_selfDualTraceForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:34:03.990484+00:00
 -- url     : https://prove2.me/theorems/f48d0136-3d01-582f-8ddf-4b5c1a4d3571

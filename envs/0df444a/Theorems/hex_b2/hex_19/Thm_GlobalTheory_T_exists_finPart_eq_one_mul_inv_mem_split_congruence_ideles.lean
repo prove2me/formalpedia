@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_19.Thm_GlobalTheory_T_exists_finPart_eq_one_mul_inv_mem_split_congruence_ideles
 -- name    : GlobalTheory.T.exists_finPart_eq_one_mul_inv_mem_split_congruence_ideles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:06:10.697219+00:00
 -- url     : https://prove2.me/theorems/b2198d40-5495-54d2-b214-538b7f16df0d

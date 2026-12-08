@@ -1,0 +1,98 @@
+-- Prove2me | Theorems.hex_b4.hex_c7.Thm_TCS500_Atlas_TCS5326
+-- name    : TCS500.Atlas.TCS5326
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:56:14.861159+00:00
+-- url     : https://prove2.me/theorems/b4c7a2e2-6206-5760-909a-88b8cc85041e
+-- title:
+--   Interactive compression with logarithmic input-length overhead (TCS-5326)
+-- statement:
+--   Is there an absolute constant $K\in\mathbb R,\ K\ge1$ such that every two-party protocol $\pi$ on $n$-bit inputs, under every joint input distribution $\mu$, has a simulation $\rho$ with distributional error at most $1/100$ and worst-case communication at most
+--
+--
+--   $$
+--
+--   K\bigl(I_{\mu}(\pi)+1\bigr)\bigl\lceil\log_2(n+2)\bigr\rceil\quad\text{bits}?
+--
+--   $$
+--
+--
+--   Here $n\ge1$, the protocol and simulation model, internal information cost $I_{\mu}$, and joint-transcript error are defined below. There is no restriction on the finite communication cost of $\pi$, and $K$ must be independent of $n,\mu,\pi$.
+--
+--   This is an explicitly selected editorial version of the source's proposed logarithmic-loss question. The source's surrounding paragraph concerns two-party internal information, despite the article's multiparty title. It already reports that compression without an overhead is impossible. The particular logarithmic factor, constant error, additive regularization and worst-case transcript-simulation guarantee below are specified here rather than attributed verbatim to its informal sentence.
+--
+--   Alice has $x\in\{0,1\}^{n}$, Bob has $y\in\{0,1\}^{n}$, and the pair $(X,Y)$ has an arbitrary probability distribution $\mu$ on this finite product. The inputs may be correlated. Both parties know $n$, the description of $\pi$ and $\mu$. Neither party is initially given the other party's realized input. No promise is placed on the support of $\mu$.
+--
+--   A protocol uses one finite string $R$ of shared fair random bits and two finite strings $R_A,R_B$ of private fair random bits. The three strings are mutually independent and independent of $(X,Y)$. Their finite lengths may depend on the protocol and are not charged as communication. A length of zero is allowed. For each fixed public string, the protocol is a finite rooted binary communication tree: every internal node designates Alice or Bob, and the selected player sends one bit determined by their own input, private string, public string and the earlier messages. That bit selects the next child. A leaf terminates communication. The owner of the next message and termination are therefore determined by the public string and common message history, rather than by an uncharged timing channel. The transcript of communicated bits is $M$, and the augmented transcript is $T=(R,M)$. Both parties observe every communicated bit. A protocol is defined on every input pair and every coin choice. Its worst-case communication $\operatorname{CC}(\pi)$ is the maximum number of transmitted bits over all these executions; it is finite but may be arbitrarily large.
+--
+--   All local computation, protocol descriptions and shared randomness are free. There is no restriction on the number of rounds or the local running time, and no privacy requirement. No advice depending on the other party's realized private input or quantum resources are supplied; all initial resources are exactly those specified above. Protocols for different $n,\mu,\pi$ may be unrelated. This is an existence statement about finite communication protocols, not an efficient compiler for producing one from a table of $\mu$.
+--
+--   For a finite random variable $U$, its base-two Shannon entropy is
+--
+--
+--   $$
+--
+--   H(U)=-\sum_{u}\Pr[U=u]\log_2\Pr[U=u],
+--
+--   $$
+--
+--
+--   where $0\log_2 0=0$. Conditional entropy $H(U\mid V)$ is the average of $H(U\mid V=v)$ weighted by $\Pr[V=v]$, with zero-probability terms omitted. The conditional mutual information is
+--
+--
+--   $$
+--
+--   I(U;W\mid V)=H(U\mid V)-H(U\mid V,W).
+--
+--   $$
+--
+--
+--   The internal information cost in bits is
+--
+--
+--   $$
+--
+--   I_{\mu}(\pi)=I(X;T\mid Y)+I(Y;T\mid X).
+--
+--   $$
+--
+--
+--   All variables use the joint law of $\mu$ and the three independent coin strings of $\pi$. Including $R$ in $T$ accounts for public randomness; private coins are not included in that transcript. This is internal information, not the external quantity $I(X,Y;T)$, and not the distinct multiparty public-information measure introduced in the source. The quantity is finite, nonnegative and at most $2n$.
+--
+--   A simulation $\rho$ is another finite protocol in the same model, with its own independent shared and private fair coins. At its terminal leaf Alice outputs a value $T_A$ determined by her local view and Bob outputs $T_B$ determined by his. These values lie in the finite set of augmented transcripts possible for $\pi$, together with a failure symbol $\bot$. Output descriptions and their lengths are not communication costs. The simulated public string of $\pi$ is part of these output values; it need not equal $\rho$'s actual public string.
+--
+--   Let $P$ be the law of $(X,Y,T,T)$ produced by drawing $(X,Y)\sim\mu$ and executing $\pi$. Let $Q$ be the law of $(X,Y,T_A,T_B)$ produced by drawing the same input distribution and executing $\rho$. Regard both as distributions on the same finite product space, assigning zero mass to impossible original outcomes and to original failures. The simulation error is their total variation distance
+--
+--
+--   $$
+--
+--   \operatorname{err}_{\mu}(\rho,\pi)=
+--   \frac12\sum_{x,y,t_a,t_b}|P(x,y,t_a,t_b)-Q(x,y,t_a,t_b)|.
+--
+--   $$
+--
+--
+--   Thus the requirement preserves correlation with the inputs and agreement between the parties' reconstructed transcripts, except for total variation at most $1/100$. It is stronger than reproducing only an output bit of a particular function or only the unconditioned marginal law of $T$. Error is averaged under $\mu$ and the coins, whereas communication is worst case over every input pair and every coin string, including pairs of $\mu$-probability zero. There is no joint simulation of many independent copies. The $+1$ in the cost bound avoids a zero-information boundary convention, and the logarithm is of the input bit length $n$, not the number of possible inputs, the transcript length or the number of rounds.
+--
+--   Provide a complete, mathematically correct Lean proof of the universal compression statement or its full negation. Equivalently, a positive answer gives one absolute constant $K\in\mathbb R,\ K\ge1$ and proves
+--
+--
+--   $$
+--
+--   \forall n\ge1\ \forall\mu\ \forall\pi\ \exists\rho:\quad
+--   \operatorname{err}_{\mu}(\rho,\pi)\le\frac1{100}
+--   \ \land\
+--   \operatorname{CC}(\rho)\le
+--   K(I_{\mu}(\pi)+1)\lceil\log_2(n+2)\rceil.
+--
+--   $$
+--
+--
+--   A negative answer must prove that for every proposed $K\in\mathbb R,\ K\ge1$, there are $n,\mu,\pi$ in the stated domain for which every simulation with error at most $1/100$ has communication strictly larger than that bound. A positive theorem only for product input distributions or public-coin original protocols does not cover the universal domain, although a matching lower bound within either subclass can refute the universal statement. Refuting only constant-overhead compression does not refute the logarithmic allowance. An expected-communication upper bound must be converted to the specified worst-case guarantee; error slack and an increased absolute constant can permit such a conversion. A theorem for external or multiparty public information must establish the claimed conclusion for the internal-information measure defined here to qualify. Likewise, failure of one simulation construction is not a lower bound for all simulations. The chosen constant simulation error is part of the mathematical proposition; the benchmark asks for a proof of that proposition or negation, rather than an approximate numerical verdict.
+-- source:
+--   TCS-5326, Interactive compression with logarithmic input-length overhead, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-5326. Iordanis Kerenidis; Adi Rosén; Florent Urrutia Multi-Party Protocols, Information Complexity and Privacy, Published 19 August 2016. Introduction p. 57:2: the complete paragraph around the imported question concerns two-party information cost, acknowledges known non-compressibility without loss, and proposes small loss such as logarithmic input-size dependence. Section 5.1 pp. 57:10–57:11 treats a different multiparty public-information compression theorem. https://doi.org/10.4230/LIPIcs.MFCS.2016.57. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Communication.lean (Atlas500.GroupC.TCS5326).
+
+import Definitions.hex_15.hex_d2.Def_TCS500_C_Communication
+
+theorem TCS500.Atlas.TCS5326 :
+    Atlas500.GroupC.TCS5326 := by sorry

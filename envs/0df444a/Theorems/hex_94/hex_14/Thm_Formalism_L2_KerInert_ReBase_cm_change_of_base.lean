@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_14.Thm_Formalism_L2_KerInert_ReBase_cm_change_of_base
 -- name    : Formalism.L2.KerInert.ReBase.cm_change_of_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:29:48.399068+00:00
 -- url     : https://prove2.me/theorems/94147422-02ed-54f4-8b29-3c985582b994

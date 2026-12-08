@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_59.Thm_GlobalTheory_FinPl_KSplit_eQ_mul_of_out
 -- name    : GlobalTheory.FinPl.KSplit.eQ_mul_of_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:01:14.025064+00:00
 -- url     : https://prove2.me/theorems/3b5947d6-1633-5eee-bcd0-82dc2e233e7f

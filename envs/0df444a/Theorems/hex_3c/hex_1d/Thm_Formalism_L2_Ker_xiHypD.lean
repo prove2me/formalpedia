@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_1d.Thm_Formalism_L2_Ker_xiHypD
 -- name    : Formalism.L2.Ker.xiHypD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:03:05.321285+00:00
 -- url     : https://prove2.me/theorems/3c1d2d52-87a9-58d6-a39d-c09c2380c355

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_2e.Thm_GlobalTheory_SeeSaw_TupModel_two_eq
 -- name    : GlobalTheory.SeeSaw.TupModel.two_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:28:25.746771+00:00
 -- url     : https://prove2.me/theorems/c62e8c01-3a90-5496-ad27-19877f3ac685

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_a1.Thm_GlobalTheory_CompanionTheory_EisZero_char_integral
 -- name    : GlobalTheory.CompanionTheory.EisZero.char_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:03:44.146067+00:00
 -- url     : https://prove2.me/theorems/e1a18053-5d35-58ef-9fa6-9f95151f2d8a

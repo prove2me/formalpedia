@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_1c.Thm_GlobalTheory_HaarFJInt_mem_KO_iff_prod
 -- name    : GlobalTheory.HaarFJInt.mem_KO_iff_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:05:45.250136+00:00
 -- url     : https://prove2.me/theorems/e21c1735-c826-507c-81c1-b54cba18d404

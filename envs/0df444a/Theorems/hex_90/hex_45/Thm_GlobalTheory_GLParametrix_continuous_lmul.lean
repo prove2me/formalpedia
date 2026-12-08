@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_45.Thm_GlobalTheory_GLParametrix_continuous_lmul
 -- name    : GlobalTheory.GLParametrix.continuous_lmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:22:26.108102+00:00
 -- url     : https://prove2.me/theorems/9045bc6b-f592-56b6-bb98-f23c41d4c475

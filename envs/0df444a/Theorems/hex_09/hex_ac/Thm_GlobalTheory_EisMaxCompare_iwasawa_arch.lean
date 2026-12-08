@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ac.Thm_GlobalTheory_EisMaxCompare_iwasawa_arch
 -- name    : GlobalTheory.EisMaxCompare.iwasawa_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:23:18.79557+00:00
 -- url     : https://prove2.me/theorems/09ac639e-0a6d-5375-be4a-f020fe136e02

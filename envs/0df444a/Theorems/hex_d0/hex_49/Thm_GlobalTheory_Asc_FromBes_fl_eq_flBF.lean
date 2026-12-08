@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_49.Thm_GlobalTheory_Asc_FromBes_fl_eq_flBF
 -- name    : GlobalTheory.Asc.FromBes.fl_eq_flBF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:59:41.445487+00:00
 -- url     : https://prove2.me/theorems/d049769c-5f75-5b78-8fad-878693eb6650

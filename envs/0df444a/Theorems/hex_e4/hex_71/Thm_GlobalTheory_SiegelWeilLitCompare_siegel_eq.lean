@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_71.Thm_GlobalTheory_SiegelWeilLitCompare_siegel_eq
 -- name    : GlobalTheory.SiegelWeilLitCompare.siegel_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:23:44.451946+00:00
 -- url     : https://prove2.me/theorems/e4713f8f-bb40-50c9-8628-86c570d51184

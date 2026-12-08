@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_79.Thm_GlobalTheory_ConstTermGrowth_uniform_growth
 -- name    : GlobalTheory.ConstTermGrowth.uniform_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:49:24.179346+00:00
 -- url     : https://prove2.me/theorems/e37961c1-76dd-5a41-b4b7-03ceb2091ec3

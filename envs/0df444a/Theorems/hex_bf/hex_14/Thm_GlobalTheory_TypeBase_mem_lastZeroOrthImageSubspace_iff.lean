@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_14.Thm_GlobalTheory_TypeBase_mem_lastZeroOrthImageSubspace_iff
 -- name    : GlobalTheory.TypeBase.mem_lastZeroOrthImageSubspace_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:09:26.633358+00:00
 -- url     : https://prove2.me/theorems/bf145241-ca51-534c-9368-5888757a03e3

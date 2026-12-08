@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_70.Thm_GlobalTheory_LiftLevel_DatSum_tr_sub
 -- name    : GlobalTheory.LiftLevel.DatSum.tr_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:40:39.863406+00:00
 -- url     : https://prove2.me/theorems/19708dbd-7595-5940-8f16-88b17648d5e7

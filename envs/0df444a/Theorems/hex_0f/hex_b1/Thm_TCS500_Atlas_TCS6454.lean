@@ -1,0 +1,51 @@
+-- Prove2me | Theorems.hex_0f.hex_b1.Thm_TCS500_Atlas_TCS6454
+-- name    : TCS500.Atlas.TCS6454
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:52:02.400584+00:00
+-- url     : https://prove2.me/theorems/0fb13f23-ec19-54e5-8110-4f394f644713
+-- title:
+--   Low-noise LPN hardness from Nearest Codeword hardness (TCS-6454)
+-- statement:
+--   Does the following implication hold?
+--
+--
+--   $$
+--
+--   \operatorname{NCP}_2\notin\mathrm{BPP}\quad\Longrightarrow\quad
+--   \forall D\in\mathrm{PPT}\ \forall c>0\ \exists n_0\ge9\ \forall n\ge n_0:
+--   \quad n\text{ a square}\ \Longrightarrow\ \operatorname{Adv}_D(n)<n^{-c}.
+--
+--   $$
+--
+--
+--   Here $\operatorname{NCP}_2$ is the unrestricted binary Nearest Codeword decision problem defined below. The distinguisher receives either $(A,As+e)$ or $(A,u)$, with a uniform $n^2\times n$ binary matrix, independent uniform secret and comparison vector, and independent noise bits of probability $1/\sqrt n$. The conclusion requires negligible advantage at all sufficiently large square dimensions for every uniform classical probabilistic polynomial-time distinguisher.
+--
+--   The field $\mathbb F_2=\{0,1\}$ uses addition and multiplication modulo two. For a binary vector $v$, its Hamming weight $\operatorname{wt}(v)$ is the number of its one coordinates. An instance of $\operatorname{NCP}_2$ is an explicitly given binary matrix $G\in\mathbb F_2^{a\times b}$, a binary vector $y\in\mathbb F_2^a$ and an integer $t$ with $0\le t\le a$, where $a,b\ge1$. It is a YES instance exactly when some $z\in\mathbb F_2^b$ has $\operatorname{wt}(Gz-y)\le t$. The input lists the dimensions, entries and threshold with delimiters, using binary integers and row-major matrix entries. Invalid encodings are NO instances. There is no rank, balance, noise-distribution or closeness promise, and the task asks for one decision bit, not a codeword.
+--
+--   A language is in BPP if a single probabilistic Turing machine halts within a polynomial in the total binary input length on every input and every random tape, and answers correctly with probability at least $2/3$ on every input. Its fair random bits are private; no advice or oracle is supplied. The premise means that no such machine decides this entire Nearest Codeword language.
+--
+--   For the average-case experiments let $n=q^2$ with an integer $q\ge3$. Independently draw all entries of $A$, all bits of $s$, and all bits of $u$ uniformly. In the noisy experiment draw $e_1,\ldots,e_{n^2}$ independently with $\Pr[e_i=1]=1/q$, also independently of $A,s,u$. The noisy vector is $As+e$, computed over $\mathbb F_2$; the other experiment uses $u$. The distinguisher receives $1^n$, the row-major entries of $A$, and the corresponding vector with fixed delimiters. The sample count is exactly $n^2$. It receives neither $s$ nor $e$, and cannot request extra samples. Square dimensions make the noise probability exactly rational.
+--
+--   A distinguisher $D\in\mathrm{PPT}$ is one classical probabilistic Turing machine outputting a bit in worst-case polynomial time in the encoded input length, on every random tape. On these inputs that is equivalent to a polynomial in $n$. Its description is independent of $n$, and it has no advice, oracle or preprocessing depending on the particular random matrix. The advantage is
+--
+--
+--   $$
+--
+--   \operatorname{Adv}_D(n)=\left|\Pr[D(1^n,A,As+e)=1]-\Pr[D(1^n,A,u)=1]\right|,
+--
+--   $$
+--
+--
+--   where both probabilities include all experiment randomness and the independent internal randomness of $D$.
+--
+--   The conclusion is eventual negligible advantage along the square dimensions: for each fixed distinguisher and positive exponent there is a threshold beyond which every square dimension satisfies the displayed upper bound. Its failure means that some fixed distinguisher and exponent have inverse-polynomial advantage at arbitrarily large square dimensions. The formulation uses this stronger length convention on 18 September 2026. The unrestricted decision premise, exact sample count and exact noise rate remain editorial specifications of the broader source direction, rather than a theorem stated verbatim there.
+--
+--   Give a complete mathematically correct Lean-checked proof or refutation of the displayed implication. An affirmative proof must obtain eventual negligible advantage, including exclusion of a distinguisher that succeeds only on an unbounded subsequence of square dimensions. A sufficient route converts any such nonnegligible distinguisher into a BPP decider for the entire unrestricted Nearest Codeword language. A refutation must establish both the Nearest Codeword premise and a distinguisher violating the conclusion; an oracle separation or failure of a particular reduction is insufficient. An additional dual-code hardness assumption, a different sample/noise regime or only the exclusion of distinguishers successful at every sufficiently large length does not settle this target.
+-- source:
+--   TCS-6454, Low-noise LPN hardness from Nearest Codeword hardness, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6454. Divesh Aggarwal; Rishav Gupta; Hai Hoang Nguyen; Kel Zin Tan; Prashant Nalini Vasudevan Towards Worst-case Hardness for Low-Noise LPN, Revision 1, 8 September 2026; §1.2 standard worst-case foundations, Definition 2.3 and Theorem 1.1; the card explicitly specializes the broader research direction. https://eccc.weizmann.ac.il/report/2026/095/. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Crypto.lean (Atlas500.B.tcs6454).
+
+import Definitions.hex_55.hex_1d.Def_TCS500_B_Crypto
+
+theorem TCS500.Atlas.TCS6454 :
+    Atlas500.B.tcs6454 := by sorry

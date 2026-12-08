@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_fd.Thm_GlobalTheory_T_exists_orbit_family_adapted_lattice_split_support
 -- name    : GlobalTheory.T.exists_orbit_family_adapted_lattice_split_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T19:12:36.391402+00:00
 -- url     : https://prove2.me/theorems/11fdd753-71af-5b88-a767-cfcf17bb1522

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_8d.Thm_GlobalTheory_HCA_solG_of_polyLap
 -- name    : GlobalTheory.HCA.solG_of_polyLap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:12:22.854745+00:00
 -- url     : https://prove2.me/theorems/f88db819-6eff-51dc-a259-e38f36c7e15b

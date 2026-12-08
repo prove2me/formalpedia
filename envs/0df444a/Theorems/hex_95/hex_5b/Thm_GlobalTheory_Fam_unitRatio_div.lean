@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_5b.Thm_GlobalTheory_Fam_unitRatio_div
 -- name    : GlobalTheory.Fam.unitRatio_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:01:04.299571+00:00
 -- url     : https://prove2.me/theorems/955b9624-92a1-5080-80cd-9a1a0078ffff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_11.Thm_GlobalTheory_T_discriminantModule_isometries_eq_normOne_residues
 -- name    : GlobalTheory.T.discriminantModule_isometries_eq_normOne_residues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:35:51.69363+00:00
 -- url     : https://prove2.me/theorems/78114b49-cf67-5665-aa88-bd49795bf311

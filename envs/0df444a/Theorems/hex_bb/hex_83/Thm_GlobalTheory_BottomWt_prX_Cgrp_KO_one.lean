@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_83.Thm_GlobalTheory_BottomWt_prX_Cgrp_KO_one
 -- name    : GlobalTheory.BottomWt.prX_Cgrp_KO_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:55:19.106826+00:00
 -- url     : https://prove2.me/theorems/bb838c34-3385-59a7-a7f2-6fd265b54941

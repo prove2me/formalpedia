@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_34.Thm_GlobalTheory_T_quotient_integral_vanish_of_iterated_finite_integrals
 -- name    : GlobalTheory.T.quotient_integral_vanish_of_iterated_finite_integrals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:04:29.523792+00:00
 -- url     : https://prove2.me/theorems/b334b739-6dee-52b3-8456-5ccb63e85527

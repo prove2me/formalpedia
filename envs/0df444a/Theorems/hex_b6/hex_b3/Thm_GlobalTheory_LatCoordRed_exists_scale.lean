@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b3.Thm_GlobalTheory_LatCoordRed_exists_scale
 -- name    : GlobalTheory.LatCoordRed.exists_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:20:04.418874+00:00
 -- url     : https://prove2.me/theorems/b6b3e21a-b65a-5602-98da-2433bd4d3523

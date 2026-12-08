@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_79.Thm_Formalism_L2_Col_referenceKernelEquiv_of_lastComponent
 -- name    : Formalism.L2.Col.referenceKernelEquiv_of_lastComponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:01:07.06511+00:00
 -- url     : https://prove2.me/theorems/6f797dc6-6674-5cf7-a4fa-5237a2a22742

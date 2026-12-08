@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d9.Thm_GlobalTheory_CurveDictionary_frobExists
 -- name    : GlobalTheory.CurveDictionary.frobExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:21:07.480653+00:00
 -- url     : https://prove2.me/theorems/5dd965a3-8603-538f-a403-f86e9900ea5d

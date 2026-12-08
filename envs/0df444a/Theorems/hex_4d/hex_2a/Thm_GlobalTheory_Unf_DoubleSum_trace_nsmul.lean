@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_2a.Thm_GlobalTheory_Unf_DoubleSum_trace_nsmul
 -- name    : GlobalTheory.Unf.DoubleSum.trace_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:25:49.568145+00:00
 -- url     : https://prove2.me/theorems/4d2a7bf4-c54d-5296-911c-6ef3445b1ce8

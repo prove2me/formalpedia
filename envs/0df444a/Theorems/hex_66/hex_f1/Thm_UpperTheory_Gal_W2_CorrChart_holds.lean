@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_f1.Thm_UpperTheory_Gal_W2_CorrChart_holds
 -- name    : UpperTheory.Gal.W2.CorrChart_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:04:37.804133+00:00
 -- url     : https://prove2.me/theorems/66f167b6-0792-56dd-b5d8-bcd7c7069b10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_5e.Thm_GlobalTheory_CompanionTheory_PcB_blockMatrix_upper
 -- name    : GlobalTheory.CompanionTheory.PcB.blockMatrix_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:19:58.361708+00:00
 -- url     : https://prove2.me/theorems/f75e9263-2611-5d67-894d-5418f2cde3dc

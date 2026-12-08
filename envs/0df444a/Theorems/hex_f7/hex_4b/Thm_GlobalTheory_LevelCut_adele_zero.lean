@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_4b.Thm_GlobalTheory_LevelCut_adele_zero
 -- name    : GlobalTheory.LevelCut.adele_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:23:14.671205+00:00
 -- url     : https://prove2.me/theorems/f74bd1bb-f508-526a-a76b-62690310fef3

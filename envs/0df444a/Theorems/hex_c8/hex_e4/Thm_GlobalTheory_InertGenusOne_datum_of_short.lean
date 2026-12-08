@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e4.Thm_GlobalTheory_InertGenusOne_datum_of_short
 -- name    : GlobalTheory.InertGenusOne.datum_of_short
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:11:26.51949+00:00
 -- url     : https://prove2.me/theorems/c8e45f43-9561-5dff-af38-cec42caca409

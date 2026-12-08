@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_e9.Thm_GlobalTheory_T_doubled_darboux_coordinates
 -- name    : GlobalTheory.T.doubled_darboux_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:41:59.262223+00:00
 -- url     : https://prove2.me/theorems/8ee9c26d-c90c-5510-bed6-edf74fcc7852

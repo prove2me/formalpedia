@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_c4.Thm_GlobalTheory_TypeBase_piCongrLeftMul_apply
 -- name    : GlobalTheory.TypeBase.piCongrLeftMul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:27:35.407008+00:00
 -- url     : https://prove2.me/theorems/10c45407-97b1-5ddc-acb4-229b37895fcc

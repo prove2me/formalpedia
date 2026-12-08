@@ -1,0 +1,65 @@
+-- Prove2me | Theorems.hex_3d.hex_35.Thm_TCS500_Atlas_TCS1015
+-- name    : TCS500.Atlas.TCS1015
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:49:44.744764+00:00
+-- url     : https://prove2.me/theorems/3d352d73-6dbf-5611-8b63-c0caba6a9b93
+-- title:
+--   Seeded extraction with constant total entropy loss (TCS-1015)
+-- statement:
+--   Do there exist an explicit family of ordinary seeded extractors and absolute constants $C,\Delta\in\mathbb N$ such that, for every integer $n\ge2$ and $0\le k\le n$, the family supplies a function
+--
+--
+--   $$
+--   \operatorname{Ext}_{n,k}:\{0,1\}^{n}\times\{0,1\}^{d(n,k)}\longrightarrow\{0,1\}^{m(n,k)}
+--   $$
+--
+--
+--   with
+--
+--
+--   $$
+--   d(n,k)\le C\lceil\log_2 n\rceil,\qquad 0\le k+d(n,k)-m(n,k)\le\Delta,
+--   $$
+--
+--
+--   and, for every distribution $X$ on $\{0,1\}^{n}$ with min-entropy at least $k$,
+--
+--
+--   $$
+--   \operatorname{TV}\bigl(\operatorname{Ext}_{n,k}(X,U_{d(n,k)}),U_{m(n,k)}\bigr)\le1/100?
+--   $$
+--
+--
+--   The seed is uniform and independent of $X$. Explicitness means uniform deterministic evaluation in time polynomial in $n$, with the same algorithm and polynomial for all $n,k$. This is the constant-total-entropy-loss question in Vadhan's Open Problem 6.41.
+--
+--   All lengths $n,k,d,m$ are integers measured in bits, with $d,m\ge0$, and logarithms have base two. For a finite random variable $X$,
+--
+--
+--   $$
+--   H_{\infty}(X)=-\log_2\max_x\Pr[X=x].
+--   $$
+--
+--
+--   Thus the source promise is $\Pr[X=x]\le2^{-k}$ for every $n$-bit string $x$. The source may have arbitrary dependencies between its coordinates and need not be samplable by an efficient algorithm. The extractor receives a sample string, not a description of its distribution. $U_t$ denotes the uniform distribution on all $t$-bit strings, including the unique empty string when $t=0$. For distributions $P,Q$ on the same finite set,
+--
+--
+--   $$
+--   \operatorname{TV}(P,Q)=\tfrac12\sum_z|P(z)-Q(z)|.
+--   $$
+--
+--
+--   The condition is statistical and quantifies over every promised source, with no computational restriction on a test of the output.
+--
+--   A family is explicit if there are two fixed deterministic multitape Turing machines and integers $K,q\ge1$: a parameter machine on $(1^n,k)$, with $k$ in binary, outputs $d(n,k),m(n,k)$ in binary; an evaluation machine on $(1^n,k,x,y)$ outputs the entire $m(n,k)$-bit string. Both halt within $K(n+1)^q$ steps on all valid inputs. All preprocessing and output writing are counted. There is no advice, oracle, randomized construction or length-dependent table supplied for free. The machines, $C,\Delta,K,q$ are chosen before $n,k$ and before the source distribution.
+--
+--   Total entropy loss means $k+d-m$: it counts the source's guaranteed entropy together with all perfect seed bits consumed. This ordinary extractor requirement concerns the output distribution alone. It does not require that the output remain uniform when the seed is separately disclosed. A strong extractor, whose output is uniform jointly with a disclosed seed, may be converted to an ordinary one by including its seed in the total output, but those seed bits must then be counted in $m$. The convention $m\le k+d$ is harmless output truncation for this error level. Integer entropy thresholds suffice for the stated additive-constant target; rounding down a real threshold changes the loss by less than one bit.
+--
+--   Give a complete mathematically correct Lean-checked proof or refutation of the displayed uniform construction claim. A positive answer must specify the algorithms and universal constants and prove the extraction guarantee, logarithmic seed bound, constant total loss and polynomial evaluation time throughout the parameter domain. A negative answer must rule out every such uniform family. An existence proof without efficient evaluation, a loss growing with $n$ or $k$, or an output bound that ignores consumed seed entropy does not meet the criterion.
+-- source:
+--   TCS-1015, Seeded extraction with constant total entropy loss, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-1015. Salil P. Vadhan Pseudorandomness, Section 6.1; Table 6.2, Corollaries 6.39–6.40 and Open Problem 6.41, printed pages 199–200 (PDF pages 202–203). https://people.seas.harvard.edu/~salil/pseudorandomness/pseudorandomness-published-Dec12.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupC/Derandomization.lean (Atlas500.GroupC.TCS1015).
+
+import Definitions.hex_36.hex_f5.Def_TCS500_C_Circuits
+
+theorem TCS500.Atlas.TCS1015 :
+    Atlas500.GroupC.TCS1015 := by sorry

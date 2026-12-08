@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_26.Thm_GlobalTheory_BumpMixSum_finite_rat_mem
 -- name    : GlobalTheory.BumpMixSum.finite_rat_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:04:31.725213+00:00
 -- url     : https://prove2.me/theorems/4426336d-d1b7-52e9-9c53-765d50a8c77d

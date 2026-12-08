@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ca.Thm_GlobalTheory_LastOpPf_mxAt_adj
 -- name    : GlobalTheory.LastOpPf.mxAt_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:54:56.61327+00:00
 -- url     : https://prove2.me/theorems/5dca4884-02c2-51ff-bcce-fa064d2f0ded

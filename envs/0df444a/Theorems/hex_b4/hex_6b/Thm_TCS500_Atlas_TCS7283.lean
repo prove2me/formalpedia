@@ -1,0 +1,104 @@
+-- Prove2me | Theorems.hex_b4.hex_6b.Thm_TCS500_Atlas_TCS7283
+-- name    : TCS500.Atlas.TCS7283
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:50:10.410731+00:00
+-- url     : https://prove2.me/theorems/b46b4ef4-2cec-5cf2-b864-dfc96d2e2387
+-- title:
+--   Superpolynomial semidefinite extension complexity of perfect matching (TCS-7283)
+-- statement:
+--   Is the semidefinite extension complexity of the perfect-matching polytopes of complete graphs unbounded by every polynomial in the number of vertices? Precisely, is
+--
+--
+--   $$
+--
+--   \forall B,b\in\mathbb N_{\ge1}\quad
+--   \exists n\in\mathbb N\quad
+--   \bigl(n\ge2\ \land\ 2\mid n\ \land\
+--   \operatorname{xc}_{\mathrm{SDP}}(P_n)>Bn^b\bigr)
+--
+--   $$
+--
+--
+--   true, for the exact real semidefinite lifts defined below?
+--
+--   This is a statement about the existence of representations, with arbitrary real coefficients and no symmetry or efficient-construction requirement. The quantifiers ask whether no single polynomial bounds the entire family; they do not require a specified exponential rate or a lower bound holding at every sufficiently large even size. Integer constants express the same assertion as the inherited formulation with every pair of positive real constants $C,c$.
+--
+--   For each even integer $n\ge2$, let $[n]=\{1,\ldots,n\}$, let
+--
+--
+--   $$
+--
+--   E_n=\{\{i,j\}:i,j\in[n],\ i<j\},
+--
+--   $$
+--
+--
+--   and let $K_n=([n],E_n)$ be the finite simple undirected complete graph. A perfect matching is a subset $M\subseteq E_n$ in which every vertex belongs to exactly one edge. Its incidence vector $\chi^M\in\mathbb R^{E_n}$ has coordinate one on edges in $M$ and zero on all other edges. Define
+--
+--
+--   $$
+--
+--   P_n=\operatorname{conv}\{\chi^M:M\text{ is a perfect matching of }K_n\}.
+--
+--   $$
+--
+--
+--   The convex hull of a finite set consists of all weighted sums of its elements with nonnegative real weights summing to one. Thus $P_n$ includes exactly those convex combinations, with one coordinate for each of the $\binom n2$ edges.
+--
+--   For a positive integer $r$, let
+--
+--
+--   $$
+--
+--   \mathbb S^r=\{Y\in\mathbb R^{r\times r}:Y^{\mathsf T}=Y\},
+--   \qquad
+--   \mathbb S^r_+=\{Y\in\mathbb S^r:\forall z\in\mathbb R^r,\ z^{\mathsf T}Yz\ge0\}.
+--
+--   $$
+--
+--
+--   An affine subspace of $\mathbb S^r$ is a translate of a real linear subspace. An affine map into $\mathbb R^{E_n}$ has the form $\pi(Y)=A(Y)+a$, with $A$ real linear and $a\in\mathbb R^{E_n}$. A size-$r$ semidefinite lift of $P_n$ is a pair $(L,\pi)$, where $L\subseteq\mathbb S^r$ is an affine subspace and $\pi:\mathbb S^r\to\mathbb R^{E_n}$ is affine, satisfying the exact equality
+--
+--
+--   $$
+--
+--   P_n=\pi(L\cap\mathbb S^r_+).
+--
+--   $$
+--
+--
+--   The quantity $\operatorname{xc}_{\mathrm{SDP}}(P_n)$ is the least positive integer $r$ admitting such a pair. Every finite polytope has a finite such representation, so this minimum exists. Restricting sizes to positive integers also fixes the convention for the singleton $P_2$.
+--
+--   Size means the order of this single positive semidefinite matrix, not the number of scalar entries or inequalities. If several positive semidefinite blocks are used, their block-diagonal combination counts their total order. Coefficients of $L$ and $\pi$ may be arbitrary real numbers. No bit-length bound, computability condition, uniform algorithm producing the representations, or efficient numerical procedure is imposed. The lifted feasible set need not be bounded or strictly feasible. No invariance under permutations of graph vertices or matrix coordinates is required. The condition $Y^{\mathsf T}=Y$ is ordinary matrix symmetry and does not impose such an invariance requirement. Approximate outer representations do not meet the exact equality.
+--
+--   The inherited card uses affine projection maps. The cited survey defines lifts using linear projection maps; these conventions differ by at most one in matrix order and hence give the same polynomial-boundedness question. The original thesis asks about the polytope of all matchings, including nonperfect ones. Its family has polynomial-size exact semidefinite lifts if and only if the complete-graph perfect-matching family does, so the retained target is a polynomially equivalent formulation of the source question, not a claim that those polytopes are identical.
+--
+--   Provide a complete mathematically correct proof checked in Lean of the stated proposition or its full logical negation, for exactly the objects and size convention above.
+--
+--   A positive answer must prove that for every $B,b\in\mathbb N_{\ge1}$ there is an even $n\ge2$ for which no exact semidefinite lift has matrix order at most $Bn^b$. This includes all real affine slices and affine projection maps, without imposing symmetry, uniformity, strict feasibility or coefficient restrictions.
+--
+--   A negative answer must prove
+--
+--
+--   $$
+--
+--   \exists B,b\in\mathbb N_{\ge1}\quad
+--   \forall n\ge2\text{ with }2\mid n\quad
+--   \exists r\in\mathbb N_{\ge1}\ \exists L\subseteq\mathbb S^r\ \exists\pi:\mathbb S^r\to\mathbb R^{E_n}\quad
+--   \bigl(r\le Bn^b\ \land\ L\text{ is affine}\ \land\pi\text{ is affine}\
+--   \land\ P_n=\pi(L\cap\mathbb S^r_+)\bigr).
+--
+--   $$
+--
+--
+--   The polynomial is common to all sizes, while the representations may depend arbitrarily on $n$; an efficient construction algorithm is not additionally required.
+--
+--   A lower bound for linear lifts, coordinate-symmetric semidefinite formulations, a fixed relaxation hierarchy, or a restricted coefficient field is insufficient by itself. An approximation result or an efficient matching algorithm is not an exact semidefinite representation. Conditional results must also establish any extra hypothesis needed for the unconditional target. This is an asymptotic representation-existence proposition, so no additive numerical tolerance replaces its quantified bounds.
+-- source:
+--   TCS-7283, Superpolynomial semidefinite extension complexity of perfect matching, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-7283. Makrand Sinha Lower Bounds for Interactive Compression and Linear Programs, University of Washington doctoral dissertation. Section 8.2.1, Open Question 8.4, printed p. 158/PDF p. 169. Section 6.3.5, printed pp. 110–111/PDF pp. 121–122, discusses SDP lifts informally and explicitly omits their detailed definition; the exact definition is supplied separately here. https://digital.lib.washington.edu/server/api/core/bitstreams/a7ac9607-c4f8-4d56-9b29-0f5ef033975d/content. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupB/Oracles.lean (Atlas500.B.tcs7283).
+
+import Definitions.hex_b0.hex_77.Def_TCS500_B_Numerical
+
+theorem TCS500.Atlas.TCS7283 :
+    Atlas500.B.tcs7283 := by sorry

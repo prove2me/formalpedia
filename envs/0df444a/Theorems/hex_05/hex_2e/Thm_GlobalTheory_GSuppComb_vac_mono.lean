@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_2e.Thm_GlobalTheory_GSuppComb_vac_mono
 -- name    : GlobalTheory.GSuppComb.vac_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:08:27.590289+00:00
 -- url     : https://prove2.me/theorems/052eac1e-fd53-5077-9546-188614a305e7

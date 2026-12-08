@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_27.Thm_GlobalTheory_LocModMove_isModel_weil_off
 -- name    : GlobalTheory.LocModMove.isModel_weil_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:17:43.896144+00:00
 -- url     : https://prove2.me/theorems/8927c427-03f1-50ec-b826-e920bb4cce4c

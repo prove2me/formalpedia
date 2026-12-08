@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_bb.Thm_GlobalTheory_T_unitarySupported_splitPlaces_eq_prod_local_parts
 -- name    : GlobalTheory.T.unitarySupported_splitPlaces_eq_prod_local_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:58:43.887711+00:00
 -- url     : https://prove2.me/theorems/bdbbc9d6-d4a1-5eb1-b95e-4aa998096904

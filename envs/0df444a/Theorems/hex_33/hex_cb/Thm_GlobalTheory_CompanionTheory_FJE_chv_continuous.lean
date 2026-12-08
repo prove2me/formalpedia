@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_cb.Thm_GlobalTheory_CompanionTheory_FJE_chv_continuous
 -- name    : GlobalTheory.CompanionTheory.FJE.chv_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:24:25.040145+00:00
 -- url     : https://prove2.me/theorems/33cb8855-7a8f-51fe-80d3-b2c710716d94

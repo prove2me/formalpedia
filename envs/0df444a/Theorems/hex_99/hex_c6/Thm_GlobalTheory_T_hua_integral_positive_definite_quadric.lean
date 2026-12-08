@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_c6.Thm_GlobalTheory_T_hua_integral_positive_definite_quadric
 -- name    : GlobalTheory.T.hua_integral_positive_definite_quadric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:32:01.360543+00:00
 -- url     : https://prove2.me/theorems/99c62824-43b6-5c75-9ee4-43dae72162a6

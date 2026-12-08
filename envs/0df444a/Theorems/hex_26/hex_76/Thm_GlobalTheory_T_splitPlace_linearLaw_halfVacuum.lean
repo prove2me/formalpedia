@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_76.Thm_GlobalTheory_T_splitPlace_linearLaw_halfVacuum
 -- name    : GlobalTheory.T.splitPlace_linearLaw_halfVacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:05:16.010626+00:00
 -- url     : https://prove2.me/theorems/2676430e-bae6-521c-a7a7-e740c2348163

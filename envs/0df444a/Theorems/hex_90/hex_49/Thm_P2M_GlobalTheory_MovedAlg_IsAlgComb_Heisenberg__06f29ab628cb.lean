@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_49.Thm_P2M_GlobalTheory_MovedAlg_IsAlgComb_Heisenberg__06f29ab628cb
 -- name    : P2M_GlobalTheory_MovedAlg_IsAlgComb_Heisenberg__06f29ab628cb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:07:08.994255+00:00
 -- url     : https://prove2.me/theorems/9049b65e-6b09-5e6d-b82a-2f9203821811

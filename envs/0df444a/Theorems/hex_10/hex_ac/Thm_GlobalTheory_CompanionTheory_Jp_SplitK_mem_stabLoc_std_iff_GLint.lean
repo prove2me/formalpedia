@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ac.Thm_GlobalTheory_CompanionTheory_Jp_SplitK_mem_stabLoc_std_iff_GLint
 -- name    : GlobalTheory.CompanionTheory.Jp.SplitK.mem_stabLoc_std_iff_GLint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:25:43.959875+00:00
 -- url     : https://prove2.me/theorems/10ac8054-d9b4-5784-ab0f-4b94fcd41ae7

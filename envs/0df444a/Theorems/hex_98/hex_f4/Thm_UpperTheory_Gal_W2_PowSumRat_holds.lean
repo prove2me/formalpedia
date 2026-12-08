@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f4.Thm_UpperTheory_Gal_W2_PowSumRat_holds
 -- name    : UpperTheory.Gal.W2.PowSumRat_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:30:16.248634+00:00
 -- url     : https://prove2.me/theorems/98f47231-9b08-534c-b5ee-75660ebb788f

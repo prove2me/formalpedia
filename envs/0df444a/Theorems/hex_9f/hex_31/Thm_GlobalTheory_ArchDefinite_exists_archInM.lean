@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_31.Thm_GlobalTheory_ArchDefinite_exists_archInM
 -- name    : GlobalTheory.ArchDefinite.exists_archInM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:50:13.210664+00:00
 -- url     : https://prove2.me/theorems/9f316f27-e8d3-5dd4-b7d5-c9e650d74c68

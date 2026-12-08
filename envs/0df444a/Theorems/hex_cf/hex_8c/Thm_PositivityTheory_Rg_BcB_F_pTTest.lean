@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_8c.Thm_PositivityTheory_Rg_BcB_F_pTTest
 -- name    : PositivityTheory.Rg.BcB.F.pTTest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:42:44.117718+00:00
 -- url     : https://prove2.me/theorems/cf8c05e1-c0b9-53ec-b9c3-8643608a9bcc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_a0.Thm_Formalism_MainNotions_TestSideCounting_restOpF_of_ten
 -- name    : Formalism.MainNotions.TestSideCounting.restOpF_of_ten
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:10:38.406402+00:00
 -- url     : https://prove2.me/theorems/49a036bd-b67c-5365-960e-79550edf7c82

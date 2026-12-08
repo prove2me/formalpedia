@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_a6.Thm_GlobalTheory_ChainTw_twist_places
 -- name    : GlobalTheory.ChainTw.twist_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:50:21.345544+00:00
 -- url     : https://prove2.me/theorems/0ba6721b-28eb-5094-9207-5da6260737d5

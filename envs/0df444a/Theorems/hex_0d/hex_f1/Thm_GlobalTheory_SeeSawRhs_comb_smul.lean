@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f1.Thm_GlobalTheory_SeeSawRhs_comb_smul
 -- name    : GlobalTheory.SeeSawRhs.comb_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:27:55.831921+00:00
 -- url     : https://prove2.me/theorems/0df11004-815a-52e6-b800-a5bab16b5658

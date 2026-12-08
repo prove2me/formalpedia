@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f7.Thm_GlobalTheory_T_integral_of_keeps_selfDualLatticeLineColon
 -- name    : GlobalTheory.T.integral_of_keeps_selfDualLatticeLineColon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T03:21:26.931239+00:00
 -- url     : https://prove2.me/theorems/72f78ce1-5618-5b89-9f57-f36e8a5e85a6

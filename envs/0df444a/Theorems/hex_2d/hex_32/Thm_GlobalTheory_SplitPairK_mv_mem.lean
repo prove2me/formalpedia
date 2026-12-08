@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_32.Thm_GlobalTheory_SplitPairK_mv_mem
 -- name    : GlobalTheory.SplitPairK.mv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T01:04:45.511824+00:00
 -- url     : https://prove2.me/theorems/2d32a282-ae71-5557-849a-0caa26a4b59d

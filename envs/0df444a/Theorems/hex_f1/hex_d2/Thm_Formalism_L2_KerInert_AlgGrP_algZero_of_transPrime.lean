@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d2.Thm_Formalism_L2_KerInert_AlgGrP_algZero_of_transPrime
 -- name    : Formalism.L2.KerInert.AlgGrP.algZero_of_transPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T03:09:48.41715+00:00
 -- url     : https://prove2.me/theorems/f1d26d8e-53cb-55a1-beb0-4777b5ac4f16

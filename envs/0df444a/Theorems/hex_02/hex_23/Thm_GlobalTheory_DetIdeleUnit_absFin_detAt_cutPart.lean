@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_23.Thm_GlobalTheory_DetIdeleUnit_absFin_detAt_cutPart
 -- name    : GlobalTheory.DetIdeleUnit.absFin_detAt_cutPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:40:58.796567+00:00
 -- url     : https://prove2.me/theorems/0223b6da-0c5b-5c8f-ac30-df9ce2d5867f

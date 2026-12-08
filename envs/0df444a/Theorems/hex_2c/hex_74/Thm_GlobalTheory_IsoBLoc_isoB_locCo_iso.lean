@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_74.Thm_GlobalTheory_IsoBLoc_isoB_locCo_iso
 -- name    : GlobalTheory.IsoBLoc.isoB_locCo_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T03:20:15.386985+00:00
 -- url     : https://prove2.me/theorems/2c74dd9f-cb25-54c8-87e1-9e7590099708

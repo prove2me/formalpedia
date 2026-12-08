@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_50.Thm_UpperTheory_Gal_W2_BallChar_holds
 -- name    : UpperTheory.Gal.W2.BallChar_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:07:14.17858+00:00
 -- url     : https://prove2.me/theorems/775057c4-1528-566e-b55c-264ed3f3b5f1

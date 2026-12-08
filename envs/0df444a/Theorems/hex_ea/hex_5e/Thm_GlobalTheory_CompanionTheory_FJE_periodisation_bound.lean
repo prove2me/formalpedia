@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_5e.Thm_GlobalTheory_CompanionTheory_FJE_periodisation_bound
 -- name    : GlobalTheory.CompanionTheory.FJE.periodisation_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:21:43.192784+00:00
 -- url     : https://prove2.me/theorems/ea5e7b5c-3437-50de-9253-b259ccbdf5f2

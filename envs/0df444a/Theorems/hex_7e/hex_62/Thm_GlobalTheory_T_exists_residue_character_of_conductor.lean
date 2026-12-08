@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_62.Thm_GlobalTheory_T_exists_residue_character_of_conductor
 -- name    : GlobalTheory.T.exists_residue_character_of_conductor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:16:21.756383+00:00
 -- url     : https://prove2.me/theorems/7e62e87d-05f7-5bbb-9ac6-f79f42938eec

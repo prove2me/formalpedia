@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_f9.Thm_GlobalTheory_SeeSaw_ramIff_all
 -- name    : GlobalTheory.SeeSaw.ramIff_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:26:32.845733+00:00
 -- url     : https://prove2.me/theorems/1bf9a91b-4237-5fa0-814a-52872f9476ee

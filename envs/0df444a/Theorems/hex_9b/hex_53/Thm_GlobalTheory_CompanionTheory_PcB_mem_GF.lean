@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_53.Thm_GlobalTheory_CompanionTheory_PcB_mem_GF
 -- name    : GlobalTheory.CompanionTheory.PcB.mem_GF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:03:21.907479+00:00
 -- url     : https://prove2.me/theorems/9b53f3c2-810d-5225-a9ad-27959532b2fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_70.Thm_GlobalTheory_T_integral_exp_bk_mul_eq_zero_of_moments_zero
 -- name    : GlobalTheory.T.integral_exp_bk_mul_eq_zero_of_moments_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:07:01.4057+00:00
 -- url     : https://prove2.me/theorems/7b70f944-7b7a-5f7d-aa42-36a51de80d0d

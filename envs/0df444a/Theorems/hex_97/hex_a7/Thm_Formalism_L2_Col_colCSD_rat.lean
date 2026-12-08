@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_a7.Thm_Formalism_L2_Col_colCSD_rat
 -- name    : Formalism.L2.Col.colCSD_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:28:08.398073+00:00
 -- url     : https://prove2.me/theorems/97a7c746-5ea6-52e4-9577-c769d418af5d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_f9.Thm_GlobalTheory_CompanionTheory_LocHypProof_locHyp
 -- name    : GlobalTheory.CompanionTheory.LocHypProof.locHyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:22:21.446661+00:00
 -- url     : https://prove2.me/theorems/9bf90683-bb00-51a0-adf5-1779eb7b46dd

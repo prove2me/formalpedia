@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b1.Thm_Formalism_L2_KerInert_IntegralUnitSubstitution_add_eq_subst
 -- name    : Formalism.L2.KerInert.IntegralUnitSubstitution.add_eq_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:10:19.316522+00:00
 -- url     : https://prove2.me/theorems/52b1f6da-b976-54c5-bbf0-b7bdea743e25

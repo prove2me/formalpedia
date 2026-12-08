@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_41.Thm_PositivityTheory_Rg_BcB_CG_actVal_of
 -- name    : PositivityTheory.Rg.BcB.CG.actVal_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:44:04.407777+00:00
 -- url     : https://prove2.me/theorems/fe417ae8-cb3c-5a83-88be-63b187c4560b

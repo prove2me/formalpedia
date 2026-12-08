@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_d2.Thm_GlobalTheory_MiTop_LineV_line_of_eq
 -- name    : GlobalTheory.MiTop.LineV.line_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:07:11.69519+00:00
 -- url     : https://prove2.me/theorems/43d2b6ce-d3fa-5b3b-a21c-f89bf40d3d53

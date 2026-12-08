@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ae.Thm_UpperTheory_Gal_W2_TspDiag_holds
 -- name    : UpperTheory.Gal.W2.TspDiag_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:33:47.488594+00:00
 -- url     : https://prove2.me/theorems/90ae0af3-88e8-5fae-894a-425524bc2825

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_a5.Thm_SubdivisionSNFCore_subdiv_adj_mod4_0_balance
 -- name    : SubdivisionSNFCore.subdiv_adj_mod4_0_balance
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-08T03:58:49.9981+00:00
 -- url     : https://prove2.me/theorems/95a55f60-187b-5330-aa9d-d030c12f6a11

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_b5.Thm_GlobalTheory_T_domain_point_stabilizer_trivial
 -- name    : GlobalTheory.T.domain_point_stabilizer_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:49:13.052116+00:00
 -- url     : https://prove2.me/theorems/c5b5d311-9941-55c5-ad42-a236ad654c3c

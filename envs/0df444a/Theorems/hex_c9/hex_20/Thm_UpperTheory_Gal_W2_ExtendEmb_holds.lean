@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_20.Thm_UpperTheory_Gal_W2_ExtendEmb_holds
 -- name    : UpperTheory.Gal.W2.ExtendEmb_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:06:50.062788+00:00
 -- url     : https://prove2.me/theorems/c920c45f-26bd-509a-88dc-2fe3bd9eca05

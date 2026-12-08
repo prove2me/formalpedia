@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b9.Thm_GlobalTheory_GlobalClauses_exists_local_point
 -- name    : GlobalTheory.GlobalClauses.exists_local_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:48:10.7989+00:00
 -- url     : https://prove2.me/theorems/9db9cc26-7b15-5f46-8fe0-7ec6e284a987

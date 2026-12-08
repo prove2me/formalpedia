@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_1d.Thm_GlobalTheory_Unf_StepFour_fl_eq_flatBF
 -- name    : GlobalTheory.Unf.StepFour.fl_eq_flatBF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T00:41:57.217154+00:00
 -- url     : https://prove2.me/theorems/3b1db06e-2ce7-589d-a49a-13496e010d36

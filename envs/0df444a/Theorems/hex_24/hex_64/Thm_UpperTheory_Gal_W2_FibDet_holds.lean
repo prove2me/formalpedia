@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_64.Thm_UpperTheory_Gal_W2_FibDet_holds
 -- name    : UpperTheory.Gal.W2.FibDet_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:31:03.012959+00:00
 -- url     : https://prove2.me/theorems/246455f1-069b-5378-b495-ef18fbd2bf08

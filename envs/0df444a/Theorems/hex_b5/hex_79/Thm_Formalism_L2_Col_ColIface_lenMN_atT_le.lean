@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_79.Thm_Formalism_L2_Col_ColIface_lenMN_atT_le
 -- name    : Formalism.L2.Col.ColIface.lenMN_atT_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:26:58.953341+00:00
 -- url     : https://prove2.me/theorems/b579f388-d86c-5555-96db-42027cd1fe3e

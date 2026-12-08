@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_4f.Thm_GlobalTheory_BesClosed_besGrp_eq_inter
 -- name    : GlobalTheory.BesClosed.besGrp_eq_inter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:20:16.394564+00:00
 -- url     : https://prove2.me/theorems/3a4fbf7b-5dc7-5315-8520-a8219889dcd5

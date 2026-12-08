@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_85.Thm_GlobalTheory_FrameAt_mt_mul
 -- name    : GlobalTheory.FrameAt.mt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:07:42.277414+00:00
 -- url     : https://prove2.me/theorems/9085db0f-79b3-5b14-be48-3745d7fc5b27

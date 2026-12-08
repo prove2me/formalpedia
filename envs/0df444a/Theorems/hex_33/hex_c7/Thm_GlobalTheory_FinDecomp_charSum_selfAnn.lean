@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c7.Thm_GlobalTheory_FinDecomp_charSum_selfAnn
 -- name    : GlobalTheory.FinDecomp.charSum_selfAnn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:33:31.771092+00:00
 -- url     : https://prove2.me/theorems/33c7d10a-ffa0-55fa-a7d0-95df76469aa1

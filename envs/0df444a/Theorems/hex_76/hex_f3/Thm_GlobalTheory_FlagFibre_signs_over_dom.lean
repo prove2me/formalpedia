@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f3.Thm_GlobalTheory_FlagFibre_signs_over_dom
 -- name    : GlobalTheory.FlagFibre.signs_over_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T01:34:45.359082+00:00
 -- url     : https://prove2.me/theorems/76f3d091-28e5-526e-8985-b3008f6b71e8

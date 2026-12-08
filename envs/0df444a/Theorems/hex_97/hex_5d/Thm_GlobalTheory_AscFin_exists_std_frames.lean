@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_5d.Thm_GlobalTheory_AscFin_exists_std_frames
 -- name    : GlobalTheory.AscFin.exists_std_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:24:01.847058+00:00
 -- url     : https://prove2.me/theorems/975dd9c5-199b-5fcf-a213-f77f7dfaa7b0

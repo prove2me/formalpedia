@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_aa.Thm_GlobalTheory_LocGl_supp_iff
 -- name    : GlobalTheory.LocGl.supp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:49:43.599412+00:00
 -- url     : https://prove2.me/theorems/21aa07be-699c-5dc5-8288-9ba0ae2119f6

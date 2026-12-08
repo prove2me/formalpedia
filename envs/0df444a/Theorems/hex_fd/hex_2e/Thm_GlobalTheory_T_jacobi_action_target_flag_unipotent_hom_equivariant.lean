@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_2e.Thm_GlobalTheory_T_jacobi_action_target_flag_unipotent_hom_equivariant
 -- name    : GlobalTheory.T.jacobi_action_target_flag_unipotent_hom_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T20:54:32.702034+00:00
 -- url     : https://prove2.me/theorems/fd2e91b6-96b7-5c02-804a-02fe92363f52

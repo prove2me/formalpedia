@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_0c.Thm_GlobalTheory_CurveDictionary_ips
 -- name    : GlobalTheory.CurveDictionary.ips
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:19:40.299487+00:00
 -- url     : https://prove2.me/theorems/990c1aa2-7a7b-581c-9483-668b3d2fe757

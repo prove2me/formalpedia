@@ -83841,7 +83841,7 @@
 {"parent": "Besicovitch.IsCountablyOneRectifiable.union", "child": "Besicovitch_Rectifiability_Basic", "via": ["solution", "statement"]}
 {"parent": "Besicovitch.IsCountablyOneRectifiable.union", "child": "Besicovitch_Statement", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Ktw.a77", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_IsFieldSubalgebraSelf", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.HtPt.Ktw.a77", "child": "P2M_UpperTheory_Reformulated_B_DYla1_main__4c524b73bdcb", "via": ["statement"]}
+{"parent": "PositivityTheory.HtPt.Ktw.a77", "child": "P2M_UpperTheory_Reformulated_B_DYla1_main__4c524b73bdcb", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Ktw.a77", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_A28", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Ktw.a77", "child": "GroundTheory_HeightsAndTheta_Heights_SemipositiveHeights_KleimanNefF", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Ktw.a77", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ImportsTer", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_1b.Thm_GlobalTheory_QPl_pins_keep_theta
 -- name    : GlobalTheory.QPl.pins_keep_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:15:55.418993+00:00
 -- url     : https://prove2.me/theorems/501b96f9-e19e-5a1b-9c7c-2f6b668a4c28

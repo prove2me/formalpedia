@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_47.Thm_GlobalTheory_ResLine_LeviFacts_absE_of_scales
 -- name    : GlobalTheory.ResLine.LeviFacts.absE_of_scales
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:27:33.538667+00:00
 -- url     : https://prove2.me/theorems/fa479771-0551-5c83-b075-ad901dfdd3ae

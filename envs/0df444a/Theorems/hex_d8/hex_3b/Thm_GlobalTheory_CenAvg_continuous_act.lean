@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_3b.Thm_GlobalTheory_CenAvg_continuous_act
 -- name    : GlobalTheory.CenAvg.continuous_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:03:32.088161+00:00
 -- url     : https://prove2.me/theorems/d83b129b-ce49-5a05-83e7-0e2c0e34f170

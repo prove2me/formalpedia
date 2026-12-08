@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_b7.Thm_GlobalTheory_GSuppComb_eg_combAt
 -- name    : GlobalTheory.GSuppComb.eg_combAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T04:21:20.435101+00:00
 -- url     : https://prove2.me/theorems/e0b7aa5a-bebe-5238-94af-4f2f52c31b2c

@@ -1,0 +1,61 @@
+-- Prove2me | Theorems.hex_a0.hex_7a.Thm_TCS500_Atlas_TCS0482
+-- name    : TCS500.Atlas.TCS0482
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:47:05.524785+00:00
+-- url     : https://prove2.me/theorems/a07aedc1-241f-5fd2-a7a0-4273e2ae8ed9
+-- title:
+--   Linear-round convergence over stable semirings (TCS-0482)
+-- statement:
+--   Does there exist a universal real constant $C\ge1$ such that, for every integer $p\ge0$, integer $n\ge1$, commutative $p$-stable semiring $S$, and polynomial map $F:S^n\to S^n$ with coefficients in $S$, the synchronous sequence
+--
+--
+--   $$
+--
+--   x^{(0)}=(0,\ldots,0),\qquad x^{(t+1)}=F(x^{(t)})
+--
+--   $$
+--
+--
+--   satisfies $x^{(t+1)}=x^{(t)}$ for some integer $0\le t\le C(p+1)n$? The constant must be independent of the semiring, coefficients, number of monomials and polynomial degrees. Only the number of rounds is measured.
+--
+--   A commutative semiring is a set $S$ with binary operations $\oplus,\otimes$ and elements $0,1$ such that $(S,\oplus,0)$ and $(S,\otimes,1)$ are commutative monoids, multiplication distributes over addition, and $0\otimes a=a\otimes0=0$. No additive inverses, additive idempotence, order, finiteness or effective encoding is assumed. The trivial semiring is allowed. All equalities are equalities of semiring elements.
+--
+--   For $a\in S$, set $a^0=1$ and $a^{j+1}=a^j\otimes a$. The semiring is $p$-stable when
+--
+--
+--   $$
+--
+--   \bigoplus_{j=0}^{p}a^j=\bigoplus_{j=0}^{p+1}a^j\qquad\text{for every }a\in S.
+--
+--   $$
+--
+--
+--   The same integer $p$ must work for every element, not merely for the coefficients appearing in one system. It need not be the smallest possible stability index. The case $p=0$ means $1\oplus a=1$ for all $a$.
+--
+--   Each coordinate of $F$ is given by a finite polynomial expression, equivalently
+--
+--
+--   $$
+--
+--   F_i(x_1,\ldots,x_n)=\bigoplus_{j\in J_i}\left(a_{ij}\otimes\bigotimes_{r=1}^{n}x_r^{e_{ijr}}\right),
+--
+--   $$
+--
+--
+--   where $J_i$ is a finite index set, $a_{ij}\in S$ and $e_{ijr}\in\mathbb N$. An empty sum is 0 and an empty product is 1. Repeated monomials, arbitrary finite exponents and constant terms are allowed. There is no bound on the degrees or the number of terms, and no requirement of linearity. The coefficients remain fixed during iteration.
+--
+--   One round evaluates every $F_i$ from the entire previous vector $x^{(t)}$. Partially updated coordinates cannot be reused within that round. The rule is precisely $F$, not a replacement such as $x\mapsto x\oplus F(x)$, unless their iteration behavior is proved to agree for the system under consideration. The initial vector is always zero. Once two successive vectors are equal, all later vectors equal them because the map is fixed.
+--
+--   The dimension $n$ counts all coordinates, including those that stay zero. In a grounded Datalog system they represent potential derived facts, each carrying a semiring annotation. The statement counts applications of the polynomial map, irrespective of the arithmetic work, representation size or equality-testing cost within a round. It therefore asks for an algebraic convergence theorem, not a fast implementation of one database operation.
+--
+--   Give a complete mathematically correct Lean-checked proof of the universal bound or its logical negation. A positive proof must use one constant valid simultaneously for every $p,n,S,F$ in the definitions, including $p=0$ and nonlinear systems of unbounded finite degree.
+--
+--   A negative proof must establish that, for every proposed constant $C$, some allowed system has no fixed-point equality at any integer $t\le C(p+1)n$. Equivalently, the first fixed-point times divided by $(p+1)n$ are unbounded, treating nonconvergence as infinite time. One example requiring more than $n$ rounds does not refute an unspecified universal constant. A bound with an additional growing factor depending on degrees, coefficients or dimension, or a faster method using a different update rule, does not prove this exact synchronous-round target. A title announcing optimal convergence is not a substitute for a theorem with the required hypotheses and quantifiers.
+-- source:
+--   TCS-0482, Linear-round convergence over stable semirings, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-0482. Hung Q. Ngo (problem contributor) Semirings in Databases, Automata, and Logic — Convergence rate of Datalogo over p-stable semirings, Dagstuhl Seminar 25081, §4.2, printed p.105 https://doi.org/10.4230/DagRep.15.2.89. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/Relational.lean (TCS500.Full.D.stableRounds).
+
+import Definitions.hex_37.hex_3c.Def_TCS500_D_Logic
+
+theorem TCS500.Atlas.TCS0482 :
+    TCS500.Full.D.stableRounds := by sorry

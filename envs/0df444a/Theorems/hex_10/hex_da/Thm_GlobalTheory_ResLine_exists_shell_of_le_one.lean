@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_da.Thm_GlobalTheory_ResLine_exists_shell_of_le_one
 -- name    : GlobalTheory.ResLine.exists_shell_of_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:26:13.468488+00:00
 -- url     : https://prove2.me/theorems/10daea4e-9c80-58fe-9315-43362f1a3b95

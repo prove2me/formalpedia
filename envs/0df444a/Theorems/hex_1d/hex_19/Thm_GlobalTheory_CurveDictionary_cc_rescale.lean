@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_19.Thm_GlobalTheory_CurveDictionary_cc_rescale
 -- name    : GlobalTheory.CurveDictionary.cc_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:20:41.595036+00:00
 -- url     : https://prove2.me/theorems/1d1946e6-3514-5205-b16b-c3ed030dfcad

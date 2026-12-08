@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_cb.Thm_GlobalTheory_T_weilLatticeVacuum_eq_prod_splitPlace_factors
 -- name    : GlobalTheory.T.weilLatticeVacuum_eq_prod_splitPlace_factors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T22:06:33.000568+00:00
 -- url     : https://prove2.me/theorems/0acb3aa7-3fdc-59fa-8bd4-3f013e7b64f4

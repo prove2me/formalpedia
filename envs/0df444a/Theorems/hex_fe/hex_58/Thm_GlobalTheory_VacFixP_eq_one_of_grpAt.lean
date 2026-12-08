@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_58.Thm_GlobalTheory_VacFixP_eq_one_of_grpAt
 -- name    : GlobalTheory.VacFixP.eq_one_of_grpAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:45:48.84175+00:00
 -- url     : https://prove2.me/theorems/fe58fa1e-cc1c-5897-b196-eef5ddd8a46c

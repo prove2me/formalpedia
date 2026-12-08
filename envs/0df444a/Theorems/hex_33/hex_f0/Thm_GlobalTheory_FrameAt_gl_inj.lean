@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_f0.Thm_GlobalTheory_FrameAt_gl_inj
 -- name    : GlobalTheory.FrameAt.gl_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:25:44.675972+00:00
 -- url     : https://prove2.me/theorems/33f0469a-e36f-5a29-94c7-f63d0a8b2368

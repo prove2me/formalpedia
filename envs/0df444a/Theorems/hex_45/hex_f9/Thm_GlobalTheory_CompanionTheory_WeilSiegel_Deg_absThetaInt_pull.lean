@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f9.Thm_GlobalTheory_CompanionTheory_WeilSiegel_Deg_absThetaInt_pull
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.Deg.absThetaInt_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T02:41:42.405322+00:00
 -- url     : https://prove2.me/theorems/45f92079-be8a-5871-a050-31526c5b7be9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_0d.Thm_GlobalTheory_ClassSumSpan_rdU_mem_span_raw
 -- name    : GlobalTheory.ClassSumSpan.rdU_mem_span_raw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:12:33.887564+00:00
 -- url     : https://prove2.me/theorems/9c0df2a5-b45c-50dd-92ad-7f9041f225ea

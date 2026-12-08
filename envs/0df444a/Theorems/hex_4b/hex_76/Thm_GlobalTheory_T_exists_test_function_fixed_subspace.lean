@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_76.Thm_GlobalTheory_T_exists_test_function_fixed_subspace
 -- name    : GlobalTheory.T.exists_test_function_fixed_subspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T02:55:28.573476+00:00
 -- url     : https://prove2.me/theorems/4b764283-cbb9-53ae-af2b-4b74c40591ce

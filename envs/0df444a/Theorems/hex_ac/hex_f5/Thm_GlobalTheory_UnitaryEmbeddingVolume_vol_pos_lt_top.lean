@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_f5.Thm_GlobalTheory_UnitaryEmbeddingVolume_vol_pos_lt_top
 -- name    : GlobalTheory.UnitaryEmbeddingVolume.vol_pos_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T21:44:29.219435+00:00
 -- url     : https://prove2.me/theorems/acf59c1a-c57b-5ee7-9f8c-a3f67e83617d

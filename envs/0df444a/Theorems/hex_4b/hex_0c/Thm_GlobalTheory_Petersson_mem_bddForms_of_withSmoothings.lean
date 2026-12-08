@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_0c.Thm_GlobalTheory_Petersson_mem_bddForms_of_withSmoothings
 -- name    : GlobalTheory.Petersson.mem_bddForms_of_withSmoothings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:44:48.606505+00:00
 -- url     : https://prove2.me/theorems/4b0cd39e-8b5d-59c5-9836-f8a2eb80c099

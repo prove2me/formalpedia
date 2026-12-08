@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f7.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_FL_finite_ball
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.FL.finite_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T02:27:34.978209+00:00
 -- url     : https://prove2.me/theorems/16f70046-0bd9-553f-8195-699c2529d1ce

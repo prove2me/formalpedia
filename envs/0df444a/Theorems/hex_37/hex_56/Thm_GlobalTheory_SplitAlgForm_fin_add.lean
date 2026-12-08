@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_56.Thm_GlobalTheory_SplitAlgForm_fin_add
 -- name    : GlobalTheory.SplitAlgForm.fin_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:30:13.468037+00:00
 -- url     : https://prove2.me/theorems/37563cb9-69f4-5ff1-980f-2ddb520fecb0

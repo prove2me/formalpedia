@@ -1,0 +1,53 @@
+-- Prove2me | Theorems.hex_12.hex_19.Thm_TCS500_Atlas_TCS0008
+-- name    : TCS500.Atlas.TCS0008
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:50:55.250478+00:00
+-- url     : https://prove2.me/theorems/121907e8-bbac-54f3-bb7e-ab0e1805b469
+-- title:
+--   Strongly polynomial linear programming (TCS-0008)
+-- statement:
+--   Does there exist one deterministic algorithm and fixed positive integers $C,d,C',e$ with the following guarantee for every $m,n\ge1$, $A\in\mathbb Q^{m\times n}$, $b\in\mathbb Q^m$ and $c\in\mathbb Q^n$? For the linear program
+--
+--
+--   $$
+--   \min\{c^{\mathsf T}x: x\in\mathbb R^n,\ Ax=b,\ x\ge0\},
+--   $$
+--
+--
+--   the algorithm returns an exact rational optimal vector, or correctly reports infeasibility or an objective unbounded below. It uses at most $C(m+n+1)^d$ elementary operations in the rational arithmetic model below, and every numerical value during the computation has binary encoding length at most $C'(N+1)^e$, where $N$ is the full input bit length. The same program and constants must work for all dimensions and coefficient values.
+--
+--   The input contains the dimensions and the complete dense lists of entries of $A,b,c$, including zeros. Each rational is supplied as a signed binary integer numerator and a positive binary integer denominator. Their lengths, the dimensions and the delimiters all contribute to $N$. No rank, nondegeneracy, strict-feasibility, boundedness, coefficient-size or conditioning promise is imposed. The variables range over the real numbers; rational input guarantees that a finite optimum, when the feasible set is nonempty and the objective bounded below, has a rational optimal vector.
+--
+--   Computation uses one fixed finite arithmetic-RAM program with rational registers, integer addresses and finite control. One scalar addition, subtraction, multiplication, division by a nonzero rational, exact comparison, register read/write or copy costs one operation. Conditional branches, elementary integer index arithmetic and comparisons, and data transfers also count. Index operations are integer addition and subtraction; indirect addressing accesses one location at a time. Indices start from dimensions or fixed integer constants and are manipulated by these index operations. A rational coefficient or computed rational cannot be reinterpreted as an address. Each scalar entry of a vector or matrix operation must be charged separately. All preprocessing, memory access, feasibility testing and production of the output count. A scalar rational input read or output write counts once at this arithmetic level; transferring its individual binary digits is accounted for by the bit implementation.
+--
+--   The program may contain finitely many fixed rational constants. It has no oracle, advice, randomness, floor or integer-part primitive, square-root primitive, or instruction inspecting the binary digits, numerator, denominator or encoding length of a rational register. Comparisons and arithmetic act on exact rational values, not floating-point approximations. Here the binary size of a rational is the combined length of its signed numerator and positive denominator in lowest terms. The bound also covers integer indices and the output. Reduction to lowest terms specifies representation and exact bit simulation; it supplies no additional operation with which the arithmetic program can extract numerator or denominator data. The elementary rational operations must admit an exact implementation on a binary multitape Turing machine in time polynomial in their operand lengths. Thus the dimension-only operation bound together with the polynomial numerical-size bound yields total bit time polynomial in $N$; the bit-time bound is not required to be independent of $N$.
+--
+--   Let $F=\{x\in\mathbb R^n:Ax=b,\ x\ge0\}$. An infeasibility answer is correct exactly when $F=\varnothing$. An unbounded-below answer is correct exactly when $F\ne\varnothing$ and
+--
+--
+--   $$
+--   \forall M\in\mathbb R\ \exists x\in F,\qquad c^{\mathsf T}x<M.
+--   $$
+--
+--
+--   Otherwise the algorithm must return $x^*\in F\cap\mathbb Q^n$ with
+--
+--
+--   $$
+--   \forall y\in F,\qquad c^{\mathsf T}x^*\le c^{\mathsf T}y.
+--   $$
+--
+--
+--   Any optimal vector is allowed when several exist; an optimal basis is not required. An unbounded feasible region can still have a finite minimum, and must then receive an optimal-vector output. Infeasibility and unboundedness outputs are distinct tags, not an approximate numerical infinity. The operation bound depends only on $m+n$; neither coefficient magnitudes, their bit lengths, numerical conditioning nor a requested accuracy may enter it.
+--
+--   Give a complete, mathematically correct proof checked in Lean of this algorithm-existence statement or of its logical negation. A positive answer must specify a finite deterministic program, prove its correct exact output in all three cases for every rational input, and prove both a single dimension-only polynomial operation bound and a single polynomial bound on numerical encoding lengths, with an exact polynomial-time bit implementation.
+--
+--   A negative answer must prove that no program with any fixed constants $C,d,C',e$ satisfies all these requirements on every input. An exponential example for one pivot rule or a restricted class of interior-point methods does not exclude every algorithm in the specified model. A guarantee restricted to special matrices, fixed dimension, well-conditioned or strictly feasible inputs, or an approximate optimum does not settle the question. This is a yes/no existence target; the benchmark's numerical approximation tolerance does not replace exact optimization or either complexity bound.
+-- source:
+--   TCS-0008, Strongly polynomial linear programming, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-0008. The Open Problems Project; problem attributed to Nimrod Megiddo Problem 8: Linear Programming: Strongly Polynomial?, Statement, weakly polynomial and fixed-dimension context, and revision history read; entry last revised 12 March 2010, not a current proof audit https://topp.openproblem.net/p8. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupA/Arithmetic.lean (AtlasA.Arith.TCS0008).
+
+import Definitions.hex_5e.hex_8f.Def_TCS500_A_Streams
+
+theorem TCS500.Atlas.TCS0008 :
+    AtlasA.Arith.TCS0008 := by sorry

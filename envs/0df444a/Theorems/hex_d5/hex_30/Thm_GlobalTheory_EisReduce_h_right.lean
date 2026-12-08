@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_30.Thm_GlobalTheory_EisReduce_h_right
 -- name    : GlobalTheory.EisReduce.h_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:22:08.694407+00:00
 -- url     : https://prove2.me/theorems/d53020f4-51f6-5f97-8241-cb9680d76ae9

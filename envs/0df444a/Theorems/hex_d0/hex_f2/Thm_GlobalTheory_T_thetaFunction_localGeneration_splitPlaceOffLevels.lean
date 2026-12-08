@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_f2.Thm_GlobalTheory_T_thetaFunction_localGeneration_splitPlaceOffLevels
 -- name    : GlobalTheory.T.thetaFunction_localGeneration_splitPlaceOffLevels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:01:37.62128+00:00
 -- url     : https://prove2.me/theorems/d0f2e924-452a-5457-b085-b21ddf14ff07

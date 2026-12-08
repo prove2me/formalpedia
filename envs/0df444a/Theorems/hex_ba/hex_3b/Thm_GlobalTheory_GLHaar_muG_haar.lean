@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_3b.Thm_GlobalTheory_GLHaar_muG_haar
 -- name    : GlobalTheory.GLHaar.muG_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:44:02.273022+00:00
 -- url     : https://prove2.me/theorems/ba3bcbbb-8c5b-58b4-a5ef-fe5fd214b878

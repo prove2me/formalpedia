@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ac.Thm_GlobalTheory_MomN_norm_root
 -- name    : GlobalTheory.MomN.norm_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:26:12.803278+00:00
 -- url     : https://prove2.me/theorems/1aac684f-0764-50c5-ae0d-09fe9d31598b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_1c.Thm_GlobalTheory_LocSW_isLagr_colY_blk
 -- name    : GlobalTheory.LocSW.isLagr_colY_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T02:10:39.97369+00:00
 -- url     : https://prove2.me/theorems/d41c80f3-1332-5eee-a7cd-eac1e2d50530

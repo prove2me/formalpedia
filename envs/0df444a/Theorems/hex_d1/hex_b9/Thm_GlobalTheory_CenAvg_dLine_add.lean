@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_b9.Thm_GlobalTheory_CenAvg_dLine_add
 -- name    : GlobalTheory.CenAvg.dLine_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:03:59.921783+00:00
 -- url     : https://prove2.me/theorems/d1b9b622-191c-5cca-8761-02dd7f7312bf

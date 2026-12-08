@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_59.Thm_GlobalTheory_EisReduce_h_left
 -- name    : GlobalTheory.EisReduce.h_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:21:32.641125+00:00
 -- url     : https://prove2.me/theorems/f459a693-fb3c-5b31-92fb-5475a2b280aa

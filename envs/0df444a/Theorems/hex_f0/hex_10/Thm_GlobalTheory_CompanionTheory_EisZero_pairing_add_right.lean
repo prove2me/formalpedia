@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_10.Thm_GlobalTheory_CompanionTheory_EisZero_pairing_add_right
 -- name    : GlobalTheory.CompanionTheory.EisZero.pairing_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:07:08.129952+00:00
 -- url     : https://prove2.me/theorems/f0109dab-efe8-5706-bd8f-c2459da0846c

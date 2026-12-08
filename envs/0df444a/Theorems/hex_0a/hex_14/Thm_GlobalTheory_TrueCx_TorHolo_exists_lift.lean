@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_14.Thm_GlobalTheory_TrueCx_TorHolo_exists_lift
 -- name    : GlobalTheory.TrueCx.TorHolo.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T01:47:33.274579+00:00
 -- url     : https://prove2.me/theorems/0a14eb63-adc7-503f-8182-c1e9e15463a2

@@ -1,0 +1,57 @@
+-- Prove2me | Theorems.hex_38.hex_7f.Thm_TCS500_Atlas_TCS6645
+-- name    : TCS500.Atlas.TCS6645
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:56:29.060557+00:00
+-- url     : https://prove2.me/theorems/387f0560-1e02-570a-99db-8a9ba08fa0c5
+-- title:
+--   Constant-delay conjunctive-query classification (TCS-6645)
+-- statement:
+--   Does there exist a total deterministic algorithm which, given any finite conjunctive query $q$, decides whether all distinct answers to $q$ can be enumerated on every finite database $D$ with $O_q(N)$ preprocessing time and $O_q(1)$ worst-case delay?
+--
+--   Self-joins and projection are allowed. Here $N$ is the database size defined below; the enumeration model is the specified deterministic word-RAM. The classifier has no prescribed running-time bound.
+--
+--   A conjunctive query is finite syntax
+--
+--
+--   $$
+--
+--   q(\bar x)=\exists\bar y\;\bigwedge_{i=1}^{s}R_i(\bar z_i).
+--
+--   $$
+--
+--
+--   The head $\bar x$ is an ordered list of distinct variables, and $\bar y$ lists the other variables. Each variable occurs in an atom. Each relation symbol has one fixed positive integer arity within the query, and the length of each argument list agrees with it. A symbol may occur in several atoms (a self-join); a variable may repeat within an atom. There are no constants, negation, disequalities, aggregation, or additional constraints on the database. All relation arities and the complete formula are part of the classifier input, not fixed globally. An empty conjunction has no variables and is the constantly true Boolean query.
+--
+--   A database for the query has domain $[n]=\{1,\ldots,n\}$, for any integer $n\ge0$, and explicitly lists each relation $R^D\subseteq[n]^{\operatorname{arity}(R)}$. Each tuple occurs at most once in its relation list; list order is arbitrary. Domain elements outside all relations are permitted. Define the word size of the data by
+--
+--
+--   $$
+--
+--   N=1+n+\sum_R\operatorname{arity}(R)\,|R^D|.
+--
+--   $$
+--
+--
+--   All tuple entries and $n$ are provided as binary integers. In particular, the domain-size contribution to the resource parameter is $n$, not merely its binary encoding length. No succinct relation representation or data-access oracle is provided.
+--
+--   An assignment maps query variables to domain elements. It satisfies an atom exactly when the resulting tuple belongs to that relation. The answer set $q(D)$ consists of head tuples having at least one satisfying extension to $\bar y$. Different witnesses for the same head tuple give just one answer. An empty head gives either no answer or the one empty tuple, according to whether the query is false or true.
+--
+--   For a fixed query, an enumerator is a finite deterministic word-RAM program, with constants $B,C\ge1$ independent of the database; $B$ is an integer. Its word length is $w=B\lceil\log_2(N+2)\rceil$ bits. The address universe contains $2^w$ initially zero cells. Each read, write, indirect access, comparison, conditional branch, addition, subtraction, multiplication, integer quotient or remainder by a nonzero divisor, bitwise Boolean operation, or shift costs one operation. Addition, subtraction and multiplication return results modulo $2^w$; a shift by at least $w$ returns zero. Larger values occupy multiple words with all operations charged. No random instruction, arbitrary-precision unit-cost arithmetic, database-specific advice or oracle is available.
+--
+--   Every accessed cell and every output operation is charged. Unused addresses require no initialization. There is no further requirement that memory used in preprocessing be linear, or that enumeration use only constant additional memory. The fixed exponent implicit in the address universe may depend on the query and algorithm. Writing an answer writes its head coordinates, or one marker for the empty tuple; the output is append-only.
+--
+--   The program first finishes a preprocessing phase of at most $CN$ operations, then enumerates exactly $q(D)$ in any order without repetition and halts. After preprocessing, the time to the first answer, between consecutive answers, and from the last answer to halting is at most $C$. If there are no answers, it must halt within $C$ operations after preprocessing. The same constants and program must work on every database for that query.
+--
+--   The classifier is a deterministic Turing machine on a full finite encoding of query syntax, with relation names, variable names and arities encoded by finite binary strings. It halts on every valid query and says yes exactly when an enumerator and constants as above exist; malformed encodings may be rejected. Its input is $q$, not a database. It need not produce an enumerator or the constants, and its running time has no required bound. The property being classified is actual, unconditional existence of an enumerator. A classification under an unproved complexity hypothesis is not silently substituted for that property. This effective existence proposition is the previously selected precise version of the source’s broader classification request.
+--
+--   Give a total classifier and a complete Lean-checked proof of its correctness for every query in the stated syntax and enumeration model, or give a complete Lean-checked proof that no such total classifier exists. A positive answer need not effectively construct the enumerators whose existence it classifies.
+--
+--   An algorithm for only a restricted query family, or sufficient and necessary conditions leaving other queries unclassified, is not complete. Exhibiting a query without efficient enumeration does not refute the existence of a classifier: a correct classifier may reject that query. Conditional exclusions must retain their hypotheses and do not by themselves establish an unconditional answer.
+-- source:
+--   TCS-6645, Constant-delay conjunctive-query classification, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6645. Nofar Carmeli; Luc Segoufin Conjunctive Queries With Self-Joins, Towards a Fine-Grained Enumeration Complexity Analysis, PODS 2023, 277–289, DOI 10.1145/3584372.3588667; §2 model and Theorem 2; §7.1 Example 19 and Proposition 20 https://www.di.ens.fr/~segoufin/Papers/Mypapers/enum-cq-selfjoin.pdf. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupD/QueryComputation.lean (TCS500.Full.D.enumerateCQ).
+
+import Definitions.hex_68.hex_d0.Def_TCS500_D_Structures
+
+theorem TCS500.Atlas.TCS6645 :
+    TCS500.Full.D.enumerateCQ := by sorry

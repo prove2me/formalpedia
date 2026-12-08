@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_77.Thm_GlobalTheory_CombThetaAny_main
 -- name    : GlobalTheory.CombThetaAny.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T04:09:22.163265+00:00
 -- url     : https://prove2.me/theorems/ae7726b0-777f-57bf-9853-a2dc32357bc2

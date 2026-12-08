@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_55.Thm_GlobalTheory_LevelCut_eq_one_of_parts
 -- name    : GlobalTheory.LevelCut.eq_one_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T02:19:25.940927+00:00
 -- url     : https://prove2.me/theorems/f855eb3e-7e4e-53c5-be1c-619cccc96956

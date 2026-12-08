@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_87.Thm_GlobalTheory_SmallDat_ThBox_maps_map_zero
 -- name    : GlobalTheory.SmallDat.ThBox.maps_map_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T04:28:30.551512+00:00
 -- url     : https://prove2.me/theorems/2587cf93-fdec-55c5-933e-457d3de41cb4

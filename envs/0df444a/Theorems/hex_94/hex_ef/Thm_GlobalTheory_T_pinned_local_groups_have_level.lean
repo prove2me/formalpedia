@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ef.Thm_GlobalTheory_T_pinned_local_groups_have_level
 -- name    : GlobalTheory.T.pinned_local_groups_have_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:07:03.384116+00:00
 -- url     : https://prove2.me/theorems/94ef8dac-33a2-5318-b9d2-ff469ebf96ce

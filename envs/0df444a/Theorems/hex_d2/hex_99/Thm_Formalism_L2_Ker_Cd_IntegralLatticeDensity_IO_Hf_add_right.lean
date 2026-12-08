@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_99.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_IO_Hf_add_right
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.IO.Hf_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T03:06:08.229265+00:00
 -- url     : https://prove2.me/theorems/d299b999-73b6-57b6-ad6d-6f562ada1723

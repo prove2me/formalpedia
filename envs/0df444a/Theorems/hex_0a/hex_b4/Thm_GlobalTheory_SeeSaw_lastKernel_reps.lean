@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_b4.Thm_GlobalTheory_SeeSaw_lastKernel_reps
 -- name    : GlobalTheory.SeeSaw.lastKernel_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:58:42.346913+00:00
 -- url     : https://prove2.me/theorems/0ab4c564-07d3-515f-994e-03e22d909740

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_79.Thm_GlobalTheory_WeilSliceUnit_borel_Mx
 -- name    : GlobalTheory.WeilSliceUnit.borel_Mx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:03:30.422487+00:00
 -- url     : https://prove2.me/theorems/c2795d9c-d5d5-5f07-9a74-5a9857f712ff

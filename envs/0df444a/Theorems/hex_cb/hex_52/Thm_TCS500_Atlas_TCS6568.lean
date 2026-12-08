@@ -1,0 +1,63 @@
+-- Prove2me | Theorems.hex_cb.hex_52.Thm_TCS500_Atlas_TCS6568
+-- name    : TCS500.Atlas.TCS6568
+-- status  : Open
+-- author  : @vasek rozhon
+-- created : 2026-12-08T04:47:22.74802+00:00
+-- url     : https://prove2.me/theorems/cb523f56-d944-5393-af0c-e0eb465249e9
+-- title:
+--   Mean-payoff games in polynomial time (TCS-6568)
+-- statement:
+--   Is the exact mean-payoff winner language $\mathrm{MPG}_{\ge0}$ defined below in deterministic polynomial time?
+--
+--   A valid instance is a finite directed graph $G=(V,E)$ with $V=[n]$, $n\ge1$, at least one outgoing edge at every vertex, a partition $V=V_{\mathrm{Max}}\sqcup V_{\mathrm{Min}}$, an integer weight function $w:E\to\mathbb Z$, and a start vertex $s\in V$. Its encoding is in $\mathrm{MPG}_{\ge0}$ exactly when
+--
+--
+--   $$
+--   \exists\sigma\in\Sigma_{\mathrm{Max}}\ \forall\tau\in\Sigma_{\mathrm{Min}},\qquad
+--   \liminf_{T\to\infty}\frac1T\sum_{t=0}^{T-1}w(v_t,v_{t+1})\ge0,
+--   $$
+--
+--
+--   where $v_0=s$ and the unique infinite play $(v_t)_{t\ge0}$ follows the two strategies. Weights have the binary encoding specified below, and equality zero counts as winning for Max. Give a complete Lean proof of $\mathrm{MPG}_{\ge0}\in\mathrm{P}$ or of $\mathrm{MPG}_{\ge0}\notin\mathrm{P}$.
+--
+--   The edge set is a subset of $V\times V$; self-loops are allowed and duplicate edges are not listed. Every listed edge has one arbitrary integer weight, possibly negative or zero. Either ownership set may be empty, and edges may connect vertices of the same owner. There are no chance vertices, additional agents, hidden information, simultaneous moves, fairness constraints, or extra payoff coordinates. Every vertex has a successor, so no finite-play convention is needed.
+--
+--   A finite history from $s$ is a nonempty vertex sequence $h=(s=v_0,v_1,\ldots,v_t)$ following edges of $E$. A strategy of Max assigns to every such history ending in $V_{\mathrm{Max}}$ a successor $v$ with $(v_t,v)\in E$; define a strategy of Min analogously. The sets of these total deterministic history-dependent functions are $\Sigma_{\mathrm{Max}}$ and $\Sigma_{\mathrm{Min}}$. Neither player sees future choices. A strategy may depend on the complete known instance and entire finite history; the problem statement places no memory or computability restriction on strategies. For any pair, the play is uniquely determined by recursion. A positional strategy means that the selected successor depends only on the current vertex; positional optimality is an established theorem, not an additional promise on the instance.
+--
+--   For $T\ge1$, set $a_T=T^{-1}\sum_{t=0}^{T-1}w(v_t,v_{t+1})$. The lower limit means
+--
+--
+--   $$
+--   \liminf_{T\to\infty}a_T=\sup_{N\ge1}\inf_{T\ge N}a_T.
+--   $$
+--
+--
+--   It is a finite real number because $|a_T|\le W$, where $W=\max(1,\max_{e\in E}|w(e)|)$. The average need not converge for arbitrary history-dependent play. A negative finite prefix is allowed: this objective imposes no lower bound on the running cumulative sum and no prescribed initial energy budget. The payoff is not a discounted sum or a finite-window average.
+--
+--   For a concrete binary encoding, let $b(u)$ be the binary expansion of a nonnegative integer $u$, without leading zeros and with $b(0)=0$. Define $B(u)=1^{|b(u)|}0b(u)$. Encode an integer $z$ by $B(\zeta(z))$, where $\zeta(z)=2z$ for $z\ge0$ and $\zeta(z)=-2z-1$ for $z<0$. This is a signed binary representation with a uniquely recoverable sign and magnitude; it is not unary in $|z|$.
+--
+--   The input is $B(n)B(m)B(s)$, followed by the $n$ ownership bits in vertex order, and then $m=|E|$ triples $B(u)B(v)B(\zeta(w(u,v)))$, listing edges in increasing lexicographic endpoint order. Ownership bit one denotes Max and zero denotes Min. The complete string must satisfy the stated graph and encoding conditions, with no trailing bits. All other binary strings are rejected and are outside $\mathrm{MPG}_{\ge0}$. Let $L$ denote the complete input length. Input validation and the translation to ordinary explicit adjacency-list signed-binary representations are polynomial-time operations; these representation conventions do not impose a graph or weight promise.
+--
+--   Membership in $\mathrm{P}$ means that there are a finite deterministic multitape Turing-machine program $A$ and fixed positive integers $C,d$ such that for every binary string $x$, $A(x)$ halts within $C(|x|+1)^d$ bit steps, outputting one exactly when $x\in\mathrm{MPG}_{\ge0}$. The same program and constants must work for every size, graph, weight assignment and start vertex. Input reading, validation, arithmetic, storage access and output all count. There is no advice, randomization, game-solving oracle or unit-cost operation on arbitrarily large integers. The polynomial may depend on the fixed program but not on $n,m,W$ or the instance. The output is only the exact winner bit; the task does not require printing an infinite strategy or play.
+--
+--   There is no bound on $W$ in terms of $n$ or $m$. Its contribution to the input is logarithmic, so a bound polynomial in $n,m,W$ is pseudopolynomial and need not be polynomial in $L$. A rational threshold $a/b$, with binary integers $a$ and $b>0$, gives an equivalent decision model: the weights $bw(e)-a$ have polynomial encoding length and their nonnegative mean threshold expresses the original threshold. Thus fixing the threshold to zero retains the binary-weight complexity question.
+--
+--   Give a complete, mathematically correct proof checked in Lean of either
+--
+--
+--   $$
+--   \exists A\ \exists C,d\in\mathbb N_{\ge1}\ \forall x\in\{0,1\}^{*},\quad
+--    A(x)\text{ halts within }C(|x|+1)^d\text{ steps and outputs }\mathbf1_{\mathrm{MPG}_{\ge0}}(x),
+--   $$
+--
+--
+--   or its logical negation, with the machine and language definitions above. A positive proof must establish the exact game semantics, correctness on every valid instance, rejection of invalid encodings, and the full polynomial bit bound. A negative proof must rule out every deterministic polynomial-time decider, rather than only a particular local-improvement rule, representation, certificate family or algorithmic framework.
+--
+--   A pseudopolynomial bound, a polynomial bound only after random perturbations, a randomized expected-time guarantee, or an algorithm for a restricted graph or weight family does not answer the full question. A polynomial number of arithmetic operations alone is insufficient if intermediate integers require superpolynomial bit length. A strongly polynomial algorithm with polynomially bounded bit representations would suffice but is more than required. There is no approximation tolerance or unproved complexity hypothesis in the target.
+-- source:
+--   TCS-6568, Mean-payoff games in polynomial time, formal statement and definitions, https://vaclavrozhon.github.io/atlas/index.html#TCS-6568. Uri Zwick; Michael S. Paterson The complexity of mean payoff games, COCOON 1995, LNCS 959:1–10; full conference paper retrieved from Verimag teaching archive and introduction/complexity statements read; expanded journal title The complexity of mean payoff games on graphs, TCS 158(1–2):343–359, 1996, DOI 10.1016/0304-3975(95)00188-3; no claim to have read the expanded journal proof https://link.springer.com/chapter/10.1007/BFb0030814. Primary Lean formulation: https://github.com/vaclavrozhon/atlas/blob/59bcdc22affdca1f5b84162a707ff9948f276023/Atlas500/GroupA/Graphs.lean (AtlasA.TCS6568).
+
+import Definitions.hex_ec.hex_7f.Def_TCS500_A_Automata
+
+theorem TCS500.Atlas.TCS6568 :
+    AtlasA.TCS6568 := by sorry

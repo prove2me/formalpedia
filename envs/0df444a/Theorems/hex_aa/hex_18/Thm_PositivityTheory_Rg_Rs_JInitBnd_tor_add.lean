@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_18.Thm_PositivityTheory_Rg_Rs_JInitBnd_tor_add
 -- name    : PositivityTheory.Rg.Rs.JInitBnd.tor_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:25:16.607772+00:00
 -- url     : https://prove2.me/theorems/aa182bfe-9957-5075-b207-b5448aa025ac

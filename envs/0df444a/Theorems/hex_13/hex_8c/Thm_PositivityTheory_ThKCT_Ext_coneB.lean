@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_8c.Thm_PositivityTheory_ThKCT_Ext_coneB
 -- name    : PositivityTheory.ThKCT.Ext.coneB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:03:47.163567+00:00
 -- url     : https://prove2.me/theorems/138cc691-a761-562b-b38a-6b03cc4e7ef3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_5b.Thm_GlobalTheory_TrueCx_TorHolo_domTor_holo_immersion
 -- name    : GlobalTheory.TrueCx.TorHolo.domTor_holo_immersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:46:52.92076+00:00
 -- url     : https://prove2.me/theorems/c25b6828-4594-5d57-b57f-3ee9e2d000f8

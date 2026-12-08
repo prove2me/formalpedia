@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_37.Thm_GlobalTheory_T_localFlatMap_dualColumn_multiplicationLaws
 -- name    : GlobalTheory.T.localFlatMap_dualColumn_multiplicationLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:28:51.72351+00:00
 -- url     : https://prove2.me/theorems/d837b2ff-cab1-585c-9abf-db562e865067

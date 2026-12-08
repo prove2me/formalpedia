@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_e7.Thm_PositivityTheory_SiegelWeilFormula_TBij_k_Adp_sy_antisymm
 -- name    : PositivityTheory.SiegelWeilFormula.TBij_k.Adp.sy_antisymm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T04:27:01.398783+00:00
 -- url     : https://prove2.me/theorems/94e7b32d-2426-5916-8527-54a51d16589b
